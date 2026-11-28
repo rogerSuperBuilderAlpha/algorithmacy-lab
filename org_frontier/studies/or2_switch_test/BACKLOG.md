@@ -6,3 +6,5 @@
 4. What changes in the minimum-information partition at the switch (the quiet Φ jumps by about 0.30 in one step).
 
 Status: open as of 2026-11-28.
+
+Nudge 1: re-run checks after atlas pin.
