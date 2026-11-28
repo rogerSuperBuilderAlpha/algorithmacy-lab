@@ -5,13 +5,13 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-28 | [Two kinds of noise: the simple product works only until the weakest cut changes](2026-11-28-two-noises-product.md) | [`org_frontier/studies/two_noises_parity_hub/`](../../org_frontier/studies/two_noises_parity_hub/) |
 | 2026-11-28 | [The parity hub's formula is two cuts, and PyPhi takes the smaller](2026-11-28-which-cut-wins.md) | [`org_frontier/studies/which_cut_wins/`](../../org_frontier/studies/which_cut_wins/) |
 | 2026-11-28 | [Noise in a coordinator's reading hurts a parity group most, and our first formula for the people case failed](2026-11-28-which-noise-hurts-a-hub.md) | [`org_frontier/studies/hub_placements/`](../../org_frontier/studies/hub_placements/) |
 | 2026-11-28 | [The swap rule for two kinds of noise breaks when the strongest state changes; one formula with the roles reversed fits all 27 cases](2026-11-28-where-the-swap-rule-breaks.md) | [`org_frontier/studies/swap_state_switch/`](../../org_frontier/studies/swap_state_switch/) |
 | 2026-11-28 | [With four voters, we checked all 65,536 final rules. Two of our ten predictions were wrong.](2026-11-28-lockstep-four-parties.md) | [`org_frontier/studies/lockstep_four_parties/`](../../org_frontier/studies/lockstep_four_parties/) |
 | 2026-11-28 | [The weakest seam switches when a different state takes over, and we predicted the rate for six and seven people](2026-11-28-the-switch-point.md) | [`org_frontier/studies/switch_law/`](../../org_frontier/studies/switch_law/) |
 | 2026-11-28 | [Under noise, a parity coordinator loses half its value with every added person, and an all-yes coordinator stops gaining at a rate we could predict](2026-11-28-hubs-under-noise.md) | [`org_frontier/studies/hub_noise_laws/`](../../org_frontier/studies/hub_noise_laws/) |
+| 2026-11-28 | [A coordinator that learns to trust does not hold the group together, and the learner mostly stays on the sidelines](2026-11-28-a-coordinator-that-learns.md) | [`org_frontier/studies/learning_coordinator/`](../../org_frontier/studies/learning_coordinator/) |
 | 2026-11-28 | [We guessed a neat swap rule for two kinds of noise. It worked in 11 of 16 cases and broke in the wide ones.](2026-11-28-a-swap-that-half-worked.md) | [`org_frontier/studies/noise_swap/`](../../org_frontier/studies/noise_swap/) |
 | 2026-11-28 | [Noise on the relay and the last hop together multiplies, and a majority keeps almost all of its bond](2026-11-28-noise-twice.md) | [`org_frontier/studies/double_noise/`](../../org_frontier/studies/double_noise/) |
 | 2026-11-28 | [Swapping "yes" and "no" in a veto vote changes nothing, even at five parties](2026-11-28-the-mirror-held.md) | [`org_frontier/studies/veto_mirror/`](../../org_frontier/studies/veto_mirror/) |
