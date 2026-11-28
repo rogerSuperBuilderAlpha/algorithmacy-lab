@@ -5730,6 +5730,17 @@
       "source": "org_frontier/studies/partial_sync_quorum/FINDINGS.md"
     },
     {
+      "name": "noisy-relay",
+      "cmd": "python org_frontier/studies/noisy_relay/run.py --quick",
+      "expect": [
+        "C2 q = 0 reproduces delay_quorum d = 1 (OR3/AND3 1.0 and 0.729, MAJ3 0 and 0.026981): PASS",
+        "OR3   r=0.0  q=0.1   states=8  whole=0.763197 top=1.663197 full_in_top=N ties=SP1B1,SP2B1,SP3B1",
+        "MAJ3  r=0.1  q=0.2   states=8  whole=0.021584 top=0.086338 full_in_top=N ties=SP1B1,SP2B1,SP3B1"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/noisy_relay/FINDINGS.md"
+    },
+    {
       "name": "ternary-lazy",
       "cmd": "python org_frontier/studies/ternary_lazy/run.py --quick",
       "expect": [
