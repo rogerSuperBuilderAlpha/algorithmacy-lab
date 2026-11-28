@@ -5,3 +5,4 @@
 3. **XOR listener rule** and listeners that read each other.
 
 None of these had been started when this study was written.
+4. Not started: an eight-node sweep over all reachable states for the P1-placed fourth listener.
