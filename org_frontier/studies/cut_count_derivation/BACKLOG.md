@@ -5,3 +5,4 @@
 3. **Ring and mismatched triangle:** do the same effect-side formula and cause-side readout there.
 
 None of these had been started when this study was written.
+4. Not started: the same two probabilities for k = 6 (61888 partitions).
