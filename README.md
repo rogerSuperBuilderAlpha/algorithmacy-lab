@@ -404,6 +404,7 @@ Multi-experiment batteries on one theme.
 - **[A learner that can forget](org_frontier/studies/forgetful_learner/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in
 - **[Formal vs informal cut (agenda #46)](org_frontier/studies/formal_informal_cut/README.md)** — map onto dyadic/triadic. Formal spans both (commit gate vs
 - **[Four identical parties: PyPhi's tie-break matters more as the group grows](org_frontier/studies/four_party_ties/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9. Hypotheses pushed in
+- **[Full-search cut](org_frontier/studies/full_search_cut/README.md)** — Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. Part A: the 384 cells of `specified_state_ties` (threshold hubs, m = 2..5 people)
 - **[Gate census: all 16 two-input rules for a switch-gated relayer under AND, OR and XOR platforms](org_frontier/studies/gate_census/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Gate census, switch driven by R1](org_frontier/studies/gate_census_r1/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Gate match test: is a gated relayer bound exactly when its gate rule matches the platform rule?](org_frontier/studies/gate_match_test/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses

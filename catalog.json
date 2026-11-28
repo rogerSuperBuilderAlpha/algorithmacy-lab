@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 293,
+  "study": 294,
   "foundations": 9,
   "open": 15
  },
@@ -10321,6 +10321,15 @@
     "python org_frontier/studies/four_party_ties/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "full_search_cut",
+   "title": "Full-search cut",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. Part A: the 384 cells of `specified_state_ties` (threshold hubs, m = 2..5 people). Part B: 200 random 3-node and 100 random 4-node networks (seed 20261128, fully connected, per-node probabilities uniform from 0.02 to 0.98, random present state). Predictions: `predictions.json`, commit 32dd92f9, written before any PyPhi run",
+   "path": "org_frontier/studies/full_search_cut",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
