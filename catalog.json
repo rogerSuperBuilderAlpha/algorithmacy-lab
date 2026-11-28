@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 198,
+  "study": 199,
   "foundations": 9,
   "open": 15
  },
@@ -9677,6 +9677,17 @@
    "path": "org_frontier/studies/discriminant_scale_blur",
    "reproduce": [
     "python org_frontier/studies/discriminant_scale_blur/analyze_blur.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "disjoint_read_answer",
+   "title": "Disjoint read and answer sets",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/disjoint_read_answer/hypotheses.md) before computing. All numbers from `run.py --write`",
+   "path": "org_frontier/studies/disjoint_read_answer",
+   "reproduce": [
+    "python org_frontier/studies/disjoint_read_answer/run.py --quick"
    ],
    "runtime": "fast"
   },
