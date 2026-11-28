@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 214,
+  "study": 215,
   "foundations": 9,
   "open": 15
  },
@@ -11486,6 +11486,17 @@
    "path": "org_frontier/studies/topology_aware_imputer",
    "reproduce": [
     "python org_frontier/studies/topology_aware_imputer/analyze_imputer.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "triangle_k5",
+   "title": "Triangle k = 5: does whole Φ = k(k + 1) hold ahead of time?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_k5/hypotheses.md) and committed before any six-node φ was computed (no earlier",
+   "path": "org_frontier/studies/triangle_k5",
+   "reproduce": [
+    "python org_frontier/studies/triangle_k5/run.py --quick"
    ],
    "runtime": "fast"
   },
