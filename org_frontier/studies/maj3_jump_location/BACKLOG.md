@@ -6,3 +6,5 @@
 4. The ε = 0.5 end: Φ falls roughly linearly to 0 on the high branch.
 
 Status: open as of 2026-11-28.
+
+Nudge 1: re-run checks after atlas pin.
