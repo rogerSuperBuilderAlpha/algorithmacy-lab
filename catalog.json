@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 325,
+  "study": 326,
   "foundations": 9,
   "open": 15
  },
@@ -9864,6 +9864,17 @@
    "path": "org_frontier/studies/disagreement_predictor",
    "reproduce": [
     "python org_frontier/studies/disagreement_predictor/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "disagreement_predictor_v2",
+   "title": "Disagreement predictor v2",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342). 1,334 test networks, fresh seed 20261202 (hash of all networks in `predictions.json`): 950 random (400 three-node, 400 four-node, 150 five-node) and 384 structured (168 parity-hub, 168 line, 48 two-pairs)",
+   "path": "org_frontier/studies/disagreement_predictor_v2",
+   "reproduce": [
+    "python org_frontier/studies/disagreement_predictor_v2/run.py --quick"
    ],
    "runtime": "fast"
   },

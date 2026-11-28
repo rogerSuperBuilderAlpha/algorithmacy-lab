@@ -1,0 +1,85 @@
+{
+ "permutation": {
+  "fits": 300,
+  "seeds": "1000..1299",
+  "mean": 0.49526521496370746,
+  "sd": 0.10599252340708576,
+  "p95": 0.6600502512562815,
+  "min": 0.2914572864321608,
+  "max": 0.7453936348408711,
+  "n_at_least_v2": 2,
+  "v2_accuracy": 0.7303182579564489
+ },
+ "errors_random_3_4": {
+  "false_negatives": 91,
+  "false_positives": 70
+ },
+ "by_size": {
+  "3": {
+   "stopped": 287,
+   "disagree": 138,
+   "caught": 83,
+   "predicted": 101
+  },
+  "4": {
+   "stopped": 310,
+   "disagree": 155,
+   "caught": 119,
+   "predicted": 171
+  },
+  "5": {
+   "stopped": 120,
+   "disagree": 60,
+   "caught": 48,
+   "predicted": 75
+  }
+ },
+ "unscored": {
+  "line3": 18,
+  "line4": 32,
+  "line5": 48,
+  "pairs4": 48
+ },
+ "structured": {
+  "parity_hub": {
+   "networks": 168,
+   "stopped": 132,
+   "scored": 132,
+   "disagree": 124,
+   "v2_correct": 112,
+   "always_disagree_correct": 124
+  },
+  "line": {
+   "networks": 168,
+   "stopped": 168,
+   "scored": 70,
+   "disagree": 70,
+   "v2_correct": 70,
+   "always_disagree_correct": 70
+  },
+  "pairs": {
+   "networks": 48,
+   "stopped": 48,
+   "scored": 0,
+   "disagree": 0,
+   "v2_correct": 0,
+   "always_disagree_correct": 0
+  }
+ },
+ "float_noise_disagree": [
+  {
+   "n": 5,
+   "tag": "0.3",
+   "state": "01000",
+   "pyphi_score": 0.0,
+   "full_score": 1.3734691135106455e-17
+  },
+  {
+   "n": 5,
+   "tag": "0.3",
+   "state": "01001",
+   "pyphi_score": 0.0,
+   "full_score": 9.156460756737636e-18
+  }
+ ]
+}
