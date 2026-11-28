@@ -352,7 +352,6 @@ Multi-experiment batteries on one theme.
 - **[Correlated output noise (agenda #5)](org_frontier/studies/correlated_output_noise/README.md)** — (a shared-coin SBS TPM that is not conditionally independent) does
 - **[Correlated party duty cycles (agenda V3 #16)](org_frontier/studies/correlated_party_duty/README.md)** — two parties (each δ≈0.5, never jointly observed) does **not** soften
 - **[Every cut of the complete platform triangle](org_frontier/studies/cut_catalogue/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_catalogue/hypotheses.md) and committed (ec261a80) before any per-cut φ was computed. All numbers from
-- **[Why is raw φ exactly the cut count in AND/AND and OR/OR?](org_frontier/studies/cut_count_derivation/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_count_derivation/hypotheses.md) and committed (448270ac, branch `study/nov28-topo-batch10`) before any…
 - **[Cut-level cause law](org_frontier/studies/cut_level_cause_law/README.md)** — Hypotheses and predictions were committed first (commit `7f8d0791`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[What the minimum cut looks like in the ring and the complete wiring](org_frontier/studies/cut_shapes/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_shapes/hypotheses.md) and committed (ded70af6) before the k = 5, 6 ring cuts or any complete-wiring
 - **[Do normalized-φ ties happen outside AND/AND?](org_frontier/studies/cut_ties/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_ties/hypotheses.md) and committed (4e749c8a) before any per-cut φ of these systems was computed
@@ -541,6 +540,7 @@ Multi-experiment batteries on one theme.
 - **[Shared-mediator k-lift (V3 #6)](org_frontier/studies/shared_mediator_k/README.md)** — merge under AND with **Φ = 2k** (k=1,2,3 → Φ=2,4,6; full cores). OR
 - **[Shared-mediator ternary (beyond-binary)](org_frontier/studies/shared_mediator_ternary/README.md)** — {0,1}^5 cube. Exact **IIT-4.0** on this lab's PyPhi pin **cannot** ingest a
 - **[Shared-error share sweep and tie enumeration](org_frontier/studies/shared_share_ties/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Backlog items 2 and 4 of `quorum_correlated_noise/`
+- **[Which wirings of an always-off unit lower φ?](org_frontier/studies/silent_gates/README.md)** — PyPhi pin `b78d0e342`; subgroup {S, P1, P2}, "and", (2,1), r = 0.1, state 0,0,0,0,1,0 (S,P1,P2,P3,L,Z). Hypotheses committed in
 - **[Does an always-off unit change PyPhi's verdict about the other units?](org_frontier/studies/silent_unit/README.md)** — PyPhi pin `b78d0e342`; subgroup {S, P1, P2}, "and", (2,1), r = 0.1; hypotheses committed in `7442dd90`, amended in `a4986b77` before any
 - **[The quorum ratio law at six voters](org_frontier/studies/six_voter_law/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), seven nodes (coordinator S plus six voters), probe 464 independent input
 - **[Small-world rewire vs hierarchy (agenda #17)](org_frontier/studies/small_world_vs_hierarchy/README.md)** — ring's size-independent Φ = 4 cap with hub growth (Φ = n−1). Interior morphs
