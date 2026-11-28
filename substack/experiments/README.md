@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [From link values to the one number PyPhi reports, and a prediction of mine that broke on a tie](2026-11-28-the-cut-phi-reports.md) | [`org_frontier/studies/system_phi_from_links/`](../../org_frontier/studies/system_phi_from_links/) |
 | 2026-11-28 | [The switch points to the third decimal: 0.358, 0.321, 0.292 and 0.268, and a tidy pattern that was an illusion](2026-11-28-the-switch-to-the-third-decimal.md) | [`org_frontier/studies/switch_point_fine/`](../../org_frontier/studies/switch_point_fine/) |
 | 2026-11-28 | [Cutting one link at a time: the same ratio, and a surprise about who the coordinator hears](2026-11-28-cut-one-link.md) | [`org_frontier/studies/cause_effect_link_cuts/`](../../org_frontier/studies/cause_effect_link_cuts/) |
 | 2026-11-28 | [The effect side follows the same ratio, and the two sides differ by one number](2026-11-28-effect-side-same-ratio.md) | [`org_frontier/studies/effect_group_cuts/`](../../org_frontier/studies/effect_group_cuts/) |
@@ -68,6 +69,7 @@ every number in it.
 | 2026-11-28 | [Add noise to a group that takes turns, and it still never holds together as a whole](2026-11-28-turns-with-noise.md) | [`org_frontier/studies/partial_sync_noise/`](../../org_frontier/studies/partial_sync_noise/) |
 | 2026-11-23 | [The minus sign is already in the effect-side formula](2026-11-23-the-minus-sign.md) | [`org_frontier/studies/negative_phi_source/`](../../org_frontier/studies/negative_phi_source/) |
 | 2026-11-28 | [Seven platforms: all four predictions held, 56 for matching rules and a halved score for the mismatched pair](2026-11-28-seven-platforms-fifty-six.md) | [`org_frontier/studies/triangle_k7/`](../../org_frontier/studies/triangle_k7/) |
+| 2026-11-28 | [The ring's tied splits are all the same shape, just rotated](2026-11-28-ring-tied-splits.md) | [`org_frontier/studies/ring_ties/`](../../org_frontier/studies/ring_ties/) |
 | 2026-11-23 | [A fitted formula for the drifting ratio missed by a quarter](2026-11-23-the-drifting-ratio.md) | [`org_frontier/studies/drifting_ratio/`](../../org_frontier/studies/drifting_ratio/) |
 | 2026-11-23 | [With five people in step, the coin-flip decides every close call](2026-11-23-five-in-step.md) | [`org_frontier/studies/five_party_ties/`](../../org_frontier/studies/five_party_ties/) |
 | 2026-11-28 | [The cheapest way to split a ring never changes shape, and the cheapest way to split a fully connected group is to separate everyone](2026-11-28-the-cut-that-breaks-first.md) | [`org_frontier/studies/cut_shapes/`](../../org_frontier/studies/cut_shapes/) |
@@ -86,7 +88,6 @@ every number in it.
 | 2026-11-28 | [We predicted 30 for five platforms and got exactly 30](2026-11-28-five-platforms-thirty.md) | [`org_frontier/studies/triangle_k5/`](../../org_frontier/studies/triangle_k5/) |
 | 2026-11-28 | [A go-between that sometimes flips the message cuts the group's Φ by exactly the flip rate](2026-11-28-a-leaky-go-between.md) | [`org_frontier/studies/noisy_relay/`](../../org_frontier/studies/noisy_relay/) |
 | 2026-11-28 | [We guessed the ring would climb to 7 at six platforms. It stayed at 6.](2026-11-28-the-ring-stays-at-six.md) | [`org_frontier/studies/ring_k6/`](../../org_frontier/studies/ring_k6/) |
-| 2026-11-28 | [The ring's tied splits are all the same shape, just rotated](2026-11-28-ring-tied-splits.md) | [`org_frontier/studies/ring_ties/`](../../org_frontier/studies/ring_ties/) |
 | 2026-11-23 | [Heavy voters, lopsided noise, and a factor of 256/257](2026-11-23-a-clean-factor.md) | [`org_frontier/studies/weighted_swap_symmetry/`](../../org_frontier/studies/weighted_swap_symmetry/) |
 | 2026-11-23 | [Not just anyone in the loop](2026-11-23-not-any-loop-member.md) | [`org_frontier/studies/switch_loop_member/`](../../org_frontier/studies/switch_loop_member/) |
 | 2026-11-23 | [Extremes don't care where the error is; middles do](2026-11-23-extremes-and-middles.md) | [`org_frontier/studies/swap_symmetry_panel/`](../../org_frontier/studies/swap_symmetry_panel/) |
