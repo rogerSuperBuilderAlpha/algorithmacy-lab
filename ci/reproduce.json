@@ -8979,6 +8979,16 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
+      "name": "r3r4-formula-test",
+      "cmd": "python org_frontier/studies/r3r4_formula_test/run.py --quick",
+      "expect": [
+        "R3 eta=0.45 eps=0.485 whole=0.004738",
+        "R3 eta=0.45 eps=0.486 whole=0.007119"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/r3r4_formula_test/FINDINGS.md"
+    },
+    {
       "name": "maj3-other-rules",
       "cmd": "python org_frontier/studies/maj3_other_rules/run.py --quick",
       "expect": [
