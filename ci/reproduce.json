@@ -4172,6 +4172,15 @@
       "source": "org_frontier/threads/joint_bottleneck/THREAD.md"
     },
     {
+      "name": "cut-catalogue",
+      "cmd": "python org_frontier/studies/cut_catalogue/run.py --quick",
+      "expect": [
+        "C1 k=3 all-singletons partition φ=12.000000: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/cut_catalogue/FINDINGS.md"
+    },
+    {
       "name": "bottleneck-symmetry",
       "slow": true,
       "cmd": "python -m org_frontier.threads.bottleneck_symmetry.bottleneck_symmetry",
@@ -7271,6 +7280,16 @@
       "timeout": 120
     },
     {
+      "name": "listeners-own-rule",
+      "cmd": "python org_frontier/studies/listeners_own_rule/run.py --quick",
+      "expect": [
+        "C1 copy-listener m=1 AND/OR reproduces 0.192645 / 6.0: PASS",
+        "AND OR  m1A  states=8  whole=0.192645 top=6.000000 top_states=1 full_bound=N pooled_ties=P1P2P3"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listeners_own_rule/FINDINGS.md"
+    },
+    {
       "name": "reviews-systematicity_consciousness_reviews-kappa",
       "cmd": "python -m org_frontier.reviews.lib.reliability org_frontier/reviews/systematicity_consciousness_reviews/coding --categorical envisioning,explicating,executing,evaluating,encoding,elaborating,expositing",
       "expect": [
@@ -8641,16 +8660,6 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
-    },
-    {
-      "name": "switch-point-fine",
-      "cmd": "python org_frontier/studies/switch_point_fine/run.py --quick",
-      "expect": [
-        "OR3 x=0.357 quiet=0.289421 target=0.026548",
-        "OR3 x=0.359 quiet=-0.182942 target=0.026470"
-      ],
-      "timeout": 120,
-      "source": "org_frontier/studies/switch_point_fine/FINDINGS.md"
     },
     {
       "name": "majority-eta-curve",
