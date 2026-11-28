@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 298,
+  "study": 299,
   "foundations": 9,
   "open": 15
  },
@@ -9930,6 +9930,17 @@
    "path": "org_frontier/studies/dummy_party_noise",
    "reproduce": [
     "python org_frontier/studies/dummy_party_noise/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "early_stop_rule",
+   "title": "Early-stop rule",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 640 fresh cells (noise settings not used in an earlier study): m = 2 (k = 1, 2; (p,q) = (.03,.25), (.10,.30), (.20,.10), (.15,.45)), m = 3 (k = 1..3; the same four), m = 4 (k = 1..4; (.03,.25), (.20,.10)), m = 5 (k = 2, 4; (.10,.30)); every present state. Predictions: `predictions.json`, commit 48e4b740, written before any PyPhi run",
+   "path": "org_frontier/studies/early_stop_rule",
+   "reproduce": [
+    "python org_frontier/studies/early_stop_rule/run.py --quick"
    ],
    "runtime": "fast"
   },
