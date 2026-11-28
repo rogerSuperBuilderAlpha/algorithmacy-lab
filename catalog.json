@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 185,
+  "study": 186,
   "foundations": 9,
   "open": 15
  },
@@ -10816,6 +10816,15 @@
     "python org_frontier/studies/placement_equality/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "platforms_read_each_other",
+   "title": "Platforms that read each other",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/platforms_read_each_other/hypotheses.md) before computing. All numbers from `run.py --write`",
+   "path": "org_frontier/studies/platforms_read_each_other",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
