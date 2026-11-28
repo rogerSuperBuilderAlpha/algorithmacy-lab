@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 302,
+  "study": 309,
   "foundations": 9,
   "open": 15
  },
@@ -10368,6 +10368,17 @@
   },
   {
    "kind": "study",
+   "id": "full_search_cut",
+   "title": "Full-search cut",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. Part A: the 384 cells of `specified_state_ties` (threshold hubs, m = 2..5 people). Part B: 200 random 3-node and 100 random 4-node networks (seed 20261128, fully connected, per-node probabilities uniform from 0.02 to 0.98, random present state). Predictions: `predictions.json`, commit 32dd92f9, written before any PyPhi run",
+   "path": "org_frontier/studies/full_search_cut",
+   "reproduce": [
+    "python org_frontier/studies/full_search_cut/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "gate_census",
    "title": "Gate census: all 16 two-input rules for a switch-gated relayer under AND, OR and XOR platforms",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -10742,6 +10753,17 @@
   },
   {
    "kind": "study",
+   "id": "late_stop_classes",
+   "title": "Late-stop classes",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 768 test cells and 6 control cells (grids in `hypotheses.md`). Predictions and the rule: commit 1f25bc0e, before any PyPhi run of this study (the two-cell `--quick` check ran after that commit and before the full run)",
+   "path": "org_frontier/studies/late_stop_classes",
+   "reproduce": [
+    "python org_frontier/studies/late_stop_classes/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "lazy_update",
    "title": "Lazy update: nodes that sometimes keep their last state, on quorum hubs",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -10781,6 +10803,17 @@
    "path": "org_frontier/studies/listeners_k4",
    "reproduce": [
     "python org_frontier/studies/listeners_k4/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "listeners_matching_four",
+   "title": "A fourth own-rule listener on the matching-rule triangle",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_matching_four/hypotheses.md) and committed (ce6d4729, branch `study/nov28-topo-batch11`) before the eight-node runs. PyPhi IIT 4.0",
+   "path": "org_frontier/studies/listeners_matching_four",
+   "reproduce": [
+    "python org_frontier/studies/listeners_matching_four/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10891,6 +10924,17 @@
    "path": "org_frontier/studies/m3_subset_fidelity_v4",
    "reproduce": [
     "python org_frontier/studies/m3_subset_fidelity_v4/analyze_fidelity.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "maj3_boundary_test",
+   "title": "maj3_boundary_test: does the MAJ3 boundary ε* = 0.5 − 0.5·η + η² hold at other η?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), MAJ3 (weights (1,1,1), quota 2), reading noise η, flip noise ε, whole Φ = largest Φ over reachable states. Hypotheses committed first (`9b2f0bdcc579df98f0cf8f494b89cd3778812445`)",
+   "path": "org_frontier/studies/maj3_boundary_test",
+   "reproduce": [
+    "python org_frontier/studies/maj3_boundary_test/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11600,6 +11644,17 @@
   },
   {
    "kind": "study",
+   "id": "position_one_proof",
+   "title": "Position-one proof",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 640 test cells and 64 control cells (grids in `hypotheses.md`). Derivation, closed form and predictions: commit c974e595, before the PyPhi run (only a two-cell quick check preceded it, disclosed there)",
+   "path": "org_frontier/studies/position_one_proof",
+   "reproduce": [
+    "python org_frontier/studies/position_one_proof/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "quorum_correlated_noise",
    "title": "Correlated input noise on quorum hubs",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`) on three-party quorum hubs under three input-noise models with",
@@ -11755,6 +11810,17 @@
   },
   {
    "kind": "study",
+   "id": "ring_matrices_k7",
+   "title": "The ring's 13 cut matrices at k = 7",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_matrices_k7/hypotheses.md) and committed (888b18e0, branch `study/nov28-topo-batch12`) before any k = 7 matrix was scored",
+   "path": "org_frontier/studies/ring_matrices_k7",
+   "reproduce": [
+    "python org_frontier/studies/ring_matrices_k7/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "ring_of_hubs",
    "title": "Ring-of-hubs with private leaves (V3 #5)",
    "finding": "panel every ring-of-hubs cell either **factors** (incomplete core — often",
@@ -11838,6 +11904,17 @@
    "path": "org_frontier/studies/shared_flip",
    "reproduce": [
     "python org_frontier/studies/shared_flip/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "shared_flip_fair",
+   "title": "The shared flip against its own coin-off baseline",
+   "finding": "PyPhi pin `b78d0e342`; second hypotheses commit `a1698540`. Controls passed (φ({L}) at e = 0: \"and\" 1.000000, \"or\" 1.000000; shared-flip",
+   "path": "org_frontier/studies/shared_flip_fair",
+   "reproduce": [
+    "python org_frontier/studies/shared_flip_fair/run.py --quick"
    ],
    "runtime": "fast"
   },
