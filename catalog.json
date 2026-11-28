@@ -11546,6 +11546,17 @@
   },
   {
    "kind": "study",
+   "id": "triangle_exclusive",
+   "title": "Triangle with exclusive parties: does the two-platform effect carry over to three platforms?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_exclusive/hypotheses.md) and committed (6b8cbfbe) before any φ of these systems was",
+   "path": "org_frontier/studies/triangle_exclusive",
+   "reproduce": [
+    "python org_frontier/studies/triangle_exclusive/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "triangle_k5",
    "title": "Triangle k = 5: does whole Φ = k(k + 1) hold ahead of time?",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_k5/hypotheses.md) and committed before any six-node φ was computed (no earlier",

@@ -7697,6 +7697,16 @@
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/identifiability/results/structural_baselines.json"
     },
     {
+      "name": "triangle-exclusive",
+      "cmd": "python org_frontier/studies/triangle_exclusive/run.py --quick",
+      "expect": [
+        "C1 m=0 reproduces platform_triangle k=3 (whole Φ and top φ): PASS",
+        "AND AND m1   states=8  whole=2.000000 top=12.000000 top_states=1 full_bound=N pooled_ties=P1P2P3A"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/triangle_exclusive/FINDINGS.md"
+    },
+    {
       "name": "q221-four-node-receipts-qa",
       "cmd": "python -m org_frontier.questions.q221_temporal_null_crqa_calibration.independent_audit.audit_4node_records",
       "expect": [
