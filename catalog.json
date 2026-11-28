@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 282,
+  "study": 283,
   "foundations": 9,
   "open": 15
  },
@@ -11100,6 +11100,17 @@
    "path": "org_frontier/studies/noise_swap_symmetry",
    "reproduce": [
     "python org_frontier/studies/noise_swap_symmetry/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "noisy_learner",
+   "title": "Noise on the learner's own update",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `08606318`",
+   "path": "org_frontier/studies/noisy_learner",
+   "reproduce": [
+    "python org_frontier/studies/noisy_learner/run.py --quick"
    ],
    "runtime": "fast"
   },
