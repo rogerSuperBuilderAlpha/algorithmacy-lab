@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [A fifth guess that didn't hold: the switch that stopped being a twin](2026-11-28-the-twin-guess.md) | [`org_frontier/studies/switch_drivers/`](../../org_frontier/studies/switch_drivers/) |
 | 2026-11-28 | [The tight three-way core scores 6.0 on its own, and adding members lowers the whole](2026-11-28-the-core-by-itself.md) | [`org_frontier/studies/mutual_core/`](../../org_frontier/studies/mutual_core/) |
 | 2026-11-28 | [On the all-or-nothing votes, the extra loss starts exactly where the flip rate equals the reading noise](2026-11-28-where-the-extra-factor-starts.md) | [`org_frontier/studies/extreme_g/`](../../org_frontier/studies/extreme_g/) |
 | 2026-11-28 | [When one person can block the vote, the coordinator's tightest bond is with that person](2026-11-28-veto-votes.md) | [`org_frontier/studies/veto_hybrids/`](../../org_frontier/studies/veto_hybrids/) |

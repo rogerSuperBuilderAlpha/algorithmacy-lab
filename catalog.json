@@ -11253,8 +11253,10 @@
    "title": "Switch drivers: a census with the switch driven by R2 or C1",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_drivers/hypotheses.md) and committed before any census value was computed (one",
    "path": "org_frontier/studies/switch_drivers",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/switch_drivers/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
