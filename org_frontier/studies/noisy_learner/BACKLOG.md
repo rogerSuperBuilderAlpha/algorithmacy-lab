@@ -4,3 +4,4 @@
 2. **Combine update noise with reading noise** (g and e together).
 3. **A shared flip**: all three parties see the same flipped L (needs an explicit noise unit, since PyPhi's nodes are independent given the past).
 4. **Update noise with a leak** (L resets with a small probability).
+5. **Per-party flips**: one party with a different flip rate than the other two.
