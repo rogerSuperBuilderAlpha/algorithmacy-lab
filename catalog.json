@@ -9910,8 +9910,10 @@
    "title": "Prospective test of the two-curve rule",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2, party-side flips ε, whole Φ = maximum over reachable states",
    "path": "org_frontier/studies/factor_branches",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/factor_branches/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
