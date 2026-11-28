@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [Is the cheapest cut really one cut? Mostly it is the first of several tied ones](2026-11-28-tied-cuts.md) | [`org_frontier/studies/tied_cut_check/`](../../org_frontier/studies/tied_cut_check/) |
 | 2026-11-28 | [The swapped-noise formula held at all 26 new points, and says nothing useful for votes that need noise to have any Φ](2026-11-28-the-swapped-form-travels.md) | [`org_frontier/studies/swap_form_holdout/`](../../org_frontier/studies/swap_form_holdout/) |
 | 2026-11-28 | [A formula I found after the fact for spare voters held on every new case](2026-11-28-spare-cause-law.md) | [`org_frontier/studies/spare_cause_law/`](../../org_frontier/studies/spare_cause_law/) |
 | 2026-11-28 | [Three after-the-fact guesses about spare voters held on bigger groups, and the smallest case broke one](2026-11-28-spare-voters-again.md) | [`org_frontier/studies/spare_voter_rule/`](../../org_frontier/studies/spare_voter_rule/) |
