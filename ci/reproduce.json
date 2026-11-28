@@ -8346,6 +8346,16 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/last_hop_noise/FINDINGS.md"
+    },
+    {
+      "name": "swap-state-switch",
+      "cmd": "python org_frontier/studies/swap_state_switch/run.py --quick",
+      "expect": [
+        "OR3 eta=0.35 eps=0.0 strongest=0000 whole=0.311846",
+        "OR3 eta=0.45 eps=0.0 strongest=0111 whole=0.014689"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/swap_state_switch/FINDINGS.md"
     }
   ]
 }
