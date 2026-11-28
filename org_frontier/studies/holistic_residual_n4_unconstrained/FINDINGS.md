@@ -56,3 +56,11 @@ F28-style perturbations on the n=4/n=5 residual misses, or a surrogate/feature r
 python org_frontier/studies/holistic_residual_n4_unconstrained/analyze_unconstrained_n4.py
 python org_frontier/studies/holistic_residual_n4_unconstrained/analyze_unconstrained_n4.py --rebuild
 ```
+
+
+## Tie-aware recount (added 2026-11-28; the sections above are unchanged)
+
+`org_frontier/studies/tie_aware_panels/` re-scored this panel under every PyPhi tie choice. The published
+triadic count 297 (29.7%) is a range: 291 forms bind under every tie choice and 300 under some. 9 of the
+1,000 labels depend on the arbitrary tie-break. The residual rate above was computed on the default
+labels and has not been recomputed.
