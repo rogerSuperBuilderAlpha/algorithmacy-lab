@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 201,
+  "study": 202,
   "foundations": 9,
   "open": 15
  },
@@ -10792,6 +10792,17 @@
    "path": "org_frontier/studies/parity_law_n_gt8",
    "reproduce": [
     "python org_frontier/studies/parity_law_n_gt8/analyze_parity_n_gt8.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "parity_nonbinder_anatomy",
+   "title": "Anatomy of the parity forms that do not bind",
+   "finding": "Scores come from `holdout_connectivity_parity/results/results.json` (Φ by exact IIT 4.0, PyPhi pin",
+   "path": "org_frontier/studies/parity_nonbinder_anatomy",
+   "reproduce": [
+    "python org_frontier/studies/parity_nonbinder_anatomy/run.py"
    ],
    "runtime": "fast"
   },
