@@ -34,7 +34,7 @@ In every one of the nine groups, the reported score is the largest raw cost amon
 Where the fully connected group follows matching rules, the score k × (k + 1) is the biggest of a complete tie, not the price of a
 cheapest break. The ring has a handful of tied splits, and the score we have been quoting, 5, 5, 6, is the biggest of those. But the
 mismatched group's tiny scores are the real thing: one split is strictly cheapest, and its cost is the score. Added after the
-fact: the ring's split shape we described earlier is one of several tied shapes, and we have not listed the others. We did not check
+fact: the ring's split shape we described earlier is one of several tied shapes, and the next study, [the ring's tied splits](2026-11-28-ring-tied-splits.md), lists them. We did not check
 other rules or states.
 
 ## Reproduce it
