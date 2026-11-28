@@ -11248,6 +11248,17 @@
   },
   {
    "kind": "study",
+   "id": "or2_switch_test",
+   "title": "or2_switch_test: does the straight line in 1/x predict the two-voter switch?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR_n groups (S plus n parties, any one yes is enough), reading noise x, no flip noise. Hypotheses committed first (`e7894acdf9cc4c8ba3c0fba57d8891e5377c189b`)",
+   "path": "org_frontier/studies/or2_switch_test",
+   "reproduce": [
+    "python org_frontier/studies/or2_switch_test/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "or_gate_source",
    "title": "OR-gate source: does the switch's driver matter for an OR-gated relayer?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -11915,17 +11926,6 @@
    "path": "org_frontier/studies/switch_reachability",
    "reproduce": [
     "python org_frontier/studies/switch_reachability/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "system_phi_closed_form",
-   "title": "System phi closed form",
-   "finding": "Pinned PyPhi b78d0e342. 35 cells: 32 all-yes (m = 2..5, k = m, p in {0.05, 0.20}, four q each) and 3 spare-voter cells. PyPhi's own `sia` was run on each; predictions (`predictions.json`, commit 8f0be72e) came from the closed form in `laws.py`, with no PyPhi call",
-   "path": "org_frontier/studies/system_phi_closed_form",
-   "reproduce": [
-    "python org_frontier/studies/system_phi_closed_form/run.py --quick"
    ],
    "runtime": "fast"
   },
