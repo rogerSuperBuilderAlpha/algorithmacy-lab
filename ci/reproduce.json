@@ -110,6 +110,16 @@
       "source": "org_frontier/studies/disagreement_predictor_v2/FINDINGS.md"
     },
     {
+      "name": "line-position-one",
+      "cmd": "python org_frontier/studies/line_position_one/run.py --quick",
+      "expect": [
+        "line n=3 q=0.22 x=010 stop=0 phi_pos1=zero c0=0",
+        "line n=4 q=0.08 x=1101 stop=1 phi_pos1=zero c0=1"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/line_position_one/FINDINGS.md"
+    },
+    {
       "name": "disagreement-predictor",
       "cmd": "python org_frontier/studies/disagreement_predictor/run.py --quick",
       "expect": [
@@ -9401,6 +9411,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/other_quota_pairs/FINDINGS.md"
+    },
+    {
+      "name": "unequal_relays_v2",
+      "cmd": "python org_frontier/studies/unequal_relays_v2/run.py --quick",
+      "expect": [
+        "OR3 r=0.0 q1=0.15 q2=0.4 state=000000 full-group phi=0.134148",
+        "OR3 r=0.0 q1=0.4 q2=0.15 state=000000 full-group phi=0.134148"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/unequal_relays_v2/FINDINGS.md"
     }
   ]
 }
