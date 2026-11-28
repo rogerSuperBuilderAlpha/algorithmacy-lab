@@ -11260,6 +11260,17 @@
   },
   {
    "kind": "study",
+   "id": "tie_aware_panels",
+   "title": "Tie-aware recount of the lab's random four- and five-node panels",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9. Hypotheses pushed",
+   "path": "org_frontier/studies/tie_aware_panels",
+   "reproduce": [
+    "python org_frontier/studies/tie_aware_panels/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "tie_set_membership",
    "title": "Tie-set membership: the quorum_noise_sweep panel re-scored on ties",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, probe 464",
