@@ -35,3 +35,17 @@ min (`phi_every`) and of the max (`phi_some`) over tie choices. A form binds und
 - H5: ordering holds for every form: phi_every ≤ phi_default ≤ phi_some (tolerance 1e-9); 0 violations.
 - H6: among forms that bind under every tie choice, fewer than 10% have a Φ value that moves with the
   tie choice (phi_some − phi_every > 1e-6).
+
+## Erratum, committed before the full run
+
+The baselines above are wrong. 75/1000 and 45/500 are the *classifier-miss* counts those two studies
+report (the residual the cheap features fail to explain), not triadic counts. The panels' own CSVs give
+**297/1000 triadic at n = 4** and **85/500 triadic at n = 5** under PyPhi's default tie-break. I found
+this on the `--quick` run (first 40 n = 4 forms: 12 default, 13 some, 12 every), before any full run.
+Predictions H1–H3 are restated on the correct baselines, with the same logic (tie choices add a bounded
+number of forms; most binding forms keep binding under every choice). H4–H6 are unchanged.
+
+- H1: default Φ reproduces the published `max_phi` of every form; 297/1000 and 85/500 triadic; the 30
+  four-party hub rules reproduce `four_party_ties` exactly.
+- H2: n = 4: forms binding under some tie choice between 297 and 330; under every tie choice at least 270.
+- H3: n = 5: forms binding under some tie choice between 85 and 120; under every tie choice at least 70.
