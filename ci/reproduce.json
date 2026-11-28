@@ -4520,6 +4520,16 @@
       "source": "org_frontier/studies/template_coverage_census/FINDINGS.md"
     },
     {
+      "name": "listeners-mismatch",
+      "cmd": "python org_frontier/studies/listeners_mismatch/run.py --quick",
+      "expect": [
+        "C1 m=0 reproduces platform_triangle k=3 (whole Φ and top φ): PASS",
+        "AND OR  m1   states=8  whole=0.192645 top=6.000000 top_states=1 full_bound=N pooled_ties=P1P2P3"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listeners_mismatch/FINDINGS.md"
+    },
+    {
       "name": "holistic-residual-n4",
       "cmd": "python org_frontier/studies/holistic_residual_n4/analyze_residual_n4.py",
       "expect": [
@@ -7947,6 +7957,16 @@
       "slow": true,
       "what": "the irreducibility-pipeline prototype: 17 reference results (controls, four worked examples, logged AI runs, census, regimes, adversarial coding, proxies)",
       "source": "irreducibility-pipeline/README.md"
+    },
+    {
+      "name": "cut-shapes",
+      "cmd": "python org_frontier/studies/cut_shapes/run.py --quick",
+      "expect": [
+        "C1 ring k=3 and k=4 full-group φ are 5.0 and 5.0: PASS",
+        "ring     k=5 φ=6.000000 parts=3 P1 | P2 | AP3P4P5"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/cut_shapes/FINDINGS.md"
     },
     {
       "name": "probe-quorum-input-noise",

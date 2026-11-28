@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 241,
+  "study": 243,
   "foundations": 9,
   "open": 15
  },
@@ -9682,6 +9682,17 @@
   },
   {
    "kind": "study",
+   "id": "cut_shapes",
+   "title": "What the minimum cut looks like in the ring and the complete wiring",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_shapes/hypotheses.md) and committed (ded70af6) before the k = 5, 6 ring cuts or any complete-wiring",
+   "path": "org_frontier/studies/cut_shapes",
+   "reproduce": [
+    "python org_frontier/studies/cut_shapes/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "delay_quorum",
    "title": "Delay on quorum hubs: a relay chain between the mediator and the parties",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -10539,6 +10550,17 @@
    "path": "org_frontier/studies/learning_coordinator",
    "reproduce": [
     "python org_frontier/studies/learning_coordinator/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "listeners_mismatch",
+   "title": "Private listeners on the mismatched-rule triangle",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_mismatch/hypotheses.md) and committed (ded70af6) before any φ of these systems was computed;",
+   "path": "org_frontier/studies/listeners_mismatch",
+   "reproduce": [
+    "python org_frontier/studies/listeners_mismatch/run.py --quick"
    ],
    "runtime": "fast"
   },
