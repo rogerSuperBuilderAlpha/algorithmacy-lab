@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [A majority vote that only counts as one thing when its readers make mistakes](2026-11-28-a-vote-that-needs-noise.md) | [`org_frontier/studies/majority_eta_curve/`](../../org_frontier/studies/majority_eta_curve/) |
 | 2026-11-28 | [The spare-voter formula is about one cut, which is why it looked broken for "everyone must say yes"](2026-11-28-one-cut-not-the-answer.md) | [`org_frontier/studies/cut_level_cause_law/`](../../org_frontier/studies/cut_level_cause_law/) |
 | 2026-11-28 | [The switch points, pinned down: 0.360, 0.325, 0.295 and 0.270 for 3, 4, 5 and 6 voters](2026-11-28-the-switch-pinned-down.md) | [`org_frontier/studies/swap_switch_point/`](../../org_frontier/studies/swap_switch_point/) |
 | 2026-11-28 | [The cause side of a parity coordinator, with both kinds of error, matched in all 60 new cases](2026-11-28-parity-cause-side.md) | [`org_frontier/studies/parity_cause_law/`](../../org_frontier/studies/parity_cause_law/) |
@@ -41,7 +42,6 @@ every number in it.
 | 2026-11-28 | [One formula explains why two kinds of error give the same number](2026-11-28-one-formula-two-errors.md) | [`org_frontier/studies/noise_formula/`](../../org_frontier/studies/noise_formula/) |
 | 2026-11-28 | [A second unreliable go-between takes one more share of what is left, and it is not the same as one worse go-between](2026-11-28-two-go-betweens.md) | [`org_frontier/studies/two_relays/`](../../org_frontier/studies/two_relays/) |
 | 2026-11-28 | [The tight three-way core scores 6.0 on its own, and adding members lowers the whole](2026-11-28-the-core-by-itself.md) | [`org_frontier/studies/mutual_core/`](../../org_frontier/studies/mutual_core/) |
-| 2026-11-28 | [Every way of splitting the group costs the same, and we had been quoting the biggest one](2026-11-28-every-cut-ties.md) | [`org_frontier/studies/cut_catalogue/`](../../org_frontier/studies/cut_catalogue/) |
 | 2026-11-28 | [On the all-or-nothing votes, the extra loss starts exactly where the flip rate equals the reading noise](2026-11-28-where-the-extra-factor-starts.md) | [`org_frontier/studies/extreme_g/`](../../org_frontier/studies/extreme_g/) |
 | 2026-11-28 | [When the three people sometimes miscopy the go-between, "any yes" loses exactly (1 − p) three times over](2026-11-28-noise-on-the-last-step.md) | [`org_frontier/studies/last_hop_noise/`](../../org_frontier/studies/last_hop_noise/) |
 | 2026-11-28 | [A go-between that only flips one way: "any yes" and "all yes" stop being twins, and a noisy majority loses nothing](2026-11-28-one-way-flips.md) | [`org_frontier/studies/asymmetric_relay/`](../../org_frontier/studies/asymmetric_relay/) |
@@ -97,6 +97,7 @@ every number in it.
 | 2026-11-23 | [The go-between's switch may need to work the same way the platform does](2026-11-23-gate-must-match.md) | [`org_frontier/studies/or_gate_source/`](../../org_frontier/studies/or_gate_source/) |
 | 2026-11-23 | [Who flips the switch decides whether the group holds together](2026-11-23-gate-source.md) | [`org_frontier/studies/gate_source/`](../../org_frontier/studies/gate_source/) |
 | 2026-11-23 | [Nobody was dropped: the shrinking groups were ties](2026-11-23-ties-not-cores.md) | [`org_frontier/studies/tie_set_membership/`](../../org_frontier/studies/tie_set_membership/) |
+| 2026-11-28 | [Every way of splitting the group costs the same, and we had been quoting the biggest one](2026-11-28-every-cut-ties.md) | [`org_frontier/studies/cut_catalogue/`](../../org_frontier/studies/cut_catalogue/) |
 | 2026-11-23 | [A go-between who reverses the message changes nothing; one with an outside switch splits the group](2026-11-23-relay-flips.md) | [`org_frontier/studies/relay_flips/`](../../org_frontier/studies/relay_flips/) |
 | 2026-11-23 | [The party nobody needs, and why vote weights don't matter](2026-11-23-the-party-nobody-needs.md) | [`org_frontier/studies/weighted_equivalence/`](../../org_frontier/studies/weighted_equivalence/) |
 | 2026-11-28 | [Private listeners change nothing for four mismatched platforms either](2026-11-28-listeners-change-nothing-again.md) | [`org_frontier/studies/listeners_k4/`](../../org_frontier/studies/listeners_k4/) |
@@ -128,6 +129,7 @@ every number in it.
 | 2026-11-23 | [Bigger and weighted votes under noise: the heavy voters stay bound, the whole group never does](2026-11-23-bigger-and-weighted-quorums.md) | [`org_frontier/studies/five_six_node_quorum_ties/`](../../org_frontier/studies/five_six_node_quorum_ties/) |
 | 2026-11-23 | [How shared a mistake is matters more than whether it happens](2026-11-23-shared-share-and-ties.md) | [`org_frontier/studies/shared_share_ties/`](../../org_frontier/studies/shared_share_ties/) |
 | 2026-11-23 | [When everyone is misread the same way, a majority vote still splits apart](2026-11-23-shared-mistakes.md) | [`org_frontier/studies/quorum_correlated_noise/`](../../org_frontier/studies/quorum_correlated_noise/) |
+| 2026-11-28 | [Listeners with minds of their own still change nothing](2026-11-28-listeners-with-minds-of-their-own.md) | [`org_frontier/studies/listeners_own_rule/`](../../org_frontier/studies/listeners_own_rule/) |
 | 2026-11-23 | [A little noise makes a majority vote hang together, but never as a whole group](2026-11-23-noisy-majorities.md) | [`org_frontier/studies/quorum_noise_sweep/`](../../org_frontier/studies/quorum_noise_sweep/) |
 | 2026-11-28 | [We looked for what the 27 broken setups share. We predicted four things and got one right.](2026-11-28-parity-nonbinder-anatomy.md) | [`org_frontier/studies/parity_nonbinder_anatomy/`](../../org_frontier/studies/parity_nonbinder_anatomy/) |
 | 2026-11-28 | [A second XOR rule almost always saves the setup. It held on fresh ones.](2026-11-28-second-parity-holdout.md) | [`org_frontier/studies/second_parity_holdout/`](../../org_frontier/studies/second_parity_holdout/) |
@@ -137,6 +139,7 @@ every number in it.
 | 2026-11-28 | [If one voter changing their mind from a unanimous start changes nothing, the setup has never hung together](2026-11-28-when-one-voter-changes-nothing.md) | [`org_frontier/studies/unanimity_insensitive/`](../../org_frontier/studies/unanimity_insensitive/) |
 | 2026-11-28 | [A tie between look-alike states never changed the answer, but almost no ties are between look-alikes](2026-11-28-ties-between-twins.md) | [`org_frontier/studies/tie_symmetry_orbits/`](../../org_frontier/studies/tie_symmetry_orbits/) |
 | 2026-11-28 | [PyPhi's default tie-break is simply "lowest number first", so renumbering voters can change the verdict](2026-11-28-the-default-pick.md) | [`org_frontier/studies/default_tie_rule/`](../../org_frontier/studies/default_tie_rule/) |
+| 2026-11-28 | [One run per setup is enough to know what every renumbering of the voters will give](2026-11-28-one-numbering-is-enough.md) | [`org_frontier/studies/numbering_anatomy/`](../../org_frontier/studies/numbering_anatomy/) |
 
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
