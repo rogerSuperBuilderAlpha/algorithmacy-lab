@@ -2587,6 +2587,15 @@
       "source": "org_frontier/questions/q53_impl_phi_ceiling/FINDINGS.md (H4)"
     },
     {
+      "name": "cut-count-derivation",
+      "cmd": "python org_frontier/studies/cut_count_derivation/run.py --quick",
+      "expect": [
+        "C1 k=3 complete AND/AND: 150 of 150 partitions have raw φ = cut count, reported φ=12.000000: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/cut_count_derivation/FINDINGS.md"
+    },
+    {
       "name": "q53-h5-supremum-characterization",
       "cmd": "python -m org_frontier.questions.q53_impl_phi_ceiling.probe_supremum_characterization",
       "expect": [
@@ -8822,6 +8831,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
+    },
+    {
+      "name": "or-switch-fine4",
+      "cmd": "python org_frontier/studies/or_switch_fine4/run.py --quick",
+      "expect": [
+        "OR4 x=0.3208 quiet=0.376169 target=0.008561",
+        "OR4 x=0.3209 quiet=-0.198306 target=0.008564"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/or_switch_fine4/FINDINGS.md"
     },
     {
       "name": "maj3-jump-location",
