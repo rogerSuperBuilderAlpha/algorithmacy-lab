@@ -8672,6 +8672,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/reader_mixes/FINDINGS.md"
+    },
+    {
+      "name": "noisy-readers",
+      "cmd": "python org_frontier/studies/noisy_readers/run.py --quick",
+      "expect": [
+        "(2,1) r=0.1 and e=0.1 state=00000 full-group phi=0.010431",
+        "(2,1) r=0.1 or e=0.1 state=01110 full-group phi=0.022762"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/noisy_readers/FINDINGS.md"
     }
   ]
 }
