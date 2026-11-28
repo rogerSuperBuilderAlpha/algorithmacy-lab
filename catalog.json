@@ -10841,6 +10841,17 @@
   },
   {
    "kind": "study",
+   "id": "platform_tree",
+   "title": "Platform tree",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/platform_tree/hypotheses.md) before computing. All numbers from `run.py --write`",
+   "path": "org_frontier/studies/platform_tree",
+   "reproduce": [
+    "python org_frontier/studies/platform_tree/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "quorum_correlated_noise",
    "title": "Correlated input noise on quorum hubs",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`) on three-party quorum hubs under three input-noise models with",
