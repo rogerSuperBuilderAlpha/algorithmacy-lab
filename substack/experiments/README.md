@@ -5,7 +5,6 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-28 | [The cause formula works for any group of people, not just one or all of them](2026-11-28-cause-any-group.md) | [`org_frontier/studies/cause_subset_cuts/`](../../org_frontier/studies/cause_subset_cuts/) |
 | 2026-11-28 | [I worked out the cause formula by hand: right for the people's cuts, wrong for the coordinator's](2026-11-28-cause-by-hand.md) | [`org_frontier/studies/cause_cut_repertoire/`](../../org_frontier/studies/cause_cut_repertoire/) |
 | 2026-11-28 | [A majority vote that only counts as one thing when its readers make mistakes](2026-11-28-a-vote-that-needs-noise.md) | [`org_frontier/studies/majority_eta_curve/`](../../org_frontier/studies/majority_eta_curve/) |
 | 2026-11-28 | [The spare-voter formula is about one cut, which is why it looked broken for "everyone must say yes"](2026-11-28-one-cut-not-the-answer.md) | [`org_frontier/studies/cut_level_cause_law/`](../../org_frontier/studies/cut_level_cause_law/) |
@@ -141,6 +140,7 @@ every number in it.
 | 2026-11-28 | [PyPhi's default tie-break is simply "lowest number first", so renumbering voters can change the verdict](2026-11-28-the-default-pick.md) | [`org_frontier/studies/default_tie_rule/`](../../org_frontier/studies/default_tie_rule/) |
 | 2026-11-28 | [One run per setup is enough to know what every renumbering of the voters will give](2026-11-28-one-numbering-is-enough.md) | [`org_frontier/studies/numbering_anatomy/`](../../org_frontier/studies/numbering_anatomy/) |
 | 2026-11-28 | [Ordinary noise never creates a tie on the effect side, but one fair coin creates them everywhere](2026-11-28-the-coin-that-makes-ties.md) | [`org_frontier/studies/effect_side_ties/`](../../org_frontier/studies/effect_side_ties/) |
+| 2026-11-28 | [Renumbering the voters: the winning numberings always come in pairs, because of a hidden swap](2026-11-28-why-the-count-is-even.md) | [`org_frontier/studies/even_renamings/`](../../org_frontier/studies/even_renamings/) |
 
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
