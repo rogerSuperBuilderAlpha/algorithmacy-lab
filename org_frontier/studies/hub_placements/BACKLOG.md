@@ -9,3 +9,5 @@
 Status: items 1–5 open as of 2026-11-28.
 
 Note: item 2 refers to the n = 2 cells in results/results.json, where commit noise was not run.
+
+Note: item 3 refers to the conjunctive reading cells at 0.05, 0.10, 0.20 in results/results.json.
