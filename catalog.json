@@ -11810,6 +11810,17 @@
   },
   {
    "kind": "study",
+   "id": "switch_point_fine",
+   "title": "The quiet-state switch point to 0.001",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`d563b2bbdc1d7b0ed7f3155a3045ab5a4656211f`). OR_n groups, reading noise x, no flip noise",
+   "path": "org_frontier/studies/switch_point_fine",
+   "reproduce": [
+    "python org_frontier/studies/switch_point_fine/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "switch_reachability",
    "title": "Switch reachability",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_reachability/hypotheses.md) before computing (the first draft was amended before any",
@@ -11818,15 +11829,6 @@
     "python org_frontier/studies/switch_reachability/run.py --quick"
    ],
    "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "system_phi_from_links",
-   "title": "System phi from link values",
-   "finding": "Pinned PyPhi b78d0e342. 24 cells: rules 3-of-1, 3-of-2, 3-of-3, 4-of-2, 4-of-3, 4-of-4 x p in {0.07, 0.20} x q in {0.10, 0.35}, all-ones state. PyPhi's own `sia` was run on each; predictions (`predictions.json`, commit 49b2f4ca) came from the link values of `cause_effect_link_cuts` and PyPhi's cut list, no PyPhi call",
-   "path": "org_frontier/studies/system_phi_from_links",
-   "reproduce": [],
-   "runtime": "unregistered"
   },
   {
    "kind": "study",
