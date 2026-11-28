@@ -9939,6 +9939,17 @@
   },
   {
    "kind": "study",
+   "id": "extreme_g",
+   "title": "The extra factor g(ε) on the extreme votes",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), party-side flips ε on 1-of-n (OR_n) and n-of-n (AND_n) rules. Hypotheses",
+   "path": "org_frontier/studies/extreme_g",
+   "reproduce": [
+    "python org_frontier/studies/extreme_g/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "factor_branches",
    "title": "Prospective test of the two-curve rule",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2, party-side flips ε, whole Φ = maximum over reachable states",

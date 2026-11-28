@@ -8139,6 +8139,16 @@
       "source": "org_frontier/studies/six_voter_law/FINDINGS.md"
     },
     {
+      "name": "extreme-g",
+      "cmd": "python org_frontier/studies/extreme_g/run.py --quick",
+      "expect": [
+        "OR3 eta=0.2 eps=0.0 whole=1.041518",
+        "OR3 eta=0.2 eps=0.3 whole=0.255746"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/extreme_g/FINDINGS.md"
+    },
+    {
       "name": "veto-hybrids",
       "cmd": "python org_frontier/studies/veto_hybrids/run.py --quick",
       "expect": [
