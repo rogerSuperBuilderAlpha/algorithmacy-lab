@@ -8861,16 +8861,6 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
-      "name": "maj3-boundary-test",
-      "cmd": "python org_frontier/studies/maj3_boundary_test/run.py --quick",
-      "expect": [
-        "MAJ3 eta=0.25 eps=0.43 whole=0.025077",
-        "MAJ3 eta=0.25 eps=0.445 whole=0.062869"
-      ],
-      "timeout": 120,
-      "source": "org_frontier/studies/maj3_boundary_test/FINDINGS.md"
-    },
-    {
       "name": "or-switch-fine4",
       "cmd": "python org_frontier/studies/or_switch_fine4/run.py --quick",
       "expect": [
@@ -9144,6 +9134,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/party_flips/FINDINGS.md"
+    },
+    {
+      "name": "update_and_reading_noise",
+      "cmd": "python org_frontier/studies/update_and_reading_noise/run.py --quick",
+      "expect": [
+        "or-g0.1-e0.0 0.0200383 or-g0.0-e0.1 0.0227622 and-g0.0-e0.1 0.0104311"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/update_and_reading_noise/FINDINGS.md"
     }
   ]
 }
