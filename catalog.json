@@ -11535,6 +11535,17 @@
   },
   {
    "kind": "study",
+   "id": "swap_form_holdout",
+   "title": "Fresh holdout for whole Φ = (1 − η)^n · W(0, ε)",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`e262e0ca940e59a788bc772bdfbbb204d5bce6bc`). Whole Φ = largest Φ of the whole",
+   "path": "org_frontier/studies/swap_form_holdout",
+   "reproduce": [
+    "python org_frontier/studies/swap_form_holdout/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "swap_state_switch",
    "title": "What overtakes the swap law: a change of the strongest state",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`3d4c403c`, `hypotheses.md`) with the disclosure that I had",
