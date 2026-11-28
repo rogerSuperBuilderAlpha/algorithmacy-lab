@@ -9693,17 +9693,6 @@
   },
   {
    "kind": "study",
-   "id": "cut_catalogue",
-   "title": "Every cut of the complete platform triangle",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_catalogue/hypotheses.md) and committed (ec261a80) before any per-cut φ was computed. All numbers from",
-   "path": "org_frontier/studies/cut_catalogue",
-   "reproduce": [
-    "python org_frontier/studies/cut_catalogue/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "cut_shapes",
    "title": "What the minimum cut looks like in the ring and the complete wiring",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_shapes/hypotheses.md) and committed (ded70af6) before the k = 5, 6 ring cuts or any complete-wiring",
@@ -11596,6 +11585,17 @@
    "path": "org_frontier/studies/swap_state_switch",
    "reproduce": [
     "python org_frontier/studies/swap_state_switch/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "swap_switch_point",
+   "title": "Where exactly does the quiet state stop being the strongest state?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`6feeb104a70a40892da8d8e0175081bdbe393143`). OR_n groups, reading noise x, no flip noise (`dummy_party_noise.noisy_tpm(w, 1, x, 0)`)",
+   "path": "org_frontier/studies/swap_switch_point",
+   "reproduce": [
+    "python org_frontier/studies/swap_switch_point/run.py --quick"
    ],
    "runtime": "fast"
   },
