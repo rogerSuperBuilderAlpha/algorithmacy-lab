@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 247,
+  "study": 248,
   "foundations": 9,
   "open": 15
  },
@@ -11475,6 +11475,17 @@
    "path": "org_frontier/studies/spanning_mediator_multihub",
    "reproduce": [
     "python org_frontier/studies/spanning_mediator_multihub/analyze_spanning_multihub.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "spare_voter_rule",
+   "title": "Spare voters",
+   "finding": "Five of six pre-registered hypotheses were supported (H1, H3, H4, H5, H6); H2 was refuted (20/24). Hypotheses were committed (`ba40cc8c`) before any run. The three observations came from `threshold_hub_laws` (P1–P3, made after seeing its results); this study tests them on rules that study did not run",
+   "path": "org_frontier/studies/spare_voter_rule",
+   "reproduce": [
+    "python org_frontier/studies/spare_voter_rule/run.py --quick"
    ],
    "runtime": "fast"
   },
