@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 290,
+  "study": 292,
   "foundations": 9,
   "open": 15
  },
@@ -10192,6 +10192,17 @@
   },
   {
    "kind": "study",
+   "id": "five_count_profiles",
+   "title": "five_count_profiles: which five-party count-only rules hang together?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; numbers are the stored rows of `five_party_ties/results/results.json`",
+   "path": "org_frontier/studies/five_count_profiles",
+   "reproduce": [
+    "python org_frontier/studies/five_count_profiles/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "five_party_ties",
    "title": "Five identical parties: every one-sided verdict depends on PyPhi's tie-break",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9. Hypotheses pushed in",
@@ -11783,6 +11794,17 @@
    "path": "org_frontier/studies/shared_share_ties",
    "reproduce": [
     "python org_frontier/studies/shared_share_ties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "silent_unit",
+   "title": "Does an always-off unit change PyPhi's verdict about the other units?",
+   "finding": "PyPhi pin `b78d0e342`; subgroup {S, P1, P2}, \"and\", (2,1), r = 0.1; hypotheses committed in `7442dd90`, amended in `a4986b77` before any",
+   "path": "org_frontier/studies/silent_unit",
+   "reproduce": [
+    "python org_frontier/studies/silent_unit/run.py --quick"
    ],
    "runtime": "fast"
   },
