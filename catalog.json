@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 284,
+  "study": 285,
   "foundations": 9,
   "open": 15
  },
@@ -11276,6 +11276,17 @@
    "path": "org_frontier/studies/oscillatory_scaling",
    "reproduce": [
     "python org_frontier/studies/oscillatory_scaling/analyze_osc.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pairs_cut",
+   "title": "Is k(k + 1) just the number of ordered node pairs?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/pairs_cut/hypotheses.md) and committed (981e3be8, branch `study/nov28-topo-batch7`) before the full run. All",
+   "path": "org_frontier/studies/pairs_cut",
+   "reproduce": [
+    "python org_frontier/studies/pairs_cut/run.py --quick"
    ],
    "runtime": "fast"
   },
