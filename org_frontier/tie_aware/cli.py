@@ -22,6 +22,8 @@ def main(argv=None):
     g.add_argument("--list", action="store_true", help="list built-in forms and exit")
     p.add_argument("--numbering", action="store_true",
                    help="also report whether the default verdict depends on the node numbering")
+    p.add_argument("--flips", action="store_true",
+                   help="with --numbering: also count each renaming with every node's 0 and 1 swapped (2 * n! in all)")
     args = p.parse_args(argv)
     if args.list:
         for name in forms.FORMS:
@@ -37,12 +39,12 @@ def main(argv=None):
           f"{'yes' if t.binds_every else 'no'} (Φ {t.phi_every:.6f}); "
           f"{t.n_tied_states} of {t.n_states} reachable states have tied choices")
     if args.numbering:
-        f = form_numbering_flag(rules)
+        f = form_numbering_flag(rules, with_flips=args.flips)
         if not f["applicable"]:
             print("numbering: not applicable (some state has effect-side ties)")
         else:
             print(f"numbering: default verdict binds under {f['binds_count']} of {f['total']} renamings of the "
-                  f"{f['n']} nodes; depends on the numbering: {'yes' if f['sensitive'] else 'no'}")
+                  f"{f['n']} nodes{' (each also with 0 and 1 swapped)' if args.flips else ''}; depends on the numbering: {'yes' if f['sensitive'] else 'no'}")
     return 0
 
 
