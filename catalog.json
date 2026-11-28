@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 273,
+  "study": 274,
   "foundations": 9,
   "open": 15
  },
@@ -11541,6 +11541,17 @@
    "path": "org_frontier/studies/ring_of_hubs",
    "reproduce": [
     "python org_frontier/studies/ring_of_hubs/analyze_ring_of_hubs.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ring_ties",
+   "title": "Which cuts tie in the ring?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_ties/hypotheses.md) and committed (6a613a51, branch `study/nov28-topo-batch5`) before any per-cut",
+   "path": "org_frontier/studies/ring_ties",
+   "reproduce": [
+    "python org_frontier/studies/ring_ties/run.py --quick"
    ],
    "runtime": "fast"
   },
