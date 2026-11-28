@@ -17,7 +17,8 @@ sys.path.insert(0, str(ROOT))
 os.environ.setdefault("PYPHI_WELCOME_OFF", "true")
 warnings.filterwarnings("ignore")
 
-from org_frontier.classifier.classifier import PHI_EPS, classify_rules_ties  # noqa: E402
+from org_frontier.classifier.classifier import PHI_EPS  # noqa: E402
+from org_frontier.tie_aware import classify_rules_ties  # noqa: E402
 
 INS = [(1, 2), (0, 2), (0, 1)]  # node 0 = W reads (S, C); node 1 = S reads (W, C); node 2 = C reads (W, S)
 GROUP = [(p, f) for p in itertools.permutations(range(3)) for f in itertools.product((0, 1), repeat=3)]

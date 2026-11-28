@@ -1,8 +1,10 @@
 # In the three-node family the verdict is a property of structure: 112 orbits, one verdict each
 
 Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by
-`classify_rules_ties` (default, under every tie choice, under some tie choice). Hypotheses pushed before
-computation (`hypotheses.md`, commits `8be34ee2` and the wording fix after it). Controls: the family
+`org_frontier.tie_aware.classify_rules_ties` (default, under every tie choice, under some tie choice). The
+hypotheses file names `org_frontier/classifier/classifier.py`, where the option was first committed; it was
+moved to `org_frontier/tie_aware/` because an edit under `classifier/` triggers the full CI reproduce set.
+Hypotheses were pushed before computation (`hypotheses.md`, first commit on this branch). Controls: the family
 reproduces `tie_audit`'s 2,288 binding forms under the default, and the instrument controls pass.
 
 ## Setup
