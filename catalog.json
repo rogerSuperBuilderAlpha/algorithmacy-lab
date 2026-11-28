@@ -11590,6 +11590,17 @@
   },
   {
    "kind": "study",
+   "id": "ring_k6_ties",
+   "title": "Do the ring's tied cuts stay the rotations at six platforms?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_k6_ties/hypotheses.md) and committed (a49f8c3c, branch `study/nov28-topo-batch6`) before any k = 6 ring",
+   "path": "org_frontier/studies/ring_k6_ties",
+   "reproduce": [
+    "python org_frontier/studies/ring_k6_ties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "ring_of_hubs",
    "title": "Ring-of-hubs with private leaves (V3 #5)",
    "finding": "panel every ring-of-hubs cell either **factors** (incomplete core — often",
