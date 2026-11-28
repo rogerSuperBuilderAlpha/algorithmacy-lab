@@ -5564,6 +5564,16 @@
       "source": "org_frontier/studies/five_party_ties/FINDINGS.md"
     },
     {
+      "name": "tie-aware-panels",
+      "cmd": "python org_frontier/studies/tie_aware_panels/run.py --quick",
+      "expect": [
+        "AND4 hub: default 4.000000 every 4.000000 some 4.000000",
+        "n=4 first 40 forms: default 12 some 13 every 12 tie-dependent 1 published mismatches 0"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/tie_aware_panels/FINDINGS.md"
+    },
+    {
       "name": "four-party-ties",
       "cmd": "python org_frontier/studies/four_party_ties/run.py --quick",
       "expect": [
