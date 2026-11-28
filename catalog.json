@@ -11678,6 +11678,17 @@
   },
   {
    "kind": "study",
+   "id": "swap_mechanism",
+   "title": "What mechanism makes the binding renamings come in swap pairs?",
+   "finding": "Analysis of the real PyPhi results stored by `numbering_anatomy` (pin `b78d0e342`), threshold 1e-9. Hypotheses",
+   "path": "org_frontier/studies/swap_mechanism",
+   "reproduce": [
+    "python org_frontier/studies/swap_mechanism/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "swap_state_switch",
    "title": "What overtakes the swap law: a change of the strongest state",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`3d4c403c`, `hypotheses.md`) with the disclosure that I had",
@@ -11750,17 +11761,6 @@
    "path": "org_frontier/studies/switch_loop_member",
    "reproduce": [
     "python org_frontier/studies/switch_loop_member/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "switch_point_fine",
-   "title": "The quiet-state switch point to 0.001",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`d563b2bbdc1d7b0ed7f3155a3045ab5a4656211f`). OR_n groups, reading noise x, no flip noise",
-   "path": "org_frontier/studies/switch_point_fine",
-   "reproduce": [
-    "python org_frontier/studies/switch_point_fine/run.py --quick"
    ],
    "runtime": "fast"
   },
