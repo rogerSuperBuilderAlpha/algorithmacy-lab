@@ -28,6 +28,7 @@ every number in it.
 | 2026-11-28 | [One coin for everyone](2026-11-28-one-coin-for-everyone.md) | [`org_frontier/studies/shared_flip/`](../../org_frontier/studies/shared_flip/) |
 | 2026-11-28 | [Which tied state PyPhi picks, and why it looks arbitrary](2026-11-28-which-tied-state-pyphi-picks.md) | [`org_frontier/studies/specified_state_ties/`](../../org_frontier/studies/specified_state_ties/) |
 | 2026-11-28 | [One ratio explains the cause value at every cut, including the coordinator's](2026-11-28-one-ratio-every-cut.md) | [`org_frontier/studies/cause_mixed_cuts/`](../../org_frontier/studies/cause_mixed_cuts/) |
+| 2026-11-28 | [Why a ring scores the same in every state](2026-11-28-why-every-state-gives-the-same-score.md) | [`org_frontier/studies/ring_gauge/`](../../org_frontier/studies/ring_gauge/) |
 | 2026-11-28 | [A memory that slips](2026-11-28-a-memory-that-slips.md) | [`org_frontier/studies/noisy_learner/`](../../org_frontier/studies/noisy_learner/) |
 | 2026-11-28 | [The cause formula works for any group of people, not just one or all of them](2026-11-28-cause-any-group.md) | [`org_frontier/studies/cause_subset_cuts/`](../../org_frontier/studies/cause_subset_cuts/) |
 | 2026-11-28 | [Which networks does PyPhi's early stop get wrong?](2026-11-28-which-networks-disagree-with-a-full-search.md) | [`org_frontier/studies/disagreement_predictor/`](../../org_frontier/studies/disagreement_predictor/) |
