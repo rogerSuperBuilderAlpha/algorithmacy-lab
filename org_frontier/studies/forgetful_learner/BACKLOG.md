@@ -4,3 +4,4 @@
    learner join the core when it has outputs to the parties?
 2. **Learning from disagreement** (L latches when the parties disagree with S).
 3. **Why does the whole Φ at r = 0 stay 0 even when L has a non-trivial update?** Compare cause repertoires of {S, P_k, L} and the four-node core.
+4. **Different forgetting for different learning events**: only forget after a disagreement.
