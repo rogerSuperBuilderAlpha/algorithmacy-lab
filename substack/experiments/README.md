@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [When one person can block the vote, the coordinator's tightest bond is with that person](2026-11-28-veto-votes.md) | [`org_frontier/studies/veto_hybrids/`](../../org_frontier/studies/veto_hybrids/) |
 | 2026-11-28 | [We tested our own after-the-fact rule on new votes. It failed, but it pointed to something simpler.](2026-11-28-a-rule-that-failed-its-first-test.md) | [`org_frontier/studies/abstention_prospective/`](../../org_frontier/studies/abstention_prospective/) |
 | 2026-11-28 | [We tested our own three-party findings on 900 new setups. One held, one didn't.](2026-11-28-holdout-connectivity-parity.md) | [`org_frontier/studies/holdout_connectivity_parity/`](../../org_frontier/studies/holdout_connectivity_parity/) |
 | 2026-11-28 | [Relabel the people, rename yes and no: all 4,096 three-party setups keep their verdict](2026-11-28-same-structure-same-verdict.md) | [`org_frontier/studies/three_node_orbits/`](../../org_frontier/studies/three_node_orbits/) |

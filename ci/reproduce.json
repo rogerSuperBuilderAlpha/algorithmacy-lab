@@ -8104,6 +8104,16 @@
       "source": "org_frontier/studies/six_voter_law/FINDINGS.md"
     },
     {
+      "name": "veto-hybrids",
+      "cmd": "python org_frontier/studies/veto_hybrids/run.py --quick",
+      "expect": [
+        "V1 weights=4,1,1,1,1 q=5 W=8 law R=15",
+        "D2 weights=2,2,1,1,1 q=6 W=7 law R=4"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/veto_hybrids/FINDINGS.md"
+    },
+    {
       "name": "abstention-prospective",
       "cmd": "python org_frontier/studies/abstention_prospective/run.py --quick",
       "expect": [
