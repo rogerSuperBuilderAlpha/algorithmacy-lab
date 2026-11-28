@@ -1,0 +1,75 @@
+{
+ "binds_every": {
+  "classes": 114,
+  "by_group_order": {
+   "2": 26,
+   "4": 24,
+   "6": 32,
+   "8": 12,
+   "24": 20
+  },
+  "classes_with_a_single_orbit_state": 4,
+  "classes_with_an_untied_state": 4,
+  "best_state_orbits": {
+   "1": 8,
+   "2": 47,
+   "3": 49,
+   "4": 8,
+   "5": 2
+  },
+  "best_state_distinct_phi": {
+   "1": 86,
+   "2": 28
+  },
+  "best_state_single_orbit": 8,
+  "value_tie_dependent_at_best_state": 28,
+  "states_total": 456,
+  "pairs_total": 3648,
+  "orbits_total": 1888
+ },
+ "some_not_every": {
+  "classes": 562,
+  "by_group_order": {
+   "1": 128,
+   "2": 298,
+   "4": 64,
+   "6": 56,
+   "8": 12,
+   "24": 4
+  },
+  "classes_with_a_single_orbit_state": 0,
+  "classes_with_an_untied_state": 0,
+  "best_state_orbits": {
+   "3": 64,
+   "4": 160,
+   "5": 164,
+   "6": 108,
+   "7": 42,
+   "8": 24
+  },
+  "best_state_distinct_phi": {
+   "2": 450,
+   "3": 112
+  },
+  "best_state_single_orbit": 0,
+  "value_tie_dependent_at_best_state": 562,
+  "states_total": 2248,
+  "pairs_total": 17984,
+  "orbits_total": 13328
+ },
+ "all": {
+  "classes": 676,
+  "pairs": 21632,
+  "orbits": 15216,
+  "reduction": 0.296598,
+  "violations": 0,
+  "by_group_order": {
+   "1": 128,
+   "2": 324,
+   "4": 88,
+   "6": 88,
+   "8": 24,
+   "24": 24
+  }
+ }
+}
