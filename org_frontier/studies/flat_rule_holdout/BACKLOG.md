@@ -6,3 +6,5 @@
 4. Check whether the 21-of-23 record survives a second fresh draw of rules.
 
 Status: open as of 2026-11-28.
+
+Nudge 1: re-run checks after atlas pin.
