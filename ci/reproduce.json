@@ -84,6 +84,16 @@
       "source": "org_frontier/studies/default_tie_rule/FINDINGS.md"
     },
     {
+      "name": "cause-effect-link-cuts",
+      "cmd": "python org_frontier/studies/cause_effect_link_cuts/run.py --quick",
+      "expect": [
+        "m=3 k=2 p=0.07 q=0.1 h1_p23 cause obs=0.284953 pred=0.284953 effect obs=0.832062 pred=0.832062",
+        "m=4 k=3 p=0.2 q=0.35 h1_p23 cause obs=0.187009 pred=0.187009 effect obs=0.096832 pred=0.096832"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/cause_effect_link_cuts/FINDINGS.md"
+    },
+    {
       "name": "effect-group-cuts",
       "cmd": "python org_frontier/studies/effect_group_cuts/run.py --quick",
       "expect": [
