@@ -5,7 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-28 | [I worked out the cause formula by hand: right for the people's cuts, wrong for the coordinator's](2026-11-28-cause-by-hand.md) | [`org_frontier/studies/cause_cut_repertoire/`](../../org_frontier/studies/cause_cut_repertoire/) |
+| 2026-11-28 | [A majority vote that only counts as one thing when its readers make mistakes](2026-11-28-a-vote-that-needs-noise.md) | [`org_frontier/studies/majority_eta_curve/`](../../org_frontier/studies/majority_eta_curve/) |
 | 2026-11-28 | [The spare-voter formula is about one cut, which is why it looked broken for "everyone must say yes"](2026-11-28-one-cut-not-the-answer.md) | [`org_frontier/studies/cut_level_cause_law/`](../../org_frontier/studies/cut_level_cause_law/) |
 | 2026-11-28 | [The switch points, pinned down: 0.360, 0.325, 0.295 and 0.270 for 3, 4, 5 and 6 voters](2026-11-28-the-switch-pinned-down.md) | [`org_frontier/studies/swap_switch_point/`](../../org_frontier/studies/swap_switch_point/) |
 | 2026-11-28 | [The cause side of a parity coordinator, with both kinds of error, matched in all 60 new cases](2026-11-28-parity-cause-side.md) | [`org_frontier/studies/parity_cause_law/`](../../org_frontier/studies/parity_cause_law/) |
