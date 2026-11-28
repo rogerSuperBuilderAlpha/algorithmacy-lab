@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 292,
+  "study": 293,
   "foundations": 9,
   "open": 15
  },
@@ -11860,6 +11860,17 @@
    "path": "org_frontier/studies/spare_voter_rule",
    "reproduce": [
     "python org_frontier/studies/spare_voter_rule/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "specified_state_ties",
+   "title": "Specified-state ties",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 384 cells: m = 2 (k = 1, 2; (p,q) = (.05,.40), (.12,.15)), m = 3 (k = 1, 2, 3; (.12,.15), (.02,.35)), m = 4 (k = 1..4; (.12,.15)), m = 5 (k = 2, 4; (.07,.20)); every present state. Predictions: `predictions.json`, commit 12e475fd",
+   "path": "org_frontier/studies/specified_state_ties",
+   "reproduce": [
+    "python org_frontier/studies/specified_state_ties/run.py --quick"
    ],
    "runtime": "fast"
   },

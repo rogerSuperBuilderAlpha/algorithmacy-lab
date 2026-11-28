@@ -25,3 +25,12 @@ Pinned PyPhi b78d0e342. 512 cells: m = 2 (k = 1, 2), m = 3 (k = 1..3) at (p,q) =
 
 ## Limits
 Threshold hubs only. Specified-state ties are broken arbitrarily by PyPhi ("State ties are arbitrarily broken (for now)"), so those cells are only partly predictable. The 48 m = 3 states at p = 0.05, q = 0.10 were run during development (see hypotheses.md) and are not part of the counts. The `pyphi.combinatorics` import in laws.py gives only the order of the cut list. `--quick` was run on the 2 cells used by CI: both matched.
+
+## Where the early stop is in PyPhi (pinned b78d0e342d37175cbd55cf35a6d52ae035b4c50f; package-relative paths and line numbers of that commit)
+- `new_big_phi/__init__.py` 380-392: `sias = MapReduce(evaluate_partition, partitions, map_kwargs=dict(...), shortcircuit_func=utils.is_falsy, desc="Evaluating partitions", **parallel_kwargs).run()`. The stop rule is line 389, `shortcircuit_func=utils.is_falsy`.
+- `parallel/__init__.py` 68-80, `shortcircuit`: `for result in items: yield result; if shortcircuit_func(result): ... return`. The result that triggers the test is yielded first, then the walk ends (line 77 is the test).
+- `utils.py` 123-125: `is_falsy(x)` is `not x`. `new_big_phi/__init__.py` 115-117: `SystemIrreducibilityAnalysis.__bool__` returns `utils.is_positive(self.phi)`; `utils.py` 111-114: `is_positive(x)` is `not eq(x, 0) and bool(x > 0)`. So a cut with phi zero or negative is falsy and ends the walk.
+- `new_big_phi/__init__.py` 290-294 `sia_minimization_key` = `(sia.normalized_phi, -sia.phi)`; 394-408 take the smallest key among the cuts that were yielded (401: `if candidate_key < mip_key`). The cuts after the stop are never seen.
+- `new_big_phi/__init__.py` 251-253: a cut's phi is the minimum over the two directions, `phi = min(integration[direction].phi for direction in directions)`.
+- Cut order: `partition.py` 769-791 `_unidirectional_set_partitions` and 794-800 (`SET_UNI/BI`, wrapped in `unique`). `new_big_phi/__init__.py` 369-375 take the specified states and the NO_CAUSE/NO_EFFECT short circuit.
+- This is the sequential path (`config.PARALLEL` false, as in every run of this stream); with parallel evaluation the same `shortcircuit` function runs over results in completion order.
