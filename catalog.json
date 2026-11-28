@@ -9693,17 +9693,6 @@
   },
   {
    "kind": "study",
-   "id": "cut_catalogue",
-   "title": "Every cut of the complete platform triangle",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_catalogue/hypotheses.md) and committed (ec261a80) before any per-cut φ was computed. All numbers from",
-   "path": "org_frontier/studies/cut_catalogue",
-   "reproduce": [
-    "python org_frontier/studies/cut_catalogue/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "cut_shapes",
    "title": "What the minimum cut looks like in the ring and the complete wiring",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_shapes/hypotheses.md) and committed (ded70af6) before the k = 5, 6 ring cuts or any complete-wiring",
@@ -11067,6 +11056,17 @@
    "path": "org_frontier/studies/oscillatory_scaling",
    "reproduce": [
     "python org_frontier/studies/oscillatory_scaling/analyze_osc.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "parity_cause_law",
+   "title": "Parity cause law",
+   "finding": "Hypotheses and predictions were committed first (commit `19071da0`: `hypotheses.md`, `laws.py`, `predictions.json`). All 60 cells were then run with PyPhi pin `b78d0e342`, parity hub, all-ones present state. Numbers are in `results/results.json`",
+   "path": "org_frontier/studies/parity_cause_law",
+   "reproduce": [
+    "python org_frontier/studies/parity_cause_law/run.py --quick"
    ],
    "runtime": "fast"
   },
