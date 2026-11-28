@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 237,
+  "study": 239,
   "foundations": 9,
   "open": 15
  },
@@ -11255,6 +11255,17 @@
    "path": "org_frontier/studies/residual_phase_boundary_unc",
    "reproduce": [
     "python org_frontier/studies/residual_phase_boundary_unc/analyze_phase_unc.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ring_k6",
+   "title": "Ring at six platforms: the 5.0, 5.0, 6.0 sequence gets one more point",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_k6/hypotheses.md) and committed (b6f3f41d) before any φ of a seven-node ring was",
+   "path": "org_frontier/studies/ring_k6",
+   "reproduce": [
+    "python org_frontier/studies/ring_k6/run.py --quick"
    ],
    "runtime": "fast"
   },
