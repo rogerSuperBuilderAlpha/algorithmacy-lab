@@ -11623,17 +11623,6 @@
   },
   {
    "kind": "study",
-   "id": "two_noises_parity_hub",
-   "title": "Do two kinds of noise compose in a parity hub?",
-   "finding": "H1, H2 and H3 were refuted and H4 was supported. A product guess (commit-noise factor g(p) times the people-noise value) matched PyPhi's effect, cause and system φ in 35 of 47 cells, all at people-noise rates below the old crossing q* = 1 − 2^(1/m − 1), and missed the 12 cells above it",
-   "path": "org_frontier/studies/two_noises_parity_hub",
-   "reproduce": [
-    "python org_frontier/studies/two_noises_parity_hub/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "two_relays",
    "title": "Two noisy relays",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -11662,6 +11651,17 @@
    "path": "org_frontier/studies/two_triad_shared_member",
    "reproduce": [
     "python org_frontier/studies/two_triad_shared_member/analyze_shared_member.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "unanimity_insensitive",
+   "title": "Does insensitivity at the unanimous states stop a commit from binding?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, tie-aware (`org_frontier.tie_aware`; \"binds\" means",
+   "path": "org_frontier/studies/unanimity_insensitive",
+   "reproduce": [
+    "python org_frontier/studies/unanimity_insensitive/run.py --quick"
    ],
    "runtime": "fast"
   },
