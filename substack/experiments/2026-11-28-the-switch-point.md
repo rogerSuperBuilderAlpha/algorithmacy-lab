@@ -1,21 +1,25 @@
-# One formula for the whole system's score, and the noise level where its weakest cut changes sides
+# The weakest seam switches when a different state takes over, and we predicted the rate for six and seven people
 
-*Algorithmacy Lab, foundations stream. Study: `org_frontier/studies/system_phi_closed_form/`.*
+*Algorithmacy Lab, foundations stream. Study: `org_frontier/studies/switch_law/`.*
 
-For a coordinator that says yes only when everyone said yes, the last study showed that PyPhi (the exact IIT 4.0 code the lab uses) reports one of two cuts as the system's weakest point: either it removes every line from the people to the coordinator, or every line from the coordinator to the people. Which one depends on how noisy the people are. This time I turned that into a formula for the system's integrated information (Φ), and predicted the exact noise level where the answer flips.
+The last post found a formula for the numbers in a group where one coordinator reports "yes" if anyone says yes, with the coordinator misreading people at some noise rate. It also left one thing open. As the noise rises, the weakest seam of the group (the cut PyPhi finds when it measures integrated information, Φ, with IIT 4.0) changes from "every node alone" to "the coordinator versus everyone else". A scan had bracketed the rate at which that happens for two to five people, and it falls as people are added. This study asked for a formula, wrote down predictions, and ran new cases.
 
-The formula comes from the costs of cutting links (the earlier studies) plus one fact about PyPhi: it divides each cut's cost by the number of connections the cut removes, and a cut can also remove all the person-to-person connections, which don't exist here but still get counted. With that, the two families have the same count, so the one with the smaller cost wins. I committed the formula and the switch points first, then ran PyPhi on 35 new cases: two to five people, two settings of the coordinator's error rate, and four settings of the people's error rate placed just below and just above each predicted switch point.
+## The idea
+
+When PyPhi looks forward from the all-"no" state, it picks one outcome to measure the group against. At low noise the outcome is "everyone still says no". At higher noise a different outcome overtakes it: "the coordinator says yes, everyone else says no". The weakest seam follows whichever outcome is picked. I got the idea from looking at one object: the forward analysis for three people at noise 0.35 and 0.36. It showed the picked outcome changing between those two rates. I turned that into a formula for the rate at which the two outcomes are tied, for any group size.
 
 ## What happened
 
-All seven predictions held.
+All nine written-down predictions held.
 
-- **The formula matched PyPhi in all 32 all-yes cases**, to rounding (1e-15). Example: five people, coordinator error 0.20, people error 0.322, 0.208752; at 0.382, 0.110222.
-- **The switch point was right in all 16 checks.** Below it PyPhi reports the people-to-coordinator family, above it the coordinator-to-people family. The switch points are 0.0707 and 0.2441 for two people, 0.0993 and 0.2862 for three, 0.1354 and 0.3226 for four, 0.1759 and 0.3520 for five (coordinator error 0.05 and 0.20). They rise with both the coordinator's error and the group size.
-- **Which side of the score binds** (what happens if you look back versus ahead) also followed the formula in all 32 cases. It flips at a different point than the family does: for two people at coordinator error 0.05, with people error 0.0407 the look-back side is smaller (1.541835 against 1.5636), and at 0.05 the look-ahead side is smaller (1.533412 against 1.5403), while the cut stays the same.
-- **With a spare voter** the system's Φ is exactly 0 in all 3 new cases, as before.
-- **PyPhi's list of cuts** was again the one I wrote down: 22 for three nodes and 7,896 for six.
+- The formula gave the switch rate as 0.409062 for two people, 0.357989 for three, 0.320830 for four, 0.291648 for five, 0.267997 for six and 0.248445 for seven.
+- In 108 cases with two to five people (noise 0.20 to 0.46), the picked outcome and the weakest seam switched on the predicted side every time. This part is a check on behaviour an earlier scan had already seen, so it is not new evidence on its own.
+- The new tests were six and seven people, which had never been run. At six people, noise 0.26 kept "everyone says no" and the complete cut (seven parts), and noise 0.27 switched to "the coordinator says yes" and a two-part cut. At seven people, 0.24 stayed and 0.25 switched. Both pairs fall on either side of the predicted rate.
+- After the switch, the forward value (−0.181624 at six people and noise 0.27; −0.169305 at seven people and noise 0.25) matched the earlier formula for it in all 50 cases. That negative forward value is why the pairing found in the last post ends there.
+- When the error is in the people instead of the coordinator, nothing switches. At noise 0.49 the picked outcome stayed "everyone says no" for two to five people.
 
 ## Limits
 
-Only the coordinator that needs every yes, the all-yes present state, two to five people. I checked the formula one case at a time; I have not proved that no mixed cut could ever beat the two families.
+This covers the "any yes" rule only, and the all-"no" state only. The formula matches PyPhi's output; I did not derive its unconstrained values from the definitions. The predicted rate for eight people, 0.232016, was not run.
+
+*Reproduce:* `python org_frontier/studies/switch_law/run.py --write`
