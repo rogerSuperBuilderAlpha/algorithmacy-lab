@@ -16,6 +16,15 @@
       "source": "org_frontier/thinkers/simmel/FINDINGS.md"
     },
     {
+      "name": "lockstep-three-parties",
+      "cmd": "python org_frontier/studies/lockstep_three_parties/run.py --quick",
+      "expect": [
+        "classes of h: fewer than three inputs 38, full 14, pair only 120, none 84"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/lockstep_three_parties/FINDINGS.md"
+    },
+    {
       "name": "second-parity-holdout",
       "cmd": "python org_frontier/studies/second_parity_holdout/run.py --quick",
       "expect": [

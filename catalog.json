@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 204,
+  "study": 205,
   "foundations": 9,
   "open": 15
  },
@@ -10440,6 +10440,17 @@
    "path": "org_frontier/studies/lockstep_symmetry",
    "reproduce": [
     "python org_frontier/studies/lockstep_symmetry/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "lockstep_three_parties",
+   "title": "Lockstep symmetry with three parties",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
+   "path": "org_frontier/studies/lockstep_three_parties",
+   "reproduce": [
+    "python org_frontier/studies/lockstep_three_parties/run.py --quick"
    ],
    "runtime": "fast"
   },
