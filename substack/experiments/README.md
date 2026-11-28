@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [One formula for the whole system's score, and the noise level where its weakest cut changes sides](2026-11-28-where-the-cut-flips.md) | [`org_frontier/studies/system_phi_closed_form/`](../../org_frontier/studies/system_phi_closed_form/) |
 | 2026-11-28 | [From link values to the one number PyPhi reports, and a prediction of mine that broke on a tie](2026-11-28-the-cut-phi-reports.md) | [`org_frontier/studies/system_phi_from_links/`](../../org_frontier/studies/system_phi_from_links/) |
 | 2026-11-28 | [The switch points to the third decimal: 0.358, 0.321, 0.292 and 0.268, and a tidy pattern that was an illusion](2026-11-28-the-switch-to-the-third-decimal.md) | [`org_frontier/studies/switch_point_fine/`](../../org_frontier/studies/switch_point_fine/) |
 | 2026-11-28 | [Cutting one link at a time: the same ratio, and a surprise about who the coordinator hears](2026-11-28-cut-one-link.md) | [`org_frontier/studies/cause_effect_link_cuts/`](../../org_frontier/studies/cause_effect_link_cuts/) |
@@ -29,7 +30,6 @@ every number in it.
 | 2026-11-28 | [Three after-the-fact guesses about spare voters held on bigger groups, and the smallest case broke one](2026-11-28-spare-voters-again.md) | [`org_frontier/studies/spare_voter_rule/`](../../org_frontier/studies/spare_voter_rule/) |
 | 2026-11-28 | [A formula that only half travels, and a simpler one hiding in the rest](2026-11-28-a-formula-that-only-half-travels.md) | [`org_frontier/studies/floor_formula_holdout/`](../../org_frontier/studies/floor_formula_holdout/) |
 | 2026-11-28 | [A formula that worked for "all yes" failed for majority and "any yes" coordinators: whole Φ was zero in all 94 cases](2026-11-28-spare-voters.md) | [`org_frontier/studies/threshold_hub_laws/`](../../org_frontier/studies/threshold_hub_laws/) |
-| 2026-11-28 | [Why 12, 20, 30, 42: it is just counting pairs](2026-11-28-counting-pairs.md) | [`org_frontier/studies/pairs_cut/`](../../org_frontier/studies/pairs_cut/) |
 | 2026-11-28 | [A smudged view of the memory](2026-11-28-a-smudged-view-of-the-memory.md) | [`org_frontier/studies/noisy_readers/`](../../org_frontier/studies/noisy_readers/) |
 | 2026-11-28 | [The cause side of an "all yes" coordinator follows the same two-cut rule, found after the fact and then tested on 54 new cases](2026-11-28-the-cause-side.md) | [`org_frontier/studies/conjunctive_cause_law/`](../../org_frontier/studies/conjunctive_cause_law/) |
 | 2026-11-28 | [The same two-cut rule holds for an "all yes" coordinator, predicted before running](2026-11-28-two-noises-all-yes.md) | [`org_frontier/studies/two_noises_conjunctive/`](../../org_frontier/studies/two_noises_conjunctive/) |
@@ -102,6 +102,7 @@ every number in it.
 | 2026-11-23 | [It wasn't the delay](2026-11-23-not-just-a-delay.md) | [`org_frontier/studies/switch_delay/`](../../org_frontier/studies/switch_delay/) |
 | 2026-11-23 | [Who works the switch doesn't change who is bound, only how tightly](2026-11-23-who-works-the-switch.md) | [`org_frontier/studies/gate_census_r1/`](../../org_frontier/studies/gate_census_r1/) |
 | 2026-11-28 | [Three platforms listening to each other: 6, 12, 20](2026-11-28-three-platforms-all-listening.md) | [`org_frontier/studies/platform_triangle/`](../../org_frontier/studies/platform_triangle/) |
+| 2026-11-28 | [Why 12, 20, 30, 42: it is just counting pairs](2026-11-28-counting-pairs.md) | [`org_frontier/studies/pairs_cut/`](../../org_frontier/studies/pairs_cut/) |
 | 2026-11-23 | [Errors in, errors out](2026-11-23-in-or-out.md) | [`org_frontier/studies/noise_swap_symmetry/`](../../org_frontier/studies/noise_swap_symmetry/) |
 | 2026-11-23 | [The party that only listens](2026-11-23-the-party-that-only-listens.md) | [`org_frontier/studies/dummy_party_noise/`](../../org_frontier/studies/dummy_party_noise/) |
 | 2026-11-23 | [284 negative Φ values, and none of them changed a result](2026-11-23-negative-phi-audit.md) | [`org_frontier/studies/negative_phi_survey/`](../../org_frontier/studies/negative_phi_survey/) |
