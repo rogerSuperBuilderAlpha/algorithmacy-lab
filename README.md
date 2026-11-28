@@ -541,6 +541,7 @@ Multi-experiment batteries on one theme.
 - **[Scaling laws closed-form (#47)](org_frontier/studies/scaling_laws_closed_form/README.md)** — See [`../mincut_mip/`](org_frontier/studies/mincut_mip) and `FORMAL_THEORY_ARC.md`
 - **[Holdout: does a second parity node rescue a strongly connected form?](org_frontier/studies/second_parity_holdout/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by
 - **[A shared flip across the readers of the learner](org_frontier/studies/shared_flip/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, (2,1), r = 0.1. Hypotheses pushed in
+- **[The shared flip against its own coin-off baseline](org_frontier/studies/shared_flip_fair/README.md)** — PyPhi pin `b78d0e342`; second hypotheses commit `a1698540`. Controls passed (φ({L}) at e = 0: "and" 1.000000, "or" 1.000000; shared-flip
 - **[Shared-mediator k-lift (V3 #6)](org_frontier/studies/shared_mediator_k/README.md)** — merge under AND with **Φ = 2k** (k=1,2,3 → Φ=2,4,6; full cores). OR
 - **[Shared-mediator ternary (beyond-binary)](org_frontier/studies/shared_mediator_ternary/README.md)** — {0,1}^5 cube. Exact **IIT-4.0** on this lab's PyPhi pin **cannot** ingest a
 - **[Shared-error share sweep and tie enumeration](org_frontier/studies/shared_share_ties/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Backlog items 2 and 4 of `quorum_correlated_noise/`
