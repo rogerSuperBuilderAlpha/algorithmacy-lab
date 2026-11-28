@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [The counting rule still works with six voters](2026-11-28-six-voters.md) | [`org_frontier/studies/six_voter_law/`](../../org_frontier/studies/six_voter_law/) |
 | 2026-11-28 | [When voters can abstain, the group is usually just as tightly bound as before](2026-11-28-abstention-costs-nothing.md) | [`org_frontier/studies/abstention_factor/`](../../org_frontier/studies/abstention_factor/) |
 | 2026-11-28 | [A rule found after the fact predicted 32 new numbers exactly, then failed on the extreme votes](2026-11-28-a-rule-found-late-held.md) | [`org_frontier/studies/factor_branches/`](../../org_frontier/studies/factor_branches/) |
 | 2026-11-28 | [Where the error formula stops working depends on the vote, and the 0.648 is a head count](2026-11-28-where-the-factor-stops.md) | [`org_frontier/studies/factor_crossover/`](../../org_frontier/studies/factor_crossover/) |
