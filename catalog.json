@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 202,
+  "study": 204,
   "foundations": 9,
   "open": 15
  },
@@ -10522,6 +10522,17 @@
   },
   {
    "kind": "study",
+   "id": "match_pattern_four_nodes",
+   "title": "Do the three-node match-pattern statements carry to four AND-type nodes?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
+   "path": "org_frontier/studies/match_pattern_four_nodes",
+   "reproduce": [
+    "python org_frontier/studies/match_pattern_four_nodes/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "matched_imputer_exact_phi",
    "title": "Topology-matched imputer under exact Φ (agenda V4 #5)",
    "finding": "ring exact=1.000 on ring triadics) and beat mismatched priors on",
@@ -10616,17 +10627,6 @@
    "path": "org_frontier/studies/multivalued_iit4_port",
    "reproduce": [
     "python org_frontier/studies/multivalued_iit4_port/analyze_port.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "mutual_core",
-   "title": "The mutual-read core",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/mutual_core/hypotheses.md) before computing. All numbers from `run.py --write`",
-   "path": "org_frontier/studies/mutual_core",
-   "reproduce": [
-    "python org_frontier/studies/mutual_core/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10803,6 +10803,17 @@
    "path": "org_frontier/studies/parity_law_n_gt8",
    "reproduce": [
     "python org_frontier/studies/parity_law_n_gt8/analyze_parity_n_gt8.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "parity_nonbinder_anatomy",
+   "title": "Anatomy of the parity forms that do not bind",
+   "finding": "Scores come from `holdout_connectivity_parity/results/results.json` (Φ by exact IIT 4.0, PyPhi pin",
+   "path": "org_frontier/studies/parity_nonbinder_anatomy",
+   "reproduce": [
+    "python org_frontier/studies/parity_nonbinder_anatomy/run.py"
    ],
    "runtime": "fast"
   },
@@ -11090,6 +11101,17 @@
    "path": "org_frontier/studies/scaling_laws_closed_form",
    "reproduce": [
     "python org_frontier/studies/scaling_laws_closed_form/verify_laws.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "second_parity_holdout",
+   "title": "Holdout: does a second parity node rescue a strongly connected form?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
+   "path": "org_frontier/studies/second_parity_holdout",
+   "reproduce": [
+    "python org_frontier/studies/second_parity_holdout/run.py --quick"
    ],
    "runtime": "fast"
   },
