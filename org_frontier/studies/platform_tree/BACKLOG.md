@@ -6,4 +6,4 @@
 3. **Depth three** (a platform answering a platform that answers a platform), checking the Q144 chain
    constant in the matching-rule setting.
 
-None of these had been started when PR #N was opened.
+None of these had been started when PR #977 was opened.
