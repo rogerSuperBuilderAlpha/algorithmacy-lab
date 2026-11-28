@@ -4111,6 +4111,15 @@
       "source": "org_frontier/questions/q136_competing_mediators/FINDINGS.md (H1-H2)"
     },
     {
+      "name": "a-copy-listener-cuts",
+      "cmd": "python org_frontier/studies/a_copy_listener_cuts/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/a_copy_listener_cuts/FINDINGS.md"
+    },
+    {
       "name": "q135-objective-rent",
       "cmd": "python -m org_frontier.questions.q135_objective_rent.probe_objective_rent",
       "expect": [
@@ -6397,15 +6406,6 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/partial_sync_quorum/FINDINGS.md"
-    },
-    {
-      "name": "a-copy-listener-cuts",
-      "cmd": "python org_frontier/studies/a_copy_listener_cuts/run.py --quick",
-      "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
-      ],
-      "timeout": 300,
-      "source": "org_frontier/studies/a_copy_listener_cuts/FINDINGS.md"
     },
     {
       "name": "noisy-relay",
@@ -9038,6 +9038,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
+    },
+    {
+      "name": "r3r4-upstep-finder",
+      "cmd": "python org_frontier/studies/r3r4_upstep_finder/run.py --quick",
+      "expect": [
+        "R3 eta=0.33 eps=0.466 whole=0.015031",
+        "R3 eta=0.33 eps=0.467 whole=0.025007"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/r3r4_upstep_finder/FINDINGS.md"
     },
     {
       "name": "maj5-boundary-scan",

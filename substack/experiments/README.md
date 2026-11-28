@@ -17,6 +17,7 @@ every number in it.
 | 2026-11-28 | [Our three-relay run failed its own check. The check was wrong.](2026-11-28-a-check-that-was-wrong.md) | [`org_frontier/studies/relay_control_diagnosis/`](../../org_frontier/studies/relay_control_diagnosis/) |
 | 2026-11-28 | [The shared coin, measured against the right baseline](2026-11-28-the-coin-against-its-own-baseline.md) | [`org_frontier/studies/shared_flip_fair/`](../../org_frontier/studies/shared_flip_fair/) |
 | 2026-11-28 | [Two kinds of noise at once: a slipping memory and blurry views of it](2026-11-28-two-kinds-of-noise.md) | [`org_frontier/studies/update_and_reading_noise/`](../../org_frontier/studies/update_and_reading_noise/) |
+| 2026-11-28 | [A finder that ignores the fade confirms the double-vote formula at four new noise levels](2026-11-28-the-fade-proof-finder.md) | [`org_frontier/studies/r3r4_upstep_finder/`](../../org_frontier/studies/r3r4_upstep_finder/) |
 | 2026-11-28 | [When one person's view of the memory is much worse than the others'](2026-11-28-one-bad-reader.md) | [`org_frontier/studies/party_flips/`](../../org_frontier/studies/party_flips/) |
 | 2026-11-28 | [Five voters have the same kind of jump, further along the noise line](2026-11-28-five-voters-have-the-step-too.md) | [`org_frontier/studies/maj5_boundary_scan/`](../../org_frontier/studies/maj5_boundary_scan/) |
 | 2026-11-28 | [Flip every vote and you get the mirror rule, which scores exactly the same](2026-11-28-the-mirror-rule-scores-the-same.md) | [`org_frontier/studies/dual_quota_symmetry/`](../../org_frontier/studies/dual_quota_symmetry/) |
@@ -88,6 +89,7 @@ every number in it.
 | 2026-11-28 | [Swapping "yes" and "no" in a veto vote changes nothing, even at five parties](2026-11-28-the-mirror-held.md) | [`org_frontier/studies/veto_mirror/`](../../org_frontier/studies/veto_mirror/) |
 | 2026-11-28 | [We wrote down seven predictions about abstention before running them. All seven held, with a catch.](2026-11-28-the-floor-held.md) | [`org_frontier/studies/abstention_state_rule/`](../../org_frontier/studies/abstention_state_rule/) |
 | 2026-11-28 | [One formula explains why two kinds of error give the same number](2026-11-28-one-formula-two-errors.md) | [`org_frontier/studies/noise_formula/`](../../org_frontier/studies/noise_formula/) |
+| 2026-11-28 | [Why the copy listener adds one, or nothing](2026-11-28-why-the-copy-listener-adds-one-or-nothing.md) | [`org_frontier/studies/a_copy_listener_cuts/`](../../org_frontier/studies/a_copy_listener_cuts/) |
 | 2026-11-28 | [A second unreliable go-between takes one more share of what is left, and it is not the same as one worse go-between](2026-11-28-two-go-betweens.md) | [`org_frontier/studies/two_relays/`](../../org_frontier/studies/two_relays/) |
 | 2026-11-28 | [Listeners with their own rule: each one adds a fixed amount](2026-11-28-listeners-add-a-fixed-amount.md) | [`org_frontier/studies/listeners_matching_own_rule/`](../../org_frontier/studies/listeners_matching_own_rule/) |
 | 2026-11-28 | [The tight three-way core scores 6.0 on its own, and adding members lowers the whole](2026-11-28-the-core-by-itself.md) | [`org_frontier/studies/mutual_core/`](../../org_frontier/studies/mutual_core/) |
@@ -171,7 +173,6 @@ every number in it.
 | 2026-11-23 | [How fast a group bounces back doesn't tell you whether it holds together](2026-11-23-bouncing-back.md) | [`org_frontier/studies/flip_recovery/`](../../org_frontier/studies/flip_recovery/) |
 | 2026-11-23 | [A two-sided platform binds one side, the side where every member counts](2026-11-23-which-side-gets-bound.md) | [`org_frontier/studies/asymmetric_sides/`](../../org_frontier/studies/asymmetric_sides/) |
 | 2026-11-23 | [When people are misread by one step, not by a mile](2026-11-23-small-slips.md) | [`org_frontier/studies/ternary_ordinal_noise/`](../../org_frontier/studies/ternary_ordinal_noise/) |
-| 2026-11-28 | [Why the copy listener adds one, or nothing](2026-11-28-why-the-copy-listener-adds-one-or-nothing.md) | [`org_frontier/studies/a_copy_listener_cuts/`](../../org_frontier/studies/a_copy_listener_cuts/) |
 | 2026-11-23 | [When people take turns, no group holds together as a whole](2026-11-23-taking-turns.md) | [`org_frontier/studies/update_order_quorum/`](../../org_frontier/studies/update_order_quorum/) |
 | 2026-11-28 | [Why 12, 20, 30, 42: it is just counting pairs](2026-11-28-counting-pairs.md) | [`org_frontier/studies/pairs_cut/`](../../org_frontier/studies/pairs_cut/) |
 | 2026-11-23 | [No kind of memory makes a majority vote hold together](2026-11-23-memory-that-only-goes-one-way.md) | [`org_frontier/studies/memory_rules/`](../../org_frontier/studies/memory_rules/) |
