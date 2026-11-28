@@ -1,0 +1,45 @@
+{
+ "form": {
+  "networks": 5,
+  "effect_tie_networks": 0,
+  "sensitive": 0,
+  "binders_some": 2,
+  "networks_with_tied_states": 4,
+  "checks": 30,
+  "verdict_match": 30,
+  "phi_match": 30
+ },
+ "rand3": {
+  "networks": 200,
+  "effect_tie_networks": 0,
+  "sensitive": 9,
+  "binders_some": 109,
+  "networks_with_tied_states": 199,
+  "checks": 1200,
+  "verdict_match": 1200,
+  "phi_match": 1200
+ },
+ "rand4": {
+  "networks": 40,
+  "effect_tie_networks": 0,
+  "sensitive": 1,
+  "binders_some": 39,
+  "networks_with_tied_states": 40,
+  "checks": 960,
+  "verdict_match": 960,
+  "phi_match": 960
+ },
+ "relay": {
+  "networks": 80,
+  "effect_tie_networks": 0,
+  "sensitive": 0,
+  "binders_some": 0,
+  "networks_with_tied_states": 80,
+  "checks": 0,
+  "verdict_match": 0,
+  "phi_match": 0
+ },
+ "t_flag": 13.499760389328003,
+ "t_direct": 443.54287004470825,
+ "relay_direct_picked": 0
+}
