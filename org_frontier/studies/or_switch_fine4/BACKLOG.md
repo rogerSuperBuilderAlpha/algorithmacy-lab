@@ -6,3 +6,5 @@
 4. A prospective test: predict s_6 and s_7 from the shrinking steps before computing them.
 
 Status: open as of 2026-11-28.
+
+Nudge 1: run checks after registration.

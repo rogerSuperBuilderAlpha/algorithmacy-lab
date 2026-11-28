@@ -8815,6 +8815,16 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
+      "name": "or-switch-fine4",
+      "cmd": "python org_frontier/studies/or_switch_fine4/run.py --quick",
+      "expect": [
+        "OR4 x=0.3208 quiet=0.376169 target=0.008561",
+        "OR4 x=0.3209 quiet=-0.198306 target=0.008564"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/or_switch_fine4/FINDINGS.md"
+    },
+    {
       "name": "maj3-jump-location",
       "cmd": "python org_frontier/studies/maj3_jump_location/run.py --quick",
       "expect": [
