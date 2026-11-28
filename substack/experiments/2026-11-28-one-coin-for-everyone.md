@@ -1,5 +1,7 @@
 # One coin for everyone: a shared flip, and a silent unit that changed the baseline
 
+> **Update (Nov 28, 2026):** we tested our explanation for the failed control in [A silent unit](2026-11-28-a-silent-unit.md), and it was not confirmed. Until the cause is found, every comparison below to the five-unit baseline, including the prediction we said "held" (H4), is not valid. The numbers for the six-unit system on its own are PyPhi's, but they are not anchored to the five-unit model.
+
 *Earlier, each person's view of the coordinator's memory was flipped independently. This time all three people see the same flipped view. To build that we had to add a coin as an extra unit, and the extra unit by itself changed one of our baseline numbers, so our own control check failed.*
 
 ## The question
@@ -23,7 +25,7 @@ Strength of the strongest group in each case (and which group it is):
 
 The whole six-unit group's Φ is exactly 0 in every case.
 
-**Our control check failed.** Before running, we said that with the coin always off, the strict case should give the same strongest value, 1.236379, that the five-unit version gave. It gave 1.000000, so we should have stopped by our own rule. We continued and are reporting it. The loose case passed (1.000000 both ways). For one subgroup (the coordinator and two people) the five-unit system gives 1.2363795 but the six-unit system gives 0.2906019, even though the coin is always off. We think the reason is that PyPhi treats units outside a group as unconstrained in the past, so a unit that is always off still adds noise; we have not tested this.
+**Our control check failed.** Before running, we said that with the coin always off, the strict case should give the same strongest value, 1.236379, that the five-unit version gave. It gave 1.000000, so we should have stopped by our own rule. We continued and are reporting it. The loose case passed (1.000000 both ways). For one subgroup (the coordinator and two people) the five-unit system gives 1.2363795 but the six-unit system gives 0.2906019, even though the coin is always off. At the time we guessed that PyPhi treats units outside a group as unconstrained in the past, so a unit that is always off still adds noise. The follow-up test did not confirm that guess.
 
 Five of six predictions held and one was refuted.
 
@@ -31,17 +33,17 @@ Five of six predictions held and one was refuted.
 
 **What held.** The coin is never part of the strongest group, and the whole six-unit group's Φ is 0, as predicted. The strict reading stays at its value when the coin goes from 10% to 30%. The memory alone is the strongest group in 2 of the 4 cases, as predicted.
 
-**One caveat on a prediction that held.** We predicted the strict strongest value at 10% would fall below 1.236379. It is 1.000000, but that is only because the baseline we used is the number the control failed to reproduce; with the coin off, the six-unit value is already 1.000000, so the shared flip changes nothing for the strict reading.
+**A prediction whose comparison is not valid (H4).** We predicted the strict strongest value at 10% would fall below 1.236379. It is 1.000000, but that is only because the baseline we used is the number the control failed to reproduce; with the coin off, the six-unit value is already 1.000000, so the shared flip changes nothing for the strict reading.
 
 **Seen afterward.** For the loose reading the strongest group switches from the memory alone to the coordinator and three people as soon as the coin is on, with the same strength at 10% and 30%. That strength, 1.854569, also appeared in a different study, for a different rule pair with no coin; we did not test whether that means anything. Many single states give negative values in PyPhi; we take the highest across states and have not looked into why they appear.
 
 ## What it means
 
-In these models a shared flip does not lift the whole group's Φ off zero, and the way we had to build it changed one baseline value, which shows that adding even a silent unit can change PyPhi's verdict about the other units. This is about these models, not about real organisations.
+In these models a shared flip does not lift the whole group's Φ off zero, and the way we had to build it changed one baseline value, which shows that adding an always-off unit can change PyPhi's verdict about the other units, although the follow-up showed it does not do so merely by being there. This is about these models, not about real organisations.
 
 ## Limits
 
-One rule pair, one coordinator error rate, two coin levels, a coin built as an extra unit, a failed control for the strict reading, and an explanation for it that we have not tested.
+One rule pair, one coordinator error rate, two coin levels, a coin built as an extra unit, a failed control for the strict reading, and a failed-control explanation that the follow-up did not confirm.
 
 ## The code
 

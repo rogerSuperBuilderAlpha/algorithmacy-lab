@@ -10,6 +10,7 @@ unique), and the renamed network is the original with its nodes relabelled.
 
     table = tie_table(tpm_sbn, cm)                      # one PyPhi run
     flag = numbering_flag(table, perms, n)              # no PyPhi
+    flag = form_numbering_flag(rules)                   # all n! renamings of a rule-defined form (one PyPhi run)
 """
 from __future__ import annotations
 
@@ -70,3 +71,31 @@ def numbering_flag(table: list[dict], perms: Iterable[Sequence[int]], n: int, ep
     perms = list(perms)
     binds = [default_phi_under(table, p, n) > eps for p in perms]
     return dict(binds_count=sum(binds), total=len(perms), sensitive=0 < sum(binds) < len(perms))
+
+
+def relabel_rules(rules: Sequence, perm: Sequence[int]) -> list:
+    """Rules of the network in which node m is renamed perm[m]: new node perm[j] computes old rule j on the old state."""
+    n = len(rules)
+    new = [None] * n
+    for j in range(n):
+        def rule(x, j=j):
+            return rules[j](tuple(x[perm[m]] for m in range(n)))
+        new[perm[j]] = rule
+    return new
+
+
+def form_numbering_flag(rules: Sequence, eps: float = PHI_EPS) -> dict:
+    """Does the default verdict of a rule-defined form depend on how its n nodes are numbered?
+
+    One tie-aware PyPhi run, then every one of the n! renamings is scored without PyPhi. Returns
+    ``applicable=False`` (and no verdict) when some state has effect-side ties."""
+    from org_frontier.classifier.classifier import cm_from_rules, tpm_from_rules
+
+    n = len(rules)
+    table = tie_table(tpm_from_rules(rules), cm_from_rules(rules))
+    perms = list(itertools.permutations(range(n)))
+    try:
+        out = numbering_flag(table, perms, n, eps)
+    except ValueError:
+        return dict(applicable=False, n=n, binds_count=None, total=len(perms), sensitive=None)
+    return dict(applicable=True, n=n, **out)
