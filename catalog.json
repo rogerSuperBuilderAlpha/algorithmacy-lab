@@ -9493,17 +9493,6 @@
   },
   {
    "kind": "study",
-   "id": "cause_subset_cuts",
-   "title": "Cause subset cuts",
-   "finding": "Hypotheses and predictions were committed first (commit `54233e08`: `hypotheses.md`, `laws.py`, `predictions.json`). All 28 cells were then run with PyPhi pin `b78d0e342`: the cause value at the cut of every group of people (all 612 non-empty groups) and at the hub's cut, using the system state from `system_intrinsic_information`. Numbers are in `results/results.json`",
-   "path": "org_frontier/studies/cause_subset_cuts",
-   "reproduce": [
-    "python org_frontier/studies/cause_subset_cuts/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "commit_noise_phase",
    "title": "Commit-noise phase transition (agenda #6)",
    "finding": "down as a monotone glide on both the conjunctive hub (Φ 2.0→0) and the",
@@ -10066,6 +10055,17 @@
    "path": "org_frontier/studies/ergodic_sticky_returns",
    "reproduce": [
     "python org_frontier/studies/ergodic_sticky_returns/analyze_returns.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "even_renamings",
+   "title": "Why is the number of binding renamings always even?",
+   "finding": "Analysis of the real PyPhi results stored by `numbering_anatomy` (pin `b78d0e342`), threshold 1e-9. Hypotheses",
+   "path": "org_frontier/studies/even_renamings",
+   "reproduce": [
+    "python org_frontier/studies/even_renamings/run.py --quick"
    ],
    "runtime": "fast"
   },
