@@ -6,3 +6,5 @@
 3. **Matching-rule k = 4 triangle with one to four listeners**, to see whether the 12.0 to 2.0 drop at k = 3 scales.
 
 None of these had been started when this study was written.
+
+4. **Not started:** nothing else from this study is in progress.
