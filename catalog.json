@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 283,
+  "study": 284,
   "foundations": 9,
   "open": 15
  },
@@ -11928,6 +11928,15 @@
     "python org_frontier/studies/switch_reachability/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "system_phi_closed_form",
+   "title": "System phi closed form",
+   "finding": "Pinned PyPhi b78d0e342. 35 cells: 32 all-yes (m = 2..5, k = m, p in {0.05, 0.20}, four q each) and 3 spare-voter cells. PyPhi's own `sia` was run on each; predictions (`predictions.json`, commit 8f0be72e) came from the closed form in `laws.py`, with no PyPhi call",
+   "path": "org_frontier/studies/system_phi_closed_form",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
