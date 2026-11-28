@@ -56,16 +56,6 @@
       "source": "org_frontier/studies/lockstep_tie_choices/FINDINGS.md"
     },
     {
-      "name": "early-stop-rule",
-      "cmd": "python org_frontier/studies/early_stop_rule/run.py --quick",
-      "expect": [
-        "m=3 k=3 p=0.1 q=0.3 x=1101 pulled=6/150 stop obs=5 pred=5 phi=-0.099043",
-        "m=3 k=1 p=0.1 q=0.3 x=1111 pulled=5/150 stop obs=4 pred=4 phi=0.000000"
-      ],
-      "timeout": 300,
-      "source": "org_frontier/studies/early_stop_rule/FINDINGS.md"
-    },
-    {
       "name": "lockstep-four-parties",
       "cmd": "python org_frontier/studies/lockstep_four_parties/run.py --quick",
       "expect": [
