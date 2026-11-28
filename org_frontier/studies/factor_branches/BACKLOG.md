@@ -10,3 +10,5 @@
 5. The region above ε ≈ 0.44, left open in `factor_crossover/BACKLOG.md` item 2.
 
 Status: open as of 2026-11-28. Closes item 1 of `factor_crossover/BACKLOG.md` (the rule held on new non-extreme rules).
+
+PR note: CI nudge after the atlas snapshot pin, so checks run on a human-authored commit.
