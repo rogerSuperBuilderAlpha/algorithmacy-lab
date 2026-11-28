@@ -1,7 +1,7 @@
 {
- "revision": "db6f1445726e08a767ed76eb4c6b5a6c6f9f431e",
+ "revision": "d5c3c8f9bbe8b6cabe575e5696c7969c3ba52b70",
  "indexes": {
-  "catalog.json": "5919d4159895c05851a61eff2951d74cccf6c35a",
+  "catalog.json": "dc126f03c99d82ef112a0b94c807abd8dfcb36b3",
   "research-atlas/cards.json": "b049d417c6c9a693f4fa44a53237e3bc9bc4c31b"
  }
 }

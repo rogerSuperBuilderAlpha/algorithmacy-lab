@@ -10885,17 +10885,6 @@
   },
   {
    "kind": "study",
-   "id": "maj3_boundary_test",
-   "title": "maj3_boundary_test: does the MAJ3 boundary ε* = 0.5 − 0.5·η + η² hold at other η?",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), MAJ3 (weights (1,1,1), quota 2), reading noise η, flip noise ε, whole Φ = largest Φ over reachable states. Hypotheses committed first (`9b2f0bdcc579df98f0cf8f494b89cd3778812445`)",
-   "path": "org_frontier/studies/maj3_boundary_test",
-   "reproduce": [
-    "python org_frontier/studies/maj3_boundary_test/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "maj3_jump_location",
    "title": "maj3_jump_location: where does the MAJ3 score jump at flip noise 0.44?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), MAJ3 (weights (1,1,1), quota 2), reading noise η, flip noise ε, whole Φ = largest Φ over reachable states. Hypotheses committed first (`38a8acc0898258d37b5ea601fefce33a1e5e830c`)",
@@ -12476,6 +12465,17 @@
    "path": "org_frontier/studies/unanimous_repertoires",
    "reproduce": [
     "python org_frontier/studies/unanimous_repertoires/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "update_and_reading_noise",
+   "title": "Noise in the learner's update and in the parties' reading, together",
+   "finding": "PyPhi pin `b78d0e342`; (2,1), r = 0.1; hypotheses committed in `8a43a2ba` before the run. Controls passed",
+   "path": "org_frontier/studies/update_and_reading_noise",
+   "reproduce": [
+    "python org_frontier/studies/update_and_reading_noise/run.py --quick"
    ],
    "runtime": "fast"
   },
