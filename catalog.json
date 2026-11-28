@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 208,
+  "study": 209,
   "foundations": 9,
   "open": 15
  },
@@ -9345,6 +9345,17 @@
    "path": "org_frontier/studies/abstention_prospective",
    "reproduce": [
     "python org_frontier/studies/abstention_prospective/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "abstention_state_rule",
+   "title": "Second prospective test of the abstention state rule",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a",
+   "path": "org_frontier/studies/abstention_state_rule",
+   "reproduce": [
+    "python org_frontier/studies/abstention_state_rule/run.py --quick"
    ],
    "runtime": "fast"
   },
