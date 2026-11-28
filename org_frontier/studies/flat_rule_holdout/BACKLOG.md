@@ -10,3 +10,5 @@ Status: open as of 2026-11-28.
 Nudge 1: re-run checks after atlas pin.
 
 Nudge 2: re-run checks after atlas pin.
+
+Nudge 3: re-run checks after atlas pin.
