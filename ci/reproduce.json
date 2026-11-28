@@ -26,6 +26,27 @@
       "source": "org_frontier/studies/which_cut_wins/FINDINGS.md"
     },
     {
+      "name": "specified-state-ties",
+      "cmd": "python org_frontier/studies/specified_state_ties/run.py --quick",
+      "expect": [
+        "m=3 k=3 p=0.12 q=0.15 x=1101 phi obs=-0.089541 pred=-0.089541 cause state obs=1111 pred=1111",
+        "m=3 k=3 p=0.12 q=0.15 x=1111 phi obs=1.034539 pred=1.034539 cause state obs=1111 pred=1111"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/specified_state_ties/FINDINGS.md"
+    },
+    {
+      "name": "five-count-profiles",
+      "cmd": "python org_frontier/studies/five_count_profiles/score.py",
+      "expect": [
+        "\"n_profiles\": 62",
+        "\"n_bind\": 48",
+        "\"flip_tie_max_equal\": 62"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/five_count_profiles/FINDINGS.md"
+    },
+    {
       "name": "lockstep-tie-choices",
       "cmd": "python org_frontier/studies/lockstep_tie_choices/run.py --quick",
       "expect": [
@@ -82,6 +103,26 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/default_tie_rule/FINDINGS.md"
+    },
+    {
+      "name": "system-phi-any-state",
+      "cmd": "python org_frontier/studies/system_phi_any_state/run.py --quick",
+      "expect": [
+        "m=3 k=3 p=0.07 q=0.2 x=1111 phi obs=0.968612 pred=0.968612",
+        "m=3 k=3 p=0.07 q=0.2 x=1101 phi obs=-0.337344 pred=-0.337344"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/system_phi_any_state/FINDINGS.md"
+    },
+    {
+      "name": "system-phi-closed-form",
+      "cmd": "python org_frontier/studies/system_phi_closed_form/run.py --quick",
+      "expect": [
+        "m=3 k=3 p=0.05 q=0.0693 phi obs=1.860857 pred=1.860857",
+        "m=2 k=1 p=0.05 q=0.1 phi obs=0.000000 pred=0.000000"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/system_phi_closed_form/FINDINGS.md"
     },
     {
       "name": "default-flag",
@@ -3443,6 +3484,15 @@
       "source": "org_frontier/questions/q93_fragility_margin/FINDINGS.md (H1-H4)"
     },
     {
+      "name": "ring-k6-ties",
+      "cmd": "python org_frontier/studies/ring_k6_ties/run.py --quick",
+      "expect": [
+        "C1 k=4 ring AND/AND: 1061 partitions, 8 tied, reported φ=5.000000: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/ring_k6_ties/FINDINGS.md"
+    },
+    {
       "name": "q89-heterogeneous-market",
       "cmd": "python -m org_frontier.questions.q89_heterogeneous_market.probe_heterogeneous_market",
       "expect": [
@@ -3657,6 +3707,15 @@
       ],
       "timeout": 300,
       "source": "org_frontier/questions/q108_controllability/FINDINGS.md (H1-H4)"
+    },
+    {
+      "name": "listeners-matching-own-rule",
+      "cmd": "python org_frontier/studies/listeners_matching_own_rule/run.py --quick",
+      "expect": [
+        "C1 copy-listener m=1 AND/AND reproduces 2.0 / 12.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listeners_matching_own_rule/FINDINGS.md"
     },
     {
       "name": "q110-reversibility",
@@ -4630,6 +4689,15 @@
       ],
       "timeout": 900,
       "source": "org_frontier/threads/hierarchy/THREAD.md"
+    },
+    {
+      "name": "pairs-cut",
+      "cmd": "python org_frontier/studies/pairs_cut/run.py --quick",
+      "expect": [
+        "C1 k=3 complete AND/AND: 150 of 150 partitions have raw φ = cut count, reported φ=12.000000: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/pairs_cut/FINDINGS.md"
     },
     {
       "name": "ring-k6",
@@ -8547,6 +8615,15 @@
       "source": "org_frontier/studies/hub_placements/FINDINGS.md"
     },
     {
+      "name": "ring-matrices",
+      "cmd": "python org_frontier/studies/ring_matrices/run.py --quick",
+      "expect": [
+        "C1 k=3 ring grouping P1 | P2 | A P3: 13 partitions, 2 at the lowest normalized φ 0.625000: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/ring_matrices/FINDINGS.md"
+    },
+    {
       "name": "switch-law",
       "cmd": "python org_frontier/studies/switch_law/run.py --quick",
       "expect": [
@@ -8747,6 +8824,36 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
+      "name": "maj3-jump-location",
+      "cmd": "python org_frontier/studies/maj3_jump_location/run.py --quick",
+      "expect": [
+        "MAJ3 eps=0.44 eta=0.15 whole=0.022776",
+        "MAJ3 eps=0.44 eta=0.2 whole=0.073984"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/maj3_jump_location/FINDINGS.md"
+    },
+    {
+      "name": "or2-switch-test",
+      "cmd": "python org_frontier/studies/or2_switch_test/run.py --quick",
+      "expect": [
+        "OR2 x=0.402 quiet=0.184679 target=0.058215",
+        "OR2 x=0.403 quiet=0.182341 target=0.057755"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/or2_switch_test/FINDINGS.md"
+    },
+    {
+      "name": "flat-rule-holdout",
+      "cmd": "python org_frontier/studies/flat_rule_holdout/run.py --quick",
+      "expect": [
+        "R4 a=0.0 state=000000 phi=0.003067",
+        "R4 a=0.0 state=011111 phi=0.003067"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/flat_rule_holdout/FINDINGS.md"
+    },
+    {
       "name": "switch-point-fine",
       "cmd": "python org_frontier/studies/switch_point_fine/run.py --quick",
       "expect": [
@@ -8913,6 +9020,55 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/noisy_readers_edge/FINDINGS.md"
+    },
+    {
+      "name": "noisy-readers-beyond",
+      "cmd": "python org_frontier/studies/noisy_readers_beyond/run.py --quick",
+      "expect": [
+        "(3,1) r=0.1 and e=0.9 state=00000 full-group phi=0.000825",
+        "(2,1) r=0.1 and e=0.7 state=00000 full-group phi=0.022035"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/noisy_readers_beyond/FINDINGS.md"
+    },
+    {
+      "name": "noisy-readers-fine",
+      "cmd": "python org_frontier/studies/noisy_readers_fine/run.py --quick",
+      "expect": [
+        "(2,1) r=0.1 or e=0.85 state=01110 full-group phi=0.017006",
+        "(3,1) r=0.1 or e=0.8 state=01110 full-group phi=0.000561"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/noisy_readers_fine/FINDINGS.md"
+    },
+    {
+      "name": "noisy-learner",
+      "cmd": "python org_frontier/studies/noisy_learner/run.py --quick",
+      "expect": [
+        "(2,1) r=0.1 or g=0.1 state=00000 full-group phi=0.020038",
+        "(2,1) r=0.1 or g=0.2 state=00000 full-group phi=0.016831"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/noisy_learner/FINDINGS.md"
+    },
+    {
+      "name": "shared-flip",
+      "cmd": "python org_frontier/studies/shared_flip/run.py --quick",
+      "expect": [
+        "(2,1) r=0.1 and e=0.3 state=000001 units=L phi=1.000000",
+        "(2,1) r=0.1 or e=0.3 state=000011 units=SP1P2P3 phi=1.854569"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/shared_flip/FINDINGS.md"
+    },
+    {
+      "name": "silent_unit",
+      "cmd": "python org_frontier/studies/silent_unit/run.py --quick",
+      "expect": [
+        "REF 1.2363795 WIRE 0.2906019"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/silent_unit/FINDINGS.md"
     }
   ]
 }
