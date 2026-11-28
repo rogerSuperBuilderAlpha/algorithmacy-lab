@@ -39,7 +39,6 @@ every number in it.
 | 2026-11-28 | [Two go-betweens, then a copying step](2026-11-28-relays-and-last-hop.md) | [`org_frontier/studies/relays_and_last_hop/`](../../org_frontier/studies/relays_and_last_hop/) |
 | 2026-11-28 | [Noise in a coordinator's reading hurts a parity group most, and our first formula for the people case failed](2026-11-28-which-noise-hurts-a-hub.md) | [`org_frontier/studies/hub_placements/`](../../org_frontier/studies/hub_placements/) |
 | 2026-11-28 | [A learner that forgets](2026-11-28-a-learner-that-forgets.md) | [`org_frontier/studies/forgetful_learner/`](../../org_frontier/studies/forgetful_learner/) |
-| 2026-11-28 | [Six platforms in a ring: the tied splits are still just the rotations](2026-11-28-ring-six-platforms.md) | [`org_frontier/studies/ring_k6_ties/`](../../org_frontier/studies/ring_k6_ties/) |
 | 2026-11-28 | [The swap rule for two kinds of noise breaks when the strongest state changes; one formula with the roles reversed fits all 27 cases](2026-11-28-where-the-swap-rule-breaks.md) | [`org_frontier/studies/swap_state_switch/`](../../org_frontier/studies/swap_state_switch/) |
 | 2026-11-28 | [With four voters, we checked all 65,536 final rules. Two of our ten predictions were wrong.](2026-11-28-lockstep-four-parties.md) | [`org_frontier/studies/lockstep_four_parties/`](../../org_frontier/studies/lockstep_four_parties/) |
 | 2026-11-28 | [The weakest seam switches when a different state takes over, and we predicted the rate for six and seven people](2026-11-28-the-switch-point.md) | [`org_frontier/studies/switch_law/`](../../org_frontier/studies/switch_law/) |
@@ -135,6 +134,7 @@ every number in it.
 | 2026-11-23 | [A marketplace that needs "some buyer and some seller" does not hold together as a whole](2026-11-23-two-sided-markets.md) | [`org_frontier/studies/two_sided_platform/`](../../org_frontier/studies/two_sided_platform/) |
 | 2026-11-23 | [Adding a "maybe" to a majority vote doesn't change who is bound together](2026-11-23-three-way-votes.md) | [`org_frontier/studies/ternary_majority_noise/`](../../org_frontier/studies/ternary_majority_noise/) |
 | 2026-11-23 | [A slow coordinator doesn't bind a majority vote; slow people can](2026-11-23-the-slow-coordinator.md) | [`org_frontier/studies/lazy_update/`](../../org_frontier/studies/lazy_update/) |
+| 2026-11-28 | [Six platforms in a ring: the tied splits are still just the rotations](2026-11-28-ring-six-platforms.md) | [`org_frontier/studies/ring_k6_ties/`](../../org_frontier/studies/ring_k6_ties/) |
 | 2026-11-23 | [The coordinator's mistakes and the people's mistakes look the same only when everyone agrees](2026-11-23-the-unanimous-moment.md) | [`org_frontier/studies/placement_equality/`](../../org_frontier/studies/placement_equality/) |
 | 2026-11-23 | [It matters who makes the mistake: the coordinator or the people](2026-11-23-where-the-noise-sits.md) | [`org_frontier/studies/noise_placement/`](../../org_frontier/studies/noise_placement/) |
 | 2026-11-23 | [Bigger and weighted votes under noise: the heavy voters stay bound, the whole group never does](2026-11-23-bigger-and-weighted-quorums.md) | [`org_frontier/studies/five_six_node_quorum_ties/`](../../org_frontier/studies/five_six_node_quorum_ties/) |
@@ -156,6 +156,7 @@ every number in it.
 | 2026-11-28 | [Renumbering the voters: the winning numberings always come in pairs, because of a hidden swap](2026-11-28-why-the-count-is-even.md) | [`org_frontier/studies/even_renamings/`](../../org_frontier/studies/even_renamings/) |
 | 2026-11-28 | [Two voters copying the same source still never produce a tie on the effect side](2026-11-28-twins-do-not-tie.md) | [`org_frontier/studies/twin_effect_ties/`](../../org_frontier/studies/twin_effect_ties/) |
 | 2026-11-28 | [We tried to explain the hidden swap and every one of our six predictions failed](2026-11-28-the-swap-nobody-sees.md) | [`org_frontier/studies/swap_mechanism/`](../../org_frontier/studies/swap_mechanism/) |
+| 2026-11-28 | [A one-run flag now tells you whether renumbering the voters could change PyPhi's default verdict](2026-11-28-a-flag-for-the-numbering.md) | [`org_frontier/studies/default_flag/`](../../org_frontier/studies/default_flag/) |
 
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 

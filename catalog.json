@@ -9781,6 +9781,17 @@
   },
   {
    "kind": "study",
+   "id": "default_flag",
+   "title": "default_flag: a one-run flag for \"does the default verdict depend on numbering?\"",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9. Hypotheses (`hypotheses.md`, first pushed as commit `c3a1a4a7` on",
+   "path": "org_frontier/studies/default_flag",
+   "reproduce": [
+    "python org_frontier/studies/default_flag/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "default_tie_rule",
    "title": "Which tied state does PyPhi's default pick, and does the default verdict depend on how parties are numbered?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), tie-aware (`org_frontier.tie_aware`), threshold 1e-9. Hypotheses",
@@ -11552,17 +11563,6 @@
    "path": "org_frontier/studies/ring_k6",
    "reproduce": [
     "python org_frontier/studies/ring_k6/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "ring_k6_ties",
-   "title": "Do the ring's tied cuts stay the rotations at six platforms?",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_k6_ties/hypotheses.md) and committed (a49f8c3c, branch `study/nov28-topo-batch6`) before any k = 6 ring",
-   "path": "org_frontier/studies/ring_k6_ties",
-   "reproduce": [
-    "python org_frontier/studies/ring_k6_ties/run.py --quick"
    ],
    "runtime": "fast"
   },

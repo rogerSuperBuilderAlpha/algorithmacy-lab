@@ -84,6 +84,15 @@
       "source": "org_frontier/studies/default_tie_rule/FINDINGS.md"
     },
     {
+      "name": "default-flag",
+      "cmd": "python org_frontier/studies/default_flag/run.py --quick",
+      "expect": [
+        "binder classes 676; no-symmetry 128; held-out pool 548"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/default_flag/FINDINGS.md"
+    },
+    {
       "name": "system-phi-from-links",
       "cmd": "python org_frontier/studies/system_phi_from_links/run.py --quick",
       "expect": [
@@ -4826,6 +4835,15 @@
       "source": "org_frontier/studies/parity_nonbinder_anatomy/FINDINGS.md"
     },
     {
+      "name": "ring-k6-ties",
+      "cmd": "python org_frontier/studies/ring_k6_ties/run.py --quick",
+      "expect": [
+        "C1 k=4 ring AND/AND: 1061 partitions, 8 tied, reported φ=5.000000: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/ring_k6_ties/FINDINGS.md"
+    },
+    {
       "name": "holdout-connectivity-parity",
       "cmd": "python org_frontier/studies/holdout_connectivity_parity/run.py --quick",
       "expect": [
@@ -7167,15 +7185,6 @@
       ],
       "timeout": 240,
       "source": "org_frontier/studies/switch_drivers/FINDINGS.md"
-    },
-    {
-      "name": "ring-k6-ties",
-      "cmd": "python org_frontier/studies/ring_k6_ties/run.py --quick",
-      "expect": [
-        "C1 k=4 ring AND/AND: 1061 partitions, 8 tied, reported φ=5.000000: PASS"
-      ],
-      "timeout": 300,
-      "source": "org_frontier/studies/ring_k6_ties/FINDINGS.md"
     },
     {
       "name": "q214-triadic-classification",
