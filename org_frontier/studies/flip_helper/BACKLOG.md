@@ -4,3 +4,5 @@
 2. **Odd binding counts at 3 nodes** (6 of 9 renaming-sensitive random 3-node networks bind under an odd number of 6 renamings).
 3. **Per-state swap mechanism** (see swap_mechanism).
 4. Do the 11 flip-only 3-node networks share a structure (the flip alone decides)?
+
+Status: none of these has been started yet.
