@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 299,
+  "study": 300,
   "foundations": 9,
   "open": 15
  },
@@ -10264,6 +10264,17 @@
    "path": "org_frontier/studies/flat_rule_holdout",
    "reproduce": [
     "python org_frontier/studies/flat_rule_holdout/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "flip_default_pick",
+   "title": "flip_default_pick: does reversing the tie order explain why a count profile and its flip get different default verdicts?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9, six-node networks (five parties copy S; S' = h(count of ones)). Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/flip_default_pick",
+   "reproduce": [
+    "python org_frontier/studies/flip_default_pick/score.py"
    ],
    "runtime": "fast"
   },
