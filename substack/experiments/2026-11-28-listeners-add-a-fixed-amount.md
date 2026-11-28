@@ -43,3 +43,9 @@ listener. We did not try other rules, listeners that read each other, or more th
 Everything is in the lab repo at
 [`org_frontier/studies/listeners_matching_own_rule/`](../../org_frontier/studies/listeners_matching_own_rule/), with the predictions in
 `hypotheses.md` and every number in `results/results.json`.
+
+## Note added 2026-11-28 (wiring clarification)
+
+In these systems each platform also reads its own listener, so a listener is part of its platform's rule, not just a watcher. The same is true of the
+copy listeners in the earlier comparison. The post above did not say so. The numbers are unchanged. Text-only note; found while running the
+[fourth-listener study](2026-11-28-a-fourth-listener.md).
