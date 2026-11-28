@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 298,
+  "study": 299,
   "foundations": 9,
   "open": 15
  },
@@ -11474,6 +11474,17 @@
    "path": "org_frontier/studies/partial_sync_quorum",
    "reproduce": [
     "python org_frontier/studies/partial_sync_quorum/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "party_flips",
+   "title": "Parties that read the learner through different amounts of noise",
+   "finding": "PyPhi pin `b78d0e342`; (2,1), r = 0.1; hypotheses committed in `7d8646ab` before the run. Controls passed (uniform e = 0.1: \"and\" 0.0104311, \"or\" 0.0227622)",
+   "path": "org_frontier/studies/party_flips",
+   "reproduce": [
+    "python org_frontier/studies/party_flips/run.py --quick"
    ],
    "runtime": "fast"
   },
