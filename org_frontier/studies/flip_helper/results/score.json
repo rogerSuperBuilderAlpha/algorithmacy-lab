@@ -1,0 +1,37 @@
+{
+ "n_networks": 245,
+ "h1": {
+  "checks": 30,
+  "verdict_equal": 30,
+  "phi_equal": 30
+ },
+ "h2": {
+  "checks": 1200,
+  "verdict_equal": 1200,
+  "phi_equal": 1200
+ },
+ "h3": {
+  "checks": 960,
+  "verdict_equal": 960,
+  "phi_equal": 960
+ },
+ "h4_noflip_sensitive": 10,
+ "h4_still_sensitive": 10,
+ "h5_only_with_flips": 11,
+ "h5_only_with_flips_ids": [
+  11,
+  18,
+  45,
+  56,
+  93,
+  128,
+  148,
+  155,
+  167,
+  168,
+  189
+ ],
+ "h6_applicable": 245,
+ "h7_direct_seconds": 491,
+ "h7_tables_seconds": 12
+}
