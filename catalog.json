@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 204,
+  "study": 205,
   "foundations": 9,
   "open": 15
  },
@@ -10629,6 +10629,15 @@
     "python org_frontier/studies/multivalued_iit4_port/analyze_port.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "mutual_core",
+   "title": "The mutual-read core",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/mutual_core/hypotheses.md) before computing. All numbers from `run.py --write`",
+   "path": "org_frontier/studies/mutual_core",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
