@@ -8,3 +8,5 @@
 5. Other η (only 0.2 so far) and abstention as "yes".
 
 Status: open as of 2026-11-28.
+
+PR note: CI nudge after the atlas snapshot pin, so checks run on a human-authored commit.
