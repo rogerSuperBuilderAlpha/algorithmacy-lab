@@ -47,4 +47,4 @@ Three completed runs; the numbers below come from the last.
 
 ## Not tested
 
-k = 6; why only one matrix per grouping ties at k = 5; XOR rules; other states.
+k = 6 (done in `ring_k6_ties`: the same six rotations, one matrix each); why only one matrix per grouping ties at k = 5; XOR rules; other states.
