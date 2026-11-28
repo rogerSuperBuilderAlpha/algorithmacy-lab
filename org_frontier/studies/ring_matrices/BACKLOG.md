@@ -5,3 +5,5 @@
 3. **Why the best-case pair counts are linear in n** (2n − 2, 3n − 4, 4n − 7, 4n − 6).
 
 None of these had been started when this study was written.
+
+4. **Not started:** nothing else in progress.
