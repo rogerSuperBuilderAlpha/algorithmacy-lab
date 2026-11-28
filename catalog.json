@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 184,
+  "study": 183,
   "foundations": 9,
   "open": 15
  },
@@ -10792,17 +10792,6 @@
    "path": "org_frontier/studies/placement_equality",
    "reproduce": [
     "python org_frontier/studies/placement_equality/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "platform_tree",
-   "title": "Platform tree",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/platform_tree/hypotheses.md) before computing. All numbers from `run.py --write`",
-   "path": "org_frontier/studies/platform_tree",
-   "reproduce": [
-    "python org_frontier/studies/platform_tree/run.py --quick"
    ],
    "runtime": "fast"
   },
