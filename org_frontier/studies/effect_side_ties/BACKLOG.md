@@ -6,4 +6,4 @@
 3. **Why do 198 of 200 random networks have cause ties at every noise level?**
 4. **Port the coin check** into `org_frontier/tie_aware` as a warning flag (a node whose probability is exactly 0.5).
 
-Status: none of these has been started yet (as of the PR that adds this study).
+Status: none of these has been started yet (as of PR #1073).
