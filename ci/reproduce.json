@@ -67,6 +67,16 @@
       "source": "org_frontier/studies/five_count_profiles/FINDINGS.md"
     },
     {
+      "name": "late-stop-classes",
+      "cmd": "python org_frontier/studies/late_stop_classes/run.py --quick",
+      "expect": [
+        "m=3 k=2 p=0.35 q=0.22 x=1100 stop obs=6 pred=6",
+        "m=3 k=1 p=0.18 q=0.4 x=0000 stop obs=None pred=None"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/late_stop_classes/FINDINGS.md"
+    },
+    {
       "name": "position-one-proof",
       "cmd": "python org_frontier/studies/position_one_proof/run.py --quick",
       "expect": [
