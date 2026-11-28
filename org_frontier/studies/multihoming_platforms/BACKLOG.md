@@ -6,4 +6,4 @@
 3. **Platforms that read each other**: add P1 ↔ P2 and see whether the two platforms merge into one unit.
 4. **Different rules for the two platforms** (P1 AND, P2 OR) with each shared-party rule.
 
-None of these had been started when the PR was opened.
+None of these had been started when PR #971 was opened.
