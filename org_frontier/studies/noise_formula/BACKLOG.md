@@ -11,4 +11,4 @@
 
 Status: items 1–5 open as of 2026-11-28.
 
-PR note: CI nudge after the atlas snapshot pin and resync.
+PR note: CI nudge after the atlas snapshot pin and second resync.
