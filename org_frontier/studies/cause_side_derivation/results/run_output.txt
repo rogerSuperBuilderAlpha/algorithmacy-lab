@@ -1,0 +1,19 @@
+C1 k=3 complete AND/AND all-ones: 150 of 150 partitions have raw φ = cut count, reported φ=12.000000: PASS
+AND/AND k=2 partitions=22 states=current:True/True c_unpart=1:22 c_part=2^-count:22
+AND/AND k=3 partitions=150 states=current:True/True c_unpart=1:150 c_part=2^-count:150
+AND/AND k=4 partitions=1061 states=current:True/True c_unpart=1:1061 c_part=2^-count:1061
+AND/AND k=5 partitions=7896 states=current:True/True c_unpart=1:7896 c_part=2^-count:7896
+OR/OR k=2 partitions=22 states=current:True/True c_unpart=1:22 c_part=2^-count:22
+OR/OR k=3 partitions=150 states=current:True/True c_unpart=1:150 c_part=2^-count:150
+OR/OR k=4 partitions=1061 states=current:True/True c_unpart=1:1061 c_part=2^-count:1061
+OR/OR k=5 partitions=7896 states=current:True/True c_unpart=1:7896 c_part=2^-count:7896
+AND/AND state=0 k=2 partitions=22 states=current:True/True cause=effect:3 effect=formula:22 raw!=count:22
+AND/AND state=0 k=3 partitions=150 states=current:True/True cause=effect:19 effect=formula:150 raw!=count:150
+AND/AND state=0 k=4 partitions=1061 states=current:True/True cause=effect:130 effect=formula:1061 raw!=count:1061
+OR/OR state=1 k=2 partitions=22 states=current:False/True cause=effect:1 effect=formula:22 raw!=count:22
+OR/OR state=1 k=3 partitions=150 states=current:False/True cause=effect:4 effect=formula:150 raw!=count:150
+OR/OR state=1 k=4 partitions=1061 states=current:False/True cause=effect:14 effect=formula:1061 raw!=count:1061
+H1: SUPPORTED
+H2: REFUTED
+H3: REFUTED
+H4: SUPPORTED
