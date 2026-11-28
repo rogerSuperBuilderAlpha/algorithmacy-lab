@@ -26,6 +26,7 @@ every number in it.
 | 2026-11-28 | [The six-voter switch, to the seventh decimal, and the steps are levelling off](2026-11-28-the-six-voter-switch.md) | [`org_frontier/studies/or6_bisect/`](../../org_frontier/studies/or6_bisect/) |
 | 2026-11-28 | [Where PyPhi stops looking, and how to predict it](2026-11-28-where-pyphi-stops-looking.md) | [`org_frontier/studies/early_stop_rule/`](../../org_frontier/studies/early_stop_rule/) |
 | 2026-11-28 | [The boundary formula we fitted from three points held at every new place we tried](2026-11-28-the-boundary-formula-holds.md) | [`org_frontier/studies/maj3_boundary_test/`](../../org_frontier/studies/maj3_boundary_test/) |
+| 2026-11-28 | [Does the "late quit" rule hold with six people?](2026-11-28-does-the-late-stop-rule-hold-at-six-people.md) | [`org_frontier/studies/late_stop_prospective/`](../../org_frontier/studies/late_stop_prospective/) |
 | 2026-11-28 | [One coin for everyone](2026-11-28-one-coin-for-everyone.md) | [`org_frontier/studies/shared_flip/`](../../org_frontier/studies/shared_flip/) |
 | 2026-11-28 | [Which tied state PyPhi picks, and why it looks arbitrary](2026-11-28-which-tied-state-pyphi-picks.md) | [`org_frontier/studies/specified_state_ties/`](../../org_frontier/studies/specified_state_ties/) |
 | 2026-11-28 | [One ratio explains the cause value at every cut, including the coordinator's](2026-11-28-one-ratio-every-cut.md) | [`org_frontier/studies/cause_mixed_cuts/`](../../org_frontier/studies/cause_mixed_cuts/) |

@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 324,
+  "study": 325,
   "foundations": 9,
   "open": 15
  },
@@ -10825,6 +10825,17 @@
    "path": "org_frontier/studies/late_stop_classes",
    "reproduce": [
     "python org_frontier/studies/late_stop_classes/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "late_stop_prospective",
+   "title": "Late-stop prospective test",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342). 1,406 run cells and 4 control cells (grids in `hypotheses.md`). Predictions, the frozen rules and the hypotheses: commit bf3aa9ec, before any PyPhi run of this study (the 4-cell `--quick` check ran after that commit and before the full run; all four cells matched their prediction, so I had…",
+   "path": "org_frontier/studies/late_stop_prospective",
+   "reproduce": [
+    "python org_frontier/studies/late_stop_prospective/run.py --quick"
    ],
    "runtime": "fast"
   },
