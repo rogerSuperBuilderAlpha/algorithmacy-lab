@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 277,
+  "study": 278,
   "foundations": 9,
   "open": 15
  },
@@ -9776,6 +9776,17 @@
    "path": "org_frontier/studies/cut_ties",
    "reproduce": [
     "python org_frontier/studies/cut_ties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "default_flag",
+   "title": "default_flag: a one-run flag for \"does the default verdict depend on numbering?\"",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9. Hypotheses (`hypotheses.md`, first pushed as commit `c3a1a4a7` on",
+   "path": "org_frontier/studies/default_flag",
+   "reproduce": [
+    "python org_frontier/studies/default_flag/run.py --quick"
    ],
    "runtime": "fast"
   },
