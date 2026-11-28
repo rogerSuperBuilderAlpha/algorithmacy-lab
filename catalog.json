@@ -11626,8 +11626,10 @@
    "title": "Position-one proof",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 640 test cells and 64 control cells (grids in `hypotheses.md`). Derivation, closed form and predictions: commit c974e595, before the PyPhi run (only a two-cell quick check preceded it, disclosed there)",
    "path": "org_frontier/studies/position_one_proof",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/position_one_proof/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
