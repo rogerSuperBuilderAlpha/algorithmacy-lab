@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 229,
+  "study": 230,
   "foundations": 9,
   "open": 15
  },
@@ -11629,6 +11629,17 @@
    "path": "org_frontier/studies/two_noises_parity_hub",
    "reproduce": [
     "python org_frontier/studies/two_noises_parity_hub/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "two_noises_repair",
+   "title": "Does the fitted two-noise repair predict new cells?",
+   "finding": "All six pre-registered hypotheses were supported. The candidate formula fitted in `two_noises_parity_hub` (effect φ = min(g(p) · a, (1 − p) · F(m, q)); cause φ = system φ = 2^(2−n) · effect / (a + q^m); crossing at q* = 1 − (2(1 − p))^(1/m) / 2) was frozen before this study and tested on cells with commit-noise rates and sizes that were not in that study's grid",
+   "path": "org_frontier/studies/two_noises_repair",
+   "reproduce": [
+    "python org_frontier/studies/two_noises_repair/run.py --quick"
    ],
    "runtime": "fast"
   },
