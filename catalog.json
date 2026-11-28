@@ -9847,6 +9847,17 @@
   },
   {
    "kind": "study",
+   "id": "disagreement_predictor",
+   "title": "Disagreement predictor",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 1,068 test networks, fresh seed 20261129 (hash of all networks in `predictions.json`): 400 random 3-node, 400 random 4-node, 100 random 5-node, 168 ring networks",
+   "path": "org_frontier/studies/disagreement_predictor",
+   "reproduce": [
+    "python org_frontier/studies/disagreement_predictor/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "discriminant_boundaries",
    "title": "Discriminant boundaries — what algorithmacy is not",
    "finding": "A pre-registered discriminant battery: faithful Boolean models of algorithmacy's neighbour constructs,",
