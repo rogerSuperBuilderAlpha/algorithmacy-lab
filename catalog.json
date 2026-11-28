@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 279,
+  "study": 280,
   "foundations": 9,
   "open": 15
  },
@@ -11574,6 +11574,17 @@
    "path": "org_frontier/studies/ring_k6",
    "reproduce": [
     "python org_frontier/studies/ring_k6/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ring_k6_ties",
+   "title": "Do the ring's tied cuts stay the rotations at six platforms?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_k6_ties/hypotheses.md) and committed (a49f8c3c, branch `study/nov28-topo-batch6`) before any k = 6 ring",
+   "path": "org_frontier/studies/ring_k6_ties",
+   "reproduce": [
+    "python org_frontier/studies/ring_k6_ties/run.py --quick"
    ],
    "runtime": "fast"
   },
