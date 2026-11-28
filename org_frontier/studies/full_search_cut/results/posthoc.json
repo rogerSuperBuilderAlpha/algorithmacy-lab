@@ -1,0 +1,8 @@
+{
+ "cells": 384,
+ "cut_in_set_with_pyphi_states": 384,
+ "cells_where_pyphi_state_differs_from_my_pick": 55,
+ "h2_misses_with_my_states": 55,
+ "h2_misses_with_my_states_and_state_differs": 55,
+ "state_differs_but_h2_hit": 0
+}
