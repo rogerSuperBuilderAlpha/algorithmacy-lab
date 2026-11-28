@@ -10955,8 +10955,10 @@
    "title": "Does one numbering predict all 24? (numbering anatomy)",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), tie-aware, threshold 1e-9. Hypotheses (`hypotheses.md`, first pushed as commit",
    "path": "org_frontier/studies/numbering_anatomy",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/numbering_anatomy/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
