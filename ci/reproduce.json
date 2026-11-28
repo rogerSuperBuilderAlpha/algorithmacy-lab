@@ -8266,6 +8266,26 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/two_relays/FINDINGS.md"
+    },
+    {
+      "name": "asymmetric-relay",
+      "cmd": "python org_frontier/studies/asymmetric_relay/run.py --quick",
+      "expect": [
+        "OR3 r=0.0 a=0.2 b=0.0 state=00001 full-group phi=0.736966",
+        "OR3 r=0.0 a=0.0 b=0.2 state=00000 full-group phi=0.800000"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/asymmetric_relay/FINDINGS.md"
+    },
+    {
+      "name": "last-hop-noise",
+      "cmd": "python org_frontier/studies/last_hop_noise/run.py --quick",
+      "expect": [
+        "OR3 r=0.0 p=0.1 state=00000 full-group phi=0.729000",
+        "MAJ3 r=0.1 p=0.2 state=00000 full-group phi=0.026566"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/last_hop_noise/FINDINGS.md"
     }
   ]
 }
