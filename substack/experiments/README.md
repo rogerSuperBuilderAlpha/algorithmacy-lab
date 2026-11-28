@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [Three after-the-fact guesses about spare voters held on bigger groups, and the smallest case broke one](2026-11-28-spare-voters-again.md) | [`org_frontier/studies/spare_voter_rule/`](../../org_frontier/studies/spare_voter_rule/) |
 | 2026-11-28 | [A formula that only half travels, and a simpler one hiding in the rest](2026-11-28-a-formula-that-only-half-travels.md) | [`org_frontier/studies/floor_formula_holdout/`](../../org_frontier/studies/floor_formula_holdout/) |
 | 2026-11-28 | [A formula that worked for "all yes" failed for majority and "any yes" coordinators: whole Φ was zero in all 94 cases](2026-11-28-spare-voters.md) | [`org_frontier/studies/threshold_hub_laws/`](../../org_frontier/studies/threshold_hub_laws/) |
 | 2026-11-28 | [The cause side of an "all yes" coordinator follows the same two-cut rule, found after the fact and then tested on 54 new cases](2026-11-28-the-cause-side.md) | [`org_frontier/studies/conjunctive_cause_law/`](../../org_frontier/studies/conjunctive_cause_law/) |
