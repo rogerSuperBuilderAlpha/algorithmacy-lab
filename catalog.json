@@ -10218,8 +10218,10 @@
    "title": "Which rules stay flat under one-sided noise? A prospective test on 12 new five-party rules",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2, five parties, a = 0.3 under abstention and under forced-yes. Hypotheses and the a = 0 tie sets committed first (`332272ba2b881962230ed4e36c927f03736c23c8`)",
    "path": "org_frontier/studies/flat_rule_holdout",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/flat_rule_holdout/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",

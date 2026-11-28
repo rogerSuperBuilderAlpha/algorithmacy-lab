@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [A rule for which voting groups ignore missing votes: right for 22 of 24 checks on 12 fresh groups, wrong in a way that is still unexplained](2026-11-28-which-rules-stay-flat.md) | [`org_frontier/studies/flat_rule_holdout/`](../../org_frontier/studies/flat_rule_holdout/) |
 | 2026-11-28 | [From link values to the one number PyPhi reports, and a prediction of mine that broke on a tie](2026-11-28-the-cut-phi-reports.md) | [`org_frontier/studies/system_phi_from_links/`](../../org_frontier/studies/system_phi_from_links/) |
 | 2026-11-28 | [The switch points to the third decimal: 0.358, 0.321, 0.292 and 0.268, and a tidy pattern that was an illusion](2026-11-28-the-switch-to-the-third-decimal.md) | [`org_frontier/studies/switch_point_fine/`](../../org_frontier/studies/switch_point_fine/) |
 | 2026-11-28 | [Cutting one link at a time: the same ratio, and a surprise about who the coordinator hears](2026-11-28-cut-one-link.md) | [`org_frontier/studies/cause_effect_link_cuts/`](../../org_frontier/studies/cause_effect_link_cuts/) |
