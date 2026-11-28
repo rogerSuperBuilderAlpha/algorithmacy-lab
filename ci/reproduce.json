@@ -98,6 +98,17 @@
       "source": "org_frontier/studies/disagreement_predictor/FINDINGS.md"
     },
     {
+      "name": "ring-gauge",
+      "cmd": "python org_frontier/studies/ring_gauge/run.py --quick",
+      "expect": [
+        "ring3.0 state=000 phi=0.608490 c*=000 e*=000",
+        "ring3.0 state=100 phi=0.608490 c*=001 e*=010",
+        "ring3.0 state=111 phi=0.608490 c*=111 e*=111"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/ring_gauge/FINDINGS.md"
+    },
+    {
       "name": "position-one-proof",
       "cmd": "python org_frontier/studies/position_one_proof/run.py --quick",
       "expect": [
@@ -2699,6 +2710,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/questions/q54_xor_parity_mechanism/FINDINGS.md (H2)"
+    },
+    {
+      "name": "cause-selectivity-derivation",
+      "cmd": "python org_frontier/studies/cause_selectivity_derivation/run.py --quick",
+      "expect": [
+        "C1 k=3 complete AND/AND all-ones: 150 partitions, raw φ = cut count in all: True, reported φ=12.000000: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/cause_selectivity_derivation/FINDINGS.md"
     },
     {
       "name": "q54-h3-seam-entropy",
@@ -5775,15 +5795,6 @@
       ],
       "timeout": 900,
       "source": "org_frontier/studies/fixed_k_atoms_n5/FINDINGS.md"
-    },
-    {
-      "name": "cause-selectivity-derivation",
-      "cmd": "python org_frontier/studies/cause_selectivity_derivation/run.py --quick",
-      "expect": [
-        "C1 k=3 complete AND/AND all-ones: 150 partitions, raw φ = cut count in all: True, reported φ=12.000000: PASS"
-      ],
-      "timeout": 300,
-      "source": "org_frontier/studies/cause_selectivity_derivation/FINDINGS.md"
     },
     {
       "name": "omit-motif-phi5",
