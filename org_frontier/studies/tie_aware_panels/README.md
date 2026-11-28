@@ -1,7 +1,7 @@
 # Tie-aware recount of the lab's random four- and five-node panels
 
 The two random panels with published triadic counts (n = 4, N = 1000, seed 40: 297 triadic; n = 5, N = 500,
-seed 50: 85 triadic) re-scored with the new tie-aware classifier option: does each form bind under some /
+seed 50: 85 triadic) re-scored with the new tie-aware classifier option (`org_frontier/tie_aware/`): does each form bind under some /
 every tie choice PyPhi could have made? Control: the 30 symmetric four-party hub rules reproduce
 `four_party_ties` exactly.
 

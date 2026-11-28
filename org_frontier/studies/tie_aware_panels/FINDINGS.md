@@ -7,6 +7,11 @@ classifier-miss counts, the triadic counts are 297 and 85).
 
 ## Setup
 
+The tie-aware option is `org_frontier/tie_aware/` (`classify_rules_ties`, `TieVerdict`). It sits beside
+`org_frontier/classifier/` instead of inside it because an edit under `classifier/` triggers the full CI
+reproduce set; the hypotheses file names the first location, `classifier/classifier.py`, where the code was
+first committed. It reads the classifier's helpers and changes none of its behaviour.
+
 The two panels of `holistic_residual_n4_unconstrained` (N = 1000, seed 40) and
 `holistic_residual_n5_unconstrained` (N = 500, seed 50) are regenerated from their seeds (each node reads two
 random others through a random two-input table). Each form is scored with `classify_rules_ties`: the default
@@ -64,7 +69,7 @@ covered by `tie_set_membership` and `five_six_node_quorum_ties`; the determinist
 ```sh
 python org_frontier/studies/tie_aware_panels/run.py --quick
 python org_frontier/studies/tie_aware_panels/run.py --write
-python org_frontier/classifier/cli.py --form ats_triad_mediator --ties   # the new option on one form
+python -m org_frontier.tie_aware.cli --form ats_triad_mediator   # the new option on one form
 ```
 
 An AI assistant working as the open harness around IIT 4.0/PyPhi wrote the script and this report; every

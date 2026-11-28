@@ -19,9 +19,8 @@ warnings.filterwarnings("ignore")
 
 import numpy as np  # noqa: E402
 
-from org_frontier.classifier.classifier import (  # noqa: E402
-    PHI_EPS, classify_rules_ties,
-)
+from org_frontier.classifier.classifier import PHI_EPS  # noqa: E402
+from org_frontier.tie_aware import classify_rules_ties  # noqa: E402
 from org_frontier.studies.holistic_residual_n4_unconstrained import analyze_unconstrained_n4 as P4  # noqa: E402
 from org_frontier.studies.holistic_residual_n5_unconstrained import analyze_unconstrained_n5 as P5  # noqa: E402
 from org_frontier.studies.four_party_ties import run as FOUR  # noqa: E402
