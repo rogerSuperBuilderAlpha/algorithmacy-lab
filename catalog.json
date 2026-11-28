@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 224,
+  "study": 225,
   "foundations": 9,
   "open": 15
  },
@@ -11739,6 +11739,17 @@
    "path": "org_frontier/studies/weighted_swap_symmetry",
    "reproduce": [
     "python org_frontier/studies/weighted_swap_symmetry/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "which_cut_wins",
+   "title": "Which cut makes the parity hub's repair?",
+   "finding": "All six pre-registered hypotheses were supported. For a parity hub (hub plus m = n − 1 people, each person's copy of the hub flipped with rate q, state all-ones), the minimum effect partition is always the complete partition with one of two cut matrices",
+   "path": "org_frontier/studies/which_cut_wins",
+   "reproduce": [
+    "python org_frontier/studies/which_cut_wins/run.py --quick"
    ],
    "runtime": "fast"
   },
