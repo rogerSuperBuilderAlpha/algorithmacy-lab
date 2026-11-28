@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [Does the software's coin-flip change our counts for random setups? Barely: by 3 to 9 forms](2026-11-28-recounting-the-random-panels.md) | [`org_frontier/studies/tie_aware_panels/`](../../org_frontier/studies/tie_aware_panels/) |
 | 2026-11-28 | [A coordinator that needs more agreement to switch than to stay: six of nine versions hold the group together](2026-11-28-sticky-coordinator.md) | [`org_frontier/studies/adaptive_quota/`](../../org_frontier/studies/adaptive_quota/) |
 | 2026-11-28 | [Add noise to a group that takes turns, and it still never holds together as a whole](2026-11-28-turns-with-noise.md) | [`org_frontier/studies/partial_sync_noise/`](../../org_frontier/studies/partial_sync_noise/) |
 | 2026-11-23 | [The minus sign is already in the effect-side formula](2026-11-23-the-minus-sign.md) | [`org_frontier/studies/negative_phi_source/`](../../org_frontier/studies/negative_phi_source/) |
