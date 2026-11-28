@@ -9125,6 +9125,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/silent_gates/FINDINGS.md"
+    },
+    {
+      "name": "party_flips",
+      "cmd": "python org_frontier/studies/party_flips/run.py --quick",
+      "expect": [
+        "and 0.0104311 or 0.0227622"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/party_flips/FINDINGS.md"
     }
   ]
 }
