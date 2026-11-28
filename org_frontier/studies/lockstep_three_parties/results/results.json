@@ -1,0 +1,5242 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED",
+  "H6": "SUPPORTED",
+  "H7": "SUPPORTED"
+ },
+ "summary": {
+  "classes": {
+   "fewer": {
+    "n": 38,
+    "binds_some": 0,
+    "binds_every": 0
+   },
+   "full": {
+    "n": 14,
+    "binds_some": 12,
+    "binds_every": 12
+   },
+   "pair": {
+    "n": 120,
+    "binds_some": 48,
+    "binds_every": 24
+   },
+   "none": {
+    "n": 84,
+    "binds_some": 0,
+    "binds_every": 0
+   }
+  },
+  "binding_total": 60,
+  "tie_dependent_binders": 24,
+  "tie_dependent_share": 0.4,
+  "control_same": 24,
+  "control_n": 24,
+  "const_binding": 0,
+  "const_n": 20
+ },
+ "rows": [
+  {
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "klass": "full",
+   "phi_default": 3.0,
+   "phi_every": 3.0,
+   "phi_some": 3.0,
+   "n_tied_states": 2
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.5,
+   "phi_every": 0.5,
+   "phi_some": 0.5,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "klass": "full",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.4716791664262812,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "klass": "full",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.25,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.5,
+   "phi_every": 0.5,
+   "phi_some": 0.5,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.4716791664262812,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.25,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.5,
+   "phi_every": 0.5,
+   "phi_some": 0.5,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.4716791664262812,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.25,
+   "phi_every": 0.0,
+   "phi_some": 0.25,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.4716791664262812,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "klass": "full",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.4716791664262812,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "klass": "full",
+   "phi_default": 0.25,
+   "phi_every": 0.25,
+   "phi_some": 0.25,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.25,
+   "phi_every": 0.0,
+   "phi_some": 0.25,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.4716791664262812,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.25,
+   "phi_every": 0.0,
+   "phi_some": 0.25,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.4716791664262812,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.0,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.5,
+   "phi_every": 0.5,
+   "phi_some": 0.5,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.25,
+   "phi_every": 0.0,
+   "phi_some": 0.25,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.4716791664262812,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.0,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.5,
+   "phi_every": 0.5,
+   "phi_some": 0.5,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.0,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.5,
+   "phi_every": 0.5,
+   "phi_some": 0.5,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "klass": "full",
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "klass": "full",
+   "phi_default": 3.0,
+   "phi_every": 3.0,
+   "phi_some": 3.0,
+   "n_tied_states": 2
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "klass": "full",
+   "phi_default": 3.0,
+   "phi_every": 3.0,
+   "phi_some": 3.0,
+   "n_tied_states": 2
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "klass": "full",
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.5,
+   "phi_every": 0.5,
+   "phi_some": 0.5,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.0,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.5,
+   "phi_every": 0.5,
+   "phi_some": 0.5,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.0,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.4716791664262812,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.25,
+   "phi_every": 0.0,
+   "phi_some": 0.25,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.5,
+   "phi_every": 0.5,
+   "phi_some": 0.5,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.0,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.4716791664262812,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.25,
+   "phi_every": 0.0,
+   "phi_some": 0.25,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.4716791664262812,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.25,
+   "phi_every": 0.0,
+   "phi_some": 0.25,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "klass": "full",
+   "phi_default": 0.25,
+   "phi_every": 0.25,
+   "phi_some": 0.25,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "klass": "full",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.4716791664262812,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.4716791664262812,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.25,
+   "phi_every": 0.0,
+   "phi_some": 0.25,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.4716791664262812,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.5,
+   "phi_every": 0.5,
+   "phi_some": 0.5,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.25,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.4716791664262812,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.5,
+   "phi_every": 0.5,
+   "phi_some": 0.5,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.25,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "klass": "full",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "klass": "full",
+   "phi_default": 0.4716791664262812,
+   "phi_every": 0.4716791664262812,
+   "phi_some": 0.4716791664262812,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "klass": "none",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.5,
+   "phi_every": 0.5,
+   "phi_some": 0.5,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "klass": "pair",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "klass": "full",
+   "phi_default": 3.0,
+   "phi_every": 3.0,
+   "phi_some": 3.0,
+   "n_tied_states": 2
+  },
+  {
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "klass": "fewer",
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  }
+ ],
+ "controls": [
+  {
+   "reads": [
+    1,
+    2,
+    1
+   ],
+   "h": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "phi_some": 0.4716791664262812,
+   "base_phi_some": 0.4716791664262812,
+   "same": true
+  },
+  {
+   "reads": [
+    1,
+    1,
+    1
+   ],
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "phi_some": 0.0,
+   "base_phi_some": 0.0,
+   "same": true
+  },
+  {
+   "reads": [
+    2,
+    1,
+    2
+   ],
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "phi_some": 0.0,
+   "base_phi_some": 0.0,
+   "same": true
+  },
+  {
+   "reads": [
+    2,
+    1,
+    1
+   ],
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "phi_some": 0.0,
+   "base_phi_some": 0.0,
+   "same": true
+  },
+  {
+   "reads": [
+    2,
+    1,
+    1
+   ],
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "phi_some": 0.0,
+   "base_phi_some": 0.0,
+   "same": true
+  },
+  {
+   "reads": [
+    1,
+    1,
+    1
+   ],
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "phi_some": 0.5,
+   "base_phi_some": 0.5,
+   "same": true
+  },
+  {
+   "reads": [
+    2,
+    2,
+    1
+   ],
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "phi_some": 0.0,
+   "base_phi_some": 0.0,
+   "same": true
+  },
+  {
+   "reads": [
+    1,
+    2,
+    1
+   ],
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "phi_some": 0.4716791664262812,
+   "base_phi_some": 0.4716791664262812,
+   "same": true
+  },
+  {
+   "reads": [
+    1,
+    2,
+    1
+   ],
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "phi_some": 0.4716791664262812,
+   "base_phi_some": 0.4716791664262812,
+   "same": true
+  },
+  {
+   "reads": [
+    1,
+    2,
+    2
+   ],
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "phi_some": 0.0,
+   "base_phi_some": 0.0,
+   "same": true
+  },
+  {
+   "reads": [
+    2,
+    1,
+    1
+   ],
+   "h": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "phi_some": 0.0,
+   "base_phi_some": 0.0,
+   "same": true
+  },
+  {
+   "reads": [
+    1,
+    2,
+    2
+   ],
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "phi_some": 0.0,
+   "base_phi_some": 0.0,
+   "same": true
+  },
+  {
+   "reads": [
+    1,
+    1,
+    1
+   ],
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "phi_some": 0.0,
+   "base_phi_some": 0.0,
+   "same": true
+  },
+  {
+   "reads": [
+    2,
+    1,
+    2
+   ],
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "phi_some": 0.0,
+   "base_phi_some": 0.0,
+   "same": true
+  },
+  {
+   "reads": [
+    1,
+    1,
+    1
+   ],
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "phi_some": 0.0,
+   "base_phi_some": 0.0,
+   "same": true
+  },
+  {
+   "reads": [
+    1,
+    2,
+    2
+   ],
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "phi_some": 0.0,
+   "base_phi_some": 0.0,
+   "same": true
+  },
+  {
+   "reads": [
+    2,
+    2,
+    1
+   ],
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "phi_some": 0.0,
+   "base_phi_some": 0.0,
+   "same": true
+  },
+  {
+   "reads": [
+    2,
+    2,
+    1
+   ],
+   "h": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "phi_some": 0.0,
+   "base_phi_some": 0.0,
+   "same": true
+  },
+  {
+   "reads": [
+    1,
+    2,
+    2
+   ],
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "phi_some": 0.25,
+   "base_phi_some": 0.25,
+   "same": true
+  },
+  {
+   "reads": [
+    2,
+    1,
+    2
+   ],
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "phi_some": 0.4716791664262812,
+   "base_phi_some": 0.4716791664262812,
+   "same": true
+  },
+  {
+   "reads": [
+    1,
+    2,
+    2
+   ],
+   "h": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "phi_some": 0.0,
+   "base_phi_some": 0.0,
+   "same": true
+  },
+  {
+   "reads": [
+    1,
+    1,
+    2
+   ],
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "phi_some": 0.0,
+   "base_phi_some": 0.0,
+   "same": true
+  },
+  {
+   "reads": [
+    1,
+    2,
+    2
+   ],
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "phi_some": 0.0,
+   "base_phi_some": 0.0,
+   "same": true
+  },
+  {
+   "reads": [
+    2,
+    2,
+    1
+   ],
+   "h": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "phi_some": 0.4716791664262812,
+   "base_phi_some": 0.4716791664262812,
+   "same": true
+  }
+ ],
+ "constant_reads": [
+  {
+   "reads": [
+    1,
+    0,
+    0
+   ],
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    3,
+    2,
+    3
+   ],
+   "h": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    1,
+    3,
+    1
+   ],
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    0,
+    0,
+    3
+   ],
+   "h": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    3,
+    3,
+    0
+   ],
+   "h": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    2,
+    3,
+    1
+   ],
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    3,
+    3,
+    0
+   ],
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    3,
+    3,
+    1
+   ],
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    3,
+    0,
+    1
+   ],
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    0,
+    2,
+    1
+   ],
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    3,
+    2,
+    2
+   ],
+   "h": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    2,
+    2,
+    3
+   ],
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    1,
+    2,
+    0
+   ],
+   "h": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    1,
+    0,
+    2
+   ],
+   "h": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    0,
+    3,
+    0
+   ],
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    3,
+    1,
+    1
+   ],
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    3,
+    3,
+    2
+   ],
+   "h": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    3,
+    3,
+    3
+   ],
+   "h": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    3,
+    0,
+    2
+   ],
+   "h": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "phi_some": 0.0
+  },
+  {
+   "reads": [
+    0,
+    1,
+    1
+   ],
+   "h": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "phi_some": 0.0
+  }
+ ]
+}
