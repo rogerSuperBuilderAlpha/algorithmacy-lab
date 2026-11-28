@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 186,
+  "study": 187,
   "foundations": 9,
   "open": 15
  },
@@ -9325,6 +9325,15 @@
     "python -m org_frontier.probes.probe_quorum_input_noise"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "abstention_factor",
+   "title": "Abstention and the party-noise factor",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a",
+   "path": "org_frontier/studies/abstention_factor",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
