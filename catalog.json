@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 186,
+  "study": 199,
   "foundations": 9,
   "open": 15
  },
@@ -9328,6 +9328,28 @@
   },
   {
    "kind": "study",
+   "id": "abstention_factor",
+   "title": "Abstention and the party-noise factor",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a",
+   "path": "org_frontier/studies/abstention_factor",
+   "reproduce": [
+    "python org_frontier/studies/abstention_factor/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "abstention_prospective",
+   "title": "Prospective test of the abstention state rule",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a",
+   "path": "org_frontier/studies/abstention_prospective",
+   "reproduce": [
+    "python org_frontier/studies/abstention_prospective/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "active_label_acquisition",
    "title": "Active label acquisition (agenda #25)",
    "finding": "labels), no acquisition policy beats random by the pre-registered",
@@ -9660,6 +9682,17 @@
   },
   {
    "kind": "study",
+   "id": "disjoint_read_answer",
+   "title": "Disjoint read and answer sets",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/disjoint_read_answer/hypotheses.md) before computing. All numbers from `run.py --write`",
+   "path": "org_frontier/studies/disjoint_read_answer",
+   "reproduce": [
+    "python org_frontier/studies/disjoint_read_answer/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "drifting_ratio",
    "title": "A fitted formula for the drifting ratio, tested and refuted",
    "finding": "The fitted formula for the drifting ratio is refuted. On (1,1,1,3) quota 3 the measured ratios are 147.06517413692788, 76.2763609973792 and 41.48368774874131 at e = 0.05, 0.1 and 0.2, against predicted 199.9024781081887, 102.76545826383659 and 54.04909345311601 (relative errors 0.264, 0.258 and 0.232). The top tie set is {S, P4} at every rate, and quota 4 matches quota 3",
@@ -9906,6 +9939,28 @@
   },
   {
    "kind": "study",
+   "id": "factor_branches",
+   "title": "Prospective test of the two-curve rule",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2, party-side flips ε, whole Φ = maximum over reachable states",
+   "path": "org_frontier/studies/factor_branches",
+   "reproduce": [
+    "python org_frontier/studies/factor_branches/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "factor_crossover",
+   "title": "Where the party-noise factor stops holding",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), probe 464 input noise η, party-side flips ε, whole Φ = maximum over",
+   "path": "org_frontier/studies/factor_crossover",
+   "reproduce": [
+    "python org_frontier/studies/factor_crossover/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "fielded_w_landmark",
    "title": "Fielded W × Φ landmark (agenda V4 #6)",
    "finding": "still predicts HUB / RING4 / POOL (acc=1.000), but a **fielded rater-",
@@ -10132,6 +10187,17 @@
    "path": "org_frontier/studies/hmc_algo_boundary",
    "reproduce": [
     "python org_frontier/studies/hmc_algo_boundary/analyze_boundary.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "holdout_connectivity_parity",
+   "title": "Holdout test: do the three-node findings hold on fresh four- and five-node forms?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
+   "path": "org_frontier/studies/holdout_connectivity_parity",
+   "reproduce": [
+    "python org_frontier/studies/holdout_connectivity_parity/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10599,6 +10665,17 @@
   },
   {
    "kind": "study",
+   "id": "noisy_relay",
+   "title": "Noisy relay",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
+   "path": "org_frontier/studies/noisy_relay",
+   "reproduce": [
+    "python org_frontier/studies/noisy_relay/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "odd_input",
    "title": "Odd input: does P or G at the gate's odd input pattern decide whether the group binds?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -10819,12 +10896,14 @@
   },
   {
    "kind": "study",
-   "id": "platforms_read_each_other",
-   "title": "Platforms that read each other",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/platforms_read_each_other/hypotheses.md) before computing. All numbers from `run.py --write`",
-   "path": "org_frontier/studies/platforms_read_each_other",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "id": "platform_tree",
+   "title": "Platform tree",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/platform_tree/hypotheses.md) before computing. All numbers from `run.py --write`",
+   "path": "org_frontier/studies/platform_tree",
+   "reproduce": [
+    "python org_frontier/studies/platform_tree/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
@@ -11016,6 +11095,17 @@
   },
   {
    "kind": "study",
+   "id": "six_voter_law",
+   "title": "The quorum ratio law at six voters",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), seven nodes (coordinator S plus six voters), probe 464 independent input",
+   "path": "org_frontier/studies/six_voter_law",
+   "reproduce": [
+    "python org_frontier/studies/six_voter_law/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "small_world_vs_hierarchy",
    "title": "Small-world rewire vs hierarchy (agenda #17)",
    "finding": "ring's size-independent Φ = 4 cap with hub growth (Φ = n−1). Interior morphs",
@@ -11093,12 +11183,34 @@
   },
   {
    "kind": "study",
+   "id": "switch_reachability",
+   "title": "Switch reachability",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_reachability/hypotheses.md) before computing (the first draft was amended before any",
+   "path": "org_frontier/studies/switch_reachability",
+   "reproduce": [
+    "python org_frontier/studies/switch_reachability/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "template_coverage_census",
    "title": "Template coverage census — fifth template from the triad residual",
    "finding": "outside the four catalog templates (relay / conjunctive / additive / free). They are exactly the",
    "path": "org_frontier/studies/template_coverage_census",
    "reproduce": [
     "python org_frontier/studies/template_coverage_census/census.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ternary_lazy",
+   "title": "Lazy update on three-valued median and min hubs",
+   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342` underneath)",
+   "path": "org_frontier/studies/ternary_lazy",
+   "reproduce": [
+    "python org_frontier/studies/ternary_lazy/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11159,6 +11271,17 @@
   },
   {
    "kind": "study",
+   "id": "three_node_orbits",
+   "title": "Three-node family, symmetry orbits: do verdicts depend only on structure?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
+   "path": "org_frontier/studies/three_node_orbits",
+   "reproduce": [
+    "python org_frontier/studies/three_node_orbits/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "threshold_majority_template",
    "title": "Threshold / majority template (V3 #2)",
    "finding": "n≥4 is **not** a new template. Intermediate k always **factors** once",
@@ -11176,6 +11299,17 @@
    "path": "org_frontier/studies/tie_audit",
    "reproduce": [
     "python org_frontier/studies/tie_audit/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "tie_aware_panels",
+   "title": "Tie-aware recount of the lab's random four- and five-node panels",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9. Hypotheses pushed",
+   "path": "org_frontier/studies/tie_aware_panels",
+   "reproduce": [
+    "python org_frontier/studies/tie_aware_panels/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11253,6 +11387,17 @@
    "path": "org_frontier/studies/update_order_quorum",
    "reproduce": [
     "python org_frontier/studies/update_order_quorum/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "veto_hybrids",
+   "title": "Veto-plus-quorum votes at five parties",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), six-node cases, probe 464 input noise η = 0.05 and 0.2. Hypotheses were",
+   "path": "org_frontier/studies/veto_hybrids",
+   "reproduce": [
+    "python org_frontier/studies/veto_hybrids/run.py --quick"
    ],
    "runtime": "fast"
   },

@@ -4436,6 +4436,35 @@
       "source": "org_frontier/studies/holistic_residual_n5_unconstrained/FINDINGS.md"
     },
     {
+      "name": "holdout-connectivity-parity",
+      "cmd": "python org_frontier/studies/holdout_connectivity_parity/run.py --quick",
+      "expect": [
+        "n=4 first 40 forms: strongly connected 13, binding 9, non-strongly-connected binding 0"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/holdout_connectivity_parity/FINDINGS.md"
+    },
+    {
+      "name": "three-node-orbits",
+      "cmd": "python org_frontier/studies/three_node_orbits/run.py --quick",
+      "expect": [
+        "orbits: 112 sizes [2, 6, 8, 12, 16, 24, 48]; strongly connected forms 2576",
+        "forms 8: default 5 some 5 every 5"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/three_node_orbits/FINDINGS.md"
+    },
+    {
+      "name": "tie-aware-panels",
+      "cmd": "python org_frontier/studies/tie_aware_panels/run.py --quick",
+      "expect": [
+        "AND4 hub: default 4.000000 every 4.000000 some 4.000000",
+        "n=4 first 40 forms: default 12 some 13 every 12 tie-dependent 1 published mismatches 0"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/tie_aware_panels/FINDINGS.md"
+    },
+    {
       "name": "residual-phase-boundary-unc",
       "cmd": "python org_frontier/studies/residual_phase_boundary_unc/analyze_phase_unc.py",
       "expect": [
@@ -5730,6 +5759,28 @@
       "source": "org_frontier/studies/partial_sync_quorum/FINDINGS.md"
     },
     {
+      "name": "noisy-relay",
+      "cmd": "python org_frontier/studies/noisy_relay/run.py --quick",
+      "expect": [
+        "C2 q = 0 reproduces delay_quorum d = 1 (OR3/AND3 1.0 and 0.729, MAJ3 0 and 0.026981): PASS",
+        "OR3   r=0.0  q=0.1   states=8  whole=0.763197 top=1.663197 full_in_top=N ties=SP1B1,SP2B1,SP3B1",
+        "MAJ3  r=0.1  q=0.2   states=8  whole=0.021584 top=0.086338 full_in_top=N ties=SP1B1,SP2B1,SP3B1"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/noisy_relay/FINDINGS.md"
+    },
+    {
+      "name": "ternary-lazy",
+      "cmd": "python org_frontier/studies/ternary_lazy/run.py --quick",
+      "expect": [
+        "C1 lambda = 0 controls (median 0.022209, min 3.133882): PASS",
+        "min    mediator lam=0.25  states=9   whole=0.329667 full=no  core={S} core_phi=0.396119",
+        "median party    lam=0.25  states=81  whole=0.029297 full=no  core={P1} core_phi=0.131517"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/ternary_lazy/FINDINGS.md"
+    },
+    {
       "name": "adaptive-quota",
       "cmd": "python org_frontier/studies/adaptive_quota/run.py --quick",
       "expect": [
@@ -6259,6 +6310,40 @@
       ],
       "timeout": 240,
       "source": "org_frontier/studies/echo_switch/FINDINGS.md"
+    },
+    {
+      "name": "platform-tree",
+      "cmd": "python org_frontier/studies/platform_tree/run.py --quick",
+      "expect": [
+        "C1 conjunctive triad whole Φ=2.000000: PASS",
+        "C2 flat four-party AND hub whole Φ=4.000000: PASS",
+        "AND AND answered states=16 whole=2.000000 top=2.000000 top_states=3 full_bound=Y pooled_ties=10 subsets",
+        "AND AND keep     states=14 whole=0.000000 top=2.000000 top_states=1 full_bound=N pooled_ties=RM1,RM2,RM1M2"
+      ],
+      "timeout": 240,
+      "source": "org_frontier/studies/platform_tree/FINDINGS.md"
+    },
+    {
+      "name": "switch-reachability",
+      "cmd": "python org_frontier/studies/switch_reachability/run.py --quick",
+      "expect": [
+        "AND_g04 |S_P|=12 |S_R|=18 shared=10 max_P=0.415037 max_R1=0.830075 max_R1_on_shared=0.830075",
+        "XOR_g08 |S_P|=12 |S_R|=24 shared=12 max_P=0.500000 max_R1=2.000000 max_R1_on_shared=2.000000"
+      ],
+      "timeout": 240,
+      "source": "org_frontier/studies/switch_reachability/FINDINGS.md"
+    },
+    {
+      "name": "disjoint-read-answer",
+      "cmd": "python org_frontier/studies/disjoint_read_answer/run.py --quick",
+      "expect": [
+        "C1 conjunctive triad whole Φ=2.000000: PASS",
+        "C2 four-party AND hub whole Φ=4.000000: PASS",
+        "F1     states=10 whole=0.000000 top=2.000000 top_states=4 full_bound=N pooled_ties=PA3",
+        "F4     states=8  whole=0.000000 top=1.000000 top_states=8 full_bound=N pooled_ties=A1,A2"
+      ],
+      "timeout": 240,
+      "source": "org_frontier/studies/disjoint_read_answer/FINDINGS.md"
     },
     {
       "name": "multihoming-platforms",
@@ -7988,6 +8073,66 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/negative_phi_source/FINDINGS.md"
+    },
+    {
+      "name": "factor-crossover",
+      "cmd": "python org_frontier/studies/factor_crossover/run.py --quick",
+      "expect": [
+        "2of4    eta=0.2  eps=0.36 states=32 whole=0.030050",
+        "MAJ3    eta=0.2  eps=0.4  states=16 whole=0.028253"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/factor_crossover/FINDINGS.md"
+    },
+    {
+      "name": "factor-branches",
+      "cmd": "python org_frontier/studies/factor_branches/run.py --quick",
+      "expect": [
+        "1133q4  eta=0.2  eps=0.0  states=4 whole=0.032470",
+        "1133q4  eta=0.2  eps=0.4  states=32 whole=0.025249"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/factor_branches/FINDINGS.md"
+    },
+    {
+      "name": "abstention-factor",
+      "cmd": "python org_frontier/studies/abstention_factor/run.py --quick",
+      "expect": [
+        "MAJ3    eta=0.2  a=0.0  states=4 whole=0.036624",
+        "MAJ3    eta=0.2  a=0.3  states=16 whole=0.036624"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/abstention_factor/FINDINGS.md"
+    },
+    {
+      "name": "six-voter-law",
+      "cmd": "python org_frontier/studies/six_voter_law/run.py --quick",
+      "expect": [
+        "2of6 n=6 q=2 law R=7",
+        "3of6 n=6 q=3 law R=22",
+        "4of6 n=6 q=4 law R=22"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/six_voter_law/FINDINGS.md"
+    },
+    {
+      "name": "veto-hybrids",
+      "cmd": "python org_frontier/studies/veto_hybrids/run.py --quick",
+      "expect": [
+        "V1 weights=4,1,1,1,1 q=5 W=8 law R=15",
+        "D2 weights=2,2,1,1,1 q=6 W=7 law R=4"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/veto_hybrids/FINDINGS.md"
+    },
+    {
+      "name": "abstention-prospective",
+      "cmd": "python org_frontier/studies/abstention_prospective/run.py --quick",
+      "expect": [
+        "OR3 a=0 whole=1.041518 class=all-no"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/abstention_prospective/FINDINGS.md"
     }
   ]
 }
