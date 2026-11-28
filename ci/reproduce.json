@@ -45,6 +45,15 @@
       "source": "org_frontier/studies/lockstep_four_parties/FINDINGS.md"
     },
     {
+      "name": "numbering-anatomy",
+      "cmd": "python org_frontier/studies/numbering_anatomy/run.py --quick",
+      "expect": [
+        "no-symmetry classes 128"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/numbering_anatomy/FINDINGS.md"
+    },
+    {
       "name": "tied-cut-check",
       "cmd": "python org_frontier/studies/tied_cut_check/run.py --quick",
       "expect": [
