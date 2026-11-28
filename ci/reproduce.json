@@ -9134,6 +9134,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/party_flips/FINDINGS.md"
+    },
+    {
+      "name": "update_and_reading_noise",
+      "cmd": "python org_frontier/studies/update_and_reading_noise/run.py --quick",
+      "expect": [
+        "or-g0.1-e0.0 0.0200383 or-g0.0-e0.1 0.0227622 and-g0.0-e0.1 0.0104311"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/update_and_reading_noise/FINDINGS.md"
     }
   ]
 }
