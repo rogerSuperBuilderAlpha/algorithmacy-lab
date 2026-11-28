@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 256,
+  "study": 255,
   "foundations": 9,
   "open": 15
  },
@@ -10957,17 +10957,6 @@
    "path": "org_frontier/studies/noise_swap_symmetry",
    "reproduce": [
     "python org_frontier/studies/noise_swap_symmetry/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "noisy_readers",
-   "title": "Parties that read the learner through noise",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `ba651bd8`",
-   "path": "org_frontier/studies/noisy_readers",
-   "reproduce": [
-    "python org_frontier/studies/noisy_readers/run.py --quick"
    ],
    "runtime": "fast"
   },
