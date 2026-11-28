@@ -11656,6 +11656,17 @@
   },
   {
    "kind": "study",
+   "id": "ring_matrices",
+   "title": "The 13 cut matrices of the ring's tied grouping",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_matrices/hypotheses.md) and committed (963d7e76, branch `study/nov28-topo-batch8`) before the 13 matrices of any",
+   "path": "org_frontier/studies/ring_matrices",
+   "reproduce": [
+    "python org_frontier/studies/ring_matrices/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "ring_of_hubs",
    "title": "Ring-of-hubs with private leaves (V3 #5)",
    "finding": "panel every ring-of-hubs cell either **factors** (incomplete core — often",
@@ -11827,17 +11838,6 @@
    "path": "org_frontier/studies/spare_voter_rule",
    "reproduce": [
     "python org_frontier/studies/spare_voter_rule/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "specified_state_ties",
-   "title": "Specified-state ties",
-   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 384 cells: m = 2 (k = 1, 2; (p,q) = (.05,.40), (.12,.15)), m = 3 (k = 1, 2, 3; (.12,.15), (.02,.35)), m = 4 (k = 1..4; (.12,.15)), m = 5 (k = 2, 4; (.07,.20)); every present state. Predictions: `predictions.json`, commit 12e475fd",
-   "path": "org_frontier/studies/specified_state_ties",
-   "reproduce": [
-    "python org_frontier/studies/specified_state_ties/run.py --quick"
    ],
    "runtime": "fast"
   },
