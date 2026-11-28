@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 183,
+  "study": 184,
   "foundations": 9,
   "open": 15
  },
@@ -9334,6 +9334,17 @@
    "path": "org_frontier/studies/active_label_acquisition",
    "reproduce": [
     "python org_frontier/studies/active_label_acquisition/analyze_active.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "adaptive_quota",
+   "title": "Adaptive coordinator: the quota depends on S's last decision",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
+   "path": "org_frontier/studies/adaptive_quota",
+   "reproduce": [
+    "python org_frontier/studies/adaptive_quota/run.py --quick"
    ],
    "runtime": "fast"
   },
