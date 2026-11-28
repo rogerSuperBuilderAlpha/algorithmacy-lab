@@ -11,3 +11,4 @@ PR note: CI nudge after the atlas snapshot pin, so checks run on a human-authore
 
 Nudge: this commit triggers the checks after the atlas snapshot pin.
 Nudge 2: triggers the checks after the atlas snapshot pin.
+Nudge 3: triggers the checks after the atlas snapshot pin.
