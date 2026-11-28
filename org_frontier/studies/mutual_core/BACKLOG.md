@@ -12,3 +12,5 @@ None of these had been started when PR #999 was opened.
 Registered in the catalog, CI reproduce check and substack index.
 
 CI nudge after atlas snapshot pin.
+
+CI nudge after the second atlas snapshot pin.
