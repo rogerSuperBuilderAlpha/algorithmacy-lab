@@ -6,4 +6,4 @@
    p(s'|s) and p(s'), then check with PyPhi.
 3. **Why do cause ties reach 86% of states** in these twin networks?
 
-Status: none of these has been started yet (as of PR #PRNUM).
+Status: none of these has been started yet (as of PR #1077).
