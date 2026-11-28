@@ -20,3 +20,5 @@ every tie choice). Renaming control: 24 of 24; constant-read forms: 0 of 20 bind
 
 Files: [hypotheses.md](hypotheses.md), [FINDINGS.md](FINDINGS.md), [results/results.json](results/results.json),
 [results/posthoc.json](results/posthoc.json), [BACKLOG.md](BACKLOG.md).
+
+CI check: `lockstep-three-parties` in `ci/reproduce.json` re-derives the class sizes of the commit tables.
