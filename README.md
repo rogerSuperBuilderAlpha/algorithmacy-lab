@@ -542,6 +542,7 @@ Multi-experiment batteries on one theme.
 - **[Spanning mediator atop multi-hub (agenda #20)](org_frontier/studies/spanning_mediator_multihub/README.md)** — raise Φ beyond the pool ceiling. Under recurrent hub-span it **recreates the
 - **[Spare cause law](org_frontier/studies/spare_cause_law/README.md)** — Hypotheses were committed first (commit `1f4ceb2e`, `hypotheses.md`). All 86 cells were then run with PyPhi pin `b78d0e342`, `new_big_phi.sia`, all-ones present…
 - **[Spare voters](org_frontier/studies/spare_voter_rule/README.md)** — Five of six pre-registered hypotheses were supported (H1, H3, H4, H5, H6); H2 was refuted (20/24). Hypotheses were committed (`ba40cc8c`) before any run
+- **[Specified-state ties](org_frontier/studies/specified_state_ties/README.md)** — Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 384 cells: m = 2 (k = 1, 2; (p,q) = (.05,.40), (.12,.15)), m = 3 (k = 1, 2, 3; (.12,.15), (.02,.35)), m = 4…
 - **[Spectral topology-invariant feature (agenda #21)](org_frontier/studies/spectral_invariant/README.md)** — (`P_spectral_gap`) is the best cross-family ranker on this panel
 - **[Structure-aware surrogate across topology (agenda #22)](org_frontier/studies/structure_aware_surrogate/README.md)** — panel with exact IIT-4.0 labels, leave-one-family-out detection AUC is
 - **[Fresh holdout for whole Φ = (1 − η)^n · W(0, ε)](org_frontier/studies/swap_form_holdout/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`e262e0ca940e59a788bc772bdfbbb204d5bce6bc`). Whole Φ = largest Φ of the whole
