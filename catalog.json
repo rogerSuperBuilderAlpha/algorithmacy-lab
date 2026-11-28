@@ -10214,17 +10214,6 @@
   },
   {
    "kind": "study",
-   "id": "flat_rule_holdout",
-   "title": "Which rules stay flat under one-sided noise? A prospective test on 12 new five-party rules",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2, five parties, a = 0.3 under abstention and under forced-yes. Hypotheses and the a = 0 tie sets committed first (`332272ba2b881962230ed4e36c927f03736c23c8`)",
-   "path": "org_frontier/studies/flat_rule_holdout",
-   "reproduce": [
-    "python org_frontier/studies/flat_rule_holdout/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "flip_recovery",
    "title": "Flip recovery: settling after a one-party nudge, joined to committed Φ",
    "finding": "Hypotheses pushed in `ac0bf6f3` before computation. Φ values are the committed ones from",
@@ -11552,6 +11541,17 @@
    "path": "org_frontier/studies/ring_of_hubs",
    "reproduce": [
     "python org_frontier/studies/ring_of_hubs/analyze_ring_of_hubs.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ring_ties",
+   "title": "Which cuts tie in the ring?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_ties/hypotheses.md) and committed (6a613a51, branch `study/nov28-topo-batch5`) before any per-cut",
+   "path": "org_frontier/studies/ring_ties",
+   "reproduce": [
+    "python org_frontier/studies/ring_ties/run.py --quick"
    ],
    "runtime": "fast"
   },
