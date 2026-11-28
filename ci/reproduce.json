@@ -26,6 +26,15 @@
       "source": "org_frontier/studies/which_cut_wins/FINDINGS.md"
     },
     {
+      "name": "flag-beyond-family",
+      "cmd": "python org_frontier/studies/flag_beyond_family/run.py --quick",
+      "expect": [
+        "forms 5; random 3-node 200; random 4-node 40; relay classes 80"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/flag_beyond_family/FINDINGS.md"
+    },
+    {
       "name": "specified-state-ties",
       "cmd": "python org_frontier/studies/specified_state_ties/run.py --quick",
       "expect": [
@@ -54,6 +63,15 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/lockstep_tie_choices/FINDINGS.md"
+    },
+    {
+      "name": "numbering-tests",
+      "cmd": "python org_frontier/tie_aware/test_numbering.py",
+      "expect": [
+        "all tests passed"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/tie_aware/numbering.py"
     },
     {
       "name": "lockstep-four-parties",
@@ -3709,6 +3727,15 @@
       "source": "org_frontier/questions/q108_controllability/FINDINGS.md (H1-H4)"
     },
     {
+      "name": "listeners-matching-own-rule",
+      "cmd": "python org_frontier/studies/listeners_matching_own_rule/run.py --quick",
+      "expect": [
+        "C1 copy-listener m=1 AND/AND reproduces 2.0 / 12.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listeners_matching_own_rule/FINDINGS.md"
+    },
+    {
       "name": "q110-reversibility",
       "cmd": "python -m org_frontier.questions.q110_reversibility.probe_reversibility",
       "expect": [
@@ -4126,6 +4153,16 @@
       ],
       "timeout": 180,
       "source": "org_frontier/field/crew_offer_study_plan.md"
+    },
+    {
+      "name": "early-stop-rule",
+      "cmd": "python org_frontier/studies/early_stop_rule/run.py --quick",
+      "expect": [
+        "m=3 k=3 p=0.1 q=0.3 x=1101 pulled=6/150 stop obs=5 pred=5 phi=-0.099043",
+        "m=3 k=1 p=0.1 q=0.3 x=1111 pulled=5/150 stop obs=4 pred=4 phi=0.000000"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/early_stop_rule/FINDINGS.md"
     },
     {
       "name": "field-mocks",
@@ -8005,6 +8042,15 @@
       "source": "org_frontier/questions/q220_observation_process_robustness/FINDINGS.md"
     },
     {
+      "name": "cut-count-derivation",
+      "cmd": "python org_frontier/studies/cut_count_derivation/run.py --quick",
+      "expect": [
+        "C1 k=3 complete AND/AND: 150 of 150 partitions have raw φ = cut count, reported φ=12.000000: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/cut_count_derivation/FINDINGS.md"
+    },
+    {
       "name": "q220-stage2-gap-aware-crqa",
       "cmd": "python -m org_frontier.questions.q220_observation_process_robustness.stage2.probe_stage2",
       "expect": [
@@ -8815,6 +8861,16 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
+      "name": "or-switch-fine4",
+      "cmd": "python org_frontier/studies/or_switch_fine4/run.py --quick",
+      "expect": [
+        "OR4 x=0.3208 quiet=0.376169 target=0.008561",
+        "OR4 x=0.3209 quiet=-0.198306 target=0.008564"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/or_switch_fine4/FINDINGS.md"
+    },
+    {
       "name": "maj3-jump-location",
       "cmd": "python org_frontier/studies/maj3_jump_location/run.py --quick",
       "expect": [
@@ -9060,6 +9116,33 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/silent_unit/FINDINGS.md"
+    },
+    {
+      "name": "silent_gates",
+      "cmd": "python org_frontier/studies/silent_gates/run.py --quick",
+      "expect": [
+        "REF 1.2363795 WIRE 0.2906019 XOR 0.2906019"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/silent_gates/FINDINGS.md"
+    },
+    {
+      "name": "party_flips",
+      "cmd": "python org_frontier/studies/party_flips/run.py --quick",
+      "expect": [
+        "and 0.0104311 or 0.0227622"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/party_flips/FINDINGS.md"
+    },
+    {
+      "name": "update_and_reading_noise",
+      "cmd": "python org_frontier/studies/update_and_reading_noise/run.py --quick",
+      "expect": [
+        "or-g0.1-e0.0 0.0200383 or-g0.0-e0.1 0.0227622 and-g0.0-e0.1 0.0104311"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/update_and_reading_noise/FINDINGS.md"
     }
   ]
 }

@@ -1,0 +1,20 @@
+{
+ "networks": 80,
+ "applicable": 80,
+ "bind_some": 28,
+ "sensitive": 2,
+ "picked": 6,
+ "checks": 720,
+ "verdict_match": 720,
+ "phi_match": 720,
+ "t_flag": 78.40877938270569,
+ "t_direct": 1901.4640452861786,
+ "sensitive_binds_counts": [
+  40,
+  40
+ ],
+ "sensitive_counts_all_even": true,
+ "never_bind_default": 54,
+ "always_bind_default": 24,
+ "picked_sensitive": 2
+}
