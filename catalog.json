@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 226,
+  "study": 227,
   "foundations": 9,
   "open": 15
  },
@@ -11609,6 +11609,15 @@
     "python org_frontier/studies/triangle_k5/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "two_noises_parity_hub",
+   "title": "Do two kinds of noise compose in a parity hub?",
+   "finding": "H1, H2 and H3 were refuted and H4 was supported. A product guess (commit-noise factor g(p) times the people-noise value) matched PyPhi's effect, cause and system φ in 35 of 47 cells, all at people-noise rates below the old crossing q* = 1 − 2^(1/m − 1), and missed the 12 cells above it",
+   "path": "org_frontier/studies/two_noises_parity_hub",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
