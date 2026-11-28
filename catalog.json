@@ -10808,6 +10808,17 @@
   },
   {
    "kind": "study",
+   "id": "listeners_matching_four",
+   "title": "A fourth own-rule listener on the matching-rule triangle",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_matching_four/hypotheses.md) and committed (ce6d4729, branch `study/nov28-topo-batch11`) before the eight-node runs. PyPhi IIT 4.0",
+   "path": "org_frontier/studies/listeners_matching_four",
+   "reproduce": [
+    "python org_frontier/studies/listeners_matching_four/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "listeners_matching_own_rule",
    "title": "Do own-rule listeners change the matching-rule triangle's whole-system score?",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_matching_own_rule/hypotheses.md) and committed (75eca6fa, branch `study/nov28-topo-batch9`) before the full run. All",
