@@ -10368,6 +10368,17 @@
   },
   {
    "kind": "study",
+   "id": "full_search_cut",
+   "title": "Full-search cut",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. Part A: the 384 cells of `specified_state_ties` (threshold hubs, m = 2..5 people). Part B: 200 random 3-node and 100 random 4-node networks (seed 20261128, fully connected, per-node probabilities uniform from 0.02 to 0.98, random present state). Predictions: `predictions.json`, commit 32dd92f9, written before any PyPhi run",
+   "path": "org_frontier/studies/full_search_cut",
+   "reproduce": [
+    "python org_frontier/studies/full_search_cut/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "gate_census",
    "title": "Gate census: all 16 two-input rules for a switch-gated relayer under AND, OR and XOR platforms",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -10893,15 +10904,6 @@
     "python org_frontier/studies/m3_subset_fidelity_v4/analyze_fidelity.py"
    ],
    "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "maj3_boundary_test",
-   "title": "maj3_boundary_test: does the MAJ3 boundary ε* = 0.5 − 0.5·η + η² hold at other η?",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), MAJ3 (weights (1,1,1), quota 2), reading noise η, flip noise ε, whole Φ = largest Φ over reachable states. Hypotheses committed first (`9b2f0bdcc579df98f0cf8f494b89cd3778812445`)",
-   "path": "org_frontier/studies/maj3_boundary_test",
-   "reproduce": [],
-   "runtime": "unregistered"
   },
   {
    "kind": "study",
