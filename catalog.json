@@ -10687,17 +10687,6 @@
   },
   {
    "kind": "study",
-   "id": "noise_formula",
-   "title": "A closed formula for the unanimous-state numbers, and why the two placements pair up",
-   "finding": "The formula n · (1 − r)^n · (1 + log2(1 − r)) matched the people-side effect φ in 28 of 28 cells and the coordinator-side cause φ in 28 of 28 cells, so the \"pairing\" noticed in `unanimous_repertoires` is a consequence of one formula, not a coincidence of two numbers",
-   "path": "org_frontier/studies/noise_formula",
-   "reproduce": [
-    "python org_frontier/studies/noise_formula/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "noise_placement",
    "title": "Noise placement: party-side vs mediator-side errors on quorum hubs",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -11431,6 +11420,17 @@
    "path": "org_frontier/studies/topology_aware_imputer",
    "reproduce": [
     "python org_frontier/studies/topology_aware_imputer/analyze_imputer.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "two_relays",
+   "title": "Two noisy relays",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
+   "path": "org_frontier/studies/two_relays",
+   "reproduce": [
+    "python org_frontier/studies/two_relays/run.py --quick"
    ],
    "runtime": "fast"
   },
