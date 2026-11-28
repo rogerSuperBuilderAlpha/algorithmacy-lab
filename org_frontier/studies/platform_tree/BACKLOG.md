@@ -9,3 +9,4 @@
 None of these had been started when PR #977 was opened.
 
 Status line updated after CI registration.
+Registered in the catalog, CI reproduce check and substack index.
