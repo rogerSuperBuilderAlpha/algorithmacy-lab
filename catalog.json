@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 193,
+  "study": 194,
   "foundations": 9,
   "open": 15
  },
@@ -11224,6 +11224,15 @@
     "python org_frontier/studies/thompson_verdict_bridge/analyze_thompson.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "three_node_orbits",
+   "title": "Three-node family, symmetry orbits: do verdicts depend only on structure?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
+   "path": "org_frontier/studies/three_node_orbits",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
