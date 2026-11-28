@@ -9704,17 +9704,6 @@
   },
   {
    "kind": "study",
-   "id": "default_tie_rule",
-   "title": "Which tied state does PyPhi's default pick, and does the default verdict depend on how parties are numbered?",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), tie-aware (`org_frontier.tie_aware`), threshold 1e-9. Hypotheses",
-   "path": "org_frontier/studies/default_tie_rule",
-   "reproduce": [
-    "python org_frontier/studies/default_tie_rule/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "delay_quorum",
    "title": "Delay on quorum hubs: a relay chain between the mediator and the parties",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -11774,6 +11763,15 @@
     "python org_frontier/studies/tie_symmetry_orbits/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "tied_cut_check",
+   "title": "Tied cut check",
+   "finding": "Hypotheses were committed first (commit `bfc2b40f`, `hypotheses.md`). All 44 cells were then run (every one of the 150 / 1,061 / 7,896 system partitions evaluated per cell, for 3-, 4- and 5-person groups) with PyPhi pin `b78d0e342`, all-ones present state. Numbers are in `results/results.json`",
+   "path": "org_frontier/studies/tied_cut_check",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
