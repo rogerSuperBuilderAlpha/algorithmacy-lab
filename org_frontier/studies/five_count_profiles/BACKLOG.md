@@ -4,4 +4,4 @@
 2. **Test the reverse-complement reading of the default differences** with the one-run numbering model (state order reversed, not permuted).
 3. **Six parties**, a small stratified sample of count profiles.
 
-Status: none of these has been started yet (as of this study).
+Status: none of these has been started yet (as of PR #1100).
