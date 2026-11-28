@@ -17,6 +17,7 @@ every number in it.
 | 2026-11-28 | [When one person's view of the memory is much worse than the others'](2026-11-28-one-bad-reader.md) | [`org_frontier/studies/party_flips/`](../../org_frontier/studies/party_flips/) |
 | 2026-11-28 | [What a full search of every cut finds that PyPhi's shortcut does not](2026-11-28-what-a-full-search-finds.md) | [`org_frontier/studies/full_search_cut/`](../../org_frontier/studies/full_search_cut/) |
 | 2026-11-28 | [When an always-off unit changes the answer, and when it doesn't](2026-11-28-a-silent-unit-that-matters.md) | [`org_frontier/studies/silent_gates/`](../../org_frontier/studies/silent_gates/) |
+| 2026-11-28 | [Other three-voter rules have steps too, but our prediction that they wouldn't was wrong](2026-11-28-other-rules-have-steps-too.md) | [`org_frontier/studies/maj3_other_rules/`](../../org_frontier/studies/maj3_other_rules/) |
 | 2026-11-28 | [A silent unit: our earlier explanation did not hold up](2026-11-28-a-silent-unit.md) | [`org_frontier/studies/silent_unit/`](../../org_frontier/studies/silent_unit/) |
 | 2026-11-28 | [The six-voter switch, to the seventh decimal, and the steps are levelling off](2026-11-28-the-six-voter-switch.md) | [`org_frontier/studies/or6_bisect/`](../../org_frontier/studies/or6_bisect/) |
 | 2026-11-28 | [Where PyPhi stops looking, and how to predict it](2026-11-28-where-pyphi-stops-looking.md) | [`org_frontier/studies/early_stop_rule/`](../../org_frontier/studies/early_stop_rule/) |
