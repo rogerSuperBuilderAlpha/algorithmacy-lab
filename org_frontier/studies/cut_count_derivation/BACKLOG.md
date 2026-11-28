@@ -6,3 +6,4 @@
 
 None of these had been started when this study was written.
 4. Not started: the same two probabilities for k = 6 (61888 partitions).
+5. Not started: cause-side repertoire for the all-zeros AND/AND state.
