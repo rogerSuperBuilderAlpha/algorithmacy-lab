@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 262,
+  "study": 263,
   "foundations": 9,
   "open": 15
  },
@@ -10055,6 +10055,17 @@
    "path": "org_frontier/studies/ergodic_sticky_returns",
    "reproduce": [
     "python org_frontier/studies/ergodic_sticky_returns/analyze_returns.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "even_renamings",
+   "title": "Why is the number of binding renamings always even?",
+   "finding": "Analysis of the real PyPhi results stored by `numbering_anatomy` (pin `b78d0e342`), threshold 1e-9. Hypotheses",
+   "path": "org_frontier/studies/even_renamings",
+   "reproduce": [
+    "python org_frontier/studies/even_renamings/run.py --quick"
    ],
    "runtime": "fast"
   },
