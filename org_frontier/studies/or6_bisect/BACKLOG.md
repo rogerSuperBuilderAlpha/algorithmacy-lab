@@ -6,3 +6,5 @@
 4. Whether the switch has a limit as n grows (the steps of 1/x are levelling near 0.30, which would put the switch near 1/(0.3·n) for large n; untested).
 
 Status: open as of 2026-11-28.
+
+Nudge 1: run checks after atlas pin.
