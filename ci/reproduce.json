@@ -120,6 +120,16 @@
       "source": "org_frontier/studies/line_position_one/FINDINGS.md"
     },
     {
+      "name": "predictor-permutation-control",
+      "cmd": "python org_frontier/studies/predictor_permutation_control/run.py --quick",
+      "expect": [
+        "random n=3 i=5 stop_position=1 disagree=True v2=True",
+        "random n=4 i=5 stop_position=0 disagree=True v2=True"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/predictor_permutation_control/FINDINGS.md"
+    },
+    {
       "name": "disagreement-predictor",
       "cmd": "python org_frontier/studies/disagreement_predictor/run.py --quick",
       "expect": [

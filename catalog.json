@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 331,
+  "study": 332,
   "foundations": 9,
   "open": 15
  },
@@ -11837,6 +11837,17 @@
    "path": "org_frontier/studies/position_one_proof",
    "reproduce": [
     "python org_frontier/studies/position_one_proof/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "predictor_permutation_control",
+   "title": "Predictor v2 against tight permutation controls, on a fresh random set",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342). 1,150 fresh random networks (seed 20261204; hash in `predictions.json`), none looked at before the run. v2's coefficients are frozen (from `disagreement_predictor_v2`)",
+   "path": "org_frontier/studies/predictor_permutation_control",
+   "reproduce": [
+    "python org_frontier/studies/predictor_permutation_control/run.py --quick"
    ],
    "runtime": "fast"
   },
