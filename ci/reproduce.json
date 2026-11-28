@@ -45,6 +45,16 @@
       "source": "org_frontier/studies/lockstep_four_parties/FINDINGS.md"
     },
     {
+      "name": "conjunctive-cause-law",
+      "cmd": "python org_frontier/studies/conjunctive_cause_law/run.py --quick",
+      "expect": [
+        "n=4 p=0.15 q=0.01 cause=0.822949 (pred 0.822949) effect=1.517164 system=0.822949",
+        "n=3 p=0.03 q=0.35 cause=0.537038 (pred 0.537038) effect=0.310247 system=0.310247"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/conjunctive_cause_law/FINDINGS.md"
+    },
+    {
       "name": "two-noises-conjunctive",
       "cmd": "python org_frontier/studies/two_noises_conjunctive/run.py --quick",
       "expect": [
