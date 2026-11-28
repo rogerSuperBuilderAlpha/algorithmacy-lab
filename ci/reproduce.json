@@ -9252,6 +9252,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/shared_flip_fair/FINDINGS.md"
+    },
+    {
+      "name": "relay_control_diagnosis",
+      "cmd": "python org_frontier/studies/relay_control_diagnosis/run.py --quick",
+      "expect": [
+        "d_rows=[0, 1, 2] tpm_equal=True k1_phi=1.000000"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/relay_control_diagnosis/FINDINGS.md"
     }
   ]
 }

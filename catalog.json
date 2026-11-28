@@ -11755,6 +11755,17 @@
   },
   {
    "kind": "study",
+   "id": "relay_control_diagnosis",
+   "title": "Why did three_relays fail its control? A diagnosis",
+   "finding": "PyPhi pin `b78d0e342`; hypotheses and decision rule committed in `f790f096` before the run. The control (stored `delay_quorum` values) passed",
+   "path": "org_frontier/studies/relay_control_diagnosis",
+   "reproduce": [
+    "python org_frontier/studies/relay_control_diagnosis/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "relay_flips",
    "title": "Relay flips: relayers that flip, gate, or sit on unequal arms",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
