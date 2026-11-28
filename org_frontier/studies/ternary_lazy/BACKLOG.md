@@ -5,4 +5,4 @@
 3. **Noise-free ternary hubs under laziness** (r = 0).
 4. **Four-valued hubs** under laziness (4^4 = 256 states; estimate cost first).
 
-Status: PR #978 open; none of the items above had been started.
+Status: PR #978 open; none of the items above had been started when the PR was opened.
