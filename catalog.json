@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 256,
+  "study": 257,
   "foundations": 9,
   "open": 15
  },
@@ -9690,6 +9690,15 @@
     "python org_frontier/studies/correlated_party_duty/analyze_duty.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "cut_level_cause_law",
+   "title": "Cut-level cause law",
+   "finding": "Hypotheses and predictions were committed first (commit `7f8d0791`: `hypotheses.md`, `laws.py`, `predictions.json`). All 40 cells were then run with PyPhi pin `b78d0e342` (the system analysis, plus the cause and effect value at two fixed cuts). Numbers are in `results/results.json`",
+   "path": "org_frontier/studies/cut_level_cause_law",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
