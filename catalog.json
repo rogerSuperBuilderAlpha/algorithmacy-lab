@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 248,
+  "study": 249,
   "foundations": 9,
   "open": 15
  },
@@ -11475,6 +11475,17 @@
    "path": "org_frontier/studies/spanning_mediator_multihub",
    "reproduce": [
     "python org_frontier/studies/spanning_mediator_multihub/analyze_spanning_multihub.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "spare_cause_law",
+   "title": "Spare cause law",
+   "finding": "Hypotheses were committed first (commit `1f4ceb2e`, `hypotheses.md`). All 86 cells were then run with PyPhi pin `b78d0e342`, `new_big_phi.sia`, all-ones present state. Numbers are in `results/results.json`",
+   "path": "org_frontier/studies/spare_cause_law",
+   "reproduce": [
+    "python org_frontier/studies/spare_cause_law/run.py --quick"
    ],
    "runtime": "fast"
   },
