@@ -145,6 +145,7 @@ every number in it.
 | 2026-11-23 | [Two, three, four answers: the same vote rules, and a number that grows by three](2026-11-23-four-answers.md) | [`org_frontier/studies/alphabet_ladder_hub/`](../../org_frontier/studies/alphabet_ladder_hub/) |
 | 2026-11-23 | [A coordinator holds three people together only if each could swing a unanimous moment](2026-11-23-each-could-swing-it.md) | [`org_frontier/studies/consensus_pivotality/`](../../org_frontier/studies/consensus_pivotality/) |
 | 2026-11-23 | [A platform binds only the people it both listens to and answers](2026-11-23-who-hears-back.md) | [`org_frontier/studies/who_hears_back/`](../../org_frontier/studies/who_hears_back/) |
+| 2026-11-28 | [Seven platforms in a ring: the prediction holds](2026-11-28-ring-seven-prediction.md) | [`org_frontier/studies/ring_matrices_k7/`](../../org_frontier/studies/ring_matrices_k7/) |
 | 2026-11-23 | [Why a veto splits apart: it's about fairness between the parties, not about them moving together](2026-11-23-veto-and-symmetry.md) | [`org_frontier/studies/lockstep_symmetry/`](../../org_frontier/studies/lockstep_symmetry/) |
 | 2026-11-28 | [A private listener on every platform: we guessed 2.0 and got 3.0](2026-11-28-a-listener-for-everyone.md) | [`org_frontier/studies/triangle_m3/`](../../org_frontier/studies/triangle_m3/) |
 | 2026-11-23 | [When buyers and sellers deal directly, the kind of deal decides whether the platform stays in](2026-11-23-off-platform-deals.md) | [`org_frontier/studies/off_platform_deals/`](../../org_frontier/studies/off_platform_deals/) |
