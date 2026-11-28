@@ -12481,6 +12481,17 @@
   },
   {
    "kind": "study",
+   "id": "update_and_reading_noise",
+   "title": "Noise in the learner's update and in the parties' reading, together",
+   "finding": "PyPhi pin `b78d0e342`; (2,1), r = 0.1; hypotheses committed in `8a43a2ba` before the run. Controls passed",
+   "path": "org_frontier/studies/update_and_reading_noise",
+   "reproduce": [
+    "python org_frontier/studies/update_and_reading_noise/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "update_order_quorum",
    "title": "Update order on quorum hubs",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
