@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 245,
+  "study": 246,
   "foundations": 9,
   "open": 15
  },
@@ -11244,6 +11244,17 @@
    "reproduce": [
     "python org_frontier/studies/random_coupling_ensemble/analyze_ensemble.py",
     "python org_frontier/studies/random_coupling_ensemble/analyze_ensemble_n5.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "reader_mixes",
+   "title": "Mixed readers of the learner",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `6f979c63`",
+   "path": "org_frontier/studies/reader_mixes",
+   "reproduce": [
+    "python org_frontier/studies/reader_mixes/run.py --quick"
    ],
    "runtime": "fast"
   },
