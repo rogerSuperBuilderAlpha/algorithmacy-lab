@@ -1,0 +1,22 @@
+# Hypotheses (committed before any test network ran): a better predictor of which networks disagree with the full search
+
+`disagreement_predictor` (PR #1132) found that rule R ("the reported cut severs at least 2(n-1) links") is never wrong when it says "the full search finds a lower score" (92/92) but catches only 92 of 303 such networks (recall 30%), so its accuracy over stopped random 3- and 4-node networks was 64.6% (bar 65%, refuted). Backlog items 1 and 2 of that study asked for a rule with higher recall, fitted on more data and tested on a new seed. Backlog item 3 asked for structured non-hub networks that stop the walk.
+
+**The predictor (v2, a fit, not a derivation).** Logistic regression on four numbers PyPhi's reported cut gives: x1 = stop position / list length, x2 = links severed by the reported cut / (n - 1), x3 = log10 of minus the reported score (all stopped networks have a negative reported phi), x4 = log10(stop position + 1). It predicts "disagree" when intercept + coef . x > 0. Fitted by `fit_v2.py` (numpy only) on the 677 stopped random networks stored in `disagreement_predictor/results/results.json` (PR #1132's TEST set, now this study's TRAINING set): training accuracy 73.3%, 10-fold cross-validated 72.7%. Coefficients are frozen in `laws.py` and `predictions.json`.
+
+**Disclosure of exploration.** Before fixing v2 I looked only at those 677 training rows (single-feature thresholds per size, decision trees of depth 1 to 3, logistic regressions and a gradient-boosted model with 10-fold cross-validation, scikit-learn). Cross-validated accuracies were about 65% to 75% across all of them; the single-feature thresholds gave 60% to 73% per network size and the stop position and the link count were the strongest. I chose the four-feature logistic model for being transparent and about as good as the others. No test network has been run, and no network of this study's test set (seed 20261202) has been looked at.
+
+**Test set** (`laws.py`, seed 20261202, hash in `predictions.json`): 950 random networks (400 three-node, 400 four-node, 150 five-node; the same distribution as before: every TPM entry uniform on [0.02, 0.98], a random present state) and 384 structured networks, every present state: parity hub (node 0 = parity of the people flipped w.p. p, each person copies the hub flipped w.p. q; 2, 3, 4 people; (p,q) = (.10,.10), (.20,.30), (.05,.40): 168), line (node 0 copies itself, node i copies node i-1, noise .05, .15, .30; 3, 4, 5 nodes: 168) and two disjoint copy pairs (4 nodes, noise .05, .15, .30: 48). I have no prediction of whether the walk stops in the structured networks.
+
+For each network PyPhi's `system_intrinsic_information` gives the state, `new_big_phi.sia` PyPhi's answer, and `evaluate_partition` every cut; "disagree" = the smallest `sia_minimization_key` over all cuts is below the key of PyPhi's reported cut (as in PR #1132). Scoring is over networks where PyPhi stopped (a network where it read every cut cannot disagree).
+
+- **H1.** v2's accuracy over stopped random 3- and 4-node networks is at least 68% (R got 64.6%; training CV was 72.7%).
+- **H2.** v2's accuracy exceeds rule R's accuracy on the same networks by at least 3 percentage points.
+- **H3.** On stopped random 3- and 4-node networks v2 catches at least 55% of the disagreements (R: 30%) with precision at least 70%.
+- **H4.** v2's accuracy on stopped random 4-node networks is at least 65%, and on stopped random 5-node networks at least 60% (judged only if at least 40 five-node networks stopped).
+- **H5.** v2's accuracy beats always predicting the majority class (on the same stopped random 3- and 4-node networks) by at least 10 percentage points.
+- **H6 (structured networks, conditional).** If at least 30 structured networks stop, v2's accuracy on them is at least 60%; otherwise "not testable".
+- **C1 (control, as in #1132).** Networks where PyPhi read every cut equal the full search: 100%. A failure means the comparison code is wrong, and I stop.
+- **C2 (control, label-shuffled fit).** The same model fitted on training labels shuffled with numpy seed 7 predicts the test labels with accuracy at most 60% over stopped random 3- and 4-node networks. If it exceeds 60% the test set or the features leak a pattern that is not about the networks, and I stop and do not write the post as a result.
+
+Refutation: any bar missed counts as refuted as written; the post says so and gives the numbers. A post-hoc look at which networks v2 gets wrong is allowed and will be labelled.
