@@ -80,6 +80,7 @@ every number in it.
 | 2026-11-23 | [When everyone is misread the same way, a majority vote still splits apart](2026-11-23-shared-mistakes.md) | [`org_frontier/studies/quorum_correlated_noise/`](../../org_frontier/studies/quorum_correlated_noise/) |
 | 2026-11-23 | [A little noise makes a majority vote hang together, but never as a whole group](2026-11-23-noisy-majorities.md) | [`org_frontier/studies/quorum_noise_sweep/`](../../org_frontier/studies/quorum_noise_sweep/) |
 | 2026-11-28 | [We looked for what the 27 broken setups share. We predicted four things and got one right.](2026-11-28-parity-nonbinder-anatomy.md) | [`org_frontier/studies/parity_nonbinder_anatomy/`](../../org_frontier/studies/parity_nonbinder_anatomy/) |
+| 2026-11-28 | [A second XOR rule almost always saves the setup. It held on fresh ones.](2026-11-28-second-parity-holdout.md) | [`org_frontier/studies/second_parity_holdout/`](../../org_frontier/studies/second_parity_holdout/) |
 
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
