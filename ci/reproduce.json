@@ -9079,6 +9079,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/silent_unit/FINDINGS.md"
+    },
+    {
+      "name": "silent_gates",
+      "cmd": "python org_frontier/studies/silent_gates/run.py --quick",
+      "expect": [
+        "REF 1.2363795 WIRE 0.2906019 XOR 0.2906019"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/silent_gates/FINDINGS.md"
     }
   ]
 }
