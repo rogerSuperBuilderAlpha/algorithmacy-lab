@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 199,
+  "study": 204,
   "foundations": 9,
   "open": 15
  },
@@ -9939,6 +9939,17 @@
   },
   {
    "kind": "study",
+   "id": "extreme_g",
+   "title": "The extra factor g(ε) on the extreme votes",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), party-side flips ε on 1-of-n (OR_n) and n-of-n (AND_n) rules. Hypotheses",
+   "path": "org_frontier/studies/extreme_g",
+   "reproduce": [
+    "python org_frontier/studies/extreme_g/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "factor_branches",
    "title": "Prospective test of the two-curve rule",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2, party-side flips ε, whole Φ = maximum over reachable states",
@@ -10511,6 +10522,17 @@
   },
   {
    "kind": "study",
+   "id": "match_pattern_four_nodes",
+   "title": "Do the three-node match-pattern statements carry to four AND-type nodes?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
+   "path": "org_frontier/studies/match_pattern_four_nodes",
+   "reproduce": [
+    "python org_frontier/studies/match_pattern_four_nodes/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "matched_imputer_exact_phi",
    "title": "Topology-matched imputer under exact Φ (agenda V4 #5)",
    "finding": "ring exact=1.000 on ring triadics) and beat mismatched priors on",
@@ -10786,6 +10808,17 @@
   },
   {
    "kind": "study",
+   "id": "parity_nonbinder_anatomy",
+   "title": "Anatomy of the parity forms that do not bind",
+   "finding": "Scores come from `holdout_connectivity_parity/results/results.json` (Φ by exact IIT 4.0, PyPhi pin",
+   "path": "org_frontier/studies/parity_nonbinder_anatomy",
+   "reproduce": [
+    "python org_frontier/studies/parity_nonbinder_anatomy/run.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "parity_radix_blindspot",
    "title": "Parity radix blind spot (agenda #4)",
    "finding": "flat full-system Φ band (≈0.5) at k=2,3,4, while min-commit is high",
@@ -10902,6 +10935,17 @@
    "path": "org_frontier/studies/platform_tree",
    "reproduce": [
     "python org_frontier/studies/platform_tree/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "platforms_read_each_other",
+   "title": "Platforms that read each other",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/platforms_read_each_other/hypotheses.md) before computing. All numbers from `run.py --write`",
+   "path": "org_frontier/studies/platforms_read_each_other",
+   "reproduce": [
+    "python org_frontier/studies/platforms_read_each_other/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11057,6 +11101,17 @@
    "path": "org_frontier/studies/scaling_laws_closed_form",
    "reproduce": [
     "python org_frontier/studies/scaling_laws_closed_form/verify_laws.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "second_parity_holdout",
+   "title": "Holdout: does a second parity node rescue a strongly connected form?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
+   "path": "org_frontier/studies/second_parity_holdout",
+   "reproduce": [
+    "python org_frontier/studies/second_parity_holdout/run.py --quick"
    ],
    "runtime": "fast"
   },
