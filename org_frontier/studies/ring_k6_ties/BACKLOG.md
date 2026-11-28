@@ -6,3 +6,5 @@
 4. **k = 7 ring** (n = 8, about 600 000 partitions; needs a time estimate first).
 
 None of these had been started when this study was written.
+
+5. **Not started:** nothing else in progress.
