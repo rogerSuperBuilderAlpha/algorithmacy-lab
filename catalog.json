@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 185,
+  "study": 187,
   "foundations": 9,
   "open": 15
  },
@@ -9660,15 +9660,6 @@
   },
   {
    "kind": "study",
-   "id": "disjoint_read_answer",
-   "title": "Disjoint read and answer sets",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/disjoint_read_answer/hypotheses.md) before computing. All numbers from `run.py --write`",
-   "path": "org_frontier/studies/disjoint_read_answer",
-   "reproduce": [],
-   "runtime": "unregistered"
-  },
-  {
-   "kind": "study",
    "id": "drifting_ratio",
    "title": "A fitted formula for the drifting ratio, tested and refuted",
    "finding": "The fitted formula for the drifting ratio is refuted. On (1,1,1,3) quota 3 the measured ratios are 147.06517413692788, 76.2763609973792 and 41.48368774874131 at e = 0.05, 0.1 and 0.2, against predicted 199.9024781081887, 102.76545826383659 and 54.04909345311601 (relative errors 0.264, 0.258 and 0.232). The top tie set is {S, P4} at every rate, and quota 4 matches quota 3",
@@ -9910,6 +9901,28 @@
    "path": "org_frontier/studies/ergodic_sticky_returns",
    "reproduce": [
     "python org_frontier/studies/ergodic_sticky_returns/analyze_returns.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "factor_branches",
+   "title": "Prospective test of the two-curve rule",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2, party-side flips ε, whole Φ = maximum over reachable states",
+   "path": "org_frontier/studies/factor_branches",
+   "reproduce": [
+    "python org_frontier/studies/factor_branches/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "factor_crossover",
+   "title": "Where the party-noise factor stops holding",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), probe 464 input noise η, party-side flips ε, whole Φ = maximum over",
+   "path": "org_frontier/studies/factor_crossover",
+   "reproduce": [
+    "python org_frontier/studies/factor_crossover/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10526,6 +10539,17 @@
    "path": "org_frontier/studies/mixed_reads",
    "reproduce": [
     "python org_frontier/studies/mixed_reads/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "multihoming_platforms",
+   "title": "Multi-homing platforms",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/multihoming_platforms/hypotheses.md) before computing. All numbers from `run.py --write`",
+   "path": "org_frontier/studies/multihoming_platforms",
+   "reproduce": [
+    "python org_frontier/studies/multihoming_platforms/run.py --quick"
    ],
    "runtime": "fast"
   },
