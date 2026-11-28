@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 297,
+  "study": 307,
   "foundations": 9,
   "open": 15
  },
@@ -9748,6 +9748,17 @@
   },
   {
    "kind": "study",
+   "id": "cut_count_derivation",
+   "title": "Why is raw φ exactly the cut count in AND/AND and OR/OR?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_count_derivation/hypotheses.md) and committed (448270ac, branch `study/nov28-topo-batch10`) before any run. PyPhi IIT 4.0",
+   "path": "org_frontier/studies/cut_count_derivation",
+   "reproduce": [
+    "python org_frontier/studies/cut_count_derivation/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "cut_level_cause_law",
    "title": "Cut-level cause law",
    "finding": "Hypotheses and predictions were committed first (commit `7f8d0791`: `hypotheses.md`, `laws.py`, `predictions.json`). All 40 cells were then run with PyPhi pin `b78d0e342` (the system analysis, plus the cause and effect value at two fixed cuts). Numbers are in `results/results.json`",
@@ -9919,6 +9930,17 @@
    "path": "org_frontier/studies/dummy_party_noise",
    "reproduce": [
     "python org_frontier/studies/dummy_party_noise/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "early_stop_rule",
+   "title": "Early-stop rule",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 640 fresh cells (noise settings not used in an earlier study): m = 2 (k = 1, 2; (p,q) = (.03,.25), (.10,.30), (.20,.10), (.15,.45)), m = 3 (k = 1..3; the same four), m = 4 (k = 1..4; (.03,.25), (.20,.10)), m = 5 (k = 2, 4; (.10,.30)); every present state. Predictions: `predictions.json`, commit 48e4b740, written before any PyPhi run",
+   "path": "org_frontier/studies/early_stop_rule",
+   "reproduce": [
+    "python org_frontier/studies/early_stop_rule/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10258,6 +10280,17 @@
   },
   {
    "kind": "study",
+   "id": "flip_default_pick",
+   "title": "flip_default_pick: does reversing the tie order explain why a count profile and its flip get different default verdicts?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9, six-node networks (five parties copy S; S' = h(count of ones)). Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/flip_default_pick",
+   "reproduce": [
+    "python org_frontier/studies/flip_default_pick/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "flip_recovery",
    "title": "Flip recovery: settling after a one-party nudge, joined to committed Φ",
    "finding": "Hypotheses pushed in `ac0bf6f3` before computation. Φ values are the committed ones from",
@@ -10330,6 +10363,17 @@
    "path": "org_frontier/studies/four_party_ties",
    "reproduce": [
     "python org_frontier/studies/four_party_ties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "full_search_cut",
+   "title": "Full-search cut",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. Part A: the 384 cells of `specified_state_ties` (threshold hubs, m = 2..5 people). Part B: 200 random 3-node and 100 random 4-node networks (seed 20261128, fully connected, per-node probabilities uniform from 0.02 to 0.98, random present state). Predictions: `predictions.json`, commit 32dd92f9, written before any PyPhi run",
+   "path": "org_frontier/studies/full_search_cut",
+   "reproduce": [
+    "python org_frontier/studies/full_search_cut/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10858,6 +10902,17 @@
    "path": "org_frontier/studies/m3_subset_fidelity_v4",
    "reproduce": [
     "python org_frontier/studies/m3_subset_fidelity_v4/analyze_fidelity.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "maj3_boundary_test",
+   "title": "maj3_boundary_test: does the MAJ3 boundary ε* = 0.5 − 0.5·η + η² hold at other η?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), MAJ3 (weights (1,1,1), quota 2), reading noise η, flip noise ε, whole Φ = largest Φ over reachable states. Hypotheses committed first (`9b2f0bdcc579df98f0cf8f494b89cd3778812445`)",
+   "path": "org_frontier/studies/maj3_boundary_test",
+   "reproduce": [
+    "python org_frontier/studies/maj3_boundary_test/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11468,6 +11523,17 @@
   },
   {
    "kind": "study",
+   "id": "party_flips",
+   "title": "Parties that read the learner through different amounts of noise",
+   "finding": "PyPhi pin `b78d0e342`; (2,1), r = 0.1; hypotheses committed in `7d8646ab` before the run. Controls passed (uniform e = 0.1: \"and\" 0.0104311, \"or\" 0.0227622)",
+   "path": "org_frontier/studies/party_flips",
+   "reproduce": [
+    "python org_frontier/studies/party_flips/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "party_noise_factor",
    "title": "The post-hoc party-noise factor, tested on new cases and refuted",
    "finding": "Both pre-registered hypotheses were refuted. The factor missed 10 of 20 cases; it held exactly for",
@@ -11551,6 +11617,17 @@
    "path": "org_frontier/studies/platforms_read_each_other",
    "reproduce": [
     "python org_frontier/studies/platforms_read_each_other/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "position_one_proof",
+   "title": "Position-one proof",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 640 test cells and 64 control cells (grids in `hypotheses.md`). Derivation, closed form and predictions: commit c974e595, before the PyPhi run (only a two-cell quick check preceded it, disclosed there)",
+   "path": "org_frontier/studies/position_one_proof",
+   "reproduce": [
+    "python org_frontier/studies/position_one_proof/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11711,6 +11788,17 @@
   },
   {
    "kind": "study",
+   "id": "ring_matrices_k7",
+   "title": "The ring's 13 cut matrices at k = 7",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_matrices_k7/hypotheses.md) and committed (888b18e0, branch `study/nov28-topo-batch12`) before any k = 7 matrix was scored",
+   "path": "org_frontier/studies/ring_matrices_k7",
+   "reproduce": [
+    "python org_frontier/studies/ring_matrices_k7/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "ring_of_hubs",
    "title": "Ring-of-hubs with private leaves (V3 #5)",
    "finding": "panel every ring-of-hubs cell either **factors** (incomplete core — often",
@@ -11794,6 +11882,17 @@
    "path": "org_frontier/studies/shared_flip",
    "reproduce": [
     "python org_frontier/studies/shared_flip/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "shared_flip_fair",
+   "title": "The shared flip against its own coin-off baseline",
+   "finding": "PyPhi pin `b78d0e342`; second hypotheses commit `a1698540`. Controls passed (φ({L}) at e = 0: \"and\" 1.000000, \"or\" 1.000000; shared-flip",
+   "path": "org_frontier/studies/shared_flip_fair",
+   "reproduce": [
+    "python org_frontier/studies/shared_flip_fair/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -12432,6 +12531,17 @@
    "path": "org_frontier/studies/unanimous_repertoires",
    "reproduce": [
     "python org_frontier/studies/unanimous_repertoires/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "update_and_reading_noise",
+   "title": "Noise in the learner's update and in the parties' reading, together",
+   "finding": "PyPhi pin `b78d0e342`; (2,1), r = 0.1; hypotheses committed in `8a43a2ba` before the run. Controls passed",
+   "path": "org_frontier/studies/update_and_reading_noise",
+   "reproduce": [
+    "python org_frontier/studies/update_and_reading_noise/run.py --quick"
    ],
    "runtime": "fast"
   },
