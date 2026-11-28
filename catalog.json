@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 276,
+  "study": 277,
   "foundations": 9,
   "open": 15
  },
@@ -11089,6 +11089,17 @@
    "path": "org_frontier/studies/noisy_readers",
    "reproduce": [
     "python org_frontier/studies/noisy_readers/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "noisy_readers_edge",
+   "title": "Where does the loose reader's plateau end?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, r = 0.1. Hypotheses pushed in",
+   "path": "org_frontier/studies/noisy_readers_edge",
+   "reproduce": [
+    "python org_frontier/studies/noisy_readers_edge/run.py --quick"
    ],
    "runtime": "fast"
   },
