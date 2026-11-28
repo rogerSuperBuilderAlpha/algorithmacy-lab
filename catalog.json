@@ -11480,6 +11480,17 @@
   },
   {
    "kind": "study",
+   "id": "spare_cause_law",
+   "title": "Spare cause law",
+   "finding": "Hypotheses were committed first (commit `1f4ceb2e`, `hypotheses.md`). All 86 cells were then run with PyPhi pin `b78d0e342`, `new_big_phi.sia`, all-ones present state. Numbers are in `results/results.json`",
+   "path": "org_frontier/studies/spare_cause_law",
+   "reproduce": [
+    "python org_frontier/studies/spare_cause_law/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "spare_voter_rule",
    "title": "Spare voters",
    "finding": "Five of six pre-registered hypotheses were supported (H1, H3, H4, H5, H6); H2 was refuted (20/24). Hypotheses were committed (`ba40cc8c`) before any run. The three observations came from `threshold_hub_laws` (P1–P3, made after seeing its results); this study tests them on rules that study did not run",
@@ -11508,17 +11519,6 @@
    "path": "org_frontier/studies/structure_aware_surrogate",
    "reproduce": [
     "python org_frontier/studies/structure_aware_surrogate/analyze_surrogate.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "swap_form_holdout",
-   "title": "Fresh holdout for whole Φ = (1 − η)^n · W(0, ε)",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`e262e0ca940e59a788bc772bdfbbb204d5bce6bc`). Whole Φ = largest Φ of the whole",
-   "path": "org_frontier/studies/swap_form_holdout",
-   "reproduce": [
-    "python org_frontier/studies/swap_form_holdout/run.py --quick"
    ],
    "runtime": "fast"
   },
