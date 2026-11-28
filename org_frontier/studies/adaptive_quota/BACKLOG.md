@@ -5,4 +5,4 @@
 3. **Four parties**: quotas (q0, q1) ∈ {1..4}², does the same "quota of half" pattern fail?
 4. **Weighted parties** with a sticky quota.
 
-Status: PR open; none of the items above had been started.
+Status: PR #972 open; none of the items above had been started.
