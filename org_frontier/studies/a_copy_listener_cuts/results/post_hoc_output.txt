@@ -1,0 +1,974 @@
+AND tied: raw=1.000000000 norm=0.142857143 cut links=7 real=1 parts=[['A', 'E1', 'E2', 'E3', 'P1', 'P2', 'P3'], ['E4']]
+AND tied: raw=1.000000000 norm=0.142857143 cut links=7 real=1 parts=[['A', 'E1', 'E2', 'E3', 'P1', 'P2', 'P3'], ['E4']]
+AND tied: raw=1.000000000 norm=0.142857143 cut links=7 real=1 parts=[['A', 'E1', 'E2', 'E4', 'P1', 'P2', 'P3'], ['E3']]
+AND tied: raw=1.000000000 norm=0.142857143 cut links=7 real=1 parts=[['A', 'E1', 'E3', 'E4', 'P1', 'P2', 'P3'], ['E2']]
+AND tied: raw=1.000000000 norm=0.142857143 cut links=7 real=1 parts=[['A', 'E2', 'E3', 'E4', 'P1', 'P2', 'P3'], ['E1']]
+AND tied: raw=2.000000000 norm=0.142857143 cut links=14 real=2 parts=[['A', 'E1', 'E2', 'E3', 'P1', 'P2', 'P3'], ['E4']]
+AND tied: raw=2.000000000 norm=0.142857143 cut links=14 real=2 parts=[['A', 'E1', 'E2', 'P1', 'P2', 'P3'], ['E3'], ['E4']]
+AND tied: raw=2.000000000 norm=0.142857143 cut links=14 real=2 parts=[['A', 'E1', 'E3', 'P1', 'P2', 'P3'], ['E2'], ['E4']]
+AND tied: raw=2.000000000 norm=0.142857143 cut links=14 real=2 parts=[['A', 'E1', 'E4', 'P1', 'P2', 'P3'], ['E2'], ['E3']]
+AND tied: raw=2.000000000 norm=0.142857143 cut links=14 real=2 parts=[['A', 'E2', 'E3', 'P1', 'P2', 'P3'], ['E1'], ['E4']]
+AND tied: raw=2.000000000 norm=0.142857143 cut links=14 real=2 parts=[['A', 'E2', 'E4', 'P1', 'P2', 'P3'], ['E1'], ['E3']]
+AND tied: raw=2.000000000 norm=0.142857143 cut links=14 real=2 parts=[['A', 'E3', 'E4', 'P1', 'P2', 'P3'], ['E1'], ['E2']]
+AND tied: raw=3.000000000 norm=0.142857143 cut links=21 real=3 parts=[['A', 'E1', 'P1', 'P2', 'P3'], ['E2'], ['E3'], ['E4']]
+AND tied: raw=3.000000000 norm=0.142857143 cut links=21 real=3 parts=[['A', 'E2', 'P1', 'P2', 'P3'], ['E1'], ['E3'], ['E4']]
+AND tied: raw=3.000000000 norm=0.142857143 cut links=21 real=3 parts=[['A', 'E3', 'P1', 'P2', 'P3'], ['E1'], ['E2'], ['E4']]
+AND tied: raw=3.000000000 norm=0.142857143 cut links=21 real=3 parts=[['A', 'E4', 'P1', 'P2', 'P3'], ['E1'], ['E2'], ['E3']]
+AND tied: raw=4.000000000 norm=0.142857143 cut links=28 real=4 parts=[['A', 'P1', 'P2', 'P3'], ['E1'], ['E2'], ['E3'], ['E4']]
+AND isolate ['E1']: raw=3.000000000 normalized=0.214285714 cut links=14 real=3
+AND isolate ['E1']: raw=2.000000000 normalized=0.285714286 cut links=7 real=2
+AND isolate ['E1']: raw=1.000000000 normalized=0.142857143 cut links=7 real=1
+AND isolate ['E2']: raw=3.000000000 normalized=0.214285714 cut links=14 real=3
+AND isolate ['E2']: raw=2.000000000 normalized=0.285714286 cut links=7 real=2
+AND isolate ['E2']: raw=1.000000000 normalized=0.142857143 cut links=7 real=1
+AND isolate ['E3']: raw=3.000000000 normalized=0.214285714 cut links=14 real=3
+AND isolate ['E3']: raw=2.000000000 normalized=0.285714286 cut links=7 real=2
+AND isolate ['E3']: raw=1.000000000 normalized=0.142857143 cut links=7 real=1
+AND isolate ['E4']: raw=2.000000000 normalized=0.142857143 cut links=14 real=2
+AND isolate ['E4']: raw=1.000000000 normalized=0.142857143 cut links=7 real=1
+AND isolate ['E4']: raw=1.000000000 normalized=0.142857143 cut links=7 real=1
+AND isolate ['E1', 'E2']: raw=6.000000000 normalized=0.230769231 cut links=26 real=6
+AND isolate ['E1', 'E2']: raw=4.000000000 normalized=0.285714286 cut links=14 real=4
+AND isolate ['E1', 'E2']: raw=4.000000000 normalized=0.210526316 cut links=19 real=4
+AND isolate ['E1', 'E2']: raw=5.000000000 normalized=0.263157895 cut links=19 real=5
+AND isolate ['E1', 'E2']: raw=6.000000000 normalized=0.240000000 cut links=25 real=6
+AND isolate ['E1', 'E2']: raw=5.000000000 normalized=0.250000000 cut links=20 real=5
+AND isolate ['E1', 'E2']: raw=4.000000000 normalized=0.210526316 cut links=19 real=4
+AND isolate ['E1', 'E2']: raw=5.000000000 normalized=0.263157895 cut links=19 real=5
+AND isolate ['E1', 'E2']: raw=6.000000000 normalized=0.240000000 cut links=25 real=6
+AND isolate ['E1', 'E2']: raw=2.000000000 normalized=0.142857143 cut links=14 real=2
+AND isolate ['E1', 'E2']: raw=4.000000000 normalized=0.200000000 cut links=20 real=4
+AND isolate ['E1', 'E2']: raw=5.000000000 normalized=0.250000000 cut links=20 real=5
+AND isolate ['E1', 'E2']: raw=4.000000000 normalized=0.200000000 cut links=20 real=4
+AND isolate ['E1', 'E3']: raw=6.000000000 normalized=0.230769231 cut links=26 real=6
+AND isolate ['E1', 'E3']: raw=4.000000000 normalized=0.285714286 cut links=14 real=4
+AND isolate ['E1', 'E3']: raw=4.000000000 normalized=0.210526316 cut links=19 real=4
+AND isolate ['E1', 'E3']: raw=5.000000000 normalized=0.263157895 cut links=19 real=5
+AND isolate ['E1', 'E3']: raw=6.000000000 normalized=0.240000000 cut links=25 real=6
+AND isolate ['E1', 'E3']: raw=5.000000000 normalized=0.250000000 cut links=20 real=5
+AND isolate ['E1', 'E3']: raw=4.000000000 normalized=0.210526316 cut links=19 real=4
+AND isolate ['E1', 'E3']: raw=5.000000000 normalized=0.263157895 cut links=19 real=5
+AND isolate ['E1', 'E3']: raw=6.000000000 normalized=0.240000000 cut links=25 real=6
+AND isolate ['E1', 'E3']: raw=2.000000000 normalized=0.142857143 cut links=14 real=2
+AND isolate ['E1', 'E3']: raw=4.000000000 normalized=0.200000000 cut links=20 real=4
+AND isolate ['E1', 'E3']: raw=5.000000000 normalized=0.250000000 cut links=20 real=5
+AND isolate ['E1', 'E3']: raw=4.000000000 normalized=0.200000000 cut links=20 real=4
+AND isolate ['E1', 'E4']: raw=5.000000000 normalized=0.192307692 cut links=26 real=5
+AND isolate ['E1', 'E4']: raw=4.000000000 normalized=0.210526316 cut links=19 real=4
+AND isolate ['E1', 'E4']: raw=3.000000000 normalized=0.214285714 cut links=14 real=3
+AND isolate ['E1', 'E4']: raw=4.000000000 normalized=0.210526316 cut links=19 real=4
+AND isolate ['E1', 'E4']: raw=4.000000000 normalized=0.200000000 cut links=20 real=4
+AND isolate ['E1', 'E4']: raw=5.000000000 normalized=0.200000000 cut links=25 real=5
+AND isolate ['E1', 'E4']: raw=3.000000000 normalized=0.157894737 cut links=19 real=3
+AND isolate ['E1', 'E4']: raw=2.000000000 normalized=0.142857143 cut links=14 real=2
+AND isolate ['E1', 'E4']: raw=3.000000000 normalized=0.150000000 cut links=20 real=3
+AND isolate ['E1', 'E4']: raw=4.000000000 normalized=0.210526316 cut links=19 real=4
+AND isolate ['E1', 'E4']: raw=5.000000000 normalized=0.200000000 cut links=25 real=5
+AND isolate ['E1', 'E4']: raw=4.000000000 normalized=0.200000000 cut links=20 real=4
+AND isolate ['E1', 'E4']: raw=4.000000000 normalized=0.200000000 cut links=20 real=4
+AND isolate ['E2', 'E3']: raw=6.000000000 normalized=0.230769231 cut links=26 real=6
+AND isolate ['E2', 'E3']: raw=4.000000000 normalized=0.285714286 cut links=14 real=4
+AND isolate ['E2', 'E3']: raw=4.000000000 normalized=0.210526316 cut links=19 real=4
+AND isolate ['E2', 'E3']: raw=5.000000000 normalized=0.263157895 cut links=19 real=5
+AND isolate ['E2', 'E3']: raw=6.000000000 normalized=0.240000000 cut links=25 real=6
+AND isolate ['E2', 'E3']: raw=5.000000000 normalized=0.250000000 cut links=20 real=5
+AND isolate ['E2', 'E3']: raw=4.000000000 normalized=0.210526316 cut links=19 real=4
+AND isolate ['E2', 'E3']: raw=5.000000000 normalized=0.263157895 cut links=19 real=5
+AND isolate ['E2', 'E3']: raw=6.000000000 normalized=0.240000000 cut links=25 real=6
+AND isolate ['E2', 'E3']: raw=2.000000000 normalized=0.142857143 cut links=14 real=2
+AND isolate ['E2', 'E3']: raw=4.000000000 normalized=0.200000000 cut links=20 real=4
+AND isolate ['E2', 'E3']: raw=5.000000000 normalized=0.250000000 cut links=20 real=5
+AND isolate ['E2', 'E3']: raw=4.000000000 normalized=0.200000000 cut links=20 real=4
+AND isolate ['E2', 'E4']: raw=5.000000000 normalized=0.192307692 cut links=26 real=5
+AND isolate ['E2', 'E4']: raw=4.000000000 normalized=0.210526316 cut links=19 real=4
+AND isolate ['E2', 'E4']: raw=3.000000000 normalized=0.214285714 cut links=14 real=3
+AND isolate ['E2', 'E4']: raw=4.000000000 normalized=0.210526316 cut links=19 real=4
+AND isolate ['E2', 'E4']: raw=4.000000000 normalized=0.200000000 cut links=20 real=4
+AND isolate ['E2', 'E4']: raw=5.000000000 normalized=0.200000000 cut links=25 real=5
+AND isolate ['E2', 'E4']: raw=3.000000000 normalized=0.157894737 cut links=19 real=3
+AND isolate ['E2', 'E4']: raw=2.000000000 normalized=0.142857143 cut links=14 real=2
+AND isolate ['E2', 'E4']: raw=3.000000000 normalized=0.150000000 cut links=20 real=3
+AND isolate ['E2', 'E4']: raw=4.000000000 normalized=0.210526316 cut links=19 real=4
+AND isolate ['E2', 'E4']: raw=5.000000000 normalized=0.200000000 cut links=25 real=5
+AND isolate ['E2', 'E4']: raw=4.000000000 normalized=0.200000000 cut links=20 real=4
+AND isolate ['E2', 'E4']: raw=4.000000000 normalized=0.200000000 cut links=20 real=4
+AND isolate ['E3', 'E4']: raw=5.000000000 normalized=0.192307692 cut links=26 real=5
+AND isolate ['E3', 'E4']: raw=4.000000000 normalized=0.210526316 cut links=19 real=4
+AND isolate ['E3', 'E4']: raw=3.000000000 normalized=0.157894737 cut links=19 real=3
+AND isolate ['E3', 'E4']: raw=2.000000000 normalized=0.142857143 cut links=14 real=2
+AND isolate ['E3', 'E4']: raw=3.000000000 normalized=0.150000000 cut links=20 real=3
+AND isolate ['E3', 'E4']: raw=4.000000000 normalized=0.200000000 cut links=20 real=4
+AND isolate ['E3', 'E4']: raw=3.000000000 normalized=0.214285714 cut links=14 real=3
+AND isolate ['E3', 'E4']: raw=4.000000000 normalized=0.210526316 cut links=19 real=4
+AND isolate ['E3', 'E4']: raw=4.000000000 normalized=0.200000000 cut links=20 real=4
+AND isolate ['E3', 'E4']: raw=4.000000000 normalized=0.210526316 cut links=19 real=4
+AND isolate ['E3', 'E4']: raw=4.000000000 normalized=0.200000000 cut links=20 real=4
+AND isolate ['E3', 'E4']: raw=5.000000000 normalized=0.200000000 cut links=25 real=5
+AND isolate ['E3', 'E4']: raw=5.000000000 normalized=0.200000000 cut links=25 real=5
+AND isolate ['E1', 'E2', 'E3']: raw=9.000000000 normalized=0.250000000 cut links=36 real=9
+AND isolate ['E1', 'E2', 'E3']: raw=6.000000000 normalized=0.285714286 cut links=21 real=6
+AND isolate ['E1', 'E2', 'E3']: raw=7.000000000 normalized=0.241379310 cut links=29 real=7
+AND isolate ['E1', 'E2', 'E3']: raw=7.000000000 normalized=0.291666667 cut links=24 real=7
+AND isolate ['E1', 'E2', 'E3']: raw=9.000000000 normalized=0.264705882 cut links=34 real=9
+AND isolate ['E1', 'E2', 'E3']: raw=7.000000000 normalized=0.269230769 cut links=26 real=7
+AND isolate ['E1', 'E2', 'E3']: raw=7.000000000 normalized=0.241379310 cut links=29 real=7
+AND isolate ['E1', 'E2', 'E3']: raw=7.000000000 normalized=0.291666667 cut links=24 real=7
+AND isolate ['E1', 'E2', 'E3']: raw=9.000000000 normalized=0.264705882 cut links=34 real=9
+AND isolate ['E1', 'E2', 'E3']: raw=5.000000000 normalized=0.208333333 cut links=24 real=5
+AND isolate ['E1', 'E2', 'E3']: raw=8.000000000 normalized=0.275862069 cut links=29 real=8
+AND isolate ['E1', 'E2', 'E3']: raw=9.000000000 normalized=0.264705882 cut links=34 real=9
+AND isolate ['E1', 'E2', 'E3']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E2', 'E3']: raw=8.000000000 normalized=0.266666667 cut links=30 real=8
+AND isolate ['E1', 'E2', 'E3']: raw=9.000000000 normalized=0.257142857 cut links=35 real=9
+AND isolate ['E1', 'E2', 'E3']: raw=7.000000000 normalized=0.269230769 cut links=26 real=7
+AND isolate ['E1', 'E2', 'E3']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E2', 'E3']: raw=8.000000000 normalized=0.266666667 cut links=30 real=8
+AND isolate ['E1', 'E2', 'E3']: raw=9.000000000 normalized=0.257142857 cut links=35 real=9
+AND isolate ['E1', 'E2', 'E3']: raw=8.000000000 normalized=0.258064516 cut links=31 real=8
+AND isolate ['E1', 'E2', 'E3']: raw=7.000000000 normalized=0.241379310 cut links=29 real=7
+AND isolate ['E1', 'E2', 'E3']: raw=7.000000000 normalized=0.291666667 cut links=24 real=7
+AND isolate ['E1', 'E2', 'E3']: raw=9.000000000 normalized=0.264705882 cut links=34 real=9
+AND isolate ['E1', 'E2', 'E3']: raw=5.000000000 normalized=0.208333333 cut links=24 real=5
+AND isolate ['E1', 'E2', 'E3']: raw=8.000000000 normalized=0.275862069 cut links=29 real=8
+AND isolate ['E1', 'E2', 'E3']: raw=9.000000000 normalized=0.264705882 cut links=34 real=9
+AND isolate ['E1', 'E2', 'E3']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E2', 'E3']: raw=8.000000000 normalized=0.266666667 cut links=30 real=8
+AND isolate ['E1', 'E2', 'E3']: raw=9.000000000 normalized=0.257142857 cut links=35 real=9
+AND isolate ['E1', 'E2', 'E3']: raw=5.000000000 normalized=0.208333333 cut links=24 real=5
+AND isolate ['E1', 'E2', 'E3']: raw=8.000000000 normalized=0.275862069 cut links=29 real=8
+AND isolate ['E1', 'E2', 'E3']: raw=9.000000000 normalized=0.264705882 cut links=34 real=9
+AND isolate ['E1', 'E2', 'E3']: raw=3.000000000 normalized=0.142857143 cut links=21 real=3
+AND isolate ['E1', 'E2', 'E3']: raw=5.000000000 normalized=0.192307692 cut links=26 real=5
+AND isolate ['E1', 'E2', 'E3']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E2', 'E3']: raw=8.000000000 normalized=0.266666667 cut links=30 real=8
+AND isolate ['E1', 'E2', 'E3']: raw=9.000000000 normalized=0.257142857 cut links=35 real=9
+AND isolate ['E1', 'E2', 'E3']: raw=5.000000000 normalized=0.192307692 cut links=26 real=5
+AND isolate ['E1', 'E2', 'E3']: raw=7.000000000 normalized=0.225806452 cut links=31 real=7
+AND isolate ['E1', 'E2', 'E3']: raw=7.000000000 normalized=0.269230769 cut links=26 real=7
+AND isolate ['E1', 'E2', 'E3']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E2', 'E3']: raw=8.000000000 normalized=0.266666667 cut links=30 real=8
+AND isolate ['E1', 'E2', 'E3']: raw=9.000000000 normalized=0.257142857 cut links=35 real=9
+AND isolate ['E1', 'E2', 'E3']: raw=8.000000000 normalized=0.258064516 cut links=31 real=8
+AND isolate ['E1', 'E2', 'E3']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E2', 'E3']: raw=8.000000000 normalized=0.266666667 cut links=30 real=8
+AND isolate ['E1', 'E2', 'E3']: raw=9.000000000 normalized=0.257142857 cut links=35 real=9
+AND isolate ['E1', 'E2', 'E3']: raw=5.000000000 normalized=0.192307692 cut links=26 real=5
+AND isolate ['E1', 'E2', 'E3']: raw=7.000000000 normalized=0.225806452 cut links=31 real=7
+AND isolate ['E1', 'E2', 'E3']: raw=8.000000000 normalized=0.258064516 cut links=31 real=8
+AND isolate ['E1', 'E2', 'E3']: raw=7.000000000 normalized=0.225806452 cut links=31 real=7
+AND isolate ['E1', 'E2', 'E4']: raw=8.000000000 normalized=0.222222222 cut links=36 real=8
+AND isolate ['E1', 'E2', 'E4']: raw=7.000000000 normalized=0.241379310 cut links=29 real=7
+AND isolate ['E1', 'E2', 'E4']: raw=5.000000000 normalized=0.238095238 cut links=21 real=5
+AND isolate ['E1', 'E2', 'E4']: raw=6.000000000 normalized=0.250000000 cut links=24 real=6
+AND isolate ['E1', 'E2', 'E4']: raw=6.000000000 normalized=0.230769231 cut links=26 real=6
+AND isolate ['E1', 'E2', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E1', 'E2', 'E4']: raw=6.000000000 normalized=0.206896552 cut links=29 real=6
+AND isolate ['E1', 'E2', 'E4']: raw=5.000000000 normalized=0.208333333 cut links=24 real=5
+AND isolate ['E1', 'E2', 'E4']: raw=6.000000000 normalized=0.200000000 cut links=30 real=6
+AND isolate ['E1', 'E2', 'E4']: raw=6.000000000 normalized=0.250000000 cut links=24 real=6
+AND isolate ['E1', 'E2', 'E4']: raw=7.000000000 normalized=0.241379310 cut links=29 real=7
+AND isolate ['E1', 'E2', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E2', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E1', 'E2', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E1', 'E2', 'E4']: raw=8.000000000 normalized=0.228571429 cut links=35 real=8
+AND isolate ['E1', 'E2', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E2', 'E4']: raw=6.000000000 normalized=0.230769231 cut links=26 real=6
+AND isolate ['E1', 'E2', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E2', 'E4']: raw=7.000000000 normalized=0.225806452 cut links=31 real=7
+AND isolate ['E1', 'E2', 'E4']: raw=8.000000000 normalized=0.228571429 cut links=35 real=8
+AND isolate ['E1', 'E2', 'E4']: raw=6.000000000 normalized=0.206896552 cut links=29 real=6
+AND isolate ['E1', 'E2', 'E4']: raw=5.000000000 normalized=0.208333333 cut links=24 real=5
+AND isolate ['E1', 'E2', 'E4']: raw=6.000000000 normalized=0.200000000 cut links=30 real=6
+AND isolate ['E1', 'E2', 'E4']: raw=6.000000000 normalized=0.250000000 cut links=24 real=6
+AND isolate ['E1', 'E2', 'E4']: raw=7.000000000 normalized=0.241379310 cut links=29 real=7
+AND isolate ['E1', 'E2', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E2', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E1', 'E2', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E1', 'E2', 'E4']: raw=8.000000000 normalized=0.228571429 cut links=35 real=8
+AND isolate ['E1', 'E2', 'E4']: raw=4.000000000 normalized=0.166666667 cut links=24 real=4
+AND isolate ['E1', 'E2', 'E4']: raw=3.000000000 normalized=0.142857143 cut links=21 real=3
+AND isolate ['E1', 'E2', 'E4']: raw=4.000000000 normalized=0.153846154 cut links=26 real=4
+AND isolate ['E1', 'E2', 'E4']: raw=7.000000000 normalized=0.241379310 cut links=29 real=7
+AND isolate ['E1', 'E2', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E1', 'E2', 'E4']: raw=6.000000000 normalized=0.200000000 cut links=30 real=6
+AND isolate ['E1', 'E2', 'E4']: raw=5.000000000 normalized=0.192307692 cut links=26 real=5
+AND isolate ['E1', 'E2', 'E4']: raw=6.000000000 normalized=0.193548387 cut links=31 real=6
+AND isolate ['E1', 'E2', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E2', 'E4']: raw=8.000000000 normalized=0.228571429 cut links=35 real=8
+AND isolate ['E1', 'E2', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E2', 'E4']: raw=6.000000000 normalized=0.230769231 cut links=26 real=6
+AND isolate ['E1', 'E2', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E2', 'E4']: raw=7.000000000 normalized=0.225806452 cut links=31 real=7
+AND isolate ['E1', 'E2', 'E4']: raw=8.000000000 normalized=0.228571429 cut links=35 real=8
+AND isolate ['E1', 'E2', 'E4']: raw=6.000000000 normalized=0.200000000 cut links=30 real=6
+AND isolate ['E1', 'E2', 'E4']: raw=5.000000000 normalized=0.192307692 cut links=26 real=5
+AND isolate ['E1', 'E2', 'E4']: raw=6.000000000 normalized=0.193548387 cut links=31 real=6
+AND isolate ['E1', 'E2', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E2', 'E4']: raw=8.000000000 normalized=0.228571429 cut links=35 real=8
+AND isolate ['E1', 'E2', 'E4']: raw=7.000000000 normalized=0.225806452 cut links=31 real=7
+AND isolate ['E1', 'E2', 'E4']: raw=7.000000000 normalized=0.225806452 cut links=31 real=7
+AND isolate ['E1', 'E3', 'E4']: raw=8.000000000 normalized=0.222222222 cut links=36 real=8
+AND isolate ['E1', 'E3', 'E4']: raw=7.000000000 normalized=0.241379310 cut links=29 real=7
+AND isolate ['E1', 'E3', 'E4']: raw=6.000000000 normalized=0.206896552 cut links=29 real=6
+AND isolate ['E1', 'E3', 'E4']: raw=5.000000000 normalized=0.208333333 cut links=24 real=5
+AND isolate ['E1', 'E3', 'E4']: raw=6.000000000 normalized=0.200000000 cut links=30 real=6
+AND isolate ['E1', 'E3', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E3', 'E4']: raw=5.000000000 normalized=0.238095238 cut links=21 real=5
+AND isolate ['E1', 'E3', 'E4']: raw=6.000000000 normalized=0.250000000 cut links=24 real=6
+AND isolate ['E1', 'E3', 'E4']: raw=6.000000000 normalized=0.230769231 cut links=26 real=6
+AND isolate ['E1', 'E3', 'E4']: raw=6.000000000 normalized=0.250000000 cut links=24 real=6
+AND isolate ['E1', 'E3', 'E4']: raw=7.000000000 normalized=0.241379310 cut links=29 real=7
+AND isolate ['E1', 'E3', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E3', 'E4']: raw=6.000000000 normalized=0.230769231 cut links=26 real=6
+AND isolate ['E1', 'E3', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E3', 'E4']: raw=7.000000000 normalized=0.225806452 cut links=31 real=7
+AND isolate ['E1', 'E3', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E1', 'E3', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E1', 'E3', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E1', 'E3', 'E4']: raw=8.000000000 normalized=0.228571429 cut links=35 real=8
+AND isolate ['E1', 'E3', 'E4']: raw=8.000000000 normalized=0.228571429 cut links=35 real=8
+AND isolate ['E1', 'E3', 'E4']: raw=6.000000000 normalized=0.206896552 cut links=29 real=6
+AND isolate ['E1', 'E3', 'E4']: raw=5.000000000 normalized=0.208333333 cut links=24 real=5
+AND isolate ['E1', 'E3', 'E4']: raw=6.000000000 normalized=0.200000000 cut links=30 real=6
+AND isolate ['E1', 'E3', 'E4']: raw=4.000000000 normalized=0.166666667 cut links=24 real=4
+AND isolate ['E1', 'E3', 'E4']: raw=3.000000000 normalized=0.142857143 cut links=21 real=3
+AND isolate ['E1', 'E3', 'E4']: raw=4.000000000 normalized=0.153846154 cut links=26 real=4
+AND isolate ['E1', 'E3', 'E4']: raw=6.000000000 normalized=0.200000000 cut links=30 real=6
+AND isolate ['E1', 'E3', 'E4']: raw=5.000000000 normalized=0.192307692 cut links=26 real=5
+AND isolate ['E1', 'E3', 'E4']: raw=6.000000000 normalized=0.193548387 cut links=31 real=6
+AND isolate ['E1', 'E3', 'E4']: raw=6.000000000 normalized=0.250000000 cut links=24 real=6
+AND isolate ['E1', 'E3', 'E4']: raw=7.000000000 normalized=0.241379310 cut links=29 real=7
+AND isolate ['E1', 'E3', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E3', 'E4']: raw=7.000000000 normalized=0.241379310 cut links=29 real=7
+AND isolate ['E1', 'E3', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E3', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E1', 'E3', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E1', 'E3', 'E4']: raw=8.000000000 normalized=0.228571429 cut links=35 real=8
+AND isolate ['E1', 'E3', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E1', 'E3', 'E4']: raw=8.000000000 normalized=0.228571429 cut links=35 real=8
+AND isolate ['E1', 'E3', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E3', 'E4']: raw=6.000000000 normalized=0.200000000 cut links=30 real=6
+AND isolate ['E1', 'E3', 'E4']: raw=5.000000000 normalized=0.192307692 cut links=26 real=5
+AND isolate ['E1', 'E3', 'E4']: raw=6.000000000 normalized=0.193548387 cut links=31 real=6
+AND isolate ['E1', 'E3', 'E4']: raw=7.000000000 normalized=0.225806452 cut links=31 real=7
+AND isolate ['E1', 'E3', 'E4']: raw=6.000000000 normalized=0.230769231 cut links=26 real=6
+AND isolate ['E1', 'E3', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E3', 'E4']: raw=7.000000000 normalized=0.225806452 cut links=31 real=7
+AND isolate ['E1', 'E3', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E1', 'E3', 'E4']: raw=7.000000000 normalized=0.225806452 cut links=31 real=7
+AND isolate ['E1', 'E3', 'E4']: raw=8.000000000 normalized=0.228571429 cut links=35 real=8
+AND isolate ['E1', 'E3', 'E4']: raw=8.000000000 normalized=0.228571429 cut links=35 real=8
+AND isolate ['E2', 'E3', 'E4']: raw=8.000000000 normalized=0.222222222 cut links=36 real=8
+AND isolate ['E2', 'E3', 'E4']: raw=7.000000000 normalized=0.241379310 cut links=29 real=7
+AND isolate ['E2', 'E3', 'E4']: raw=6.000000000 normalized=0.206896552 cut links=29 real=6
+AND isolate ['E2', 'E3', 'E4']: raw=5.000000000 normalized=0.208333333 cut links=24 real=5
+AND isolate ['E2', 'E3', 'E4']: raw=6.000000000 normalized=0.200000000 cut links=30 real=6
+AND isolate ['E2', 'E3', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E2', 'E3', 'E4']: raw=6.000000000 normalized=0.206896552 cut links=29 real=6
+AND isolate ['E2', 'E3', 'E4']: raw=5.000000000 normalized=0.208333333 cut links=24 real=5
+AND isolate ['E2', 'E3', 'E4']: raw=6.000000000 normalized=0.200000000 cut links=30 real=6
+AND isolate ['E2', 'E3', 'E4']: raw=4.000000000 normalized=0.166666667 cut links=24 real=4
+AND isolate ['E2', 'E3', 'E4']: raw=3.000000000 normalized=0.142857143 cut links=21 real=3
+AND isolate ['E2', 'E3', 'E4']: raw=4.000000000 normalized=0.153846154 cut links=26 real=4
+AND isolate ['E2', 'E3', 'E4']: raw=6.000000000 normalized=0.200000000 cut links=30 real=6
+AND isolate ['E2', 'E3', 'E4']: raw=5.000000000 normalized=0.192307692 cut links=26 real=5
+AND isolate ['E2', 'E3', 'E4']: raw=6.000000000 normalized=0.193548387 cut links=31 real=6
+AND isolate ['E2', 'E3', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E2', 'E3', 'E4']: raw=6.000000000 normalized=0.200000000 cut links=30 real=6
+AND isolate ['E2', 'E3', 'E4']: raw=5.000000000 normalized=0.192307692 cut links=26 real=5
+AND isolate ['E2', 'E3', 'E4']: raw=6.000000000 normalized=0.193548387 cut links=31 real=6
+AND isolate ['E2', 'E3', 'E4']: raw=7.000000000 normalized=0.225806452 cut links=31 real=7
+AND isolate ['E2', 'E3', 'E4']: raw=5.000000000 normalized=0.238095238 cut links=21 real=5
+AND isolate ['E2', 'E3', 'E4']: raw=6.000000000 normalized=0.250000000 cut links=24 real=6
+AND isolate ['E2', 'E3', 'E4']: raw=6.000000000 normalized=0.230769231 cut links=26 real=6
+AND isolate ['E2', 'E3', 'E4']: raw=6.000000000 normalized=0.250000000 cut links=24 real=6
+AND isolate ['E2', 'E3', 'E4']: raw=7.000000000 normalized=0.241379310 cut links=29 real=7
+AND isolate ['E2', 'E3', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E2', 'E3', 'E4']: raw=6.000000000 normalized=0.230769231 cut links=26 real=6
+AND isolate ['E2', 'E3', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E2', 'E3', 'E4']: raw=7.000000000 normalized=0.225806452 cut links=31 real=7
+AND isolate ['E2', 'E3', 'E4']: raw=6.000000000 normalized=0.250000000 cut links=24 real=6
+AND isolate ['E2', 'E3', 'E4']: raw=7.000000000 normalized=0.241379310 cut links=29 real=7
+AND isolate ['E2', 'E3', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E2', 'E3', 'E4']: raw=7.000000000 normalized=0.241379310 cut links=29 real=7
+AND isolate ['E2', 'E3', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E2', 'E3', 'E4']: raw=6.000000000 normalized=0.230769231 cut links=26 real=6
+AND isolate ['E2', 'E3', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E2', 'E3', 'E4']: raw=7.000000000 normalized=0.225806452 cut links=31 real=7
+AND isolate ['E2', 'E3', 'E4']: raw=7.000000000 normalized=0.233333333 cut links=30 real=7
+AND isolate ['E2', 'E3', 'E4']: raw=7.000000000 normalized=0.225806452 cut links=31 real=7
+AND isolate ['E2', 'E3', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E2', 'E3', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E2', 'E3', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E2', 'E3', 'E4']: raw=8.000000000 normalized=0.228571429 cut links=35 real=8
+AND isolate ['E2', 'E3', 'E4']: raw=8.000000000 normalized=0.228571429 cut links=35 real=8
+AND isolate ['E2', 'E3', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E2', 'E3', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E2', 'E3', 'E4']: raw=8.000000000 normalized=0.228571429 cut links=35 real=8
+AND isolate ['E2', 'E3', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E2', 'E3', 'E4']: raw=8.000000000 normalized=0.228571429 cut links=35 real=8
+AND isolate ['E2', 'E3', 'E4']: raw=8.000000000 normalized=0.228571429 cut links=35 real=8
+AND isolate ['E2', 'E3', 'E4']: raw=8.000000000 normalized=0.228571429 cut links=35 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.250000000 cut links=44 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.270270270 cut links=37 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.243243243 cut links=37 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.250000000 cut links=32 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.236842105 cut links=38 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.263157895 cut links=38 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.243243243 cut links=37 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.250000000 cut links=32 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.236842105 cut links=38 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=7.000000000 normalized=0.218750000 cut links=32 real=7
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=6.000000000 normalized=0.206896552 cut links=29 real=6
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=7.000000000 normalized=0.205882353 cut links=34 real=7
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.236842105 cut links=38 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.230769231 cut links=39 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.263157895 cut links=38 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.236842105 cut links=38 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.230769231 cut links=39 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.256410256 cut links=39 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.243243243 cut links=37 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.250000000 cut links=32 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.236842105 cut links=38 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=7.000000000 normalized=0.218750000 cut links=32 real=7
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=6.000000000 normalized=0.206896552 cut links=29 real=6
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=7.000000000 normalized=0.205882353 cut links=34 real=7
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.236842105 cut links=38 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.230769231 cut links=39 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=7.000000000 normalized=0.218750000 cut links=32 real=7
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=6.000000000 normalized=0.206896552 cut links=29 real=6
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=7.000000000 normalized=0.205882353 cut links=34 real=7
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=5.000000000 normalized=0.172413793 cut links=29 real=5
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=4.000000000 normalized=0.142857143 cut links=28 real=4
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=5.000000000 normalized=0.156250000 cut links=32 real=5
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=7.000000000 normalized=0.205882353 cut links=34 real=7
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=6.000000000 normalized=0.187500000 cut links=32 real=6
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=7.000000000 normalized=0.194444444 cut links=36 real=7
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.236842105 cut links=38 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.230769231 cut links=39 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=7.000000000 normalized=0.205882353 cut links=34 real=7
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=6.000000000 normalized=0.187500000 cut links=32 real=6
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=7.000000000 normalized=0.194444444 cut links=36 real=7
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.230769231 cut links=39 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.222222222 cut links=36 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.225000000 cut links=40 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.263157895 cut links=38 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.236842105 cut links=38 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.230769231 cut links=39 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.256410256 cut links=39 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.236842105 cut links=38 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.235294118 cut links=34 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.230769231 cut links=39 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=7.000000000 normalized=0.205882353 cut links=34 real=7
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=6.000000000 normalized=0.187500000 cut links=32 real=6
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=7.000000000 normalized=0.194444444 cut links=36 real=7
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.230769231 cut links=39 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.222222222 cut links=36 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.225000000 cut links=40 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.256410256 cut links=39 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.230769231 cut links=39 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.222222222 cut links=36 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.225000000 cut links=40 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.250000000 cut links=40 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=7.000000000 normalized=0.250000000 cut links=28 real=7
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.275862069 cut links=29 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.250000000 cut links=32 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.275862069 cut links=29 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.281250000 cut links=32 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.264705882 cut links=34 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.250000000 cut links=32 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.264705882 cut links=34 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.250000000 cut links=36 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.275862069 cut links=29 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.281250000 cut links=32 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.264705882 cut links=34 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.281250000 cut links=32 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.270270270 cut links=37 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.263157895 cut links=38 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.264705882 cut links=34 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.263157895 cut links=38 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.256410256 cut links=39 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.250000000 cut links=32 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.264705882 cut links=34 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.250000000 cut links=36 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.264705882 cut links=34 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.263157895 cut links=38 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.256410256 cut links=39 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.250000000 cut links=36 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.256410256 cut links=39 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.250000000 cut links=40 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.275862069 cut links=29 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.281250000 cut links=32 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.264705882 cut links=34 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.281250000 cut links=32 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.270270270 cut links=37 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.263157895 cut links=38 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.264705882 cut links=34 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.263157895 cut links=38 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.256410256 cut links=39 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.281250000 cut links=32 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.270270270 cut links=37 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.263157895 cut links=38 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.270270270 cut links=37 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.263157895 cut links=38 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.264705882 cut links=34 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.263157895 cut links=38 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.256410256 cut links=39 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.263157895 cut links=38 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.256410256 cut links=39 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=8.000000000 normalized=0.250000000 cut links=32 real=8
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.264705882 cut links=34 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.250000000 cut links=36 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.264705882 cut links=34 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.263157895 cut links=38 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.256410256 cut links=39 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.250000000 cut links=36 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.256410256 cut links=39 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.250000000 cut links=40 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.264705882 cut links=34 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.263157895 cut links=38 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.256410256 cut links=39 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.263157895 cut links=38 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.256410256 cut links=39 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=9.000000000 normalized=0.250000000 cut links=36 real=9
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.256410256 cut links=39 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.250000000 cut links=40 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.256410256 cut links=39 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=10.000000000 normalized=0.250000000 cut links=40 real=10
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.268292683 cut links=41 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.268292683 cut links=41 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.275000000 cut links=40 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.268292683 cut links=41 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.275000000 cut links=40 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.275000000 cut links=40 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.268292683 cut links=41 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.255813953 cut links=43 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.255813953 cut links=43 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.255813953 cut links=43 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.268292683 cut links=41 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.275000000 cut links=40 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.275000000 cut links=40 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.268292683 cut links=41 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.255813953 cut links=43 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.275000000 cut links=40 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.268292683 cut links=41 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.268292683 cut links=41 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.255813953 cut links=43 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.255813953 cut links=43 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.255813953 cut links=43 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.255813953 cut links=43 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.255813953 cut links=43 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.261904762 cut links=42 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.255813953 cut links=43 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.255813953 cut links=43 real=11
+AND isolate ['E1', 'E2', 'E3', 'E4']: raw=11.000000000 normalized=0.255813953 cut links=43 real=11
+OR tied: raw=0.415037499 norm=0.059291071 cut links=7 real=2 parts=[['A', 'E1', 'E2', 'E4', 'P1', 'P2', 'P3'], ['E3']]
+OR tied: raw=0.415037499 norm=0.059291071 cut links=7 real=2 parts=[['A', 'E1', 'E3', 'E4', 'P1', 'P2', 'P3'], ['E2']]
+OR tied: raw=0.415037499 norm=0.059291071 cut links=7 real=2 parts=[['A', 'E2', 'E3', 'E4', 'P1', 'P2', 'P3'], ['E1']]
+OR tied: raw=0.830074999 norm=0.059291071 cut links=14 real=4 parts=[['A', 'E1', 'E4', 'P1', 'P2', 'P3'], ['E2'], ['E3']]
+OR tied: raw=0.830074999 norm=0.059291071 cut links=14 real=4 parts=[['A', 'E2', 'E4', 'P1', 'P2', 'P3'], ['E1'], ['E3']]
+OR tied: raw=0.830074999 norm=0.059291071 cut links=14 real=4 parts=[['A', 'E3', 'E4', 'P1', 'P2', 'P3'], ['E1'], ['E2']]
+OR tied: raw=1.245112498 norm=0.059291071 cut links=21 real=6 parts=[['A', 'E4', 'P1', 'P2', 'P3'], ['E1'], ['E2'], ['E3']]
+OR isolate ['E1']: raw=1.415037499 normalized=0.101074107 cut links=14 real=3
+OR isolate ['E1']: raw=0.415037499 normalized=0.059291071 cut links=7 real=2
+OR isolate ['E1']: raw=1.000000000 normalized=0.142857143 cut links=7 real=1
+OR isolate ['E2']: raw=1.415037499 normalized=0.101074107 cut links=14 real=3
+OR isolate ['E2']: raw=0.415037499 normalized=0.059291071 cut links=7 real=2
+OR isolate ['E2']: raw=1.000000000 normalized=0.142857143 cut links=7 real=1
+OR isolate ['E3']: raw=1.415037499 normalized=0.101074107 cut links=14 real=3
+OR isolate ['E3']: raw=0.415037499 normalized=0.059291071 cut links=7 real=2
+OR isolate ['E3']: raw=1.000000000 normalized=0.142857143 cut links=7 real=1
+OR isolate ['E4']: raw=2.000000000 normalized=0.142857143 cut links=14 real=2
+OR isolate ['E4']: raw=1.000000000 normalized=0.142857143 cut links=7 real=1
+OR isolate ['E4']: raw=1.000000000 normalized=0.142857143 cut links=7 real=1
+OR isolate ['E1', 'E2']: raw=2.830074999 normalized=0.108849038 cut links=26 real=6
+OR isolate ['E1', 'E2']: raw=0.830074999 normalized=0.059291071 cut links=14 real=4
+OR isolate ['E1', 'E2']: raw=2.415037499 normalized=0.127107237 cut links=19 real=4
+OR isolate ['E1', 'E2']: raw=1.830074999 normalized=0.096319737 cut links=19 real=5
+OR isolate ['E1', 'E2']: raw=2.830074999 normalized=0.113203000 cut links=25 real=6
+OR isolate ['E1', 'E2']: raw=1.830074999 normalized=0.091503750 cut links=20 real=5
+OR isolate ['E1', 'E2']: raw=2.415037499 normalized=0.127107237 cut links=19 real=4
+OR isolate ['E1', 'E2']: raw=1.830074999 normalized=0.096319737 cut links=19 real=5
+OR isolate ['E1', 'E2']: raw=2.830074999 normalized=0.113203000 cut links=25 real=6
+OR isolate ['E1', 'E2']: raw=2.000000000 normalized=0.142857143 cut links=14 real=2
+OR isolate ['E1', 'E2']: raw=2.415037499 normalized=0.120751875 cut links=20 real=4
+OR isolate ['E1', 'E2']: raw=1.830074999 normalized=0.091503750 cut links=20 real=5
+OR isolate ['E1', 'E2']: raw=2.415037499 normalized=0.120751875 cut links=20 real=4
+OR isolate ['E1', 'E3']: raw=2.830074999 normalized=0.108849038 cut links=26 real=6
+OR isolate ['E1', 'E3']: raw=0.830074999 normalized=0.059291071 cut links=14 real=4
+OR isolate ['E1', 'E3']: raw=2.415037499 normalized=0.127107237 cut links=19 real=4
+OR isolate ['E1', 'E3']: raw=1.830074999 normalized=0.096319737 cut links=19 real=5
+OR isolate ['E1', 'E3']: raw=2.830074999 normalized=0.113203000 cut links=25 real=6
+OR isolate ['E1', 'E3']: raw=1.830074999 normalized=0.091503750 cut links=20 real=5
+OR isolate ['E1', 'E3']: raw=2.415037499 normalized=0.127107237 cut links=19 real=4
+OR isolate ['E1', 'E3']: raw=1.830074999 normalized=0.096319737 cut links=19 real=5
+OR isolate ['E1', 'E3']: raw=2.830074999 normalized=0.113203000 cut links=25 real=6
+OR isolate ['E1', 'E3']: raw=2.000000000 normalized=0.142857143 cut links=14 real=2
+OR isolate ['E1', 'E3']: raw=2.415037499 normalized=0.120751875 cut links=20 real=4
+OR isolate ['E1', 'E3']: raw=1.830074999 normalized=0.091503750 cut links=20 real=5
+OR isolate ['E1', 'E3']: raw=2.415037499 normalized=0.120751875 cut links=20 real=4
+OR isolate ['E1', 'E4']: raw=3.415037499 normalized=0.131347596 cut links=26 real=5
+OR isolate ['E1', 'E4']: raw=2.415037499 normalized=0.127107237 cut links=19 real=4
+OR isolate ['E1', 'E4']: raw=1.415037499 normalized=0.101074107 cut links=14 real=3
+OR isolate ['E1', 'E4']: raw=2.415037499 normalized=0.127107237 cut links=19 real=4
+OR isolate ['E1', 'E4']: raw=2.415037499 normalized=0.120751875 cut links=20 real=4
+OR isolate ['E1', 'E4']: raw=3.415037499 normalized=0.136601500 cut links=25 real=5
+OR isolate ['E1', 'E4']: raw=3.000000000 normalized=0.157894737 cut links=19 real=3
+OR isolate ['E1', 'E4']: raw=2.000000000 normalized=0.142857143 cut links=14 real=2
+OR isolate ['E1', 'E4']: raw=3.000000000 normalized=0.150000000 cut links=20 real=3
+OR isolate ['E1', 'E4']: raw=2.415037499 normalized=0.127107237 cut links=19 real=4
+OR isolate ['E1', 'E4']: raw=3.415037499 normalized=0.136601500 cut links=25 real=5
+OR isolate ['E1', 'E4']: raw=2.415037499 normalized=0.120751875 cut links=20 real=4
+OR isolate ['E1', 'E4']: raw=2.415037499 normalized=0.120751875 cut links=20 real=4
+OR isolate ['E2', 'E3']: raw=2.830074999 normalized=0.108849038 cut links=26 real=6
+OR isolate ['E2', 'E3']: raw=0.830074999 normalized=0.059291071 cut links=14 real=4
+OR isolate ['E2', 'E3']: raw=2.415037499 normalized=0.127107237 cut links=19 real=4
+OR isolate ['E2', 'E3']: raw=1.830074999 normalized=0.096319737 cut links=19 real=5
+OR isolate ['E2', 'E3']: raw=2.830074999 normalized=0.113203000 cut links=25 real=6
+OR isolate ['E2', 'E3']: raw=1.830074999 normalized=0.091503750 cut links=20 real=5
+OR isolate ['E2', 'E3']: raw=2.415037499 normalized=0.127107237 cut links=19 real=4
+OR isolate ['E2', 'E3']: raw=1.830074999 normalized=0.096319737 cut links=19 real=5
+OR isolate ['E2', 'E3']: raw=2.830074999 normalized=0.113203000 cut links=25 real=6
+OR isolate ['E2', 'E3']: raw=2.000000000 normalized=0.142857143 cut links=14 real=2
+OR isolate ['E2', 'E3']: raw=2.415037499 normalized=0.120751875 cut links=20 real=4
+OR isolate ['E2', 'E3']: raw=1.830074999 normalized=0.091503750 cut links=20 real=5
+OR isolate ['E2', 'E3']: raw=2.415037499 normalized=0.120751875 cut links=20 real=4
+OR isolate ['E2', 'E4']: raw=3.415037499 normalized=0.131347596 cut links=26 real=5
+OR isolate ['E2', 'E4']: raw=2.415037499 normalized=0.127107237 cut links=19 real=4
+OR isolate ['E2', 'E4']: raw=1.415037499 normalized=0.101074107 cut links=14 real=3
+OR isolate ['E2', 'E4']: raw=2.415037499 normalized=0.127107237 cut links=19 real=4
+OR isolate ['E2', 'E4']: raw=2.415037499 normalized=0.120751875 cut links=20 real=4
+OR isolate ['E2', 'E4']: raw=3.415037499 normalized=0.136601500 cut links=25 real=5
+OR isolate ['E2', 'E4']: raw=3.000000000 normalized=0.157894737 cut links=19 real=3
+OR isolate ['E2', 'E4']: raw=2.000000000 normalized=0.142857143 cut links=14 real=2
+OR isolate ['E2', 'E4']: raw=3.000000000 normalized=0.150000000 cut links=20 real=3
+OR isolate ['E2', 'E4']: raw=2.415037499 normalized=0.127107237 cut links=19 real=4
+OR isolate ['E2', 'E4']: raw=3.415037499 normalized=0.136601500 cut links=25 real=5
+OR isolate ['E2', 'E4']: raw=2.415037499 normalized=0.120751875 cut links=20 real=4
+OR isolate ['E2', 'E4']: raw=2.415037499 normalized=0.120751875 cut links=20 real=4
+OR isolate ['E3', 'E4']: raw=3.415037499 normalized=0.131347596 cut links=26 real=5
+OR isolate ['E3', 'E4']: raw=2.415037499 normalized=0.127107237 cut links=19 real=4
+OR isolate ['E3', 'E4']: raw=3.000000000 normalized=0.157894737 cut links=19 real=3
+OR isolate ['E3', 'E4']: raw=2.000000000 normalized=0.142857143 cut links=14 real=2
+OR isolate ['E3', 'E4']: raw=3.000000000 normalized=0.150000000 cut links=20 real=3
+OR isolate ['E3', 'E4']: raw=2.415037499 normalized=0.120751875 cut links=20 real=4
+OR isolate ['E3', 'E4']: raw=1.415037499 normalized=0.101074107 cut links=14 real=3
+OR isolate ['E3', 'E4']: raw=2.415037499 normalized=0.127107237 cut links=19 real=4
+OR isolate ['E3', 'E4']: raw=2.415037499 normalized=0.120751875 cut links=20 real=4
+OR isolate ['E3', 'E4']: raw=2.415037499 normalized=0.127107237 cut links=19 real=4
+OR isolate ['E3', 'E4']: raw=2.415037499 normalized=0.120751875 cut links=20 real=4
+OR isolate ['E3', 'E4']: raw=3.415037499 normalized=0.136601500 cut links=25 real=5
+OR isolate ['E3', 'E4']: raw=3.415037499 normalized=0.136601500 cut links=25 real=5
+OR isolate ['E1', 'E2', 'E3']: raw=4.245112498 normalized=0.117919792 cut links=36 real=9
+OR isolate ['E1', 'E2', 'E3']: raw=1.245112498 normalized=0.059291071 cut links=21 real=6
+OR isolate ['E1', 'E2', 'E3']: raw=3.830074999 normalized=0.132071552 cut links=29 real=7
+OR isolate ['E1', 'E2', 'E3']: raw=2.245112498 normalized=0.093546354 cut links=24 real=7
+OR isolate ['E1', 'E2', 'E3']: raw=4.245112498 normalized=0.124856250 cut links=34 real=9
+OR isolate ['E1', 'E2', 'E3']: raw=2.245112498 normalized=0.086350481 cut links=26 real=7
+OR isolate ['E1', 'E2', 'E3']: raw=3.830074999 normalized=0.132071552 cut links=29 real=7
+OR isolate ['E1', 'E2', 'E3']: raw=2.245112498 normalized=0.093546354 cut links=24 real=7
+OR isolate ['E1', 'E2', 'E3']: raw=4.245112498 normalized=0.124856250 cut links=34 real=9
+OR isolate ['E1', 'E2', 'E3']: raw=3.415037499 normalized=0.142293229 cut links=24 real=5
+OR isolate ['E1', 'E2', 'E3']: raw=3.245112498 normalized=0.111900431 cut links=29 real=8
+OR isolate ['E1', 'E2', 'E3']: raw=4.245112498 normalized=0.124856250 cut links=34 real=9
+OR isolate ['E1', 'E2', 'E3']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E2', 'E3']: raw=3.245112498 normalized=0.108170417 cut links=30 real=8
+OR isolate ['E1', 'E2', 'E3']: raw=4.245112498 normalized=0.121288929 cut links=35 real=9
+OR isolate ['E1', 'E2', 'E3']: raw=2.245112498 normalized=0.086350481 cut links=26 real=7
+OR isolate ['E1', 'E2', 'E3']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E2', 'E3']: raw=3.245112498 normalized=0.108170417 cut links=30 real=8
+OR isolate ['E1', 'E2', 'E3']: raw=4.245112498 normalized=0.121288929 cut links=35 real=9
+OR isolate ['E1', 'E2', 'E3']: raw=3.245112498 normalized=0.104681048 cut links=31 real=8
+OR isolate ['E1', 'E2', 'E3']: raw=3.830074999 normalized=0.132071552 cut links=29 real=7
+OR isolate ['E1', 'E2', 'E3']: raw=2.245112498 normalized=0.093546354 cut links=24 real=7
+OR isolate ['E1', 'E2', 'E3']: raw=4.245112498 normalized=0.124856250 cut links=34 real=9
+OR isolate ['E1', 'E2', 'E3']: raw=3.415037499 normalized=0.142293229 cut links=24 real=5
+OR isolate ['E1', 'E2', 'E3']: raw=3.245112498 normalized=0.111900431 cut links=29 real=8
+OR isolate ['E1', 'E2', 'E3']: raw=4.245112498 normalized=0.124856250 cut links=34 real=9
+OR isolate ['E1', 'E2', 'E3']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E2', 'E3']: raw=3.245112498 normalized=0.108170417 cut links=30 real=8
+OR isolate ['E1', 'E2', 'E3']: raw=4.245112498 normalized=0.121288929 cut links=35 real=9
+OR isolate ['E1', 'E2', 'E3']: raw=3.415037499 normalized=0.142293229 cut links=24 real=5
+OR isolate ['E1', 'E2', 'E3']: raw=3.245112498 normalized=0.111900431 cut links=29 real=8
+OR isolate ['E1', 'E2', 'E3']: raw=4.245112498 normalized=0.124856250 cut links=34 real=9
+OR isolate ['E1', 'E2', 'E3']: raw=3.000000000 normalized=0.142857143 cut links=21 real=3
+OR isolate ['E1', 'E2', 'E3']: raw=3.415037499 normalized=0.131347596 cut links=26 real=5
+OR isolate ['E1', 'E2', 'E3']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E2', 'E3']: raw=3.245112498 normalized=0.108170417 cut links=30 real=8
+OR isolate ['E1', 'E2', 'E3']: raw=4.245112498 normalized=0.121288929 cut links=35 real=9
+OR isolate ['E1', 'E2', 'E3']: raw=3.415037499 normalized=0.131347596 cut links=26 real=5
+OR isolate ['E1', 'E2', 'E3']: raw=3.830074999 normalized=0.123550806 cut links=31 real=7
+OR isolate ['E1', 'E2', 'E3']: raw=2.245112498 normalized=0.086350481 cut links=26 real=7
+OR isolate ['E1', 'E2', 'E3']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E2', 'E3']: raw=3.245112498 normalized=0.108170417 cut links=30 real=8
+OR isolate ['E1', 'E2', 'E3']: raw=4.245112498 normalized=0.121288929 cut links=35 real=9
+OR isolate ['E1', 'E2', 'E3']: raw=3.245112498 normalized=0.104681048 cut links=31 real=8
+OR isolate ['E1', 'E2', 'E3']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E2', 'E3']: raw=3.245112498 normalized=0.108170417 cut links=30 real=8
+OR isolate ['E1', 'E2', 'E3']: raw=4.245112498 normalized=0.121288929 cut links=35 real=9
+OR isolate ['E1', 'E2', 'E3']: raw=3.415037499 normalized=0.131347596 cut links=26 real=5
+OR isolate ['E1', 'E2', 'E3']: raw=3.830074999 normalized=0.123550806 cut links=31 real=7
+OR isolate ['E1', 'E2', 'E3']: raw=3.245112498 normalized=0.104681048 cut links=31 real=8
+OR isolate ['E1', 'E2', 'E3']: raw=3.830074999 normalized=0.123550806 cut links=31 real=7
+OR isolate ['E1', 'E2', 'E4']: raw=4.830074999 normalized=0.134168750 cut links=36 real=8
+OR isolate ['E1', 'E2', 'E4']: raw=3.830074999 normalized=0.132071552 cut links=29 real=7
+OR isolate ['E1', 'E2', 'E4']: raw=1.830074999 normalized=0.087146429 cut links=21 real=5
+OR isolate ['E1', 'E2', 'E4']: raw=2.830074999 normalized=0.117919792 cut links=24 real=6
+OR isolate ['E1', 'E2', 'E4']: raw=2.830074999 normalized=0.108849038 cut links=26 real=6
+OR isolate ['E1', 'E2', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E1', 'E2', 'E4']: raw=4.415037499 normalized=0.152242672 cut links=29 real=6
+OR isolate ['E1', 'E2', 'E4']: raw=3.415037499 normalized=0.142293229 cut links=24 real=5
+OR isolate ['E1', 'E2', 'E4']: raw=4.415037499 normalized=0.147167917 cut links=30 real=6
+OR isolate ['E1', 'E2', 'E4']: raw=2.830074999 normalized=0.117919792 cut links=24 real=6
+OR isolate ['E1', 'E2', 'E4']: raw=3.830074999 normalized=0.132071552 cut links=29 real=7
+OR isolate ['E1', 'E2', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E2', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E1', 'E2', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E1', 'E2', 'E4']: raw=4.830074999 normalized=0.138002143 cut links=35 real=8
+OR isolate ['E1', 'E2', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E2', 'E4']: raw=2.830074999 normalized=0.108849038 cut links=26 real=6
+OR isolate ['E1', 'E2', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E2', 'E4']: raw=3.830074999 normalized=0.123550806 cut links=31 real=7
+OR isolate ['E1', 'E2', 'E4']: raw=4.830074999 normalized=0.138002143 cut links=35 real=8
+OR isolate ['E1', 'E2', 'E4']: raw=4.415037499 normalized=0.152242672 cut links=29 real=6
+OR isolate ['E1', 'E2', 'E4']: raw=3.415037499 normalized=0.142293229 cut links=24 real=5
+OR isolate ['E1', 'E2', 'E4']: raw=4.415037499 normalized=0.147167917 cut links=30 real=6
+OR isolate ['E1', 'E2', 'E4']: raw=2.830074999 normalized=0.117919792 cut links=24 real=6
+OR isolate ['E1', 'E2', 'E4']: raw=3.830074999 normalized=0.132071552 cut links=29 real=7
+OR isolate ['E1', 'E2', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E2', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E1', 'E2', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E1', 'E2', 'E4']: raw=4.830074999 normalized=0.138002143 cut links=35 real=8
+OR isolate ['E1', 'E2', 'E4']: raw=4.000000000 normalized=0.166666667 cut links=24 real=4
+OR isolate ['E1', 'E2', 'E4']: raw=3.000000000 normalized=0.142857143 cut links=21 real=3
+OR isolate ['E1', 'E2', 'E4']: raw=4.000000000 normalized=0.153846154 cut links=26 real=4
+OR isolate ['E1', 'E2', 'E4']: raw=3.830074999 normalized=0.132071552 cut links=29 real=7
+OR isolate ['E1', 'E2', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E1', 'E2', 'E4']: raw=4.415037499 normalized=0.147167917 cut links=30 real=6
+OR isolate ['E1', 'E2', 'E4']: raw=3.415037499 normalized=0.131347596 cut links=26 real=5
+OR isolate ['E1', 'E2', 'E4']: raw=4.415037499 normalized=0.142420564 cut links=31 real=6
+OR isolate ['E1', 'E2', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E2', 'E4']: raw=4.830074999 normalized=0.138002143 cut links=35 real=8
+OR isolate ['E1', 'E2', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E2', 'E4']: raw=2.830074999 normalized=0.108849038 cut links=26 real=6
+OR isolate ['E1', 'E2', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E2', 'E4']: raw=3.830074999 normalized=0.123550806 cut links=31 real=7
+OR isolate ['E1', 'E2', 'E4']: raw=4.830074999 normalized=0.138002143 cut links=35 real=8
+OR isolate ['E1', 'E2', 'E4']: raw=4.415037499 normalized=0.147167917 cut links=30 real=6
+OR isolate ['E1', 'E2', 'E4']: raw=3.415037499 normalized=0.131347596 cut links=26 real=5
+OR isolate ['E1', 'E2', 'E4']: raw=4.415037499 normalized=0.142420564 cut links=31 real=6
+OR isolate ['E1', 'E2', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E2', 'E4']: raw=4.830074999 normalized=0.138002143 cut links=35 real=8
+OR isolate ['E1', 'E2', 'E4']: raw=3.830074999 normalized=0.123550806 cut links=31 real=7
+OR isolate ['E1', 'E2', 'E4']: raw=3.830074999 normalized=0.123550806 cut links=31 real=7
+OR isolate ['E1', 'E3', 'E4']: raw=4.830074999 normalized=0.134168750 cut links=36 real=8
+OR isolate ['E1', 'E3', 'E4']: raw=3.830074999 normalized=0.132071552 cut links=29 real=7
+OR isolate ['E1', 'E3', 'E4']: raw=4.415037499 normalized=0.152242672 cut links=29 real=6
+OR isolate ['E1', 'E3', 'E4']: raw=3.415037499 normalized=0.142293229 cut links=24 real=5
+OR isolate ['E1', 'E3', 'E4']: raw=4.415037499 normalized=0.147167917 cut links=30 real=6
+OR isolate ['E1', 'E3', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E3', 'E4']: raw=1.830074999 normalized=0.087146429 cut links=21 real=5
+OR isolate ['E1', 'E3', 'E4']: raw=2.830074999 normalized=0.117919792 cut links=24 real=6
+OR isolate ['E1', 'E3', 'E4']: raw=2.830074999 normalized=0.108849038 cut links=26 real=6
+OR isolate ['E1', 'E3', 'E4']: raw=2.830074999 normalized=0.117919792 cut links=24 real=6
+OR isolate ['E1', 'E3', 'E4']: raw=3.830074999 normalized=0.132071552 cut links=29 real=7
+OR isolate ['E1', 'E3', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E3', 'E4']: raw=2.830074999 normalized=0.108849038 cut links=26 real=6
+OR isolate ['E1', 'E3', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E3', 'E4']: raw=3.830074999 normalized=0.123550806 cut links=31 real=7
+OR isolate ['E1', 'E3', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E1', 'E3', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E1', 'E3', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E1', 'E3', 'E4']: raw=4.830074999 normalized=0.138002143 cut links=35 real=8
+OR isolate ['E1', 'E3', 'E4']: raw=4.830074999 normalized=0.138002143 cut links=35 real=8
+OR isolate ['E1', 'E3', 'E4']: raw=4.415037499 normalized=0.152242672 cut links=29 real=6
+OR isolate ['E1', 'E3', 'E4']: raw=3.415037499 normalized=0.142293229 cut links=24 real=5
+OR isolate ['E1', 'E3', 'E4']: raw=4.415037499 normalized=0.147167917 cut links=30 real=6
+OR isolate ['E1', 'E3', 'E4']: raw=4.000000000 normalized=0.166666667 cut links=24 real=4
+OR isolate ['E1', 'E3', 'E4']: raw=3.000000000 normalized=0.142857143 cut links=21 real=3
+OR isolate ['E1', 'E3', 'E4']: raw=4.000000000 normalized=0.153846154 cut links=26 real=4
+OR isolate ['E1', 'E3', 'E4']: raw=4.415037499 normalized=0.147167917 cut links=30 real=6
+OR isolate ['E1', 'E3', 'E4']: raw=3.415037499 normalized=0.131347596 cut links=26 real=5
+OR isolate ['E1', 'E3', 'E4']: raw=4.415037499 normalized=0.142420564 cut links=31 real=6
+OR isolate ['E1', 'E3', 'E4']: raw=2.830074999 normalized=0.117919792 cut links=24 real=6
+OR isolate ['E1', 'E3', 'E4']: raw=3.830074999 normalized=0.132071552 cut links=29 real=7
+OR isolate ['E1', 'E3', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E3', 'E4']: raw=3.830074999 normalized=0.132071552 cut links=29 real=7
+OR isolate ['E1', 'E3', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E3', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E1', 'E3', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E1', 'E3', 'E4']: raw=4.830074999 normalized=0.138002143 cut links=35 real=8
+OR isolate ['E1', 'E3', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E1', 'E3', 'E4']: raw=4.830074999 normalized=0.138002143 cut links=35 real=8
+OR isolate ['E1', 'E3', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E3', 'E4']: raw=4.415037499 normalized=0.147167917 cut links=30 real=6
+OR isolate ['E1', 'E3', 'E4']: raw=3.415037499 normalized=0.131347596 cut links=26 real=5
+OR isolate ['E1', 'E3', 'E4']: raw=4.415037499 normalized=0.142420564 cut links=31 real=6
+OR isolate ['E1', 'E3', 'E4']: raw=3.830074999 normalized=0.123550806 cut links=31 real=7
+OR isolate ['E1', 'E3', 'E4']: raw=2.830074999 normalized=0.108849038 cut links=26 real=6
+OR isolate ['E1', 'E3', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E3', 'E4']: raw=3.830074999 normalized=0.123550806 cut links=31 real=7
+OR isolate ['E1', 'E3', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E1', 'E3', 'E4']: raw=3.830074999 normalized=0.123550806 cut links=31 real=7
+OR isolate ['E1', 'E3', 'E4']: raw=4.830074999 normalized=0.138002143 cut links=35 real=8
+OR isolate ['E1', 'E3', 'E4']: raw=4.830074999 normalized=0.138002143 cut links=35 real=8
+OR isolate ['E2', 'E3', 'E4']: raw=4.830074999 normalized=0.134168750 cut links=36 real=8
+OR isolate ['E2', 'E3', 'E4']: raw=3.830074999 normalized=0.132071552 cut links=29 real=7
+OR isolate ['E2', 'E3', 'E4']: raw=4.415037499 normalized=0.152242672 cut links=29 real=6
+OR isolate ['E2', 'E3', 'E4']: raw=3.415037499 normalized=0.142293229 cut links=24 real=5
+OR isolate ['E2', 'E3', 'E4']: raw=4.415037499 normalized=0.147167917 cut links=30 real=6
+OR isolate ['E2', 'E3', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E2', 'E3', 'E4']: raw=4.415037499 normalized=0.152242672 cut links=29 real=6
+OR isolate ['E2', 'E3', 'E4']: raw=3.415037499 normalized=0.142293229 cut links=24 real=5
+OR isolate ['E2', 'E3', 'E4']: raw=4.415037499 normalized=0.147167917 cut links=30 real=6
+OR isolate ['E2', 'E3', 'E4']: raw=4.000000000 normalized=0.166666667 cut links=24 real=4
+OR isolate ['E2', 'E3', 'E4']: raw=3.000000000 normalized=0.142857143 cut links=21 real=3
+OR isolate ['E2', 'E3', 'E4']: raw=4.000000000 normalized=0.153846154 cut links=26 real=4
+OR isolate ['E2', 'E3', 'E4']: raw=4.415037499 normalized=0.147167917 cut links=30 real=6
+OR isolate ['E2', 'E3', 'E4']: raw=3.415037499 normalized=0.131347596 cut links=26 real=5
+OR isolate ['E2', 'E3', 'E4']: raw=4.415037499 normalized=0.142420564 cut links=31 real=6
+OR isolate ['E2', 'E3', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E2', 'E3', 'E4']: raw=4.415037499 normalized=0.147167917 cut links=30 real=6
+OR isolate ['E2', 'E3', 'E4']: raw=3.415037499 normalized=0.131347596 cut links=26 real=5
+OR isolate ['E2', 'E3', 'E4']: raw=4.415037499 normalized=0.142420564 cut links=31 real=6
+OR isolate ['E2', 'E3', 'E4']: raw=3.830074999 normalized=0.123550806 cut links=31 real=7
+OR isolate ['E2', 'E3', 'E4']: raw=1.830074999 normalized=0.087146429 cut links=21 real=5
+OR isolate ['E2', 'E3', 'E4']: raw=2.830074999 normalized=0.117919792 cut links=24 real=6
+OR isolate ['E2', 'E3', 'E4']: raw=2.830074999 normalized=0.108849038 cut links=26 real=6
+OR isolate ['E2', 'E3', 'E4']: raw=2.830074999 normalized=0.117919792 cut links=24 real=6
+OR isolate ['E2', 'E3', 'E4']: raw=3.830074999 normalized=0.132071552 cut links=29 real=7
+OR isolate ['E2', 'E3', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E2', 'E3', 'E4']: raw=2.830074999 normalized=0.108849038 cut links=26 real=6
+OR isolate ['E2', 'E3', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E2', 'E3', 'E4']: raw=3.830074999 normalized=0.123550806 cut links=31 real=7
+OR isolate ['E2', 'E3', 'E4']: raw=2.830074999 normalized=0.117919792 cut links=24 real=6
+OR isolate ['E2', 'E3', 'E4']: raw=3.830074999 normalized=0.132071552 cut links=29 real=7
+OR isolate ['E2', 'E3', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E2', 'E3', 'E4']: raw=3.830074999 normalized=0.132071552 cut links=29 real=7
+OR isolate ['E2', 'E3', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E2', 'E3', 'E4']: raw=2.830074999 normalized=0.108849038 cut links=26 real=6
+OR isolate ['E2', 'E3', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E2', 'E3', 'E4']: raw=3.830074999 normalized=0.123550806 cut links=31 real=7
+OR isolate ['E2', 'E3', 'E4']: raw=3.830074999 normalized=0.127669167 cut links=30 real=7
+OR isolate ['E2', 'E3', 'E4']: raw=3.830074999 normalized=0.123550806 cut links=31 real=7
+OR isolate ['E2', 'E3', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E2', 'E3', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E2', 'E3', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E2', 'E3', 'E4']: raw=4.830074999 normalized=0.138002143 cut links=35 real=8
+OR isolate ['E2', 'E3', 'E4']: raw=4.830074999 normalized=0.138002143 cut links=35 real=8
+OR isolate ['E2', 'E3', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E2', 'E3', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E2', 'E3', 'E4']: raw=4.830074999 normalized=0.138002143 cut links=35 real=8
+OR isolate ['E2', 'E3', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E2', 'E3', 'E4']: raw=4.830074999 normalized=0.138002143 cut links=35 real=8
+OR isolate ['E2', 'E3', 'E4']: raw=4.830074999 normalized=0.138002143 cut links=35 real=8
+OR isolate ['E2', 'E3', 'E4']: raw=4.830074999 normalized=0.138002143 cut links=35 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.141934375 cut links=44 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.141759797 cut links=37 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.157569595 cut links=37 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.830074999 normalized=0.150939844 cut links=32 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.153423026 cut links=38 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.138029276 cut links=38 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.157569595 cut links=37 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.830074999 normalized=0.150939844 cut links=32 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.153423026 cut links=38 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.415037499 normalized=0.169219922 cut links=32 real=7
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.415037499 normalized=0.152242672 cut links=29 real=6
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.415037499 normalized=0.159265809 cut links=34 real=7
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.153423026 cut links=38 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.149489103 cut links=39 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.138029276 cut links=38 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.153423026 cut links=38 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.149489103 cut links=39 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.134490064 cut links=39 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.157569595 cut links=37 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.830074999 normalized=0.150939844 cut links=32 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.153423026 cut links=38 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.415037499 normalized=0.169219922 cut links=32 real=7
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.415037499 normalized=0.152242672 cut links=29 real=6
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.415037499 normalized=0.159265809 cut links=34 real=7
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.153423026 cut links=38 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.149489103 cut links=39 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.415037499 normalized=0.169219922 cut links=32 real=7
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.415037499 normalized=0.152242672 cut links=29 real=6
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.415037499 normalized=0.159265809 cut links=34 real=7
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.000000000 normalized=0.172413793 cut links=29 real=5
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.000000000 normalized=0.142857143 cut links=28 real=4
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.000000000 normalized=0.156250000 cut links=32 real=5
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.415037499 normalized=0.159265809 cut links=34 real=7
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.415037499 normalized=0.137969922 cut links=32 real=6
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.415037499 normalized=0.150417708 cut links=36 real=7
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.153423026 cut links=38 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.149489103 cut links=39 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.415037499 normalized=0.159265809 cut links=34 real=7
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.415037499 normalized=0.137969922 cut links=32 real=6
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.415037499 normalized=0.150417708 cut links=36 real=7
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.149489103 cut links=39 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.830074999 normalized=0.134168750 cut links=36 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.145751875 cut links=40 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.138029276 cut links=38 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.153423026 cut links=38 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.149489103 cut links=39 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.134490064 cut links=39 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.153423026 cut links=38 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.830074999 normalized=0.142061029 cut links=34 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.149489103 cut links=39 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.415037499 normalized=0.159265809 cut links=34 real=7
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.415037499 normalized=0.137969922 cut links=32 real=6
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.415037499 normalized=0.150417708 cut links=36 real=7
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.149489103 cut links=39 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.830074999 normalized=0.134168750 cut links=36 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.145751875 cut links=40 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.134490064 cut links=39 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.149489103 cut links=39 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.830074999 normalized=0.134168750 cut links=36 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.830074999 normalized=0.145751875 cut links=40 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.131127812 cut links=40 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=2.245112498 normalized=0.080182589 cut links=28 real=7
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=3.245112498 normalized=0.111900431 cut links=29 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=3.245112498 normalized=0.101409766 cut links=32 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=3.245112498 normalized=0.111900431 cut links=29 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.132659766 cut links=32 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.124856250 cut links=34 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=3.245112498 normalized=0.101409766 cut links=32 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.124856250 cut links=34 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.117919792 cut links=36 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=3.245112498 normalized=0.111900431 cut links=29 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.132659766 cut links=32 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.124856250 cut links=34 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.132659766 cut links=32 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.141759797 cut links=37 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.138029276 cut links=38 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.124856250 cut links=34 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.138029276 cut links=38 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.134490064 cut links=39 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=3.245112498 normalized=0.101409766 cut links=32 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.124856250 cut links=34 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.117919792 cut links=36 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.124856250 cut links=34 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.138029276 cut links=38 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.134490064 cut links=39 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.117919792 cut links=36 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.134490064 cut links=39 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.131127812 cut links=40 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=3.245112498 normalized=0.111900431 cut links=29 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.132659766 cut links=32 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.124856250 cut links=34 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.132659766 cut links=32 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.141759797 cut links=37 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.138029276 cut links=38 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.124856250 cut links=34 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.138029276 cut links=38 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.134490064 cut links=39 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.132659766 cut links=32 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.141759797 cut links=37 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.138029276 cut links=38 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.141759797 cut links=37 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.138029276 cut links=38 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.124856250 cut links=34 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.138029276 cut links=38 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.134490064 cut links=39 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.138029276 cut links=38 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.134490064 cut links=39 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=3.245112498 normalized=0.101409766 cut links=32 real=8
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.124856250 cut links=34 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.117919792 cut links=36 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.124856250 cut links=34 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.138029276 cut links=38 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.134490064 cut links=39 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.117919792 cut links=36 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.134490064 cut links=39 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.131127812 cut links=40 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.124856250 cut links=34 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.138029276 cut links=38 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.134490064 cut links=39 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.138029276 cut links=38 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.134490064 cut links=39 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=4.245112498 normalized=0.117919792 cut links=36 real=9
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.134490064 cut links=39 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.131127812 cut links=40 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.134490064 cut links=39 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=5.245112498 normalized=0.131127812 cut links=40 real=10
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.152319817 cut links=41 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.152319817 cut links=41 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.156127812 cut links=40 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.152319817 cut links=41 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.156127812 cut links=40 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.156127812 cut links=40 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.152319817 cut links=41 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.145235174 cut links=43 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.145235174 cut links=43 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.145235174 cut links=43 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.152319817 cut links=41 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.156127812 cut links=40 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.156127812 cut links=40 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.152319817 cut links=41 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.145235174 cut links=43 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.156127812 cut links=40 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.152319817 cut links=41 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.152319817 cut links=41 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.145235174 cut links=43 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.145235174 cut links=43 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.145235174 cut links=43 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.145235174 cut links=43 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.145235174 cut links=43 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.148693155 cut links=42 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.145235174 cut links=43 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.145235174 cut links=43 real=11
+OR isolate ['E1', 'E2', 'E3', 'E4']: raw=6.245112498 normalized=0.145235174 cut links=43 real=11
