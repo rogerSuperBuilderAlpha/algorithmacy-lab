@@ -6,3 +6,5 @@
 4. **A noisy reading** of the learner (a flip probability on the copy).
 
 _Note: registered in CI with a quick check on two states._
+
+_Directory entry added in a follow-up PR._
