@@ -45,6 +45,16 @@
       "source": "org_frontier/studies/lockstep_four_parties/FINDINGS.md"
     },
     {
+      "name": "threshold-hub-laws",
+      "cmd": "python org_frontier/studies/threshold_hub_laws/run.py --quick",
+      "expect": [
+        "m=3 k=2 p=0.15 q=0.25 effect=0.000000 (pred 0.274516) cause=0.156866 (pred 0.156866) system=0.000000",
+        "m=3 k=1 p=0.05 q=0.02 effect=0.000000 (pred 0.162588) cause=0.000000 (pred 0.025783) system=0.000000"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/threshold_hub_laws/FINDINGS.md"
+    },
+    {
       "name": "conjunctive-cause-law",
       "cmd": "python org_frontier/studies/conjunctive_cause_law/run.py --quick",
       "expect": [
