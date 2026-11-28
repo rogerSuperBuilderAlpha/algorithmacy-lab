@@ -1,7 +1,7 @@
 """Prospective holdout for the 'flat rule' classification (see hypotheses.md, committed before phase 2 ran).
 
 Run from the repo root:
-  python org_frontier/studies/flat_rule_holdout/run.py --quick     # CI: rule R4 at a = 0, its tie set (~1 min)
+  python org_frontier/studies/flat_rule_holdout/run.py --quick     # CI: rule R4 at a = 0, two tied states (seconds)
   python org_frontier/studies/flat_rule_holdout/run.py --phase1    # a = 0 for all fresh rules (exploratory, before the commit)
   python org_frontier/studies/flat_rule_holdout/run.py --write     # phase 2: a = 0.3 under both noises; scores H1 to H5
 """
@@ -90,11 +90,14 @@ def main():
     if not gate_c1():
         raise SystemExit("C1 controls failed")
     if args.quick:
-        cases = [("R4", "abstain", 0.0)]
-        with Pool(1) as pool:
-            rows = pool.map(sweep, cases, chunksize=1)
-        for r in rows:
-            print(f"{r['form']} {r['mode']} a={r['a']} whole={r['whole_phi']:.6f} strongest={'+'.join(strongest_set(r))}")
+        # CI: R4 at a = 0, the two states that tie for strongest (000000 and 011111), checked directly
+        w, q = RULES["R4"]
+        tpm = noise_tpm(w, q, 0.0, "abstain")
+        net = pyphi.Network(tpm, cm=cm_numeric(tpm), node_labels=labels_for(len(w)))
+        for s in ("000000", "011111"):
+            st = tuple(int(c) for c in s)
+            phi = float(new_big_phi.sia(pyphi.Subsystem(net, st, tuple(range(len(w) + 1)))).phi)
+            print(f"R4 a=0.0 state={s} phi={phi:.6f}")
         return
     if args.phase1:
         with Pool(os.cpu_count() or 1) as pool:
