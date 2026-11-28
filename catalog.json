@@ -11138,6 +11138,17 @@
   },
   {
    "kind": "study",
+   "id": "noisy_readers_fine",
+   "title": "Finer flip chances between 0.7 and 0.9",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, r = 0.1. Hypotheses pushed in",
+   "path": "org_frontier/studies/noisy_readers_fine",
+   "reproduce": [
+    "python org_frontier/studies/noisy_readers_fine/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "noisy_readers_wide",
    "title": "Parties that read the learner through heavy noise",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `3c8d8c05`",
@@ -11904,17 +11915,6 @@
    "path": "org_frontier/studies/switch_reachability",
    "reproduce": [
     "python org_frontier/studies/switch_reachability/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "system_phi_closed_form",
-   "title": "System phi closed form",
-   "finding": "Pinned PyPhi b78d0e342. 35 cells: 32 all-yes (m = 2..5, k = m, p in {0.05, 0.20}, four q each) and 3 spare-voter cells. PyPhi's own `sia` was run on each; predictions (`predictions.json`, commit 8f0be72e) came from the closed form in `laws.py`, with no PyPhi call",
-   "path": "org_frontier/studies/system_phi_closed_form",
-   "reproduce": [
-    "python org_frontier/studies/system_phi_closed_form/run.py --quick"
    ],
    "runtime": "fast"
   },
