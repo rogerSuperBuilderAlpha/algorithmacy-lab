@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 230,
+  "study": 231,
   "foundations": 9,
   "open": 15
  },
@@ -11576,6 +11576,15 @@
     "python org_frontier/studies/tie_set_membership/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "tie_symmetry_orbits",
+   "title": "Do ties between states related by a renaming ever matter?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable state, every (cause state, effect state) tie choice scored with",
+   "path": "org_frontier/studies/tie_symmetry_orbits",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
