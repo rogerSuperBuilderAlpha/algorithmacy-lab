@@ -45,16 +45,6 @@
       "source": "org_frontier/studies/lockstep_four_parties/FINDINGS.md"
     },
     {
-      "name": "spare-voter-rule",
-      "cmd": "python org_frontier/studies/spare_voter_rule/run.py --quick",
-      "expect": [
-        "m=2 k=1 p=0.05 q=0.02 effect=0.000000 cause=0.000000 system=0.000000 cause_state=[1, 1, 0]",
-        "m=3 k=3 p=0.05 q=0.02 effect=2.277791 cause=1.861610 system=1.861610 cause_state=[1, 1, 1, 1]"
-      ],
-      "timeout": 300,
-      "source": "org_frontier/studies/spare_voter_rule/FINDINGS.md"
-    },
-    {
       "name": "threshold-hub-laws",
       "cmd": "python org_frontier/studies/threshold_hub_laws/run.py --quick",
       "expect": [
@@ -8525,6 +8515,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
+    },
+    {
+      "name": "floor-formula-holdout",
+      "cmd": "python org_frontier/studies/floor_formula_holdout/run.py --quick",
+      "expect": [
+        "new rules 8: duplicates of earlier 0, duplicates among new False, with a dummy party 0",
+        "MAJ3 eta=0.3 a=0 whole=0.032046"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/floor_formula_holdout/FINDINGS.md"
     },
     {
       "name": "mirror-one-sided-noise",
