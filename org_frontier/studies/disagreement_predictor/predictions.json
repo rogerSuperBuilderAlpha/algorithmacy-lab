@@ -1,0 +1,52 @@
+{
+ "random_seed": 20261129,
+ "random_counts": {
+  "3": 400,
+  "4": 400,
+  "5": 100
+ },
+ "ring_sizes": [
+  3,
+  4,
+  5
+ ],
+ "ring_q": [
+  0.05,
+  0.15,
+  0.3
+ ],
+ "n_cases": {
+  "random": 900,
+  "ring": 168
+ },
+ "cases_sha256": "55e9e594236290942170fcc8e541cfc835c287273e702287bd3f77ed8dd3f624",
+ "rule_r": "predict disagreement iff N(reported cut) >= 2 * n_min(n), n_min(n) = n - 1",
+ "n_min": {
+  "3": 2,
+  "4": 3,
+  "5": 4
+ },
+ "training": {
+  "source": "full_search_cut part B, 300 networks, 221 stopped",
+  "predicted_disagree": 43,
+  "of_which_disagreed": 43,
+  "called_agree_but_disagreed": 60,
+  "called_agree_and_agreed": 118,
+  "accuracy": 0.7285067873303167,
+  "disagree_share": 0.4660633484162896,
+  "null_E_expected": 191.1,
+  "observed": 103
+ },
+ "bars": {
+  "H1_precision_random_3_4": 0.95,
+  "H2_accuracy_random_3_4": 0.65,
+  "H3_null_overshoot": 0.2,
+  "H4_precision_random_5": 0.9,
+  "H5_precision_ring": 0.9,
+  "H6_share_window": [
+   0.35,
+   0.6
+  ],
+  "min_predicted_positive_for_H4_H5": 10
+ }
+}
