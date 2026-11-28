@@ -1,0 +1,72 @@
+{
+ "by_zero_out_match_nodes": {
+  "0": {
+   "binds": 35,
+   "fails": 126
+  },
+  "1": {
+   "binds": 153,
+   "fails": 124
+  },
+  "2": {
+   "binds": 131,
+   "fails": 65
+  },
+  "3": {
+   "binds": 25,
+   "fails": 6
+  },
+  "4": {
+   "binds": 1,
+   "fails": 0
+  }
+ },
+ "by_min_out_matches": {
+  "0": {
+   "binds": 310,
+   "fails": 195
+  },
+  "1": {
+   "binds": 35,
+   "fails": 126
+  }
+ },
+ "by_matched_edges": {
+  "0": {
+   "binds": 1,
+   "fails": 0
+  },
+  "1": {
+   "binds": 15,
+   "fails": 5
+  },
+  "2": {
+   "binds": 58,
+   "fails": 21
+  },
+  "3": {
+   "binds": 86,
+   "fails": 59
+  },
+  "4": {
+   "binds": 101,
+   "fails": 94
+  },
+  "5": {
+   "binds": 46,
+   "fails": 83
+  },
+  "6": {
+   "binds": 24,
+   "fails": 51
+  },
+  "7": {
+   "binds": 11,
+   "fails": 8
+  },
+  "8": {
+   "binds": 3,
+   "fails": 0
+  }
+ }
+}
