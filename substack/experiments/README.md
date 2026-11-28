@@ -5,7 +5,6 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-28 | [One ratio explains the cause value at every cut, including the coordinator's](2026-11-28-one-ratio-every-cut.md) | [`org_frontier/studies/cause_mixed_cuts/`](../../org_frontier/studies/cause_mixed_cuts/) |
 | 2026-11-28 | [The cause formula works for any group of people, not just one or all of them](2026-11-28-cause-any-group.md) | [`org_frontier/studies/cause_subset_cuts/`](../../org_frontier/studies/cause_subset_cuts/) |
 | 2026-11-28 | [I worked out the cause formula by hand: right for the people's cuts, wrong for the coordinator's](2026-11-28-cause-by-hand.md) | [`org_frontier/studies/cause_cut_repertoire/`](../../org_frontier/studies/cause_cut_repertoire/) |
 | 2026-11-28 | [A majority vote that only counts as one thing when its readers make mistakes](2026-11-28-a-vote-that-needs-noise.md) | [`org_frontier/studies/majority_eta_curve/`](../../org_frontier/studies/majority_eta_curve/) |
@@ -146,6 +145,7 @@ every number in it.
 | 2026-11-28 | [Ordinary noise never creates a tie on the effect side, but one fair coin creates them everywhere](2026-11-28-the-coin-that-makes-ties.md) | [`org_frontier/studies/effect_side_ties/`](../../org_frontier/studies/effect_side_ties/) |
 | 2026-11-28 | [Renumbering the voters: the winning numberings always come in pairs, because of a hidden swap](2026-11-28-why-the-count-is-even.md) | [`org_frontier/studies/even_renamings/`](../../org_frontier/studies/even_renamings/) |
 | 2026-11-28 | [Two voters copying the same source still never produce a tie on the effect side](2026-11-28-twins-do-not-tie.md) | [`org_frontier/studies/twin_effect_ties/`](../../org_frontier/studies/twin_effect_ties/) |
+| 2026-11-28 | [We tried to explain the hidden swap and every one of our six predictions failed](2026-11-28-the-swap-nobody-sees.md) | [`org_frontier/studies/swap_mechanism/`](../../org_frontier/studies/swap_mechanism/) |
 
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
