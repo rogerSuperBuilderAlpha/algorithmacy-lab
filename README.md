@@ -316,6 +316,7 @@ Multi-experiment batteries on one theme.
 
 - **[Abstention and the party-noise factor](org_frontier/studies/abstention_factor/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows "no" instead of copying S with probability a
 - **[Prospective test of the abstention state rule](org_frontier/studies/abstention_prospective/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows "no" instead of copying S with probability a
+- **[Second prospective test of the abstention state rule](org_frontier/studies/abstention_state_rule/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows "no" instead of copying S with probability a
 - **[Active label acquisition (agenda #25)](org_frontier/studies/active_label_acquisition/README.md)** — labels), no acquisition policy beats random by the pre-registered
 - **[Adaptive coordinator: the quota depends on S's last decision](org_frontier/studies/adaptive_quota/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Agent protocol triad (#37)](org_frontier/studies/agent_protocol_triad/README.md)** — the same way the commit does (COMMIT_READ / probe #88): conveyors and
@@ -433,9 +434,11 @@ Multi-experiment batteries on one theme.
 - **[Mixed reads at three parties](org_frontier/studies/mixed_reads/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9. Hypotheses pushed in
 - **[Multi-homing platforms](org_frontier/studies/multihoming_platforms/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/multihoming_platforms/hypotheses.md) before computing. All numbers from `run.py --write`
 - **[pyphi_iit4_mv M1 overlay](org_frontier/studies/multivalued_iit4_port/README.md)** — `third_party/pyphi_iit4_mv`. Binary regression matches stock pin Φ=2
+- **[The mutual-read core](org_frontier/studies/mutual_core/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/mutual_core/hypotheses.md) before computing. All numbers from `run.py --write`
 - **[Trace of one published negative φ to PyPhi's signed GID formula](org_frontier/studies/negative_phi_source/README.md)** — The published negative φ of −0.13178321094580336 is the effect-side value of PyPhi's signed GID formula, selectivity × log2(forward / partitioned) =…
 - **[Negative φ survey: does PyPhi's negative output change any noisy-quorum result?](org_frontier/studies/negative_phi_survey/README.md)** — Hypotheses were committed (3e34ab73) before computing. Values seen beforehand: the OR3/ANY4 all-zero
 - **[Noise × composed carriers (V3 #12)](org_frontier/studies/noise_composed_carriers/README.md)** — share **p\*=0.5** on a composed **AND necklace** and a **shared-mediator
+- **[A closed formula for the unanimous-state numbers, and why the two placements pair up](org_frontier/studies/noise_formula/README.md)** — The formula n · (1 − r)^n · (1 + log2(1 − r)) matched the people-side effect φ in 28 of 28 cells and the coordinator-side cause φ in 28 of 28 cells, so the…
 - **[Noise placement: party-side vs mediator-side errors on quorum hubs](org_frontier/studies/noise_placement/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Noise swap symmetry: OR3 cannot tell input noise from party noise; MAJ3 can](org_frontier/studies/noise_swap_symmetry/README.md)** — Hypotheses were committed (3db908d6) before computing. Values seen beforehand: OR3/AND3 at η ∈ {0.05, 0.1,
 - **[Noisy relay](org_frontier/studies/noisy_relay/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
@@ -503,12 +506,12 @@ Multi-experiment batteries on one theme.
 - **[Tie-set membership: the quorum_noise_sweep panel re-scored on ties](org_frontier/studies/tie_set_membership/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, probe 464
 - **[Timescale separation (agenda #9)](org_frontier/studies/timescale_separation/README.md)** — fast parties) factors the triad at **k\*=2** on both the conjunctive
 - **[Topology-aware imputer (agenda V3 #15)](org_frontier/studies/topology_aware_imputer/README.md)** — a **ring prior** restores the mean-MI screen (AUC 0.550→0.944). A
+- **[Two noisy relays](org_frontier/studies/two_relays/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Two-sided platform: two buyers and two sellers around one mediator](org_frontier/studies/two_sided_platform/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Two-triad shared-member merger (agenda #16)](org_frontier/studies/two_triad_shared_member/README.md)** — mediator** merges two conjunctive triads into one major complex spanning both
 - **[Cause and effect at the unanimous state, under both placements](org_frontier/studies/unanimous_repertoires/README.md)** — H1 and H3 were refuted; H2 was supported. At r = 0.2 the two placements do not have the same cause-and-effect analysis: for OR3 at 0000, cause φ is 1.041518 under…
 - **[Update order on quorum hubs](org_frontier/studies/update_order_quorum/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Veto-plus-quorum votes at five parties](org_frontier/studies/veto_hybrids/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), six-node cases, probe 464 input noise η = 0.05 and 0.2. Hypotheses were
-- **[The mirror of the five-party veto votes](org_frontier/studies/veto_mirror/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses were committed first (`58841992`, `hypotheses.md`). The six
 - **[Wageman W × Φ landmark (V3 #14)](org_frontier/studies/wageman_phi_landmark/README.md)** — with form size n predicts the Φ landmarks ring-4 / hub-(n−1) / pool
 - **[Wageman TI → verdict (agenda #44)](org_frontier/studies/wageman_ti_verdict/README.md)** — interdependence index separates dyadic from triadic on the designed
 - **[Weakest Boolean render (V3 #13)](org_frontier/studies/weakest_boolean_render/README.md)** — committed public OSS coordination logs that still recovers the conjunctive

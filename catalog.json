@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 206,
+  "study": 209,
   "foundations": 9,
   "open": 15
  },
@@ -9350,6 +9350,17 @@
   },
   {
    "kind": "study",
+   "id": "abstention_state_rule",
+   "title": "Second prospective test of the abstention state rule",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a",
+   "path": "org_frontier/studies/abstention_state_rule",
+   "reproduce": [
+    "python org_frontier/studies/abstention_state_rule/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "active_label_acquisition",
    "title": "Active label acquisition (agenda #25)",
    "finding": "labels), no acquisition policy beats random by the pre-registered",
@@ -10643,6 +10654,17 @@
   },
   {
    "kind": "study",
+   "id": "mutual_core",
+   "title": "The mutual-read core",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/mutual_core/hypotheses.md) before computing. All numbers from `run.py --write`",
+   "path": "org_frontier/studies/mutual_core",
+   "reproduce": [
+    "python org_frontier/studies/mutual_core/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "negative_phi_source",
    "title": "Trace of one published negative φ to PyPhi's signed GID formula",
    "finding": "The published negative φ of −0.13178321094580336 is the effect-side value of PyPhi's signed GID formula, selectivity × log2(forward / partitioned) = 0.6569999999999999 × log2(0.6569999999999999 / 0.7549999999999999) = −0.13178321094580336, with no floor. Cause-side φ is 0.33979877901916944. The minus is not from a later combination of distinctions or relations",
@@ -10671,6 +10693,17 @@
    "path": "org_frontier/studies/noise_composed_carriers",
    "reproduce": [
     "python org_frontier/studies/noise_composed_carriers/analyze_noise_composed.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "noise_formula",
+   "title": "A closed formula for the unanimous-state numbers, and why the two placements pair up",
+   "finding": "The formula n · (1 − r)^n · (1 + log2(1 − r)) matched the people-side effect φ in 28 of 28 cells and the coordinator-side cause φ in 28 of 28 cells, so the \"pairing\" noticed in `unanimous_repertoires` is a consequence of one formula, not a coincidence of two numbers",
+   "path": "org_frontier/studies/noise_formula",
+   "reproduce": [
+    "python org_frontier/studies/noise_formula/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11414,6 +11447,17 @@
   },
   {
    "kind": "study",
+   "id": "two_relays",
+   "title": "Two noisy relays",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
+   "path": "org_frontier/studies/two_relays",
+   "reproduce": [
+    "python org_frontier/studies/two_relays/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "two_sided_platform",
    "title": "Two-sided platform: two buyers and two sellers around one mediator",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -11466,15 +11510,6 @@
     "python org_frontier/studies/veto_hybrids/run.py --quick"
    ],
    "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "veto_mirror",
-   "title": "The mirror of the five-party veto votes",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses were committed first (`58841992`, `hypotheses.md`). The six",
-   "path": "org_frontier/studies/veto_mirror",
-   "reproduce": [],
-   "runtime": "unregistered"
   },
   {
    "kind": "study",
