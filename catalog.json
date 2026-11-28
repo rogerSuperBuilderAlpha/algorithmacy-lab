@@ -10500,6 +10500,17 @@
   },
   {
    "kind": "study",
+   "id": "learning_coordinator",
+   "title": "A coordinator that learns to trust",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in",
+   "path": "org_frontier/studies/learning_coordinator",
+   "reproduce": [
+    "python org_frontier/studies/learning_coordinator/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "local_triad_necklace",
    "title": "Local-triad necklace (V3 #4)",
    "finding": "triads on a cycle does **not** invent a new Φ law. The closed AND necklace",
