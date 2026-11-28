@@ -488,6 +488,7 @@ Multi-experiment batteries on one theme.
 - **[Omit cycle-type morph at n=7 (V3 #8)](org_frontier/studies/omit_cycle_morph_n7/README.md)** — does **not** morph again. The n=5→n=6 singleton→band shift (V2 #42
 - **[Omit/derangement lift at n=6](org_frontier/studies/omit_lift_n6/README.md)** — fixed_k=4, **derangements split** into Φ=12 (cycle types 6, 4+2, 2+2+2) and
 - **[Omit-motif census: Φ=5 vs Φ=6 at n=5](org_frontier/studies/omit_motif_phi5/README.md)** — recip=0. Same-indeg siblings with other cycle structures all give **Φ=6**. Motif
+- **[or2_switch_test: does the straight line in 1/x predict the two-voter switch?](org_frontier/studies/or2_switch_test/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR_n groups (S plus n parties, any one yes is enough), reading noise x, no flip noise
 - **[OR-gate source: does the switch's driver matter for an OR-gated relayer?](org_frontier/studies/or_gate_source/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Oscillatory Φ scaling (agenda #11)](org_frontier/studies/oscillatory_scaling/README.md)** — traveling wave, period=n) carries a **constant Φ=2.0** law over
 - **[Parity cause law](org_frontier/studies/parity_cause_law/README.md)** — Hypotheses and predictions were committed first (commit `19071da0`: `hypotheses.md`, `laws.py`, `predictions.json`)
@@ -549,7 +550,6 @@ Multi-experiment batteries on one theme.
 - **[Switch loop member](org_frontier/studies/switch_loop_member/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_loop_member/hypotheses.md) before computing. All numbers from
 - **[The quiet-state switch point to 0.001](org_frontier/studies/switch_point_fine/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`d563b2bbdc1d7b0ed7f3155a3045ab5a4656211f`). OR_n groups, reading noise x, no flip noise
 - **[Switch reachability](org_frontier/studies/switch_reachability/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_reachability/hypotheses.md) before computing (the first draft was amended before any
-- **[System phi closed form](org_frontier/studies/system_phi_closed_form/README.md)** — Pinned PyPhi b78d0e342. 35 cells: 32 all-yes (m = 2..5, k = m, p in {0.05, 0.20}, four q each) and 3 spare-voter cells
 - **[System phi from link values](org_frontier/studies/system_phi_from_links/README.md)** — Pinned PyPhi b78d0e342. 24 cells: rules 3-of-1, 3-of-2, 3-of-3, 4-of-2, 4-of-3, 4-of-4 x p in {0.07, 0.20} x q in {0.10, 0.35}, all-ones state
 - **[Template coverage census — fifth template from the triad residual](org_frontier/studies/template_coverage_census/README.md)** — outside the four catalog templates (relay / conjunctive / additive / free). They are exactly the
 - **[Lazy update on three-valued median and min hubs](org_frontier/studies/ternary_lazy/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342` underneath)
