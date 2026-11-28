@@ -6261,6 +6261,16 @@
       "source": "org_frontier/studies/echo_switch/FINDINGS.md"
     },
     {
+      "name": "switch-reachability",
+      "cmd": "python org_frontier/studies/switch_reachability/run.py --quick",
+      "expect": [
+        "AND_g04 |S_P|=12 |S_R|=18 shared=10 max_P=0.415037 max_R1=0.830075 max_R1_on_shared=0.830075",
+        "XOR_g08 |S_P|=12 |S_R|=24 shared=12 max_P=0.500000 max_R1=2.000000 max_R1_on_shared=2.000000"
+      ],
+      "timeout": 240,
+      "source": "org_frontier/studies/switch_reachability/FINDINGS.md"
+    },
+    {
       "name": "multihoming-platforms",
       "cmd": "python org_frontier/studies/multihoming_platforms/run.py --quick",
       "expect": [

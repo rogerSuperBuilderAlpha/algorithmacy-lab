@@ -11099,8 +11099,10 @@
    "title": "Switch reachability",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_reachability/hypotheses.md) before computing (the first draft was amended before any",
    "path": "org_frontier/studies/switch_reachability",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/switch_reachability/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",

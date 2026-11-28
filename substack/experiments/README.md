@@ -17,6 +17,7 @@ every number in it.
 | 2026-11-23 | [With four people in step, the software's coin-flip decides most close calls](2026-11-23-four-in-step.md) | [`org_frontier/studies/four_party_ties/`](../../org_frontier/studies/four_party_ties/) |
 | 2026-11-23 | [Reading the hub backwards changes nothing real, but it still moves 80 verdicts in the software](2026-11-23-reading-it-backwards.md) | [`org_frontier/studies/mixed_reads/`](../../org_frontier/studies/mixed_reads/) |
 | 2026-11-23 | [A third guess that didn't hold](2026-11-23-third-guess-wrong.md) | [`org_frontier/studies/echo_switch/`](../../org_frontier/studies/echo_switch/) |
+| 2026-11-28 | [Same states, more binding: the switch gain is not about which states the group can reach](2026-11-28-same-states-more-binding.md) | [`org_frontier/studies/switch_reachability/`](../../org_frontier/studies/switch_reachability/) |
 | 2026-11-28 | [Two platforms, one shared party: the group binds only when the shared party plays by the platforms' rule](2026-11-28-one-shared-party.md) | [`org_frontier/studies/multihoming_platforms/`](../../org_frontier/studies/multihoming_platforms/) |
 | 2026-11-23 | [Heavy voters, lopsided noise, and a factor of 256/257](2026-11-23-a-clean-factor.md) | [`org_frontier/studies/weighted_swap_symmetry/`](../../org_frontier/studies/weighted_swap_symmetry/) |
 | 2026-11-23 | [Not just anyone in the loop](2026-11-23-not-any-loop-member.md) | [`org_frontier/studies/switch_loop_member/`](../../org_frontier/studies/switch_loop_member/) |
