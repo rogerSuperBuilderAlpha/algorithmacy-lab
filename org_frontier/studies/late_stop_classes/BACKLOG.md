@@ -5,4 +5,4 @@
 3. Prove necessity of "tight uniform" for never stopping (here tested on 750 cells only).
 4. Look at hubs that are not threshold hubs (parity, conjunctive) where the average over fair bits is exactly 1/2.
 
-Status: items 1-4 open as of 2026-11-28 (none started).
+Status: items 1-4 open as of 2026-11-28; none started.
