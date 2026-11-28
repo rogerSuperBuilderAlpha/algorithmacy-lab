@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 184,
+  "study": 185,
   "foundations": 9,
   "open": 15
  },
@@ -10517,6 +10517,17 @@
    "path": "org_frontier/studies/mixed_reads",
    "reproduce": [
     "python org_frontier/studies/mixed_reads/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "multihoming_platforms",
+   "title": "Multi-homing platforms",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/multihoming_platforms/hypotheses.md) before computing. All numbers from `run.py --write`",
+   "path": "org_frontier/studies/multihoming_platforms",
+   "reproduce": [
+    "python org_frontier/studies/multihoming_platforms/run.py --quick"
    ],
    "runtime": "fast"
   },
