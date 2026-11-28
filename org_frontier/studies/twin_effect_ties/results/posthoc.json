@@ -1,0 +1,40 @@
+{
+ "levels": {
+  "0.1": {
+   "networks": 256,
+   "states": 2048,
+   "cause_tied_states": 1528,
+   "share_states_cause": 0.746094,
+   "effect_tied_states": 0,
+   "networks_with_effect_tie": 0,
+   "effect_tied_with_spread": 0
+  },
+  "0.25": {
+   "networks": 256,
+   "states": 2048,
+   "cause_tied_states": 1760,
+   "share_states_cause": 0.859375,
+   "effect_tied_states": 0,
+   "networks_with_effect_tie": 0,
+   "effect_tied_with_spread": 0
+  },
+  "0.4": {
+   "networks": 256,
+   "states": 2048,
+   "cause_tied_states": 1760,
+   "share_states_cause": 0.859375,
+   "effect_tied_states": 0,
+   "networks_with_effect_tie": 0,
+   "effect_tied_with_spread": 0
+  }
+ },
+ "scored": {
+  "effect_tied_states": 0,
+  "with_spread": 0,
+  "share_with_spread": null,
+  "all_exactly_two": null,
+  "max_effect_ties": 0,
+  "mirror_pairs": 0,
+  "max_spread": 0.0
+ }
+}
