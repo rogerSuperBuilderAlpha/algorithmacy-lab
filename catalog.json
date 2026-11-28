@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 297,
+  "study": 299,
   "foundations": 9,
   "open": 15
  },
@@ -9748,6 +9748,17 @@
   },
   {
    "kind": "study",
+   "id": "cut_count_derivation",
+   "title": "Why is raw φ exactly the cut count in AND/AND and OR/OR?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_count_derivation/hypotheses.md) and committed (448270ac, branch `study/nov28-topo-batch10`) before any run. PyPhi IIT 4.0",
+   "path": "org_frontier/studies/cut_count_derivation",
+   "reproduce": [
+    "python org_frontier/studies/cut_count_derivation/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "cut_level_cause_law",
    "title": "Cut-level cause law",
    "finding": "Hypotheses and predictions were committed first (commit `7f8d0791`: `hypotheses.md`, `laws.py`, `predictions.json`). All 40 cells were then run with PyPhi pin `b78d0e342` (the system analysis, plus the cause and effect value at two fixed cuts). Numbers are in `results/results.json`",
@@ -10231,6 +10242,17 @@
    "path": "org_frontier/studies/fixed_k_atoms_n5",
    "reproduce": [
     "python org_frontier/studies/fixed_k_atoms_n5/analyze_atoms.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "flag_beyond_family",
+   "title": "flag_beyond_family: does the numbering flag work outside the four-party family?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9. Hypotheses H1-H7 are in `hypotheses.md` (commit `490f6b4e` on `study/flag-beyond-family`,",
+   "path": "org_frontier/studies/flag_beyond_family",
+   "reproduce": [
+    "python org_frontier/studies/flag_beyond_family/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10856,8 +10878,10 @@
    "title": "maj3_boundary_test: does the MAJ3 boundary ε* = 0.5 − 0.5·η + η² hold at other η?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), MAJ3 (weights (1,1,1), quota 2), reading noise η, flip noise ε, whole Φ = largest Φ over reachable states. Hypotheses committed first (`9b2f0bdcc579df98f0cf8f494b89cd3778812445`)",
    "path": "org_frontier/studies/maj3_boundary_test",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/maj3_boundary_test/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
