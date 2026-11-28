@@ -315,6 +315,7 @@ Deep single-question dives, each driven by its own results.
 Multi-experiment batteries on one theme.
 
 - **[Abstention and the party-noise factor](org_frontier/studies/abstention_factor/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows "no" instead of copying S with probability a
+- **[The floor state and the abstention ratio: prospective test on 14 new rules](org_frontier/studies/abstention_floor_rule/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows "no" instead of copying S with probability a. Hypotheses
 - **[Prospective test of the abstention state rule](org_frontier/studies/abstention_prospective/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows "no" instead of copying S with probability a
 - **[Second prospective test of the abstention state rule](org_frontier/studies/abstention_state_rule/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows "no" instead of copying S with probability a
 - **[Active label acquisition (agenda #25)](org_frontier/studies/active_label_acquisition/README.md)** — labels), no acquisition policy beats random by the pre-registered
@@ -521,7 +522,6 @@ Multi-experiment batteries on one theme.
 - **[Topology-aware imputer (agenda V3 #15)](org_frontier/studies/topology_aware_imputer/README.md)** — a **ring prior** restores the mean-MI screen (AUC 0.550→0.944). A
 - **[Triangle with exclusive parties: does the two-platform effect carry over to three platforms?](org_frontier/studies/triangle_exclusive/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_exclusive/hypotheses.md) and committed (6b8cbfbe) before any φ of these systems was
 - **[Triangle k = 5: does whole Φ = k(k + 1) hold ahead of time?](org_frontier/studies/triangle_k5/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_k5/hypotheses.md) and committed before any six-node φ was computed (no earlier
-- **[Do two kinds of noise compose in a parity hub?](org_frontier/studies/two_noises_parity_hub/README.md)** — H1, H2 and H3 were refuted and H4 was supported. A product guess (commit-noise factor g(p) times the people-noise value) matched PyPhi's effect, cause and system φ…
 - **[Two noisy relays](org_frontier/studies/two_relays/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Two-sided platform: two buyers and two sellers around one mediator](org_frontier/studies/two_sided_platform/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Two-triad shared-member merger (agenda #16)](org_frontier/studies/two_triad_shared_member/README.md)** — mediator** merges two conjunctive triads into one major complex spanning both

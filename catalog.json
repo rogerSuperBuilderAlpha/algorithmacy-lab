@@ -9339,6 +9339,17 @@
   },
   {
    "kind": "study",
+   "id": "abstention_floor_rule",
+   "title": "The floor state and the abstention ratio: prospective test on 14 new rules",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a. Hypotheses",
+   "path": "org_frontier/studies/abstention_floor_rule",
+   "reproduce": [
+    "python org_frontier/studies/abstention_floor_rule/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "abstention_prospective",
    "title": "Prospective test of the abstention state rule",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a",
@@ -11607,17 +11618,6 @@
    "path": "org_frontier/studies/triangle_k5",
    "reproduce": [
     "python org_frontier/studies/triangle_k5/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "two_noises_parity_hub",
-   "title": "Do two kinds of noise compose in a parity hub?",
-   "finding": "H1, H2 and H3 were refuted and H4 was supported. A product guess (commit-noise factor g(p) times the people-noise value) matched PyPhi's effect, cause and system φ in 35 of 47 cells, all at people-noise rates below the old crossing q* = 1 − 2^(1/m − 1), and missed the 12 cells above it",
-   "path": "org_frontier/studies/two_noises_parity_hub",
-   "reproduce": [
-    "python org_frontier/studies/two_noises_parity_hub/run.py --quick"
    ],
    "runtime": "fast"
   },
