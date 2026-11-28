@@ -7,3 +7,5 @@
 4. Test the law on rules between OR and AND (2-of-4, 3-of-5), where two curves exist.
 
 Status: open as of 2026-11-28.
+
+PR note: CI nudge after resync with main and the atlas snapshot pin, so checks run on a human-authored commit.
