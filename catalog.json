@@ -9515,6 +9515,17 @@
   },
   {
    "kind": "study",
+   "id": "cause_selectivity_derivation",
+   "title": "Why the cause selectivity is 1/(2^n − n − 1), and why the OR/OR all-ones cause state is (1, 1, 0, ...)",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_selectivity_derivation/hypotheses.md) and committed (98d0d35f, branch `study/nov28-topo-batch16`) before any k = 5 or k = 6 cause readout. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/cause_selectivity_derivation",
+   "reproduce": [
+    "python org_frontier/studies/cause_selectivity_derivation/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "cause_side_derivation",
    "title": "The cause half of \"raw φ is the cut count\"",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_side_derivation/hypotheses.md) and committed (d13b037d, branch `study/nov28-topo-batch13`) before any cause-side repertoire was read",
