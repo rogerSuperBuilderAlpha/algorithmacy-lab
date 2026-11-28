@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 240,
+  "study": 241,
   "foundations": 9,
   "open": 15
  },
@@ -10522,6 +10522,17 @@
   },
   {
    "kind": "study",
+   "id": "learner_readers",
+   "title": "Parties that read the learner",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `664f82d3`",
+   "path": "org_frontier/studies/learner_readers",
+   "reproduce": [
+    "python org_frontier/studies/learner_readers/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "learning_coordinator",
    "title": "A coordinator that learns to trust",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in",
@@ -11034,6 +11045,17 @@
    "path": "org_frontier/studies/partial_observation_screen",
    "reproduce": [
     "python org_frontier/studies/partial_observation_screen/analyze_partial_obs.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "partial_readers",
+   "title": "Only some parties read the learner",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `dc681ed0`",
+   "path": "org_frontier/studies/partial_readers",
+   "reproduce": [
+    "python org_frontier/studies/partial_readers/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11585,17 +11607,6 @@
    "path": "org_frontier/studies/three_node_orbits",
    "reproduce": [
     "python org_frontier/studies/three_node_orbits/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "threshold_hub_laws",
-   "title": "Threshold hubs (majority, \"any yes\") with two kinds of noise",
-   "finding": "Five of six pre-registered hypotheses were refuted; one (H3) was supported. The effect-side generalisation (effect φ = min(V_P, V_H), with the fraction r of people states that make the hub say yes replacing 2^(−m)) predicted a positive φ in every cell. PyPhi found effect φ = 0 (system φ at most 2.1e-17) in all 94 cells",
-   "path": "org_frontier/studies/threshold_hub_laws",
-   "reproduce": [
-    "python org_frontier/studies/threshold_hub_laws/run.py --quick"
    ],
    "runtime": "fast"
   },
