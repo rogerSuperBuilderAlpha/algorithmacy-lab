@@ -59,6 +59,7 @@ every number in it.
 | 2026-11-28 | [Three-answer votes with habits: the middle-answer rule shrugs off a sluggish coordinator, "all must agree" does not](2026-11-28-three-answers-with-habits.md) | [`org_frontier/studies/ternary_lazy/`](../../org_frontier/studies/ternary_lazy/) |
 | 2026-11-28 | [We predicted 30 for five platforms and got exactly 30](2026-11-28-five-platforms-thirty.md) | [`org_frontier/studies/triangle_k5/`](../../org_frontier/studies/triangle_k5/) |
 | 2026-11-28 | [A go-between that sometimes flips the message cuts the group's Φ by exactly the flip rate](2026-11-28-a-leaky-go-between.md) | [`org_frontier/studies/noisy_relay/`](../../org_frontier/studies/noisy_relay/) |
+| 2026-11-28 | [We guessed the ring would climb to 7 at six platforms. It stayed at 6.](2026-11-28-the-ring-stays-at-six.md) | [`org_frontier/studies/ring_k6/`](../../org_frontier/studies/ring_k6/) |
 | 2026-11-23 | [Heavy voters, lopsided noise, and a factor of 256/257](2026-11-23-a-clean-factor.md) | [`org_frontier/studies/weighted_swap_symmetry/`](../../org_frontier/studies/weighted_swap_symmetry/) |
 | 2026-11-23 | [Not just anyone in the loop](2026-11-23-not-any-loop-member.md) | [`org_frontier/studies/switch_loop_member/`](../../org_frontier/studies/switch_loop_member/) |
 | 2026-11-23 | [Extremes don't care where the error is; middles do](2026-11-23-extremes-and-middles.md) | [`org_frontier/studies/swap_symmetry_panel/`](../../org_frontier/studies/swap_symmetry_panel/) |
