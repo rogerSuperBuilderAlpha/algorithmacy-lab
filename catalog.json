@@ -10636,8 +10636,10 @@
    "title": "The mutual-read core",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/mutual_core/hypotheses.md) before computing. All numbers from `run.py --write`",
    "path": "org_frontier/studies/mutual_core",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/mutual_core/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
