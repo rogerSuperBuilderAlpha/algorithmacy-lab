@@ -2,7 +2,7 @@
 
 A Substack series, one post per paired exchange, modeled on the published post on the 2002 Longino/Kitcher exchange, ["Are texts knowledge?"](https://rogerhuntphdcand.substack.com/p/are-texts-knowledge). This folder holds the concept, the post template, the tracker of 22 exchanges (the anchor plus 21 more), and the verified citations behind each one. It exists so any session can pick up the series from the repo.
 
-Status as of 2026-11-28: concept drafted, tracker built, citations checked, post 0 (Longino/Kitcher) published, nothing else drafted. Everything marked PROPOSAL is a suggestion for Roger to accept or replace.
+Status as of 2026-11-28: concept drafted, tracker built, citations checked, post 0 (Longino/Kitcher) published, post 1 (Derrida/Searle, "Who prompts?") written and scheduled for 2026-12-01 (draft of record in `exchanges/derrida-searle-post.md`), a Gemini Deep Research prompt for post 2 (Goldman/Kitcher) written (`exchanges/goldman-kitcher-gemini-prompt.md`). Everything marked PROPOSAL is a suggestion for Roger to accept or replace.
 
 ## The premise (PROPOSAL)
 

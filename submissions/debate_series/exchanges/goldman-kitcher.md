@@ -8,7 +8,7 @@ Shape: 5 pieces, one issue: précis, three commentaries, reply
 | id | `goldman-kitcher` |
 | cluster | A. Science studies and social epistemology |
 | citation status | **CORRECTED** (checked 2026-11-28) |
-| post status | Not started |
+| post status | Researching (brief: [`goldman-kitcher-brief.md`](goldman-kitcher-brief.md)) |
 | proposed order | 2 of first six |
 
 ## Papers and citations (APA 7)
@@ -58,7 +58,7 @@ Wiley Online Library (DOIs above). The published Longino/Kitcher post already ci
 
 ## Open questions
 
-- Talbott's and Copp's first initials need confirming from the issue's front matter.
+- ~~Talbott's and Copp's first initials~~ Resolved 2026-11-28: Crossref gives William J. Talbott and David Copp.
 - Does Kitcher's commentary say what the pasted list says? Read it before writing the stakes paragraph.
 
 Back to the [tracker](../TRACKER.md). Build the post from [`../TEMPLATE.md`](../TEMPLATE.md).
