@@ -7,3 +7,5 @@
 3. **The 2.0 ceiling**: does any five-node form exceed 2.0 in this family, with G driving itself or the gate?
 
 None of these had been started when this study was written.
+
+CI nudge after atlas snapshot pin.
