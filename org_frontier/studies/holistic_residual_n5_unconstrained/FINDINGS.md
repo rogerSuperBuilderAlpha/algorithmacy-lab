@@ -49,3 +49,11 @@ margin-cascade / selective exact Φ (see that study's FINDINGS).
 python org_frontier/studies/holistic_residual_n5_unconstrained/analyze_unconstrained_n5.py
 python org_frontier/studies/holistic_residual_n5_unconstrained/analyze_unconstrained_n5.py --rebuild
 ```
+
+
+## Tie-aware recount (added 2026-11-28; the sections above are unchanged)
+
+`org_frontier/studies/tie_aware_panels/` re-scored this panel under every PyPhi tie choice. The published
+triadic count 85 (17.0%) is a range: 84 forms bind under every tie choice and 87 under some. 3 of the 500
+labels depend on the arbitrary tie-break. The residual rate above was computed on the default labels and
+has not been recomputed.

@@ -1,0 +1,364 @@
+{
+ "pyphi": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses_commit": "00c7b535a28d10adf4b5f705325a36ee12637d21",
+ "scores": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED",
+  "H6": "SUPPORTED",
+  "H7": "SUPPORTED"
+ },
+ "rows": [
+  {
+   "form": "AND5",
+   "weights": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "q": 5,
+   "e": 0.05,
+   "whole_phi": 3.582603491074446,
+   "top_phi": 3.582603491074446,
+   "ratio": 1.0,
+   "law": 1,
+   "top_state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ties": [
+    "SP1P2P3P4P5"
+   ],
+   "full_in_ties": true,
+   "seconds": 102.4
+  },
+  {
+   "form": "AND5",
+   "weights": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "q": 5,
+   "e": 0.2,
+   "whole_phi": 1.1109530093365452,
+   "top_phi": 1.1109530093365452,
+   "ratio": 1.0,
+   "law": 1,
+   "top_state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ties": [
+    "SP1P2P3P4P5"
+   ],
+   "full_in_ties": true,
+   "seconds": 101.6
+  },
+  {
+   "form": "D1",
+   "weights": [
+    3,
+    3,
+    1,
+    1,
+    1
+   ],
+   "q": 7,
+   "e": 0.05,
+   "whole_phi": 0.00020937299609147638,
+   "top_phi": 1.6712200218751707,
+   "ratio": 7982.022768327794,
+   "law": 7,
+   "top_state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ties": [
+    "SP1P2"
+   ],
+   "full_in_ties": false,
+   "seconds": 79.1
+  },
+  {
+   "form": "D1",
+   "weights": [
+    3,
+    3,
+    1,
+    1,
+    1
+   ],
+   "q": 7,
+   "e": 0.2,
+   "whole_phi": 0.0015924941177810376,
+   "top_phi": 0.860988582235823,
+   "ratio": 540.6541679635931,
+   "law": 7,
+   "top_state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ties": [
+    "SP1P2"
+   ],
+   "full_in_ties": false,
+   "seconds": 79.0
+  },
+  {
+   "form": "D2",
+   "weights": [
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "q": 6,
+   "e": 0.05,
+   "whole_phi": 0.014223974435482643,
+   "top_phi": 1.659311090602901,
+   "ratio": 116.65593875532002,
+   "law": 4,
+   "top_state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ties": [
+    "SP1P2"
+   ],
+   "full_in_ties": false,
+   "seconds": 78.7
+  },
+  {
+   "form": "D2",
+   "weights": [
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "q": 6,
+   "e": 0.2,
+   "whole_phi": 0.023439178260073617,
+   "top_phi": 0.7776671065355821,
+   "ratio": 33.17808746991199,
+   "law": 4,
+   "top_state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ties": [
+    "SP1P2"
+   ],
+   "full_in_ties": false,
+   "seconds": 78.6
+  },
+  {
+   "form": "V1",
+   "weights": [
+    4,
+    1,
+    1,
+    1,
+    1
+   ],
+   "q": 5,
+   "e": 0.05,
+   "whole_phi": 0.003253057067173894,
+   "top_phi": 0.879693949506864,
+   "ratio": 270.4206939324005,
+   "law": 15,
+   "top_state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ties": [
+    "SP1"
+   ],
+   "full_in_ties": false,
+   "seconds": 101.5
+  },
+  {
+   "form": "V1",
+   "weights": [
+    4,
+    1,
+    1,
+    1,
+    1
+   ],
+   "q": 5,
+   "e": 0.2,
+   "whole_phi": 0.0061360870631213885,
+   "top_phi": 0.541589592051566,
+   "ratio": 88.26302275053816,
+   "law": 15,
+   "top_state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ties": [
+    "SP1"
+   ],
+   "full_in_ties": false,
+   "seconds": 103.1
+  },
+  {
+   "form": "V2",
+   "weights": [
+    3,
+    1,
+    1,
+    1,
+    1
+   ],
+   "q": 5,
+   "e": 0.05,
+   "whole_phi": 0.00040012928487078955,
+   "top_phi": 0.8792760922692407,
+   "ratio": 2197.4799783854314,
+   "law": 11,
+   "top_state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ties": [
+    "SP1"
+   ],
+   "full_in_ties": false,
+   "seconds": 103.7
+  },
+  {
+   "form": "V2",
+   "weights": [
+    3,
+    1,
+    1,
+    1,
+    1
+   ],
+   "q": 5,
+   "e": 0.2,
+   "whole_phi": 0.0030674237056214507,
+   "top_phi": 0.527702679434859,
+   "ratio": 172.03449215958514,
+   "law": 11,
+   "top_state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ties": [
+    "SP1"
+   ],
+   "full_in_ties": false,
+   "seconds": 102.1
+  },
+  {
+   "form": "V3",
+   "weights": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "q": 5,
+   "e": 0.05,
+   "whole_phi": 0.017236707591511243,
+   "top_phi": 0.8673671609969709,
+   "ratio": 50.32093028161208,
+   "law": 5,
+   "top_state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ties": [
+    "SP1"
+   ],
+   "full_in_ties": false,
+   "seconds": 103.0
+  },
+  {
+   "form": "V3",
+   "weights": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "q": 5,
+   "e": 0.2,
+   "whole_phi": 0.028657619628895813,
+   "top_phi": 0.44438120373461837,
+   "ratio": 15.506563681463048,
+   "law": 5,
+   "top_state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ties": [
+    "SP1"
+   ],
+   "full_in_ties": false,
+   "seconds": 103.6
+  }
+ ]
+}
