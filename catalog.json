@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 188,
+  "study": 189,
   "foundations": 9,
   "open": 15
  },
@@ -11121,10 +11121,8 @@
    "title": "Switch reachability",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_reachability/hypotheses.md) before computing (the first draft was amended before any",
    "path": "org_frontier/studies/switch_reachability",
-   "reproduce": [
-    "python org_frontier/studies/switch_reachability/run.py --quick"
-   ],
-   "runtime": "fast"
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
