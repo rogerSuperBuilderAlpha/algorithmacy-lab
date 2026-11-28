@@ -1,0 +1,220 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "summary": {
+  "AND": {
+   "n_states": 19,
+   "max_phi": 4.0,
+   "n_positive": 1,
+   "at_max": [
+    "11111111"
+   ],
+   "all_ones": 4.0
+  },
+  "OR": {
+   "n_states": 19,
+   "max_phi": 1.6601499971153753,
+   "n_positive": 1,
+   "at_max": [
+    "11111111"
+   ],
+   "all_ones": 1.6601499971153753
+  }
+ },
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED"
+ },
+ "rows": [
+  {
+   "listener_rule": "AND",
+   "state": "00000000",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "AND",
+   "state": "00000010",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "AND",
+   "state": "00000100",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "AND",
+   "state": "00000110",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "AND",
+   "state": "00001001",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "AND",
+   "state": "00001011",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "AND",
+   "state": "00001101",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "AND",
+   "state": "00010000",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "AND",
+   "state": "00011111",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "AND",
+   "state": "00101101",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "AND",
+   "state": "00111111",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "AND",
+   "state": "01001011",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "AND",
+   "state": "01011111",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "AND",
+   "state": "01111111",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "AND",
+   "state": "10000110",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "AND",
+   "state": "10011111",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "AND",
+   "state": "10111111",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "AND",
+   "state": "11011111",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "AND",
+   "state": "11111111",
+   "whole_phi": 4.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "00000000",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "00000010",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "00000100",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "00000110",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "00001001",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "00001011",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "00001101",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "00001111",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "00011111",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "00101111",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "00111111",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "01001111",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "01011111",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "01111111",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "10001111",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "10011111",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "10111111",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "11011111",
+   "whole_phi": 0.0
+  },
+  {
+   "listener_rule": "OR",
+   "state": "11111111",
+   "whole_phi": 1.6601499971153753
+  }
+ ]
+}
