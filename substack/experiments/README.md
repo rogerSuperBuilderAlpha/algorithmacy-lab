@@ -17,6 +17,7 @@ every number in it.
 | 2026-11-28 | [What a full search of every cut finds that PyPhi's shortcut does not](2026-11-28-what-a-full-search-finds.md) | [`org_frontier/studies/full_search_cut/`](../../org_frontier/studies/full_search_cut/) |
 | 2026-11-28 | [When an always-off unit changes the answer, and when it doesn't](2026-11-28-a-silent-unit-that-matters.md) | [`org_frontier/studies/silent_gates/`](../../org_frontier/studies/silent_gates/) |
 | 2026-11-28 | [A silent unit: our earlier explanation did not hold up](2026-11-28-a-silent-unit.md) | [`org_frontier/studies/silent_unit/`](../../org_frontier/studies/silent_unit/) |
+| 2026-11-28 | [The six-voter switch, to the seventh decimal, and the steps are levelling off](2026-11-28-the-six-voter-switch.md) | [`org_frontier/studies/or6_bisect/`](../../org_frontier/studies/or6_bisect/) |
 | 2026-11-28 | [Where PyPhi stops looking, and how to predict it](2026-11-28-where-pyphi-stops-looking.md) | [`org_frontier/studies/early_stop_rule/`](../../org_frontier/studies/early_stop_rule/) |
 | 2026-11-28 | [The boundary formula we fitted from three points held at every new place we tried](2026-11-28-the-boundary-formula-holds.md) | [`org_frontier/studies/maj3_boundary_test/`](../../org_frontier/studies/maj3_boundary_test/) |
 | 2026-11-28 | [One coin for everyone](2026-11-28-one-coin-for-everyone.md) | [`org_frontier/studies/shared_flip/`](../../org_frontier/studies/shared_flip/) |
@@ -141,7 +142,6 @@ every number in it.
 | 2026-11-23 | [A platform's decision can pass through a chain of people and still bind them all](2026-11-23-relay-length.md) | [`org_frontier/studies/relay_length/`](../../org_frontier/studies/relay_length/) |
 | 2026-11-23 | [One heavy voter breaks the counting rule](2026-11-23-one-heavy-voter.md) | [`org_frontier/studies/weighted_ratio_law/`](../../org_frontier/studies/weighted_ratio_law/) |
 | 2026-11-23 | [A counting rule predicts how weak the whole is next to its strongest part](2026-11-23-a-counting-law.md) | [`org_frontier/studies/quorum_ratio_law/`](../../org_frontier/studies/quorum_ratio_law/) |
-| 2026-11-28 | [The cause half: same calculation, plus a weight](2026-11-28-the-cause-half-explained.md) | [`org_frontier/studies/cause_side_derivation/`](../../org_frontier/studies/cause_side_derivation/) |
 | 2026-11-23 | [We checked whether a hidden coin-flip in the software changed any of our results. It didn't.](2026-11-23-the-coin-flip-check.md) | [`org_frontier/studies/tie_audit/`](../../org_frontier/studies/tie_audit/) |
 | 2026-11-23 | [A platform's loop can run through other people, and then it binds the whole group](2026-11-23-loops-through-people.md) | [`org_frontier/studies/indirect_loops/`](../../org_frontier/studies/indirect_loops/) |
 | 2026-11-23 | [Two, three, four answers: the same vote rules, and a number that grows by three](2026-11-23-four-answers.md) | [`org_frontier/studies/alphabet_ladder_hub/`](../../org_frontier/studies/alphabet_ladder_hub/) |
@@ -153,6 +153,7 @@ every number in it.
 | 2026-11-28 | [A private listener on every platform: we guessed 2.0 and got 3.0](2026-11-28-a-listener-for-everyone.md) | [`org_frontier/studies/triangle_m3/`](../../org_frontier/studies/triangle_m3/) |
 | 2026-11-23 | [When buyers and sellers deal directly, the kind of deal decides whether the platform stays in](2026-11-23-off-platform-deals.md) | [`org_frontier/studies/off_platform_deals/`](../../org_frontier/studies/off_platform_deals/) |
 | 2026-11-23 | [How fast a group bounces back doesn't tell you whether it holds together](2026-11-23-bouncing-back.md) | [`org_frontier/studies/flip_recovery/`](../../org_frontier/studies/flip_recovery/) |
+| 2026-11-28 | [The cause half: same calculation, plus a weight](2026-11-28-the-cause-half-explained.md) | [`org_frontier/studies/cause_side_derivation/`](../../org_frontier/studies/cause_side_derivation/) |
 | 2026-11-23 | [A two-sided platform binds one side, the side where every member counts](2026-11-23-which-side-gets-bound.md) | [`org_frontier/studies/asymmetric_sides/`](../../org_frontier/studies/asymmetric_sides/) |
 | 2026-11-23 | [When people are misread by one step, not by a mile](2026-11-23-small-slips.md) | [`org_frontier/studies/ternary_ordinal_noise/`](../../org_frontier/studies/ternary_ordinal_noise/) |
 | 2026-11-23 | [When people take turns, no group holds together as a whole](2026-11-23-taking-turns.md) | [`org_frontier/studies/update_order_quorum/`](../../org_frontier/studies/update_order_quorum/) |

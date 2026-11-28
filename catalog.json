@@ -9515,17 +9515,6 @@
   },
   {
    "kind": "study",
-   "id": "cause_side_derivation",
-   "title": "The cause half of \"raw φ is the cut count\"",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_side_derivation/hypotheses.md) and committed (d13b037d, branch `study/nov28-topo-batch13`) before any cause-side repertoire was read",
-   "path": "org_frontier/studies/cause_side_derivation",
-   "reproduce": [
-    "python org_frontier/studies/cause_side_derivation/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "cause_subset_cuts",
    "title": "Cause subset cuts",
    "finding": "Hypotheses and predictions were committed first (commit `54233e08`: `hypotheses.md`, `laws.py`, `predictions.json`). All 28 cells were then run with PyPhi pin `b78d0e342`: the cause value at the cut of every group of people (all 612 non-empty groups) and at the hub's cut, using the system state from `system_intrinsic_information`. Numbers are in `results/results.json`",
@@ -11397,6 +11386,17 @@
    "path": "org_frontier/studies/or2_switch_test",
    "reproduce": [
     "python org_frontier/studies/or2_switch_test/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "or6_bisect",
+   "title": "or6_bisect: the OR6 switch to better than 10⁻⁶",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR6 = S plus six parties, any one yes is enough, reading noise x (`noisy_tpm((1,)*6, 1, x, 0)`). Hypotheses committed first (`6f6a2e80e5712dfcb0e8c03fde0b835a3c07f997`)",
+   "path": "org_frontier/studies/or6_bisect",
+   "reproduce": [
+    "python org_frontier/studies/or6_bisect/run.py --quick"
    ],
    "runtime": "fast"
   },
