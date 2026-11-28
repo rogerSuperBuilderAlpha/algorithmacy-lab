@@ -7,3 +7,5 @@
 5. The extra step at η = 0.45, ε = 0.4896025 and the η-independent decay steps in `r3r4_formula_test`.
 
 Status: open as of 2026-11-28.
+
+Nudge 1: re-run checks after atlas pin.
