@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 254,
+  "study": 256,
   "foundations": 9,
   "open": 15
  },
@@ -9693,6 +9693,17 @@
   },
   {
    "kind": "study",
+   "id": "cut_catalogue",
+   "title": "Every cut of the complete platform triangle",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_catalogue/hypotheses.md) and committed (ec261a80) before any per-cut φ was computed. All numbers from",
+   "path": "org_frontier/studies/cut_catalogue",
+   "reproduce": [
+    "python org_frontier/studies/cut_catalogue/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "cut_shapes",
    "title": "What the minimum cut looks like in the ring and the complete wiring",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_shapes/hypotheses.md) and committed (ded70af6) before the k = 5, 6 ring cuts or any complete-wiring",
@@ -10946,6 +10957,17 @@
    "path": "org_frontier/studies/noise_swap_symmetry",
    "reproduce": [
     "python org_frontier/studies/noise_swap_symmetry/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "noisy_readers",
+   "title": "Parties that read the learner through noise",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `ba651bd8`",
+   "path": "org_frontier/studies/noisy_readers",
+   "reproduce": [
+    "python org_frontier/studies/noisy_readers/run.py --quick"
    ],
    "runtime": "fast"
   },
