@@ -12,6 +12,7 @@ every number in it.
 | 2026-11-28 | [The effect side follows the same ratio, and the two sides differ by one number](2026-11-28-effect-side-same-ratio.md) | [`org_frontier/studies/effect_group_cuts/`](../../org_frontier/studies/effect_group_cuts/) |
 | 2026-11-28 | [One ratio explains the cause value at every cut, including the coordinator's](2026-11-28-one-ratio-every-cut.md) | [`org_frontier/studies/cause_mixed_cuts/`](../../org_frontier/studies/cause_mixed_cuts/) |
 | 2026-11-28 | [The cause formula works for any group of people, not just one or all of them](2026-11-28-cause-any-group.md) | [`org_frontier/studies/cause_subset_cuts/`](../../org_frontier/studies/cause_subset_cuts/) |
+| 2026-11-28 | [When each person's view is usually wrong](2026-11-28-a-view-that-is-usually-wrong.md) | [`org_frontier/studies/noisy_readers_beyond/`](../../org_frontier/studies/noisy_readers_beyond/) |
 | 2026-11-28 | [A plateau that lasts until the memory becomes pure guesswork](2026-11-28-a-plateau-that-ends-at-the-edge.md) | [`org_frontier/studies/noisy_readers_edge/`](../../org_frontier/studies/noisy_readers_edge/) |
 | 2026-11-28 | [When the view is mostly static](2026-11-28-when-the-view-is-mostly-static.md) | [`org_frontier/studies/noisy_readers_wide/`](../../org_frontier/studies/noisy_readers_wide/) |
 | 2026-11-28 | [I worked out the cause formula by hand: right for the people's cuts, wrong for the coordinator's](2026-11-28-cause-by-hand.md) | [`org_frontier/studies/cause_cut_repertoire/`](../../org_frontier/studies/cause_cut_repertoire/) |
