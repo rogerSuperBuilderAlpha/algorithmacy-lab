@@ -45,14 +45,13 @@
       "source": "org_frontier/studies/lockstep_four_parties/FINDINGS.md"
     },
     {
-      "name": "tied-cut-check",
-      "cmd": "python org_frontier/studies/tied_cut_check/run.py --quick",
+      "name": "default-tie-rule",
+      "cmd": "python org_frontier/studies/default_tie_rule/run.py --quick",
       "expect": [
-        "m=3 k=2 p=0.07 q=0.1 partitions=150 tied=3 reported_cause=0.207873 min_cause=0.000000 system=0.000000",
-        "m=3 k=3 p=0.07 q=0.1 partitions=150 tied=1 reported_cause=1.562753 min_cause=0.554617 system=1.562753"
+        "part A classes 676; no-symmetry classes 128"
       ],
       "timeout": 300,
-      "source": "org_frontier/studies/tied_cut_check/FINDINGS.md"
+      "source": "org_frontier/studies/default_tie_rule/FINDINGS.md"
     },
     {
       "name": "spare-cause-law",
