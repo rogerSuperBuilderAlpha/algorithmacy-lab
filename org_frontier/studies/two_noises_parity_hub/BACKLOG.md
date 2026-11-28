@@ -9,3 +9,4 @@
 Status: items 1–5 open as of 2026-11-28 (item 1 started).
 
 Note: item 1 is the next study, `two_noises_repair`.
+Note: item 3 would add the conjunctive hub; `noise_formula` has its single-noise formulas.
