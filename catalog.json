@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 282,
+  "study": 283,
   "foundations": 9,
   "open": 15
  },
@@ -11243,6 +11243,17 @@
    "path": "org_frontier/studies/omit_motif_phi5",
    "reproduce": [
     "python org_frontier/studies/omit_motif_phi5/analyze_motifs.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "or2_switch_test",
+   "title": "or2_switch_test: does the straight line in 1/x predict the two-voter switch?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR_n groups (S plus n parties, any one yes is enough), reading noise x, no flip noise. Hypotheses committed first (`e7894acdf9cc4c8ba3c0fba57d8891e5377c189b`)",
+   "path": "org_frontier/studies/or2_switch_test",
+   "reproduce": [
+    "python org_frontier/studies/or2_switch_test/run.py --quick"
    ],
    "runtime": "fast"
   },

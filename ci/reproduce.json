@@ -8756,6 +8756,16 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
+      "name": "or2-switch-test",
+      "cmd": "python org_frontier/studies/or2_switch_test/run.py --quick",
+      "expect": [
+        "OR2 x=0.402 quiet=0.184679 target=0.058215",
+        "OR2 x=0.403 quiet=0.182341 target=0.057755"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/or2_switch_test/FINDINGS.md"
+    },
+    {
       "name": "flat-rule-holdout",
       "cmd": "python org_frontier/studies/flat_rule_holdout/run.py --quick",
       "expect": [
