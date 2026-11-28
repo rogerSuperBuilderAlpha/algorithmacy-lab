@@ -7,3 +7,5 @@
 5. Does the switch happen for people-side noise at any r < 0.5? Only r = 0.49 was tested (it did not).
 
 Status: items 1–5 open as of 2026-11-28.
+
+Note: item 5 refers to the r = 0.49 party-side run in results/results.json.
