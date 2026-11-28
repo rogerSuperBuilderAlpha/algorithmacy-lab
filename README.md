@@ -329,6 +329,8 @@ Multi-experiment batteries on one theme.
 - **[One-way relay](org_frontier/studies/asymmetric_relay/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Asymmetric sides: which side does a two-sided platform bind?](org_frontier/studies/asymmetric_sides/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Cause cut repertoire](org_frontier/studies/cause_cut_repertoire/README.md)** — Hypotheses and predictions were committed first (commit `798ace81`: `hypotheses.md`, `laws.py`, `predictions.json`)
+- **[Cause and effect link cuts](org_frontier/studies/cause_effect_link_cuts/README.md)** — Hypotheses and predictions were committed first (commit `c26c18f5`: `hypotheses.md`, `laws.py`, `predictions.json`)
+- **[Cause mixed cuts](org_frontier/studies/cause_mixed_cuts/README.md)** — Hypotheses and predictions were committed first (commit `865cd028`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[Cause subset cuts](org_frontier/studies/cause_subset_cuts/README.md)** — Hypotheses and predictions were committed first (commit `54233e08`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[Commit-noise phase transition (agenda #6)](org_frontier/studies/commit_noise_phase/README.md)** — down as a monotone glide on both the conjunctive hub (Φ 2.0→0) and the
 - **[Commit→response delay (agenda #10)](org_frontier/studies/commit_response_delay/README.md)** — pipeline) keeps the conjunctive triad **triadic** at every d=0…3 —
@@ -352,6 +354,7 @@ Multi-experiment batteries on one theme.
 - **[Every cut of the complete platform triangle](org_frontier/studies/cut_catalogue/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_catalogue/hypotheses.md) and committed (ec261a80) before any per-cut φ was computed. All numbers from
 - **[Cut-level cause law](org_frontier/studies/cut_level_cause_law/README.md)** — Hypotheses and predictions were committed first (commit `7f8d0791`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[What the minimum cut looks like in the ring and the complete wiring](org_frontier/studies/cut_shapes/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_shapes/hypotheses.md) and committed (ded70af6) before the k = 5, 6 ring cuts or any complete-wiring
+- **[Do normalized-φ ties happen outside AND/AND?](org_frontier/studies/cut_ties/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_ties/hypotheses.md) and committed (4e749c8a) before any per-cut φ of these systems was computed
 - **[Which tied state does PyPhi's default pick, and does the default verdict depend on how parties are numbered?](org_frontier/studies/default_tie_rule/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), tie-aware (`org_frontier.tie_aware`), threshold 1e-9. Hypotheses
 - **[Delay on quorum hubs: a relay chain between the mediator and the parties](org_frontier/studies/delay_quorum/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Derangement 3+3 Φ=14 law at n=6](org_frontier/studies/derangement_33_phi14/README.md)** — iff cycle type 3+3**. Dense sample: 6/40 of the 3+3 class all give full-core
@@ -365,6 +368,7 @@ Multi-experiment batteries on one theme.
 - **[Dual principal conflict (#29)](org_frontier/studies/dual_principal_conflict/README.md)** — is set by the **conflict encoding** — not a single universal winner
 - **[Dummy party under noise: a never-pivotal party zeroes whole Φ in OR3 and AND3](org_frontier/studies/dummy_party_noise/README.md)** — Hypotheses were committed (d92b78c0) before computing. Values seen beforehand: (1,2,2,2) quota 2 at ε = 0
 - **[Echo switch](org_frontier/studies/echo_switch/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/echo_switch/hypotheses.md) before computing. All numbers from
+- **[Effect group cuts](org_frontier/studies/effect_group_cuts/README.md)** — Hypotheses and predictions were committed first (commit `ce4ea682`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[Where do effect-side ties occur?](org_frontier/studies/effect_side_ties/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), tie-aware choices (every cause x effect tie choice scored), threshold 1e-9
 - **[Extractive ejection order (#36)](org_frontier/studies/ejection_order/README.md)** — (role symmetry #55). There is **no transferable fine order** W≺C≺R
 - **[Encoding ladder — gate family robustness](org_frontier/studies/encoding_ladder_gates/README.md)** — are **not** gate-robust. Three regimes at n=5:
@@ -470,6 +474,7 @@ Multi-experiment batteries on one theme.
 - **[Swapping reading noise and party flips](org_frontier/studies/noise_swap/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses were committed first (`1de844b3`, `hypotheses.md`), including the
 - **[Noise swap symmetry: OR3 cannot tell input noise from party noise; MAJ3 can](org_frontier/studies/noise_swap_symmetry/README.md)** — Hypotheses were committed (3db908d6) before computing. Values seen beforehand: OR3/AND3 at η ∈ {0.05, 0.1,
 - **[Parties that read the learner through noise](org_frontier/studies/noisy_readers/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `ba651bd8`
+- **[Parties that read the learner through heavy noise](org_frontier/studies/noisy_readers_wide/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `3c8d8c05`
 - **[Noisy relay](org_frontier/studies/noisy_relay/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Does one numbering predict all 24? (numbering anatomy)](org_frontier/studies/numbering_anatomy/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), tie-aware, threshold 1e-9. Hypotheses (`hypotheses.md`, first pushed as commit
 - **[Odd input: does P or G at the gate's odd input pattern decide whether the group binds?](org_frontier/studies/odd_input/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
@@ -511,6 +516,7 @@ Multi-experiment batteries on one theme.
 - **[Residual phase boundary on unc k=2 misses (F28)](org_frontier/studies/residual_phase_boundary_unc/README.md)** — One-bit truth-table flips flip the exact Φ verdict for **37.1%** of neighbours of the 75 n=4
 - **[Ring at six platforms: the 5.0, 5.0, 6.0 sequence gets one more point](org_frontier/studies/ring_k6/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_k6/hypotheses.md) and committed (b6f3f41d) before any φ of a seven-node ring was
 - **[Ring-of-hubs with private leaves (V3 #5)](org_frontier/studies/ring_of_hubs/README.md)** — panel every ring-of-hubs cell either **factors** (incomplete core — often
+- **[Which cuts tie in the ring?](org_frontier/studies/ring_ties/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_ties/hypotheses.md) and committed (6a613a51, branch `study/nov28-topo-batch5`) before any per-cut
 - **[Rival platforms (#32)](org_frontier/studies/rival_platforms/README.md)** — a single winner rule. Substitutable `W'=S1∨S2` / XOR → **equal-Φ
 - **[Same-indeg Φ=8 vs 9 band at n=6](org_frontier/studies/same_indeg_band_n6/README.md)** — n=6 fixed_k=4, **Φ=9 iff cycles ∈ {(5,), (2,3)}**; otherwise **Φ=8**. All six
 - **[Sample complexity of the cheap screen (agenda #23)](org_frontier/studies/sample_complexity_screen/README.md)** — family, mean pairwise MI already hits AUC **0.97 at T=125** (noise 0.08
@@ -535,7 +541,9 @@ Multi-experiment batteries on one theme.
 - **[Switch drivers: a census with the switch driven by R2 or C1](org_frontier/studies/switch_drivers/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_drivers/hypotheses.md) and committed before any census value was computed (one
 - **[What decides when the coordinator's weakest seam changes? A formula for the switch rate](org_frontier/studies/switch_law/README.md)** — All nine hypotheses were supported. The coordinator-side switch from the complete cut to a two-part cut is a change in which state PyPhi specifies for the effect
 - **[Switch loop member](org_frontier/studies/switch_loop_member/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_loop_member/hypotheses.md) before computing. All numbers from
+- **[The quiet-state switch point to 0.001](org_frontier/studies/switch_point_fine/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`d563b2bbdc1d7b0ed7f3155a3045ab5a4656211f`). OR_n groups, reading noise x, no flip noise
 - **[Switch reachability](org_frontier/studies/switch_reachability/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_reachability/hypotheses.md) before computing (the first draft was amended before any
+- **[System phi from link values](org_frontier/studies/system_phi_from_links/README.md)** — Pinned PyPhi b78d0e342. 24 cells: rules 3-of-1, 3-of-2, 3-of-3, 4-of-2, 4-of-3, 4-of-4 x p in {0.07, 0.20} x q in {0.10, 0.35}, all-ones state
 - **[Template coverage census — fifth template from the triad residual](org_frontier/studies/template_coverage_census/README.md)** — outside the four catalog templates (relay / conjunctive / additive / free). They are exactly the
 - **[Lazy update on three-valued median and min hubs](org_frontier/studies/ternary_lazy/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342` underneath)
 - **[Ternary lift panel: the same triad rule on yes/no and on three-valued nodes](org_frontier/studies/ternary_lift_panel/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`

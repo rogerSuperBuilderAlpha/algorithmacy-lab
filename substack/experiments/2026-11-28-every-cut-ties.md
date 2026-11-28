@@ -34,8 +34,8 @@ tie, and the tie is broken by choosing the split with the largest raw cost. That
 The score k × (k + 1) is the raw cost of the largest split, which equals the number of one-way connections in the group
 (k + 1 members, each watching k others). Added after the fact: it counts links, it is not the price of the cheapest break. So
 the earlier post's phrase "cheapest split" was wrong for this group, and we have added a correction to it. We checked only this
-one group (matching rules, everyone saying yes, three to five platforms). Other rule pairs, other states and the ring are not
-checked, so we do not know how often ties like this happen.
+one group (matching rules, everyone saying yes, three to five platforms). Other rule pairs and the ring were checked in a [follow-up](2026-11-28-ties-beyond-and.md): the matching "any yes" group ties completely, the
+ring has a few tied splits, and the mismatched group has one clear cheapest split. Other states are not checked.
 
 ## Reproduce it
 
