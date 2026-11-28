@@ -4,3 +4,4 @@
 2. Does the rule hold with the A-copy listener in mixed systems?
 3. Sweep the reader variants over their reachable states; eight-node subsystem search; XOR listener rule.
 4. Not started: tie-family rule for listeners that read each other.
+5. Not started: reader variants over their reachable states.
