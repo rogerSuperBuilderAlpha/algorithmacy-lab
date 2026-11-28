@@ -428,6 +428,7 @@ Multi-experiment batteries on one theme.
 - **[Lazy update: nodes that sometimes keep their last state, on quorum hubs](org_frontier/studies/lazy_update/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Parties that read the learner](org_frontier/studies/learner_readers/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `664f82d3`
 - **[A coordinator that learns to trust](org_frontier/studies/learning_coordinator/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in
+- **[Private listeners on the four-platform mismatched triangle](org_frontier/studies/listeners_k4/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_k4/hypotheses.md) and committed (ec261a80) before the full run. All numbers from
 - **[Private listeners on the mismatched-rule triangle](org_frontier/studies/listeners_mismatch/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_mismatch/hypotheses.md) and committed (ded70af6) before any φ of these systems was computed;
 - **[Local-triad necklace (V3 #4)](org_frontier/studies/local_triad_necklace/README.md)** — triads on a cycle does **not** invent a new Φ law. The closed AND necklace
 - **[Lockstep symmetry with four parties: a full census](org_frontier/studies/lockstep_four_parties/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by
@@ -460,6 +461,7 @@ Multi-experiment batteries on one theme.
 - **[Noise placement: party-side vs mediator-side errors on quorum hubs](org_frontier/studies/noise_placement/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Swapping reading noise and party flips](org_frontier/studies/noise_swap/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses were committed first (`1de844b3`, `hypotheses.md`), including the
 - **[Noise swap symmetry: OR3 cannot tell input noise from party noise; MAJ3 can](org_frontier/studies/noise_swap_symmetry/README.md)** — Hypotheses were committed (3db908d6) before computing. Values seen beforehand: OR3/AND3 at η ∈ {0.05, 0.1,
+- **[Parties that read the learner through noise](org_frontier/studies/noisy_readers/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `ba651bd8`
 - **[Noisy relay](org_frontier/studies/noisy_relay/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Odd input: does P or G at the gate's odd input pattern decide whether the group binds?](org_frontier/studies/odd_input/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Off-platform deals: buyer–seller links that bypass a two-sided platform](org_frontier/studies/off_platform_deals/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
@@ -469,6 +471,7 @@ Multi-experiment batteries on one theme.
 - **[Omit-motif census: Φ=5 vs Φ=6 at n=5](org_frontier/studies/omit_motif_phi5/README.md)** — recip=0. Same-indeg siblings with other cycle structures all give **Φ=6**. Motif
 - **[OR-gate source: does the switch's driver matter for an OR-gated relayer?](org_frontier/studies/or_gate_source/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Oscillatory Φ scaling (agenda #11)](org_frontier/studies/oscillatory_scaling/README.md)** — traveling wave, period=n) carries a **constant Φ=2.0** law over
+- **[Parity cause law](org_frontier/studies/parity_cause_law/README.md)** — Hypotheses and predictions were committed first (commit `19071da0`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[Parity law under n>6 hub embeddings (V3 #10)](org_frontier/studies/parity_law_n_gt6/README.md)** — the MIP at all-1s and matches exact Φ — **no topology residual** when
 - **[Parity-hub law for n>8 (agenda V4 #9)](org_frontier/studies/parity_law_n_gt8/README.md)** — n>8 under the named H-cut formula and a feasible exact SIA check: H-cut
 - **[Anatomy of the parity forms that do not bind](org_frontier/studies/parity_nonbinder_anatomy/README.md)** — Scores come from `holdout_connectivity_parity/results/results.json` (Φ by exact IIT 4.0, PyPhi pin
@@ -536,6 +539,7 @@ Multi-experiment batteries on one theme.
 - **[Tie-aware recount of the lab's random four- and five-node panels](org_frontier/studies/tie_aware_panels/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9. Hypotheses pushed
 - **[Tie-set membership: the quorum_noise_sweep panel re-scored on ties](org_frontier/studies/tie_set_membership/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, probe 464
 - **[Do ties between states related by a renaming ever matter?](org_frontier/studies/tie_symmetry_orbits/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable state, every (cause state, effect state) tie choice scored with
+- **[Tied cut check](org_frontier/studies/tied_cut_check/README.md)** — Hypotheses were committed first (commit `bfc2b40f`, `hypotheses.md`). All 44 cells were then run (every one of the 150 / 1,061 / 7,896 system partitions evaluated…
 - **[Timescale separation (agenda #9)](org_frontier/studies/timescale_separation/README.md)** — fast parties) factors the triad at **k\*=2** on both the conjunctive
 - **[Topology-aware imputer (agenda V3 #15)](org_frontier/studies/topology_aware_imputer/README.md)** — a **ring prior** restores the mean-MI screen (AUC 0.550→0.944). A
 - **[Triangle with exclusive parties: does the two-platform effect carry over to three platforms?](org_frontier/studies/triangle_exclusive/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_exclusive/hypotheses.md) and committed (6b8cbfbe) before any φ of these systems was

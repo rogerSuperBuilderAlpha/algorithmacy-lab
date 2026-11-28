@@ -5,11 +5,14 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [The cause side of a parity coordinator, with both kinds of error, matched in all 60 new cases](2026-11-28-parity-cause-side.md) | [`org_frontier/studies/parity_cause_law/`](../../org_frontier/studies/parity_cause_law/) |
+| 2026-11-28 | [Is the cheapest cut really one cut? Mostly it is the first of several tied ones](2026-11-28-tied-cuts.md) | [`org_frontier/studies/tied_cut_check/`](../../org_frontier/studies/tied_cut_check/) |
 | 2026-11-28 | [The swapped-noise formula held at all 26 new points, and says nothing useful for votes that need noise to have any Φ](2026-11-28-the-swapped-form-travels.md) | [`org_frontier/studies/swap_form_holdout/`](../../org_frontier/studies/swap_form_holdout/) |
 | 2026-11-28 | [A formula I found after the fact for spare voters held on every new case](2026-11-28-spare-cause-law.md) | [`org_frontier/studies/spare_cause_law/`](../../org_frontier/studies/spare_cause_law/) |
 | 2026-11-28 | [Three after-the-fact guesses about spare voters held on bigger groups, and the smallest case broke one](2026-11-28-spare-voters-again.md) | [`org_frontier/studies/spare_voter_rule/`](../../org_frontier/studies/spare_voter_rule/) |
 | 2026-11-28 | [A formula that only half travels, and a simpler one hiding in the rest](2026-11-28-a-formula-that-only-half-travels.md) | [`org_frontier/studies/floor_formula_holdout/`](../../org_frontier/studies/floor_formula_holdout/) |
 | 2026-11-28 | [A formula that worked for "all yes" failed for majority and "any yes" coordinators: whole Φ was zero in all 94 cases](2026-11-28-spare-voters.md) | [`org_frontier/studies/threshold_hub_laws/`](../../org_frontier/studies/threshold_hub_laws/) |
+| 2026-11-28 | [A smudged view of the memory](2026-11-28-a-smudged-view-of-the-memory.md) | [`org_frontier/studies/noisy_readers/`](../../org_frontier/studies/noisy_readers/) |
 | 2026-11-28 | [The cause side of an "all yes" coordinator follows the same two-cut rule, found after the fact and then tested on 54 new cases](2026-11-28-the-cause-side.md) | [`org_frontier/studies/conjunctive_cause_law/`](../../org_frontier/studies/conjunctive_cause_law/) |
 | 2026-11-28 | [The same two-cut rule holds for an "all yes" coordinator, predicted before running](2026-11-28-two-noises-all-yes.md) | [`org_frontier/studies/two_noises_conjunctive/`](../../org_frontier/studies/two_noises_conjunctive/) |
 | 2026-11-28 | [A vote and its mirror image do not behave alike under abstention, but they match exactly once you flip the noise too](2026-11-28-flip-the-vote-flip-the-noise.md) | [`org_frontier/studies/mirror_one_sided_noise/`](../../org_frontier/studies/mirror_one_sided_noise/) |
@@ -93,6 +96,7 @@ every number in it.
 | 2026-11-23 | [Nobody was dropped: the shrinking groups were ties](2026-11-23-ties-not-cores.md) | [`org_frontier/studies/tie_set_membership/`](../../org_frontier/studies/tie_set_membership/) |
 | 2026-11-23 | [A go-between who reverses the message changes nothing; one with an outside switch splits the group](2026-11-23-relay-flips.md) | [`org_frontier/studies/relay_flips/`](../../org_frontier/studies/relay_flips/) |
 | 2026-11-23 | [The party nobody needs, and why vote weights don't matter](2026-11-23-the-party-nobody-needs.md) | [`org_frontier/studies/weighted_equivalence/`](../../org_frontier/studies/weighted_equivalence/) |
+| 2026-11-28 | [Private listeners change nothing for four mismatched platforms either](2026-11-28-listeners-change-nothing-again.md) | [`org_frontier/studies/listeners_k4/`](../../org_frontier/studies/listeners_k4/) |
 | 2026-11-23 | [A group holds together only if the coordinator moves first, and not alone](2026-11-23-who-moves-first.md) | [`org_frontier/studies/partial_sync_quorum/`](../../org_frontier/studies/partial_sync_quorum/) |
 | 2026-11-23 | [Put a messenger between the coordinator and the people, and the group binds a third as tightly](2026-11-23-the-relay.md) | [`org_frontier/studies/delay_quorum/`](../../org_frontier/studies/delay_quorum/) |
 | 2026-11-23 | [A platform's decision can pass through a chain of people and still bind them all](2026-11-23-relay-length.md) | [`org_frontier/studies/relay_length/`](../../org_frontier/studies/relay_length/) |

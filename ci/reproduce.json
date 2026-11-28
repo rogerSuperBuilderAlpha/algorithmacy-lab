@@ -45,6 +45,26 @@
       "source": "org_frontier/studies/lockstep_four_parties/FINDINGS.md"
     },
     {
+      "name": "parity-cause-law",
+      "cmd": "python org_frontier/studies/parity_cause_law/run.py --quick",
+      "expect": [
+        "n=3 p=0.04 q=0.1 cause=0.446222 (pred 0.446222) effect=0.731804 (pred 0.731804) system=0.446222",
+        "n=3 p=0.04 q=0.47 cause=0.045176 (pred 0.045176) effect=0.045338 (pred 0.045338) system=0.045176"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/parity_cause_law/FINDINGS.md"
+    },
+    {
+      "name": "tied-cut-check",
+      "cmd": "python org_frontier/studies/tied_cut_check/run.py --quick",
+      "expect": [
+        "m=3 k=2 p=0.07 q=0.1 partitions=150 tied=3 reported_cause=0.207873 min_cause=0.000000 system=0.000000",
+        "m=3 k=3 p=0.07 q=0.1 partitions=150 tied=1 reported_cause=1.562753 min_cause=0.554617 system=1.562753"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/tied_cut_check/FINDINGS.md"
+    },
+    {
       "name": "default-tie-rule",
       "cmd": "python org_frontier/studies/default_tie_rule/run.py --quick",
       "expect": [
@@ -3584,6 +3604,16 @@
       ],
       "timeout": 300,
       "source": "org_frontier/questions/q115_market_value/FINDINGS.md (H1-H4)"
+    },
+    {
+      "name": "listeners-k4",
+      "cmd": "python org_frontier/studies/listeners_k4/run.py --quick",
+      "expect": [
+        "C1 m=0 reproduces platform_triangle k=4 (whole Φ and top φ): PASS",
+        "AND OR  m1   states=9  whole=0.093109 top=12.000000 top_states=1 full_bound=N pooled_ties=P1P2P3P4"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listeners_k4/FINDINGS.md"
     },
     {
       "name": "q116-value-against-structure",
@@ -8662,6 +8692,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/reader_mixes/FINDINGS.md"
+    },
+    {
+      "name": "noisy-readers",
+      "cmd": "python org_frontier/studies/noisy_readers/run.py --quick",
+      "expect": [
+        "(2,1) r=0.1 and e=0.1 state=00000 full-group phi=0.010431",
+        "(2,1) r=0.1 or e=0.1 state=01110 full-group phi=0.022762"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/noisy_readers/FINDINGS.md"
     }
   ]
 }
