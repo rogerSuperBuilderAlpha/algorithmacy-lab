@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 243,
+  "study": 244,
   "foundations": 9,
   "open": 15
  },
@@ -9444,6 +9444,17 @@
    "path": "org_frontier/studies/alphabet_ladder_hub",
    "reproduce": [
     "python org_frontier/studies/alphabet_ladder_hub/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "and_readers",
+   "title": "Only some parties read the learner, \"and\" version",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `c3eac45d`",
+   "path": "org_frontier/studies/and_readers",
+   "reproduce": [
+    "python org_frontier/studies/and_readers/run.py --quick"
    ],
    "runtime": "fast"
   },
