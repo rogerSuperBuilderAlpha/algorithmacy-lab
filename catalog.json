@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 210,
+  "study": 208,
   "foundations": 9,
   "open": 15
  },
@@ -9427,17 +9427,6 @@
   },
   {
    "kind": "study",
-   "id": "asymmetric_relay",
-   "title": "One-way relay",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
-   "path": "org_frontier/studies/asymmetric_relay",
-   "reproduce": [
-    "python org_frontier/studies/asymmetric_relay/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "asymmetric_sides",
    "title": "Asymmetric sides: which side does a two-sided platform bind?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -10418,17 +10407,6 @@
    "path": "org_frontier/studies/ladder_gate_properties",
    "reproduce": [
     "python org_frontier/studies/ladder_gate_properties/analyze_properties.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "last_hop_noise",
-   "title": "Noise on the last hop",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
-   "path": "org_frontier/studies/last_hop_noise",
-   "reproduce": [
-    "python org_frontier/studies/last_hop_noise/run.py --quick"
    ],
    "runtime": "fast"
   },
