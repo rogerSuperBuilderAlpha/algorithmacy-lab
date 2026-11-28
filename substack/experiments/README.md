@@ -5,13 +5,13 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-28 | [A formula that only half travels, and a simpler one hiding in the rest](2026-11-28-a-formula-that-only-half-travels.md) | [`org_frontier/studies/floor_formula_holdout/`](../../org_frontier/studies/floor_formula_holdout/) |
 | 2026-11-28 | [The cause side of an "all yes" coordinator follows the same two-cut rule, found after the fact and then tested on 54 new cases](2026-11-28-the-cause-side.md) | [`org_frontier/studies/conjunctive_cause_law/`](../../org_frontier/studies/conjunctive_cause_law/) |
 | 2026-11-28 | [The same two-cut rule holds for an "all yes" coordinator, predicted before running](2026-11-28-two-noises-all-yes.md) | [`org_frontier/studies/two_noises_conjunctive/`](../../org_frontier/studies/two_noises_conjunctive/) |
 | 2026-11-28 | [A vote and its mirror image do not behave alike under abstention, but they match exactly once you flip the noise too](2026-11-28-flip-the-vote-flip-the-noise.md) | [`org_frontier/studies/mirror_one_sided_noise/`](../../org_frontier/studies/mirror_one_sided_noise/) |
 | 2026-11-28 | [The two-noise formula predicted every new case, and the weakest cut switched where it said](2026-11-28-two-noises-repair.md) | [`org_frontier/studies/two_noises_repair/`](../../org_frontier/studies/two_noises_repair/) |
 | 2026-11-28 | [Two kinds of noise: the simple product works only until the weakest cut changes](2026-11-28-two-noises-product.md) | [`org_frontier/studies/two_noises_parity_hub/`](../../org_frontier/studies/two_noises_parity_hub/) |
 | 2026-11-28 | [Some votes can't lose value to abstention; for the rest, the loss follows a curve we only spotted afterwards](2026-11-28-the-floor-and-the-fall.md) | [`org_frontier/studies/abstention_floor_rule/`](../../org_frontier/studies/abstention_floor_rule/) |
+| 2026-11-28 | [A gate on the memory](2026-11-28-a-gate-on-the-memory.md) | [`org_frontier/studies/and_readers/`](../../org_frontier/studies/and_readers/) |
 | 2026-11-28 | [One reader is enough](2026-11-28-one-reader-is-enough.md) | [`org_frontier/studies/partial_readers/`](../../org_frontier/studies/partial_readers/) |
 | 2026-11-28 | [People who read the learner](2026-11-28-people-who-read-the-learner.md) | [`org_frontier/studies/learner_readers/`](../../org_frontier/studies/learner_readers/) |
 | 2026-11-28 | [The parity hub's formula is two cuts, and PyPhi takes the smaller](2026-11-28-which-cut-wins.md) | [`org_frontier/studies/which_cut_wins/`](../../org_frontier/studies/which_cut_wins/) |
@@ -44,12 +44,14 @@ every number in it.
 | 2026-11-28 | [A fifth guess that didn't hold: the switch that stopped being a twin](2026-11-28-the-twin-guess.md) | [`org_frontier/studies/switch_drivers/`](../../org_frontier/studies/switch_drivers/) |
 | 2026-11-28 | [When voters can abstain, the group is usually just as tightly bound as before](2026-11-28-abstention-costs-nothing.md) | [`org_frontier/studies/abstention_factor/`](../../org_frontier/studies/abstention_factor/) |
 | 2026-11-28 | [A rule found after the fact predicted 32 new numbers exactly, then failed on the extreme votes](2026-11-28-a-rule-found-late-held.md) | [`org_frontier/studies/factor_branches/`](../../org_frontier/studies/factor_branches/) |
+| 2026-11-28 | [Private listeners cut one kind of group to a sixth and left another exactly alone](2026-11-28-listeners-change-nothing.md) | [`org_frontier/studies/listeners_mismatch/`](../../org_frontier/studies/listeners_mismatch/) |
 | 2026-11-28 | [Where the error formula stops working depends on the vote, and the 0.648 is a head count](2026-11-28-where-the-factor-stops.md) | [`org_frontier/studies/factor_crossover/`](../../org_frontier/studies/factor_crossover/) |
 | 2026-11-28 | [A coordinator that needs more agreement to switch than to stay: six of nine versions hold the group together](2026-11-28-sticky-coordinator.md) | [`org_frontier/studies/adaptive_quota/`](../../org_frontier/studies/adaptive_quota/) |
 | 2026-11-28 | [Add noise to a group that takes turns, and it still never holds together as a whole](2026-11-28-turns-with-noise.md) | [`org_frontier/studies/partial_sync_noise/`](../../org_frontier/studies/partial_sync_noise/) |
 | 2026-11-23 | [The minus sign is already in the effect-side formula](2026-11-23-the-minus-sign.md) | [`org_frontier/studies/negative_phi_source/`](../../org_frontier/studies/negative_phi_source/) |
 | 2026-11-23 | [A fitted formula for the drifting ratio missed by a quarter](2026-11-23-the-drifting-ratio.md) | [`org_frontier/studies/drifting_ratio/`](../../org_frontier/studies/drifting_ratio/) |
 | 2026-11-23 | [With five people in step, the coin-flip decides every close call](2026-11-23-five-in-step.md) | [`org_frontier/studies/five_party_ties/`](../../org_frontier/studies/five_party_ties/) |
+| 2026-11-28 | [The cheapest way to split a ring never changes shape, and the cheapest way to split a fully connected group is to separate everyone](2026-11-28-the-cut-that-breaks-first.md) | [`org_frontier/studies/cut_shapes/`](../../org_frontier/studies/cut_shapes/) |
 | 2026-11-23 | [The two kinds of error match only going forward, and only up to 20%](2026-11-23-the-forward-match.md) | [`org_frontier/studies/unanimous_repertoires/`](../../org_frontier/studies/unanimous_repertoires/) |
 | 2026-11-23 | [Having a voter who can win alone doesn't tell you when the error formula holds](2026-11-23-the-split-failed.md) | [`org_frontier/studies/majority_factor_split/`](../../org_frontier/studies/majority_factor_split/) |
 | 2026-11-23 | [A formula fitted to earlier numbers failed on new cases](2026-11-23-the-factor-failed.md) | [`org_frontier/studies/party_noise_factor/`](../../org_frontier/studies/party_noise_factor/) |
