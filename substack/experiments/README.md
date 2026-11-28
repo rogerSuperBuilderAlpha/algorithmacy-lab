@@ -11,6 +11,7 @@ every number in it.
 | 2026-11-28 | [Cutting one link at a time: the same ratio, and a surprise about who the coordinator hears](2026-11-28-cut-one-link.md) | [`org_frontier/studies/cause_effect_link_cuts/`](../../org_frontier/studies/cause_effect_link_cuts/) |
 | 2026-11-28 | [The effect side follows the same ratio, and the two sides differ by one number](2026-11-28-effect-side-same-ratio.md) | [`org_frontier/studies/effect_group_cuts/`](../../org_frontier/studies/effect_group_cuts/) |
 | 2026-11-28 | [One ratio explains the cause value at every cut, including the coordinator's](2026-11-28-one-ratio-every-cut.md) | [`org_frontier/studies/cause_mixed_cuts/`](../../org_frontier/studies/cause_mixed_cuts/) |
+| 2026-11-28 | [A memory that slips](2026-11-28-a-memory-that-slips.md) | [`org_frontier/studies/noisy_learner/`](../../org_frontier/studies/noisy_learner/) |
 | 2026-11-28 | [The cause formula works for any group of people, not just one or all of them](2026-11-28-cause-any-group.md) | [`org_frontier/studies/cause_subset_cuts/`](../../org_frontier/studies/cause_subset_cuts/) |
 | 2026-11-28 | [Where the loose reading switches back on](2026-11-28-where-the-loose-reading-switches-back-on.md) | [`org_frontier/studies/noisy_readers_fine/`](../../org_frontier/studies/noisy_readers_fine/) |
 | 2026-11-28 | [When each person's view is usually wrong](2026-11-28-a-view-that-is-usually-wrong.md) | [`org_frontier/studies/noisy_readers_beyond/`](../../org_frontier/studies/noisy_readers_beyond/) |
