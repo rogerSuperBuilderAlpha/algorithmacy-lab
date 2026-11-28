@@ -1,0 +1,9078 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED"
+ },
+ "n4": {
+  "n": 600,
+  "strongly_connected": 230,
+  "binds_total": 167,
+  "non_sc": 370,
+  "non_sc_binding": 0,
+  "sc_binding": 167,
+  "sc_share": 0.7260869565217392,
+  "sc_parity": 105,
+  "sc_parity_binding": 93,
+  "sc_parity_share": 0.8857142857142857,
+  "sc_no_parity": 125,
+  "sc_no_parity_binding": 74,
+  "sc_no_parity_share": 0.592,
+  "sc_tie_dependent": 5,
+  "sc_tie_dependent_share": 0.021739130434782608,
+  "parity_non_binders": [
+   71,
+   175,
+   266,
+   319,
+   323,
+   354,
+   391,
+   437,
+   511,
+   559,
+   569,
+   590
+  ]
+ },
+ "n5": {
+  "n": 300,
+  "strongly_connected": 87,
+  "binds_total": 53,
+  "non_sc": 213,
+  "non_sc_binding": 0,
+  "sc_binding": 53,
+  "sc_share": 0.6091954022988506,
+  "sc_parity": 52,
+  "sc_parity_binding": 37,
+  "sc_parity_share": 0.7115384615384616,
+  "sc_no_parity": 35,
+  "sc_no_parity_binding": 16,
+  "sc_no_parity_share": 0.45714285714285713,
+  "sc_tie_dependent": 1,
+  "sc_tie_dependent_share": 0.011494252873563218,
+  "parity_non_binders": [
+   10,
+   46,
+   78,
+   79,
+   99,
+   142,
+   147,
+   169,
+   202,
+   206,
+   214,
+   220,
+   241,
+   275,
+   278
+  ]
+ },
+ "rows": [
+  {
+   "n_nodes": 4,
+   "idx": 0,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 1,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 2,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 3,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 4,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 5,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 6,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 7,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 8,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 9,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 10,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 11,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 12,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 13,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 14,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 15,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 16,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 17,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 18,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 19,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 20,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 21,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 22,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 23,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 24,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 25,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 26,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 27,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 28,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 29,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 30,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 31,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 32,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 33,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 34,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 35,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 36,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 37,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 38,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 39,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 40,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 41,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 42,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 43,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 44,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 45,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 46,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 47,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 48,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 0
+  },
+  {
+   "n_nodes": 4,
+   "idx": 49,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 50,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 51,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 52,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 53,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 54,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 55,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 56,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 57,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 58,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 59,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 60,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 61,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 62,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 63,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 64,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 65,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 66,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 67,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 68,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 69,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 70,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 71,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 72,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 73,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 74,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 75,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.16601499971153752,
+   "phi_every": 0.0,
+   "phi_some": 0.16601499971153752,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 76,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 77,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 78,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 79,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 80,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 81,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 82,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 83,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 84,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 85,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 86,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 87,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 88,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 89,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 90,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 91,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 92,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 93,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 94,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 95,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 96,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 97,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 98,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 99,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 100,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 101,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 102,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 103,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 104,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 105,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 106,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 107,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 108,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 109,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 0
+  },
+  {
+   "n_nodes": 4,
+   "idx": 110,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 111,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 112,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 113,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 114,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 115,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 116,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 117,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 118,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 119,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 120,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 121,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 122,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 123,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 124,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 125,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 126,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 127,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 128,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 129,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 130,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 131,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 132,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 133,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 134,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 135,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 136,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 137,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 138,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 139,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 140,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.20751874963942188,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 141,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 142,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 143,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 144,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 145,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 146,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 147,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 148,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 149,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 150,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 3.0,
+   "phi_every": 3.0,
+   "phi_some": 3.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 151,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 152,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 153,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 154,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 155,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.20751874963942188,
+   "phi_every": 0.20751874963942188,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 156,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 157,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 158,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 159,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 160,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 161,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 162,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 163,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 164,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 165,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 166,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 167,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 168,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 169,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 170,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 171,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 172,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 173,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 174,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 175,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 176,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 177,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 178,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 179,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 180,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 181,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 182,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 183,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 184,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 185,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 186,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 187,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 188,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 189,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 190,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 191,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 192,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 193,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 194,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 195,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 196,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 197,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 198,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 199,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 200,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 201,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 202,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 203,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 204,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 205,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 206,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 207,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 208,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 209,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 210,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 211,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 212,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 213,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 214,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 215,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 216,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.5,
+   "phi_every": 0.5,
+   "phi_some": 0.5,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 217,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 218,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 219,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 220,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 221,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 222,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 223,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 224,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 225,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 226,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 227,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 228,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 229,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 230,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 231,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 232,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 233,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 234,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 235,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 236,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 237,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 238,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 239,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 240,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 241,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 242,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 243,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 244,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 245,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 246,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 247,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 248,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 249,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 250,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 251,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 252,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 253,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 254,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 255,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 256,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 257,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 258,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 259,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 260,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 261,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 262,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 263,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 264,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 265,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 266,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 267,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 268,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 269,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 270,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 271,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 272,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.5,
+   "phi_every": 0.5,
+   "phi_some": 0.5,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 273,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 274,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 275,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 276,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 277,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 278,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 279,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 280,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 281,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 282,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 283,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 284,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 285,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 286,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 287,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 288,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 289,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 290,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 291,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 292,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 293,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 294,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 295,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 296,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 297,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 298,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 299,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 300,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.20751874963942188,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 301,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 302,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 303,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 304,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 305,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 306,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 307,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 308,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 309,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 310,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 311,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 312,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 313,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 314,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 315,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 316,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 317,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 318,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 319,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 320,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 321,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 322,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 323,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 324,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 325,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 326,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 327,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 328,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 329,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 330,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 331,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 332,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 333,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 334,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 335,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 336,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 337,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 338,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 339,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 340,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 341,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 342,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 343,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 344,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 345,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 346,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 347,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 348,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 349,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 350,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 351,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 352,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 353,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 354,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 355,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 356,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 357,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 358,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 359,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 360,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 361,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 362,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 363,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 364,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 365,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 366,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 367,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 368,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 369,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 370,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 371,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 372,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 373,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 374,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 375,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 376,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 377,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 378,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 379,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 3.0,
+   "phi_every": 3.0,
+   "phi_some": 3.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 380,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 381,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 382,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 383,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 384,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 385,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 386,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 387,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 388,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 389,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 390,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 391,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 392,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 393,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 394,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 395,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 396,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 397,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 398,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 399,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 400,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 401,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 402,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 403,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 404,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 405,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 406,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 407,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 408,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 409,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 410,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 411,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 412,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 413,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 414,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 415,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 416,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 417,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 418,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 419,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 420,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 421,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 422,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 423,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 424,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 425,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 426,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 427,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 428,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 429,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 430,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 431,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 432,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 433,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 434,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 435,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 436,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 437,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 438,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 439,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 440,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 441,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 442,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 443,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 444,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 445,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 446,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 447,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 448,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 449,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 450,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 451,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 452,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 453,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 454,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 455,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 456,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 457,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 458,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 459,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 460,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 461,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 462,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 463,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 464,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 465,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 466,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 467,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 468,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 469,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 470,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 471,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 472,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 473,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 474,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 475,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 476,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 477,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 478,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 479,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 480,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 481,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 482,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 483,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 484,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 485,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 486,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 487,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 488,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 489,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 490,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 491,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 492,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 493,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 494,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 495,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 496,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 497,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 498,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 499,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 500,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 501,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 502,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 503,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 504,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 505,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 506,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 507,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 508,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 509,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 510,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 511,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 512,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 513,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 514,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 515,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 516,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 517,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 518,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 519,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 520,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 521,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 522,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 523,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 524,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 525,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 526,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 527,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 528,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 529,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 530,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 531,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 532,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 533,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 534,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 535,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 536,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 537,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 538,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 539,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 540,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 541,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 542,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 543,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.20751874963942188,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 544,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 545,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 546,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 547,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 548,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 549,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 550,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 551,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 552,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 553,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 554,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 4,
+   "idx": 555,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 556,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 557,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 558,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 559,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 560,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 561,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 562,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 563,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 564,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 565,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 566,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 567,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 568,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 569,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 570,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 571,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 572,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 573,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 574,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 575,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 576,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 577,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 4,
+   "idx": 578,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.0,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 579,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.2766916661858958,
+   "phi_every": 0.20751874963942188,
+   "phi_some": 0.2766916661858958,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 580,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 581,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 582,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 583,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 584,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 585,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 4,
+   "idx": 586,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 587,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 588,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 589,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 4,
+   "idx": 590,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 591,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 592,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 593,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 594,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 595,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 4,
+   "idx": 596,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 597,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 4,
+   "idx": 598,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 4,
+   "idx": 599,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 5,
+   "idx": 0,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 5,
+   "idx": 1,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 5,
+   "idx": 2,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 3,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 4,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 5,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 6,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 7,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 8,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 16
+  },
+  {
+   "n_nodes": 5,
+   "idx": 9,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 10,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 11,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 12,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 13,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 14,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 15,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 16,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 17,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 3
+  },
+  {
+   "n_nodes": 5,
+   "idx": 18,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 19,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 20,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 21,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 22,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 23,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 24,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 25,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 26,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 27,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.20751874963942188,
+   "phi_every": 0.20751874963942188,
+   "phi_some": 0.20751874963942188,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 28,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 29,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 30,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 31,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 32,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 33,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 34,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 35,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 36,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 37,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 38,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 39,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 40,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 41,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 14
+  },
+  {
+   "n_nodes": 5,
+   "idx": 42,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 5,
+   "idx": 43,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 44,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 45,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 46,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 47,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 48,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 5,
+   "idx": 49,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 50,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 51,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 52,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 16
+  },
+  {
+   "n_nodes": 5,
+   "idx": 53,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 54,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 55,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 56,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 57,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 58,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 59,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 60,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 61,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 62,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 63,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 64,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 65,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 66,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 67,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 68,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 69,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 70,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 71,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 5,
+   "idx": 72,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 14
+  },
+  {
+   "n_nodes": 5,
+   "idx": 73,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 74,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 75,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 5,
+   "idx": 76,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 77,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 78,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 79,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 80,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 81,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 82,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 83,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 84,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 85,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 86,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 87,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 1.4150374992788437,
+   "phi_every": 1.4150374992788437,
+   "phi_some": 1.4150374992788437,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 5,
+   "idx": 88,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 89,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 90,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 91,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 92,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 93,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 94,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 95,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 96,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 97,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 98,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 5,
+   "idx": 99,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 100,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 101,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 102,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 11
+  },
+  {
+   "n_nodes": 5,
+   "idx": 103,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 104,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 105,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 106,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 107,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 5,
+   "idx": 108,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 109,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 110,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 111,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 5,
+   "idx": 112,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 113,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 5,
+   "idx": 114,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 115,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 116,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 5,
+   "idx": 117,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 118,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 119,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 120,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 121,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 122,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 123,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 124,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 125,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 5,
+   "idx": 126,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 16
+  },
+  {
+   "n_nodes": 5,
+   "idx": 127,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 128,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 129,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 130,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 131,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 132,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 133,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 134,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 11
+  },
+  {
+   "n_nodes": 5,
+   "idx": 135,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 136,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 137,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 14
+  },
+  {
+   "n_nodes": 5,
+   "idx": 138,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 139,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 140,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 141,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 142,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 143,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 144,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 145,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 146,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 147,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 148,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 149,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 150,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 151,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 152,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 153,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 154,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 5,
+   "idx": 155,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 156,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 11
+  },
+  {
+   "n_nodes": 5,
+   "idx": 157,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 158,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 159,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.5,
+   "phi_every": 0.5,
+   "phi_some": 0.5,
+   "n_tied_states": 16
+  },
+  {
+   "n_nodes": 5,
+   "idx": 160,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 16
+  },
+  {
+   "n_nodes": 5,
+   "idx": 161,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 162,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.5,
+   "phi_every": 0.5,
+   "phi_some": 0.5,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 163,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 164,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 165,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 166,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 167,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 5,
+   "idx": 168,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 169,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 170,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 171,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 172,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 173,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 174,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 175,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 5,
+   "idx": 176,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 177,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 178,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 179,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 180,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 11
+  },
+  {
+   "n_nodes": 5,
+   "idx": 181,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 182,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 183,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 184,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 185,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 186,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 187,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 188,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 189,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.20751874963942188,
+   "phi_every": 0.20751874963942188,
+   "phi_some": 0.20751874963942188,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 190,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 191,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 192,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 193,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 5,
+   "idx": 194,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 11
+  },
+  {
+   "n_nodes": 5,
+   "idx": 195,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.5,
+   "phi_every": 0.5,
+   "phi_some": 0.5,
+   "n_tied_states": 14
+  },
+  {
+   "n_nodes": 5,
+   "idx": 196,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 197,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 198,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 199,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 200,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 201,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 202,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 203,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 2
+  },
+  {
+   "n_nodes": 5,
+   "idx": 204,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 205,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 206,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 14
+  },
+  {
+   "n_nodes": 5,
+   "idx": 207,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 208,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 209,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 5,
+   "idx": 210,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 211,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 2.0,
+   "phi_every": 2.0,
+   "phi_some": 2.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 212,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 213,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 214,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 215,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 216,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 217,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 218,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 219,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 5,
+   "idx": 220,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 221,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 222,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 223,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 224,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 225,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 226,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 227,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 228,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 229,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 1.2451124978365313,
+   "phi_every": 1.2451124978365313,
+   "phi_some": 1.2451124978365313,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 230,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 231,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 232,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 233,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 1.0,
+   "phi_every": 1.0,
+   "phi_some": 1.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 234,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 235,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 5,
+   "idx": 236,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 237,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 238,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 1.4150374992788437,
+   "phi_every": 1.4150374992788437,
+   "phi_some": 1.4150374992788437,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 239,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 5,
+   "idx": 240,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 241,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 242,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 16
+  },
+  {
+   "n_nodes": 5,
+   "idx": 243,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 244,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 245,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 246,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 247,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 248,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 249,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 250,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 251,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 252,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 253,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 254,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 255,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 256,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 257,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 258,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 259,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 260,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 261,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 262,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 263,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 264,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 265,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 266,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 5
+  },
+  {
+   "n_nodes": 5,
+   "idx": 267,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 268,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 269,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 270,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 271,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 272,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 273,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 274,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 275,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 14
+  },
+  {
+   "n_nodes": 5,
+   "idx": 276,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 277,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 278,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 279,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 280,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 281,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 282,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 283,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 284,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 285,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 11
+  },
+  {
+   "n_nodes": 5,
+   "idx": 286,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 8
+  },
+  {
+   "n_nodes": 5,
+   "idx": 287,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 288,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 289,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  },
+  {
+   "n_nodes": 5,
+   "idx": 290,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 291,
+   "strongly_connected": true,
+   "parity": true,
+   "phi_default": 0.41503749927884376,
+   "phi_every": 0.41503749927884376,
+   "phi_some": 0.41503749927884376,
+   "n_tied_states": 10
+  },
+  {
+   "n_nodes": 5,
+   "idx": 292,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 293,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 4
+  },
+  {
+   "n_nodes": 5,
+   "idx": 294,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 9
+  },
+  {
+   "n_nodes": 5,
+   "idx": 295,
+   "strongly_connected": true,
+   "parity": false,
+   "phi_default": 0.8300749985576875,
+   "phi_every": 0.8300749985576875,
+   "phi_some": 0.8300749985576875,
+   "n_tied_states": 6
+  },
+  {
+   "n_nodes": 5,
+   "idx": 296,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 297,
+   "strongly_connected": false,
+   "parity": false,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 12
+  },
+  {
+   "n_nodes": 5,
+   "idx": 298,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 16
+  },
+  {
+   "n_nodes": 5,
+   "idx": 299,
+   "strongly_connected": false,
+   "parity": true,
+   "phi_default": 0.0,
+   "phi_every": 0.0,
+   "phi_some": 0.0,
+   "n_tied_states": 7
+  }
+ ]
+}

@@ -10170,6 +10170,17 @@
   },
   {
    "kind": "study",
+   "id": "holdout_connectivity_parity",
+   "title": "Holdout test: do the three-node findings hold on fresh four- and five-node forms?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
+   "path": "org_frontier/studies/holdout_connectivity_parity",
+   "reproduce": [
+    "python org_frontier/studies/holdout_connectivity_parity/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "holistic_residual_n4",
    "title": "Holistic residual at n=4 (F26)",
    "finding": "strict-mediation n=4 forms (seed 4), a Probe-125/131 cheap-feature random forest misclassifies",
