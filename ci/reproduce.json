@@ -8722,6 +8722,15 @@
       "source": "org_frontier/studies/weighted_swap_symmetry/FINDINGS.md"
     },
     {
+      "name": "listeners-matching-sweep",
+      "cmd": "python org_frontier/studies/listeners_matching_sweep/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listeners_matching_sweep/FINDINGS.md"
+    },
+    {
       "name": "cause-side-derivation",
       "cmd": "python org_frontier/studies/cause_side_derivation/run.py --quick",
       "expect": [
@@ -8979,6 +8988,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
+    },
+    {
+      "name": "r3r4-formula-test",
+      "cmd": "python org_frontier/studies/r3r4_formula_test/run.py --quick",
+      "expect": [
+        "R3 eta=0.45 eps=0.485 whole=0.004738",
+        "R3 eta=0.45 eps=0.486 whole=0.007119"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/r3r4_formula_test/FINDINGS.md"
     },
     {
       "name": "maj3-other-rules",
