@@ -7,3 +7,5 @@
 3. **Census with G' = R2 or C1** (carried over from `gate_census_r1`).
 
 None of these had been started when PR #976 was opened.
+
+Registered in the catalog, CI reproduce check and substack index.
