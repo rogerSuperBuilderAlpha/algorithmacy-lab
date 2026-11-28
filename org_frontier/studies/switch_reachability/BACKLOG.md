@@ -6,4 +6,4 @@
 2. **Why do the AND and OR forms lose 2 or 4 states** when the switch reads R1 instead of P?
 3. **Census with G' = R2 or C1** (carried over from `gate_census_r1`).
 
-None of these had been started when PR #N was opened.
+None of these had been started when PR #976 was opened.
