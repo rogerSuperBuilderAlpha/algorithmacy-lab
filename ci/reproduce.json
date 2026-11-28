@@ -4259,15 +4259,6 @@
       "source": "org_frontier/field/FINDINGS.md"
     },
     {
-      "name": "listeners-matching-sweep",
-      "cmd": "python org_frontier/studies/listeners_matching_sweep/run.py --quick",
-      "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
-      ],
-      "timeout": 300,
-      "source": "org_frontier/studies/listeners_matching_sweep/FINDINGS.md"
-    },
-    {
       "name": "field-mediator-in-core",
       "cmd": "python -m org_frontier.field.threads.mediator_in_core",
       "expect": [
@@ -8720,6 +8711,15 @@
       "source": "org_frontier/studies/weighted_swap_symmetry/FINDINGS.md"
     },
     {
+      "name": "listeners-matching-sweep",
+      "cmd": "python org_frontier/studies/listeners_matching_sweep/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listeners_matching_sweep/FINDINGS.md"
+    },
+    {
       "name": "cause-side-derivation",
       "cmd": "python org_frontier/studies/cause_side_derivation/run.py --quick",
       "expect": [
@@ -9319,6 +9319,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/or_switch_on_grid/FINDINGS.md"
+    },
+    {
+      "name": "other_quota_pairs",
+      "cmd": "python org_frontier/studies/other_quota_pairs/run.py --quick",
+      "expect": [
+        "(3,2) r=0.1 or e=0.0 state=10000 full-group phi=0.005782",
+        "(1,2) r=0.1 or e=0.0 state=00000 full-group phi=0.067877"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/other_quota_pairs/FINDINGS.md"
     }
   ]
 }
