@@ -10196,8 +10196,10 @@
    "title": "five_count_profiles: which five-party count-only rules hang together?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; numbers are the stored rows of `five_party_ties/results/results.json`",
    "path": "org_frontier/studies/five_count_profiles",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/five_count_profiles/score.py"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
