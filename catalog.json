@@ -11429,8 +11429,10 @@
    "title": "Two noisy relays",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
    "path": "org_frontier/studies/two_relays",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/two_relays/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
