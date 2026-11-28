@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 230,
+  "study": 231,
   "foundations": 9,
   "open": 15
  },
@@ -10695,6 +10695,15 @@
     "python org_frontier/studies/mincut_mip/verify_mip.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "mirror_one_sided_noise",
+   "title": "The mirror of a vote under one-sided noise",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2, four parties. Abstention: each party shows \"no\" instead of copying S with",
+   "path": "org_frontier/studies/mirror_one_sided_noise",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
