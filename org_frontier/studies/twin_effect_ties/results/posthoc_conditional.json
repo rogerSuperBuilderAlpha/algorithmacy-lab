@@ -1,0 +1,7 @@
+{
+ "states": 2048,
+ "effect_tied_states": 0,
+ "networks_with_effect_tie": 0,
+ "effect_tied_with_phi_spread": 0,
+ "max_phi_spread": 0.0
+}
