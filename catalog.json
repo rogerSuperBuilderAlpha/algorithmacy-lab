@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 269,
+  "study": 270,
   "foundations": 9,
   "open": 15
  },
@@ -9897,6 +9897,17 @@
    "path": "org_frontier/studies/echo_switch",
    "reproduce": [
     "python org_frontier/studies/echo_switch/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "effect_group_cuts",
+   "title": "Effect group cuts",
+   "finding": "Hypotheses and predictions were committed first (commit `ce4ea682`: `hypotheses.md`, `laws.py`, `predictions.json`). All 28 cells were then run with PyPhi pin `b78d0e342`: the effect value at every non-empty set of cut nodes (804 cuts: 388 without the hub, 28 hub alone, 388 hub plus people), PyPhi's partitioned effect probability at each cut, and the cause value at the hub's cut",
+   "path": "org_frontier/studies/effect_group_cuts",
+   "reproduce": [
+    "python org_frontier/studies/effect_group_cuts/run.py --quick"
    ],
    "runtime": "fast"
   },
