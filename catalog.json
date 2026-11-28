@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 308,
+  "study": 309,
   "foundations": 9,
   "open": 15
  },
@@ -10748,6 +10748,17 @@
    "path": "org_frontier/studies/last_hop_noise",
    "reproduce": [
     "python org_frontier/studies/last_hop_noise/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "late_stop_classes",
+   "title": "Late-stop classes",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 768 test cells and 6 control cells (grids in `hypotheses.md`). Predictions and the rule: commit 1f25bc0e, before any PyPhi run of this study (the two-cell `--quick` check ran after that commit and before the full run)",
+   "path": "org_frontier/studies/late_stop_classes",
+   "reproduce": [
+    "python org_frontier/studies/late_stop_classes/run.py --quick"
    ],
    "runtime": "fast"
   },
