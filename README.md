@@ -329,6 +329,7 @@ Multi-experiment batteries on one theme.
 - **[One-way relay](org_frontier/studies/asymmetric_relay/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Asymmetric sides: which side does a two-sided platform bind?](org_frontier/studies/asymmetric_sides/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Cause cut repertoire](org_frontier/studies/cause_cut_repertoire/README.md)** — Hypotheses and predictions were committed first (commit `798ace81`: `hypotheses.md`, `laws.py`, `predictions.json`)
+- **[Cause mixed cuts](org_frontier/studies/cause_mixed_cuts/README.md)** — Hypotheses and predictions were committed first (commit `865cd028`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[Cause subset cuts](org_frontier/studies/cause_subset_cuts/README.md)** — Hypotheses and predictions were committed first (commit `54233e08`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[Commit-noise phase transition (agenda #6)](org_frontier/studies/commit_noise_phase/README.md)** — down as a monotone glide on both the conjunctive hub (Φ 2.0→0) and the
 - **[Commit→response delay (agenda #10)](org_frontier/studies/commit_response_delay/README.md)** — pipeline) keeps the conjunctive triad **triadic** at every d=0…3 —
@@ -352,7 +353,6 @@ Multi-experiment batteries on one theme.
 - **[Every cut of the complete platform triangle](org_frontier/studies/cut_catalogue/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_catalogue/hypotheses.md) and committed (ec261a80) before any per-cut φ was computed. All numbers from
 - **[Cut-level cause law](org_frontier/studies/cut_level_cause_law/README.md)** — Hypotheses and predictions were committed first (commit `7f8d0791`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[What the minimum cut looks like in the ring and the complete wiring](org_frontier/studies/cut_shapes/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_shapes/hypotheses.md) and committed (ded70af6) before the k = 5, 6 ring cuts or any complete-wiring
-- **[Do normalized-φ ties happen outside AND/AND?](org_frontier/studies/cut_ties/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_ties/hypotheses.md) and committed (4e749c8a) before any per-cut φ of these systems was computed
 - **[Which tied state does PyPhi's default pick, and does the default verdict depend on how parties are numbered?](org_frontier/studies/default_tie_rule/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), tie-aware (`org_frontier.tie_aware`), threshold 1e-9. Hypotheses
 - **[Delay on quorum hubs: a relay chain between the mediator and the parties](org_frontier/studies/delay_quorum/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Derangement 3+3 Φ=14 law at n=6](org_frontier/studies/derangement_33_phi14/README.md)** — iff cycle type 3+3**. Dense sample: 6/40 of the 3+3 class all give full-core
