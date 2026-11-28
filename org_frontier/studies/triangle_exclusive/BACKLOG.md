@@ -6,3 +6,5 @@
 4. **Why the OR/XOR ladder climbs by 1.0 per exclusive party** (needs a pre-registered claim).
 
 None of these had been started when this study was written.
+
+CI nudge after atlas snapshot pin.
