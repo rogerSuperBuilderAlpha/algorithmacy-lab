@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 310,
+  "study": 311,
   "foundations": 9,
   "open": 15
  },
@@ -11728,6 +11728,17 @@
    "path": "org_frontier/studies/regulator_capture",
    "reproduce": [
     "python org_frontier/studies/regulator_capture/analyze_capture.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "relay_control_diagnosis",
+   "title": "Why did three_relays fail its control? A diagnosis",
+   "finding": "PyPhi pin `b78d0e342`; hypotheses and decision rule committed in `f790f096` before the run. The control (stored `delay_quorum` values) passed",
+   "path": "org_frontier/studies/relay_control_diagnosis",
+   "reproduce": [
+    "python org_frontier/studies/relay_control_diagnosis/run.py --quick"
    ],
    "runtime": "fast"
   },
