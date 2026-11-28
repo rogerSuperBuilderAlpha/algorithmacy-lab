@@ -11,3 +11,4 @@ Status: open as of 2026-11-28. Item 1 of `majority_factor_split/BACKLOG.md` (the
 item 2 (the 0.648) is: 0.648 = 5 × 0.6^4 for 2-of-4 (post-hoc).
 
 PR note: CI nudge after the atlas snapshot pin, so checks run on a human-authored commit.
+PR note: second CI nudge after the post-main-merge atlas snapshot pin.
