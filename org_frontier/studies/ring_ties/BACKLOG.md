@@ -6,3 +6,5 @@
 4. **Why the lowest raw φ in the ring is 2.0** at every k (one platform split from the rest); state the claim first.
 
 None of these had been started when this study was written.
+
+5. **Not started:** nothing else in progress.
