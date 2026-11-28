@@ -17,6 +17,7 @@ every number in it.
 | 2026-11-28 | [When an always-off unit changes the answer, and when it doesn't](2026-11-28-a-silent-unit-that-matters.md) | [`org_frontier/studies/silent_gates/`](../../org_frontier/studies/silent_gates/) |
 | 2026-11-28 | [A silent unit: our earlier explanation did not hold up](2026-11-28-a-silent-unit.md) | [`org_frontier/studies/silent_unit/`](../../org_frontier/studies/silent_unit/) |
 | 2026-11-28 | [Where PyPhi stops looking, and how to predict it](2026-11-28-where-pyphi-stops-looking.md) | [`org_frontier/studies/early_stop_rule/`](../../org_frontier/studies/early_stop_rule/) |
+| 2026-11-28 | [The boundary formula we fitted from three points held at every new place we tried](2026-11-28-the-boundary-formula-holds.md) | [`org_frontier/studies/maj3_boundary_test/`](../../org_frontier/studies/maj3_boundary_test/) |
 | 2026-11-28 | [One coin for everyone](2026-11-28-one-coin-for-everyone.md) | [`org_frontier/studies/shared_flip/`](../../org_frontier/studies/shared_flip/) |
 | 2026-11-28 | [Which tied state PyPhi picks, and why it looks arbitrary](2026-11-28-which-tied-state-pyphi-picks.md) | [`org_frontier/studies/specified_state_ties/`](../../org_frontier/studies/specified_state_ties/) |
 | 2026-11-28 | [One ratio explains the cause value at every cut, including the coordinator's](2026-11-28-one-ratio-every-cut.md) | [`org_frontier/studies/cause_mixed_cuts/`](../../org_frontier/studies/cause_mixed_cuts/) |
