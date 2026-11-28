@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 306,
+  "study": 307,
   "foundations": 9,
   "open": 15
  },
@@ -11783,6 +11783,17 @@
    "path": "org_frontier/studies/ring_matrices",
    "reproduce": [
     "python org_frontier/studies/ring_matrices/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ring_matrices_k7",
+   "title": "The ring's 13 cut matrices at k = 7",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_matrices_k7/hypotheses.md) and committed (888b18e0, branch `study/nov28-topo-batch12`) before any k = 7 matrix was scored",
+   "path": "org_frontier/studies/ring_matrices_k7",
+   "reproduce": [
+    "python org_frontier/studies/ring_matrices_k7/run.py --quick"
    ],
    "runtime": "fast"
   },
