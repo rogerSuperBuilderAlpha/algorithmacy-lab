@@ -11792,8 +11792,10 @@
    "title": "The quiet-state switch point to 0.001",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`d563b2bbdc1d7b0ed7f3155a3045ab5a4656211f`). OR_n groups, reading noise x, no flip noise",
    "path": "org_frontier/studies/switch_point_fine",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/switch_point_fine/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
