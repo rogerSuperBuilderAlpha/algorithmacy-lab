@@ -1,5 +1,9 @@
 # The cheapest way to split a ring never changes shape, and the cheapest way to split a fully connected group is to separate everyone
 
+> **Correction:** a later experiment ([every cut ties](2026-11-28-every-cut-ties.md)) showed that "cheapest" below is wrong for the
+> fully connected group. All splits tie once costs are divided by the connections cut, and the reported one is the biggest of the
+> tied splits. The numbers below are what the software returns; the word "cheapest" is not justified.
+
 *We looked at the exact split that sets each group's score. The ring's split stays the same as the group grows. We guessed the fully connected group's would be a simple two-way split, and it isn't.*
 
 ## The question

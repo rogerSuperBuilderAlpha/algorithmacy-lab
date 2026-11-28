@@ -5,6 +5,12 @@ cut was looked at (the k = 3, 4 ring cuts had been looked at first; disclosed in
 `run.py --write` (results/results.json), PyPhi IIT 4.0 (pin `b78d0e342`), all-ones state, AND/AND. Ties between
 equally small partitions are not enumerated: PyPhi returns one partition that reaches the minimum.
 
+> **Correction (added with `cut_catalogue`).** The words "minimum" and "cheapest" cut in this study are wrong for the complete
+> wiring. PyPhi minimises the normalized φ (φ divided by the number of node pairs cut) and breaks ties by the largest raw φ. In the
+> complete AND/AND all-ones system at k = 3, 4, 5 every partition has normalized φ 1.0, so the reported cut (all nodes alone)
+> is the tied cut with the largest raw φ, not the lowest-priced one; the lowest raw φ is 3.0, 4.0, 5.0. The reported partitions
+> and φ values below are still exactly what PyPhi returns. Whether the ring cuts are also tie-winners was not checked.
+
 ## Hypotheses
 
 - H1 (ring k = 5: three parts): **SUPPORTED**.
