@@ -24,7 +24,7 @@ import sys
 
 import numpy as np
 
-from .classifier import classify, classify_rules, classify_rules_ties, classify_ties, DEFAULT_LABELS
+from .classifier import classify, classify_rules, DEFAULT_LABELS
 from . import forms
 
 
@@ -46,8 +46,6 @@ def main(argv=None):
     g.add_argument("--form", help="name of a built-in coordination form")
     g.add_argument("--model", help="path to a JSON model file (tpm + cm)")
     g.add_argument("--list", action="store_true", help="list built-in forms and exit")
-    p.add_argument("--ties", action="store_true",
-                   help="also report whether the form binds under SOME / EVERY PyPhi tie choice")
     args = p.parse_args(argv)
 
     if args.list:
@@ -61,23 +59,12 @@ def main(argv=None):
             raise SystemExit(f"unknown form '{args.form}'. Use --list to see options.")
         verdict = classify_rules(forms.FORMS[args.form]())
         title = args.form
-        tie = classify_rules_ties(forms.FORMS[args.form]()) if args.ties else None
     else:
         verdict = _from_model_file(args.model)
         title = args.model
-        tie = None
-        if args.ties:
-            with open(args.model) as f:
-                spec = json.load(f)
-            tie = classify_ties(np.array(spec["tpm"], dtype=float), np.array(spec["cm"], dtype=int))
 
     print(f"\nForm: {title}")
     print(verdict)
-    if tie is not None:
-        print(f"tie-aware: default Φ {tie.phi_default:.6f}; binds under some tie choice: "
-              f"{'yes' if tie.binds_some else 'no'} (Φ {tie.phi_some:.6f}); under every tie choice: "
-              f"{'yes' if tie.binds_every else 'no'} (Φ {tie.phi_every:.6f}); "
-              f"{tie.n_tied_states} of {tie.n_states} reachable states have tied choices")
     print(f"\nVERDICT: this coordination form demands {verdict.competence.upper()}.")
     return 0
 

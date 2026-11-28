@@ -40,18 +40,7 @@ python -m org_frontier.classifier.run
 python -m org_frontier.classifier.cli --list
 python -m org_frontier.classifier.cli --form gig_false_dyad
 python -m org_frontier.classifier.cli --model my_form.json
-
-# 4. Same, but also report whether the form binds under SOME / EVERY PyPhi tie choice.
-python -m org_frontier.classifier.cli --form ats_triad_mediator --ties
 ```
-
-PyPhi breaks ties between equally maximal cause/effect states arbitrarily ("for now"). For forms with
-several identical parties that choice can decide the verdict (`org_frontier/studies/five_party_ties`);
-for three-node forms and the lab's random four- and five-node panels it almost never does
-(`org_frontier/studies/tie_aware_panels`). `classify_rules_ties` / `classify_ties` return a `TieVerdict`
-with `phi_default`, `phi_every` (max over states of the min over tie choices), `phi_some` (max over
-states of the max), and `binds_some` / `binds_every` / `tie_dependent`. Report ranges, not one number,
-for new forms with interchangeable parties.
 
 Or import it:
 
@@ -64,7 +53,7 @@ print(v.competence)   # "algorithmacy"
 
 ## Files
 
-- `classifier.py` — the importable tool: `classify`, `classify_rules`, the `Verdict` dataclass; `classify_ties`, `classify_rules_ties`, the `TieVerdict` dataclass.
+- `classifier.py` — the importable tool: `classify`, `classify_rules`, the `Verdict` dataclass.
 - `forms.py` — built-in library of validated coordination forms + their expected verdicts.
 - `validate.py` — instrument controls + regression suite (run before trusting verdicts).
 - `run.py` — classify the library, write `results/verdicts.csv`.
