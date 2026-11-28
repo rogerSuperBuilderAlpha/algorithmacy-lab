@@ -6,4 +6,4 @@
 4. Structured networks: the reported phi was 0 (or about 1e-16) in 146 of 384 (reducible: all 48 pairs, 98 line networks); v2 needs a negative reported score. Find a rule for those, and test parity hubs with more people.
 5. Predict from the first few cut values alone (the original backlog item), without PyPhi's reported cut.
 
-Status: items 1-5 open as of 2026-11-28 (none started).
+Status: items 1-5 open as of 2026-11-28 (none started yet).
