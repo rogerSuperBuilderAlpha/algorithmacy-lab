@@ -5,3 +5,4 @@
 3. **XOR listener rule** and listeners that read each other.
 
 None of these had been started when this study was written.
+4. Not started: sweep the A-placed listener (reader-less) over its reachable states.
