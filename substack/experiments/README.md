@@ -11,6 +11,7 @@ every number in it.
 | 2026-11-28 | [The two-noise formula predicted every new case, and the weakest cut switched where it said](2026-11-28-two-noises-repair.md) | [`org_frontier/studies/two_noises_repair/`](../../org_frontier/studies/two_noises_repair/) |
 | 2026-11-28 | [Two kinds of noise: the simple product works only until the weakest cut changes](2026-11-28-two-noises-product.md) | [`org_frontier/studies/two_noises_parity_hub/`](../../org_frontier/studies/two_noises_parity_hub/) |
 | 2026-11-28 | [Some votes can't lose value to abstention; for the rest, the loss follows a curve we only spotted afterwards](2026-11-28-the-floor-and-the-fall.md) | [`org_frontier/studies/abstention_floor_rule/`](../../org_frontier/studies/abstention_floor_rule/) |
+| 2026-11-28 | [One reader is enough](2026-11-28-one-reader-is-enough.md) | [`org_frontier/studies/partial_readers/`](../../org_frontier/studies/partial_readers/) |
 | 2026-11-28 | [People who read the learner](2026-11-28-people-who-read-the-learner.md) | [`org_frontier/studies/learner_readers/`](../../org_frontier/studies/learner_readers/) |
 | 2026-11-28 | [The parity hub's formula is two cuts, and PyPhi takes the smaller](2026-11-28-which-cut-wins.md) | [`org_frontier/studies/which_cut_wins/`](../../org_frontier/studies/which_cut_wins/) |
 | 2026-11-28 | [Two go-betweens, then a copying step](2026-11-28-relays-and-last-hop.md) | [`org_frontier/studies/relays_and_last_hop/`](../../org_frontier/studies/relays_and_last_hop/) |
