@@ -26,16 +26,6 @@
       "source": "org_frontier/studies/which_cut_wins/FINDINGS.md"
     },
     {
-      "name": "specified-state-ties",
-      "cmd": "python org_frontier/studies/specified_state_ties/run.py --quick",
-      "expect": [
-        "m=3 k=3 p=0.12 q=0.15 x=1101 phi obs=-0.089541 pred=-0.089541 cause state obs=1111 pred=1111",
-        "m=3 k=3 p=0.12 q=0.15 x=1111 phi obs=1.034539 pred=1.034539 cause state obs=1111 pred=1111"
-      ],
-      "timeout": 300,
-      "source": "org_frontier/studies/specified_state_ties/FINDINGS.md"
-    },
-    {
       "name": "lockstep-tie-choices",
       "cmd": "python org_frontier/studies/lockstep_tie_choices/run.py --quick",
       "expect": [
@@ -9040,6 +9030,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/shared_flip/FINDINGS.md"
+    },
+    {
+      "name": "silent_unit",
+      "cmd": "python org_frontier/studies/silent_unit/run.py --quick",
+      "expect": [
+        "REF 1.2363795 WIRE 0.2906019"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/silent_unit/FINDINGS.md"
     }
   ]
 }
