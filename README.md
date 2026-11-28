@@ -525,7 +525,6 @@ Multi-experiment batteries on one theme.
 - **[Residual phase boundary on unc k=2 misses (F28)](org_frontier/studies/residual_phase_boundary_unc/README.md)** — One-bit truth-table flips flip the exact Φ verdict for **37.1%** of neighbours of the 75 n=4
 - **[Ring at six platforms: the 5.0, 5.0, 6.0 sequence gets one more point](org_frontier/studies/ring_k6/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_k6/hypotheses.md) and committed (b6f3f41d) before any φ of a seven-node ring was
 - **[Do the ring's tied cuts stay the rotations at six platforms?](org_frontier/studies/ring_k6_ties/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_k6_ties/hypotheses.md) and committed (a49f8c3c, branch `study/nov28-topo-batch6`) before any k = 6 ring
-- **[The 13 cut matrices of the ring's tied grouping](org_frontier/studies/ring_matrices/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_matrices/hypotheses.md) and committed (963d7e76, branch `study/nov28-topo-batch8`) before the 13…
 - **[Ring-of-hubs with private leaves (V3 #5)](org_frontier/studies/ring_of_hubs/README.md)** — panel every ring-of-hubs cell either **factors** (incomplete core — often
 - **[Which cuts tie in the ring?](org_frontier/studies/ring_ties/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_ties/hypotheses.md) and committed (6a613a51, branch `study/nov28-topo-batch5`) before any per-cut
 - **[Rival platforms (#32)](org_frontier/studies/rival_platforms/README.md)** — a single winner rule. Substitutable `W'=S1∨S2` / XOR → **equal-Φ
@@ -533,6 +532,7 @@ Multi-experiment batteries on one theme.
 - **[Sample complexity of the cheap screen (agenda #23)](org_frontier/studies/sample_complexity_screen/README.md)** — family, mean pairwise MI already hits AUC **0.97 at T=125** (noise 0.08
 - **[Scaling laws closed-form (#47)](org_frontier/studies/scaling_laws_closed_form/README.md)** — See [`../mincut_mip/`](org_frontier/studies/mincut_mip) and `FORMAL_THEORY_ARC.md`
 - **[Holdout: does a second parity node rescue a strongly connected form?](org_frontier/studies/second_parity_holdout/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by
+- **[A shared flip across the readers of the learner](org_frontier/studies/shared_flip/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, (2,1), r = 0.1. Hypotheses pushed in
 - **[Shared-mediator k-lift (V3 #6)](org_frontier/studies/shared_mediator_k/README.md)** — merge under AND with **Φ = 2k** (k=1,2,3 → Φ=2,4,6; full cores). OR
 - **[Shared-mediator ternary (beyond-binary)](org_frontier/studies/shared_mediator_ternary/README.md)** — {0,1}^5 cube. Exact **IIT-4.0** on this lab's PyPhi pin **cannot** ingest a
 - **[Shared-error share sweep and tie enumeration](org_frontier/studies/shared_share_ties/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Backlog items 2 and 4 of `quorum_correlated_noise/`
