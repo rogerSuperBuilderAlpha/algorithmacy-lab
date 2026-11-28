@@ -11,6 +11,11 @@ unique), and the renamed network is the original with its nodes relabelled.
     table = tie_table(tpm_sbn, cm)                      # one PyPhi run
     flag = numbering_flag(table, perms, n)              # no PyPhi
     flag = form_numbering_flag(rules)                   # all n! renamings of a rule-defined form (one PyPhi run)
+    flag = form_numbering_flag(rules, with_flips=True)  # ... and each of them also with every node's 0 and 1 swapped
+
+Value flip: the same network with every node's 0 and 1 swapped sends state index i to (2**n - 1 - i), so the order of tied states reverses and
+the default (lowest index) becomes the HIGHEST index of the original table (studies/flip_default_pick, flip_default_rest). Phi of each tie
+choice is unchanged by the flip.
 """
 from __future__ import annotations
 
@@ -55,22 +60,29 @@ def move_state(index: int, perm: Sequence[int], n: int) -> int:
     return new
 
 
-def default_phi_under(table: list[dict], perm: Sequence[int], n: int) -> float:
-    """Default (lowest-index tied cause state) Phi of the relabelled network. Valid when no state has effect-side ties."""
+def default_phi_under(table: list[dict], perm: Sequence[int], n: int, flip: bool = False) -> float:
+    """Default (lowest-index tied cause state) Phi of the relabelled network. Valid when no state has effect-side ties.
+
+    ``flip=True`` scores the relabelled network with every node's 0 and 1 swapped as well: the tied states' order reverses, so the
+    highest moved index is the default."""
     best = 0.0
     for st in table:
         if len({t[1] for t in st["ties"]}) > 1:
             raise ValueError("effect-side ties present; the one-run model does not apply")
-        pick = min(st["ties"], key=lambda t: move_state(t[0], perm, n))
+        sign = -1 if flip else 1
+        pick = min(st["ties"], key=lambda t: sign * move_state(t[0], perm, n))
         best = max(best, pick[2])
     return best
 
 
-def numbering_flag(table: list[dict], perms: Iterable[Sequence[int]], n: int, eps: float = PHI_EPS) -> dict:
-    """binds_count of the given relabellings, and whether the default verdict depends on the numbering."""
+def numbering_flag(table: list[dict], perms: Iterable[Sequence[int]], n: int, eps: float = PHI_EPS,
+                   with_flips: bool = False) -> dict:
+    """binds_count of the given relabellings, and whether the default verdict depends on the numbering.
+
+    ``with_flips=True`` scores every relabelling twice, as is and with every node's 0 and 1 swapped (total doubles)."""
     perms = list(perms)
-    binds = [default_phi_under(table, p, n) > eps for p in perms]
-    return dict(binds_count=sum(binds), total=len(perms), sensitive=0 < sum(binds) < len(perms))
+    binds = [default_phi_under(table, p, n, flip=f) > eps for p in perms for f in ((False, True) if with_flips else (False,))]
+    return dict(binds_count=sum(binds), total=len(binds), sensitive=0 < sum(binds) < len(binds))
 
 
 def relabel_rules(rules: Sequence, perm: Sequence[int]) -> list:
@@ -84,18 +96,25 @@ def relabel_rules(rules: Sequence, perm: Sequence[int]) -> list:
     return new
 
 
-def form_numbering_flag(rules: Sequence, eps: float = PHI_EPS) -> dict:
+def complement_rules(rules: Sequence) -> list:
+    """Rules of the same network with every node's 0 and 1 swapped: node j computes 1 - rules[j](1 - x)."""
+    n = len(rules)
+    return [(lambda x, j=j: 1 - rules[j](tuple(1 - v for v in x))) for j in range(n)]
+
+
+def form_numbering_flag(rules: Sequence, eps: float = PHI_EPS, with_flips: bool = False) -> dict:
     """Does the default verdict of a rule-defined form depend on how its n nodes are numbered?
 
     One tie-aware PyPhi run, then every one of the n! renamings is scored without PyPhi. Returns
-    ``applicable=False`` (and no verdict) when some state has effect-side ties."""
+    ``applicable=False`` (and no verdict) when some state has effect-side ties. ``with_flips=True`` doubles the renamings with the
+    value flip (total 2 * n!)."""
     from org_frontier.classifier.classifier import cm_from_rules, tpm_from_rules
 
     n = len(rules)
     table = tie_table(tpm_from_rules(rules), cm_from_rules(rules))
     perms = list(itertools.permutations(range(n)))
     try:
-        out = numbering_flag(table, perms, n, eps)
+        out = numbering_flag(table, perms, n, eps, with_flips=with_flips)
     except ValueError:
         return dict(applicable=False, n=n, binds_count=None, total=len(perms), sensitive=None)
     return dict(applicable=True, n=n, **out)
