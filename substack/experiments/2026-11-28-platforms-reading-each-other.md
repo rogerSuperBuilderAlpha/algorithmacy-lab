@@ -1,8 +1,7 @@
 # Two platforms that read each other: two of our four predictions were wrong
 
 *We let two platforms watch each other as well as their parties. The whole group's score barely moved. A
-smaller piece, the two platforms plus their shared party, jumped to the highest score we have measured in this
-series.*
+smaller piece, the two platforms plus their shared party, jumped to 6.0.*
 
 ## The question
 
