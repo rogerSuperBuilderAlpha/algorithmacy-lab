@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [Some votes can't lose value to abstention; for the rest, the loss follows a curve we only spotted afterwards](2026-11-28-the-floor-and-the-fall.md) | [`org_frontier/studies/abstention_floor_rule/`](../../org_frontier/studies/abstention_floor_rule/) |
 | 2026-11-28 | [The parity hub's formula is two cuts, and PyPhi takes the smaller](2026-11-28-which-cut-wins.md) | [`org_frontier/studies/which_cut_wins/`](../../org_frontier/studies/which_cut_wins/) |
 | 2026-11-28 | [Noise in a coordinator's reading hurts a parity group most, and our first formula for the people case failed](2026-11-28-which-noise-hurts-a-hub.md) | [`org_frontier/studies/hub_placements/`](../../org_frontier/studies/hub_placements/) |
 | 2026-11-28 | [The swap rule for two kinds of noise breaks when the strongest state changes; one formula with the roles reversed fits all 27 cases](2026-11-28-where-the-swap-rule-breaks.md) | [`org_frontier/studies/swap_state_switch/`](../../org_frontier/studies/swap_state_switch/) |
