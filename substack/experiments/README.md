@@ -153,7 +153,6 @@ every number in it.
 | 2026-11-28 | [A private listener on every platform: we guessed 2.0 and got 3.0](2026-11-28-a-listener-for-everyone.md) | [`org_frontier/studies/triangle_m3/`](../../org_frontier/studies/triangle_m3/) |
 | 2026-11-23 | [When buyers and sellers deal directly, the kind of deal decides whether the platform stays in](2026-11-23-off-platform-deals.md) | [`org_frontier/studies/off_platform_deals/`](../../org_frontier/studies/off_platform_deals/) |
 | 2026-11-23 | [How fast a group bounces back doesn't tell you whether it holds together](2026-11-23-bouncing-back.md) | [`org_frontier/studies/flip_recovery/`](../../org_frontier/studies/flip_recovery/) |
-| 2026-11-28 | [The cause half: same calculation, plus a weight](2026-11-28-the-cause-half-explained.md) | [`org_frontier/studies/cause_side_derivation/`](../../org_frontier/studies/cause_side_derivation/) |
 | 2026-11-23 | [A two-sided platform binds one side, the side where every member counts](2026-11-23-which-side-gets-bound.md) | [`org_frontier/studies/asymmetric_sides/`](../../org_frontier/studies/asymmetric_sides/) |
 | 2026-11-23 | [When people are misread by one step, not by a mile](2026-11-23-small-slips.md) | [`org_frontier/studies/ternary_ordinal_noise/`](../../org_frontier/studies/ternary_ordinal_noise/) |
 | 2026-11-23 | [When people take turns, no group holds together as a whole](2026-11-23-taking-turns.md) | [`org_frontier/studies/update_order_quorum/`](../../org_frontier/studies/update_order_quorum/) |
@@ -175,6 +174,7 @@ every number in it.
 | 2026-11-28 | [We looked for what the 27 broken setups share. We predicted four things and got one right.](2026-11-28-parity-nonbinder-anatomy.md) | [`org_frontier/studies/parity_nonbinder_anatomy/`](../../org_frontier/studies/parity_nonbinder_anatomy/) |
 | 2026-11-28 | [A second XOR rule almost always saves the setup. It held on fresh ones.](2026-11-28-second-parity-holdout.md) | [`org_frontier/studies/second_parity_holdout/`](../../org_frontier/studies/second_parity_holdout/) |
 | 2026-11-28 | [We tried to stretch a three-party pattern to four parties. One half broke.](2026-11-28-match-pattern-four-nodes.md) | [`org_frontier/studies/match_pattern_four_nodes/`](../../org_frontier/studies/match_pattern_four_nodes/) |
+| 2026-11-28 | [The cause half: same calculation, plus a weight](2026-11-28-the-cause-half-explained.md) | [`org_frontier/studies/cause_side_derivation/`](../../org_frontier/studies/cause_side_derivation/) |
 | 2026-11-28 | [With three voters instead of two, symmetry still matters. Majority is the exception.](2026-11-28-lockstep-three-parties.md) | [`org_frontier/studies/lockstep_three_parties/`](../../org_frontier/studies/lockstep_three_parties/) |
 | 2026-11-28 | [Most of the "lucky tie" setups really are luck, but 24 of 128 are not](2026-11-28-the-lucky-tie.md) | [`org_frontier/studies/lockstep_tie_choices/`](../../org_frontier/studies/lockstep_tie_choices/) |
 | 2026-11-28 | [If one voter changing their mind from a unanimous start changes nothing, the setup has never hung together](2026-11-28-when-one-voter-changes-nothing.md) | [`org_frontier/studies/unanimity_insensitive/`](../../org_frontier/studies/unanimity_insensitive/) |
@@ -189,6 +189,7 @@ every number in it.
 | 2026-11-28 | [With five voters, 14 of 62 count-only rules never hang together, four more than the four-voter pattern predicted](2026-11-28-five-voters-count-only.md) | [`org_frontier/studies/five_count_profiles/`](../../org_frontier/studies/five_count_profiles/) |
 | 2026-11-28 | [The numbering flag matched PyPhi in all 2,910 checks on networks it was never built for](2026-11-28-the-flag-goes-further.md) | [`org_frontier/studies/flag_beyond_family/`](../../org_frontier/studies/flag_beyond_family/) |
 | 2026-11-28 | [Flip every yes and no, and PyPhi's default can change its answer: the reason is the order of ties](2026-11-28-flip-the-tie-order.md) | [`org_frontier/studies/flip_default_pick/`](../../org_frontier/studies/flip_default_pick/) |
+| 2026-11-28 | [The tie-order explanation holds for all 62 five-voter rules, not just the 24 we tried first](2026-11-28-the-other-thirty-eight.md) | [`org_frontier/studies/flip_default_rest/`](../../org_frontier/studies/flip_default_rest/) |
 
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
