@@ -9910,8 +9910,10 @@
    "title": "Where the party-noise factor stops holding",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), probe 464 input noise η, party-side flips ε, whole Φ = maximum over",
    "path": "org_frontier/studies/factor_crossover",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/factor_crossover/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
