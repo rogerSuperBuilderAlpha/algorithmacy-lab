@@ -12,3 +12,5 @@ PR note: CI nudge after the atlas snapshot pin, so checks run on a human-authore
 Nudge 4: re-run checks after atlas pin.
 
 Nudge 5: re-run checks after atlas pin.
+
+Nudge 6: re-run checks after atlas pin.
