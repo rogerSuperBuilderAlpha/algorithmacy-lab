@@ -6,3 +6,5 @@
 3. **Two platforms with disjoint party sets and a shared loop party** (links `multihoming_platforms`).
 
 None of these had been started when PR #983 was opened.
+
+Registered in the catalog, CI reproduce check and substack index.
