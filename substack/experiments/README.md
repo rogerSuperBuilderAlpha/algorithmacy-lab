@@ -5,7 +5,6 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-28 | [The swapped-noise formula held at all 26 new points, and says nothing useful for votes that need noise to have any Φ](2026-11-28-the-swapped-form-travels.md) | [`org_frontier/studies/swap_form_holdout/`](../../org_frontier/studies/swap_form_holdout/) |
 | 2026-11-28 | [A formula I found after the fact for spare voters held on every new case](2026-11-28-spare-cause-law.md) | [`org_frontier/studies/spare_cause_law/`](../../org_frontier/studies/spare_cause_law/) |
 | 2026-11-28 | [Three after-the-fact guesses about spare voters held on bigger groups, and the smallest case broke one](2026-11-28-spare-voters-again.md) | [`org_frontier/studies/spare_voter_rule/`](../../org_frontier/studies/spare_voter_rule/) |
 | 2026-11-28 | [A formula that only half travels, and a simpler one hiding in the rest](2026-11-28-a-formula-that-only-half-travels.md) | [`org_frontier/studies/floor_formula_holdout/`](../../org_frontier/studies/floor_formula_holdout/) |
@@ -55,6 +54,7 @@ every number in it.
 | 2026-11-28 | [A coordinator that needs more agreement to switch than to stay: six of nine versions hold the group together](2026-11-28-sticky-coordinator.md) | [`org_frontier/studies/adaptive_quota/`](../../org_frontier/studies/adaptive_quota/) |
 | 2026-11-28 | [Add noise to a group that takes turns, and it still never holds together as a whole](2026-11-28-turns-with-noise.md) | [`org_frontier/studies/partial_sync_noise/`](../../org_frontier/studies/partial_sync_noise/) |
 | 2026-11-23 | [The minus sign is already in the effect-side formula](2026-11-23-the-minus-sign.md) | [`org_frontier/studies/negative_phi_source/`](../../org_frontier/studies/negative_phi_source/) |
+| 2026-11-28 | [Seven platforms: all four predictions held, 56 for matching rules and a halved score for the mismatched pair](2026-11-28-seven-platforms-fifty-six.md) | [`org_frontier/studies/triangle_k7/`](../../org_frontier/studies/triangle_k7/) |
 | 2026-11-23 | [A fitted formula for the drifting ratio missed by a quarter](2026-11-23-the-drifting-ratio.md) | [`org_frontier/studies/drifting_ratio/`](../../org_frontier/studies/drifting_ratio/) |
 | 2026-11-23 | [With five people in step, the coin-flip decides every close call](2026-11-23-five-in-step.md) | [`org_frontier/studies/five_party_ties/`](../../org_frontier/studies/five_party_ties/) |
 | 2026-11-28 | [The cheapest way to split a ring never changes shape, and the cheapest way to split a fully connected group is to separate everyone](2026-11-28-the-cut-that-breaks-first.md) | [`org_frontier/studies/cut_shapes/`](../../org_frontier/studies/cut_shapes/) |
