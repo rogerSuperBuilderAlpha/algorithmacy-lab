@@ -487,6 +487,7 @@ Multi-experiment batteries on one theme.
 - **[Ordinal noise: three-valued readings that slip only to the neighbouring value](org_frontier/studies/ternary_ordinal_noise/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`
 - **[Ternary pivotality (#1)](org_frontier/studies/ternary_pivotality/README.md)** — control holds. Stock pin still rejects ternary SBS. Vendored overlay
 - **[Thompson verdict bridge (agenda #43)](org_frontier/studies/thompson_verdict_bridge/README.md)** — dyadic/triadic verdict loosely, not as a clean map. Canonical
+- **[Three-node family, symmetry orbits: do verdicts depend only on structure?](org_frontier/studies/three_node_orbits/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by
 - **[Threshold / majority template (V3 #2)](org_frontier/studies/threshold_majority_template/README.md)** — n≥4 is **not** a new template. Intermediate k always **factors** once
 - **[Tie audit: do lab verdicts depend on how PyPhi breaks state ties?](org_frontier/studies/tie_audit/README.md)** — Ties between equally maximal cause or effect states are everywhere (3,984 of 4,096 three-node forms have
 - **[Tie-aware recount of the lab's random four- and five-node panels](org_frontier/studies/tie_aware_panels/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9. Hypotheses pushed
