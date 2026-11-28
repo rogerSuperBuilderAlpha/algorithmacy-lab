@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 246,
+  "study": 247,
   "foundations": 9,
   "open": 15
  },
@@ -10101,6 +10101,15 @@
     "python org_frontier/studies/flip_recovery/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "floor_formula_holdout",
+   "title": "Fresh holdout for the abstention formula: new rules, new η",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`453b9e1732acb8083af368f9c2e3465106581d58`). Model as in",
+   "path": "org_frontier/studies/floor_formula_holdout",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
