@@ -9493,6 +9493,17 @@
   },
   {
    "kind": "study",
+   "id": "cause_effect_link_cuts",
+   "title": "Cause and effect link cuts",
+   "finding": "Hypotheses and predictions were committed first (commit `c26c18f5`: `hypotheses.md`, `laws.py`, `predictions.json`). All 20 cells were then run with PyPhi pin `b78d0e342`: cause and effect value, and PyPhi's partitioned forward probability, at every non-empty set of the 2m links hub→j and j→hub (2796 link sets). Numbers are in `results/results.json`",
+   "path": "org_frontier/studies/cause_effect_link_cuts",
+   "reproduce": [
+    "python org_frontier/studies/cause_effect_link_cuts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "cause_mixed_cuts",
    "title": "Cause mixed cuts",
    "finding": "Hypotheses and predictions were committed first (commit `865cd028`: `hypotheses.md`, `laws.py`, `predictions.json`). All 28 cells were then run with PyPhi pin `b78d0e342`: the cause value at every non-empty set of cut nodes (932 cuts: 452 without the hub, 28 hub alone, 452 hub plus people), plus PyPhi's partitioned forward cause probability at each cut. Numbers are in `results/results.json`",
@@ -11794,17 +11805,6 @@
    "path": "org_frontier/studies/switch_loop_member",
    "reproduce": [
     "python org_frontier/studies/switch_loop_member/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "switch_point_fine",
-   "title": "The quiet-state switch point to 0.001",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`d563b2bbdc1d7b0ed7f3155a3045ab5a4656211f`). OR_n groups, reading noise x, no flip noise",
-   "path": "org_frontier/studies/switch_point_fine",
-   "reproduce": [
-    "python org_frontier/studies/switch_point_fine/run.py --quick"
    ],
    "runtime": "fast"
   },
