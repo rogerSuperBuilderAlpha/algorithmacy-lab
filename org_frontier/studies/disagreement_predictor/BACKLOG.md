@@ -5,4 +5,4 @@
 3. Prove why every ring network (and its state-independent phi) never stops the walk, and find structured non-hub networks (parity hub, two disjoint pairs, a chain) that do stop it.
 4. Predict from the first few cut values alone (without PyPhi's reported cut), as in the original backlog item.
 
-Status: items 1-4 open as of 2026-11-28.
+Status: items 1-4 open as of 2026-11-28; none started.
