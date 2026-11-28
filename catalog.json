@@ -10768,8 +10768,10 @@
    "title": "Anatomy of the parity forms that do not bind",
    "finding": "Scores come from `holdout_connectivity_parity/results/results.json` (Φ by exact IIT 4.0, PyPhi pin",
    "path": "org_frontier/studies/parity_nonbinder_anatomy",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/parity_nonbinder_anatomy/run.py"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",

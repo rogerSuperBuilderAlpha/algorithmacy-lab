@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [We looked for what the 27 broken setups share. We predicted four things and got one right.](2026-11-28-parity-nonbinder-anatomy.md) | [`org_frontier/studies/parity_nonbinder_anatomy/`](../../org_frontier/studies/parity_nonbinder_anatomy/) |
 | 2026-11-28 | [We tested our own three-party findings on 900 new setups. One held, one didn't.](2026-11-28-holdout-connectivity-parity.md) | [`org_frontier/studies/holdout_connectivity_parity/`](../../org_frontier/studies/holdout_connectivity_parity/) |
 | 2026-11-28 | [Relabel the people, rename yes and no: all 4,096 three-party setups keep their verdict](2026-11-28-same-structure-same-verdict.md) | [`org_frontier/studies/three_node_orbits/`](../../org_frontier/studies/three_node_orbits/) |
 | 2026-11-28 | [Does the software's coin-flip change our counts for random setups? Barely: by 3 to 9 forms](2026-11-28-recounting-the-random-panels.md) | [`org_frontier/studies/tie_aware_panels/`](../../org_frontier/studies/tie_aware_panels/) |
