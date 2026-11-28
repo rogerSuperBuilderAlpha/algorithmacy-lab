@@ -16,6 +16,16 @@
       "source": "org_frontier/thinkers/simmel/FINDINGS.md"
     },
     {
+      "name": "lockstep-four-parties",
+      "cmd": "python org_frontier/studies/lockstep_four_parties/run.py --quick",
+      "expect": [
+        "orbits 3984; tables by class {'fewer': 942, 'full': 30, 'some': 20548, 'none': 44016}",
+        "orbits by class {'fewer': 80, 'full': 30, 'some': 1984, 'none': 1890}"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/lockstep_four_parties/FINDINGS.md"
+    },
+    {
       "name": "mutual-core",
       "cmd": "python org_frontier/studies/mutual_core/run.py --quick",
       "expect": [
@@ -7719,6 +7729,16 @@
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/confirmatory_4node/ALL_LAG_VERIFICATION_ADDENDUM.md"
     },
     {
+      "name": "triangle-k5",
+      "cmd": "python org_frontier/studies/triangle_k5/run.py --quick",
+      "expect": [
+        "C1 k=4 complete AND/AND whole Φ=20.000000: PASS",
+        "AND AND triangle5 states=8  whole=30.000000 top=30.000000 top_states=1 full_bound=Y pooled_ties=P1P2P3P4P5A"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/triangle_k5/FINDINGS.md"
+    },
+    {
       "name": "q221-finite-population-followup-bound",
       "cmd": "python -m org_frontier.questions.q221_temporal_null_crqa_calibration.independent_audit.finite_population_tail_bound",
       "expect": [
@@ -8136,6 +8156,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/unanimous_repertoires/FINDINGS.md"
+    },
+    {
+      "name": "switch-law",
+      "cmd": "python org_frontier/studies/switch_law/run.py --quick",
+      "expect": [
+        "n=3 mediator r=0.35  parts=4 effect_state=0000 effect_ii=0.586471 effect_phi=0.311846 cause_phi=0.311846",
+        "n=3 mediator r=0.36  parts=2 effect_state=1000 effect_ii=0.556385 effect_phi=-0.181471 cause_phi=0.280083"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/switch_law/FINDINGS.md"
     },
     {
       "name": "hub-noise-laws",

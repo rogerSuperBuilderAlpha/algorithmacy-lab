@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 216,
+  "study": 219,
   "foundations": 9,
   "open": 15
  },
@@ -10478,6 +10478,17 @@
   },
   {
    "kind": "study",
+   "id": "lockstep_four_parties",
+   "title": "Lockstep symmetry with four parties: a full census",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
+   "path": "org_frontier/studies/lockstep_four_parties",
+   "reproduce": [
+    "python org_frontier/studies/lockstep_four_parties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "lockstep_symmetry",
    "title": "Lockstep or symmetry: why does the one-sided veto factor?",
    "finding": "One rule, fixed before the run, sorts all 256 strict-mediation forms with zero misses: a form binds iff",
@@ -11337,6 +11348,17 @@
   },
   {
    "kind": "study",
+   "id": "switch_law",
+   "title": "What decides when the coordinator's weakest seam changes? A formula for the switch rate",
+   "finding": "All nine hypotheses were supported. The coordinator-side switch from the complete cut to a two-part cut is a change in which state PyPhi specifies for the effect. The rate at which it happens, r*(n), is the root of ii0 = ii1 below. The pre-registered roots were 0.409062, 0.357989, 0.320830, 0.291648 for n = 2..5 and 0.267997 and 0.248445 for n = 6, 7",
+   "path": "org_frontier/studies/switch_law",
+   "reproduce": [
+    "python org_frontier/studies/switch_law/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "switch_loop_member",
    "title": "Switch loop member",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_loop_member/hypotheses.md) before computing. All numbers from",
@@ -11508,6 +11530,17 @@
    "path": "org_frontier/studies/topology_aware_imputer",
    "reproduce": [
     "python org_frontier/studies/topology_aware_imputer/analyze_imputer.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "triangle_k5",
+   "title": "Triangle k = 5: does whole Φ = k(k + 1) hold ahead of time?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_k5/hypotheses.md) and committed before any six-node φ was computed (no earlier",
+   "path": "org_frontier/studies/triangle_k5",
+   "reproduce": [
+    "python org_frontier/studies/triangle_k5/run.py --quick"
    ],
    "runtime": "fast"
   },
