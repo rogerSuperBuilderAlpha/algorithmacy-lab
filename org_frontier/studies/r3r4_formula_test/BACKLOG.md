@@ -6,3 +6,5 @@
 4. The boundary for larger groups (MAJ5, about 130 s per point).
 
 Status: open as of 2026-11-28.
+
+Nudge 1: re-run checks after atlas pin.
