@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 314,
+  "study": 313,
   "foundations": 9,
   "open": 15
  },
@@ -9842,17 +9842,6 @@
    "path": "org_frontier/studies/derangement_33_phi14",
    "reproduce": [
     "python org_frontier/studies/derangement_33_phi14/analyze_33.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "disagreement_predictor",
-   "title": "Disagreement predictor",
-   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 1,068 test networks, fresh seed 20261129 (hash of all networks in `predictions.json`): 400 random 3-node, 400 random 4-node, 100 random 5-node, 168 ring networks",
-   "path": "org_frontier/studies/disagreement_predictor",
-   "reproduce": [
-    "python org_frontier/studies/disagreement_predictor/run.py --quick"
    ],
    "runtime": "fast"
   },
