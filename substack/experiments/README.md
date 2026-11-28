@@ -30,7 +30,6 @@ every number in it.
 | 2026-11-28 | [Same states, more binding: the switch gain is not about which states the group can reach](2026-11-28-same-states-more-binding.md) | [`org_frontier/studies/switch_reachability/`](../../org_frontier/studies/switch_reachability/) |
 | 2026-11-28 | [Reads and answers apart: a platform binds only the parties it both reads and answers](2026-11-28-reads-and-answers-apart.md) | [`org_frontier/studies/disjoint_read_answer/`](../../org_frontier/studies/disjoint_read_answer/) |
 | 2026-11-28 | [Two platforms that read each other: two of our four predictions were wrong](2026-11-28-platforms-reading-each-other.md) | [`org_frontier/studies/platforms_read_each_other/`](../../org_frontier/studies/platforms_read_each_other/) |
-| 2026-11-28 | [The tight three-way core scores 6.0 on its own, and adding members lowers the whole](2026-11-28-the-core-by-itself.md) | [`org_frontier/studies/mutual_core/`](../../org_frontier/studies/mutual_core/) |
 | 2026-11-28 | [Two platforms, one shared party: the group binds only when the shared party plays by the platforms' rule](2026-11-28-one-shared-party.md) | [`org_frontier/studies/multihoming_platforms/`](../../org_frontier/studies/multihoming_platforms/) |
 | 2026-11-28 | [Three-answer votes with habits: the middle-answer rule shrugs off a sluggish coordinator, "all must agree" does not](2026-11-28-three-answers-with-habits.md) | [`org_frontier/studies/ternary_lazy/`](../../org_frontier/studies/ternary_lazy/) |
 | 2026-11-28 | [A go-between that sometimes flips the message cuts the group's Φ by exactly the flip rate](2026-11-28-a-leaky-go-between.md) | [`org_frontier/studies/noisy_relay/`](../../org_frontier/studies/noisy_relay/) |
@@ -80,6 +79,9 @@ every number in it.
 | 2026-11-23 | [How shared a mistake is matters more than whether it happens](2026-11-23-shared-share-and-ties.md) | [`org_frontier/studies/shared_share_ties/`](../../org_frontier/studies/shared_share_ties/) |
 | 2026-11-23 | [When everyone is misread the same way, a majority vote still splits apart](2026-11-23-shared-mistakes.md) | [`org_frontier/studies/quorum_correlated_noise/`](../../org_frontier/studies/quorum_correlated_noise/) |
 | 2026-11-23 | [A little noise makes a majority vote hang together, but never as a whole group](2026-11-23-noisy-majorities.md) | [`org_frontier/studies/quorum_noise_sweep/`](../../org_frontier/studies/quorum_noise_sweep/) |
+| 2026-11-28 | [We looked for what the 27 broken setups share. We predicted four things and got one right.](2026-11-28-parity-nonbinder-anatomy.md) | [`org_frontier/studies/parity_nonbinder_anatomy/`](../../org_frontier/studies/parity_nonbinder_anatomy/) |
+| 2026-11-28 | [A second XOR rule almost always saves the setup. It held on fresh ones.](2026-11-28-second-parity-holdout.md) | [`org_frontier/studies/second_parity_holdout/`](../../org_frontier/studies/second_parity_holdout/) |
+| 2026-11-28 | [We tried to stretch a three-party pattern to four parties. One half broke.](2026-11-28-match-pattern-four-nodes.md) | [`org_frontier/studies/match_pattern_four_nodes/`](../../org_frontier/studies/match_pattern_four_nodes/) |
 
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
