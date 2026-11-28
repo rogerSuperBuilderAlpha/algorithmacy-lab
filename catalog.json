@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 232,
+  "study": 248,
   "foundations": 9,
   "open": 15
  },
@@ -9449,6 +9449,17 @@
   },
   {
    "kind": "study",
+   "id": "and_readers",
+   "title": "Only some parties read the learner, \"and\" version",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `c3eac45d`",
+   "path": "org_frontier/studies/and_readers",
+   "reproduce": [
+    "python org_frontier/studies/and_readers/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "asymmetric_relay",
    "title": "One-way relay",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -9499,6 +9510,17 @@
    "path": "org_frontier/studies/composed_topo_landmarks_n6",
    "reproduce": [
     "python org_frontier/studies/composed_topo_landmarks_n6/analyze_composed_n6.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "conjunctive_cause_law",
+   "title": "The cause side of the \"all yes\" hub with two kinds of noise",
+   "finding": "All six pre-registered hypotheses were supported. With commit noise p and people noise q, m = n − 1, a = (1 − q)^m, h0 = 2^(−m)(1 − 2p) + p, V_P = (1 − p) a log2((1 − p)/h0), V_H = (1 − p) a log2(a 2^m) and D = 2^m · h0 · (a + q^m): cause φ = min(V_P/D, V_H/D), effect φ = min(V_P, V_H), system φ = min(cause φ, effect φ)",
+   "path": "org_frontier/studies/conjunctive_cause_law",
+   "reproduce": [
+    "python org_frontier/studies/conjunctive_cause_law/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -9666,6 +9688,17 @@
    "path": "org_frontier/studies/correlated_party_duty",
    "reproduce": [
     "python org_frontier/studies/correlated_party_duty/analyze_duty.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "cut_shapes",
+   "title": "What the minimum cut looks like in the ring and the complete wiring",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_shapes/hypotheses.md) and committed (ded70af6) before the k = 5, 6 ring cuts or any complete-wiring",
+   "path": "org_frontier/studies/cut_shapes",
+   "reproduce": [
+    "python org_frontier/studies/cut_shapes/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10071,6 +10104,17 @@
   },
   {
    "kind": "study",
+   "id": "floor_formula_holdout",
+   "title": "Fresh holdout for the abstention formula: new rules, new η",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`453b9e1732acb8083af368f9c2e3465106581d58`). Model as in",
+   "path": "org_frontier/studies/floor_formula_holdout",
+   "reproduce": [
+    "python org_frontier/studies/floor_formula_holdout/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "fn_tail_feature_redesign",
    "title": "FN-tail feature redesign",
    "finding": "F28-motivated cheap fragility and algebraic table features to the Probe-125/131",
@@ -10088,6 +10132,17 @@
    "path": "org_frontier/studies/forcing_match",
    "reproduce": [
     "python org_frontier/studies/forcing_match/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "forgetful_learner",
+   "title": "A learner that can forget",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in",
+   "path": "org_frontier/studies/forgetful_learner",
+   "reproduce": [
+    "python org_frontier/studies/forgetful_learner/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10500,12 +10555,34 @@
   },
   {
    "kind": "study",
+   "id": "learner_readers",
+   "title": "Parties that read the learner",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `664f82d3`",
+   "path": "org_frontier/studies/learner_readers",
+   "reproduce": [
+    "python org_frontier/studies/learner_readers/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "learning_coordinator",
    "title": "A coordinator that learns to trust",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in",
    "path": "org_frontier/studies/learning_coordinator",
    "reproduce": [
     "python org_frontier/studies/learning_coordinator/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "listeners_mismatch",
+   "title": "Private listeners on the mismatched-rule triangle",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_mismatch/hypotheses.md) and committed (ded70af6) before any φ of these systems was computed;",
+   "path": "org_frontier/studies/listeners_mismatch",
+   "reproduce": [
+    "python org_frontier/studies/listeners_mismatch/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11017,6 +11094,17 @@
   },
   {
    "kind": "study",
+   "id": "partial_readers",
+   "title": "Only some parties read the learner",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `dc681ed0`",
+   "path": "org_frontier/studies/partial_readers",
+   "reproduce": [
+    "python org_frontier/studies/partial_readers/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "partial_sync_noise",
    "title": "Partial synchrony with mediator noise",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -11172,6 +11260,17 @@
   },
   {
    "kind": "study",
+   "id": "reader_mixes",
+   "title": "Mixed readers of the learner",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `6f979c63`",
+   "path": "org_frontier/studies/reader_mixes",
+   "reproduce": [
+    "python org_frontier/studies/reader_mixes/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "regulator_capture",
    "title": "Regulator capture (#33)",
    "finding": "coupling cut**, not a smooth membership glide. Under mutual gate",
@@ -11205,6 +11304,17 @@
   },
   {
    "kind": "study",
+   "id": "relays_and_last_hop",
+   "title": "Two relays and the last hop together",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), full group only, every reachable state. Hypotheses pushed in `45726241` before",
+   "path": "org_frontier/studies/relays_and_last_hop",
+   "reproduce": [
+    "python org_frontier/studies/relays_and_last_hop/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "residual_phase_boundary",
    "title": "Residual phase boundary (F28)",
    "finding": "that instability is shared with other classifier-uncertain forms (H3 refuted).** One-bit flips in",
@@ -11222,6 +11332,17 @@
    "path": "org_frontier/studies/residual_phase_boundary_unc",
    "reproduce": [
     "python org_frontier/studies/residual_phase_boundary_unc/analyze_phase_unc.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ring_k6",
+   "title": "Ring at six platforms: the 5.0, 5.0, 6.0 sequence gets one more point",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_k6/hypotheses.md) and committed (b6f3f41d) before any φ of a seven-node ring was",
+   "path": "org_frontier/studies/ring_k6",
+   "reproduce": [
+    "python org_frontier/studies/ring_k6/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11354,6 +11475,17 @@
    "path": "org_frontier/studies/spanning_mediator_multihub",
    "reproduce": [
     "python org_frontier/studies/spanning_mediator_multihub/analyze_spanning_multihub.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "spare_voter_rule",
+   "title": "Spare voters",
+   "finding": "Five of six pre-registered hypotheses were supported (H1, H3, H4, H5, H6); H2 was refuted (20/24). Hypotheses were committed (`ba40cc8c`) before any run. The three observations came from `threshold_hub_laws` (P1–P3, made after seeing its results); this study tests them on rules that study did not run",
+   "path": "org_frontier/studies/spare_voter_rule",
+   "reproduce": [
+    "python org_frontier/studies/spare_voter_rule/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11546,6 +11678,17 @@
   },
   {
    "kind": "study",
+   "id": "threshold_hub_laws",
+   "title": "Threshold hubs (majority, \"any yes\") with two kinds of noise",
+   "finding": "Five of six pre-registered hypotheses were refuted; one (H3) was supported. The effect-side generalisation (effect φ = min(V_P, V_H), with the fraction r of people states that make the hub say yes replacing 2^(−m)) predicted a positive φ in every cell. PyPhi found effect φ = 0 (system φ at most 2.1e-17) in all 94 cells",
+   "path": "org_frontier/studies/threshold_hub_laws",
+   "reproduce": [
+    "python org_frontier/studies/threshold_hub_laws/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "threshold_majority_template",
    "title": "Threshold / majority template (V3 #2)",
    "finding": "n≥4 is **not** a new template. Intermediate k always **factors** once",
@@ -11640,6 +11783,39 @@
    "path": "org_frontier/studies/triangle_k5",
    "reproduce": [
     "python org_frontier/studies/triangle_k5/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "triangle_k6",
+   "title": "Triangle k = 6: do k(k + 1) and the halving of the mismatched value continue?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_k6/hypotheses.md) and committed (6857b51c) before any φ of a seven-node system was",
+   "path": "org_frontier/studies/triangle_k6",
+   "reproduce": [
+    "python org_frontier/studies/triangle_k6/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "triangle_m3",
+   "title": "Triangle with an exclusive party on every platform (m = 3)",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_m3/hypotheses.md) and committed (6857b51c) before any φ of a seven-node system was",
+   "path": "org_frontier/studies/triangle_m3",
+   "reproduce": [
+    "python org_frontier/studies/triangle_m3/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "two_noises_conjunctive",
+   "title": "Two kinds of noise on the \"all yes\" hub",
+   "finding": "All five pre-registered hypotheses were supported. With commit noise p on the hub's output and people noise q on each person's copy, the conjunctive hub's effect φ equals min(V_P, V_H), where m = n − 1, a = (1 − q)^m, h0 = 2^(−m)(1 − 2p) + p, V_P = (1 − p) · a · log2((1 − p)/h0) is the value of cutting the people's outgoing links and V_H = (1 − p) · a · log2(a · 2^m) is the value of cutting the…",
+   "path": "org_frontier/studies/two_noises_conjunctive",
+   "reproduce": [
+    "python org_frontier/studies/two_noises_conjunctive/run.py --quick"
    ],
    "runtime": "fast"
   },

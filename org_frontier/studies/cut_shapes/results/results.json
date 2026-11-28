@@ -1,0 +1,157 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "REFUTED",
+  "H5": "SUPPORTED"
+ },
+ "rows": [
+  {
+   "wiring": "ring",
+   "k": 3,
+   "phi": 5.0,
+   "n_parts": 3,
+   "parts": [
+    "P1",
+    "P2",
+    "AP3"
+   ],
+   "single_nodes": [
+    "P1",
+    "P2"
+   ]
+  },
+  {
+   "wiring": "ring",
+   "k": 4,
+   "phi": 5.0,
+   "n_parts": 3,
+   "parts": [
+    "P1",
+    "P2",
+    "AP3P4"
+   ],
+   "single_nodes": [
+    "P1",
+    "P2"
+   ]
+  },
+  {
+   "wiring": "ring",
+   "k": 5,
+   "phi": 6.0,
+   "n_parts": 3,
+   "parts": [
+    "P1",
+    "P2",
+    "AP3P4P5"
+   ],
+   "single_nodes": [
+    "P1",
+    "P2"
+   ]
+  },
+  {
+   "wiring": "ring",
+   "k": 6,
+   "phi": 6.0,
+   "n_parts": 3,
+   "parts": [
+    "P1",
+    "P2",
+    "AP3P4P5P6"
+   ],
+   "single_nodes": [
+    "P1",
+    "P2"
+   ]
+  },
+  {
+   "wiring": "complete",
+   "k": 3,
+   "phi": 12.0,
+   "n_parts": 4,
+   "parts": [
+    "A",
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "single_nodes": [
+    "A",
+    "P1",
+    "P2",
+    "P3"
+   ]
+  },
+  {
+   "wiring": "complete",
+   "k": 4,
+   "phi": 20.0,
+   "n_parts": 5,
+   "parts": [
+    "A",
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+   ],
+   "single_nodes": [
+    "A",
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+   ]
+  },
+  {
+   "wiring": "complete",
+   "k": 5,
+   "phi": 30.0,
+   "n_parts": 6,
+   "parts": [
+    "A",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5"
+   ],
+   "single_nodes": [
+    "A",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5"
+   ]
+  },
+  {
+   "wiring": "complete",
+   "k": 6,
+   "phi": 42.0,
+   "n_parts": 7,
+   "parts": [
+    "A",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6"
+   ],
+   "single_nodes": [
+    "A",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6"
+   ]
+  }
+ ]
+}
