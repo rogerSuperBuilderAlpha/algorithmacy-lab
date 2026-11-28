@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 208,
+  "study": 209,
   "foundations": 9,
   "open": 15
  },
@@ -10693,6 +10693,17 @@
    "path": "org_frontier/studies/noise_composed_carriers",
    "reproduce": [
     "python org_frontier/studies/noise_composed_carriers/analyze_noise_composed.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "noise_formula",
+   "title": "A closed formula for the unanimous-state numbers, and why the two placements pair up",
+   "finding": "The formula n · (1 − r)^n · (1 + log2(1 − r)) matched the people-side effect φ in 28 of 28 cells and the coordinator-side cause φ in 28 of 28 cells, so the \"pairing\" noticed in `unanimous_repertoires` is a consequence of one formula, not a coincidence of two numbers",
+   "path": "org_frontier/studies/noise_formula",
+   "reproduce": [
+    "python org_frontier/studies/noise_formula/run.py --quick"
    ],
    "runtime": "fast"
   },
