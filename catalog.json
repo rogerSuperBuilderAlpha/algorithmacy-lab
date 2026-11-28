@@ -11667,6 +11667,17 @@
   },
   {
    "kind": "study",
+   "id": "ring_matrices",
+   "title": "The 13 cut matrices of the ring's tied grouping",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_matrices/hypotheses.md) and committed (963d7e76, branch `study/nov28-topo-batch8`) before the 13 matrices of any",
+   "path": "org_frontier/studies/ring_matrices",
+   "reproduce": [
+    "python org_frontier/studies/ring_matrices/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "ring_of_hubs",
    "title": "Ring-of-hubs with private leaves (V3 #5)",
    "finding": "panel every ring-of-hubs cell either **factors** (incomplete core — often",
