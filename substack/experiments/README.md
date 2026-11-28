@@ -25,6 +25,7 @@ every number in it.
 | 2026-11-28 | [When an always-off unit changes the answer, and when it doesn't](2026-11-28-a-silent-unit-that-matters.md) | [`org_frontier/studies/silent_gates/`](../../org_frontier/studies/silent_gates/) |
 | 2026-11-28 | [Other three-voter rules have steps too, but our prediction that they wouldn't was wrong](2026-11-28-other-rules-have-steps-too.md) | [`org_frontier/studies/maj3_other_rules/`](../../org_frontier/studies/maj3_other_rules/) |
 | 2026-11-28 | [A silent unit: our earlier explanation did not hold up](2026-11-28-a-silent-unit.md) | [`org_frontier/studies/silent_unit/`](../../org_frontier/studies/silent_unit/) |
+| 2026-11-28 | [Why a line of copies makes PyPhi quit at the first or second cut](2026-11-28-why-line-networks-quit-at-the-first-cut.md) | [`org_frontier/studies/line_position_one/`](../../org_frontier/studies/line_position_one/) |
 | 2026-11-28 | [The six-voter switch, to the seventh decimal, and the steps are levelling off](2026-11-28-the-six-voter-switch.md) | [`org_frontier/studies/or6_bisect/`](../../org_frontier/studies/or6_bisect/) |
 | 2026-11-28 | [Where PyPhi stops looking, and how to predict it](2026-11-28-where-pyphi-stops-looking.md) | [`org_frontier/studies/early_stop_rule/`](../../org_frontier/studies/early_stop_rule/) |
 | 2026-11-28 | [A better guess at when PyPhi misses a better cut](2026-11-28-a-better-guess-at-when-the-search-misses-a-cut.md) | [`org_frontier/studies/disagreement_predictor_v2/`](../../org_frontier/studies/disagreement_predictor_v2/) |

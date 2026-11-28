@@ -22,6 +22,8 @@ Every bar was met.
 
 Almost every structured network that PyPhi quit on, and gave a negative score to, had a better cut in the full search: all 70 of the line networks and 124 of 132 of the parity-hub ones. The predictor was right in 182 of those 202 (90.1%), above my 60% bar, but guessing "better cut exists" every time would have been right in 194, so this says little. In 146 more structured networks PyPhi's reported score was zero (all 48 separate-pair networks and 98 line networks), and the predictor needs a negative score, so I did not score them.
 
+**Correction, added later:** 28 of those 70 line networks had a reported score of about one part in a million billion, which is rounding noise rather than a real negative score; the "better cut exists" there came from differences of that size. Only 42 line networks truly scored below zero (all 42 had a better cut). Without the 28, the predictor was right in 154 of 174 (88.5%), and always guessing "better cut exists" would have been right in 166 (95.4%). The random-network results are not affected.
+
 ## Limits
 
 The predictor uses PyPhi's own answer, so it saves no work: it tells you how far to trust a reported cut, not what the best cut is. It is fitted to one way of drawing random networks and tested on another draw of the same kind. It does not tell you what is special about the networks it gets wrong (91 missed, 70 false alarms among the 597). I explored the training results with several model types before choosing this one; I looked at no test network before writing the numbers down.
