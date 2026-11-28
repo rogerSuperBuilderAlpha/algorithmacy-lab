@@ -330,6 +330,7 @@ Multi-experiment batteries on one theme.
 - **[Commit-noise phase transition (agenda #6)](org_frontier/studies/commit_noise_phase/README.md)** — down as a monotone glide on both the conjunctive hub (Φ 2.0→0) and the
 - **[Commit→response delay (agenda #10)](org_frontier/studies/commit_response_delay/README.md)** — pipeline) keeps the conjunctive triad **triadic** at every d=0…3 —
 - **[Composed-topology landmarks at n≥6 (agenda V4 #10)](org_frontier/studies/composed_topo_landmarks_n6/README.md)** — families remain **discrete** at n≥6 under a denser random-AND draw: all
+- **[The cause side of the "all yes" hub with two kinds of noise](org_frontier/studies/conjunctive_cause_law/README.md)** — All six pre-registered hypotheses were supported. With commit noise p and people noise q, m = n − 1, a = (1 − q)^m, h0 = 2^(−m)(1 − 2p) + p, V_P = (1 − p) a log2((1…
 - **[Conjunctive law on real Boolean renders (agenda #45)](org_frontier/studies/conjunctive_law_real_render/README.md)** — (#116) is **not** visible as a scaling law in institutional or fitted
 - **[Joint pivotality at consensus: which three-party commit rules bind?](org_frontier/studies/consensus_pivotality/README.md)** — The pre-registered rule misses 10 of 256 rules under PyPhi's default tie-breaking, but those misses, and
 - **[Constraint durability — which contingent gates fall next](org_frontier/studies/constraint_durability/README.md)** — The formal class crossed with a durability rubric forecasts which contingent gates fall, and the forecast

@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 234,
+  "study": 235,
   "foundations": 9,
   "open": 15
  },
@@ -9499,6 +9499,17 @@
    "path": "org_frontier/studies/composed_topo_landmarks_n6",
    "reproduce": [
     "python org_frontier/studies/composed_topo_landmarks_n6/analyze_composed_n6.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "conjunctive_cause_law",
+   "title": "The cause side of the \"all yes\" hub with two kinds of noise",
+   "finding": "All six pre-registered hypotheses were supported. With commit noise p and people noise q, m = n − 1, a = (1 − q)^m, h0 = 2^(−m)(1 − 2p) + p, V_P = (1 − p) a log2((1 − p)/h0), V_H = (1 − p) a log2(a 2^m) and D = 2^m · h0 · (a + q^m): cause φ = min(V_P/D, V_H/D), effect φ = min(V_P, V_H), system φ = min(cause φ, effect φ)",
+   "path": "org_frontier/studies/conjunctive_cause_law",
+   "reproduce": [
+    "python org_frontier/studies/conjunctive_cause_law/run.py --quick"
    ],
    "runtime": "fast"
   },
