@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 296,
+  "study": 297,
   "foundations": 9,
   "open": 15
  },
@@ -9743,6 +9743,17 @@
    "path": "org_frontier/studies/cut_catalogue",
    "reproduce": [
     "python org_frontier/studies/cut_catalogue/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "cut_count_derivation",
+   "title": "Why is raw φ exactly the cut count in AND/AND and OR/OR?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_count_derivation/hypotheses.md) and committed (448270ac, branch `study/nov28-topo-batch10`) before any run. PyPhi IIT 4.0",
+   "path": "org_frontier/studies/cut_count_derivation",
+   "reproduce": [
+    "python org_frontier/studies/cut_count_derivation/run.py --quick"
    ],
    "runtime": "fast"
   },
