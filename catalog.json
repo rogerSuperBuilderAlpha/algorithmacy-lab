@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 317,
+  "study": 318,
   "foundations": 9,
   "open": 15
  },
@@ -11860,6 +11860,17 @@
    "path": "org_frontier/studies/residual_phase_boundary_unc",
    "reproduce": [
     "python org_frontier/studies/residual_phase_boundary_unc/analyze_phase_unc.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ring_gauge",
+   "title": "Ring gauge",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 46 test networks (seed 20261201; 30 invertible with 312 tested cells, 16 singular with 176 cells) and 8 control hubs. The derivation, predictions and bars: commit 19cb145a, before any of these networks ran (two earlier looks are disclosed in `hypotheses.md`)",
+   "path": "org_frontier/studies/ring_gauge",
+   "reproduce": [
+    "python org_frontier/studies/ring_gauge/run.py --quick"
    ],
    "runtime": "fast"
   },
