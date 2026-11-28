@@ -1,0 +1,12 @@
+AND/AND state=1 k=2 cause state=[1, 1, 1] partitions=22 matches by columns=22 by rows=22 | cause selectivity=[1.0] effect selectivity=[1.0] cause=sel*log2(unpart/part):22 effect=same:22
+AND/AND state=1 k=3 cause state=[1, 1, 1, 1] partitions=150 matches by columns=150 by rows=150 | cause selectivity=[1.0] effect selectivity=[1.0] cause=sel*log2(unpart/part):150 effect=same:150
+AND/AND state=1 k=4 cause state=[1, 1, 1, 1, 1] partitions=1061 matches by columns=1061 by rows=1061 | cause selectivity=[1.0] effect selectivity=[1.0] cause=sel*log2(unpart/part):1061 effect=same:1061
+OR/OR state=0 k=2 cause state=[0, 0, 0] partitions=22 matches by columns=22 by rows=22 | cause selectivity=[1.0] effect selectivity=[1.0] cause=sel*log2(unpart/part):22 effect=same:22
+OR/OR state=0 k=3 cause state=[0, 0, 0, 0] partitions=150 matches by columns=150 by rows=150 | cause selectivity=[1.0] effect selectivity=[1.0] cause=sel*log2(unpart/part):150 effect=same:150
+OR/OR state=0 k=4 cause state=[0, 0, 0, 0, 0] partitions=1061 matches by columns=1061 by rows=1061 | cause selectivity=[1.0] effect selectivity=[1.0] cause=sel*log2(unpart/part):1061 effect=same:1061
+AND/AND state=0 k=2 cause state=[0, 0, 0] partitions=22 matches by columns=22 by rows=10 | cause selectivity=[0.25] effect selectivity=[1.0] cause=sel*log2(unpart/part):22 effect=same:22
+AND/AND state=0 k=3 cause state=[0, 0, 0, 0] partitions=150 matches by columns=150 by rows=74 | cause selectivity=[0.090909091] effect selectivity=[1.0] cause=sel*log2(unpart/part):150 effect=same:150
+AND/AND state=0 k=4 cause state=[0, 0, 0, 0, 0] partitions=1061 matches by columns=1061 by rows=391 | cause selectivity=[0.038461538] effect selectivity=[1.0] cause=sel*log2(unpart/part):1061 effect=same:1061
+OR/OR state=1 k=2 cause state=[1, 1, 0] partitions=22 matches by columns=22 by rows=6 | cause selectivity=[0.25] effect selectivity=[1.0] cause=sel*log2(unpart/part):22 effect=same:22
+OR/OR state=1 k=3 cause state=[1, 1, 0, 0] partitions=150 matches by columns=150 by rows=30 | cause selectivity=[0.090909091] effect selectivity=[1.0] cause=sel*log2(unpart/part):150 effect=same:150
+OR/OR state=1 k=4 cause state=[1, 1, 0, 0, 0] partitions=1061 matches by columns=1061 by rows=115 | cause selectivity=[0.038461538] effect selectivity=[1.0] cause=sel*log2(unpart/part):1061 effect=same:1061
