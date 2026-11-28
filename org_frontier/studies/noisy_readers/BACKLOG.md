@@ -8,5 +8,3 @@
 _Note: registered in CI with a quick check on two states._
 
 _CI: quick check on two states._
-
-_CI: quick check on two states (3)._
