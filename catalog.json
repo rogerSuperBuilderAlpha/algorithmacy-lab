@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 253,
+  "study": 254,
   "foundations": 9,
   "open": 15
  },
@@ -11036,6 +11036,15 @@
     "python org_frontier/studies/oscillatory_scaling/analyze_osc.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "parity_cause_law",
+   "title": "Parity cause law",
+   "finding": "Hypotheses and predictions were committed first (commit `19071da0`: `hypotheses.md`, `laws.py`, `predictions.json`). All 60 cells were then run with PyPhi pin `b78d0e342`, parity hub, all-ones present state. Numbers are in `results/results.json`",
+   "path": "org_frontier/studies/parity_cause_law",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
