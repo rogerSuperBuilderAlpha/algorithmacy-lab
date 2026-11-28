@@ -6,4 +6,4 @@
 3. **Use the orbit saving** (29.66% fewer scorings) in `org_frontier/tie_aware`, with a test that results are unchanged.
 4. **Five parties**, small stratified sample.
 
-Status: none of these has been started yet.
+Status: none of these has been started yet (as of PR #1041).
