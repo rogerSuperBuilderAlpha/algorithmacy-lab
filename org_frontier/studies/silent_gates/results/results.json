@@ -1,0 +1,20 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "control": {
+  "REF": 1.2363794897571174,
+  "WIRE": 0.29060189103894185
+ },
+ "gates": {
+  "OR": 1.2363794897571174,
+  "ANDNOT": 0.2863234689308826,
+  "XOR": 0.29060189103894185,
+  "IGNORE": 1.2363794897571174
+ },
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "REFUTED"
+ }
+}
