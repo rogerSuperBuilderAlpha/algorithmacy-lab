@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [We wrote down seven predictions about abstention before running them. All seven held, with a catch.](2026-11-28-the-floor-held.md) | [`org_frontier/studies/abstention_state_rule/`](../../org_frontier/studies/abstention_state_rule/) |
 | 2026-11-28 | [One formula explains why two kinds of error give the same number](2026-11-28-one-formula-two-errors.md) | [`org_frontier/studies/noise_formula/`](../../org_frontier/studies/noise_formula/) |
 | 2026-11-28 | [A second unreliable go-between takes one more share of what is left, and it is not the same as one worse go-between](2026-11-28-two-go-betweens.md) | [`org_frontier/studies/two_relays/`](../../org_frontier/studies/two_relays/) |
 | 2026-11-28 | [The tight three-way core scores 6.0 on its own, and adding members lowers the whole](2026-11-28-the-core-by-itself.md) | [`org_frontier/studies/mutual_core/`](../../org_frontier/studies/mutual_core/) |

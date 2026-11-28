@@ -8188,6 +8188,16 @@
       "source": "org_frontier/studies/six_voter_law/FINDINGS.md"
     },
     {
+      "name": "abstention-state-rule",
+      "cmd": "python org_frontier/studies/abstention_state_rule/run.py --quick",
+      "expect": [
+        "113q1 a=0.0 whole=1.041518 f=0.017418",
+        "113q1 a=0.3 whole=0.929509 f=0.017418"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/abstention_state_rule/FINDINGS.md"
+    },
+    {
       "name": "extreme-g",
       "cmd": "python org_frontier/studies/extreme_g/run.py --quick",
       "expect": [
