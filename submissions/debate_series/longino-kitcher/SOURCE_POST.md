@@ -12,6 +12,7 @@ This is the full text of the published post, the model for every post in the ser
 | audience | everyone (free) |
 | word count | 4,471 (Substack's count) |
 | retrieved | 2026-11-28, from the Substack posts API (`/api/v1/posts/are-texts-knowledge`) |
+| status | **Published (completed).** Full text confirmed present: `source_post.html` is identical to the live API `body_html` (31,615 characters, compared as strings), re-checked 2026-11-28 at 6:25 PM ET. |
 
 Conversion notes. The raw HTML is saved beside this file as `source_post.html`. The Markdown below was converted from it. The published HTML contains seven garbled em dashes ("â€”") and one garbled name ("FernÃ¡ndez Pinto"), which are corrected in this copy. If those still show in the live post, fix them at the source. The live post also uses real em dashes in those places, which the series style rules forbid.
 
