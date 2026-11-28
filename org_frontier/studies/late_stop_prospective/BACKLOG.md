@@ -5,4 +5,4 @@
 3. Prove that "tight uniform" is necessary for never stopping (tested now on 1,402 + 750 + 640 + 768 cells in total, never contradicted).
 4. Hubs that are not threshold hubs: parity and conjunctive hubs (see `ring_gauge` for the parity networks with state-independent phi).
 
-Status: items 1-4 open as of 2026-11-28 (none started yet).
+Status: items 1-4 open as of 2026-11-28 (none started).
