@@ -7,3 +7,5 @@
 5. Three kinds of noise at once.
 
 Status: items 1–5 open as of 2026-11-28 (item 1 started).
+
+Note: item 1 is the next study, `two_noises_repair`.
