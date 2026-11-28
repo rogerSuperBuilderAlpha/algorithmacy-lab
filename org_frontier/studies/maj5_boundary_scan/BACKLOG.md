@@ -6,3 +6,5 @@
 4. The η-independent decay steps near ε = 0.5 (see `r3r4_formula_test`): do they appear for MAJ5? The grid ends at 0.495, so only one of them is in range.
 
 Status: open as of 2026-11-28.
+
+Nudge 1: re-run checks after atlas pin.
