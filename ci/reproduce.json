@@ -8604,6 +8604,15 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
+      "name": "majority-eta-curve",
+      "cmd": "python org_frontier/studies/majority_eta_curve/run.py --quick",
+      "expect": [
+        "MAJ3 eps=0.31 whole(0.15)=0.031012 whole(0.05)=0.014450 ratio=2.14610"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/majority_eta_curve/FINDINGS.md"
+    },
+    {
       "name": "swap-switch-point",
       "cmd": "python org_frontier/studies/swap_switch_point/run.py --quick",
       "expect": [
