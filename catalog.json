@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 210,
+  "study": 211,
   "foundations": 9,
   "open": 15
  },
@@ -10979,6 +10979,17 @@
    "path": "org_frontier/studies/platform_tree",
    "reproduce": [
     "python org_frontier/studies/platform_tree/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "platform_triangle",
+   "title": "Platform triangle: three or four platforms that all read each other",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/platform_triangle/hypotheses.md) and committed before any φ of these systems was computed. A",
+   "path": "org_frontier/studies/platform_triangle",
+   "reproduce": [
+    "python org_frontier/studies/platform_triangle/run.py --quick"
    ],
    "runtime": "fast"
   },
