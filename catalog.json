@@ -11072,6 +11072,17 @@
   },
   {
    "kind": "study",
+   "id": "parity_cause_law",
+   "title": "Parity cause law",
+   "finding": "Hypotheses and predictions were committed first (commit `19071da0`: `hypotheses.md`, `laws.py`, `predictions.json`). All 60 cells were then run with PyPhi pin `b78d0e342`, parity hub, all-ones present state. Numbers are in `results/results.json`",
+   "path": "org_frontier/studies/parity_cause_law",
+   "reproduce": [
+    "python org_frontier/studies/parity_cause_law/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "parity_law_n_gt6",
    "title": "Parity law under n>6 hub embeddings (V3 #10)",
    "finding": "the MIP at all-1s and matches exact Φ — **no topology residual** when",
