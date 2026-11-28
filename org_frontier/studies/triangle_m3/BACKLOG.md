@@ -8,3 +8,5 @@
 4. **k = 4 with four exclusive parties** (n = 9) is likely too big; try k = 4 with m = 1 (n = 6) first.
 
 None of these had been started when this study was written.
+
+CI nudge after atlas snapshot pin.
