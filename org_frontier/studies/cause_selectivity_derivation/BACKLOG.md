@@ -5,3 +5,4 @@
 3. The same impossible-state count for ring and mismatched-triangle wiring.
 4. Sweep the reader variants over their reachable states; eight-node subsystem search; XOR listener rule.
 5. Not started: selectivity for the A-placed-listener system.
+6. Not started: cause readout for the A-placed-listener system.
