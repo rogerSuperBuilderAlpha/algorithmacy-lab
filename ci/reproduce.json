@@ -37,16 +37,6 @@
       "source": "org_frontier/studies/flip_default_pick/FINDINGS.md"
     },
     {
-      "name": "disagreement-predictor",
-      "cmd": "python org_frontier/studies/disagreement_predictor/run.py --quick",
-      "expect": [
-        "random n=3 i=6 stop_position=0 reported_links=4 disagree=True",
-        "random n=3 i=7 stop_position=2 reported_links=2 disagree=True"
-      ],
-      "timeout": 300,
-      "source": "org_frontier/studies/disagreement_predictor/FINDINGS.md"
-    },
-    {
       "name": "flip-default-rest",
       "cmd": "python org_frontier/studies/flip_default_rest/score.py",
       "expect": [
@@ -96,6 +86,16 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/late_stop_classes/FINDINGS.md"
+    },
+    {
+      "name": "disagreement-predictor",
+      "cmd": "python org_frontier/studies/disagreement_predictor/run.py --quick",
+      "expect": [
+        "random n=3 i=6 stop_position=0 reported_links=4 disagree=True",
+        "random n=3 i=7 stop_position=2 reported_links=2 disagree=True"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/disagreement_predictor/FINDINGS.md"
     },
     {
       "name": "position-one-proof",
