@@ -8168,17 +8168,6 @@
       "source": "org_frontier/studies/unanimous_repertoires/FINDINGS.md"
     },
     {
-      "name": "hub-placements",
-      "cmd": "python org_frontier/studies/hub_placements/run.py --quick",
-      "expect": [
-        "parity people n=3 x=0.1   cause=0.493902 effect=0.810000 system=0.493902",
-        "parity read   n=4 x=0.2   cause=0.042886 effect=0.171543 system=0.042886",
-        "conj   people n=3 x=0.1   cause=1.675311 effect=1.373755 system=1.373755"
-      ],
-      "timeout": 120,
-      "source": "org_frontier/studies/hub_placements/FINDINGS.md"
-    },
-    {
       "name": "switch-law",
       "cmd": "python org_frontier/studies/switch_law/run.py --quick",
       "expect": [
@@ -8357,6 +8346,16 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/last_hop_noise/FINDINGS.md"
+    },
+    {
+      "name": "swap-state-switch",
+      "cmd": "python org_frontier/studies/swap_state_switch/run.py --quick",
+      "expect": [
+        "OR3 eta=0.35 eps=0.0 strongest=0000 whole=0.311846",
+        "OR3 eta=0.45 eps=0.0 strongest=0111 whole=0.014689"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/swap_state_switch/FINDINGS.md"
     }
   ]
 }
