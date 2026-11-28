@@ -11,6 +11,7 @@ every number in it.
 | 2026-11-28 | [The switch points to the third decimal: 0.358, 0.321, 0.292 and 0.268, and a tidy pattern that was an illusion](2026-11-28-the-switch-to-the-third-decimal.md) | [`org_frontier/studies/switch_point_fine/`](../../org_frontier/studies/switch_point_fine/) |
 | 2026-11-28 | [Cutting one link at a time: the same ratio, and a surprise about who the coordinator hears](2026-11-28-cut-one-link.md) | [`org_frontier/studies/cause_effect_link_cuts/`](../../org_frontier/studies/cause_effect_link_cuts/) |
 | 2026-11-28 | [The effect side follows the same ratio, and the two sides differ by one number](2026-11-28-effect-side-same-ratio.md) | [`org_frontier/studies/effect_group_cuts/`](../../org_frontier/studies/effect_group_cuts/) |
+| 2026-11-28 | [One coin for everyone](2026-11-28-one-coin-for-everyone.md) | [`org_frontier/studies/shared_flip/`](../../org_frontier/studies/shared_flip/) |
 | 2026-11-28 | [One ratio explains the cause value at every cut, including the coordinator's](2026-11-28-one-ratio-every-cut.md) | [`org_frontier/studies/cause_mixed_cuts/`](../../org_frontier/studies/cause_mixed_cuts/) |
 | 2026-11-28 | [A memory that slips](2026-11-28-a-memory-that-slips.md) | [`org_frontier/studies/noisy_learner/`](../../org_frontier/studies/noisy_learner/) |
 | 2026-11-28 | [The cause formula works for any group of people, not just one or all of them](2026-11-28-cause-any-group.md) | [`org_frontier/studies/cause_subset_cuts/`](../../org_frontier/studies/cause_subset_cuts/) |
@@ -88,6 +89,7 @@ every number in it.
 | 2026-11-23 | [Having a voter who can win alone doesn't tell you when the error formula holds](2026-11-23-the-split-failed.md) | [`org_frontier/studies/majority_factor_split/`](../../org_frontier/studies/majority_factor_split/) |
 | 2026-11-23 | [A formula fitted to earlier numbers failed on new cases](2026-11-23-the-factor-failed.md) | [`org_frontier/studies/party_noise_factor/`](../../org_frontier/studies/party_noise_factor/) |
 | 2026-11-23 | [With four people in step, the software's coin-flip decides most close calls](2026-11-23-four-in-step.md) | [`org_frontier/studies/four_party_ties/`](../../org_frontier/studies/four_party_ties/) |
+| 2026-11-28 | [Why the ring's tie moves from five to six](2026-11-28-ring-five-to-six.md) | [`org_frontier/studies/ring_matrices/`](../../org_frontier/studies/ring_matrices/) |
 | 2026-11-23 | [Reading the hub backwards changes nothing real, but it still moves 80 verdicts in the software](2026-11-23-reading-it-backwards.md) | [`org_frontier/studies/mixed_reads/`](../../org_frontier/studies/mixed_reads/) |
 | 2026-11-23 | [A third guess that didn't hold](2026-11-23-third-guess-wrong.md) | [`org_frontier/studies/echo_switch/`](../../org_frontier/studies/echo_switch/) |
 | 2026-11-28 | [A platform of platforms turned out to be the same model as a shared-party market](2026-11-28-platform-of-platforms.md) | [`org_frontier/studies/platform_tree/`](../../org_frontier/studies/platform_tree/) |
@@ -161,7 +163,6 @@ every number in it.
 | 2026-11-28 | [A tie between look-alike states never changed the answer, but almost no ties are between look-alikes](2026-11-28-ties-between-twins.md) | [`org_frontier/studies/tie_symmetry_orbits/`](../../org_frontier/studies/tie_symmetry_orbits/) |
 | 2026-11-28 | [PyPhi's default tie-break is simply "lowest number first", so renumbering voters can change the verdict](2026-11-28-the-default-pick.md) | [`org_frontier/studies/default_tie_rule/`](../../org_frontier/studies/default_tie_rule/) |
 | 2026-11-28 | [One run per setup is enough to know what every renumbering of the voters will give](2026-11-28-one-numbering-is-enough.md) | [`org_frontier/studies/numbering_anatomy/`](../../org_frontier/studies/numbering_anatomy/) |
-| 2026-11-28 | [Why the ring's tie moves from five to six](2026-11-28-ring-five-to-six.md) | [`org_frontier/studies/ring_matrices/`](../../org_frontier/studies/ring_matrices/) |
 | 2026-11-28 | [Ordinary noise never creates a tie on the effect side, but one fair coin creates them everywhere](2026-11-28-the-coin-that-makes-ties.md) | [`org_frontier/studies/effect_side_ties/`](../../org_frontier/studies/effect_side_ties/) |
 | 2026-11-28 | [Renumbering the voters: the winning numberings always come in pairs, because of a hidden swap](2026-11-28-why-the-count-is-even.md) | [`org_frontier/studies/even_renamings/`](../../org_frontier/studies/even_renamings/) |
 | 2026-11-28 | [Two voters copying the same source still never produce a tie on the effect side](2026-11-28-twins-do-not-tie.md) | [`org_frontier/studies/twin_effect_ties/`](../../org_frontier/studies/twin_effect_ties/) |

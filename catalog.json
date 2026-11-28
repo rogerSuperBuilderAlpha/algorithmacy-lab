@@ -11656,17 +11656,6 @@
   },
   {
    "kind": "study",
-   "id": "ring_matrices",
-   "title": "The 13 cut matrices of the ring's tied grouping",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_matrices/hypotheses.md) and committed (963d7e76, branch `study/nov28-topo-batch8`) before the 13 matrices of any",
-   "path": "org_frontier/studies/ring_matrices",
-   "reproduce": [
-    "python org_frontier/studies/ring_matrices/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "ring_of_hubs",
    "title": "Ring-of-hubs with private leaves (V3 #5)",
    "finding": "panel every ring-of-hubs cell either **factors** (incomplete core — often",
@@ -11739,6 +11728,17 @@
    "path": "org_frontier/studies/second_parity_holdout",
    "reproduce": [
     "python org_frontier/studies/second_parity_holdout/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "shared_flip",
+   "title": "A shared flip across the readers of the learner",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, (2,1), r = 0.1. Hypotheses pushed in",
+   "path": "org_frontier/studies/shared_flip",
+   "reproduce": [
+    "python org_frontier/studies/shared_flip/run.py --quick"
    ],
    "runtime": "fast"
   },
