@@ -9902,6 +9902,17 @@
   },
   {
    "kind": "study",
+   "id": "effect_group_cuts",
+   "title": "Effect group cuts",
+   "finding": "Hypotheses and predictions were committed first (commit `ce4ea682`: `hypotheses.md`, `laws.py`, `predictions.json`). All 28 cells were then run with PyPhi pin `b78d0e342`: the effect value at every non-empty set of cut nodes (804 cuts: 388 without the hub, 28 hub alone, 388 hub plus people), PyPhi's partitioned effect probability at each cut, and the cause value at the hub's cut",
+   "path": "org_frontier/studies/effect_group_cuts",
+   "reproduce": [
+    "python org_frontier/studies/effect_group_cuts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "effect_side_ties",
    "title": "Where do effect-side ties occur?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), tie-aware choices (every cause x effect tie choice scored), threshold 1e-9",
@@ -11772,17 +11783,6 @@
    "path": "org_frontier/studies/switch_loop_member",
    "reproduce": [
     "python org_frontier/studies/switch_loop_member/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "switch_point_fine",
-   "title": "The quiet-state switch point to 0.001",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`d563b2bbdc1d7b0ed7f3155a3045ab5a4656211f`). OR_n groups, reading noise x, no flip noise",
-   "path": "org_frontier/studies/switch_point_fine",
-   "reproduce": [
-    "python org_frontier/studies/switch_point_fine/run.py --quick"
    ],
    "runtime": "fast"
   },

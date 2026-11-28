@@ -366,6 +366,7 @@ Multi-experiment batteries on one theme.
 - **[Dual principal conflict (#29)](org_frontier/studies/dual_principal_conflict/README.md)** — is set by the **conflict encoding** — not a single universal winner
 - **[Dummy party under noise: a never-pivotal party zeroes whole Φ in OR3 and AND3](org_frontier/studies/dummy_party_noise/README.md)** — Hypotheses were committed (d92b78c0) before computing. Values seen beforehand: (1,2,2,2) quota 2 at ε = 0
 - **[Echo switch](org_frontier/studies/echo_switch/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/echo_switch/hypotheses.md) before computing. All numbers from
+- **[Effect group cuts](org_frontier/studies/effect_group_cuts/README.md)** — Hypotheses and predictions were committed first (commit `ce4ea682`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[Where do effect-side ties occur?](org_frontier/studies/effect_side_ties/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), tie-aware choices (every cause x effect tie choice scored), threshold 1e-9
 - **[Extractive ejection order (#36)](org_frontier/studies/ejection_order/README.md)** — (role symmetry #55). There is **no transferable fine order** W≺C≺R
 - **[Encoding ladder — gate family robustness](org_frontier/studies/encoding_ladder_gates/README.md)** — are **not** gate-robust. Three regimes at n=5:
@@ -536,7 +537,6 @@ Multi-experiment batteries on one theme.
 - **[Switch drivers: a census with the switch driven by R2 or C1](org_frontier/studies/switch_drivers/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_drivers/hypotheses.md) and committed before any census value was computed (one
 - **[What decides when the coordinator's weakest seam changes? A formula for the switch rate](org_frontier/studies/switch_law/README.md)** — All nine hypotheses were supported. The coordinator-side switch from the complete cut to a two-part cut is a change in which state PyPhi specifies for the effect
 - **[Switch loop member](org_frontier/studies/switch_loop_member/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_loop_member/hypotheses.md) before computing. All numbers from
-- **[The quiet-state switch point to 0.001](org_frontier/studies/switch_point_fine/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`d563b2bbdc1d7b0ed7f3155a3045ab5a4656211f`). OR_n groups, reading noise x, no flip noise
 - **[Switch reachability](org_frontier/studies/switch_reachability/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_reachability/hypotheses.md) before computing (the first draft was amended before any
 - **[Template coverage census — fifth template from the triad residual](org_frontier/studies/template_coverage_census/README.md)** — outside the four catalog templates (relay / conjunctive / additive / free). They are exactly the
 - **[Lazy update on three-valued median and min hubs](org_frontier/studies/ternary_lazy/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342` underneath)
