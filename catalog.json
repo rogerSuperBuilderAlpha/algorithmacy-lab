@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 329,
+  "study": 330,
   "foundations": 9,
   "open": 15
  },
@@ -9323,6 +9323,17 @@
    "path": "org_frontier/probes/probe_quorum_input_noise.py",
    "reproduce": [
     "python -m org_frontier.probes.probe_quorum_input_noise"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "a_copy_listener_cuts",
+   "title": "Which cut decides the whole φ when the A-copying listener is added?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/a_copy_listener_cuts/hypotheses.md) and committed (5de3b644, branch `study/nov28-topo-batch17`) before any all-partition scan. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/a_copy_listener_cuts",
+   "reproduce": [
+    "python org_frontier/studies/a_copy_listener_cuts/run.py --quick"
    ],
    "runtime": "fast"
   },
