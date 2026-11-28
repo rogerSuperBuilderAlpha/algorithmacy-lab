@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 310,
+  "study": 311,
   "foundations": 9,
   "open": 15
  },
@@ -10288,6 +10288,15 @@
     "python org_frontier/studies/flip_default_pick/score.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "flip_default_rest",
+   "title": "flip_default_rest: does the tie-order reading hold for the other 38 count profiles?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9, six-node networks (five parties copy S; S' = h(count of ones)). Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/flip_default_rest",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
