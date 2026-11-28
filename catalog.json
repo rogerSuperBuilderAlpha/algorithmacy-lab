@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 226,
+  "study": 227,
   "foundations": 9,
   "open": 15
  },
@@ -11642,6 +11642,15 @@
     "python org_frontier/studies/two_triad_shared_member/analyze_shared_member.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "unanimity_insensitive",
+   "title": "Does insensitivity at the unanimous states stop a commit from binding?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, tie-aware (`org_frontier.tie_aware`; \"binds\" means",
+   "path": "org_frontier/studies/unanimity_insensitive",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
