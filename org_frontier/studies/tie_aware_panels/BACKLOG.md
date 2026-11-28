@@ -8,3 +8,5 @@
    "binds under some" and "binds under every" and report the range.
 
 Status: none of these had been started when the PR was opened.
+
+Status (2026-11-28): none of these items had been started when the study merged.
