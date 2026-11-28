@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 222,
+  "study": 226,
   "foundations": 9,
   "open": 15
  },
@@ -9715,6 +9715,17 @@
   },
   {
    "kind": "study",
+   "id": "double_noise",
+   "title": "Noise on the relay and the last hop together",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in",
+   "path": "org_frontier/studies/double_noise",
+   "reproduce": [
+    "python org_frontier/studies/double_noise/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "drifting_ratio",
    "title": "A fitted formula for the drifting ratio, tested and refuted",
    "finding": "The fitted formula for the drifting ratio is refuted. On (1,1,1,3) quota 3 the measured ratios are 147.06517413692788, 76.2763609973792 and 41.48368774874131 at e = 0.05, 0.1 and 0.2, against predicted 199.9024781081887, 102.76545826383659 and 54.04909345311601 (relative errors 0.264, 0.258 and 0.232). The top tie set is {S, P4} at every rate, and quota 4 matches quota 3",
@@ -10478,6 +10489,17 @@
   },
   {
    "kind": "study",
+   "id": "learning_coordinator",
+   "title": "A coordinator that learns to trust",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in",
+   "path": "org_frontier/studies/learning_coordinator",
+   "reproduce": [
+    "python org_frontier/studies/learning_coordinator/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "local_triad_necklace",
    "title": "Local-triad necklace (V3 #4)",
    "finding": "triads on a cycle does **not** invent a new Φ law. The closed AND necklace",
@@ -10517,6 +10539,17 @@
    "path": "org_frontier/studies/lockstep_three_parties",
    "reproduce": [
     "python org_frontier/studies/lockstep_three_parties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "lockstep_tie_choices",
+   "title": "Are the four-party no-symmetry binders only tie artefacts?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable state, every (cause state, effect state) tie choice scored",
+   "path": "org_frontier/studies/lockstep_tie_choices",
+   "reproduce": [
+    "python org_frontier/studies/lockstep_tie_choices/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11717,6 +11750,17 @@
    "path": "org_frontier/studies/weighted_swap_symmetry",
    "reproduce": [
     "python org_frontier/studies/weighted_swap_symmetry/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "which_cut_wins",
+   "title": "Which cut makes the parity hub's repair?",
+   "finding": "All six pre-registered hypotheses were supported. For a parity hub (hub plus m = n − 1 people, each person's copy of the hub flipped with rate q, state all-ones), the minimum effect partition is always the complete partition with one of two cut matrices",
+   "path": "org_frontier/studies/which_cut_wins",
+   "reproduce": [
+    "python org_frontier/studies/which_cut_wins/run.py --quick"
    ],
    "runtime": "fast"
   },
