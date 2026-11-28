@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 312,
+  "study": 313,
   "foundations": 9,
   "open": 15
  },
@@ -10297,6 +10297,17 @@
    "path": "org_frontier/studies/flip_default_rest",
    "reproduce": [
     "python org_frontier/studies/flip_default_rest/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "flip_helper",
+   "title": "flip_helper: a value-flip helper in numbering.py, checked against direct PyPhi runs",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9. Hypotheses (`hypotheses.md`, commit `70bd1a20` on `study/flip-helper`, with `run.py` and `score.py`; code and tests in",
+   "path": "org_frontier/studies/flip_helper",
+   "reproduce": [
+    "python org_frontier/studies/flip_helper/score.py"
    ],
    "runtime": "fast"
   },
