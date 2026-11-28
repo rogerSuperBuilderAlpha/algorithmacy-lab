@@ -5,12 +5,13 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-28 | [A go-between that only flips one way: "any yes" and "all yes" stop being twins, and a noisy majority loses nothing](2026-11-28-one-way-flips.md) | [`org_frontier/studies/asymmetric_relay/`](../../org_frontier/studies/asymmetric_relay/) |
+| 2026-11-28 | [One formula explains why two kinds of error give the same number](2026-11-28-one-formula-two-errors.md) | [`org_frontier/studies/noise_formula/`](../../org_frontier/studies/noise_formula/) |
 | 2026-11-28 | [A second unreliable go-between takes one more share of what is left, and it is not the same as one worse go-between](2026-11-28-two-go-betweens.md) | [`org_frontier/studies/two_relays/`](../../org_frontier/studies/two_relays/) |
 | 2026-11-28 | [The tight three-way core scores 6.0 on its own, and adding members lowers the whole](2026-11-28-the-core-by-itself.md) | [`org_frontier/studies/mutual_core/`](../../org_frontier/studies/mutual_core/) |
 | 2026-11-28 | [On the all-or-nothing votes, the extra loss starts exactly where the flip rate equals the reading noise](2026-11-28-where-the-extra-factor-starts.md) | [`org_frontier/studies/extreme_g/`](../../org_frontier/studies/extreme_g/) |
 | 2026-11-28 | [When one person can block the vote, the coordinator's tightest bond is with that person](2026-11-28-veto-votes.md) | [`org_frontier/studies/veto_hybrids/`](../../org_frontier/studies/veto_hybrids/) |
 | 2026-11-28 | [We tested our own after-the-fact rule on new votes. It failed, but it pointed to something simpler.](2026-11-28-a-rule-that-failed-its-first-test.md) | [`org_frontier/studies/abstention_prospective/`](../../org_frontier/studies/abstention_prospective/) |
+| 2026-11-28 | [A go-between that only flips one way: "any yes" and "all yes" stop being twins, and a noisy majority loses nothing](2026-11-28-one-way-flips.md) | [`org_frontier/studies/asymmetric_relay/`](../../org_frontier/studies/asymmetric_relay/) |
 | 2026-11-28 | [We tested our own three-party findings on 900 new setups. One held, one didn't.](2026-11-28-holdout-connectivity-parity.md) | [`org_frontier/studies/holdout_connectivity_parity/`](../../org_frontier/studies/holdout_connectivity_parity/) |
 | 2026-11-28 | [Relabel the people, rename yes and no: all 4,096 three-party setups keep their verdict](2026-11-28-same-structure-same-verdict.md) | [`org_frontier/studies/three_node_orbits/`](../../org_frontier/studies/three_node_orbits/) |
 | 2026-11-28 | [Does the software's coin-flip change our counts for random setups? Barely: by 3 to 9 forms](2026-11-28-recounting-the-random-panels.md) | [`org_frontier/studies/tie_aware_panels/`](../../org_frontier/studies/tie_aware_panels/) |
