@@ -331,7 +331,6 @@ Multi-experiment batteries on one theme.
 - **[Cause cut repertoire](org_frontier/studies/cause_cut_repertoire/README.md)** — Hypotheses and predictions were committed first (commit `798ace81`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[Cause and effect link cuts](org_frontier/studies/cause_effect_link_cuts/README.md)** — Hypotheses and predictions were committed first (commit `c26c18f5`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[Cause mixed cuts](org_frontier/studies/cause_mixed_cuts/README.md)** — Hypotheses and predictions were committed first (commit `865cd028`: `hypotheses.md`, `laws.py`, `predictions.json`)
-- **[The cause half of "raw φ is the cut count"](org_frontier/studies/cause_side_derivation/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_side_derivation/hypotheses.md) and committed (d13b037d, branch `study/nov28-topo-batch13`) before any…
 - **[Cause subset cuts](org_frontier/studies/cause_subset_cuts/README.md)** — Hypotheses and predictions were committed first (commit `54233e08`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[Commit-noise phase transition (agenda #6)](org_frontier/studies/commit_noise_phase/README.md)** — down as a monotone glide on both the conjunctive hub (Φ 2.0→0) and the
 - **[Commit→response delay (agenda #10)](org_frontier/studies/commit_response_delay/README.md)** — pipeline) keeps the conjunctive triad **triadic** at every d=0…3 —
@@ -502,6 +501,7 @@ Multi-experiment batteries on one theme.
 - **[Omit/derangement lift at n=6](org_frontier/studies/omit_lift_n6/README.md)** — fixed_k=4, **derangements split** into Φ=12 (cycle types 6, 4+2, 2+2+2) and
 - **[Omit-motif census: Φ=5 vs Φ=6 at n=5](org_frontier/studies/omit_motif_phi5/README.md)** — recip=0. Same-indeg siblings with other cycle structures all give **Φ=6**. Motif
 - **[or2_switch_test: does the straight line in 1/x predict the two-voter switch?](org_frontier/studies/or2_switch_test/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR_n groups (S plus n parties, any one yes is enough), reading noise x, no flip noise
+- **[or6_bisect: the OR6 switch to better than 10⁻⁶](org_frontier/studies/or6_bisect/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR6 = S plus six parties, any one yes is enough, reading noise x (`noisy_tpm((1,)*6, 1, x, 0)`)
 - **[OR-gate source: does the switch's driver matter for an OR-gated relayer?](org_frontier/studies/or_gate_source/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[or_switch_fine4: the OR4, OR5 and OR6 quiet-state switch to 0.0001, and the steps of 1/x](org_frontier/studies/or_switch_fine4/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR_n = S plus n parties, any one yes is enough, reading noise x (`noisy_tpm((1,)*n, 1, x, 0)`)
 - **[Oscillatory Φ scaling (agenda #11)](org_frontier/studies/oscillatory_scaling/README.md)** — traveling wave, period=n) carries a **constant Φ=2.0** law over
