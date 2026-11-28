@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 305,
+  "study": 306,
   "foundations": 9,
   "open": 15
  },
@@ -11617,6 +11617,17 @@
    "path": "org_frontier/studies/platforms_read_each_other",
    "reproduce": [
     "python org_frontier/studies/platforms_read_each_other/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "position_one_proof",
+   "title": "Position-one proof",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 640 test cells and 64 control cells (grids in `hypotheses.md`). Derivation, closed form and predictions: commit c974e595, before the PyPhi run (only a two-cell quick check preceded it, disclosed there)",
+   "path": "org_frontier/studies/position_one_proof",
+   "reproduce": [
+    "python org_frontier/studies/position_one_proof/run.py --quick"
    ],
    "runtime": "fast"
   },
