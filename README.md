@@ -532,6 +532,7 @@ Multi-experiment batteries on one theme.
 - **[Random coupling ensemble at fixed n (agenda #18)](org_frontier/studies/random_coupling_ensemble/README.md)** — n=4 (ER / fixed-k / WS / BA-style), **every** core Φ lands on the discrete
 - **[Mixed readers of the learner](org_frontier/studies/reader_mixes/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `6f979c63`
 - **[Regulator capture (#33)](org_frontier/studies/regulator_capture/README.md)** — coupling cut**, not a smooth membership glide. Under mutual gate
+- **[Why did three_relays fail its control? A diagnosis](org_frontier/studies/relay_control_diagnosis/README.md)** — PyPhi pin `b78d0e342`; hypotheses and decision rule committed in `f790f096` before the run. The control (stored `delay_quorum` values) passed
 - **[Relay flips: relayers that flip, gate, or sit on unequal arms](org_frontier/studies/relay_flips/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Relay length: how long can the loop through other people be?](org_frontier/studies/relay_length/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Two relays and the last hop together](org_frontier/studies/relays_and_last_hop/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), full group only, every reachable state. Hypotheses pushed in `45726241` before
@@ -585,6 +586,7 @@ Multi-experiment batteries on one theme.
 - **[Ternary pivotality (#1)](org_frontier/studies/ternary_pivotality/README.md)** — control holds. Stock pin still rejects ternary SBS. Vendored overlay
 - **[Thompson verdict bridge (agenda #43)](org_frontier/studies/thompson_verdict_bridge/README.md)** — dyadic/triadic verdict loosely, not as a clean map. Canonical
 - **[Three-node family, symmetry orbits: do verdicts depend only on structure?](org_frontier/studies/three_node_orbits/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by
+- **[Three relays (stopped: failed control, no results)](org_frontier/studies/three_relays/README.md)**
 - **[Threshold hubs (majority, "any yes") with two kinds of noise](org_frontier/studies/threshold_hub_laws/README.md)** — Five of six pre-registered hypotheses were refuted; one (H3) was supported. The effect-side generalisation (effect φ = min(V_P, V_H), with the fraction r of people…
 - **[Threshold / majority template (V3 #2)](org_frontier/studies/threshold_majority_template/README.md)** — n≥4 is **not** a new template. Intermediate k always **factors** once
 - **[Tie audit: do lab verdicts depend on how PyPhi breaks state ties?](org_frontier/studies/tie_audit/README.md)** — Ties between equally maximal cause or effect states are everywhere (3,984 of 4,096 three-node forms have
