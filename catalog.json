@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 326,
+  "study": 327,
   "foundations": 9,
   "open": 15
  },
@@ -11067,6 +11067,17 @@
    "path": "org_frontier/studies/maj3_other_rules",
    "reproduce": [
     "python org_frontier/studies/maj3_other_rules/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "maj5_boundary_scan",
+   "title": "maj5_boundary_scan: does five-party majority have a whole-Φ step in the flip noise ε?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), whole Φ = largest Φ over reachable states, `noisy_tpm`. Hypotheses committed first (`65077e5dce3283e1e53b0682610bab24aae16645`)",
+   "path": "org_frontier/studies/maj5_boundary_scan",
+   "reproduce": [
+    "python org_frontier/studies/maj5_boundary_scan/run.py --quick"
    ],
    "runtime": "fast"
   },
