@@ -8188,6 +8188,16 @@
       "source": "org_frontier/studies/six_voter_law/FINDINGS.md"
     },
     {
+      "name": "noise-swap",
+      "cmd": "python org_frontier/studies/noise_swap/run.py --quick",
+      "expect": [
+        "OR3 eta=0.05 eps=0.15 whole=1.209243",
+        "OR3 eta=0.15 eps=0.05 whole=1.209243"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/noise_swap/FINDINGS.md"
+    },
+    {
       "name": "veto-mirror",
       "cmd": "python org_frontier/studies/veto_mirror/run.py --quick",
       "expect": [
