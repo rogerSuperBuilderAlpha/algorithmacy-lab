@@ -10060,6 +10060,17 @@
   },
   {
    "kind": "study",
+   "id": "even_renamings",
+   "title": "Why is the number of binding renamings always even?",
+   "finding": "Analysis of the real PyPhi results stored by `numbering_anatomy` (pin `b78d0e342`), threshold 1e-9. Hypotheses",
+   "path": "org_frontier/studies/even_renamings",
+   "reproduce": [
+    "python org_frontier/studies/even_renamings/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "extreme_g",
    "title": "The extra factor g(ε) on the extreme votes",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), party-side flips ε on 1-of-n (OR_n) and n-of-n (AND_n) rules. Hypotheses",
@@ -11706,17 +11717,6 @@
    "path": "org_frontier/studies/switch_loop_member",
    "reproduce": [
     "python org_frontier/studies/switch_loop_member/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "switch_point_fine",
-   "title": "The quiet-state switch point to 0.001",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`d563b2bbdc1d7b0ed7f3155a3045ab5a4656211f`). OR_n groups, reading noise x, no flip noise",
-   "path": "org_frontier/studies/switch_point_fine",
-   "reproduce": [
-    "python org_frontier/studies/switch_point_fine/run.py --quick"
    ],
    "runtime": "fast"
   },
