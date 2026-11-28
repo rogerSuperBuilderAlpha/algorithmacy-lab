@@ -1,0 +1,4098 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "REFUTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED",
+  "H6": "REFUTED"
+ },
+ "rows": [
+  {
+   "qc": 3,
+   "qt": 1,
+   "r": 0.0,
+   "variant": "and",
+   "n_states": 6,
+   "whole_phi": 0.0,
+   "top": 3.0,
+   "top_ties": [
+    "SP1P2P3"
+   ],
+   "learner_in_top": false,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.9999999999999989,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 1.0,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 3.0,
+     "full_phi": 0.0,
+     "ties": [
+      "SP1P2P3"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.7378444431623888,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 1.0,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.0
+  },
+  {
+   "qc": 2,
+   "qt": 1,
+   "r": 0.0,
+   "variant": "and",
+   "n_states": 6,
+   "whole_phi": 0.0,
+   "top": 3.0,
+   "top_ties": [
+    "SP1P2P3"
+   ],
+   "learner_in_top": false,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 1.0,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.9999999999999994,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 3.0,
+     "full_phi": 0.0,
+     "ties": [
+      "SP1P2P3"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.7378444431623888,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 1.0,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.0
+  },
+  {
+   "qc": 3,
+   "qt": 1,
+   "r": 0.1,
+   "variant": "and",
+   "n_states": 6,
+   "whole_phi": 0.0,
+   "top": 0.9999999999999994,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.9999999999999994,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.9999999999999994,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.5944202126649116,
+     "full_phi": -0.17868701092283154,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.7949823925482403,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.9975604653607332,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0057823642090458855,
+     "full_phi": 0.0,
+     "ties": [
+      "SP1",
+      "SP2",
+      "SP3",
+      "SP1P2",
+      "SP1P3",
+      "SP2P3"
+     ],
+     "full_in": false
+    }
+   ],
+   "g": 0.0
+  },
+  {
+   "qc": 2,
+   "qt": 1,
+   "r": 0.1,
+   "variant": "and",
+   "n_states": 6,
+   "whole_phi": 0.0,
+   "top": 1.2363794897571174,
+   "top_ties": [
+    "SP1P2",
+    "SP1P3",
+    "SP2P3"
+   ],
+   "learner_in_top": false,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 1.0000000000000004,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 1.0,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 1.2363794897571174,
+     "full_phi": -0.16212407515427057,
+     "ties": [
+      "SP1P2",
+      "SP1P3",
+      "SP2P3"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.7433832260007893,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.9975604653607332,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0057823642090458855,
+     "full_phi": 0.0,
+     "ties": [
+      "SP1",
+      "SP2",
+      "SP3",
+      "SP1P2",
+      "SP1P3",
+      "SP2P3"
+     ],
+     "full_in": false
+    }
+   ],
+   "g": 0.0
+  },
+  {
+   "qc": 3,
+   "qt": 1,
+   "r": 0.0,
+   "variant": "and",
+   "n_states": 8,
+   "whole_phi": 0.0,
+   "top": 0.8796994476284131,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.8796994476284131,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.8756177502041345,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.8796994476284118,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.8796994476284121,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.6606528612241569,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.8796994476284121,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.05
+  },
+  {
+   "qc": 2,
+   "qt": 1,
+   "r": 0.0,
+   "variant": "and",
+   "n_states": 8,
+   "whole_phi": 0.0,
+   "top": 0.9684163908626359,
+   "top_ties": [
+    "SP1P2P3"
+   ],
+   "learner_in_top": false,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.8796994476284119,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.8789387033432269,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.8796994476284118,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.9684163908626359,
+     "full_phi": 0.0,
+     "ties": [
+      "SP1P2P3"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.6678719708867202,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.8796994476284121,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.05
+  },
+  {
+   "qc": 3,
+   "qt": 1,
+   "r": 0.1,
+   "variant": "and",
+   "n_states": 8,
+   "whole_phi": 0.0,
+   "top": 0.8795927618995997,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.8795891451719664,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.877211487581147,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.8795927618995997,
+     "full_phi": -0.1087693552272083,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.6428621953161415,
+     "full_phi": -0.16975266037668996,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.7092599617089035,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.8776765891822836,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0057823642090458855,
+     "full_phi": 0.0,
+     "ties": [
+      "SP1",
+      "SP2",
+      "SP3",
+      "SP1P2",
+      "SP1P3",
+      "SP2P3"
+     ],
+     "full_in": false
+    }
+   ],
+   "g": 0.05
+  },
+  {
+   "qc": 2,
+   "qt": 1,
+   "r": 0.1,
+   "variant": "and",
+   "n_states": 8,
+   "whole_phi": 0.0,
+   "top": 0.8796798730796285,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.8796798730796285,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.878962784371669,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.8795927618995997,
+     "full_phi": -0.0183752513379766,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.8413981375936874,
+     "full_phi": -0.15401787139655704,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.6724953829457038,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.8776765891822836,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0057823642090458855,
+     "full_phi": 0.0,
+     "ties": [
+      "SP1",
+      "SP2",
+      "SP3",
+      "SP1P2",
+      "SP1P3",
+      "SP2P3"
+     ],
+     "full_in": false
+    }
+   ],
+   "g": 0.05
+  },
+  {
+   "qc": 3,
+   "qt": 1,
+   "r": 0.0,
+   "variant": "and",
+   "n_states": 8,
+   "whole_phi": 0.0,
+   "top": 0.7631972158994552,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.7631972158994552,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.7519047384808328,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.7631972158994548,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.5835103178938752,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.1
+  },
+  {
+   "qc": 2,
+   "qt": 1,
+   "r": 0.0,
+   "variant": "and",
+   "n_states": 8,
+   "whole_phi": 0.0,
+   "top": 0.7631972158994553,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.7631972158994553,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.7605877820823517,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.5956577285000645,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.1
+  },
+  {
+   "qc": 3,
+   "qt": 1,
+   "r": 0.1,
+   "variant": "and",
+   "n_states": 8,
+   "whole_phi": 0.0,
+   "top": 0.7630138189599495,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.7627987157313673,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.7560168157443367,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.7630138189599495,
+     "full_phi": -0.10671488652859469,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.6183098561392847,
+     "full_phi": -0.16081830983054837,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.6241298581909213,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.7615496510239027,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0057823642090458855,
+     "full_phi": 0.0,
+     "ties": [
+      "SP1",
+      "SP2",
+      "SP3",
+      "SP1P2",
+      "SP1P3",
+      "SP2P3"
+     ],
+     "full_in": false
+    }
+   ],
+   "g": 0.1
+  },
+  {
+   "qc": 2,
+   "qt": 1,
+   "r": 0.1,
+   "variant": "and",
+   "n_states": 8,
+   "whole_phi": 0.0,
+   "top": 0.7631266888783211,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.7631266888783211,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.7606696859920069,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.7630138189599495,
+     "full_phi": -0.017408132846504006,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.7394331513257106,
+     "full_phi": -0.14591166763884353,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.5994322416870761,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.7615496510239027,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0057823642090458855,
+     "full_phi": 0.0,
+     "ties": [
+      "SP1",
+      "SP2",
+      "SP3",
+      "SP1P2",
+      "SP1P3",
+      "SP2P3"
+     ],
+     "full_in": false
+    }
+   ],
+   "g": 0.1
+  },
+  {
+   "qc": 3,
+   "qt": 1,
+   "r": 0.0,
+   "variant": "and",
+   "n_states": 8,
+   "whole_phi": 0.0,
+   "top": 0.5424575240901102,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.5424575240901098,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.5202340122354735,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.5424575240901102,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.5424575240901099,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.4301474075952553,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.5424575240901099,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.2
+  },
+  {
+   "qc": 2,
+   "qt": 1,
+   "r": 0.0,
+   "variant": "and",
+   "n_states": 8,
+   "whole_phi": 0.0,
+   "top": 0.5424575240901107,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.5424575240901107,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.5352788594719056,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.5424575240901102,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.5424575240901102,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.4460810665343771,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.5424575240901099,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.2
+  },
+  {
+   "qc": 3,
+   "qt": 1,
+   "r": 0.1,
+   "variant": "and",
+   "n_states": 8,
+   "whole_phi": 0.0,
+   "top": 0.5422028922701985,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.5412268046852315,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.5275115445312363,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.5422028922701985,
+     "full_phi": -0.10255562400494045,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.48641422862157485,
+     "full_phi": -0.14294960873826523,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.4565495663608642,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.5414403739111606,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0057823642090458855,
+     "full_phi": 0.0,
+     "ties": [
+      "SP1",
+      "SP2",
+      "SP3",
+      "SP1P2",
+      "SP1P3",
+      "SP2P3"
+     ],
+     "full_in": false
+    }
+   ],
+   "g": 0.2
+  },
+  {
+   "qc": 2,
+   "qt": 1,
+   "r": 0.1,
+   "variant": "and",
+   "n_states": 8,
+   "whole_phi": 0.0,
+   "top": 0.5422409392641621,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.5422409392641621,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.5354993644958316,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.5422028922701985,
+     "full_phi": -0.01547389586355937,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.5330923938302605,
+     "full_phi": -0.12969926012341648,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.44838814684025186,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.5414403739111606,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0057823642090458855,
+     "full_phi": 0.0,
+     "ties": [
+      "SP1",
+      "SP2",
+      "SP3",
+      "SP1P2",
+      "SP1P3",
+      "SP2P3"
+     ],
+     "full_in": false
+    }
+   ],
+   "g": 0.2
+  },
+  {
+   "qc": 3,
+   "qt": 1,
+   "r": 0.0,
+   "variant": "or",
+   "n_states": 5,
+   "whole_phi": 0.0,
+   "top": 1.0,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.9999999999999994,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 1.0,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.9999999999999994,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 1.0,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.0
+  },
+  {
+   "qc": 2,
+   "qt": 1,
+   "r": 0.0,
+   "variant": "or",
+   "n_states": 6,
+   "whole_phi": 0.0,
+   "top": 1.0,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 1.0,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 1.0,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 1.0,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 1.0,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.0
+  },
+  {
+   "qc": 3,
+   "qt": 1,
+   "r": 0.1,
+   "variant": "or",
+   "n_states": 6,
+   "whole_phi": 0.0057823642090458855,
+   "top": 1.8545692346356755,
+   "top_ties": [
+    "SP1P2P3"
+   ],
+   "learner_in_top": false,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 1.0,
+     "full_phi": 0.0008260520298636979,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 1.0,
+     "full_phi": 0.0057823642090458855,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 1.0,
+     "full_phi": 0.0008593199894554739,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 1.8545692346356755,
+     "full_phi": -0.7848733462139278,
+     "ties": [
+      "SP1P2P3"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.7472922808344911,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.0
+  },
+  {
+   "qc": 2,
+   "qt": 1,
+   "r": 0.1,
+   "variant": "or",
+   "n_states": 6,
+   "whole_phi": 0.02278508083296072,
+   "top": 1.0000000000000004,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 1.0,
+     "full_phi": 0.022625585267129995,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 1.0000000000000004,
+     "full_phi": 0.02262558526713,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 1.0,
+     "full_phi": 0.02278508083296072,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.10792243564185913,
+     "full_phi": -0.004500519822677134,
+     "ties": [
+      "SP1",
+      "SP2",
+      "SP3",
+      "SP1P2",
+      "SP1P3",
+      "SP2P3"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.9657064467643217,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.0
+  },
+  {
+   "qc": 3,
+   "qt": 1,
+   "r": 0.0,
+   "variant": "or",
+   "n_states": 8,
+   "whole_phi": 0.0,
+   "top": 0.8796994476284119,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.8796994476284118,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.8796994476284119,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.8796994476284113,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.01537607951406027,
+     "full_phi": -0.02146187299249074,
+     "ties": [
+      "SP1P2",
+      "SP1P3",
+      "SP2P3"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.8796994476284118,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.8796994476284118,
+     "full_phi": -0.32192809488736207,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.8796994476284118,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.05
+  },
+  {
+   "qc": 2,
+   "qt": 1,
+   "r": 0.0,
+   "variant": "or",
+   "n_states": 8,
+   "whole_phi": 0.0,
+   "top": 0.8796994476284121,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.8796994476284119,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.8796994476284119,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.8796994476284118,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.8796994476284118,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.8796994476284118,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.8796994476284121,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.05
+  },
+  {
+   "qc": 3,
+   "qt": 1,
+   "r": 0.1,
+   "variant": "or",
+   "n_states": 8,
+   "whole_phi": 0.0054932459985935905,
+   "top": 0.8796994476284125,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.8796994476284125,
+     "full_phi": 0.0008260520298636981,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.8796994476284118,
+     "full_phi": 0.0054932459985935905,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.8794762218100077,
+     "full_phi": 0.0008443224049113281,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.0630961471669224,
+     "full_phi": -0.20330580841410162,
+     "ties": [
+      "SP1",
+      "SP2",
+      "SP3"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.8796994476284121,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.8796994476284118,
+     "full_phi": -0.2346855811728871,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.6928920934161165,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.05
+  },
+  {
+   "qc": 2,
+   "qt": 1,
+   "r": 0.1,
+   "variant": "or",
+   "n_states": 8,
+   "whole_phi": 0.02139765092964264,
+   "top": 0.8796994476284118,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.8796994476284108,
+     "full_phi": 0.02139765092964264,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.8796994476284118,
+     "full_phi": 0.02139765092964264,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.8796595465884282,
+     "full_phi": 0.02098458592253588,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.10792243564185913,
+     "full_phi": -0.003571167196820324,
+     "ties": [
+      "SP1",
+      "SP2",
+      "SP3"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.8796994476284118,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.8796994476284118,
+     "full_phi": -0.07822852705762903,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.8538396310537038,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.05
+  },
+  {
+   "qc": 3,
+   "qt": 1,
+   "r": 0.0,
+   "variant": "or",
+   "n_states": 8,
+   "whole_phi": 0.0,
+   "top": 0.7631972158994551,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.01537607951406027,
+     "full_phi": -0.008618867796331123,
+     "ties": [
+      "SP1P2",
+      "SP1P3",
+      "SP2P3"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.7631972158994548,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.1
+  },
+  {
+   "qc": 2,
+   "qt": 1,
+   "r": 0.0,
+   "variant": "or",
+   "n_states": 8,
+   "whole_phi": 0.0,
+   "top": 0.7631972158994551,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.1
+  },
+  {
+   "qc": 3,
+   "qt": 1,
+   "r": 0.1,
+   "variant": "or",
+   "n_states": 8,
+   "whole_phi": 0.005204127788141296,
+   "top": 0.7631972158994554,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0008260520298636979,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.7631972158994554,
+     "full_phi": 0.005204127788141296,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.7624012425294655,
+     "full_phi": 0.0008282607251307133,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.04305765080936647,
+     "full_phi": 0.0,
+     "ties": [
+      "SP1",
+      "SP2",
+      "SP3"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.7631972158994548,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.6275810300419183,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.1
+  },
+  {
+   "qc": 2,
+   "qt": 1,
+   "r": 0.1,
+   "variant": "or",
+   "n_states": 8,
+   "whole_phi": 0.020038304926649434,
+   "top": 0.7631972158994551,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.020038304926649434,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.020038304926649434,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.7630564504185802,
+     "full_phi": 0.019096224517137324,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.10792243564185913,
+     "full_phi": -0.0029047026858563195,
+     "ties": [
+      "SP1",
+      "SP2",
+      "SP3"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.7631972158994551,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.7440644650499705,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.1
+  },
+  {
+   "qc": 3,
+   "qt": 1,
+   "r": 0.0,
+   "variant": "or",
+   "n_states": 8,
+   "whole_phi": 0.0,
+   "top": 0.5424575240901105,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.5424575240901105,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.5424575240901105,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.5424575240901105,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.01537607951406027,
+     "full_phi": -0.021461872992490846,
+     "ties": [
+      "SP1P2",
+      "SP1P3",
+      "SP2P3"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.5424575240901099,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.5424575240901099,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.5424575240901099,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.2
+  },
+  {
+   "qc": 2,
+   "qt": 1,
+   "r": 0.0,
+   "variant": "or",
+   "n_states": 8,
+   "whole_phi": 0.0,
+   "top": 0.5424575240901105,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.5424575240901105,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.5424575240901105,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.5424575240901105,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.5424575240901099,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.5424575240901099,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.5424575240901102,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.2
+  },
+  {
+   "qc": 3,
+   "qt": 1,
+   "r": 0.1,
+   "variant": "or",
+   "n_states": 8,
+   "whole_phi": 0.004625891367236453,
+   "top": 0.5424575240901105,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.5424575240901105,
+     "full_phi": 0.0008260520298636524,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.5424575240901102,
+     "full_phi": 0.004625891367236453,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.5400736625803656,
+     "full_phi": 0.0007924574925885588,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.025045797668263828,
+     "full_phi": 0.0,
+     "ties": [
+      "SP1",
+      "SP2",
+      "SP3"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.5424575240901099,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.5424575240901102,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.4761131790717939,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.2
+  },
+  {
+   "qc": 2,
+   "qt": 1,
+   "r": 0.1,
+   "variant": "or",
+   "n_states": 8,
+   "whole_phi": 0.016830826972218656,
+   "top": 0.5424575240901105,
+   "top_ties": [
+    "L"
+   ],
+   "learner_in_top": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.5424575240901105,
+     "full_phi": 0.016830826972218656,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "top": 0.5424575240901102,
+     "full_phi": 0.01683082697221865,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.5420452203997349,
+     "full_phi": 0.015030879189299982,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "top": 0.10214773370094457,
+     "full_phi": -0.00201263831384821,
+     "ties": [
+      "SP1",
+      "SP2",
+      "SP3"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.5424575240901099,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "top": 0.5424575240901102,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.5327604917286672,
+     "full_phi": 0.0,
+     "ties": [
+      "L"
+     ],
+     "full_in": false
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "top": 0.0,
+     "full_phi": 0.0,
+     "ties": [],
+     "full_in": false
+    }
+   ],
+   "g": 0.2
+  }
+ ]
+}

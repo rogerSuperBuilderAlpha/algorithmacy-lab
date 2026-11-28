@@ -8952,6 +8952,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/noisy_readers_fine/FINDINGS.md"
+    },
+    {
+      "name": "noisy-learner",
+      "cmd": "python org_frontier/studies/noisy_learner/run.py --quick",
+      "expect": [
+        "(2,1) r=0.1 or g=0.1 state=00000 full-group phi=0.020038",
+        "(2,1) r=0.1 or g=0.2 state=00000 full-group phi=0.016831"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/noisy_learner/FINDINGS.md"
     }
   ]
 }
