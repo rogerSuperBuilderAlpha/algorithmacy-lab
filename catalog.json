@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 329,
+  "study": 331,
   "foundations": 9,
   "open": 15
  },
@@ -9328,6 +9328,17 @@
   },
   {
    "kind": "study",
+   "id": "a_copy_listener_cuts",
+   "title": "Which cut decides the whole φ when the A-copying listener is added?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/a_copy_listener_cuts/hypotheses.md) and committed (5de3b644, branch `study/nov28-topo-batch17`) before any all-partition scan. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/a_copy_listener_cuts",
+   "reproduce": [
+    "python org_frontier/studies/a_copy_listener_cuts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "abstention_factor",
    "title": "Abstention and the party-noise factor",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a",
@@ -11870,6 +11881,17 @@
    "path": "org_frontier/studies/r3r4_formula_test",
    "reproduce": [
     "python org_frontier/studies/r3r4_formula_test/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "r3r4_upstep_finder",
+   "title": "r3r4_upstep_finder: an up-step-only finder for R3 and R4 at η = 0.03, 0.07, 0.33, 0.49",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), whole Φ = largest Φ over reachable states, `noisy_tpm`. Hypotheses and finder method committed first (`d8127f129b4ab7c9927589f686d5256a3e8b40f8`)",
+   "path": "org_frontier/studies/r3r4_upstep_finder",
+   "reproduce": [
+    "python org_frontier/studies/r3r4_upstep_finder/run.py --quick"
    ],
    "runtime": "fast"
   },
