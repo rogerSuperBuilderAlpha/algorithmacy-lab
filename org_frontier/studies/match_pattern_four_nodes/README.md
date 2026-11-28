@@ -20,3 +20,5 @@ bind (0.2174, n = 3 value 0.33). Overall 345 of 666 strongly connected forms bin
 
 Files: [hypotheses.md](hypotheses.md), [FINDINGS.md](FINDINGS.md), [results/results.json](results/results.json),
 [results/posthoc.json](results/posthoc.json), [BACKLOG.md](BACKLOG.md).
+
+CI check: `match-pattern-four-nodes` in `ci/reproduce.json` re-derives the structure counts of the quick subset.
