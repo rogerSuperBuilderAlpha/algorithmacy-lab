@@ -1,0 +1,26 @@
+{
+ "(0.25, 0.43) F": {
+  "tables": 15,
+  "orbits": 9,
+  "distinct_whole_phi_over_orbits": 8,
+  "orbits_with_two_different_phi": 0
+ },
+ "(0.25, 0.43) random": {
+  "tables": 22,
+  "orbits": 10,
+  "distinct_whole_phi_over_orbits": 8,
+  "orbits_with_two_different_phi": 0
+ },
+ "(0.15, 0.3) F": {
+  "tables": 15,
+  "orbits": 9,
+  "distinct_whole_phi_over_orbits": 8,
+  "orbits_with_two_different_phi": 0
+ },
+ "(0.15, 0.3) random": {
+  "tables": 22,
+  "orbits": 10,
+  "distinct_whole_phi_over_orbits": 7,
+  "orbits_with_two_different_phi": 0
+ }
+}
