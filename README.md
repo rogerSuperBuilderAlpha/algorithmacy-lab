@@ -346,7 +346,6 @@ Multi-experiment batteries on one theme.
 - **[Derangement 3+3 Φ=14 law at n=6](org_frontier/studies/derangement_33_phi14/README.md)** — iff cycle type 3+3**. Dense sample: 6/40 of the 3+3 class all give full-core
 - **[Discriminant boundaries — what algorithmacy is not](org_frontier/studies/discriminant_boundaries/README.md)** — A pre-registered discriminant battery: faithful Boolean models of algorithmacy's neighbour constructs,
 - **[Discriminant scale-blur (#42)](org_frontier/studies/discriminant_scale_blur/README.md)** — discriminant into within-class Φ mixing. Class purity holds at n=5 and n=6
-- **[Disjoint read and answer sets](org_frontier/studies/disjoint_read_answer/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/disjoint_read_answer/hypotheses.md) before computing. All numbers from `run.py --write`
 - **[A fitted formula for the drifting ratio, tested and refuted](org_frontier/studies/drifting_ratio/README.md)** — The fitted formula for the drifting ratio is refuted. On (1,1,1,3) quota 3 the measured ratios are 147.06517413692788, 76.2763609973792 and 41.48368774874131 at e =…
 - **[Dual-function entities — earned integration and held gates in one company](org_frontier/studies/dual_function_entities/README.md)** — Seven platforms decomposed into 16 functions, each classified by the bypass-counterfactual (q213). Every
 - **[Dual-mediator template census (V3 #1)](org_frontier/studies/dual_mediator_template_census/README.md)** — cascade, parallel mediators, mediator-of-mediators) does **not** force a
@@ -369,6 +368,7 @@ Multi-experiment batteries on one theme.
 - **[ergodic_gap_decomposition (Strand G / T8 residual)](org_frontier/studies/ergodic_gap_decomposition/README.md)** — basin-mode EoA gap's continuous association with whole-form triadic status
 - **[ergodic_settling_time (Strand G / T8 residual)](org_frontier/studies/ergodic_settling_time/README.md)** — length does not separate whole-form triadic from dyadic (median **0.875**
 - **[ergodic_sticky_returns (Strand F4)](org_frontier/studies/ergodic_sticky_returns/README.md)** — sticky−memoryless = **0.0661** (≥ 0.05) remains (**H2 SUPPORTED**)
+- **[The extra factor g(ε) on the extreme votes](org_frontier/studies/extreme_g/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), party-side flips ε on 1-of-n (OR_n) and n-of-n (AND_n) rules. Hypotheses
 - **[Prospective test of the two-curve rule](org_frontier/studies/factor_branches/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2, party-side flips ε, whole Φ = maximum over reachable states
 - **[Where the party-noise factor stops holding](org_frontier/studies/factor_crossover/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), probe 464 input noise η, party-side flips ε, whole Φ = maximum over
 - **[Fielded W × Φ landmark (agenda V4 #6)](org_frontier/studies/fielded_w_landmark/README.md)** — still predicts HUB / RING4 / POOL (acc=1.000), but a **fielded rater-

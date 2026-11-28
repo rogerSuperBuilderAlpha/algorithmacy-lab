@@ -9682,17 +9682,6 @@
   },
   {
    "kind": "study",
-   "id": "disjoint_read_answer",
-   "title": "Disjoint read and answer sets",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/disjoint_read_answer/hypotheses.md) before computing. All numbers from `run.py --write`",
-   "path": "org_frontier/studies/disjoint_read_answer",
-   "reproduce": [
-    "python org_frontier/studies/disjoint_read_answer/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "drifting_ratio",
    "title": "A fitted formula for the drifting ratio, tested and refuted",
    "finding": "The fitted formula for the drifting ratio is refuted. On (1,1,1,3) quota 3 the measured ratios are 147.06517413692788, 76.2763609973792 and 41.48368774874131 at e = 0.05, 0.1 and 0.2, against predicted 199.9024781081887, 102.76545826383659 and 54.04909345311601 (relative errors 0.264, 0.258 and 0.232). The top tie set is {S, P4} at every rate, and quota 4 matches quota 3",
@@ -9936,6 +9925,15 @@
     "python org_frontier/studies/ergodic_sticky_returns/analyze_returns.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "extreme_g",
+   "title": "The extra factor g(ε) on the extreme votes",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), party-side flips ε on 1-of-n (OR_n) and n-of-n (AND_n) rules. Hypotheses",
+   "path": "org_frontier/studies/extreme_g",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
