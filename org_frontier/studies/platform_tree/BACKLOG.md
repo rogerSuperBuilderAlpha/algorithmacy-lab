@@ -7,3 +7,5 @@
    constant in the matching-rule setting.
 
 None of these had been started when PR #977 was opened.
+
+Status line updated after CI registration.
