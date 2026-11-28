@@ -99,6 +99,7 @@ every number in it.
 | 2026-11-23 | [The go-between's switch may need to work the same way the platform does](2026-11-23-gate-must-match.md) | [`org_frontier/studies/or_gate_source/`](../../org_frontier/studies/or_gate_source/) |
 | 2026-11-23 | [Who flips the switch decides whether the group holds together](2026-11-23-gate-source.md) | [`org_frontier/studies/gate_source/`](../../org_frontier/studies/gate_source/) |
 | 2026-11-23 | [Nobody was dropped: the shrinking groups were ties](2026-11-23-ties-not-cores.md) | [`org_frontier/studies/tie_set_membership/`](../../org_frontier/studies/tie_set_membership/) |
+| 2026-11-28 | [Every way of splitting the group costs the same, and we had been quoting the biggest one](2026-11-28-every-cut-ties.md) | [`org_frontier/studies/cut_catalogue/`](../../org_frontier/studies/cut_catalogue/) |
 | 2026-11-23 | [A go-between who reverses the message changes nothing; one with an outside switch splits the group](2026-11-23-relay-flips.md) | [`org_frontier/studies/relay_flips/`](../../org_frontier/studies/relay_flips/) |
 | 2026-11-23 | [The party nobody needs, and why vote weights don't matter](2026-11-23-the-party-nobody-needs.md) | [`org_frontier/studies/weighted_equivalence/`](../../org_frontier/studies/weighted_equivalence/) |
 | 2026-11-28 | [Private listeners change nothing for four mismatched platforms either](2026-11-28-listeners-change-nothing-again.md) | [`org_frontier/studies/listeners_k4/`](../../org_frontier/studies/listeners_k4/) |
@@ -130,6 +131,7 @@ every number in it.
 | 2026-11-23 | [Bigger and weighted votes under noise: the heavy voters stay bound, the whole group never does](2026-11-23-bigger-and-weighted-quorums.md) | [`org_frontier/studies/five_six_node_quorum_ties/`](../../org_frontier/studies/five_six_node_quorum_ties/) |
 | 2026-11-23 | [How shared a mistake is matters more than whether it happens](2026-11-23-shared-share-and-ties.md) | [`org_frontier/studies/shared_share_ties/`](../../org_frontier/studies/shared_share_ties/) |
 | 2026-11-23 | [When everyone is misread the same way, a majority vote still splits apart](2026-11-23-shared-mistakes.md) | [`org_frontier/studies/quorum_correlated_noise/`](../../org_frontier/studies/quorum_correlated_noise/) |
+| 2026-11-28 | [Listeners with minds of their own still change nothing](2026-11-28-listeners-with-minds-of-their-own.md) | [`org_frontier/studies/listeners_own_rule/`](../../org_frontier/studies/listeners_own_rule/) |
 | 2026-11-23 | [A little noise makes a majority vote hang together, but never as a whole group](2026-11-23-noisy-majorities.md) | [`org_frontier/studies/quorum_noise_sweep/`](../../org_frontier/studies/quorum_noise_sweep/) |
 | 2026-11-28 | [We looked for what the 27 broken setups share. We predicted four things and got one right.](2026-11-28-parity-nonbinder-anatomy.md) | [`org_frontier/studies/parity_nonbinder_anatomy/`](../../org_frontier/studies/parity_nonbinder_anatomy/) |
 | 2026-11-28 | [A second XOR rule almost always saves the setup. It held on fresh ones.](2026-11-28-second-parity-holdout.md) | [`org_frontier/studies/second_parity_holdout/`](../../org_frontier/studies/second_parity_holdout/) |
