@@ -8205,6 +8205,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/abstention_prospective/FINDINGS.md"
+    },
+    {
+      "name": "two-relays",
+      "cmd": "python org_frontier/studies/two_relays/run.py --quick",
+      "expect": [
+        "OR3 r=0.0 relays=2 q=0.1 state=000010 full-group phi=0.686877",
+        "MAJ3 r=0.1 relays=2 q=0.2 state=000000 full-group phi=0.017268"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/two_relays/FINDINGS.md"
     }
   ]
 }
