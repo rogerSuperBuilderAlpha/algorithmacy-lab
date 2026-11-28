@@ -4,7 +4,7 @@
 (n = 7 nodes, exact IIT 4.0, three systems), including the halving of the mismatched-rule value.
 
 ```
-python org_frontier/studies/triangle_k6/run.py --quick   # CI subset: all-ones full group, AND/AND and AND/OR
+python org_frontier/studies/triangle_k6/run.py --quick   # CI subset: AND/OR k = 6, all-ones state, the six platforms (30.0)
 python org_frontier/studies/triangle_k6/run.py --write   # full run (about 10 minutes)
 ```
 

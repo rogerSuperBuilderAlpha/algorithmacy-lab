@@ -5,7 +5,7 @@ from 12.0 to 2.0. This study attaches one to every platform (m = 3, n = 7, exact
 bare-triangle control).
 
 ```
-python org_frontier/studies/triangle_m3/run.py --quick   # CI subset: AND/AND m = 3, all-ones state: P1P2P3A and the full group
+python org_frontier/studies/triangle_m3/run.py --quick   # CI subset: AND/AND m = 3, all-ones state: P1P2P3A φ = 12.0
 python org_frontier/studies/triangle_m3/run.py --write   # full run (about 10 minutes)
 ```
 

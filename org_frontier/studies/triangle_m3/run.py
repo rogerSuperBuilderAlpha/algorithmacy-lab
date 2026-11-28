@@ -72,14 +72,14 @@ def main():
 
 
 def quick(args):
-    """CI subset: AND/AND m = 3 in the all-ones state: full group 3.0 and P1P2P3A 12.0 (the states where the full run found them)."""
+    """CI subset: AND/AND m = 3 in the all-ones state, P1P2P3A φ = 12.0 (the full-group 3.0 is in results.json; recomputing it takes minutes)."""
     import pyphi
     from pyphi import new_big_phi
     from org_frontier.classifier.classifier import cm_from_rules, tpm_from_rules
     rules, labels = te.system(M, "AND", "AND")
     n = len(rules)
     net = pyphi.Network(tpm_from_rules(rules, n), cm=cm_from_rules(rules, n), node_labels=labels)
-    for name, nodes in (("P1P2P3A", (0, 1, 2, 3)), ("full group", tuple(range(n)))):
+    for name, nodes in (("P1P2P3A", (0, 1, 2, 3)),):
         phi = float(new_big_phi.sia(pyphi.Subsystem(net, (1,) * n, nodes)).phi)
         print(f"AND AND m3 all-ones {name} φ={phi:.6f}", flush=True)
 

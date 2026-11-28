@@ -61,16 +61,16 @@ def main():
 
 
 def quick(args):
-    """CI subset: the all-ones state, full group, for AND/AND (42.0) and AND/OR (0.022720)."""
+    """CI subset: AND/OR k = 6, all-ones state, the six platforms P1..P6 (top φ 30.0). The full-group values
+    (42.0 and 0.022720) are in results.json; recomputing them takes minutes."""
     import pyphi
     from pyphi import new_big_phi
     from org_frontier.classifier.classifier import cm_from_rules, tpm_from_rules
-    for op, sh in (("AND", "AND"), ("AND", "OR")):
-        rules, labels = pt.system(K, "triangle", op, sh)
-        n = len(rules)
-        net = pyphi.Network(tpm_from_rules(rules, n), cm=cm_from_rules(rules, n), node_labels=labels)
-        phi = float(new_big_phi.sia(pyphi.Subsystem(net, (1,) * n, tuple(range(n)))).phi)
-        print(f"{op} {sh} k6 all-ones full group φ={phi:.6f}", flush=True)
+    rules, labels = pt.system(K, "triangle", "AND", "OR")
+    n = len(rules)
+    net = pyphi.Network(tpm_from_rules(rules, n), cm=cm_from_rules(rules, n), node_labels=labels)
+    phi = float(new_big_phi.sia(pyphi.Subsystem(net, (1,) * n, tuple(range(K)))).phi)
+    print(f"AND OR k6 all-ones P1..P6 φ={phi:.6f}", flush=True)
 
 
 QUICK_HOOK = quick
