@@ -26,6 +26,17 @@
       "source": "org_frontier/studies/which_cut_wins/FINDINGS.md"
     },
     {
+      "name": "five-count-profiles",
+      "cmd": "python org_frontier/studies/five_count_profiles/score.py",
+      "expect": [
+        "\"n_profiles\": 62",
+        "\"n_bind\": 48",
+        "\"flip_tie_max_equal\": 62"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/five_count_profiles/FINDINGS.md"
+    },
+    {
       "name": "lockstep-tie-choices",
       "cmd": "python org_frontier/studies/lockstep_tie_choices/run.py --quick",
       "expect": [
@@ -82,17 +93,6 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/default_tie_rule/FINDINGS.md"
-    },
-    {
-      "name": "five-count-profiles",
-      "cmd": "python org_frontier/studies/five_count_profiles/score.py",
-      "expect": [
-        "\"n_profiles\": 62",
-        "\"n_bind\": 48",
-        "\"flip_tie_max_equal\": 62"
-      ],
-      "timeout": 120,
-      "source": "org_frontier/studies/five_count_profiles/FINDINGS.md"
     },
     {
       "name": "system-phi-any-state",
