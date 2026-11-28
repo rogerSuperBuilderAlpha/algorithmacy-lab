@@ -9442,8 +9442,10 @@
    "title": "One-way relay",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
    "path": "org_frontier/studies/asymmetric_relay",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_relay/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
@@ -10436,8 +10438,10 @@
    "title": "Noise on the last hop",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
    "path": "org_frontier/studies/last_hop_noise",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/last_hop_noise/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
