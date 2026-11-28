@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 267,
+  "study": 274,
   "foundations": 9,
   "open": 15
  },
@@ -9493,6 +9493,28 @@
   },
   {
    "kind": "study",
+   "id": "cause_effect_link_cuts",
+   "title": "Cause and effect link cuts",
+   "finding": "Hypotheses and predictions were committed first (commit `c26c18f5`: `hypotheses.md`, `laws.py`, `predictions.json`). All 20 cells were then run with PyPhi pin `b78d0e342`: cause and effect value, and PyPhi's partitioned forward probability, at every non-empty set of the 2m links hub→j and j→hub (2796 link sets). Numbers are in `results/results.json`",
+   "path": "org_frontier/studies/cause_effect_link_cuts",
+   "reproduce": [
+    "python org_frontier/studies/cause_effect_link_cuts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "cause_mixed_cuts",
+   "title": "Cause mixed cuts",
+   "finding": "Hypotheses and predictions were committed first (commit `865cd028`: `hypotheses.md`, `laws.py`, `predictions.json`). All 28 cells were then run with PyPhi pin `b78d0e342`: the cause value at every non-empty set of cut nodes (932 cuts: 452 without the hub, 28 hub alone, 452 hub plus people), plus PyPhi's partitioned forward cause probability at each cut. Numbers are in `results/results.json`",
+   "path": "org_frontier/studies/cause_mixed_cuts",
+   "reproduce": [
+    "python org_frontier/studies/cause_mixed_cuts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "cause_subset_cuts",
    "title": "Cause subset cuts",
    "finding": "Hypotheses and predictions were committed first (commit `54233e08`: `hypotheses.md`, `laws.py`, `predictions.json`). All 28 cells were then run with PyPhi pin `b78d0e342`: the cause value at the cut of every group of people (all 612 non-empty groups) and at the hub's cut, using the system state from `system_intrinsic_information`. Numbers are in `results/results.json`",
@@ -9748,6 +9770,17 @@
   },
   {
    "kind": "study",
+   "id": "cut_ties",
+   "title": "Do normalized-φ ties happen outside AND/AND?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_ties/hypotheses.md) and committed (4e749c8a) before any per-cut φ of these systems was computed",
+   "path": "org_frontier/studies/cut_ties",
+   "reproduce": [
+    "python org_frontier/studies/cut_ties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "default_tie_rule",
    "title": "Which tied state does PyPhi's default pick, and does the default verdict depend on how parties are numbered?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), tie-aware (`org_frontier.tie_aware`), threshold 1e-9. Hypotheses",
@@ -9886,6 +9919,17 @@
    "path": "org_frontier/studies/echo_switch",
    "reproduce": [
     "python org_frontier/studies/echo_switch/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "effect_group_cuts",
+   "title": "Effect group cuts",
+   "finding": "Hypotheses and predictions were committed first (commit `ce4ea682`: `hypotheses.md`, `laws.py`, `predictions.json`). All 28 cells were then run with PyPhi pin `b78d0e342`: the effect value at every non-empty set of cut nodes (804 cuts: 388 without the hub, 28 hub alone, 388 hub plus people), PyPhi's partitioned effect probability at each cut, and the cause value at the hub's cut",
+   "path": "org_frontier/studies/effect_group_cuts",
+   "reproduce": [
+    "python org_frontier/studies/effect_group_cuts/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11678,6 +11722,17 @@
   },
   {
    "kind": "study",
+   "id": "swap_mechanism",
+   "title": "What mechanism makes the binding renamings come in swap pairs?",
+   "finding": "Analysis of the real PyPhi results stored by `numbering_anatomy` (pin `b78d0e342`), threshold 1e-9. Hypotheses",
+   "path": "org_frontier/studies/swap_mechanism",
+   "reproduce": [
+    "python org_frontier/studies/swap_mechanism/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "swap_state_switch",
    "title": "What overtakes the swap law: a change of the strongest state",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`3d4c403c`, `hypotheses.md`) with the disclosure that I had",
@@ -11755,12 +11810,34 @@
   },
   {
    "kind": "study",
+   "id": "switch_point_fine",
+   "title": "The quiet-state switch point to 0.001",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`d563b2bbdc1d7b0ed7f3155a3045ab5a4656211f`). OR_n groups, reading noise x, no flip noise",
+   "path": "org_frontier/studies/switch_point_fine",
+   "reproduce": [
+    "python org_frontier/studies/switch_point_fine/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "switch_reachability",
    "title": "Switch reachability",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_reachability/hypotheses.md) before computing (the first draft was amended before any",
    "path": "org_frontier/studies/switch_reachability",
    "reproduce": [
     "python org_frontier/studies/switch_reachability/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "system_phi_from_links",
+   "title": "System phi from link values",
+   "finding": "Pinned PyPhi b78d0e342. 24 cells: rules 3-of-1, 3-of-2, 3-of-3, 4-of-2, 4-of-3, 4-of-4 x p in {0.07, 0.20} x q in {0.10, 0.35}, all-ones state. PyPhi's own `sia` was run on each; predictions (`predictions.json`, commit 49b2f4ca) came from the link values of `cause_effect_link_cuts` and PyPhi's cut list, no PyPhi call",
+   "path": "org_frontier/studies/system_phi_from_links",
+   "reproduce": [
+    "python org_frontier/studies/system_phi_from_links/run.py --quick"
    ],
    "runtime": "fast"
   },
