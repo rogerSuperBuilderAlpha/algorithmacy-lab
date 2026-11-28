@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [A go-between that only flips one way: "any yes" and "all yes" stop being twins, and a noisy majority loses nothing](2026-11-28-one-way-flips.md) | [`org_frontier/studies/asymmetric_relay/`](../../org_frontier/studies/asymmetric_relay/) |
 | 2026-11-28 | [On the all-or-nothing votes, the extra loss starts exactly where the flip rate equals the reading noise](2026-11-28-where-the-extra-factor-starts.md) | [`org_frontier/studies/extreme_g/`](../../org_frontier/studies/extreme_g/) |
 | 2026-11-28 | [When one person can block the vote, the coordinator's tightest bond is with that person](2026-11-28-veto-votes.md) | [`org_frontier/studies/veto_hybrids/`](../../org_frontier/studies/veto_hybrids/) |
 | 2026-11-28 | [We tested our own after-the-fact rule on new votes. It failed, but it pointed to something simpler.](2026-11-28-a-rule-that-failed-its-first-test.md) | [`org_frontier/studies/abstention_prospective/`](../../org_frontier/studies/abstention_prospective/) |
