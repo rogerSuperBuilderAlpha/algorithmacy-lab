@@ -6,3 +6,5 @@
 4. **Derive k(k + 1)** from the cut that sets the whole-group φ.
 
 None of these had been started when this study was written.
+
+CI nudge after atlas snapshot pin.
