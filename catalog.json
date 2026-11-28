@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 209,
+  "study": 210,
   "foundations": 9,
   "open": 15
  },
@@ -11508,6 +11508,17 @@
    "path": "org_frontier/studies/veto_hybrids",
    "reproduce": [
     "python org_frontier/studies/veto_hybrids/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "veto_mirror",
+   "title": "The mirror of the five-party veto votes",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses were committed first (`58841992`, `hypotheses.md`). The six",
+   "path": "org_frontier/studies/veto_mirror",
+   "reproduce": [
+    "python org_frontier/studies/veto_mirror/run.py --quick"
    ],
    "runtime": "fast"
   },
