@@ -9482,15 +9482,6 @@
   },
   {
    "kind": "study",
-   "id": "cause_cut_repertoire",
-   "title": "Cause cut repertoire",
-   "finding": "Hypotheses and predictions were committed first (commit `798ace81`: `hypotheses.md`, `laws.py`, `predictions.json`). All 48 cells were then run with PyPhi pin `b78d0e342` (the cause value at each single-node cut and at Cut P, using the system state from `system_intrinsic_information`). Numbers are in `results/results.json`",
-   "path": "org_frontier/studies/cause_cut_repertoire",
-   "reproduce": [],
-   "runtime": "unregistered"
-  },
-  {
-   "kind": "study",
    "id": "commit_noise_phase",
    "title": "Commit-noise phase transition (agenda #6)",
    "finding": "down as a monotone glide on both the conjunctive hub (Φ 2.0→0) and the",
@@ -10988,6 +10979,17 @@
    "path": "org_frontier/studies/noisy_relay",
    "reproduce": [
     "python org_frontier/studies/noisy_relay/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "numbering_anatomy",
+   "title": "Does one numbering predict all 24? (numbering anatomy)",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), tie-aware, threshold 1e-9. Hypotheses (`hypotheses.md`, first pushed as commit",
+   "path": "org_frontier/studies/numbering_anatomy",
+   "reproduce": [
+    "python org_frontier/studies/numbering_anatomy/run.py --quick"
    ],
    "runtime": "fast"
   },
