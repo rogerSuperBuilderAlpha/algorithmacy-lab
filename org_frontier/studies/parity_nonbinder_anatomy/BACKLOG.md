@@ -7,4 +7,4 @@
 3. **Exhaustive check at n = 4.** The random sample under-represents rare table mixes; an enumerated family
    would give counts rather than shares.
 
-Status: item 1 is being tested in `org_frontier/studies/second_parity_holdout/` (predictions fixed first); items 2 and 3 not started.
+Status: item 1 is being tested in `org_frontier/studies/second_parity_holdout/` (predictions fixed before the run); items 2 and 3 not started.
