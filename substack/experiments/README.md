@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [A vote and its mirror image do not behave alike under abstention, but they match exactly once you flip the noise too](2026-11-28-flip-the-vote-flip-the-noise.md) | [`org_frontier/studies/mirror_one_sided_noise/`](../../org_frontier/studies/mirror_one_sided_noise/) |
 | 2026-11-28 | [The two-noise formula predicted every new case, and the weakest cut switched where it said](2026-11-28-two-noises-repair.md) | [`org_frontier/studies/two_noises_repair/`](../../org_frontier/studies/two_noises_repair/) |
 | 2026-11-28 | [Two kinds of noise: the simple product works only until the weakest cut changes](2026-11-28-two-noises-product.md) | [`org_frontier/studies/two_noises_parity_hub/`](../../org_frontier/studies/two_noises_parity_hub/) |
 | 2026-11-28 | [Some votes can't lose value to abstention; for the rest, the loss follows a curve we only spotted afterwards](2026-11-28-the-floor-and-the-fall.md) | [`org_frontier/studies/abstention_floor_rule/`](../../org_frontier/studies/abstention_floor_rule/) |

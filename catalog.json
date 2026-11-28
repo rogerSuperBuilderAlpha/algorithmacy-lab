@@ -10698,6 +10698,17 @@
   },
   {
    "kind": "study",
+   "id": "mirror_one_sided_noise",
+   "title": "The mirror of a vote under one-sided noise",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2, four parties. Abstention: each party shows \"no\" instead of copying S with",
+   "path": "org_frontier/studies/mirror_one_sided_noise",
+   "reproduce": [
+    "python org_frontier/studies/mirror_one_sided_noise/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "mixed_algebra_seats",
    "title": "Mixed-algebra seats (V3 #3)",
    "finding": "a single mediator does **not** produce a hybrid signature. Whole-form Φ",

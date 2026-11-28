@@ -8437,6 +8437,16 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
+      "name": "mirror-one-sided-noise",
+      "cmd": "python org_frontier/studies/mirror_one_sided_noise/run.py --quick",
+      "expect": [
+        "D abstain a=0.1 whole=0.728896",
+        "D' yes a=0.1 whole=0.728896"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/mirror_one_sided_noise/FINDINGS.md"
+    },
+    {
       "name": "double-noise",
       "cmd": "python org_frontier/studies/double_noise/run.py --quick",
       "expect": [
