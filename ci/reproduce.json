@@ -8719,6 +8719,16 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
+      "name": "switch-point-fine",
+      "cmd": "python org_frontier/studies/switch_point_fine/run.py --quick",
+      "expect": [
+        "OR3 x=0.357 quiet=0.289421 target=0.026548",
+        "OR3 x=0.359 quiet=-0.182942 target=0.026470"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/switch_point_fine/FINDINGS.md"
+    },
+    {
       "name": "majority-eta-curve",
       "cmd": "python org_frontier/studies/majority_eta_curve/run.py --quick",
       "expect": [
