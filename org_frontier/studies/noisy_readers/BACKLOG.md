@@ -6,3 +6,5 @@
 4. **Why does "or" (3,1) r = 0.1 not move with e?**
 
 _Note: registered in CI with a quick check on two states._
+
+_CI: quick check on two states._
