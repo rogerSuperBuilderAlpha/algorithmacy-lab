@@ -26,6 +26,27 @@
       "source": "org_frontier/studies/which_cut_wins/FINDINGS.md"
     },
     {
+      "name": "specified-state-ties",
+      "cmd": "python org_frontier/studies/specified_state_ties/run.py --quick",
+      "expect": [
+        "m=3 k=3 p=0.12 q=0.15 x=1101 phi obs=-0.089541 pred=-0.089541 cause state obs=1111 pred=1111",
+        "m=3 k=3 p=0.12 q=0.15 x=1111 phi obs=1.034539 pred=1.034539 cause state obs=1111 pred=1111"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/specified_state_ties/FINDINGS.md"
+    },
+    {
+      "name": "five-count-profiles",
+      "cmd": "python org_frontier/studies/five_count_profiles/score.py",
+      "expect": [
+        "\"n_profiles\": 62",
+        "\"n_bind\": 48",
+        "\"flip_tie_max_equal\": 62"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/five_count_profiles/FINDINGS.md"
+    },
+    {
       "name": "lockstep-tie-choices",
       "cmd": "python org_frontier/studies/lockstep_tie_choices/run.py --quick",
       "expect": [
@@ -82,6 +103,16 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/default_tie_rule/FINDINGS.md"
+    },
+    {
+      "name": "system-phi-any-state",
+      "cmd": "python org_frontier/studies/system_phi_any_state/run.py --quick",
+      "expect": [
+        "m=3 k=3 p=0.07 q=0.2 x=1111 phi obs=0.968612 pred=0.968612",
+        "m=3 k=3 p=0.07 q=0.2 x=1101 phi obs=-0.337344 pred=-0.337344"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/system_phi_any_state/FINDINGS.md"
     },
     {
       "name": "system-phi-closed-form",
@@ -8575,6 +8606,15 @@
       "source": "org_frontier/studies/hub_placements/FINDINGS.md"
     },
     {
+      "name": "ring-matrices",
+      "cmd": "python org_frontier/studies/ring_matrices/run.py --quick",
+      "expect": [
+        "C1 k=3 ring grouping P1 | P2 | A P3: 13 partitions, 2 at the lowest normalized φ 0.625000: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/ring_matrices/FINDINGS.md"
+    },
+    {
       "name": "switch-law",
       "cmd": "python org_frontier/studies/switch_law/run.py --quick",
       "expect": [
@@ -9001,6 +9041,25 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/noisy_learner/FINDINGS.md"
+    },
+    {
+      "name": "shared-flip",
+      "cmd": "python org_frontier/studies/shared_flip/run.py --quick",
+      "expect": [
+        "(2,1) r=0.1 and e=0.3 state=000001 units=L phi=1.000000",
+        "(2,1) r=0.1 or e=0.3 state=000011 units=SP1P2P3 phi=1.854569"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/shared_flip/FINDINGS.md"
+    },
+    {
+      "name": "silent_unit",
+      "cmd": "python org_frontier/studies/silent_unit/run.py --quick",
+      "expect": [
+        "REF 1.2363795 WIRE 0.2906019"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/silent_unit/FINDINGS.md"
     }
   ]
 }

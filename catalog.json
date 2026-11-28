@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 287,
+  "study": 293,
   "foundations": 9,
   "open": 15
  },
@@ -10192,6 +10192,17 @@
   },
   {
    "kind": "study",
+   "id": "five_count_profiles",
+   "title": "five_count_profiles: which five-party count-only rules hang together?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; numbers are the stored rows of `five_party_ties/results/results.json`",
+   "path": "org_frontier/studies/five_count_profiles",
+   "reproduce": [
+    "python org_frontier/studies/five_count_profiles/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "five_party_ties",
    "title": "Five identical parties: every one-sided verdict depends on PyPhi's tie-break",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9. Hypotheses pushed in",
@@ -11656,6 +11667,17 @@
   },
   {
    "kind": "study",
+   "id": "ring_matrices",
+   "title": "The 13 cut matrices of the ring's tied grouping",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_matrices/hypotheses.md) and committed (963d7e76, branch `study/nov28-topo-batch8`) before the 13 matrices of any",
+   "path": "org_frontier/studies/ring_matrices",
+   "reproduce": [
+    "python org_frontier/studies/ring_matrices/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "ring_of_hubs",
    "title": "Ring-of-hubs with private leaves (V3 #5)",
    "finding": "panel every ring-of-hubs cell either **factors** (incomplete core — often",
@@ -11733,6 +11755,17 @@
   },
   {
    "kind": "study",
+   "id": "shared_flip",
+   "title": "A shared flip across the readers of the learner",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, (2,1), r = 0.1. Hypotheses pushed in",
+   "path": "org_frontier/studies/shared_flip",
+   "reproduce": [
+    "python org_frontier/studies/shared_flip/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "shared_mediator_k",
    "title": "Shared-mediator k-lift (V3 #6)",
    "finding": "merge under AND with **Φ = 2k** (k=1,2,3 → Φ=2,4,6; full cores). OR",
@@ -11761,6 +11794,17 @@
    "path": "org_frontier/studies/shared_share_ties",
    "reproduce": [
     "python org_frontier/studies/shared_share_ties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "silent_unit",
+   "title": "Does an always-off unit change PyPhi's verdict about the other units?",
+   "finding": "PyPhi pin `b78d0e342`; subgroup {S, P1, P2}, \"and\", (2,1), r = 0.1; hypotheses committed in `7442dd90`, amended in `a4986b77` before any",
+   "path": "org_frontier/studies/silent_unit",
+   "reproduce": [
+    "python org_frontier/studies/silent_unit/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11816,6 +11860,17 @@
    "path": "org_frontier/studies/spare_voter_rule",
    "reproduce": [
     "python org_frontier/studies/spare_voter_rule/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "specified_state_ties",
+   "title": "Specified-state ties",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 384 cells: m = 2 (k = 1, 2; (p,q) = (.05,.40), (.12,.15)), m = 3 (k = 1, 2, 3; (.12,.15), (.02,.35)), m = 4 (k = 1..4; (.12,.15)), m = 5 (k = 2, 4; (.07,.20)); every present state. Predictions: `predictions.json`, commit 12e475fd",
+   "path": "org_frontier/studies/specified_state_ties",
+   "reproduce": [
+    "python org_frontier/studies/specified_state_ties/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11959,6 +12014,17 @@
    "path": "org_frontier/studies/switch_reachability",
    "reproduce": [
     "python org_frontier/studies/switch_reachability/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "system_phi_any_state",
+   "title": "System phi in any present state",
+   "finding": "Pinned PyPhi b78d0e342. 512 cells: m = 2 (k = 1, 2), m = 3 (k = 1..3) at (p,q) = (.07,.20), (.10,.25), (.03,.30); m = 4 (k = 1..4) at (.07,.20), (.03,.30); m = 5 (k = 3) at (.07,.20); every present state of each. PyPhi's own `sia` was run on each. Predictions (`predictions.json`, commit a31afcf2) came from `laws.py` with no PyPhi phi call",
+   "path": "org_frontier/studies/system_phi_any_state",
+   "reproduce": [
+    "python org_frontier/studies/system_phi_any_state/run.py --quick"
    ],
    "runtime": "fast"
   },
