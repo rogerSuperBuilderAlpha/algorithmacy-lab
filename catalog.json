@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 256,
+  "study": 257,
   "foundations": 9,
   "open": 15
  },
@@ -11585,6 +11585,17 @@
    "path": "org_frontier/studies/swap_state_switch",
    "reproduce": [
     "python org_frontier/studies/swap_state_switch/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "swap_switch_point",
+   "title": "Where exactly does the quiet state stop being the strongest state?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`6feeb104a70a40892da8d8e0175081bdbe393143`). OR_n groups, reading noise x, no flip noise (`dummy_party_noise.noisy_tpm(w, 1, x, 0)`)",
+   "path": "org_frontier/studies/swap_switch_point",
+   "reproduce": [
+    "python org_frontier/studies/swap_switch_point/run.py --quick"
    ],
    "runtime": "fast"
   },
