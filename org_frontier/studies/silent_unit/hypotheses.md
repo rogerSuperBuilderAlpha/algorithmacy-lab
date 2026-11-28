@@ -34,3 +34,16 @@ to 1e-6 (the two values reported by `shared_flip`).
 
 The result is scored as stated; a refuted outcome is reported as refuted. If the explanation holds, H1–H3 and H5 should be
 supported; H4 and H6 test how far it extends.
+
+## Amendment (written and pushed before any outcome was computed or seen)
+
+The first run passed both controls (REF 1.2363795, WIRE 0.2906019) and then crashed on WIRE1: at e = 0 the state with N = 1 cannot
+be reached, and PyPhi raises `StateUnreachableError` for it. No outcome value was printed or seen. WIRE1 is therefore redefined as
+WIRE with e = 0.5 and N's current state fixed at 1 (state 0, 0, 0, 0, 1, 1), and H4 now reads: WIRE1 differs from WIREE at e = 0.5
+(N = 0) by more than 1e-6. All other definitions are unchanged. The crash is not one of the pre-registered stop conditions (the
+controls passed).
+
+Second amendment (same rule: before any outcome was computed or seen). A reachability check (no φ computed) showed that the
+state 0, 0, 0, 0, 1 used for ORREF is unreachable in the five-unit "or" system, so PyPhi would raise the same error. ORREF and
+ORWIRE are therefore both evaluated at the state with L = 0 (0, 0, 0, 0, 0 and 0, 0, 0, 0, 0, 0), which is reachable in both.
+H5 is otherwise unchanged. The "and" cases (REF, ISO, GATE, WIRE, WIREE and WIRE1) were checked and are all reachable.
