@@ -8,4 +8,4 @@
 
 Status: open as of 2026-11-28.
 
-PR note: CI nudge after the atlas snapshot pin, so checks run on a human-authored commit.
+PR note: second CI nudge after the atlas snapshot pin and resync with main, so checks run on a human-authored commit.
