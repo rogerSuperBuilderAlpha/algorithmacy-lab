@@ -475,6 +475,7 @@ Multi-experiment batteries on one theme.
 - **[Noise placement: party-side vs mediator-side errors on quorum hubs](org_frontier/studies/noise_placement/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Swapping reading noise and party flips](org_frontier/studies/noise_swap/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses were committed first (`1de844b3`, `hypotheses.md`), including the
 - **[Noise swap symmetry: OR3 cannot tell input noise from party noise; MAJ3 can](org_frontier/studies/noise_swap_symmetry/README.md)** — Hypotheses were committed (3db908d6) before computing. Values seen beforehand: OR3/AND3 at η ∈ {0.05, 0.1,
+- **[Noise on the learner's own update](org_frontier/studies/noisy_learner/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `08606318`
 - **[Parties that read the learner through noise](org_frontier/studies/noisy_readers/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `ba651bd8`
 - **[Past the guesswork point: flip probabilities above one half](org_frontier/studies/noisy_readers_beyond/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, r = 0.1. Hypotheses pushed in
 - **[Where does the loose reader's plateau end?](org_frontier/studies/noisy_readers_edge/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, r = 0.1. Hypotheses pushed in
@@ -491,7 +492,6 @@ Multi-experiment batteries on one theme.
 - **[or2_switch_test: does the straight line in 1/x predict the two-voter switch?](org_frontier/studies/or2_switch_test/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR_n groups (S plus n parties, any one yes is enough), reading noise x, no flip noise
 - **[OR-gate source: does the switch's driver matter for an OR-gated relayer?](org_frontier/studies/or_gate_source/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Oscillatory Φ scaling (agenda #11)](org_frontier/studies/oscillatory_scaling/README.md)** — traveling wave, period=n) carries a **constant Φ=2.0** law over
-- **[Is k(k + 1) just the number of ordered node pairs?](org_frontier/studies/pairs_cut/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/pairs_cut/hypotheses.md) and committed (981e3be8, branch `study/nov28-topo-batch7`) before the full run. All
 - **[Parity cause law](org_frontier/studies/parity_cause_law/README.md)** — Hypotheses and predictions were committed first (commit `19071da0`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[Parity law under n>6 hub embeddings (V3 #10)](org_frontier/studies/parity_law_n_gt6/README.md)** — the MIP at all-1s and matches exact Φ — **no topology residual** when
 - **[Parity-hub law for n>8 (agenda V4 #9)](org_frontier/studies/parity_law_n_gt8/README.md)** — n>8 under the named H-cut formula and a feasible exact SIA check: H-cut
