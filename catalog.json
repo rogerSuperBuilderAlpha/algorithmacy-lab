@@ -10742,6 +10742,17 @@
   },
   {
    "kind": "study",
+   "id": "listeners_matching_own_rule",
+   "title": "Do own-rule listeners change the matching-rule triangle's whole-system score?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_matching_own_rule/hypotheses.md) and committed (75eca6fa, branch `study/nov28-topo-batch9`) before the full run. All",
+   "path": "org_frontier/studies/listeners_matching_own_rule",
+   "reproduce": [
+    "python org_frontier/studies/listeners_matching_own_rule/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "listeners_mismatch",
    "title": "Private listeners on the mismatched-rule triangle",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_mismatch/hypotheses.md) and committed (ded70af6) before any φ of these systems was computed;",
@@ -11298,17 +11309,6 @@
    "path": "org_frontier/studies/or_gate_source",
    "reproduce": [
     "python org_frontier/studies/or_gate_source/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "or_switch_fine4",
-   "title": "or_switch_fine4: the OR4, OR5 and OR6 quiet-state switch to 0.0001, and the steps of 1/x",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR_n = S plus n parties, any one yes is enough, reading noise x (`noisy_tpm((1,)*n, 1, x, 0)`). Hypotheses committed first (`3bdb096a031bede0a7f00fcff1f6209861ae9831`)",
-   "path": "org_frontier/studies/or_switch_fine4",
-   "reproduce": [
-    "python org_frontier/studies/or_switch_fine4/run.py --quick"
    ],
    "runtime": "fast"
   },
