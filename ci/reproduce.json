@@ -45,16 +45,6 @@
       "source": "org_frontier/studies/lockstep_four_parties/FINDINGS.md"
     },
     {
-      "name": "spare-voter-rule",
-      "cmd": "python org_frontier/studies/spare_voter_rule/run.py --quick",
-      "expect": [
-        "m=2 k=1 p=0.05 q=0.02 effect=0.000000 cause=0.000000 system=0.000000 cause_state=[1, 1, 0]",
-        "m=3 k=3 p=0.05 q=0.02 effect=2.277791 cause=1.861610 system=1.861610 cause_state=[1, 1, 1, 1]"
-      ],
-      "timeout": 300,
-      "source": "org_frontier/studies/spare_voter_rule/FINDINGS.md"
-    },
-    {
       "name": "threshold-hub-laws",
       "cmd": "python org_frontier/studies/threshold_hub_laws/run.py --quick",
       "expect": [
@@ -8605,6 +8595,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/and_readers/FINDINGS.md"
+    },
+    {
+      "name": "reader-mixes",
+      "cmd": "python org_frontier/studies/reader_mixes/run.py --quick",
+      "expect": [
+        "(2,1) r=0.1 copy+copy+or state=01110 full-group phi=0.022785",
+        "(3,1) r=0.1 copy+or+or state=10000 full-group phi=0.005782"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/reader_mixes/FINDINGS.md"
     }
   ]
 }

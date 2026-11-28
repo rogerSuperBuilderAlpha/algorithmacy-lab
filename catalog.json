@@ -11249,6 +11249,17 @@
   },
   {
    "kind": "study",
+   "id": "reader_mixes",
+   "title": "Mixed readers of the learner",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `6f979c63`",
+   "path": "org_frontier/studies/reader_mixes",
+   "reproduce": [
+    "python org_frontier/studies/reader_mixes/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "regulator_capture",
    "title": "Regulator capture (#33)",
    "finding": "coupling cut**, not a smooth membership glide. Under mutual gate",
@@ -11453,17 +11464,6 @@
    "path": "org_frontier/studies/spanning_mediator_multihub",
    "reproduce": [
     "python org_frontier/studies/spanning_mediator_multihub/analyze_spanning_multihub.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "spare_voter_rule",
-   "title": "Spare voters",
-   "finding": "Five of six pre-registered hypotheses were supported (H1, H3, H4, H5, H6); H2 was refuted (20/24). Hypotheses were committed (`ba40cc8c`) before any run. The three observations came from `threshold_hub_laws` (P1–P3, made after seeing its results); this study tests them on rules that study did not run",
-   "path": "org_frontier/studies/spare_voter_rule",
-   "reproduce": [
-    "python org_frontier/studies/spare_voter_rule/run.py --quick"
    ],
    "runtime": "fast"
   },
