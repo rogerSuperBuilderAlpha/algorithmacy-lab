@@ -10874,6 +10874,17 @@
   },
   {
    "kind": "study",
+   "id": "listeners_matching_reader",
+   "title": "Does a reader remove the zero of the A-placed fourth listener?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_matching_reader/hypotheses.md) and committed (b1ba6501, branch `study/nov28-topo-batch14`) before any run. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/listeners_matching_reader",
+   "reproduce": [
+    "python org_frontier/studies/listeners_matching_reader/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "listeners_mismatch",
    "title": "Private listeners on the mismatched-rule triangle",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_mismatch/hypotheses.md) and committed (ded70af6) before any φ of these systems was computed;",
