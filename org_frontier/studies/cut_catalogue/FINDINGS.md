@@ -36,8 +36,8 @@ and the reported φ is the raw φ of the tied partition with the largest value.
 - Reported φ = k(k + 1) is the largest raw φ among tied partitions, which equals the number of ordered node pairs (k + 1)k in
   the group. So k(k + 1) here counts how many pairs the biggest cut separates; it is not the price of the cheapest cut. This
   covers the complete AND/AND all-ones system at k = 3..5 only.
-- This corrects the "cheapest cut" wording in `cut_shapes` (see the note added there). Whether other rule pairs, states and
-  the ring also tie on normalized φ was not checked.
+- This corrects the "cheapest cut" wording in `cut_shapes` (see the note added there). Whether other rule pairs and
+  the ring also tie was checked afterwards in `cut_ties`: OR/OR ties completely, the ring partly (6, 8, 5 partitions), AND/OR not at all.
 
 ## Not tested
 
