@@ -45,14 +45,13 @@
       "source": "org_frontier/studies/lockstep_four_parties/FINDINGS.md"
     },
     {
-      "name": "two-noises-conjunctive",
-      "cmd": "python org_frontier/studies/two_noises_conjunctive/run.py --quick",
+      "name": "tie-symmetry-orbits",
+      "cmd": "python org_frontier/studies/tie_symmetry_orbits/run.py --quick",
       "expect": [
-        "n=3 p=0.1 q=0.1 effect=1.155438 (pred 1.155438)",
-        "n=3 p=0.1 q=0.2 effect=0.781139 (pred 0.781139)"
+        "classes binding under some tie choice 676; under every tie choice 114; some-not-every 562"
       ],
       "timeout": 300,
-      "source": "org_frontier/studies/two_noises_conjunctive/FINDINGS.md"
+      "source": "org_frontier/studies/tie_symmetry_orbits/FINDINGS.md"
     },
     {
       "name": "two-noises-repair",
