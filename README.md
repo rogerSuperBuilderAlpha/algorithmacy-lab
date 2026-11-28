@@ -433,6 +433,7 @@ Multi-experiment batteries on one theme.
 - **[Mixed reads at three parties](org_frontier/studies/mixed_reads/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9. Hypotheses pushed in
 - **[Multi-homing platforms](org_frontier/studies/multihoming_platforms/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/multihoming_platforms/hypotheses.md) before computing. All numbers from `run.py --write`
 - **[pyphi_iit4_mv M1 overlay](org_frontier/studies/multivalued_iit4_port/README.md)** — `third_party/pyphi_iit4_mv`. Binary regression matches stock pin Φ=2
+- **[The mutual-read core](org_frontier/studies/mutual_core/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/mutual_core/hypotheses.md) before computing. All numbers from `run.py --write`
 - **[Trace of one published negative φ to PyPhi's signed GID formula](org_frontier/studies/negative_phi_source/README.md)** — The published negative φ of −0.13178321094580336 is the effect-side value of PyPhi's signed GID formula, selectivity × log2(forward / partitioned) =…
 - **[Negative φ survey: does PyPhi's negative output change any noisy-quorum result?](org_frontier/studies/negative_phi_survey/README.md)** — Hypotheses were committed (3e34ab73) before computing. Values seen beforehand: the OR3/ANY4 all-zero
 - **[Noise × composed carriers (V3 #12)](org_frontier/studies/noise_composed_carriers/README.md)** — share **p\*=0.5** on a composed **AND necklace** and a **shared-mediator
