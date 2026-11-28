@@ -6,4 +6,4 @@
 2. **Left versus right.** 4 classes lack a left stabiliser (all with |B| = 12); what is special about them?
 3. **Predict B without PyPhi runs for the other 24-element orbits** (five parties, small sample).
 
-Status: none of these has been started yet (as of PR #PRNUM).
+Status: none of these has been started yet (as of PR #1075).
