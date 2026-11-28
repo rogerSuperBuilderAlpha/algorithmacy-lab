@@ -11227,6 +11227,17 @@
   },
   {
    "kind": "study",
+   "id": "relays_and_last_hop",
+   "title": "Two relays and the last hop together",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), full group only, every reachable state. Hypotheses pushed in `45726241` before",
+   "path": "org_frontier/studies/relays_and_last_hop",
+   "reproduce": [
+    "python org_frontier/studies/relays_and_last_hop/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "residual_phase_boundary",
    "title": "Residual phase boundary (F28)",
    "finding": "that instability is shared with other classifier-uncertain forms (H3 refuted).** One-bit flips in",

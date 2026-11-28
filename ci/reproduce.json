@@ -8515,6 +8515,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/forgetful_learner/FINDINGS.md"
+    },
+    {
+      "name": "relays-and-last-hop",
+      "cmd": "python org_frontier/studies/relays_and_last_hop/run.py --quick",
+      "expect": [
+        "OR3 r=0.0 q=0.1 p=0.1 state=000000 full-group phi=0.500734",
+        "MAJ3 r=0.1 q=0.2 p=0.2 state=000000 full-group phi=0.017002"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/relays_and_last_hop/FINDINGS.md"
     }
   ]
 }
