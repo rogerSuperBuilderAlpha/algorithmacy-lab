@@ -1,0 +1,4 @@
+k=2: partitions=22 both zero=3 equal and positive=0 cause<effect=19 cause>effect=0 largest cause value=0.311278
+k=3: partitions=150 both zero=19 equal and positive=0 cause<effect=131 cause>effect=0 largest cause value=0.070053
+k=4: partitions=1061 both zero=130 equal and positive=0 cause<effect=931 cause>effect=0 largest cause value=0.017906
+k=5: partitions=7896 both zero=851 equal and positive=0 cause<effect=7045 cause>effect=0 largest cause value=0.004821
