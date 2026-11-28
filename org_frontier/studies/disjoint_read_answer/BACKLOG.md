@@ -5,4 +5,4 @@
 2. **Different rules in R and T**: let some read parties be negated (P' = A1 ∧ ¬A2) and check the loop.
 3. **Two platforms with disjoint party sets and a shared loop party** (links `multihoming_platforms`).
 
-None of these had been started when PR #N was opened.
+None of these had been started when PR #983 was opened.
