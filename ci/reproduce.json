@@ -9031,6 +9031,16 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
+      "name": "r3r4-upstep-finder",
+      "cmd": "python org_frontier/studies/r3r4_upstep_finder/run.py --quick",
+      "expect": [
+        "R3 eta=0.33 eps=0.466 whole=0.015031",
+        "R3 eta=0.33 eps=0.467 whole=0.025007"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/r3r4_upstep_finder/FINDINGS.md"
+    },
+    {
       "name": "maj5-boundary-scan",
       "cmd": "python org_frontier/studies/maj5_boundary_scan/run.py --quick",
       "expect": [
