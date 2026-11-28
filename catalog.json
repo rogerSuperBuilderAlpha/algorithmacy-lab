@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 206,
+  "study": 207,
   "foundations": 9,
   "open": 15
  },
@@ -11246,6 +11246,15 @@
     "python org_frontier/studies/switch_delay/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "switch_drivers",
+   "title": "Switch drivers: a census with the switch driven by R2 or C1",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_drivers/hypotheses.md) and committed before any census value was computed (one",
+   "path": "org_frontier/studies/switch_drivers",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
