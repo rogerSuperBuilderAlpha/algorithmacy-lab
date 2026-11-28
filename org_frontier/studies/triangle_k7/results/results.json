@@ -1,0 +1,60 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED"
+ },
+ "rows": [
+  {
+   "op": "AND",
+   "shared": "AND",
+   "k": 7,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "full_phi": 56.0
+  },
+  {
+   "op": "OR",
+   "shared": "OR",
+   "k": 7,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "full_phi": 56.0
+  },
+  {
+   "op": "AND",
+   "shared": "OR",
+   "k": 7,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "full_phi": 0.011315313227834127
+  }
+ ]
+}
