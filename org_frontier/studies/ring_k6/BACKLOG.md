@@ -7,3 +7,5 @@
 4. **Subset φ at k = 6**: is the full group the top unit in the ring, as it was at k = 3, 4, 5?
 
 None of these had been started when this study was written.
+
+CI nudge after atlas snapshot pin.
