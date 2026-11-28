@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 317,
+  "study": 318,
   "foundations": 9,
   "open": 15
  },
@@ -11001,6 +11001,17 @@
    "path": "org_frontier/studies/maj3_jump_location",
    "reproduce": [
     "python org_frontier/studies/maj3_jump_location/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "maj3_other_rules",
+   "title": "maj3_other_rules: do other three-party rules have the MAJ3 boundary step?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), whole Φ = largest Φ over reachable states, `noisy_tpm(w, q, η, ε)`. Hypotheses committed first (`4c65878c329e351485d5487bf8db7099e6d4aa6d`)",
+   "path": "org_frontier/studies/maj3_other_rules",
+   "reproduce": [
+    "python org_frontier/studies/maj3_other_rules/run.py --quick"
    ],
    "runtime": "fast"
   },
