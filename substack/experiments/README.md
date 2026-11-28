@@ -187,6 +187,7 @@ every number in it.
 | 2026-11-28 | [With five voters, 14 of 62 count-only rules never hang together, four more than the four-voter pattern predicted](2026-11-28-five-voters-count-only.md) | [`org_frontier/studies/five_count_profiles/`](../../org_frontier/studies/five_count_profiles/) |
 | 2026-11-28 | [The numbering flag matched PyPhi in all 2,910 checks on networks it was never built for](2026-11-28-the-flag-goes-further.md) | [`org_frontier/studies/flag_beyond_family/`](../../org_frontier/studies/flag_beyond_family/) |
 | 2026-11-28 | [Flip every yes and no, and PyPhi's default can change its answer: the reason is the order of ties](2026-11-28-flip-the-tie-order.md) | [`org_frontier/studies/flip_default_pick/`](../../org_frontier/studies/flip_default_pick/) |
+| 2026-11-28 | [The tie-order explanation holds for all 62 five-voter rules, not just the 24 we tried first](2026-11-28-the-other-thirty-eight.md) | [`org_frontier/studies/flip_default_rest/`](../../org_frontier/studies/flip_default_rest/) |
 
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
