@@ -5,7 +5,6 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-28 | [A rule for which voting groups ignore missing votes: right for 22 of 24 checks on 12 fresh groups, wrong in a way that is still unexplained](2026-11-28-which-rules-stay-flat.md) | [`org_frontier/studies/flat_rule_holdout/`](../../org_frontier/studies/flat_rule_holdout/) |
 | 2026-11-28 | [From link values to the one number PyPhi reports, and a prediction of mine that broke on a tie](2026-11-28-the-cut-phi-reports.md) | [`org_frontier/studies/system_phi_from_links/`](../../org_frontier/studies/system_phi_from_links/) |
 | 2026-11-28 | [The switch points to the third decimal: 0.358, 0.321, 0.292 and 0.268, and a tidy pattern that was an illusion](2026-11-28-the-switch-to-the-third-decimal.md) | [`org_frontier/studies/switch_point_fine/`](../../org_frontier/studies/switch_point_fine/) |
 | 2026-11-28 | [Cutting one link at a time: the same ratio, and a surprise about who the coordinator hears](2026-11-28-cut-one-link.md) | [`org_frontier/studies/cause_effect_link_cuts/`](../../org_frontier/studies/cause_effect_link_cuts/) |
@@ -156,6 +155,7 @@ every number in it.
 | 2026-11-28 | [Renumbering the voters: the winning numberings always come in pairs, because of a hidden swap](2026-11-28-why-the-count-is-even.md) | [`org_frontier/studies/even_renamings/`](../../org_frontier/studies/even_renamings/) |
 | 2026-11-28 | [Two voters copying the same source still never produce a tie on the effect side](2026-11-28-twins-do-not-tie.md) | [`org_frontier/studies/twin_effect_ties/`](../../org_frontier/studies/twin_effect_ties/) |
 | 2026-11-28 | [We tried to explain the hidden swap and every one of our six predictions failed](2026-11-28-the-swap-nobody-sees.md) | [`org_frontier/studies/swap_mechanism/`](../../org_frontier/studies/swap_mechanism/) |
+| 2026-11-28 | [A one-run flag now tells you whether renumbering the voters could change PyPhi's default verdict](2026-11-28-a-flag-for-the-numbering.md) | [`org_frontier/studies/default_flag/`](../../org_frontier/studies/default_flag/) |
 
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
