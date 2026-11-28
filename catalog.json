@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 198,
+  "study": 199,
   "foundations": 9,
   "open": 15
  },
@@ -9925,6 +9925,15 @@
     "python org_frontier/studies/ergodic_sticky_returns/analyze_returns.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "extreme_g",
+   "title": "The extra factor g(ε) on the extreme votes",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), party-side flips ε on 1-of-n (OR_n) and n-of-n (AND_n) rules. Hypotheses",
+   "path": "org_frontier/studies/extreme_g",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
