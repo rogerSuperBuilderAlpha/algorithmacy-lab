@@ -1,0 +1,11 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "stopped": "control failed",
+ "control": {
+  "L": 0.9768926796149988,
+  "WIRE": 0.29060189103894185
+ },
+ "failed": [
+  "L"
+ ]
+}
