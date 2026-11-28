@@ -1,0 +1,29 @@
+C1 k=3 ring AND/AND: 6 tied partitions, reported φ=5.000000: PASS
+k=3 tied=6 rotations=3 shapes=[(1, 1, 2)] reported φ=5.000000 rotation φ=[5.0, 6.0] at_max=6 reported first at max=True lowest raw 2.0 in tied=False
+   order    14  φ=5.000000  cut pairs=8.0000  P1 | P2 | AP3
+   order    21  φ=5.000000  cut pairs=8.0000  P1 | P2 | AP3
+   order    57  φ=5.000000  cut pairs=8.0000  P1 | P3 | AP2
+   order    58  φ=5.000000  cut pairs=8.0000  P1 | P3 | AP2
+   order    91  φ=5.000000  cut pairs=8.0000  P2 | P3 | AP1
+   order    98  φ=5.000000  cut pairs=8.0000  P2 | P3 | AP1
+k=4 tied=8 rotations=4 shapes=[(1, 1, 3)] reported φ=5.000000 rotation φ=[5.0, 6.0] at_max=8 reported first at max=True lowest raw 2.0 in tied=False
+   order    14  φ=5.000000  cut pairs=11.0000  P1 | P2 | AP3P4
+   order    21  φ=5.000000  cut pairs=11.0000  P1 | P2 | AP3P4
+   order    91  φ=5.000000  cut pairs=11.0000  P2 | P3 | AP1P4
+   order    98  φ=5.000000  cut pairs=11.0000  P2 | P3 | AP1P4
+   order   313  φ=5.000000  cut pairs=11.0000  P1 | P4 | AP2P3
+   order   314  φ=5.000000  cut pairs=11.0000  P1 | P4 | AP2P3
+   order   617  φ=5.000000  cut pairs=11.0000  P3 | P4 | AP1P2
+   order   624  φ=5.000000  cut pairs=11.0000  P3 | P4 | AP1P2
+k=5 tied=5 rotations=5 shapes=[(1, 1, 4)] reported φ=6.000000 rotation φ=[5.0, 6.0] at_max=5 reported first at max=True lowest raw 2.0 in tied=False
+   order    17  φ=6.000000  cut pairs=17.0000  P1 | P2 | AP3P4P5
+   order    94  φ=6.000000  cut pairs=17.0000  P2 | P3 | AP1P4P5
+   order   620  φ=6.000000  cut pairs=17.0000  P3 | P4 | AP1P2P5
+   order  2129  φ=6.000000  cut pairs=17.0000  P1 | P5 | AP2P3P4
+   order  4407  φ=6.000000  cut pairs=17.0000  P4 | P5 | AP1P2P3
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: SUPPORTED
+H5: REFUTED
+H6: SUPPORTED
