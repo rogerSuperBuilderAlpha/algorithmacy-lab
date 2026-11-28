@@ -494,6 +494,7 @@ Multi-experiment batteries on one theme.
 - **[Omit-motif census: Φ=5 vs Φ=6 at n=5](org_frontier/studies/omit_motif_phi5/README.md)** — recip=0. Same-indeg siblings with other cycle structures all give **Φ=6**. Motif
 - **[or2_switch_test: does the straight line in 1/x predict the two-voter switch?](org_frontier/studies/or2_switch_test/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR_n groups (S plus n parties, any one yes is enough), reading noise x, no flip noise
 - **[OR-gate source: does the switch's driver matter for an OR-gated relayer?](org_frontier/studies/or_gate_source/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
+- **[or_switch_fine4: the OR4, OR5 and OR6 quiet-state switch to 0.0001, and the steps of 1/x](org_frontier/studies/or_switch_fine4/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR_n = S plus n parties, any one yes is enough, reading noise x (`noisy_tpm((1,)*n, 1, x, 0)`)
 - **[Oscillatory Φ scaling (agenda #11)](org_frontier/studies/oscillatory_scaling/README.md)** — traveling wave, period=n) carries a **constant Φ=2.0** law over
 - **[Is k(k + 1) just the number of ordered node pairs?](org_frontier/studies/pairs_cut/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/pairs_cut/hypotheses.md) and committed (981e3be8, branch `study/nov28-topo-batch7`) before the full run. All
 - **[Parity cause law](org_frontier/studies/parity_cause_law/README.md)** — Hypotheses and predictions were committed first (commit `19071da0`: `hypotheses.md`, `laws.py`, `predictions.json`)
@@ -539,6 +540,7 @@ Multi-experiment batteries on one theme.
 - **[Shared-mediator k-lift (V3 #6)](org_frontier/studies/shared_mediator_k/README.md)** — merge under AND with **Φ = 2k** (k=1,2,3 → Φ=2,4,6; full cores). OR
 - **[Shared-mediator ternary (beyond-binary)](org_frontier/studies/shared_mediator_ternary/README.md)** — {0,1}^5 cube. Exact **IIT-4.0** on this lab's PyPhi pin **cannot** ingest a
 - **[Shared-error share sweep and tie enumeration](org_frontier/studies/shared_share_ties/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Backlog items 2 and 4 of `quorum_correlated_noise/`
+- **[Which wirings of an always-off unit lower φ?](org_frontier/studies/silent_gates/README.md)** — PyPhi pin `b78d0e342`; subgroup {S, P1, P2}, "and", (2,1), r = 0.1, state 0,0,0,0,1,0 (S,P1,P2,P3,L,Z). Hypotheses committed in
 - **[Does an always-off unit change PyPhi's verdict about the other units?](org_frontier/studies/silent_unit/README.md)** — PyPhi pin `b78d0e342`; subgroup {S, P1, P2}, "and", (2,1), r = 0.1; hypotheses committed in `7442dd90`, amended in `a4986b77` before any
 - **[The quorum ratio law at six voters](org_frontier/studies/six_voter_law/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), seven nodes (coordinator S plus six voters), probe 464 independent input
 - **[Small-world rewire vs hierarchy (agenda #17)](org_frontier/studies/small_world_vs_hierarchy/README.md)** — ring's size-independent Φ = 4 cap with hub growth (Φ = n−1). Interior morphs
