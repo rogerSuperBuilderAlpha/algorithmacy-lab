@@ -10295,8 +10295,10 @@
    "title": "Hubs with noise in three places",
    "finding": "The pre-registered formulas for the conjunctive hub with people noise (41 of 41 cells) and the parity hub with reading noise (31 of 31), and the ordering of the three noise places (12 of 12), held; the first people-side parity formula failed in 11 of 32 cells",
    "path": "org_frontier/studies/hub_placements",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/hub_placements/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
