@@ -8416,6 +8416,16 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/learning_coordinator/FINDINGS.md"
+    },
+    {
+      "name": "forgetful-learner",
+      "cmd": "python org_frontier/studies/forgetful_learner/run.py --quick",
+      "expect": [
+        "(2,1) r=0.1 f=0.1 state=00000 full-group phi=0.019801",
+        "(2,1) r=0.1 f=0.5 state=00000 full-group phi=0.009894"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/forgetful_learner/FINDINGS.md"
     }
   ]
 }
