@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [Cutting one link at a time: the same ratio, and a surprise about who the coordinator hears](2026-11-28-cut-one-link.md) | [`org_frontier/studies/cause_effect_link_cuts/`](../../org_frontier/studies/cause_effect_link_cuts/) |
 | 2026-11-28 | [The effect side follows the same ratio, and the two sides differ by one number](2026-11-28-effect-side-same-ratio.md) | [`org_frontier/studies/effect_group_cuts/`](../../org_frontier/studies/effect_group_cuts/) |
 | 2026-11-28 | [One ratio explains the cause value at every cut, including the coordinator's](2026-11-28-one-ratio-every-cut.md) | [`org_frontier/studies/cause_mixed_cuts/`](../../org_frontier/studies/cause_mixed_cuts/) |
 | 2026-11-28 | [The cause formula works for any group of people, not just one or all of them](2026-11-28-cause-any-group.md) | [`org_frontier/studies/cause_subset_cuts/`](../../org_frontier/studies/cause_subset_cuts/) |
@@ -48,6 +49,7 @@ every number in it.
 | 2026-11-28 | [The tight three-way core scores 6.0 on its own, and adding members lowers the whole](2026-11-28-the-core-by-itself.md) | [`org_frontier/studies/mutual_core/`](../../org_frontier/studies/mutual_core/) |
 | 2026-11-28 | [On the all-or-nothing votes, the extra loss starts exactly where the flip rate equals the reading noise](2026-11-28-where-the-extra-factor-starts.md) | [`org_frontier/studies/extreme_g/`](../../org_frontier/studies/extreme_g/) |
 | 2026-11-28 | [When the three people sometimes miscopy the go-between, "any yes" loses exactly (1 − p) three times over](2026-11-28-noise-on-the-last-step.md) | [`org_frontier/studies/last_hop_noise/`](../../org_frontier/studies/last_hop_noise/) |
+| 2026-11-28 | [The ring's tied splits are all the same shape, just rotated](2026-11-28-ring-tied-splits.md) | [`org_frontier/studies/ring_ties/`](../../org_frontier/studies/ring_ties/) |
 | 2026-11-28 | [A go-between that only flips one way: "any yes" and "all yes" stop being twins, and a noisy majority loses nothing](2026-11-28-one-way-flips.md) | [`org_frontier/studies/asymmetric_relay/`](../../org_frontier/studies/asymmetric_relay/) |
 | 2026-11-28 | [An outside listener cuts three platforms down to two](2026-11-28-an-extra-listener.md) | [`org_frontier/studies/triangle_exclusive/`](../../org_frontier/studies/triangle_exclusive/) |
 | 2026-11-28 | [When one person can block the vote, the coordinator's tightest bond is with that person](2026-11-28-veto-votes.md) | [`org_frontier/studies/veto_hybrids/`](../../org_frontier/studies/veto_hybrids/) |
