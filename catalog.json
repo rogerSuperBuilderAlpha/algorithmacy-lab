@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 262,
+  "study": 260,
   "foundations": 9,
   "open": 15
  },
@@ -9482,14 +9482,12 @@
   },
   {
    "kind": "study",
-   "id": "cause_cut_repertoire",
-   "title": "Cause cut repertoire",
-   "finding": "Hypotheses and predictions were committed first (commit `798ace81`: `hypotheses.md`, `laws.py`, `predictions.json`). All 48 cells were then run with PyPhi pin `b78d0e342` (the cause value at each single-node cut and at Cut P, using the system state from `system_intrinsic_information`). Numbers are in `results/results.json`",
-   "path": "org_frontier/studies/cause_cut_repertoire",
-   "reproduce": [
-    "python org_frontier/studies/cause_cut_repertoire/run.py --quick"
-   ],
-   "runtime": "fast"
+   "id": "cause_subset_cuts",
+   "title": "Cause subset cuts",
+   "finding": "Hypotheses and predictions were committed first (commit `54233e08`: `hypotheses.md`, `laws.py`, `predictions.json`). All 28 cells were then run with PyPhi pin `b78d0e342`: the cause value at the cut of every group of people (all 612 non-empty groups) and at the hub's cut, using the system state from `system_intrinsic_information`. Numbers are in `results/results.json`",
+   "path": "org_frontier/studies/cause_subset_cuts",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
@@ -9864,17 +9862,6 @@
    "path": "org_frontier/studies/echo_switch",
    "reproduce": [
     "python org_frontier/studies/echo_switch/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "effect_side_ties",
-   "title": "Where do effect-side ties occur?",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), tie-aware choices (every cause x effect tie choice scored), threshold 1e-9",
-   "path": "org_frontier/studies/effect_side_ties",
-   "reproduce": [
-    "python org_frontier/studies/effect_side_ties/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10715,17 +10702,6 @@
    "path": "org_frontier/studies/m3_subset_fidelity_v4",
    "reproduce": [
     "python org_frontier/studies/m3_subset_fidelity_v4/analyze_fidelity.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "majority_eta_curve",
-   "title": "How does whole Φ of a majority vote depend on reading noise?",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`f4868afa4bbecc236a46b3f7ef191d3c5283f4b9`). Whole Φ = largest Φ over reachable states; model and noise as in `swap_state_switch`",
-   "path": "org_frontier/studies/majority_eta_curve",
-   "reproduce": [
-    "python org_frontier/studies/majority_eta_curve/run.py --quick"
    ],
    "runtime": "fast"
   },
