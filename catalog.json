@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 184,
+  "study": 186,
   "foundations": 9,
   "open": 15
  },
@@ -9906,6 +9906,17 @@
   },
   {
    "kind": "study",
+   "id": "factor_crossover",
+   "title": "Where the party-noise factor stops holding",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), probe 464 input noise η, party-side flips ε, whole Φ = maximum over",
+   "path": "org_frontier/studies/factor_crossover",
+   "reproduce": [
+    "python org_frontier/studies/factor_crossover/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "fielded_w_landmark",
    "title": "Fielded W × Φ landmark (agenda V4 #6)",
    "finding": "still predicts HUB / RING4 / POOL (acc=1.000), but a **fielded rater-",
@@ -10517,6 +10528,17 @@
    "path": "org_frontier/studies/mixed_reads",
    "reproduce": [
     "python org_frontier/studies/mixed_reads/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "multihoming_platforms",
+   "title": "Multi-homing platforms",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/multihoming_platforms/hypotheses.md) before computing. All numbers from `run.py --write`",
+   "path": "org_frontier/studies/multihoming_platforms",
+   "reproduce": [
+    "python org_frontier/studies/multihoming_platforms/run.py --quick"
    ],
    "runtime": "fast"
   },
