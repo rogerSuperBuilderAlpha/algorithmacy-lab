@@ -88,6 +88,18 @@
       "source": "org_frontier/studies/late_stop_classes/FINDINGS.md"
     },
     {
+      "name": "late-stop-prospective",
+      "cmd": "python org_frontier/studies/late_stop_prospective/run.py --quick",
+      "expect": [
+        "m=6 k=2 p=0.12 q=0.3 x=1000001 stop obs=23 pred=23",
+        "m=6 k=5 p=0.12 q=0.3 x=1101111 stop obs=26 pred=26",
+        "m=6 k=1 p=0.12 q=0.3 x=1010110 stop obs=0 pred=0",
+        "m=5 k=2 p=0.07 q=0.33 x=100001 stop obs=23 pred=23"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/late_stop_prospective/FINDINGS.md"
+    },
+    {
       "name": "disagreement-predictor",
       "cmd": "python org_frontier/studies/disagreement_predictor/run.py --quick",
       "expect": [
@@ -2710,6 +2722,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/questions/q54_xor_parity_mechanism/FINDINGS.md (H2)"
+    },
+    {
+      "name": "cause-selectivity-derivation",
+      "cmd": "python org_frontier/studies/cause_selectivity_derivation/run.py --quick",
+      "expect": [
+        "C1 k=3 complete AND/AND all-ones: 150 partitions, raw φ = cut count in all: True, reported φ=12.000000: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/cause_selectivity_derivation/FINDINGS.md"
     },
     {
       "name": "q54-h3-seam-entropy",
