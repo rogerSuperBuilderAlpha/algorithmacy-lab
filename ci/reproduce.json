@@ -55,6 +55,16 @@
       "source": "org_frontier/studies/two_noises_parity_hub/FINDINGS.md"
     },
     {
+      "name": "unanimity-insensitive",
+      "cmd": "python org_frontier/studies/unanimity_insensitive/run.py --quick",
+      "expect": [
+        "three-party tables 256, unanimity-insensitive 4",
+        "five-party non-constant count-only profiles 62, unanimity-insensitive 14, other 48"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/unanimity_insensitive/FINDINGS.md"
+    },
+    {
       "name": "mutual-core",
       "cmd": "python org_frontier/studies/mutual_core/run.py --quick",
       "expect": [
