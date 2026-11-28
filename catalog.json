@@ -11990,8 +11990,10 @@
    "title": "Do twin nodes create effect-side ties that change Φ?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), tie-aware, tolerance 1e-9. Hypotheses (`hypotheses.md`, first pushed as commit",
    "path": "org_frontier/studies/twin_effect_ties",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/twin_effect_ties/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
