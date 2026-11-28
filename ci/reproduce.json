@@ -8148,6 +8148,16 @@
       "source": "org_frontier/studies/unanimous_repertoires/FINDINGS.md"
     },
     {
+      "name": "hub-noise-laws",
+      "cmd": "python org_frontier/studies/hub_noise_laws/run.py --quick",
+      "expect": [
+        "conj   n=3 p=0.1   cause=1.188722 effect=1.426466 system=1.188722",
+        "parity n=4 p=0.25  cause=0.109680 effect=0.438722 system=0.109680"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/hub_noise_laws/FINDINGS.md"
+    },
+    {
       "name": "noise-formula",
       "cmd": "python org_frontier/studies/noise_formula/run.py --quick",
       "expect": [
