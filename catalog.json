@@ -10104,17 +10104,6 @@
   },
   {
    "kind": "study",
-   "id": "floor_formula_holdout",
-   "title": "Fresh holdout for the abstention formula: new rules, new η",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`453b9e1732acb8083af368f9c2e3465106581d58`). Model as in",
-   "path": "org_frontier/studies/floor_formula_holdout",
-   "reproduce": [
-    "python org_frontier/studies/floor_formula_holdout/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "fn_tail_feature_redesign",
    "title": "FN-tail feature redesign",
    "finding": "F28-motivated cheap fragility and algebraic table features to the Probe-125/131",
@@ -11651,6 +11640,17 @@
    "path": "org_frontier/studies/three_node_orbits",
    "reproduce": [
     "python org_frontier/studies/three_node_orbits/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "threshold_hub_laws",
+   "title": "Threshold hubs (majority, \"any yes\") with two kinds of noise",
+   "finding": "Five of six pre-registered hypotheses were refuted; one (H3) was supported. The effect-side generalisation (effect φ = min(V_P, V_H), with the fraction r of people states that make the hub say yes replacing 2^(−m)) predicted a positive φ in every cell. PyPhi found effect φ = 0 (system φ at most 2.1e-17) in all 94 cells",
+   "path": "org_frontier/studies/threshold_hub_laws",
+   "reproduce": [
+    "python org_frontier/studies/threshold_hub_laws/run.py --quick"
    ],
    "runtime": "fast"
   },
