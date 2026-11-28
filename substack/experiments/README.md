@@ -5,7 +5,6 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-28 | [The switch points to the third decimal: 0.358, 0.321, 0.292 and 0.268, and a tidy pattern that was an illusion](2026-11-28-the-switch-to-the-third-decimal.md) | [`org_frontier/studies/switch_point_fine/`](../../org_frontier/studies/switch_point_fine/) |
 | 2026-11-28 | [The effect side follows the same ratio, and the two sides differ by one number](2026-11-28-effect-side-same-ratio.md) | [`org_frontier/studies/effect_group_cuts/`](../../org_frontier/studies/effect_group_cuts/) |
 | 2026-11-28 | [One ratio explains the cause value at every cut, including the coordinator's](2026-11-28-one-ratio-every-cut.md) | [`org_frontier/studies/cause_mixed_cuts/`](../../org_frontier/studies/cause_mixed_cuts/) |
 | 2026-11-28 | [The cause formula works for any group of people, not just one or all of them](2026-11-28-cause-any-group.md) | [`org_frontier/studies/cause_subset_cuts/`](../../org_frontier/studies/cause_subset_cuts/) |
@@ -136,6 +135,7 @@ every number in it.
 | 2026-11-23 | [When everyone is misread the same way, a majority vote still splits apart](2026-11-23-shared-mistakes.md) | [`org_frontier/studies/quorum_correlated_noise/`](../../org_frontier/studies/quorum_correlated_noise/) |
 | 2026-11-28 | [Listeners with minds of their own still change nothing](2026-11-28-listeners-with-minds-of-their-own.md) | [`org_frontier/studies/listeners_own_rule/`](../../org_frontier/studies/listeners_own_rule/) |
 | 2026-11-23 | [A little noise makes a majority vote hang together, but never as a whole group](2026-11-23-noisy-majorities.md) | [`org_frontier/studies/quorum_noise_sweep/`](../../org_frontier/studies/quorum_noise_sweep/) |
+| 2026-11-28 | [The tie between all splits is not just an AND thing, and the ring has a few tied splits of its own](2026-11-28-ties-beyond-and.md) | [`org_frontier/studies/cut_ties/`](../../org_frontier/studies/cut_ties/) |
 | 2026-11-28 | [We looked for what the 27 broken setups share. We predicted four things and got one right.](2026-11-28-parity-nonbinder-anatomy.md) | [`org_frontier/studies/parity_nonbinder_anatomy/`](../../org_frontier/studies/parity_nonbinder_anatomy/) |
 | 2026-11-28 | [A second XOR rule almost always saves the setup. It held on fresh ones.](2026-11-28-second-parity-holdout.md) | [`org_frontier/studies/second_parity_holdout/`](../../org_frontier/studies/second_parity_holdout/) |
 | 2026-11-28 | [We tried to stretch a three-party pattern to four parties. One half broke.](2026-11-28-match-pattern-four-nodes.md) | [`org_frontier/studies/match_pattern_four_nodes/`](../../org_frontier/studies/match_pattern_four_nodes/) |
