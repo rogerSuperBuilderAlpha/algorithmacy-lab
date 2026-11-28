@@ -11055,8 +11055,10 @@
    "title": "The quorum ratio law at six voters",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), seven nodes (coordinator S plus six voters), probe 464 independent input",
    "path": "org_frontier/studies/six_voter_law",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/six_voter_law/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
