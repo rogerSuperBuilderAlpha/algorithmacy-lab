@@ -9493,6 +9493,17 @@
   },
   {
    "kind": "study",
+   "id": "cause_subset_cuts",
+   "title": "Cause subset cuts",
+   "finding": "Hypotheses and predictions were committed first (commit `54233e08`: `hypotheses.md`, `laws.py`, `predictions.json`). All 28 cells were then run with PyPhi pin `b78d0e342`: the cause value at the cut of every group of people (all 612 non-empty groups) and at the hub's cut, using the system state from `system_intrinsic_information`. Numbers are in `results/results.json`",
+   "path": "org_frontier/studies/cause_subset_cuts",
+   "reproduce": [
+    "python org_frontier/studies/cause_subset_cuts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "commit_noise_phase",
    "title": "Commit-noise phase transition (agenda #6)",
    "finding": "down as a monotone glide on both the conjunctive hub (Φ 2.0→0) and the",
@@ -11717,17 +11728,6 @@
    "path": "org_frontier/studies/switch_loop_member",
    "reproduce": [
     "python org_frontier/studies/switch_loop_member/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "switch_point_fine",
-   "title": "The quiet-state switch point to 0.001",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`d563b2bbdc1d7b0ed7f3155a3045ab5a4656211f`). OR_n groups, reading noise x, no flip noise",
-   "path": "org_frontier/studies/switch_point_fine",
-   "reproduce": [
-    "python org_frontier/studies/switch_point_fine/run.py --quick"
    ],
    "runtime": "fast"
   },

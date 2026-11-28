@@ -329,6 +329,7 @@ Multi-experiment batteries on one theme.
 - **[One-way relay](org_frontier/studies/asymmetric_relay/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Asymmetric sides: which side does a two-sided platform bind?](org_frontier/studies/asymmetric_sides/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Cause cut repertoire](org_frontier/studies/cause_cut_repertoire/README.md)** — Hypotheses and predictions were committed first (commit `798ace81`: `hypotheses.md`, `laws.py`, `predictions.json`)
+- **[Cause subset cuts](org_frontier/studies/cause_subset_cuts/README.md)** — Hypotheses and predictions were committed first (commit `54233e08`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[Commit-noise phase transition (agenda #6)](org_frontier/studies/commit_noise_phase/README.md)** — down as a monotone glide on both the conjunctive hub (Φ 2.0→0) and the
 - **[Commit→response delay (agenda #10)](org_frontier/studies/commit_response_delay/README.md)** — pipeline) keeps the conjunctive triad **triadic** at every d=0…3 —
 - **[Composed-topology landmarks at n≥6 (agenda V4 #10)](org_frontier/studies/composed_topo_landmarks_n6/README.md)** — families remain **discrete** at n≥6 under a denser random-AND draw: all
@@ -531,7 +532,6 @@ Multi-experiment batteries on one theme.
 - **[Switch drivers: a census with the switch driven by R2 or C1](org_frontier/studies/switch_drivers/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_drivers/hypotheses.md) and committed before any census value was computed (one
 - **[What decides when the coordinator's weakest seam changes? A formula for the switch rate](org_frontier/studies/switch_law/README.md)** — All nine hypotheses were supported. The coordinator-side switch from the complete cut to a two-part cut is a change in which state PyPhi specifies for the effect
 - **[Switch loop member](org_frontier/studies/switch_loop_member/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_loop_member/hypotheses.md) before computing. All numbers from
-- **[The quiet-state switch point to 0.001](org_frontier/studies/switch_point_fine/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`d563b2bbdc1d7b0ed7f3155a3045ab5a4656211f`). OR_n groups, reading noise x, no flip noise
 - **[Switch reachability](org_frontier/studies/switch_reachability/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_reachability/hypotheses.md) before computing (the first draft was amended before any
 - **[Template coverage census — fifth template from the triad residual](org_frontier/studies/template_coverage_census/README.md)** — outside the four catalog templates (relay / conjunctive / additive / free). They are exactly the
 - **[Lazy update on three-valued median and min hubs](org_frontier/studies/ternary_lazy/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342` underneath)
