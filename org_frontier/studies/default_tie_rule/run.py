@@ -93,13 +93,30 @@ def main():
     rng = np.random.default_rng(2814)
     sample = sorted(int(x) for x in rng.choice(nosym, size=48, replace=False))
     jobs = [(r, k) for r in sample for k in range(24)]
-    with Pool(a.jobs) as pool:
-        ra = pool.map(part_a, binders, chunksize=4)
-        rb = pool.map(part_b, jobs, chunksize=6)
+    (HERE / "results").mkdir(exist_ok=True)
+
+    def run_all(fn, items, path, key):
+        """Checkpointed parallel map: finished items are appended to path and skipped on a rerun."""
+        done = {}
+        if path.exists():
+            for line in path.read_text().splitlines():
+                r = json.loads(line)
+                done[key(r)] = r
+        todo = [x for x in items if x not in done]
+        with Pool(a.jobs) as pool, open(path, "a") as f:
+            for r in pool.imap_unordered(fn, todo, chunksize=2):
+                done[key(r)] = r
+                f.write(json.dumps(r) + "\n")
+                f.flush()
+        return [done[x] for x in items]
+
+    ra = run_all(part_a, binders, HERE / "results" / "partial_a.jsonl", lambda r: r["rep"])
+    rb = run_all(part_b, jobs, HERE / "results" / "partial_b.jsonl", lambda r: (r["rep"], r["perm"]))
     out = dict(pyphi_version=version("pyphi"), phi_eps=PHI_EPS, sample=sample, part_a=ra, part_b=rb)
     if a.write:
-        (HERE / "results").mkdir(exist_ok=True)
         (HERE / "results" / "results.json").write_text(json.dumps(out, separators=(",", ":")) + "\n")
+        for n in ("partial_a", "partial_b"):
+            (HERE / "results" / (n + ".jsonl")).unlink()
     print("done", len(ra), len(rb))
 
 
