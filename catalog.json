@@ -10588,6 +10588,17 @@
   },
   {
    "kind": "study",
+   "id": "listeners_k4",
+   "title": "Private listeners on the four-platform mismatched triangle",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_k4/hypotheses.md) and committed (ec261a80) before the full run. All numbers from",
+   "path": "org_frontier/studies/listeners_k4",
+   "reproduce": [
+    "python org_frontier/studies/listeners_k4/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "listeners_mismatch",
    "title": "Private listeners on the mismatched-rule triangle",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_mismatch/hypotheses.md) and committed (ded70af6) before any φ of these systems was computed;",
@@ -11036,15 +11047,6 @@
     "python org_frontier/studies/oscillatory_scaling/analyze_osc.py"
    ],
    "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "parity_cause_law",
-   "title": "Parity cause law",
-   "finding": "Hypotheses and predictions were committed first (commit `19071da0`: `hypotheses.md`, `laws.py`, `predictions.json`). All 60 cells were then run with PyPhi pin `b78d0e342`, parity hub, all-ones present state. Numbers are in `results/results.json`",
-   "path": "org_frontier/studies/parity_cause_law",
-   "reproduce": [],
-   "runtime": "unregistered"
   },
   {
    "kind": "study",
