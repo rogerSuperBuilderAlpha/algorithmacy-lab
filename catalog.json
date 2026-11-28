@@ -12756,6 +12756,17 @@
   },
   {
    "kind": "study",
+   "id": "unequal_relays_v2",
+   "title": "Two relays with different flip rates, second pre-registration",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), full group in every reachable state. Second pre-registration, hypotheses committed first (`b0b8c839f43aa78190710f9fd708bcbfa778a0c3`). Controls (all from stored merged studies) passed: one relay at q = 0.1, 0.2 matches `noisy_relay` (six values), equal rates (0.1, 0.1) match `two_relays` (0.686877), two relays at q = 0 match `delay_quorum` d = 2 (1.0…",
+   "path": "org_frontier/studies/unequal_relays_v2",
+   "reproduce": [
+    "python org_frontier/studies/unequal_relays_v2/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "update_and_reading_noise",
    "title": "Noise in the learner's update and in the parties' reading, together",
    "finding": "PyPhi pin `b78d0e342`; (2,1), r = 0.1; hypotheses committed in `8a43a2ba` before the run. Controls passed",
