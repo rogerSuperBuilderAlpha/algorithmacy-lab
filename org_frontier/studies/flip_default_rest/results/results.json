@@ -1,0 +1,311 @@
+{
+ "tables": [
+  {
+   "profile": "000001",
+   "low": 5.0,
+   "high": 5.0,
+   "effect_ties": false,
+   "tied_states": 2
+  },
+  {
+   "profile": "000010",
+   "low": 0.24511249783653138,
+   "high": 0.24511249783653138,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "000011",
+   "low": 0.0,
+   "high": 0.0,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "000100",
+   "low": 0.0,
+   "high": 0.0,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "000101",
+   "low": 0.10842227981294508,
+   "high": 0.10842227981294508,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "000111",
+   "low": 0.0,
+   "high": 0.0,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "001000",
+   "low": 0.0,
+   "high": 0.0,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "001001",
+   "low": 0.14005167103297297,
+   "high": 0.14005167103297297,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "001011",
+   "low": 0.0,
+   "high": 0.0,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "001100",
+   "low": 0.0,
+   "high": 0.0,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "001111",
+   "low": 0.0,
+   "high": 0.0,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "010010",
+   "low": 0.1678071905112638,
+   "high": 0.1678071905112638,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "010100",
+   "low": 0.07287396029276544,
+   "high": 0.07287396029276544,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "010101",
+   "low": 0.0625,
+   "high": 0.0625,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "010110",
+   "low": 0.1179197916065703,
+   "high": 0.1179197916065703,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "010111",
+   "low": 0.10842227981294508,
+   "high": 0.10842227981294508,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "011001",
+   "low": 0.0625,
+   "high": 0.0625,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "011010",
+   "low": 0.1179197916065703,
+   "high": 0.1179197916065703,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "011011",
+   "low": 0.14005167103297297,
+   "high": 0.14005167103297297,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "011110",
+   "low": 2.0,
+   "high": 2.0,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "011111",
+   "low": 5.0,
+   "high": 5.0,
+   "effect_ties": false,
+   "tied_states": 2
+  },
+  {
+   "profile": "100000",
+   "low": 5.0,
+   "high": 5.0,
+   "effect_ties": false,
+   "tied_states": 2
+  },
+  {
+   "profile": "100001",
+   "low": 2.0,
+   "high": 2.0,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "100100",
+   "low": 0.14005167103297297,
+   "high": 0.14005167103297297,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "101000",
+   "low": 0.10842227981294508,
+   "high": 0.10842227981294508,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "101001",
+   "low": 0.1179197916065703,
+   "high": 0.1179197916065703,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "101101",
+   "low": 0.1678071905112638,
+   "high": 0.1678071905112638,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "101111",
+   "low": 0.24511249783653138,
+   "high": 0.24511249783653138,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "110000",
+   "low": 0.0,
+   "high": 0.0,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "110011",
+   "low": 0.0,
+   "high": 0.0,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "110100",
+   "low": 0.0,
+   "high": 0.0,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "110101",
+   "low": 0.07287396029276544,
+   "high": 0.07287396029276544,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "110110",
+   "low": 0.14005167103297297,
+   "high": 0.14005167103297297,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "110111",
+   "low": 0.0,
+   "high": 0.0,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "111010",
+   "low": 0.10842227981294508,
+   "high": 0.10842227981294508,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "111100",
+   "low": 0.0,
+   "high": 0.0,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "111101",
+   "low": 0.24511249783653138,
+   "high": 0.24511249783653138,
+   "effect_ties": false,
+   "tied_states": 4
+  },
+  {
+   "profile": "111110",
+   "low": 5.0,
+   "high": 5.0,
+   "effect_ties": false,
+   "tied_states": 2
+  }
+ ],
+ "profiles": [
+  "000001",
+  "000010",
+  "000011",
+  "000100",
+  "000101",
+  "000111",
+  "001000",
+  "001001",
+  "001011",
+  "001100",
+  "001111",
+  "010010",
+  "010100",
+  "010101",
+  "010110",
+  "010111",
+  "011001",
+  "011010",
+  "011011",
+  "011110",
+  "011111",
+  "100000",
+  "100001",
+  "100100",
+  "101000",
+  "101001",
+  "101101",
+  "101111",
+  "110000",
+  "110011",
+  "110100",
+  "110101",
+  "110110",
+  "110111",
+  "111010",
+  "111100",
+  "111101",
+  "111110"
+ ],
+ "seconds": 1435.163259267807
+}
