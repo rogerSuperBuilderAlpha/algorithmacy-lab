@@ -7,4 +7,4 @@
    in index order, say) predicts whether the default choice binds (72 of 128 do).
 4. **Five parties.** Repeat on a small stratified sample (scoring takes minutes per form).
 
-Status: none of these has been started yet.
+Status: none of these has been started yet (as of PR #1025).
