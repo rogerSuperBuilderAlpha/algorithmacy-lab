@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [The cause formula works for any group of people, not just one or all of them](2026-11-28-cause-any-group.md) | [`org_frontier/studies/cause_subset_cuts/`](../../org_frontier/studies/cause_subset_cuts/) |
 | 2026-11-28 | [I worked out the cause formula by hand: right for the people's cuts, wrong for the coordinator's](2026-11-28-cause-by-hand.md) | [`org_frontier/studies/cause_cut_repertoire/`](../../org_frontier/studies/cause_cut_repertoire/) |
 | 2026-11-28 | [A majority vote that only counts as one thing when its readers make mistakes](2026-11-28-a-vote-that-needs-noise.md) | [`org_frontier/studies/majority_eta_curve/`](../../org_frontier/studies/majority_eta_curve/) |
 | 2026-11-28 | [The spare-voter formula is about one cut, which is why it looked broken for "everyone must say yes"](2026-11-28-one-cut-not-the-answer.md) | [`org_frontier/studies/cut_level_cause_law/`](../../org_frontier/studies/cut_level_cause_law/) |
