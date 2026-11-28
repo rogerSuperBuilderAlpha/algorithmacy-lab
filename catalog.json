@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 294,
+  "study": 295,
   "foundations": 9,
   "open": 15
  },
@@ -10748,6 +10748,17 @@
    "path": "org_frontier/studies/listeners_k4",
    "reproduce": [
     "python org_frontier/studies/listeners_k4/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "listeners_matching_own_rule",
+   "title": "Do own-rule listeners change the matching-rule triangle's whole-system score?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_matching_own_rule/hypotheses.md) and committed (75eca6fa, branch `study/nov28-topo-batch9`) before the full run. All",
+   "path": "org_frontier/studies/listeners_matching_own_rule",
+   "reproduce": [
+    "python org_frontier/studies/listeners_matching_own_rule/run.py --quick"
    ],
    "runtime": "fast"
   },

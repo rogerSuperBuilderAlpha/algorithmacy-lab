@@ -3727,6 +3727,15 @@
       "source": "org_frontier/questions/q108_controllability/FINDINGS.md (H1-H4)"
     },
     {
+      "name": "listeners-matching-own-rule",
+      "cmd": "python org_frontier/studies/listeners_matching_own_rule/run.py --quick",
+      "expect": [
+        "C1 copy-listener m=1 AND/AND reproduces 2.0 / 12.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listeners_matching_own_rule/FINDINGS.md"
+    },
+    {
       "name": "q110-reversibility",
       "cmd": "python -m org_frontier.questions.q110_reversibility.probe_reversibility",
       "expect": [
