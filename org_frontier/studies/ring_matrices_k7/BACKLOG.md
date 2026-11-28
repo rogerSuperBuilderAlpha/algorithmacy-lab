@@ -5,3 +5,4 @@
 3. **k = 8** (n = 9, about 4 million partitions) needs a time estimate first.
 
 None of these had been started when this study was written.
+4. Not started: record the reported φ itself at k = 7 (this study checked only which cut is reported).
