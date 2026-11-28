@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 196,
+  "study": 197,
   "foundations": 9,
   "open": 15
  },
@@ -9343,8 +9343,10 @@
    "title": "Prospective test of the abstention state rule",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a",
    "path": "org_frontier/studies/abstention_prospective",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/abstention_prospective/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
@@ -11365,6 +11367,15 @@
     "python org_frontier/studies/update_order_quorum/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "veto_hybrids",
+   "title": "Veto-plus-quorum votes at five parties",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), six-node cases, probe 464 input noise η = 0.05 and 0.2. Hypotheses were",
+   "path": "org_frontier/studies/veto_hybrids",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
