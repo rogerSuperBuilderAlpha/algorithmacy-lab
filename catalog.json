@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 191,
+  "study": 189,
   "foundations": 9,
   "open": 15
  },
@@ -9328,17 +9328,6 @@
   },
   {
    "kind": "study",
-   "id": "abstention_factor",
-   "title": "Abstention and the party-noise factor",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a",
-   "path": "org_frontier/studies/abstention_factor",
-   "reproduce": [
-    "python org_frontier/studies/abstention_factor/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "active_label_acquisition",
    "title": "Active label acquisition (agenda #25)",
    "finding": "labels), no acquisition policy beats random by the pre-registered",
@@ -11048,15 +11037,6 @@
     "python org_frontier/studies/shared_share_ties/run.py --quick"
    ],
    "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "six_voter_law",
-   "title": "The quorum ratio law at six voters",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), seven nodes (coordinator S plus six voters), probe 464 independent input",
-   "path": "org_frontier/studies/six_voter_law",
-   "reproduce": [],
-   "runtime": "unregistered"
   },
   {
    "kind": "study",
