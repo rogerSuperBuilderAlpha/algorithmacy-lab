@@ -10174,8 +10174,10 @@
    "title": "Holdout test: do the three-node findings hold on fresh four- and five-node forms?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
    "path": "org_frontier/studies/holdout_connectivity_parity",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/holdout_connectivity_parity/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
