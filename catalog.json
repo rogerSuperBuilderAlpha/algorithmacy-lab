@@ -11468,6 +11468,17 @@
   },
   {
    "kind": "study",
+   "id": "or_switch_on_grid",
+   "title": "Where \"or\" readers switch on, on a 0.01 grid",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, r = 0.1, \"or\" readers, flip probability e on a 0.01 grid from 0.75 to 0.90 (32 cases). Hypotheses committed first (`e74365c574cb6c92c50136dd4cc57de444a63842`)",
+   "path": "org_frontier/studies/or_switch_on_grid",
+   "reproduce": [
+    "python org_frontier/studies/or_switch_on_grid/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "oscillatory_scaling",
    "title": "Oscillatory Φ scaling (agenda #11)",
    "finding": "traveling wave, period=n) carries a **constant Φ=2.0** law over",
