@@ -3548,6 +3548,15 @@
       "source": "org_frontier/questions/q97_coordinated_adversary/FINDINGS.md (H1-H4)"
     },
     {
+      "name": "pairs-cut",
+      "cmd": "python org_frontier/studies/pairs_cut/run.py --quick",
+      "expect": [
+        "C1 k=3 complete AND/AND: 150 of 150 partitions have raw φ = cut count, reported φ=12.000000: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/pairs_cut/FINDINGS.md"
+    },
+    {
       "name": "q99-binding-distinction",
       "cmd": "python -m org_frontier.questions.q99_binding_distinction.probe_binding_distinction",
       "expect": [
@@ -8756,6 +8765,16 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
+      "name": "or2-switch-test",
+      "cmd": "python org_frontier/studies/or2_switch_test/run.py --quick",
+      "expect": [
+        "OR2 x=0.402 quiet=0.184679 target=0.058215",
+        "OR2 x=0.403 quiet=0.182341 target=0.057755"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/or2_switch_test/FINDINGS.md"
+    },
+    {
       "name": "flat-rule-holdout",
       "cmd": "python org_frontier/studies/flat_rule_holdout/run.py --quick",
       "expect": [
@@ -8942,6 +8961,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/noisy_readers_beyond/FINDINGS.md"
+    },
+    {
+      "name": "noisy-readers-fine",
+      "cmd": "python org_frontier/studies/noisy_readers_fine/run.py --quick",
+      "expect": [
+        "(2,1) r=0.1 or e=0.85 state=01110 full-group phi=0.017006",
+        "(3,1) r=0.1 or e=0.8 state=01110 full-group phi=0.000561"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/noisy_readers_fine/FINDINGS.md"
     }
   ]
 }
