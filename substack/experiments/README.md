@@ -25,6 +25,7 @@ every number in it.
 | 2026-11-28 | [One coin for everyone](2026-11-28-one-coin-for-everyone.md) | [`org_frontier/studies/shared_flip/`](../../org_frontier/studies/shared_flip/) |
 | 2026-11-28 | [Which tied state PyPhi picks, and why it looks arbitrary](2026-11-28-which-tied-state-pyphi-picks.md) | [`org_frontier/studies/specified_state_ties/`](../../org_frontier/studies/specified_state_ties/) |
 | 2026-11-28 | [One ratio explains the cause value at every cut, including the coordinator's](2026-11-28-one-ratio-every-cut.md) | [`org_frontier/studies/cause_mixed_cuts/`](../../org_frontier/studies/cause_mixed_cuts/) |
+| 2026-11-28 | [Why a ring scores the same in every state](2026-11-28-why-every-state-gives-the-same-score.md) | [`org_frontier/studies/ring_gauge/`](../../org_frontier/studies/ring_gauge/) |
 | 2026-11-28 | [A memory that slips](2026-11-28-a-memory-that-slips.md) | [`org_frontier/studies/noisy_learner/`](../../org_frontier/studies/noisy_learner/) |
 | 2026-11-28 | [The cause formula works for any group of people, not just one or all of them](2026-11-28-cause-any-group.md) | [`org_frontier/studies/cause_subset_cuts/`](../../org_frontier/studies/cause_subset_cuts/) |
 | 2026-11-28 | [Which networks does PyPhi's early stop get wrong?](2026-11-28-which-networks-disagree-with-a-full-search.md) | [`org_frontier/studies/disagreement_predictor/`](../../org_frontier/studies/disagreement_predictor/) |
@@ -57,6 +58,7 @@ every number in it.
 | 2026-11-28 | [A vote and its mirror image do not behave alike under abstention, but they match exactly once you flip the noise too](2026-11-28-flip-the-vote-flip-the-noise.md) | [`org_frontier/studies/mirror_one_sided_noise/`](../../org_frontier/studies/mirror_one_sided_noise/) |
 | 2026-11-28 | [The two-noise formula predicted every new case, and the weakest cut switched where it said](2026-11-28-two-noises-repair.md) | [`org_frontier/studies/two_noises_repair/`](../../org_frontier/studies/two_noises_repair/) |
 | 2026-11-28 | [Two kinds of noise: the simple product works only until the weakest cut changes](2026-11-28-two-noises-product.md) | [`org_frontier/studies/two_noises_parity_hub/`](../../org_frontier/studies/two_noises_parity_hub/) |
+| 2026-11-28 | [Give the unread listener a reader](2026-11-28-give-the-unread-listener-a-reader.md) | [`org_frontier/studies/listeners_matching_reader/`](../../org_frontier/studies/listeners_matching_reader/) |
 | 2026-11-28 | [Mixing the readers](2026-11-28-mixing-the-readers.md) | [`org_frontier/studies/reader_mixes/`](../../org_frontier/studies/reader_mixes/) |
 | 2026-11-28 | [Some votes can't lose value to abstention; for the rest, the loss follows a curve we only spotted afterwards](2026-11-28-the-floor-and-the-fall.md) | [`org_frontier/studies/abstention_floor_rule/`](../../org_frontier/studies/abstention_floor_rule/) |
 | 2026-11-28 | [A gate on the memory](2026-11-28-a-gate-on-the-memory.md) | [`org_frontier/studies/and_readers/`](../../org_frontier/studies/and_readers/) |
