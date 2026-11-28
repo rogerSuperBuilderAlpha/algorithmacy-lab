@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 327,
+  "study": 328,
   "foundations": 9,
   "open": 15
  },
@@ -10880,6 +10880,17 @@
    "path": "org_frontier/studies/learning_coordinator",
    "reproduce": [
     "python org_frontier/studies/learning_coordinator/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "line_position_one",
+   "title": "Why line networks stop at position 0 or 1",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342). 1,700 cells (grids in `hypotheses.md`). Derivation, hypotheses and the control: commit fcfc9ed5, before any PyPhi run on this grid (a two-cell `--quick` check of line cells at n = 3 and 4 ran after it and before the full run; both matched; earlier I also looked at PyPhi's states and position-0…",
+   "path": "org_frontier/studies/line_position_one",
+   "reproduce": [
+    "python org_frontier/studies/line_position_one/run.py --quick"
    ],
    "runtime": "fast"
   },
