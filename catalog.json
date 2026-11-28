@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 262,
+  "study": 264,
   "foundations": 9,
   "open": 15
  },
@@ -9704,6 +9704,17 @@
   },
   {
    "kind": "study",
+   "id": "cut_catalogue",
+   "title": "Every cut of the complete platform triangle",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_catalogue/hypotheses.md) and committed (ec261a80) before any per-cut φ was computed. All numbers from",
+   "path": "org_frontier/studies/cut_catalogue",
+   "reproduce": [
+    "python org_frontier/studies/cut_catalogue/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "cut_level_cause_law",
    "title": "Cut-level cause law",
    "finding": "Hypotheses and predictions were committed first (commit `7f8d0791`: `hypotheses.md`, `laws.py`, `predictions.json`). All 40 cells were then run with PyPhi pin `b78d0e342` (the system analysis, plus the cause and effect value at two fixed cuts). Numbers are in `results/results.json`",
@@ -10638,6 +10649,17 @@
    "path": "org_frontier/studies/listeners_mismatch",
    "reproduce": [
     "python org_frontier/studies/listeners_mismatch/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "listeners_own_rule",
+   "title": "Listeners with a rule of their own on the mismatched triangle",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_own_rule/hypotheses.md) and committed (ec261a80) before any φ of these systems was computed. All",
+   "path": "org_frontier/studies/listeners_own_rule",
+   "reproduce": [
+    "python org_frontier/studies/listeners_own_rule/run.py --quick"
    ],
    "runtime": "fast"
   },
