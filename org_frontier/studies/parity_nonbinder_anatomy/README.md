@@ -21,3 +21,5 @@ fail.
 
 Files: [hypotheses.md](hypotheses.md), [FINDINGS.md](FINDINGS.md), [results/results.json](results/results.json),
 [BACKLOG.md](BACKLOG.md).
+
+CI check: `parity-nonbinder-anatomy` in `ci/reproduce.json` re-derives the three headline numbers.
