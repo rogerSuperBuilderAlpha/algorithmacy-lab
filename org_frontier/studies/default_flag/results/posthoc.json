@@ -1,0 +1,29 @@
+{
+ "scored": {
+  "held_classes": 12,
+  "held_tables": 288,
+  "verdict_match": 288,
+  "phi_match_1e6": 288,
+  "label_match": 12,
+  "classes": 676,
+  "sensitive": 104,
+  "share_sensitive": 0.153846,
+  "every_tie_classes": 114,
+  "every_tie_sensitive": 0,
+  "part_a_seconds": 854
+ },
+ "post_hoc": {
+  "binds_count_distribution": {
+   "0": 168,
+   "4": 22,
+   "6": 10,
+   "8": 26,
+   "10": 14,
+   "12": 18,
+   "14": 6,
+   "16": 6,
+   "20": 2,
+   "24": 404
+  }
+ }
+}
