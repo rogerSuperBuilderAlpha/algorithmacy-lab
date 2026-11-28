@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 186,
+  "study": 187,
   "foundations": 9,
   "open": 15
  },
@@ -9903,6 +9903,15 @@
     "python org_frontier/studies/ergodic_sticky_returns/analyze_returns.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "factor_branches",
+   "title": "Prospective test of the two-curve rule",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2, party-side flips ε, whole Φ = maximum over reachable states",
+   "path": "org_frontier/studies/factor_branches",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
