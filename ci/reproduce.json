@@ -3596,6 +3596,16 @@
       "source": "org_frontier/questions/q115_market_value/FINDINGS.md (H1-H4)"
     },
     {
+      "name": "listeners-k4",
+      "cmd": "python org_frontier/studies/listeners_k4/run.py --quick",
+      "expect": [
+        "C1 m=0 reproduces platform_triangle k=4 (whole Φ and top φ): PASS",
+        "AND OR  m1   states=9  whole=0.093109 top=12.000000 top_states=1 full_bound=N pooled_ties=P1P2P3P4"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listeners_k4/FINDINGS.md"
+    },
+    {
       "name": "q116-value-against-structure",
       "cmd": "python -m org_frontier.questions.q116_value_against_structure.probe_value_against_structure",
       "expect": [

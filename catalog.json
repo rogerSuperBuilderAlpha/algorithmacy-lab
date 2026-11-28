@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 253,
+  "study": 254,
   "foundations": 9,
   "open": 15
  },
@@ -10583,6 +10583,17 @@
    "path": "org_frontier/studies/learning_coordinator",
    "reproduce": [
     "python org_frontier/studies/learning_coordinator/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "listeners_k4",
+   "title": "Private listeners on the four-platform mismatched triangle",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_k4/hypotheses.md) and committed (ec261a80) before the full run. All numbers from",
+   "path": "org_frontier/studies/listeners_k4",
+   "reproduce": [
+    "python org_frontier/studies/listeners_k4/run.py --quick"
    ],
    "runtime": "fast"
   },
