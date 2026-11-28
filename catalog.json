@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 263,
+  "study": 262,
   "foundations": 9,
   "open": 15
  },
@@ -9482,6 +9482,17 @@
   },
   {
    "kind": "study",
+   "id": "cause_cut_repertoire",
+   "title": "Cause cut repertoire",
+   "finding": "Hypotheses and predictions were committed first (commit `798ace81`: `hypotheses.md`, `laws.py`, `predictions.json`). All 48 cells were then run with PyPhi pin `b78d0e342` (the cause value at each single-node cut and at Cut P, using the system state from `system_intrinsic_information`). Numbers are in `results/results.json`",
+   "path": "org_frontier/studies/cause_cut_repertoire",
+   "reproduce": [
+    "python org_frontier/studies/cause_cut_repertoire/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "commit_noise_phase",
    "title": "Commit-noise phase transition (agenda #6)",
    "finding": "down as a monotone glide on both the conjunctive hub (Φ 2.0→0) and the",
@@ -9688,17 +9699,6 @@
    "path": "org_frontier/studies/correlated_party_duty",
    "reproduce": [
     "python org_frontier/studies/correlated_party_duty/analyze_duty.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "cut_catalogue",
-   "title": "Every cut of the complete platform triangle",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_catalogue/hypotheses.md) and committed (ec261a80) before any per-cut φ was computed. All numbers from",
-   "path": "org_frontier/studies/cut_catalogue",
-   "reproduce": [
-    "python org_frontier/studies/cut_catalogue/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10638,17 +10638,6 @@
    "path": "org_frontier/studies/listeners_mismatch",
    "reproduce": [
     "python org_frontier/studies/listeners_mismatch/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "listeners_own_rule",
-   "title": "Listeners with a rule of their own on the mismatched triangle",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_own_rule/hypotheses.md) and committed (ec261a80) before any φ of these systems was computed. All",
-   "path": "org_frontier/studies/listeners_own_rule",
-   "reproduce": [
-    "python org_frontier/studies/listeners_own_rule/run.py --quick"
    ],
    "runtime": "fast"
   },
