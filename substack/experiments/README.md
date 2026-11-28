@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [One ratio explains the cause value at every cut, including the coordinator's](2026-11-28-one-ratio-every-cut.md) | [`org_frontier/studies/cause_mixed_cuts/`](../../org_frontier/studies/cause_mixed_cuts/) |
 | 2026-11-28 | [The cause formula works for any group of people, not just one or all of them](2026-11-28-cause-any-group.md) | [`org_frontier/studies/cause_subset_cuts/`](../../org_frontier/studies/cause_subset_cuts/) |
 | 2026-11-28 | [I worked out the cause formula by hand: right for the people's cuts, wrong for the coordinator's](2026-11-28-cause-by-hand.md) | [`org_frontier/studies/cause_cut_repertoire/`](../../org_frontier/studies/cause_cut_repertoire/) |
 | 2026-11-28 | [A majority vote that only counts as one thing when its readers make mistakes](2026-11-28-a-vote-that-needs-noise.md) | [`org_frontier/studies/majority_eta_curve/`](../../org_frontier/studies/majority_eta_curve/) |
@@ -45,6 +46,7 @@ every number in it.
 | 2026-11-28 | [A second unreliable go-between takes one more share of what is left, and it is not the same as one worse go-between](2026-11-28-two-go-betweens.md) | [`org_frontier/studies/two_relays/`](../../org_frontier/studies/two_relays/) |
 | 2026-11-28 | [The tight three-way core scores 6.0 on its own, and adding members lowers the whole](2026-11-28-the-core-by-itself.md) | [`org_frontier/studies/mutual_core/`](../../org_frontier/studies/mutual_core/) |
 | 2026-11-28 | [On the all-or-nothing votes, the extra loss starts exactly where the flip rate equals the reading noise](2026-11-28-where-the-extra-factor-starts.md) | [`org_frontier/studies/extreme_g/`](../../org_frontier/studies/extreme_g/) |
+| 2026-11-28 | [The tie between all splits is not just an AND thing, and the ring has a few tied splits of its own](2026-11-28-ties-beyond-and.md) | [`org_frontier/studies/cut_ties/`](../../org_frontier/studies/cut_ties/) |
 | 2026-11-28 | [When the three people sometimes miscopy the go-between, "any yes" loses exactly (1 − p) three times over](2026-11-28-noise-on-the-last-step.md) | [`org_frontier/studies/last_hop_noise/`](../../org_frontier/studies/last_hop_noise/) |
 | 2026-11-28 | [A go-between that only flips one way: "any yes" and "all yes" stop being twins, and a noisy majority loses nothing](2026-11-28-one-way-flips.md) | [`org_frontier/studies/asymmetric_relay/`](../../org_frontier/studies/asymmetric_relay/) |
 | 2026-11-28 | [An outside listener cuts three platforms down to two](2026-11-28-an-extra-listener.md) | [`org_frontier/studies/triangle_exclusive/`](../../org_frontier/studies/triangle_exclusive/) |
@@ -56,7 +58,6 @@ every number in it.
 | 2026-11-28 | [Does the software's coin-flip change our counts for random setups? Barely: by 3 to 9 forms](2026-11-28-recounting-the-random-panels.md) | [`org_frontier/studies/tie_aware_panels/`](../../org_frontier/studies/tie_aware_panels/) |
 | 2026-11-28 | [The counting rule still works with six voters](2026-11-28-six-voters.md) | [`org_frontier/studies/six_voter_law/`](../../org_frontier/studies/six_voter_law/) |
 | 2026-11-28 | [A fifth guess that didn't hold: the switch that stopped being a twin](2026-11-28-the-twin-guess.md) | [`org_frontier/studies/switch_drivers/`](../../org_frontier/studies/switch_drivers/) |
-| 2026-11-28 | [The tie between all splits is not just an AND thing, and the ring has a few tied splits of its own](2026-11-28-ties-beyond-and.md) | [`org_frontier/studies/cut_ties/`](../../org_frontier/studies/cut_ties/) |
 | 2026-11-28 | [When voters can abstain, the group is usually just as tightly bound as before](2026-11-28-abstention-costs-nothing.md) | [`org_frontier/studies/abstention_factor/`](../../org_frontier/studies/abstention_factor/) |
 | 2026-11-28 | [A rule found after the fact predicted 32 new numbers exactly, then failed on the extreme votes](2026-11-28-a-rule-found-late-held.md) | [`org_frontier/studies/factor_branches/`](../../org_frontier/studies/factor_branches/) |
 | 2026-11-28 | [Private listeners cut one kind of group to a sixth and left another exactly alone](2026-11-28-listeners-change-nothing.md) | [`org_frontier/studies/listeners_mismatch/`](../../org_frontier/studies/listeners_mismatch/) |

@@ -9493,6 +9493,17 @@
   },
   {
    "kind": "study",
+   "id": "cause_mixed_cuts",
+   "title": "Cause mixed cuts",
+   "finding": "Hypotheses and predictions were committed first (commit `865cd028`: `hypotheses.md`, `laws.py`, `predictions.json`). All 28 cells were then run with PyPhi pin `b78d0e342`: the cause value at every non-empty set of cut nodes (932 cuts: 452 without the hub, 28 hub alone, 452 hub plus people), plus PyPhi's partitioned forward cause probability at each cut. Numbers are in `results/results.json`",
+   "path": "org_frontier/studies/cause_mixed_cuts",
+   "reproduce": [
+    "python org_frontier/studies/cause_mixed_cuts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "cause_subset_cuts",
    "title": "Cause subset cuts",
    "finding": "Hypotheses and predictions were committed first (commit `54233e08`: `hypotheses.md`, `laws.py`, `predictions.json`). All 28 cells were then run with PyPhi pin `b78d0e342`: the cause value at the cut of every group of people (all 612 non-empty groups) and at the hub's cut, using the system state from `system_intrinsic_information`. Numbers are in `results/results.json`",
@@ -9743,17 +9754,6 @@
    "path": "org_frontier/studies/cut_shapes",
    "reproduce": [
     "python org_frontier/studies/cut_shapes/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "cut_ties",
-   "title": "Do normalized-φ ties happen outside AND/AND?",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_ties/hypotheses.md) and committed (4e749c8a) before any per-cut φ of these systems was computed",
-   "path": "org_frontier/studies/cut_ties",
-   "reproduce": [
-    "python org_frontier/studies/cut_ties/run.py --quick"
    ],
    "runtime": "fast"
   },
