@@ -9862,8 +9862,10 @@
    "title": "Where do effect-side ties occur?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), tie-aware choices (every cause x effect tie choice scored), threshold 1e-9",
    "path": "org_frontier/studies/effect_side_ties",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/effect_side_ties/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
