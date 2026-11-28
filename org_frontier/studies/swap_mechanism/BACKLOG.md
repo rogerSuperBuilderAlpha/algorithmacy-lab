@@ -6,4 +6,4 @@
    every renaming's order along the swapped positions) and test it on all 58 binding states.
 3. **Port the invariance into the flag** (see default_flag) and check it predicts the 38 pairs.
 
-Status: none of these has been started yet (as of PR #PRNUM).
+Status: none of these has been started yet (as of PR #1079).
