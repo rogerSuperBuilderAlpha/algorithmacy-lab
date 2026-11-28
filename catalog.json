@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 288,
+  "study": 289,
   "foundations": 9,
   "open": 15
  },
@@ -11728,6 +11728,17 @@
    "path": "org_frontier/studies/second_parity_holdout",
    "reproduce": [
     "python org_frontier/studies/second_parity_holdout/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "shared_flip",
+   "title": "A shared flip across the readers of the learner",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, (2,1), r = 0.1. Hypotheses pushed in",
+   "path": "org_frontier/studies/shared_flip",
+   "reproduce": [
+    "python org_frontier/studies/shared_flip/run.py --quick"
    ],
    "runtime": "fast"
   },
