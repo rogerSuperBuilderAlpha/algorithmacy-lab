@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 323,
+  "study": 329,
   "foundations": 9,
   "open": 15
  },
@@ -9869,6 +9869,17 @@
   },
   {
    "kind": "study",
+   "id": "disagreement_predictor_v2",
+   "title": "Disagreement predictor v2",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342). 1,334 test networks, fresh seed 20261202 (hash of all networks in `predictions.json`): 950 random (400 three-node, 400 four-node, 150 five-node) and 384 structured (168 parity-hub, 168 line, 48 two-pairs)",
+   "path": "org_frontier/studies/disagreement_predictor_v2",
+   "reproduce": [
+    "python org_frontier/studies/disagreement_predictor_v2/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "discriminant_boundaries",
    "title": "Discriminant boundaries — what algorithmacy is not",
    "finding": "A pre-registered discriminant battery: faithful Boolean models of algorithmacy's neighbour constructs,",
@@ -9952,6 +9963,17 @@
    "path": "org_frontier/studies/dual_principal_conflict",
    "reproduce": [
     "python org_frontier/studies/dual_principal_conflict/analyze_dual.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "dual_quota_symmetry",
+   "title": "dual_quota_symmetry: is \"quota q and quota W − q + 1 give the same whole Φ\" a bit-flip symmetry?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), whole Φ = largest Φ over reachable states, `noisy_tpm`-style transition tables. Hypotheses committed first (`9b667aed2cc4a07ac4677e772f139ccf68014034`)",
+   "path": "org_frontier/studies/dual_quota_symmetry",
+   "reproduce": [
+    "python org_frontier/studies/dual_quota_symmetry/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10819,6 +10841,17 @@
   },
   {
    "kind": "study",
+   "id": "late_stop_prospective",
+   "title": "Late-stop prospective test",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342). 1,406 run cells and 4 control cells (grids in `hypotheses.md`). Predictions, the frozen rules and the hypotheses: commit bf3aa9ec, before any PyPhi run of this study (the 4-cell `--quick` check ran after that commit and before the full run; all four cells matched their prediction, so I had…",
+   "path": "org_frontier/studies/late_stop_prospective",
+   "reproduce": [
+    "python org_frontier/studies/late_stop_prospective/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "lazy_update",
    "title": "Lazy update: nodes that sometimes keep their last state, on quorum hubs",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -10847,6 +10880,17 @@
    "path": "org_frontier/studies/learning_coordinator",
    "reproduce": [
     "python org_frontier/studies/learning_coordinator/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "line_position_one",
+   "title": "Why line networks stop at position 0 or 1",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342). 1,700 cells (grids in `hypotheses.md`). Derivation, hypotheses and the control: commit fcfc9ed5, before any PyPhi run on this grid (a two-cell `--quick` check of line cells at n = 3 and 4 ran after it and before the full run; both matched; earlier I also looked at PyPhi's states and position-0…",
+   "path": "org_frontier/studies/line_position_one",
+   "reproduce": [
+    "python org_frontier/studies/line_position_one/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11034,6 +11078,17 @@
    "path": "org_frontier/studies/maj3_other_rules",
    "reproduce": [
     "python org_frontier/studies/maj3_other_rules/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "maj5_boundary_scan",
+   "title": "maj5_boundary_scan: does five-party majority have a whole-Φ step in the flip noise ε?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), whole Φ = largest Φ over reachable states, `noisy_tpm`. Hypotheses committed first (`65077e5dce3283e1e53b0682610bab24aae16645`)",
+   "path": "org_frontier/studies/maj5_boundary_scan",
+   "reproduce": [
+    "python org_frontier/studies/maj5_boundary_scan/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -12707,6 +12762,17 @@
    "path": "org_frontier/studies/unanimous_repertoires",
    "reproduce": [
     "python org_frontier/studies/unanimous_repertoires/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "unequal_relays_v2",
+   "title": "Two relays with different flip rates, second pre-registration",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), full group in every reachable state. Second pre-registration, hypotheses committed first (`b0b8c839f43aa78190710f9fd708bcbfa778a0c3`). Controls (all from stored merged studies) passed: one relay at q = 0.1, 0.2 matches `noisy_relay` (six values), equal rates (0.1, 0.1) match `two_relays` (0.686877), two relays at q = 0 match `delay_quorum` d = 2 (1.0…",
+   "path": "org_frontier/studies/unequal_relays_v2",
+   "reproduce": [
+    "python org_frontier/studies/unequal_relays_v2/run.py --quick"
    ],
    "runtime": "fast"
   },
