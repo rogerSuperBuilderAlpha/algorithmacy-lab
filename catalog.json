@@ -11105,6 +11105,17 @@
   },
   {
    "kind": "study",
+   "id": "noisy_readers_beyond",
+   "title": "Past the guesswork point: flip probabilities above one half",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, r = 0.1. Hypotheses pushed in",
+   "path": "org_frontier/studies/noisy_readers_beyond",
+   "reproduce": [
+    "python org_frontier/studies/noisy_readers_beyond/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "noisy_readers_edge",
    "title": "Where does the loose reader's plateau end?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, r = 0.1. Hypotheses pushed in",
@@ -11563,17 +11574,6 @@
    "path": "org_frontier/studies/ring_k6",
    "reproduce": [
     "python org_frontier/studies/ring_k6/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "ring_k6_ties",
-   "title": "Do the ring's tied cuts stay the rotations at six platforms?",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_k6_ties/hypotheses.md) and committed (a49f8c3c, branch `study/nov28-topo-batch6`) before any k = 6 ring",
-   "path": "org_frontier/studies/ring_k6_ties",
-   "reproduce": [
-    "python org_frontier/studies/ring_k6_ties/run.py --quick"
    ],
    "runtime": "fast"
   },
