@@ -9332,8 +9332,10 @@
    "title": "Abstention and the party-noise factor",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a",
    "path": "org_frontier/studies/abstention_factor",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/abstention_factor/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
