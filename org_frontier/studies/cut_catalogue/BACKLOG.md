@@ -6,3 +6,5 @@
 3. **k = 6** catalogue (n = 7, roughly 50 000 partitions).
 
 None of these had been started when this study was written.
+
+4. **Not started:** nothing else from this study is in progress.
