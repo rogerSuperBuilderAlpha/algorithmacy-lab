@@ -1,0 +1,123 @@
+{
+ "five_party_sample": {
+  "count_ui": {
+   "n": 14,
+   "bind_some": 0,
+   "bind_every": 0,
+   "bind_default": 0
+  },
+  "count_other": {
+   "n": 10,
+   "bind_some": 10,
+   "bind_every": 6,
+   "bind_default": 8
+  },
+  "table": {
+   "n": 6,
+   "bind_some": 0,
+   "bind_every": 0,
+   "bind_default": 0
+  }
+ },
+ "five_party_one_sided_count_only": {
+  "n": 9,
+  "bind_some": 9
+ },
+ "five_party_binding_phi_some": [
+  0.053679,
+  0.053679,
+  0.0625,
+  0.072874,
+  0.072874,
+  0.072874,
+  0.140052,
+  0.140052,
+  0.140052,
+  0.245112
+ ],
+ "five_party_tie_dependent": [
+  {
+   "h": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "phi_some": 0.053679,
+   "phi_every": 0.0,
+   "phi_default": 0.0
+  },
+  {
+   "h": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "phi_some": 0.0625,
+   "phi_every": 0.0,
+   "phi_default": 0.0625
+  },
+  {
+   "h": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "phi_some": 0.053679,
+   "phi_every": 0.0,
+   "phi_default": 0.053679
+  },
+  {
+   "h": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "phi_some": 0.140052,
+   "phi_every": 0.0,
+   "phi_default": 0.0
+  }
+ ],
+ "three_party_stored": {
+  "both": {
+   "tables": 4,
+   "bind_some": 0
+  },
+  "one": {
+   "tables": 56,
+   "bind_some": 8
+  },
+  "neither": {
+   "tables": 196,
+   "bind_some": 52
+  }
+ },
+ "four_party_stored": {
+  "both": {
+   "tables": 256,
+   "bind_some": 0,
+   "bind_every": 0
+  },
+  "one": {
+   "tables": 7680,
+   "bind_some": 512,
+   "bind_every": 260
+  },
+  "neither": {
+   "tables": 57600,
+   "bind_some": 7424,
+   "bind_every": 380
+  }
+ }
+}
