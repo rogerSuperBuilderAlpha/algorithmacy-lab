@@ -8775,6 +8775,16 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
+      "name": "maj3-jump-location",
+      "cmd": "python org_frontier/studies/maj3_jump_location/run.py --quick",
+      "expect": [
+        "MAJ3 eps=0.44 eta=0.15 whole=0.022776",
+        "MAJ3 eps=0.44 eta=0.2 whole=0.073984"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/maj3_jump_location/FINDINGS.md"
+    },
+    {
       "name": "or2-switch-test",
       "cmd": "python org_frontier/studies/or2_switch_test/run.py --quick",
       "expect": [

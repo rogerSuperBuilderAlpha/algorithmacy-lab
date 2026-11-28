@@ -17,6 +17,7 @@ every number in it.
 | 2026-11-28 | [When each person's view is usually wrong](2026-11-28-a-view-that-is-usually-wrong.md) | [`org_frontier/studies/noisy_readers_beyond/`](../../org_frontier/studies/noisy_readers_beyond/) |
 | 2026-11-28 | [A plateau that lasts until the memory becomes pure guesswork](2026-11-28-a-plateau-that-ends-at-the-edge.md) | [`org_frontier/studies/noisy_readers_edge/`](../../org_frontier/studies/noisy_readers_edge/) |
 | 2026-11-28 | [When the view is mostly static](2026-11-28-when-the-view-is-mostly-static.md) | [`org_frontier/studies/noisy_readers_wide/`](../../org_frontier/studies/noisy_readers_wide/) |
+| 2026-11-28 | [The jump in the three-voter majority is a boundary, and it sits at exactly 0.2](2026-11-28-the-jump-is-a-boundary.md) | [`org_frontier/studies/maj3_jump_location/`](../../org_frontier/studies/maj3_jump_location/) |
 | 2026-11-28 | [I worked out the cause formula by hand: right for the people's cuts, wrong for the coordinator's](2026-11-28-cause-by-hand.md) | [`org_frontier/studies/cause_cut_repertoire/`](../../org_frontier/studies/cause_cut_repertoire/) |
 | 2026-11-28 | [A majority vote that only counts as one thing when its readers make mistakes](2026-11-28-a-vote-that-needs-noise.md) | [`org_frontier/studies/majority_eta_curve/`](../../org_frontier/studies/majority_eta_curve/) |
 | 2026-11-28 | [The straight line fails at two voters: the switch is at 0.409, not 0.402](2026-11-28-the-line-that-failed-at-two-voters.md) | [`org_frontier/studies/or2_switch_test/`](../../org_frontier/studies/or2_switch_test/) |
