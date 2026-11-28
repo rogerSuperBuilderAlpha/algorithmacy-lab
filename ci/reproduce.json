@@ -4436,6 +4436,15 @@
       "source": "org_frontier/studies/holistic_residual_n5_unconstrained/FINDINGS.md"
     },
     {
+      "name": "holdout-connectivity-parity",
+      "cmd": "python org_frontier/studies/holdout_connectivity_parity/run.py --quick",
+      "expect": [
+        "n=4 first 40 forms: strongly connected 13, binding 9, non-strongly-connected binding 0"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/holdout_connectivity_parity/FINDINGS.md"
+    },
+    {
       "name": "three-node-orbits",
       "cmd": "python org_frontier/studies/three_node_orbits/run.py --quick",
       "expect": [
@@ -8083,6 +8092,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/six_voter_law/FINDINGS.md"
+    },
+    {
+      "name": "abstention-prospective",
+      "cmd": "python org_frontier/studies/abstention_prospective/run.py --quick",
+      "expect": [
+        "OR3 a=0 whole=1.041518 class=all-no"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/abstention_prospective/FINDINGS.md"
     }
   ]
 }
