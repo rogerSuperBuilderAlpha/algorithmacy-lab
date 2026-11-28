@@ -8,4 +8,4 @@
    find what separates them from the rest.
 4. **Four parties with parties that do not copy S** (reading each other); does the rule survive?
 
-Status: none of these has been started yet (as of PR #1033, sync 2).
+Status: none of these has been started yet (as of PR #1033, sync 3).
