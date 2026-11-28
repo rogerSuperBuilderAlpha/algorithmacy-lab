@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 312,
+  "study": 313,
   "foundations": 9,
   "open": 15
  },
@@ -9510,6 +9510,17 @@
    "path": "org_frontier/studies/cause_mixed_cuts",
    "reproduce": [
     "python org_frontier/studies/cause_mixed_cuts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "cause_side_derivation",
+   "title": "The cause half of \"raw φ is the cut count\"",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_side_derivation/hypotheses.md) and committed (d13b037d, branch `study/nov28-topo-batch13`) before any cause-side repertoire was read",
+   "path": "org_frontier/studies/cause_side_derivation",
+   "reproduce": [
+    "python org_frontier/studies/cause_side_derivation/run.py --quick"
    ],
    "runtime": "fast"
   },
