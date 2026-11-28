@@ -11583,8 +11583,10 @@
    "title": "Do ties between states related by a renaming ever matter?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable state, every (cause state, effect state) tie choice scored with",
    "path": "org_frontier/studies/tie_symmetry_orbits",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/tie_symmetry_orbits/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
