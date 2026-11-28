@@ -4,3 +4,5 @@
 2. **S-first schedules with noise**, using a correlated-party TPM that PyPhi accepts (check what the pin allows).
 3. **Noise on the parties' reads** in S-last schedules.
 4. **Finer r near 0** (0.001, 0.01) to see where the 2.0 → 0.85 jump happens.
+
+Status: PR open; none of the items above had been started.
