@@ -11436,6 +11436,17 @@
   },
   {
    "kind": "study",
+   "id": "two_relays",
+   "title": "Two noisy relays",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
+   "path": "org_frontier/studies/two_relays",
+   "reproduce": [
+    "python org_frontier/studies/two_relays/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "two_sided_platform",
    "title": "Two-sided platform: two buyers and two sellers around one mediator",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
