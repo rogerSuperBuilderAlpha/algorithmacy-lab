@@ -7,3 +7,5 @@
 4. **Different rules for the two platforms** (P1 AND, P2 OR) with each shared-party rule.
 
 None of these had been started when PR #971 was opened.
+
+Status line updated after CI registration.
