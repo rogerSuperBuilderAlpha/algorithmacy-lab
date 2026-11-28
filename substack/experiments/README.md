@@ -17,6 +17,7 @@ every number in it.
 | 2026-11-28 | [Which tied state PyPhi picks, and why it looks arbitrary](2026-11-28-which-tied-state-pyphi-picks.md) | [`org_frontier/studies/specified_state_ties/`](../../org_frontier/studies/specified_state_ties/) |
 | 2026-11-28 | [One ratio explains the cause value at every cut, including the coordinator's](2026-11-28-one-ratio-every-cut.md) | [`org_frontier/studies/cause_mixed_cuts/`](../../org_frontier/studies/cause_mixed_cuts/) |
 | 2026-11-28 | [A memory that slips](2026-11-28-a-memory-that-slips.md) | [`org_frontier/studies/noisy_learner/`](../../org_frontier/studies/noisy_learner/) |
+| 2026-11-28 | [The boundary formula we fitted from three points held at every new place we tried](2026-11-28-the-boundary-formula-holds.md) | [`org_frontier/studies/maj3_boundary_test/`](../../org_frontier/studies/maj3_boundary_test/) |
 | 2026-11-28 | [The cause formula works for any group of people, not just one or all of them](2026-11-28-cause-any-group.md) | [`org_frontier/studies/cause_subset_cuts/`](../../org_frontier/studies/cause_subset_cuts/) |
 | 2026-11-28 | [The switch for four, five and six voters, to the fourth decimal](2026-11-28-the-switch-for-four-five-and-six-voters.md) | [`org_frontier/studies/or_switch_fine4/`](../../org_frontier/studies/or_switch_fine4/) |
 | 2026-11-28 | [Where the loose reading switches back on](2026-11-28-where-the-loose-reading-switches-back-on.md) | [`org_frontier/studies/noisy_readers_fine/`](../../org_frontier/studies/noisy_readers_fine/) |
@@ -91,6 +92,7 @@ every number in it.
 | 2026-11-23 | [With five people in step, the coin-flip decides every close call](2026-11-23-five-in-step.md) | [`org_frontier/studies/five_party_ties/`](../../org_frontier/studies/five_party_ties/) |
 | 2026-11-28 | [The cheapest way to split a ring never changes shape, and the cheapest way to split a fully connected group is to separate everyone](2026-11-28-the-cut-that-breaks-first.md) | [`org_frontier/studies/cut_shapes/`](../../org_frontier/studies/cut_shapes/) |
 | 2026-11-23 | [The two kinds of error match only going forward, and only up to 20%](2026-11-23-the-forward-match.md) | [`org_frontier/studies/unanimous_repertoires/`](../../org_frontier/studies/unanimous_repertoires/) |
+| 2026-11-28 | [Why the score is the number of cut connections](2026-11-28-why-the-score-is-the-cut-count.md) | [`org_frontier/studies/cut_count_derivation/`](../../org_frontier/studies/cut_count_derivation/) |
 | 2026-11-23 | [Having a voter who can win alone doesn't tell you when the error formula holds](2026-11-23-the-split-failed.md) | [`org_frontier/studies/majority_factor_split/`](../../org_frontier/studies/majority_factor_split/) |
 | 2026-11-23 | [A formula fitted to earlier numbers failed on new cases](2026-11-23-the-factor-failed.md) | [`org_frontier/studies/party_noise_factor/`](../../org_frontier/studies/party_noise_factor/) |
 | 2026-11-23 | [With four people in step, the software's coin-flip decides most close calls](2026-11-23-four-in-step.md) | [`org_frontier/studies/four_party_ties/`](../../org_frontier/studies/four_party_ties/) |
@@ -174,6 +176,7 @@ every number in it.
 | 2026-11-28 | [We tried to explain the hidden swap and every one of our six predictions failed](2026-11-28-the-swap-nobody-sees.md) | [`org_frontier/studies/swap_mechanism/`](../../org_frontier/studies/swap_mechanism/) |
 | 2026-11-28 | [A one-run flag now tells you whether renumbering the voters could change PyPhi's default verdict](2026-11-28-a-flag-for-the-numbering.md) | [`org_frontier/studies/default_flag/`](../../org_frontier/studies/default_flag/) |
 | 2026-11-28 | [With five voters, 14 of 62 count-only rules never hang together, four more than the four-voter pattern predicted](2026-11-28-five-voters-count-only.md) | [`org_frontier/studies/five_count_profiles/`](../../org_frontier/studies/five_count_profiles/) |
+| 2026-11-28 | [The numbering flag matched PyPhi in all 2,910 checks on networks it was never built for](2026-11-28-the-flag-goes-further.md) | [`org_frontier/studies/flag_beyond_family/`](../../org_frontier/studies/flag_beyond_family/) |
 
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 

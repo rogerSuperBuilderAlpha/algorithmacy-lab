@@ -26,6 +26,15 @@
       "source": "org_frontier/studies/which_cut_wins/FINDINGS.md"
     },
     {
+      "name": "flag-beyond-family",
+      "cmd": "python org_frontier/studies/flag_beyond_family/run.py --quick",
+      "expect": [
+        "forms 5; random 3-node 200; random 4-node 40; relay classes 80"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/flag_beyond_family/FINDINGS.md"
+    },
+    {
       "name": "specified-state-ties",
       "cmd": "python org_frontier/studies/specified_state_ties/run.py --quick",
       "expect": [
@@ -54,6 +63,15 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/lockstep_tie_choices/FINDINGS.md"
+    },
+    {
+      "name": "numbering-tests",
+      "cmd": "python org_frontier/tie_aware/test_numbering.py",
+      "expect": [
+        "all tests passed"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/tie_aware/numbering.py"
     },
     {
       "name": "lockstep-four-parties",
@@ -8014,6 +8032,15 @@
       "source": "org_frontier/questions/q220_observation_process_robustness/FINDINGS.md"
     },
     {
+      "name": "cut-count-derivation",
+      "cmd": "python org_frontier/studies/cut_count_derivation/run.py --quick",
+      "expect": [
+        "C1 k=3 complete AND/AND: 150 of 150 partitions have raw φ = cut count, reported φ=12.000000: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/cut_count_derivation/FINDINGS.md"
+    },
+    {
       "name": "q220-stage2-gap-aware-crqa",
       "cmd": "python -m org_frontier.questions.q220_observation_process_robustness.stage2.probe_stage2",
       "expect": [
@@ -8822,6 +8849,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
+    },
+    {
+      "name": "maj3-boundary-test",
+      "cmd": "python org_frontier/studies/maj3_boundary_test/run.py --quick",
+      "expect": [
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077",
+        "MAJ3 eta=0.25 eps=0.445 whole=0.062869"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/maj3_boundary_test/FINDINGS.md"
     },
     {
       "name": "or-switch-fine4",
