@@ -8861,6 +8861,16 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
+      "name": "maj3-boundary-test",
+      "cmd": "python org_frontier/studies/maj3_boundary_test/run.py --quick",
+      "expect": [
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077",
+        "MAJ3 eta=0.25 eps=0.445 whole=0.062869"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/maj3_boundary_test/FINDINGS.md"
+    },
+    {
       "name": "or-switch-fine4",
       "cmd": "python org_frontier/studies/or_switch_fine4/run.py --quick",
       "expect": [
