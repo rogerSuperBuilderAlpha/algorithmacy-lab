@@ -17,3 +17,5 @@ occurred (the share, 0.8667, met its 0.85 bar), so it is recorded as refuted.
 
 Files: [hypotheses.md](hypotheses.md), [FINDINGS.md](FINDINGS.md), [results/results.json](results/results.json),
 [BACKLOG.md](BACKLOG.md).
+
+CI check: `second-parity-holdout` in `ci/reproduce.json` re-derives the structure counts of the quick subset.
