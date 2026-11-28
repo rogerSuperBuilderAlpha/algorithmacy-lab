@@ -13,7 +13,7 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..",
 from org_frontier.classifier import forms  # noqa: E402
 from org_frontier.classifier.classifier import tpm_from_rules  # noqa: E402
 from org_frontier.tie_aware.numbering import (  # noqa: E402
-    default_phi_under, form_numbering_flag, move_state, numbering_flag, relabel_rules)
+    complement_rules, default_phi_under, form_numbering_flag, move_state, numbering_flag, relabel_rules)
 
 
 def test_move_state_is_a_bijection_and_composes():
@@ -68,6 +68,45 @@ def test_cli_numbering_line():
     with redirect_stdout(buf):
         cli.main(["--form", "ats_triad_mediator", "--numbering"])
     assert "numbering: default verdict binds under" in buf.getvalue()
+
+
+def test_complement_rules_twice_is_identity_and_moves_state_index():
+    import numpy as np
+    from org_frontier.classifier.classifier import tpm_from_rules
+    rules = forms.ats_triad_mediator()
+    t = np.asarray(tpm_from_rules(rules))
+    c = np.asarray(tpm_from_rules(complement_rules(rules)))
+    cc = np.asarray(tpm_from_rules(complement_rules(complement_rules(rules))))
+    assert (t == cc).all()
+    full = len(t) - 1
+    assert all((c[full - i] == 1 - t[i]).all() for i in range(len(t)))
+
+
+def test_synthetic_flip_picks_the_highest_index():
+    table = [dict(state=0, ties=[[1, 0, 0.0], [2, 0, 1.0]])]
+    assert default_phi_under(table, (0, 1), 2) == 0.0
+    assert default_phi_under(table, (0, 1), 2, flip=True) == 1.0
+    assert default_phi_under(table, (1, 0), 2, flip=True) == 0.0      # swapping bits sends index 1 <-> 2
+    assert numbering_flag(table, itertools.permutations(range(2)), 2, with_flips=True) == dict(binds_count=2, total=4, sensitive=True)
+    assert numbering_flag(table, [(0, 1)], 2) == dict(binds_count=0, total=1, sensitive=False)
+
+
+def test_pyphi_flip_helper_agrees_with_direct_on_a_builtin_form():
+    from org_frontier.tie_aware import classify_rules_ties
+    rules = forms.ats_triad_mediator()
+    flag = form_numbering_flag(rules, with_flips=True)
+    assert flag["applicable"] and flag["total"] == 12
+    direct = [classify_rules_ties(complement_rules(relabel_rules(rules, p))).binds_default for p in itertools.permutations(range(3))]
+    direct += [classify_rules_ties(relabel_rules(rules, p)).binds_default for p in itertools.permutations(range(3))]
+    assert flag["binds_count"] == sum(direct)
+
+
+def test_cli_flips_line():
+    from org_frontier.tie_aware import cli
+    buf = StringIO()
+    with redirect_stdout(buf):
+        cli.main(["--form", "ats_triad_mediator", "--numbering", "--flips"])
+    assert "of 12 renamings" in buf.getvalue() and "0 and 1 swapped" in buf.getvalue()
 
 
 if __name__ == "__main__":
