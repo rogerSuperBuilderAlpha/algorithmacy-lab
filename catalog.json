@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 216,
+  "study": 217,
   "foundations": 9,
   "open": 15
  },
@@ -10473,6 +10473,17 @@
    "path": "org_frontier/studies/local_triad_necklace",
    "reproduce": [
     "python org_frontier/studies/local_triad_necklace/analyze_necklace.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "lockstep_four_parties",
+   "title": "Lockstep symmetry with four parties: a full census",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
+   "path": "org_frontier/studies/lockstep_four_parties",
+   "reproduce": [
+    "python org_frontier/studies/lockstep_four_parties/run.py --quick"
    ],
    "runtime": "fast"
   },
