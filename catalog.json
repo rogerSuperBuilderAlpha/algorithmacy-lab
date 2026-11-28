@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 206,
+  "study": 216,
   "foundations": 9,
   "open": 15
  },
@@ -9350,6 +9350,17 @@
   },
   {
    "kind": "study",
+   "id": "abstention_state_rule",
+   "title": "Second prospective test of the abstention state rule",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a",
+   "path": "org_frontier/studies/abstention_state_rule",
+   "reproduce": [
+    "python org_frontier/studies/abstention_state_rule/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "active_label_acquisition",
    "title": "Active label acquisition (agenda #25)",
    "finding": "labels), no acquisition policy beats random by the pre-registered",
@@ -9422,6 +9433,17 @@
    "path": "org_frontier/studies/alphabet_ladder_hub",
    "reproduce": [
     "python org_frontier/studies/alphabet_ladder_hub/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "asymmetric_relay",
+   "title": "One-way relay",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
+   "path": "org_frontier/studies/asymmetric_relay",
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_relay/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10258,6 +10280,17 @@
   },
   {
    "kind": "study",
+   "id": "hub_noise_laws",
+   "title": "Closed formulas for hubs under commit noise, and when adding a person helps",
+   "finding": "All nine hypotheses were supported. Formulas fitted by hand to three points of earlier output predicted conjunctive-hub effect φ and cause φ in 73 of 73 new cells, and parity-hub effect φ and cause φ in 33 of 33 new cells (n = 2 to 7, noise 0.005 to 0.49)",
+   "path": "org_frontier/studies/hub_noise_laws",
+   "reproduce": [
+    "python org_frontier/studies/hub_noise_laws/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "hybrid_ff_recurrent_seam",
    "title": "Hybrid feedforward+recurrent seam (V3 #7)",
    "finding": "AND chain keeps the major complex **inside the recurrent zone**; the FF",
@@ -10407,6 +10440,17 @@
    "path": "org_frontier/studies/ladder_gate_properties",
    "reproduce": [
     "python org_frontier/studies/ladder_gate_properties/analyze_properties.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "last_hop_noise",
+   "title": "Noise on the last hop",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
+   "path": "org_frontier/studies/last_hop_noise",
+   "reproduce": [
+    "python org_frontier/studies/last_hop_noise/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10687,12 +10731,34 @@
   },
   {
    "kind": "study",
+   "id": "noise_formula",
+   "title": "A closed formula for the unanimous-state numbers, and why the two placements pair up",
+   "finding": "The formula n · (1 − r)^n · (1 + log2(1 − r)) matched the people-side effect φ in 28 of 28 cells and the coordinator-side cause φ in 28 of 28 cells, so the \"pairing\" noticed in `unanimous_repertoires` is a consequence of one formula, not a coincidence of two numbers",
+   "path": "org_frontier/studies/noise_formula",
+   "reproduce": [
+    "python org_frontier/studies/noise_formula/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "noise_placement",
    "title": "Noise placement: party-side vs mediator-side errors on quorum hubs",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
    "path": "org_frontier/studies/noise_placement",
    "reproduce": [
     "python org_frontier/studies/noise_placement/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "noise_swap",
+   "title": "Swapping reading noise and party flips",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses were committed first (`1de844b3`, `hypotheses.md`), including the",
+   "path": "org_frontier/studies/noise_swap",
+   "reproduce": [
+    "python org_frontier/studies/noise_swap/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10957,6 +11023,17 @@
    "path": "org_frontier/studies/platform_tree",
    "reproduce": [
     "python org_frontier/studies/platform_tree/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "platform_triangle",
+   "title": "Platform triangle: three or four platforms that all read each other",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/platform_triangle/hypotheses.md) and committed before any φ of these systems was computed. A",
+   "path": "org_frontier/studies/platform_triangle",
+   "reproduce": [
+    "python org_frontier/studies/platform_triangle/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11249,6 +11326,17 @@
   },
   {
    "kind": "study",
+   "id": "switch_drivers",
+   "title": "Switch drivers: a census with the switch driven by R2 or C1",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_drivers/hypotheses.md) and committed before any census value was computed (one",
+   "path": "org_frontier/studies/switch_drivers",
+   "reproduce": [
+    "python org_frontier/studies/switch_drivers/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "switch_loop_member",
    "title": "Switch loop member",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_loop_member/hypotheses.md) before computing. All numbers from",
@@ -11425,6 +11513,17 @@
   },
   {
    "kind": "study",
+   "id": "two_relays",
+   "title": "Two noisy relays",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
+   "path": "org_frontier/studies/two_relays",
+   "reproduce": [
+    "python org_frontier/studies/two_relays/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "two_sided_platform",
    "title": "Two-sided platform: two buyers and two sellers around one mediator",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -11475,6 +11574,17 @@
    "path": "org_frontier/studies/veto_hybrids",
    "reproduce": [
     "python org_frontier/studies/veto_hybrids/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "veto_mirror",
+   "title": "The mirror of the five-party veto votes",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses were committed first (`58841992`, `hypotheses.md`). The six",
+   "path": "org_frontier/studies/veto_mirror",
+   "reproduce": [
+    "python org_frontier/studies/veto_mirror/run.py --quick"
    ],
    "runtime": "fast"
   },

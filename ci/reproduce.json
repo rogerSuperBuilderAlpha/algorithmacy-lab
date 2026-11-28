@@ -4602,6 +4602,17 @@
       "source": "org_frontier/studies/margin_cascade_tau/FINDINGS.md"
     },
     {
+      "name": "platform-triangle",
+      "cmd": "python org_frontier/studies/platform_triangle/run.py --quick",
+      "expect": [
+        "C1 k=2 triangle reproduces mutual_core core (whole Φ and top φ): PASS",
+        "AND AND triangle3 states=6  whole=12.000000 top=12.000000 top_states=1 full_bound=Y pooled_ties=P1P2P3A",
+        "AND AND ring3 states=9  whole=5.000000 top=5.000000 top_states=1 full_bound=Y pooled_ties=P1P2P3A"
+      ],
+      "timeout": 240,
+      "source": "org_frontier/studies/platform_triangle/FINDINGS.md"
+    },
+    {
       "name": "margin-cascade-tooling",
       "cmd": "python -m org_frontier.cascade.run --panel org_frontier/studies/holistic_residual_n4_unconstrained/results/residual_panel_n4_unconstrained.csv --smoke",
       "expect": [
@@ -6808,6 +6819,16 @@
       "source": "org_frontier/studies/ladder_gate_panel/FINDINGS.md"
     },
     {
+      "name": "switch-drivers",
+      "cmd": "python org_frontier/studies/switch_drivers/run.py --quick",
+      "expect": [
+        "AND_g04 from_P=0.415037 from_R1=0.830075 from_R2=0.000000 from_C1=0.000000",
+        "XOR_g08 from_P=0.500000 from_R1=2.000000 from_R2=1.000000 from_C1=0.500000"
+      ],
+      "timeout": 240,
+      "source": "org_frontier/studies/switch_drivers/FINDINGS.md"
+    },
+    {
       "name": "q214-triadic-classification",
       "cmd": "python -m org_frontier.questions.q214_triadic_classification.probe_triadic_classification",
       "expect": [
@@ -8117,6 +8138,26 @@
       "source": "org_frontier/studies/unanimous_repertoires/FINDINGS.md"
     },
     {
+      "name": "hub-noise-laws",
+      "cmd": "python org_frontier/studies/hub_noise_laws/run.py --quick",
+      "expect": [
+        "conj   n=3 p=0.1   cause=1.188722 effect=1.426466 system=1.188722",
+        "parity n=4 p=0.25  cause=0.109680 effect=0.438722 system=0.109680"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/hub_noise_laws/FINDINGS.md"
+    },
+    {
+      "name": "noise-formula",
+      "cmd": "python org_frontier/studies/noise_formula/run.py --quick",
+      "expect": [
+        "any3 party    r=0.2   parts=4 cause=2.002920 effect=1.041518 F=1.041518",
+        "any3 mediator r=0.4   parts=2 cause=0.170446 effect=-0.124209 F=0.170446"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/noise_formula/FINDINGS.md"
+    },
+    {
       "name": "drifting-ratio",
       "cmd": "python org_frontier/studies/drifting_ratio/run.py --quick",
       "expect": [
@@ -8178,6 +8219,36 @@
       "source": "org_frontier/studies/six_voter_law/FINDINGS.md"
     },
     {
+      "name": "noise-swap",
+      "cmd": "python org_frontier/studies/noise_swap/run.py --quick",
+      "expect": [
+        "OR3 eta=0.05 eps=0.15 whole=1.209243",
+        "OR3 eta=0.15 eps=0.05 whole=1.209243"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/noise_swap/FINDINGS.md"
+    },
+    {
+      "name": "veto-mirror",
+      "cmd": "python org_frontier/studies/veto_mirror/run.py --quick",
+      "expect": [
+        "V1 q=5 R=15 mirror q=4 R=15",
+        "D2 q=6 R=4 mirror q=2 R=4"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/veto_mirror/FINDINGS.md"
+    },
+    {
+      "name": "abstention-state-rule",
+      "cmd": "python org_frontier/studies/abstention_state_rule/run.py --quick",
+      "expect": [
+        "113q1 a=0.0 whole=1.041518 f=0.017418",
+        "113q1 a=0.3 whole=0.929509 f=0.017418"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/abstention_state_rule/FINDINGS.md"
+    },
+    {
       "name": "extreme-g",
       "cmd": "python org_frontier/studies/extreme_g/run.py --quick",
       "expect": [
@@ -8205,6 +8276,36 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/abstention_prospective/FINDINGS.md"
+    },
+    {
+      "name": "two-relays",
+      "cmd": "python org_frontier/studies/two_relays/run.py --quick",
+      "expect": [
+        "OR3 r=0.0 relays=2 q=0.1 state=000010 full-group phi=0.686877",
+        "MAJ3 r=0.1 relays=2 q=0.2 state=000000 full-group phi=0.017268"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/two_relays/FINDINGS.md"
+    },
+    {
+      "name": "asymmetric-relay",
+      "cmd": "python org_frontier/studies/asymmetric_relay/run.py --quick",
+      "expect": [
+        "OR3 r=0.0 a=0.2 b=0.0 state=00001 full-group phi=0.736966",
+        "OR3 r=0.0 a=0.0 b=0.2 state=00000 full-group phi=0.800000"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/asymmetric_relay/FINDINGS.md"
+    },
+    {
+      "name": "last-hop-noise",
+      "cmd": "python org_frontier/studies/last_hop_noise/run.py --quick",
+      "expect": [
+        "OR3 r=0.0 p=0.1 state=00000 full-group phi=0.729000",
+        "MAJ3 r=0.1 p=0.2 state=00000 full-group phi=0.026566"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/last_hop_noise/FINDINGS.md"
     }
   ]
 }
