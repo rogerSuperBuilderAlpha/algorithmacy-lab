@@ -11876,6 +11876,17 @@
   },
   {
    "kind": "study",
+   "id": "shared_flip_fair",
+   "title": "The shared flip against its own coin-off baseline",
+   "finding": "PyPhi pin `b78d0e342`; second hypotheses commit `a1698540`. Controls passed (φ({L}) at e = 0: \"and\" 1.000000, \"or\" 1.000000; shared-flip",
+   "path": "org_frontier/studies/shared_flip_fair",
+   "reproduce": [
+    "python org_frontier/studies/shared_flip_fair/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "shared_mediator_k",
    "title": "Shared-mediator k-lift (V3 #6)",
    "finding": "merge under AND with **Φ = 2k** (k=1,2,3 → Φ=2,4,6; full cores). OR",

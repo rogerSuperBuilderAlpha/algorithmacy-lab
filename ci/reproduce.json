@@ -9184,6 +9184,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/update_and_reading_noise/FINDINGS.md"
+    },
+    {
+      "name": "shared_flip_fair",
+      "cmd": "python org_frontier/studies/shared_flip_fair/run.py --quick",
+      "expect": [
+        "Land 1.0000000 Lor 1.0000000 WIRE 0.2906019"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/shared_flip_fair/FINDINGS.md"
     }
   ]
 }
