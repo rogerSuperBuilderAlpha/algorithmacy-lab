@@ -1,0 +1,7 @@
+# Experiment backlog after cause_side_derivation
+
+1. **Why the cause selectivity is 1/(2^n − n − 1)** in AND/AND all-zeros and OR/OR all-ones: state a prediction for n = 6 (k = 5) first.
+2. **Why the specified cause state in OR/OR all-ones is (1, 1, 0, ...)**.
+3. **Ring and mismatched triangle:** the same forward-probability readout.
+
+None of these had been started when this study was written.
