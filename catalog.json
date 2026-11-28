@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 309,
+  "study": 316,
   "foundations": 9,
   "open": 15
  },
@@ -9515,6 +9515,17 @@
   },
   {
    "kind": "study",
+   "id": "cause_side_derivation",
+   "title": "The cause half of \"raw φ is the cut count\"",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_side_derivation/hypotheses.md) and committed (d13b037d, branch `study/nov28-topo-batch13`) before any cause-side repertoire was read",
+   "path": "org_frontier/studies/cause_side_derivation",
+   "reproduce": [
+    "python org_frontier/studies/cause_side_derivation/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "cause_subset_cuts",
    "title": "Cause subset cuts",
    "finding": "Hypotheses and predictions were committed first (commit `54233e08`: `hypotheses.md`, `laws.py`, `predictions.json`). All 28 cells were then run with PyPhi pin `b78d0e342`: the cause value at the cut of every group of people (all 612 non-empty groups) and at the hub's cut, using the system state from `system_intrinsic_information`. Numbers are in `results/results.json`",
@@ -9831,6 +9842,17 @@
    "path": "org_frontier/studies/derangement_33_phi14",
    "reproduce": [
     "python org_frontier/studies/derangement_33_phi14/analyze_33.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "disagreement_predictor",
+   "title": "Disagreement predictor",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 1,068 test networks, fresh seed 20261129 (hash of all networks in `predictions.json`): 400 random 3-node, 400 random 4-node, 100 random 5-node, 168 ring networks",
+   "path": "org_frontier/studies/disagreement_predictor",
+   "reproduce": [
+    "python org_frontier/studies/disagreement_predictor/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10286,6 +10308,28 @@
    "path": "org_frontier/studies/flip_default_pick",
    "reproduce": [
     "python org_frontier/studies/flip_default_pick/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "flip_default_rest",
+   "title": "flip_default_rest: does the tie-order reading hold for the other 38 count profiles?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9, six-node networks (five parties copy S; S' = h(count of ones)). Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/flip_default_rest",
+   "reproduce": [
+    "python org_frontier/studies/flip_default_rest/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "flip_helper",
+   "title": "flip_helper: a value-flip helper in numbering.py, checked against direct PyPhi runs",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9. Hypotheses (`hypotheses.md`, commit `70bd1a20` on `study/flip-helper`, with `run.py` and `score.py`; code and tests in",
+   "path": "org_frontier/studies/flip_helper",
+   "reproduce": [
+    "python org_frontier/studies/flip_helper/score.py"
    ],
    "runtime": "fast"
   },
@@ -11391,6 +11435,17 @@
   },
   {
    "kind": "study",
+   "id": "or6_bisect",
+   "title": "or6_bisect: the OR6 switch to better than 10⁻⁶",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR6 = S plus six parties, any one yes is enough, reading noise x (`noisy_tpm((1,)*6, 1, x, 0)`). Hypotheses committed first (`6f6a2e80e5712dfcb0e8c03fde0b835a3c07f997`)",
+   "path": "org_frontier/studies/or6_bisect",
+   "reproduce": [
+    "python org_frontier/studies/or6_bisect/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "or_gate_source",
    "title": "OR-gate source: does the switch's driver matter for an OR-gated relayer?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -11408,6 +11463,17 @@
    "path": "org_frontier/studies/or_switch_fine4",
    "reproduce": [
     "python org_frontier/studies/or_switch_fine4/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "or_switch_on_grid",
+   "title": "Where \"or\" readers switch on, on a 0.01 grid",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, r = 0.1, \"or\" readers, flip probability e on a 0.01 grid from 0.75 to 0.90 (32 cases). Hypotheses committed first (`e74365c574cb6c92c50136dd4cc57de444a63842`)",
+   "path": "org_frontier/studies/or_switch_on_grid",
+   "reproduce": [
+    "python org_frontier/studies/or_switch_on_grid/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11717,6 +11783,17 @@
    "path": "org_frontier/studies/regulator_capture",
    "reproduce": [
     "python org_frontier/studies/regulator_capture/analyze_capture.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "relay_control_diagnosis",
+   "title": "Why did three_relays fail its control? A diagnosis",
+   "finding": "PyPhi pin `b78d0e342`; hypotheses and decision rule committed in `f790f096` before the run. The control (stored `delay_quorum` values) passed",
+   "path": "org_frontier/studies/relay_control_diagnosis",
+   "reproduce": [
+    "python org_frontier/studies/relay_control_diagnosis/run.py --quick"
    ],
    "runtime": "fast"
   },
