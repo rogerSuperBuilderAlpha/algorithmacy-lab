@@ -7,3 +7,5 @@
 5. Two kinds of noise at once (people and reading) for the parity hub: does the formula compose?
 
 Status: items 1–5 open as of 2026-11-28.
+
+Note: item 2 refers to the n = 2 cells in results/results.json, where commit noise was not run.
