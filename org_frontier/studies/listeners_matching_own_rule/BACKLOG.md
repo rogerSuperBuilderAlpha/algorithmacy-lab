@@ -6,3 +6,4 @@
 4. **k = 4 matching triangle with 1-4 own-rule listeners:** does whole Φ stay m and m·log2(4/3)?
 
 None of these had been started when this study was written.
+5. Not started: check whether the per-listener increments hold at m = 4 (state the prediction first).
