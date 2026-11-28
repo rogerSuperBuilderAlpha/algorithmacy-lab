@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 318,
+  "study": 319,
   "foundations": 9,
   "open": 15
  },
@@ -11507,6 +11507,17 @@
    "path": "org_frontier/studies/oscillatory_scaling",
    "reproduce": [
     "python org_frontier/studies/oscillatory_scaling/analyze_osc.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "other_quota_pairs",
+   "title": "Other quota pairs for the noisy readers",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, r = 0.1, 7 new quota pairs × \"and\"/\"or\" × e ∈ {0.0, 0.1, 0.5, 0.9} (56 cells). Hypotheses committed first (`ab34891cfdf8bec7a2e40c0d4157c8f1a6b93447`)",
+   "path": "org_frontier/studies/other_quota_pairs",
+   "reproduce": [
+    "python org_frontier/studies/other_quota_pairs/run.py --quick"
    ],
    "runtime": "fast"
   },
