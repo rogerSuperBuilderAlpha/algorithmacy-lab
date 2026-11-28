@@ -5730,6 +5730,17 @@
       "source": "org_frontier/studies/partial_sync_quorum/FINDINGS.md"
     },
     {
+      "name": "ternary-lazy",
+      "cmd": "python org_frontier/studies/ternary_lazy/run.py --quick",
+      "expect": [
+        "C1 lambda = 0 controls (median 0.022209, min 3.133882): PASS",
+        "min    mediator lam=0.25  states=9   whole=0.329667 full=no  core={S} core_phi=0.396119",
+        "median party    lam=0.25  states=81  whole=0.029297 full=no  core={P1} core_phi=0.131517"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/ternary_lazy/FINDINGS.md"
+    },
+    {
       "name": "adaptive-quota",
       "cmd": "python org_frontier/studies/adaptive_quota/run.py --quick",
       "expect": [
