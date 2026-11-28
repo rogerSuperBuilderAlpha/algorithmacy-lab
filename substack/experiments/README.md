@@ -101,6 +101,7 @@ every number in it.
 | 2026-11-28 | [A second XOR rule almost always saves the setup. It held on fresh ones.](2026-11-28-second-parity-holdout.md) | [`org_frontier/studies/second_parity_holdout/`](../../org_frontier/studies/second_parity_holdout/) |
 | 2026-11-28 | [We tried to stretch a three-party pattern to four parties. One half broke.](2026-11-28-match-pattern-four-nodes.md) | [`org_frontier/studies/match_pattern_four_nodes/`](../../org_frontier/studies/match_pattern_four_nodes/) |
 | 2026-11-28 | [With three voters instead of two, symmetry still matters. Majority is the exception.](2026-11-28-lockstep-three-parties.md) | [`org_frontier/studies/lockstep_three_parties/`](../../org_frontier/studies/lockstep_three_parties/) |
+| 2026-11-28 | [Most of the "lucky tie" setups really are luck, but 24 of 128 are not](2026-11-28-the-lucky-tie.md) | [`org_frontier/studies/lockstep_tie_choices/`](../../org_frontier/studies/lockstep_tie_choices/) |
 
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
