@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 307,
+  "study": 308,
   "foundations": 9,
   "open": 15
  },
@@ -11364,6 +11364,17 @@
    "path": "org_frontier/studies/or2_switch_test",
    "reproduce": [
     "python org_frontier/studies/or2_switch_test/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "or6_bisect",
+   "title": "or6_bisect: the OR6 switch to better than 10⁻⁶",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR6 = S plus six parties, any one yes is enough, reading noise x (`noisy_tpm((1,)*6, 1, x, 0)`). Hypotheses committed first (`6f6a2e80e5712dfcb0e8c03fde0b835a3c07f997`)",
+   "path": "org_frontier/studies/or6_bisect",
+   "reproduce": [
+    "python org_frontier/studies/or6_bisect/run.py --quick"
    ],
    "runtime": "fast"
   },
