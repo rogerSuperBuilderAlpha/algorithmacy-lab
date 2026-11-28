@@ -11744,6 +11744,17 @@
   },
   {
    "kind": "study",
+   "id": "shared_flip",
+   "title": "A shared flip across the readers of the learner",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, (2,1), r = 0.1. Hypotheses pushed in",
+   "path": "org_frontier/studies/shared_flip",
+   "reproduce": [
+    "python org_frontier/studies/shared_flip/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "shared_mediator_k",
    "title": "Shared-mediator k-lift (V3 #6)",
    "finding": "merge under AND with **Φ = 2k** (k=1,2,3 → Φ=2,4,6; full cores). OR",
