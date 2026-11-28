@@ -10478,6 +10478,17 @@
   },
   {
    "kind": "study",
+   "id": "lockstep_four_parties",
+   "title": "Lockstep symmetry with four parties: a full census",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
+   "path": "org_frontier/studies/lockstep_four_parties",
+   "reproduce": [
+    "python org_frontier/studies/lockstep_four_parties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "lockstep_symmetry",
    "title": "Lockstep or symmetry: why does the one-sided veto factor?",
    "finding": "One rule, fixed before the run, sorts all 256 strict-mediation forms with zero misses: a form binds iff",
@@ -11519,17 +11530,6 @@
    "path": "org_frontier/studies/topology_aware_imputer",
    "reproduce": [
     "python org_frontier/studies/topology_aware_imputer/analyze_imputer.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "triangle_k5",
-   "title": "Triangle k = 5: does whole Φ = k(k + 1) hold ahead of time?",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_k5/hypotheses.md) and committed before any six-node φ was computed (no earlier",
-   "path": "org_frontier/studies/triangle_k5",
-   "reproduce": [
-    "python org_frontier/studies/triangle_k5/run.py --quick"
    ],
    "runtime": "fast"
   },
