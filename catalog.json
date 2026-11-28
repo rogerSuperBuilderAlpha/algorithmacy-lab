@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 219,
+  "study": 220,
   "foundations": 9,
   "open": 15
  },
@@ -11310,6 +11310,17 @@
    "path": "org_frontier/studies/structure_aware_surrogate",
    "reproduce": [
     "python org_frontier/studies/structure_aware_surrogate/analyze_surrogate.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "swap_state_switch",
+   "title": "What overtakes the swap law: a change of the strongest state",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`3d4c403c`, `hypotheses.md`) with the disclosure that I had",
+   "path": "org_frontier/studies/swap_state_switch",
+   "reproduce": [
+    "python org_frontier/studies/swap_state_switch/run.py --quick"
    ],
    "runtime": "fast"
   },
