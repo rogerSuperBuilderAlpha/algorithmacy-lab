@@ -6,3 +6,5 @@
 4. The boundary for larger groups (MAJ5 whole Φ costs about 130 s per point under load).
 
 Status: open as of 2026-11-28.
+
+Nudge 1: run checks after atlas pin.
