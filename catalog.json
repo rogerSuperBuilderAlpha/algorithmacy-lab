@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 258,
+  "study": 259,
   "foundations": 9,
   "open": 15
  },
@@ -9688,6 +9688,17 @@
    "path": "org_frontier/studies/correlated_party_duty",
    "reproduce": [
     "python org_frontier/studies/correlated_party_duty/analyze_duty.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "cut_catalogue",
+   "title": "Every cut of the complete platform triangle",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_catalogue/hypotheses.md) and committed (ec261a80) before any per-cut φ was computed. All numbers from",
+   "path": "org_frontier/studies/cut_catalogue",
+   "reproduce": [
+    "python org_frontier/studies/cut_catalogue/run.py --quick"
    ],
    "runtime": "fast"
   },
