@@ -401,6 +401,7 @@ Multi-experiment batteries on one theme.
 - **[Unconstrained n=5 holistic residual](org_frontier/studies/holistic_residual_n5_unconstrained/README.md)** — forms (seed 50), Probe-131 RF miss rate = **9.0% (45/500)**, inside the pre-registered hold band
 - **[Hub floor uniqueness (#48)](org_frontier/studies/hub_floor_uniqueness/README.md)** — form achieving Φ = n−1 at the 2(n−1) edge floor. On hub topology the
 - **[Closed formulas for hubs under commit noise, and when adding a person helps](org_frontier/studies/hub_noise_laws/README.md)** — All nine hypotheses were supported. Formulas fitted by hand to three points of earlier output predicted conjunctive-hub effect φ and cause φ in 73 of 73 new cells…
+- **[Hubs with noise in three places](org_frontier/studies/hub_placements/README.md)** — The pre-registered formulas for the conjunctive hub with people noise (41 of 41 cells) and the parity hub with reading noise (31 of 31), and the ordering of the…
 - **[Hybrid feedforward+recurrent seam (V3 #7)](org_frontier/studies/hybrid_ff_recurrent_seam/README.md)** — AND chain keeps the major complex **inside the recurrent zone**; the FF
 - **[IIT 4.0 settings robustness: does the dyad/triad verdict depend on PyPhi's partition settings?](org_frontier/studies/iit4_settings_robustness/README.md)** — Six of seven IIT 4.0 settings in the pinned PyPhi give the identical triadic set (24 of 256 strict-mediation
 - **[Imputer under exact Φ (agenda V4 #4)](org_frontier/studies/imputer_exact_phi/README.md)** — MI-only, and it is not a blanket transfer: party-echo completes Φ
@@ -418,6 +419,7 @@ Multi-experiment batteries on one theme.
 - **[Noise on the last hop](org_frontier/studies/last_hop_noise/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Lazy update: nodes that sometimes keep their last state, on quorum hubs](org_frontier/studies/lazy_update/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Local-triad necklace (V3 #4)](org_frontier/studies/local_triad_necklace/README.md)** — triads on a cycle does **not** invent a new Φ law. The closed AND necklace
+- **[Lockstep symmetry with four parties: a full census](org_frontier/studies/lockstep_four_parties/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by
 - **[Lockstep or symmetry: why does the one-sided veto factor?](org_frontier/studies/lockstep_symmetry/README.md)** — One rule, fixed before the run, sorts all 256 strict-mediation forms with zero misses: a form binds iff
 - **[Lockstep symmetry with three parties](org_frontier/studies/lockstep_three_parties/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by
 - **[Anti-correlated duty on logged structure (agenda V4 #7)](org_frontier/studies/logged_alt_duty_exact_phi/README.md)** — party admission recreates the exact-Φ joint-observation cliff on the
@@ -493,6 +495,7 @@ Multi-experiment batteries on one theme.
 - **[Spanning mediator atop multi-hub (agenda #20)](org_frontier/studies/spanning_mediator_multihub/README.md)** — raise Φ beyond the pool ceiling. Under recurrent hub-span it **recreates the
 - **[Spectral topology-invariant feature (agenda #21)](org_frontier/studies/spectral_invariant/README.md)** — (`P_spectral_gap`) is the best cross-family ranker on this panel
 - **[Structure-aware surrogate across topology (agenda #22)](org_frontier/studies/structure_aware_surrogate/README.md)** — panel with exact IIT-4.0 labels, leave-one-family-out detection AUC is
+- **[What overtakes the swap law: a change of the strongest state](org_frontier/studies/swap_state_switch/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`3d4c403c`, `hypotheses.md`) with the disclosure that I had
 - **[Swap symmetry panel: every extreme quorum ignores where the noise sits; interior quorums don't](org_frontier/studies/swap_symmetry_panel/README.md)** — Hypotheses were committed (622fe26a) before computing. Values seen beforehand: OR3 and MAJ3 on this grid
 - **[Switch delay](org_frontier/studies/switch_delay/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_delay/hypotheses.md) before computing. All numbers from
 - **[Switch drivers: a census with the switch driven by R2 or C1](org_frontier/studies/switch_drivers/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_drivers/hypotheses.md) and committed before any census value was computed (one
@@ -513,6 +516,8 @@ Multi-experiment batteries on one theme.
 - **[Tie-set membership: the quorum_noise_sweep panel re-scored on ties](org_frontier/studies/tie_set_membership/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, probe 464
 - **[Timescale separation (agenda #9)](org_frontier/studies/timescale_separation/README.md)** — fast parties) factors the triad at **k\*=2** on both the conjunctive
 - **[Topology-aware imputer (agenda V3 #15)](org_frontier/studies/topology_aware_imputer/README.md)** — a **ring prior** restores the mean-MI screen (AUC 0.550→0.944). A
+- **[Triangle with exclusive parties: does the two-platform effect carry over to three platforms?](org_frontier/studies/triangle_exclusive/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_exclusive/hypotheses.md) and committed (6b8cbfbe) before any φ of these systems was
+- **[Triangle k = 5: does whole Φ = k(k + 1) hold ahead of time?](org_frontier/studies/triangle_k5/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_k5/hypotheses.md) and committed before any six-node φ was computed (no earlier
 - **[Two noisy relays](org_frontier/studies/two_relays/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Two-sided platform: two buyers and two sellers around one mediator](org_frontier/studies/two_sided_platform/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Two-triad shared-member merger (agenda #16)](org_frontier/studies/two_triad_shared_member/README.md)** — mediator** merges two conjunctive triads into one major complex spanning both

@@ -5,6 +5,9 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [Noise in a coordinator's reading hurts a parity group most, and our first formula for the people case failed](2026-11-28-which-noise-hurts-a-hub.md) | [`org_frontier/studies/hub_placements/`](../../org_frontier/studies/hub_placements/) |
+| 2026-11-28 | [The swap rule for two kinds of noise breaks when the strongest state changes; one formula with the roles reversed fits all 27 cases](2026-11-28-where-the-swap-rule-breaks.md) | [`org_frontier/studies/swap_state_switch/`](../../org_frontier/studies/swap_state_switch/) |
+| 2026-11-28 | [With four voters, we checked all 65,536 final rules. Two of our ten predictions were wrong.](2026-11-28-lockstep-four-parties.md) | [`org_frontier/studies/lockstep_four_parties/`](../../org_frontier/studies/lockstep_four_parties/) |
 | 2026-11-28 | [The weakest seam switches when a different state takes over, and we predicted the rate for six and seven people](2026-11-28-the-switch-point.md) | [`org_frontier/studies/switch_law/`](../../org_frontier/studies/switch_law/) |
 | 2026-11-28 | [Under noise, a parity coordinator loses half its value with every added person, and an all-yes coordinator stops gaining at a rate we could predict](2026-11-28-hubs-under-noise.md) | [`org_frontier/studies/hub_noise_laws/`](../../org_frontier/studies/hub_noise_laws/) |
 | 2026-11-28 | [We guessed a neat swap rule for two kinds of noise. It worked in 11 of 16 cases and broke in the wide ones.](2026-11-28-a-swap-that-half-worked.md) | [`org_frontier/studies/noise_swap/`](../../org_frontier/studies/noise_swap/) |
@@ -16,6 +19,7 @@ every number in it.
 | 2026-11-28 | [On the all-or-nothing votes, the extra loss starts exactly where the flip rate equals the reading noise](2026-11-28-where-the-extra-factor-starts.md) | [`org_frontier/studies/extreme_g/`](../../org_frontier/studies/extreme_g/) |
 | 2026-11-28 | [When the three people sometimes miscopy the go-between, "any yes" loses exactly (1 − p) three times over](2026-11-28-noise-on-the-last-step.md) | [`org_frontier/studies/last_hop_noise/`](../../org_frontier/studies/last_hop_noise/) |
 | 2026-11-28 | [A go-between that only flips one way: "any yes" and "all yes" stop being twins, and a noisy majority loses nothing](2026-11-28-one-way-flips.md) | [`org_frontier/studies/asymmetric_relay/`](../../org_frontier/studies/asymmetric_relay/) |
+| 2026-11-28 | [An outside listener cuts three platforms down to two](2026-11-28-an-extra-listener.md) | [`org_frontier/studies/triangle_exclusive/`](../../org_frontier/studies/triangle_exclusive/) |
 | 2026-11-28 | [When one person can block the vote, the coordinator's tightest bond is with that person](2026-11-28-veto-votes.md) | [`org_frontier/studies/veto_hybrids/`](../../org_frontier/studies/veto_hybrids/) |
 | 2026-11-28 | [We tested our own after-the-fact rule on new votes. It failed, but it pointed to something simpler.](2026-11-28-a-rule-that-failed-its-first-test.md) | [`org_frontier/studies/abstention_prospective/`](../../org_frontier/studies/abstention_prospective/) |
 | 2026-11-28 | [We tested our own three-party findings on 900 new setups. One held, one didn't.](2026-11-28-holdout-connectivity-parity.md) | [`org_frontier/studies/holdout_connectivity_parity/`](../../org_frontier/studies/holdout_connectivity_parity/) |
@@ -43,6 +47,7 @@ every number in it.
 | 2026-11-28 | [Two platforms that read each other: two of our four predictions were wrong](2026-11-28-platforms-reading-each-other.md) | [`org_frontier/studies/platforms_read_each_other/`](../../org_frontier/studies/platforms_read_each_other/) |
 | 2026-11-28 | [Two platforms, one shared party: the group binds only when the shared party plays by the platforms' rule](2026-11-28-one-shared-party.md) | [`org_frontier/studies/multihoming_platforms/`](../../org_frontier/studies/multihoming_platforms/) |
 | 2026-11-28 | [Three-answer votes with habits: the middle-answer rule shrugs off a sluggish coordinator, "all must agree" does not](2026-11-28-three-answers-with-habits.md) | [`org_frontier/studies/ternary_lazy/`](../../org_frontier/studies/ternary_lazy/) |
+| 2026-11-28 | [We predicted 30 for five platforms and got exactly 30](2026-11-28-five-platforms-thirty.md) | [`org_frontier/studies/triangle_k5/`](../../org_frontier/studies/triangle_k5/) |
 | 2026-11-28 | [A go-between that sometimes flips the message cuts the group's Φ by exactly the flip rate](2026-11-28-a-leaky-go-between.md) | [`org_frontier/studies/noisy_relay/`](../../org_frontier/studies/noisy_relay/) |
 | 2026-11-23 | [Heavy voters, lopsided noise, and a factor of 256/257](2026-11-23-a-clean-factor.md) | [`org_frontier/studies/weighted_swap_symmetry/`](../../org_frontier/studies/weighted_swap_symmetry/) |
 | 2026-11-23 | [Not just anyone in the loop](2026-11-23-not-any-loop-member.md) | [`org_frontier/studies/switch_loop_member/`](../../org_frontier/studies/switch_loop_member/) |

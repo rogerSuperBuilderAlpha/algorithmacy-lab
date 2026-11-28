@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 217,
+  "study": 222,
   "foundations": 9,
   "open": 15
  },
@@ -10291,6 +10291,17 @@
   },
   {
    "kind": "study",
+   "id": "hub_placements",
+   "title": "Hubs with noise in three places",
+   "finding": "The pre-registered formulas for the conjunctive hub with people noise (41 of 41 cells) and the parity hub with reading noise (31 of 31), and the ordering of the three noise places (12 of 12), held; the first people-side parity formula failed in 11 of 32 cells",
+   "path": "org_frontier/studies/hub_placements",
+   "reproduce": [
+    "python org_frontier/studies/hub_placements/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "hybrid_ff_recurrent_seam",
    "title": "Hybrid feedforward+recurrent seam (V3 #7)",
    "finding": "AND chain keeps the major complex **inside the recurrent zone**; the FF",
@@ -10473,6 +10484,17 @@
    "path": "org_frontier/studies/local_triad_necklace",
    "reproduce": [
     "python org_frontier/studies/local_triad_necklace/analyze_necklace.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "lockstep_four_parties",
+   "title": "Lockstep symmetry with four parties: a full census",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
+   "path": "org_frontier/studies/lockstep_four_parties",
+   "reproduce": [
+    "python org_frontier/studies/lockstep_four_parties/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11304,6 +11326,17 @@
   },
   {
    "kind": "study",
+   "id": "swap_state_switch",
+   "title": "What overtakes the swap law: a change of the strongest state",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`3d4c403c`, `hypotheses.md`) with the disclosure that I had",
+   "path": "org_frontier/studies/swap_state_switch",
+   "reproduce": [
+    "python org_frontier/studies/swap_state_switch/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "swap_symmetry_panel",
    "title": "Swap symmetry panel: every extreme quorum ignores where the noise sits; interior quorums don't",
    "finding": "Hypotheses were committed (622fe26a) before computing. Values seen beforehand: OR3 and MAJ3 on this grid",
@@ -11519,6 +11552,28 @@
    "path": "org_frontier/studies/topology_aware_imputer",
    "reproduce": [
     "python org_frontier/studies/topology_aware_imputer/analyze_imputer.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "triangle_exclusive",
+   "title": "Triangle with exclusive parties: does the two-platform effect carry over to three platforms?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_exclusive/hypotheses.md) and committed (6b8cbfbe) before any φ of these systems was",
+   "path": "org_frontier/studies/triangle_exclusive",
+   "reproduce": [
+    "python org_frontier/studies/triangle_exclusive/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "triangle_k5",
+   "title": "Triangle k = 5: does whole Φ = k(k + 1) hold ahead of time?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_k5/hypotheses.md) and committed before any six-node φ was computed (no earlier",
+   "path": "org_frontier/studies/triangle_k5",
+   "reproduce": [
+    "python org_frontier/studies/triangle_k5/run.py --quick"
    ],
    "runtime": "fast"
   },
