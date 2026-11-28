@@ -84,6 +84,25 @@
       "source": "org_frontier/studies/default_tie_rule/FINDINGS.md"
     },
     {
+      "name": "cause-mixed-cuts",
+      "cmd": "python org_frontier/studies/cause_mixed_cuts/run.py --quick",
+      "expect": [
+        "m=4 k=2 p=0.06 q=0.12 C=01 obs=0.368543 pred=0.368543",
+        "m=5 k=4 p=0.25 q=0.4 C=0123 obs=0.155332 pred=0.155332"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/cause_mixed_cuts/FINDINGS.md"
+    },
+    {
+      "name": "swap-mechanism",
+      "cmd": "python org_frontier/studies/swap_mechanism/run.py --quick",
+      "expect": [
+        "classes 128; renamings 24"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/swap_mechanism/FINDINGS.md"
+    },
+    {
       "name": "twin-effect-ties",
       "cmd": "python org_frontier/studies/twin_effect_ties/run.py --quick",
       "expect": [
