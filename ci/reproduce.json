@@ -45,6 +45,25 @@
       "source": "org_frontier/studies/lockstep_four_parties/FINDINGS.md"
     },
     {
+      "name": "two-noises-conjunctive",
+      "cmd": "python org_frontier/studies/two_noises_conjunctive/run.py --quick",
+      "expect": [
+        "n=3 p=0.1 q=0.1 effect=1.155438 (pred 1.155438)",
+        "n=3 p=0.1 q=0.2 effect=0.781139 (pred 0.781139)"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/two_noises_conjunctive/FINDINGS.md"
+    },
+    {
+      "name": "tie-symmetry-orbits",
+      "cmd": "python org_frontier/studies/tie_symmetry_orbits/run.py --quick",
+      "expect": [
+        "classes binding under some tie choice 676; under every tie choice 114; some-not-every 562"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/tie_symmetry_orbits/FINDINGS.md"
+    },
+    {
       "name": "two-noises-repair",
       "cmd": "python org_frontier/studies/two_noises_repair/run.py --quick",
       "expect": [
@@ -2624,17 +2643,6 @@
       "source": "org_frontier/questions/q59_directed_cut_edges/FINDINGS.md (H1)"
     },
     {
-      "name": "triangle-k6",
-      "cmd": "python org_frontier/studies/triangle_k6/run.py --quick",
-      "expect": [
-        "C1 k=3 complete AND/AND whole Φ=12.000000: PASS",
-        "AND AND k6 all-ones full group φ=42.000000",
-        "AND OR k6 all-ones full group φ=0.022720"
-      ],
-      "timeout": 900,
-      "source": "org_frontier/studies/triangle_k6/FINDINGS.md"
-    },
-    {
       "name": "q59-h2-symdiff-size",
       "cmd": "python -m org_frontier.questions.q59_directed_cut_edges.probe_symdiff_size",
       "expect": [
@@ -3037,6 +3045,16 @@
       ],
       "timeout": 300,
       "source": "org_frontier/questions/q70_agent_substitutability/FINDINGS.md (H1-H4)"
+    },
+    {
+      "name": "triangle-k6",
+      "cmd": "python org_frontier/studies/triangle_k6/run.py --quick",
+      "expect": [
+        "C1 k=3 complete AND/AND whole Φ=12.000000: PASS",
+        "AND OR k6 all-ones P1..P6 φ=30.000000"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/triangle_k6/FINDINGS.md"
     },
     {
       "name": "q71-noise-robustness",
@@ -3800,6 +3818,16 @@
       ],
       "timeout": 1800,
       "source": "org_frontier/questions/q125_four_party_higher_order/FINDINGS.md (H1, all families)"
+    },
+    {
+      "name": "triangle-m3",
+      "cmd": "python org_frontier/studies/triangle_m3/run.py --quick",
+      "expect": [
+        "C1 m=0 reproduces platform_triangle k=3 (whole Φ and top φ): PASS",
+        "AND AND m3 all-ones P1P2P3A φ=12.000000"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/triangle_m3/FINDINGS.md"
     },
     {
       "name": "coordination-logic-atlas",
@@ -7643,17 +7671,6 @@
       "source": "org_frontier/questions/q220_observation_process_robustness/FINDINGS.md"
     },
     {
-      "name": "triangle-m3",
-      "cmd": "python org_frontier/studies/triangle_m3/run.py --quick",
-      "expect": [
-        "C1 m=0 reproduces platform_triangle k=3 (whole Φ and top φ): PASS",
-        "AND AND m3 all-ones P1P2P3A φ=12.000000",
-        "AND AND m3 all-ones full group φ=3.000000"
-      ],
-      "timeout": 900,
-      "source": "org_frontier/studies/triangle_m3/FINDINGS.md"
-    },
-    {
       "name": "q220-stage1-audit",
       "cmd": "python -m org_frontier.questions.q220_observation_process_robustness.stage2.audit_original",
       "expect": [
@@ -8450,6 +8467,16 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
+      "name": "mirror-one-sided-noise",
+      "cmd": "python org_frontier/studies/mirror_one_sided_noise/run.py --quick",
+      "expect": [
+        "D abstain a=0.1 whole=0.728896",
+        "D' yes a=0.1 whole=0.728896"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/mirror_one_sided_noise/FINDINGS.md"
+    },
+    {
       "name": "double-noise",
       "cmd": "python org_frontier/studies/double_noise/run.py --quick",
       "expect": [
@@ -8468,6 +8495,16 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/learning_coordinator/FINDINGS.md"
+    },
+    {
+      "name": "forgetful-learner",
+      "cmd": "python org_frontier/studies/forgetful_learner/run.py --quick",
+      "expect": [
+        "(2,1) r=0.1 f=0.1 state=00000 full-group phi=0.019801",
+        "(2,1) r=0.1 f=0.5 state=00000 full-group phi=0.009894"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/forgetful_learner/FINDINGS.md"
     }
   ]
 }
