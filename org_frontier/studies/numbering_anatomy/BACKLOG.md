@@ -6,4 +6,4 @@
 3. **Report a default-numbering flag** in `org_frontier/tie_aware` using this one-run prediction.
 4. **Effect-side ties** and **five parties** (small sample) as in the earlier backlogs.
 
-Status: none of these has been started yet (as of the PR that adds this study).
+Status: none of these has been started yet (as of PR #1065).
