@@ -45,6 +45,16 @@
       "source": "org_frontier/studies/lockstep_four_parties/FINDINGS.md"
     },
     {
+      "name": "cut-level-cause-law",
+      "cmd": "python org_frontier/studies/cut_level_cause_law/run.py --quick",
+      "expect": [
+        "m=3 k=2 p=0.06 q=0.12 cause_person1_cut=0.213481 (pred 0.213481) reported_cause=0.213481",
+        "m=3 k=3 p=0.06 q=0.12 cause_person1_cut=0.627885 (pred 0.627885) reported_cause=1.686842"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/cut_level_cause_law/FINDINGS.md"
+    },
+    {
       "name": "parity-cause-law",
       "cmd": "python org_frontier/studies/parity_cause_law/run.py --quick",
       "expect": [
