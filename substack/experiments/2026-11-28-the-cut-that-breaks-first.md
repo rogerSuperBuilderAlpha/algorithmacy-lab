@@ -2,7 +2,7 @@
 
 > **Correction:** a later experiment ([every cut ties](2026-11-28-every-cut-ties.md)) showed that "cheapest" below is wrong for the
 > fully connected group. All splits tie once costs are divided by the connections cut, and the reported one is the biggest of the
-> tied splits. The numbers below are what the software returns; the word "cheapest" is not justified.
+> tied splits. The numbers below are what the software returns; the word "cheapest" is not justified. A [follow-up](2026-11-28-ties-beyond-and.md) found the ring's reported split is also the biggest of a few tied splits.
 
 *We looked at the exact split that sets each group's score. The ring's split stays the same as the group grows. We guessed the fully connected group's would be a simple two-way split, and it isn't.*
 

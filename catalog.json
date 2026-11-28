@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 270,
+  "study": 271,
   "foundations": 9,
   "open": 15
  },
@@ -9754,6 +9754,17 @@
    "path": "org_frontier/studies/cut_shapes",
    "reproduce": [
     "python org_frontier/studies/cut_shapes/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "cut_ties",
+   "title": "Do normalized-φ ties happen outside AND/AND?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_ties/hypotheses.md) and committed (4e749c8a) before any per-cut φ of these systems was computed",
+   "path": "org_frontier/studies/cut_ties",
+   "reproduce": [
+    "python org_frontier/studies/cut_ties/run.py --quick"
    ],
    "runtime": "fast"
   },
