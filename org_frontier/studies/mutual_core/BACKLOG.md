@@ -8,3 +8,5 @@
 4. **A third platform reading both**: does the mutual core extend to a triangle of platforms?
 
 None of these had been started when PR #999 was opened.
+
+Registered in the catalog, CI reproduce check and substack index.
