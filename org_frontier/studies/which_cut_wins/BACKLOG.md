@@ -7,3 +7,5 @@
 5. Parity hubs with n ≥ 8 near q*, including the tie at q* itself at exact (unrounded) q.
 
 Status: items 1–5 open as of 2026-11-28.
+
+Note: item 2 refers to the conjunctive hub with people noise; `hub_placements` found the effect φ F(m, q) there at every rate tested, and this study did not run cut matrices for it.
