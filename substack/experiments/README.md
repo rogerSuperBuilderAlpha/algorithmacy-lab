@@ -129,6 +129,7 @@ every number in it.
 | 2026-11-28 | [Most of the "lucky tie" setups really are luck, but 24 of 128 are not](2026-11-28-the-lucky-tie.md) | [`org_frontier/studies/lockstep_tie_choices/`](../../org_frontier/studies/lockstep_tie_choices/) |
 | 2026-11-28 | [If one voter changing their mind from a unanimous start changes nothing, the setup has never hung together](2026-11-28-when-one-voter-changes-nothing.md) | [`org_frontier/studies/unanimity_insensitive/`](../../org_frontier/studies/unanimity_insensitive/) |
 | 2026-11-28 | [A tie between look-alike states never changed the answer, but almost no ties are between look-alikes](2026-11-28-ties-between-twins.md) | [`org_frontier/studies/tie_symmetry_orbits/`](../../org_frontier/studies/tie_symmetry_orbits/) |
+| 2026-11-28 | [PyPhi's default tie-break is simply "lowest number first", so renumbering voters can change the verdict](2026-11-28-the-default-pick.md) | [`org_frontier/studies/default_tie_rule/`](../../org_frontier/studies/default_tie_rule/) |
 
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
