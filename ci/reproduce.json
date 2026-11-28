@@ -45,6 +45,16 @@
       "source": "org_frontier/studies/lockstep_four_parties/FINDINGS.md"
     },
     {
+      "name": "spare-cause-law",
+      "cmd": "python org_frontier/studies/spare_cause_law/run.py --quick",
+      "expect": [
+        "m=3 k=2 p=0.03 q=0.05 cause=0.231810 (pred 0.231810) effect=0.000000 system=0.000000",
+        "m=3 k=1 p=0.03 q=0.05 cause=0.000000 (pred 0.000000) effect=0.000000 system=0.000000"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/spare_cause_law/FINDINGS.md"
+    },
+    {
       "name": "spare-voter-rule",
       "cmd": "python org_frontier/studies/spare_voter_rule/run.py --quick",
       "expect": [
