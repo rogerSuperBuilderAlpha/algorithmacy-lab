@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 222,
+  "study": 230,
   "foundations": 9,
   "open": 15
  },
@@ -9339,6 +9339,17 @@
   },
   {
    "kind": "study",
+   "id": "abstention_floor_rule",
+   "title": "The floor state and the abstention ratio: prospective test on 14 new rules",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a. Hypotheses",
+   "path": "org_frontier/studies/abstention_floor_rule",
+   "reproduce": [
+    "python org_frontier/studies/abstention_floor_rule/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "abstention_prospective",
    "title": "Prospective test of the abstention state rule",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a",
@@ -9710,6 +9721,17 @@
    "path": "org_frontier/studies/disjoint_read_answer",
    "reproduce": [
     "python org_frontier/studies/disjoint_read_answer/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "double_noise",
+   "title": "Noise on the relay and the last hop together",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in",
+   "path": "org_frontier/studies/double_noise",
+   "reproduce": [
+    "python org_frontier/studies/double_noise/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10478,6 +10500,17 @@
   },
   {
    "kind": "study",
+   "id": "learning_coordinator",
+   "title": "A coordinator that learns to trust",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in",
+   "path": "org_frontier/studies/learning_coordinator",
+   "reproduce": [
+    "python org_frontier/studies/learning_coordinator/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "local_triad_necklace",
    "title": "Local-triad necklace (V3 #4)",
    "finding": "triads on a cycle does **not** invent a new Φ law. The closed AND necklace",
@@ -10517,6 +10550,17 @@
    "path": "org_frontier/studies/lockstep_three_parties",
    "reproduce": [
     "python org_frontier/studies/lockstep_three_parties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "lockstep_tie_choices",
+   "title": "Are the four-party no-symmetry binders only tie artefacts?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable state, every (cause state, effect state) tie choice scored",
+   "path": "org_frontier/studies/lockstep_tie_choices",
+   "reproduce": [
+    "python org_frontier/studies/lockstep_tie_choices/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11579,6 +11623,28 @@
   },
   {
    "kind": "study",
+   "id": "two_noises_parity_hub",
+   "title": "Do two kinds of noise compose in a parity hub?",
+   "finding": "H1, H2 and H3 were refuted and H4 was supported. A product guess (commit-noise factor g(p) times the people-noise value) matched PyPhi's effect, cause and system φ in 35 of 47 cells, all at people-noise rates below the old crossing q* = 1 − 2^(1/m − 1), and missed the 12 cells above it",
+   "path": "org_frontier/studies/two_noises_parity_hub",
+   "reproduce": [
+    "python org_frontier/studies/two_noises_parity_hub/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "two_noises_repair",
+   "title": "Does the fitted two-noise repair predict new cells?",
+   "finding": "All six pre-registered hypotheses were supported. The candidate formula fitted in `two_noises_parity_hub` (effect φ = min(g(p) · a, (1 − p) · F(m, q)); cause φ = system φ = 2^(2−n) · effect / (a + q^m); crossing at q* = 1 − (2(1 − p))^(1/m) / 2) was frozen before this study and tested on cells with commit-noise rates and sizes that were not in that study's grid",
+   "path": "org_frontier/studies/two_noises_repair",
+   "reproduce": [
+    "python org_frontier/studies/two_noises_repair/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "two_relays",
    "title": "Two noisy relays",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -11607,6 +11673,17 @@
    "path": "org_frontier/studies/two_triad_shared_member",
    "reproduce": [
     "python org_frontier/studies/two_triad_shared_member/analyze_shared_member.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "unanimity_insensitive",
+   "title": "Does insensitivity at the unanimous states stop a commit from binding?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, tie-aware (`org_frontier.tie_aware`; \"binds\" means",
+   "path": "org_frontier/studies/unanimity_insensitive",
+   "reproduce": [
+    "python org_frontier/studies/unanimity_insensitive/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11717,6 +11794,17 @@
    "path": "org_frontier/studies/weighted_swap_symmetry",
    "reproduce": [
     "python org_frontier/studies/weighted_swap_symmetry/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "which_cut_wins",
+   "title": "Which cut makes the parity hub's repair?",
+   "finding": "All six pre-registered hypotheses were supported. For a parity hub (hub plus m = n − 1 people, each person's copy of the hub flipped with rate q, state all-ones), the minimum effect partition is always the complete partition with one of two cut matrices",
+   "path": "org_frontier/studies/which_cut_wins",
+   "reproduce": [
+    "python org_frontier/studies/which_cut_wins/run.py --quick"
    ],
    "runtime": "fast"
   },
