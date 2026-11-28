@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 214,
+  "study": 215,
   "foundations": 9,
   "open": 15
  },
@@ -10737,6 +10737,17 @@
    "path": "org_frontier/studies/noise_placement",
    "reproduce": [
     "python org_frontier/studies/noise_placement/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "noise_swap",
+   "title": "Swapping reading noise and party flips",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses were committed first (`1de844b3`, `hypotheses.md`), including the",
+   "path": "org_frontier/studies/noise_swap",
+   "reproduce": [
+    "python org_frontier/studies/noise_swap/run.py --quick"
    ],
    "runtime": "fast"
   },
