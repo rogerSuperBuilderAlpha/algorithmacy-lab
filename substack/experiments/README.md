@@ -105,6 +105,7 @@ every number in it.
 | 2026-11-28 | [We tried to stretch a three-party pattern to four parties. One half broke.](2026-11-28-match-pattern-four-nodes.md) | [`org_frontier/studies/match_pattern_four_nodes/`](../../org_frontier/studies/match_pattern_four_nodes/) |
 | 2026-11-28 | [With three voters instead of two, symmetry still matters. Majority is the exception.](2026-11-28-lockstep-three-parties.md) | [`org_frontier/studies/lockstep_three_parties/`](../../org_frontier/studies/lockstep_three_parties/) |
 | 2026-11-28 | [Most of the "lucky tie" setups really are luck, but 24 of 128 are not](2026-11-28-the-lucky-tie.md) | [`org_frontier/studies/lockstep_tie_choices/`](../../org_frontier/studies/lockstep_tie_choices/) |
+| 2026-11-28 | [If one voter changing their mind from a unanimous start changes nothing, the setup has never hung together](2026-11-28-when-one-voter-changes-nothing.md) | [`org_frontier/studies/unanimity_insensitive/`](../../org_frontier/studies/unanimity_insensitive/) |
 
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
