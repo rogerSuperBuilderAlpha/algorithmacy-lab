@@ -9438,6 +9438,17 @@
   },
   {
    "kind": "study",
+   "id": "asymmetric_relay",
+   "title": "One-way relay",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
+   "path": "org_frontier/studies/asymmetric_relay",
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_relay/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "asymmetric_sides",
    "title": "Asymmetric sides: which side does a two-sided platform bind?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -10423,6 +10434,17 @@
   },
   {
    "kind": "study",
+   "id": "last_hop_noise",
+   "title": "Noise on the last hop",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
+   "path": "org_frontier/studies/last_hop_noise",
+   "reproduce": [
+    "python org_frontier/studies/last_hop_noise/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "lazy_update",
    "title": "Lazy update: nodes that sometimes keep their last state, on quorum hubs",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -10984,17 +11006,6 @@
   },
   {
    "kind": "study",
-   "id": "platform_triangle",
-   "title": "Platform triangle: three or four platforms that all read each other",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/platform_triangle/hypotheses.md) and committed before any φ of these systems was computed. A",
-   "path": "org_frontier/studies/platform_triangle",
-   "reproduce": [
-    "python org_frontier/studies/platform_triangle/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "platforms_read_each_other",
    "title": "Platforms that read each other",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/platforms_read_each_other/hypotheses.md) before computing. All numbers from `run.py --write`",
@@ -11277,17 +11288,6 @@
    "path": "org_frontier/studies/switch_delay",
    "reproduce": [
     "python org_frontier/studies/switch_delay/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "switch_drivers",
-   "title": "Switch drivers: a census with the switch driven by R2 or C1",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_drivers/hypotheses.md) and committed before any census value was computed (one",
-   "path": "org_frontier/studies/switch_drivers",
-   "reproduce": [
-    "python org_frontier/studies/switch_drivers/run.py --quick"
    ],
    "runtime": "fast"
   },
