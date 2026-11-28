@@ -11,7 +11,9 @@ every number in it.
 | 2026-11-28 | [The switch points to the third decimal: 0.358, 0.321, 0.292 and 0.268, and a tidy pattern that was an illusion](2026-11-28-the-switch-to-the-third-decimal.md) | [`org_frontier/studies/switch_point_fine/`](../../org_frontier/studies/switch_point_fine/) |
 | 2026-11-28 | [Cutting one link at a time: the same ratio, and a surprise about who the coordinator hears](2026-11-28-cut-one-link.md) | [`org_frontier/studies/cause_effect_link_cuts/`](../../org_frontier/studies/cause_effect_link_cuts/) |
 | 2026-11-28 | [The effect side follows the same ratio, and the two sides differ by one number](2026-11-28-effect-side-same-ratio.md) | [`org_frontier/studies/effect_group_cuts/`](../../org_frontier/studies/effect_group_cuts/) |
+| 2026-11-28 | [A silent unit: our earlier explanation did not hold up](2026-11-28-a-silent-unit.md) | [`org_frontier/studies/silent_unit/`](../../org_frontier/studies/silent_unit/) |
 | 2026-11-28 | [One coin for everyone](2026-11-28-one-coin-for-everyone.md) | [`org_frontier/studies/shared_flip/`](../../org_frontier/studies/shared_flip/) |
+| 2026-11-28 | [Which tied state PyPhi picks, and why it looks arbitrary](2026-11-28-which-tied-state-pyphi-picks.md) | [`org_frontier/studies/specified_state_ties/`](../../org_frontier/studies/specified_state_ties/) |
 | 2026-11-28 | [One ratio explains the cause value at every cut, including the coordinator's](2026-11-28-one-ratio-every-cut.md) | [`org_frontier/studies/cause_mixed_cuts/`](../../org_frontier/studies/cause_mixed_cuts/) |
 | 2026-11-28 | [A memory that slips](2026-11-28-a-memory-that-slips.md) | [`org_frontier/studies/noisy_learner/`](../../org_frontier/studies/noisy_learner/) |
 | 2026-11-28 | [The cause formula works for any group of people, not just one or all of them](2026-11-28-cause-any-group.md) | [`org_frontier/studies/cause_subset_cuts/`](../../org_frontier/studies/cause_subset_cuts/) |
@@ -60,6 +62,7 @@ every number in it.
 | 2026-11-28 | [We wrote down seven predictions about abstention before running them. All seven held, with a catch.](2026-11-28-the-floor-held.md) | [`org_frontier/studies/abstention_state_rule/`](../../org_frontier/studies/abstention_state_rule/) |
 | 2026-11-28 | [One formula explains why two kinds of error give the same number](2026-11-28-one-formula-two-errors.md) | [`org_frontier/studies/noise_formula/`](../../org_frontier/studies/noise_formula/) |
 | 2026-11-28 | [A second unreliable go-between takes one more share of what is left, and it is not the same as one worse go-between](2026-11-28-two-go-betweens.md) | [`org_frontier/studies/two_relays/`](../../org_frontier/studies/two_relays/) |
+| 2026-11-28 | [Listeners with their own rule: each one adds a fixed amount](2026-11-28-listeners-add-a-fixed-amount.md) | [`org_frontier/studies/listeners_matching_own_rule/`](../../org_frontier/studies/listeners_matching_own_rule/) |
 | 2026-11-28 | [The tight three-way core scores 6.0 on its own, and adding members lowers the whole](2026-11-28-the-core-by-itself.md) | [`org_frontier/studies/mutual_core/`](../../org_frontier/studies/mutual_core/) |
 | 2026-11-28 | [On the all-or-nothing votes, the extra loss starts exactly where the flip rate equals the reading noise](2026-11-28-where-the-extra-factor-starts.md) | [`org_frontier/studies/extreme_g/`](../../org_frontier/studies/extreme_g/) |
 | 2026-11-28 | [When the three people sometimes miscopy the go-between, "any yes" loses exactly (1 − p) three times over](2026-11-28-noise-on-the-last-step.md) | [`org_frontier/studies/last_hop_noise/`](../../org_frontier/studies/last_hop_noise/) |
@@ -168,6 +171,7 @@ every number in it.
 | 2026-11-28 | [Two voters copying the same source still never produce a tie on the effect side](2026-11-28-twins-do-not-tie.md) | [`org_frontier/studies/twin_effect_ties/`](../../org_frontier/studies/twin_effect_ties/) |
 | 2026-11-28 | [We tried to explain the hidden swap and every one of our six predictions failed](2026-11-28-the-swap-nobody-sees.md) | [`org_frontier/studies/swap_mechanism/`](../../org_frontier/studies/swap_mechanism/) |
 | 2026-11-28 | [A one-run flag now tells you whether renumbering the voters could change PyPhi's default verdict](2026-11-28-a-flag-for-the-numbering.md) | [`org_frontier/studies/default_flag/`](../../org_frontier/studies/default_flag/) |
+| 2026-11-28 | [With five voters, 14 of 62 count-only rules never hang together, four more than the four-voter pattern predicted](2026-11-28-five-voters-count-only.md) | [`org_frontier/studies/five_count_profiles/`](../../org_frontier/studies/five_count_profiles/) |
 
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
