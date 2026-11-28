@@ -346,6 +346,7 @@ Multi-experiment batteries on one theme.
 - **[The core-membership law](org_frontier/studies/core_membership_law/README.md)** — A pre-registered confirmatory run of the two-condition account of major-complex membership. The
 - **[Correlated output noise (agenda #5)](org_frontier/studies/correlated_output_noise/README.md)** — (a shared-coin SBS TPM that is not conditionally independent) does
 - **[Correlated party duty cycles (agenda V3 #16)](org_frontier/studies/correlated_party_duty/README.md)** — two parties (each δ≈0.5, never jointly observed) does **not** soften
+- **[What the minimum cut looks like in the ring and the complete wiring](org_frontier/studies/cut_shapes/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_shapes/hypotheses.md) and committed (ded70af6) before the k = 5, 6 ring cuts or any complete-wiring
 - **[Delay on quorum hubs: a relay chain between the mediator and the parties](org_frontier/studies/delay_quorum/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Derangement 3+3 Φ=14 law at n=6](org_frontier/studies/derangement_33_phi14/README.md)** — iff cycle type 3+3**. Dense sample: 6/40 of the 3+3 class all give full-core
 - **[Discriminant boundaries — what algorithmacy is not](org_frontier/studies/discriminant_boundaries/README.md)** — A pre-registered discriminant battery: faithful Boolean models of algorithmacy's neighbour constructs,
@@ -424,6 +425,7 @@ Multi-experiment batteries on one theme.
 - **[Lazy update: nodes that sometimes keep their last state, on quorum hubs](org_frontier/studies/lazy_update/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Parties that read the learner](org_frontier/studies/learner_readers/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `664f82d3`
 - **[A coordinator that learns to trust](org_frontier/studies/learning_coordinator/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in
+- **[Private listeners on the mismatched-rule triangle](org_frontier/studies/listeners_mismatch/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_mismatch/hypotheses.md) and committed (ded70af6) before any φ of these systems was computed;
 - **[Local-triad necklace (V3 #4)](org_frontier/studies/local_triad_necklace/README.md)** — triads on a cycle does **not** invent a new Φ law. The closed AND necklace
 - **[Lockstep symmetry with four parties: a full census](org_frontier/studies/lockstep_four_parties/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by
 - **[Lockstep or symmetry: why does the one-sided veto factor?](org_frontier/studies/lockstep_symmetry/README.md)** — One rule, fixed before the run, sorts all 256 strict-mediation forms with zero misses: a form binds iff
