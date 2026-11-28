@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 220,
+  "study": 224,
   "foundations": 9,
   "open": 15
  },
@@ -9715,6 +9715,17 @@
   },
   {
    "kind": "study",
+   "id": "double_noise",
+   "title": "Noise on the relay and the last hop together",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in",
+   "path": "org_frontier/studies/double_noise",
+   "reproduce": [
+    "python org_frontier/studies/double_noise/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "drifting_ratio",
    "title": "A fitted formula for the drifting ratio, tested and refuted",
    "finding": "The fitted formula for the drifting ratio is refuted. On (1,1,1,3) quota 3 the measured ratios are 147.06517413692788, 76.2763609973792 and 41.48368774874131 at e = 0.05, 0.1 and 0.2, against predicted 199.9024781081887, 102.76545826383659 and 54.04909345311601 (relative errors 0.264, 0.258 and 0.232). The top tie set is {S, P4} at every rate, and quota 4 matches quota 3",
@@ -10291,6 +10302,17 @@
   },
   {
    "kind": "study",
+   "id": "hub_placements",
+   "title": "Hubs with noise in three places",
+   "finding": "The pre-registered formulas for the conjunctive hub with people noise (41 of 41 cells) and the parity hub with reading noise (31 of 31), and the ordering of the three noise places (12 of 12), held; the first people-side parity formula failed in 11 of 32 cells",
+   "path": "org_frontier/studies/hub_placements",
+   "reproduce": [
+    "python org_frontier/studies/hub_placements/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "hybrid_ff_recurrent_seam",
    "title": "Hybrid feedforward+recurrent seam (V3 #7)",
    "finding": "AND chain keeps the major complex **inside the recurrent zone**; the FF",
@@ -10506,6 +10528,17 @@
    "path": "org_frontier/studies/lockstep_three_parties",
    "reproduce": [
     "python org_frontier/studies/lockstep_three_parties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "lockstep_tie_choices",
+   "title": "Are the four-party no-symmetry binders only tie artefacts?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable state, every (cause state, effect state) tie choice scored",
+   "path": "org_frontier/studies/lockstep_tie_choices",
+   "reproduce": [
+    "python org_frontier/studies/lockstep_tie_choices/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11310,6 +11343,17 @@
    "path": "org_frontier/studies/structure_aware_surrogate",
    "reproduce": [
     "python org_frontier/studies/structure_aware_surrogate/analyze_surrogate.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "swap_state_switch",
+   "title": "What overtakes the swap law: a change of the strongest state",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`3d4c403c`, `hypotheses.md`) with the disclosure that I had",
+   "path": "org_frontier/studies/swap_state_switch",
+   "reproduce": [
+    "python org_frontier/studies/swap_state_switch/run.py --quick"
    ],
    "runtime": "fast"
   },
