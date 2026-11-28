@@ -9,3 +9,4 @@ Status: open as of 2026-11-28.
 
 Nudge 1: run checks after registration.
 Nudge 2: re-run checks after atlas pin.
+Nudge 3: re-register after resync.

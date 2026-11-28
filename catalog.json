@@ -11318,8 +11318,10 @@
    "title": "or_switch_fine4: the OR4, OR5 and OR6 quiet-state switch to 0.0001, and the steps of 1/x",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR_n = S plus n parties, any one yes is enough, reading noise x (`noisy_tpm((1,)*n, 1, x, 0)`). Hypotheses committed first (`3bdb096a031bede0a7f00fcff1f6209861ae9831`)",
    "path": "org_frontier/studies/or_switch_fine4",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/or_switch_fine4/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
