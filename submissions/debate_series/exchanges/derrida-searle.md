@@ -8,7 +8,7 @@ Shape: 3 pieces over two issues of one journal: essay, reply, rejoinder
 | id | `derrida-searle` |
 | cluster | C. Mind, language, truth |
 | citation status | **VERIFIED** (checked 2026-11-28) |
-| post status | Not started |
+| post status | Researching (brief drafted 2026-11-28) |
 | proposed order | 1 of first six |
 
 ## Papers and citations (APA 7)
@@ -28,12 +28,12 @@ Status key: VERIFIED = title, authors, venue, year and volume or issue match a C
 - **Derrida rejoinder** [VERIFIED]  
   Derrida, J. (1977). Limited Inc a b c… *Glyph, 2*, 162–254. Johns Hopkins University Press.  
   Checked against: SEP bibliography; Södertörn thesis.
-  Note: Translator for the Glyph version not captured.
+  Note: Translator of the *Glyph* 2 and 1988 texts is Samuel Weber (Derrida, 1988, copyright page). This was not captured in the first citation check.
 
 - **Book reprint** [VERIFIED]  
   Derrida, J. (1988). *Limited Inc* (G. Graff, Ed.). Northwestern University Press.  
   Checked against: SEP; Wikipedia; Vitale.
-  Note: Contains both Derrida texts and an afterword. Searle refused permission to reprint his reply, so Glyph 1 is the only place to read it.
+  Note: Contains both Derrida texts and an afterword. Searle refused permission to reprint his reply, so *Glyph* 1 is the only place to read it. The 1988 foreword twice places the reply in *Glyph* 2 (Derrida, 1988, p. vii); the reply is in *Glyph* 1, pages 198-208.
 
 ## What is at stake
 
@@ -49,7 +49,11 @@ Glyph 1 and 2 (1977) in library holdings; Derrida's two texts in the 1988 book. 
 
 ## Open questions
 
-- Find a library or interlibrary-loan copy of Glyph 1 for Searle's reply.
-- Check the translator of "Limited Inc a b c…" in Glyph 2.
+- Find a library or interlibrary-loan copy of *Glyph* 1 for Searle's reply. The 1988 book quotes the reply with *Glyph* page numbers, but the post should check the original.
+- Confirm whether Searle repeated the "distressing penchant" sentence (Searle, 1977, p. 203) in the 1983 *New York Review* piece. Do not cite it as a 1983 line unless that confirmation is in hand.
+
+## Writing brief
+
+A writing brief for the first series post is in [`derrida-searle-brief.md`](derrida-searle-brief.md). It covers the exchange, each side's claims, fault lines, algorithmacy mappings (labeled as proposals), thesis and hook options, a reading list, and risks. Claims about Searle are drawn from quotations and a summary in Derrida (1988), not from a direct reading of *Glyph* 1.
 
 Back to the [tracker](../TRACKER.md). Build the post from [`../TEMPLATE.md`](../TEMPLATE.md).
