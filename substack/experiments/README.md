@@ -5,6 +5,8 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [The counting rule still works with six voters](2026-11-28-six-voters.md) | [`org_frontier/studies/six_voter_law/`](../../org_frontier/studies/six_voter_law/) |
+| 2026-11-28 | [When voters can abstain, the group is usually just as tightly bound as before](2026-11-28-abstention-costs-nothing.md) | [`org_frontier/studies/abstention_factor/`](../../org_frontier/studies/abstention_factor/) |
 | 2026-11-28 | [A rule found after the fact predicted 32 new numbers exactly, then failed on the extreme votes](2026-11-28-a-rule-found-late-held.md) | [`org_frontier/studies/factor_branches/`](../../org_frontier/studies/factor_branches/) |
 | 2026-11-28 | [Where the error formula stops working depends on the vote, and the 0.648 is a head count](2026-11-28-where-the-factor-stops.md) | [`org_frontier/studies/factor_crossover/`](../../org_frontier/studies/factor_crossover/) |
 | 2026-11-28 | [A coordinator that needs more agreement to switch than to stay: six of nine versions hold the group together](2026-11-28-sticky-coordinator.md) | [`org_frontier/studies/adaptive_quota/`](../../org_frontier/studies/adaptive_quota/) |
@@ -21,6 +23,7 @@ every number in it.
 | 2026-11-28 | [A platform of platforms turned out to be the same model as a shared-party market](2026-11-28-platform-of-platforms.md) | [`org_frontier/studies/platform_tree/`](../../org_frontier/studies/platform_tree/) |
 | 2026-11-28 | [Two platforms, one shared party: the group binds only when the shared party plays by the platforms' rule](2026-11-28-one-shared-party.md) | [`org_frontier/studies/multihoming_platforms/`](../../org_frontier/studies/multihoming_platforms/) |
 | 2026-11-28 | [Three-answer votes with habits: the middle-answer rule shrugs off a sluggish coordinator, "all must agree" does not](2026-11-28-three-answers-with-habits.md) | [`org_frontier/studies/ternary_lazy/`](../../org_frontier/studies/ternary_lazy/) |
+| 2026-11-28 | [A go-between that sometimes flips the message cuts the group's Φ by exactly the flip rate](2026-11-28-a-leaky-go-between.md) | [`org_frontier/studies/noisy_relay/`](../../org_frontier/studies/noisy_relay/) |
 | 2026-11-23 | [Heavy voters, lopsided noise, and a factor of 256/257](2026-11-23-a-clean-factor.md) | [`org_frontier/studies/weighted_swap_symmetry/`](../../org_frontier/studies/weighted_swap_symmetry/) |
 | 2026-11-23 | [Not just anyone in the loop](2026-11-23-not-any-loop-member.md) | [`org_frontier/studies/switch_loop_member/`](../../org_frontier/studies/switch_loop_member/) |
 | 2026-11-23 | [Extremes don't care where the error is; middles do](2026-11-23-extremes-and-middles.md) | [`org_frontier/studies/swap_symmetry_panel/`](../../org_frontier/studies/swap_symmetry_panel/) |
