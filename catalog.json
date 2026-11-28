@@ -11770,8 +11770,10 @@
    "title": "Tied cut check",
    "finding": "Hypotheses were committed first (commit `bfc2b40f`, `hypotheses.md`). All 44 cells were then run (every one of the 150 / 1,061 / 7,896 system partitions evaluated per cell, for 3-, 4- and 5-person groups) with PyPhi pin `b78d0e342`, all-ones present state. Numbers are in `results/results.json`",
    "path": "org_frontier/studies/tied_cut_check",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/tied_cut_check/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
