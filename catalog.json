@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 278,
+  "study": 279,
   "foundations": 9,
   "open": 15
  },
@@ -11100,6 +11100,17 @@
    "path": "org_frontier/studies/noisy_readers",
    "reproduce": [
     "python org_frontier/studies/noisy_readers/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "noisy_readers_beyond",
+   "title": "Past the guesswork point: flip probabilities above one half",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, r = 0.1. Hypotheses pushed in",
+   "path": "org_frontier/studies/noisy_readers_beyond",
+   "reproduce": [
+    "python org_frontier/studies/noisy_readers_beyond/run.py --quick"
    ],
    "runtime": "fast"
   },
