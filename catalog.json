@@ -10698,6 +10698,17 @@
   },
   {
    "kind": "study",
+   "id": "mirror_one_sided_noise",
+   "title": "The mirror of a vote under one-sided noise",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2, four parties. Abstention: each party shows \"no\" instead of copying S with",
+   "path": "org_frontier/studies/mirror_one_sided_noise",
+   "reproduce": [
+    "python org_frontier/studies/mirror_one_sided_noise/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "mixed_algebra_seats",
    "title": "Mixed-algebra seats (V3 #3)",
    "finding": "a single mediator does **not** produce a hybrid signature. Whole-form Φ",
@@ -11620,15 +11631,6 @@
     "python org_frontier/studies/triangle_k5/run.py --quick"
    ],
    "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "two_noises_conjunctive",
-   "title": "Two kinds of noise on the \"all yes\" hub",
-   "finding": "All five pre-registered hypotheses were supported. With commit noise p on the hub's output and people noise q on each person's copy, the conjunctive hub's effect φ equals min(V_P, V_H), where m = n − 1, a = (1 − q)^m, h0 = 2^(−m)(1 − 2p) + p, V_P = (1 − p) · a · log2((1 − p)/h0) is the value of cutting the people's outgoing links and V_H = (1 − p) · a · log2(a · 2^m) is the value of cutting the…",
-   "path": "org_frontier/studies/two_noises_conjunctive",
-   "reproduce": [],
-   "runtime": "unregistered"
   },
   {
    "kind": "study",
