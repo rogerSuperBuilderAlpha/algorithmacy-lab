@@ -8041,6 +8041,17 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/abstention_factor/FINDINGS.md"
+    },
+    {
+      "name": "six-voter-law",
+      "cmd": "python org_frontier/studies/six_voter_law/run.py --quick",
+      "expect": [
+        "2of6 n=6 q=2 law R=7",
+        "3of6 n=6 q=3 law R=22",
+        "4of6 n=6 q=4 law R=22"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/six_voter_law/FINDINGS.md"
     }
   ]
 }
