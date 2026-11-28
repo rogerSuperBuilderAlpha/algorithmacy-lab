@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [We guessed a neat swap rule for two kinds of noise. It worked in 11 of 16 cases and broke in the wide ones.](2026-11-28-a-swap-that-half-worked.md) | [`org_frontier/studies/noise_swap/`](../../org_frontier/studies/noise_swap/) |
 | 2026-11-28 | [Swapping "yes" and "no" in a veto vote changes nothing, even at five parties](2026-11-28-the-mirror-held.md) | [`org_frontier/studies/veto_mirror/`](../../org_frontier/studies/veto_mirror/) |
 | 2026-11-28 | [We wrote down seven predictions about abstention before running them. All seven held, with a catch.](2026-11-28-the-floor-held.md) | [`org_frontier/studies/abstention_state_rule/`](../../org_frontier/studies/abstention_state_rule/) |
 | 2026-11-28 | [One formula explains why two kinds of error give the same number](2026-11-28-one-formula-two-errors.md) | [`org_frontier/studies/noise_formula/`](../../org_frontier/studies/noise_formula/) |
@@ -22,7 +23,6 @@ every number in it.
 | 2026-11-28 | [A fifth guess that didn't hold: the switch that stopped being a twin](2026-11-28-the-twin-guess.md) | [`org_frontier/studies/switch_drivers/`](../../org_frontier/studies/switch_drivers/) |
 | 2026-11-28 | [When voters can abstain, the group is usually just as tightly bound as before](2026-11-28-abstention-costs-nothing.md) | [`org_frontier/studies/abstention_factor/`](../../org_frontier/studies/abstention_factor/) |
 | 2026-11-28 | [A rule found after the fact predicted 32 new numbers exactly, then failed on the extreme votes](2026-11-28-a-rule-found-late-held.md) | [`org_frontier/studies/factor_branches/`](../../org_frontier/studies/factor_branches/) |
-| 2026-11-28 | [We predicted 30 for five platforms and got exactly 30](2026-11-28-five-platforms-thirty.md) | [`org_frontier/studies/triangle_k5/`](../../org_frontier/studies/triangle_k5/) |
 | 2026-11-28 | [Where the error formula stops working depends on the vote, and the 0.648 is a head count](2026-11-28-where-the-factor-stops.md) | [`org_frontier/studies/factor_crossover/`](../../org_frontier/studies/factor_crossover/) |
 | 2026-11-28 | [A coordinator that needs more agreement to switch than to stay: six of nine versions hold the group together](2026-11-28-sticky-coordinator.md) | [`org_frontier/studies/adaptive_quota/`](../../org_frontier/studies/adaptive_quota/) |
 | 2026-11-28 | [Add noise to a group that takes turns, and it still never holds together as a whole](2026-11-28-turns-with-noise.md) | [`org_frontier/studies/partial_sync_noise/`](../../org_frontier/studies/partial_sync_noise/) |
@@ -78,6 +78,7 @@ every number in it.
 | 2026-11-23 | [When people are misread by one step, not by a mile](2026-11-23-small-slips.md) | [`org_frontier/studies/ternary_ordinal_noise/`](../../org_frontier/studies/ternary_ordinal_noise/) |
 | 2026-11-23 | [When people take turns, no group holds together as a whole](2026-11-23-taking-turns.md) | [`org_frontier/studies/update_order_quorum/`](../../org_frontier/studies/update_order_quorum/) |
 | 2026-11-23 | [No kind of memory makes a majority vote hold together](2026-11-23-memory-that-only-goes-one-way.md) | [`org_frontier/studies/memory_rules/`](../../org_frontier/studies/memory_rules/) |
+| 2026-11-28 | [We predicted 30 for five platforms and got exactly 30](2026-11-28-five-platforms-thirty.md) | [`org_frontier/studies/triangle_k5/`](../../org_frontier/studies/triangle_k5/) |
 | 2026-11-23 | [Give a "do they disagree?" rule a middle option, and the whole trio can become one unit](2026-11-23-how-far-apart.md) | [`org_frontier/studies/ternary_lift_panel/`](../../org_frontier/studies/ternary_lift_panel/) |
 | 2026-11-23 | [Change the measuring tool's settings, and the yes/no answer stays the same](2026-11-23-settings-check.md) | [`org_frontier/studies/iit4_settings_robustness/`](../../org_frontier/studies/iit4_settings_robustness/) |
 | 2026-11-23 | [A marketplace that needs "some buyer and some seller" does not hold together as a whole](2026-11-23-two-sided-markets.md) | [`org_frontier/studies/two_sided_platform/`](../../org_frontier/studies/two_sided_platform/) |
