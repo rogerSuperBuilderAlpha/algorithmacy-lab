@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 187,
+  "study": 188,
   "foundations": 9,
   "open": 15
  },
@@ -11112,6 +11112,17 @@
    "path": "org_frontier/studies/template_coverage_census",
    "reproduce": [
     "python org_frontier/studies/template_coverage_census/census.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ternary_lazy",
+   "title": "Lazy update on three-valued median and min hubs",
+   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342` underneath)",
+   "path": "org_frontier/studies/ternary_lazy",
+   "reproduce": [
+    "python org_frontier/studies/ternary_lazy/run.py --quick"
    ],
    "runtime": "fast"
   },
