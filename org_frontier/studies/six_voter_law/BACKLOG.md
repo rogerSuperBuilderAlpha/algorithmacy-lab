@@ -8,3 +8,5 @@
    quota, to be rechecked with tie-aware scoring.
 
 Status: open as of 2026-11-28. Item 1 of `quorum_ratio_law`'s limits (n ≤ 5) is lifted to n = 6 for equal weights.
+
+PR note: CI nudge after the atlas snapshot pin, so checks run on a human-authored commit.
