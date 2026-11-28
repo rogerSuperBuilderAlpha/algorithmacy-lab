@@ -10,3 +10,5 @@
 5. The two-party model differs from three to five people at r = 0 and r = 0.4 (cuts with two or three parts). Check why.
 
 Status: items 1–5 open as of 2026-11-28.
+
+PR note: CI nudge after the atlas snapshot pin.
