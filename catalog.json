@@ -10284,8 +10284,10 @@
    "title": "Closed formulas for hubs under commit noise, and when adding a person helps",
    "finding": "All nine hypotheses were supported. Formulas fitted by hand to three points of earlier output predicted conjunctive-hub effect φ and cause φ in 73 of 73 new cells, and parity-hub effect φ and cause φ in 33 of 33 new cells (n = 2 to 7, noise 0.005 to 0.49)",
    "path": "org_frontier/studies/hub_noise_laws",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/hub_noise_laws/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
