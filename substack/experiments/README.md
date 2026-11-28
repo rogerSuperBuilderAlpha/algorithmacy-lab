@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [Most of the "lucky tie" setups really are luck, but 24 of 128 are not](2026-11-28-the-lucky-tie.md) | [`org_frontier/studies/lockstep_tie_choices/`](../../org_frontier/studies/lockstep_tie_choices/) |
 | 2026-11-28 | [The swap rule for two kinds of noise breaks when the strongest state changes; one formula with the roles reversed fits all 27 cases](2026-11-28-where-the-swap-rule-breaks.md) | [`org_frontier/studies/swap_state_switch/`](../../org_frontier/studies/swap_state_switch/) |
 | 2026-11-28 | [With four voters, we checked all 65,536 final rules. Two of our ten predictions were wrong.](2026-11-28-lockstep-four-parties.md) | [`org_frontier/studies/lockstep_four_parties/`](../../org_frontier/studies/lockstep_four_parties/) |
 | 2026-11-28 | [The weakest seam switches when a different state takes over, and we predicted the rate for six and seven people](2026-11-28-the-switch-point.md) | [`org_frontier/studies/switch_law/`](../../org_frontier/studies/switch_law/) |

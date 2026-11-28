@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 221,
+  "study": 222,
   "foundations": 9,
   "open": 15
  },
@@ -10506,6 +10506,17 @@
    "path": "org_frontier/studies/lockstep_three_parties",
    "reproduce": [
     "python org_frontier/studies/lockstep_three_parties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "lockstep_tie_choices",
+   "title": "Are the four-party no-symmetry binders only tie artefacts?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable state, every (cause state, effect state) tie choice scored",
+   "path": "org_frontier/studies/lockstep_tie_choices",
+   "reproduce": [
+    "python org_frontier/studies/lockstep_tie_choices/run.py --quick"
    ],
    "runtime": "fast"
   },
