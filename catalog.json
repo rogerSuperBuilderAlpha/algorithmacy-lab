@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 273,
+  "study": 274,
   "foundations": 9,
   "open": 15
  },
@@ -11089,6 +11089,17 @@
    "path": "org_frontier/studies/noisy_readers",
    "reproduce": [
     "python org_frontier/studies/noisy_readers/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "noisy_readers_wide",
+   "title": "Parties that read the learner through heavy noise",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `3c8d8c05`",
+   "path": "org_frontier/studies/noisy_readers_wide",
+   "reproduce": [
+    "python org_frontier/studies/noisy_readers_wide/run.py --quick"
    ],
    "runtime": "fast"
   },
