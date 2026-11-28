@@ -84,6 +84,16 @@
       "source": "org_frontier/studies/default_tie_rule/FINDINGS.md"
     },
     {
+      "name": "system-phi-closed-form",
+      "cmd": "python org_frontier/studies/system_phi_closed_form/run.py --quick",
+      "expect": [
+        "m=3 k=3 p=0.05 q=0.0693 phi obs=1.860857 pred=1.860857",
+        "m=2 k=1 p=0.05 q=0.1 phi obs=0.000000 pred=0.000000"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/system_phi_closed_form/FINDINGS.md"
+    },
+    {
       "name": "default-flag",
       "cmd": "python org_frontier/studies/default_flag/run.py --quick",
       "expect": [
@@ -8962,6 +8972,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/noisy_readers_fine/FINDINGS.md"
+    },
+    {
+      "name": "noisy-learner",
+      "cmd": "python org_frontier/studies/noisy_learner/run.py --quick",
+      "expect": [
+        "(2,1) r=0.1 or g=0.1 state=00000 full-group phi=0.020038",
+        "(2,1) r=0.1 or g=0.2 state=00000 full-group phi=0.016831"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/noisy_learner/FINDINGS.md"
     }
   ]
 }
