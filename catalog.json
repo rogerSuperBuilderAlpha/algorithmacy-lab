@@ -11374,8 +11374,10 @@
    "title": "Veto-plus-quorum votes at five parties",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), six-node cases, probe 464 input noise η = 0.05 and 0.2. Hypotheses were",
    "path": "org_frontier/studies/veto_hybrids",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/veto_hybrids/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
