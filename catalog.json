@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 224,
+  "study": 226,
   "foundations": 9,
   "open": 15
  },
@@ -11598,6 +11598,24 @@
     "python org_frontier/studies/triangle_k5/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "triangle_k6",
+   "title": "Triangle k = 6: do k(k + 1) and the halving of the mismatched value continue?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_k6/hypotheses.md) and committed (6857b51c) before any φ of a seven-node system was",
+   "path": "org_frontier/studies/triangle_k6",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "triangle_m3",
+   "title": "Triangle with an exclusive party on every platform (m = 3)",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_m3/hypotheses.md) and committed (6857b51c) before any φ of a seven-node system was",
+   "path": "org_frontier/studies/triangle_m3",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
