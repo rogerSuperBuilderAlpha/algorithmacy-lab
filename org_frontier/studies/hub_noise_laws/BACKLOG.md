@@ -12,3 +12,5 @@
    is the claim that Φ_conj(p)/Φ_conj(0) < g(p) for n ≥ 3; check it on the whole grid analytically.
 
 Status: items 1–5 open as of 2026-11-28.
+
+PR note: CI nudge after the atlas snapshot pin.
