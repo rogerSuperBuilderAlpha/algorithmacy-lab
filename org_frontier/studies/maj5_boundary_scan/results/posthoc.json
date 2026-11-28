@@ -1,0 +1,15 @@
+{
+ "n=3": {
+  "formula": 0.4375,
+  "in_bracket": null
+ },
+ "n=5": {
+  "formula": 0.46875,
+  "in_bracket": true
+ },
+ "maj5_bracket": [
+  0.46874942844078643,
+  0.4687501905197378
+ ],
+ "maj5_step_ratio_on_grid": 4.643084077584672
+}

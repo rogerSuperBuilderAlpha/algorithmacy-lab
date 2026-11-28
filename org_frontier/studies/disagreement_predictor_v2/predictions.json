@@ -1,0 +1,49 @@
+{
+ "random_seed": 20261202,
+ "random_counts": {
+  "3": 400,
+  "4": 400,
+  "5": 150
+ },
+ "n_cases": {
+  "random": 950,
+  "structured": 384,
+  "parity_hub": 168,
+  "line": 168,
+  "pairs": 48
+ },
+ "cases_sha256": "9f6b204fa68f56fd1b22f1b795f73f3798abd0b8ebed2027c7729d2dc435f6e6",
+ "v2": {
+  "intercept": -5.186142605061104,
+  "coef": [
+   -5.389735809835255,
+   4.363637589429283,
+   -0.8426338142216785,
+   -1.192626506458213
+  ],
+  "features": "x1 = stop/n_cuts, x2 = N_reported/(n-1), x3 = log10(-reported score), x4 = log10(stop+1); predict disagree iff intercept + coef.x > 0",
+  "fit": "fit_v2.py on the 677 stopped random networks of disagreement_predictor (PR #1132): train accuracy 0.7326, 10-fold CV 0.7267"
+ },
+ "shuffled": {
+  "intercept": 0.33500652010489096,
+  "coef": [
+   -1.0715077202325607,
+   0.10317809292581773,
+   0.16230759075270762,
+   0.03216524806895783
+  ]
+ },
+ "bars": {
+  "H1_accuracy_random_3_4": 0.68,
+  "H2_margin_over_R": 0.03,
+  "H3_recall": 0.55,
+  "H3_precision": 0.7,
+  "H4_accuracy_random_4": 0.65,
+  "H4_accuracy_random_5": 0.6,
+  "H4_min_stopped_5": 40,
+  "H5_margin_over_majority": 0.1,
+  "H6_accuracy_structured": 0.6,
+  "H6_min_stopped_structured": 30,
+  "C2_shuffled_accuracy_max": 0.6
+ }
+}
