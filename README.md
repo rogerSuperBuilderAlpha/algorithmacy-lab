@@ -316,7 +316,6 @@ Multi-experiment batteries on one theme.
 
 - **[Abstention and the party-noise factor](org_frontier/studies/abstention_factor/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows "no" instead of copying S with probability a
 - **[Prospective test of the abstention state rule](org_frontier/studies/abstention_prospective/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows "no" instead of copying S with probability a
-- **[Second prospective test of the abstention state rule](org_frontier/studies/abstention_state_rule/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows "no" instead of copying S with probability a
 - **[Active label acquisition (agenda #25)](org_frontier/studies/active_label_acquisition/README.md)** — labels), no acquisition policy beats random by the pre-registered
 - **[Adaptive coordinator: the quota depends on S's last decision](org_frontier/studies/adaptive_quota/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Agent protocol triad (#37)](org_frontier/studies/agent_protocol_triad/README.md)** — the same way the commit does (COMMIT_READ / probe #88): conveyors and
@@ -438,6 +437,7 @@ Multi-experiment batteries on one theme.
 - **[Trace of one published negative φ to PyPhi's signed GID formula](org_frontier/studies/negative_phi_source/README.md)** — The published negative φ of −0.13178321094580336 is the effect-side value of PyPhi's signed GID formula, selectivity × log2(forward / partitioned) =…
 - **[Negative φ survey: does PyPhi's negative output change any noisy-quorum result?](org_frontier/studies/negative_phi_survey/README.md)** — Hypotheses were committed (3e34ab73) before computing. Values seen beforehand: the OR3/ANY4 all-zero
 - **[Noise × composed carriers (V3 #12)](org_frontier/studies/noise_composed_carriers/README.md)** — share **p\*=0.5** on a composed **AND necklace** and a **shared-mediator
+- **[A closed formula for the unanimous-state numbers, and why the two placements pair up](org_frontier/studies/noise_formula/README.md)** — The formula n · (1 − r)^n · (1 + log2(1 − r)) matched the people-side effect φ in 28 of 28 cells and the coordinator-side cause φ in 28 of 28 cells, so the…
 - **[Noise placement: party-side vs mediator-side errors on quorum hubs](org_frontier/studies/noise_placement/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Noise swap symmetry: OR3 cannot tell input noise from party noise; MAJ3 can](org_frontier/studies/noise_swap_symmetry/README.md)** — Hypotheses were committed (3db908d6) before computing. Values seen beforehand: OR3/AND3 at η ∈ {0.05, 0.1,
 - **[Noisy relay](org_frontier/studies/noisy_relay/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
