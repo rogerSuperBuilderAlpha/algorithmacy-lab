@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 278,
+  "study": 279,
   "foundations": 9,
   "open": 15
  },
@@ -9781,6 +9781,17 @@
   },
   {
    "kind": "study",
+   "id": "default_flag",
+   "title": "default_flag: a one-run flag for \"does the default verdict depend on numbering?\"",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9. Hypotheses (`hypotheses.md`, first pushed as commit `c3a1a4a7` on",
+   "path": "org_frontier/studies/default_flag",
+   "reproduce": [
+    "python org_frontier/studies/default_flag/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "default_tie_rule",
    "title": "Which tied state does PyPhi's default pick, and does the default verdict depend on how parties are numbered?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), tie-aware (`org_frontier.tie_aware`), threshold 1e-9. Hypotheses",
@@ -11094,6 +11105,17 @@
   },
   {
    "kind": "study",
+   "id": "noisy_readers_beyond",
+   "title": "Past the guesswork point: flip probabilities above one half",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, r = 0.1. Hypotheses pushed in",
+   "path": "org_frontier/studies/noisy_readers_beyond",
+   "reproduce": [
+    "python org_frontier/studies/noisy_readers_beyond/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "noisy_readers_edge",
    "title": "Where does the loose reader's plateau end?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, r = 0.1. Hypotheses pushed in",
@@ -11862,15 +11884,6 @@
     "python org_frontier/studies/switch_reachability/run.py --quick"
    ],
    "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "system_phi_closed_form",
-   "title": "System phi closed form",
-   "finding": "Pinned PyPhi b78d0e342. 35 cells: 32 all-yes (m = 2..5, k = m, p in {0.05, 0.20}, four q each) and 3 spare-voter cells. PyPhi's own `sia` was run on each; predictions (`predictions.json`, commit 8f0be72e) came from the closed form in `laws.py`, with no PyPhi call",
-   "path": "org_frontier/studies/system_phi_closed_form",
-   "reproduce": [],
-   "runtime": "unregistered"
   },
   {
    "kind": "study",
