@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 240,
+  "study": 241,
   "foundations": 9,
   "open": 15
  },
@@ -11045,6 +11045,17 @@
    "path": "org_frontier/studies/partial_observation_screen",
    "reproduce": [
     "python org_frontier/studies/partial_observation_screen/analyze_partial_obs.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "partial_readers",
+   "title": "Only some parties read the learner",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `dc681ed0`",
+   "path": "org_frontier/studies/partial_readers",
+   "reproduce": [
+    "python org_frontier/studies/partial_readers/run.py --quick"
    ],
    "runtime": "fast"
   },
