@@ -11682,8 +11682,10 @@
    "title": "What mechanism makes the binding renamings come in swap pairs?",
    "finding": "Analysis of the real PyPhi results stored by `numbering_anatomy` (pin `b78d0e342`), threshold 1e-9. Hypotheses",
    "path": "org_frontier/studies/swap_mechanism",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/swap_mechanism/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
