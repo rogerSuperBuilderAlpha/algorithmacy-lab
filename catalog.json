@@ -10830,17 +10830,6 @@
   },
   {
    "kind": "study",
-   "id": "maj3_jump_location",
-   "title": "maj3_jump_location: where does the MAJ3 score jump at flip noise 0.44?",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), MAJ3 (weights (1,1,1), quota 2), reading noise η, flip noise ε, whole Φ = largest Φ over reachable states. Hypotheses committed first (`38a8acc0898258d37b5ea601fefce33a1e5e830c`)",
-   "path": "org_frontier/studies/maj3_jump_location",
-   "reproduce": [
-    "python org_frontier/studies/maj3_jump_location/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "majority_eta_curve",
    "title": "How does whole Φ of a majority vote depend on reading noise?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`f4868afa4bbecc236a46b3f7ef191d3c5283f4b9`). Whole Φ = largest Φ over reachable states; model and noise as in `swap_state_switch`",
@@ -11298,6 +11287,17 @@
    "path": "org_frontier/studies/oscillatory_scaling",
    "reproduce": [
     "python org_frontier/studies/oscillatory_scaling/analyze_osc.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pairs_cut",
+   "title": "Is k(k + 1) just the number of ordered node pairs?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/pairs_cut/hypotheses.md) and committed (981e3be8, branch `study/nov28-topo-batch7`) before the full run. All",
+   "path": "org_frontier/studies/pairs_cut",
+   "reproduce": [
+    "python org_frontier/studies/pairs_cut/run.py --quick"
    ],
    "runtime": "fast"
   },
