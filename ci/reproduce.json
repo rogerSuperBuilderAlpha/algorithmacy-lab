@@ -4153,6 +4153,16 @@
       "source": "org_frontier/studies/coordination_logic_atlas/FINDINGS.md"
     },
     {
+      "name": "full-search-cut",
+      "cmd": "python org_frontier/studies/full_search_cut/run.py --quick",
+      "expect": [
+        "m=3 k=3 p=0.12 q=0.15 x=1101 full score obs=-0.251793 pred=-0.251793 pyphi phi obs=-0.089541 pred=-0.089541",
+        "m=3 k=3 p=0.12 q=0.15 x=1111 full score obs=0.114949 pred=0.114949 pyphi phi obs=1.034539 pred=1.034539"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/full_search_cut/FINDINGS.md"
+    },
+    {
       "name": "crew-offer-model-demo",
       "cmd": "python -m org_frontier.field.crew_offer_model_demo",
       "expect": [
