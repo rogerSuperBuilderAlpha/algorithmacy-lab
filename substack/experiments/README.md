@@ -5,7 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-28 | [One formula for the whole system's score, and the noise level where its weakest cut changes sides](2026-11-28-the-switch-point.md) | [`org_frontier/studies/system_phi_closed_form/`](../../org_frontier/studies/system_phi_closed_form/) |
+| 2026-11-28 | [One formula for the whole system's score, and the noise level where its weakest cut changes sides](2026-11-28-where-the-cut-flips.md) | [`org_frontier/studies/system_phi_closed_form/`](../../org_frontier/studies/system_phi_closed_form/) |
 | 2026-11-28 | [From link values to the one number PyPhi reports, and a prediction of mine that broke on a tie](2026-11-28-the-cut-phi-reports.md) | [`org_frontier/studies/system_phi_from_links/`](../../org_frontier/studies/system_phi_from_links/) |
 | 2026-11-28 | [The switch points to the third decimal: 0.358, 0.321, 0.292 and 0.268, and a tidy pattern that was an illusion](2026-11-28-the-switch-to-the-third-decimal.md) | [`org_frontier/studies/switch_point_fine/`](../../org_frontier/studies/switch_point_fine/) |
 | 2026-11-28 | [Cutting one link at a time: the same ratio, and a surprise about who the coordinator hears](2026-11-28-cut-one-link.md) | [`org_frontier/studies/cause_effect_link_cuts/`](../../org_frontier/studies/cause_effect_link_cuts/) |
