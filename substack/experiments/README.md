@@ -25,6 +25,7 @@ every number in it.
 | 2026-11-28 | [A memory that slips](2026-11-28-a-memory-that-slips.md) | [`org_frontier/studies/noisy_learner/`](../../org_frontier/studies/noisy_learner/) |
 | 2026-11-28 | [The cause formula works for any group of people, not just one or all of them](2026-11-28-cause-any-group.md) | [`org_frontier/studies/cause_subset_cuts/`](../../org_frontier/studies/cause_subset_cuts/) |
 | 2026-11-28 | [The switch for four, five and six voters, to the fourth decimal](2026-11-28-the-switch-for-four-five-and-six-voters.md) | [`org_frontier/studies/or_switch_fine4/`](../../org_frontier/studies/or_switch_fine4/) |
+| 2026-11-28 | [When PyPhi's search runs long, or never ends early](2026-11-28-when-pyphi-search-runs-long.md) | [`org_frontier/studies/late_stop_classes/`](../../org_frontier/studies/late_stop_classes/) |
 | 2026-11-28 | [Where the loose reading switches back on](2026-11-28-where-the-loose-reading-switches-back-on.md) | [`org_frontier/studies/noisy_readers_fine/`](../../org_frontier/studies/noisy_readers_fine/) |
 | 2026-11-28 | [Why PyPhi's second cut never stops it](2026-11-28-why-the-second-cut-never-stops-it.md) | [`org_frontier/studies/position_one_proof/`](../../org_frontier/studies/position_one_proof/) |
 | 2026-11-28 | [When each person's view is usually wrong](2026-11-28-a-view-that-is-usually-wrong.md) | [`org_frontier/studies/noisy_readers_beyond/`](../../org_frontier/studies/noisy_readers_beyond/) |
@@ -145,6 +146,7 @@ every number in it.
 | 2026-11-23 | [Two, three, four answers: the same vote rules, and a number that grows by three](2026-11-23-four-answers.md) | [`org_frontier/studies/alphabet_ladder_hub/`](../../org_frontier/studies/alphabet_ladder_hub/) |
 | 2026-11-23 | [A coordinator holds three people together only if each could swing a unanimous moment](2026-11-23-each-could-swing-it.md) | [`org_frontier/studies/consensus_pivotality/`](../../org_frontier/studies/consensus_pivotality/) |
 | 2026-11-23 | [A platform binds only the people it both listens to and answers](2026-11-23-who-hears-back.md) | [`org_frontier/studies/who_hears_back/`](../../org_frontier/studies/who_hears_back/) |
+| 2026-11-28 | [Seven platforms in a ring: the prediction holds](2026-11-28-ring-seven-prediction.md) | [`org_frontier/studies/ring_matrices_k7/`](../../org_frontier/studies/ring_matrices_k7/) |
 | 2026-11-23 | [Why a veto splits apart: it's about fairness between the parties, not about them moving together](2026-11-23-veto-and-symmetry.md) | [`org_frontier/studies/lockstep_symmetry/`](../../org_frontier/studies/lockstep_symmetry/) |
 | 2026-11-28 | [A private listener on every platform: we guessed 2.0 and got 3.0](2026-11-28-a-listener-for-everyone.md) | [`org_frontier/studies/triangle_m3/`](../../org_frontier/studies/triangle_m3/) |
 | 2026-11-23 | [When buyers and sellers deal directly, the kind of deal decides whether the platform stays in](2026-11-23-off-platform-deals.md) | [`org_frontier/studies/off_platform_deals/`](../../org_frontier/studies/off_platform_deals/) |
