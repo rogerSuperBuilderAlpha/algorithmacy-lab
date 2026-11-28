@@ -16,6 +16,15 @@
       "source": "org_frontier/thinkers/simmel/FINDINGS.md"
     },
     {
+      "name": "lockstep-tie-choices",
+      "cmd": "python org_frontier/studies/lockstep_tie_choices/run.py --quick",
+      "expect": [
+        "no-symmetry binder classes 128; order-2 tie-dependent binder classes 298"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/lockstep_tie_choices/FINDINGS.md"
+    },
+    {
       "name": "lockstep-four-parties",
       "cmd": "python org_frontier/studies/lockstep_four_parties/run.py --quick",
       "expect": [
@@ -8168,6 +8177,17 @@
       "source": "org_frontier/studies/unanimous_repertoires/FINDINGS.md"
     },
     {
+      "name": "hub-placements",
+      "cmd": "python org_frontier/studies/hub_placements/run.py --quick",
+      "expect": [
+        "parity people n=3 x=0.1   cause=0.493902 effect=0.810000 system=0.493902",
+        "parity read   n=4 x=0.2   cause=0.042886 effect=0.171543 system=0.042886",
+        "conj   people n=3 x=0.1   cause=1.675311 effect=1.373755 system=1.373755"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/hub_placements/FINDINGS.md"
+    },
+    {
       "name": "switch-law",
       "cmd": "python org_frontier/studies/switch_law/run.py --quick",
       "expect": [
@@ -8356,6 +8376,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/swap_state_switch/FINDINGS.md"
+    },
+    {
+      "name": "double-noise",
+      "cmd": "python org_frontier/studies/double_noise/run.py --quick",
+      "expect": [
+        "OR3 r=0.0 q=0.1 p=0.1 state=00000 full-group phi=0.556371",
+        "MAJ3 r=0.1 q=0.2 p=0.2 state=00000 full-group phi=0.021252"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/double_noise/FINDINGS.md"
     }
   ]
 }
