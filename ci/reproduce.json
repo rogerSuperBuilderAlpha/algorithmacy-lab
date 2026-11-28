@@ -9041,6 +9041,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/shared_flip/FINDINGS.md"
+    },
+    {
+      "name": "silent_unit",
+      "cmd": "python org_frontier/studies/silent_unit/run.py --quick",
+      "expect": [
+        "REF 1.2363795 WIRE 0.2906019"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/silent_unit/FINDINGS.md"
     }
   ]
 }
