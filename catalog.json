@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 274,
+  "study": 276,
   "foundations": 9,
   "open": 15
  },
@@ -11557,6 +11557,17 @@
   },
   {
    "kind": "study",
+   "id": "ring_ties",
+   "title": "Which cuts tie in the ring?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_ties/hypotheses.md) and committed (6a613a51, branch `study/nov28-topo-batch5`) before any per-cut",
+   "path": "org_frontier/studies/ring_ties",
+   "reproduce": [
+    "python org_frontier/studies/ring_ties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "rival_platforms",
    "title": "Rival platforms (#32)",
    "finding": "a single winner rule. Substitutable `W'=S1∨S2` / XOR → **equal-Φ",
@@ -11838,6 +11849,17 @@
    "path": "org_frontier/studies/switch_reachability",
    "reproduce": [
     "python org_frontier/studies/switch_reachability/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "system_phi_from_links",
+   "title": "System phi from link values",
+   "finding": "Pinned PyPhi b78d0e342. 24 cells: rules 3-of-1, 3-of-2, 3-of-3, 4-of-2, 4-of-3, 4-of-4 x p in {0.07, 0.20} x q in {0.10, 0.35}, all-ones state. PyPhi's own `sia` was run on each; predictions (`predictions.json`, commit 49b2f4ca) came from the link values of `cause_effect_link_cuts` and PyPhi's cut list, no PyPhi call",
+   "path": "org_frontier/studies/system_phi_from_links",
+   "reproduce": [
+    "python org_frontier/studies/system_phi_from_links/run.py --quick"
    ],
    "runtime": "fast"
   },
