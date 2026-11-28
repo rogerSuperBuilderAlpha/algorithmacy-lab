@@ -30,3 +30,24 @@ H6. No network in the study (5 + 200 + 40 + 80 = 325) has an effect-side tie, so
 H7. Wall-clock on 5 cores: the flag phase (325 tie tables) takes under 15 minutes and the direct phase under 40 minutes.
 
 Scoring rule: a prediction either holds or is reported refuted; ranges are inclusive. Anything beyond these seven is post hoc.
+
+---
+
+## Addendum (written after the first run, before any run of run_ring.py)
+
+First-run results (results/score.json): H1, H3, H6, H7 held; H2 refuted on its second clause (9 of 200 flagged sensitive, not at most 4;
+all 1,200 verdict checks matched); H4 refuted (0 of 80 relay classes flagged sensitive); H5 untestable because no relay class binds
+under any tie choice (phi_some = 0 for all 80), so no direct checks were picked. My reading, not yet tested: the relay node R only
+listens, nothing reads it, so any such network can be split off at R and has zero Φ. The follow-up tests the flag on a relay that closes
+the loop.
+
+Ring-relay family (5 nodes): nodes [P1,P2,P3,S1,R]; R copies S1; each P copies R; S1 = h(P1,P2,P3). Same 80 classes of h, same
+selection rule for direct checks (sensitive classes if at most 6 else 6 with seed 3103, plus 4 non-sensitive binders with seed 3103),
+all 120 renamings per picked class. Peeks: none of this family has been run.
+
+H8. All 80 ring-relay classes have no effect-side tie (the flag applies to 80 of 80).
+H9. Between 8 and 40 (inclusive) of the 80 classes bind under some tie choice.
+H10. Between 1 and 15 (inclusive) of the 80 classes are flagged numbering-sensitive.
+H11. In every direct check of the picked classes (picked classes x 120), the flag verdict equals the direct verdict and the flag Φ
+     equals the direct `phi_default` within 1e-6.
+H12. The direct phase (at most 10 classes x 120 runs) takes under 30 minutes on 5 cores.
