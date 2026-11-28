@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 186,
+  "study": 190,
   "foundations": 9,
   "open": 15
  },
@@ -9328,6 +9328,17 @@
   },
   {
    "kind": "study",
+   "id": "abstention_factor",
+   "title": "Abstention and the party-noise factor",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a",
+   "path": "org_frontier/studies/abstention_factor",
+   "reproduce": [
+    "python org_frontier/studies/abstention_factor/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "active_label_acquisition",
    "title": "Active label acquisition (agenda #25)",
    "finding": "labels), no acquisition policy beats random by the pre-registered",
@@ -9901,6 +9912,17 @@
    "path": "org_frontier/studies/ergodic_sticky_returns",
    "reproduce": [
     "python org_frontier/studies/ergodic_sticky_returns/analyze_returns.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "factor_branches",
+   "title": "Prospective test of the two-curve rule",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2, party-side flips ε, whole Φ = maximum over reachable states",
+   "path": "org_frontier/studies/factor_branches",
+   "reproduce": [
+    "python org_frontier/studies/factor_branches/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10830,6 +10852,17 @@
   },
   {
    "kind": "study",
+   "id": "platform_tree",
+   "title": "Platform tree",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/platform_tree/hypotheses.md) before computing. All numbers from `run.py --write`",
+   "path": "org_frontier/studies/platform_tree",
+   "reproduce": [
+    "python org_frontier/studies/platform_tree/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "quorum_correlated_noise",
    "title": "Correlated input noise on quorum hubs",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`) on three-party quorum hubs under three input-noise models with",
@@ -11101,6 +11134,17 @@
    "path": "org_frontier/studies/template_coverage_census",
    "reproduce": [
     "python org_frontier/studies/template_coverage_census/census.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ternary_lazy",
+   "title": "Lazy update on three-valued median and min hubs",
+   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342` underneath)",
+   "path": "org_frontier/studies/ternary_lazy",
+   "reproduce": [
+    "python org_frontier/studies/ternary_lazy/run.py --quick"
    ],
    "runtime": "fast"
   },
