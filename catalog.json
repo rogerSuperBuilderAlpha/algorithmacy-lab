@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 313,
+  "study": 318,
   "foundations": 9,
   "open": 15
  },
@@ -9847,6 +9847,17 @@
   },
   {
    "kind": "study",
+   "id": "disagreement_predictor",
+   "title": "Disagreement predictor",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 1,068 test networks, fresh seed 20261129 (hash of all networks in `predictions.json`): 400 random 3-node, 400 random 4-node, 100 random 5-node, 168 ring networks",
+   "path": "org_frontier/studies/disagreement_predictor",
+   "reproduce": [
+    "python org_frontier/studies/disagreement_predictor/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "discriminant_boundaries",
    "title": "Discriminant boundaries — what algorithmacy is not",
    "finding": "A pre-registered discriminant battery: faithful Boolean models of algorithmacy's neighbour constructs,",
@@ -10308,6 +10319,17 @@
    "path": "org_frontier/studies/flip_default_rest",
    "reproduce": [
     "python org_frontier/studies/flip_default_rest/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "flip_helper",
+   "title": "flip_helper: a value-flip helper in numbering.py, checked against direct PyPhi runs",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9. Hypotheses (`hypotheses.md`, commit `70bd1a20` on `study/flip-helper`, with `run.py` and `score.py`; code and tests in",
+   "path": "org_frontier/studies/flip_helper",
+   "reproduce": [
+    "python org_frontier/studies/flip_helper/score.py"
    ],
    "runtime": "fast"
   },
@@ -10852,6 +10874,17 @@
   },
   {
    "kind": "study",
+   "id": "listeners_matching_reader",
+   "title": "Does a reader remove the zero of the A-placed fourth listener?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_matching_reader/hypotheses.md) and committed (b1ba6501, branch `study/nov28-topo-batch14`) before any run. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/listeners_matching_reader",
+   "reproduce": [
+    "python org_frontier/studies/listeners_matching_reader/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "listeners_mismatch",
    "title": "Private listeners on the mismatched-rule triangle",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_mismatch/hypotheses.md) and committed (ded70af6) before any φ of these systems was computed;",
@@ -10968,6 +11001,17 @@
    "path": "org_frontier/studies/maj3_jump_location",
    "reproduce": [
     "python org_frontier/studies/maj3_jump_location/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "maj3_other_rules",
+   "title": "maj3_other_rules: do other three-party rules have the MAJ3 boundary step?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), whole Φ = largest Φ over reachable states, `noisy_tpm(w, q, η, ε)`. Hypotheses committed first (`4c65878c329e351485d5487bf8db7099e6d4aa6d`)",
+   "path": "org_frontier/studies/maj3_other_rules",
+   "reproduce": [
+    "python org_frontier/studies/maj3_other_rules/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11441,6 +11485,17 @@
    "path": "org_frontier/studies/or_switch_fine4",
    "reproduce": [
     "python org_frontier/studies/or_switch_fine4/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "or_switch_on_grid",
+   "title": "Where \"or\" readers switch on, on a 0.01 grid",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, r = 0.1, \"or\" readers, flip probability e on a 0.01 grid from 0.75 to 0.90 (32 cases). Hypotheses committed first (`e74365c574cb6c92c50136dd4cc57de444a63842`)",
+   "path": "org_frontier/studies/or_switch_on_grid",
+   "reproduce": [
+    "python org_frontier/studies/or_switch_on_grid/run.py --quick"
    ],
    "runtime": "fast"
   },
