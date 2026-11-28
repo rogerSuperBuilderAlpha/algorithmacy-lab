@@ -6,3 +6,4 @@
 
 None of these had been started when this study was written.
 4. Not started: sweep the A-placed listener (reader-less) over its reachable states.
+5. Not started: sweep the reader variants over their reachable states.
