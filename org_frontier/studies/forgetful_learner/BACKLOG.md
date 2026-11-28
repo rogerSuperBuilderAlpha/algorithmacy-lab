@@ -8,3 +8,5 @@
 5. **Does the learner join the core if the parties also read it?** The parties copy S AND L.
 
 _Status: item 5 is untested; no run planned yet._
+
+_Note: registered in CI with a quick check on two cases._
