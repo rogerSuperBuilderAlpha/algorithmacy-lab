@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 182,
+  "study": 185,
   "foundations": 9,
   "open": 15
  },
@@ -9339,6 +9339,17 @@
   },
   {
    "kind": "study",
+   "id": "adaptive_quota",
+   "title": "Adaptive coordinator: the quota depends on S's last decision",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
+   "path": "org_frontier/studies/adaptive_quota",
+   "reproduce": [
+    "python org_frontier/studies/adaptive_quota/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "agent_protocol_triad",
    "title": "Agent protocol triad (#37)",
    "finding": "the same way the commit does (COMMIT_READ / probe #88): conveyors and",
@@ -10511,6 +10522,17 @@
   },
   {
    "kind": "study",
+   "id": "multihoming_platforms",
+   "title": "Multi-homing platforms",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/multihoming_platforms/hypotheses.md) before computing. All numbers from `run.py --write`",
+   "path": "org_frontier/studies/multihoming_platforms",
+   "reproduce": [
+    "python org_frontier/studies/multihoming_platforms/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "multivalued_iit4_port",
    "title": "pyphi_iit4_mv M1 overlay",
    "finding": "`third_party/pyphi_iit4_mv`. Binary regression matches stock pin Φ=2",
@@ -10715,6 +10737,17 @@
    "path": "org_frontier/studies/partial_observation_screen",
    "reproduce": [
     "python org_frontier/studies/partial_observation_screen/analyze_partial_obs.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "partial_sync_noise",
+   "title": "Partial synchrony with mediator noise",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
+   "path": "org_frontier/studies/partial_sync_noise",
+   "reproduce": [
+    "python org_frontier/studies/partial_sync_noise/run.py --quick"
    ],
    "runtime": "fast"
   },
