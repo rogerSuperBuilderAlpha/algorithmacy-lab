@@ -1,4 +1,4 @@
-"""Anatomy of the strongly connected parity forms that do not bind (see hypotheses.md, fixed before computation).
+"""Anatomy of the strongly connected parity forms that do not bind (predictions: hypotheses.md, fixed before computation).
 
 Reuses the stored scores of holdout_connectivity_parity (no new Φ computation); recomputes structure from the same seeds.
 Run from the repo root: python org_frontier/studies/parity_nonbinder_anatomy/run.py [--write]
