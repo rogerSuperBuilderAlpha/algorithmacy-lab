@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [Swapping "yes" and "no" in a veto vote changes nothing, even at five parties](2026-11-28-the-mirror-held.md) | [`org_frontier/studies/veto_mirror/`](../../org_frontier/studies/veto_mirror/) |
 | 2026-11-28 | [We wrote down seven predictions about abstention before running them. All seven held, with a catch.](2026-11-28-the-floor-held.md) | [`org_frontier/studies/abstention_state_rule/`](../../org_frontier/studies/abstention_state_rule/) |
 | 2026-11-28 | [One formula explains why two kinds of error give the same number](2026-11-28-one-formula-two-errors.md) | [`org_frontier/studies/noise_formula/`](../../org_frontier/studies/noise_formula/) |
 | 2026-11-28 | [A second unreliable go-between takes one more share of what is left, and it is not the same as one worse go-between](2026-11-28-two-go-betweens.md) | [`org_frontier/studies/two_relays/`](../../org_frontier/studies/two_relays/) |
@@ -16,6 +17,7 @@ every number in it.
 | 2026-11-28 | [Relabel the people, rename yes and no: all 4,096 three-party setups keep their verdict](2026-11-28-same-structure-same-verdict.md) | [`org_frontier/studies/three_node_orbits/`](../../org_frontier/studies/three_node_orbits/) |
 | 2026-11-28 | [Does the software's coin-flip change our counts for random setups? Barely: by 3 to 9 forms](2026-11-28-recounting-the-random-panels.md) | [`org_frontier/studies/tie_aware_panels/`](../../org_frontier/studies/tie_aware_panels/) |
 | 2026-11-28 | [The counting rule still works with six voters](2026-11-28-six-voters.md) | [`org_frontier/studies/six_voter_law/`](../../org_frontier/studies/six_voter_law/) |
+| 2026-11-28 | [A fifth guess that didn't hold: the switch that stopped being a twin](2026-11-28-the-twin-guess.md) | [`org_frontier/studies/switch_drivers/`](../../org_frontier/studies/switch_drivers/) |
 | 2026-11-28 | [When voters can abstain, the group is usually just as tightly bound as before](2026-11-28-abstention-costs-nothing.md) | [`org_frontier/studies/abstention_factor/`](../../org_frontier/studies/abstention_factor/) |
 | 2026-11-28 | [A rule found after the fact predicted 32 new numbers exactly, then failed on the extreme votes](2026-11-28-a-rule-found-late-held.md) | [`org_frontier/studies/factor_branches/`](../../org_frontier/studies/factor_branches/) |
 | 2026-11-28 | [Where the error formula stops working depends on the vote, and the 0.648 is a head count](2026-11-28-where-the-factor-stops.md) | [`org_frontier/studies/factor_crossover/`](../../org_frontier/studies/factor_crossover/) |
@@ -42,6 +44,7 @@ every number in it.
 | 2026-11-23 | [Extremes don't care where the error is; middles do](2026-11-23-extremes-and-middles.md) | [`org_frontier/studies/swap_symmetry_panel/`](../../org_frontier/studies/swap_symmetry_panel/) |
 | 2026-11-23 | [It wasn't the delay](2026-11-23-not-just-a-delay.md) | [`org_frontier/studies/switch_delay/`](../../org_frontier/studies/switch_delay/) |
 | 2026-11-23 | [Who works the switch doesn't change who is bound, only how tightly](2026-11-23-who-works-the-switch.md) | [`org_frontier/studies/gate_census_r1/`](../../org_frontier/studies/gate_census_r1/) |
+| 2026-11-28 | [Three platforms listening to each other: 6, 12, 20](2026-11-28-three-platforms-all-listening.md) | [`org_frontier/studies/platform_triangle/`](../../org_frontier/studies/platform_triangle/) |
 | 2026-11-23 | [Errors in, errors out](2026-11-23-in-or-out.md) | [`org_frontier/studies/noise_swap_symmetry/`](../../org_frontier/studies/noise_swap_symmetry/) |
 | 2026-11-23 | [The party that only listens](2026-11-23-the-party-that-only-listens.md) | [`org_frontier/studies/dummy_party_noise/`](../../org_frontier/studies/dummy_party_noise/) |
 | 2026-11-23 | [284 negative Φ values, and none of them changed a result](2026-11-23-negative-phi-audit.md) | [`org_frontier/studies/negative_phi_survey/`](../../org_frontier/studies/negative_phi_survey/) |
@@ -59,7 +62,6 @@ every number in it.
 | 2026-11-23 | [Put a messenger between the coordinator and the people, and the group binds a third as tightly](2026-11-23-the-relay.md) | [`org_frontier/studies/delay_quorum/`](../../org_frontier/studies/delay_quorum/) |
 | 2026-11-23 | [A platform's decision can pass through a chain of people and still bind them all](2026-11-23-relay-length.md) | [`org_frontier/studies/relay_length/`](../../org_frontier/studies/relay_length/) |
 | 2026-11-23 | [One heavy voter breaks the counting rule](2026-11-23-one-heavy-voter.md) | [`org_frontier/studies/weighted_ratio_law/`](../../org_frontier/studies/weighted_ratio_law/) |
-| 2026-11-28 | [A fifth guess that didn't hold: the switch that stopped being a twin](2026-11-28-the-twin-guess.md) | [`org_frontier/studies/switch_drivers/`](../../org_frontier/studies/switch_drivers/) |
 | 2026-11-23 | [A counting rule predicts how weak the whole is next to its strongest part](2026-11-23-a-counting-law.md) | [`org_frontier/studies/quorum_ratio_law/`](../../org_frontier/studies/quorum_ratio_law/) |
 | 2026-11-23 | [We checked whether a hidden coin-flip in the software changed any of our results. It didn't.](2026-11-23-the-coin-flip-check.md) | [`org_frontier/studies/tie_audit/`](../../org_frontier/studies/tie_audit/) |
 | 2026-11-23 | [A platform's loop can run through other people, and then it binds the whole group](2026-11-23-loops-through-people.md) | [`org_frontier/studies/indirect_loops/`](../../org_frontier/studies/indirect_loops/) |
