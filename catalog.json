@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 319,
+  "study": 320,
   "foundations": 9,
   "open": 15
  },
@@ -11782,6 +11782,17 @@
    "path": "org_frontier/studies/quorum_ratio_law",
    "reproduce": [
     "python org_frontier/studies/quorum_ratio_law/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "r3r4_formula_test",
+   "title": "r3r4_formula_test: does the fitted step formula for R3 and R4 hold at η = 0.05, 0.12 and 0.45?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), whole Φ = largest Φ over reachable states, `noisy_tpm(w, q, η, ε)`. Hypotheses committed first (`4db1be2c26299186cb42e8ad5346c62036b78a77`)",
+   "path": "org_frontier/studies/r3r4_formula_test",
+   "reproduce": [
+    "python org_frontier/studies/r3r4_formula_test/run.py --quick"
    ],
    "runtime": "fast"
   },
