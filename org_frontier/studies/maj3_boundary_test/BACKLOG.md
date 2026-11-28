@@ -6,3 +6,5 @@
 4. Whether the boundary holds when η > 0.45 or ε < 0.40 (the grids here stop there).
 
 Status: open as of 2026-11-28.
+
+Nudge 1: re-register after resync.
