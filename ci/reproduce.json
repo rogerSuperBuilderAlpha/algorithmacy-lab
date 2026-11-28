@@ -45,6 +45,55 @@
       "source": "org_frontier/studies/lockstep_four_parties/FINDINGS.md"
     },
     {
+      "name": "two-noises-conjunctive",
+      "cmd": "python org_frontier/studies/two_noises_conjunctive/run.py --quick",
+      "expect": [
+        "n=3 p=0.1 q=0.1 effect=1.155438 (pred 1.155438)",
+        "n=3 p=0.1 q=0.2 effect=0.781139 (pred 0.781139)"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/two_noises_conjunctive/FINDINGS.md"
+    },
+    {
+      "name": "tie-symmetry-orbits",
+      "cmd": "python org_frontier/studies/tie_symmetry_orbits/run.py --quick",
+      "expect": [
+        "classes binding under some tie choice 676; under every tie choice 114; some-not-every 562"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/tie_symmetry_orbits/FINDINGS.md"
+    },
+    {
+      "name": "two-noises-repair",
+      "cmd": "python org_frontier/studies/two_noises_repair/run.py --quick",
+      "expect": [
+        "n=3 p=0.15 q=0.33808 effect=0.285098 (pred 0.285098) system=0.258037 (pred 0.258037)",
+        "n=3 p=0.15 q=0.35808 effect=0.252508 (pred 0.252508) system=0.233681 (pred 0.233681)"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/two_noises_repair/FINDINGS.md"
+    },
+    {
+      "name": "two-noises-parity-hub",
+      "cmd": "python org_frontier/studies/two_noises_parity_hub/run.py --quick",
+      "expect": [
+        "n=3 p=0.1 q=0.2 effect=0.488446 (pred 0.488446) system=0.359152 (pred 0.359152)",
+        "n=4 p=0.05 q=0.3 effect=0.301737 (pred 0.301737) system=0.203876 (pred 0.203876)"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/two_noises_parity_hub/FINDINGS.md"
+    },
+    {
+      "name": "unanimity-insensitive",
+      "cmd": "python org_frontier/studies/unanimity_insensitive/run.py --quick",
+      "expect": [
+        "three-party tables 256, unanimity-insensitive 4",
+        "five-party non-constant count-only profiles 62, unanimity-insensitive 14, other 48"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/unanimity_insensitive/FINDINGS.md"
+    },
+    {
       "name": "mutual-core",
       "cmd": "python org_frontier/studies/mutual_core/run.py --quick",
       "expect": [
@@ -2998,6 +3047,16 @@
       "source": "org_frontier/questions/q70_agent_substitutability/FINDINGS.md (H1-H4)"
     },
     {
+      "name": "triangle-k6",
+      "cmd": "python org_frontier/studies/triangle_k6/run.py --quick",
+      "expect": [
+        "C1 k=3 complete AND/AND whole Φ=12.000000: PASS",
+        "AND OR k6 all-ones P1..P6 φ=30.000000"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/triangle_k6/FINDINGS.md"
+    },
+    {
       "name": "q71-noise-robustness",
       "cmd": "python -m org_frontier.questions.q71_noise_robustness.probe_noise_robustness",
       "expect": [
@@ -3759,6 +3818,16 @@
       ],
       "timeout": 1800,
       "source": "org_frontier/questions/q125_four_party_higher_order/FINDINGS.md (H1, all families)"
+    },
+    {
+      "name": "triangle-m3",
+      "cmd": "python org_frontier/studies/triangle_m3/run.py --quick",
+      "expect": [
+        "C1 m=0 reproduces platform_triangle k=3 (whole Φ and top φ): PASS",
+        "AND AND m3 all-ones P1P2P3A φ=12.000000"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/triangle_m3/FINDINGS.md"
     },
     {
       "name": "coordination-logic-atlas",
@@ -8388,6 +8457,26 @@
       "source": "org_frontier/studies/swap_state_switch/FINDINGS.md"
     },
     {
+      "name": "abstention-floor-rule",
+      "cmd": "python org_frontier/studies/abstention_floor_rule/run.py --quick",
+      "expect": [
+        "new rules 14 against 29 earlier: duplicates of earlier 0, duplicates among new 0, with a dummy party 0",
+        "1112q4 a=0 whole=0.029299 class=yes-S1"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
+    },
+    {
+      "name": "mirror-one-sided-noise",
+      "cmd": "python org_frontier/studies/mirror_one_sided_noise/run.py --quick",
+      "expect": [
+        "D abstain a=0.1 whole=0.728896",
+        "D' yes a=0.1 whole=0.728896"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/mirror_one_sided_noise/FINDINGS.md"
+    },
+    {
       "name": "double-noise",
       "cmd": "python org_frontier/studies/double_noise/run.py --quick",
       "expect": [
@@ -8396,6 +8485,26 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/double_noise/FINDINGS.md"
+    },
+    {
+      "name": "learning-coordinator",
+      "cmd": "python org_frontier/studies/learning_coordinator/run.py --quick",
+      "expect": [
+        "(3,1) r=0.0 latch state=00000 full-group phi=0.000000",
+        "(2,1) r=0.1 latch state=00000 full-group phi=0.022626"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/learning_coordinator/FINDINGS.md"
+    },
+    {
+      "name": "forgetful-learner",
+      "cmd": "python org_frontier/studies/forgetful_learner/run.py --quick",
+      "expect": [
+        "(2,1) r=0.1 f=0.1 state=00000 full-group phi=0.019801",
+        "(2,1) r=0.1 f=0.5 state=00000 full-group phi=0.009894"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/forgetful_learner/FINDINGS.md"
     }
   ]
 }

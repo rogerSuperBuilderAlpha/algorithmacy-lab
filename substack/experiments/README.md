@@ -5,12 +5,19 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [The same two-cut rule holds for an "all yes" coordinator, predicted before running](2026-11-28-two-noises-all-yes.md) | [`org_frontier/studies/two_noises_conjunctive/`](../../org_frontier/studies/two_noises_conjunctive/) |
+| 2026-11-28 | [A vote and its mirror image do not behave alike under abstention, but they match exactly once you flip the noise too](2026-11-28-flip-the-vote-flip-the-noise.md) | [`org_frontier/studies/mirror_one_sided_noise/`](../../org_frontier/studies/mirror_one_sided_noise/) |
+| 2026-11-28 | [The two-noise formula predicted every new case, and the weakest cut switched where it said](2026-11-28-two-noises-repair.md) | [`org_frontier/studies/two_noises_repair/`](../../org_frontier/studies/two_noises_repair/) |
+| 2026-11-28 | [Two kinds of noise: the simple product works only until the weakest cut changes](2026-11-28-two-noises-product.md) | [`org_frontier/studies/two_noises_parity_hub/`](../../org_frontier/studies/two_noises_parity_hub/) |
+| 2026-11-28 | [Some votes can't lose value to abstention; for the rest, the loss follows a curve we only spotted afterwards](2026-11-28-the-floor-and-the-fall.md) | [`org_frontier/studies/abstention_floor_rule/`](../../org_frontier/studies/abstention_floor_rule/) |
 | 2026-11-28 | [The parity hub's formula is two cuts, and PyPhi takes the smaller](2026-11-28-which-cut-wins.md) | [`org_frontier/studies/which_cut_wins/`](../../org_frontier/studies/which_cut_wins/) |
 | 2026-11-28 | [Noise in a coordinator's reading hurts a parity group most, and our first formula for the people case failed](2026-11-28-which-noise-hurts-a-hub.md) | [`org_frontier/studies/hub_placements/`](../../org_frontier/studies/hub_placements/) |
+| 2026-11-28 | [A learner that forgets](2026-11-28-a-learner-that-forgets.md) | [`org_frontier/studies/forgetful_learner/`](../../org_frontier/studies/forgetful_learner/) |
 | 2026-11-28 | [The swap rule for two kinds of noise breaks when the strongest state changes; one formula with the roles reversed fits all 27 cases](2026-11-28-where-the-swap-rule-breaks.md) | [`org_frontier/studies/swap_state_switch/`](../../org_frontier/studies/swap_state_switch/) |
 | 2026-11-28 | [With four voters, we checked all 65,536 final rules. Two of our ten predictions were wrong.](2026-11-28-lockstep-four-parties.md) | [`org_frontier/studies/lockstep_four_parties/`](../../org_frontier/studies/lockstep_four_parties/) |
 | 2026-11-28 | [The weakest seam switches when a different state takes over, and we predicted the rate for six and seven people](2026-11-28-the-switch-point.md) | [`org_frontier/studies/switch_law/`](../../org_frontier/studies/switch_law/) |
 | 2026-11-28 | [Under noise, a parity coordinator loses half its value with every added person, and an all-yes coordinator stops gaining at a rate we could predict](2026-11-28-hubs-under-noise.md) | [`org_frontier/studies/hub_noise_laws/`](../../org_frontier/studies/hub_noise_laws/) |
+| 2026-11-28 | [A coordinator that learns to trust does not hold the group together, and the learner mostly stays on the sidelines](2026-11-28-a-coordinator-that-learns.md) | [`org_frontier/studies/learning_coordinator/`](../../org_frontier/studies/learning_coordinator/) |
 | 2026-11-28 | [We guessed a neat swap rule for two kinds of noise. It worked in 11 of 16 cases and broke in the wide ones.](2026-11-28-a-swap-that-half-worked.md) | [`org_frontier/studies/noise_swap/`](../../org_frontier/studies/noise_swap/) |
 | 2026-11-28 | [Noise on the relay and the last hop together multiplies, and a majority keeps almost all of its bond](2026-11-28-noise-twice.md) | [`org_frontier/studies/double_noise/`](../../org_frontier/studies/double_noise/) |
 | 2026-11-28 | [Swapping "yes" and "no" in a veto vote changes nothing, even at five parties](2026-11-28-the-mirror-held.md) | [`org_frontier/studies/veto_mirror/`](../../org_frontier/studies/veto_mirror/) |
@@ -25,6 +32,7 @@ every number in it.
 | 2026-11-28 | [When one person can block the vote, the coordinator's tightest bond is with that person](2026-11-28-veto-votes.md) | [`org_frontier/studies/veto_hybrids/`](../../org_frontier/studies/veto_hybrids/) |
 | 2026-11-28 | [We tested our own after-the-fact rule on new votes. It failed, but it pointed to something simpler.](2026-11-28-a-rule-that-failed-its-first-test.md) | [`org_frontier/studies/abstention_prospective/`](../../org_frontier/studies/abstention_prospective/) |
 | 2026-11-28 | [We tested our own three-party findings on 900 new setups. One held, one didn't.](2026-11-28-holdout-connectivity-parity.md) | [`org_frontier/studies/holdout_connectivity_parity/`](../../org_frontier/studies/holdout_connectivity_parity/) |
+| 2026-11-28 | [Six platforms: we predicted 42 and 0.0227, and both landed](2026-11-28-six-platforms-forty-two.md) | [`org_frontier/studies/triangle_k6/`](../../org_frontier/studies/triangle_k6/) |
 | 2026-11-28 | [Relabel the people, rename yes and no: all 4,096 three-party setups keep their verdict](2026-11-28-same-structure-same-verdict.md) | [`org_frontier/studies/three_node_orbits/`](../../org_frontier/studies/three_node_orbits/) |
 | 2026-11-28 | [Does the software's coin-flip change our counts for random setups? Barely: by 3 to 9 forms](2026-11-28-recounting-the-random-panels.md) | [`org_frontier/studies/tie_aware_panels/`](../../org_frontier/studies/tie_aware_panels/) |
 | 2026-11-28 | [The counting rule still works with six voters](2026-11-28-six-voters.md) | [`org_frontier/studies/six_voter_law/`](../../org_frontier/studies/six_voter_law/) |
@@ -81,6 +89,7 @@ every number in it.
 | 2026-11-23 | [A coordinator holds three people together only if each could swing a unanimous moment](2026-11-23-each-could-swing-it.md) | [`org_frontier/studies/consensus_pivotality/`](../../org_frontier/studies/consensus_pivotality/) |
 | 2026-11-23 | [A platform binds only the people it both listens to and answers](2026-11-23-who-hears-back.md) | [`org_frontier/studies/who_hears_back/`](../../org_frontier/studies/who_hears_back/) |
 | 2026-11-23 | [Why a veto splits apart: it's about fairness between the parties, not about them moving together](2026-11-23-veto-and-symmetry.md) | [`org_frontier/studies/lockstep_symmetry/`](../../org_frontier/studies/lockstep_symmetry/) |
+| 2026-11-28 | [A private listener on every platform: we guessed 2.0 and got 3.0](2026-11-28-a-listener-for-everyone.md) | [`org_frontier/studies/triangle_m3/`](../../org_frontier/studies/triangle_m3/) |
 | 2026-11-23 | [When buyers and sellers deal directly, the kind of deal decides whether the platform stays in](2026-11-23-off-platform-deals.md) | [`org_frontier/studies/off_platform_deals/`](../../org_frontier/studies/off_platform_deals/) |
 | 2026-11-23 | [How fast a group bounces back doesn't tell you whether it holds together](2026-11-23-bouncing-back.md) | [`org_frontier/studies/flip_recovery/`](../../org_frontier/studies/flip_recovery/) |
 | 2026-11-23 | [A two-sided platform binds one side, the side where every member counts](2026-11-23-which-side-gets-bound.md) | [`org_frontier/studies/asymmetric_sides/`](../../org_frontier/studies/asymmetric_sides/) |
@@ -103,6 +112,8 @@ every number in it.
 | 2026-11-28 | [We tried to stretch a three-party pattern to four parties. One half broke.](2026-11-28-match-pattern-four-nodes.md) | [`org_frontier/studies/match_pattern_four_nodes/`](../../org_frontier/studies/match_pattern_four_nodes/) |
 | 2026-11-28 | [With three voters instead of two, symmetry still matters. Majority is the exception.](2026-11-28-lockstep-three-parties.md) | [`org_frontier/studies/lockstep_three_parties/`](../../org_frontier/studies/lockstep_three_parties/) |
 | 2026-11-28 | [Most of the "lucky tie" setups really are luck, but 24 of 128 are not](2026-11-28-the-lucky-tie.md) | [`org_frontier/studies/lockstep_tie_choices/`](../../org_frontier/studies/lockstep_tie_choices/) |
+| 2026-11-28 | [If one voter changing their mind from a unanimous start changes nothing, the setup has never hung together](2026-11-28-when-one-voter-changes-nothing.md) | [`org_frontier/studies/unanimity_insensitive/`](../../org_frontier/studies/unanimity_insensitive/) |
+| 2026-11-28 | [A tie between look-alike states never changed the answer, but almost no ties are between look-alikes](2026-11-28-ties-between-twins.md) | [`org_frontier/studies/tie_symmetry_orbits/`](../../org_frontier/studies/tie_symmetry_orbits/) |
 
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 

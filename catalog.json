@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 225,
+  "study": 236,
   "foundations": 9,
   "open": 15
  },
@@ -9339,6 +9339,17 @@
   },
   {
    "kind": "study",
+   "id": "abstention_floor_rule",
+   "title": "The floor state and the abstention ratio: prospective test on 14 new rules",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a. Hypotheses",
+   "path": "org_frontier/studies/abstention_floor_rule",
+   "reproduce": [
+    "python org_frontier/studies/abstention_floor_rule/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "abstention_prospective",
    "title": "Prospective test of the abstention state rule",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a",
@@ -10082,6 +10093,17 @@
   },
   {
    "kind": "study",
+   "id": "forgetful_learner",
+   "title": "A learner that can forget",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in",
+   "path": "org_frontier/studies/forgetful_learner",
+   "reproduce": [
+    "python org_frontier/studies/forgetful_learner/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "formal_informal_cut",
    "title": "Formal vs informal cut (agenda #46)",
    "finding": "map onto dyadic/triadic. Formal spans both (commit gate vs",
@@ -10489,6 +10511,17 @@
   },
   {
    "kind": "study",
+   "id": "learning_coordinator",
+   "title": "A coordinator that learns to trust",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in",
+   "path": "org_frontier/studies/learning_coordinator",
+   "reproduce": [
+    "python org_frontier/studies/learning_coordinator/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "local_triad_necklace",
    "title": "Local-triad necklace (V3 #4)",
    "finding": "triads on a cycle does **not** invent a new Φ law. The closed AND necklace",
@@ -10671,6 +10704,17 @@
    "path": "org_frontier/studies/mincut_mip",
    "reproduce": [
     "python org_frontier/studies/mincut_mip/verify_mip.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "mirror_one_sided_noise",
+   "title": "The mirror of a vote under one-sided noise",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2, four parties. Abstention: each party shows \"no\" instead of copying S with",
+   "path": "org_frontier/studies/mirror_one_sided_noise",
+   "reproduce": [
+    "python org_frontier/studies/mirror_one_sided_noise/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11557,6 +11601,17 @@
   },
   {
    "kind": "study",
+   "id": "tie_symmetry_orbits",
+   "title": "Do ties between states related by a renaming ever matter?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable state, every (cause state, effect state) tie choice scored with",
+   "path": "org_frontier/studies/tie_symmetry_orbits",
+   "reproduce": [
+    "python org_frontier/studies/tie_symmetry_orbits/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "timescale_separation",
    "title": "Timescale separation (agenda #9)",
    "finding": "fast parties) factors the triad at **k\\*=2** on both the conjunctive",
@@ -11601,6 +11656,61 @@
   },
   {
    "kind": "study",
+   "id": "triangle_k6",
+   "title": "Triangle k = 6: do k(k + 1) and the halving of the mismatched value continue?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_k6/hypotheses.md) and committed (6857b51c) before any φ of a seven-node system was",
+   "path": "org_frontier/studies/triangle_k6",
+   "reproduce": [
+    "python org_frontier/studies/triangle_k6/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "triangle_m3",
+   "title": "Triangle with an exclusive party on every platform (m = 3)",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_m3/hypotheses.md) and committed (6857b51c) before any φ of a seven-node system was",
+   "path": "org_frontier/studies/triangle_m3",
+   "reproduce": [
+    "python org_frontier/studies/triangle_m3/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "two_noises_conjunctive",
+   "title": "Two kinds of noise on the \"all yes\" hub",
+   "finding": "All five pre-registered hypotheses were supported. With commit noise p on the hub's output and people noise q on each person's copy, the conjunctive hub's effect φ equals min(V_P, V_H), where m = n − 1, a = (1 − q)^m, h0 = 2^(−m)(1 − 2p) + p, V_P = (1 − p) · a · log2((1 − p)/h0) is the value of cutting the people's outgoing links and V_H = (1 − p) · a · log2(a · 2^m) is the value of cutting the…",
+   "path": "org_frontier/studies/two_noises_conjunctive",
+   "reproduce": [
+    "python org_frontier/studies/two_noises_conjunctive/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "two_noises_parity_hub",
+   "title": "Do two kinds of noise compose in a parity hub?",
+   "finding": "H1, H2 and H3 were refuted and H4 was supported. A product guess (commit-noise factor g(p) times the people-noise value) matched PyPhi's effect, cause and system φ in 35 of 47 cells, all at people-noise rates below the old crossing q* = 1 − 2^(1/m − 1), and missed the 12 cells above it",
+   "path": "org_frontier/studies/two_noises_parity_hub",
+   "reproduce": [
+    "python org_frontier/studies/two_noises_parity_hub/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "two_noises_repair",
+   "title": "Does the fitted two-noise repair predict new cells?",
+   "finding": "All six pre-registered hypotheses were supported. The candidate formula fitted in `two_noises_parity_hub` (effect φ = min(g(p) · a, (1 − p) · F(m, q)); cause φ = system φ = 2^(2−n) · effect / (a + q^m); crossing at q* = 1 − (2(1 − p))^(1/m) / 2) was frozen before this study and tested on cells with commit-noise rates and sizes that were not in that study's grid",
+   "path": "org_frontier/studies/two_noises_repair",
+   "reproduce": [
+    "python org_frontier/studies/two_noises_repair/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "two_relays",
    "title": "Two noisy relays",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -11629,6 +11739,17 @@
    "path": "org_frontier/studies/two_triad_shared_member",
    "reproduce": [
     "python org_frontier/studies/two_triad_shared_member/analyze_shared_member.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "unanimity_insensitive",
+   "title": "Does insensitivity at the unanimous states stop a commit from binding?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, tie-aware (`org_frontier.tie_aware`; \"binds\" means",
+   "path": "org_frontier/studies/unanimity_insensitive",
+   "reproduce": [
+    "python org_frontier/studies/unanimity_insensitive/run.py --quick"
    ],
    "runtime": "fast"
   },
