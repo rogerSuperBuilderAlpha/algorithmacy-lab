@@ -3544,6 +3544,15 @@
       "source": "org_frontier/questions/q113_substitutability_value/FINDINGS.md (H1-H4)"
     },
     {
+      "name": "triangle-k7",
+      "cmd": "python org_frontier/studies/triangle_k7/run.py --quick",
+      "expect": [
+        "C1 k=3 AND/AND all-ones full-group φ=12.000000: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/triangle_k7/FINDINGS.md"
+    },
+    {
       "name": "q114-principal-rent",
       "cmd": "python -m org_frontier.questions.q114_principal_rent.probe_principal_rent",
       "expect": [
@@ -8535,6 +8544,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
+    },
+    {
+      "name": "swap-form-holdout",
+      "cmd": "python org_frontier/studies/swap_form_holdout/run.py --quick",
+      "expect": [
+        "OR3 eta=0.15 eps=0.31 whole=0.281234 form=0.281234"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/swap_form_holdout/FINDINGS.md"
     },
     {
       "name": "floor-formula-holdout",
