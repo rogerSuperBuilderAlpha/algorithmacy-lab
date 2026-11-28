@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 194,
+  "study": 195,
   "foundations": 9,
   "open": 15
  },
@@ -9339,17 +9339,6 @@
   },
   {
    "kind": "study",
-   "id": "abstention_prospective",
-   "title": "Prospective test of the abstention state rule",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a",
-   "path": "org_frontier/studies/abstention_prospective",
-   "reproduce": [
-    "python org_frontier/studies/abstention_prospective/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "active_label_acquisition",
    "title": "Active label acquisition (agenda #25)",
    "finding": "labels), no acquisition policy beats random by the pre-registered",
@@ -10176,6 +10165,17 @@
    "path": "org_frontier/studies/hmc_algo_boundary",
    "reproduce": [
     "python org_frontier/studies/hmc_algo_boundary/analyze_boundary.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "holdout_connectivity_parity",
+   "title": "Holdout test: do the three-node findings hold on fresh four- and five-node forms?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
+   "path": "org_frontier/studies/holdout_connectivity_parity",
+   "reproduce": [
+    "python org_frontier/studies/holdout_connectivity_parity/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11233,6 +11233,17 @@
    "path": "org_frontier/studies/thompson_verdict_bridge",
    "reproduce": [
     "python org_frontier/studies/thompson_verdict_bridge/analyze_thompson.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "three_node_orbits",
+   "title": "Three-node family, symmetry orbits: do verdicts depend only on structure?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
+   "path": "org_frontier/studies/three_node_orbits",
+   "reproduce": [
+    "python org_frontier/studies/three_node_orbits/run.py --quick"
    ],
    "runtime": "fast"
   },
