@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 248,
+  "study": 249,
   "foundations": 9,
   "open": 15
  },
@@ -9701,6 +9701,15 @@
     "python org_frontier/studies/cut_shapes/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "default_tie_rule",
+   "title": "Which tied state does PyPhi's default pick, and does the default verdict depend on how parties are numbered?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), tie-aware (`org_frontier.tie_aware`), threshold 1e-9. Hypotheses",
+   "path": "org_frontier/studies/default_tie_rule",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
