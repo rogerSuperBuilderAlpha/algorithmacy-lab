@@ -9,3 +9,5 @@
 4. η above 0.3 and η = 0.05 (a grid on η at fixed ε).
 
 Status: open as of 2026-11-28.
+
+PR note: CI nudge after the atlas snapshot pin, so checks run on a human-authored commit.
