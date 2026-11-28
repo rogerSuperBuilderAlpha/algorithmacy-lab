@@ -5,3 +5,5 @@
 3. **Distance below one half** at k = 8 would need n = 9; predict about 0.0010 for AND/OR only if the cost allows it.
 
 None of these had been started when this study was written.
+
+4. **Not started:** nothing else from this study is in progress.
