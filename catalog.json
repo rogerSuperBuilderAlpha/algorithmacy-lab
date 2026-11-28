@@ -10885,6 +10885,17 @@
   },
   {
    "kind": "study",
+   "id": "listeners_matching_sweep",
+   "title": "Eight-node state sweep for the four-listener case",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_matching_sweep/hypotheses.md) and committed (31553972, branch `study/nov28-topo-batch15`) before any non-all-ones eight-node state was analysed",
+   "path": "org_frontier/studies/listeners_matching_sweep",
+   "reproduce": [
+    "python org_frontier/studies/listeners_matching_sweep/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "listeners_mismatch",
    "title": "Private listeners on the mismatched-rule triangle",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_mismatch/hypotheses.md) and committed (ded70af6) before any φ of these systems was computed;",

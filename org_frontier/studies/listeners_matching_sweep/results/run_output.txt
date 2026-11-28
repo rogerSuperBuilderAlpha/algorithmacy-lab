@@ -1,0 +1,43 @@
+C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS
+rule=AND state=01111111 whole φ = 0.000000
+rule=AND state=11011111 whole φ = 0.000000
+rule=AND state=10111111 whole φ = 0.000000
+rule=AND state=10011111 whole φ = 0.000000
+rule=AND state=01011111 whole φ = 0.000000
+rule=AND state=00011111 whole φ = 0.000000
+rule=AND state=00111111 whole φ = 0.000000
+rule=AND state=00101101 whole φ = 0.000000
+rule=AND state=01001011 whole φ = 0.000000
+rule=AND state=10000110 whole φ = 0.000000
+rule=AND state=00001101 whole φ = 0.000000
+rule=AND state=00001011 whole φ = 0.000000
+rule=AND state=00000110 whole φ = 0.000000
+rule=AND state=00001001 whole φ = 0.000000
+rule=AND state=00010000 whole φ = 0.000000
+rule=AND state=00000100 whole φ = 0.000000
+rule=AND state=00000010 whole φ = 0.000000
+rule=AND state=00000000 whole φ = 0.000000
+rule=OR  state=11011111 whole φ = 0.000000
+rule=OR  state=10111111 whole φ = 0.000000
+rule=OR  state=10011111 whole φ = 0.000000
+rule=OR  state=01011111 whole φ = 0.000000
+rule=OR  state=01111111 whole φ = 0.000000
+rule=OR  state=00111111 whole φ = 0.000000
+rule=OR  state=10001111 whole φ = 0.000000
+rule=OR  state=01001111 whole φ = 0.000000
+rule=OR  state=00101111 whole φ = 0.000000
+rule=OR  state=00011111 whole φ = 0.000000
+rule=OR  state=00001111 whole φ = 0.000000
+rule=OR  state=00001101 whole φ = 0.000000
+rule=OR  state=00001011 whole φ = 0.000000
+rule=OR  state=00000110 whole φ = 0.000000
+rule=OR  state=00001001 whole φ = 0.000000
+rule=OR  state=00000100 whole φ = 0.000000
+rule=OR  state=00000000 whole φ = 0.000000
+rule=OR  state=00000010 whole φ = 0.000000
+rule=AND state=11111111 whole φ = 4.000000
+rule=OR  state=11111111 whole φ = 1.660150
+AND {'n_states': 19, 'max_phi': 4.0, 'n_positive': 1, 'at_max': ['11111111'], 'all_ones': 4.0}
+OR {'n_states': 19, 'max_phi': 1.6601499971153753, 'n_positive': 1, 'at_max': ['11111111'], 'all_ones': 1.6601499971153753}
+H1: SUPPORTED
+H2: SUPPORTED
