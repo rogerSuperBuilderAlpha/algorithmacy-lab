@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 316,
+  "study": 317,
   "foundations": 9,
   "open": 15
  },
@@ -10869,6 +10869,17 @@
    "path": "org_frontier/studies/listeners_matching_own_rule",
    "reproduce": [
     "python org_frontier/studies/listeners_matching_own_rule/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "listeners_matching_reader",
+   "title": "Does a reader remove the zero of the A-placed fourth listener?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_matching_reader/hypotheses.md) and committed (b1ba6501, branch `study/nov28-topo-batch14`) before any run. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/listeners_matching_reader",
+   "reproduce": [
+    "python org_frontier/studies/listeners_matching_reader/run.py --quick"
    ],
    "runtime": "fast"
   },
