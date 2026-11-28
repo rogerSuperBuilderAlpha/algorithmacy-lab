@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 219,
+  "study": 220,
   "foundations": 9,
   "open": 15
  },
@@ -11530,6 +11530,17 @@
    "path": "org_frontier/studies/topology_aware_imputer",
    "reproduce": [
     "python org_frontier/studies/topology_aware_imputer/analyze_imputer.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "triangle_exclusive",
+   "title": "Triangle with exclusive parties: does the two-platform effect carry over to three platforms?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_exclusive/hypotheses.md) and committed (6b8cbfbe) before any φ of these systems was",
+   "path": "org_frontier/studies/triangle_exclusive",
+   "reproduce": [
+    "python org_frontier/studies/triangle_exclusive/run.py --quick"
    ],
    "runtime": "fast"
   },
