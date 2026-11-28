@@ -1,0 +1,48 @@
+{
+ "levels": {
+  "0.0": {
+   "networks": 200,
+   "states": 1048,
+   "cause_tied_states": 412,
+   "effect_tied_states": 0,
+   "both_tied_states": 0,
+   "networks_with_effect_tie": 0,
+   "networks_with_cause_tie": 198,
+   "share_states_cause": 0.39313,
+   "share_states_effect": 0.0,
+   "share_networks_effect": 0.0,
+   "max_choices": 4
+  },
+  "0.1": {
+   "networks": 200,
+   "states": 1600,
+   "cause_tied_states": 807,
+   "effect_tied_states": 0,
+   "both_tied_states": 0,
+   "networks_with_effect_tie": 0,
+   "networks_with_cause_tie": 198,
+   "share_states_cause": 0.504375,
+   "share_states_effect": 0.0,
+   "share_networks_effect": 0.0,
+   "max_choices": 8
+  },
+  "0.25": {
+   "networks": 200,
+   "states": 1600,
+   "cause_tied_states": 920,
+   "effect_tied_states": 0,
+   "both_tied_states": 0,
+   "networks_with_effect_tie": 0,
+   "networks_with_cause_tie": 198,
+   "share_states_cause": 0.575,
+   "share_states_effect": 0.0,
+   "share_networks_effect": 0.0,
+   "max_choices": 8
+  }
+ },
+ "scored": {
+  "effect_tied_states_noisy": 0,
+  "effect_tied_with_phi_spread": 0,
+  "share_effect_tied_with_spread": null
+ }
+}

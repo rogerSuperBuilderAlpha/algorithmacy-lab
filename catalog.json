@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 260,
+  "study": 261,
   "foundations": 9,
   "open": 15
  },
@@ -9853,6 +9853,17 @@
    "path": "org_frontier/studies/echo_switch",
    "reproduce": [
     "python org_frontier/studies/echo_switch/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "effect_side_ties",
+   "title": "Where do effect-side ties occur?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), tie-aware choices (every cause x effect tie choice scored), threshold 1e-9",
+   "path": "org_frontier/studies/effect_side_ties",
+   "reproduce": [
+    "python org_frontier/studies/effect_side_ties/run.py --quick"
    ],
    "runtime": "fast"
   },
