@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 267,
+  "study": 268,
   "foundations": 9,
   "open": 15
  },
@@ -11675,6 +11675,15 @@
     "python org_frontier/studies/swap_form_holdout/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "swap_mechanism",
+   "title": "What mechanism makes the binding renamings come in swap pairs?",
+   "finding": "Analysis of the real PyPhi results stored by `numbering_anatomy` (pin `b78d0e342`), threshold 1e-9. Hypotheses",
+   "path": "org_frontier/studies/swap_mechanism",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
