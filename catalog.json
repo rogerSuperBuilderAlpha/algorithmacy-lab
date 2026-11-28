@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 249,
+  "study": 250,
   "foundations": 9,
   "open": 15
  },
@@ -11805,6 +11805,17 @@
    "path": "org_frontier/studies/triangle_k6",
    "reproduce": [
     "python org_frontier/studies/triangle_k6/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "triangle_k7",
+   "title": "Triangle with seven platforms (k = 7, eight nodes)",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/triangle_k7/hypotheses.md) and committed (ded70af6) before any φ of an eight-node system was",
+   "path": "org_frontier/studies/triangle_k7",
+   "reproduce": [
+    "python org_frontier/studies/triangle_k7/run.py --quick"
    ],
    "runtime": "fast"
   },
