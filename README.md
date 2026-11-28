@@ -474,6 +474,7 @@ Multi-experiment batteries on one theme.
 - **[Swapping reading noise and party flips](org_frontier/studies/noise_swap/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses were committed first (`1de844b3`, `hypotheses.md`), including the
 - **[Noise swap symmetry: OR3 cannot tell input noise from party noise; MAJ3 can](org_frontier/studies/noise_swap_symmetry/README.md)** — Hypotheses were committed (3db908d6) before computing. Values seen beforehand: OR3/AND3 at η ∈ {0.05, 0.1,
 - **[Parties that read the learner through noise](org_frontier/studies/noisy_readers/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `ba651bd8`
+- **[Parties that read the learner through heavy noise](org_frontier/studies/noisy_readers_wide/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `3c8d8c05`
 - **[Noisy relay](org_frontier/studies/noisy_relay/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Does one numbering predict all 24? (numbering anatomy)](org_frontier/studies/numbering_anatomy/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), tie-aware, threshold 1e-9. Hypotheses (`hypotheses.md`, first pushed as commit
 - **[Odd input: does P or G at the gate's odd input pattern decide whether the group binds?](org_frontier/studies/odd_input/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
@@ -515,6 +516,7 @@ Multi-experiment batteries on one theme.
 - **[Residual phase boundary on unc k=2 misses (F28)](org_frontier/studies/residual_phase_boundary_unc/README.md)** — One-bit truth-table flips flip the exact Φ verdict for **37.1%** of neighbours of the 75 n=4
 - **[Ring at six platforms: the 5.0, 5.0, 6.0 sequence gets one more point](org_frontier/studies/ring_k6/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_k6/hypotheses.md) and committed (b6f3f41d) before any φ of a seven-node ring was
 - **[Ring-of-hubs with private leaves (V3 #5)](org_frontier/studies/ring_of_hubs/README.md)** — panel every ring-of-hubs cell either **factors** (incomplete core — often
+- **[Which cuts tie in the ring?](org_frontier/studies/ring_ties/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_ties/hypotheses.md) and committed (6a613a51, branch `study/nov28-topo-batch5`) before any per-cut
 - **[Rival platforms (#32)](org_frontier/studies/rival_platforms/README.md)** — a single winner rule. Substitutable `W'=S1∨S2` / XOR → **equal-Φ
 - **[Same-indeg Φ=8 vs 9 band at n=6](org_frontier/studies/same_indeg_band_n6/README.md)** — n=6 fixed_k=4, **Φ=9 iff cycles ∈ {(5,), (2,3)}**; otherwise **Φ=8**. All six
 - **[Sample complexity of the cheap screen (agenda #23)](org_frontier/studies/sample_complexity_screen/README.md)** — family, mean pairwise MI already hits AUC **0.97 at T=125** (noise 0.08
@@ -541,7 +543,6 @@ Multi-experiment batteries on one theme.
 - **[Switch loop member](org_frontier/studies/switch_loop_member/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_loop_member/hypotheses.md) before computing. All numbers from
 - **[The quiet-state switch point to 0.001](org_frontier/studies/switch_point_fine/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`d563b2bbdc1d7b0ed7f3155a3045ab5a4656211f`). OR_n groups, reading noise x, no flip noise
 - **[Switch reachability](org_frontier/studies/switch_reachability/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_reachability/hypotheses.md) before computing (the first draft was amended before any
-- **[System phi closed form](org_frontier/studies/system_phi_closed_form/README.md)** — Pinned PyPhi b78d0e342. 35 cells: 32 all-yes (m = 2..5, k = m, p in {0.05, 0.20}, four q each) and 3 spare-voter cells
 - **[System phi from link values](org_frontier/studies/system_phi_from_links/README.md)** — Pinned PyPhi b78d0e342. 24 cells: rules 3-of-1, 3-of-2, 3-of-3, 4-of-2, 4-of-3, 4-of-4 x p in {0.07, 0.20} x q in {0.10, 0.35}, all-ones state
 - **[Template coverage census — fifth template from the triad residual](org_frontier/studies/template_coverage_census/README.md)** — outside the four catalog templates (relay / conjunctive / additive / free). They are exactly the
 - **[Lazy update on three-valued median and min hubs](org_frontier/studies/ternary_lazy/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342` underneath)
