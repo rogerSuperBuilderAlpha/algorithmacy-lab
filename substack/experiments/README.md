@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-28 | [PyPhi stops at the first cut that does not count, so its answer depends on the order of its list](2026-11-28-first-cut-that-does-not-count.md) | [`org_frontier/studies/system_phi_any_state/`](../../org_frontier/studies/system_phi_any_state/) |
 | 2026-11-28 | [One formula for the whole system's score, and the noise level where its weakest cut changes sides](2026-11-28-where-the-cut-flips.md) | [`org_frontier/studies/system_phi_closed_form/`](../../org_frontier/studies/system_phi_closed_form/) |
 | 2026-11-28 | [From link values to the one number PyPhi reports, and a prediction of mine that broke on a tie](2026-11-28-the-cut-phi-reports.md) | [`org_frontier/studies/system_phi_from_links/`](../../org_frontier/studies/system_phi_from_links/) |
 | 2026-11-28 | [The switch points to the third decimal: 0.358, 0.321, 0.292 and 0.268, and a tidy pattern that was an illusion](2026-11-28-the-switch-to-the-third-decimal.md) | [`org_frontier/studies/switch_point_fine/`](../../org_frontier/studies/switch_point_fine/) |
@@ -17,6 +18,7 @@ every number in it.
 | 2026-11-28 | [When each person's view is usually wrong](2026-11-28-a-view-that-is-usually-wrong.md) | [`org_frontier/studies/noisy_readers_beyond/`](../../org_frontier/studies/noisy_readers_beyond/) |
 | 2026-11-28 | [A plateau that lasts until the memory becomes pure guesswork](2026-11-28-a-plateau-that-ends-at-the-edge.md) | [`org_frontier/studies/noisy_readers_edge/`](../../org_frontier/studies/noisy_readers_edge/) |
 | 2026-11-28 | [When the view is mostly static](2026-11-28-when-the-view-is-mostly-static.md) | [`org_frontier/studies/noisy_readers_wide/`](../../org_frontier/studies/noisy_readers_wide/) |
+| 2026-11-28 | [The jump in the three-voter majority is a boundary, and it sits at exactly 0.2](2026-11-28-the-jump-is-a-boundary.md) | [`org_frontier/studies/maj3_jump_location/`](../../org_frontier/studies/maj3_jump_location/) |
 | 2026-11-28 | [I worked out the cause formula by hand: right for the people's cuts, wrong for the coordinator's](2026-11-28-cause-by-hand.md) | [`org_frontier/studies/cause_cut_repertoire/`](../../org_frontier/studies/cause_cut_repertoire/) |
 | 2026-11-28 | [A majority vote that only counts as one thing when its readers make mistakes](2026-11-28-a-vote-that-needs-noise.md) | [`org_frontier/studies/majority_eta_curve/`](../../org_frontier/studies/majority_eta_curve/) |
 | 2026-11-28 | [The straight line fails at two voters: the switch is at 0.409, not 0.402](2026-11-28-the-line-that-failed-at-two-voters.md) | [`org_frontier/studies/or2_switch_test/`](../../org_frontier/studies/or2_switch_test/) |
@@ -159,6 +161,7 @@ every number in it.
 | 2026-11-28 | [A tie between look-alike states never changed the answer, but almost no ties are between look-alikes](2026-11-28-ties-between-twins.md) | [`org_frontier/studies/tie_symmetry_orbits/`](../../org_frontier/studies/tie_symmetry_orbits/) |
 | 2026-11-28 | [PyPhi's default tie-break is simply "lowest number first", so renumbering voters can change the verdict](2026-11-28-the-default-pick.md) | [`org_frontier/studies/default_tie_rule/`](../../org_frontier/studies/default_tie_rule/) |
 | 2026-11-28 | [One run per setup is enough to know what every renumbering of the voters will give](2026-11-28-one-numbering-is-enough.md) | [`org_frontier/studies/numbering_anatomy/`](../../org_frontier/studies/numbering_anatomy/) |
+| 2026-11-28 | [Why the ring's tie moves from five to six](2026-11-28-ring-five-to-six.md) | [`org_frontier/studies/ring_matrices/`](../../org_frontier/studies/ring_matrices/) |
 | 2026-11-28 | [Ordinary noise never creates a tie on the effect side, but one fair coin creates them everywhere](2026-11-28-the-coin-that-makes-ties.md) | [`org_frontier/studies/effect_side_ties/`](../../org_frontier/studies/effect_side_ties/) |
 | 2026-11-28 | [Renumbering the voters: the winning numberings always come in pairs, because of a hidden swap](2026-11-28-why-the-count-is-even.md) | [`org_frontier/studies/even_renamings/`](../../org_frontier/studies/even_renamings/) |
 | 2026-11-28 | [Two voters copying the same source still never produce a tie on the effect side](2026-11-28-twins-do-not-tie.md) | [`org_frontier/studies/twin_effect_ties/`](../../org_frontier/studies/twin_effect_ties/) |

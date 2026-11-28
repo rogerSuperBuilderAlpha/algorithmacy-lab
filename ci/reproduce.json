@@ -84,6 +84,16 @@
       "source": "org_frontier/studies/default_tie_rule/FINDINGS.md"
     },
     {
+      "name": "system-phi-any-state",
+      "cmd": "python org_frontier/studies/system_phi_any_state/run.py --quick",
+      "expect": [
+        "m=3 k=3 p=0.07 q=0.2 x=1111 phi obs=0.968612 pred=0.968612",
+        "m=3 k=3 p=0.07 q=0.2 x=1101 phi obs=-0.337344 pred=-0.337344"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/system_phi_any_state/FINDINGS.md"
+    },
+    {
       "name": "system-phi-closed-form",
       "cmd": "python org_frontier/studies/system_phi_closed_form/run.py --quick",
       "expect": [
@@ -4204,6 +4214,15 @@
       ],
       "timeout": 180,
       "source": "org_frontier/threads/subadditivity/THREAD.md"
+    },
+    {
+      "name": "ring-matrices",
+      "cmd": "python org_frontier/studies/ring_matrices/run.py --quick",
+      "expect": [
+        "C1 k=3 ring grouping P1 | P2 | A P3: 13 partitions, 2 at the lowest normalized φ 0.625000: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/ring_matrices/FINDINGS.md"
     },
     {
       "name": "core-stability",
@@ -8773,6 +8792,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
+    },
+    {
+      "name": "maj3-jump-location",
+      "cmd": "python org_frontier/studies/maj3_jump_location/run.py --quick",
+      "expect": [
+        "MAJ3 eps=0.44 eta=0.15 whole=0.022776",
+        "MAJ3 eps=0.44 eta=0.2 whole=0.073984"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/maj3_jump_location/FINDINGS.md"
     },
     {
       "name": "or2-switch-test",
