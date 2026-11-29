@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 356,
+  "study": 357,
   "foundations": 9,
   "open": 15
  },
@@ -12430,6 +12430,17 @@
    "path": "org_frontier/studies/spectral_invariant",
    "reproduce": [
     "python org_frontier/studies/spectral_invariant/analyze_spectral.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "state_pattern_shapes",
+   "title": "state_pattern_shapes: each tied state's verdict depends on at most four pair orders, and a swap permutes them",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per class (`numbering.tie_table`), the 24 renamings scored without further PyPhi. Hypotheses (`hypotheses.md`, commit `edf91856` on",
+   "path": "org_frontier/studies/state_pattern_shapes",
+   "reproduce": [
+    "python org_frontier/studies/state_pattern_shapes/score.py"
    ],
    "runtime": "fast"
   },
