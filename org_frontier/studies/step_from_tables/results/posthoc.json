@@ -1,0 +1,90 @@
+{
+ "retrodiction": [
+  {
+   "label": "MAJ3 eta=0.25 (maj3 step)",
+   "derived": 0.4375,
+   "bracket": [
+    0.4375,
+    0.4375
+   ],
+   "inside": true
+  },
+  {
+   "label": "MAJ4 eta=0.25 first (maj4_boundary_scan)",
+   "derived": 0.4166666666666667,
+   "bracket": [
+    0.4166663,
+    0.4166669
+   ],
+   "inside": true
+  },
+  {
+   "label": "MAJ4 eta=0.25 second",
+   "derived": 0.4807692307692308,
+   "bracket": [
+    0.480769,
+    0.4807697
+   ],
+   "inside": true
+  },
+  {
+   "label": "MAJ4 eta=0.30 first",
+   "derived": 0.4217391304347826,
+   "bracket": [
+    0.4217389,
+    0.4217395
+   ],
+   "inside": true
+  },
+  {
+   "label": "MAJ4 eta=0.30 second",
+   "derived": 0.4784860557768924,
+   "bracket": [
+    0.4784857,
+    0.4784863
+   ],
+   "inside": true
+  },
+  {
+   "label": "MAJ5 eta=0.15 (maj5_formula_test)",
+   "derived": 0.48182692307692293,
+   "bracket": [
+    0.4818267,
+    0.4818275
+   ],
+   "inside": true
+  },
+  {
+   "label": "MAJ5 eta=0.25 (maj5_boundary_scan)",
+   "derived": 0.46875,
+   "bracket": [
+    0.4687494,
+    0.4687502
+   ],
+   "inside": true
+  },
+  {
+   "label": "MAJ5 eta=0.30 (maj5_formula_test)",
+   "derived": 0.46624999999999994,
+   "bracket": [
+    0.46625,
+    0.4662512
+   ],
+   "inside": true
+  }
+ ],
+ "C1_forced_bisection": {
+  "predicted": 0.49452054794520545,
+  "window_ratio": 1.0121956710426003,
+  "bracket": [
+   0.4945197666952055,
+   0.49452054794520545
+  ],
+  "bracket_values": [
+   0.003892081507153249,
+   0.004091070005539713
+  ],
+  "jump_factor": 1.0511264982556876,
+  "contains": true
+ }
+}
