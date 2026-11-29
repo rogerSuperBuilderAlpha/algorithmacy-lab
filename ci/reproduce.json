@@ -9080,15 +9080,6 @@
       "source": "org_frontier/studies/abstention_state_rule/FINDINGS.md"
     },
     {
-      "name": "listener-cut-values",
-      "cmd": "python org_frontier/studies/listener_cut_values/run.py --quick",
-      "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
-      ],
-      "timeout": 300,
-      "source": "org_frontier/studies/listener_cut_values/FINDINGS.md"
-    },
-    {
       "name": "extreme-g",
       "cmd": "python org_frontier/studies/extreme_g/run.py --quick",
       "expect": [
@@ -9168,6 +9159,21 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
+      "name": "weighted-step-test",
+      "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
+      "expect": [
+        "E1 w=2-1-1-1 q=3 eta=0.15 ones predicted eps*=0.4750594",
+        "E2 w=2-1-1-1 q=4 eta=0.3 ones predicted eps*=0.4400000",
+        "F1 w=2-2-1-1 q=4 eta=0.15 ones predicted eps*=0.4543478",
+        "F2 w=3-1-1-1 q=4 eta=0.3 ones predicted eps*=0.4905759",
+        "Z1 w=2-1-1-1 q=4 eta=0.3 zeros predicted eps*=0.4861538",
+        "Z2 w=2-2-1-1 q=4 eta=0.15 zeros predicted eps*=0.4930155",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/weighted_step_test/FINDINGS.md"
+    },
+    {
       "name": "step-from-tables",
       "cmd": "python org_frontier/studies/step_from_tables/run.py --quick",
       "expect": [
@@ -9182,6 +9188,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/step_from_tables/FINDINGS.md"
+    },
+    {
+      "name": "listener-cut-values",
+      "cmd": "python org_frontier/studies/listener_cut_values/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listener_cut_values/FINDINGS.md"
     },
     {
       "name": "maj3-second-upsteps",
