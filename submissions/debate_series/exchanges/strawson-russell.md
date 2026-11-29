@@ -8,7 +8,7 @@ Shape: 2 pieces seven years apart: target, reply
 | id | `strawson-russell` |
 | cluster | C. Mind, language, truth |
 | citation status | **VERIFIED** (checked 2026-11-28) |
-| post status | Not started |
+| post status | Researching |
 | proposed order | 4 of first six |
 
 ## Papers and citations (APA 7)
@@ -35,10 +35,12 @@ Strawson says speakers refer, not sentences. A prompt is a sentence waiting for 
 
 ## Sources to obtain
 
-Oxford Academic / JSTOR. Russell's reply is also in *The Collected Papers of Bertrand Russell, Volume 1* (Routledge, 2024; Crossref 10.4324/9781003557357-109).
+Oxford Academic / JSTOR. Russell (1905), "On Denoting," is public domain in the United States (Wikisource and digitized copies of the October 1905 issue). Russell's 1957 reply is also reprinted in *The Collected Papers of Bertrand Russell, Volume 11* (original collected-papers edition commonly dated 1997; a 2024 Routledge issue is Crossref 10.4324/9781003557357-109, pages 630-634). An earlier note in this file incorrectly called that reprint Volume 1.
 
 ## Open questions
 
 - Short pair; good candidate for a compact post.
+
+Working files for this post: the Gemini Deep Research prompt is [`strawson-russell-gemini-prompt.md`](strawson-russell-gemini-prompt.md); first-pass research notes are in [`strawson-russell-brief.md`](strawson-russell-brief.md).
 
 Back to the [tracker](../TRACKER.md). Build the post from [`../TEMPLATE.md`](../TEMPLATE.md).
