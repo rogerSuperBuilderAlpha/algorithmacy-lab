@@ -12085,6 +12085,17 @@
   },
   {
    "kind": "study",
+   "id": "relay_one_edge_cuts",
+   "title": "Why the best one-edge cut jumps by 4 at four relays",
+   "finding": "Exact cut-matrix sizes for the \"or\" chain S → B1..Bk → P1–P3 → S (PyPhi pin `b78d0e342`, mediator quota 1, r = 0). Hypotheses committed first (`8377261575eb6f7e9f722f92b6764a40d693f92c`)",
+   "path": "org_frontier/studies/relay_one_edge_cuts",
+   "reproduce": [
+    "python org_frontier/studies/relay_one_edge_cuts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "relays_and_last_hop",
    "title": "Two relays and the last hop together",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), full group only, every reachable state. Hypotheses pushed in `45726241` before",
