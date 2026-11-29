@@ -5,3 +5,4 @@
 3. XOR listener rule and listeners that read each other.
 4. Not started: mixed rules with the copy listener read by A instead of P1.
 5. Not started: reader variants over their reachable states.
+6. Not started: no-OR mixed branch.
