@@ -1,0 +1,28 @@
+# Hypotheses (committed before the fresh grid ran): a closed form for a two-party hub inside a bigger hub, and whether the laws say a triad beats its best pair
+
+**Why this study.** The triad-versus-dyad study (`triad_vs_dyad`, PR #1162) stopped because its control failed: the stand-alone two-party closed form missed PyPhi at (p = 0.02, q = 0.02), where PyPhi's value is exactly twice the formula's, and the pairs cut out of a triad (the third node held on as background) turned out not to equal the stand-alone pair in any of 35 cells. This study derives both facts, then tests the derivation on a grid that has not been run.
+
+**Derivation (done by reading the pinned PyPhi source, `pyphi/tpm.py::backward_tpm`, lines 675-720, and by hand; then checked against the old `triad_vs_dyad` grid before this file was written).**
+1. PyPhi's cause table for a subsystem weights each background node's past state by the likelihood of the *whole* present state, Sum over system states of p(present | past), normalised over all background states.
+2. For the hub with b background persons held on and the pair {hub, person 1} as the system, the likelihood factor of the people's present state does not depend on the background persons' past state, and the hub's factor sums over the system states to 1 when all background persons were on and to 2p when they were not. So the weight of "all background persons were on" is w = 1/(1 + 2p(2^b - 1)) and does not depend on q. (For b = 1 this reproduces the value p + (1-2p)/(1+2p) = 0.5265 at p = 0.35 that I read off PyPhi's table at six (p, q) pairs.)
+3. The hub's cause-side probability given the person was on is c_b = p + (1-2p) w. The pair's cause repertoire at the specified past state (hub on, person on) is c_b (1-q)/(c_b + p); cutting person->hub changes the reference to the uniform prior and gives the value Ls_b = log2(2 c_b/(c_b + p)); cutting hub->person gives Lh = log2(2(1-q)) (same as the stand-alone pair). Effect-side values equal the stand-alone ones and are never the smaller. So
+   **phi_pair(b) = W_b min(Lh, Ls_b), W_b = c_b (1-q)/(c_b + p).** For b = 0 this is the stand-alone pair (c_0 = 1 - p, W_0 = (1-p)(1-q)).
+4. Tie rule. PyPhi reports the cut with the smallest (normalised phi, -phi). If Lh equals Ls_b exactly, the person->hub cut, the hub->person cut and the cut of both links have the same normalised phi, and the both-links cut has twice the phi, so it is the one reported: **phi doubles and the reported cut matrix is '0110'**. That is the (0.02, 0.02) miss (p = q makes Lh = Ls_0) and the (0.25, 0.30) in-context case (Lh = Ls_1 = log2(1.4)).
+5. Consequence for triads: for a pair inside a triad, b = 1. The laws then give the triad (closed-form hub law, m = 2) and its best pair (b = 1; the people-only pair has phi 0). The triad is above the pair except where the pair's tie doubles it.
+
+**Disclosure of what was looked at.** The derivation was written after I had seen, on the old `triad_vs_dyad` grid (35 cells, not reused here), the in-context pair values: the formula in item 3 (with the tie rule of item 4) matches the in-context pair and the stand-alone pair in all 35 cells to better than 1e-15, including the two ties ((0.02, 0.02) stand-alone, (0.25, 0.30) in context), after I had first tried a form that was wrong where Lh < Ls_b (it matched 21 cells only). That grid is therefore *exploration*; it does not count as a test. Nothing of the grid below has been run. The b = 2 case (pairs inside the four-party hub) has not been run on any grid.
+
+**Fresh grid (43 cells; `predictions.json` from `laws.py`, no PyPhi).** Commit noise p in {0.05, 0.11, 0.20, 0.30, 0.40} x people noise q in {0.03, 0.08, 0.12, 0.18, 0.25, 0.35, 0.45} (35 cells); stand-alone ties p = q in {0.05, 0.10, 0.20, 0.30} (4 cells); designed in-context ties for b = 1 at p = 0.10 and 0.20, q = p/(c_1 + p) (full float precision: 0.1153846..., 0.2413793...) and the same p with q + 0.001 (4 cells, 2 of them ties). All-on present state.
+Systems per cell: stand-alone pair (2 nodes); the three-party hub (3 nodes), and in it the pairs {hub, person 1}, {hub, person 2} (person 3 held on, b = 1) and {person 1, person 2}; the four-party hub (4 nodes) and in it the pair {hub, person 1} (b = 2). PyPhi pinned at b78d0e342.
+
+Controls (run first, in this order; any miss means stop and write no result post):
+- **C1** the people-only pair {person 1, person 2} (hub held on) has phi 0 (43/43, |phi| <= 1e-9).
+- **C2** the three-party closed form matches PyPhi's triad phi (43/43, <= 1e-6).
+
+Hypotheses (each bar must be met in every cell unless stated; a miss is a refutation as written):
+- **H1 (stand-alone pair, derivation items 3 and 4).** phi within 1e-9 of the formula and the reported cut equal to the predicted string, 43/43; predicted doubling exactly at the 4 cells p = q and nowhere else.
+- **H2 (pair in a triad, b = 1).** Both in-context pairs ({hub, 1} and {hub, 2}) within 1e-9 of the formula with the predicted cut strings, 43/43; predicted doubling exactly at the 2 designed tie cells and nowhere else (the same two cells with q + 0.001 do not double).
+- **H3 (pair in the four-party hub, b = 2; c_2 = p + (1-2p)/(1+6p); never run before).** within 1e-9 with the predicted cut strings, 43/43.
+- **H4 (the headline).** The sign of (triad phi minus best pair phi) is as the laws predict in 43/43 cells: triad above the best pair in 41 cells; the pair above the triad in exactly the 2 in-context tie cells (p = 0.10, q = 0.1153846...; p = 0.20, q = 0.2413793...).
+
+Refutation: any bar missed counts as refuted as written. A failed control means I stop. Post-hoc looks are labelled.
