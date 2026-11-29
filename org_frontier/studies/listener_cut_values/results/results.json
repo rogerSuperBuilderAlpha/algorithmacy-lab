@@ -1,0 +1,176 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED"
+ },
+ "systems": {
+  "Sa": {
+   "E1": [
+    {
+     "kind": "outputsinputs",
+     "raw": 3.0,
+     "cause": 3.0,
+     "effect": 3.0,
+     "cut_links": 12
+    },
+    {
+     "kind": "inputs",
+     "raw": 2.0,
+     "cause": 2.0,
+     "effect": 2.0,
+     "cut_links": 6
+    },
+    {
+     "kind": "outputs",
+     "raw": 1.0,
+     "cause": 1.0,
+     "effect": 1.0,
+     "cut_links": 6
+    }
+   ],
+   "E3": [
+    {
+     "kind": "outputsinputs",
+     "raw": 2.0,
+     "cause": 2.0,
+     "effect": 2.0,
+     "cut_links": 12
+    },
+    {
+     "kind": "outputs",
+     "raw": 1.0,
+     "cause": 1.0,
+     "effect": 1.0,
+     "cut_links": 6
+    },
+    {
+     "kind": "inputs",
+     "raw": 1.0,
+     "cause": 1.0,
+     "effect": 1.0,
+     "cut_links": 6
+    }
+   ],
+   "E2": [
+    {
+     "kind": "outputsinputs",
+     "raw": 1.4150374992788437,
+     "cause": 1.4150374992788437,
+     "effect": 1.4150374992788437,
+     "cut_links": 12
+    },
+    {
+     "kind": "inputs",
+     "raw": 0.41503749927884376,
+     "cause": 0.41503749927884376,
+     "effect": 0.41503749927884376,
+     "cut_links": 6
+    },
+    {
+     "kind": "outputs",
+     "raw": 1.0,
+     "cause": 1.0,
+     "effect": 1.0,
+     "cut_links": 6
+    }
+   ]
+  },
+  "Sb": {
+   "E1": [
+    {
+     "kind": "outputsinputs",
+     "raw": 1.1926450779423958,
+     "cause": 1.1926450779423958,
+     "effect": 1.1926450779423958,
+     "cut_links": 14
+    },
+    {
+     "kind": "inputs",
+     "raw": 0.19264507794239583,
+     "cause": 0.19264507794239583,
+     "effect": 0.19264507794239583,
+     "cut_links": 7
+    },
+    {
+     "kind": "outputs",
+     "raw": 1.0,
+     "cause": 1.0,
+     "effect": 1.0,
+     "cut_links": 7
+    }
+   ],
+   "E2": [
+    {
+     "kind": "outputsinputs",
+     "raw": 3.0,
+     "cause": 3.0,
+     "effect": 3.0,
+     "cut_links": 14
+    },
+    {
+     "kind": "inputs",
+     "raw": 2.0,
+     "cause": 2.0,
+     "effect": 2.0,
+     "cut_links": 7
+    },
+    {
+     "kind": "outputs",
+     "raw": 1.0,
+     "cause": 1.0,
+     "effect": 1.0,
+     "cut_links": 7
+    }
+   ],
+   "E4": [
+    {
+     "kind": "outputsinputs",
+     "raw": 2.0,
+     "cause": 2.0,
+     "effect": 2.0,
+     "cut_links": 14
+    },
+    {
+     "kind": "outputs",
+     "raw": 1.0,
+     "cause": 1.0,
+     "effect": 1.0,
+     "cut_links": 7
+    },
+    {
+     "kind": "inputs",
+     "raw": 1.0,
+     "cause": 1.0,
+     "effect": 1.0,
+     "cut_links": 7
+    }
+   ],
+   "E3": [
+    {
+     "kind": "outputsinputs",
+     "raw": 3.0,
+     "cause": 3.0,
+     "effect": 3.0,
+     "cut_links": 14
+    },
+    {
+     "kind": "inputs",
+     "raw": 2.0,
+     "cause": 2.0,
+     "effect": 2.0,
+     "cut_links": 7
+    },
+    {
+     "kind": "outputs",
+     "raw": 1.0,
+     "cause": 1.0,
+     "effect": 1.0,
+     "cut_links": 7
+    }
+   ]
+  }
+ }
+}

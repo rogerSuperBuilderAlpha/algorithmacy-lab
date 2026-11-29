@@ -1,0 +1,366 @@
+{
+ "pyphi": "1.2.1.dev1470+gb78d0e342",
+ "hypotheses_commit": "1cc1919aa7450f04b645f72dd50f5f82914151ab",
+ "control": {
+  "measured": [
+   0.019032913055999065,
+   0.0758625366469742
+  ],
+  "stored": [
+   0.019033,
+   0.075863
+  ]
+ },
+ "cases": {
+  "E1": {
+   "case": "E1",
+   "weights": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "quota": 3,
+   "eta": 0.15,
+   "cls": "ones",
+   "predicted": 0.4750593824228029,
+   "least_pivotal_parties": [
+    1,
+    2,
+    3
+   ],
+   "window": [
+    0.4749593824228029,
+    0.47515938242280287
+   ],
+   "a": 0.004938123894845019,
+   "b": 0.01964986381721679,
+   "ratio": 3.979216446498958,
+   "threshold": 2.0,
+   "upstep_in_window": true,
+   "bracket": [
+    0.47505860117280285,
+    0.4750593824228029
+   ],
+   "bracket_values": [
+    0.004934971384039479,
+    0.01973978622975828
+   ],
+   "jump_factor": 3.999979877005983,
+   "mip_below": {
+    "num_parts": 2,
+    "rows": [
+     2
+    ],
+    "state": [
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "mip_above": {
+    "num_parts": 5,
+    "rows": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "state": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "E2": {
+   "case": "E2",
+   "weights": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "quota": 4,
+   "eta": 0.3,
+   "cls": "ones",
+   "predicted": 0.44,
+   "least_pivotal_parties": [
+    1,
+    2,
+    3
+   ],
+   "window": [
+    0.4399,
+    0.4401
+   ],
+   "a": 0.008830611590811355,
+   "b": 0.03521643884440958,
+   "ratio": 3.9879954499475274,
+   "threshold": 2.0,
+   "upstep_in_window": true,
+   "bracket": [
+    0.43999921875000003,
+    0.44
+   ],
+   "bracket_values": [
+    0.00882435606886874,
+    0.03529722730392851
+   ],
+   "jump_factor": 3.999977678649307,
+   "mip_below": {
+    "num_parts": 2,
+    "rows": [
+     2
+    ],
+    "state": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "mip_above": {
+    "num_parts": 5,
+    "rows": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "state": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "F1": {
+   "case": "F1",
+   "weights": [
+    2,
+    2,
+    1,
+    1
+   ],
+   "quota": 4,
+   "eta": 0.15,
+   "cls": "ones",
+   "predicted": 0.45434782608695656,
+   "least_pivotal_parties": [
+    2,
+    3
+   ],
+   "window": [
+    0.4542478260869566,
+    0.45444782608695655
+   ],
+   "a": 0.016545926624555476,
+   "b": 0.016521685829058753,
+   "ratio": 0.9985349387769709,
+   "threshold": 2.0,
+   "upstep_in_window": false
+  },
+  "F2": {
+   "case": "F2",
+   "weights": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "quota": 4,
+   "eta": 0.3,
+   "cls": "ones",
+   "predicted": 0.4905759162303665,
+   "least_pivotal_parties": [
+    1,
+    2,
+    3
+   ],
+   "window": [
+    0.4904759162303665,
+    0.4906759162303665
+   ],
+   "a": 0.005226455405040085,
+   "b": 0.005573484710728296,
+   "ratio": 1.0663985969063385,
+   "threshold": 2.0,
+   "upstep_in_window": false
+  },
+  "Z1": {
+   "case": "Z1",
+   "weights": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "quota": 4,
+   "eta": 0.3,
+   "cls": "zeros",
+   "predicted": 0.48615384615384616,
+   "least_pivotal_parties": [
+    1,
+    2,
+    3
+   ],
+   "window": [
+    0.48605384615384617,
+    0.48625384615384615
+   ],
+   "a": 0.006078774860147514,
+   "b": 0.010196284824743471,
+   "ratio": 1.677358523604876,
+   "threshold": 1.02,
+   "upstep_in_window": true,
+   "bracket": [
+    0.48615306490384613,
+    0.48615384615384616
+   ],
+   "bracket_values": [
+    0.006031453452244374,
+    0.01027745449712984
+   ],
+   "jump_factor": 1.7039764259981944,
+   "mip_below": {
+    "num_parts": 5,
+    "rows": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "state": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "mip_above": {
+    "num_parts": 5,
+    "rows": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "state": [
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "Z2": {
+   "case": "Z2",
+   "weights": [
+    2,
+    2,
+    1,
+    1
+   ],
+   "quota": 4,
+   "eta": 0.15,
+   "cls": "zeros",
+   "predicted": 0.4930155210643016,
+   "least_pivotal_parties": [
+    2,
+    3
+   ],
+   "window": [
+    0.4929155210643016,
+    0.49311552106430157
+   ],
+   "a": 0.00486761867373237,
+   "b": 0.005062427669976588,
+   "ratio": 1.0400214168984694,
+   "threshold": 1.02,
+   "upstep_in_window": true,
+   "bracket": [
+    0.49301473981430155,
+    0.4930155210643016
+   ],
+   "bracket_values": [
+    0.004796162347414897,
+    0.0051395076509278045
+   ],
+   "jump_factor": 1.0715875065609421,
+   "mip_below": {
+    "num_parts": 5,
+    "rows": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "state": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "mip_above": {
+    "num_parts": 5,
+    "rows": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "state": [
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "scores": {
+  "H1": [
+   "SUPPORTED",
+   "E1: bracket (0.4750586, 0.4750594] vs predicted 0.4750594; E2: bracket (0.4399992, 0.4400000] vs predicted 0.4400000"
+  ],
+  "H2": [
+   "REFUTED",
+   "F1: no up-step in window around 0.4543478 (ratio 0.999); F2: no up-step in window around 0.4905759 (ratio 1.066)"
+  ],
+  "H3": [
+   "REFUTED",
+   "jump factors E1: 4.0000, E2: 4.0000, F1: none, F2: none"
+  ],
+  "H4": [
+   "REFUTED",
+   "E1: below {'num_parts': 2, 'rows': [2], 'state': [1, 0, 0, 0, 0]} above {'num_parts': 5, 'rows': [0, 1, 2, 3, 4], 'state': [0, 0, 0, 0, 0]} least-pivotal [1, 2, 3]; E2: below {'num_parts': 2, 'rows': [2], 'state': [1, 1, 1, 1, 1]} above {'num_parts': 5, 'rows': [0, 1, 2, 3, 4], 'state': [1, 1, 1, 1, 1]} least-pivotal [1, 2, 3]; F1: no up-step; F2: no up-step"
+  ],
+  "H5": [
+   "SUPPORTED",
+   "Z1: bracket (0.4861531, 0.4861538] vs predicted 0.4861538; Z2: bracket (0.4930147, 0.4930155] vs predicted 0.4930155"
+  ]
+ },
+ "counts": {
+  "SUPPORTED": 2,
+  "REFUTED": 3
+ }
+}
