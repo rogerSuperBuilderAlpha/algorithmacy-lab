@@ -9140,6 +9140,16 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
+      "name": "maj3-second-upsteps",
+      "cmd": "python org_frontier/studies/maj3_second_upsteps/run.py --quick",
+      "expect": [
+        "MAJ3 eta=0.27 eps=0.4375 whole=0.023565",
+        "MAJ3 eta=0.27 eps=0.4385 whole=0.069776"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/maj3_second_upsteps/FINDINGS.md"
+    },
+    {
       "name": "maj5-formula-test",
       "cmd": "python org_frontier/studies/maj5_formula_test/run.py --quick",
       "expect": [
