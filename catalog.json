@@ -9537,6 +9537,17 @@
   },
   {
    "kind": "study",
+   "id": "cause_selectivity_k7",
+   "title": "Cause selectivity at k = 7 (1/247) and k = 8 (1/502)",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_selectivity_k7/hypotheses.md) and committed (ad634ab8, branch `study/nov28-topo-batch20`) before any k = 7 or k = 8 cause readout. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/cause_selectivity_k7",
+   "reproduce": [
+    "python org_frontier/studies/cause_selectivity_k7/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "cause_side_derivation",
    "title": "The cause half of \"raw φ is the cut count\"",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_side_derivation/hypotheses.md) and committed (d13b037d, branch `study/nov28-topo-batch13`) before any cause-side repertoire was read",
