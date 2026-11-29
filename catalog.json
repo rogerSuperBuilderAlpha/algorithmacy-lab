@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 342,
+  "study": 343,
   "foundations": 9,
   "open": 15
  },
@@ -12630,6 +12630,17 @@
    "path": "org_frontier/studies/three_node_recall",
    "reproduce": [
     "python org_frontier/studies/three_node_recall/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "three_node_state_patterns",
+   "title": "three_node_state_patterns: the verdict over renamings is an OR of simple per-state patterns",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per network. Hypotheses (`hypotheses.md`, commit `22becf17` on `study/three-node-state-patterns`, with `run.py` and `score.py`; unedited afterwards)",
+   "path": "org_frontier/studies/three_node_state_patterns",
+   "reproduce": [
+    "python org_frontier/studies/three_node_state_patterns/score.py"
    ],
    "runtime": "fast"
   },
