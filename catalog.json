@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 346,
+  "study": 347,
   "foundations": 9,
   "open": 15
  },
@@ -12377,6 +12377,17 @@
    "path": "org_frontier/studies/spectral_invariant",
    "reproduce": [
     "python org_frontier/studies/spectral_invariant/analyze_spectral.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "step_from_tables",
+   "title": "step_from_tables: read the up-step position off the transition table, then test it at settings nobody had computed",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), whole Φ = largest Φ over reachable states, `noisy_tpm`. Hypotheses and the derivation committed first (`7c4ba664bd4783cb384f1513a53a7602b48094dd`)",
+   "path": "org_frontier/studies/step_from_tables",
+   "reproduce": [
+    "python org_frontier/studies/step_from_tables/run.py --quick"
    ],
    "runtime": "fast"
   },
