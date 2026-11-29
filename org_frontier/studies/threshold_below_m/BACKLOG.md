@@ -6,4 +6,4 @@
 4. Why one person's links can be cut for free when k < m: a derivation of the cut that gives 0. Not done.
 5. Larger hubs (m >= 6) for the zero rule. Not done.
 
-(Status of items 1-5: none done in this study.)
+(Status of items 1-5: none done here.)
