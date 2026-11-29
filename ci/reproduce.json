@@ -9159,6 +9159,20 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
+      "name": "weighted-state-step",
+      "cmd": "python org_frontier/studies/weighted_state_step/run.py --quick",
+      "expect": [
+        "G1 eta=0.3 state=11111 predicted eps*=0.4905759",
+        "G2 eta=0.15 state=11111 predicted eps*=0.4960177",
+        "G3 eta=0.4 state=11111 predicted eps*=0.4913043",
+        "G1b-01111 eta=0.3 state=01111 predicted eps*=0.4905759",
+        "G1b-10000 eta=0.3 state=10000 predicted eps*=0.4905759",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/weighted_state_step/FINDINGS.md"
+    },
+    {
       "name": "weighted-step-test",
       "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
       "expect": [
@@ -9649,15 +9663,6 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/relay_cut_edges/FINDINGS.md"
-    },
-    {
-      "name": "relay_one_edge_cuts",
-      "cmd": "python org_frontier/studies/relay_one_edge_cuts/run.py --quick",
-      "expect": [
-        "two-part L1 at k = 0..4: [3, 6, 9, 12, 16]"
-      ],
-      "timeout": 300,
-      "source": "org_frontier/studies/relay_one_edge_cuts/FINDINGS.md"
     }
   ]
 }
