@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 344,
+  "study": 345,
   "foundations": 9,
   "open": 15
  },
@@ -11100,6 +11100,17 @@
    "path": "org_frontier/studies/maj3_other_rules",
    "reproduce": [
     "python org_frontier/studies/maj3_other_rules/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "maj3_second_upsteps",
+   "title": "maj3_second_upsteps: does three-party majority have a second up-step, and is its first up-step a factor of 3?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), whole Φ = largest Φ over reachable states, `noisy_tpm`. Hypotheses committed first (`fdf96a140df4c48d0180507bebf45a13db72e273`)",
+   "path": "org_frontier/studies/maj3_second_upsteps",
+   "reproduce": [
+    "python org_frontier/studies/maj3_second_upsteps/run.py --quick"
    ],
    "runtime": "fast"
   },
