@@ -16,7 +16,7 @@ All six bars held and all four checks passed.
 
 ## What the predictor actually uses
 
-The predictor looks at four numbers. I scrambled each one in turn and watched what that did to its accuracy. Scrambling how many links the reported cut severs cost 8.4 points. Scrambling how big the reported score is cost 4.6 points. Scrambling either of the two numbers about where in the list PyPhi quit cost nothing (the accuracy did not fall). After the run I refit the same kind of model on only the two useful numbers: 70.6% on these networks, the same as before. That was one look at this test set, so it is a lead, not a result.
+The predictor looks at four numbers. I scrambled each one in turn and watched what that did to its accuracy. Scrambling how many links the reported cut severs cost 8.4 points. Scrambling how big the reported score is cost 4.6 points. Scrambling either of the two numbers about where in the list PyPhi quit, one at a time, cost nothing (the accuracy did not fall). *Correction, added later: that last reading was wrong. A later study showed the two "where PyPhi quit" numbers work together, and scrambling both at once costs 5.2 points, about the same as the score. See "Why where PyPhi quits tells you something".* After the run I refit the same kind of model on only the two useful numbers: 70.6% on these networks, the same as before. That was one look at this test set, so it is a lead, not a result.
 
 ## Where it is weaker
 
@@ -24,6 +24,6 @@ By size, three-node networks were right 75.9% of the time, four-node networks 65
 
 ## What this does not say
 
-This is about whether a guess works, not about why. It says nothing about what the cuts mean. The next step is to commit to a two-number version before testing it, and to work out why the stop position does not matter.
+This is about whether a guess works, not about why. It says nothing about what the cuts mean. The next step is to commit to a two-number version before testing it, and to work out why the stop position matters (it does; see the correction above).
 
 Everything is in the study folder. The bars and the checks were committed first, in commit `80f459c1`, before any of the new networks ran.
