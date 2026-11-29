@@ -9200,6 +9200,15 @@
       "source": "org_frontier/studies/step_from_tables/FINDINGS.md"
     },
     {
+      "name": "listener-cut-values",
+      "cmd": "python org_frontier/studies/listener_cut_values/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listener_cut_values/FINDINGS.md"
+    },
+    {
       "name": "maj3-second-upsteps",
       "cmd": "python org_frontier/studies/maj3_second_upsteps/run.py --quick",
       "expect": [
