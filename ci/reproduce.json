@@ -160,6 +160,26 @@
       "source": "org_frontier/studies/triad_vs_dyad/FINDINGS.md"
     },
     {
+      "name": "pair-in-context",
+      "cmd": "python org_frontier/studies/pair_in_context/run.py --quick",
+      "expect": [
+        "p=0.1 q=0.100000 standalone=1.373755/0110 pair_in_triad=0.655332/0010 triad=1.155438 law_standalone=1.373755 law_pair_in_triad=0.655332",
+        "p=0.2 q=0.241379 standalone=0.365018/0100 pair_in_triad=0.692276/0110 triad=0.549099 law_standalone=0.365018 law_pair_in_triad=0.692276"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/pair_in_context/FINDINGS.md"
+    },
+    {
+      "name": "triad-in-context",
+      "cmd": "python org_frontier/studies/triad_in_context/run.py --quick",
+      "expect": [
+        "p=0.11 q=0.12 triad_in_four=0.947660/people->hub law=0.947660/people->hub triad_in_five=0.730512 law=0.730512",
+        "p=0.3 q=0.03 triad_in_four=0.209071/people->hub law=0.209071/people->hub triad_in_five=0.113439 law=0.113439"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/triad_in_context/FINDINGS.md"
+    },
+    {
       "name": "disagreement-predictor",
       "cmd": "python org_frontier/studies/disagreement_predictor/run.py --quick",
       "expect": [
@@ -229,6 +249,17 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/odd_counts_three_nodes/FINDINGS.md"
+    },
+    {
+      "name": "three-node-state-patterns",
+      "cmd": "python org_frontier/studies/three_node_state_patterns/score.py",
+      "expect": [
+        "\"h1_pair_or_position\": 116",
+        "\"h4_global_pair_or_position\": 104",
+        "\"n_sensitive_B\": 52"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/three_node_state_patterns/FINDINGS.md"
     },
     {
       "name": "lockstep-four-parties",
@@ -3267,6 +3298,15 @@
       "source": "org_frontier/questions/q63_outreach_coordination/FINDINGS.md (H1)"
     },
     {
+      "name": "cause-selectivity-k7",
+      "cmd": "python org_frontier/studies/cause_selectivity_k7/run.py --quick",
+      "expect": [
+        "C1 k=3 complete AND/AND all-ones: 150 partitions, raw φ = cut count in all: True, reported φ=12.000000: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/cause_selectivity_k7/FINDINGS.md"
+    },
+    {
       "name": "q63-h2-substitutable",
       "cmd": "python -m org_frontier.questions.q63_outreach_coordination.probe_substitutable",
       "expect": [
@@ -4224,6 +4264,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/questions/q131_value_capture/FINDINGS.md (H1-H2)"
+    },
+    {
+      "name": "listener-cut-values",
+      "cmd": "python org_frontier/studies/listener_cut_values/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listener_cut_values/FINDINGS.md"
     },
     {
       "name": "q130-pivotal-excluded",
@@ -9109,6 +9158,32 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
+      "name": "step-from-tables",
+      "cmd": "python org_frontier/studies/step_from_tables/run.py --quick",
+      "expect": [
+        "A1 n=4 q=3 eta=0.1 ones predicted eps*=0.4428571",
+        "A2 n=4 q=3 eta=0.35 ones predicted eps*=0.4329787",
+        "B1 n=5 q=3 eta=0.1 ones predicted eps*=0.4900000",
+        "B2 n=5 q=3 eta=0.35 ones predicted eps*=0.4675735",
+        "C1 n=4 q=3 eta=0.1 zeros predicted eps*=0.4945205",
+        "C2 n=4 q=3 eta=0.35 zeros predicted eps*=0.4786130",
+        "D1 n=5 q=4 eta=0.25 ones predicted eps*=0.4000000",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/step_from_tables/FINDINGS.md"
+    },
+    {
+      "name": "maj3-second-upsteps",
+      "cmd": "python org_frontier/studies/maj3_second_upsteps/run.py --quick",
+      "expect": [
+        "MAJ3 eta=0.27 eps=0.4375 whole=0.023565",
+        "MAJ3 eta=0.27 eps=0.4385 whole=0.069776"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/maj3_second_upsteps/FINDINGS.md"
+    },
+    {
       "name": "maj5-formula-test",
       "cmd": "python org_frontier/studies/maj5_formula_test/run.py --quick",
       "expect": [
@@ -9540,6 +9615,15 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/quota_equality_cause/FINDINGS.md"
+    },
+    {
+      "name": "relay_cut_edges",
+      "cmd": "python org_frontier/studies/relay_cut_edges/run.py --quick",
+      "expect": [
+        "minimizer phi at k = 0, 1, 2: [3, 1, 1]"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/relay_cut_edges/FINDINGS.md"
     }
   ]
 }

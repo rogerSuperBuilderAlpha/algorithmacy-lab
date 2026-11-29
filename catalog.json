@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 342,
+  "study": 348,
   "foundations": 9,
   "open": 15
  },
@@ -9537,6 +9537,17 @@
   },
   {
    "kind": "study",
+   "id": "cause_selectivity_k7",
+   "title": "Cause selectivity at k = 7 (1/247) and k = 8 (1/502)",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_selectivity_k7/hypotheses.md) and committed (ad634ab8, branch `study/nov28-topo-batch20`) before any k = 7 or k = 8 cause readout. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/cause_selectivity_k7",
+   "reproduce": [
+    "python org_frontier/studies/cause_selectivity_k7/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "cause_side_derivation",
    "title": "The cause half of \"raw φ is the cut count\"",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_side_derivation/hypotheses.md) and committed (d13b037d, branch `study/nov28-topo-batch13`) before any cause-side repertoire was read",
@@ -10918,15 +10929,6 @@
   },
   {
    "kind": "study",
-   "id": "listener_cut_values",
-   "title": "Read the cut values of each listener isolation",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listener_cut_values/hypotheses.md) and committed (c71e0617, branch `study/nov28-topo-batch21`) before any isolation partition was read one by one. PyPhi IIT 4.0 (pin `b78d0e342`)",
-   "path": "org_frontier/studies/listener_cut_values",
-   "reproduce": [],
-   "runtime": "unregistered"
-  },
-  {
-   "kind": "study",
    "id": "listeners_k4",
    "title": "Private listeners on the four-platform mismatched triangle",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_k4/hypotheses.md) and committed (ec261a80) before the full run. All numbers from",
@@ -11109,6 +11111,17 @@
    "path": "org_frontier/studies/maj3_other_rules",
    "reproduce": [
     "python org_frontier/studies/maj3_other_rules/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "maj3_second_upsteps",
+   "title": "maj3_second_upsteps: does three-party majority have a second up-step, and is its first up-step a factor of 3?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), whole Φ = largest Φ over reachable states, `noisy_tpm`. Hypotheses committed first (`fdf96a140df4c48d0180507bebf45a13db72e273`)",
+   "path": "org_frontier/studies/maj3_second_upsteps",
+   "reproduce": [
+    "python org_frontier/studies/maj3_second_upsteps/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11664,6 +11677,17 @@
   },
   {
    "kind": "study",
+   "id": "pair_in_context",
+   "title": "A two-party hub alone and inside a bigger hub: why a pair cut from a triad is not the stand-alone pair (and what that says about triads versus dyads)",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 21bc4731d0ea29e216aceb4ef651ef6ceff034b4. All numbers from `results/results.json`",
+   "path": "org_frontier/studies/pair_in_context",
+   "reproduce": [
+    "python org_frontier/studies/pair_in_context/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "pairs_cut",
    "title": "Is k(k + 1) just the number of ordered node pairs?",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/pairs_cut/hypotheses.md) and committed (981e3be8, branch `study/nov28-topo-batch7`) before the full run. All",
@@ -12017,6 +12041,17 @@
   },
   {
    "kind": "study",
+   "id": "relay_cut_edges",
+   "title": "Why a third relay doubles φ",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), \"or\" chain S → B1..Bk → P1–P3 → S, mediator quota 1, r = 0, all-zero state. Hypotheses committed first (`477387626cb54503e30b7116411654d8b0829ae2`)",
+   "path": "org_frontier/studies/relay_cut_edges",
+   "reproduce": [
+    "python org_frontier/studies/relay_cut_edges/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "relay_flips",
    "title": "Relay flips: relayers that flip, gate, or sit on unequal arms",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -12358,6 +12393,17 @@
   },
   {
    "kind": "study",
+   "id": "step_from_tables",
+   "title": "step_from_tables: read the up-step position off the transition table, then test it at settings nobody had computed",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), whole Φ = largest Φ over reachable states, `noisy_tpm`. Hypotheses and the derivation committed first (`7c4ba664bd4783cb384f1513a53a7602b48094dd`)",
+   "path": "org_frontier/studies/step_from_tables",
+   "reproduce": [
+    "python org_frontier/studies/step_from_tables/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "stop_position_matters",
    "title": "Why the stop position tells you about disagreement",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342). Fresh sets: 3,000 random 3-node networks (seed 20261208) and 800 random 4-node (seed 20261209), hashes in `predictions.json`",
@@ -12633,6 +12679,17 @@
   },
   {
    "kind": "study",
+   "id": "three_node_state_patterns",
+   "title": "three_node_state_patterns: the verdict over renamings is an OR of simple per-state patterns",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per network. Hypotheses (`hypotheses.md`, commit `22becf17` on `study/three-node-state-patterns`, with `run.py` and `score.py`; unedited afterwards)",
+   "path": "org_frontier/studies/three_node_state_patterns",
+   "reproduce": [
+    "python org_frontier/studies/three_node_state_patterns/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "threshold_hub_laws",
    "title": "Threshold hubs (majority, \"any yes\") with two kinds of noise",
    "finding": "Five of six pre-registered hypotheses were refuted; one (H3) was supported. The effect-side generalisation (effect φ = min(V_P, V_H), with the fraction r of people states that make the hub say yes replacing 2^(−m)) predicted a positive φ in every cell. PyPhi found effect φ = 0 (system φ at most 2.1e-17) in all 94 cells",
@@ -12738,6 +12795,17 @@
    "path": "org_frontier/studies/topology_aware_imputer",
    "reproduce": [
     "python org_frontier/studies/topology_aware_imputer/analyze_imputer.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "triad_in_context",
+   "title": "A group of people plus the hub, inside a bigger hub: the triad in the four-party hub, and beyond",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 6e0329ffa904dd20a956eb782b2656963517b486. All numbers from `results/results.json`. Fresh grid: 35 cells, commit noise p in {0.05, 0.11, 0.20, 0.30, 0.40} x people noise q in {0.03, 0.08, 0.12, 0.18, 0.25, 0.35, 0.45}, all-on state",
+   "path": "org_frontier/studies/triad_in_context",
+   "reproduce": [
+    "python org_frontier/studies/triad_in_context/run.py --quick"
    ],
    "runtime": "fast"
   },
