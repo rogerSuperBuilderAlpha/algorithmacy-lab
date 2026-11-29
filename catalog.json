@@ -11989,8 +11989,10 @@
    "title": "Does the learner-to-mediator rule explain other quota pairs?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, at each cell's best state for the base pair ((2,1) in group C, (1,2) in group D), every one of the 1,061 partitions evaluated for all three pairs. Hypotheses committed first (`8a6d2a756ab7e392676cd41e1d0fb01096148808`)",
    "path": "org_frontier/studies/quota_ls_rule_other_pairs",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/quota_ls_rule_other_pairs/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
