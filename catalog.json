@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 352,
+  "study": 353,
   "foundations": 9,
   "open": 15
  },
@@ -12082,6 +12082,15 @@
     "python org_frontier/studies/relay_length/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "relay_one_edge_cuts",
+   "title": "Why the best one-edge cut jumps by 4 at four relays",
+   "finding": "Exact cut-matrix sizes for the \"or\" chain S → B1..Bk → P1–P3 → S (PyPhi pin `b78d0e342`, mediator quota 1, r = 0). Hypotheses committed first (`8377261575eb6f7e9f722f92b6764a40d693f92c`)",
+   "path": "org_frontier/studies/relay_one_edge_cuts",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
