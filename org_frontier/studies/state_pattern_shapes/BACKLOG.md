@@ -4,4 +4,4 @@
 2. **Predict which classes are numbering-sensitive** from their tied states.
 3. **Five parties**: do the pair sets stay among a short catalogue with 120 renamings?
 
-<!-- t1 -->
+<!-- t2 -->
