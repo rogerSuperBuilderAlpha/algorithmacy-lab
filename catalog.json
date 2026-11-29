@@ -10940,6 +10940,17 @@
   },
   {
    "kind": "study",
+   "id": "listener_rule_sweep",
+   "title": "Which listener rules can the triangle host, and what do they cost?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listener_rule_sweep/hypotheses.md) and committed (0ffac6d3, branch `study/nov28-topo-batch22`) before any system was scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/listener_rule_sweep",
+   "reproduce": [
+    "python org_frontier/studies/listener_rule_sweep/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "listeners_k4",
    "title": "Private listeners on the four-platform mismatched triangle",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_k4/hypotheses.md) and committed (ec261a80) before the full run. All numbers from",
