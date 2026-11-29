@@ -12382,6 +12382,17 @@
   },
   {
    "kind": "study",
+   "id": "step_from_tables",
+   "title": "step_from_tables: read the up-step position off the transition table, then test it at settings nobody had computed",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), whole Φ = largest Φ over reachable states, `noisy_tpm`. Hypotheses and the derivation committed first (`7c4ba664bd4783cb384f1513a53a7602b48094dd`)",
+   "path": "org_frontier/studies/step_from_tables",
+   "reproduce": [
+    "python org_frontier/studies/step_from_tables/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "stop_position_matters",
    "title": "Why the stop position tells you about disagreement",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342). Fresh sets: 3,000 random 3-node networks (seed 20261208) and 800 random 4-node (seed 20261209), hashes in `predictions.json`",
