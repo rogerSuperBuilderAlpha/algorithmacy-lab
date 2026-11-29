@@ -11897,6 +11897,17 @@
   },
   {
    "kind": "study",
+   "id": "quota_equality_cause",
+   "title": "Why quota (3,2) gives exactly the same Φ as (3,1)",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, for the state with the largest full-group φ in each of 16 cells ((3,1)/(3,2) and (1,2)/(1,3) × \"and\"/\"or\" × e = 0.0, 0.1, 0.5, 0.9), every one of the 1,061 partitions evaluated for both quotas. Hypotheses committed first (`c28d84ffc8151d2afc5f3efb25628c4e641063c9`)",
+   "path": "org_frontier/studies/quota_equality_cause",
+   "reproduce": [
+    "python org_frontier/studies/quota_equality_cause/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "r3r4_formula_test",
    "title": "r3r4_formula_test: does the fitted step formula for R3 and R4 hold at η = 0.05, 0.12 and 0.45?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), whole Φ = largest Φ over reachable states, `noisy_tpm(w, q, η, ε)`. Hypotheses committed first (`4db1be2c26299186cb42e8ad5346c62036b78a77`)",
