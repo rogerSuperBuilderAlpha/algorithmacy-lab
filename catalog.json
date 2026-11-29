@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 342,
+  "study": 343,
   "foundations": 9,
   "open": 15
  },
@@ -12014,6 +12014,17 @@
    "path": "org_frontier/studies/relay_control_diagnosis",
    "reproduce": [
     "python org_frontier/studies/relay_control_diagnosis/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "relay_cut_edges",
+   "title": "Why a third relay doubles φ",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), \"or\" chain S → B1..Bk → P1–P3 → S, mediator quota 1, r = 0, all-zero state. Hypotheses committed first (`477387626cb54503e30b7116411654d8b0829ae2`)",
+   "path": "org_frontier/studies/relay_cut_edges",
+   "reproduce": [
+    "python org_frontier/studies/relay_cut_edges/run.py --quick"
    ],
    "runtime": "fast"
   },
