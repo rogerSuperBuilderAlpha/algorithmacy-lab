@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 351,
+  "study": 352,
   "foundations": 9,
   "open": 15
  },
@@ -10937,6 +10937,15 @@
     "python org_frontier/studies/listener_cut_values/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "listener_rule_sweep",
+   "title": "Which listener rules can the triangle host, and what do they cost?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listener_rule_sweep/hypotheses.md) and committed (0ffac6d3, branch `study/nov28-topo-batch22`) before any system was scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/listener_rule_sweep",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
