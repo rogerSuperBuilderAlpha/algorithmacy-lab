@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 346,
+  "study": 347,
   "foundations": 9,
   "open": 15
  },
@@ -13114,6 +13114,17 @@
    "path": "org_frontier/studies/who_hears_back",
    "reproduce": [
     "python org_frontier/studies/who_hears_back/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "whole_vs_parts",
+   "title": "Is the whole hub above its own parts? The four-party hub against its best triad, the five-party hub against its best tetrad",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 935e74704f9dbe63584a8bd61ab82abf26bc27c6. All numbers from `results/results.json`",
+   "path": "org_frontier/studies/whole_vs_parts",
+   "reproduce": [
+    "python org_frontier/studies/whole_vs_parts/run.py --quick"
    ],
    "runtime": "fast"
   },
