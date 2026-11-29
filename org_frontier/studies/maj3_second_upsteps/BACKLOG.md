@@ -5,3 +5,5 @@
 3. MAJ3 down-steps near ε = 0.5 and a finer grid below ε = 0.4.
 
 Status: open as of 2026-11-28.
+
+Nudge 1: re-run CI after the bot snapshot pin (19:40 ET).
