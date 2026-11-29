@@ -5,3 +5,4 @@
 3. A listener whose platform reader is not an AND rule.
 4. Why the two-ones rules tie 17 partitions and the others 7.
 5. Eight-node subsystem search; listeners that read each other.
+6. Not started: isolating two listeners at once with the new rules.
