@@ -12100,10 +12100,8 @@
    "title": "Why the best one-edge cut jumps by 4 at four relays",
    "finding": "Exact cut-matrix sizes for the \"or\" chain S → B1..Bk → P1–P3 → S (PyPhi pin `b78d0e342`, mediator quota 1, r = 0). Hypotheses committed first (`8377261575eb6f7e9f722f92b6764a40d693f92c`)",
    "path": "org_frontier/studies/relay_one_edge_cuts",
-   "reproduce": [
-    "python org_frontier/studies/relay_one_edge_cuts/run.py --quick"
-   ],
-   "runtime": "fast"
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
@@ -13114,6 +13112,17 @@
    "path": "org_frontier/studies/weighted_ratio_law",
    "reproduce": [
     "python org_frontier/studies/weighted_ratio_law/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "weighted_state_step",
+   "title": "weighted_state_step: bisect the hidden step of (3,1,1,1) q=4 in the all-on state",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ. Hypotheses committed first (`aba8c3e9c3538f0bbb76d70441d7e84cd7c33619`)",
+   "path": "org_frontier/studies/weighted_state_step",
+   "reproduce": [
+    "python org_frontier/studies/weighted_state_step/run.py --quick"
    ],
    "runtime": "fast"
   },
