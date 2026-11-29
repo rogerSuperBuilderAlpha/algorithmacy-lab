@@ -12657,6 +12657,17 @@
   },
   {
    "kind": "study",
+   "id": "three_node_state_patterns",
+   "title": "three_node_state_patterns: the verdict over renamings is an OR of simple per-state patterns",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per network. Hypotheses (`hypotheses.md`, commit `22becf17` on `study/three-node-state-patterns`, with `run.py` and `score.py`; unedited afterwards)",
+   "path": "org_frontier/studies/three_node_state_patterns",
+   "reproduce": [
+    "python org_frontier/studies/three_node_state_patterns/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "threshold_hub_laws",
    "title": "Threshold hubs (majority, \"any yes\") with two kinds of noise",
    "finding": "Five of six pre-registered hypotheses were refuted; one (H3) was supported. The effect-side generalisation (effect φ = min(V_P, V_H), with the fraction r of people states that make the hub say yes replacing 2^(−m)) predicted a positive φ in every cell. PyPhi found effect φ = 0 (system φ at most 2.1e-17) in all 94 cells",
