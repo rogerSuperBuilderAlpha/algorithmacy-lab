@@ -81,6 +81,7 @@ every number in it.
 | 2026-11-28 | [A gate on the memory](2026-11-28-a-gate-on-the-memory.md) | [`org_frontier/studies/and_readers/`](../../org_frontier/studies/and_readers/) |
 | 2026-11-28 | [One reader is enough](2026-11-28-one-reader-is-enough.md) | [`org_frontier/studies/partial_readers/`](../../org_frontier/studies/partial_readers/) |
 | 2026-11-28 | [People who read the learner](2026-11-28-people-who-read-the-learner.md) | [`org_frontier/studies/learner_readers/`](../../org_frontier/studies/learner_readers/) |
+| 2026-11-28 | [Where a listener's price comes from](2026-11-28-where-a-listeners-price-comes-from.md) | [`org_frontier/studies/listener_cost_derivation/`](../../org_frontier/studies/listener_cost_derivation/) |
 | 2026-11-28 | [The parity hub's formula is two cuts, and PyPhi takes the smaller](2026-11-28-which-cut-wins.md) | [`org_frontier/studies/which_cut_wins/`](../../org_frontier/studies/which_cut_wins/) |
 | 2026-11-28 | [Two go-betweens, then a copying step](2026-11-28-relays-and-last-hop.md) | [`org_frontier/studies/relays_and_last_hop/`](../../org_frontier/studies/relays_and_last_hop/) |
 | 2026-11-28 | [Noise in a coordinator's reading hurts a parity group most, and our first formula for the people case failed](2026-11-28-which-noise-hurts-a-hub.md) | [`org_frontier/studies/hub_placements/`](../../org_frontier/studies/hub_placements/) |
