@@ -5,3 +5,4 @@
 3. Listeners that read each other, and the XOR listener rule.
 4. Not started: copy listener read by A instead of P1.
 5. Not started: reader variants for the isolated listener.
+6. Not started: isolating two listeners at once.
