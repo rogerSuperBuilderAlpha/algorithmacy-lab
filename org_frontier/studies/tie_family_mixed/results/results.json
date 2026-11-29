@@ -1,0 +1,179 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED"
+ },
+ "systems": [
+  {
+   "rules": [
+    "AND",
+    "AND",
+    "OR"
+   ],
+   "copy": false,
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 84,
+   "min_normalized": 0.06917291654647395,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.41503749927884376,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E2",
+     "P1",
+     "P2",
+     "P3"
+    ],
+    [
+     "E3"
+    ]
+   ],
+   "singles": [
+    "E3"
+   ],
+   "singles_are_OR_listeners": true,
+   "n_or": 1
+  },
+  {
+   "rules": [
+    "OR",
+    "AND",
+    "AND"
+   ],
+   "copy": false,
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 51,
+   "min_normalized": 0.06917291654647395,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.41503749927884376,
+   "chosen_parts": [
+    [
+     "A",
+     "E2",
+     "E3",
+     "P1",
+     "P2",
+     "P3"
+    ],
+    [
+     "E1"
+    ]
+   ],
+   "singles": [
+    "E1"
+   ],
+   "singles_are_OR_listeners": true,
+   "n_or": 1
+  },
+  {
+   "rules": [
+    "AND",
+    "OR",
+    "OR"
+   ],
+   "copy": false,
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 42,
+   "min_normalized": 0.06917291654647395,
+   "n_at_min": 3,
+   "chosen_raw_phi": 0.8300749985576875,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "P1",
+     "P2",
+     "P3"
+    ],
+    [
+     "E2"
+    ],
+    [
+     "E3"
+    ]
+   ],
+   "singles": [
+    "E2",
+    "E3"
+   ],
+   "singles_are_OR_listeners": true,
+   "n_or": 2
+  },
+  {
+   "rules": [
+    "AND",
+    "AND",
+    "OR"
+   ],
+   "copy": true,
+   "n": 8,
+   "n_partitions": 510313,
+   "seconds": 521,
+   "min_normalized": 0.0592910713255491,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.41503749927884376,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E2",
+     "E4",
+     "P1",
+     "P2",
+     "P3"
+    ],
+    [
+     "E3"
+    ]
+   ],
+   "singles": [
+    "E3"
+   ],
+   "singles_are_OR_listeners": true,
+   "n_or": 1
+  },
+  {
+   "rules": [
+    "AND",
+    "OR",
+    "OR"
+   ],
+   "copy": true,
+   "n": 8,
+   "n_partitions": 510313,
+   "seconds": 457,
+   "min_normalized": 0.0592910713255491,
+   "n_at_min": 3,
+   "chosen_raw_phi": 0.8300749985576875,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E4",
+     "P1",
+     "P2",
+     "P3"
+    ],
+    [
+     "E2"
+    ],
+    [
+     "E3"
+    ]
+   ],
+   "singles": [
+    "E2",
+    "E3"
+   ],
+   "singles_are_OR_listeners": true,
+   "n_or": 2
+  }
+ ]
+}
