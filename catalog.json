@@ -9537,17 +9537,6 @@
   },
   {
    "kind": "study",
-   "id": "cause_selectivity_k7",
-   "title": "Cause selectivity at k = 7 (1/247) and k = 8 (1/502)",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_selectivity_k7/hypotheses.md) and committed (ad634ab8, branch `study/nov28-topo-batch20`) before any k = 7 or k = 8 cause readout. PyPhi IIT 4.0 (pin `b78d0e342`)",
-   "path": "org_frontier/studies/cause_selectivity_k7",
-   "reproduce": [
-    "python org_frontier/studies/cause_selectivity_k7/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "cause_side_derivation",
    "title": "The cause half of \"raw φ is the cut count\"",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_side_derivation/hypotheses.md) and committed (d13b037d, branch `study/nov28-topo-batch13`) before any cause-side repertoire was read",
@@ -12784,6 +12773,17 @@
    "path": "org_frontier/studies/topology_aware_imputer",
    "reproduce": [
     "python org_frontier/studies/topology_aware_imputer/analyze_imputer.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "triad_in_context",
+   "title": "A group of people plus the hub, inside a bigger hub: the triad in the four-party hub, and beyond",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 6e0329ffa904dd20a956eb782b2656963517b486. All numbers from `results/results.json`. Fresh grid: 35 cells, commit noise p in {0.05, 0.11, 0.20, 0.30, 0.40} x people noise q in {0.03, 0.08, 0.12, 0.18, 0.25, 0.35, 0.45}, all-on state",
+   "path": "org_frontier/studies/triad_in_context",
+   "reproduce": [
+    "python org_frontier/studies/triad_in_context/run.py --quick"
    ],
    "runtime": "fast"
   },
