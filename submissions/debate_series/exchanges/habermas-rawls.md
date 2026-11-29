@@ -8,7 +8,7 @@ Shape: 2 pieces, one issue: critique, reply
 | id | `habermas-rawls` |
 | cluster | D. Political, legal and moral philosophy |
 | citation status | **VERIFIED** (checked 2026-11-28) |
-| post status | Researching (prompt and research notes 2026-11-29) |
+| post status | Final copy ready (2026-11-29): final copy: [habermas-rawls-post-FINAL.md](habermas-rawls-post-FINAL.md); verification: [habermas-rawls-verification.md](habermas-rawls-verification.md); table: [habermas-rawls-table.md](habermas-rawls-table.md), [habermas-rawls-table.html](habermas-rawls-table.html); Gemini raw: [habermas-rawls-gemini-raw.md](habermas-rawls-gemini-raw.md) |
 | proposed order | 5 of first six |
 
 ## Papers and citations (APA 7)
@@ -44,7 +44,7 @@ JSTOR and the Philosophy Documentation Center (DOIs above). Reprinted in the Rou
 
 ## Open questions
 
-- The pasted list's "cognitive/epistemic status of justice" phrase should be checked against Habermas's text.
+- The pasted list's "cognitive/epistemic status of justice" phrase should be checked against Habermas's text. Checked 2026-11-29: Habermas (1995, p. 110) says Rawls seems to purchase neutrality "at the cost of forsaking its cognitive validity claim"; Kędziora (2019) frames the debate as one about the epistemic status of the principles of justice.
 
 Gemini Deep Research prompt: [`habermas-rawls-gemini-prompt.md`](habermas-rawls-gemini-prompt.md). Research notes: [`habermas-rawls-brief.md`](habermas-rawls-brief.md).
 
