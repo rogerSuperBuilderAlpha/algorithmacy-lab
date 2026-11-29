@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 353,
+  "study": 354,
   "foundations": 9,
   "open": 15
  },
@@ -12705,6 +12705,17 @@
    "path": "org_frontier/studies/three_node_state_patterns",
    "reproduce": [
     "python org_frontier/studies/three_node_state_patterns/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "threshold_below_m",
+   "title": "Hubs that need only k of their m people (k < m): a twin symmetry and a zero rule",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 2b04ed5058cc822ff2fa85eb0d138b840454df30. All numbers from `results/results.json`. Fresh grid: 20 cells, commit noise p in {0.04, 0.14, 0.27, 0.38} x people noise q in {0.05, 0.09, 0.16, 0.26, 0.37}",
+   "path": "org_frontier/studies/threshold_below_m",
+   "reproduce": [
+    "python org_frontier/studies/threshold_below_m/run.py --quick"
    ],
    "runtime": "fast"
   },
