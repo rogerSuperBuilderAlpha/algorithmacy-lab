@@ -48,6 +48,7 @@ every number in it.
 | 2026-11-28 | [The cause formula works for any group of people, not just one or all of them](2026-11-28-cause-any-group.md) | [`org_frontier/studies/cause_subset_cuts/`](../../org_frontier/studies/cause_subset_cuts/) |
 | 2026-11-28 | [Which networks does PyPhi's early stop get wrong?](2026-11-28-which-networks-disagree-with-a-full-search.md) | [`org_frontier/studies/disagreement_predictor/`](../../org_frontier/studies/disagreement_predictor/) |
 | 2026-11-28 | [The switch for four, five and six voters, to the fourth decimal](2026-11-28-the-switch-for-four-five-and-six-voters.md) | [`org_frontier/studies/or_switch_fine4/`](../../org_frontier/studies/or_switch_fine4/) |
+| 2026-11-28 | [The odd fraction at eight and nine parts](2026-11-28-the-odd-fraction-at-eight-and-nine-parts.md) | [`org_frontier/studies/cause_selectivity_k7/`](../../org_frontier/studies/cause_selectivity_k7/) |
 | 2026-11-28 | [When PyPhi's search runs long, or never ends early](2026-11-28-when-pyphi-search-runs-long.md) | [`org_frontier/studies/late_stop_classes/`](../../org_frontier/studies/late_stop_classes/) |
 | 2026-11-28 | [Where the loose reading switches back on](2026-11-28-where-the-loose-reading-switches-back-on.md) | [`org_frontier/studies/noisy_readers_fine/`](../../org_frontier/studies/noisy_readers_fine/) |
 | 2026-11-28 | [Why PyPhi's second cut never stops it](2026-11-28-why-the-second-cut-never-stops-it.md) | [`org_frontier/studies/position_one_proof/`](../../org_frontier/studies/position_one_proof/) |
@@ -128,7 +129,6 @@ every number in it.
 | 2026-11-23 | [With five people in step, the coin-flip decides every close call](2026-11-23-five-in-step.md) | [`org_frontier/studies/five_party_ties/`](../../org_frontier/studies/five_party_ties/) |
 | 2026-11-28 | [The cheapest way to split a ring never changes shape, and the cheapest way to split a fully connected group is to separate everyone](2026-11-28-the-cut-that-breaks-first.md) | [`org_frontier/studies/cut_shapes/`](../../org_frontier/studies/cut_shapes/) |
 | 2026-11-23 | [The two kinds of error match only going forward, and only up to 20%](2026-11-23-the-forward-match.md) | [`org_frontier/studies/unanimous_repertoires/`](../../org_frontier/studies/unanimous_repertoires/) |
-| 2026-11-28 | [The odd fraction at eight and nine parts](2026-11-28-the-odd-fraction-at-eight-and-nine-parts.md) | [`org_frontier/studies/cause_selectivity_k7/`](../../org_frontier/studies/cause_selectivity_k7/) |
 | 2026-11-28 | [Why the score is the number of cut connections](2026-11-28-why-the-score-is-the-cut-count.md) | [`org_frontier/studies/cut_count_derivation/`](../../org_frontier/studies/cut_count_derivation/) |
 | 2026-11-23 | [Having a voter who can win alone doesn't tell you when the error formula holds](2026-11-23-the-split-failed.md) | [`org_frontier/studies/majority_factor_split/`](../../org_frontier/studies/majority_factor_split/) |
 | 2026-11-23 | [A formula fitted to earlier numbers failed on new cases](2026-11-23-the-factor-failed.md) | [`org_frontier/studies/party_noise_factor/`](../../org_frontier/studies/party_noise_factor/) |
@@ -219,6 +219,7 @@ every number in it.
 | 2026-11-28 | [The numbering flag matched PyPhi in all 2,910 checks on networks it was never built for](2026-11-28-the-flag-goes-further.md) | [`org_frontier/studies/flag_beyond_family/`](../../org_frontier/studies/flag_beyond_family/) |
 | 2026-11-28 | [We put the "flip yes and no" check into the tool, and it matched PyPhi in all 2,190 test cases](2026-11-28-the-flip-in-the-tool.md) | [`org_frontier/studies/flip_helper/`](../../org_frontier/studies/flip_helper/) |
 | 2026-11-28 | [Why so many networks bind under exactly three of six numberings](2026-11-28-why-odd-counts.md) | [`org_frontier/studies/odd_counts_three_nodes/`](../../org_frontier/studies/odd_counts_three_nodes/) |
+| 2026-11-28 | [The odd network out is two simple patterns stacked together](2026-11-28-the-five-of-six-network.md) | [`org_frontier/studies/three_node_state_patterns/`](../../org_frontier/studies/three_node_state_patterns/) |
 | 2026-11-28 | [Flip every yes and no, and PyPhi's default can change its answer: the reason is the order of ties](2026-11-28-flip-the-tie-order.md) | [`org_frontier/studies/flip_default_pick/`](../../org_frontier/studies/flip_default_pick/) |
 | 2026-11-28 | [The tie-order explanation holds for all 62 five-voter rules, not just the 24 we tried first](2026-11-28-the-other-thirty-eight.md) | [`org_frontier/studies/flip_default_rest/`](../../org_frontier/studies/flip_default_rest/) |
 
