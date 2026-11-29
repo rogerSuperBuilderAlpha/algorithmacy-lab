@@ -150,6 +150,26 @@
       "source": "org_frontier/studies/stop_position_matters/FINDINGS.md"
     },
     {
+      "name": "triad-vs-dyad",
+      "cmd": "python org_frontier/studies/triad_vs_dyad/run.py --quick",
+      "expect": [
+        "p=0.02 q=0.02 standalone_dyad=1.864816 closed_form=0.932408 match=False in_context_dyad=0.930595",
+        "p=0.08 q=0.1 standalone_dyad=0.702141 closed_form=0.702141 match=True in_context_dyad=0.694140"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/triad_vs_dyad/FINDINGS.md"
+    },
+    {
+      "name": "pair-in-context",
+      "cmd": "python org_frontier/studies/pair_in_context/run.py --quick",
+      "expect": [
+        "p=0.1 q=0.100000 standalone=1.373755/0110 pair_in_triad=0.655332/0010 triad=1.155438 law_standalone=1.373755 law_pair_in_triad=0.655332",
+        "p=0.2 q=0.241379 standalone=0.365018/0100 pair_in_triad=0.692276/0110 triad=0.549099 law_standalone=0.365018 law_pair_in_triad=0.692276"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/pair_in_context/FINDINGS.md"
+    },
+    {
       "name": "disagreement-predictor",
       "cmd": "python org_frontier/studies/disagreement_predictor/run.py --quick",
       "expect": [
@@ -208,6 +228,17 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/flip_helper/FINDINGS.md"
+    },
+    {
+      "name": "odd-counts-three-nodes",
+      "cmd": "python org_frontier/studies/odd_counts_three_nodes/score.py",
+      "expect": [
+        "\"n_sensitive\": 58",
+        "\"h3_k3_pair\": 29",
+        "\"h4_k24_top\": 25"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/odd_counts_three_nodes/FINDINGS.md"
     },
     {
       "name": "lockstep-four-parties",
@@ -3576,6 +3607,15 @@
       "source": "org_frontier/questions/q84_adversarial_agent/FINDINGS.md (H1-H4)"
     },
     {
+      "name": "cause-selectivity-k7",
+      "cmd": "python org_frontier/studies/cause_selectivity_k7/run.py --quick",
+      "expect": [
+        "C1 k=3 complete AND/AND all-ones: 150 partitions, raw φ = cut count in all: True, reported φ=12.000000: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/cause_selectivity_k7/FINDINGS.md"
+    },
+    {
       "name": "q85-agent-market",
       "cmd": "python -m org_frontier.questions.q85_agent_market.probe_agent_market",
       "expect": [
@@ -5702,6 +5742,15 @@
       ],
       "timeout": 480,
       "source": "org_frontier/studies/matched_imputer_exact_phi/FINDINGS.md"
+    },
+    {
+      "name": "listener-cost-derivation",
+      "cmd": "python org_frontier/studies/listener_cost_derivation/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listener_cost_derivation/FINDINGS.md"
     },
     {
       "name": "fielded-w-landmark",
@@ -9510,6 +9559,15 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/quota_equality_cause/FINDINGS.md"
+    },
+    {
+      "name": "relay_cut_edges",
+      "cmd": "python org_frontier/studies/relay_cut_edges/run.py --quick",
+      "expect": [
+        "minimizer phi at k = 0, 1, 2: [3, 1, 1]"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/relay_cut_edges/FINDINGS.md"
     }
   ]
 }

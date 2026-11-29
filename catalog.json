@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 338,
+  "study": 343,
   "foundations": 9,
   "open": 15
  },
@@ -10907,6 +10907,17 @@
   },
   {
    "kind": "study",
+   "id": "listener_cost_derivation",
+   "title": "Where the per-listener costs come from, and the no-OR branch",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listener_cost_derivation/hypotheses.md) and committed (f60c06df, branch `study/nov28-topo-batch19`) before any system with a new listener rule was scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/listener_cost_derivation",
+   "reproduce": [
+    "python org_frontier/studies/listener_cost_derivation/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "listeners_k4",
    "title": "Private listeners on the four-platform mismatched triangle",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_k4/hypotheses.md) and committed (ec261a80) before the full run. All numbers from",
@@ -11490,6 +11501,17 @@
   },
   {
    "kind": "study",
+   "id": "odd_counts_three_nodes",
+   "title": "odd_counts_three_nodes: why do so many 3-node networks bind under exactly 3 of the 6 renamings?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per network and the one-run model of `numbering.py`. Hypotheses (`hypotheses.md`, commit `d612da5c` on",
+   "path": "org_frontier/studies/odd_counts_three_nodes",
+   "reproduce": [
+    "python org_frontier/studies/odd_counts_three_nodes/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "odd_input",
    "title": "Odd input: does P or G at the gate's odd input pattern decide whether the group binds?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -11628,6 +11650,17 @@
    "path": "org_frontier/studies/other_quota_pairs",
    "reproduce": [
     "python org_frontier/studies/other_quota_pairs/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pair_in_context",
+   "title": "A two-party hub alone and inside a bigger hub: why a pair cut from a triad is not the stand-alone pair (and what that says about triads versus dyads)",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 21bc4731d0ea29e216aceb4ef651ef6ceff034b4. All numbers from `results/results.json`",
+   "path": "org_frontier/studies/pair_in_context",
+   "reproduce": [
+    "python org_frontier/studies/pair_in_context/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11981,6 +12014,17 @@
    "path": "org_frontier/studies/relay_control_diagnosis",
    "reproduce": [
     "python org_frontier/studies/relay_control_diagnosis/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "relay_cut_edges",
+   "title": "Why a third relay doubles φ",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), \"or\" chain S → B1..Bk → P1–P3 → S, mediator quota 1, r = 0, all-zero state. Hypotheses committed first (`477387626cb54503e30b7116411654d8b0829ae2`)",
+   "path": "org_frontier/studies/relay_cut_edges",
+   "reproduce": [
+    "python org_frontier/studies/relay_cut_edges/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -12707,6 +12751,17 @@
    "path": "org_frontier/studies/topology_aware_imputer",
    "reproduce": [
     "python org_frontier/studies/topology_aware_imputer/analyze_imputer.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "triad_vs_dyad",
+   "title": "Do the hub laws say anything about triads versus dyads? (control failed: 34 of 35)",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 463659db62b5633bd3ca44cc5029a0f96d7fe7c0. All numbers are from `results/results.json`",
+   "path": "org_frontier/studies/triad_vs_dyad",
+   "reproduce": [
+    "python org_frontier/studies/triad_vs_dyad/run.py --quick"
    ],
    "runtime": "fast"
   },
