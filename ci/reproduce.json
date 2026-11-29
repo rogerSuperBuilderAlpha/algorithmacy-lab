@@ -251,6 +251,17 @@
       "source": "org_frontier/studies/odd_counts_three_nodes/FINDINGS.md"
     },
     {
+      "name": "three-node-state-patterns",
+      "cmd": "python org_frontier/studies/three_node_state_patterns/score.py",
+      "expect": [
+        "\"h1_pair_or_position\": 116",
+        "\"h4_global_pair_or_position\": 104",
+        "\"n_sensitive_B\": 52"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/three_node_state_patterns/FINDINGS.md"
+    },
+    {
       "name": "lockstep-four-parties",
       "cmd": "python org_frontier/studies/lockstep_four_parties/run.py --quick",
       "expect": [
