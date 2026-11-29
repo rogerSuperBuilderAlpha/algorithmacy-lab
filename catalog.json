@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 334,
+  "study": 335,
   "foundations": 9,
   "open": 15
  },
@@ -12300,6 +12300,17 @@
    "path": "org_frontier/studies/spectral_invariant",
    "reproduce": [
     "python org_frontier/studies/spectral_invariant/analyze_spectral.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "stop_position_matters",
+   "title": "Why the stop position tells you about disagreement",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342). Fresh sets: 3,000 random 3-node networks (seed 20261208) and 800 random 4-node (seed 20261209), hashes in `predictions.json`",
+   "path": "org_frontier/studies/stop_position_matters",
+   "reproduce": [
+    "python org_frontier/studies/stop_position_matters/run.py --quick"
    ],
    "runtime": "fast"
   },
