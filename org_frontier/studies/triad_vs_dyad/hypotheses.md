@@ -1,0 +1,23 @@
+# Hypotheses (committed before any network ran): do the hub laws say anything about triads versus dyads?
+
+**Question.** Is a three-party hub (hub + 2 people, a triad) a stronger whole than its best two-party pair (hub + 1 person, a dyad)? The closed-form laws of `system_phi_closed_form` (the cause and effect values that the likelihood-ratio rule gives to the two link families, and the cut PyPhi reports) give system phi for any number of people m. This study uses them, with no new fitting, to predict before running whether the triad outscores the dyad, and whether the four-party tetrad (hub + 3 people) outscores the triad, on a fresh grid, then checks against PyPhi.
+
+**What the laws say (computed by `laws.py`, stored in `predictions.json`).** System phi of the all-on hub with m people: phi(m) = P min(1, 1/D) min(m Lh, Ls). For the dyad (m = 1) this reduces to phi = (1-p)(1-q) log2(2(1 - max(p, q))). Grid: commit noise p in {0.02, 0.08, 0.14, 0.25, 0.35} x people noise q in {0.02, 0.06, 0.10, 0.15, 0.20, 0.30, 0.40}: 35 cells, none used by the earlier hub studies. All-on present state, every person must be on (k = m), the setting of the laws.
+- Triad above dyad in 34 of 35 cells; the one exception is (p = 0.35, q = 0.02) (triad 0.234, dyad 0.241). Smallest margin across cells 0.0022.
+- Tetrad above triad in 14 of 35 cells: p = 0.02 and p = 0.08 for q <= 0.30 (12 cells), and p = 0.14 for q = 0.20 and 0.30. Smallest margin 0.0018. So more parties do not always mean a stronger whole; the laws say it depends on how noisy the hub's commit is.
+- A dyad inside the triad (the other person held on as background) is exactly the m = 1 hub, and a triad inside the tetrad (third person held on) is the m = 2 hub; the two people alone (hub held on as background) do not read each other, so their phi should be 0 and the best pair is always hub + person.
+
+**Caution fixed in advance.** The laws were verified for m = 2 to 5, never for m = 1. The dyad prediction is an extension, and an earlier study (the three-relay sanity check) failed exactly because an extrapolation had never been tested. So the dyad is checked first, as a control.
+
+**Disclosure.** I have not run the grid. The laws' formulas and their earlier 32/32 checks are the only inputs. I looked at the predicted tables above (they are computed from the laws, not from PyPhi). Before writing this file I ran `run.py --quick` on two cells, (p = 0.08, q = 0.10) and (p = 0.35, q = 0.02). **The stand-alone dyad in both did not match the closed form:** PyPhi gave 0.694 where the formula gives 0.702 at (0.08, 0.10), and 0.156 where it gives 0.241 at (0.35, 0.02). So I already expect C1 to fail. I am pre-registering and running the full grid anyway so the control is recorded as written; if C1 fails (expected), the stop rule applies: no result post, the triad-versus-dyad claim is void, and the follow-up is a separate study that derives and tests the correct two-party value on a fresh grid before any triad-versus-dyad prediction is made.
+
+Systems per cell, all-on present state, PyPhi pinned at b78d0e342: stand-alone dyad (2 nodes, m = 1, k = 1), triad (3 nodes, m = 2, k = 2), tetrad (4 nodes, m = 3, k = 3); inside the triad network the subsystems {hub, person 1}, {hub, person 2}, {person 1, person 2} (the remaining node held on); inside the tetrad network the subsystem {hub, person 1, person 2}.
+
+- **C1 (control, run first).** The dyad closed form matches PyPhi's system phi of the stand-alone dyad in all 35 cells (|difference| <= 1e-6). If any cell fails, the extension to m = 1 is wrong, the triad/dyad comparison from the laws is void, and I stop and report without writing the post as a result.
+- **C2 (control).** The triad closed form matches PyPhi's triad system phi in all 35 cells (<= 1e-6), and the tetrad closed form matches in all 35. Failure of either: I stop.
+- **H1.** Each in-context dyad ({hub, person 1} and {hub, person 2}) has the same phi as the stand-alone dyad (35/35, <= 1e-9 each) and the people-only pair has phi 0 (35/35, <= 1e-9). The in-context triad of the tetrad equals the stand-alone triad (35/35, <= 1e-9).
+- **H2 (the headline).** PyPhi's triad phi exceeds the best pair's phi in exactly the cells the laws say: 34 above, and the single exception (p = 0.35, q = 0.02) below. 35/35 signs match.
+- **H3.** PyPhi's tetrad phi exceeds the in-context triad's phi in exactly the 14 predicted cells and is below it in the other 21 (35/35 signs match).
+- **H4.** The reported cut family of the triad and of the tetrad (hub->people when m Lh < Ls, otherwise people->hub) matches in all 35 cells each (no cell is an exact tie).
+
+Refutation: any bar missed counts as refuted as written. A failed control means I stop. Post-hoc looks are labelled.
