@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 357,
+  "study": 358,
   "foundations": 9,
   "open": 15
  },
@@ -11991,6 +11991,17 @@
    "path": "org_frontier/studies/quota_equality_cause",
    "reproduce": [
     "python org_frontier/studies/quota_equality_cause/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "quota_ls_rule_L1_side",
+   "title": "The learner-to-mediator rule when the learner is on",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, one L = 1 state per cell (the first reachable one in the stored (2,1) row's order: state 00001 for \"and\" e = 0.0, 0.5 and \"or\" e = 0.5; state 01111 for \"or\" e = 0.0), every one of the 1,061 partitions evaluated for six quota pairs. Hypotheses committed first (`ecf90ffe74281f311cfa8f40620433eeb0f922be`)",
+   "path": "org_frontier/studies/quota_ls_rule_L1_side",
+   "reproduce": [
+    "python org_frontier/studies/quota_ls_rule_L1_side/run.py --quick"
    ],
    "runtime": "fast"
   },
