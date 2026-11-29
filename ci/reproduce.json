@@ -9590,6 +9590,15 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/relay_cut_edges/FINDINGS.md"
+    },
+    {
+      "name": "relay_one_edge_cuts",
+      "cmd": "python org_frontier/studies/relay_one_edge_cuts/run.py --quick",
+      "expect": [
+        "two-part L1 at k = 0..4: [3, 6, 9, 12, 16]"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/relay_one_edge_cuts/FINDINGS.md"
     }
   ]
 }
