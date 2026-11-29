@@ -12635,6 +12635,17 @@
   },
   {
    "kind": "study",
+   "id": "tie_family_mixed",
+   "title": "Does the tie-family rule predict mixed listener rules?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/tie_family_mixed/hypotheses.md) and committed (9156cfd5, branch `study/nov28-topo-batch18`) before any mixed-rule system was scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/tie_family_mixed",
+   "reproduce": [
+    "python org_frontier/studies/tie_family_mixed/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "tie_set_membership",
    "title": "Tie-set membership: the quorum_noise_sweep panel re-scored on ties",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, probe 464",

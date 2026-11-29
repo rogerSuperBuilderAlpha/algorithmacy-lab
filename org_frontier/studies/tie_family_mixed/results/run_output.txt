@@ -1,0 +1,9 @@
+C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS
+AND/AND/OR copy=False n=7 partitions=61888 84s min normalized=0.069172917 at 1; chosen raw φ=0.415037499 parts=[['A', 'E1', 'E2', 'P1', 'P2', 'P3'], ['E3']]
+OR/AND/AND copy=False n=7 partitions=61888 51s min normalized=0.069172917 at 1; chosen raw φ=0.415037499 parts=[['A', 'E2', 'E3', 'P1', 'P2', 'P3'], ['E1']]
+AND/OR/OR copy=False n=7 partitions=61888 42s min normalized=0.069172917 at 3; chosen raw φ=0.830074999 parts=[['A', 'E1', 'P1', 'P2', 'P3'], ['E2'], ['E3']]
+AND/AND/OR copy=True n=8 partitions=510313 521s min normalized=0.059291071 at 1; chosen raw φ=0.415037499 parts=[['A', 'E1', 'E2', 'E4', 'P1', 'P2', 'P3'], ['E3']]
+AND/OR/OR copy=True n=8 partitions=510313 457s min normalized=0.059291071 at 3; chosen raw φ=0.830074999 parts=[['A', 'E1', 'E4', 'P1', 'P2', 'P3'], ['E2'], ['E3']]
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
