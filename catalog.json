@@ -11116,6 +11116,17 @@
   },
   {
    "kind": "study",
+   "id": "maj5_formula_test",
+   "title": "maj5_formula_test: does ε* = 0.5 − η(1−2η)/(n−1) predict the five-party majority step at η = 0.15 and 0.30?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), whole Φ = largest Φ over reachable states, `noisy_tpm`. Hypotheses and method committed first (`2a88246ea116875c68fdf5ee83b72fc77fdf06da`)",
+   "path": "org_frontier/studies/maj5_formula_test",
+   "reproduce": [
+    "python org_frontier/studies/maj5_formula_test/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "majority_eta_curve",
    "title": "How does whole Φ of a majority vote depend on reading noise?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`f4868afa4bbecc236a46b3f7ef191d3c5283f4b9`). Whole Φ = largest Φ over reachable states; model and noise as in `swap_state_switch`",
