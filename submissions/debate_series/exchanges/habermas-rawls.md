@@ -8,7 +8,7 @@ Shape: 2 pieces, one issue: critique, reply
 | id | `habermas-rawls` |
 | cluster | D. Political, legal and moral philosophy |
 | citation status | **VERIFIED** (checked 2026-11-28) |
-| post status | Not started |
+| post status | Researching (prompt and research notes 2026-11-29) |
 | proposed order | 5 of first six |
 
 ## Papers and citations (APA 7)
@@ -45,5 +45,7 @@ JSTOR and the Philosophy Documentation Center (DOIs above). Reprinted in the Rou
 ## Open questions
 
 - The pasted list's "cognitive/epistemic status of justice" phrase should be checked against Habermas's text.
+
+Gemini Deep Research prompt: [`habermas-rawls-gemini-prompt.md`](habermas-rawls-gemini-prompt.md). Research notes: [`habermas-rawls-brief.md`](habermas-rawls-brief.md).
 
 Back to the [tracker](../TRACKER.md). Build the post from [`../TEMPLATE.md`](../TEMPLATE.md).
