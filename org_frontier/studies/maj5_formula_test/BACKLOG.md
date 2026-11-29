@@ -6,3 +6,5 @@
 4. Second MAJ5 up-steps (the η = 0.30 scan was only a window).
 
 Status: open as of 2026-11-28.
+
+Nudge 1: re-run CI after the bot's snapshot pin (19:23 ET).
