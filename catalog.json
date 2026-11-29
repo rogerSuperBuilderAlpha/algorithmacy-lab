@@ -10907,6 +10907,17 @@
   },
   {
    "kind": "study",
+   "id": "listener_cost_derivation",
+   "title": "Where the per-listener costs come from, and the no-OR branch",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listener_cost_derivation/hypotheses.md) and committed (f60c06df, branch `study/nov28-topo-batch19`) before any system with a new listener rule was scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/listener_cost_derivation",
+   "reproduce": [
+    "python org_frontier/studies/listener_cost_derivation/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "listeners_k4",
    "title": "Private listeners on the four-platform mismatched triangle",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_k4/hypotheses.md) and committed (ec261a80) before the full run. All numbers from",
