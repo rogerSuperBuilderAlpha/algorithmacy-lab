@@ -1,0 +1,27 @@
+{
+ "n_sensitive_A": 58,
+ "n_sensitive_B": 52,
+ "n_effect_tie_networks": 0,
+ "h1_nonconstant_state_patterns": 116,
+ "h1_pair_or_position": 116,
+ "h1_share": 1.0,
+ "h2_582_state_classes": [
+  "pair",
+  "position"
+ ],
+ "h3_global_other": [
+  [
+   "A",
+   582
+  ],
+  [
+   "B",
+   540
+  ]
+ ],
+ "h3_with_two_nonconstant_states": 2,
+ "h4_one_nonconstant_state": 104,
+ "h4_global_pair_or_position": 104,
+ "state_pattern_other": [],
+ "seconds": 83.9455680847168
+}
