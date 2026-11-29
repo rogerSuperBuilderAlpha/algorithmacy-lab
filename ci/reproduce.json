@@ -9702,6 +9702,15 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/quota_ls_rule_other_pairs/FINDINGS.md"
+    },
+    {
+      "name": "quota_ls_rule_L1_side",
+      "cmd": "python org_frontier/studies/quota_ls_rule_L1_side/run.py --quick",
+      "expect": [
+        "(2,1) or e=0.0 state=01110 full-group phi=0.022785; L=1 state chosen for or e=0.0: 01111"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/quota_ls_rule_L1_side/FINDINGS.md"
     }
   ]
 }
