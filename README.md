@@ -542,6 +542,7 @@ Multi-experiment batteries on one theme.
 - **[Platform triangle: three or four platforms that all read each other](org_frontier/studies/platform_triangle/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/platform_triangle/hypotheses.md) and committed before any φ of these systems was computed. A
 - **[Platforms that read each other](org_frontier/studies/platforms_read_each_other/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/platforms_read_each_other/hypotheses.md) before computing. All numbers from `run.py --write`
 - **[Position-one proof](org_frontier/studies/position_one_proof/README.md)** — Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 640 test cells and 64 control cells (grids in `hypotheses.md`)
+- **[Predictor v2 against tight permutation controls, on a fresh random set](org_frontier/studies/predictor_permutation_control/README.md)** — Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342)
 - **[Correlated input noise on quorum hubs](org_frontier/studies/quorum_correlated_noise/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`) on three-party quorum hubs under three input-noise models with
 - **[Quorum input-noise sweep (O01)](org_frontier/studies/quorum_noise_sweep/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`) on seven counting quorums at ten input-observation error
 - **[Quorum ratio law: strongest subset vs whole on noisy counting quorums](org_frontier/studies/quorum_ratio_law/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, probe 464
@@ -605,6 +606,7 @@ Multi-experiment batteries on one theme.
 - **[Ternary pivotality (#1)](org_frontier/studies/ternary_pivotality/README.md)** — control holds. Stock pin still rejects ternary SBS. Vendored overlay
 - **[Thompson verdict bridge (agenda #43)](org_frontier/studies/thompson_verdict_bridge/README.md)** — dyadic/triadic verdict loosely, not as a clean map. Canonical
 - **[Three-node family, symmetry orbits: do verdicts depend only on structure?](org_frontier/studies/three_node_orbits/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by
+- **[Three-node recall of the disagreement predictor](org_frontier/studies/three_node_recall/README.md)** — Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342)
 - **[Three relays (stopped: failed control, no results)](org_frontier/studies/three_relays/README.md)**
 - **[Threshold hubs (majority, "any yes") with two kinds of noise](org_frontier/studies/threshold_hub_laws/README.md)** — Five of six pre-registered hypotheses were refuted; one (H3) was supported. The effect-side generalisation (effect φ = min(V_P, V_H), with the fraction r of people…
 - **[Threshold / majority template (V3 #2)](org_frontier/studies/threshold_majority_template/README.md)** — n≥4 is **not** a new template. Intermediate k always **factors** once
