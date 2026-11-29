@@ -4,3 +4,5 @@
 2. Ties at r >= 2 (exact tie of the two families for a group inside a bigger hub). Not done.
 3. States other than all-on. Not done.
 4. Larger hubs (m >= 5): which networks have the whole above its parts at q >= 0.30? Not done.
+
+(Status of items 1-4: not attempted in this study.)
