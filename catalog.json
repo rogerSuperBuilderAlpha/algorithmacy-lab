@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 339,
+  "study": 338,
   "foundations": 9,
   "open": 15
  },
@@ -11487,15 +11487,6 @@
     "python org_frontier/studies/numbering_anatomy/run.py --quick"
    ],
    "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "odd_counts_three_nodes",
-   "title": "odd_counts_three_nodes: why do so many 3-node networks bind under exactly 3 of the 6 renamings?",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per network and the one-run model of `numbering.py`. Hypotheses (`hypotheses.md`, commit `d612da5c` on",
-   "path": "org_frontier/studies/odd_counts_three_nodes",
-   "reproduce": [],
-   "runtime": "unregistered"
   },
   {
    "kind": "study",
