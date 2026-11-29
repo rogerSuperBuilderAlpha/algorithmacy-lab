@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 343,
+  "study": 344,
   "foundations": 9,
   "open": 15
  },
@@ -9532,6 +9532,17 @@
    "path": "org_frontier/studies/cause_selectivity_derivation",
    "reproduce": [
     "python org_frontier/studies/cause_selectivity_derivation/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "cause_selectivity_k7",
+   "title": "Cause selectivity at k = 7 (1/247) and k = 8 (1/502)",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_selectivity_k7/hypotheses.md) and committed (ad634ab8, branch `study/nov28-topo-batch20`) before any k = 7 or k = 8 cause readout. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/cause_selectivity_k7",
+   "reproduce": [
+    "python org_frontier/studies/cause_selectivity_k7/run.py --quick"
    ],
    "runtime": "fast"
   },
