@@ -190,6 +190,16 @@
       "source": "org_frontier/studies/whole_vs_parts/FINDINGS.md"
     },
     {
+      "name": "threshold-below-m",
+      "cmd": "python org_frontier/studies/threshold_below_m/run.py --quick",
+      "expect": [
+        "p=0.14 q=0.09 m=4 on(k=1..4)=[0.0, 0.0, 0.0, 0.644012] off(k=1..4)=[0.644012, 0.0, 0.0, 0.0] law=0.644012",
+        "p=0.38 q=0.26 m=4 on(k=1..4)=[0.0, 0.0, 0.0, 0.062849] off(k=1..4)=[0.062849, 0.0, 0.0, 0.0] law=0.062849"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/threshold_below_m/FINDINGS.md"
+    },
+    {
       "name": "disagreement-predictor",
       "cmd": "python org_frontier/studies/disagreement_predictor/run.py --quick",
       "expect": [
