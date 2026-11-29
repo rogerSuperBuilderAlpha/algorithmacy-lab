@@ -160,6 +160,16 @@
       "source": "org_frontier/studies/triad_vs_dyad/FINDINGS.md"
     },
     {
+      "name": "pair-in-context",
+      "cmd": "python org_frontier/studies/pair_in_context/run.py --quick",
+      "expect": [
+        "p=0.1 q=0.100000 standalone=1.373755/0110 pair_in_triad=0.655332/0010 triad=1.155438 law_standalone=1.373755 law_pair_in_triad=0.655332",
+        "p=0.2 q=0.241379 standalone=0.365018/0100 pair_in_triad=0.692276/0110 triad=0.549099 law_standalone=0.365018 law_pair_in_triad=0.692276"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/pair_in_context/FINDINGS.md"
+    },
+    {
       "name": "disagreement-predictor",
       "cmd": "python org_frontier/studies/disagreement_predictor/run.py --quick",
       "expect": [
@@ -5712,6 +5722,15 @@
       ],
       "timeout": 480,
       "source": "org_frontier/studies/matched_imputer_exact_phi/FINDINGS.md"
+    },
+    {
+      "name": "listener-cost-derivation",
+      "cmd": "python org_frontier/studies/listener_cost_derivation/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listener_cost_derivation/FINDINGS.md"
     },
     {
       "name": "fielded-w-landmark",

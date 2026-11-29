@@ -25,6 +25,7 @@ every number in it.
 | 2026-11-28 | [Five voters have the same kind of jump, further along the noise line](2026-11-28-five-voters-have-the-step-too.md) | [`org_frontier/studies/maj5_boundary_scan/`](../../org_frontier/studies/maj5_boundary_scan/) |
 | 2026-11-28 | [Flip every vote and you get the mirror rule, which scores exactly the same](2026-11-28-the-mirror-rule-scores-the-same.md) | [`org_frontier/studies/dual_quota_symmetry/`](../../org_frontier/studies/dual_quota_symmetry/) |
 | 2026-11-28 | [We tested the double-vote formula at three new noise levels: it holds, but our way of scoring the test missed twice](2026-11-28-the-double-vote-formula-holds.md) | [`org_frontier/studies/r3r4_formula_test/`](../../org_frontier/studies/r3r4_formula_test/) |
+| 2026-11-28 | [Why a pair inside a triad is not the pair alone](2026-11-28-why-a-pair-inside-a-triad-is-not-the-pair-alone.md) | [`org_frontier/studies/pair_in_context/`](../../org_frontier/studies/pair_in_context/) |
 | 2026-11-28 | [What a full search of every cut finds that PyPhi's shortcut does not](2026-11-28-what-a-full-search-finds.md) | [`org_frontier/studies/full_search_cut/`](../../org_frontier/studies/full_search_cut/) |
 | 2026-11-28 | [Why where PyPhi quits tells you something](2026-11-28-why-where-pyphi-quits-tells-you-something.md) | [`org_frontier/studies/stop_position_matters/`](../../org_frontier/studies/stop_position_matters/) |
 | 2026-11-28 | [When an always-off unit changes the answer, and when it doesn't](2026-11-28-a-silent-unit-that-matters.md) | [`org_frontier/studies/silent_gates/`](../../org_frontier/studies/silent_gates/) |
@@ -81,6 +82,7 @@ every number in it.
 | 2026-11-28 | [A gate on the memory](2026-11-28-a-gate-on-the-memory.md) | [`org_frontier/studies/and_readers/`](../../org_frontier/studies/and_readers/) |
 | 2026-11-28 | [One reader is enough](2026-11-28-one-reader-is-enough.md) | [`org_frontier/studies/partial_readers/`](../../org_frontier/studies/partial_readers/) |
 | 2026-11-28 | [People who read the learner](2026-11-28-people-who-read-the-learner.md) | [`org_frontier/studies/learner_readers/`](../../org_frontier/studies/learner_readers/) |
+| 2026-11-28 | [Where a listener's price comes from](2026-11-28-where-a-listeners-price-comes-from.md) | [`org_frontier/studies/listener_cost_derivation/`](../../org_frontier/studies/listener_cost_derivation/) |
 | 2026-11-28 | [The parity hub's formula is two cuts, and PyPhi takes the smaller](2026-11-28-which-cut-wins.md) | [`org_frontier/studies/which_cut_wins/`](../../org_frontier/studies/which_cut_wins/) |
 | 2026-11-28 | [Two go-betweens, then a copying step](2026-11-28-relays-and-last-hop.md) | [`org_frontier/studies/relays_and_last_hop/`](../../org_frontier/studies/relays_and_last_hop/) |
 | 2026-11-28 | [Noise in a coordinator's reading hurts a parity group most, and our first formula for the people case failed](2026-11-28-which-noise-hurts-a-hub.md) | [`org_frontier/studies/hub_placements/`](../../org_frontier/studies/hub_placements/) |
