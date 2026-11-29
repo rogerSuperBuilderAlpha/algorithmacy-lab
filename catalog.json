@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 332,
+  "study": 333,
   "foundations": 9,
   "open": 15
  },
@@ -12542,6 +12542,17 @@
    "path": "org_frontier/studies/three_node_orbits",
    "reproduce": [
     "python org_frontier/studies/three_node_orbits/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "three_node_recall",
+   "title": "Three-node recall of the disagreement predictor",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342). Test: 2,500 fresh random three-node networks (seed 20261207; hash in `predictions.json`). Models, bars and controls: commits 80570230 (full 80570230a89b5422d964a1dd23613da0593a32ac) and 7f8b23f9 (full 7f8b23f942b787153acfe37a196300aa5ff6d78c), before any test network ran",
+   "path": "org_frontier/studies/three_node_recall",
+   "reproduce": [
+    "python org_frontier/studies/three_node_recall/run.py --quick"
    ],
    "runtime": "fast"
   },
