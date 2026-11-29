@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 341,
+  "study": 342,
   "foundations": 9,
   "open": 15
  },
@@ -11650,6 +11650,17 @@
    "path": "org_frontier/studies/other_quota_pairs",
    "reproduce": [
     "python org_frontier/studies/other_quota_pairs/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pair_in_context",
+   "title": "A two-party hub alone and inside a bigger hub: why a pair cut from a triad is not the stand-alone pair (and what that says about triads versus dyads)",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 21bc4731d0ea29e216aceb4ef651ef6ceff034b4. All numbers from `results/results.json`",
+   "path": "org_frontier/studies/pair_in_context",
+   "reproduce": [
+    "python org_frontier/studies/pair_in_context/run.py --quick"
    ],
    "runtime": "fast"
   },
