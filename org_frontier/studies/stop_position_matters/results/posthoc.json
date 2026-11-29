@@ -1,0 +1,37 @@
+{
+ "source": "predictor_permutation_control rows (random 3- and 4-node, scored)",
+ "n": 704,
+ "v2_acc": 0.7045454545454546,
+ "corr_x1_x4": 0.6800201489269719,
+ "drop_x1": -0.29119318181818343,
+ "drop_x4": -0.864346590909093,
+ "drop_joint": 5.18963068181818,
+ "drop_score": 4.750000000000021,
+ "four_node_stop_table": {
+  "0": {
+   "n": 36,
+   "k1_share": 0.0,
+   "disagree_rate": 1.0
+  },
+  "1-5": {
+   "n": 323,
+   "k1_share": 0.13003095975232198,
+   "disagree_rate": 0.5944272445820433
+  },
+  "6-20": {
+   "n": 116,
+   "k1_share": 0.33620689655172414,
+   "disagree_rate": 0.3879310344827586
+  },
+  "21-60": {
+   "n": 130,
+   "k1_share": 0.4846153846153846,
+   "disagree_rate": 0.3
+  },
+  "61+": {
+   "n": 1,
+   "k1_share": 1.0,
+   "disagree_rate": 0.0
+  }
+ }
+}
