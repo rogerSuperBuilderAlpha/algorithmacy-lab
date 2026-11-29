@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 336,
+  "study": 339,
   "foundations": 9,
   "open": 15
  },
@@ -11116,6 +11116,17 @@
   },
   {
    "kind": "study",
+   "id": "maj5_formula_test",
+   "title": "maj5_formula_test: does ε* = 0.5 − η(1−2η)/(n−1) predict the five-party majority step at η = 0.15 and 0.30?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), whole Φ = largest Φ over reachable states, `noisy_tpm`. Hypotheses and method committed first (`2a88246ea116875c68fdf5ee83b72fc77fdf06da`)",
+   "path": "org_frontier/studies/maj5_formula_test",
+   "reproduce": [
+    "python org_frontier/studies/maj5_formula_test/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "majority_eta_curve",
    "title": "How does whole Φ of a majority vote depend on reading noise?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`f4868afa4bbecc236a46b3f7ef191d3c5283f4b9`). Whole Φ = largest Φ over reachable states; model and noise as in `swap_state_switch`",
@@ -12316,6 +12327,17 @@
   },
   {
    "kind": "study",
+   "id": "stop_position_matters",
+   "title": "Why the stop position tells you about disagreement",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342). Fresh sets: 3,000 random 3-node networks (seed 20261208) and 800 random 4-node (seed 20261209), hashes in `predictions.json`",
+   "path": "org_frontier/studies/stop_position_matters",
+   "reproduce": [
+    "python org_frontier/studies/stop_position_matters/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "structure_aware_surrogate",
    "title": "Structure-aware surrogate across topology (agenda #22)",
    "finding": "panel with exact IIT-4.0 labels, leave-one-family-out detection AUC is",
@@ -12685,6 +12707,17 @@
    "path": "org_frontier/studies/topology_aware_imputer",
    "reproduce": [
     "python org_frontier/studies/topology_aware_imputer/analyze_imputer.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "triad_vs_dyad",
+   "title": "Do the hub laws say anything about triads versus dyads? (control failed: 34 of 35)",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 463659db62b5633bd3ca44cc5029a0f96d7fe7c0. All numbers are from `results/results.json`",
+   "path": "org_frontier/studies/triad_vs_dyad",
+   "reproduce": [
+    "python org_frontier/studies/triad_vs_dyad/run.py --quick"
    ],
    "runtime": "fast"
   },
