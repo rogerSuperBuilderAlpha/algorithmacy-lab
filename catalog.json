@@ -10929,17 +10929,6 @@
   },
   {
    "kind": "study",
-   "id": "listener_cut_values",
-   "title": "Read the cut values of each listener isolation",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listener_cut_values/hypotheses.md) and committed (c71e0617, branch `study/nov28-topo-batch21`) before any isolation partition was read one by one. PyPhi IIT 4.0 (pin `b78d0e342`)",
-   "path": "org_frontier/studies/listener_cut_values",
-   "reproduce": [
-    "python org_frontier/studies/listener_cut_values/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "listeners_k4",
    "title": "Private listeners on the four-platform mismatched triangle",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_k4/hypotheses.md) and committed (ec261a80) before the full run. All numbers from",
@@ -13147,6 +13136,17 @@
    "path": "org_frontier/studies/who_hears_back",
    "reproduce": [
     "python org_frontier/studies/who_hears_back/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "whole_vs_parts",
+   "title": "Is the whole hub above its own parts? The four-party hub against its best triad, the five-party hub against its best tetrad",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 935e74704f9dbe63584a8bd61ab82abf26bc27c6. All numbers from `results/results.json`",
+   "path": "org_frontier/studies/whole_vs_parts",
+   "reproduce": [
+    "python org_frontier/studies/whole_vs_parts/run.py --quick"
    ],
    "runtime": "fast"
   },

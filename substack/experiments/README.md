@@ -26,6 +26,7 @@ every number in it.
 | 2026-11-28 | [A finder that ignores the fade confirms the double-vote formula at four new noise levels](2026-11-28-the-fade-proof-finder.md) | [`org_frontier/studies/r3r4_upstep_finder/`](../../org_frontier/studies/r3r4_upstep_finder/) |
 | 2026-11-28 | [When one person's view of the memory is much worse than the others'](2026-11-28-one-bad-reader.md) | [`org_frontier/studies/party_flips/`](../../org_frontier/studies/party_flips/) |
 | 2026-11-28 | [Five voters have the same kind of jump, further along the noise line](2026-11-28-five-voters-have-the-step-too.md) | [`org_frontier/studies/maj5_boundary_scan/`](../../org_frontier/studies/maj5_boundary_scan/) |
+| 2026-11-28 | [Is the whole bigger than its parts?](2026-11-28-is-the-whole-bigger-than-its-parts.md) | [`org_frontier/studies/whole_vs_parts/`](../../org_frontier/studies/whole_vs_parts/) |
 | 2026-11-28 | [Flip every vote and you get the mirror rule, which scores exactly the same](2026-11-28-the-mirror-rule-scores-the-same.md) | [`org_frontier/studies/dual_quota_symmetry/`](../../org_frontier/studies/dual_quota_symmetry/) |
 | 2026-11-28 | [We tested the double-vote formula at three new noise levels: it holds, but our way of scoring the test missed twice](2026-11-28-the-double-vote-formula-holds.md) | [`org_frontier/studies/r3r4_formula_test/`](../../org_frontier/studies/r3r4_formula_test/) |
 | 2026-11-28 | [A triad inside a bigger hub](2026-11-28-a-triad-inside-a-bigger-hub.md) | [`org_frontier/studies/triad_in_context/`](../../org_frontier/studies/triad_in_context/) |
@@ -165,6 +166,7 @@ every number in it.
 | 2026-11-23 | [The go-between's switch may need to work the same way the platform does](2026-11-23-gate-must-match.md) | [`org_frontier/studies/or_gate_source/`](../../org_frontier/studies/or_gate_source/) |
 | 2026-11-23 | [Who flips the switch decides whether the group holds together](2026-11-23-gate-source.md) | [`org_frontier/studies/gate_source/`](../../org_frontier/studies/gate_source/) |
 | 2026-11-23 | [Nobody was dropped: the shrinking groups were ties](2026-11-23-ties-not-cores.md) | [`org_frontier/studies/tie_set_membership/`](../../org_frontier/studies/tie_set_membership/) |
+| 2026-11-28 | [Reading the price tags](2026-11-28-reading-the-price-tags.md) | [`org_frontier/studies/listener_cut_values/`](../../org_frontier/studies/listener_cut_values/) |
 | 2026-11-28 | [Every way of splitting the group costs the same, and we had been quoting the biggest one](2026-11-28-every-cut-ties.md) | [`org_frontier/studies/cut_catalogue/`](../../org_frontier/studies/cut_catalogue/) |
 | 2026-11-23 | [A go-between who reverses the message changes nothing; one with an outside switch splits the group](2026-11-23-relay-flips.md) | [`org_frontier/studies/relay_flips/`](../../org_frontier/studies/relay_flips/) |
 | 2026-11-23 | [The party nobody needs, and why vote weights don't matter](2026-11-23-the-party-nobody-needs.md) | [`org_frontier/studies/weighted_equivalence/`](../../org_frontier/studies/weighted_equivalence/) |
@@ -188,7 +190,6 @@ every number in it.
 | 2026-11-23 | [A two-sided platform binds one side, the side where every member counts](2026-11-23-which-side-gets-bound.md) | [`org_frontier/studies/asymmetric_sides/`](../../org_frontier/studies/asymmetric_sides/) |
 | 2026-11-23 | [When people are misread by one step, not by a mile](2026-11-23-small-slips.md) | [`org_frontier/studies/ternary_ordinal_noise/`](../../org_frontier/studies/ternary_ordinal_noise/) |
 | 2026-11-23 | [When people take turns, no group holds together as a whole](2026-11-23-taking-turns.md) | [`org_frontier/studies/update_order_quorum/`](../../org_frontier/studies/update_order_quorum/) |
-| 2026-11-28 | [Reading the price tags](2026-11-28-reading-the-price-tags.md) | [`org_frontier/studies/listener_cut_values/`](../../org_frontier/studies/listener_cut_values/) |
 | 2026-11-28 | [Why 12, 20, 30, 42: it is just counting pairs](2026-11-28-counting-pairs.md) | [`org_frontier/studies/pairs_cut/`](../../org_frontier/studies/pairs_cut/) |
 | 2026-11-23 | [No kind of memory makes a majority vote hold together](2026-11-23-memory-that-only-goes-one-way.md) | [`org_frontier/studies/memory_rules/`](../../org_frontier/studies/memory_rules/) |
 | 2026-11-23 | [Give a "do they disagree?" rule a middle option, and the whole trio can become one unit](2026-11-23-how-far-apart.md) | [`org_frontier/studies/ternary_lift_panel/`](../../org_frontier/studies/ternary_lift_panel/) |
