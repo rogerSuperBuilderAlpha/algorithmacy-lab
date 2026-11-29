@@ -120,6 +120,26 @@
       "source": "org_frontier/studies/line_position_one/FINDINGS.md"
     },
     {
+      "name": "predictor-permutation-control",
+      "cmd": "python org_frontier/studies/predictor_permutation_control/run.py --quick",
+      "expect": [
+        "random n=3 i=5 stop_position=1 disagree=True v2=True",
+        "random n=4 i=5 stop_position=0 disagree=True v2=True"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/predictor_permutation_control/FINDINGS.md"
+    },
+    {
+      "name": "three-node-recall",
+      "cmd": "python org_frontier/studies/three_node_recall/run.py --quick",
+      "expect": [
+        "3-node i=1 stop_position=None disagree=False m0=None",
+        "3-node i=2 stop_position=2 disagree=False m0=False"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/three_node_recall/FINDINGS.md"
+    },
+    {
       "name": "disagreement-predictor",
       "cmd": "python org_frontier/studies/disagreement_predictor/run.py --quick",
       "expect": [
@@ -2957,6 +2977,15 @@
       ],
       "timeout": 180,
       "source": "org_frontier/questions/q58_normalization_cut_geometry/FINDINGS.md (H1)"
+    },
+    {
+      "name": "tie-family-mixed",
+      "cmd": "python org_frontier/studies/tie_family_mixed/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/tie_family_mixed/FINDINGS.md"
     },
     {
       "name": "q58-h2-norm-factor-ratio",

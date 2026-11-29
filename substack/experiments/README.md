@@ -25,6 +25,8 @@ every number in it.
 | 2026-11-28 | [What a full search of every cut finds that PyPhi's shortcut does not](2026-11-28-what-a-full-search-finds.md) | [`org_frontier/studies/full_search_cut/`](../../org_frontier/studies/full_search_cut/) |
 | 2026-11-28 | [When an always-off unit changes the answer, and when it doesn't](2026-11-28-a-silent-unit-that-matters.md) | [`org_frontier/studies/silent_gates/`](../../org_frontier/studies/silent_gates/) |
 | 2026-11-28 | [Other three-voter rules have steps too, but our prediction that they wouldn't was wrong](2026-11-28-other-rules-have-steps-too.md) | [`org_frontier/studies/maj3_other_rules/`](../../org_frontier/studies/maj3_other_rules/) |
+| 2026-11-28 | [Catching more of the search's misses in three-node networks](2026-11-28-catching-more-of-the-searchs-misses-in-three-node-networks.md) | [`org_frontier/studies/three_node_recall/`](../../org_frontier/studies/three_node_recall/) |
+| 2026-11-28 | [Is the "will the search miss a cut" predictor really better than chance?](2026-11-28-is-the-miss-predictor-better-than-chance.md) | [`org_frontier/studies/predictor_permutation_control/`](../../org_frontier/studies/predictor_permutation_control/) |
 | 2026-11-28 | [A silent unit: our earlier explanation did not hold up](2026-11-28-a-silent-unit.md) | [`org_frontier/studies/silent_unit/`](../../org_frontier/studies/silent_unit/) |
 | 2026-11-28 | [Why a line of copies makes PyPhi quit at the first or second cut](2026-11-28-why-line-networks-quit-at-the-first-cut.md) | [`org_frontier/studies/line_position_one/`](../../org_frontier/studies/line_position_one/) |
 | 2026-11-28 | [The six-voter switch, to the seventh decimal, and the steps are levelling off](2026-11-28-the-six-voter-switch.md) | [`org_frontier/studies/or6_bisect/`](../../org_frontier/studies/or6_bisect/) |
@@ -172,6 +174,7 @@ every number in it.
 | 2026-11-23 | [When buyers and sellers deal directly, the kind of deal decides whether the platform stays in](2026-11-23-off-platform-deals.md) | [`org_frontier/studies/off_platform_deals/`](../../org_frontier/studies/off_platform_deals/) |
 | 2026-11-23 | [How fast a group bounces back doesn't tell you whether it holds together](2026-11-23-bouncing-back.md) | [`org_frontier/studies/flip_recovery/`](../../org_frontier/studies/flip_recovery/) |
 | 2026-11-23 | [A two-sided platform binds one side, the side where every member counts](2026-11-23-which-side-gets-bound.md) | [`org_frontier/studies/asymmetric_sides/`](../../org_frontier/studies/asymmetric_sides/) |
+| 2026-11-28 | [The cheapest-listener rule on new mixes](2026-11-28-the-cheapest-listener-rule-on-new-mixes.md) | [`org_frontier/studies/tie_family_mixed/`](../../org_frontier/studies/tie_family_mixed/) |
 | 2026-11-23 | [When people are misread by one step, not by a mile](2026-11-23-small-slips.md) | [`org_frontier/studies/ternary_ordinal_noise/`](../../org_frontier/studies/ternary_ordinal_noise/) |
 | 2026-11-23 | [When people take turns, no group holds together as a whole](2026-11-23-taking-turns.md) | [`org_frontier/studies/update_order_quorum/`](../../org_frontier/studies/update_order_quorum/) |
 | 2026-11-28 | [Why 12, 20, 30, 42: it is just counting pairs](2026-11-28-counting-pairs.md) | [`org_frontier/studies/pairs_cut/`](../../org_frontier/studies/pairs_cut/) |
