@@ -2979,15 +2979,6 @@
       "source": "org_frontier/questions/q58_normalization_cut_geometry/FINDINGS.md (H1)"
     },
     {
-      "name": "tie-family-mixed",
-      "cmd": "python org_frontier/studies/tie_family_mixed/run.py --quick",
-      "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
-      ],
-      "timeout": 300,
-      "source": "org_frontier/studies/tie_family_mixed/FINDINGS.md"
-    },
-    {
       "name": "q58-h2-norm-factor-ratio",
       "cmd": "python -m org_frontier.questions.q58_normalization_cut_geometry.probe_norm_factor_ratio",
       "expect": [
@@ -3343,6 +3334,15 @@
       ],
       "timeout": 600,
       "source": "org_frontier/questions/q65_agent_chain_outreach/FINDINGS.md (H1,H2)"
+    },
+    {
+      "name": "tie-family-mixed",
+      "cmd": "python org_frontier/studies/tie_family_mixed/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/tie_family_mixed/FINDINGS.md"
     },
     {
       "name": "q65-h3-relay-gap",
@@ -9067,6 +9067,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
+    },
+    {
+      "name": "maj4-boundary-scan",
+      "cmd": "python org_frontier/studies/maj4_boundary_scan/run.py --quick",
+      "expect": [
+        "MAJ4 q=3 eta=0.25 eps=0.4165 whole=0.019033",
+        "MAJ4 q=3 eta=0.25 eps=0.4168 whole=0.075863"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/maj4_boundary_scan/FINDINGS.md"
     },
     {
       "name": "r3r4-upstep-finder",

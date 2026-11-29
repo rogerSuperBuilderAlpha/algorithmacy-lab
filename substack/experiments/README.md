@@ -17,6 +17,7 @@ every number in it.
 | 2026-11-28 | [Our three-relay run failed its own check. The check was wrong.](2026-11-28-a-check-that-was-wrong.md) | [`org_frontier/studies/relay_control_diagnosis/`](../../org_frontier/studies/relay_control_diagnosis/) |
 | 2026-11-28 | [The shared coin, measured against the right baseline](2026-11-28-the-coin-against-its-own-baseline.md) | [`org_frontier/studies/shared_flip_fair/`](../../org_frontier/studies/shared_flip_fair/) |
 | 2026-11-28 | [Two kinds of noise at once: a slipping memory and blurry views of it](2026-11-28-two-kinds-of-noise.md) | [`org_frontier/studies/update_and_reading_noise/`](../../org_frontier/studies/update_and_reading_noise/) |
+| 2026-11-28 | [Four voters step up earlier than three or five, so our "in between" guess was wrong](2026-11-28-the-four-voter-step-comes-early.md) | [`org_frontier/studies/maj4_boundary_scan/`](../../org_frontier/studies/maj4_boundary_scan/) |
 | 2026-11-28 | [A finder that ignores the fade confirms the double-vote formula at four new noise levels](2026-11-28-the-fade-proof-finder.md) | [`org_frontier/studies/r3r4_upstep_finder/`](../../org_frontier/studies/r3r4_upstep_finder/) |
 | 2026-11-28 | [When one person's view of the memory is much worse than the others'](2026-11-28-one-bad-reader.md) | [`org_frontier/studies/party_flips/`](../../org_frontier/studies/party_flips/) |
 | 2026-11-28 | [Five voters have the same kind of jump, further along the noise line](2026-11-28-five-voters-have-the-step-too.md) | [`org_frontier/studies/maj5_boundary_scan/`](../../org_frontier/studies/maj5_boundary_scan/) |
@@ -135,6 +136,7 @@ every number in it.
 | 2026-11-28 | [Three-answer votes with habits: the middle-answer rule shrugs off a sluggish coordinator, "all must agree" does not](2026-11-28-three-answers-with-habits.md) | [`org_frontier/studies/ternary_lazy/`](../../org_frontier/studies/ternary_lazy/) |
 | 2026-11-28 | [We predicted 30 for five platforms and got exactly 30](2026-11-28-five-platforms-thirty.md) | [`org_frontier/studies/triangle_k5/`](../../org_frontier/studies/triangle_k5/) |
 | 2026-11-28 | [A go-between that sometimes flips the message cuts the group's Φ by exactly the flip rate](2026-11-28-a-leaky-go-between.md) | [`org_frontier/studies/noisy_relay/`](../../org_frontier/studies/noisy_relay/) |
+| 2026-11-28 | [The cheapest-listener rule on new mixes](2026-11-28-the-cheapest-listener-rule-on-new-mixes.md) | [`org_frontier/studies/tie_family_mixed/`](../../org_frontier/studies/tie_family_mixed/) |
 | 2026-11-28 | [We guessed the ring would climb to 7 at six platforms. It stayed at 6.](2026-11-28-the-ring-stays-at-six.md) | [`org_frontier/studies/ring_k6/`](../../org_frontier/studies/ring_k6/) |
 | 2026-11-23 | [Heavy voters, lopsided noise, and a factor of 256/257](2026-11-23-a-clean-factor.md) | [`org_frontier/studies/weighted_swap_symmetry/`](../../org_frontier/studies/weighted_swap_symmetry/) |
 | 2026-11-23 | [Not just anyone in the loop](2026-11-23-not-any-loop-member.md) | [`org_frontier/studies/switch_loop_member/`](../../org_frontier/studies/switch_loop_member/) |
@@ -174,7 +176,6 @@ every number in it.
 | 2026-11-23 | [When buyers and sellers deal directly, the kind of deal decides whether the platform stays in](2026-11-23-off-platform-deals.md) | [`org_frontier/studies/off_platform_deals/`](../../org_frontier/studies/off_platform_deals/) |
 | 2026-11-23 | [How fast a group bounces back doesn't tell you whether it holds together](2026-11-23-bouncing-back.md) | [`org_frontier/studies/flip_recovery/`](../../org_frontier/studies/flip_recovery/) |
 | 2026-11-23 | [A two-sided platform binds one side, the side where every member counts](2026-11-23-which-side-gets-bound.md) | [`org_frontier/studies/asymmetric_sides/`](../../org_frontier/studies/asymmetric_sides/) |
-| 2026-11-28 | [The cheapest-listener rule on new mixes](2026-11-28-the-cheapest-listener-rule-on-new-mixes.md) | [`org_frontier/studies/tie_family_mixed/`](../../org_frontier/studies/tie_family_mixed/) |
 | 2026-11-23 | [When people are misread by one step, not by a mile](2026-11-23-small-slips.md) | [`org_frontier/studies/ternary_ordinal_noise/`](../../org_frontier/studies/ternary_ordinal_noise/) |
 | 2026-11-23 | [When people take turns, no group holds together as a whole](2026-11-23-taking-turns.md) | [`org_frontier/studies/update_order_quorum/`](../../org_frontier/studies/update_order_quorum/) |
 | 2026-11-28 | [Why 12, 20, 30, 42: it is just counting pairs](2026-11-28-counting-pairs.md) | [`org_frontier/studies/pairs_cut/`](../../org_frontier/studies/pairs_cut/) |
