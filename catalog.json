@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 352,
+  "study": 354,
   "foundations": 9,
   "open": 15
  },
@@ -10940,15 +10940,6 @@
   },
   {
    "kind": "study",
-   "id": "listener_rule_sweep",
-   "title": "Which listener rules can the triangle host, and what do they cost?",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listener_rule_sweep/hypotheses.md) and committed (0ffac6d3, branch `study/nov28-topo-batch22`) before any system was scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
-   "path": "org_frontier/studies/listener_rule_sweep",
-   "reproduce": [],
-   "runtime": "unregistered"
-  },
-  {
-   "kind": "study",
    "id": "listeners_k4",
    "title": "Private listeners on the four-platform mismatched triangle",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_k4/hypotheses.md) and committed (ec261a80) before the full run. All numbers from",
@@ -12094,6 +12085,15 @@
   },
   {
    "kind": "study",
+   "id": "relay_one_edge_cuts",
+   "title": "Why the best one-edge cut jumps by 4 at four relays",
+   "finding": "Exact cut-matrix sizes for the \"or\" chain S → B1..Bk → P1–P3 → S (PyPhi pin `b78d0e342`, mediator quota 1, r = 0). Hypotheses committed first (`8377261575eb6f7e9f722f92b6764a40d693f92c`)",
+   "path": "org_frontier/studies/relay_one_edge_cuts",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "relays_and_last_hop",
    "title": "Two relays and the last hop together",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), full group only, every reachable state. Hypotheses pushed in `45726241` before",
@@ -12710,6 +12710,17 @@
   },
   {
    "kind": "study",
+   "id": "threshold_below_m",
+   "title": "Hubs that need only k of their m people (k < m): a twin symmetry and a zero rule",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 2b04ed5058cc822ff2fa85eb0d138b840454df30. All numbers from `results/results.json`. Fresh grid: 20 cells, commit noise p in {0.04, 0.14, 0.27, 0.38} x people noise q in {0.05, 0.09, 0.16, 0.26, 0.37}",
+   "path": "org_frontier/studies/threshold_below_m",
+   "reproduce": [
+    "python org_frontier/studies/threshold_below_m/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "threshold_hub_laws",
    "title": "Threshold hubs (majority, \"any yes\") with two kinds of noise",
    "finding": "Five of six pre-registered hypotheses were refuted; one (H3) was supported. The effect-side generalisation (effect φ = min(V_P, V_H), with the fraction r of people states that make the hub say yes replacing 2^(−m)) predicted a positive φ in every cell. PyPhi found effect φ = 0 (system φ at most 2.1e-17) in all 94 cells",
@@ -13101,6 +13112,17 @@
    "path": "org_frontier/studies/weighted_ratio_law",
    "reproduce": [
     "python org_frontier/studies/weighted_ratio_law/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "weighted_state_step",
+   "title": "weighted_state_step: bisect the hidden step of (3,1,1,1) q=4 in the all-on state",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ. Hypotheses committed first (`aba8c3e9c3538f0bbb76d70441d7e84cd7c33619`)",
+   "path": "org_frontier/studies/weighted_state_step",
+   "reproduce": [
+    "python org_frontier/studies/weighted_state_step/run.py --quick"
    ],
    "runtime": "fast"
   },

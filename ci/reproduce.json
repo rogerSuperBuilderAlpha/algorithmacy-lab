@@ -190,6 +190,16 @@
       "source": "org_frontier/studies/whole_vs_parts/FINDINGS.md"
     },
     {
+      "name": "threshold-below-m",
+      "cmd": "python org_frontier/studies/threshold_below_m/run.py --quick",
+      "expect": [
+        "p=0.14 q=0.09 m=4 on(k=1..4)=[0.0, 0.0, 0.0, 0.644012] off(k=1..4)=[0.644012, 0.0, 0.0, 0.0] law=0.644012",
+        "p=0.38 q=0.26 m=4 on(k=1..4)=[0.0, 0.0, 0.0, 0.062849] off(k=1..4)=[0.062849, 0.0, 0.0, 0.0] law=0.062849"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/threshold_below_m/FINDINGS.md"
+    },
+    {
       "name": "disagreement-predictor",
       "cmd": "python org_frontier/studies/disagreement_predictor/run.py --quick",
       "expect": [
@@ -2887,6 +2897,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/questions/q55_bijective_discriminator/FINDINGS.md (H1)"
+    },
+    {
+      "name": "listener-rule-sweep",
+      "cmd": "python org_frontier/studies/listener_rule_sweep/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listener_rule_sweep/FINDINGS.md"
     },
     {
       "name": "q55-h2-mid-rung-uniform",
@@ -9157,6 +9176,20 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
+    },
+    {
+      "name": "weighted-state-step",
+      "cmd": "python org_frontier/studies/weighted_state_step/run.py --quick",
+      "expect": [
+        "G1 eta=0.3 state=11111 predicted eps*=0.4905759",
+        "G2 eta=0.15 state=11111 predicted eps*=0.4960177",
+        "G3 eta=0.4 state=11111 predicted eps*=0.4913043",
+        "G1b-01111 eta=0.3 state=01111 predicted eps*=0.4905759",
+        "G1b-10000 eta=0.3 state=10000 predicted eps*=0.4905759",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/weighted_state_step/FINDINGS.md"
     },
     {
       "name": "weighted-step-test",
