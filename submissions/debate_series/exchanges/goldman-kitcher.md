@@ -8,7 +8,7 @@ Shape: 5 pieces, one issue: précis, three commentaries, reply
 | id | `goldman-kitcher` |
 | cluster | A. Science studies and social epistemology |
 | citation status | **CORRECTED** (checked 2026-11-28) |
-| post status | Researching (brief: [`goldman-kitcher-brief.md`](goldman-kitcher-brief.md)) |
+| post status | Posted (2026-11-29). Paste-ready copy: [`goldman-kitcher-post-FINAL.md`](goldman-kitcher-post-FINAL.md). Comparison table: [`goldman-kitcher-table.md`](goldman-kitcher-table.md), [`goldman-kitcher-table.html`](goldman-kitcher-table.html). |
 | proposed order | 2 of first six |
 
 ## Papers and citations (APA 7)
