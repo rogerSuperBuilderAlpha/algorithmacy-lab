@@ -4,4 +4,4 @@
 2. Does the pair law hold for hubs with k < m (not all people required) and for non-uniform people noise? Only all-on k = m hubs were tested.
 3. Triad versus best pair for hubs with more people (tetrad versus its best triad): the in-context triad law is needed first (item 1).
 
-(Items 1-3 were not attempted here.)
+(Items 1-3 above: none attempted.)
