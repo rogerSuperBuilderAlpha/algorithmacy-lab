@@ -180,6 +180,16 @@
       "source": "org_frontier/studies/triad_in_context/FINDINGS.md"
     },
     {
+      "name": "whole-vs-parts",
+      "cmd": "python org_frontier/studies/whole_vs_parts/run.py --quick",
+      "expect": [
+        "p=0.09 q=0.1 tetrad=1.322418 best_triad=1.105377 tetrad_above=True law_tetrad_above=True pentad=1.082017 best_tetrad=1.023927 pentad_above=True law_pentad_above=True",
+        "p=0.34 q=0.04 tetrad=0.172905 best_triad=0.143629 tetrad_above=True law_tetrad_above=True pentad=0.100199 best_tetrad=0.087174 pentad_above=True law_pentad_above=True"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/whole_vs_parts/FINDINGS.md"
+    },
+    {
       "name": "disagreement-predictor",
       "cmd": "python org_frontier/studies/disagreement_predictor/run.py --quick",
       "expect": [
