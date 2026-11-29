@@ -18,6 +18,7 @@ every number in it.
 | 2026-11-28 | [The "any one yes" rule wakes up at a different noise level for each quota, and its best point is 0.84](2026-11-28-where-or-switches-on.md) | [`org_frontier/studies/or_switch_on_grid/`](../../org_frontier/studies/or_switch_on_grid/) |
 | 2026-11-28 | [Our three-relay run failed its own check. The check was wrong.](2026-11-28-a-check-that-was-wrong.md) | [`org_frontier/studies/relay_control_diagnosis/`](../../org_frontier/studies/relay_control_diagnosis/) |
 | 2026-11-28 | [The shared coin, measured against the right baseline](2026-11-28-the-coin-against-its-own-baseline.md) | [`org_frontier/studies/shared_flip_fair/`](../../org_frontier/studies/shared_flip_fair/) |
+| 2026-11-28 | [Three voters have one clean step, and it is exactly a tripling](2026-11-28-three-voters-one-clean-step.md) | [`org_frontier/studies/maj3_second_upsteps/`](../../org_frontier/studies/maj3_second_upsteps/) |
 | 2026-11-28 | [Our five-voter formula failed its first real test](2026-11-28-the-five-voter-formula-fails.md) | [`org_frontier/studies/maj5_formula_test/`](../../org_frontier/studies/maj5_formula_test/) |
 | 2026-11-28 | [Two kinds of noise at once: a slipping memory and blurry views of it](2026-11-28-two-kinds-of-noise.md) | [`org_frontier/studies/update_and_reading_noise/`](../../org_frontier/studies/update_and_reading_noise/) |
 | 2026-11-28 | [Four voters step up earlier than three or five, so our "in between" guess was wrong](2026-11-28-the-four-voter-step-comes-early.md) | [`org_frontier/studies/maj4_boundary_scan/`](../../org_frontier/studies/maj4_boundary_scan/) |
@@ -26,6 +27,7 @@ every number in it.
 | 2026-11-28 | [Five voters have the same kind of jump, further along the noise line](2026-11-28-five-voters-have-the-step-too.md) | [`org_frontier/studies/maj5_boundary_scan/`](../../org_frontier/studies/maj5_boundary_scan/) |
 | 2026-11-28 | [Flip every vote and you get the mirror rule, which scores exactly the same](2026-11-28-the-mirror-rule-scores-the-same.md) | [`org_frontier/studies/dual_quota_symmetry/`](../../org_frontier/studies/dual_quota_symmetry/) |
 | 2026-11-28 | [We tested the double-vote formula at three new noise levels: it holds, but our way of scoring the test missed twice](2026-11-28-the-double-vote-formula-holds.md) | [`org_frontier/studies/r3r4_formula_test/`](../../org_frontier/studies/r3r4_formula_test/) |
+| 2026-11-28 | [A triad inside a bigger hub](2026-11-28-a-triad-inside-a-bigger-hub.md) | [`org_frontier/studies/triad_in_context/`](../../org_frontier/studies/triad_in_context/) |
 | 2026-11-28 | [Why a pair inside a triad is not the pair alone](2026-11-28-why-a-pair-inside-a-triad-is-not-the-pair-alone.md) | [`org_frontier/studies/pair_in_context/`](../../org_frontier/studies/pair_in_context/) |
 | 2026-11-28 | [What a full search of every cut finds that PyPhi's shortcut does not](2026-11-28-what-a-full-search-finds.md) | [`org_frontier/studies/full_search_cut/`](../../org_frontier/studies/full_search_cut/) |
 | 2026-11-28 | [Why where PyPhi quits tells you something](2026-11-28-why-where-pyphi-quits-tells-you-something.md) | [`org_frontier/studies/stop_position_matters/`](../../org_frontier/studies/stop_position_matters/) |
@@ -218,6 +220,7 @@ every number in it.
 | 2026-11-28 | [The numbering flag matched PyPhi in all 2,910 checks on networks it was never built for](2026-11-28-the-flag-goes-further.md) | [`org_frontier/studies/flag_beyond_family/`](../../org_frontier/studies/flag_beyond_family/) |
 | 2026-11-28 | [We put the "flip yes and no" check into the tool, and it matched PyPhi in all 2,190 test cases](2026-11-28-the-flip-in-the-tool.md) | [`org_frontier/studies/flip_helper/`](../../org_frontier/studies/flip_helper/) |
 | 2026-11-28 | [Why so many networks bind under exactly three of six numberings](2026-11-28-why-odd-counts.md) | [`org_frontier/studies/odd_counts_three_nodes/`](../../org_frontier/studies/odd_counts_three_nodes/) |
+| 2026-11-28 | [The odd network out is two simple patterns stacked together](2026-11-28-the-five-of-six-network.md) | [`org_frontier/studies/three_node_state_patterns/`](../../org_frontier/studies/three_node_state_patterns/) |
 | 2026-11-28 | [Flip every yes and no, and PyPhi's default can change its answer: the reason is the order of ties](2026-11-28-flip-the-tie-order.md) | [`org_frontier/studies/flip_default_pick/`](../../org_frontier/studies/flip_default_pick/) |
 | 2026-11-28 | [The tie-order explanation holds for all 62 five-voter rules, not just the 24 we tried first](2026-11-28-the-other-thirty-eight.md) | [`org_frontier/studies/flip_default_rest/`](../../org_frontier/studies/flip_default_rest/) |
 
