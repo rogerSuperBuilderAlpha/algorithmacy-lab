@@ -6,3 +6,5 @@
 4. The decay down-steps near ε = 0.5: do they come from the same kind of tie?
 
 Status: open as of 2026-11-28.
+
+Nudge 1: re-run CI after main sync.
