@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 349,
+  "study": 351,
   "foundations": 9,
   "open": 15
  },
@@ -10929,6 +10929,17 @@
   },
   {
    "kind": "study",
+   "id": "listener_cut_values",
+   "title": "Read the cut values of each listener isolation",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listener_cut_values/hypotheses.md) and committed (c71e0617, branch `study/nov28-topo-batch21`) before any isolation partition was read one by one. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/listener_cut_values",
+   "reproduce": [
+    "python org_frontier/studies/listener_cut_values/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "listeners_k4",
    "title": "Private listeners on the four-platform mismatched triangle",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_k4/hypotheses.md) and committed (ec261a80) before the full run. All numbers from",
@@ -12074,17 +12085,6 @@
   },
   {
    "kind": "study",
-   "id": "relay_one_edge_cuts",
-   "title": "Why the best one-edge cut jumps by 4 at four relays",
-   "finding": "Exact cut-matrix sizes for the \"or\" chain S → B1..Bk → P1–P3 → S (PyPhi pin `b78d0e342`, mediator quota 1, r = 0). Hypotheses committed first (`8377261575eb6f7e9f722f92b6764a40d693f92c`)",
-   "path": "org_frontier/studies/relay_one_edge_cuts",
-   "reproduce": [
-    "python org_frontier/studies/relay_one_edge_cuts/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "relays_and_last_hop",
    "title": "Two relays and the last hop together",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), full group only, every reachable state. Hypotheses pushed in `45726241` before",
@@ -13097,6 +13097,17 @@
   },
   {
    "kind": "study",
+   "id": "weighted_step_test",
+   "title": "weighted_step_test: does the table-derived step position carry over to weighted rules?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), whole Φ = largest Φ over reachable states, `noisy_tpm`, four parties. Hypotheses and the derivation committed first (`1cc1919aa7450f04b645f72dd50f5f82914151ab`)",
+   "path": "org_frontier/studies/weighted_step_test",
+   "reproduce": [
+    "python org_frontier/studies/weighted_step_test/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "weighted_swap_symmetry",
    "title": "Weighted swap symmetry: rules with a heavy voter are lopsided like the interior quorums",
    "finding": "Hypotheses were committed (2c3b153e) before computing. Values seen beforehand: (1,1,1,2) at ε = 0 for",
@@ -13147,6 +13158,17 @@
    "path": "org_frontier/studies/who_hears_back",
    "reproduce": [
     "python org_frontier/studies/who_hears_back/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "whole_vs_parts",
+   "title": "Is the whole hub above its own parts? The four-party hub against its best triad, the five-party hub against its best tetrad",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 935e74704f9dbe63584a8bd61ab82abf26bc27c6. All numbers from `results/results.json`",
+   "path": "org_frontier/studies/whole_vs_parts",
+   "reproduce": [
+    "python org_frontier/studies/whole_vs_parts/run.py --quick"
    ],
    "runtime": "fast"
   },
