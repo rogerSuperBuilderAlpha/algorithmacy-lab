@@ -1,0 +1,12 @@
+C1 k=3 complete AND/AND all-ones: 150 partitions, raw φ = cut count in all: True, reported φ=12.000000: PASS
+AND/AND state=0 k=7 impossible=9 repertoire matches=True cause state=[0, 0, 0, 0, 0, 0, 0, 0] as predicted=True 1/247
+AND/AND state=0 k=8 impossible=10 repertoire matches=True cause state=[0, 0, 0, 0, 0, 0, 0, 0, 0] as predicted=True 1/502
+OR/OR state=1 k=7 impossible=9 repertoire matches=True cause state=[1, 1, 0, 0, 0, 0, 0, 0] as predicted=True 1/247
+OR/OR state=1 k=8 impossible=10 repertoire matches=True cause state=[1, 1, 0, 0, 0, 0, 0, 0, 0] as predicted=True 1/502
+AND/AND k=7 partitions=510313 selectivities=[0.004048583] sel=pred:510313 cause=sel*log:510313 cause<=effect:510313 cause>effect:0 equal&positive:0 effect=formula:510313
+OR/OR k=7 partitions=510313 selectivities=[0.004048583] sel=pred:510313 cause=sel*log:510313 cause<=effect:465323 cause>effect:44990 equal&positive:0 effect=formula:510313
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: SUPPORTED
+H5: SUPPORTED
