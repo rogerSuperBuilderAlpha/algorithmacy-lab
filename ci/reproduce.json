@@ -2899,6 +2899,15 @@
       "source": "org_frontier/questions/q55_bijective_discriminator/FINDINGS.md (H1)"
     },
     {
+      "name": "listener-rule-sweep",
+      "cmd": "python org_frontier/studies/listener_rule_sweep/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listener_rule_sweep/FINDINGS.md"
+    },
+    {
       "name": "q55-h2-mid-rung-uniform",
       "cmd": "python -m org_frontier.questions.q55_bijective_discriminator.probe_mid_rung_uniform",
       "expect": [

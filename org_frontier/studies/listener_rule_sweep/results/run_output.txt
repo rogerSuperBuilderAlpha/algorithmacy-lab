@@ -1,0 +1,27 @@
+C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS
+t0000 table=(0, 0, 0, 0) reachable=False f(1,1)=0
+AND table=(0, 0, 0, 1) reachable=True f(1,1)=1
+t0010 table=(0, 0, 1, 0) reachable=False f(1,1)=0
+copyPi table=(0, 0, 1, 1) reachable=True f(1,1)=1
+t0100 table=(0, 1, 0, 0) reachable=False f(1,1)=0
+copyA table=(0, 1, 0, 1) reachable=True f(1,1)=1
+t0110 table=(0, 1, 1, 0) reachable=False f(1,1)=0
+OR table=(0, 1, 1, 1) reachable=True f(1,1)=1
+t1000 table=(1, 0, 0, 0) reachable=False f(1,1)=0
+XNOR table=(1, 0, 0, 1) reachable=True f(1,1)=1
+t1010 table=(1, 0, 1, 0) reachable=False f(1,1)=0
+Pi_or_notA table=(1, 0, 1, 1) reachable=True f(1,1)=1
+t1100 table=(1, 1, 0, 0) reachable=False f(1,1)=0
+A_or_notPi table=(1, 1, 0, 1) reachable=True f(1,1)=1
+t1110 table=(1, 1, 1, 0) reachable=False f(1,1)=0
+t1111 table=(1, 1, 1, 1) reachable=True f(1,1)=1
+AND m=1 28s min normalized=0.166666667 at 7; chosen raw φ=3.000000000 predicted 3.000000000 ok; parts=[['A', 'P1', 'P2', 'P3'], ['E1'], ['E2'], ['E3']]
+copyPi m=2 30s min normalized=0.166666667 at 17; chosen raw φ=3.000000000 predicted 3.000000000 ok; parts=[['A', 'P1', 'P2', 'P3'], ['E1'], ['E2'], ['E3']]
+copyA m=2 32s min normalized=0.166666667 at 17; chosen raw φ=3.000000000 predicted 3.000000000 ok; parts=[['A', 'P1', 'P2', 'P3'], ['E1'], ['E2'], ['E3']]
+OR m=3 34s min normalized=0.069172917 at 7; chosen raw φ=1.245112498 predicted 1.245112498 ok; parts=[['A', 'P1', 'P2', 'P3'], ['E1'], ['E2'], ['E3']]
+XNOR m=2 34s min normalized=0.166666667 at 17; chosen raw φ=3.000000000 predicted 3.000000000 ok; parts=[['A', 'P1', 'P2', 'P3'], ['E1'], ['E2'], ['E3']]
+Pi_or_notA m=3 36s min normalized=0.069172917 at 7; chosen raw φ=1.245112498 predicted 1.245112498 ok; parts=[['A', 'P1', 'P2', 'P3'], ['E1'], ['E2'], ['E3']]
+A_or_notPi m=3 35s min normalized=0.069172917 at 7; chosen raw φ=1.245112498 predicted 1.245112498 ok; parts=[['A', 'P1', 'P2', 'P3'], ['E1'], ['E2'], ['E3']]
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
