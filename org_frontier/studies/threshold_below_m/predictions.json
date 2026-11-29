@@ -1,0 +1,371 @@
+{
+ "bars": {
+  "phi_tol": 1e-09,
+  "whole_tol": 1e-06,
+  "zero_tol": 1e-09,
+  "positive_rules": 8,
+  "rules": 28
+ },
+ "cells": {
+  "0.04,0.05": {
+   "2": {
+    "whole": 1.5855769787503804,
+    "family": "people->hub"
+   },
+   "3": {
+    "whole": 2.036425313590087,
+    "family": "people->hub"
+   },
+   "4": {
+    "whole": 2.0304830543618455,
+    "family": "people->hub"
+   },
+   "5": {
+    "whole": 1.6597532731941866,
+    "family": "people->hub"
+   }
+  },
+  "0.04,0.09": {
+   "2": {
+    "whole": 1.3736206671284945,
+    "family": "hub->people"
+   },
+   "3": {
+    "whole": 1.8749922106303953,
+    "family": "hub->people"
+   },
+   "4": {
+    "whole": 2.030304382935671,
+    "family": "people->hub"
+   },
+   "5": {
+    "whole": 1.6597382382419452,
+    "family": "people->hub"
+   }
+  },
+  "0.04,0.16": {
+   "2": {
+    "whole": 1.013979352334683,
+    "family": "hub->people"
+   },
+   "3": {
+    "whole": 1.2776139839417007,
+    "family": "hub->people"
+   },
+   "4": {
+    "whole": 1.4309276620147047,
+    "family": "hub->people"
+   },
+   "5": {
+    "whole": 1.5024740451154397,
+    "family": "hub->people"
+   }
+  },
+  "0.04,0.26": {
+   "2": {
+    "whole": 0.5946643459157254,
+    "family": "hub->people"
+   },
+   "3": {
+    "whole": 0.6600774239664553,
+    "family": "hub->people"
+   },
+   "4": {
+    "whole": 0.6512763916469024,
+    "family": "hub->people"
+   },
+   "5": {
+    "whole": 0.6024306622733847,
+    "family": "hub->people"
+   }
+  },
+  "0.04,0.37": {
+   "2": {
+    "whole": 0.254084889437815,
+    "family": "hub->people"
+   },
+   "3": {
+    "whole": 0.24011022051873512,
+    "family": "hub->people"
+   },
+   "4": {
+    "whole": 0.20169258523573755,
+    "family": "hub->people"
+   },
+   "5": {
+    "whole": 0.15883291087314327,
+    "family": "hub->people"
+   }
+  },
+  "0.14,0.05": {
+   "2": {
+    "whole": 0.9556244728608714,
+    "family": "people->hub"
+   },
+   "3": {
+    "whole": 0.8891771062935502,
+    "family": "people->hub"
+   },
+   "4": {
+    "whole": 0.6440686370869678,
+    "family": "people->hub"
+   },
+   "5": {
+    "whole": 0.3975674105609475,
+    "family": "people->hub"
+   }
+  },
+  "0.14,0.09": {
+   "2": {
+    "whole": 0.9489891634936826,
+    "family": "people->hub"
+   },
+   "3": {
+    "whole": 0.8884472643675441,
+    "family": "people->hub"
+   },
+   "4": {
+    "whole": 0.6440119625623044,
+    "family": "people->hub"
+   },
+   "5": {
+    "whole": 0.39756380917806305,
+    "family": "people->hub"
+   }
+  },
+  "0.14,0.16": {
+   "2": {
+    "whole": 0.8654802733893081,
+    "family": "people->hub"
+   },
+   "3": {
+    "whole": 0.8832031898646017,
+    "family": "people->hub"
+   },
+   "4": {
+    "whole": 0.6432268842984351,
+    "family": "people->hub"
+   },
+   "5": {
+    "whole": 0.39746791463928427,
+    "family": "people->hub"
+   }
+  },
+  "0.14,0.26": {
+   "2": {
+    "whole": 0.5327201432161707,
+    "family": "hub->people"
+   },
+   "3": {
+    "whole": 0.5913193589699495,
+    "family": "hub->people"
+   },
+   "4": {
+    "whole": 0.5716814154865246,
+    "family": "people->hub"
+   },
+   "5": {
+    "whole": 0.39545018567019696,
+    "family": "people->hub"
+   }
+  },
+  "0.14,0.37": {
+   "2": {
+    "whole": 0.22761771345470924,
+    "family": "hub->people"
+   },
+   "3": {
+    "whole": 0.21509873921470024,
+    "family": "hub->people"
+   },
+   "4": {
+    "whole": 0.1806829409403482,
+    "family": "hub->people"
+   },
+   "5": {
+    "whole": 0.14228781599052417,
+    "family": "hub->people"
+   }
+  },
+  "0.27,0.05": {
+   "2": {
+    "whole": 0.43633531056239433,
+    "family": "people->hub"
+   },
+   "3": {
+    "whole": 0.32215651891278374,
+    "family": "people->hub"
+   },
+   "4": {
+    "whole": 0.19684768578380718,
+    "family": "people->hub"
+   },
+   "5": {
+    "whole": 0.10910702531719317,
+    "family": "people->hub"
+   }
+  },
+  "0.27,0.09": {
+   "2": {
+    "whole": 0.43330564791181114,
+    "family": "people->hub"
+   },
+   "3": {
+    "whole": 0.3218920909011148,
+    "family": "people->hub"
+   },
+   "4": {
+    "whole": 0.19683036426187547,
+    "family": "people->hub"
+   },
+   "5": {
+    "whole": 0.10910603696612838,
+    "family": "people->hub"
+   }
+  },
+  "0.27,0.16": {
+   "2": {
+    "whole": 0.42222516865261067,
+    "family": "people->hub"
+   },
+   "3": {
+    "whole": 0.3199921175720338,
+    "family": "people->hub"
+   },
+   "4": {
+    "whole": 0.19659041958749907,
+    "family": "people->hub"
+   },
+   "5": {
+    "whole": 0.10907972000052106,
+    "family": "people->hub"
+   }
+  },
+  "0.27,0.26": {
+   "2": {
+    "whole": 0.3689826016934637,
+    "family": "people->hub"
+   },
+   "3": {
+    "whole": 0.3088093329195644,
+    "family": "people->hub"
+   },
+   "4": {
+    "whole": 0.19389437160291298,
+    "family": "people->hub"
+   },
+   "5": {
+    "whole": 0.10852598143980047,
+    "family": "people->hub"
+   }
+  },
+  "0.27,0.37": {
+   "2": {
+    "whole": 0.19321038467667181,
+    "family": "hub->people"
+   },
+   "3": {
+    "whole": 0.18258381351945485,
+    "family": "hub->people"
+   },
+   "4": {
+    "whole": 0.14822577861811642,
+    "family": "people->hub"
+   },
+   "5": {
+    "whole": 0.09853647690578717,
+    "family": "people->hub"
+   }
+  },
+  "0.38,0.05": {
+   "2": {
+    "whole": 0.1738106374111479,
+    "family": "people->hub"
+   },
+   "3": {
+    "whole": 0.11276388580967106,
+    "family": "people->hub"
+   },
+   "4": {
+    "whole": 0.06380610035641347,
+    "family": "people->hub"
+   },
+   "5": {
+    "whole": 0.03390358156329504,
+    "family": "people->hub"
+   }
+  },
+  "0.38,0.09": {
+   "2": {
+    "whole": 0.17260379582924637,
+    "family": "people->hub"
+   },
+   "3": {
+    "whole": 0.11267132853281277,
+    "family": "people->hub"
+   },
+   "4": {
+    "whole": 0.06380048576784311,
+    "family": "people->hub"
+   },
+   "5": {
+    "whole": 0.03390327444612415,
+    "family": "people->hub"
+   }
+  },
+  "0.38,0.16": {
+   "2": {
+    "whole": 0.16818997664880844,
+    "family": "people->hub"
+   },
+   "3": {
+    "whole": 0.11200628417411108,
+    "family": "people->hub"
+   },
+   "4": {
+    "whole": 0.0637227102333618,
+    "family": "people->hub"
+   },
+   "5": {
+    "whole": 0.0338950967931511,
+    "family": "people->hub"
+   }
+  },
+  "0.38,0.26": {
+   "2": {
+    "whole": 0.1551403738116233,
+    "family": "people->hub"
+   },
+   "3": {
+    "whole": 0.10809199351862199,
+    "family": "people->hub"
+   },
+   "4": {
+    "whole": 0.06284881472585181,
+    "family": "people->hub"
+   },
+   "5": {
+    "whole": 0.033723029775435655,
+    "family": "people->hub"
+   }
+  },
+  "0.38,0.37": {
+   "2": {
+    "whole": 0.12175070581635268,
+    "family": "people->hub"
+   },
+   "3": {
+    "whole": 0.09249725360923276,
+    "family": "people->hub"
+   },
+   "4": {
+    "whole": 0.057022509019898346,
+    "family": "people->hub"
+   },
+   "5": {
+    "whole": 0.03168938106394919,
+    "family": "people->hub"
+   }
+  }
+ }
+}
