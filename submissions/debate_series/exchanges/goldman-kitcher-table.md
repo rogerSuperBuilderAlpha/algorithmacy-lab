@@ -1,0 +1,11 @@
+# Comparison table: Goldman and Kitcher (with Talbott and Copp)
+
+Paste-ready Markdown for the Substack post "Who Decides Which Truths Count?" (Goldman / Kitcher). The image posted to Substack is rendered from [`goldman-kitcher-table.html`](goldman-kitcher-table.html); a high-resolution PNG was generated locally as `goldman-kitcher-table.png` (the GitHub connector used for this commit cannot write that binary file). Every cell matches the posted table.
+
+| Question | Alvin Goldman | Philip Kitcher (with Talbott and Copp) |
+|---|---|---|
+| Standard for a good social practice | Net increase in true belief (V-value) on questions of interest, later allowing an “extended” weighted model (Goldman, 1999a; Goldman, 2002b, p. 218, as quoted in Claveau & Veillette, 2022). | Progress toward significant truths that serve human practical and intellectual aims (Kitcher, 2002, abstract; Kitcher, 2001, as discussed in Magnus, 2010). |
+| Role of individual interests | A minimal gatekeeper that switches V-value on for questions an agent already cares about (Goldman, 2000, p. 321, as quoted in Claveau & Veillette, 2022). | A normative problem calling for collective deliberation over which interests deserve priority (Kitcher, 2001, as discussed in Hausman, 2003). |
+| Unit of analysis | Individual believers linked by social practices, grounded in methodological individualism (Goldman, 2002b, p. 222, as quoted in Remedios, 2013). | Inquiry communities and democratic publics; Talbott presses for a more collective unit than lone believers (Kitcher, 2001, as discussed in Magnus, 2010; Talbott, 2002, abstract). |
+| Role of democracy | The veritistic scoreboard applied to democratic citizenship (Goldman, 2002a). | Research agendas set by well-ordered deliberation; Copp emphasizes the distribution of knowledge (Kitcher, 2001, pp. 118-123, as discussed in Magnus, 2010; Copp, 2002, abstract). |
+| Status of truth | Realist correspondence truth anchored in real-world truth makers, against constructivist skepticism (Goldman, 1999a, p. 68, as quoted in Rysiew, 2003). | A shared commitment to truth, paired with value-sensitive selection of which truths to pursue (Kitcher, 2002, abstract; Kitcher, 2001, as discussed in Hausman, 2003). |
