@@ -9069,6 +9069,17 @@
       "source": "org_frontier/studies/abstention_floor_rule/FINDINGS.md"
     },
     {
+      "name": "maj5-formula-test",
+      "cmd": "python org_frontier/studies/maj5_formula_test/run.py --quick",
+      "expect": [
+        "MAJ5 eta=0.15 predicted eps*=0.47375",
+        "MAJ5 eta=0.3 predicted eps*=0.47000",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/maj5_formula_test/FINDINGS.md"
+    },
+    {
       "name": "maj4-boundary-scan",
       "cmd": "python org_frontier/studies/maj4_boundary_scan/run.py --quick",
       "expect": [

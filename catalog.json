@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 336,
+  "study": 337,
   "foundations": 9,
   "open": 15
  },
@@ -11111,6 +11111,17 @@
    "path": "org_frontier/studies/maj5_boundary_scan",
    "reproduce": [
     "python org_frontier/studies/maj5_boundary_scan/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "maj5_formula_test",
+   "title": "maj5_formula_test: does ε* = 0.5 − η(1−2η)/(n−1) predict the five-party majority step at η = 0.15 and 0.30?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), whole Φ = largest Φ over reachable states, `noisy_tpm`. Hypotheses and method committed first (`2a88246ea116875c68fdf5ee83b72fc77fdf06da`)",
+   "path": "org_frontier/studies/maj5_formula_test",
+   "reproduce": [
+    "python org_frontier/studies/maj5_formula_test/run.py --quick"
    ],
    "runtime": "fast"
   },
