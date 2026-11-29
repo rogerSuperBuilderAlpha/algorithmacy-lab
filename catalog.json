@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 349,
+  "study": 350,
   "foundations": 9,
   "open": 15
  },
@@ -10924,6 +10924,17 @@
    "path": "org_frontier/studies/listener_cost_derivation",
    "reproduce": [
     "python org_frontier/studies/listener_cost_derivation/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "listener_cut_values",
+   "title": "Read the cut values of each listener isolation",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listener_cut_values/hypotheses.md) and committed (c71e0617, branch `study/nov28-topo-batch21`) before any isolation partition was read one by one. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/listener_cut_values",
+   "reproduce": [
+    "python org_frontier/studies/listener_cut_values/run.py --quick"
    ],
    "runtime": "fast"
   },
