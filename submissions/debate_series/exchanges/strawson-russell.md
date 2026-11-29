@@ -8,7 +8,7 @@ Shape: 2 pieces seven years apart: target, reply
 | id | `strawson-russell` |
 | cluster | C. Mind, language, truth |
 | citation status | **VERIFIED** (checked 2026-11-28) |
-| post status | Researching |
+| post status | Final copy ready (2026-11-29): [strawson-russell-post-FINAL.md](strawson-russell-post-FINAL.md); verification: [strawson-russell-verification.md](strawson-russell-verification.md) |
 | proposed order | 4 of first six |
 
 ## Papers and citations (APA 7)
