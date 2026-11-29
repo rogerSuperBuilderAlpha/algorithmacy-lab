@@ -5714,6 +5714,15 @@
       "source": "org_frontier/studies/matched_imputer_exact_phi/FINDINGS.md"
     },
     {
+      "name": "listener-cost-derivation",
+      "cmd": "python org_frontier/studies/listener_cost_derivation/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listener_cost_derivation/FINDINGS.md"
+    },
+    {
       "name": "fielded-w-landmark",
       "cmd": "python org_frontier/studies/fielded_w_landmark/analyze_fielded.py",
       "expect": [
