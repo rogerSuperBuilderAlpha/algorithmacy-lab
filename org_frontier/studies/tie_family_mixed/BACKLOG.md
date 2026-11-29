@@ -4,3 +4,4 @@
 2. Sweep the reader variants over their reachable states; eight-node subsystem search.
 3. XOR listener rule and listeners that read each other.
 4. Not started: mixed rules with the copy listener read by A instead of P1.
+5. Not started: reader variants over their reachable states.
