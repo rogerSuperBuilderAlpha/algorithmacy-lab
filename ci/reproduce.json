@@ -150,6 +150,16 @@
       "source": "org_frontier/studies/stop_position_matters/FINDINGS.md"
     },
     {
+      "name": "triad-vs-dyad",
+      "cmd": "python org_frontier/studies/triad_vs_dyad/run.py --quick",
+      "expect": [
+        "p=0.02 q=0.02 standalone_dyad=1.864816 closed_form=0.932408 match=False in_context_dyad=0.930595",
+        "p=0.08 q=0.1 standalone_dyad=0.702141 closed_form=0.702141 match=True in_context_dyad=0.694140"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/triad_vs_dyad/FINDINGS.md"
+    },
+    {
       "name": "disagreement-predictor",
       "cmd": "python org_frontier/studies/disagreement_predictor/run.py --quick",
       "expect": [

@@ -21,3 +21,6 @@ Systems per cell, all-on present state, PyPhi pinned at b78d0e342: stand-alone d
 - **H4.** The reported cut family of the triad and of the tetrad (hub->people when m Lh < Ls, otherwise people->hub) matches in all 35 cells each (no cell is an exact tie).
 
 Refutation: any bar missed counts as refuted as written. A failed control means I stop. Post-hoc looks are labelled.
+
+---
+**Erratum (added after the run; the committed text above is unchanged in git history, commit 463659db).** The disclosure above says the two quick-check cells showed a stand-alone dyad that did not match the closed form. That was a misreading: the `--quick` output I looked at printed the best *in-context* pair (a pair cut from the triad network with the third node held as background), not the stand-alone dyad. The stand-alone dyad matched at (0.08, 0.10) (0.702141 = 0.702141). What the quick check actually showed is that the in-context pairs differ from the stand-alone dyad (0.694 and 0.156 against 0.702 and 0.241). The full run below shows the same, and also one real C1 failure at (0.02, 0.02).
