@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 338,
+  "study": 340,
   "foundations": 9,
   "open": 15
  },
@@ -10907,6 +10907,17 @@
   },
   {
    "kind": "study",
+   "id": "listener_cost_derivation",
+   "title": "Where the per-listener costs come from, and the no-OR branch",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listener_cost_derivation/hypotheses.md) and committed (f60c06df, branch `study/nov28-topo-batch19`) before any system with a new listener rule was scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/listener_cost_derivation",
+   "reproduce": [
+    "python org_frontier/studies/listener_cost_derivation/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "listeners_k4",
    "title": "Private listeners on the four-platform mismatched triangle",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_k4/hypotheses.md) and committed (ec261a80) before the full run. All numbers from",
@@ -12707,6 +12718,17 @@
    "path": "org_frontier/studies/topology_aware_imputer",
    "reproduce": [
     "python org_frontier/studies/topology_aware_imputer/analyze_imputer.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "triad_vs_dyad",
+   "title": "Do the hub laws say anything about triads versus dyads? (control failed: 34 of 35)",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 463659db62b5633bd3ca44cc5029a0f96d7fe7c0. All numbers are from `results/results.json`",
+   "path": "org_frontier/studies/triad_vs_dyad",
+   "reproduce": [
+    "python org_frontier/studies/triad_vs_dyad/run.py --quick"
    ],
    "runtime": "fast"
   },

@@ -1,0 +1,437 @@
+{
+ "grid": {
+  "p": [
+   0.02,
+   0.08,
+   0.14,
+   0.25,
+   0.35
+  ],
+  "q": [
+   0.02,
+   0.06,
+   0.1,
+   0.15,
+   0.2,
+   0.3,
+   0.4
+  ],
+  "n_cells": 35
+ },
+ "cells": {
+  "0.02,0.02": {
+   "dyad": 0.9324078496286003,
+   "triad": 1.80169572840583,
+   "tetrad": 2.4564146776201508,
+   "dyad_closed_check": 0.9324078496286003,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": true,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.9323043334775518
+  },
+  "0.02,0.06": {
+   "dyad": 0.838966928144963,
+   "triad": 1.5772578249125304,
+   "tetrad": 2.2239335331266674,
+   "dyad_closed_check": 0.838966928144963,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": true,
+   "triad_family": "hub->people",
+   "tetrad_family": "hub->people",
+   "triad_over_dyad": 1.88
+  },
+  "0.02,0.1": {
+   "dyad": 0.7479332715814659,
+   "triad": 1.346279888846639,
+   "tetrad": 1.8174778499429625,
+   "dyad_closed_check": 0.7479332715814659,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": true,
+   "triad_family": "hub->people",
+   "tetrad_family": "hub->people",
+   "triad_over_dyad": 1.8000000000000003
+  },
+  "0.02,0.15": {
+   "dyad": 0.6376904437203599,
+   "triad": 1.0840737543246117,
+   "tetrad": 1.3821940367638799,
+   "dyad_closed_check": 0.6376904437203599,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": true,
+   "triad_family": "hub->people",
+   "tetrad_family": "hub->people",
+   "triad_over_dyad": 1.7
+  },
+  "0.02,0.2": {
+   "dyad": 0.531608373608308,
+   "triad": 0.8505733977732929,
+   "tetrad": 1.0206880773279516,
+   "dyad_closed_check": 0.531608373608308,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": true,
+   "triad_family": "hub->people",
+   "tetrad_family": "hub->people",
+   "triad_over_dyad": 1.6
+  },
+  "0.02,0.3": {
+   "dyad": 0.33300280343878574,
+   "triad": 0.4662039248143,
+   "tetrad": 0.489514121055015,
+   "dyad_closed_check": 0.33300280343878574,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": true,
+   "triad_family": "hub->people",
+   "tetrad_family": "hub->people",
+   "triad_over_dyad": 1.4
+  },
+  "0.02,0.4": {
+   "dyad": 0.15466423063027074,
+   "triad": 0.1855970767563249,
+   "tetrad": 0.1670373690806924,
+   "dyad_closed_check": 0.15466423063027074,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "hub->people",
+   "tetrad_family": "hub->people",
+   "triad_over_dyad": 1.2
+  },
+  "0.08,0.02": {
+   "dyad": 0.7931427188801111,
+   "triad": 1.320428054285316,
+   "tetrad": 1.4384877076466474,
+   "dyad_closed_check": 0.7931427188801111,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": true,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.6648051136997295
+  },
+  "0.08,0.06": {
+   "dyad": 0.7607695466809229,
+   "triad": 1.315617858305745,
+   "tetrad": 1.4381259384591327,
+   "dyad_closed_check": 0.7607695466809229,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": true,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.7293250814855934
+  },
+  "0.08,0.1": {
+   "dyad": 0.7021414386274987,
+   "triad": 1.2411909320846195,
+   "tetrad": 1.4365293867348146,
+   "dyad_closed_check": 0.7021414386274987,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": true,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.767722091023171
+  },
+  "0.08,0.15": {
+   "dyad": 0.598648171655848,
+   "triad": 1.0177018918149416,
+   "tetrad": 1.2975699120640505,
+   "dyad_closed_check": 0.598648171655848,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": true,
+   "triad_family": "hub->people",
+   "tetrad_family": "hub->people",
+   "triad_over_dyad": 1.7
+  },
+  "0.08,0.2": {
+   "dyad": 0.49906092216290143,
+   "triad": 0.7984974754606423,
+   "tetrad": 0.9581969705527709,
+   "dyad_closed_check": 0.49906092216290143,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": true,
+   "triad_family": "hub->people",
+   "tetrad_family": "hub->people",
+   "triad_over_dyad": 1.6
+  },
+  "0.08,0.3": {
+   "dyad": 0.31261487669763566,
+   "triad": 0.4376608273766899,
+   "tetrad": 0.45954386874552433,
+   "dyad_closed_check": 0.31261487669763566,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": true,
+   "triad_family": "hub->people",
+   "tetrad_family": "hub->people",
+   "triad_over_dyad": 1.4
+  },
+  "0.08,0.4": {
+   "dyad": 0.14519499202025418,
+   "triad": 0.17423399042430499,
+   "tetrad": 0.15681059138187448,
+   "dyad_closed_check": 0.14519499202025418,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "hub->people",
+   "tetrad_family": "hub->people",
+   "triad_over_dyad": 1.1999999999999997
+  },
+  "0.14,0.02": {
+   "dyad": 0.6594139385207901,
+   "triad": 0.957872684674937,
+   "tetrad": 0.8892991839266442,
+   "dyad_closed_check": 0.6594139385207901,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.452612128314508
+  },
+  "0.14,0.06": {
+   "dyad": 0.6324990838872884,
+   "triad": 0.9543832440183172,
+   "tetrad": 0.889075531655223,
+   "dyad_closed_check": 0.6324990838872884,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.5089085001558495
+  },
+  "0.14,0.1": {
+   "dyad": 0.6055842292537869,
+   "triad": 0.9465853926500393,
+   "tetrad": 0.8880885144301293,
+   "dyad_closed_check": 0.6055842292537869,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.5630945241365366
+  },
+  "0.14,0.15": {
+   "dyad": 0.5596058995913362,
+   "triad": 0.8862096053341485,
+   "tetrad": 0.8844461594326747,
+   "dyad_closed_check": 0.5596058995913362,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.583631634300713
+  },
+  "0.14,0.2": {
+   "dyad": 0.46651347071749477,
+   "triad": 0.7464215531479917,
+   "tetrad": 0.837798096299404,
+   "dyad_closed_check": 0.46651347071749477,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": true,
+   "triad_family": "hub->people",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.6000000000000003
+  },
+  "0.14,0.3": {
+   "dyad": 0.29222694995648546,
+   "triad": 0.40911772993907963,
+   "tetrad": 0.42957361643603353,
+   "dyad_closed_check": 0.29222694995648546,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": true,
+   "triad_family": "hub->people",
+   "tetrad_family": "hub->people",
+   "triad_over_dyad": 1.4
+  },
+  "0.14,0.4": {
+   "dyad": 0.1357257534102376,
+   "triad": 0.1628709040922851,
+   "tetrad": 0.1465838136830566,
+   "dyad_closed_check": 0.1357257534102376,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "hub->people",
+   "tetrad_family": "hub->people",
+   "triad_over_dyad": 1.2
+  },
+  "0.25,0.02": {
+   "dyad": 0.4299474380300498,
+   "triad": 0.4997918401332223,
+   "tetrad": 0.37890710109291964,
+   "dyad_closed_check": 0.4299474380300498,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.1624486993647138
+  },
+  "0.25,0.06": {
+   "dyad": 0.4123985630084151,
+   "triad": 0.4979711451758341,
+   "tetrad": 0.378811808715114,
+   "dyad_closed_check": 0.4123985630084151,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.2074997098514935
+  },
+  "0.25,0.1": {
+   "dyad": 0.39484968798678044,
+   "triad": 0.49390243902439024,
+   "tetrad": 0.37839126651486393,
+   "dyad_closed_check": 0.39484968798678044,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.2508619205010645
+  },
+  "0.25,0.15": {
+   "dyad": 0.372913594209737,
+   "triad": 0.4848993288590604,
+   "tetrad": 0.3768393544045402,
+   "dyad_closed_check": 0.372913594209737,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.3002994162404802
+  },
+  "0.25,0.2": {
+   "dyad": 0.35097750043269377,
+   "triad": 0.4705882352941176,
+   "tetrad": 0.3730809321847514,
+   "dyad_closed_check": 0.35097750043269377,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.3407931696874151
+  },
+  "0.25,0.3": {
+   "dyad": 0.2548490842643768,
+   "triad": 0.35678871797012757,
+   "tetrad": 0.32491560090074334,
+   "dyad_closed_check": 0.2548490842643768,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "hub->people",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.4000000000000001
+  },
+  "0.25,0.4": {
+   "dyad": 0.11836548262520719,
+   "triad": 0.14203857915024864,
+   "tetrad": 0.12783472123522377,
+   "dyad_closed_check": 0.11836548262520719,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "hub->people",
+   "tetrad_family": "hub->people",
+   "triad_over_dyad": 1.2000000000000002
+  },
+  "0.35,0.02": {
+   "dyad": 0.24111190401262592,
+   "triad": 0.23427593743438152,
+   "tetrad": 0.15646906198338245,
+   "dyad_closed_check": 0.24111190401262592,
+   "triad_above_dyad": false,
+   "tetrad_above_triad": false,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 0.9716481581187861
+  },
+  "0.35,0.06": {
+   "dyad": 0.2312706018080289,
+   "triad": 0.23342249209239577,
+   "tetrad": 0.15642971115325444,
+   "dyad_closed_check": 0.2312706018080289,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.0093046425595982
+  },
+  "0.35,0.1": {
+   "dyad": 0.221429299603432,
+   "triad": 0.23151529819439123,
+   "tetrad": 0.15625604894579578,
+   "dyad_closed_check": 0.221429299603432,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.0455495212649035
+  },
+  "0.35,0.15": {
+   "dyad": 0.20912767184768574,
+   "triad": 0.22729511710210806,
+   "tetrad": 0.15561518940137817,
+   "dyad_closed_check": 0.20912767184768574,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.0868725075639643
+  },
+  "0.35,0.2": {
+   "dyad": 0.19682604409193952,
+   "triad": 0.22058683459044398,
+   "tetrad": 0.15406315514925772,
+   "dyad_closed_check": 0.19682604409193952,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.1207197482839495
+  },
+  "0.35,0.3": {
+   "dyad": 0.17222278858044707,
+   "triad": 0.19523313528970476,
+   "tetrad": 0.1450522822657391,
+   "dyad_closed_check": 0.17222278858044707,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "people->hub",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.1336080253892145
+  },
+  "0.35,0.4": {
+   "dyad": 0.10258341827517958,
+   "triad": 0.12310010193021548,
+   "tetrad": 0.10477257444869209,
+   "dyad_closed_check": 0.10258341827517958,
+   "triad_above_dyad": true,
+   "tetrad_above_triad": false,
+   "triad_family": "hub->people",
+   "tetrad_family": "people->hub",
+   "triad_over_dyad": 1.1999999999999997
+  }
+ },
+ "counts": {
+  "triad_above_dyad": 34,
+  "triad_below_dyad": [
+   "0.35,0.02"
+  ],
+  "tetrad_above_triad": 14,
+  "tetrad_above_triad_cells": [
+   "0.02,0.02",
+   "0.02,0.06",
+   "0.02,0.1",
+   "0.02,0.15",
+   "0.02,0.2",
+   "0.02,0.3",
+   "0.08,0.02",
+   "0.08,0.06",
+   "0.08,0.1",
+   "0.08,0.15",
+   "0.08,0.2",
+   "0.08,0.3",
+   "0.14,0.2",
+   "0.14,0.3"
+  ],
+  "min_abs_margin_triad_dyad": 0.002151890284366853,
+  "min_abs_margin_tetrad_triad": 0.0017634459014738146
+ },
+ "bars": {
+  "phi_tol": 1e-06,
+  "zero_tol": 1e-09
+ }
+}
