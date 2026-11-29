@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 334,
+  "study": 335,
   "foundations": 9,
   "open": 15
  },
@@ -12608,6 +12608,17 @@
    "path": "org_frontier/studies/tie_aware_panels",
    "reproduce": [
     "python org_frontier/studies/tie_aware_panels/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "tie_family_mixed",
+   "title": "Does the tie-family rule predict mixed listener rules?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/tie_family_mixed/hypotheses.md) and committed (9156cfd5, branch `study/nov28-topo-batch18`) before any mixed-rule system was scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/tie_family_mixed",
+   "reproduce": [
+    "python org_frontier/studies/tie_family_mixed/run.py --quick"
    ],
    "runtime": "fast"
   },
