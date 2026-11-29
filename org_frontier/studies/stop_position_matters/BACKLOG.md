@@ -4,4 +4,4 @@
 2. Why every network that stops at position 0 disagrees (304 of 304 at 3 nodes, 36 of 36 at 4 nodes): derive it from the cut at position 0.
 3. Why two stop columns that correlate only 0.74 cost so much more together (8.1 points) than alone (about 2): possibly the model uses them as a pair; test with a refit that uses a single stop feature.
 
-Note: items 1-3 above were not attempted in this study.
+Note: items 1-3 above were not attempted here.
