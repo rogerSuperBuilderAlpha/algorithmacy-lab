@@ -563,6 +563,7 @@ Multi-experiment batteries on one theme.
 - **[Why a third relay doubles φ](org_frontier/studies/relay_cut_edges/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), "or" chain S → B1..Bk → P1–P3 → S, mediator quota 1, r = 0, all-zero state
 - **[Relay flips: relayers that flip, gate, or sit on unequal arms](org_frontier/studies/relay_flips/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Relay length: how long can the loop through other people be?](org_frontier/studies/relay_length/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
+- **[Why the best one-edge cut jumps by 4 at four relays](org_frontier/studies/relay_one_edge_cuts/README.md)** — Exact cut-matrix sizes for the "or" chain S → B1..Bk → P1–P3 → S (PyPhi pin `b78d0e342`, mediator quota 1, r = 0)
 - **[Two relays and the last hop together](org_frontier/studies/relays_and_last_hop/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), full group only, every reachable state. Hypotheses pushed in `45726241` before
 - **[Residual phase boundary (F28)](org_frontier/studies/residual_phase_boundary/README.md)** — that instability is shared with other classifier-uncertain forms (H3 refuted).** One-bit flips in
 - **[Residual phase boundary on unc k=2 misses (F28)](org_frontier/studies/residual_phase_boundary_unc/README.md)** — One-bit truth-table flips flip the exact Φ verdict for **37.1%** of neighbours of the 75 n=4
