@@ -129,7 +129,6 @@ every number in it.
 | 2026-11-23 | [A fitted formula for the drifting ratio missed by a quarter](2026-11-23-the-drifting-ratio.md) | [`org_frontier/studies/drifting_ratio/`](../../org_frontier/studies/drifting_ratio/) |
 | 2026-11-23 | [With five people in step, the coin-flip decides every close call](2026-11-23-five-in-step.md) | [`org_frontier/studies/five_party_ties/`](../../org_frontier/studies/five_party_ties/) |
 | 2026-11-28 | [The cheapest way to split a ring never changes shape, and the cheapest way to split a fully connected group is to separate everyone](2026-11-28-the-cut-that-breaks-first.md) | [`org_frontier/studies/cut_shapes/`](../../org_frontier/studies/cut_shapes/) |
-| 2026-11-28 | [The odd fraction at eight and nine parts](2026-11-28-the-odd-fraction-at-eight-and-nine-parts.md) | [`org_frontier/studies/cause_selectivity_k7/`](../../org_frontier/studies/cause_selectivity_k7/) |
 | 2026-11-23 | [The two kinds of error match only going forward, and only up to 20%](2026-11-23-the-forward-match.md) | [`org_frontier/studies/unanimous_repertoires/`](../../org_frontier/studies/unanimous_repertoires/) |
 | 2026-11-28 | [Why the score is the number of cut connections](2026-11-28-why-the-score-is-the-cut-count.md) | [`org_frontier/studies/cut_count_derivation/`](../../org_frontier/studies/cut_count_derivation/) |
 | 2026-11-23 | [Having a voter who can win alone doesn't tell you when the error formula holds](2026-11-23-the-split-failed.md) | [`org_frontier/studies/majority_factor_split/`](../../org_frontier/studies/majority_factor_split/) |
@@ -168,6 +167,7 @@ every number in it.
 | 2026-11-23 | [A go-between who reverses the message changes nothing; one with an outside switch splits the group](2026-11-23-relay-flips.md) | [`org_frontier/studies/relay_flips/`](../../org_frontier/studies/relay_flips/) |
 | 2026-11-23 | [The party nobody needs, and why vote weights don't matter](2026-11-23-the-party-nobody-needs.md) | [`org_frontier/studies/weighted_equivalence/`](../../org_frontier/studies/weighted_equivalence/) |
 | 2026-11-28 | [Private listeners change nothing for four mismatched platforms either](2026-11-28-listeners-change-nothing-again.md) | [`org_frontier/studies/listeners_k4/`](../../org_frontier/studies/listeners_k4/) |
+| 2026-11-28 | [The odd fraction at eight and nine parts](2026-11-28-the-odd-fraction-at-eight-and-nine-parts.md) | [`org_frontier/studies/cause_selectivity_k7/`](../../org_frontier/studies/cause_selectivity_k7/) |
 | 2026-11-23 | [A group holds together only if the coordinator moves first, and not alone](2026-11-23-who-moves-first.md) | [`org_frontier/studies/partial_sync_quorum/`](../../org_frontier/studies/partial_sync_quorum/) |
 | 2026-11-23 | [Put a messenger between the coordinator and the people, and the group binds a third as tightly](2026-11-23-the-relay.md) | [`org_frontier/studies/delay_quorum/`](../../org_frontier/studies/delay_quorum/) |
 | 2026-11-23 | [A platform's decision can pass through a chain of people and still bind them all](2026-11-23-relay-length.md) | [`org_frontier/studies/relay_length/`](../../org_frontier/studies/relay_length/) |
