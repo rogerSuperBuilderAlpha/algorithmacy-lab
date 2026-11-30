@@ -594,6 +594,7 @@ Multi-experiment batteries on one theme.
 - **[Parties that read the learner through different amounts of noise](org_frontier/studies/party_flips/README.md)** — PyPhi pin `b78d0e342`; (2,1), r = 0.1; hypotheses committed in `7d8646ab` before the run. Controls passed (uniform e = 0.1: "and" 0.0104311, "or" 0.0227622)
 - **[The post-hoc party-noise factor, tested on new cases and refuted](org_frontier/studies/party_noise_factor/README.md)** — Both pre-registered hypotheses were refuted. The factor missed 10 of 20 cases; it held exactly for
 - **[Party vs mediator noise (agenda #7)](org_frontier/studies/party_vs_mediator_noise/README.md)** — mediator-column flip-noise collapse the triad at the **same** p*=0.5
+- **[When a one-person outgoing cut is free](org_frontier/studies/people_effect_free/README.md)** — Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a one-person outgoing…
 - **[Phase-lock under exact Φ (agenda V4 #2)](org_frontier/studies/phase_lock_exact_phi/README.md)** — multifamily panel (AUC **1.000**) where **alternation** cliffs
 - **[Φ-ascent adaptive mediator (agenda #14)](org_frontier/studies/phi_ascent_mediator/README.md)** — Φ does **not** converge to the conjunctive hub. Under fixed party
 - **[Placement equality: party-side vs mediator-side noise on seven quorum rules](org_frontier/studies/placement_equality/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), full group, every reachable state. Hypotheses pushed in

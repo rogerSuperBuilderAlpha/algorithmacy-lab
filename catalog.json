@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 435,
+  "study": 436,
   "foundations": 9,
   "open": 15
  },
@@ -12411,6 +12411,15 @@
     "python org_frontier/studies/party_vs_mediator_noise/analyze_locus.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "people_effect_free",
+   "title": "When a one-person outgoing cut is free",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a one-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 85a8f640af7c1df0b577d182e2930efafa93c125. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/people_effect_free",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
