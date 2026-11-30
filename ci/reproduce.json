@@ -10677,13 +10677,15 @@
       "source": "org_frontier/studies/f1_early_stop_error/FINDINGS.md"
     },
     {
-      "name": "outgoing-effect-is-one",
-      "cmd": "python org_frontier/studies/outgoing_effect_is_one/run.py --quick",
+      "name": "people-cause-s2",
+      "cmd": "python org_frontier/studies/people_cause_s2/run.py --quick",
       "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+        "p10=0.22 p01=0.22 q10=0.12 q01=0.12 m=4 k=4 on sys=0.308257 cau=0.213179 pred=0.213179",
+        "p10=0.22 p01=0.22 q10=0.12 q01=0.12 m=4 k=3 on sys=0.000000 cau=0.137622 pred=0.137622",
+        "p10=0.1 p01=0.22 q10=0.07 q01=0.28 m=4 k=1 on sys=-0.000000 cau=0.019651 pred=0.078495"
       ],
-      "timeout": 300,
-      "source": "org_frontier/studies/outgoing_effect_is_one/FINDINGS.md"
+      "timeout": 180,
+      "source": "org_frontier/studies/people_cause_s2/FINDINGS.md"
     }
   ]
 }
