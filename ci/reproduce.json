@@ -10635,13 +10635,14 @@
       "source": "org_frontier/studies/f1_g222_census/FINDINGS.md"
     },
     {
-      "name": "outgoing-effect-is-one",
-      "cmd": "python org_frontier/studies/outgoing_effect_is_one/run.py --quick",
+      "name": "early-stop-error",
+      "cmd": "python org_frontier/studies/early_stop_error/run.py --quick",
       "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+        "early_stop_error (3,1,1,1) q=4 eta=0.25 eps=0.47 n_states=32 one_light_off=11110,11101,11011",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
       ],
-      "timeout": 300,
-      "source": "org_frontier/studies/outgoing_effect_is_one/FINDINGS.md"
+      "timeout": 120,
+      "source": "org_frontier/studies/early_stop_error/FINDINGS.md"
     }
   ]
 }
