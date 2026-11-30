@@ -48,7 +48,7 @@ def main():
     ap.add_argument("--write", action="store_true")
     args = ap.parse_args()
     t0 = time.time()
-    rates = (0.20, 0.22, 0.24) if args.quick else RATES
+    rates = (0.20, 0.202, 0.22, 0.224, 0.226, 0.24) if args.quick else RATES
     try:
         CACHE.mkdir(parents=True, exist_ok=True)
         cache_ok = True
