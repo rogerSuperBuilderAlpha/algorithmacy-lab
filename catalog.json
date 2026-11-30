@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 376,
+  "study": 378,
   "foundations": 9,
   "open": 15
  },
@@ -9471,6 +9471,17 @@
   },
   {
    "kind": "study",
+   "id": "asymmetric_noise_law",
+   "title": "When the two kinds of noise are uneven, the same formula still works",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 299c157ef53c7bf45bfe0b0893d622d15d459a9d. All numbers from `results/results.json`",
+   "path": "org_frontier/studies/asymmetric_noise_law",
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_noise_law/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "asymmetric_relay",
    "title": "One-way relay",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -12567,15 +12578,6 @@
   },
   {
    "kind": "study",
-   "id": "specified_cause_mode",
-   "title": "Is the specified cause state just the most likely previous state?",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published networks from `why_incoming_zero_cause` (pairs (2,1), (3,1), (3,2) in \"and\" e = 0.0 and \"or\" e = 0.5; every reachable state). Hypotheses committed first (`1e4bcfb443af627abac927f47cf96d4282d4859b`)",
-   "path": "org_frontier/studies/specified_cause_mode",
-   "reproduce": [],
-   "runtime": "unregistered"
-  },
-  {
-   "kind": "study",
    "id": "specified_state_ties",
    "title": "Specified-state ties",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 384 cells: m = 2 (k = 1, 2; (p,q) = (.05,.40), (.12,.15)), m = 3 (k = 1, 2, 3; (.12,.15), (.02,.35)), m = 4 (k = 1..4; (.12,.15)), m = 5 (k = 2, 4; (.07,.20)); every present state. Predictions: `predictions.json`, commit 12e475fd",
@@ -13357,6 +13359,17 @@
   },
   {
    "kind": "study",
+   "id": "when_intersection_fires",
+   "title": "when_intersection_fires: the intersection clause fires exactly when one list names everyone",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per network. Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/when_intersection_fires",
+   "reproduce": [
+    "python org_frontier/studies/when_intersection_fires/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "which_cut_wins",
    "title": "Which cut makes the parity hub's repair?",
    "finding": "All six pre-registered hypotheses were supported. For a parity hub (hub plus m = n − 1 people, each person's copy of the hub flipped with rate q, state all-ones), the minimum effect partition is always the complete partition with one of two cut matrices",
@@ -13429,6 +13442,17 @@
    "path": "org_frontier/studies/why_incoming_zero_cause",
    "reproduce": [
     "python org_frontier/studies/why_incoming_zero_cause/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_l0_incoming_match",
+   "title": "Why do (3,1) and (3,2) have the same incoming-only score when the learner is off?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published networks from `incoming_zero_other_states` (pairs (2,1), (3,1), (3,2) in \"and\" e = 0.0 and \"or\" e = 0.5; every reachable L = 0 state). Hypotheses committed first (`e89ceea76e07a9dbe6e3e61d6a4e9a0df657ab5f`)",
+   "path": "org_frontier/studies/why_l0_incoming_match",
+   "reproduce": [
+    "python org_frontier/studies/why_l0_incoming_match/run.py --quick"
    ],
    "runtime": "fast"
   },
