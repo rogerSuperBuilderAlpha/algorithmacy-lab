@@ -5,7 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [The core-to-whole ratio at five answers is thirteen](2026-11-30-the-core-ratio-at-five-answers-is-thirteen.md) | [`org_frontier/studies/median_ratio_k5/`](../../org_frontier/studies/median_ratio_k5/) |
+| 2026-11-30 | [The formula still holds at other quotas, but the walk can stop earlier](2026-11-30-the-ratio-formula-still-holds-at-other-quotas.md) | [`org_frontier/studies/other_quotas_early_stop/`](../../org_frontier/studies/other_quotas_early_stop/) |
 | 2026-11-30 | [The slightly-negative-cut formula holds for a whole family of cuts](2026-11-30-the-ratio-formula-holds-for-the-whole-cut-family.md) | [`org_frontier/studies/ratio_cut_family/`](../../org_frontier/studies/ratio_cut_family/) |
 | 2026-11-30 | [A three-group rule recovered four of the eight overlapping cases, including the one the old rule missed](2026-11-30-a-three-group-rule-matched-half-the-overlaps.md) | [`org_frontier/studies/revised_exclusive_set/`](../../org_frontier/studies/revised_exclusive_set/) |
 | 2026-11-30 | [The rule about the two ends of a count rule still holds at three and six parties](2026-11-30-the-pivotal-ends-rule-holds-at-three-and-six.md) | [`org_frontier/studies/rule_r_beyond_five/`](../../org_frontier/studies/rule_r_beyond_five/) |
