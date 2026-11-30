@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 392,
+  "study": 393,
   "foundations": 9,
   "open": 15
  },
@@ -11496,6 +11496,17 @@
    "path": "org_frontier/studies/mixed_algebra_seats",
    "reproduce": [
     "python org_frontier/studies/mixed_algebra_seats/analyze_mixed_seats.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "mixed_family_b_partners",
+   "title": "mixed_family_b_partners",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/mixed_family_b_partners/hypotheses.md) and committed (`077348e2`, branch `study/nov30-topo-batch29`) before any system whose two Family B listeners use different rules was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/mixed_family_b_partners",
+   "reproduce": [
+    "python org_frontier/studies/mixed_family_b_partners/run.py --quick"
    ],
    "runtime": "fast"
   },
