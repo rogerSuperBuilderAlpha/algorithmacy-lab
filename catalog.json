@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 402,
+  "study": 403,
   "foundations": 9,
   "open": 15
  },
@@ -11498,6 +11498,15 @@
     "python org_frontier/studies/matched_imputer_exact_phi/analyze_matched.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "mediator_also_learns",
+   "title": "A mediator that also learns",
+   "finding": "Hypotheses were committed first at `a8f6e3eb7e684abc672fe4f748cc86e5e0082d67` (`study/nov30-mediator-also-learns-hyp`). The run used that text as written. H1–H5 all SUPPORTED. No prediction failed. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell only",
+   "path": "org_frontier/studies/mediator_also_learns",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
