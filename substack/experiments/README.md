@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [What the nineteen overlapping cases have in common — and what they don't](2026-11-30-what-the-nineteen-overlap-cases-have-in-common.md) | [`org_frontier/studies/nineteen_overlap_census/`](../../org_frontier/studies/nineteen_overlap_census/) |
 | 2026-11-30 | [The two-person formula misses when the quota is one](2026-11-30-the-two-person-formula-misses-when-the-quota-is-one.md) | [`org_frontier/studies/people_cause_s2/`](../../org_frontier/studies/people_cause_s2/) |
 | 2026-11-30 | [How large the early-stop score error is on F1](2026-11-30-how-large-the-early-stop-score-error-is-on-f1.md) | [`org_frontier/studies/f1_early_stop_error/`](../../org_frontier/studies/f1_early_stop_error/) |
 | 2026-11-30 | [The three-group rule matched one of ten fresh overlapping cases](2026-11-30-the-three-group-rule-matched-one-of-ten-fresh-overlaps.md) | [`org_frontier/studies/three_group_fresh_overlaps/`](../../org_frontier/studies/three_group_fresh_overlaps/) |
