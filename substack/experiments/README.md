@@ -5,7 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [Why a hub that needs only some of its people can lose one for free](2026-11-30-why-one-person-can-be-cut-for-free.md) | [`org_frontier/studies/spare_person_cut/`](../../org_frontier/studies/spare_person_cut/) |
+| 2026-11-30 | [Why the two cuts cost the same](2026-11-30-why-the-two-cuts-cost-the-same.md) | [`org_frontier/studies/why_the_cuts_tie/`](../../org_frontier/studies/why_the_cuts_tie/) |
 | 2026-11-30 | [The other cut that goes negative](2026-11-30-the-other-cut-that-goes-negative.md) | [`org_frontier/studies/second_negative_cut/`](../../org_frontier/studies/second_negative_cut/) |
 | 2026-11-30 | [The missing jump sits a little early](2026-11-30-the-missing-jump-sits-a-little-early.md) | [`org_frontier/studies/gap_step_10000/`](../../org_frontier/studies/gap_step_10000/) |
 | 2026-11-30 | [When two ways of splitting a group cost the same, the score does not double](2026-11-30-when-two-splits-cost-the-same.md) | [`org_frontier/studies/family_ties_r_ge2/`](../../org_frontier/studies/family_ties_r_ge2/) |
@@ -207,6 +207,7 @@ every number in it.
 | 2026-11-23 | [Give a "do they disagree?" rule a middle option, and the whole trio can become one unit](2026-11-23-how-far-apart.md) | [`org_frontier/studies/ternary_lift_panel/`](../../org_frontier/studies/ternary_lift_panel/) |
 | 2026-11-23 | [Change the measuring tool's settings, and the yes/no answer stays the same](2026-11-23-settings-check.md) | [`org_frontier/studies/iit4_settings_robustness/`](../../org_frontier/studies/iit4_settings_robustness/) |
 | 2026-11-23 | [A marketplace that needs "some buyer and some seller" does not hold together as a whole](2026-11-23-two-sided-markets.md) | [`org_frontier/studies/two_sided_platform/`](../../org_frontier/studies/two_sided_platform/) |
+| 2026-11-30 | [When the listeners are off](2026-11-30-when-the-listeners-are-off.md) | [`org_frontier/studies/listener_zero_sweep/`](../../org_frontier/studies/listener_zero_sweep/) |
 | 2026-11-23 | [Adding a "maybe" to a majority vote doesn't change who is bound together](2026-11-23-three-way-votes.md) | [`org_frontier/studies/ternary_majority_noise/`](../../org_frontier/studies/ternary_majority_noise/) |
 | 2026-11-23 | [A slow coordinator doesn't bind a majority vote; slow people can](2026-11-23-the-slow-coordinator.md) | [`org_frontier/studies/lazy_update/`](../../org_frontier/studies/lazy_update/) |
 | 2026-11-23 | [The coordinator's mistakes and the people's mistakes look the same only when everyone agrees](2026-11-23-the-unanimous-moment.md) | [`org_frontier/studies/placement_equality/`](../../org_frontier/studies/placement_equality/) |
