@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 468,
+  "study": 469,
   "foundations": 9,
   "open": 15
  },
@@ -13796,6 +13796,15 @@
     "python org_frontier/studies/tied_cut_check/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "tight_other_zeros",
+   "title": "tight_other_zeros",
+   "finding": "Hypotheses were committed first at `f98a3036f9c71975e7bccdcf6ffa49f58d9aa661` (`study/nov30-tight-other-zeros-hyp`). The run used that text as written. H1, H3, H4, and H5 SUPPORTED. H2 REFUTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
+   "path": "org_frontier/studies/tight_other_zeros",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
