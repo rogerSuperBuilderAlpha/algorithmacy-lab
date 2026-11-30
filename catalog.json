@@ -12623,6 +12623,17 @@
   },
   {
    "kind": "study",
+   "id": "people_cause_s3_off",
+   "title": "When everyone is off, a three-person outgoing cut is free at quota four or more, and uses weights 1/8, 1/2, and 7/8 at quotas one, two, and three",
+   "finding": "Official grid: 96 all-off networks, eight fresh 4-tuples, m = 3, 4, and 5, every quota k from 1 through m, a three-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at ace5e148d20641d8425edab90b9880922d8b3919. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/people_cause_s3_off",
+   "reproduce": [
+    "python org_frontier/studies/people_cause_s3_off/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "people_effect_free",
    "title": "When a one-person outgoing cut is free",
    "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a one-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 85a8f640af7c1df0b577d182e2930efafa93c125. All bars held; no predictions refuted. Misses: none",
@@ -14465,17 +14476,6 @@
    "path": "org_frontier/studies/why_the_cuts_tie",
    "reproduce": [
     "python org_frontier/studies/why_the_cuts_tie/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "why_two_tight_relay_zeros",
-   "title": "Why two tight-network zeros with the mediator on and the parties off score 0, and the other two do not",
-   "finding": "Hypotheses were fixed in `hypotheses.md` at commit `2c6a4b07c69dcebbc052ba5233cfd166c51e7a97` before any run. The run used PyPhi `1.2.1.dev1470+gb78d0e342`. Controls passed: the C1 gate, and the published five-person (2,1) \"and\" e=0.0 state 00001 control (whole-group φ = −0.16212407515427057, MIP `0000100001000010000111110`, incoming-only φ = 0)",
-   "path": "org_frontier/studies/why_two_tight_relay_zeros",
-   "reproduce": [
-    "python org_frontier/studies/why_two_tight_relay_zeros/run.py --quick"
    ],
    "runtime": "fast"
   },
