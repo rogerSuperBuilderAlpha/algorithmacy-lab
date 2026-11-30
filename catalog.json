@@ -12216,17 +12216,6 @@
   },
   {
    "kind": "study",
-   "id": "other_quotas_early_stop",
-   "title": "other_quotas_early_stop",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11110 of (3,1,1,1) at quotas 3 and 5. Hypotheses committed first (`5cec69ede88fa88856918e058a1fcc55594b485e`), before any Phi at these quotas. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
-   "path": "org_frontier/studies/other_quotas_early_stop",
-   "reproduce": [
-    "python org_frontier/studies/other_quotas_early_stop/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "other_state_steps",
    "title": "other_state_steps: do other states of (3,1,1,1) q=4 share the table-derived step?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ. Hypotheses committed first (`edb5bd4381381881696374bd8055a95821fb2a0e`)",
@@ -12619,6 +12608,17 @@
    "reproduce": [
     "python org_frontier/studies/random_coupling_ensemble/analyze_ensemble.py",
     "python org_frontier/studies/random_coupling_ensemble/analyze_ensemble_n5.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ratio_cut_family",
+   "title": "ratio_cut_family",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, `evaluate_partition` on the named family cuts, with `sia` reported only as context. Hypotheses committed first (`4b38a880975482f3d407c8112d0d47b44faf5cf8`), before any Phi at the new (η, ε), rules, or states. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/ratio_cut_family",
+   "reproduce": [
+    "python org_frontier/studies/ratio_cut_family/run.py --quick"
    ],
    "runtime": "fast"
   },
