@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 402,
+  "study": 403,
   "foundations": 9,
   "open": 15
  },
@@ -10095,6 +10095,17 @@
    "path": "org_frontier/studies/early_offset_formula",
    "reproduce": [
     "python org_frontier/studies/early_offset_formula/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "early_offset_switch",
+   "title": "early_offset_switch: a tight check of where the early jump gives way",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of states 01111 and 10000 on (3,1,1,1), quota 4. Hypotheses committed first (`c55832c1d58e3fd3a3118d61734814e19485a5bc`), before any Phi at the four new η",
+   "path": "org_frontier/studies/early_offset_switch",
+   "reproduce": [
+    "python org_frontier/studies/early_offset_switch/run.py --quick"
    ],
    "runtime": "fast"
   },

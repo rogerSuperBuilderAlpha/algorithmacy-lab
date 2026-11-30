@@ -9443,6 +9443,19 @@
    "source": "org_frontier/studies/five_party_two_light_joint/FINDINGS.md"
   },
   {
+   "name": "early-offset-switch",
+   "cmd": "python org_frontier/studies/early_offset_switch/run.py --quick",
+   "expect": [
+    "A17 01111 eta=0.17 pred=0.4951485623 ones=0.4951615849 window=(0.49415, 0.49616]",
+    "A18 01111 eta=0.18 pred=0.4947306363 ones=0.4947306363 window=(0.49373, 0.49573]",
+    "B206 10000 eta=0.206 pred=0.4936159522 ones=0.4936266789 window=(0.49262, 0.49463]",
+    "B212 10000 eta=0.212 pred=0.4933792833 ones=0.4933792833 window=(0.49238, 0.49438]",
+    "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+   ],
+   "timeout": 120,
+   "source": "org_frontier/studies/early_offset_switch/FINDINGS.md"
+  },
+  {
    "name": "weighted-step-test",
    "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
    "expect": [
