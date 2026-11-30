@@ -11237,6 +11237,17 @@
   },
   {
    "kind": "study",
+   "id": "learner_two_relays",
+   "title": "A longer relay chain with a learner",
+   "finding": "Hypotheses were committed first at `9d1375696930bd546e73c96925e2a798d6af6cc1` (`study/nov30-learner-two-relays-hyp`). The run used that text as written. H1, H2, H3, and H4 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
+   "path": "org_frontier/studies/learner_two_relays",
+   "reproduce": [
+    "python org_frontier/studies/learner_two_relays/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "learning_coordinator",
    "title": "A coordinator that learns to trust",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in",
@@ -13937,17 +13948,6 @@
    "path": "org_frontier/studies/why_cut_opens_off_path",
    "reproduce": [
     "python org_frontier/studies/why_cut_opens_off_path/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "why_f1_one_light_no_jump",
-   "title": "why_f1_one_light_no_jump",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11110 on F1, (2,2,1,1), quota 4. Hypotheses committed first (`7ef6f5623c95e0fdae912c22201017cce8198c75`), before any Phi at the new η or ε",
-   "path": "org_frontier/studies/why_f1_one_light_no_jump",
-   "reproduce": [
-    "python org_frontier/studies/why_f1_one_light_no_jump/run.py --quick"
    ],
    "runtime": "fast"
   },
