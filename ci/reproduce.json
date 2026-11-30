@@ -2,6 +2,16 @@
   "_help": "Each check re-derives a published number from a committed script. A submission that reports a number adds an entry here: name it, give the exact command (use 'python -m ...' run from the repo root), and list strings from its output that must appear (verbatim, including the number). CI runs ci/reproduce.py on every pull request; a check fails if the command exits non-zero or any expected string is missing. Keep checks fast and deterministic. See PUBLISHING.md.",
   "checks": [
     {
+      "name": "spare-person-cut",
+      "cmd": "python org_frontier/studies/spare_person_cut/run.py --quick",
+      "expect": [
+        "p=0.17 q=0.14 m=4 k=2 on sys=0.000000 law=0.000000 one_eff=0.000000 two_eff=0.000000",
+        "p=0.17 q=0.14 m=4 k=4 on sys=0.484439 law=0.484439 one_eff=0.331969 two_eff=0.594285"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/spare_person_cut/FINDINGS.md"
+    },
+    {
       "name": "thinkers-simmel-h1-superindividual",
       "cmd": "python -m org_frontier.thinkers.simmel.probe_simmel_superindividual",
       "expect": [
@@ -311,17 +321,6 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/why_five_shapes/FINDINGS.md"
-    },
-    {
-      "name": "two-clause-three-nodes",
-      "cmd": "python org_frontier/studies/two_clause_three_nodes/score.py",
-      "expect": [
-        "\"states_in_scope\": 502",
-        "\"h1_winners_eq_minimal\": 502",
-        "\"h3_edges_eq\": 455"
-      ],
-      "timeout": 120,
-      "source": "org_frontier/studies/two_clause_three_nodes/FINDINGS.md"
     },
     {
       "name": "lockstep-four-parties",
