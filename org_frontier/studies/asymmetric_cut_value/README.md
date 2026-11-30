@@ -17,3 +17,5 @@ python org_frontier/studies/asymmetric_cut_value/gen_predictions.py       # rege
 - Smallest one-person effect 0.096824 (m = 5, 0.22 / 0.22 / 0.28 / 0.28). Largest 0.660089 (m = 2, 0.10 / 0.10 / 0.31 / 0.07, all-off).
 
 Files: [hypotheses.md](hypotheses.md), [laws.py](laws.py), [predictions.json](predictions.json), [gen_predictions.py](gen_predictions.py), [run.py](run.py), [results/results.json](results/results.json), [FINDINGS.md](FINDINGS.md), [BACKLOG.md](BACKLOG.md).
+
+<!-- nudge CI after snapshot pin 000a8fd3 -->
