@@ -5,7 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [A mixed cut costs the two cuts added together, at every quota](2026-11-30-a-mixed-cut-adds-at-every-quota.md) | [`org_frontier/studies/mixed_effect_any_quota/`](../../org_frontier/studies/mixed_effect_any_quota/) |
+| 2026-11-30 | [When the learner can forget](2026-11-30-when-the-learner-can-forget.md) | [`org_frontier/studies/forgetful_noisy_readers/`](../../org_frontier/studies/forgetful_noisy_readers/) |
 | 2026-11-30 | [A three-link cut costs three times a one-link cut](2026-11-30-a-three-link-cut-costs-three-times-one.md) | [`org_frontier/studies/hub_cause_three_links/`](../../org_frontier/studies/hub_cause_three_links/) |
 | 2026-11-30 | [A backward-looking formula that holds at every quota](2026-11-30-a-backward-formula-for-every-quota.md) | [`org_frontier/studies/general_hub_cause/`](../../org_frontier/studies/general_hub_cause/) |
 | 2026-11-30 | [The slightly negative cut has a simple formula](2026-11-30-the-slightly-negative-cut-has-a-simple-formula.md) | [`org_frontier/studies/cause_ratio_pos24/`](../../org_frontier/studies/cause_ratio_pos24/) |
