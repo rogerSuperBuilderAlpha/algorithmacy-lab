@@ -1,0 +1,126 @@
+{
+  "rules": 128,
+  "effect_tie_rules": 0,
+  "states_in_scope": 177,
+  "overlapping_states": 3,
+  "disjoint_union_states": 174,
+  "containment_states": 1,
+  "h1_overlap_eq": 1,
+  "h1_n": 3,
+  "h2_disjoint_eq": 174,
+  "h2_n": 174,
+  "h3_all_eq": 175,
+  "h3_n": 177,
+  "h4_containment_eq": 1,
+  "h4_n": 1,
+  "h5_overlap_appears": true,
+  "h6_misses_are_supersets": true,
+  "h7_containment_appears": true,
+  "seconds": 145.8024547100067,
+  "overlap_misses": [
+    {
+      "m": 1484749440,
+      "state": 31,
+      "plus_union": [
+        0,
+        1,
+        2
+      ],
+      "minus_union": [
+        0,
+        2,
+        3
+      ],
+      "actual": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "is_superset": true
+    },
+    {
+      "m": 3493299583,
+      "state": 15,
+      "plus_union": [
+        0,
+        1,
+        2
+      ],
+      "minus_union": [
+        0,
+        2,
+        3
+      ],
+      "actual": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "is_superset": true
+    }
+  ],
+  "disjoint_misses": [],
+  "containment_misses": []
+}
