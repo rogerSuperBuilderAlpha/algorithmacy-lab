@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [Why the cut opens an off-path](2026-11-30-why-the-cut-opens-an-off-path.md) | [`org_frontier/studies/why_cut_opens_off_path/`](../../org_frontier/studies/why_cut_opens_off_path/) |
 | 2026-11-30 | [The whole min trio can be lost and then come back](2026-11-30-the-min-trio-can-be-lost-and-then-come-back.md) | [`org_frontier/studies/min_triad_core_loss/`](../../org_frontier/studies/min_triad_core_loss/) |
 | 2026-11-30 | [How much a cut from the hub to its people costs when the two kinds of noise are uneven](2026-11-30-how-much-a-cut-from-the-hub-to-its-people-costs.md) | [`org_frontier/studies/asymmetric_hub_cut/`](../../org_frontier/studies/asymmetric_hub_cut/) |
 | 2026-11-30 | [How much the other side of a one-person cut costs](2026-11-30-how-much-the-other-side-of-a-one-person-cut-costs.md) | [`org_frontier/studies/asymmetric_cut_cause/`](../../org_frontier/studies/asymmetric_cut_cause/) |
