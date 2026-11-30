@@ -10654,17 +10654,6 @@
   },
   {
    "kind": "study",
-   "id": "forgetful_noisy_readers",
-   "title": "A learner that can forget, in the published noisy-readers networks",
-   "finding": "Hypotheses were committed first at `9d286f09f39b142f785bd48a2a6695c57439ebe3` (`study/nov30-forgetful-noisy-readers-hyp`). The run used that text as written. H1, H3, and H4 SUPPORTED. H2 REFUTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell at f = 0 only",
-   "path": "org_frontier/studies/forgetful_noisy_readers",
-   "reproduce": [
-    "python org_frontier/studies/forgetful_noisy_readers/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "formal_informal_cut",
    "title": "Formal vs informal cut (agenda #46)",
    "finding": "map onto dyadic/triadic. Formal spans both (commit gate vs",
@@ -12859,6 +12848,17 @@
    "path": "org_frontier/studies/silent_unit",
    "reproduce": [
     "python org_frontier/studies/silent_unit/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "sister_11110_states",
+   "title": "sister_11110_states",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of states 11101 and 11011 on (3,1,1,1), quota 4. Hypotheses committed first (`6a520691ff1a2ee56d12cf5c4a1122e64db07cc6`), before any Phi for these states",
+   "path": "org_frontier/studies/sister_11110_states",
+   "reproduce": [
+    "python org_frontier/studies/sister_11110_states/run.py --quick"
    ],
    "runtime": "fast"
   },
