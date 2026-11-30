@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The cost of cutting the hub's links to its people does not depend on the quota](2026-11-30-the-hub-cut-does-not-depend-on-the-quota.md) | [`org_frontier/studies/hub_cut_any_quota/`](../../org_frontier/studies/hub_cut_any_quota/) |
 | 2026-11-30 | [How much a cut of both kinds of links costs when the two kinds of noise are uneven](2026-11-30-how-much-a-cut-of-both-kinds-of-links-costs.md) | [`org_frontier/studies/asymmetric_both_families_cut/`](../../org_frontier/studies/asymmetric_both_families_cut/) |
 | 2026-11-30 | [When the mediator also learns](2026-11-30-when-the-mediator-also-learns.md) | [`org_frontier/studies/mediator_also_learns/`](../../org_frontier/studies/mediator_also_learns/) |
 | 2026-11-30 | [The leftover-set rule had no cases to test](2026-11-30-the-leftover-set-had-no-cases-to-test.md) | [`org_frontier/studies/exclusive_set_five_party/`](../../org_frontier/studies/exclusive_set_five_party/) |
