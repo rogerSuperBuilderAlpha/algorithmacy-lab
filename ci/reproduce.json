@@ -9792,6 +9792,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/incoming_cut_zero/FINDINGS.md"
+    },
+    {
+      "name": "incoming_zero_other_states",
+      "cmd": "python org_frontier/studies/incoming_zero_other_states/run.py --quick",
+      "expect": [
+        "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/incoming_zero_other_states/FINDINGS.md"
     }
   ]
 }
