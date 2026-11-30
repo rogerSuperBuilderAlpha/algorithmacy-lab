@@ -11952,6 +11952,17 @@
   },
   {
    "kind": "study",
+   "id": "nineteen_overlap_census",
+   "title": "Exploratory census of the 19 published overlap cases",
+   "finding": "No new PyPhi. This census rereads the published results of `exclusive_set_one_sided` (the eight seed-0 five-party overlaps also scored in `revised_exclusive_set`), `three_group_fresh_overlaps` (ten seed-1 five-party overlaps), and `three_group_four_party` (one seed-0 four-party overlap)",
+   "path": "org_frontier/studies/nineteen_overlap_census",
+   "reproduce": [
+    "python org_frontier/studies/nineteen_overlap_census/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "noise_composed_carriers",
    "title": "Noise × composed carriers (V3 #12)",
    "finding": "share **p\\*=0.5** on a composed **AND necklace** and a **shared-mediator",
@@ -13024,17 +13035,6 @@
    "path": "org_frontier/studies/second_parity_holdout",
    "reproduce": [
     "python org_frontier/studies/second_parity_holdout/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "seven_chain_vs_parts",
-   "title": "Does the longer chain with a learner hang together?",
-   "finding": "Hypotheses were committed first at `ad23dc8984b9c845888a2dc611efde1be7e1f3b0` (`study/nov30-seven-chain-vs-parts-hyp`). The run used that text as written. H1, H2, H3, H4, and H5 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
-   "path": "org_frontier/studies/seven_chain_vs_parts",
-   "reproduce": [
-    "python org_frontier/studies/seven_chain_vs_parts/run.py --quick"
    ],
    "runtime": "fast"
   },
