@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [When the learner can forget](2026-11-30-when-the-learner-can-forget.md) | [`org_frontier/studies/forgetful_noisy_readers/`](../../org_frontier/studies/forgetful_noisy_readers/) |
 | 2026-11-30 | [When the mediator also learns](2026-11-30-when-the-mediator-also-learns.md) | [`org_frontier/studies/mediator_also_learns/`](../../org_frontier/studies/mediator_also_learns/) |
 | 2026-11-30 | [The early jump stops at the predicted switch](2026-11-30-the-early-jump-stops-at-the-predicted-switch.md) | [`org_frontier/studies/early_offset_switch/`](../../org_frontier/studies/early_offset_switch/) |
 | 2026-11-30 | [Three heavier voters, and the jump is still later](2026-11-30-three-heavy-voters-still-jump-later.md) | [`org_frontier/studies/five_party_two_light_joint/`](../../org_frontier/studies/five_party_two_light_joint/) |
