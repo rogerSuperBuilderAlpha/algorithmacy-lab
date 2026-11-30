@@ -12436,6 +12436,17 @@
   },
   {
    "kind": "study",
+   "id": "people_cause_any_quota",
+   "title": "A backward-looking formula for the all-on people-outgoing cut, at every quota",
+   "finding": "Official grid: 112 all-on networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, a one-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at ae013a2e2834024f6c21a57d18cbc8be7fe177b6. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/people_cause_any_quota",
+   "reproduce": [
+    "python org_frontier/studies/people_cause_any_quota/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "people_cause_mid",
    "title": "When the other side of a one-person cut is also free",
    "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a one-person outgoing cut looking backward. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 0face6e6a8ed5eb4e2446f36f63fcf1e6ebad3eb. All bars held; no predictions refuted. Misses: none",
