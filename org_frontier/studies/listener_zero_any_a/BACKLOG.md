@@ -4,3 +4,5 @@
 2. The same one-A test with Family B partners other than XOR (NAND, not-A, Pi-and-not-A).
 3. One or two listeners instead of three: is 3 × log2(16/15) the number of platforms or the number of Family B listeners?
 4. A listener whose platform reader is not an AND rule; the all-zeros fixed point; eight-node subsystem search; listeners that read each other.
+
+Status: none of these has been started yet (as of the atlas pin 832ca7fd on PR #1222).
