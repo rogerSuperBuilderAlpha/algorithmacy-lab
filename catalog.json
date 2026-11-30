@@ -11710,17 +11710,6 @@
   },
   {
    "kind": "study",
-   "id": "other_state_steps",
-   "title": "other_state_steps: do other states of (3,1,1,1) q=4 share the table-derived step?",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ. Hypotheses committed first (`edb5bd4381381881696374bd8055a95821fb2a0e`)",
-   "path": "org_frontier/studies/other_state_steps",
-   "reproduce": [
-    "python org_frontier/studies/other_state_steps/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "pair_in_context",
    "title": "A two-party hub alone and inside a bigger hub: why a pair cut from a triad is not the stand-alone pair (and what that says about triads versus dyads)",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 21bc4731d0ea29e216aceb4ef651ef6ceff034b4. All numbers from `results/results.json`",
@@ -13266,6 +13255,17 @@
    "path": "org_frontier/studies/whole_vs_parts",
    "reproduce": [
     "python org_frontier/studies/whole_vs_parts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_five_shapes",
+   "title": "Why are there only five shapes of pair sets?",
+   "finding": "Analysis of the real PyPhi results stored by `state_pattern_shapes` (pin `b78d0e342`), threshold 1e-9. Hypotheses",
+   "path": "org_frontier/studies/why_five_shapes",
+   "reproduce": [
+    "python org_frontier/studies/why_five_shapes/score.py"
    ],
    "runtime": "fast"
   },
