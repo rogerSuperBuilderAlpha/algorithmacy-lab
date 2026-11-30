@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 465,
+  "study": 466,
   "foundations": 9,
   "open": 15
  },
@@ -13902,10 +13902,8 @@
    "title": "two_a_listeners_directed",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/two_a_listeners_directed/hypotheses.md) and committed (`ba3bd494e`, branch `study/nov30-topo-batch43`) before any new directed cut was scored for this forward-looking question, and before any system with two Family A listeners was built or scored for these three directed effect scores. PyPhi IIT 4.0 (pin `b78d0e342`)",
    "path": "org_frontier/studies/two_a_listeners_directed",
-   "reproduce": [
-    "python org_frontier/studies/two_a_listeners_directed/run.py --quick"
-   ],
-   "runtime": "fast"
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
