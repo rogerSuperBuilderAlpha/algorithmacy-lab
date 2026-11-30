@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 436,
+  "study": 437,
   "foundations": 9,
   "open": 15
  },
@@ -12216,15 +12216,6 @@
   },
   {
    "kind": "study",
-   "id": "other_quotas_early_stop",
-   "title": "other_quotas_early_stop",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11110 of (3,1,1,1) at quotas 3 and 5. Hypotheses committed first (`5cec69ede88fa88856918e058a1fcc55594b485e`), before any Phi at these quotas. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
-   "path": "org_frontier/studies/other_quotas_early_stop",
-   "reproduce": [],
-   "runtime": "unregistered"
-  },
-  {
-   "kind": "study",
    "id": "other_state_steps",
    "title": "other_state_steps: do other states of (3,1,1,1) q=4 share the table-derived step?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ. Hypotheses committed first (`edb5bd4381381881696374bd8055a95821fb2a0e`)",
@@ -12418,6 +12409,17 @@
    "path": "org_frontier/studies/party_vs_mediator_noise",
    "reproduce": [
     "python org_frontier/studies/party_vs_mediator_noise/analyze_locus.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "people_effect_free",
+   "title": "When a one-person outgoing cut is free",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a one-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 85a8f640af7c1df0b577d182e2930efafa93c125. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/people_effect_free",
+   "reproduce": [
+    "python org_frontier/studies/people_effect_free/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -12824,6 +12826,17 @@
    "path": "org_frontier/studies/rival_platforms",
    "reproduce": [
     "python org_frontier/studies/rival_platforms/analyze_rival.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "rule_r_beyond_five",
+   "title": "Does the two-ends rule still predict which count profiles bind, at three and six parties?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9 for binding, equality tolerance 1e-6. Hypotheses",
+   "path": "org_frontier/studies/rule_r_beyond_five",
+   "reproduce": [
+    "python org_frontier/studies/rule_r_beyond_five/score.py"
    ],
    "runtime": "fast"
   },
