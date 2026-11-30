@@ -10177,17 +10177,6 @@
   },
   {
    "kind": "study",
-   "id": "early_stop_error",
-   "title": "early_stop_error",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all 32 states of (3,1,1,1) quota 4 at η = 0.25, ε = 0.470. Hypotheses committed first (`2de4286b6e662f7cb9d2d4f13379c864223cfce7`), before any Phi at this (η, ε). Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
-   "path": "org_frontier/studies/early_stop_error",
-   "reproduce": [
-    "python org_frontier/studies/early_stop_error/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "early_stop_rule",
    "title": "Early-stop rule",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 640 fresh cells (noise settings not used in an earlier study): m = 2 (k = 1, 2; (p,q) = (.03,.25), (.10,.30), (.20,.10), (.15,.45)), m = 3 (k = 1..3; the same four), m = 4 (k = 1..4; (.03,.25), (.20,.10)), m = 5 (k = 2, 4; (.10,.30)); every present state. Predictions: `predictions.json`, commit 48e4b740, written before any PyPhi run",
@@ -10451,6 +10440,17 @@
    "path": "org_frontier/studies/extreme_g",
    "reproduce": [
     "python org_frontier/studies/extreme_g/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "f1_g222_census",
+   "title": "f1_g222_census",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all 32 states of F1, (2,2,1,1) quota 4, and of eight class representatives of (2,2,2,1,1) quota 4, at η = 0.20, ε = 0.475. Hypotheses committed first (`75ce56ce28ffc6828d7757955b3f24f758edcee9`), before any Phi at this (η, ε) of these rules. Results: `results/results.json`",
+   "path": "org_frontier/studies/f1_g222_census",
+   "reproduce": [
+    "python org_frontier/studies/f1_g222_census/run.py --quick"
    ],
    "runtime": "fast"
   },
