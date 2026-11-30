@@ -4,3 +4,5 @@
 2. The same exact-zero test at other (η, ε) of quota 2, only if this first test holds.
 
 <!-- ci nudge 2026-11-30 17:57 ET: after open pin -->
+
+<!-- ci nudge 2026-11-30 17:59 ET: after #1319 re-insert pin -->
