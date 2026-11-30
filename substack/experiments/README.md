@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The leftover unit does not care which platform comes first](2026-11-30-the-leftover-unit-does-not-care-which-platform-comes-first.md) | [`org_frontier/studies/leftover_unit_isolating_a_later_platform/`](../../org_frontier/studies/leftover_unit_isolating_a_later_platform/) |
 | 2026-11-30 | [The numbering tool's flip still explains the sixteen default-score gaps](2026-11-30-the-flip-explains-the-sixteen-default-gaps.md) | [`org_frontier/studies/reverse_complement_default/`](../../org_frontier/studies/reverse_complement_default/) |
 | 2026-11-30 | [Why one-light-off of F1 does not jump](2026-11-30-why-one-light-off-of-f1-does-not-jump.md) | [`org_frontier/studies/why_f1_one_light_no_jump/`](../../org_frontier/studies/why_f1_one_light_no_jump/) |
 | 2026-11-30 | [A longer chain with a learner](2026-11-30-a-longer-chain-with-a-learner.md) | [`org_frontier/studies/learner_two_relays/`](../../org_frontier/studies/learner_two_relays/) |
