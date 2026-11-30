@@ -10742,17 +10742,6 @@
   },
   {
    "kind": "study",
-   "id": "general_hub_cause",
-   "title": "A backward-looking formula that holds at every quota",
-   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, e = 1 and e = 2. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at ae0e1f5cc9ab6f6edd7bb9fdc8bab1b442527154. All bars held; no predictions refuted. Misses: none",
-   "path": "org_frontier/studies/general_hub_cause",
-   "reproduce": [
-    "python org_frontier/studies/general_hub_cause/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "genuine_bistability",
    "title": "Genuine bistability (agenda #13)",
    "finding": "triadic and dyadic attractors — beyond #109's sticky-mediator activity",
@@ -12859,6 +12848,17 @@
    "path": "org_frontier/studies/silent_unit",
    "reproduce": [
     "python org_frontier/studies/silent_unit/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "sister_11110_states",
+   "title": "sister_11110_states",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of states 11101 and 11011 on (3,1,1,1), quota 4. Hypotheses committed first (`6a520691ff1a2ee56d12cf5c4a1122e64db07cc6`), before any Phi for these states",
+   "path": "org_frontier/studies/sister_11110_states",
+   "reproduce": [
+    "python org_frontier/studies/sister_11110_states/run.py --quick"
    ],
    "runtime": "fast"
   },
