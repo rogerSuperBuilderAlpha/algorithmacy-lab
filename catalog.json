@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 415,
+  "study": 416,
   "foundations": 9,
   "open": 15
  },
@@ -11155,6 +11155,17 @@
    "path": "org_frontier/studies/leftover_unit_follows_group_size",
    "reproduce": [
     "python org_frontier/studies/leftover_unit_follows_group_size/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "leftover_unit_mixed_pi_and_not_a",
+   "title": "leftover_unit_mixed_pi_and_not_a",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_mixed_pi_and_not_a/hypotheses.md) and committed (`89c4cba2`, branch `study/nov30-topo-batch35`) before any listeners-off system with two different Family B listener rules, one of them platform-and-not-A, was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/leftover_unit_mixed_pi_and_not_a",
+   "reproduce": [
+    "python org_frontier/studies/leftover_unit_mixed_pi_and_not_a/run.py --quick"
    ],
    "runtime": "fast"
   },
