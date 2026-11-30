@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 417,
+  "study": 418,
   "foundations": 9,
   "open": 15
  },
@@ -9471,6 +9471,17 @@
   },
   {
    "kind": "study",
+   "id": "all_off_f1_and_five",
+   "title": "all_off_f1_and_five",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of the all-off state of (2,2,1,1), quota 4, and of (2,2,2,1,1), quota 4. Hypotheses committed first (`348e5b8c7c1b691136305346b924d5063aa227fe`), before any Phi for these all-off states",
+   "path": "org_frontier/studies/all_off_f1_and_five",
+   "reproduce": [
+    "python org_frontier/studies/all_off_f1_and_five/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "alphabet_ladder_hub",
    "title": "Alphabet ladder: two, three and four possible answers on the same vote hub",
    "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
@@ -9532,17 +9543,6 @@
    "path": "org_frontier/studies/asymmetric_hub_cut",
    "reproduce": [
     "python org_frontier/studies/asymmetric_hub_cut/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "asymmetric_large_hub",
-   "title": "The cost formulas still hold for a group of six people",
-   "finding": "Official grid: 16 networks, eight fresh 4-tuples, m = 6 only, the all-on case where the hub needs everyone (k = 6) and the all-off twin where the hub needs one person (k = 1). PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 02a5118b00f79fda25f8214173ad51e36bf56d5e. All bars held; no predictions refuted. Misses: none",
-   "path": "org_frontier/studies/asymmetric_large_hub",
-   "reproduce": [
-    "python org_frontier/studies/asymmetric_large_hub/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10374,6 +10374,17 @@
    "path": "org_frontier/studies/exclusive_set_five_party",
    "reproduce": [
     "python org_frontier/studies/exclusive_set_five_party/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "exclusive_set_one_sided",
+   "title": "Exclusive-set clause on one-sided five-party rules",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per rule. Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/exclusive_set_one_sided",
+   "reproduce": [
+    "python org_frontier/studies/exclusive_set_one_sided/score.py"
    ],
    "runtime": "fast"
   },
