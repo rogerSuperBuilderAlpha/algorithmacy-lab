@@ -10511,14 +10511,11 @@
       "source": "org_frontier/studies/why_f1_one_light_no_jump/FINDINGS.md"
     },
     {
-      "name": "early-stop-census",
-      "cmd": "python org_frontier/studies/early_stop_census/run.py --quick",
-      "expect": [
-        "census (3,1,1,1) q=4 eta=0.2 eps=0.475 n_states=32 one_light_off=11110,11101,11011",
-        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
-      ],
+      "name": "why_allon_zero",
+      "cmd": "python org_frontier/studies/why_allon_zero/run.py --quick",
+      "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
       "timeout": 120,
-      "source": "org_frontier/studies/early_stop_census/FINDINGS.md"
+      "source": "org_frontier/studies/why_allon_zero/FINDINGS.md"
     }
   ]
 }
