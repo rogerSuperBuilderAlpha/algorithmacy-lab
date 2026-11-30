@@ -8,3 +8,4 @@ Status: none of these has been started yet (as of study/rule-r-beyond-five-b).
 
 CI nudge after atlas pin 78405d170.
 CI nudge after atlas pin edf6f51aa (post-#1293).
+CI nudge after atlas pin 4649ecacd (post-#1289).
