@@ -7497,6 +7497,15 @@
    "source": "org_frontier/studies/ternary_ordinal_noise/FINDINGS.md"
   },
   {
+    "name": "leftover-unit-platform-and-not-a",
+    "cmd": "python org_frontier/studies/leftover_unit_platform_and_not_a/run.py --quick",
+    "expect": [
+      "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+    ],
+    "timeout": 300,
+    "source": "org_frontier/studies/leftover_unit_platform_and_not_a/FINDINGS.md"
+  },
+  {
    "name": "alphabet-ladder-hub",
    "cmd": "python org_frontier/studies/alphabet_ladder_hub/run.py --quick",
    "expect": [
