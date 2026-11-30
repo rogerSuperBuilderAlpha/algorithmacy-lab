@@ -11226,17 +11226,6 @@
   },
   {
    "kind": "study",
-   "id": "learner_two_relays",
-   "title": "A longer relay chain with a learner",
-   "finding": "Hypotheses were committed first at `9d1375696930bd546e73c96925e2a798d6af6cc1` (`study/nov30-learner-two-relays-hyp`). The run used that text as written. H1, H2, H3, and H4 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
-   "path": "org_frontier/studies/learner_two_relays",
-   "reproduce": [
-    "python org_frontier/studies/learner_two_relays/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "learning_coordinator",
    "title": "A coordinator that learns to trust",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in",
@@ -11771,6 +11760,17 @@
    "path": "org_frontier/studies/mixed_algebra_seats",
    "reproduce": [
     "python org_frontier/studies/mixed_algebra_seats/analyze_mixed_seats.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "mixed_effect_any_quota",
+   "title": "A mixed cut costs the two cuts added together, at every quota",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a mixed cut of one hub-to-people link and one people-outgoing link, plus the two matching one-family cuts. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at f1ed9f609423219b15d6111d243802ce51cc4741. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/mixed_effect_any_quota",
+   "reproduce": [
+    "python org_frontier/studies/mixed_effect_any_quota/run.py --quick"
    ],
    "runtime": "fast"
   },
