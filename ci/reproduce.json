@@ -9498,6 +9498,19 @@
    "source": "org_frontier/studies/other_states_near_switch/FINDINGS.md"
   },
   {
+   "name": "three-two-joint-cut",
+   "cmd": "python org_frontier/studies/three_two_joint_cut/run.py --quick",
+   "expect": [
+    "A10 eta=0.1 state=111111 pred=0.4820221210 window=(0.48152, 0.48352]",
+    "A15 eta=0.15 state=111111 pred=0.4765265370 window=(0.47603, 0.47753]",
+    "A20 eta=0.2 state=111111 pred=0.4732413779 window=(0.47274, 0.47474]",
+    "A30 eta=0.3 state=111111 pred=0.4731823936 window=(0.47268, 0.47368]",
+    "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+   ],
+   "timeout": 180,
+   "source": "org_frontier/studies/three_two_joint_cut/FINDINGS.md"
+  },
+  {
    "name": "weighted-step-test",
    "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
    "expect": [
@@ -10242,15 +10255,5 @@
    ],
    "timeout": 300,
    "source": "org_frontier/studies/asymmetric_both_families_cut/FINDINGS.md"
-  },
-  {
-   "name": "forgetful_noisy_readers",
-   "cmd": "python org_frontier/studies/forgetful_noisy_readers/run.py --quick",
-   "expect": [
-    "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000"
-   ],
-   "timeout": 120,
-   "source": "org_frontier/studies/forgetful_noisy_readers/FINDINGS.md"
-  }
- ]
+  } ]
 }

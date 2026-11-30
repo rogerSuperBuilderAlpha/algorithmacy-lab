@@ -5,7 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [When the learner can forget](2026-11-30-when-the-learner-can-forget.md) | [`org_frontier/studies/forgetful_noisy_readers/`](../../org_frontier/studies/forgetful_noisy_readers/) |
+| 2026-11-30 | [A three-and-two rule also jumps later](2026-11-30-a-three-and-two-rule-also-jumps-later.md) | [`org_frontier/studies/three_two_joint_cut/`](../../org_frontier/studies/three_two_joint_cut/) |
 | 2026-11-30 | [The all-off jump holds near the switches; one missing voter did not jump where we said](2026-11-30-all-off-holds-one-missing-voter-did-not.md) | [`org_frontier/studies/other_states_near_switch/`](../../org_frontier/studies/other_states_near_switch/) |
 | 2026-11-30 | [How much a cut of both kinds of links costs when the two kinds of noise are uneven](2026-11-30-how-much-a-cut-of-both-kinds-of-links-costs.md) | [`org_frontier/studies/asymmetric_both_families_cut/`](../../org_frontier/studies/asymmetric_both_families_cut/) |
 | 2026-11-30 | [When the mediator also learns](2026-11-30-when-the-mediator-also-learns.md) | [`org_frontier/studies/mediator_also_learns/`](../../org_frontier/studies/mediator_also_learns/) |
