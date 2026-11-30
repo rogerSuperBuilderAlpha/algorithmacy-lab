@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 388,
+  "study": 389,
   "foundations": 9,
   "open": 15
  },
@@ -13508,6 +13508,17 @@
    "path": "org_frontier/studies/why_five_shapes",
    "reproduce": [
     "python org_frontier/studies/why_five_shapes/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_free_cut_cause_is_three",
+   "title": "why_free_cut_cause_is_three",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/why_free_cut_cause_is_three/hypotheses.md) and committed (`20bee56e`, branch `study/nov30-topo-batch27`) before any new cause-side measurement or any reading of saved `cause_phi` values from `why_peel_cut_free`. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/why_free_cut_cause_is_three",
+   "reproduce": [
+    "python org_frontier/studies/why_free_cut_cause_is_three/run.py --quick"
    ],
    "runtime": "fast"
   },
