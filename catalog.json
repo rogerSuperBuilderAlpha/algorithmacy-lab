@@ -10350,8 +10350,10 @@
    "title": "five_party_joint_cut: where the all-on state of (3,1,1,1,1) jumps from a three-light-voter cut to the full split",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 111111 on (3,1,1,1,1), quota 4. Hypotheses committed first (`5d5fde58cad29935e4a296d412e851333d591551`)",
    "path": "org_frontier/studies/five_party_joint_cut",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/five_party_joint_cut/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
