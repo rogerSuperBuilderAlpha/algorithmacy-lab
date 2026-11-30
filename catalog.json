@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 373,
+  "study": 374,
   "foundations": 9,
   "open": 15
  },
@@ -11628,6 +11628,17 @@
    "path": "org_frontier/studies/noisy_relay",
    "reproduce": [
     "python org_frontier/studies/noisy_relay/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "nonshared_pair_three_nodes",
+   "title": "nonshared_pair_three_nodes: the leftover-pair reading of overlapping lists holds on a fresh three-node sample",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per network. Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/nonshared_pair_three_nodes",
+   "reproduce": [
+    "python org_frontier/studies/nonshared_pair_three_nodes/score.py"
    ],
    "runtime": "fast"
   },
