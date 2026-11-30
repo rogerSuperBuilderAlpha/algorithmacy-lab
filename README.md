@@ -585,6 +585,7 @@ Multi-experiment batteries on one theme.
 - **[Same-indeg Φ=8 vs 9 band at n=6](org_frontier/studies/same_indeg_band_n6/README.md)** — n=6 fixed_k=4, **Φ=9 iff cycles ∈ {(5,), (2,3)}**; otherwise **Φ=8**. All six
 - **[Sample complexity of the cheap screen (agenda #23)](org_frontier/studies/sample_complexity_screen/README.md)** — family, mean pairwise MI already hits AUC **0.97 at T=125** (noise 0.08
 - **[Scaling laws closed-form (#47)](org_frontier/studies/scaling_laws_closed_form/README.md)** — See [`../mincut_mip/`](org_frontier/studies/mincut_mip) and `FORMAL_THEORY_ARC.md`
+- **[What is the other negative cut when the learner is on?](org_frontier/studies/second_negative_cut/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published-negative cases from `learner_on_negative_phi` (pairs (2,1), (3,1), (3,2) at state 00001 in "and"…
 - **[Holdout: does a second parity node rescue a strongly connected form?](org_frontier/studies/second_parity_holdout/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by
 - **[A shared flip across the readers of the learner](org_frontier/studies/shared_flip/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, (2,1), r = 0.1. Hypotheses pushed in
 - **[The shared flip against its own coin-off baseline](org_frontier/studies/shared_flip_fair/README.md)** — PyPhi pin `b78d0e342`; second hypotheses commit `a1698540`. Controls passed (φ({L}) at e = 0: "and" 1.000000, "or" 1.000000; shared-flip
