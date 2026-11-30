@@ -13,3 +13,4 @@ None of these had been started when this study's PR was opened.
 PR note: CI nudge after the c8b693fe atlas snapshot pin.
 PR note: CI nudge after the ab257a86 pin that followed the catalog-stale README row.
 PR note: CI nudge after the 6962eaa8 atlas pin (catch-up to #1247).
+PR note: CI nudge after the b5e0345c pin that followed the catalog-stale README row.
