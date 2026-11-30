@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 376,
+  "study": 377,
   "foundations": 9,
   "open": 15
  },
@@ -13356,6 +13356,15 @@
     "python org_frontier/studies/weighted_swap_symmetry/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "when_intersection_fires",
+   "title": "when_intersection_fires: the intersection clause fires exactly when one list names everyone",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per network. Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/when_intersection_fires",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
