@@ -13788,17 +13788,6 @@
   },
   {
    "kind": "study",
-   "id": "tight_other_zeros",
-   "title": "tight_other_zeros",
-   "finding": "Hypotheses were committed first at `f98a3036f9c71975e7bccdcf6ffa49f58d9aa661` (`study/nov30-tight-other-zeros-hyp`). The run used that text as written. H1, H3, H4, and H5 SUPPORTED. H2 REFUTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
-   "path": "org_frontier/studies/tight_other_zeros",
-   "reproduce": [
-    "python org_frontier/studies/tight_other_zeros/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "timescale_separation",
    "title": "Timescale separation (agenda #9)",
    "finding": "fast parties) factors the triad at **k\\*=2** on both the conjunctive",
@@ -13904,6 +13893,17 @@
    "path": "org_frontier/studies/twin_effect_ties",
    "reproduce": [
     "python org_frontier/studies/twin_effect_ties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "two_a_listeners_directed",
+   "title": "two_a_listeners_directed",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/two_a_listeners_directed/hypotheses.md) and committed (`ba3bd494e`, branch `study/nov30-topo-batch43`) before any new directed cut was scored for this forward-looking question, and before any system with two Family A listeners was built or scored for these three directed effect scores. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/two_a_listeners_directed",
+   "reproduce": [
+    "python org_frontier/studies/two_a_listeners_directed/run.py --quick"
    ],
    "runtime": "fast"
   },

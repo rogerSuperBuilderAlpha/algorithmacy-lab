@@ -5,7 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [Six other tight-network zeros, and a pattern that only half-fit](2026-11-30-six-other-tight-zeros.md) | [`org_frontier/studies/tight_other_zeros/`](../../org_frontier/studies/tight_other_zeros/) |
+| 2026-11-30 | [Two ignore listeners still leave the later ignore cut free](2026-11-30-two-ignore-listeners-still-leave-the-later-ignore-cut-free.md) | [`org_frontier/studies/two_a_listeners_directed/`](../../org_frontier/studies/two_a_listeners_directed/) |
 | 2026-11-30 | [At everyone-on, every pair also scores zero](2026-11-30-at-everyone-on-every-pair-also-scores-zero.md) | [`org_frontier/studies/allon_pairs_are_zero/`](../../org_frontier/studies/allon_pairs_are_zero/) |
 | 2026-11-30 | [The two-person formula at quota two, when everyone is off, uses the flipped weights](2026-11-30-the-two-person-formula-at-quota-two-when-everyone-is-off.md) | [`org_frontier/studies/people_cause_s2_off_k2/`](../../org_frontier/studies/people_cause_s2_off_k2/) |
 | 2026-11-30 | [The exact-zero stop does not hold at quota 2](2026-11-30-the-exact-zero-stop-does-not-hold-at-quota-2.md) | [`org_frontier/studies/w2111_zero_quota2/`](../../org_frontier/studies/w2111_zero_quota2/) |
