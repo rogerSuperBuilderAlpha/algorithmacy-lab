@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 433,
+  "study": 434,
   "foundations": 9,
   "open": 15
  },
@@ -12200,6 +12200,17 @@
    "path": "org_frontier/studies/other_quota_pairs",
    "reproduce": [
     "python org_frontier/studies/other_quota_pairs/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "other_quotas_early_stop",
+   "title": "other_quotas_early_stop",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11110 of (3,1,1,1) at quotas 3 and 5. Hypotheses committed first (`5cec69ede88fa88856918e058a1fcc55594b485e`), before any Phi at these quotas. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/other_quotas_early_stop",
+   "reproduce": [
+    "python org_frontier/studies/other_quotas_early_stop/run.py --quick"
    ],
    "runtime": "fast"
   },
