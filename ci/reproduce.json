@@ -400,6 +400,17 @@
       "source": "org_frontier/studies/rule_r_beyond_five/FINDINGS.md"
     },
     {
+      "name": "revised-exclusive-set",
+      "cmd": "python org_frontier/studies/revised_exclusive_set/score.py",
+      "expect": [
+        "\"h1_overlap_eq\": 4",
+        "\"h2_disjoint_eq\": 163",
+        "\"h3_all_eq\": 167"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/revised_exclusive_set/FINDINGS.md"
+    },
+    {
       "name": "lockstep-four-parties",
       "cmd": "python org_frontier/studies/lockstep_four_parties/run.py --quick",
       "expect": [
@@ -10548,23 +10559,6 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/people_effect_free/FINDINGS.md"
-    },
-    {
-      "name": "other-quotas-early-stop",
-      "cmd": "python org_frontier/studies/other_quotas_early_stop/run.py --quick",
-      "expect": [
-        "Q3a 11110 Q=3 eta=0.15 eps=0.47",
-        "Q3b 11110 Q=3 eta=0.15 eps=0.49",
-        "Q3c 11110 Q=3 eta=0.3 eps=0.47",
-        "Q3d 11110 Q=3 eta=0.3 eps=0.49",
-        "Q5a 11110 Q=5 eta=0.15 eps=0.47",
-        "Q5b 11110 Q=5 eta=0.15 eps=0.49",
-        "Q5c 11110 Q=5 eta=0.3 eps=0.47",
-        "Q5d 11110 Q=5 eta=0.3 eps=0.49",
-        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
-      ],
-      "timeout": 120,
-      "source": "org_frontier/studies/other_quotas_early_stop/FINDINGS.md"
     }
   ]
 }

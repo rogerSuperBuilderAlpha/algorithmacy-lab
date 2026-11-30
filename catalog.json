@@ -12216,17 +12216,6 @@
   },
   {
    "kind": "study",
-   "id": "other_quotas_early_stop",
-   "title": "other_quotas_early_stop",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11110 of (3,1,1,1) at quotas 3 and 5. Hypotheses committed first (`5cec69ede88fa88856918e058a1fcc55594b485e`), before any Phi at these quotas. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
-   "path": "org_frontier/studies/other_quotas_early_stop",
-   "reproduce": [
-    "python org_frontier/studies/other_quotas_early_stop/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "other_state_steps",
    "title": "other_state_steps: do other states of (3,1,1,1) q=4 share the table-derived step?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ. Hypotheses committed first (`edb5bd4381381881696374bd8055a95821fb2a0e`)",
@@ -12749,6 +12738,17 @@
    "path": "org_frontier/studies/reverse_complement_default",
    "reproduce": [
     "python org_frontier/studies/reverse_complement_default/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "revised_exclusive_set",
+   "title": "A single three-group clause for overlapping union lists",
+   "finding": "No new PyPhi runs: the published union lists and unique minimal feature sets of `exclusive_set_one_sided` (171 in-scope states, 8 of them overlapping) are the data. Hypotheses (`hypotheses.md`, commit `5724e0d4` on `study/revised-exclusive-set`, with a short README) were fixed before any run of `score.py` or `run.py`",
+   "path": "org_frontier/studies/revised_exclusive_set",
+   "reproduce": [
+    "python org_frontier/studies/revised_exclusive_set/score.py"
    ],
    "runtime": "fast"
   },
