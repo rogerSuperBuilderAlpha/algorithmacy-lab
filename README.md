@@ -721,7 +721,6 @@ Multi-experiment batteries on one theme.
 - **[Tie-set membership: the quorum_noise_sweep panel re-scored on ties](org_frontier/studies/tie_set_membership/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, probe 464
 - **[Do ties between states related by a renaming ever matter?](org_frontier/studies/tie_symmetry_orbits/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable state, every (cause state, effect state) tie choice scored with
 - **[Tied cut check](org_frontier/studies/tied_cut_check/README.md)** — Hypotheses were committed first (commit `bfc2b40f`, `hypotheses.md`). All 44 cells were then run (every one of the 150 / 1,061 / 7,896 system partitions evaluated…
-- **[tight_other_zeros](org_frontier/studies/tight_other_zeros/README.md)** — Hypotheses were committed first at `f98a3036f9c71975e7bccdcf6ffa49f58d9aa661` (`study/nov30-tight-other-zeros-hyp`). The run used that text as written
 - **[Timescale separation (agenda #9)](org_frontier/studies/timescale_separation/README.md)** — fast parties) factors the triad at **k\*=2** on both the conjunctive
 - **[Topology-aware imputer (agenda V3 #15)](org_frontier/studies/topology_aware_imputer/README.md)** — a **ring prior** restores the mean-MI screen (AUC 0.550→0.944). A
 - **[A group of people plus the hub, inside a bigger hub: the triad in the four-party hub, and beyond](org_frontier/studies/triad_in_context/README.md)** — Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 6e0329ffa904dd20a956eb782b2656963517b486
@@ -751,6 +750,7 @@ Multi-experiment batteries on one theme.
 - **[w2111_stop_at_zero](org_frontier/studies/w2111_stop_at_zero/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 3 at η = 0.20, ε = 0.465
 - **[w2111_zero_quota2](org_frontier/studies/w2111_zero_quota2/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 2 at η = 0.20, ε = 0.465
 - **[w2111_zero_quota4](org_frontier/studies/w2111_zero_quota4/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 4 at η = 0.20, ε = 0.465
+- **[w2111_zero_quota5](org_frontier/studies/w2111_zero_quota5/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 5 at η = 0.20, ε = 0.465
 - **[Wageman W × Φ landmark (V3 #14)](org_frontier/studies/wageman_phi_landmark/README.md)** — with form size n predicts the Φ landmarks ring-4 / hub-(n−1) / pool
 - **[Wageman TI → verdict (agenda #44)](org_frontier/studies/wageman_ti_verdict/README.md)** — interdependence index separates dyadic from triadic on the designed
 - **[Weakest Boolean render (V3 #13)](org_frontier/studies/weakest_boolean_render/README.md)** — committed public OSS coordination logs that still recovers the conjunctive
