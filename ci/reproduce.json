@@ -4384,15 +4384,6 @@
    "source": "org_frontier/questions/q133_deny_symmetry/FINDINGS.md (H1-H2)"
   },
   {
-    "name": "leftover-unit-follows-group-size",
-    "cmd": "python org_frontier/studies/leftover_unit_follows_group_size/run.py --quick",
-    "expect": [
-      "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
-    ],
-    "timeout": 300,
-    "source": "org_frontier/studies/leftover_unit_follows_group_size/FINDINGS.md"
-  },
-  {
    "name": "q132-value-baselines",
    "cmd": "python -m org_frontier.questions.q132_value_baselines.probe_value_baselines",
    "expect": [
@@ -9596,6 +9587,15 @@
    "source": "org_frontier/studies/or6_bisect/FINDINGS.md"
   },
   {
+    "name": "leftover-unit-follows-group-size",
+    "cmd": "python org_frontier/studies/leftover_unit_follows_group_size/run.py --quick",
+    "expect": [
+      "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+    ],
+    "timeout": 300,
+    "source": "org_frontier/studies/leftover_unit_follows_group_size/FINDINGS.md"
+  },
+  {
    "name": "maj3-boundary-test",
    "cmd": "python org_frontier/studies/maj3_boundary_test/run.py --quick",
    "expect": [
@@ -10189,6 +10189,15 @@
    ],
    "timeout": 120,
    "source": "org_frontier/studies/second_latch_learner/FINDINGS.md"
+  },
+  {
+   "name": "mediator_also_learns",
+   "cmd": "python org_frontier/studies/mediator_also_learns/run.py --quick",
+   "expect": [
+    "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000"
+   ],
+   "timeout": 120,
+   "source": "org_frontier/studies/mediator_also_learns/FINDINGS.md"
   }
  ]
 }
