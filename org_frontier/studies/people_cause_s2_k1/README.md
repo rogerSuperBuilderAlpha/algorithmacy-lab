@@ -6,4 +6,4 @@ Official grid: 32 all-on networks at quota 1. All bars held; no predictions refu
 
 Pre-registered at [`0fae660f`](https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/commit/0fae660f51a9eaeb96e1604a63b8e640a5004082). Files: [hypotheses.md](hypotheses.md), [laws.py](laws.py), [gen_predictions.py](gen_predictions.py), [predictions.json](predictions.json), [run.py](run.py), [results/results.json](results/results.json), [FINDINGS.md](FINDINGS.md), [BACKLOG.md](BACKLOG.md).
 
-<!-- ci nudge 2 -->
+<!-- ci nudge 3 -->
