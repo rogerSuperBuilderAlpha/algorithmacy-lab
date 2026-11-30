@@ -6,3 +6,5 @@
 4. **Why the 32-slot cause repertoire is unchanged** at 01111 and 11111 in each "and" network, and changes at every other L = 1 state.
 
 This study tests item 1 of `incoming_zero_other_states/BACKLOG.md`.
+
+<!-- ci-nudge after pin 339586ff -->
