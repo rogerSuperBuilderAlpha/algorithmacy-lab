@@ -13491,6 +13491,17 @@
   },
   {
    "kind": "study",
+   "id": "three_group_fresh_overlaps",
+   "title": "Three-group rule on a fresh sample of one-sided five-party overlaps",
+   "finding": "New PyPhi runs: 128 one-sided five-party rules, drawn with seed 1 by the same procedure as `five_party_ties.sample` and `exclusive_set_one_sided`. The seed-1 sample shares 0 rules with the published seed-0 sample. Hypotheses (`hypotheses.md`, commit `d3f7009d` on `study/three-group-fresh-overlaps`) were fixed before any run of `run.py` or `score.py`",
+   "path": "org_frontier/studies/three_group_fresh_overlaps",
+   "reproduce": [
+    "python org_frontier/studies/three_group_fresh_overlaps/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "three_node_orbits",
    "title": "Three-node family, symmetry orbits: do verdicts depend only on structure?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
