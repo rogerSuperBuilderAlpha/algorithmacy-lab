@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [A three-and-two rule also jumps later](2026-11-30-a-three-and-two-rule-also-jumps-later.md) | [`org_frontier/studies/three_two_joint_cut/`](../../org_frontier/studies/three_two_joint_cut/) |
 | 2026-11-30 | [The all-off jump holds near the switches; one missing voter did not jump where we said](2026-11-30-all-off-holds-one-missing-voter-did-not.md) | [`org_frontier/studies/other_states_near_switch/`](../../org_frontier/studies/other_states_near_switch/) |
 | 2026-11-30 | [How much a cut of both kinds of links costs when the two kinds of noise are uneven](2026-11-30-how-much-a-cut-of-both-kinds-of-links-costs.md) | [`org_frontier/studies/asymmetric_both_families_cut/`](../../org_frontier/studies/asymmetric_both_families_cut/) |
 | 2026-11-30 | [When the mediator also learns](2026-11-30-when-the-mediator-also-learns.md) | [`org_frontier/studies/mediator_also_learns/`](../../org_frontier/studies/mediator_also_learns/) |
@@ -109,6 +110,7 @@ every number in it.
 | 2026-11-28 | [The jump in the three-voter majority is a boundary, and it sits at exactly 0.2](2026-11-28-the-jump-is-a-boundary.md) | [`org_frontier/studies/maj3_jump_location/`](../../org_frontier/studies/maj3_jump_location/) |
 | 2026-11-28 | [I worked out the cause formula by hand: right for the people's cuts, wrong for the coordinator's](2026-11-28-cause-by-hand.md) | [`org_frontier/studies/cause_cut_repertoire/`](../../org_frontier/studies/cause_cut_repertoire/) |
 | 2026-11-28 | [A majority vote that only counts as one thing when its readers make mistakes](2026-11-28-a-vote-that-needs-noise.md) | [`org_frontier/studies/majority_eta_curve/`](../../org_frontier/studies/majority_eta_curve/) |
+| 2026-11-30 | [The last off-listener rule breaks in the smallest group](2026-11-30-the-last-off-listener-rule-breaks-in-the-smallest-group.md) | [`org_frontier/studies/leftover_unit_platform_and_not_a/`](../../org_frontier/studies/leftover_unit_platform_and_not_a/) |
 | 2026-11-30 | [Mixing the off-listener rules](2026-11-30-mixing-the-off-listener-rules.md) | [`org_frontier/studies/listener_zero_families/`](../../org_frontier/studies/listener_zero_families/) |
 | 2026-11-28 | [The straight line fails at two voters: the switch is at 0.409, not 0.402](2026-11-28-the-line-that-failed-at-two-voters.md) | [`org_frontier/studies/or2_switch_test/`](../../org_frontier/studies/or2_switch_test/) |
 | 2026-11-28 | [The spare-voter formula is about one cut, which is why it looked broken for "everyone must say yes"](2026-11-28-one-cut-not-the-answer.md) | [`org_frontier/studies/cut_level_cause_law/`](../../org_frontier/studies/cut_level_cause_law/) |
@@ -222,7 +224,6 @@ every number in it.
 | 2026-11-23 | [The go-between's switch may need to work the same way the platform does](2026-11-23-gate-must-match.md) | [`org_frontier/studies/or_gate_source/`](../../org_frontier/studies/or_gate_source/) |
 | 2026-11-23 | [Who flips the switch decides whether the group holds together](2026-11-23-gate-source.md) | [`org_frontier/studies/gate_source/`](../../org_frontier/studies/gate_source/) |
 | 2026-11-23 | [Nobody was dropped: the shrinking groups were ties](2026-11-23-ties-not-cores.md) | [`org_frontier/studies/tie_set_membership/`](../../org_frontier/studies/tie_set_membership/) |
-| 2026-11-30 | [The last off-listener rule breaks in the smallest group](2026-11-30-the-last-off-listener-rule-breaks-in-the-smallest-group.md) | [`org_frontier/studies/leftover_unit_platform_and_not_a/`](../../org_frontier/studies/leftover_unit_platform_and_not_a/) |
 | 2026-11-28 | [Every way of splitting the group costs the same, and we had been quoting the biggest one](2026-11-28-every-cut-ties.md) | [`org_frontier/studies/cut_catalogue/`](../../org_frontier/studies/cut_catalogue/) |
 | 2026-11-23 | [A go-between who reverses the message changes nothing; one with an outside switch splits the group](2026-11-23-relay-flips.md) | [`org_frontier/studies/relay_flips/`](../../org_frontier/studies/relay_flips/) |
 | 2026-11-23 | [The party nobody needs, and why vote weights don't matter](2026-11-23-the-party-nobody-needs.md) | [`org_frontier/studies/weighted_equivalence/`](../../org_frontier/studies/weighted_equivalence/) |
