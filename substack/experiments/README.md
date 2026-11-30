@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The early stop also changes the score on nearby rules](2026-11-30-the-early-stop-also-changes-the-score-on-nearby-rules.md) | [`org_frontier/studies/f1_g222_census/`](../../org_frontier/studies/f1_g222_census/) |
 | 2026-11-30 | [The formula still holds at other quotas, but the walk can stop earlier](2026-11-30-the-ratio-formula-still-holds-at-other-quotas.md) | [`org_frontier/studies/other_quotas_early_stop/`](../../org_frontier/studies/other_quotas_early_stop/) |
 | 2026-11-30 | [The slightly-negative-cut formula holds for a whole family of cuts](2026-11-30-the-ratio-formula-holds-for-the-whole-cut-family.md) | [`org_frontier/studies/ratio_cut_family/`](../../org_frontier/studies/ratio_cut_family/) |
 | 2026-11-30 | [A three-group rule recovered four of the eight overlapping cases, including the one the old rule missed](2026-11-30-a-three-group-rule-matched-half-the-overlaps.md) | [`org_frontier/studies/revised_exclusive_set/`](../../org_frontier/studies/revised_exclusive_set/) |
