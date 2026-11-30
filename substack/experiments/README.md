@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [Why a two-and-ones rule stops at exactly zero](2026-11-30-why-a-two-and-ones-rule-stops-at-exactly-zero.md) | [`org_frontier/studies/w2111_stop_at_zero/`](../../org_frontier/studies/w2111_stop_at_zero/) |
 | 2026-11-30 | [The outgoing cut costs one looking forward](2026-11-30-the-outgoing-cut-costs-one-looking-forward.md) | [`org_frontier/studies/outgoing_effect_is_one/`](../../org_frontier/studies/outgoing_effect_is_one/) |
 | 2026-11-30 | [What the nineteen overlapping cases have in common — and what they don't](2026-11-30-what-the-nineteen-overlap-cases-have-in-common.md) | [`org_frontier/studies/nineteen_overlap_census/`](../../org_frontier/studies/nineteen_overlap_census/) |
 | 2026-11-30 | [How large the early-stop score error is on a two-and-ones rule](2026-11-30-how-large-the-early-stop-score-error-is-on-a-two-and-ones-rule.md) | [`org_frontier/studies/w2111_early_stop_error/`](../../org_frontier/studies/w2111_early_stop_error/) |
