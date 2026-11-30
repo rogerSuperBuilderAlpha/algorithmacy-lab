@@ -4,3 +4,5 @@
 2. A closed formula for when the joint cut of two opposite lights has score exactly zero.
 
 <!-- ci nudge 2026-11-30 17:33 ET: after open pin -->
+
+<!-- ci nudge 2026-11-30 17:46 ET: after #1320 re-insert pin -->
