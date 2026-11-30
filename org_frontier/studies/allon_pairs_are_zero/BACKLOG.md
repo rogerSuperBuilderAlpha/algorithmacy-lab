@@ -4,3 +4,5 @@
 - This study scored only 1111111. Other featured states, including everyone-off and only-the-learner-on, were not scored for pairs here.
 
 Nudge 1 (2026-11-30): trigger CI after the atlas pin; no new results.
+
+Nudge 2 (2026-11-30): trigger CI after the atlas pin; no new results.
