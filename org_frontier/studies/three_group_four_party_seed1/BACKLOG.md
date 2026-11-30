@@ -5,3 +5,5 @@
 3. **A later pairing rule**, if one is written, should be pre-registered on a sample that does not include these three overlaps or the published seed-0 four-party overlap.
 
 Status: none of these has been started yet (as of study/three-group-four-party-seed1).
+
+<!-- ci nudge 2026-11-30 17:35 ET: after open pin -->
