@@ -7536,15 +7536,6 @@
    "source": "org_frontier/studies/hmc_algo_boundary/FINDINGS.md"
   },
   {
-   "name": "listener-zero-any-a",
-   "cmd": "python org_frontier/studies/listener_zero_any_a/run.py --quick",
-   "expect": [
-    "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
-   ],
-   "timeout": 300,
-   "source": "org_frontier/studies/listener_zero_any_a/FINDINGS.md"
-  },
-  {
    "name": "encoding-ladder-n5",
    "cmd": "python org_frontier/studies/encoding_ladder_n5/analyze_ladder.py",
    "expect": [
@@ -9897,6 +9888,17 @@
    ],
    "timeout": 120,
    "source": "org_frontier/studies/why_incoming_zero_cause/FINDINGS.md"
+  },
+  {
+   "name": "asymmetric-noise-law",
+   "cmd": "python org_frontier/studies/asymmetric_noise_law/run.py --quick",
+   "expect": [
+    "p10=0.11 p01=0.11 q10=0.13 q01=0.13 m=3 k=3 on phi=1.122531 law=1.122531 fam=people->hub",
+    "p10=0.07 p01=0.24 q10=0.08 q01=0.25 m=3 k=3 on phi=0.527900 law=0.527900 fam=people->hub",
+    "p10=0.07 p01=0.24 q10=0.08 q01=0.25 m=3 k=2 on phi=0.000000 law=0.000000 fam=other(h=0,p=1)"
+   ],
+   "timeout": 300,
+   "source": "org_frontier/studies/asymmetric_noise_law/FINDINGS.md"
   }
  ]
 }

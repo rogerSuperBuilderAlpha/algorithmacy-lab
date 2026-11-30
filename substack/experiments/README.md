@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [When the two kinds of noise are uneven, the same formula still works](2026-11-30-when-the-two-kinds-of-noise-are-uneven.md) | [`org_frontier/studies/asymmetric_noise_law/`](../../org_frontier/studies/asymmetric_noise_law/) |
 | 2026-11-30 | [The backward-looking zero is a next-state fact](2026-11-30-the-backward-looking-zero-is-a-next-state-fact.md) | [`org_frontier/studies/why_incoming_zero_cause/`](../../org_frontier/studies/why_incoming_zero_cause/) |
 | 2026-11-30 | [Why a hub that needs only some of its people can lose one for free](2026-11-30-why-one-person-can-be-cut-for-free.md) | [`org_frontier/studies/spare_person_cut/`](../../org_frontier/studies/spare_person_cut/) |
 | 2026-11-30 | [When the two lists share a person, the leftover pair is the one that matters](2026-11-30-the-leftover-pair.md) | [`org_frontier/studies/nonshared_pair_three_nodes/`](../../org_frontier/studies/nonshared_pair_three_nodes/) |
@@ -51,7 +52,6 @@ every number in it.
 | 2026-11-28 | [We tested the double-vote formula at three new noise levels: it holds, but our way of scoring the test missed twice](2026-11-28-the-double-vote-formula-holds.md) | [`org_frontier/studies/r3r4_formula_test/`](../../org_frontier/studies/r3r4_formula_test/) |
 | 2026-11-28 | [A triad inside a bigger hub](2026-11-28-a-triad-inside-a-bigger-hub.md) | [`org_frontier/studies/triad_in_context/`](../../org_frontier/studies/triad_in_context/) |
 | 2026-11-28 | [Why a pair inside a triad is not the pair alone](2026-11-28-why-a-pair-inside-a-triad-is-not-the-pair-alone.md) | [`org_frontier/studies/pair_in_context/`](../../org_frontier/studies/pair_in_context/) |
-| 2026-11-30 | [One ignore-listener is enough for a score of zero](2026-11-30-one-ignore-listener-is-enough.md) | [`org_frontier/studies/listener_zero_any_a/`](../../org_frontier/studies/listener_zero_any_a/) |
 | 2026-11-28 | [What a full search of every cut finds that PyPhi's shortcut does not](2026-11-28-what-a-full-search-finds.md) | [`org_frontier/studies/full_search_cut/`](../../org_frontier/studies/full_search_cut/) |
 | 2026-11-28 | [Why where PyPhi quits tells you something](2026-11-28-why-where-pyphi-quits-tells-you-something.md) | [`org_frontier/studies/stop_position_matters/`](../../org_frontier/studies/stop_position_matters/) |
 | 2026-11-28 | [When an always-off unit changes the answer, and when it doesn't](2026-11-28-a-silent-unit-that-matters.md) | [`org_frontier/studies/silent_gates/`](../../org_frontier/studies/silent_gates/) |
