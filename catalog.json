@@ -11820,6 +11820,17 @@
   },
   {
    "kind": "study",
+   "id": "mixed_cause_any_quota",
+   "title": "A mixed cut's backward-looking cost is the two costs added together, at every quota",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a mixed cut of one hub-to-people link and a one-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at b37c5fcabc0fed45860ccefc5e35692335dee933. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/mixed_cause_any_quota",
+   "reproduce": [
+    "python org_frontier/studies/mixed_cause_any_quota/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "mixed_effect_any_quota",
    "title": "A mixed cut costs the two cuts added together, at every quota",
    "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a mixed cut of one hub-to-people link and one people-outgoing link, plus the two matching one-family cuts. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at f1ed9f609423219b15d6111d243802ce51cc4741. All bars held; no predictions refuted. Misses: none",
@@ -12982,15 +12993,6 @@
     "python org_frontier/studies/second_parity_holdout/run.py --quick"
    ],
    "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "seven_chain_vs_parts",
-   "title": "Does the longer chain with a learner hang together?",
-   "finding": "Hypotheses were committed first at `ad23dc8984b9c845888a2dc611efde1be7e1f3b0` (`study/nov30-seven-chain-vs-parts-hyp`). The run used that text as written. H1, H2, H3, H4, and H5 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
-   "path": "org_frontier/studies/seven_chain_vs_parts",
-   "reproduce": [],
-   "runtime": "unregistered"
   },
   {
    "kind": "study",
