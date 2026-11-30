@@ -10526,6 +10526,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/early_stop_census/FINDINGS.md"
+    },
+    {
+      "name": "leftover-unit-isolating-a-later-platform",
+      "cmd": "python org_frontier/studies/leftover_unit_isolating_a_later_platform/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/leftover_unit_isolating_a_later_platform/FINDINGS.md"
     }
   ]
 }
