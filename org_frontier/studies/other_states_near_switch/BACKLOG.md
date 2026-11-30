@@ -5,3 +5,5 @@
 3. All-off of the five-party rules already studied, near their own ones-class places.
 
 Status: open as of 2026-11-30.
+
+Nudge 1 (2026-11-30): trigger CI after the atlas pin; no new results.
