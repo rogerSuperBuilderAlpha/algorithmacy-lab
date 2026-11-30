@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The earlier backward-looking cost formula does not hold outside the two already-studied cases](2026-11-30-the-backward-formula-fails-outside-the-two-cases.md) | [`org_frontier/studies/hub_cause_beyond_two/`](../../org_frontier/studies/hub_cause_beyond_two/) |
 | 2026-11-30 | [The cost formulas still hold for a group of six people](2026-11-30-whether-the-cost-formulas-still-hold-for-six-people.md) | [`org_frontier/studies/asymmetric_large_hub/`](../../org_frontier/studies/asymmetric_large_hub/) |
 | 2026-11-30 | [Everyone-off jumps at the usual place](2026-11-30-everyone-off-jumps-at-the-usual-place.md) | [`org_frontier/studies/all_off_f1_and_five/`](../../org_frontier/studies/all_off_f1_and_five/) |
 | 2026-11-30 | [The walk stopped at a slightly negative cut](2026-11-30-the-walk-stopped-at-a-slightly-negative-cut.md) | [`org_frontier/studies/why_11110_negative_mip/`](../../org_frontier/studies/why_11110_negative_mip/) |
