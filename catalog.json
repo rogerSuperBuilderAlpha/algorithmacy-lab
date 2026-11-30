@@ -12139,6 +12139,17 @@
   },
   {
    "kind": "study",
+   "id": "outgoing_cause_is_platform_count",
+   "title": "outgoing_cause_is_platform_count",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/outgoing_cause_is_platform_count/hypotheses.md) and committed (`2d9a1b88`, branch `study/nov30-topo-batch36`) before any five-platform free-cut system was built or scored, and before any outgoing or both-ways cut was scored on a system that uses a platform-and-not-A partner or a NAND or not-A partner at a size other than three platforms",
+   "path": "org_frontier/studies/outgoing_cause_is_platform_count",
+   "reproduce": [
+    "python org_frontier/studies/outgoing_cause_is_platform_count/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "pair_in_context",
    "title": "A two-party hub alone and inside a bigger hub: why a pair cut from a triad is not the stand-alone pair (and what that says about triads versus dyads)",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 21bc4731d0ea29e216aceb4ef651ef6ceff034b4. All numbers from `results/results.json`",
@@ -12826,17 +12837,6 @@
    "path": "org_frontier/studies/silent_unit",
    "reproduce": [
     "python org_frontier/studies/silent_unit/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "sister_11110_states",
-   "title": "sister_11110_states",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of states 11101 and 11011 on (3,1,1,1), quota 4. Hypotheses committed first (`6a520691ff1a2ee56d12cf5c4a1122e64db07cc6`), before any Phi for these states",
-   "path": "org_frontier/studies/sister_11110_states",
-   "reproduce": [
-    "python org_frontier/studies/sister_11110_states/run.py --quick"
    ],
    "runtime": "fast"
   },
