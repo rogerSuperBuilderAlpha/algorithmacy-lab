@@ -5,3 +5,5 @@
 3. Whether the same six positions hold at other quotas (see other_quotas_early_stop).
 
 <!-- ci nudge 2026-11-30 16:26 ET: after first pin -->
+
+<!-- ci nudge 2026-11-30 16:28 ET: re-insert after #1292 pin -->
