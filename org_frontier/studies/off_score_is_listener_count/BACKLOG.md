@@ -7,4 +7,4 @@
 
 Status: none of these has been started yet.
 
-Pinned head after regenerate: `182e0c7b`.
+Pinned head after regenerate: `81391035`.
