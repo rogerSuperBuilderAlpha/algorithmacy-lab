@@ -10793,6 +10793,16 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/people_cause_s2_k1/FINDINGS.md"
+    },
+    {
+      "name": "w2111-zero-quota2",
+      "cmd": "python org_frontier/studies/w2111_zero_quota2/run.py --quick",
+      "expect": [
+        "w2111_zero_quota2 W=(2, 1, 1, 1) q=2 eta=0.2 eps=0.465 one_light_off=11110,11101 opposite=8 contrast=11011",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/w2111_zero_quota2/FINDINGS.md"
     }
   ]
 }
