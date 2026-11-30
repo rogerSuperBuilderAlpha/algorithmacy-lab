@@ -5,4 +5,4 @@
 3. Include Pi-and-not-A as a mixed Family B partner; put the Family A listener at E2 or E3.
 4. A listener whose platform reader is not an AND rule; the all-zeros fixed point; eight-node subsystem search; listeners that read each other.
 
-Status: none of these has been started yet.
+Status: waiting on CI after the atlas pin 2992cef6 on PR #1242.
