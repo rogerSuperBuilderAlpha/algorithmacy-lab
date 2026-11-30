@@ -10764,6 +10764,17 @@
   },
   {
    "kind": "study",
+   "id": "incoming_zero_other_states",
+   "title": "Does the incoming-only cut score 0 at every state where the learner is on?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six networks from `incoming_cut_zero` (pairs (2,1), (3,1), (3,2) in \"and\" e = 0.0 and \"or\" e = 0.5). Hypotheses committed first (`ee8bad20d878c4a41c27fca9d9244eab430a5b87`)",
+   "path": "org_frontier/studies/incoming_zero_other_states",
+   "reproduce": [
+    "python org_frontier/studies/incoming_zero_other_states/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "indeg_000123_grain",
    "title": "Joint role-target grain on indeg (0,0,0,1,2,3)",
    "finding": "z_targets vary. Joint subtypes are Φ-pure:",
@@ -13332,17 +13343,6 @@
    "path": "org_frontier/studies/whole_vs_parts",
    "reproduce": [
     "python org_frontier/studies/whole_vs_parts/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "why_five_shapes",
-   "title": "Why are there only five shapes of pair sets?",
-   "finding": "Analysis of the real PyPhi results stored by `state_pattern_shapes` (pin `b78d0e342`), threshold 1e-9. Hypotheses",
-   "path": "org_frontier/studies/why_five_shapes",
-   "reproduce": [
-    "python org_frontier/studies/why_five_shapes/score.py"
    ],
    "runtime": "fast"
   },
