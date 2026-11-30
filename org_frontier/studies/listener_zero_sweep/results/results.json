@@ -1,0 +1,336 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses_commit": "301ecfb7337c8013a655ea4e342ef16adbf85c28",
+ "state": [
+  1,
+  1,
+  1,
+  1,
+  0,
+  0,
+  0
+ ],
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "REFUTED",
+  "H3": "REFUTED"
+ },
+ "reachable": {
+  "t0000": true,
+  "t0001": false,
+  "Pi_and_notA": true,
+  "t0011": false,
+  "A_and_notPi": true,
+  "t0101": false,
+  "XOR": true,
+  "t0111": false,
+  "NOR": true,
+  "t1001": false,
+  "notA": true,
+  "t1011": false,
+  "notPi": true,
+  "t1101": false,
+  "NAND": true,
+  "t1111": false
+ },
+ "systems": {
+  "Pi_and_notA": {
+   "system": "Pi_and_notA",
+   "rules": [
+    "Pi_and_notA",
+    "Pi_and_notA",
+    "Pi_and_notA"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 51,
+   "min_normalized": 0.015518234065246907,
+   "n_at_min": 7,
+   "chosen_raw_phi": 0.2793282131744444,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E2",
+     "E3"
+    ],
+    [
+     "P1"
+    ],
+    [
+     "P2"
+    ],
+    [
+     "P3"
+    ]
+   ],
+   "singles": [
+    "P1",
+    "P2",
+    "P3"
+   ]
+  },
+  "A_and_notPi": {
+   "system": "A_and_notPi",
+   "rules": [
+    "A_and_notPi",
+    "A_and_notPi",
+    "A_and_notPi"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 64,
+   "min_normalized": 0.0,
+   "n_at_min": 14,
+   "chosen_raw_phi": 0.0,
+   "chosen_parts": [
+    [
+     "A"
+    ],
+    [
+     "E1",
+     "E2",
+     "E3",
+     "P1",
+     "P2",
+     "P3"
+    ]
+   ],
+   "singles": [
+    "A"
+   ]
+  },
+  "XOR": {
+   "system": "XOR",
+   "rules": [
+    "XOR",
+    "XOR",
+    "XOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 51,
+   "min_normalized": 0.015518234065246907,
+   "n_at_min": 7,
+   "chosen_raw_phi": 0.2793282131744444,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E2",
+     "E3"
+    ],
+    [
+     "P1"
+    ],
+    [
+     "P2"
+    ],
+    [
+     "P3"
+    ]
+   ],
+   "singles": [
+    "P1",
+    "P2",
+    "P3"
+   ]
+  },
+  "NOR": {
+   "system": "NOR",
+   "rules": [
+    "NOR",
+    "NOR",
+    "NOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 45,
+   "min_normalized": 0.0,
+   "n_at_min": 14,
+   "chosen_raw_phi": 0.0,
+   "chosen_parts": [
+    [
+     "A"
+    ],
+    [
+     "E1",
+     "E2",
+     "E3",
+     "P1",
+     "P2",
+     "P3"
+    ]
+   ],
+   "singles": [
+    "A"
+   ]
+  },
+  "notA": {
+   "system": "notA",
+   "rules": [
+    "notA",
+    "notA",
+    "notA"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 49,
+   "min_normalized": 0.015518234065246907,
+   "n_at_min": 7,
+   "chosen_raw_phi": 0.2793282131744444,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E2",
+     "E3"
+    ],
+    [
+     "P1"
+    ],
+    [
+     "P2"
+    ],
+    [
+     "P3"
+    ]
+   ],
+   "singles": [
+    "P1",
+    "P2",
+    "P3"
+   ]
+  },
+  "notPi": {
+   "system": "notPi",
+   "rules": [
+    "notPi",
+    "notPi",
+    "notPi"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 47,
+   "min_normalized": 0.0,
+   "n_at_min": 14,
+   "chosen_raw_phi": 0.0,
+   "chosen_parts": [
+    [
+     "A"
+    ],
+    [
+     "E1",
+     "E2",
+     "E3",
+     "P1",
+     "P2",
+     "P3"
+    ]
+   ],
+   "singles": [
+    "A"
+   ]
+  },
+  "NAND": {
+   "system": "NAND",
+   "rules": [
+    "NAND",
+    "NAND",
+    "NAND"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 59,
+   "min_normalized": 0.015518234065246907,
+   "n_at_min": 7,
+   "chosen_raw_phi": 0.2793282131744444,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E2",
+     "E3"
+    ],
+    [
+     "P1"
+    ],
+    [
+     "P2"
+    ],
+    [
+     "P3"
+    ]
+   ],
+   "singles": [
+    "P1",
+    "P2",
+    "P3"
+   ]
+  }
+ }
+}
