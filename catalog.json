@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 360,
+  "study": 361,
   "foundations": 9,
   "open": 15
  },
@@ -10280,6 +10280,17 @@
   },
   {
    "kind": "study",
+   "id": "family_ties_r_ge2",
+   "title": "When two cut families of a group of three or four tie, the score does not double",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit a93533d414ff66522bb0d77194cd940f8e28ff82. All numbers from `results/results.json`",
+   "path": "org_frontier/studies/family_ties_r_ge2",
+   "reproduce": [
+    "python org_frontier/studies/family_ties_r_ge2/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "fielded_w_landmark",
    "title": "Fielded W × Φ landmark (agenda V4 #6)",
    "finding": "still predicts HUB / RING4 / POOL (acc=1.000), but a **fielded rater-",
@@ -11710,6 +11721,17 @@
   },
   {
    "kind": "study",
+   "id": "other_state_steps",
+   "title": "other_state_steps: do other states of (3,1,1,1) q=4 share the table-derived step?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ. Hypotheses committed first (`edb5bd4381381881696374bd8055a95821fb2a0e`)",
+   "path": "org_frontier/studies/other_state_steps",
+   "reproduce": [
+    "python org_frontier/studies/other_state_steps/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "pair_in_context",
    "title": "A two-party hub alone and inside a bigger hub: why a pair cut from a triad is not the stand-alone pair (and what that says about triads versus dyads)",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 21bc4731d0ea29e216aceb4ef651ef6ceff034b4. All numbers from `results/results.json`",
@@ -12287,17 +12309,6 @@
    "path": "org_frontier/studies/scaling_laws_closed_form",
    "reproduce": [
     "python org_frontier/studies/scaling_laws_closed_form/verify_laws.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "second_negative_cut",
-   "title": "What is the other negative cut when the learner is on?",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published-negative cases from `learner_on_negative_phi` (pairs (2,1), (3,1), (3,2) at state 00001 in \"and\" e = 0.0 and \"or\" e = 0.5). Hypotheses committed first (`14e9be4f92c30f2aa381baeac7e4bd5b74d3314d`)",
-   "path": "org_frontier/studies/second_negative_cut",
-   "reproduce": [
-    "python org_frontier/studies/second_negative_cut/run.py --quick"
    ],
    "runtime": "fast"
   },
