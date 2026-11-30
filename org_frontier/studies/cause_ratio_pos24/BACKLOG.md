@@ -5,3 +5,5 @@
 3. Whether position 152 remains the true minimum outside the ε neighborhood already tested.
 
 Status: open as of 2026-11-30.
+
+Nudge 1 (2026-11-30): trigger CI after the atlas pin; no new results.
