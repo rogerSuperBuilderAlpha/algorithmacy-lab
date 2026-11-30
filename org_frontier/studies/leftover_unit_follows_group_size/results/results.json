@@ -1,0 +1,180 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses_commit": "d69aada8c747cb5c1d8044e5d5e05e0687f6a243",
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED"
+ },
+ "systems": {
+  "k2_m2_XOR_reproduction": {
+   "state": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "n": 5,
+   "n_partitions": 1061,
+   "seconds": 1.167,
+   "min_normalized": 0.048161269485598956,
+   "n_at_min": 3,
+   "chosen_raw_phi": 0.38529015588479165,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E2"
+    ],
+    [
+     "P1"
+    ],
+    [
+     "P2"
+    ]
+   ],
+   "k": 2,
+   "m": 2,
+   "r_leftover": 3,
+   "rules": [
+    "XOR",
+    "XOR"
+   ]
+  },
+  "k3_m1_XOR_reproduction": {
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "n": 5,
+   "n_partitions": 1061,
+   "seconds": 1.15,
+   "min_normalized": 0.023277351097870363,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.09310940439148145,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "P2",
+     "P3"
+    ],
+    [
+     "P1"
+    ]
+   ],
+   "k": 3,
+   "m": 1,
+   "r_leftover": 4,
+   "rules": [
+    "XOR"
+   ]
+  },
+  "k1_m1_XOR": {
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "n": 3,
+   "n_partitions": 22,
+   "seconds": 0.017,
+   "min_normalized": 0.20751874963942188,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.41503749927884376,
+   "chosen_parts": [
+    [
+     "A",
+     "E1"
+    ],
+    [
+     "P1"
+    ]
+   ],
+   "k": 1,
+   "m": 1,
+   "r_leftover": 2,
+   "rules": [
+    "XOR"
+   ]
+  },
+  "k4_m1_XOR": {
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "n": 6,
+   "n_partitions": 7896,
+   "seconds": 10.11,
+   "min_normalized": 0.00916073792262495,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.045803689613124754,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "P2",
+     "P3",
+     "P4"
+    ],
+    [
+     "P1"
+    ]
+   ],
+   "k": 4,
+   "m": 1,
+   "r_leftover": 5,
+   "rules": [
+    "XOR"
+   ]
+  },
+  "k4_m2_XOR": {
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 98.052,
+   "min_normalized": 0.007633948268854125,
+   "n_at_min": 3,
+   "chosen_raw_phi": 0.09160737922624972,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E2",
+     "P3",
+     "P4"
+    ],
+    [
+     "P1"
+    ],
+    [
+     "P2"
+    ]
+   ],
+   "k": 4,
+   "m": 2,
+   "r_leftover": 5,
+   "rules": [
+    "XOR",
+    "XOR"
+   ]
+  }
+ }
+}
