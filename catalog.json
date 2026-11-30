@@ -10874,17 +10874,6 @@
   },
   {
    "kind": "study",
-   "id": "hub_cause_beyond_two",
-   "title": "The earlier backward-looking cost formula does not hold outside the two already-studied cases",
-   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, e = 1 and e = 2. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 15956b743260a2c703d0e23fd718edecb58ecc7a. All bars held; no predictions refuted. Misses: none",
-   "path": "org_frontier/studies/hub_cause_beyond_two",
-   "reproduce": [
-    "python org_frontier/studies/hub_cause_beyond_two/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "hub_cut_any_quota",
    "title": "The cost of cutting the hub's links to its people does not depend on the quota",
    "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, e = 1 and e = 2. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at c6302f5a9dfd015ee52e6439f8830f1a75d6bfab. All bars held; no predictions refuted. Misses: none",
@@ -12145,6 +12134,17 @@
    "path": "org_frontier/studies/other_states_near_switch",
    "reproduce": [
     "python org_frontier/studies/other_states_near_switch/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "outgoing_cause_is_platform_count",
+   "title": "outgoing_cause_is_platform_count",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/outgoing_cause_is_platform_count/hypotheses.md) and committed (`2d9a1b88`, branch `study/nov30-topo-batch36`) before any five-platform free-cut system was built or scored, and before any outgoing or both-ways cut was scored on a system that uses a platform-and-not-A partner or a NAND or not-A partner at a size other than three platforms",
+   "path": "org_frontier/studies/outgoing_cause_is_platform_count",
+   "reproduce": [
+    "python org_frontier/studies/outgoing_cause_is_platform_count/run.py --quick"
    ],
    "runtime": "fast"
   },
