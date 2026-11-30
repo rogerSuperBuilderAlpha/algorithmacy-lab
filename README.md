@@ -315,6 +315,7 @@ Deep single-question dives, each driven by its own results.
 Multi-experiment batteries on one theme.
 
 - **[Which cut decides the whole φ when the A-copying listener is added?](org_frontier/studies/a_copy_listener_cuts/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/a_copy_listener_cuts/hypotheses.md) and committed (5de3b644, branch `study/nov28-topo-batch17`) before any…
+- **[Where the |W − C| triad loses its full core](org_frontier/studies/absdiff_core_loss/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`
 - **[Abstention and the party-noise factor](org_frontier/studies/abstention_factor/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows "no" instead of copying S with probability a
 - **[The floor state and the abstention ratio: prospective test on 14 new rules](org_frontier/studies/abstention_floor_rule/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows "no" instead of copying S with probability a. Hypotheses
 - **[Prospective test of the abstention state rule](org_frontier/studies/abstention_prospective/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows "no" instead of copying S with probability a
@@ -327,7 +328,6 @@ Multi-experiment batteries on one theme.
 - **[Algorithmic transparency (#34)](org_frontier/studies/algo_transparency/README.md)** — not channel transparency (#24). **Publish-unread** is theater: F stays
 - **[Alphabet ladder: two, three and four possible answers on the same vote hub](org_frontier/studies/alphabet_ladder_hub/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`
 - **[Only some parties read the learner, "and" version](org_frontier/studies/and_readers/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `c3eac45d`
-- **[How much the other side of a one-person cut costs](org_frontier/studies/asymmetric_cut_cause/README.md)** — Pre-registration: GitHub commit `df7646e2a78790928e16c087651380e8437aa83d` (hypotheses, laws, predictions; before the official grid ran)
 - **[How much a one-person cut costs when the two kinds of noise are uneven](org_frontier/studies/asymmetric_cut_value/README.md)** — Pre-registration: GitHub commit `0503f54ff8eb00fa3ca192b0d9ae15d9cecd305a` (hypotheses, laws, predictions; before the official grid ran)
 - **[When the two kinds of noise are uneven, the same formula still works](org_frontier/studies/asymmetric_noise_law/README.md)** — Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 299c157ef53c7bf45bfe0b0893d622d15d459a9d
 - **[One-way relay](org_frontier/studies/asymmetric_relay/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
