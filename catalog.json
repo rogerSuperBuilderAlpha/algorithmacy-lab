@@ -11303,6 +11303,17 @@
   },
   {
    "kind": "study",
+   "id": "leftover_unit_and_peel_at_six",
+   "title": "leftover_unit_and_peel_at_six",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_and_peel_at_six/hypotheses.md) and committed (`61efd3e35`, branch `study/nov30-topo-batch37b`) before any six-platform leftover-unit or six-platform free-cut system was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/leftover_unit_and_peel_at_six",
+   "reproduce": [
+    "python org_frontier/studies/leftover_unit_and_peel_at_six/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "leftover_unit_follows_group_size",
    "title": "leftover_unit_follows_group_size",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_follows_group_size/hypotheses.md) and committed (`d69aada8`, branch `study/nov30-topo-batch31`) before any system with a leftover group of size other than 3 or 4 was built or scored in the listeners-off state. PyPhi IIT 4.0 (pin `b78d0e342`)",
@@ -11749,17 +11760,6 @@
    "path": "org_frontier/studies/matched_imputer_exact_phi",
    "reproduce": [
     "python org_frontier/studies/matched_imputer_exact_phi/analyze_matched.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "median_ratio_k5",
-   "title": "Fresh test of the 3k − 2 core-to-whole ratio at five answer values",
-   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
-   "path": "org_frontier/studies/median_ratio_k5",
-   "reproduce": [
-    "python org_frontier/studies/median_ratio_k5/run.py --quick"
    ],
    "runtime": "fast"
   },
