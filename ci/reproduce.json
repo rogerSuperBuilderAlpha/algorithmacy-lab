@@ -10268,13 +10268,16 @@
    "source": "org_frontier/studies/hub_cut_any_quota/FINDINGS.md"
   },
   {
-   "name": "forgetful_noisy_readers",
-   "cmd": "python org_frontier/studies/forgetful_noisy_readers/run.py --quick",
+   "name": "min-triad-fine-window",
+   "cmd": "python org_frontier/studies/min_triad_fine_window/run.py --quick",
    "expect": [
-    "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000"
+    "C1 r=0.70/0.75/0.95/1.00 controls: PASS",
+    "triad min     k=3 uniform r=0.72 whole=0.028779 full=yes",
+    "triad min     k=3 uniform r=0.73 whole=0.034887 full=no",
+    "triad min     k=3 uniform r=0.99 whole=0.279555 full=no"
    ],
    "timeout": 120,
-   "source": "org_frontier/studies/forgetful_noisy_readers/FINDINGS.md"
+   "source": "org_frontier/studies/min_triad_fine_window/FINDINGS.md"
   }
  ]
 }
