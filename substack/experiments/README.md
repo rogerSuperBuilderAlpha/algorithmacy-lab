@@ -5,7 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [Three heavier voters, and the jump is still later](2026-11-30-three-heavy-voters-still-jump-later.md) | [`org_frontier/studies/five_party_two_light_joint/`](../../org_frontier/studies/five_party_two_light_joint/) |
+| 2026-11-30 | [A second, easier-to-trigger learner](2026-11-30-a-second-easier-learner.md) | [`org_frontier/studies/second_latch_learner/`](../../org_frontier/studies/second_latch_learner/) |
 | 2026-11-30 | [Why the cut opens an off-path](2026-11-30-why-the-cut-opens-an-off-path.md) | [`org_frontier/studies/why_cut_opens_off_path/`](../../org_frontier/studies/why_cut_opens_off_path/) |
 | 2026-11-30 | [The two light voters jump later, by two](2026-11-30-the-two-light-voters-jump-later.md) | [`org_frontier/studies/f1_joint_cut/`](../../org_frontier/studies/f1_joint_cut/) |
 | 2026-11-30 | [The whole min trio can be lost and then come back](2026-11-30-the-min-trio-can-be-lost-and-then-come-back.md) | [`org_frontier/studies/min_triad_core_loss/`](../../org_frontier/studies/min_triad_core_loss/) |
