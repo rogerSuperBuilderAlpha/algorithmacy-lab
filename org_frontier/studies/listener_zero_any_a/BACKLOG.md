@@ -5,4 +5,4 @@
 3. One or two listeners instead of three: is 3 × log2(16/15) the number of platforms or the number of Family B listeners?
 4. A listener whose platform reader is not an AND rule; the all-zeros fixed point; eight-node subsystem search; listeners that read each other.
 
-Status: none of these has been started yet (as of the atlas pin a96735d6 on PR #1220).
+Status: none of these has been started yet (as of the atlas pin 754f8909 on PR #1220).
