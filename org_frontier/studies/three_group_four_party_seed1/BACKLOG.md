@@ -1,3 +1,4 @@
+<!-- ci nudge 2026-11-30 17:53 ET: after #1321 re-insert pin -->
 <!-- ci nudge 2026-11-30 17:50 ET: after #1324 re-insert pin -->
 # Backlog after three_group_four_party_seed1
 
