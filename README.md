@@ -691,6 +691,7 @@ Multi-experiment batteries on one theme.
 - **[Ternary pivotality (#1)](org_frontier/studies/ternary_pivotality/README.md)** — control holds. Stock pin still rejects ternary SBS. Vendored overlay
 - **[Thompson verdict bridge (agenda #43)](org_frontier/studies/thompson_verdict_bridge/README.md)** — dyadic/triadic verdict loosely, not as a clean map. Canonical
 - **[Three-group rule, and the containment reading, on one-sided four-party rules](org_frontier/studies/three_group_four_party/README.md)** — New PyPhi runs: 128 one-sided four-party rules, drawn with seed 0 by the same procedure as `four_party_ties.sample`
+- **[Three-group rule on a fresh sample of one-sided five-party overlaps](org_frontier/studies/three_group_fresh_overlaps/README.md)** — New PyPhi runs: 128 one-sided five-party rules, drawn with seed 1 by the same procedure as `five_party_ties.sample` and `exclusive_set_one_sided`
 - **[Three-node family, symmetry orbits: do verdicts depend only on structure?](org_frontier/studies/three_node_orbits/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by
 - **[Three-node recall of the disagreement predictor](org_frontier/studies/three_node_recall/README.md)** — Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342)
 - **[three_node_state_patterns: the verdict over renamings is an OR of simple per-state patterns](org_frontier/studies/three_node_state_patterns/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per network. Hypotheses (`hypotheses.md`, commit `22becf17` on…
@@ -729,7 +730,6 @@ Multi-experiment batteries on one theme.
 - **[Update order on quorum hubs](org_frontier/studies/update_order_quorum/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Veto-plus-quorum votes at five parties](org_frontier/studies/veto_hybrids/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), six-node cases, probe 464 input noise η = 0.05 and 0.2. Hypotheses were
 - **[The mirror of the five-party veto votes](org_frontier/studies/veto_mirror/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses were committed first (`58841992`, `hypotheses.md`). The six
-- **[w2111_early_stop_error](org_frontier/studies/w2111_early_stop_error/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all 32 states of (2,1,1,1) quota 3 at η = 0.25, ε = 0.470
 - **[Wageman W × Φ landmark (V3 #14)](org_frontier/studies/wageman_phi_landmark/README.md)** — with form size n predicts the Φ landmarks ring-4 / hub-(n−1) / pool
 - **[Wageman TI → verdict (agenda #44)](org_frontier/studies/wageman_ti_verdict/README.md)** — interdependence index separates dyadic from triadic on the designed
 - **[Weakest Boolean render (V3 #13)](org_frontier/studies/weakest_boolean_render/README.md)** — committed public OSS coordination logs that still recovers the conjunctive

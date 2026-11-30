@@ -13480,6 +13480,17 @@
   },
   {
    "kind": "study",
+   "id": "three_group_fresh_overlaps",
+   "title": "Three-group rule on a fresh sample of one-sided five-party overlaps",
+   "finding": "New PyPhi runs: 128 one-sided five-party rules, drawn with seed 1 by the same procedure as `five_party_ties.sample` and `exclusive_set_one_sided`. The seed-1 sample shares 0 rules with the published seed-0 sample. Hypotheses (`hypotheses.md`, commit `d3f7009d` on `study/three-group-fresh-overlaps`) were fixed before any run of `run.py` or `score.py`",
+   "path": "org_frontier/studies/three_group_fresh_overlaps",
+   "reproduce": [
+    "python org_frontier/studies/three_group_fresh_overlaps/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "three_node_orbits",
    "title": "Three-node family, symmetry orbits: do verdicts depend only on structure?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
@@ -13882,17 +13893,6 @@
    "path": "org_frontier/studies/veto_mirror",
    "reproduce": [
     "python org_frontier/studies/veto_mirror/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "w2111_early_stop_error",
-   "title": "w2111_early_stop_error",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all 32 states of (2,1,1,1) quota 3 at η = 0.25, ε = 0.470. Hypotheses committed first (`c49099a0df372c9cbe42253c4030e773c7d0cb3b`), before any Phi at this (η, ε) of this rule. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
-   "path": "org_frontier/studies/w2111_early_stop_error",
-   "reproduce": [
-    "python org_frontier/studies/w2111_early_stop_error/run.py --quick"
    ],
    "runtime": "fast"
   },
