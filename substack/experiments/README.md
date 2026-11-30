@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [Why cutting only the links in scores zero](2026-11-30-why-cutting-only-the-links-in-scores-zero.md) | [`org_frontier/studies/incoming_cut_zero/`](../../org_frontier/studies/incoming_cut_zero/) |
 | 2026-11-30 | [Why the two cuts cost the same](2026-11-30-why-the-two-cuts-cost-the-same.md) | [`org_frontier/studies/why_the_cuts_tie/`](../../org_frontier/studies/why_the_cuts_tie/) |
 | 2026-11-30 | [The other cut that goes negative](2026-11-30-the-other-cut-that-goes-negative.md) | [`org_frontier/studies/second_negative_cut/`](../../org_frontier/studies/second_negative_cut/) |
 | 2026-11-30 | [The missing jump sits a little early](2026-11-30-the-missing-jump-sits-a-little-early.md) | [`org_frontier/studies/gap_step_10000/`](../../org_frontier/studies/gap_step_10000/) |
@@ -116,7 +117,6 @@ every number in it.
 | 2026-11-28 | [Swapping "yes" and "no" in a veto vote changes nothing, even at five parties](2026-11-28-the-mirror-held.md) | [`org_frontier/studies/veto_mirror/`](../../org_frontier/studies/veto_mirror/) |
 | 2026-11-28 | [We wrote down seven predictions about abstention before running them. All seven held, with a catch.](2026-11-28-the-floor-held.md) | [`org_frontier/studies/abstention_state_rule/`](../../org_frontier/studies/abstention_state_rule/) |
 | 2026-11-28 | [One formula explains why two kinds of error give the same number](2026-11-28-one-formula-two-errors.md) | [`org_frontier/studies/noise_formula/`](../../org_frontier/studies/noise_formula/) |
-| 2026-11-30 | [Mixing the off-listener rules](2026-11-30-mixing-the-off-listener-rules.md) | [`org_frontier/studies/listener_zero_families/`](../../org_frontier/studies/listener_zero_families/) |
 | 2026-11-28 | [Why the copy listener adds one, or nothing](2026-11-28-why-the-copy-listener-adds-one-or-nothing.md) | [`org_frontier/studies/a_copy_listener_cuts/`](../../org_frontier/studies/a_copy_listener_cuts/) |
 | 2026-11-28 | [A second unreliable go-between takes one more share of what is left, and it is not the same as one worse go-between](2026-11-28-two-go-betweens.md) | [`org_frontier/studies/two_relays/`](../../org_frontier/studies/two_relays/) |
 | 2026-11-28 | [Listeners with their own rule: each one adds a fixed amount](2026-11-28-listeners-add-a-fixed-amount.md) | [`org_frontier/studies/listeners_matching_own_rule/`](../../org_frontier/studies/listeners_matching_own_rule/) |
@@ -185,6 +185,7 @@ every number in it.
 | 2026-11-23 | [The party nobody needs, and why vote weights don't matter](2026-11-23-the-party-nobody-needs.md) | [`org_frontier/studies/weighted_equivalence/`](../../org_frontier/studies/weighted_equivalence/) |
 | 2026-11-28 | [Private listeners change nothing for four mismatched platforms either](2026-11-28-listeners-change-nothing-again.md) | [`org_frontier/studies/listeners_k4/`](../../org_frontier/studies/listeners_k4/) |
 | 2026-11-23 | [A group holds together only if the coordinator moves first, and not alone](2026-11-23-who-moves-first.md) | [`org_frontier/studies/partial_sync_quorum/`](../../org_frontier/studies/partial_sync_quorum/) |
+| 2026-11-30 | [Mixing the off-listener rules](2026-11-30-mixing-the-off-listener-rules.md) | [`org_frontier/studies/listener_zero_families/`](../../org_frontier/studies/listener_zero_families/) |
 | 2026-11-23 | [Put a messenger between the coordinator and the people, and the group binds a third as tightly](2026-11-23-the-relay.md) | [`org_frontier/studies/delay_quorum/`](../../org_frontier/studies/delay_quorum/) |
 | 2026-11-23 | [A platform's decision can pass through a chain of people and still bind them all](2026-11-23-relay-length.md) | [`org_frontier/studies/relay_length/`](../../org_frontier/studies/relay_length/) |
 | 2026-11-23 | [One heavy voter breaks the counting rule](2026-11-23-one-heavy-voter.md) | [`org_frontier/studies/weighted_ratio_law/`](../../org_frontier/studies/weighted_ratio_law/) |
