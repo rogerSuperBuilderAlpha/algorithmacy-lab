@@ -10091,6 +10091,18 @@
    ],
    "timeout": 300,
    "source": "org_frontier/studies/asymmetric_cut_cause/FINDINGS.md"
+  },
+  {
+   "name": "min-triad-core-loss",
+   "cmd": "python org_frontier/studies/min_triad_core_loss/run.py --quick",
+   "expect": [
+    "C1 r=0.40 controls (0.610558/0.842346): PASS",
+    "triad min     k=3 uniform r=0.75 whole=0.047791 full=no",
+    "triad min     k=3 uniform r=1.0  whole=0.292481 full=yes",
+    "triad min     k=3 ordinal r=1.0  whole=0.271928 full=yes"
+   ],
+   "timeout": 120,
+   "source": "org_frontier/studies/min_triad_core_loss/FINDINGS.md"
   }
  ]
 }
