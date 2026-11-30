@@ -5,13 +5,14 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The other cut that goes negative](2026-11-30-the-other-cut-that-goes-negative.md) | [`org_frontier/studies/second_negative_cut/`](../../org_frontier/studies/second_negative_cut/) |
+| 2026-11-30 | [The jump is not always in the same place](2026-11-30-the-jump-is-not-always-in-the-same-place.md) | [`org_frontier/studies/other_state_steps/`](../../org_frontier/studies/other_state_steps/) |
 | 2026-11-28 | [PyPhi stops at the first cut that does not count, so its answer depends on the order of its list](2026-11-28-first-cut-that-does-not-count.md) | [`org_frontier/studies/system_phi_any_state/`](../../org_frontier/studies/system_phi_any_state/) |
 | 2026-11-28 | [One formula for the whole system's score, and the noise level where its weakest cut changes sides](2026-11-28-where-the-cut-flips.md) | [`org_frontier/studies/system_phi_closed_form/`](../../org_frontier/studies/system_phi_closed_form/) |
 | 2026-11-28 | [From link values to the one number PyPhi reports, and a prediction of mine that broke on a tie](2026-11-28-the-cut-phi-reports.md) | [`org_frontier/studies/system_phi_from_links/`](../../org_frontier/studies/system_phi_from_links/) |
 | 2026-11-28 | [The switch points to the third decimal: 0.358, 0.321, 0.292 and 0.268, and a tidy pattern that was an illusion](2026-11-28-the-switch-to-the-third-decimal.md) | [`org_frontier/studies/switch_point_fine/`](../../org_frontier/studies/switch_point_fine/) |
 | 2026-11-28 | [Cutting one link at a time: the same ratio, and a surprise about who the coordinator hears](2026-11-28-cut-one-link.md) | [`org_frontier/studies/cause_effect_link_cuts/`](../../org_frontier/studies/cause_effect_link_cuts/) |
 | 2026-11-28 | [The effect side follows the same ratio, and the two sides differ by one number](2026-11-28-effect-side-same-ratio.md) | [`org_frontier/studies/effect_group_cuts/`](../../org_frontier/studies/effect_group_cuts/) |
-| 2026-11-30 | [The other cut that goes negative](2026-11-30-the-other-cut-that-goes-negative.md) | [`org_frontier/studies/second_negative_cut/`](../../org_frontier/studies/second_negative_cut/) |
 | 2026-11-30 | [Why some scores are below zero](2026-11-30-why-some-scores-are-below-zero.md) | [`org_frontier/studies/learner_on_negative_phi/`](../../org_frontier/studies/learner_on_negative_phi/) |
 | 2026-11-28 | [When the learner is on](2026-11-28-when-the-learner-is-on.md) | [`org_frontier/studies/quota_ls_rule_L1_side/`](../../org_frontier/studies/quota_ls_rule_L1_side/) |
 | 2026-11-28 | [The learner rule on other vote counts](2026-11-28-the-rule-on-other-quotas.md) | [`org_frontier/studies/quota_ls_rule_other_pairs/`](../../org_frontier/studies/quota_ls_rule_other_pairs/) |
