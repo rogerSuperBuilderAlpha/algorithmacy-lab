@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [How much the other side of a one-person cut costs](2026-11-30-how-much-the-other-side-of-a-one-person-cut-costs.md) | [`org_frontier/studies/asymmetric_cut_cause/`](../../org_frontier/studies/asymmetric_cut_cause/) |
 | 2026-11-30 | [Why the one off-state points opposite ways](2026-11-30-why-the-one-off-state-points-opposite-ways.md) | [`org_frontier/studies/why_11110_points_opposite/`](../../org_frontier/studies/why_11110_points_opposite/) |
 | 2026-11-30 | [How much a one-person cut costs when the two kinds of noise are uneven](2026-11-30-how-much-a-one-person-cut-costs-when-noise-is-uneven.md) | [`org_frontier/studies/asymmetric_cut_value/`](../../org_frontier/studies/asymmetric_cut_value/) |
 | 2026-11-30 | [When the on-list stays the same after the cut](2026-11-30-when-the-on-list-stays-the-same.md) | [`org_frontier/studies/why_cut_on_lists_hold/`](../../org_frontier/studies/why_cut_on_lists_hold/) |
