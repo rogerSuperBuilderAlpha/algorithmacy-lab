@@ -2844,6 +2844,15 @@
       "source": "org_frontier/questions/q53_impl_phi_ceiling/FINDINGS.md (H5)"
     },
     {
+      "name": "listener-zero-sweep",
+      "cmd": "python org_frontier/studies/listener_zero_sweep/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listener_zero_sweep/FINDINGS.md"
+    },
+    {
       "name": "q54-h1-gate-bijectivity",
       "cmd": "python -m org_frontier.questions.q54_xor_parity_mechanism.probe_gate_bijectivity",
       "expect": [
@@ -8119,15 +8128,6 @@
       "source": "org_frontier/questions/q217_rotating_chair/FINDINGS.md"
     },
     {
-      "name": "listener-zero-sweep",
-      "cmd": "python org_frontier/studies/listener_zero_sweep/run.py --quick",
-      "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
-      ],
-      "timeout": 300,
-      "source": "org_frontier/studies/listener_zero_sweep/FINDINGS.md"
-    },
-    {
       "name": "q217-per-state-veto",
       "cmd": "python -m org_frontier.questions.q217_rotating_chair.probe_456_per_state_veto",
       "expect": [
@@ -9236,6 +9236,16 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/other_state_steps/FINDINGS.md"
+    },
+    {
+      "name": "gap-step-10000",
+      "cmd": "python org_frontier/studies/gap_step_10000/run.py --quick",
+      "expect": [
+        "G15 eta=0.15 state=10000 window=(0.4791247, 0.4959177]",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/gap_step_10000/FINDINGS.md"
     },
     {
       "name": "weighted-step-test",
