@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [When the two kinds of noise are uneven, the same formula still works](2026-11-30-when-the-two-kinds-of-noise-are-uneven.md) | [`org_frontier/studies/asymmetric_noise_law/`](../../org_frontier/studies/asymmetric_noise_law/) |
 | 2026-11-30 | [Why a hub that needs only some of its people can lose one for free](2026-11-30-why-one-person-can-be-cut-for-free.md) | [`org_frontier/studies/spare_person_cut/`](../../org_frontier/studies/spare_person_cut/) |
 | 2026-11-30 | [The two-list rule for a state's pair set is not the same on three-node networks](2026-11-30-the-two-list-rule-on-three-nodes.md) | [`org_frontier/studies/two_clause_three_nodes/`](../../org_frontier/studies/two_clause_three_nodes/) |
 | 2026-11-30 | [The all-off jump is smaller](2026-11-30-the-all-off-jump-is-smaller.md) | [`org_frontier/studies/joint_cut_00000/`](../../org_frontier/studies/joint_cut_00000/) |
