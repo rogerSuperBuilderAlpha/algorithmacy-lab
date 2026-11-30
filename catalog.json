@@ -12617,8 +12617,10 @@
    "title": "ratio_cut_family",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, `evaluate_partition` on the named family cuts, with `sia` reported only as context. Hypotheses committed first (`4b38a880975482f3d407c8112d0d47b44faf5cf8`), before any Phi at the new (η, ε), rules, or states. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
    "path": "org_frontier/studies/ratio_cut_family",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/ratio_cut_family/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
