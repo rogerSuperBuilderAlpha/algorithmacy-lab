@@ -422,6 +422,17 @@
       "source": "org_frontier/studies/three_group_four_party/FINDINGS.md"
     },
     {
+      "name": "three-group-fresh-overlaps",
+      "cmd": "python org_frontier/studies/three_group_fresh_overlaps/score.py",
+      "expect": [
+        "\"h1_overlap_eq\": 1",
+        "\"h2_disjoint_eq\": 155",
+        "\"h3_all_eq\": 156"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/three_group_fresh_overlaps/FINDINGS.md"
+    },
+    {
       "name": "lockstep-four-parties",
       "cmd": "python org_frontier/studies/lockstep_four_parties/run.py --quick",
       "expect": [
@@ -10654,13 +10665,6 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/mixed_cause_any_quota/FINDINGS.md"
-    },
-    {
-      "name": "seven_chain_vs_parts",
-      "cmd": "python org_frontier/studies/seven_chain_vs_parts/run.py --quick",
-      "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
-      "timeout": 120,
-      "source": "org_frontier/studies/seven_chain_vs_parts/FINDINGS.md"
     }
   ]
 }
