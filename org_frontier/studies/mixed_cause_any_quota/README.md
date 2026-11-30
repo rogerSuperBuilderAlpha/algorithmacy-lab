@@ -5,3 +5,5 @@ The backward-looking cost of a mixed cut (one hub-to-people link together with a
 Official grid: 224 networks. All bars held; no predictions refuted.
 
 Pre-registered at [`b37c5fca`](https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/commit/b37c5fcabc0fed45860ccefc5e35692335dee933). Files: [hypotheses.md](hypotheses.md), [laws.py](laws.py), [gen_predictions.py](gen_predictions.py), [predictions.json](predictions.json), [run.py](run.py), [results/results.json](results/results.json), [FINDINGS.md](FINDINGS.md), [BACKLOG.md](BACKLOG.md).
+
+<!-- ci nudge -->
