@@ -1,0 +1,4 @@
+# Backlog: w2111_zero_quota2
+
+1. A closed formula for when the joint cut of two opposite lights has score exactly zero.
+2. The same exact-zero test at other (η, ε) of quota 2, only if this first test holds.
