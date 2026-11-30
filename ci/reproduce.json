@@ -2576,6 +2576,15 @@
       "source": "org_frontier/questions/q49_mip_seam_mincut/FINDINGS.md (H4)"
     },
     {
+      "name": "listener-zero-families",
+      "cmd": "python org_frontier/studies/listener_zero_families/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listener_zero_families/FINDINGS.md"
+    },
+    {
       "name": "q49-h5-seam-mincut",
       "cmd": "python -m org_frontier.questions.q49_mip_seam_mincut.probe_seam_mincut",
       "expect": [
@@ -9774,6 +9783,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/second_negative_cut/FINDINGS.md"
+    },
+    {
+      "name": "why_the_cuts_tie",
+      "cmd": "python org_frontier/studies/why_the_cuts_tie/run.py --quick",
+      "expect": [
+        "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/why_the_cuts_tie/FINDINGS.md"
     }
   ]
 }
