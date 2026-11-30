@@ -9493,6 +9493,17 @@
   },
   {
    "kind": "study",
+   "id": "asymmetric_cut_cause",
+   "title": "How much the other side of a one-person cut costs",
+   "finding": "Pre-registration: GitHub commit `df7646e2a78790928e16c087651380e8437aa83d` (hypotheses, laws, predictions; before the official grid ran). `run.py` was written after that commit and was not changed after the official run. Pinned PyPhi 1.2.1.dev1470+gb78d0e342",
+   "path": "org_frontier/studies/asymmetric_cut_cause",
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_cut_cause/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "asymmetric_cut_value",
    "title": "How much a one-person cut costs when the two kinds of noise are uneven",
    "finding": "Pre-registration: GitHub commit `0503f54ff8eb00fa3ca192b0d9ae15d9cecd305a` (hypotheses, laws, predictions; before the official grid ran). `run.py` was written after that commit and was not changed after the official run. Pinned PyPhi 1.2.1.dev1470+gb78d0e342",
