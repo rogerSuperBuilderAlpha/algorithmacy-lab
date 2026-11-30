@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 414,
+  "study": 415,
   "foundations": 9,
   "open": 15
  },
@@ -10618,6 +10618,15 @@
     "python org_frontier/studies/forgetful_learner/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "forgetful_noisy_readers",
+   "title": "A learner that can forget, in the published noisy-readers networks",
+   "finding": "Hypotheses were committed first at `9d286f09f39b142f785bd48a2a6695c57439ebe3` (`study/nov30-forgetful-noisy-readers-hyp`). The run used that text as written. H1, H3, and H4 SUPPORTED. H2 REFUTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell at f = 0 only",
+   "path": "org_frontier/studies/forgetful_noisy_readers",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
