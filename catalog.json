@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 452,
+  "study": 456,
   "foundations": 9,
   "open": 15
  },
@@ -11314,6 +11314,17 @@
   },
   {
    "kind": "study",
+   "id": "leftover_unit_isolating_a_later_platform",
+   "title": "leftover_unit_isolating_a_later_platform",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_isolating_a_later_platform/hypotheses.md) and committed (`14964b2f`, branch `study/nov30-topo-batch37c`) before any leftover-unit system whose only listeners sit on a later platform (not P1, or not the first m platforms in label order) was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/leftover_unit_isolating_a_later_platform",
+   "reproduce": [
+    "python org_frontier/studies/leftover_unit_isolating_a_later_platform/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "leftover_unit_mixed_pi_and_not_a",
    "title": "leftover_unit_mixed_pi_and_not_a",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_mixed_pi_and_not_a/hypotheses.md) and committed (`89c4cba2`, branch `study/nov30-topo-batch35`) before any listeners-off system with two different Family B listener rules, one of them platform-and-not-A, was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
@@ -11952,6 +11963,17 @@
   },
   {
    "kind": "study",
+   "id": "nineteen_overlap_census",
+   "title": "Exploratory census of the 19 published overlap cases",
+   "finding": "No new PyPhi. This census rereads the published results of `exclusive_set_one_sided` (the eight seed-0 five-party overlaps also scored in `revised_exclusive_set`), `three_group_fresh_overlaps` (ten seed-1 five-party overlaps), and `three_group_four_party` (one seed-0 four-party overlap)",
+   "path": "org_frontier/studies/nineteen_overlap_census",
+   "reproduce": [
+    "python org_frontier/studies/nineteen_overlap_census/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "noise_composed_carriers",
    "title": "Noise × composed carriers (V3 #12)",
    "finding": "share **p\\*=0.5** on a composed **AND necklace** and a **shared-mediator",
@@ -12310,6 +12332,17 @@
    "path": "org_frontier/studies/outgoing_cause_is_platform_count",
    "reproduce": [
     "python org_frontier/studies/outgoing_cause_is_platform_count/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "outgoing_effect_is_one",
+   "title": "outgoing_effect_is_one",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/outgoing_effect_is_one/hypotheses.md) and committed (`2a858301`, branch `study/nov30-topo-batch37`) before any new directed cut was scored for this forward-looking question, and before any one-platform free-cut system, any all-NAND three-platform free-cut system, any four-platform cut of {P2, E2}, or any six-platform free-cut system was…",
+   "path": "org_frontier/studies/outgoing_effect_is_one",
+   "reproduce": [
+    "python org_frontier/studies/outgoing_effect_is_one/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -13024,6 +13057,17 @@
    "path": "org_frontier/studies/second_parity_holdout",
    "reproduce": [
     "python org_frontier/studies/second_parity_holdout/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "seven_chain_vs_parts",
+   "title": "Does the longer chain with a learner hang together?",
+   "finding": "Hypotheses were committed first at `ad23dc8984b9c845888a2dc611efde1be7e1f3b0` (`study/nov30-seven-chain-vs-parts-hyp`). The run used that text as written. H1, H2, H3, H4, and H5 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
+   "path": "org_frontier/studies/seven_chain_vs_parts",
+   "reproduce": [
+    "python org_frontier/studies/seven_chain_vs_parts/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -13942,12 +13986,12 @@
   },
   {
    "kind": "study",
-   "id": "w2111_zero_quota4",
-   "title": "w2111_zero_quota4",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 4 at η = 0.20, ε = 0.465. Hypotheses committed first (`af472d159bf8aa3d2b4aeaaceed64c62eec61693`), before any Phi at this quota and this (η, ε) of this rule. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
-   "path": "org_frontier/studies/w2111_zero_quota4",
+   "id": "w2111_stop_at_zero",
+   "title": "w2111_stop_at_zero",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 3 at η = 0.20, ε = 0.465. Hypotheses committed first (`cd0390c71729f23788fc4d1d1ed5b849f007f82b`), before any Phi at this (η, ε) of this rule. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/w2111_stop_at_zero",
    "reproduce": [
-    "python org_frontier/studies/w2111_zero_quota4/run.py --quick"
+    "python org_frontier/studies/w2111_stop_at_zero/run.py --quick"
    ],
    "runtime": "fast"
   },
