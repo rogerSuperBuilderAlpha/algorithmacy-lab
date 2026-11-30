@@ -80,5 +80,6 @@ python org_frontier/studies/absdiff_core_loss/run.py --write   # about 9 s
 ```
 
 Python 3.12, PyPhi 1.2.1.dev1470+gb78d0e342 plus the vendored overlay. The full run took 9 s on the
-lab box. An AI assistant working as the open harness around IIT 4.0/PyPhi wrote the script and this
+lab box. On that box `run.py` caches cells under `/workspace`; if that path is not writable, as in CI,
+it computes the same cells without the cache. An AI assistant working as the open harness around IIT 4.0/PyPhi wrote the script and this
 report; every number above is printed by `run.py` or stored in `results/`. No human review is claimed.

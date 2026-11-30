@@ -47,16 +47,21 @@ def main():
     args = ap.parse_args()
     t0 = time.time()
     rates = (0.20, 0.22, 0.40) if args.quick else RATES
-    CACHE.mkdir(parents=True, exist_ok=True)
+    try:
+        CACHE.mkdir(parents=True, exist_ok=True)
+        cache_ok = True
+    except OSError:
+        cache_ok = False  # CI has no /workspace; compute without the lab-box cache
     rows = []
     for r in rates:
         for shape in SHAPES:
-            cache_path = CACHE / f"triad_absdiff_r{r:.2f}_{shape}.json"
-            if cache_path.exists():
+            cache_path = CACHE / f"triad_absdiff_r{r:.2f}_{shape}.json" if cache_ok else None
+            if cache_path is not None and cache_path.exists():
                 x = json.loads(cache_path.read_text())
             else:
                 x = read("triad", "absdiff", 3, r, shape)
-                cache_path.write_text(json.dumps(x, indent=1) + "\n")
+                if cache_path is not None:
+                    cache_path.write_text(json.dumps(x, indent=1) + "\n")
             rows.append(x)
             show(x)
             sys.stdout.flush()
