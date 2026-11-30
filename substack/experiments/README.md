@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The core-to-whole ratio at five answers is thirteen](2026-11-30-the-core-ratio-at-five-answers-is-thirteen.md) | [`org_frontier/studies/median_ratio_k5/`](../../org_frontier/studies/median_ratio_k5/) |
 | 2026-11-30 | [A later ignore cut is still free, and swapping the other rules keeps the score](2026-11-30-a-later-ignore-cut-is-still-free-and-swapping-rules-keeps-the-score.md) | [`org_frontier/studies/later_a_and_swapped_b/`](../../org_frontier/studies/later_a_and_swapped_b/) |
 | 2026-11-30 | [The two-person formula at quota one uses the flipped weights](2026-11-30-the-two-person-formula-at-quota-one.md) | [`org_frontier/studies/people_cause_s2_k1/`](../../org_frontier/studies/people_cause_s2_k1/) |
 | 2026-11-30 | [When the listener depends on the hub, the incoming cut costs one and cutting both ways costs two](2026-11-30-when-the-listener-depends-on-the-hub-incoming-costs-one.md) | [`org_frontier/studies/hub_dependent_incoming_both/`](../../org_frontier/studies/hub_dependent_incoming_both/) |
