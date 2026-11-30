@@ -11501,6 +11501,17 @@
   },
   {
    "kind": "study",
+   "id": "min_triad_core_loss",
+   "title": "Does the min triad ever lose its full core, and at what rate?",
+   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
+   "path": "org_frontier/studies/min_triad_core_loss",
+   "reproduce": [
+    "python org_frontier/studies/min_triad_core_loss/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "mincut_mip",
    "title": "Min-cut MIP (#49)",
    "finding": "(Q49 H5). For the #47 families a *normalized GID cut-weight* theorem",
@@ -11804,17 +11815,6 @@
    "path": "org_frontier/studies/off_platform_deals",
    "reproduce": [
     "python org_frontier/studies/off_platform_deals/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "off_score_is_listener_count",
-   "title": "off_score_is_listener_count",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/off_score_is_listener_count/hypotheses.md) and committed (`c115c10d`, branch `study/nov30-topo-batch30`) before any system with fewer than three Family B listeners, or with two platforms, was built or scored in the listeners-off state. PyPhi IIT 4.0 (pin `b78d0e342`)",
-   "path": "org_frontier/studies/off_score_is_listener_count",
-   "reproduce": [
-    "python org_frontier/studies/off_score_is_listener_count/run.py --quick"
    ],
    "runtime": "fast"
   },

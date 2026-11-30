@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The whole min trio can be lost and then come back](2026-11-30-the-min-trio-can-be-lost-and-then-come-back.md) | [`org_frontier/studies/min_triad_core_loss/`](../../org_frontier/studies/min_triad_core_loss/) |
 | 2026-11-30 | [How much a cut from the hub to its people costs when the two kinds of noise are uneven](2026-11-30-how-much-a-cut-from-the-hub-to-its-people-costs.md) | [`org_frontier/studies/asymmetric_hub_cut/`](../../org_frontier/studies/asymmetric_hub_cut/) |
 | 2026-11-30 | [How much the other side of a one-person cut costs](2026-11-30-how-much-the-other-side-of-a-one-person-cut-costs.md) | [`org_frontier/studies/asymmetric_cut_cause/`](../../org_frontier/studies/asymmetric_cut_cause/) |
 | 2026-11-30 | [The first break sits between 0.200 and 0.202](2026-11-30-the-first-break-is-at-0-202.md) | [`org_frontier/studies/absdiff_fine_grid/`](../../org_frontier/studies/absdiff_fine_grid/) |
@@ -107,6 +108,7 @@ every number in it.
 | 2026-11-28 | [The cheapest-listener rule on new mixes](2026-11-28-the-cheapest-listener-rule-on-new-mixes.md) | [`org_frontier/studies/tie_family_mixed/`](../../org_frontier/studies/tie_family_mixed/) |
 | 2026-11-28 | [The cause side of a parity coordinator, with both kinds of error, matched in all 60 new cases](2026-11-28-parity-cause-side.md) | [`org_frontier/studies/parity_cause_law/`](../../org_frontier/studies/parity_cause_law/) |
 | 2026-11-28 | [Is the cheapest cut really one cut? Mostly it is the first of several tied ones](2026-11-28-tied-cuts.md) | [`org_frontier/studies/tied_cut_check/`](../../org_frontier/studies/tied_cut_check/) |
+| 2026-11-30 | [The leftover score follows the number of off-listeners](2026-11-30-the-leftover-score-follows-the-number-of-off-listeners.md) | [`org_frontier/studies/off_score_is_listener_count/`](../../org_frontier/studies/off_score_is_listener_count/) |
 | 2026-11-28 | [The swapped-noise formula held at all 26 new points, and says nothing useful for votes that need noise to have any Φ](2026-11-28-the-swapped-form-travels.md) | [`org_frontier/studies/swap_form_holdout/`](../../org_frontier/studies/swap_form_holdout/) |
 | 2026-11-28 | [A formula I found after the fact for spare voters held on every new case](2026-11-28-spare-cause-law.md) | [`org_frontier/studies/spare_cause_law/`](../../org_frontier/studies/spare_cause_law/) |
 | 2026-11-28 | [Six platforms in a ring: the tied splits are still just the rotations](2026-11-28-ring-six-platforms.md) | [`org_frontier/studies/ring_k6_ties/`](../../org_frontier/studies/ring_k6_ties/) |
@@ -190,7 +192,6 @@ every number in it.
 | 2026-11-28 | [Two platforms, one shared party: the group binds only when the shared party plays by the platforms' rule](2026-11-28-one-shared-party.md) | [`org_frontier/studies/multihoming_platforms/`](../../org_frontier/studies/multihoming_platforms/) |
 | 2026-11-28 | [Three-answer votes with habits: the middle-answer rule shrugs off a sluggish coordinator, "all must agree" does not](2026-11-28-three-answers-with-habits.md) | [`org_frontier/studies/ternary_lazy/`](../../org_frontier/studies/ternary_lazy/) |
 | 2026-11-28 | [We predicted 30 for five platforms and got exactly 30](2026-11-28-five-platforms-thirty.md) | [`org_frontier/studies/triangle_k5/`](../../org_frontier/studies/triangle_k5/) |
-| 2026-11-30 | [The leftover score follows the number of off-listeners](2026-11-30-the-leftover-score-follows-the-number-of-off-listeners.md) | [`org_frontier/studies/off_score_is_listener_count/`](../../org_frontier/studies/off_score_is_listener_count/) |
 | 2026-11-28 | [A go-between that sometimes flips the message cuts the group's Φ by exactly the flip rate](2026-11-28-a-leaky-go-between.md) | [`org_frontier/studies/noisy_relay/`](../../org_frontier/studies/noisy_relay/) |
 | 2026-11-28 | [We guessed the ring would climb to 7 at six platforms. It stayed at 6.](2026-11-28-the-ring-stays-at-six.md) | [`org_frontier/studies/ring_k6/`](../../org_frontier/studies/ring_k6/) |
 | 2026-11-23 | [Heavy voters, lopsided noise, and a factor of 256/257](2026-11-23-a-clean-factor.md) | [`org_frontier/studies/weighted_swap_symmetry/`](../../org_frontier/studies/weighted_swap_symmetry/) |
