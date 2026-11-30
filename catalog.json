@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 385,
+  "study": 386,
   "foundations": 9,
   "open": 15
  },
@@ -13464,6 +13464,17 @@
    "path": "org_frontier/studies/whole_vs_parts",
    "reproduce": [
     "python org_frontier/studies/whole_vs_parts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_11110_points_opposite",
+   "title": "Why does 11110 point at opposite states in the two setups?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published networks from `why_on_mass_is_one` (pairs (2,1), (3,1), (3,2) in \"and\" e = 0.0 and \"or\" e = 0.5). Hypotheses committed first (`7279d15e3a5d15bb44f7ba57be3a78072522cd04`)",
+   "path": "org_frontier/studies/why_11110_points_opposite",
+   "reproduce": [
+    "python org_frontier/studies/why_11110_points_opposite/run.py --quick"
    ],
    "runtime": "fast"
   },
