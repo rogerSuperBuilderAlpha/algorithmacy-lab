@@ -6,4 +6,4 @@
 
 Status: item 1 has been run in a sibling study; the others have not been started yet.
 
-Pinned head after regenerate: `4a04e8788e0d65696a128bf9b79d6c96acf84d20`.
+Pinned head after regenerate: `b6f70b27bac6d76285c6935352aee0edb18cdad9`.
