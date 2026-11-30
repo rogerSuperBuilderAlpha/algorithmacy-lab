@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 396,
+  "study": 397,
   "foundations": 9,
   "open": 15
  },
@@ -10343,6 +10343,15 @@
     "python org_frontier/studies/extreme_g/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "f1_joint_cut",
+   "title": "f1_joint_cut",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11111 on (2,2,1,1), quota 4. Hypotheses committed first (`d555d559ef4cd8b6ff020d6e3f86aecca7db273e`)",
+   "path": "org_frontier/studies/f1_joint_cut",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
