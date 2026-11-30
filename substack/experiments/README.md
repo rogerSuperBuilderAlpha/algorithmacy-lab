@@ -27,6 +27,7 @@ every number in it.
 | 2026-11-30 | [Why cutting only the links in scores zero](2026-11-30-why-cutting-only-the-links-in-scores-zero.md) | [`org_frontier/studies/incoming_cut_zero/`](../../org_frontier/studies/incoming_cut_zero/) |
 | 2026-11-30 | [Why the two cuts cost the same](2026-11-30-why-the-two-cuts-cost-the-same.md) | [`org_frontier/studies/why_the_cuts_tie/`](../../org_frontier/studies/why_the_cuts_tie/) |
 | 2026-11-30 | [The other cut that goes negative](2026-11-30-the-other-cut-that-goes-negative.md) | [`org_frontier/studies/second_negative_cut/`](../../org_frontier/studies/second_negative_cut/) |
+| 2026-11-30 | [Why looking back at the free cut costs three](2026-11-30-why-looking-back-at-the-free-cut-costs-three.md) | [`org_frontier/studies/why_free_cut_cause_is_three/`](../../org_frontier/studies/why_free_cut_cause_is_three/) |
 | 2026-11-30 | [The missing jump sits a little early](2026-11-30-the-missing-jump-sits-a-little-early.md) | [`org_frontier/studies/gap_step_10000/`](../../org_frontier/studies/gap_step_10000/) |
 | 2026-11-30 | [When two ways of splitting a group cost the same, the score does not double](2026-11-30-when-two-splits-cost-the-same.md) | [`org_frontier/studies/family_ties_r_ge2/`](../../org_frontier/studies/family_ties_r_ge2/) |
 | 2026-11-30 | [The jump is not always in the same place](2026-11-30-the-jump-is-not-always-in-the-same-place.md) | [`org_frontier/studies/other_state_steps/`](../../org_frontier/studies/other_state_steps/) |
