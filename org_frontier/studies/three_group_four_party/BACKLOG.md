@@ -5,3 +5,5 @@
 3. **Whether a larger four-party sample, or a two-sided four-party family, produces a containment state or more overlaps.**
 
 Status: none of these has been started yet (as of study/three-group-four-party).
+
+CI nudge after atlas pin 9bab990d5.
