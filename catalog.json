@@ -11043,8 +11043,10 @@
    "title": "Is one Family A listener enough to make the listeners-off score zero?",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listener_zero_any_a/hypotheses.md) and committed (9177e195, branch `study/nov30-topo-batch25`) before any new one-A-plus-two-B system was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
    "path": "org_frontier/studies/listener_zero_any_a",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/listener_zero_any_a/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
