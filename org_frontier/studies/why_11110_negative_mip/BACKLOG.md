@@ -5,3 +5,5 @@
 3. Whether the later isolate-off cut (position 152) is the true minimum normalized score, or whether a still later cut is cheaper.
 
 Status: open as of 2026-11-30.
+
+Nudge 1 (2026-11-30): trigger CI after the atlas pin; no new results.
