@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 383,
+  "study": 384,
   "foundations": 9,
   "open": 15
  },
@@ -9466,6 +9466,17 @@
    "path": "org_frontier/studies/and_readers",
    "reproduce": [
     "python org_frontier/studies/and_readers/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "asymmetric_cut_value",
+   "title": "How much a one-person cut costs when the two kinds of noise are uneven",
+   "finding": "Pre-registration: GitHub commit `0503f54ff8eb00fa3ca192b0d9ae15d9cecd305a` (hypotheses, laws, predictions; before the official grid ran). `run.py` was written after that commit and was not changed after the official run. Pinned PyPhi 1.2.1.dev1470+gb78d0e342",
+   "path": "org_frontier/studies/asymmetric_cut_value",
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_cut_value/run.py --quick"
    ],
    "runtime": "fast"
   },
