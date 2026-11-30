@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The trio stops binding as a whole just after 0.2](2026-11-30-the-trio-breaks-just-after-one-fifth.md) | [`org_frontier/studies/absdiff_core_loss/`](../../org_frontier/studies/absdiff_core_loss/) |
 | 2026-11-30 | [Why the one off-state points opposite ways](2026-11-30-why-the-one-off-state-points-opposite-ways.md) | [`org_frontier/studies/why_11110_points_opposite/`](../../org_frontier/studies/why_11110_points_opposite/) |
 | 2026-11-30 | [How much a one-person cut costs when the two kinds of noise are uneven](2026-11-30-how-much-a-one-person-cut-costs-when-noise-is-uneven.md) | [`org_frontier/studies/asymmetric_cut_value/`](../../org_frontier/studies/asymmetric_cut_value/) |
 | 2026-11-30 | [When the on-list stays the same after the cut](2026-11-30-when-the-on-list-stays-the-same.md) | [`org_frontier/studies/why_cut_on_lists_hold/`](../../org_frontier/studies/why_cut_on_lists_hold/) |
