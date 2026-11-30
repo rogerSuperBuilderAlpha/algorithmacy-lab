@@ -6469,6 +6469,15 @@
    "source": "org_frontier/studies/shared_share_ties/FINDINGS.md"
   },
   {
+    "name": "leftover-unit-follows-group-size",
+    "cmd": "python org_frontier/studies/leftover_unit_follows_group_size/run.py --quick",
+    "expect": [
+      "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+    ],
+    "timeout": 300,
+    "source": "org_frontier/studies/leftover_unit_follows_group_size/FINDINGS.md"
+  },
+  {
    "name": "five-six-node-quorum-ties",
    "cmd": "python org_frontier/studies/five_six_node_quorum_ties/run.py --quick",
    "expect": [
@@ -9454,19 +9463,6 @@
    ],
    "timeout": 120,
    "source": "org_frontier/studies/early_offset_switch/FINDINGS.md"
-  },
-  {
-   "name": "other-states-near-switch",
-   "cmd": "python org_frontier/studies/other_states_near_switch/run.py --quick",
-   "expect": [
-    "Z17 00000 eta=0.17 pred=0.4855505640 ones=0.4951615849 window=(0.48455, 0.48655]",
-    "Z206 00000 eta=0.206 pred=0.4847407082 ones=0.4936266789 window=(0.48374, 0.48574]",
-    "L17 11110 eta=0.17 pred=0.4749513153 ones=0.4951615849 window=(0.47395, 0.47595]",
-    "L18 11110 eta=0.18 pred=0.4745022673 ones=0.4947306363 window=(0.47350, 0.47550]",
-    "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
-   ],
-   "timeout": 120,
-   "source": "org_frontier/studies/other_states_near_switch/FINDINGS.md"
   },
   {
    "name": "weighted-step-test",

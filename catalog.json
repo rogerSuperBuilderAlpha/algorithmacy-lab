@@ -11127,6 +11127,17 @@
   },
   {
    "kind": "study",
+   "id": "leftover_unit_follows_group_size",
+   "title": "leftover_unit_follows_group_size",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_follows_group_size/hypotheses.md) and committed (`d69aada8`, branch `study/nov30-topo-batch31`) before any system with a leftover group of size other than 3 or 4 was built or scored in the listeners-off state. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/leftover_unit_follows_group_size",
+   "reproduce": [
+    "python org_frontier/studies/leftover_unit_follows_group_size/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "line_position_one",
    "title": "Why line networks stop at position 0 or 1",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342). 1,700 cells (grids in `hypotheses.md`). Derivation, hypotheses and the control: commit fcfc9ed5, before any PyPhi run on this grid (a two-cell `--quick` check of line cells at n = 3 and 4 ran after it and before the full run; both matched; earlier I also looked at PyPhi's states and position-0…",
@@ -12013,17 +12024,6 @@
    "path": "org_frontier/studies/other_state_steps",
    "reproduce": [
     "python org_frontier/studies/other_state_steps/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "other_states_near_switch",
-   "title": "other_states_near_switch: all-off and one-missing-voter, near the early-jump switches",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of states 00000 and 11110 on (3,1,1,1), quota 4. Hypotheses committed first (`592f62e93a4644744c5bb2fe54f261cec2da2d5e`), before any Phi at the new η or for state 11110",
-   "path": "org_frontier/studies/other_states_near_switch",
-   "reproduce": [
-    "python org_frontier/studies/other_states_near_switch/run.py --quick"
    ],
    "runtime": "fast"
   },
