@@ -5,7 +5,11 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [At everyone-on, every pair also scores zero](2026-11-30-at-everyone-on-every-pair-also-scores-zero.md) | [`org_frontier/studies/allon_pairs_are_zero/`](../../org_frontier/studies/allon_pairs_are_zero/) |
+| 2026-11-30 | [The longer chain still does not hang together](2026-11-30-the-longer-chain-still-does-not-hang-together.md) | [`org_frontier/studies/seven_chain_vs_parts/`](../../org_frontier/studies/seven_chain_vs_parts/) |
+| 2026-11-30 | [The outgoing cut costs one looking forward](2026-11-30-the-outgoing-cut-costs-one-looking-forward.md) | [`org_frontier/studies/outgoing_effect_is_one/`](../../org_frontier/studies/outgoing_effect_is_one/) |
+| 2026-11-30 | [What the nineteen overlapping cases have in common — and what they don't](2026-11-30-what-the-nineteen-overlap-cases-have-in-common.md) | [`org_frontier/studies/nineteen_overlap_census/`](../../org_frontier/studies/nineteen_overlap_census/) |
+| 2026-11-30 | [How large the early-stop score error is on a two-and-ones rule](2026-11-30-how-large-the-early-stop-score-error-is-on-a-two-and-ones-rule.md) | [`org_frontier/studies/w2111_early_stop_error/`](../../org_frontier/studies/w2111_early_stop_error/) |
+| 2026-11-30 | [A mixed cut with a two-person outgoing piece still adds backward, at every quota](2026-11-30-a-mixed-cut-with-two-people-still-adds-backward.md) | [`org_frontier/studies/mixed_cause_s2/`](../../org_frontier/studies/mixed_cause_s2/) |
 | 2026-11-30 | [The two-person formula misses when the quota is one](2026-11-30-the-two-person-formula-misses-when-the-quota-is-one.md) | [`org_frontier/studies/people_cause_s2/`](../../org_frontier/studies/people_cause_s2/) |
 | 2026-11-30 | [How large the early-stop score error is on F1](2026-11-30-how-large-the-early-stop-score-error-is-on-f1.md) | [`org_frontier/studies/f1_early_stop_error/`](../../org_frontier/studies/f1_early_stop_error/) |
 | 2026-11-30 | [The three-group rule matched one of ten fresh overlapping cases](2026-11-30-the-three-group-rule-matched-one-of-ten-fresh-overlaps.md) | [`org_frontier/studies/three_group_fresh_overlaps/`](../../org_frontier/studies/three_group_fresh_overlaps/) |
