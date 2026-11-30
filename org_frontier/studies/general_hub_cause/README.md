@@ -7,3 +7,5 @@ Official grid: 224 networks. All bars held; no predictions refuted.
 Pre-registered at [`ae0e1f5c`](https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/commit/ae0e1f5cc9ab6f6edd7bb9fdc8bab1b442527154). Files: [hypotheses.md](hypotheses.md), [laws.py](laws.py), [gen_predictions.py](gen_predictions.py), [predictions.json](predictions.json), [run.py](run.py), [results/results.json](results/results.json), [FINDINGS.md](FINDINGS.md), [BACKLOG.md](BACKLOG.md).
 
 <!-- nudge CI after snapshot pin 5222637a -->
+
+<!-- nudge CI after snapshot pin 50d26168 -->
