@@ -400,6 +400,17 @@
       "source": "org_frontier/studies/rule_r_beyond_five/FINDINGS.md"
     },
     {
+      "name": "revised-exclusive-set",
+      "cmd": "python org_frontier/studies/revised_exclusive_set/score.py",
+      "expect": [
+        "\"h1_overlap_eq\": 4",
+        "\"h2_disjoint_eq\": 163",
+        "\"h3_all_eq\": 167"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/revised_exclusive_set/FINDINGS.md"
+    },
+    {
       "name": "lockstep-four-parties",
       "cmd": "python org_frontier/studies/lockstep_four_parties/run.py --quick",
       "expect": [
