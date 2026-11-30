@@ -10419,6 +10419,17 @@
    ],
    "timeout": 180,
    "source": "org_frontier/studies/hub_cause_three_links/FINDINGS.md"
+  },
+  {
+   "name": "mixed-effect-any-quota",
+   "cmd": "python org_frontier/studies/mixed_effect_any_quota/run.py --quick",
+   "expect": [
+    "p10=0.18 p01=0.18 q10=0.12 q01=0.12 m=4 k=4 on known=1 sys=0.442023 hub=0.401059 people=0.350960 mixed=0.752019 sum=0.752019",
+    "p10=0.18 p01=0.18 q10=0.12 q01=0.12 m=4 k=3 on known=0 sys=0.000000 hub=0.401059 people=0.000000 mixed=0.401059 sum=0.401059",
+    "p10=0.1 p01=0.23 q10=0.09 q01=0.28 m=4 k=3 off known=0 sys=0.000000 hub=0.171766 people=0.000000 mixed=0.171766 sum=0.171766"
+   ],
+   "timeout": 180,
+   "source": "org_frontier/studies/mixed_effect_any_quota/FINDINGS.md"
   }
  ]
 }
