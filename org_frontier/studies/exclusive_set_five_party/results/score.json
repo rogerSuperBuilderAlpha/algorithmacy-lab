@@ -1,0 +1,19 @@
+{
+  "profiles": 62,
+  "effect_tie_profiles": 0,
+  "states_in_scope": 104,
+  "h1_winners_eq_minimal": 104,
+  "h2_edges_eq": 104,
+  "h3_type_ok": 104,
+  "h4_intersection_iff_all_five": 104,
+  "overlapping_states": 0,
+  "h5_overlap_is_known_shape": 0,
+  "clauses": {
+    "disjoint_union": 104
+  },
+  "graphs": {
+    "e0": 104
+  },
+  "seconds": 2413.47,
+  "scorer_note": "is_all_five now returns a bool; the original 'and'/'or' form returned a set for 14 empty-plus/all-minus cases and made H4 look like 90/104. Under the written definition (other list a nonempty proper subset), H4 is 104/104."
+}
