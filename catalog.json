@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 400,
+  "study": 399,
   "foundations": 9,
   "open": 15
  },
@@ -9493,6 +9493,15 @@
   },
   {
    "kind": "study",
+   "id": "asymmetric_both_families_cut",
+   "title": "How much a cut of both kinds of links costs when the two kinds of noise are uneven",
+   "finding": "Official 64-network grid. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered in GitHub commit `d6129f8701323b3dce0b14c58f20c28e65f37a9b` before the grid ran. `run.py` was written after that commit and was not changed after the official run. Misses: none. No prediction was refuted",
+   "path": "org_frontier/studies/asymmetric_both_families_cut",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "asymmetric_cut_cause",
    "title": "How much the other side of a one-person cut costs",
    "finding": "Pre-registration: GitHub commit `df7646e2a78790928e16c087651380e8437aa83d` (hypotheses, laws, predictions; before the official grid ran). `run.py` was written after that commit and was not changed after the official run. Pinned PyPhi 1.2.1.dev1470+gb78d0e342",
@@ -10341,17 +10350,6 @@
    "path": "org_frontier/studies/extreme_g",
    "reproduce": [
     "python org_frontier/studies/extreme_g/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "f1_joint_cut",
-   "title": "f1_joint_cut",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11111 on (2,2,1,1), quota 4. Hypotheses committed first (`d555d559ef4cd8b6ff020d6e3f86aecca7db273e`)",
-   "path": "org_frontier/studies/f1_joint_cut",
-   "reproduce": [
-    "python org_frontier/studies/f1_joint_cut/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -13607,17 +13605,6 @@
    "path": "org_frontier/studies/why_cut_on_lists_hold",
    "reproduce": [
     "python org_frontier/studies/why_cut_on_lists_hold/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "why_cut_opens_off_path",
-   "title": "Why the cut opens an off-path",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published networks from `why_cut_on_lists_hold` (pairs (2,1), (3,1), (3,2) in \"and\" e = 0.0 and \"or\" e = 0.5). Hypotheses committed first (`b785f119ee1a582e5ce1c5d87811e28930d06ccf`)",
-   "path": "org_frontier/studies/why_cut_opens_off_path",
-   "reproduce": [
-    "python org_frontier/studies/why_cut_opens_off_path/run.py --quick"
    ],
    "runtime": "fast"
   },
