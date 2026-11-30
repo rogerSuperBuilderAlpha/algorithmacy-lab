@@ -5,3 +5,5 @@
 3. A tight check of the early-offset switch points (`early_offset_formula` backlog 4).
 
 Status: open as of 2026-11-30.
+
+Nudge (2026-11-30): trigger CI after the atlas pin; no new results.
