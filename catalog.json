@@ -11952,6 +11952,17 @@
   },
   {
    "kind": "study",
+   "id": "nineteen_overlap_census",
+   "title": "Exploratory census of the 19 published overlap cases",
+   "finding": "No new PyPhi. This census rereads the published results of `exclusive_set_one_sided` (the eight seed-0 five-party overlaps also scored in `revised_exclusive_set`), `three_group_fresh_overlaps` (ten seed-1 five-party overlaps), and `three_group_four_party` (one seed-0 four-party overlap)",
+   "path": "org_frontier/studies/nineteen_overlap_census",
+   "reproduce": [
+    "python org_frontier/studies/nineteen_overlap_census/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "noise_composed_carriers",
    "title": "Noise × composed carriers (V3 #12)",
    "finding": "share **p\\*=0.5** on a composed **AND necklace** and a **shared-mediator",
@@ -12508,17 +12519,6 @@
    "path": "org_frontier/studies/people_cause_s2",
    "reproduce": [
     "python org_frontier/studies/people_cause_s2/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "people_cause_s2_k1",
-   "title": "The two-person formula at quota one uses the flipped mixture weights",
-   "finding": "Official grid: 32 all-on networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, quota k = 1, a two-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 0fae660f51a9eaeb96e1604a63b8e640a5004082. All bars held; no predictions refuted. Misses: none",
-   "path": "org_frontier/studies/people_cause_s2_k1",
-   "reproduce": [
-    "python org_frontier/studies/people_cause_s2_k1/run.py --quick"
    ],
    "runtime": "fast"
   },
