@@ -13352,8 +13352,10 @@
    "title": "Why are there only five shapes of pair sets?",
    "finding": "Analysis of the real PyPhi results stored by `state_pattern_shapes` (pin `b78d0e342`), threshold 1e-9. Hypotheses",
    "path": "org_frontier/studies/why_five_shapes",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/why_five_shapes/score.py"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
