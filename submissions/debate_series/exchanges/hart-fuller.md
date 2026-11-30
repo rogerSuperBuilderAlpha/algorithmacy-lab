@@ -8,7 +8,7 @@ Shape: 2 pieces, one issue: lecture, reply
 | id | `hart-fuller` |
 | cluster | D. Political, legal and moral philosophy |
 | citation status | **VERIFIED** (checked 2026-11-28; end pages confirmed against NYU-posted JSTOR scans 2026-11-30) |
-| post status | Researching (prompt and research notes 2026-11-30) |
+| post status | Final copy ready (2026-11-30): final copy: [hart-fuller-post-FINAL.md](hart-fuller-post-FINAL.md); verification: [hart-fuller-verification.md](hart-fuller-verification.md); table: [hart-fuller-table.md](hart-fuller-table.md), [hart-fuller-table.html](hart-fuller-table.html); Gemini raw: [hart-fuller-gemini-raw.md](hart-fuller-gemini-raw.md) |
 | proposed order | 6 of first six |
 
 ## Papers and citations (APA 7)
@@ -39,8 +39,8 @@ JSTOR; the Hart and Fuller articles are widely reprinted. Both JSTOR scans are p
 
 ## Open questions
 
-- Whether Hart's 1958 article has a section I heading (the NYU scan's extracted text shows headings II–VI only).
-- Confirm quotations in the prompt and brief against the page image rather than extracted text (OCR can garble 1/I and 0/O).
+- Whether Hart's 1958 article has a section I heading (the NYU scan's extracted text shows headings II–VI only). Still open after the 2026-11-30 final-copy pass; the post does not depend on it.
+- Confirm quotations in the prompt and brief against the page image rather than extracted text (OCR can garble 1/I and 0/O). Checked 2026-11-30: every quotation in the final post was matched word for word in the scans' extracted text, with printed pages (see [hart-fuller-verification.md](hart-fuller-verification.md)); page images not inspected.
 
 Gemini Deep Research prompt: [`hart-fuller-gemini-prompt.md`](hart-fuller-gemini-prompt.md). Research notes: [`hart-fuller-brief.md`](hart-fuller-brief.md).
 
