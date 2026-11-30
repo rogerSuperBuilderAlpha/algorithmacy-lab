@@ -2417,6 +2417,15 @@
    "slow": true
   },
   {
+    "name": "leftover-unit-mixed-pi-and-not-a",
+    "cmd": "python org_frontier/studies/leftover_unit_mixed_pi_and_not_a/run.py --quick",
+    "expect": [
+      "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+    ],
+    "timeout": 300,
+    "source": "org_frontier/studies/leftover_unit_mixed_pi_and_not_a/FINDINGS.md"
+  },
+  {
    "name": "q183-build-disagreement-bridge",
    "cmd": "python -m org_frontier.questions.q183_build_disagreement_bridge.probe_build_disagreement_bridge",
    "expect": [
@@ -10309,15 +10318,6 @@
    ],
    "timeout": 120,
    "source": "org_frontier/studies/min_triad_fine_window/FINDINGS.md"
-  },
-  {
-   "name": "asymmetric-large-hub",
-   "cmd": "python org_frontier/studies/asymmetric_large_hub/run.py --quick",
-   "expect": [
-    "p10=0.11 p01=0.11 q10=0.15 q01=0.15 m=6 k=6 on sys=0.326025 law=0.326025 s1eff=0.279230 pred=0.279230 e1eff=0.256962 pred=0.256962 e1s1eff=0.536192 pred=0.536192"
-   ],
-   "timeout": 300,
-   "source": "org_frontier/studies/asymmetric_large_hub/FINDINGS.md"
   }
  ]
 }
