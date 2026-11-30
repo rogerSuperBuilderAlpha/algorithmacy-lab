@@ -12392,15 +12392,6 @@
   },
   {
    "kind": "study",
-   "id": "people_effect_free",
-   "title": "When a one-person outgoing cut is free",
-   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a one-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 85a8f640af7c1df0b577d182e2930efafa93c125. All bars held; no predictions refuted. Misses: none",
-   "path": "org_frontier/studies/people_effect_free",
-   "reproduce": [],
-   "runtime": "unregistered"
-  },
-  {
-   "kind": "study",
    "id": "phase_lock_exact_phi",
    "title": "Phase-lock under exact Φ (agenda V4 #2)",
    "finding": "multifamily panel (AUC **1.000**) where **alternation** cliffs",
@@ -13880,6 +13871,17 @@
    "path": "org_frontier/studies/whole_vs_parts",
    "reproduce": [
     "python org_frontier/studies/whole_vs_parts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_11011_cut26",
+   "title": "why_11011_cut26",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11011 on (3,1,1,1), quota 4. Hypotheses committed first (`c831efd503020834a42d71730c877100b51a2e35`), before any Phi at the new η or ε",
+   "path": "org_frontier/studies/why_11011_cut26",
+   "reproduce": [
+    "python org_frontier/studies/why_11011_cut26/run.py --quick"
    ],
    "runtime": "fast"
   },
