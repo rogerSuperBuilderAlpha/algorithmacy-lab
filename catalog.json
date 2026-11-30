@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 429,
+  "study": 430,
   "foundations": 9,
   "open": 15
  },
@@ -12683,6 +12683,17 @@
    "path": "org_frontier/studies/residual_phase_boundary_unc",
    "reproduce": [
     "python org_frontier/studies/residual_phase_boundary_unc/analyze_phase_unc.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "reverse_complement_default",
+   "title": "Why a count profile and its reverse-complement can have different default scores",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), equality tolerance 1e-6; one full tie table per profile. Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/reverse_complement_default",
+   "reproduce": [
+    "python org_frontier/studies/reverse_complement_default/score.py"
    ],
    "runtime": "fast"
   },
