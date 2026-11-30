@@ -5,3 +5,5 @@
 3. A tighter look at η = 0.40, where the joint-cut place and the ones-class place sit only about 0.0018 apart.
 
 Status: open as of 2026-11-30.
+
+Nudge (2026-11-30): trigger CI after the atlas pin; no new results.
