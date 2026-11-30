@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The leftover unit does not care which platform comes first](2026-11-30-the-leftover-unit-does-not-care-which-platform-comes-first.md) | [`org_frontier/studies/leftover_unit_isolating_a_later_platform/`](../../org_frontier/studies/leftover_unit_isolating_a_later_platform/) |
 | 2026-11-30 | [Why one-light-off of F1 does not jump](2026-11-30-why-one-light-off-of-f1-does-not-jump.md) | [`org_frontier/studies/why_f1_one_light_no_jump/`](../../org_frontier/studies/why_f1_one_light_no_jump/) |
 | 2026-11-30 | [A longer chain with a learner](2026-11-30-a-longer-chain-with-a-learner.md) | [`org_frontier/studies/learner_two_relays/`](../../org_frontier/studies/learner_two_relays/) |
 | 2026-11-30 | [The slightly-negative-cut formula holds for another state and another rule](2026-11-30-the-ratio-formula-holds-for-another-state-and-another-rule.md) | [`org_frontier/studies/ratio_other_rules/`](../../org_frontier/studies/ratio_other_rules/) |
