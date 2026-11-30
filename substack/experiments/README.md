@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [Why a two-and-ones rule stops at exactly zero](2026-11-30-why-a-two-and-ones-rule-stops-at-exactly-zero.md) | [`org_frontier/studies/w2111_stop_at_zero/`](../../org_frontier/studies/w2111_stop_at_zero/) |
 | 2026-11-30 | [The longer chain still does not hang together](2026-11-30-the-longer-chain-still-does-not-hang-together.md) | [`org_frontier/studies/seven_chain_vs_parts/`](../../org_frontier/studies/seven_chain_vs_parts/) |
 | 2026-11-30 | [The outgoing cut costs one looking forward](2026-11-30-the-outgoing-cut-costs-one-looking-forward.md) | [`org_frontier/studies/outgoing_effect_is_one/`](../../org_frontier/studies/outgoing_effect_is_one/) |
 | 2026-11-30 | [What the nineteen overlapping cases have in common — and what they don't](2026-11-30-what-the-nineteen-overlap-cases-have-in-common.md) | [`org_frontier/studies/nineteen_overlap_census/`](../../org_frontier/studies/nineteen_overlap_census/) |
