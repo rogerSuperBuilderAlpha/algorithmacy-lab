@@ -10885,6 +10885,17 @@
   },
   {
    "kind": "study",
+   "id": "learner_on_negative_phi",
+   "title": "Why some whole-group scores are negative when the learner is on",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, two published L = 1 cells from `quota_ls_rule_L1_side` (state 00001; \"and\" e = 0.0 and \"or\" e = 0.5), six quota pairs, plus L = 0 counterparts at state 00000. Hypotheses committed first (`bf2ccfec01a540c78a194b764cc0706c9bdfcd94`)",
+   "path": "org_frontier/studies/learner_on_negative_phi",
+   "reproduce": [
+    "python org_frontier/studies/learner_on_negative_phi/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "learner_readers",
    "title": "Parties that read the learner",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `664f82d3`",
@@ -11694,17 +11705,6 @@
    "path": "org_frontier/studies/other_quota_pairs",
    "reproduce": [
     "python org_frontier/studies/other_quota_pairs/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "other_state_steps",
-   "title": "other_state_steps: do other states of (3,1,1,1) q=4 share the table-derived step?",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ. Hypotheses committed first (`edb5bd4381381881696374bd8055a95821fb2a0e`)",
-   "path": "org_frontier/studies/other_state_steps",
-   "reproduce": [
-    "python org_frontier/studies/other_state_steps/run.py --quick"
    ],
    "runtime": "fast"
   },
