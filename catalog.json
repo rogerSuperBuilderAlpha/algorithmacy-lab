@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 439,
+  "study": 440,
   "foundations": 9,
   "open": 15
  },
@@ -12927,6 +12927,15 @@
     "python org_frontier/studies/second_parity_holdout/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "seven_chain_vs_parts",
+   "title": "Does the longer chain with a learner hang together?",
+   "finding": "Hypotheses were committed first at `ad23dc8984b9c845888a2dc611efde1be7e1f3b0` (`study/nov30-seven-chain-vs-parts-hyp`). The run used that text as written. H1, H2, H3, H4, and H5 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
+   "path": "org_frontier/studies/seven_chain_vs_parts",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
