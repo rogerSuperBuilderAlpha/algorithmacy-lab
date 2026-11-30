@@ -10346,17 +10346,6 @@
   },
   {
    "kind": "study",
-   "id": "five_party_joint_cut",
-   "title": "five_party_joint_cut: where the all-on state of (3,1,1,1,1) jumps from a three-light-voter cut to the full split",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 111111 on (3,1,1,1,1), quota 4. Hypotheses committed first (`5d5fde58cad29935e4a296d412e851333d591551`)",
-   "path": "org_frontier/studies/five_party_joint_cut",
-   "reproduce": [
-    "python org_frontier/studies/five_party_joint_cut/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "five_party_ties",
    "title": "Five identical parties: every one-sided verdict depends on PyPhi's tie-break",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9. Hypotheses pushed in",
@@ -13552,6 +13541,17 @@
    "path": "org_frontier/studies/why_on_mass_is_one",
    "reproduce": [
     "python org_frontier/studies/why_on_mass_is_one/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_peel_cut_free",
+   "title": "why_peel_cut_free",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/why_peel_cut_free/hypotheses.md) and committed (`b2668767`, branch `study/nov30-topo-batch26`) before any new directed-cut measurement or any non-XOR Family B system was scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/why_peel_cut_free",
+   "reproduce": [
+    "python org_frontier/studies/why_peel_cut_free/run.py --quick"
    ],
    "runtime": "fast"
   },
