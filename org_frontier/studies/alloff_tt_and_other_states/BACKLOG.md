@@ -13,3 +13,5 @@ Nudge 2 (2026-11-30): re-insert the reproduce check and Substack row after updat
 Nudge 3 (2026-11-30): trigger CI after the atlas pin; no new results.
 
 Nudge 4 (2026-11-30): re-insert the reproduce check and Substack row after updating from main; no new results.
+
+Nudge 5 (2026-11-30): trigger CI after the atlas pin; no new results.
