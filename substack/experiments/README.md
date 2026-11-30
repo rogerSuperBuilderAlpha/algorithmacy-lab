@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The exact-zero stop does not hold at quota 4](2026-11-30-the-exact-zero-stop-does-not-hold-at-quota-4.md) | [`org_frontier/studies/w2111_zero_quota4/`](../../org_frontier/studies/w2111_zero_quota4/) |
 | 2026-11-30 | [Why a two-and-ones rule stops at exactly zero](2026-11-30-why-a-two-and-ones-rule-stops-at-exactly-zero.md) | [`org_frontier/studies/w2111_stop_at_zero/`](../../org_frontier/studies/w2111_stop_at_zero/) |
 | 2026-11-30 | [The leftover unit does not care which platform comes first](2026-11-30-the-leftover-unit-does-not-care-which-platform-comes-first.md) | [`org_frontier/studies/leftover_unit_isolating_a_later_platform/`](../../org_frontier/studies/leftover_unit_isolating_a_later_platform/) |
 | 2026-11-30 | [The longer chain still does not hang together](2026-11-30-the-longer-chain-still-does-not-hang-together.md) | [`org_frontier/studies/seven_chain_vs_parts/`](../../org_frontier/studies/seven_chain_vs_parts/) |
