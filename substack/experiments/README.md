@@ -5,7 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [When a one-person outgoing cut is free](2026-11-30-when-a-one-person-cut-is-free.md) | [`org_frontier/studies/people_effect_free/`](../../org_frontier/studies/people_effect_free/) |
+| 2026-11-30 | [A longer chain with a learner](2026-11-30-a-longer-chain-with-a-learner.md) | [`org_frontier/studies/learner_two_relays/`](../../org_frontier/studies/learner_two_relays/) |
 | 2026-11-30 | [The slightly-negative-cut formula holds for another state and another rule](2026-11-30-the-ratio-formula-holds-for-another-state-and-another-rule.md) | [`org_frontier/studies/ratio_other_rules/`](../../org_frontier/studies/ratio_other_rules/) |
 | 2026-11-30 | [Why the first-light-off walk stops at cut 26](2026-11-30-why-the-first-light-off-walk-stops-at-cut-26.md) | [`org_frontier/studies/why_11011_cut26/`](../../org_frontier/studies/why_11011_cut26/) |
 | 2026-11-30 | [Everyone-off of a three-and-two rule jumps at the usual place](2026-11-30-everyone-off-of-a-three-and-two-rule-jumps-at-the-usual-place.md) | [`org_frontier/studies/alloff_tt_and_other_states/`](../../org_frontier/studies/alloff_tt_and_other_states/) |
