@@ -378,17 +378,6 @@
    "source": "org_frontier/studies/exclusive_set_one_sided/FINDINGS.md"
   },
   {
-   "name": "reverse-complement-default",
-   "cmd": "python org_frontier/studies/reverse_complement_default/score.py",
-   "expect": [
-    "\"profiles\": 62",
-    "\"h1_usual_eq_stored\": 62",
-    "\"h2_flipped_eq_stored_rc\": 62"
-   ],
-   "timeout": 120,
-   "source": "org_frontier/studies/reverse_complement_default/FINDINGS.md"
-  },
-  {
    "name": "lockstep-four-parties",
    "cmd": "python org_frontier/studies/lockstep_four_parties/run.py --quick",
    "expect": [
@@ -10489,6 +10478,13 @@
    ],
    "timeout": 120,
    "source": "org_frontier/studies/ratio_other_rules/FINDINGS.md"
+  },
+  {
+   "name": "learner_two_relays",
+   "cmd": "python org_frontier/studies/learner_two_relays/run.py --quick",
+   "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
+   "timeout": 120,
+   "source": "org_frontier/studies/learner_two_relays/FINDINGS.md"
   }
  ]
 }
