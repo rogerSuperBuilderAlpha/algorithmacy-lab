@@ -12523,6 +12523,17 @@
   },
   {
    "kind": "study",
+   "id": "spare_person_cut",
+   "title": "Why a hub that needs only some of its people can lose one person for free",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 8b00db0424635fe1f6bcb4a7721c275c67066e15. All numbers from `results/results.json`. Fresh grid: 16 cells, commit noise p in {0.06, 0.17, 0.26, 0.35} × people noise q in {0.07, 0.14, 0.23, 0.34}; for each cell, m = 2, 3, 4, 5, k = 1..m, both uniform states (448 networks)",
+   "path": "org_frontier/studies/spare_person_cut",
+   "reproduce": [
+    "python org_frontier/studies/spare_person_cut/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "spare_voter_rule",
    "title": "Spare voters",
    "finding": "Five of six pre-registered hypotheses were supported (H1, H3, H4, H5, H6); H2 was refuted (20/24). Hypotheses were committed (`ba40cc8c`) before any run. The three observations came from `threshold_hub_laws` (P1–P3, made after seeing its results); this study tests them on rules that study did not run",
