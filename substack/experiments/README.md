@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The core-to-whole ratio at five answers is thirteen](2026-11-30-the-core-ratio-at-five-answers-is-thirteen.md) | [`org_frontier/studies/median_ratio_k5/`](../../org_frontier/studies/median_ratio_k5/) |
 | 2026-11-30 | [A mixed cut costs the two cuts added together, at every quota](2026-11-30-a-mixed-cut-adds-at-every-quota.md) | [`org_frontier/studies/mixed_effect_any_quota/`](../../org_frontier/studies/mixed_effect_any_quota/) |
 | 2026-11-30 | [When the learner can forget](2026-11-30-when-the-learner-can-forget.md) | [`org_frontier/studies/forgetful_noisy_readers/`](../../org_frontier/studies/forgetful_noisy_readers/) |
 | 2026-11-30 | [A three-link cut costs three times a one-link cut](2026-11-30-a-three-link-cut-costs-three-times-one.md) | [`org_frontier/studies/hub_cause_three_links/`](../../org_frontier/studies/hub_cause_three_links/) |
