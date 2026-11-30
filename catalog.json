@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 460,
+  "study": 461,
   "foundations": 9,
   "open": 15
  },
@@ -12576,6 +12576,15 @@
     "python org_frontier/studies/people_cause_s2_k1/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "people_cause_s2_off",
+   "title": "When everyone is off, a two-person outgoing cut is free exactly when the quota is at least three",
+   "finding": "Official grid: 112 all-off networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, a two-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at e9393b03a7eff3583cefd8a36c13a8da2e70e604. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/people_cause_s2_off",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
