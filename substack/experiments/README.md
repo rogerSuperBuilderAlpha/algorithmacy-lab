@@ -7,6 +7,7 @@ every number in it.
 |---|---|---|
 | 2026-11-30 | [A heavier voter hides the predicted jump](2026-11-30-a-heavier-voter-hides-the-predicted-jump.md) | [`org_frontier/studies/five_party_weighted/`](../../org_frontier/studies/five_party_weighted/) |
 | 2026-11-30 | [Why a hub that needs only some of its people can lose one for free](2026-11-30-why-one-person-can-be-cut-for-free.md) | [`org_frontier/studies/spare_person_cut/`](../../org_frontier/studies/spare_person_cut/) |
+| 2026-11-30 | [The two-list rule for a state's pair set is not the same on three-node networks](2026-11-30-the-two-list-rule-on-three-nodes.md) | [`org_frontier/studies/two_clause_three_nodes/`](../../org_frontier/studies/two_clause_three_nodes/) |
 | 2026-11-30 | [The all-off jump is smaller](2026-11-30-the-all-off-jump-is-smaller.md) | [`org_frontier/studies/joint_cut_00000/`](../../org_frontier/studies/joint_cut_00000/) |
 | 2026-11-30 | [The zero holds whenever the learner is on](2026-11-30-the-zero-holds-whenever-the-learner-is-on.md) | [`org_frontier/studies/incoming_zero_other_states/`](../../org_frontier/studies/incoming_zero_other_states/) |
 | 2026-11-30 | [Where the five shapes of a state's pair set come from](2026-11-30-where-the-pair-sets-come-from.md) | [`org_frontier/studies/why_five_shapes/`](../../org_frontier/studies/why_five_shapes/) |

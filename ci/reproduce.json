@@ -323,6 +323,17 @@
       "source": "org_frontier/studies/why_five_shapes/FINDINGS.md"
     },
     {
+      "name": "two-clause-three-nodes",
+      "cmd": "python org_frontier/studies/two_clause_three_nodes/score.py",
+      "expect": [
+        "\"states_in_scope\": 502",
+        "\"h1_winners_eq_minimal\": 502",
+        "\"h3_edges_eq\": 455"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/two_clause_three_nodes/FINDINGS.md"
+    },
+    {
       "name": "lockstep-four-parties",
       "cmd": "python org_frontier/studies/lockstep_four_parties/run.py --quick",
       "expect": [
@@ -599,8 +610,8 @@
       "name": "mutual-core",
       "cmd": "python org_frontier/studies/mutual_core/run.py --quick",
       "expect": [
-        "C1 conjunctive triad whole \u03a6=2.000000: PASS",
-        "C2 full variant reproduces platforms_read_each_other (whole \u03a6 and top \u03c6): PASS",
+        "C1 conjunctive triad whole Φ=2.000000: PASS",
+        "C2 full variant reproduces platforms_read_each_other (whole Φ and top φ): PASS",
         "AND AND core states=5  whole=6.000000 top=6.000000 top_states=1 full_bound=Y pooled_ties=P1P2A2",
         "OR  XOR core states=5  whole=1.000000 top=2.000000 top_states=1 full_bound=N pooled_ties=P1A2,P1P2,P2A2"
       ],
@@ -2890,7 +2901,7 @@
       "name": "cause-selectivity-derivation",
       "cmd": "python org_frontier/studies/cause_selectivity_derivation/run.py --quick",
       "expect": [
-        "C1 k=3 complete AND/AND all-ones: 150 partitions, raw \u03c6 = cut count in all: True, reported \u03c6=12.000000: PASS"
+        "C1 k=3 complete AND/AND all-ones: 150 partitions, raw φ = cut count in all: True, reported φ=12.000000: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/cause_selectivity_derivation/FINDINGS.md"
@@ -2943,7 +2954,7 @@
       "name": "listener-rule-sweep",
       "cmd": "python org_frontier/studies/listener_rule_sweep/run.py --quick",
       "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/listener_rule_sweep/FINDINGS.md"
@@ -3371,7 +3382,7 @@
       "name": "cause-selectivity-k7",
       "cmd": "python org_frontier/studies/cause_selectivity_k7/run.py --quick",
       "expect": [
-        "C1 k=3 complete AND/AND all-ones: 150 partitions, raw \u03c6 = cut count in all: True, reported \u03c6=12.000000: PASS"
+        "C1 k=3 complete AND/AND all-ones: 150 partitions, raw φ = cut count in all: True, reported φ=12.000000: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/cause_selectivity_k7/FINDINGS.md"
@@ -3579,8 +3590,8 @@
       "name": "triangle-k6",
       "cmd": "python org_frontier/studies/triangle_k6/run.py --quick",
       "expect": [
-        "C1 k=3 complete AND/AND whole \u03a6=12.000000: PASS",
-        "AND OR k6 all-ones P1..P6 \u03c6=30.000000"
+        "C1 k=3 complete AND/AND whole Φ=12.000000: PASS",
+        "AND OR k6 all-ones P1..P6 φ=30.000000"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/triangle_k6/FINDINGS.md"
@@ -3656,7 +3667,7 @@
       "name": "ring-matrices-k7",
       "cmd": "python org_frontier/studies/ring_matrices_k7/run.py --quick",
       "expect": [
-        "C1 k=3 ring grouping P1 | P2 | A P3: 13 partitions, 2 at the lowest normalized \u03c6 0.625000: PASS"
+        "C1 k=3 ring grouping P1 | P2 | A P3: 13 partitions, 2 at the lowest normalized φ 0.625000: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/ring_matrices_k7/FINDINGS.md"
@@ -3689,7 +3700,7 @@
       "name": "ring-ties",
       "cmd": "python org_frontier/studies/ring_ties/run.py --quick",
       "expect": [
-        "C1 k=3 ring AND/AND: 6 tied partitions, reported \u03c6=5.000000: PASS"
+        "C1 k=3 ring AND/AND: 6 tied partitions, reported φ=5.000000: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/ring_ties/FINDINGS.md"
@@ -3790,7 +3801,7 @@
       "name": "ring-k6-ties",
       "cmd": "python org_frontier/studies/ring_k6_ties/run.py --quick",
       "expect": [
-        "C1 k=4 ring AND/AND: 1061 partitions, 8 tied, reported \u03c6=5.000000: PASS"
+        "C1 k=4 ring AND/AND: 1061 partitions, 8 tied, reported φ=5.000000: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/ring_k6_ties/FINDINGS.md"
@@ -4072,7 +4083,7 @@
       "name": "triangle-k7",
       "cmd": "python org_frontier/studies/triangle_k7/run.py --quick",
       "expect": [
-        "C1 k=3 AND/AND all-ones full-group \u03c6=12.000000: PASS"
+        "C1 k=3 AND/AND all-ones full-group φ=12.000000: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/triangle_k7/FINDINGS.md"
@@ -4105,7 +4116,7 @@
       "name": "listeners-k4",
       "cmd": "python org_frontier/studies/listeners_k4/run.py --quick",
       "expect": [
-        "C1 m=0 reproduces platform_triangle k=4 (whole \u03a6 and top \u03c6): PASS",
+        "C1 m=0 reproduces platform_triangle k=4 (whole Φ and top φ): PASS",
         "AND OR  m1   states=9  whole=0.093109 top=12.000000 top_states=1 full_bound=N pooled_ties=P1P2P3P4"
       ],
       "timeout": 300,
@@ -4275,7 +4286,7 @@
       "name": "a-copy-listener-cuts",
       "cmd": "python org_frontier/studies/a_copy_listener_cuts/run.py --quick",
       "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/a_copy_listener_cuts/FINDINGS.md"
@@ -4416,8 +4427,8 @@
       "name": "triangle-m3",
       "cmd": "python org_frontier/studies/triangle_m3/run.py --quick",
       "expect": [
-        "C1 m=0 reproduces platform_triangle k=3 (whole \u03a6 and top \u03c6): PASS",
-        "AND AND m3 all-ones P1P2P3A \u03c6=12.000000"
+        "C1 m=0 reproduces platform_triangle k=3 (whole Φ and top φ): PASS",
+        "AND AND m3 all-ones P1P2P3A φ=12.000000"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/triangle_m3/FINDINGS.md"
@@ -4450,9 +4461,9 @@
       "cmd": "python -m org_frontier.field.crew_offer_model_demo",
       "expect": [
         "relay: controls passed",
-        "relay: dyadic; whole-system \u03a6=0.000; major complex=P,S (\u03a6=2.000)",
+        "relay: dyadic; whole-system Φ=0.000; major complex=P,S (Φ=2.000)",
         "binding: controls passed",
-        "binding: triadic; whole-system \u03a6=2.000; major complex=P,S,C (\u03a6=2.000)",
+        "binding: triadic; whole-system Φ=2.000; major complex=P,S,C (Φ=2.000)",
         "Toy method check passed; no field verdict."
       ],
       "timeout": 180,
@@ -4642,7 +4653,7 @@
       "name": "cut-catalogue",
       "cmd": "python org_frontier/studies/cut_catalogue/run.py --quick",
       "expect": [
-        "C1 k=3 all-singletons partition \u03c6=12.000000: PASS"
+        "C1 k=3 all-singletons partition φ=12.000000: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/cut_catalogue/FINDINGS.md"
@@ -5026,7 +5037,7 @@
       "name": "pairs-cut",
       "cmd": "python org_frontier/studies/pairs_cut/run.py --quick",
       "expect": [
-        "C1 k=3 complete AND/AND: 150 of 150 partitions have raw \u03c6 = cut count, reported \u03c6=12.000000: PASS"
+        "C1 k=3 complete AND/AND: 150 of 150 partitions have raw φ = cut count, reported φ=12.000000: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/pairs_cut/FINDINGS.md"
@@ -5035,8 +5046,8 @@
       "name": "ring-k6",
       "cmd": "python org_frontier/studies/ring_k6/run.py --quick",
       "expect": [
-        "C1 k=3 ring AND/AND all-ones full-group \u03c6=5.000000: PASS",
-        "AND AND ring6 all-ones full-group \u03c6=6.000000"
+        "C1 k=3 ring AND/AND all-ones full-group φ=5.000000: PASS",
+        "AND AND ring6 all-ones full-group φ=6.000000"
       ],
       "timeout": 600,
       "source": "org_frontier/studies/ring_k6/FINDINGS.md"
@@ -5144,7 +5155,7 @@
       "name": "listeners-mismatch",
       "cmd": "python org_frontier/studies/listeners_mismatch/run.py --quick",
       "expect": [
-        "C1 m=0 reproduces platform_triangle k=3 (whole \u03a6 and top \u03c6): PASS",
+        "C1 m=0 reproduces platform_triangle k=3 (whole Φ and top φ): PASS",
         "AND OR  m1   states=8  whole=0.192645 top=6.000000 top_states=1 full_bound=N pooled_ties=P1P2P3"
       ],
       "timeout": 300,
@@ -5354,7 +5365,7 @@
       "name": "platform-triangle",
       "cmd": "python org_frontier/studies/platform_triangle/run.py --quick",
       "expect": [
-        "C1 k=2 triangle reproduces mutual_core core (whole \u03a6 and top \u03c6): PASS",
+        "C1 k=2 triangle reproduces mutual_core core (whole Φ and top φ): PASS",
         "AND AND triangle3 states=6  whole=12.000000 top=12.000000 top_states=1 full_bound=Y pooled_ties=P1P2P3A",
         "AND AND ring3 states=9  whole=5.000000 top=5.000000 top_states=1 full_bound=Y pooled_ties=P1P2P3A"
       ],
@@ -5838,7 +5849,7 @@
       "name": "listener-cost-derivation",
       "cmd": "python org_frontier/studies/listener_cost_derivation/run.py --quick",
       "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/listener_cost_derivation/FINDINGS.md"
@@ -6447,8 +6458,8 @@
       "cmd": "python org_frontier/studies/lockstep_symmetry/run.py --quick",
       "expect": [
         "C1 controls (atlas veto 0, AND hub 2.0): PASS",
-        "W'=S S'=W\u2227\u00acC C'=\u00acS         phi=2.000000 triadic=Y rule=Y lockstep=N antistep=Y",
-        "W'=S S'=AND C'=\u00acS          phi=0.000000 triadic=N rule=N lockstep=N antistep=Y"
+        "W'=S S'=W∧¬C C'=¬S         phi=2.000000 triadic=Y rule=Y lockstep=N antistep=Y",
+        "W'=S S'=AND C'=¬S          phi=0.000000 triadic=N rule=N lockstep=N antistep=Y"
       ],
       "timeout": 120,
       "source": "org_frontier/studies/lockstep_symmetry/FINDINGS.md"
@@ -6557,7 +6568,7 @@
       "name": "tie-family-mixed",
       "cmd": "python org_frontier/studies/tie_family_mixed/run.py --quick",
       "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/tie_family_mixed/FINDINGS.md"
@@ -6960,7 +6971,7 @@
       "name": "two-sided-platform",
       "cmd": "python org_frontier/studies/two_sided_platform/run.py --quick",
       "expect": [
-        "C1 conjunctive triad whole \u03a6=2.000000: PASS",
+        "C1 conjunctive triad whole Φ=2.000000: PASS",
         "all_four         states=4  whole=4.000000 top=4.000000 full_in_top=Y ties=PB1B2S1S2",
         "side_match       states=4  whole=0.000000 top=0.000000 full_in_top=N ties=-",
         "fixed_pairs      states=4  whole=0.000000 top=0.000000 full_in_top=N ties=-"
@@ -6972,7 +6983,7 @@
       "name": "asymmetric-sides",
       "cmd": "python org_frontier/studies/asymmetric_sides/run.py --quick",
       "expect": [
-        "C1 conjunctive triad whole \u03a6=2.000000: PASS",
+        "C1 conjunctive triad whole Φ=2.000000: PASS",
         "C2 two_sided_platform side_match top 0: PASS",
         "strict_buyers    states=4  whole=0.000000 top=2.000000 full_in_top=N ties=PB1,PB2,PB1B2",
         "side_link_and    states=17 whole=0.830075 top=2.000000 full_in_top=N ties=B1B2,S1S2"
@@ -6984,7 +6995,7 @@
       "name": "off-platform-deals",
       "cmd": "python org_frontier/studies/off_platform_deals/run.py --quick",
       "expect": [
-        "C1 conjunctive triad whole \u03a6=2.000000: PASS",
+        "C1 conjunctive triad whole Φ=2.000000: PASS",
         "C2 asymmetric_sides side_link_and whole 0.830075: PASS",
         "cross_and        states=17 whole=0.830075 top=6.000000 full_in_top=N ties=PB1S1",
         "one_pair_off     states=14 whole=0.000000 top=2.000000 full_in_top=N ties=B1S1"
@@ -6996,8 +7007,8 @@
       "name": "who-hears-back",
       "cmd": "python org_frontier/studies/who_hears_back/run.py --quick",
       "expect": [
-        "C1 conjunctive triad whole \u03a6=2.000000: PASS",
-        "C2 AND (4,4) = two_sided_platform all_four, whole \u03a6 4.0: PASS",
+        "C1 conjunctive triad whole Φ=2.000000: PASS",
+        "C2 AND (4,4) = two_sided_platform all_four, whole Φ 4.0: PASS",
         "AND r=4 t=4 states=4  whole=4.000000 top=4.000000 ties=PA1A2A3A4",
         "AND r=2 t=4 states=4  whole=0.000000 top=2.000000 ties=PA1,PA2,PA1A2",
         "AND r=4 t=2 states=10 whole=0.000000 top=2.000000 ties=PA1,PA2,PA1A2"
@@ -7009,7 +7020,7 @@
       "name": "indirect-loops",
       "cmd": "python org_frontier/studies/indirect_loops/run.py --quick",
       "expect": [
-        "C1 conjunctive triad whole \u03a6=2.000000: PASS",
+        "C1 conjunctive triad whole Φ=2.000000: PASS",
         "direct        states=16 whole=0.000000 top=2.000000 full_in_top=N ties=PA1,PA2,PA1A2",
         "relay_both    states=16 whole=2.000000 top=2.000000 full_in_top=N ties=PA2A4",
         "relay_one     states=12 whole=0.000000 top=2.000000 full_in_top=N ties=PA1A3"
@@ -7021,7 +7032,7 @@
       "name": "relay-length",
       "cmd": "python org_frontier/studies/relay_length/run.py --quick",
       "expect": [
-        "C1 arm_0 = conjunctive triad, C2 both_1 = indirect_loops relay_both (whole \u03a6 2.0): PASS",
+        "C1 arm_0 = conjunctive triad, C2 both_1 = indirect_loops relay_both (whole Φ 2.0): PASS",
         "arm_1   n=4 states=8  whole=2.000000 top=2.000000 top_states=3 full_bound=Y pooled_ties=PR1,PR2C1,PR1R2C1",
         "both_1  n=5 states=16 whole=2.000000 top=2.000000 top_states=6 full_bound=Y pooled_ties=PR1C1,PR2C2,PR1R2C1C2"
       ],
@@ -7032,7 +7043,7 @@
       "name": "relay-flips",
       "cmd": "python org_frontier/studies/relay_flips/run.py --quick",
       "expect": [
-        "C1 copy_1 = relay_length arm_1 (whole \u03a6 2.0): PASS",
+        "C1 copy_1 = relay_length arm_1 (whole Φ 2.0): PASS",
         "flip_1      n=4 states=8  whole=2.000000 top=2.000000 top_states=3 full_bound=Y pooled_ties=PR1,PR2C1,PR1R2C1",
         "xor_flip_1  n=4 states=8  whole=0.500000 top=0.500000 top_states=8 full_bound=Y pooled_ties=PR1R2C1"
       ],
@@ -7043,7 +7054,7 @@
       "name": "gate-source",
       "cmd": "python org_frontier/studies/gate_source/run.py --quick",
       "expect": [
-        "C1 and_self = relay_flips gated_1 (whole \u03a6 0, top 2.0): PASS",
+        "C1 and_self = relay_flips gated_1 (whole Φ 0, top 2.0): PASS",
         "and_from_P  n=5 states=12 whole=2.000000 top=2.000000 top_states=4 full_bound=Y pooled_ties=PR1,PR2C1,PR2C1G,PR1R2C1,PR1R2C1G"
       ],
       "timeout": 120,
@@ -7053,7 +7064,7 @@
       "name": "or-gate-source",
       "cmd": "python org_frontier/studies/or_gate_source/run.py --quick",
       "expect": [
-        "C1 or_from_P = gate_source or_from_P (whole \u03a6 0, top 2.0): PASS",
+        "C1 or_from_P = gate_source or_from_P (whole Φ 0, top 2.0): PASS",
         "or_from_R1     n=5 states=18 whole=0.000000 top=2.000000 top_states=3 full_bound=N pooled_ties=PR1"
       ],
       "timeout": 120,
@@ -7063,7 +7074,7 @@
       "name": "gate-match-test",
       "cmd": "python org_frontier/studies/gate_match_test/run.py --quick",
       "expect": [
-        "C1 orP_or_from_P = or_gate_source orP_or_from_P (whole \u03a6 2.0): PASS",
+        "C1 orP_or_from_P = or_gate_source orP_or_from_P (whole Φ 2.0): PASS",
         "orP_or_from_R1  n=5 states=18 whole=2.000000 top=2.000000 top_states=6 full_bound=Y pooled_ties=PR1,PR2C1,PR1R2C1,PR1R2C1G"
       ],
       "timeout": 120,
@@ -7073,7 +7084,7 @@
       "name": "forcing-match",
       "cmd": "python org_frontier/studies/forcing_match/run.py --quick",
       "expect": [
-        "C1 andP_and = gate_source and_from_P (whole \u03a6 2.0): PASS",
+        "C1 andP_and = gate_source and_from_P (whole Φ 2.0): PASS",
         "andP_nor   n=5 states=12 whole=0.000000 top=2.000000 top_states=3 full_bound=N pooled_ties=PR1"
       ],
       "timeout": 120,
@@ -7083,7 +7094,7 @@
       "name": "odd-input",
       "cmd": "python org_frontier/studies/odd_input/run.py --quick",
       "expect": [
-        "C1 andP_and = forcing_match andP_and (whole \u03a6 2.0): PASS",
+        "C1 andP_and = forcing_match andP_and (whole Φ 2.0): PASS",
         "andP_p_notg   n=5 states=12 whole=0.415037 top=2.000000 top_states=3 full_bound=N pooled_ties=PR1"
       ],
       "timeout": 120,
@@ -7143,8 +7154,8 @@
       "name": "platform-tree",
       "cmd": "python org_frontier/studies/platform_tree/run.py --quick",
       "expect": [
-        "C1 conjunctive triad whole \u03a6=2.000000: PASS",
-        "C2 flat four-party AND hub whole \u03a6=4.000000: PASS",
+        "C1 conjunctive triad whole Φ=2.000000: PASS",
+        "C2 flat four-party AND hub whole Φ=4.000000: PASS",
         "AND AND answered states=16 whole=2.000000 top=2.000000 top_states=3 full_bound=Y pooled_ties=10 subsets",
         "AND AND keep     states=14 whole=0.000000 top=2.000000 top_states=1 full_bound=N pooled_ties=RM1,RM2,RM1M2"
       ],
@@ -7165,8 +7176,8 @@
       "name": "disjoint-read-answer",
       "cmd": "python org_frontier/studies/disjoint_read_answer/run.py --quick",
       "expect": [
-        "C1 conjunctive triad whole \u03a6=2.000000: PASS",
-        "C2 four-party AND hub whole \u03a6=4.000000: PASS",
+        "C1 conjunctive triad whole Φ=2.000000: PASS",
+        "C2 four-party AND hub whole Φ=4.000000: PASS",
         "F1     states=10 whole=0.000000 top=2.000000 top_states=4 full_bound=N pooled_ties=PA3",
         "F4     states=8  whole=0.000000 top=1.000000 top_states=8 full_bound=N pooled_ties=A1,A2"
       ],
@@ -7177,8 +7188,8 @@
       "name": "platforms-read-each-other",
       "cmd": "python org_frontier/studies/platforms_read_each_other/run.py --quick",
       "expect": [
-        "C1 conjunctive triad whole \u03a6=2.000000: PASS",
-        "C2 no-mutual-read baseline reproduces multihoming_platforms whole \u03a6: PASS",
+        "C1 conjunctive triad whole Φ=2.000000: PASS",
+        "C2 no-mutual-read baseline reproduces multihoming_platforms whole Φ: PASS",
         "AND AND mutual=Y states=9  whole=2.000000 top=6.000000 top_states=1 full_bound=N pooled_ties=P1P2A2",
         "OR  XOR mutual=Y states=9  whole=3.000000 top=3.000000 top_states=1 full_bound=Y pooled_ties=P1P2A1A2A3"
       ],
@@ -7189,8 +7200,8 @@
       "name": "multihoming-platforms",
       "cmd": "python org_frontier/studies/multihoming_platforms/run.py --quick",
       "expect": [
-        "C1 conjunctive triad whole \u03a6=2.000000: PASS",
-        "C2 single AND platform, two answered parties, top \u03c6=2.000000: PASS",
+        "C1 conjunctive triad whole Φ=2.000000: PASS",
+        "C2 single AND platform, two answered parties, top φ=2.000000: PASS",
         "AND AND    states=16 whole=2.000000 top=2.000000 top_states=3 full_bound=Y pooled_ties=10 subsets",
         "AND keep   states=20 whole=0.000000 top=2.000000 top_states=16 full_bound=N pooled_ties=P1A1,P2A3"
       ],
@@ -7705,7 +7716,7 @@
       "name": "listeners-matching-reader",
       "cmd": "python org_frontier/studies/listeners_matching_reader/run.py --quick",
       "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/listeners_matching_reader/FINDINGS.md"
@@ -8061,8 +8072,8 @@
       "name": "q219-h1-pipe",
       "cmd": "python -m org_frontier.questions.q219_insurance_claim_adjudication.probe_458_pipe",
       "expect": [
-        "[control] chat_dyad: dyadic \u03a6=0.000 | ats_triad_mediator: triadic \u03a6=2.000 -> PASS",
-        "pipe                   triadic  max \u03a6_MIP=2.0000  MIP=3 parts: {C,E,A}  core={C,E,A} core \u03a6=2.0000",
+        "[control] chat_dyad: dyadic Φ=0.000 | ats_triad_mediator: triadic Φ=2.000 -> PASS",
+        "pipe                   triadic  max Φ_MIP=2.0000  MIP=3 parts: {C,E,A}  core={C,E,A} core Φ=2.0000",
         "irreducible states: 8/8 [000 100 010 110 001 101 011 111]",
         "H1 VERDICT: CONFIRMED"
       ],
@@ -8073,10 +8084,10 @@
       "name": "q219-h2-gated",
       "cmd": "python -m org_frontier.questions.q219_insurance_claim_adjudication.probe_459_gated",
       "expect": [
-        "[control] chat_dyad: dyadic \u03a6=0.000 | ats_triad_mediator: triadic \u03a6=2.000 -> PASS",
-        "gated                  triadic  max \u03a6_MIP=0.4150  MIP=2 parts: {C,EA}  core={C,E} core \u03a6=2.0000",
+        "[control] chat_dyad: dyadic Φ=0.000 | ats_triad_mediator: triadic Φ=2.000 -> PASS",
+        "gated                  triadic  max Φ_MIP=0.4150  MIP=2 parts: {C,EA}  core={C,E} core Φ=2.0000",
         "irreducible states: 1/5 [111]",
-        "(iii) every irreducible state has E=1: True | every E=0 state \u03a6=0: True (E=0 states reached: 000 100)",
+        "(iii) every irreducible state has E=1: True | every E=0 state Φ=0: True (E=0 states reached: 000 100)",
         "H2 VERDICT: REFUTED"
       ],
       "timeout": 120,
@@ -8086,9 +8097,9 @@
       "name": "q219-h3-h4-loop",
       "cmd": "python -m org_frontier.questions.q219_insurance_claim_adjudication.probe_460_loop",
       "expect": [
-        "[control] chat_dyad: dyadic \u03a6=0.000 | ats_triad_mediator: triadic \u03a6=2.000 -> PASS",
-        "loop                   triadic  max \u03a6_MIP=1.0000  MIP=2 parts: {C,EA}  core={E,A} core \u03a6=2.0000",
-        "loop_nolearn           triadic  max \u03a6_MIP=2.0000  MIP=2 parts: {E,CA}  core={C,A} core \u03a6=2.0000",
+        "[control] chat_dyad: dyadic Φ=0.000 | ats_triad_mediator: triadic Φ=2.000 -> PASS",
+        "loop                   triadic  max Φ_MIP=1.0000  MIP=2 parts: {C,EA}  core={E,A} core Φ=2.0000",
+        "loop_nolearn           triadic  max Φ_MIP=2.0000  MIP=2 parts: {E,CA}  core={C,A} core Φ=2.0000",
         "H3 VERDICT: REFUTED",
         "H4 VERDICT: REFUTED"
       ],
@@ -8099,7 +8110,7 @@
       "name": "listener-zero-sweep",
       "cmd": "python org_frontier/studies/listener_zero_sweep/run.py --quick",
       "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/listener_zero_sweep/FINDINGS.md"
@@ -8108,8 +8119,8 @@
       "name": "q219-h5-liveness",
       "cmd": "python -m org_frontier.questions.q219_insurance_claim_adjudication.probe_461_liveness",
       "expect": [
-        "[control] chat_dyad: dyadic \u03a6=0.000 | ats_triad_mediator: triadic \u03a6=2.000 -> PASS",
-        "loop_frozen_claimant   dyadic   max \u03a6_MIP=0.0000  MIP=(factors)  core={E,A} core \u03a6=2.0000",
+        "[control] chat_dyad: dyadic Φ=0.000 | ats_triad_mediator: triadic Φ=2.000 -> PASS",
+        "loop_frozen_claimant   dyadic   max Φ_MIP=0.0000  MIP=(factors)  core={E,A} core Φ=2.0000",
         "H5 VERDICT: CONFIRMED"
       ],
       "timeout": 120,
@@ -8385,7 +8396,7 @@
       "name": "cut-count-derivation",
       "cmd": "python org_frontier/studies/cut_count_derivation/run.py --quick",
       "expect": [
-        "C1 k=3 complete AND/AND: 150 of 150 partitions have raw \u03c6 = cut count, reported \u03c6=12.000000: PASS"
+        "C1 k=3 complete AND/AND: 150 of 150 partitions have raw φ = cut count, reported φ=12.000000: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/cut_count_derivation/FINDINGS.md"
@@ -8494,7 +8505,7 @@
       "name": "triangle-exclusive",
       "cmd": "python org_frontier/studies/triangle_exclusive/run.py --quick",
       "expect": [
-        "C1 m=0 reproduces platform_triangle k=3 (whole \u03a6 and top \u03c6): PASS",
+        "C1 m=0 reproduces platform_triangle k=3 (whole Φ and top φ): PASS",
         "AND AND m1   states=8  whole=2.000000 top=12.000000 top_states=1 full_bound=N pooled_ties=P1P2P3A"
       ],
       "timeout": 300,
@@ -8536,7 +8547,7 @@
       "name": "triangle-k5",
       "cmd": "python org_frontier/studies/triangle_k5/run.py --quick",
       "expect": [
-        "C1 k=4 complete AND/AND whole \u03a6=20.000000: PASS",
+        "C1 k=4 complete AND/AND whole Φ=20.000000: PASS",
         "AND AND triangle5 states=8  whole=30.000000 top=30.000000 top_states=1 full_bound=Y pooled_ties=P1P2P3P4P5A"
       ],
       "timeout": 300,
@@ -8585,10 +8596,10 @@
       "name": "probe-7-control",
       "cmd": "python -m org_frontier.probes.probe_control",
       "expect": [
-        "mutual_veto_AND    whole-system triadic  \u03a6=2.000   core=('W', 'S', 'C') \u03a6=2.000",
-        "worker_controls    whole-system dyadic   \u03a6=0.000   core=('W', 'S') \u03a6=2.000",
-        "cp_controls        whole-system dyadic   \u03a6=0.000   core=('S', 'C') \u03a6=2.000",
-        "either_forces_OR   whole-system triadic  \u03a6=2.000   core=('W', 'S', 'C') \u03a6=2.000"
+        "mutual_veto_AND    whole-system triadic  Φ=2.000   core=('W', 'S', 'C') Φ=2.000",
+        "worker_controls    whole-system dyadic   Φ=0.000   core=('W', 'S') Φ=2.000",
+        "cp_controls        whole-system dyadic   Φ=0.000   core=('S', 'C') Φ=2.000",
+        "either_forces_OR   whole-system triadic  Φ=2.000   core=('W', 'S', 'C') Φ=2.000"
       ],
       "timeout": 120,
       "source": "org_frontier/probes/PROBES.md (#7); the first probe START_HERE.md runs"
@@ -8597,9 +8608,9 @@
       "name": "probe-57-chain-theorem",
       "cmd": "python -m org_frontier.probes.probe_chain_theorem",
       "expect": [
-        "k=1 (n=3)  triadic  \u03a6=2.0000  states=4   MIP=2 parts: {W,S1C}",
-        "k=5 (n=7)  triadic  \u03a6=2.0000  states=49  MIP=2 parts: {WS1S2,S3S4S5C}",
-        "distinct \u03a6 across depths: [2.0]"
+        "k=1 (n=3)  triadic  Φ=2.0000  states=4   MIP=2 parts: {W,S1C}",
+        "k=5 (n=7)  triadic  Φ=2.0000  states=49  MIP=2 parts: {WS1S2,S3S4S5C}",
+        "distinct Φ across depths: [2.0]"
       ],
       "timeout": 1500,
       "slow": true,
@@ -8638,8 +8649,8 @@
       "name": "cut-shapes",
       "cmd": "python org_frontier/studies/cut_shapes/run.py --quick",
       "expect": [
-        "C1 ring k=3 and k=4 full-group \u03c6 are 5.0 and 5.0: PASS",
-        "ring     k=5 \u03c6=6.000000 parts=3 P1 | P2 | AP3P4P5"
+        "C1 ring k=3 and k=4 full-group φ are 5.0 and 5.0: PASS",
+        "ring     k=5 φ=6.000000 parts=3 P1 | P2 | AP3P4P5"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/cut_shapes/FINDINGS.md"
@@ -8687,7 +8698,7 @@
       "name": "listeners-matching-four",
       "cmd": "python org_frontier/studies/listeners_matching_four/run.py --quick",
       "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/listeners_matching_four/FINDINGS.md"
@@ -8696,8 +8707,8 @@
       "name": "q221-lead-pair-exact-phi",
       "cmd": "python -m org_frontier.questions.q221_temporal_null_crqa_calibration.identifiability.rep_verify",
       "expect": [
-        "== P CM=[[0, 1, 1], [0, 1, 0], [1, 0, 1]] ; q161 core=(0, 2) \u03a6=2.000000 ; drops=[2.0, 0.0, 2.0] ; B=[0, 2]",
-        "== Q CM=[[0, 1, 1], [0, 1, 0], [1, 1, 1]] ; q161 core=(0, 2) \u03a6=2.000000 ; drops=[1.0, 0.0, 2.0] ; B=[2]",
+        "== P CM=[[0, 1, 1], [0, 1, 0], [1, 0, 1]] ; q161 core=(0, 2) Φ=2.000000 ; drops=[2.0, 0.0, 2.0] ; B=[0, 2]",
+        "== Q CM=[[0, 1, 1], [0, 1, 0], [1, 1, 1]] ; q161 core=(0, 2) Φ=2.000000 ; drops=[1.0, 0.0, 2.0] ; B=[2]",
         "exact cross equal (6 ordered pairs x lags 0..40): True ; exact auto equal (3 x 0..40): True",
         "isomorphic under 48-group (node perm x value relabel): False"
       ],
@@ -8782,7 +8793,7 @@
       "expect": [
         "H lag-1 self-match = 292553/390625 = 0.74893568 ; CMI I(H';X,Y|H) = 0.41078149 bits",
         "H lag-1 self-match = 1/2 = 0.50000000 ; CMI I(H';X,Y|H) = 0.59782081 bits",
-        "A vs B (B_xor, H'=X^Y): cross pair\u00d7lag values equal 126/126 ; auto equal 43/63 ; max |\u0394cross| = 0"
+        "A vs B (B_xor, H'=X^Y): cross pair×lag values equal 126/126 ; auto equal 43/63 ; max |Δcross| = 0"
       ],
       "timeout": 300,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
@@ -8944,7 +8955,7 @@
       "name": "cut-ties",
       "cmd": "python org_frontier/studies/cut_ties/run.py --quick",
       "expect": [
-        "C1 k=3 complete AND/AND: 150 of 150 partitions tie, reported \u03c6=12.000000: PASS"
+        "C1 k=3 complete AND/AND: 150 of 150 partitions tie, reported φ=12.000000: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/cut_ties/FINDINGS.md"
@@ -8963,7 +8974,7 @@
       "name": "listeners-matching-sweep",
       "cmd": "python org_frontier/studies/listeners_matching_sweep/run.py --quick",
       "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/listeners_matching_sweep/FINDINGS.md"
@@ -8972,7 +8983,7 @@
       "name": "cause-side-derivation",
       "cmd": "python org_frontier/studies/cause_side_derivation/run.py --quick",
       "expect": [
-        "C1 k=3 complete AND/AND all-ones: 150 of 150 partitions have raw \u03c6 = cut count, reported \u03c6=12.000000: PASS"
+        "C1 k=3 complete AND/AND all-ones: 150 of 150 partitions have raw φ = cut count, reported φ=12.000000: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/cause_side_derivation/FINDINGS.md"
@@ -9022,7 +9033,7 @@
       "name": "ring-matrices",
       "cmd": "python org_frontier/studies/ring_matrices/run.py --quick",
       "expect": [
-        "C1 k=3 ring grouping P1 | P2 | A P3: 13 partitions, 2 at the lowest normalized \u03c6 0.625000: PASS"
+        "C1 k=3 ring grouping P1 | P2 | A P3: 13 partitions, 2 at the lowest normalized φ 0.625000: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/ring_matrices/FINDINGS.md"
@@ -9342,7 +9353,7 @@
       "name": "listener-cut-values",
       "cmd": "python org_frontier/studies/listener_cut_values/run.py --quick",
       "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
       ],
       "timeout": 300,
       "source": "org_frontier/studies/listener_cut_values/FINDINGS.md"
