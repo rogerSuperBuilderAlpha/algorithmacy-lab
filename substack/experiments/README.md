@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [When everyone is off, a three-person cut is free at a quota of four or more](2026-11-30-when-a-three-person-off-cut-is-free.md) | [`org_frontier/studies/people_cause_s3_off/`](../../org_frontier/studies/people_cause_s3_off/) |
 | 2026-11-30 | [The exact-zero stop does not hold at quota 5](2026-11-30-the-exact-zero-stop-does-not-hold-at-quota-5.md) | [`org_frontier/studies/w2111_zero_quota5/`](../../org_frontier/studies/w2111_zero_quota5/) |
 | 2026-11-30 | [The three-group rule matched the one four-party containment case](2026-11-30-the-three-group-rule-matched-the-one-four-party-containment-case.md) | [`org_frontier/studies/three_group_four_party_seed1/`](../../org_frontier/studies/three_group_four_party_seed1/) |
 | 2026-11-30 | [Two ignore listeners still leave the later ignore cut free](2026-11-30-two-ignore-listeners-still-leave-the-later-ignore-cut-free.md) | [`org_frontier/studies/two_a_listeners_directed/`](../../org_frontier/studies/two_a_listeners_directed/) |
