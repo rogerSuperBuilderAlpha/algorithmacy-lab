@@ -5,3 +5,5 @@
 3. Whether the 4ε(1 − ε) family appears in the F1 states that stop slightly negative.
 
 <!-- ci nudge 2026-11-30 16:54 ET: after first-pin re-insert second pin -->
+
+<!-- ci nudge 2026-11-30 16:59 ET: after #1308 second pin -->
