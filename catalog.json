@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 393,
+  "study": 394,
   "foundations": 9,
   "open": 15
  },
@@ -9345,6 +9345,17 @@
    "path": "org_frontier/studies/absdiff_core_loss",
    "reproduce": [
     "python org_frontier/studies/absdiff_core_loss/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "absdiff_fine_grid",
+   "title": "A finer grid for where the |W − C| triad loses its full core",
+   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
+   "path": "org_frontier/studies/absdiff_fine_grid",
+   "reproduce": [
+    "python org_frontier/studies/absdiff_fine_grid/run.py --quick"
    ],
    "runtime": "fast"
   },

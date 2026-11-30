@@ -6,6 +6,7 @@ every number in it.
 | date | post | study |
 |---|---|---|
 | 2026-11-30 | [How much the other side of a one-person cut costs](2026-11-30-how-much-the-other-side-of-a-one-person-cut-costs.md) | [`org_frontier/studies/asymmetric_cut_cause/`](../../org_frontier/studies/asymmetric_cut_cause/) |
+| 2026-11-30 | [The first break sits between 0.200 and 0.202](2026-11-30-the-first-break-is-at-0-202.md) | [`org_frontier/studies/absdiff_fine_grid/`](../../org_frontier/studies/absdiff_fine_grid/) |
 | 2026-11-30 | [The heavier rule jumps later, by five thirds](2026-11-30-the-heavier-rule-jumps-later.md) | [`org_frontier/studies/five_party_joint_cut/`](../../org_frontier/studies/five_party_joint_cut/) |
 | 2026-11-30 | [The trio stops binding as a whole just after 0.2](2026-11-30-the-trio-breaks-just-after-one-fifth.md) | [`org_frontier/studies/absdiff_core_loss/`](../../org_frontier/studies/absdiff_core_loss/) |
 | 2026-11-30 | [Why the one off-state points opposite ways](2026-11-30-why-the-one-off-state-points-opposite-ways.md) | [`org_frontier/studies/why_11110_points_opposite/`](../../org_frontier/studies/why_11110_points_opposite/) |
