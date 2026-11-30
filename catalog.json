@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 419,
+  "study": 420,
   "foundations": 9,
   "open": 15
  },
@@ -10871,6 +10871,15 @@
     "python org_frontier/studies/holistic_residual_n5_unconstrained/analyze_unconstrained_n5.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "hub_cause_beyond_two",
+   "title": "The earlier backward-looking cost formula does not hold outside the two already-studied cases",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, e = 1 and e = 2. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 15956b743260a2c703d0e23fd718edecb58ecc7a. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/hub_cause_beyond_two",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
