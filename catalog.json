@@ -9493,6 +9493,17 @@
   },
   {
    "kind": "study",
+   "id": "asymmetric_cut_cause",
+   "title": "How much the other side of a one-person cut costs",
+   "finding": "Pre-registration: GitHub commit `df7646e2a78790928e16c087651380e8437aa83d` (hypotheses, laws, predictions; before the official grid ran). `run.py` was written after that commit and was not changed after the official run. Pinned PyPhi 1.2.1.dev1470+gb78d0e342",
+   "path": "org_frontier/studies/asymmetric_cut_cause",
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_cut_cause/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "asymmetric_cut_value",
    "title": "How much a one-person cut costs when the two kinds of noise are uneven",
    "finding": "Pre-registration: GitHub commit `0503f54ff8eb00fa3ca192b0d9ae15d9cecd305a` (hypotheses, laws, predictions; before the official grid ran). `run.py` was written after that commit and was not changed after the official run. Pinned PyPhi 1.2.1.dev1470+gb78d0e342",
@@ -10319,17 +10330,6 @@
    "path": "org_frontier/studies/extreme_g",
    "reproduce": [
     "python org_frontier/studies/extreme_g/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "f1_joint_cut",
-   "title": "f1_joint_cut",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11111 on (2,2,1,1), quota 4. Hypotheses committed first (`d555d559ef4cd8b6ff020d6e3f86aecca7db273e`)",
-   "path": "org_frontier/studies/f1_joint_cut",
-   "reproduce": [
-    "python org_frontier/studies/f1_joint_cut/run.py --quick"
    ],
    "runtime": "fast"
   },
