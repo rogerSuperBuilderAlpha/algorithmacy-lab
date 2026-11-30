@@ -9774,6 +9774,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/second_negative_cut/FINDINGS.md"
+    },
+    {
+      "name": "why_the_cuts_tie",
+      "cmd": "python org_frontier/studies/why_the_cuts_tie/run.py --quick",
+      "expect": [
+        "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/why_the_cuts_tie/FINDINGS.md"
     }
   ]
 }
