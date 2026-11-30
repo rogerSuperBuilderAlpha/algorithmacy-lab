@@ -5,3 +5,5 @@
 3. A tighter look at η where the zeros-class and ones-class places of (2,2,2,1,1) sit close together.
 
 Status: open as of 2026-11-30.
+
+Nudge 1 (2026-11-30): trigger CI after the atlas pin; no new results.
