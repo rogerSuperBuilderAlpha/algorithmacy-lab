@@ -8,3 +8,4 @@
 3. **The exact matches and the non-monotone ordinal score** remain open from `min_triad_core_loss`.
 
 None of these had been started when this study's PR was opened.
+PR note: CI nudge after the b65a1970 atlas snapshot pin.
