@@ -46,7 +46,7 @@ def main():
     ap.add_argument("--write", action="store_true")
     args = ap.parse_args()
     t0 = time.time()
-    rates = (0.20, 0.40) if args.quick else RATES
+    rates = (0.20, 0.22, 0.40) if args.quick else RATES
     CACHE.mkdir(parents=True, exist_ok=True)
     rows = []
     for r in rates:

@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The trio stops binding as a whole just after 0.2](2026-11-30-the-trio-breaks-just-after-one-fifth.md) | [`org_frontier/studies/absdiff_core_loss/`](../../org_frontier/studies/absdiff_core_loss/) |
 | 2026-11-30 | [How much a one-person cut costs, when it is not free](2026-11-30-how-much-a-one-person-cut-costs.md) | [`org_frontier/studies/spare_cut_value/`](../../org_frontier/studies/spare_cut_value/) |
 | 2026-11-30 | [Why the off lists still match](2026-11-30-why-the-off-lists-still-match.md) | [`org_frontier/studies/why_l0_cause_still_matches/`](../../org_frontier/studies/why_l0_cause_still_matches/) |
 | 2026-11-30 | [The past state is the most likely previous state](2026-11-30-the-past-state-is-the-most-likely-one.md) | [`org_frontier/studies/specified_cause_mode/`](../../org_frontier/studies/specified_cause_mode/) |
