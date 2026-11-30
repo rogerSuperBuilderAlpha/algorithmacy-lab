@@ -7,3 +7,5 @@
 Status: open as of 2026-11-30.
 
 Nudge (2026-11-30): trigger CI after the atlas pin; no new results.
+
+Nudge 2 (2026-11-30): trigger CI after the post-#1243 atlas pin; no new results.
