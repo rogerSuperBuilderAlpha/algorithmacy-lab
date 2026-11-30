@@ -80,8 +80,8 @@ def sides_union(mins, in_b):
 def sides_intersection(mins, in_b):
     plus_sets = [support(s) for s in mins if s in in_b]
     minus_sets = [support(s) for s in mins if s not in in_b]
-    plus = set.intersection(*plus_sets) if plus_sets else set()
-    minus = set.intersection(*minus_sets) if minus_sets else set()
+    plus = plus_sets[0].intersection(*plus_sets[1:]) if plus_sets else set()
+    minus = minus_sets[0].intersection(*minus_sets[1:]) if minus_sets else set()
     return frozenset(plus), frozenset(minus)
 
 
