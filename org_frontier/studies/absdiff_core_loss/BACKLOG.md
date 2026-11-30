@@ -9,3 +9,5 @@
    Does it ever lose it, and at what rate?
 
 None of these had been started when this study's PR was opened.
+
+PR note: CI nudge after the atlas snapshot pin and resync.
