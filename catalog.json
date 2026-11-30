@@ -12546,17 +12546,6 @@
   },
   {
    "kind": "study",
-   "id": "people_cause_s2_k1",
-   "title": "The two-person formula at quota one uses the flipped mixture weights",
-   "finding": "Official grid: 32 all-on networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, quota k = 1, a two-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 0fae660f51a9eaeb96e1604a63b8e640a5004082. All bars held; no predictions refuted. Misses: none",
-   "path": "org_frontier/studies/people_cause_s2_k1",
-   "reproduce": [
-    "python org_frontier/studies/people_cause_s2_k1/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "people_effect_free",
    "title": "When a one-person outgoing cut is free",
    "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a one-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 85a8f640af7c1df0b577d182e2930efafa93c125. All bars held; no predictions refuted. Misses: none",
@@ -13992,6 +13981,17 @@
    "path": "org_frontier/studies/w2111_early_stop_error",
    "reproduce": [
     "python org_frontier/studies/w2111_early_stop_error/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "w2111_stop_at_zero",
+   "title": "w2111_stop_at_zero",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 3 at η = 0.20, ε = 0.465. Hypotheses committed first (`cd0390c71729f23788fc4d1d1ed5b849f007f82b`), before any Phi at this (η, ε) of this rule. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/w2111_stop_at_zero",
+   "reproduce": [
+    "python org_frontier/studies/w2111_stop_at_zero/run.py --quick"
    ],
    "runtime": "fast"
   },
