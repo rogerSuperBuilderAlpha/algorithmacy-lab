@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The core-to-whole ratio at five answers is thirteen](2026-11-30-the-core-ratio-at-five-answers-is-thirteen.md) | [`org_frontier/studies/median_ratio_k5/`](../../org_frontier/studies/median_ratio_k5/) |
 | 2026-11-30 | [The three-group rule matched the one four-party containment case](2026-11-30-the-three-group-rule-matched-the-one-four-party-containment-case.md) | [`org_frontier/studies/three_group_four_party_seed1/`](../../org_frontier/studies/three_group_four_party_seed1/) |
 | 2026-11-30 | [Two ignore listeners still leave the later ignore cut free](2026-11-30-two-ignore-listeners-still-leave-the-later-ignore-cut-free.md) | [`org_frontier/studies/two_a_listeners_directed/`](../../org_frontier/studies/two_a_listeners_directed/) |
 | 2026-11-30 | [At everyone-on, every pair also scores zero](2026-11-30-at-everyone-on-every-pair-also-scores-zero.md) | [`org_frontier/studies/allon_pairs_are_zero/`](../../org_frontier/studies/allon_pairs_are_zero/) |
