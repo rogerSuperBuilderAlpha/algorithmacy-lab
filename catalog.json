@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 424,
+  "study": 425,
   "foundations": 9,
   "open": 15
  },
@@ -10904,6 +10904,15 @@
     "python org_frontier/studies/hub_cause_beyond_two/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "hub_cause_three_links",
+   "title": "A three-link cut costs three times a one-link cut",
+   "finding": "Official grid: 192 networks, eight fresh 4-tuples, m = 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, e = 1 and e = 3. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 3385378eeb1cbdc37e73cdf616bb857c851a18f2. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/hub_cause_three_links",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
