@@ -11171,6 +11171,17 @@
   },
   {
    "kind": "study",
+   "id": "leftover_unit_platform_and_not_a",
+   "title": "leftover_unit_platform_and_not_a",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_platform_and_not_a/hypotheses.md) and committed (`9475ca67`, branch `study/nov30-topo-batch33`) before any platform-and-not-A listeners-off system was built or scored for this leftover-unit question. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/leftover_unit_platform_and_not_a",
+   "reproduce": [
+    "python org_frontier/studies/leftover_unit_platform_and_not_a/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "line_position_one",
    "title": "Why line networks stop at position 0 or 1",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342). 1,700 cells (grids in `hypotheses.md`). Derivation, hypotheses and the control: commit fcfc9ed5, before any PyPhi run on this grid (a two-cell `--quick` check of line cells at n = 3 and 4 ran after it and before the full run; both matched; earlier I also looked at PyPhi's states and position-0…",
@@ -11562,17 +11573,6 @@
    "path": "org_frontier/studies/matched_imputer_exact_phi",
    "reproduce": [
     "python org_frontier/studies/matched_imputer_exact_phi/analyze_matched.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "median_ratio_k5",
-   "title": "Fresh test of the 3k − 2 core-to-whole ratio at five answer values",
-   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
-   "path": "org_frontier/studies/median_ratio_k5",
-   "reproduce": [
-    "python org_frontier/studies/median_ratio_k5/run.py --quick"
    ],
    "runtime": "fast"
   },
