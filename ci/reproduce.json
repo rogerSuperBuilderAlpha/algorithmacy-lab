@@ -10784,14 +10784,15 @@
       "source": "org_frontier/studies/hub_dependent_incoming_both/FINDINGS.md"
     },
     {
-      "name": "w2111-zero-quota2",
-      "cmd": "python org_frontier/studies/w2111_zero_quota2/run.py --quick",
+      "name": "people-cause-s2-k1",
+      "cmd": "python org_frontier/studies/people_cause_s2_k1/run.py --quick",
       "expect": [
-        "w2111_zero_quota2 W=(2, 1, 1, 1) q=2 eta=0.2 eps=0.465 one_light_off=11110,11101 opposite=8 contrast=11011",
-        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+        "p10=0.18 p01=0.18 q10=0.11 q01=0.11 m=4 k=1 on sys=-0.000000 cau=0.020571 pred=0.020571 old=0.083432",
+        "p10=0.18 p01=0.18 q10=0.11 q01=0.11 m=5 k=1 on sys=0.000000 cau=0.010031 pred=0.010031 old=0.040681",
+        "p10=0.09 p01=0.23 q10=0.06 q01=0.26 m=4 k=1 on sys=0.000000 cau=0.019446 pred=0.019446 old=0.077295"
       ],
-      "timeout": 120,
-      "source": "org_frontier/studies/w2111_zero_quota2/FINDINGS.md"
+      "timeout": 180,
+      "source": "org_frontier/studies/people_cause_s2_k1/FINDINGS.md"
     }
   ]
 }
