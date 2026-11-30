@@ -5,7 +5,6 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [The min trio is lost at 0.73 and comes back only at complete noise](2026-11-30-the-min-trio-is-lost-at-0-73-and-comes-back-only-at-1.md) | [`org_frontier/studies/min_triad_fine_window/`](../../org_frontier/studies/min_triad_fine_window/) |
 | 2026-11-30 | [How much a cut of both kinds of links costs when the two kinds of noise are uneven](2026-11-30-how-much-a-cut-of-both-kinds-of-links-costs.md) | [`org_frontier/studies/asymmetric_both_families_cut/`](../../org_frontier/studies/asymmetric_both_families_cut/) |
 | 2026-11-30 | [When the mediator also learns](2026-11-30-when-the-mediator-also-learns.md) | [`org_frontier/studies/mediator_also_learns/`](../../org_frontier/studies/mediator_also_learns/) |
 | 2026-11-30 | [The early jump stops at the predicted switch](2026-11-30-the-early-jump-stops-at-the-predicted-switch.md) | [`org_frontier/studies/early_offset_switch/`](../../org_frontier/studies/early_offset_switch/) |
@@ -197,6 +196,7 @@ every number in it.
 | 2026-11-28 | [A platform of platforms turned out to be the same model as a shared-party market](2026-11-28-platform-of-platforms.md) | [`org_frontier/studies/platform_tree/`](../../org_frontier/studies/platform_tree/) |
 | 2026-11-28 | [Same states, more binding: the switch gain is not about which states the group can reach](2026-11-28-same-states-more-binding.md) | [`org_frontier/studies/switch_reachability/`](../../org_frontier/studies/switch_reachability/) |
 | 2026-11-28 | [Reads and answers apart: a platform binds only the parties it both reads and answers](2026-11-28-reads-and-answers-apart.md) | [`org_frontier/studies/disjoint_read_answer/`](../../org_frontier/studies/disjoint_read_answer/) |
+| 2026-11-30 | [Other off-listener rules use the same leftover unit](2026-11-30-other-off-listener-rules-use-the-same-leftover-unit.md) | [`org_frontier/studies/leftover_unit_other_family_b/`](../../org_frontier/studies/leftover_unit_other_family_b/) |
 | 2026-11-28 | [Two platforms that read each other: two of our four predictions were wrong](2026-11-28-platforms-reading-each-other.md) | [`org_frontier/studies/platforms_read_each_other/`](../../org_frontier/studies/platforms_read_each_other/) |
 | 2026-11-28 | [Two platforms, one shared party: the group binds only when the shared party plays by the platforms' rule](2026-11-28-one-shared-party.md) | [`org_frontier/studies/multihoming_platforms/`](../../org_frontier/studies/multihoming_platforms/) |
 | 2026-11-28 | [Three-answer votes with habits: the middle-answer rule shrugs off a sluggish coordinator, "all must agree" does not](2026-11-28-three-answers-with-habits.md) | [`org_frontier/studies/ternary_lazy/`](../../org_frontier/studies/ternary_lazy/) |
