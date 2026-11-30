@@ -10008,6 +10008,17 @@
    ],
    "timeout": 300,
    "source": "org_frontier/studies/asymmetric_cut_value/FINDINGS.md"
+  },
+  {
+   "name": "absdiff-core-loss",
+   "cmd": "python org_frontier/studies/absdiff_core_loss/run.py --quick",
+   "expect": [
+    "C1 r=0.20/0.40 controls (0.503242/0.169599, 0.680000/0.275868): PASS",
+    "triad absdiff k=3 uniform r=0.22 whole=0.459613 full=no",
+    "triad absdiff k=3 ordinal r=0.22 whole=0.620013 full=yes"
+   ],
+   "timeout": 120,
+   "source": "org_frontier/studies/absdiff_core_loss/FINDINGS.md"
   }
  ]
 }

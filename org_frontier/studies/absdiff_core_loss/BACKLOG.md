@@ -10,4 +10,4 @@
 
 None of these had been started when this study's PR was opened.
 
-PR note: CI nudge after the later atlas snapshot pin.
+PR note: CI nudge after the #1227 atlas snapshot pin.
