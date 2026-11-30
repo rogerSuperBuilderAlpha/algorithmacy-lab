@@ -18,3 +18,5 @@ python org_frontier/studies/asymmetric_noise_law/gen_predictions.py       # rege
 - Smallest twin phi 0.109030 (m = 5, noisier symmetric control). Largest 1.153316 (m = 4, commit-flipped 0.24, 0.07, 0.13, 0.13).
 
 Files: [hypotheses.md](hypotheses.md), [laws.py](laws.py), [predictions.json](predictions.json), [gen_predictions.py](gen_predictions.py), [run.py](run.py), [results/results.json](results/results.json), [FINDINGS.md](FINDINGS.md), [BACKLOG.md](BACKLOG.md).
+
+<!-- nudge CI after snapshot pin -->
