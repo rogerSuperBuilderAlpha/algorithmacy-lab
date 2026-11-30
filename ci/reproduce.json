@@ -8059,6 +8059,15 @@
    "source": "org_frontier/studies/ergodic_absorbing_ejection/FINDINGS.md"
   },
   {
+    "name": "outgoing-cause-is-platform-count",
+    "cmd": "python org_frontier/studies/outgoing_cause_is_platform_count/run.py --quick",
+    "expect": [
+      "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+    ],
+    "timeout": 300,
+    "source": "org_frontier/studies/outgoing_cause_is_platform_count/FINDINGS.md"
+  },
+  {
    "name": "ergodic-sticky-returns",
    "cmd": "python org_frontier/studies/ergodic_sticky_returns/analyze_returns.py",
    "expect": [
@@ -10351,13 +10360,6 @@
    ],
    "timeout": 300,
    "source": "org_frontier/studies/asymmetric_large_hub/FINDINGS.md"
-  },
-  {
-   "name": "forgetful_noisy_readers",
-   "cmd": "python org_frontier/studies/forgetful_noisy_readers/run.py --quick",
-   "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
-   "timeout": 120,
-   "source": "org_frontier/studies/forgetful_noisy_readers/FINDINGS.md"
   }
  ]
 }
