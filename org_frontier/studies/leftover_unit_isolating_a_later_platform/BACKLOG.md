@@ -6,4 +6,4 @@
 
 Status: item 1 is being run in a sibling study; the others have not been started yet.
 
-Pinned head after regenerate: `PLACEHOLDER`.
+Pinned head after regenerate: `b5632f3927d4e941876c5c5d3f6e046254d99e24`.
