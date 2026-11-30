@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 444,
+  "study": 445,
   "foundations": 9,
   "open": 15
  },
@@ -13453,6 +13453,17 @@
    "path": "org_frontier/studies/three_group_four_party",
    "reproduce": [
     "python org_frontier/studies/three_group_four_party/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "three_group_fresh_overlaps",
+   "title": "Three-group rule on a fresh sample of one-sided five-party overlaps",
+   "finding": "New PyPhi runs: 128 one-sided five-party rules, drawn with seed 1 by the same procedure as `five_party_ties.sample` and `exclusive_set_one_sided`. The seed-1 sample shares 0 rules with the published seed-0 sample. Hypotheses (`hypotheses.md`, commit `d3f7009d` on `study/three-group-fresh-overlaps`) were fixed before any run of `run.py` or `score.py`",
+   "path": "org_frontier/studies/three_group_fresh_overlaps",
+   "reproduce": [
+    "python org_frontier/studies/three_group_fresh_overlaps/score.py"
    ],
    "runtime": "fast"
   },
