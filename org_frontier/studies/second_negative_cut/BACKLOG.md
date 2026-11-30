@@ -6,4 +6,4 @@
 
 This study tests item 1 of `learner_on_negative_phi/BACKLOG.md`.
 
-PR note: CI nudge after the atlas snapshot pin (6e43c237).
+PR note: CI nudge after the atlas snapshot pin (f77f10de).
