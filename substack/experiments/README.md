@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The longer chain still does not hang together](2026-11-30-the-longer-chain-still-does-not-hang-together.md) | [`org_frontier/studies/seven_chain_vs_parts/`](../../org_frontier/studies/seven_chain_vs_parts/) |
 | 2026-11-30 | [How large the early-stop score error is](2026-11-30-how-large-the-early-stop-score-error-is.md) | [`org_frontier/studies/early_stop_error/`](../../org_frontier/studies/early_stop_error/) |
 | 2026-11-30 | [The early stop also changes the score on nearby rules](2026-11-30-the-early-stop-also-changes-the-score-on-nearby-rules.md) | [`org_frontier/studies/f1_g222_census/`](../../org_frontier/studies/f1_g222_census/) |
 | 2026-11-30 | [A backward-looking formula for the people-outgoing cut when everyone is on](2026-11-30-a-backward-formula-for-the-all-on-people-cut.md) | [`org_frontier/studies/people_cause_any_quota/`](../../org_frontier/studies/people_cause_any_quota/) |
