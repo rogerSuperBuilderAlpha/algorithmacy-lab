@@ -4,4 +4,4 @@
 2. **When do the unions overlap?** The six exceptions are four stars and two 4-cycles; find a testable property of the tied cause states that predicts overlap without enumerating the 24 renamings.
 3. **Store tie tables for three-node networks** so the same rule can be applied (the stored `three_node_state_patterns` results have verdicts only). The pair and position patterns should be K_{1,1} and K_{1,2}.
 
-Status: none of these has been started yet (as of PR #1201).
+Status: none of these has been started yet (as of the atlas pin on PR #1201).
