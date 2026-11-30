@@ -9493,17 +9493,6 @@
   },
   {
    "kind": "study",
-   "id": "allon_pairs_are_zero",
-   "title": "allon_pairs_are_zero",
-   "finding": "Hypotheses were committed first at `a9eaecddf57a9ab11b8c967a9d469e7dbbedfa7e` (`study/nov30-allon-pairs-are-zero-hyp`). The run used that text as written. H1, H2, H3, H4, and H5 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
-   "path": "org_frontier/studies/allon_pairs_are_zero",
-   "reproduce": [
-    "python org_frontier/studies/allon_pairs_are_zero/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "alphabet_ladder_hub",
    "title": "Alphabet ladder: two, three and four possible answers on the same vote hub",
    "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
@@ -12607,6 +12596,17 @@
    "path": "org_frontier/studies/people_cause_s2_off",
    "reproduce": [
     "python org_frontier/studies/people_cause_s2_off/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "people_cause_s2_off_k2",
+   "title": "The two-person formula at quota two, when everyone is off, uses the flipped mixture weights",
+   "finding": "Official grid: 32 all-off networks at quota 2, eight fresh 4-tuples, m = 2, 3, 4, and 5. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at fec299f3ba6b17bab8d471b0faa6b44a51c2ce8b. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/people_cause_s2_off_k2",
+   "reproduce": [
+    "python org_frontier/studies/people_cause_s2_off_k2/run.py --quick"
    ],
    "runtime": "fast"
   },
