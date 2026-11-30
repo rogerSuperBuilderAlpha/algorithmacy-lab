@@ -327,6 +327,7 @@ Multi-experiment batteries on one theme.
 - **[Agent tool core (#38)](org_frontier/studies/agent_tool_core/README.md)** — same way an inference model does (#4, #9): unused / read-only stays
 - **[AI fidelity displace (#40)](org_frontier/studies/ai_fidelity_displace/README.md)** — the counterpart’s policy displaces C at **full** fidelity only
 - **[Algorithmic transparency (#34)](org_frontier/studies/algo_transparency/README.md)** — not channel transparency (#24). **Publish-unread** is theater: F stays
+- **[all_off_f1_and_five](org_frontier/studies/all_off_f1_and_five/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of the all-off state of (2,2,1,1), quota 4, and of (2,2,2,1,1), quota 4
 - **[Alphabet ladder: two, three and four possible answers on the same vote hub](org_frontier/studies/alphabet_ladder_hub/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`
 - **[Only some parties read the learner, "and" version](org_frontier/studies/and_readers/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `c3eac45d`
 - **[How much a cut of both kinds of links costs when the two kinds of noise are uneven](org_frontier/studies/asymmetric_both_families_cut/README.md)** — Official 64-network grid. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered in GitHub commit `d6129f8701323b3dce0b14c58f20c28e65f37a9b` before the grid ran
@@ -408,6 +409,7 @@ Multi-experiment batteries on one theme.
 - **[ergodic_sticky_returns (Strand F4)](org_frontier/studies/ergodic_sticky_returns/README.md)** — sticky−memoryless = **0.0661** (≥ 0.05) remains (**H2 SUPPORTED**)
 - **[Why is the number of binding renamings always even?](org_frontier/studies/even_renamings/README.md)** — Analysis of the real PyPhi results stored by `numbering_anatomy` (pin `b78d0e342`), threshold 1e-9. Hypotheses
 - **[exclusive_set_five_party: the leftover-set clause had no overlapping cases to test](org_frontier/studies/exclusive_set_five_party/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per profile. Hypotheses (`hypotheses.md`,
+- **[Exclusive-set clause on one-sided five-party rules](org_frontier/studies/exclusive_set_one_sided/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per rule. Hypotheses (`hypotheses.md`,
 - **[The extra factor g(ε) on the extreme votes](org_frontier/studies/extreme_g/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), party-side flips ε on 1-of-n (OR_n) and n-of-n (AND_n) rules. Hypotheses
 - **[f1_joint_cut](org_frontier/studies/f1_joint_cut/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11111 on (2,2,1,1), quota 4
 - **[Prospective test of the two-curve rule](org_frontier/studies/factor_branches/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2, party-side flips ε, whole Φ = maximum over reachable states
@@ -431,7 +433,6 @@ Multi-experiment batteries on one theme.
 - **[FN-tail feature redesign](org_frontier/studies/fn_tail_feature_redesign/README.md)** — F28-motivated cheap fragility and algebraic table features to the Probe-125/131
 - **[Forcing match: is a gated relayer bound exactly when the gate forces the value that settles the platform?](org_frontier/studies/forcing_match/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[A learner that can forget](org_frontier/studies/forgetful_learner/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in
-- **[A learner that can forget, in the published noisy-readers networks](org_frontier/studies/forgetful_noisy_readers/README.md)** — Hypotheses were committed first at `9d286f09f39b142f785bd48a2a6695c57439ebe3` (`study/nov30-forgetful-noisy-readers-hyp`). The run used that text as written
 - **[Formal vs informal cut (agenda #46)](org_frontier/studies/formal_informal_cut/README.md)** — map onto dyadic/triadic. Formal spans both (commit gate vs
 - **[Four identical parties: PyPhi's tie-break matters more as the group grows](org_frontier/studies/four_party_ties/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9. Hypotheses pushed in
 - **[Full-search cut](org_frontier/studies/full_search_cut/README.md)** — Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. Part A: the 384 cells of `specified_state_ties` (threshold hubs, m = 2..5 people)
