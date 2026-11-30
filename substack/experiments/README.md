@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The core-to-whole ratio at five answers is thirteen](2026-11-30-the-core-ratio-at-five-answers-is-thirteen.md) | [`org_frontier/studies/median_ratio_k5/`](../../org_frontier/studies/median_ratio_k5/) |
 | 2026-11-30 | [Two ignore listeners still leave the later ignore cut free](2026-11-30-two-ignore-listeners-still-leave-the-later-ignore-cut-free.md) | [`org_frontier/studies/two_a_listeners_directed/`](../../org_frontier/studies/two_a_listeners_directed/) |
 | 2026-11-30 | [At everyone-on, every pair also scores zero](2026-11-30-at-everyone-on-every-pair-also-scores-zero.md) | [`org_frontier/studies/allon_pairs_are_zero/`](../../org_frontier/studies/allon_pairs_are_zero/) |
 | 2026-11-30 | [The two-person formula at quota two, when everyone is off, uses the flipped weights](2026-11-30-the-two-person-formula-at-quota-two-when-everyone-is-off.md) | [`org_frontier/studies/people_cause_s2_off_k2/`](../../org_frontier/studies/people_cause_s2_off_k2/) |
