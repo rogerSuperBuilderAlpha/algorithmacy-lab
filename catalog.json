@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 447,
+  "study": 448,
   "foundations": 9,
   "open": 15
  },
@@ -10451,6 +10451,17 @@
    "path": "org_frontier/studies/extreme_g",
    "reproduce": [
     "python org_frontier/studies/extreme_g/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "f1_early_stop_error",
+   "title": "f1_early_stop_error",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all 32 states of F1, (2,2,1,1) quota 4, at η = 0.25, ε = 0.470. Hypotheses committed first (`0c743644245c404ab572307c0a29db731c248005`), before any Phi at this (η, ε) of F1. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/f1_early_stop_error",
+   "reproduce": [
+    "python org_frontier/studies/f1_early_stop_error/run.py --quick"
    ],
    "runtime": "fast"
   },
