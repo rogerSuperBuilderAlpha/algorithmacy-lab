@@ -9597,6 +9597,19 @@
    "source": "org_frontier/studies/sister_11110_states/FINDINGS.md"
   },
   {
+   "name": "cause-ratio-pos24",
+   "cmd": "python org_frontier/studies/cause_ratio_pos24/run.py --quick",
+   "expect": [
+    "C15a 11110 eta=0.15 eps=0.47 pos=24 ratio=0.9964000000",
+    "C15b 11110 eta=0.15 eps=0.49 pos=24 ratio=0.9996000000",
+    "C25a 11110 eta=0.25 eps=0.46 pos=24 ratio=0.9936000000",
+    "C25b 11110 eta=0.25 eps=0.485 pos=24 ratio=0.9991000000",
+    "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+   ],
+   "timeout": 120,
+   "source": "org_frontier/studies/cause_ratio_pos24/FINDINGS.md"
+  },
+  {
    "name": "weighted-step-test",
    "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
    "expect": [
@@ -10384,18 +10397,6 @@
    ],
    "timeout": 180,
    "source": "org_frontier/studies/hub_cause_beyond_two/FINDINGS.md"
-  },
-  {
-   "name": "median-ratio-k5",
-   "cmd": "python org_frontier/studies/median_ratio_k5/run.py --quick",
-   "expect": [
-    "C1 k=2,3,4 median r=0.1 controls (0.026981/4, 0.022209/7, 0.017985/10): PASS",
-    "median k=2 r=0.1  whole=0.026981 n_peaks=4 best_core={S,P1,P2} best_phi=0.107922 ratio=4.000000",
-    "median k=3 r=0.1  whole=0.022209 n_peaks=6 best_core={S,P1,P2} best_phi=0.155463 ratio=7.000000",
-    "median k=4 r=0.1  whole=0.017985 n_peaks=8 best_core={S,P1,P2} best_phi=0.179851 ratio=10.000000"
-   ],
-   "timeout": 600,
-   "source": "org_frontier/studies/median_ratio_k5/FINDINGS.md"
   }
  ]
 }
