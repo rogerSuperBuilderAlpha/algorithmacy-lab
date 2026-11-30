@@ -6,4 +6,4 @@
 
 Status: none of these has been started yet.
 
-Pinned head after regenerate: `PLACEHOLDER`.
+Pinned head after regenerate: `3cd2c93cb3dab8bec33849fdb5c488445bb8d981`.
