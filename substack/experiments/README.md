@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [Why the jump sits a little early](2026-11-30-why-the-jump-sits-a-little-early.md) | [`org_frontier/studies/early_offset_formula/`](../../org_frontier/studies/early_offset_formula/) |
 | 2026-11-30 | [Why the two cuts cost the same](2026-11-30-why-the-two-cuts-cost-the-same.md) | [`org_frontier/studies/why_the_cuts_tie/`](../../org_frontier/studies/why_the_cuts_tie/) |
 | 2026-11-30 | [The other cut that goes negative](2026-11-30-the-other-cut-that-goes-negative.md) | [`org_frontier/studies/second_negative_cut/`](../../org_frontier/studies/second_negative_cut/) |
 | 2026-11-30 | [The missing jump sits a little early](2026-11-30-the-missing-jump-sits-a-little-early.md) | [`org_frontier/studies/gap_step_10000/`](../../org_frontier/studies/gap_step_10000/) |
