@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [When the listener depends on the hub, the incoming cut costs one and cutting both ways costs two](2026-11-30-when-the-listener-depends-on-the-hub-incoming-costs-one.md) | [`org_frontier/studies/hub_dependent_incoming_both/`](../../org_frontier/studies/hub_dependent_incoming_both/) |
 | 2026-11-30 | [The leftover unit does not care which platform comes first](2026-11-30-the-leftover-unit-does-not-care-which-platform-comes-first.md) | [`org_frontier/studies/leftover_unit_isolating_a_later_platform/`](../../org_frontier/studies/leftover_unit_isolating_a_later_platform/) |
 | 2026-11-30 | [The longer chain still does not hang together](2026-11-30-the-longer-chain-still-does-not-hang-together.md) | [`org_frontier/studies/seven_chain_vs_parts/`](../../org_frontier/studies/seven_chain_vs_parts/) |
 | 2026-11-30 | [The outgoing cut costs one looking forward](2026-11-30-the-outgoing-cut-costs-one-looking-forward.md) | [`org_frontier/studies/outgoing_effect_is_one/`](../../org_frontier/studies/outgoing_effect_is_one/) |
