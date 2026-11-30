@@ -32,3 +32,5 @@ PR note: CI nudge after the d29a881b atlas snapshot pin.
 PR note: CI nudge after the d3bffbe3 atlas snapshot pin.
 
 PR note: CI nudge after the c66c8c3a atlas snapshot pin.
+
+PR note: CI nudge after the 8e6e2699 atlas snapshot pin.
