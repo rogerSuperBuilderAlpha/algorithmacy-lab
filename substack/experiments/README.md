@@ -5,7 +5,6 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [The heavier rule jumps later, by five thirds](2026-11-30-the-heavier-rule-jumps-later.md) | [`org_frontier/studies/five_party_joint_cut/`](../../org_frontier/studies/five_party_joint_cut/) |
 | 2026-11-30 | [How much a one-person cut costs when the two kinds of noise are uneven](2026-11-30-how-much-a-one-person-cut-costs-when-noise-is-uneven.md) | [`org_frontier/studies/asymmetric_cut_value/`](../../org_frontier/studies/asymmetric_cut_value/) |
 | 2026-11-30 | [When the on-list stays the same after the cut](2026-11-30-when-the-on-list-stays-the-same.md) | [`org_frontier/studies/why_cut_on_lists_hold/`](../../org_frontier/studies/why_cut_on_lists_hold/) |
 | 2026-11-30 | [Why some on-states come only from on](2026-11-30-why-some-on-states-come-only-from-on.md) | [`org_frontier/studies/why_on_mass_is_one/`](../../org_frontier/studies/why_on_mass_is_one/) |
@@ -34,6 +33,7 @@ every number in it.
 | 2026-11-28 | [One formula for the whole system's score, and the noise level where its weakest cut changes sides](2026-11-28-where-the-cut-flips.md) | [`org_frontier/studies/system_phi_closed_form/`](../../org_frontier/studies/system_phi_closed_form/) |
 | 2026-11-28 | [From link values to the one number PyPhi reports, and a prediction of mine that broke on a tie](2026-11-28-the-cut-phi-reports.md) | [`org_frontier/studies/system_phi_from_links/`](../../org_frontier/studies/system_phi_from_links/) |
 | 2026-11-28 | [The switch points to the third decimal: 0.358, 0.321, 0.292 and 0.268, and a tidy pattern that was an illusion](2026-11-28-the-switch-to-the-third-decimal.md) | [`org_frontier/studies/switch_point_fine/`](../../org_frontier/studies/switch_point_fine/) |
+| 2026-11-30 | [The free cut only blocks incoming links](2026-11-30-the-free-cut-only-blocks-incoming-links.md) | [`org_frontier/studies/why_peel_cut_free/`](../../org_frontier/studies/why_peel_cut_free/) |
 | 2026-11-28 | [Cutting one link at a time: the same ratio, and a surprise about who the coordinator hears](2026-11-28-cut-one-link.md) | [`org_frontier/studies/cause_effect_link_cuts/`](../../org_frontier/studies/cause_effect_link_cuts/) |
 | 2026-11-28 | [The effect side follows the same ratio, and the two sides differ by one number](2026-11-28-effect-side-same-ratio.md) | [`org_frontier/studies/effect_group_cuts/`](../../org_frontier/studies/effect_group_cuts/) |
 | 2026-11-30 | [Why some scores are below zero](2026-11-30-why-some-scores-are-below-zero.md) | [`org_frontier/studies/learner_on_negative_phi/`](../../org_frontier/studies/learner_on_negative_phi/) |
