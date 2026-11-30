@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 434,
+  "study": 435,
   "foundations": 9,
   "open": 15
  },
@@ -10163,6 +10163,15 @@
     "python org_frontier/studies/early_offset_switch/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "early_stop_census",
+   "title": "early_stop_census",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all 32 states of (3,1,1,1) quota 4 at η = 0.20, ε = 0.475. Hypotheses committed first (`29f714ca20c13c09ac5f07fb9b500400f174c172`), before any Phi at this (η, ε). Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/early_stop_census",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
