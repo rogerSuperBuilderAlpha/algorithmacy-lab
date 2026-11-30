@@ -10907,6 +10907,17 @@
   },
   {
    "kind": "study",
+   "id": "hub_cause_three_links",
+   "title": "A three-link cut costs three times a one-link cut",
+   "finding": "Official grid: 192 networks, eight fresh 4-tuples, m = 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, e = 1 and e = 3. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 3385378eeb1cbdc37e73cdf616bb857c851a18f2. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/hub_cause_three_links",
+   "reproduce": [
+    "python org_frontier/studies/hub_cause_three_links/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "hub_cut_any_quota",
    "title": "The cost of cutting the hub's links to its people does not depend on the quota",
    "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, e = 1 and e = 2. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at c6302f5a9dfd015ee52e6439f8830f1a75d6bfab. All bars held; no predictions refuted. Misses: none",
@@ -11650,17 +11661,6 @@
    "path": "org_frontier/studies/matched_imputer_exact_phi",
    "reproduce": [
     "python org_frontier/studies/matched_imputer_exact_phi/analyze_matched.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "median_ratio_k5",
-   "title": "Fresh test of the 3k − 2 core-to-whole ratio at five answer values",
-   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
-   "path": "org_frontier/studies/median_ratio_k5",
-   "reproduce": [
-    "python org_frontier/studies/median_ratio_k5/run.py --quick"
    ],
    "runtime": "fast"
   },
