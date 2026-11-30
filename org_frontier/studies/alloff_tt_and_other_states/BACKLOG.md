@@ -1,0 +1,7 @@
+# Backlog: alloff_tt_and_other_states
+
+1. Other starting states of F1 and of (2,2,2,1,1), including heavy-off patterns and S-off states.
+2. One-light-off of (3,2,1,1,1), and all-off of nearby rules such as (3,3,1,1,1).
+3. A tighter look at η where the zeros-class and ones-class places of (2,2,2,1,1) sit close together.
+
+Status: open as of 2026-11-30.
