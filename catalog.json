@@ -12831,6 +12831,17 @@
   },
   {
    "kind": "study",
+   "id": "rule_r_beyond_five",
+   "title": "Does the two-ends rule still predict which count profiles bind, at three and six parties?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9 for binding, equality tolerance 1e-6. Hypotheses",
+   "path": "org_frontier/studies/rule_r_beyond_five",
+   "reproduce": [
+    "python org_frontier/studies/rule_r_beyond_five/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "same_indeg_band_n6",
    "title": "Same-indeg Φ=8 vs 9 band at n=6",
    "finding": "n=6 fixed_k=4, **Φ=9 iff cycles ∈ {(5,), (2,3)}**; otherwise **Φ=8**. All six",
@@ -12892,17 +12903,6 @@
    "path": "org_frontier/studies/second_parity_holdout",
    "reproduce": [
     "python org_frontier/studies/second_parity_holdout/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "seven_chain_vs_parts",
-   "title": "Does the longer chain with a learner hang together?",
-   "finding": "Hypotheses were committed first at `ad23dc8984b9c845888a2dc611efde1be7e1f3b0` (`study/nov30-seven-chain-vs-parts-hyp`). The run used that text as written. H1, H2, H3, H4, and H5 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
-   "path": "org_frontier/studies/seven_chain_vs_parts",
-   "reproduce": [
-    "python org_frontier/studies/seven_chain_vs_parts/run.py --quick"
    ],
    "runtime": "fast"
   },
