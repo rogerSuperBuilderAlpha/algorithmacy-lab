@@ -5,7 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [The formula still holds at other quotas, but the walk can stop earlier](2026-11-30-the-ratio-formula-still-holds-at-other-quotas.md) | [`org_frontier/studies/other_quotas_early_stop/`](../../org_frontier/studies/other_quotas_early_stop/) |
+| 2026-11-30 | [The early stop changes the reported score in most states](2026-11-30-early-stop-changes-the-score-across-states.md) | [`org_frontier/studies/early_stop_census/`](../../org_frontier/studies/early_stop_census/) |
 | 2026-11-30 | [Why the score is zero when the mediator and all three parties are on](2026-11-30-why-the-score-is-zero-when-the-mediator-and-parties-are-on.md) | [`org_frontier/studies/why_allon_zero/`](../../org_frontier/studies/why_allon_zero/) |
 | 2026-11-30 | [The numbering tool's flip still explains the sixteen default-score gaps](2026-11-30-the-flip-explains-the-sixteen-default-gaps.md) | [`org_frontier/studies/reverse_complement_default/`](../../org_frontier/studies/reverse_complement_default/) |
 | 2026-11-30 | [Why one-light-off of F1 does not jump](2026-11-30-why-one-light-off-of-f1-does-not-jump.md) | [`org_frontier/studies/why_f1_one_light_no_jump/`](../../org_frontier/studies/why_f1_one_light_no_jump/) |
