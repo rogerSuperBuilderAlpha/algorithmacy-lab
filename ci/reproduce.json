@@ -9610,19 +9610,6 @@
    "source": "org_frontier/studies/cause_ratio_pos24/FINDINGS.md"
   },
   {
-   "name": "alloff-tt-and-other-states",
-   "cmd": "python org_frontier/studies/alloff_tt_and_other_states/run.py --quick",
-   "expect": [
-    "T15 000000 eta=0.15 pred=0.4935296730 ones=0.4751287333 three=0.4870624973 window=(0.49253, 0.49453]",
-    "T30 000000 eta=0.3 pred=0.4872127037 ones=0.4722419929 three=0.4833893958 window=(0.48621, 0.48821]",
-    "FL20 11110 eta=0.2 pred=0.4857142857 ones=0.4500000000 zeros=0.4896551724 window=(0.48471, 0.48671]",
-    "GL20 111110 eta=0.2 pred=0.4968197880 ones=0.4876712329 zeros=0.4865671642 window=(0.49582, 0.49782]",
-    "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
-   ],
-   "timeout": 120,
-   "source": "org_frontier/studies/alloff_tt_and_other_states/FINDINGS.md"
-  },
-  {
    "name": "weighted-step-test",
    "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
    "expect": [
@@ -10410,6 +10397,17 @@
    ],
    "timeout": 180,
    "source": "org_frontier/studies/hub_cause_beyond_two/FINDINGS.md"
+  },
+  {
+   "name": "general-hub-cause",
+   "cmd": "python org_frontier/studies/general_hub_cause/run.py --quick",
+   "expect": [
+    "p10=0.12 p01=0.12 q10=0.16 q01=0.16 m=4 k=4 on known=1 sys=0.784841 e1cau=0.245440 pred=0.245440 e2cau=0.490881 pred=0.490881",
+    "p10=0.12 p01=0.12 q10=0.16 q01=0.16 m=4 k=3 on known=0 sys=0.000000 e1cau=0.114997 pred=0.114997 e2cau=0.229993 pred=0.229993",
+    "p10=0.08 p01=0.25 q10=0.08 q01=0.27 m=4 k=3 off known=0 sys=0.000000 e1cau=0.073687 pred=0.073687 e2cau=0.147373 pred=0.147373"
+   ],
+   "timeout": 180,
+   "source": "org_frontier/studies/general_hub_cause/FINDINGS.md"
   }
  ]
 }
