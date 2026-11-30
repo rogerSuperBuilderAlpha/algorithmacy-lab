@@ -1,0 +1,2915 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "hypotheses_commit": "41eb1079ca964d0c945ac756599bddab7a65ce9f",
+ "incoming_cut": "0000001000000100000010000001000000100000010000000",
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED",
+  "H6": "SUPPORTED"
+ },
+ "contrast": {
+  "pair": [
+   2,
+   1
+  ],
+  "variant": "and",
+  "e": 0.0,
+  "state": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "whole_phi": -0.1313205008749592,
+  "mip": "0000001000000100000010000001000000100000011111110",
+  "incoming": {
+   "phi": 0.0,
+   "cause": {
+    "phi": 0.0,
+    "direction": "CAUSE",
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+    "selectivity": 0.5872016706443915,
+    "informativeness": 0.0,
+    "gid_product": 0.0,
+    "forward_at_state": 0.5904900000000001,
+    "partitioned_at_state": 0.5904900000000001,
+    "specified_state": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "forward": [
+     0.5904900000000001
+    ],
+    "partitioned": [
+     0.5904900000000001
+    ]
+   },
+   "effect": {
+    "phi": 0.0,
+    "direction": "EFFECT",
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+    "selectivity": 0.5904900000000001,
+    "informativeness": 0.0,
+    "gid_product": 0.0,
+    "forward_at_state": 0.5904900000000001,
+    "partitioned_at_state": 0.5904900000000001,
+    "specified_state": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "forward": [
+     0.5904900000000001
+    ],
+    "partitioned": [
+     0.5904900000000001
+    ]
+   },
+   "cut": "0000001000000100000010000001000000100000010000000",
+   "missing": false,
+   "cause_vec": {
+    "diff": 0.0,
+    "equal": true
+   },
+   "effect_vec": {
+    "diff": 0.0,
+    "equal": true
+   }
+  },
+  "L_on": {
+   "n": 64,
+   "min": 1.0,
+   "max": 1.0,
+   "range": 0.0,
+   "constant": true,
+   "all_one": true
+  },
+  "L_off": {
+   "n": 64,
+   "min": 0.0,
+   "max": 1.0,
+   "range": 1.0,
+   "constant": false,
+   "all_one": false
+  }
+ },
+ "cases": [
+  {
+   "pair": [
+    2,
+    1
+   ],
+   "variant": "and",
+   "e": 0.0,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.11559857142857129,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091900000000001,
+     "partitioned_at_state": 0.8091900000000001,
+     "specified_state": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091900000000001
+     ],
+     "partitioned": [
+      0.8091900000000001
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.8091899999999992,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999992,
+     "partitioned_at_state": 0.8091899999999992,
+     "specified_state": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "forward": [
+      0.8091899999999992
+     ],
+     "partitioned": [
+      0.8091899999999992
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    2,
+    1
+   ],
+   "variant": "and",
+   "e": 0.0,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.1155985714285714,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999991,
+     "partitioned_at_state": 0.8091899999999991,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091899999999991
+     ],
+     "partitioned": [
+      0.8091899999999991
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.8091899999999992,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999992,
+     "partitioned_at_state": 0.8091899999999992,
+     "specified_state": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091899999999992
+     ],
+     "partitioned": [
+      0.8091899999999992
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    2,
+    1
+   ],
+   "variant": "and",
+   "e": 0.0,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.11559857142857129,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091900000000001,
+     "partitioned_at_state": 0.8091900000000001,
+     "specified_state": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091900000000001
+     ],
+     "partitioned": [
+      0.8091900000000001
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.8091899999999992,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999992,
+     "partitioned_at_state": 0.8091899999999992,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "forward": [
+      0.8091899999999992
+     ],
+     "partitioned": [
+      0.8091899999999992
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    2,
+    1
+   ],
+   "variant": "and",
+   "e": 0.0,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.1155985714285714,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999991,
+     "partitioned_at_state": 0.8091899999999991,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091899999999991
+     ],
+     "partitioned": [
+      0.8091899999999991
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.8091899999999992,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999992,
+     "partitioned_at_state": 0.8091899999999992,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091899999999992
+     ],
+     "partitioned": [
+      0.8091899999999992
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    3,
+    1
+   ],
+   "variant": "and",
+   "e": 0.0,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.11559857142857129,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091900000000001,
+     "partitioned_at_state": 0.8091900000000001,
+     "specified_state": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091900000000001
+     ],
+     "partitioned": [
+      0.8091900000000001
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.8091899999999992,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999992,
+     "partitioned_at_state": 0.8091899999999992,
+     "specified_state": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "forward": [
+      0.8091899999999992
+     ],
+     "partitioned": [
+      0.8091899999999992
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    3,
+    1
+   ],
+   "variant": "and",
+   "e": 0.0,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.1155985714285714,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999991,
+     "partitioned_at_state": 0.8091899999999991,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091899999999991
+     ],
+     "partitioned": [
+      0.8091899999999991
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.8091899999999992,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999992,
+     "partitioned_at_state": 0.8091899999999992,
+     "specified_state": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091899999999992
+     ],
+     "partitioned": [
+      0.8091899999999992
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    3,
+    1
+   ],
+   "variant": "and",
+   "e": 0.0,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.11559857142857129,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091900000000001,
+     "partitioned_at_state": 0.8091900000000001,
+     "specified_state": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091900000000001
+     ],
+     "partitioned": [
+      0.8091900000000001
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.8091899999999992,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999992,
+     "partitioned_at_state": 0.8091899999999992,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "forward": [
+      0.8091899999999992
+     ],
+     "partitioned": [
+      0.8091899999999992
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    3,
+    1
+   ],
+   "variant": "and",
+   "e": 0.0,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.1155985714285714,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999991,
+     "partitioned_at_state": 0.8091899999999991,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091899999999991
+     ],
+     "partitioned": [
+      0.8091899999999991
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.8091899999999992,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999992,
+     "partitioned_at_state": 0.8091899999999992,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091899999999992
+     ],
+     "partitioned": [
+      0.8091899999999992
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    3,
+    2
+   ],
+   "variant": "and",
+   "e": 0.0,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.19682999999999987,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.7873200000000004,
+     "partitioned_at_state": 0.7873200000000004,
+     "specified_state": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "forward": [
+      0.7873200000000004
+     ],
+     "partitioned": [
+      0.7873200000000004
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.7873199999999994,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.7873199999999994,
+     "partitioned_at_state": 0.7873199999999994,
+     "specified_state": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "forward": [
+      0.7873199999999994
+     ],
+     "partitioned": [
+      0.7873199999999994
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    3,
+    2
+   ],
+   "variant": "and",
+   "e": 0.0,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.19683,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.7873199999999994,
+     "partitioned_at_state": 0.7873199999999994,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "forward": [
+      0.7873199999999994
+     ],
+     "partitioned": [
+      0.7873199999999994
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.7873199999999994,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.7873199999999994,
+     "partitioned_at_state": 0.7873199999999994,
+     "specified_state": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.7873199999999994
+     ],
+     "partitioned": [
+      0.7873199999999994
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    3,
+    2
+   ],
+   "variant": "and",
+   "e": 0.0,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.19682999999999987,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.7873200000000004,
+     "partitioned_at_state": 0.7873200000000004,
+     "specified_state": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.7873200000000004
+     ],
+     "partitioned": [
+      0.7873200000000004
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.7873199999999994,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.7873199999999994,
+     "partitioned_at_state": 0.7873199999999994,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "forward": [
+      0.7873199999999994
+     ],
+     "partitioned": [
+      0.7873199999999994
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    3,
+    2
+   ],
+   "variant": "and",
+   "e": 0.0,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.19683,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.7873199999999994,
+     "partitioned_at_state": 0.7873199999999994,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.7873199999999994
+     ],
+     "partitioned": [
+      0.7873199999999994
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.7873199999999994,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.7873199999999994,
+     "partitioned_at_state": 0.7873199999999994,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.7873199999999994
+     ],
+     "partitioned": [
+      0.7873199999999994
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    2,
+    1
+   ],
+   "variant": "or",
+   "e": 0.5,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.10134701008848547,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091900000000002,
+     "partitioned_at_state": 0.8091900000000002,
+     "specified_state": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091900000000002
+     ],
+     "partitioned": [
+      0.8091900000000002
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.1011487499999999,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.1011487499999999,
+     "partitioned_at_state": 0.1011487499999999,
+     "specified_state": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "forward": [
+      0.1011487499999999
+     ],
+     "partitioned": [
+      0.1011487499999999
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    2,
+    1
+   ],
+   "variant": "or",
+   "e": 0.5,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.09133946258952606,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999992,
+     "partitioned_at_state": 0.8091899999999992,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091899999999992
+     ],
+     "partitioned": [
+      0.8091899999999992
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.1011487499999999,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.1011487499999999,
+     "partitioned_at_state": 0.1011487499999999,
+     "specified_state": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.1011487499999999
+     ],
+     "partitioned": [
+      0.1011487499999999
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    2,
+    1
+   ],
+   "variant": "or",
+   "e": 0.5,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.10134701008848546,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091900000000001,
+     "partitioned_at_state": 0.8091900000000001,
+     "specified_state": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091900000000001
+     ],
+     "partitioned": [
+      0.8091900000000001
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.8091899999999992,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999992,
+     "partitioned_at_state": 0.8091899999999992,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "forward": [
+      0.8091899999999992
+     ],
+     "partitioned": [
+      0.8091899999999992
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    2,
+    1
+   ],
+   "variant": "or",
+   "e": 0.5,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.09133946258952606,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999992,
+     "partitioned_at_state": 0.8091899999999992,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091899999999992
+     ],
+     "partitioned": [
+      0.8091899999999992
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.8091899999999992,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999992,
+     "partitioned_at_state": 0.8091899999999992,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091899999999992
+     ],
+     "partitioned": [
+      0.8091899999999992
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    3,
+    1
+   ],
+   "variant": "or",
+   "e": 0.5,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.10169520281638356,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091900000000002,
+     "partitioned_at_state": 0.8091900000000002,
+     "specified_state": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091900000000002
+     ],
+     "partitioned": [
+      0.8091900000000002
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.1011487499999999,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.1011487499999999,
+     "partitioned_at_state": 0.1011487499999999,
+     "specified_state": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "forward": [
+      0.1011487499999999
+     ],
+     "partitioned": [
+      0.1011487499999999
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    3,
+    1
+   ],
+   "variant": "or",
+   "e": 0.5,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.09394861613615288,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999992,
+     "partitioned_at_state": 0.8091899999999992,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091899999999992
+     ],
+     "partitioned": [
+      0.8091899999999992
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.1011487499999999,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.1011487499999999,
+     "partitioned_at_state": 0.1011487499999999,
+     "specified_state": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.1011487499999999
+     ],
+     "partitioned": [
+      0.1011487499999999
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    3,
+    1
+   ],
+   "variant": "or",
+   "e": 0.5,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.10169520281638353,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091900000000001,
+     "partitioned_at_state": 0.8091900000000001,
+     "specified_state": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091900000000001
+     ],
+     "partitioned": [
+      0.8091900000000001
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.8091899999999992,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999992,
+     "partitioned_at_state": 0.8091899999999992,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "forward": [
+      0.8091899999999992
+     ],
+     "partitioned": [
+      0.8091899999999992
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    3,
+    1
+   ],
+   "variant": "or",
+   "e": 0.5,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.09394861613615285,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999992,
+     "partitioned_at_state": 0.8091899999999992,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091899999999992
+     ],
+     "partitioned": [
+      0.8091899999999992
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.8091899999999992,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.8091899999999992,
+     "partitioned_at_state": 0.8091899999999992,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.8091899999999992
+     ],
+     "partitioned": [
+      0.8091899999999992
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    3,
+    2
+   ],
+   "variant": "or",
+   "e": 0.5,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.1718284269193939,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.7873200000000004,
+     "partitioned_at_state": 0.7873200000000004,
+     "specified_state": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "forward": [
+      0.7873200000000004
+     ],
+     "partitioned": [
+      0.7873200000000004
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.09841499999999992,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.09841499999999992,
+     "partitioned_at_state": 0.09841499999999992,
+     "specified_state": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "forward": [
+      0.09841499999999992
+     ],
+     "partitioned": [
+      0.09841499999999992
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    3,
+    2
+   ],
+   "variant": "or",
+   "e": 0.5,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.15030605012778936,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.7873199999999994,
+     "partitioned_at_state": 0.7873199999999994,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "forward": [
+      0.7873199999999994
+     ],
+     "partitioned": [
+      0.7873199999999994
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.09841499999999992,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.09841499999999992,
+     "partitioned_at_state": 0.09841499999999992,
+     "specified_state": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.09841499999999992
+     ],
+     "partitioned": [
+      0.09841499999999992
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    3,
+    2
+   ],
+   "variant": "or",
+   "e": 0.5,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.17182842691939387,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.7873200000000004,
+     "partitioned_at_state": 0.7873200000000004,
+     "specified_state": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.7873200000000004
+     ],
+     "partitioned": [
+      0.7873200000000004
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.7873199999999994,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.7873199999999994,
+     "partitioned_at_state": 0.7873199999999994,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "forward": [
+      0.7873199999999994
+     ],
+     "partitioned": [
+      0.7873199999999994
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  },
+  {
+   "pair": [
+    3,
+    2
+   ],
+   "variant": "or",
+   "e": 0.5,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "whole_phi": 0.0,
+   "mip": "0000001000000100000010000001000000100000010000000",
+   "incoming": {
+    "phi": 0.0,
+    "cause": {
+     "phi": 0.0,
+     "direction": "CAUSE",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.15030605012778936,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.7873199999999995,
+     "partitioned_at_state": 0.7873199999999995,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.7873199999999995
+     ],
+     "partitioned": [
+      0.7873199999999995
+     ]
+    },
+    "effect": {
+     "phi": 0.0,
+     "direction": "EFFECT",
+     "purview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "partition": "2 parts: {SP1P2P3B1B2,L}\n[[0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 1]\n [0 0 0 0 0 0 0]]",
+     "selectivity": 0.7873199999999994,
+     "informativeness": 0.0,
+     "gid_product": 0.0,
+     "forward_at_state": 0.7873199999999994,
+     "partitioned_at_state": 0.7873199999999994,
+     "specified_state": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "forward": [
+      0.7873199999999994
+     ],
+     "partitioned": [
+      0.7873199999999994
+     ]
+    },
+    "cut": "0000001000000100000010000001000000100000010000000",
+    "missing": false,
+    "cause_vec": {
+     "diff": 0.0,
+     "equal": true
+    },
+    "effect_vec": {
+     "diff": 0.0,
+     "equal": true
+    }
+   },
+   "L_on": {
+    "n": 64,
+    "min": 1.0,
+    "max": 1.0,
+    "range": 0.0,
+    "constant": true,
+    "all_one": true
+   },
+   "L_off": {
+    "n": 64,
+    "min": 0.0,
+    "max": 1.0,
+    "range": 1.0,
+    "constant": false,
+    "all_one": false
+   }
+  }
+ ]
+}
