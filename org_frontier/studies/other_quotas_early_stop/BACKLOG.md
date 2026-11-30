@@ -5,3 +5,5 @@
 3. One-light-off of (4,1,1,1) at quotas other than 5.
 
 <!-- ci nudge 2026-11-30 16:26 ET: after first pin -->
+
+<!-- ci nudge 2026-11-30 16:28 ET: re-insert after #1292 pin -->
