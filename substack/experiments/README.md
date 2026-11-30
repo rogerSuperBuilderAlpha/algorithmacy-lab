@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [A longer chain with a learner](2026-11-30-a-longer-chain-with-a-learner.md) | [`org_frontier/studies/learner_two_relays/`](../../org_frontier/studies/learner_two_relays/) |
 | 2026-11-30 | [Why the first-light-off walk stops at cut 26](2026-11-30-why-the-first-light-off-walk-stops-at-cut-26.md) | [`org_frontier/studies/why_11011_cut26/`](../../org_frontier/studies/why_11011_cut26/) |
 | 2026-11-30 | [Everyone-off of a three-and-two rule jumps at the usual place](2026-11-30-everyone-off-of-a-three-and-two-rule-jumps-at-the-usual-place.md) | [`org_frontier/studies/alloff_tt_and_other_states/`](../../org_frontier/studies/alloff_tt_and_other_states/) |
 | 2026-11-30 | [A mixed cut costs the two cuts added together, at every quota](2026-11-30-a-mixed-cut-adds-at-every-quota.md) | [`org_frontier/studies/mixed_effect_any_quota/`](../../org_frontier/studies/mixed_effect_any_quota/) |

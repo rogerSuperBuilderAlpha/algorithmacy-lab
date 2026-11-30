@@ -10463,6 +10463,13 @@
    ],
    "timeout": 120,
    "source": "org_frontier/studies/why_11011_cut26/FINDINGS.md"
+  },
+  {
+   "name": "learner_two_relays",
+   "cmd": "python org_frontier/studies/learner_two_relays/run.py --quick",
+   "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
+   "timeout": 120,
+   "source": "org_frontier/studies/learner_two_relays/FINDINGS.md"
   }
  ]
 }
