@@ -5,3 +5,5 @@
 3. Which other states, if any, stop at a slightly negative cut, and whether those stop cuts also belong to the 4ε(1 − ε) family.
 
 <!-- ci nudge 2026-11-30 16:26 ET: after first pin -->
+
+<!-- ci nudge 2026-11-30 16:28 ET: re-insert after #1292 pin -->
