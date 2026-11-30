@@ -3477,6 +3477,15 @@
       "source": "org_frontier/questions/q65_agent_chain_outreach/FINDINGS.md (H5)"
     },
     {
+      "name": "listener-zero-sweep",
+      "cmd": "python org_frontier/studies/listener_zero_sweep/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listener_zero_sweep/FINDINGS.md"
+    },
+    {
       "name": "q66-h1h2-chain-core-depth",
       "cmd": "python -m org_frontier.questions.q66_chain_core_boundary.probe_chain_core_depth",
       "expect": [
