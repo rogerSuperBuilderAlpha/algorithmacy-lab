@@ -5,3 +5,5 @@
 3. Still open from `why_incoming_zero_cause` / `why_cut_on_lists_hold` if it lands: why particular previous states have the most mass, including the four L = 0 ties.
 
 This study tests item 1 of `why_l0_cause_still_matches/BACKLOG.md`.
+
+CI was nudged after the snapshot pin.
