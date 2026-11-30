@@ -3,3 +3,5 @@
 1. The same questions at quota 2 and quota 6.
 2. All-on and all-off of (3,1,1,1) at quotas 3 and 5, including whether the jump still sits at the table formula.
 3. One-light-off of (4,1,1,1) at quotas other than 5.
+
+<!-- ci nudge 2026-11-30 16:26 ET: after first pin -->
