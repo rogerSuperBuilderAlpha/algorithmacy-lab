@@ -13513,12 +13513,12 @@
   },
   {
    "kind": "study",
-   "id": "why_peel_cut_free",
-   "title": "why_peel_cut_free",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/why_peel_cut_free/hypotheses.md) and committed (`b2668767`, branch `study/nov30-topo-batch26`) before any new directed-cut measurement or any non-XOR Family B system was scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
-   "path": "org_frontier/studies/why_peel_cut_free",
+   "id": "why_on_mass_is_one",
+   "title": "Why do some on-states put all of their weight on previous on-states?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published networks from `why_l0_cause_still_matches` (pairs (2,1), (3,1), (3,2) in \"and\" e = 0.0 and \"or\" e = 0.5; every reachable L = 1 state). Hypotheses committed first (`1e496f20e55648b0cc1d31ad8022c369b8c3e0fa`)",
+   "path": "org_frontier/studies/why_on_mass_is_one",
    "reproduce": [
-    "python org_frontier/studies/why_peel_cut_free/run.py --quick"
+    "python org_frontier/studies/why_on_mass_is_one/run.py --quick"
    ],
    "runtime": "fast"
   },
