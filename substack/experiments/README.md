@@ -5,9 +5,9 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [The min trio is lost at 0.73 and comes back only at complete noise](2026-11-30-the-min-trio-is-lost-at-0-73-and-comes-back-only-at-1.md) | [`org_frontier/studies/min_triad_fine_window/`](../../org_frontier/studies/min_triad_fine_window/) |
 | 2026-11-30 | [How much a cut of both kinds of links costs when the two kinds of noise are uneven](2026-11-30-how-much-a-cut-of-both-kinds-of-links-costs.md) | [`org_frontier/studies/asymmetric_both_families_cut/`](../../org_frontier/studies/asymmetric_both_families_cut/) |
 | 2026-11-30 | [When the mediator also learns](2026-11-30-when-the-mediator-also-learns.md) | [`org_frontier/studies/mediator_also_learns/`](../../org_frontier/studies/mediator_also_learns/) |
+| 2026-11-30 | [The leftover-set rule had no cases to test](2026-11-30-the-leftover-set-had-no-cases-to-test.md) | [`org_frontier/studies/exclusive_set_five_party/`](../../org_frontier/studies/exclusive_set_five_party/) |
 | 2026-11-30 | [The early jump stops at the predicted switch](2026-11-30-the-early-jump-stops-at-the-predicted-switch.md) | [`org_frontier/studies/early_offset_switch/`](../../org_frontier/studies/early_offset_switch/) |
 | 2026-11-30 | [Three heavier voters, and the jump is still later](2026-11-30-three-heavy-voters-still-jump-later.md) | [`org_frontier/studies/five_party_two_light_joint/`](../../org_frontier/studies/five_party_two_light_joint/) |
 | 2026-11-30 | [A second, easier-to-trigger learner](2026-11-30-a-second-easier-learner.md) | [`org_frontier/studies/second_latch_learner/`](../../org_frontier/studies/second_latch_learner/) |
