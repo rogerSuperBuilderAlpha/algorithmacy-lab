@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 383,
+  "study": 384,
   "foundations": 9,
   "open": 15
  },
@@ -13510,6 +13510,15 @@
     "python org_frontier/studies/why_l0_incoming_match/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_on_mass_is_one",
+   "title": "Why do some on-states put all of their weight on previous on-states?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published networks from `why_l0_cause_still_matches` (pairs (2,1), (3,1), (3,2) in \"and\" e = 0.0 and \"or\" e = 0.5; every reachable L = 1 state). Hypotheses committed first (`1e496f20e55648b0cc1d31ad8022c369b8c3e0fa`)",
+   "path": "org_frontier/studies/why_on_mass_is_one",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
