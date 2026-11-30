@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The heavier rule jumps later, by five thirds](2026-11-30-the-heavier-rule-jumps-later.md) | [`org_frontier/studies/five_party_joint_cut/`](../../org_frontier/studies/five_party_joint_cut/) |
 | 2026-11-30 | [The trio stops binding as a whole just after 0.2](2026-11-30-the-trio-breaks-just-after-one-fifth.md) | [`org_frontier/studies/absdiff_core_loss/`](../../org_frontier/studies/absdiff_core_loss/) |
 | 2026-11-30 | [Why the one off-state points opposite ways](2026-11-30-why-the-one-off-state-points-opposite-ways.md) | [`org_frontier/studies/why_11110_points_opposite/`](../../org_frontier/studies/why_11110_points_opposite/) |
 | 2026-11-30 | [How much a one-person cut costs when the two kinds of noise are uneven](2026-11-30-how-much-a-one-person-cut-costs-when-noise-is-uneven.md) | [`org_frontier/studies/asymmetric_cut_value/`](../../org_frontier/studies/asymmetric_cut_value/) |
@@ -222,6 +223,7 @@ every number in it.
 | 2026-11-28 | [Seven platforms in a ring: the prediction holds](2026-11-28-ring-seven-prediction.md) | [`org_frontier/studies/ring_matrices_k7/`](../../org_frontier/studies/ring_matrices_k7/) |
 | 2026-11-23 | [Why a veto splits apart: it's about fairness between the parties, not about them moving together](2026-11-23-veto-and-symmetry.md) | [`org_frontier/studies/lockstep_symmetry/`](../../org_frontier/studies/lockstep_symmetry/) |
 | 2026-11-28 | [A private listener on every platform: we guessed 2.0 and got 3.0](2026-11-28-a-listener-for-everyone.md) | [`org_frontier/studies/triangle_m3/`](../../org_frontier/studies/triangle_m3/) |
+| 2026-11-30 | [The backward-looking score follows the number of inputs](2026-11-30-the-backward-looking-score-follows-the-number-of-inputs.md) | [`org_frontier/studies/cause_scale_with_platforms/`](../../org_frontier/studies/cause_scale_with_platforms/) |
 | 2026-11-23 | [When buyers and sellers deal directly, the kind of deal decides whether the platform stays in](2026-11-23-off-platform-deals.md) | [`org_frontier/studies/off_platform_deals/`](../../org_frontier/studies/off_platform_deals/) |
 | 2026-11-23 | [How fast a group bounces back doesn't tell you whether it holds together](2026-11-23-bouncing-back.md) | [`org_frontier/studies/flip_recovery/`](../../org_frontier/studies/flip_recovery/) |
 | 2026-11-23 | [A two-sided platform binds one side, the side where every member counts](2026-11-23-which-side-gets-bound.md) | [`org_frontier/studies/asymmetric_sides/`](../../org_frontier/studies/asymmetric_sides/) |
@@ -242,7 +244,6 @@ every number in it.
 | 2026-11-23 | [When everyone is misread the same way, a majority vote still splits apart](2026-11-23-shared-mistakes.md) | [`org_frontier/studies/quorum_correlated_noise/`](../../org_frontier/studies/quorum_correlated_noise/) |
 | 2026-11-28 | [Listeners with minds of their own still change nothing](2026-11-28-listeners-with-minds-of-their-own.md) | [`org_frontier/studies/listeners_own_rule/`](../../org_frontier/studies/listeners_own_rule/) |
 | 2026-11-23 | [A little noise makes a majority vote hang together, but never as a whole group](2026-11-23-noisy-majorities.md) | [`org_frontier/studies/quorum_noise_sweep/`](../../org_frontier/studies/quorum_noise_sweep/) |
-| 2026-11-30 | [The backward-looking score follows the number of inputs](2026-11-30-the-backward-looking-score-follows-the-number-of-inputs.md) | [`org_frontier/studies/cause_scale_with_platforms/`](../../org_frontier/studies/cause_scale_with_platforms/) |
 | 2026-11-28 | [The tie between all splits is not just an AND thing, and the ring has a few tied splits of its own](2026-11-28-ties-beyond-and.md) | [`org_frontier/studies/cut_ties/`](../../org_frontier/studies/cut_ties/) |
 | 2026-11-28 | [We looked for what the 27 broken setups share. We predicted four things and got one right.](2026-11-28-parity-nonbinder-anatomy.md) | [`org_frontier/studies/parity_nonbinder_anatomy/`](../../org_frontier/studies/parity_nonbinder_anatomy/) |
 | 2026-11-28 | [A second XOR rule almost always saves the setup. It held on fresh ones.](2026-11-28-second-parity-holdout.md) | [`org_frontier/studies/second_parity_holdout/`](../../org_frontier/studies/second_parity_holdout/) |
