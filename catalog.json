@@ -9515,6 +9515,17 @@
   },
   {
    "kind": "study",
+   "id": "asymmetric_hub_cut",
+   "title": "How much a cut from the hub to its people costs when the two kinds of noise are uneven",
+   "finding": "Pre-registration: GitHub commit `7822760cb3f700e4700dce9c740ecb121255959b` (hypotheses, laws, predictions; before the official grid ran). `run.py` was written after that commit and was not changed after the official run. Pinned PyPhi 1.2.1.dev1470+gb78d0e342",
+   "path": "org_frontier/studies/asymmetric_hub_cut",
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_hub_cut/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "asymmetric_noise_law",
    "title": "When the two kinds of noise are uneven, the same formula still works",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 299c157ef53c7bf45bfe0b0893d622d15d459a9d. All numbers from `results/results.json`",
