@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [When the on-list stays the same after the cut](2026-11-30-when-the-on-list-stays-the-same.md) | [`org_frontier/studies/why_cut_on_lists_hold/`](../../org_frontier/studies/why_cut_on_lists_hold/) |
 | 2026-11-30 | [Why some on-states come only from on](2026-11-30-why-some-on-states-come-only-from-on.md) | [`org_frontier/studies/why_on_mass_is_one/`](../../org_frontier/studies/why_on_mass_is_one/) |
 | 2026-11-30 | [A heavier voter hides the predicted jump](2026-11-30-a-heavier-voter-hides-the-predicted-jump.md) | [`org_frontier/studies/five_party_weighted/`](../../org_frontier/studies/five_party_weighted/) |
 | 2026-11-30 | [How much a one-person cut costs, when it is not free](2026-11-30-how-much-a-one-person-cut-costs.md) | [`org_frontier/studies/spare_cut_value/`](../../org_frontier/studies/spare_cut_value/) |
