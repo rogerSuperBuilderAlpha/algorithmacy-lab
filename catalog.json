@@ -11237,17 +11237,6 @@
   },
   {
    "kind": "study",
-   "id": "learner_two_relays",
-   "title": "A longer relay chain with a learner",
-   "finding": "Hypotheses were committed first at `9d1375696930bd546e73c96925e2a798d6af6cc1` (`study/nov30-learner-two-relays-hyp`). The run used that text as written. H1, H2, H3, and H4 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
-   "path": "org_frontier/studies/learner_two_relays",
-   "reproduce": [
-    "python org_frontier/studies/learner_two_relays/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "learning_coordinator",
    "title": "A coordinator that learns to trust",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in",
@@ -13882,6 +13871,17 @@
    "path": "org_frontier/studies/whole_vs_parts",
    "reproduce": [
     "python org_frontier/studies/whole_vs_parts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_11011_cut26",
+   "title": "why_11011_cut26",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11011 on (3,1,1,1), quota 4. Hypotheses committed first (`c831efd503020834a42d71730c877100b51a2e35`), before any Phi at the new η or ε",
+   "path": "org_frontier/studies/why_11011_cut26",
+   "reproduce": [
+    "python org_frontier/studies/why_11011_cut26/run.py --quick"
    ],
    "runtime": "fast"
   },
