@@ -1,0 +1,10 @@
+{
+  "bars": {
+    "c1_formula": 1e-09,
+    "h1_all_on": 1e-09
+  },
+  "c1_formula_check": {
+    "ok": 32,
+    "of": 32
+  }
+}
