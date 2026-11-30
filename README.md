@@ -532,7 +532,6 @@ Multi-experiment batteries on one theme.
 - **[MARL emergent learn (#41)](org_frontier/studies/marl_emergent_learn/README.md)** — predict task learnability (AUC emerg→success 0.555; emerg→easy 0.485)
 - **[Do the three-node match-pattern statements carry to four AND-type nodes?](org_frontier/studies/match_pattern_four_nodes/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by
 - **[Topology-matched imputer under exact Φ (agenda V4 #5)](org_frontier/studies/matched_imputer_exact_phi/README.md)** — ring exact=1.000 on ring triadics) and beat mismatched priors on
-- **[Fresh test of the 3k − 2 core-to-whole ratio at five answer values](org_frontier/studies/median_ratio_k5/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`
 - **[A mediator that also learns](org_frontier/studies/mediator_also_learns/README.md)** — Hypotheses were committed first at `a8f6e3eb7e684abc672fe4f748cc86e5e0082d67` (`study/nov30-mediator-also-learns-hyp`). The run used that text as written
 - **[Mediator hierarchy census (agenda #15)](org_frontier/studies/mediator_hierarchy_census/README.md)** — occupied level** (apex, mid if present, leaf); Φ is **flat in depth** (2.0 at
 - **[Memory rules: deterministic self-loops on quorum hubs](org_frontier/studies/memory_rules/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
@@ -692,6 +691,7 @@ Multi-experiment batteries on one theme.
 - **[Ternary pivotality (#1)](org_frontier/studies/ternary_pivotality/README.md)** — control holds. Stock pin still rejects ternary SBS. Vendored overlay
 - **[Thompson verdict bridge (agenda #43)](org_frontier/studies/thompson_verdict_bridge/README.md)** — dyadic/triadic verdict loosely, not as a clean map. Canonical
 - **[Three-group rule, and the containment reading, on one-sided four-party rules](org_frontier/studies/three_group_four_party/README.md)** — New PyPhi runs: 128 one-sided four-party rules, drawn with seed 0 by the same procedure as `four_party_ties.sample`
+- **[Three-group rule on a fresh sample of one-sided five-party overlaps](org_frontier/studies/three_group_fresh_overlaps/README.md)** — New PyPhi runs: 128 one-sided five-party rules, drawn with seed 1 by the same procedure as `five_party_ties.sample` and `exclusive_set_one_sided`
 - **[Three-node family, symmetry orbits: do verdicts depend only on structure?](org_frontier/studies/three_node_orbits/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by
 - **[Three-node recall of the disagreement predictor](org_frontier/studies/three_node_recall/README.md)** — Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342)
 - **[three_node_state_patterns: the verdict over renamings is an OR of simple per-state patterns](org_frontier/studies/three_node_state_patterns/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per network. Hypotheses (`hypotheses.md`, commit `22becf17` on…
