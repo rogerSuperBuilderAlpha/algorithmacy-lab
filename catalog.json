@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 437,
+  "study": 438,
   "foundations": 9,
   "open": 15
  },
@@ -12738,6 +12738,17 @@
    "path": "org_frontier/studies/reverse_complement_default",
    "reproduce": [
     "python org_frontier/studies/reverse_complement_default/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "revised_exclusive_set",
+   "title": "A single three-group clause for overlapping union lists",
+   "finding": "No new PyPhi runs: the published union lists and unique minimal feature sets of `exclusive_set_one_sided` (171 in-scope states, 8 of them overlapping) are the data. Hypotheses (`hypotheses.md`, commit `5724e0d4` on `study/revised-exclusive-set`, with a short README) were fixed before any run of `score.py` or `run.py`",
+   "path": "org_frontier/studies/revised_exclusive_set",
+   "reproduce": [
+    "python org_frontier/studies/revised_exclusive_set/score.py"
    ],
    "runtime": "fast"
   },
