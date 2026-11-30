@@ -9482,17 +9482,6 @@
   },
   {
    "kind": "study",
-   "id": "alloff_tt_and_other_states",
-   "title": "alloff_tt_and_other_states",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all-off of (3,2,1,1,1), quota 5, and of one-light-off of (2,2,1,1) and of (2,2,2,1,1). Hypotheses committed first (`76a4d621f5890981a1dc2d6cfc24a37dc50a4538`), before any Phi for these states",
-   "path": "org_frontier/studies/alloff_tt_and_other_states",
-   "reproduce": [
-    "python org_frontier/studies/alloff_tt_and_other_states/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "alphabet_ladder_hub",
    "title": "Alphabet ladder: two, three and four possible answers on the same vote hub",
    "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
@@ -11771,6 +11760,17 @@
    "path": "org_frontier/studies/mixed_algebra_seats",
    "reproduce": [
     "python org_frontier/studies/mixed_algebra_seats/analyze_mixed_seats.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "mixed_effect_any_quota",
+   "title": "A mixed cut costs the two cuts added together, at every quota",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a mixed cut of one hub-to-people link and one people-outgoing link, plus the two matching one-family cuts. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at f1ed9f609423219b15d6111d243802ce51cc4741. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/mixed_effect_any_quota",
+   "reproduce": [
+    "python org_frontier/studies/mixed_effect_any_quota/run.py --quick"
    ],
    "runtime": "fast"
   },
