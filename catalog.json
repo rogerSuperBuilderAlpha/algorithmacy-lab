@@ -10984,17 +10984,6 @@
   },
   {
    "kind": "study",
-   "id": "listener_zero_sweep",
-   "title": "XOR and the other rules the all-on state cannot host",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listener_zero_sweep/hypotheses.md) and committed (301ecfb7, branch `study/nov30-topo-batch23`) before any of these systems was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
-   "path": "org_frontier/studies/listener_zero_sweep",
-   "reproduce": [
-    "python org_frontier/studies/listener_zero_sweep/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "listeners_k4",
    "title": "Private listeners on the four-platform mismatched triangle",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_k4/hypotheses.md) and committed (ec261a80) before the full run. All numbers from",
@@ -12331,6 +12320,17 @@
    "path": "org_frontier/studies/scaling_laws_closed_form",
    "reproduce": [
     "python org_frontier/studies/scaling_laws_closed_form/verify_laws.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "second_negative_cut",
+   "title": "What is the other negative cut when the learner is on?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published-negative cases from `learner_on_negative_phi` (pairs (2,1), (3,1), (3,2) at state 00001 in \"and\" e = 0.0 and \"or\" e = 0.5). Hypotheses committed first (`14e9be4f92c30f2aa381baeac7e4bd5b74d3314d`)",
+   "path": "org_frontier/studies/second_negative_cut",
+   "reproduce": [
+    "python org_frontier/studies/second_negative_cut/run.py --quick"
    ],
    "runtime": "fast"
   },
