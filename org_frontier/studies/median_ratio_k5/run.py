@@ -38,11 +38,15 @@ def cache_paths(rule, k, r):
 
 
 def read(rule, k, r, complexes=True):
-    CACHE.mkdir(parents=True, exist_ok=True)
+    try:
+        CACHE.mkdir(parents=True, exist_ok=True)
+        cache_ok = True
+    except OSError:
+        cache_ok = False
     phi_path, cores_path = cache_paths(rule, k, r)
     net, ks = build(RULES[rule], k, r)
     sbs = net.sbs()
-    if phi_path.exists():
+    if cache_ok and phi_path.exists():
         per_state = {s: float(v) for s, v in json.loads(phi_path.read_text()).items()}
     else:
         per_state = {}
@@ -51,13 +55,14 @@ def read(rule, k, r, complexes=True):
             st = decode_state(j, ks)
             key = "".join(map(str, st))
             per_state[key] = exact_phi(net, st)
-            if n == 1 or n == len(reachable) or n % 25 == 0:
+            if cache_ok and (n == 1 or n == len(reachable) or n % 25 == 0):
                 phi_path.write_text(json.dumps(per_state, indent=1) + "\n")
                 print(f"  cache {rule} k={k} r={r} {n}/{len(reachable)}", flush=True)
-        phi_path.write_text(json.dumps(per_state, indent=1) + "\n")
+        if cache_ok:
+            phi_path.write_text(json.dumps(per_state, indent=1) + "\n")
     whole = max(per_state.values()) if per_state else 0.0
     peaks = [s for s, v in per_state.items() if whole > EPS and abs(v - whole) <= 1e-9]
-    if cores_path.exists():
+    if cache_ok and cores_path.exists():
         cores = json.loads(cores_path.read_text())
     elif complexes and peaks:
         cores = {}
@@ -65,7 +70,8 @@ def read(rule, k, r, complexes=True):
             mc = maximal_complex(net, tuple(int(c) for c in s))
             idx = mc.node_indices if getattr(mc, "node_indices", None) is not None else ()
             cores[s] = dict(core=[LABELS[i] for i in idx], phi=float(mc.phi))
-            cores_path.write_text(json.dumps(cores, indent=1) + "\n")
+            if cache_ok:
+                cores_path.write_text(json.dumps(cores, indent=1) + "\n")
             print(f"  core {rule} k={k} r={r} state {s} core={cores[s]['core']} phi={cores[s]['phi']:.6f}",
                   flush=True)
     else:

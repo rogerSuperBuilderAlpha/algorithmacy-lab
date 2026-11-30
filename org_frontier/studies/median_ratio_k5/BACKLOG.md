@@ -1,0 +1,10 @@
+# Experiment backlog after median_ratio_k5
+
+1. **Why the ratio is 3k − 2.** The same integer now holds at k = 2, 3, 4 and 5 on this hub, under
+   the all-states procedure. I have not derived it.
+2. **A fresh test at k = 6.** If the pattern continues, the ratio would be 16. The state space
+   grows with k, so the run will be slower than k = 5.
+3. **Other committing rules.** This confirmation is only for the median. The earlier ladder also
+   had a mean rule; that has not been re-tested with the all-states procedure at k = 5.
+
+None of these had been started when this study's PR was opened.
