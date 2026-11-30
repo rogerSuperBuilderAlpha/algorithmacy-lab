@@ -5,6 +5,11 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [Why a hub that needs only some of its people can lose one for free](2026-11-30-why-one-person-can-be-cut-for-free.md) | [`org_frontier/studies/spare_person_cut/`](../../org_frontier/studies/spare_person_cut/) |
+| 2026-11-30 | [The all-off jump is smaller](2026-11-30-the-all-off-jump-is-smaller.md) | [`org_frontier/studies/joint_cut_00000/`](../../org_frontier/studies/joint_cut_00000/) |
+| 2026-11-30 | [The zero holds whenever the learner is on](2026-11-30-the-zero-holds-whenever-the-learner-is-on.md) | [`org_frontier/studies/incoming_zero_other_states/`](../../org_frontier/studies/incoming_zero_other_states/) |
+| 2026-11-30 | [Where the five shapes of a state's pair set come from](2026-11-30-where-the-pair-sets-come-from.md) | [`org_frontier/studies/why_five_shapes/`](../../org_frontier/studies/why_five_shapes/) |
+| 2026-11-30 | [Why the jump sits a little early](2026-11-30-why-the-jump-sits-a-little-early.md) | [`org_frontier/studies/early_offset_formula/`](../../org_frontier/studies/early_offset_formula/) |
 | 2026-11-30 | [Why cutting only the links in scores zero](2026-11-30-why-cutting-only-the-links-in-scores-zero.md) | [`org_frontier/studies/incoming_cut_zero/`](../../org_frontier/studies/incoming_cut_zero/) |
 | 2026-11-30 | [Why the two cuts cost the same](2026-11-30-why-the-two-cuts-cost-the-same.md) | [`org_frontier/studies/why_the_cuts_tie/`](../../org_frontier/studies/why_the_cuts_tie/) |
 | 2026-11-30 | [The other cut that goes negative](2026-11-30-the-other-cut-that-goes-negative.md) | [`org_frontier/studies/second_negative_cut/`](../../org_frontier/studies/second_negative_cut/) |
@@ -185,7 +190,6 @@ every number in it.
 | 2026-11-23 | [The party nobody needs, and why vote weights don't matter](2026-11-23-the-party-nobody-needs.md) | [`org_frontier/studies/weighted_equivalence/`](../../org_frontier/studies/weighted_equivalence/) |
 | 2026-11-28 | [Private listeners change nothing for four mismatched platforms either](2026-11-28-listeners-change-nothing-again.md) | [`org_frontier/studies/listeners_k4/`](../../org_frontier/studies/listeners_k4/) |
 | 2026-11-23 | [A group holds together only if the coordinator moves first, and not alone](2026-11-23-who-moves-first.md) | [`org_frontier/studies/partial_sync_quorum/`](../../org_frontier/studies/partial_sync_quorum/) |
-| 2026-11-30 | [Mixing the off-listener rules](2026-11-30-mixing-the-off-listener-rules.md) | [`org_frontier/studies/listener_zero_families/`](../../org_frontier/studies/listener_zero_families/) |
 | 2026-11-23 | [Put a messenger between the coordinator and the people, and the group binds a third as tightly](2026-11-23-the-relay.md) | [`org_frontier/studies/delay_quorum/`](../../org_frontier/studies/delay_quorum/) |
 | 2026-11-23 | [A platform's decision can pass through a chain of people and still bind them all](2026-11-23-relay-length.md) | [`org_frontier/studies/relay_length/`](../../org_frontier/studies/relay_length/) |
 | 2026-11-23 | [One heavy voter breaks the counting rule](2026-11-23-one-heavy-voter.md) | [`org_frontier/studies/weighted_ratio_law/`](../../org_frontier/studies/weighted_ratio_law/) |
@@ -233,6 +237,7 @@ every number in it.
 | 2026-11-28 | [Renumbering the voters: the winning numberings always come in pairs, because of a hidden swap](2026-11-28-why-the-count-is-even.md) | [`org_frontier/studies/even_renamings/`](../../org_frontier/studies/even_renamings/) |
 | 2026-11-28 | [Two voters copying the same source still never produce a tie on the effect side](2026-11-28-twins-do-not-tie.md) | [`org_frontier/studies/twin_effect_ties/`](../../org_frontier/studies/twin_effect_ties/) |
 | 2026-11-28 | [We tried to explain the hidden swap and every one of our six predictions failed](2026-11-28-the-swap-nobody-sees.md) | [`org_frontier/studies/swap_mechanism/`](../../org_frontier/studies/swap_mechanism/) |
+| 2026-11-30 | [Mixing the off-listener rules](2026-11-30-mixing-the-off-listener-rules.md) | [`org_frontier/studies/listener_zero_families/`](../../org_frontier/studies/listener_zero_families/) |
 | 2026-11-28 | [Every state of the four-listener system](2026-11-28-every-state-of-the-four-listener-system.md) | [`org_frontier/studies/listeners_matching_sweep/`](../../org_frontier/studies/listeners_matching_sweep/) |
 | 2026-11-28 | [A one-run flag now tells you whether renumbering the voters could change PyPhi's default verdict](2026-11-28-a-flag-for-the-numbering.md) | [`org_frontier/studies/default_flag/`](../../org_frontier/studies/default_flag/) |
 | 2026-11-28 | [With five voters, 14 of 62 count-only rules never hang together, four more than the four-voter pattern predicted](2026-11-28-five-voters-count-only.md) | [`org_frontier/studies/five_count_profiles/`](../../org_frontier/studies/five_count_profiles/) |

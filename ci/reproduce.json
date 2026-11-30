@@ -2,6 +2,16 @@
   "_help": "Each check re-derives a published number from a committed script. A submission that reports a number adds an entry here: name it, give the exact command (use 'python -m ...' run from the repo root), and list strings from its output that must appear (verbatim, including the number). CI runs ci/reproduce.py on every pull request; a check fails if the command exits non-zero or any expected string is missing. Keep checks fast and deterministic. See PUBLISHING.md.",
   "checks": [
     {
+      "name": "spare-person-cut",
+      "cmd": "python org_frontier/studies/spare_person_cut/run.py --quick",
+      "expect": [
+        "p=0.17 q=0.14 m=4 k=2 on sys=0.000000 law=0.000000 one_eff=0.000000 two_eff=0.000000",
+        "p=0.17 q=0.14 m=4 k=4 on sys=0.484439 law=0.484439 one_eff=0.331969 two_eff=0.594285"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/spare_person_cut/FINDINGS.md"
+    },
+    {
       "name": "thinkers-simmel-h1-superindividual",
       "cmd": "python -m org_frontier.thinkers.simmel.probe_simmel_superindividual",
       "expect": [
@@ -300,6 +310,17 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/state_pattern_shapes/FINDINGS.md"
+    },
+    {
+      "name": "why-five-shapes",
+      "cmd": "python org_frontier/studies/why_five_shapes/score.py",
+      "expect": [
+        "\"states_in_scope\": 864",
+        "\"h1_winners_eq_minimal\": 864",
+        "\"h2_disjoint\": 858"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/why_five_shapes/FINDINGS.md"
     },
     {
       "name": "lockstep-four-parties",
@@ -3544,6 +3565,15 @@
       "source": "org_frontier/questions/q69_two_sided_agents/FINDINGS.md (H1-H4)"
     },
     {
+      "name": "listener-zero-families",
+      "cmd": "python org_frontier/studies/listener_zero_families/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listener_zero_families/FINDINGS.md"
+    },
+    {
       "name": "q70-agent-substitutability",
       "cmd": "python -m org_frontier.questions.q70_agent_substitutability.probe_agent_substitutability",
       "expect": [
@@ -6178,15 +6208,6 @@
       ],
       "timeout": 1200,
       "source": "org_frontier/studies/indeg_000123_grain/FINDINGS.md"
-    },
-    {
-      "name": "listener-zero-families",
-      "cmd": "python org_frontier/studies/listener_zero_families/run.py --quick",
-      "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
-      ],
-      "timeout": 300,
-      "source": "org_frontier/studies/listener_zero_families/FINDINGS.md"
     },
     {
       "name": "construct-ladders-n5",
@@ -9257,6 +9278,32 @@
       "source": "org_frontier/studies/gap_step_10000/FINDINGS.md"
     },
     {
+      "name": "early-offset-formula",
+      "cmd": "python org_frontier/studies/early_offset_formula/run.py --quick",
+      "expect": [
+        "A10 01111 eta=0.1 pred=0.4979098405 ones=0.4979899497 window=(0.4975, 0.4983]",
+        "A20 01111 eta=0.2 pred=0.4938775510 ones=0.4938775510 window=(0.4934, 0.4943]",
+        "B10 10000 eta=0.1 pred=0.4978770462 ones=0.4979899497 window=(0.4975, 0.4983]",
+        "B20 10000 eta=0.2 pred=0.4938519571 ones=0.4938775510 window=(0.4934, 0.4943]",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/early_offset_formula/FINDINGS.md"
+    },
+    {
+      "name": "joint-cut-00000",
+      "cmd": "python org_frontier/studies/joint_cut_00000/run.py --quick",
+      "expect": [
+        "C10 eta=0.1 state=00000 pred=0.4892028708 window=(0.4877, 0.4907]",
+        "C15 eta=0.15 state=00000 pred=0.4863030969 window=(0.4848, 0.4878]",
+        "C20 eta=0.2 state=00000 pred=0.4848286331 window=(0.4833, 0.4863]",
+        "C40 eta=0.4 state=00000 pred=0.4908356630 window=(0.4903, 0.4911]",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/joint_cut_00000/FINDINGS.md"
+    },
+    {
       "name": "weighted-step-test",
       "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
       "expect": [
@@ -9801,6 +9848,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/incoming_cut_zero/FINDINGS.md"
+    },
+    {
+      "name": "incoming_zero_other_states",
+      "cmd": "python org_frontier/studies/incoming_zero_other_states/run.py --quick",
+      "expect": [
+        "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/incoming_zero_other_states/FINDINGS.md"
     }
   ]
 }
