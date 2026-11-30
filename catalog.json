@@ -10379,6 +10379,17 @@
   },
   {
    "kind": "study",
+   "id": "exclusive_set_one_sided",
+   "title": "Exclusive-set clause on one-sided five-party rules",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per rule. Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/exclusive_set_one_sided",
+   "reproduce": [
+    "python org_frontier/studies/exclusive_set_one_sided/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "extreme_g",
    "title": "The extra factor g(ε) on the extreme votes",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), party-side flips ε on 1-of-n (OR_n) and n-of-n (AND_n) rules. Hypotheses",
@@ -11595,17 +11606,6 @@
    "path": "org_frontier/studies/matched_imputer_exact_phi",
    "reproduce": [
     "python org_frontier/studies/matched_imputer_exact_phi/analyze_matched.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "median_ratio_k5",
-   "title": "Fresh test of the 3k − 2 core-to-whole ratio at five answer values",
-   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
-   "path": "org_frontier/studies/median_ratio_k5",
-   "reproduce": [
-    "python org_frontier/studies/median_ratio_k5/run.py --quick"
    ],
    "runtime": "fast"
   },
