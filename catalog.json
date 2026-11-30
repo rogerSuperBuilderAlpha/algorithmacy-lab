@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 457,
+  "study": 458,
   "foundations": 9,
   "open": 15
  },
@@ -14003,6 +14003,17 @@
    "path": "org_frontier/studies/w2111_stop_at_zero",
    "reproduce": [
     "python org_frontier/studies/w2111_stop_at_zero/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "w2111_zero_quota4",
+   "title": "w2111_zero_quota4",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 4 at η = 0.20, ε = 0.465. Hypotheses committed first (`af472d159bf8aa3d2b4aeaaceed64c62eec61693`), before any Phi at this quota and this (η, ε) of this rule. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/w2111_zero_quota4",
+   "reproduce": [
+    "python org_frontier/studies/w2111_zero_quota4/run.py --quick"
    ],
    "runtime": "fast"
   },
