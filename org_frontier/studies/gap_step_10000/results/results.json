@@ -1,0 +1,84 @@
+{
+ "pyphi": "1.2.1.dev1470+gb78d0e342",
+ "hypotheses_commit": "34c3c98ad6308140f01f653dd5b71c3ed39ad536",
+ "control": {
+  "measured": [
+   0.019032913055999065,
+   0.0758625366469742
+  ],
+  "stored": [
+   0.019033,
+   0.075863
+  ]
+ },
+ "cases": {
+  "G15": {
+   "case": "G15",
+   "eta": 0.15,
+   "state": "10000",
+   "window": [
+    0.4791246768507638,
+    0.49591769911504424
+   ],
+   "a": 0.0008071843523054342,
+   "b": 0.0028543949297517414,
+   "ratio": 3.5362366993353875,
+   "mip_window_lo": {
+    "num_parts": 2,
+    "rows": [
+     2
+    ]
+   },
+   "mip_window_hi": {
+    "num_parts": 5,
+    "rows": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "upstep_in_window": true,
+   "bracket": [
+    0.495908474432404,
+    0.4959089869147729
+   ],
+   "bracket_values": [
+    0.0007151886378853358,
+    0.002860659612573273
+   ],
+   "jump_factor": 3.9998672532489463,
+   "mip_below": {
+    "num_parts": 2,
+    "rows": [
+     2
+    ]
+   },
+   "mip_above": {
+    "num_parts": 5,
+    "rows": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  }
+ },
+ "scores": {
+  "H1": [
+   "SUPPORTED",
+   "G15: bracket (0.4959085, 0.4959090], jump 3.99987"
+  ],
+  "H2": [
+   "SUPPORTED",
+   "mip_below={'num_parts': 2, 'rows': [2]} mip_above={'num_parts': 5, 'rows': [0, 1, 2, 3, 4]}"
+  ]
+ },
+ "counts": {
+  "SUPPORTED": 2,
+  "REFUTED": 0
+ }
+}
