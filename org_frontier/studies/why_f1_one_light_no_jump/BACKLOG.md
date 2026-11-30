@@ -5,3 +5,4 @@
 3. One-light-off of (2,2,2,1,1), whose cheapest cuts also stayed slightly negative.
 
 <!-- ci nudge 2026-11-30 16:14 ET: re-insert reproduce check and Substack row after #1283 pin -->
+<!-- ci nudge 2026-11-30 16:16 ET: after #1283 second pin -->
