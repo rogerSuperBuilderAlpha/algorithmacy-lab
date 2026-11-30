@@ -1,0 +1,5 @@
+# Backlog: early_stop_error
+
+1. A closed formula for the error in the one-light-off class and in the other error clusters.
+2. The same error census on F1 and on (2,1,1,1).
+3. Whether the ranking of states by error stays the same above the all-on jump.
