@@ -356,6 +356,17 @@
    "source": "org_frontier/studies/when_intersection_fires/FINDINGS.md"
   },
   {
+   "name": "exclusive-set-five-party",
+   "cmd": "python org_frontier/studies/exclusive_set_five_party/score.py",
+   "expect": [
+    "\"states_in_scope\": 104",
+    "\"h2_edges_eq\": 104",
+    "\"h4_intersection_iff_all_five\": 104"
+   ],
+   "timeout": 120,
+   "source": "org_frontier/studies/exclusive_set_five_party/FINDINGS.md"
+  },
+  {
    "name": "lockstep-four-parties",
    "cmd": "python org_frontier/studies/lockstep_four_parties/run.py --quick",
    "expect": [
@@ -10218,18 +10229,5 @@
    ],
    "timeout": 300,
    "source": "org_frontier/studies/asymmetric_both_families_cut/FINDINGS.md"
-  },
-  {
-   "name": "min-triad-fine-window",
-   "cmd": "python org_frontier/studies/min_triad_fine_window/run.py --quick",
-   "expect": [
-    "C1 r=0.70/0.75/0.95/1.00 controls: PASS",
-    "triad min     k=3 uniform r=0.72 whole=0.028779 full=yes",
-    "triad min     k=3 uniform r=0.73 whole=0.034887 full=no",
-    "triad min     k=3 uniform r=0.99 whole=0.279555 full=no"
-   ],
-   "timeout": 120,
-   "source": "org_frontier/studies/min_triad_fine_window/FINDINGS.md"
-  }
- ]
+  } ]
 }

@@ -10357,6 +10357,17 @@
   },
   {
    "kind": "study",
+   "id": "exclusive_set_five_party",
+   "title": "exclusive_set_five_party: the leftover-set clause had no overlapping cases to test",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per profile. Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/exclusive_set_five_party",
+   "reproduce": [
+    "python org_frontier/studies/exclusive_set_five_party/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "extreme_g",
    "title": "The extra factor g(ε) on the extreme votes",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), party-side flips ε on 1-of-n (OR_n) and n-of-n (AND_n) rules. Hypotheses",
@@ -11584,17 +11595,6 @@
    "path": "org_frontier/studies/min_triad_core_loss",
    "reproduce": [
     "python org_frontier/studies/min_triad_core_loss/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "min_triad_fine_window",
-   "title": "A tighter placement of where the min triad loses its full core and gets it back",
-   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
-   "path": "org_frontier/studies/min_triad_fine_window",
-   "reproduce": [
-    "python org_frontier/studies/min_triad_fine_window/run.py --quick"
    ],
    "runtime": "fast"
   },
