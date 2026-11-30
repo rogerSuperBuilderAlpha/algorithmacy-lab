@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [A mixed cut's backward-looking cost is the two costs added together, at every quota](2026-11-30-a-mixed-cut-adds-backward-at-every-quota.md) | [`org_frontier/studies/mixed_cause_any_quota/`](../../org_frontier/studies/mixed_cause_any_quota/) |
 | 2026-11-30 | [The early stop also changes the score on nearby rules](2026-11-30-the-early-stop-also-changes-the-score-on-nearby-rules.md) | [`org_frontier/studies/f1_g222_census/`](../../org_frontier/studies/f1_g222_census/) |
 | 2026-11-30 | [A backward-looking formula for the people-outgoing cut when everyone is on](2026-11-30-a-backward-formula-for-the-all-on-people-cut.md) | [`org_frontier/studies/people_cause_any_quota/`](../../org_frontier/studies/people_cause_any_quota/) |
 | 2026-11-30 | [The three-group rule missed the one four-party overlap, and added two extra pairs](2026-11-30-the-three-group-rule-missed-the-one-four-party-overlap.md) | [`org_frontier/studies/three_group_four_party/`](../../org_frontier/studies/three_group_four_party/) |
