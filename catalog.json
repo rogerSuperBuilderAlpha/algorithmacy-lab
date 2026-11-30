@@ -11798,17 +11798,6 @@
   },
   {
    "kind": "study",
-   "id": "median_ratio_k5",
-   "title": "Fresh test of the 3k − 2 core-to-whole ratio at five answer values",
-   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
-   "path": "org_frontier/studies/median_ratio_k5",
-   "reproduce": [
-    "python org_frontier/studies/median_ratio_k5/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "mediator_also_learns",
    "title": "A mediator that also learns",
    "finding": "Hypotheses were committed first at `a8f6e3eb7e684abc672fe4f748cc86e5e0082d67` (`study/nov30-mediator-also-learns-hyp`). The run used that text as written. H1–H5 all SUPPORTED. No prediction failed. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell only",
@@ -13904,6 +13893,17 @@
    "path": "org_frontier/studies/twin_effect_ties",
    "reproduce": [
     "python org_frontier/studies/twin_effect_ties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "two_a_listeners_directed",
+   "title": "two_a_listeners_directed",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/two_a_listeners_directed/hypotheses.md) and committed (`ba3bd494e`, branch `study/nov30-topo-batch43`) before any new directed cut was scored for this forward-looking question, and before any system with two Family A listeners was built or scored for these three directed effect scores. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/two_a_listeners_directed",
+   "reproduce": [
+    "python org_frontier/studies/two_a_listeners_directed/run.py --quick"
    ],
    "runtime": "fast"
   },
