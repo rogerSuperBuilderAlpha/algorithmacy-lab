@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 361,
+  "study": 362,
   "foundations": 9,
   "open": 15
  },
@@ -10484,6 +10484,17 @@
    "path": "org_frontier/studies/full_search_cut",
    "reproduce": [
     "python org_frontier/studies/full_search_cut/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "gap_step_10000",
+   "title": "gap_step_10000: bisect the jump of state 10000 at η = 0.15 between the two predicted windows",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 10000. Hypotheses committed first (`34c3c98ad6308140f01f653dd5b71c3ed39ad536`)",
+   "path": "org_frontier/studies/gap_step_10000",
+   "reproduce": [
+    "python org_frontier/studies/gap_step_10000/run.py --quick"
    ],
    "runtime": "fast"
   },
