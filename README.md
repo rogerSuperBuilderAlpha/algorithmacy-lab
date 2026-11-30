@@ -675,6 +675,7 @@ Multi-experiment batteries on one theme.
 - **[WHO BROKE PROD? × Φ — coordination-step structure versus investigative accuracy](org_frontier/studies/who_broke_prod_phi/README.md)** — integrated coordination core ({A1, M, A2}, Φ = 2.0). Its matched simulator condition beats the best
 - **[Who hears back: a platform that reads some users and answers some users](org_frontier/studies/who_hears_back/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Is the whole hub above its own parts? The four-party hub against its best triad, the five-party hub against its best tetrad](org_frontier/studies/whole_vs_parts/README.md)** — Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 935e74704f9dbe63584a8bd61ab82abf26bc27c6
+- **[Why are there only five shapes of pair sets?](org_frontier/studies/why_five_shapes/README.md)** — Analysis of the real PyPhi results stored by `state_pattern_shapes` (pin `b78d0e342`), threshold 1e-9. Hypotheses
 - **[Worker union scale (#31)](org_frontier/studies/worker_union_scale/README.md)** — coalition cell-for-cell (Φ, n_core, core==peer group) under weak peer,
 - **[Zero-duty vs retain under exact Φ (agenda V4 #3)](org_frontier/studies/zero_duty_retain_exact_phi/README.md)** — party cliffs** (multifamily 1.000→0.592; family_n3 1.000→0.750), and the
 
