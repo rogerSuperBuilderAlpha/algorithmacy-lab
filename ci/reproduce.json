@@ -2971,6 +2971,15 @@
    "source": "org_frontier/questions/q54_xor_parity_mechanism/FINDINGS.md (H5)"
   },
   {
+    "name": "leftover-unit-follows-group-size",
+    "cmd": "python org_frontier/studies/leftover_unit_follows_group_size/run.py --quick",
+    "expect": [
+      "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+    ],
+    "timeout": 300,
+    "source": "org_frontier/studies/leftover_unit_follows_group_size/FINDINGS.md"
+  },
+  {
    "name": "q55-h1-misaligned-partition",
    "cmd": "python -m org_frontier.questions.q55_bijective_discriminator.probe_misaligned_partition",
    "expect": [
@@ -9585,15 +9594,6 @@
    ],
    "timeout": 120,
    "source": "org_frontier/studies/or6_bisect/FINDINGS.md"
-  },
-  {
-    "name": "leftover-unit-follows-group-size",
-    "cmd": "python org_frontier/studies/leftover_unit_follows_group_size/run.py --quick",
-    "expect": [
-      "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
-    ],
-    "timeout": 300,
-    "source": "org_frontier/studies/leftover_unit_follows_group_size/FINDINGS.md"
   },
   {
    "name": "maj3-boundary-test",
