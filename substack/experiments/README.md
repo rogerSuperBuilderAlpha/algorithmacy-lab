@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [Why two tight-network zeros score 0, and the other two do not](2026-11-30-why-two-tight-zeros-differ.md) | [`org_frontier/studies/why_two_tight_relay_zeros/`](../../org_frontier/studies/why_two_tight_relay_zeros/) |
 | 2026-11-30 | [Six other tight-network zeros, and a pattern that only half-fit](2026-11-30-six-other-tight-zeros.md) | [`org_frontier/studies/tight_other_zeros/`](../../org_frontier/studies/tight_other_zeros/) |
 | 2026-11-30 | [The exact-zero stop does not hold at quota 5](2026-11-30-the-exact-zero-stop-does-not-hold-at-quota-5.md) | [`org_frontier/studies/w2111_zero_quota5/`](../../org_frontier/studies/w2111_zero_quota5/) |
 | 2026-11-30 | [The three-group rule matched the one four-party containment case](2026-11-30-the-three-group-rule-matched-the-one-four-party-containment-case.md) | [`org_frontier/studies/three_group_four_party_seed1/`](../../org_frontier/studies/three_group_four_party_seed1/) |
