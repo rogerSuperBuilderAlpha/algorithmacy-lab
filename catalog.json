@@ -10621,17 +10621,6 @@
   },
   {
    "kind": "study",
-   "id": "forgetful_noisy_readers",
-   "title": "A learner that can forget, in the published noisy-readers networks",
-   "finding": "Hypotheses were committed first at `9d286f09f39b142f785bd48a2a6695c57439ebe3` (`study/nov30-forgetful-noisy-readers-hyp`). The run used that text as written. H1, H3, and H4 SUPPORTED. H2 REFUTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell at f = 0 only",
-   "path": "org_frontier/studies/forgetful_noisy_readers",
-   "reproduce": [
-    "python org_frontier/studies/forgetful_noisy_readers/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "formal_informal_cut",
    "title": "Formal vs informal cut (agenda #46)",
    "finding": "map onto dyadic/triadic. Formal spans both (commit gate vs",
@@ -13178,6 +13167,17 @@
    "path": "org_frontier/studies/three_node_state_patterns",
    "reproduce": [
     "python org_frontier/studies/three_node_state_patterns/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "three_two_joint_cut",
+   "title": "three_two_joint_cut: the all-on joint-cut formula for (3,2,1,1,1), quota 5",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 111111 on (3,2,1,1,1), quota 5. Hypotheses committed first (`96dd419d7dfc6804166d89b6674c4787040d03e9`), before any Phi for this rule",
+   "path": "org_frontier/studies/three_two_joint_cut",
+   "reproduce": [
+    "python org_frontier/studies/three_two_joint_cut/run.py --quick"
    ],
    "runtime": "fast"
   },
