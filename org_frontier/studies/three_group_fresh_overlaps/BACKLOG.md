@@ -5,3 +5,5 @@
 3. **A tighter clause** that would keep the 155 disjoint matches and the one overlap match, without adding extras and without dropping {1,3}. Any such clause should be pre-registered on a later sample, not tuned to these ten states.
 
 Status: none of these has been started yet (as of study/three-group-fresh-overlaps).
+
+<!-- ci nudge 2026-11-30 17:11 ET: after #1307 pin -->
