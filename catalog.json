@@ -9548,6 +9548,17 @@
   },
   {
    "kind": "study",
+   "id": "asymmetric_large_hub",
+   "title": "The cost formulas still hold for a group of six people",
+   "finding": "Official grid: 16 networks, eight fresh 4-tuples, m = 6 only, the all-on case where the hub needs everyone (k = 6) and the all-off twin where the hub needs one person (k = 1). PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 02a5118b00f79fda25f8214173ad51e36bf56d5e. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/asymmetric_large_hub",
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_large_hub/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "asymmetric_noise_law",
    "title": "When the two kinds of noise are uneven, the same formula still works",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 299c157ef53c7bf45bfe0b0893d622d15d459a9d. All numbers from `results/results.json`",
@@ -10638,17 +10649,6 @@
    "path": "org_frontier/studies/forgetful_learner",
    "reproduce": [
     "python org_frontier/studies/forgetful_learner/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "forgetful_noisy_readers",
-   "title": "A learner that can forget, in the published noisy-readers networks",
-   "finding": "Hypotheses were committed first at `9d286f09f39b142f785bd48a2a6695c57439ebe3` (`study/nov30-forgetful-noisy-readers-hyp`). The run used that text as written. H1, H3, and H4 SUPPORTED. H2 REFUTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell at f = 0 only",
-   "path": "org_frontier/studies/forgetful_noisy_readers",
-   "reproduce": [
-    "python org_frontier/studies/forgetful_noisy_readers/run.py --quick"
    ],
    "runtime": "fast"
   },
