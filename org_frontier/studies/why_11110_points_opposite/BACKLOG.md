@@ -5,3 +5,5 @@
 3. Still open from `specified_cause_mode`: why particular previous states have the most mass, including the four L = 0 ties.
 
 This study tests item 1 of `why_on_mass_is_one/BACKLOG.md`.
+
+CI was nudged after the snapshot pin.
