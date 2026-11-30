@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 441,
+  "study": 442,
   "foundations": 9,
   "open": 15
  },
@@ -13422,6 +13422,15 @@
     "python org_frontier/studies/thompson_verdict_bridge/analyze_thompson.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "three_group_four_party",
+   "title": "Three-group rule, and the containment reading, on one-sided four-party rules",
+   "finding": "New PyPhi runs: 128 one-sided four-party rules, drawn with seed 0 by the same procedure as `four_party_ties.sample`. Hypotheses (`hypotheses.md`, commit `e557ee55` on `study/three-group-four-party`) were fixed before any run of `run.py` or `score.py`. `run.py` and `score.py` were added after that commit and before the run. Wall time 275.62 s with 2 workers. 0 of 128 rules had effect-side ties",
+   "path": "org_frontier/studies/three_group_four_party",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
