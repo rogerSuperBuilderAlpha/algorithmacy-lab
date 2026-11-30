@@ -1,0 +1,17 @@
+{
+  "networks": 1058,
+  "effect_tie_networks": 0,
+  "states_in_scope": 502,
+  "h1_winners_eq_minimal": 502,
+  "h2_disjoint": 454,
+  "h3_edges_eq": 455,
+  "h4_type_ok": 502,
+  "h5_sensitive_networks": 170,
+  "h5_has_both_sides": 170,
+  "h6_always_true_networks": 190,
+  "h6_all_bind": 190,
+  "h7_neither_networks": 698,
+  "h7_never_bind": 698,
+  "n_sensitive": 170,
+  "seconds": 48.02
+}
