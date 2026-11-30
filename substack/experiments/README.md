@@ -5,6 +5,8 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The early jump stops at the predicted switch](2026-11-30-the-early-jump-stops-at-the-predicted-switch.md) | [`org_frontier/studies/early_offset_switch/`](../../org_frontier/studies/early_offset_switch/) |
+| 2026-11-30 | [Three heavier voters, and the jump is still later](2026-11-30-three-heavy-voters-still-jump-later.md) | [`org_frontier/studies/five_party_two_light_joint/`](../../org_frontier/studies/five_party_two_light_joint/) |
 | 2026-11-30 | [A second, easier-to-trigger learner](2026-11-30-a-second-easier-learner.md) | [`org_frontier/studies/second_latch_learner/`](../../org_frontier/studies/second_latch_learner/) |
 | 2026-11-30 | [Why the cut opens an off-path](2026-11-30-why-the-cut-opens-an-off-path.md) | [`org_frontier/studies/why_cut_opens_off_path/`](../../org_frontier/studies/why_cut_opens_off_path/) |
 | 2026-11-30 | [The two light voters jump later, by two](2026-11-30-the-two-light-voters-jump-later.md) | [`org_frontier/studies/f1_joint_cut/`](../../org_frontier/studies/f1_joint_cut/) |
@@ -91,6 +93,7 @@ every number in it.
 | 2026-11-28 | [One ratio explains the cause value at every cut, including the coordinator's](2026-11-28-one-ratio-every-cut.md) | [`org_frontier/studies/cause_mixed_cuts/`](../../org_frontier/studies/cause_mixed_cuts/) |
 | 2026-11-28 | [Why a ring scores the same in every state](2026-11-28-why-every-state-gives-the-same-score.md) | [`org_frontier/studies/ring_gauge/`](../../org_frontier/studies/ring_gauge/) |
 | 2026-11-28 | [A memory that slips](2026-11-28-a-memory-that-slips.md) | [`org_frontier/studies/noisy_learner/`](../../org_frontier/studies/noisy_learner/) |
+| 2026-11-30 | [The leftover unit follows the size of the leftover group](2026-11-30-the-leftover-unit-follows-the-size-of-the-leftover-group.md) | [`org_frontier/studies/leftover_unit_follows_group_size/`](../../org_frontier/studies/leftover_unit_follows_group_size/) |
 | 2026-11-28 | [The cause formula works for any group of people, not just one or all of them](2026-11-28-cause-any-group.md) | [`org_frontier/studies/cause_subset_cuts/`](../../org_frontier/studies/cause_subset_cuts/) |
 | 2026-11-28 | [Which networks does PyPhi's early stop get wrong?](2026-11-28-which-networks-disagree-with-a-full-search.md) | [`org_frontier/studies/disagreement_predictor/`](../../org_frontier/studies/disagreement_predictor/) |
 | 2026-11-28 | [The switch for four, five and six voters, to the fourth decimal](2026-11-28-the-switch-for-four-five-and-six-voters.md) | [`org_frontier/studies/or_switch_fine4/`](../../org_frontier/studies/or_switch_fine4/) |
