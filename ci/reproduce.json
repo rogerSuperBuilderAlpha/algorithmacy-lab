@@ -5001,13 +5001,13 @@
    "source": "org_frontier/threads/momentary/THREAD.md"
   },
   {
-   "name": "why-free-cut-cause-is-three",
-   "cmd": "python org_frontier/studies/why_free_cut_cause_is_three/run.py --quick",
-   "expect": [
-    "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
-   ],
-   "timeout": 300,
-   "source": "org_frontier/studies/why_free_cut_cause_is_three/FINDINGS.md"
+    "name": "why-free-cut-cause-is-three",
+    "cmd": "python org_frontier/studies/why_free_cut_cause_is_three/run.py --quick",
+    "expect": [
+      "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+    ],
+    "timeout": 300,
+    "source": "org_frontier/studies/why_free_cut_cause_is_three/FINDINGS.md"
   },
   {
    "name": "engagement-blind",
@@ -6451,13 +6451,13 @@
    "source": "org_frontier/studies/five_six_node_quorum_ties/FINDINGS.md"
   },
   {
-   "name": "why-peel-cut-free",
-   "cmd": "python org_frontier/studies/why_peel_cut_free/run.py --quick",
-   "expect": [
-    "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
-   ],
-   "timeout": 300,
-   "source": "org_frontier/studies/why_peel_cut_free/FINDINGS.md"
+    "name": "why-peel-cut-free",
+    "cmd": "python org_frontier/studies/why_peel_cut_free/run.py --quick",
+    "expect": [
+      "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+    ],
+    "timeout": 300,
+    "source": "org_frontier/studies/why_peel_cut_free/FINDINGS.md"
   },
   {
    "name": "noise-placement",
@@ -10028,13 +10028,15 @@
    "source": "org_frontier/studies/asymmetric_cut_value/FINDINGS.md"
   },
   {
-   "name": "why_cut_opens_off_path",
-   "cmd": "python org_frontier/studies/why_cut_opens_off_path/run.py --quick",
+   "name": "absdiff-core-loss",
+   "cmd": "python org_frontier/studies/absdiff_core_loss/run.py --quick",
    "expect": [
-    "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000"
+    "C1 r=0.20/0.40 controls (0.503242/0.169599, 0.680000/0.275868): PASS",
+    "triad absdiff k=3 uniform r=0.22 whole=0.459613 full=no",
+    "triad absdiff k=3 ordinal r=0.22 whole=0.620013 full=yes"
    ],
    "timeout": 120,
-   "source": "org_frontier/studies/why_cut_opens_off_path/FINDINGS.md"
+   "source": "org_frontier/studies/absdiff_core_loss/FINDINGS.md"
   }
  ]
 }
