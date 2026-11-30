@@ -9493,6 +9493,17 @@
   },
   {
    "kind": "study",
+   "id": "allon_pairs_are_zero",
+   "title": "allon_pairs_are_zero",
+   "finding": "Hypotheses were committed first at `a9eaecddf57a9ab11b8c967a9d469e7dbbedfa7e` (`study/nov30-allon-pairs-are-zero-hyp`). The run used that text as written. H1, H2, H3, H4, and H5 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
+   "path": "org_frontier/studies/allon_pairs_are_zero",
+   "reproduce": [
+    "python org_frontier/studies/allon_pairs_are_zero/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "alphabet_ladder_hub",
    "title": "Alphabet ladder: two, three and four possible answers on the same vote hub",
    "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
@@ -14080,17 +14091,6 @@
    "path": "org_frontier/studies/w2111_zero_quota4",
    "reproduce": [
     "python org_frontier/studies/w2111_zero_quota4/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "w2111_zero_quota5",
-   "title": "w2111_zero_quota5",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 5 at η = 0.20, ε = 0.465. Hypotheses committed first (`28a67675a6ba3b97b7f1daa327af67c028291b34`), before any Phi at this quota and this (η, ε) of this rule. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
-   "path": "org_frontier/studies/w2111_zero_quota5",
-   "reproduce": [
-    "python org_frontier/studies/w2111_zero_quota5/run.py --quick"
    ],
    "runtime": "fast"
   },
