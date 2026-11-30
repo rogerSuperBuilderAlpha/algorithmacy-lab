@@ -10995,6 +10995,17 @@
   },
   {
    "kind": "study",
+   "id": "hub_dependent_incoming_both",
+   "title": "hub_dependent_incoming_both",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/hub_dependent_incoming_both/hypotheses.md) and committed (`a6c4231d3`, branch `study/nov30-topo-batch40`) before any new directed cut was scored for this forward-looking question, and before any one-platform NAND free-cut system, any two-platform not-A free-cut system, any three-platform platform-and-not-A free-cut system, or any…",
+   "path": "org_frontier/studies/hub_dependent_incoming_both",
+   "reproduce": [
+    "python org_frontier/studies/hub_dependent_incoming_both/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "hub_floor_uniqueness",
    "title": "Hub floor uniqueness (#48)",
    "finding": "form achieving Φ = n−1 at the 2(n−1) edge floor. On hub topology the",
@@ -11760,17 +11771,6 @@
    "path": "org_frontier/studies/matched_imputer_exact_phi",
    "reproduce": [
     "python org_frontier/studies/matched_imputer_exact_phi/analyze_matched.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "median_ratio_k5",
-   "title": "Fresh test of the 3k − 2 core-to-whole ratio at five answer values",
-   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
-   "path": "org_frontier/studies/median_ratio_k5",
-   "reproduce": [
-    "python org_frontier/studies/median_ratio_k5/run.py --quick"
    ],
    "runtime": "fast"
   },
