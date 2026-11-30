@@ -202,7 +202,9 @@ def analyse_state(st):
 
 def is_all_five(row):
     pu, mu = set(row["plus_union"]), set(row["minus_union"])
-    return (pu == FULL and mu and mu < FULL) or (mu == FULL and pu and pu < FULL)
+    # Explicit bool(): a raw "and"/"or" can return a set, and "False == set()" is
+    # True, which made 14 empty-plus / all-five-minus cases look like H4 misses.
+    return bool((pu == FULL and 0 < len(mu) < 5) or (mu == FULL and 0 < len(pu) < 5))
 
 
 def is_exclusive_set_shape(row):
