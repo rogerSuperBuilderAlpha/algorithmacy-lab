@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 456,
+  "study": 457,
   "foundations": 9,
   "open": 15
  },
@@ -10995,17 +10995,6 @@
   },
   {
    "kind": "study",
-   "id": "hub_dependent_incoming_both",
-   "title": "hub_dependent_incoming_both",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/hub_dependent_incoming_both/hypotheses.md) and committed (`a6c4231d3`, branch `study/nov30-topo-batch40`) before any new directed cut was scored for this forward-looking question, and before any one-platform NAND free-cut system, any two-platform not-A free-cut system, any three-platform platform-and-not-A free-cut system, or any…",
-   "path": "org_frontier/studies/hub_dependent_incoming_both",
-   "reproduce": [
-    "python org_frontier/studies/hub_dependent_incoming_both/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "hub_floor_uniqueness",
    "title": "Hub floor uniqueness (#48)",
    "finding": "form achieving Φ = n−1 at the 2(n−1) edge floor. On hub topology the",
@@ -11309,6 +11298,17 @@
    "path": "org_frontier/studies/learning_coordinator",
    "reproduce": [
     "python org_frontier/studies/learning_coordinator/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "leftover_unit_and_peel_at_six",
+   "title": "leftover_unit_and_peel_at_six",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_and_peel_at_six/hypotheses.md) and committed (`61efd3e35`, branch `study/nov30-topo-batch37b`) before any six-platform leftover-unit or six-platform free-cut system was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/leftover_unit_and_peel_at_six",
+   "reproduce": [
+    "python org_frontier/studies/leftover_unit_and_peel_at_six/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -13992,6 +13992,17 @@
    "path": "org_frontier/studies/w2111_early_stop_error",
    "reproduce": [
     "python org_frontier/studies/w2111_early_stop_error/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "w2111_stop_at_zero",
+   "title": "w2111_stop_at_zero",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 3 at η = 0.20, ε = 0.465. Hypotheses committed first (`cd0390c71729f23788fc4d1d1ed5b849f007f82b`), before any Phi at this (η, ε) of this rule. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/w2111_stop_at_zero",
+   "reproduce": [
+    "python org_frontier/studies/w2111_stop_at_zero/run.py --quick"
    ],
    "runtime": "fast"
   },
