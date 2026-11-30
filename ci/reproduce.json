@@ -10625,11 +10625,14 @@
       "source": "org_frontier/studies/people_cause_any_quota/FINDINGS.md"
     },
     {
-      "name": "seven_chain_vs_parts",
-      "cmd": "python org_frontier/studies/seven_chain_vs_parts/run.py --quick",
-      "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
+      "name": "f1-g222-census",
+      "cmd": "python org_frontier/studies/f1_g222_census/run.py --quick",
+      "expect": [
+        "f1_g222_census F1 n=32 G_class=8 eta=0.2 eps=0.475 one_light_f1=11110,11101 one_light_g=111110,111101",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
       "timeout": 120,
-      "source": "org_frontier/studies/seven_chain_vs_parts/FINDINGS.md"
+      "source": "org_frontier/studies/f1_g222_census/FINDINGS.md"
     }
   ]
 }

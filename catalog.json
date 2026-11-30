@@ -10445,6 +10445,17 @@
   },
   {
    "kind": "study",
+   "id": "f1_g222_census",
+   "title": "f1_g222_census",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all 32 states of F1, (2,2,1,1) quota 4, and of eight class representatives of (2,2,2,1,1) quota 4, at η = 0.20, ε = 0.475. Hypotheses committed first (`75ce56ce28ffc6828d7757955b3f24f758edcee9`), before any Phi at this (η, ε) of these rules. Results: `results/results.json`",
+   "path": "org_frontier/studies/f1_g222_census",
+   "reproduce": [
+    "python org_frontier/studies/f1_g222_census/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "f1_joint_cut",
    "title": "f1_joint_cut",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11111 on (2,2,1,1), quota 4. Hypotheses committed first (`d555d559ef4cd8b6ff020d6e3f86aecca7db273e`)",
@@ -12958,17 +12969,6 @@
    "path": "org_frontier/studies/second_parity_holdout",
    "reproduce": [
     "python org_frontier/studies/second_parity_holdout/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "seven_chain_vs_parts",
-   "title": "Does the longer chain with a learner hang together?",
-   "finding": "Hypotheses were committed first at `ad23dc8984b9c845888a2dc611efde1be7e1f3b0` (`study/nov30-seven-chain-vs-parts-hyp`). The run used that text as written. H1, H2, H3, H4, and H5 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
-   "path": "org_frontier/studies/seven_chain_vs_parts",
-   "reproduce": [
-    "python org_frontier/studies/seven_chain_vs_parts/run.py --quick"
    ],
    "runtime": "fast"
   },
