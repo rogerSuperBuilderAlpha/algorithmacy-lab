@@ -11622,17 +11622,6 @@
   },
   {
    "kind": "study",
-   "id": "median_ratio_k5",
-   "title": "Fresh test of the 3k − 2 core-to-whole ratio at five answer values",
-   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
-   "path": "org_frontier/studies/median_ratio_k5",
-   "reproduce": [
-    "python org_frontier/studies/median_ratio_k5/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "mediator_also_learns",
    "title": "A mediator that also learns",
    "finding": "Hypotheses were committed first at `a8f6e3eb7e684abc672fe4f748cc86e5e0082d67` (`study/nov30-mediator-also-learns-hyp`). The run used that text as written. H1–H5 all SUPPORTED. No prediction failed. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell only",
@@ -12145,6 +12134,17 @@
    "path": "org_frontier/studies/other_states_near_switch",
    "reproduce": [
     "python org_frontier/studies/other_states_near_switch/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "outgoing_cause_is_platform_count",
+   "title": "outgoing_cause_is_platform_count",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/outgoing_cause_is_platform_count/hypotheses.md) and committed (`2d9a1b88`, branch `study/nov30-topo-batch36`) before any five-platform free-cut system was built or scored, and before any outgoing or both-ways cut was scored on a system that uses a platform-and-not-A partner or a NAND or not-A partner at a size other than three platforms",
+   "path": "org_frontier/studies/outgoing_cause_is_platform_count",
+   "reproduce": [
+    "python org_frontier/studies/outgoing_cause_is_platform_count/run.py --quick"
    ],
    "runtime": "fast"
   },
