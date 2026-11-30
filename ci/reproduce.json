@@ -3472,7 +3472,7 @@
    "name": "listener-zero-any-a",
    "cmd": "python org_frontier/studies/listener_zero_any_a/run.py --quick",
    "expect": [
-    "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+    "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
    ],
    "timeout": 300,
    "source": "org_frontier/studies/listener_zero_any_a/FINDINGS.md"
@@ -9926,6 +9926,15 @@
    ],
    "timeout": 120,
    "source": "org_frontier/studies/specified_cause_mode/FINDINGS.md"
+  },
+  {
+   "name": "why_l0_cause_still_matches",
+   "cmd": "python org_frontier/studies/why_l0_cause_still_matches/run.py --quick",
+   "expect": [
+    "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000"
+   ],
+   "timeout": 120,
+   "source": "org_frontier/studies/why_l0_cause_still_matches/FINDINGS.md"
   },
   {
    "name": "asymmetric-noise-law",
