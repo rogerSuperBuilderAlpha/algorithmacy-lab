@@ -7,3 +7,5 @@
 Nudge 1 (2026-11-30): trigger CI after the atlas pin; no new results.
 
 Nudge 2 (2026-11-30): trigger CI after the atlas pin; no new results.
+
+Nudge 3 (2026-11-30): trigger CI after the atlas pin; no new results.
