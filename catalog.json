@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 405,
+  "study": 406,
   "foundations": 9,
   "open": 15
  },
@@ -11122,6 +11122,17 @@
    "path": "org_frontier/studies/learning_coordinator",
    "reproduce": [
     "python org_frontier/studies/learning_coordinator/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "leftover_unit_follows_group_size",
+   "title": "leftover_unit_follows_group_size",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_follows_group_size/hypotheses.md) and committed (`d69aada8`, branch `study/nov30-topo-batch31`) before any system with a leftover group of size other than 3 or 4 was built or scored in the listeners-off state. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/leftover_unit_follows_group_size",
+   "reproduce": [
+    "python org_frontier/studies/leftover_unit_follows_group_size/run.py --quick"
    ],
    "runtime": "fast"
   },
