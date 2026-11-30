@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 395,
+  "study": 396,
   "foundations": 9,
   "open": 15
  },
@@ -9510,6 +9510,17 @@
    "path": "org_frontier/studies/asymmetric_cut_value",
    "reproduce": [
     "python org_frontier/studies/asymmetric_cut_value/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "asymmetric_hub_cut",
+   "title": "How much a cut from the hub to its people costs when the two kinds of noise are uneven",
+   "finding": "Pre-registration: GitHub commit `7822760cb3f700e4700dce9c740ecb121255959b` (hypotheses, laws, predictions; before the official grid ran). `run.py` was written after that commit and was not changed after the official run. Pinned PyPhi 1.2.1.dev1470+gb78d0e342",
+   "path": "org_frontier/studies/asymmetric_hub_cut",
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_hub_cut/run.py --quick"
    ],
    "runtime": "fast"
   },
