@@ -11710,17 +11710,6 @@
   },
   {
    "kind": "study",
-   "id": "median_ratio_k5",
-   "title": "Fresh test of the 3k − 2 core-to-whole ratio at five answer values",
-   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
-   "path": "org_frontier/studies/median_ratio_k5",
-   "reproduce": [
-    "python org_frontier/studies/median_ratio_k5/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "mediator_also_learns",
    "title": "A mediator that also learns",
    "finding": "Hypotheses were committed first at `a8f6e3eb7e684abc672fe4f748cc86e5e0082d67` (`study/nov30-mediator-also-learns-hyp`). The run used that text as written. H1–H5 all SUPPORTED. No prediction failed. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell only",
@@ -12837,6 +12826,17 @@
    "path": "org_frontier/studies/rival_platforms",
    "reproduce": [
     "python org_frontier/studies/rival_platforms/analyze_rival.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "rule_r_beyond_five",
+   "title": "Does the two-ends rule still predict which count profiles bind, at three and six parties?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9 for binding, equality tolerance 1e-6. Hypotheses",
+   "path": "org_frontier/studies/rule_r_beyond_five",
+   "reproduce": [
+    "python org_frontier/studies/rule_r_beyond_five/score.py"
    ],
    "runtime": "fast"
   },
