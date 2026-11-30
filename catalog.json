@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 401,
+  "study": 402,
   "foundations": 9,
   "open": 15
  },
@@ -10431,6 +10431,15 @@
     "python org_frontier/studies/five_party_ties/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "five_party_two_light_joint",
+   "title": "five_party_two_light_joint",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 111111 on (2,2,2,1,1), quota 4. Hypotheses committed first (`ed13ecf6eafb28bf4798b5e03b1fc64979fa1b4e`), before any Phi for this rule",
+   "path": "org_frontier/studies/five_party_two_light_joint",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
