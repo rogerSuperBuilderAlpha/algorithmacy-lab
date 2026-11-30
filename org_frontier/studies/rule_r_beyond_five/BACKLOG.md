@@ -5,3 +5,5 @@
 3. **The ten distinct six-party binder scores**, and why 0101010 (and its reverse-complement) are so slow.
 
 Status: none of these has been started yet (as of study/rule-r-beyond-five-b).
+
+CI nudge after atlas pin 78405d170.
