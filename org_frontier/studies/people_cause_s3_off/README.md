@@ -5,3 +5,5 @@ When everyone is off, a three-person outgoing cut is free exactly when the quota
 Official grid: 96 all-off networks. All bars held; no predictions refuted.
 
 Pre-registered at [`ace5e148`](https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/commit/ace5e148d20641d8425edab90b9880922d8b3919). Files: [hypotheses.md](hypotheses.md), [laws.py](laws.py), [gen_predictions.py](gen_predictions.py), [predictions.json](predictions.json), [run.py](run.py), [results/results.json](results/results.json), [FINDINGS.md](FINDINGS.md), [BACKLOG.md](BACKLOG.md).
+
+<!-- ci nudge 1 -->
