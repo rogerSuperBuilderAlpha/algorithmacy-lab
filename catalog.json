@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 416,
+  "study": 417,
   "foundations": 9,
   "open": 15
  },
@@ -9466,6 +9466,17 @@
    "path": "org_frontier/studies/algo_transparency",
    "reproduce": [
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "all_off_f1_and_five",
+   "title": "all_off_f1_and_five",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of the all-off state of (2,2,1,1), quota 4, and of (2,2,2,1,1), quota 4. Hypotheses committed first (`348e5b8c7c1b691136305346b924d5063aa227fe`), before any Phi for these all-off states",
+   "path": "org_frontier/studies/all_off_f1_and_five",
+   "reproduce": [
+    "python org_frontier/studies/all_off_f1_and_five/run.py --quick"
    ],
    "runtime": "fast"
   },
