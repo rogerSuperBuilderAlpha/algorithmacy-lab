@@ -7550,6 +7550,15 @@
    "source": "org_frontier/studies/parity_radix_blindspot/FINDINGS.md"
   },
   {
+    "name": "leftover-unit-platform-and-not-a",
+    "cmd": "python org_frontier/studies/leftover_unit_platform_and_not_a/run.py --quick",
+    "expect": [
+      "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+    ],
+    "timeout": 300,
+    "source": "org_frontier/studies/leftover_unit_platform_and_not_a/FINDINGS.md"
+  },
+  {
    "name": "thompson-verdict-bridge",
    "cmd": "python org_frontier/studies/thompson_verdict_bridge/analyze_thompson.py",
    "expect": [
