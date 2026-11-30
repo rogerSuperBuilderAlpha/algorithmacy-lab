@@ -1,0 +1,835 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "eps": 1e-09,
+ "rates": [
+  0.4,
+  0.45,
+  0.5,
+  0.55,
+  0.6,
+  0.65,
+  0.7,
+  0.75,
+  0.8,
+  0.85,
+  0.9,
+  0.95,
+  1.0
+ ],
+ "r_u": null,
+ "r_o": null,
+ "hypotheses": {
+  "H1": "REFUTED",
+  "H2": "REFUTED",
+  "H3": "SUPPORTED",
+  "H4": "REFUTED",
+  "H5": "REFUTED"
+ },
+ "rows": [
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.4,
+   "shape": "uniform",
+   "whole_phi": 0.610557772719564,
+   "full_core": true,
+   "peak_states": [
+    "222"
+   ],
+   "peak_cores": {
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.610557772719564
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.4,
+   "shape": "ordinal",
+   "whole_phi": 0.8423460010384651,
+   "full_core": true,
+   "peak_states": [
+    "222"
+   ],
+   "peak_cores": {
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.8423460010384651
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.45,
+   "shape": "uniform",
+   "whole_phi": 0.4370919448050102,
+   "full_core": true,
+   "peak_states": [
+    "222"
+   ],
+   "peak_cores": {
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.4370919448050102
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.45,
+   "shape": "ordinal",
+   "whole_phi": 0.2068881605770406,
+   "full_core": true,
+   "peak_states": [
+    "020"
+   ],
+   "peak_cores": {
+    "020": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.2068881605770406
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.5,
+   "shape": "uniform",
+   "whole_phi": 0.2924812503605781,
+   "full_core": true,
+   "peak_states": [
+    "222"
+   ],
+   "peak_cores": {
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.2924812503605781
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.5,
+   "shape": "ordinal",
+   "whole_phi": 0.19727580437534534,
+   "full_core": true,
+   "peak_states": [
+    "020",
+    "222"
+   ],
+   "peak_cores": {
+    "020": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.19727580437534534
+    },
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.19727580437534534
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.55,
+   "shape": "uniform",
+   "whole_phi": 0.175348559946823,
+   "full_core": true,
+   "peak_states": [
+    "020",
+    "121"
+   ],
+   "peak_cores": {
+    "020": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.175348559946823
+    },
+    "121": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.175348559946823
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.55,
+   "shape": "ordinal",
+   "whole_phi": 0.236035996676122,
+   "full_core": true,
+   "peak_states": [
+    "222"
+   ],
+   "peak_cores": {
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.236035996676122
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.6,
+   "shape": "uniform",
+   "whole_phi": 0.08417100986681399,
+   "full_core": true,
+   "peak_states": [
+    "020"
+   ],
+   "peak_cores": {
+    "020": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.08417100986681399
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.6,
+   "shape": "ordinal",
+   "whole_phi": 0.5078253574945647,
+   "full_core": true,
+   "peak_states": [
+    "222"
+   ],
+   "peak_cores": {
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.5078253574945647
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.65,
+   "shape": "uniform",
+   "whole_phi": 0.01724538533339243,
+   "full_core": true,
+   "peak_states": [
+    "020"
+   ],
+   "peak_cores": {
+    "020": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.01724538533339243
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.65,
+   "shape": "ordinal",
+   "whole_phi": 0.3427606706189223,
+   "full_core": true,
+   "peak_states": [
+    "222"
+   ],
+   "peak_cores": {
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.3427606706189223
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.7,
+   "shape": "uniform",
+   "whole_phi": 0.0172453853333925,
+   "full_core": true,
+   "peak_states": [
+    "111",
+    "121",
+    "212",
+    "222"
+   ],
+   "peak_cores": {
+    "111": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.0172453853333925
+    },
+    "121": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.0172453853333925
+    },
+    "212": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.0172453853333925
+    },
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.0172453853333925
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.7,
+   "shape": "ordinal",
+   "whole_phi": 0.401207189671547,
+   "full_core": true,
+   "peak_states": [
+    "222"
+   ],
+   "peak_cores": {
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.401207189671547
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.75,
+   "shape": "uniform",
+   "whole_phi": 0.047791406655650355,
+   "full_core": false,
+   "peak_states": [
+    "010",
+    "020",
+    "111",
+    "121",
+    "212",
+    "222"
+   ],
+   "peak_cores": {
+    "010": {
+     "core": [
+      "W",
+      "S"
+     ],
+     "phi": 0.06372187554086714
+    },
+    "020": {
+     "core": [
+      "W",
+      "S"
+     ],
+     "phi": 0.06372187554086714
+    },
+    "111": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.047791406655650355
+    },
+    "121": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.047791406655650355
+    },
+    "212": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.047791406655650355
+    },
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.047791406655650355
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.75,
+   "shape": "ordinal",
+   "whole_phi": 0.610557772719564,
+   "full_core": true,
+   "peak_states": [
+    "222"
+   ],
+   "peak_cores": {
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.610557772719564
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.8,
+   "shape": "uniform",
+   "whole_phi": 0.08417100986681406,
+   "full_core": false,
+   "peak_states": [
+    "010",
+    "020",
+    "111",
+    "121",
+    "212",
+    "222"
+   ],
+   "peak_cores": {
+    "010": {
+     "core": [
+      "W",
+      "S"
+     ],
+     "phi": 0.10521376233351774
+    },
+    "020": {
+     "core": [
+      "S",
+      "C"
+     ],
+     "phi": 0.10521376233351752
+    },
+    "111": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.08417100986681403
+    },
+    "121": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.08417100986681396
+    },
+    "212": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.08417100986681406
+    },
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.08417100986681396
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.8,
+   "shape": "ordinal",
+   "whole_phi": 0.32355358778646776,
+   "full_core": true,
+   "peak_states": [
+    "222"
+   ],
+   "peak_cores": {
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.32355358778646776
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.85,
+   "shape": "uniform",
+   "whole_phi": 0.12661713050914306,
+   "full_core": false,
+   "peak_states": [
+    "010",
+    "020",
+    "111",
+    "121",
+    "212",
+    "222"
+   ],
+   "peak_cores": {
+    "010": {
+     "core": [
+      "W",
+      "S"
+     ],
+     "phi": 0.1489613300107567
+    },
+    "020": {
+     "core": [
+      "W",
+      "S"
+     ],
+     "phi": 0.14896133001075648
+    },
+    "111": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.12661713050914306
+    },
+    "121": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.12661713050914292
+    },
+    "212": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.12661713050914306
+    },
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.12661713050914292
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.85,
+   "shape": "ordinal",
+   "whole_phi": 0.31904960205500044,
+   "full_core": true,
+   "peak_states": [
+    "222"
+   ],
+   "peak_cores": {
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.31904960205500044
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.9,
+   "shape": "uniform",
+   "whole_phi": 0.1753485599468231,
+   "full_core": false,
+   "peak_states": [
+    "010",
+    "020",
+    "111",
+    "121",
+    "212",
+    "222"
+   ],
+   "peak_cores": {
+    "010": {
+     "core": [
+      "S",
+      "C"
+     ],
+     "phi": 0.19483173327424794
+    },
+    "020": {
+     "core": [
+      "W",
+      "S"
+     ],
+     "phi": 0.19483173327424771
+    },
+    "111": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.17534855994682305
+    },
+    "121": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.1753485599468231
+    },
+    "212": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.17534855994682305
+    },
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.1753485599468231
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.9,
+   "shape": "ordinal",
+   "whole_phi": 0.3073329023139395,
+   "full_core": true,
+   "peak_states": [
+    "222"
+   ],
+   "peak_cores": {
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.3073329023139395
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.95,
+   "shape": "uniform",
+   "whole_phi": 0.2305715660739174,
+   "full_core": false,
+   "peak_states": [
+    "010",
+    "020"
+   ],
+   "peak_cores": {
+    "010": {
+     "core": [
+      "S",
+      "C"
+     ],
+     "phi": 0.2427069116567553
+    },
+    "020": {
+     "core": [
+      "W",
+      "S"
+     ],
+     "phi": 0.24270691165675518
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 0.95,
+   "shape": "ordinal",
+   "whole_phi": 0.28858249028922534,
+   "full_core": true,
+   "peak_states": [
+    "222"
+   ],
+   "peak_cores": {
+    "222": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.28858249028922534
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 1.0,
+   "shape": "uniform",
+   "whole_phi": 0.2924812503605781,
+   "full_core": true,
+   "peak_states": [
+    "010",
+    "020"
+   ],
+   "peak_cores": {
+    "010": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.2924812503605781
+    },
+    "020": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.2924812503605781
+    }
+   }
+  },
+  {
+   "kind": "triad",
+   "rule": "min",
+   "k": 3,
+   "r": 1.0,
+   "shape": "ordinal",
+   "whole_phi": 0.2719275595385311,
+   "full_core": true,
+   "peak_states": [
+    "121"
+   ],
+   "peak_cores": {
+    "121": {
+     "core": [
+      "W",
+      "S",
+      "C"
+     ],
+     "phi": 0.2719275595385311
+    }
+   }
+  }
+ ]
+}
