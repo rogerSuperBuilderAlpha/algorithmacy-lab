@@ -327,6 +327,7 @@ Multi-experiment batteries on one theme.
 - **[Agent tool core (#38)](org_frontier/studies/agent_tool_core/README.md)** — same way an inference model does (#4, #9): unused / read-only stays
 - **[AI fidelity displace (#40)](org_frontier/studies/ai_fidelity_displace/README.md)** — the counterpart’s policy displaces C at **full** fidelity only
 - **[Algorithmic transparency (#34)](org_frontier/studies/algo_transparency/README.md)** — not channel transparency (#24). **Publish-unread** is theater: F stays
+- **[all_off_f1_and_five](org_frontier/studies/all_off_f1_and_five/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of the all-off state of (2,2,1,1), quota 4, and of (2,2,2,1,1), quota 4
 - **[Alphabet ladder: two, three and four possible answers on the same vote hub](org_frontier/studies/alphabet_ladder_hub/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`
 - **[Only some parties read the learner, "and" version](org_frontier/studies/and_readers/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `c3eac45d`
 - **[How much a cut of both kinds of links costs when the two kinds of noise are uneven](org_frontier/studies/asymmetric_both_families_cut/README.md)** — Official 64-network grid. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered in GitHub commit `d6129f8701323b3dce0b14c58f20c28e65f37a9b` before the grid ran
@@ -519,7 +520,6 @@ Multi-experiment batteries on one theme.
 - **[MARL emergent learn (#41)](org_frontier/studies/marl_emergent_learn/README.md)** — predict task learnability (AUC emerg→success 0.555; emerg→easy 0.485)
 - **[Do the three-node match-pattern statements carry to four AND-type nodes?](org_frontier/studies/match_pattern_four_nodes/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by
 - **[Topology-matched imputer under exact Φ (agenda V4 #5)](org_frontier/studies/matched_imputer_exact_phi/README.md)** — ring exact=1.000 on ring triadics) and beat mismatched priors on
-- **[Fresh test of the 3k − 2 core-to-whole ratio at five answer values](org_frontier/studies/median_ratio_k5/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`
 - **[A mediator that also learns](org_frontier/studies/mediator_also_learns/README.md)** — Hypotheses were committed first at `a8f6e3eb7e684abc672fe4f748cc86e5e0082d67` (`study/nov30-mediator-also-learns-hyp`). The run used that text as written
 - **[Mediator hierarchy census (agenda #15)](org_frontier/studies/mediator_hierarchy_census/README.md)** — occupied level** (apex, mid if present, leaf); Φ is **flat in depth** (2.0 at
 - **[Memory rules: deterministic self-loops on quorum hubs](org_frontier/studies/memory_rules/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
