@@ -13561,8 +13561,10 @@
    "title": "Three-group rule on a fresh sample of one-sided four-party overlaps",
    "finding": "New PyPhi runs: 128 one-sided four-party rules, drawn with seed 1 by the same procedure as `four_party_ties.sample` and `three_group_four_party`. The seed-1 sample shares 0 rules with the published seed-0 sample. Hypotheses (`hypotheses.md`, commit `5c351445` on `study/three-group-four-party-seed1`) were fixed before any run of `run.py` or `score.py`",
    "path": "org_frontier/studies/three_group_four_party_seed1",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/three_group_four_party_seed1/score.py"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
