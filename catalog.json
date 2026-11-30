@@ -12714,8 +12714,10 @@
    "title": "Why a count profile and its reverse-complement can have different default scores",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), equality tolerance 1e-6; one full tie table per profile. Hypotheses (`hypotheses.md`,",
    "path": "org_frontier/studies/reverse_complement_default",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/reverse_complement_default/score.py"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
