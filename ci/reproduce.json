@@ -9417,6 +9417,19 @@
    "source": "org_frontier/studies/five_party_joint_cut/FINDINGS.md"
   },
   {
+   "name": "f1-joint-cut",
+   "cmd": "python org_frontier/studies/f1_joint_cut/run.py --quick",
+   "expect": [
+    "A10 eta=0.1 state=11111 pred=0.4713472934 window=(0.47035, 0.47235]",
+    "A15 eta=0.15 state=11111 pred=0.4630541826 window=(0.46205, 0.46405]",
+    "A20 eta=0.2 state=11111 pred=0.4583974397 window=(0.45740, 0.45940]",
+    "A30 eta=0.3 state=11111 pred=0.4593032817 window=(0.45830, 0.46030]",
+    "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+   ],
+   "timeout": 120,
+   "source": "org_frontier/studies/f1_joint_cut/FINDINGS.md"
+  },
+  {
    "name": "weighted-step-test",
    "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
    "expect": [
@@ -10125,15 +10138,13 @@
    "source": "org_frontier/studies/min_triad_core_loss/FINDINGS.md"
   },
   {
-   "name": "asymmetric-both-families-cut",
-   "cmd": "python org_frontier/studies/asymmetric_both_families_cut/run.py --quick",
+   "name": "why_cut_opens_off_path",
+   "cmd": "python org_frontier/studies/why_cut_opens_off_path/run.py --quick",
    "expect": [
-    "p10=0.12 p01=0.12 q10=0.17 q01=0.17 m=4 k=4 on sys=0.784493 law=0.784493 e1s1eff=0.645978 pred=0.645978 e1s1cau=0.506999 pred=0.506999 e2s1eff=0.951344 pred=0.951344 e1s2eff=0.934003 pred=0.934003",
-    "p10=0.07 p01=0.25 q10=0.08 q01=0.29 m=4 k=4 on sys=0.328377 law=0.328377 e1s1eff=0.840278 pred=0.840278 e1s1cau=0.248176 pred=0.248176 e2s1eff=1.243156 pred=1.243156 e1s2eff=1.166956 pred=1.166956",
-    "p10=0.07 p01=0.25 q10=0.08 q01=0.29 m=4 k=1 off sys=0.521632 law=0.521632 e1s1eff=0.327283 pred=0.327283 e1s1cau=0.715398 pred=0.715398 e2s1eff=0.488514 pred=0.488514 e1s2eff=0.474529 pred=0.474529"
+    "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000"
    ],
-   "timeout": 300,
-   "source": "org_frontier/studies/asymmetric_both_families_cut/FINDINGS.md"
+   "timeout": 120,
+   "source": "org_frontier/studies/why_cut_opens_off_path/FINDINGS.md"
   }
  ]
 }
