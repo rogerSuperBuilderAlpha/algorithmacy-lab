@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [When the other side of a one-person cut is also free](2026-11-30-when-the-other-side-of-a-one-person-cut-is-also-free.md) | [`org_frontier/studies/people_cause_mid/`](../../org_frontier/studies/people_cause_mid/) |
 | 2026-11-30 | [The rule about the two ends of a count rule still holds at three and six parties](2026-11-30-the-pivotal-ends-rule-holds-at-three-and-six.md) | [`org_frontier/studies/rule_r_beyond_five/`](../../org_frontier/studies/rule_r_beyond_five/) |
 | 2026-11-30 | [When a one-person outgoing cut is free](2026-11-30-when-a-one-person-cut-is-free.md) | [`org_frontier/studies/people_effect_free/`](../../org_frontier/studies/people_effect_free/) |
 | 2026-11-30 | [The early stop changes the reported score in most states](2026-11-30-early-stop-changes-the-score-across-states.md) | [`org_frontier/studies/early_stop_census/`](../../org_frontier/studies/early_stop_census/) |
