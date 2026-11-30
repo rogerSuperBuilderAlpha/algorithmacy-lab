@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 463,
+  "study": 464,
   "foundations": 9,
   "open": 15
  },
@@ -12598,6 +12598,15 @@
     "python org_frontier/studies/people_cause_s2_off/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "people_cause_s2_off_k2",
+   "title": "The two-person formula at quota two, when everyone is off, uses the flipped mixture weights",
+   "finding": "Official grid: 32 all-off networks at quota 2, eight fresh 4-tuples, m = 2, 3, 4, and 5. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at fec299f3ba6b17bab8d471b0faa6b44a51c2ce8b. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/people_cause_s2_off_k2",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
