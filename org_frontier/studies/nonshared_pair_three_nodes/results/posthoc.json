@@ -1,0 +1,47 @@
+{
+  "states": 416,
+  "three_clause_ok": 416,
+  "clauses": {
+    "disjoint_union": 384,
+    "exclusive_pair": 31,
+    "intersection": 1
+  },
+  "graph_types": {
+    "empty": 266,
+    "vee": 68,
+    "single": 82
+  },
+  "intersection_states": [
+    {
+      "k": 380,
+      "state": 3,
+      "plus": [
+        0
+      ],
+      "minus": [
+        1,
+        2
+      ],
+      "plus_union": [
+        0,
+        1,
+        2
+      ],
+      "minus_union": [
+        1,
+        2
+      ],
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "n_edges": 2
+    }
+  ]
+}
