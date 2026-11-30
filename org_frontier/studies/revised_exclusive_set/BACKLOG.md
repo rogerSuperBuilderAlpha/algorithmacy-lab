@@ -4,3 +4,5 @@
 2. **The containment reading on its own**, pairing the leftover of the larger list with the smaller list, held on the published four-and-two case and is now part of the three-group rule. It has not been tested on another family.
 
 Status: none of these has been started yet (as of study/revised-exclusive-set).
+
+CI nudge after atlas pin 6ac04787e.
