@@ -10763,6 +10763,16 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/leftover_unit_and_peel_at_six/FINDINGS.md"
+    },
+    {
+      "name": "w2111-zero-quota4",
+      "cmd": "python org_frontier/studies/w2111_zero_quota4/run.py --quick",
+      "expect": [
+        "w2111_zero_quota4 W=(2, 1, 1, 1) q=4 eta=0.2 eps=0.465 one_light_off=11110,11101 opposite=8 contrast=11011",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/w2111_zero_quota4/FINDINGS.md"
     }
   ]
 }
