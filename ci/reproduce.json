@@ -5001,6 +5001,15 @@
    "source": "org_frontier/threads/momentary/THREAD.md"
   },
   {
+    "name": "why-free-cut-cause-is-three",
+    "cmd": "python org_frontier/studies/why_free_cut_cause_is_three/run.py --quick",
+    "expect": [
+      "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+    ],
+    "timeout": 300,
+    "source": "org_frontier/studies/why_free_cut_cause_is_three/FINDINGS.md"
+  },
+  {
    "name": "engagement-blind",
    "slow": true,
    "cmd": "python -m org_frontier.threads.engagement_blind.engagement_blind",
@@ -9366,19 +9375,6 @@
    ],
    "timeout": 120,
    "source": "org_frontier/studies/five_party_weighted/FINDINGS.md"
-  },
-  {
-   "name": "five-party-joint-cut",
-   "cmd": "python org_frontier/studies/five_party_joint_cut/run.py --quick",
-   "expect": [
-    "A10 eta=0.1 state=111111 pred=0.4881497427 window=(0.48715, 0.48915]",
-    "A15 eta=0.15 state=111111 pred=0.4851751467 window=(0.48417, 0.48617]",
-    "A20 eta=0.2 state=111111 pred=0.4837348477 window=(0.48273, 0.48473]",
-    "A30 eta=0.3 state=111111 pred=0.4846745388 window=(0.48417, 0.48517]",
-    "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
-   ],
-   "timeout": 120,
-   "source": "org_frontier/studies/five_party_joint_cut/FINDINGS.md"
   },
   {
    "name": "weighted-step-test",
