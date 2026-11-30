@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 360,
+  "study": 361,
   "foundations": 9,
   "open": 15
  },
@@ -10275,6 +10275,17 @@
    "path": "org_frontier/studies/factor_crossover",
    "reproduce": [
     "python org_frontier/studies/factor_crossover/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "family_ties_r_ge2",
+   "title": "When two cut families of a group of three or four tie, the score does not double",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit a93533d414ff66522bb0d77194cd940f8e28ff82. All numbers from `results/results.json`",
+   "path": "org_frontier/studies/family_ties_r_ge2",
+   "reproduce": [
+    "python org_frontier/studies/family_ties_r_ge2/run.py --quick"
    ],
    "runtime": "fast"
   },
