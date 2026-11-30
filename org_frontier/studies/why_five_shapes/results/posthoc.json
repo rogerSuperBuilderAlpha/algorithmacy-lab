@@ -1,0 +1,127 @@
+{
+ "two_clause_ok": 864,
+ "states": 864,
+ "overlap_states": [
+  {
+   "rep": 26760,
+   "state": 31,
+   "type": "C4",
+   "plus": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "minus": [
+    2,
+    3
+   ]
+  },
+  {
+   "rep": 26792,
+   "state": 31,
+   "type": "star",
+   "plus": [
+    0,
+    1,
+    2
+   ],
+   "minus": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "rep": 27304,
+   "state": 31,
+   "type": "star",
+   "plus": [
+    0,
+    1,
+    2
+   ],
+   "minus": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "rep": 33151,
+   "state": 15,
+   "type": "star",
+   "plus": [
+    1,
+    2,
+    3
+   ],
+   "minus": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "rep": 33663,
+   "state": 15,
+   "type": "star",
+   "plus": [
+    1,
+    2,
+    3
+   ],
+   "minus": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "rep": 34687,
+   "state": 15,
+   "type": "C4",
+   "plus": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "minus": [
+    0,
+    1
+   ]
+  }
+ ],
+ "graph_types": {
+  "empty": 678,
+  "C4": 56,
+  "star": 102,
+  "vee": 24,
+  "single": 4
+ },
+ "no_in_scope_classes": [
+  {
+   "rep": 1,
+   "in_scope_binds": 0,
+   "full_class_binds": 24
+  },
+  {
+   "rep": 32767,
+   "in_scope_binds": 0,
+   "full_class_binds": 24
+  },
+  {
+   "rep": 32768,
+   "in_scope_binds": 0,
+   "full_class_binds": 24
+  },
+  {
+   "rep": 65534,
+   "in_scope_binds": 0,
+   "full_class_binds": 24
+  }
+ ]
+}
