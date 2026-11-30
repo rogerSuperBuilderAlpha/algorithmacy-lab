@@ -1,0 +1,11 @@
+C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS
+C2 S3 (XOR, XOR, NOR) incoming-only cause φ is 3, raw φ is 0, effect φ is 0: PASS cause=3.0
+H1 k5_NOR_XOR 0.025s out_cause=5.0 expect=5 both_cause=10.0 expect=10 ok inc_cause=5.0 out_eff=1.0 both_eff=1.0
+H1 k5_notPi_XOR 0.023s out_cause=5.0 expect=5 both_cause=10.0 expect=10 ok inc_cause=5.0 out_eff=1.0 both_eff=1.0
+H1 k5_A_and_notPi_XOR 0.023s out_cause=5.0 expect=5 both_cause=10.0 expect=10 ok inc_cause=5.0 out_eff=1.0 both_eff=1.0
+H2 k3_NOR_Pi_and_notA_XOR 0.006s out_cause=3.0 expect=3 both_cause=6.0 expect=6 ok inc_cause=3.0 out_eff=1.0 both_eff=1.0
+H3 k2_NOR_NAND 0.004s out_cause=2.0 expect=2 both_cause=4.0 expect=4 ok inc_cause=2.0 out_eff=1.0 both_eff=1.0
+H3 k2_NOR_notA 0.004s out_cause=2.0 expect=2 both_cause=4.0 expect=4 ok inc_cause=2.0 out_eff=1.0 both_eff=1.0
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
