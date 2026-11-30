@@ -389,6 +389,17 @@
       "source": "org_frontier/studies/reverse_complement_default/FINDINGS.md"
     },
     {
+      "name": "rule-r-beyond-five",
+      "cmd": "python org_frontier/studies/rule_r_beyond_five/score.py",
+      "expect": [
+        "\"h1_r_fail_nonbinding\": 24",
+        "\"h2_r_pass_binding\": 24",
+        "\"h3_three_matches\": 14"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/rule_r_beyond_five/FINDINGS.md"
+    },
+    {
       "name": "lockstep-four-parties",
       "cmd": "python org_frontier/studies/lockstep_four_parties/run.py --quick",
       "expect": [
