@@ -9354,8 +9354,10 @@
    "title": "A finer grid for where the |W − C| triad loses its full core",
    "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
    "path": "org_frontier/studies/absdiff_fine_grid",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/absdiff_fine_grid/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
