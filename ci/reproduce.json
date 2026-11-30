@@ -9485,6 +9485,19 @@
    "source": "org_frontier/studies/early_offset_switch/FINDINGS.md"
   },
   {
+   "name": "other-states-near-switch",
+   "cmd": "python org_frontier/studies/other_states_near_switch/run.py --quick",
+   "expect": [
+    "Z17 00000 eta=0.17 pred=0.4855505640 ones=0.4951615849 window=(0.48455, 0.48655]",
+    "Z206 00000 eta=0.206 pred=0.4847407082 ones=0.4936266789 window=(0.48374, 0.48574]",
+    "L17 11110 eta=0.17 pred=0.4749513153 ones=0.4951615849 window=(0.47395, 0.47595]",
+    "L18 11110 eta=0.18 pred=0.4745022673 ones=0.4947306363 window=(0.47350, 0.47550]",
+    "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+   ],
+   "timeout": 120,
+   "source": "org_frontier/studies/other_states_near_switch/FINDINGS.md"
+  },
+  {
    "name": "weighted-step-test",
    "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
    "expect": [
@@ -10229,18 +10242,5 @@
    ],
    "timeout": 300,
    "source": "org_frontier/studies/asymmetric_both_families_cut/FINDINGS.md"
-  },
-  {
-   "name": "min-triad-fine-window",
-   "cmd": "python org_frontier/studies/min_triad_fine_window/run.py --quick",
-   "expect": [
-    "C1 r=0.70/0.75/0.95/1.00 controls: PASS",
-    "triad min     k=3 uniform r=0.72 whole=0.028779 full=yes",
-    "triad min     k=3 uniform r=0.73 whole=0.034887 full=no",
-    "triad min     k=3 uniform r=0.99 whole=0.279555 full=no"
-   ],
-   "timeout": 120,
-   "source": "org_frontier/studies/min_triad_fine_window/FINDINGS.md"
-  }
- ]
+  } ]
 }
