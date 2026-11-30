@@ -378,6 +378,17 @@
    "source": "org_frontier/studies/exclusive_set_one_sided/FINDINGS.md"
   },
   {
+   "name": "reverse-complement-default",
+   "cmd": "python org_frontier/studies/reverse_complement_default/score.py",
+   "expect": [
+    "\"profiles\": 62",
+    "\"h1_usual_eq_stored\": 62",
+    "\"h2_flipped_eq_stored_rc\": 62"
+   ],
+   "timeout": 120,
+   "source": "org_frontier/studies/reverse_complement_default/FINDINGS.md"
+  },
+  {
    "name": "lockstep-four-parties",
    "cmd": "python org_frontier/studies/lockstep_four_parties/run.py --quick",
    "expect": [
