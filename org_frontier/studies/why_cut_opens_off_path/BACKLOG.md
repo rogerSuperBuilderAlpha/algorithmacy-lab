@@ -5,3 +5,5 @@
 3. Post hoc here: after the cut, P(L next = 1) is 0.0625 from every L = 0 input. A direct test that this is the average over the 16 settings of S and the parties (exactly one of which is the agree setting) was not pre-registered.
 
 This study tests item 1 of `why_cut_on_lists_hold/BACKLOG.md`.
+
+CI was nudged after the snapshot pin.
