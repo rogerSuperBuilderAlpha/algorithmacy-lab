@@ -1,0 +1,4 @@
+# Backlog
+
+- At everyone-on, the whole group, every pair, and every single person all score exactly 0. A follow-up could ask why those scores are 0 (what the cheapest cut is, and whether a free cut of a single person or a pair is enough).
+- This study scored only 1111111. Other featured states, including everyone-off and only-the-learner-on, were not scored for pairs here.
