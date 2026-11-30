@@ -9482,6 +9482,17 @@
   },
   {
    "kind": "study",
+   "id": "alloff_tt_and_other_states",
+   "title": "alloff_tt_and_other_states",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all-off of (3,2,1,1,1), quota 5, and of one-light-off of (2,2,1,1) and of (2,2,2,1,1). Hypotheses committed first (`76a4d621f5890981a1dc2d6cfc24a37dc50a4538`), before any Phi for these states",
+   "path": "org_frontier/studies/alloff_tt_and_other_states",
+   "reproduce": [
+    "python org_frontier/studies/alloff_tt_and_other_states/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "alphabet_ladder_hub",
    "title": "Alphabet ladder: two, three and four possible answers on the same vote hub",
    "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
@@ -12376,17 +12387,6 @@
    "path": "org_frontier/studies/party_vs_mediator_noise",
    "reproduce": [
     "python org_frontier/studies/party_vs_mediator_noise/analyze_locus.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "people_effect_free",
-   "title": "When a one-person outgoing cut is free",
-   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a one-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 85a8f640af7c1df0b577d182e2930efafa93c125. All bars held; no predictions refuted. Misses: none",
-   "path": "org_frontier/studies/people_effect_free",
-   "reproduce": [
-    "python org_frontier/studies/people_effect_free/run.py --quick"
    ],
    "runtime": "fast"
   },
