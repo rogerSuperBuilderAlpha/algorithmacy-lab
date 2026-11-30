@@ -5,3 +5,5 @@
 3. Still open from `learner_on_negative_phi`: why the log ratio is the same on both sides for a given pair, and why some pairs at this state have forward = partitioned.
 
 This study tests item 1 of `second_negative_cut/BACKLOG.md`.
+
+PR note: CI nudge after the atlas snapshot pin (11b7b754).
