@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 365,
+  "study": 366,
   "foundations": 9,
   "open": 15
  },
@@ -10737,6 +10737,17 @@
    "path": "org_frontier/studies/imputer_exact_phi",
    "reproduce": [
     "python org_frontier/studies/imputer_exact_phi/analyze_imputer_phi.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "incoming_cut_zero",
+   "title": "Why does cutting only the links into the learner score exactly 0?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published-negative cases from `why_the_cuts_tie` (pairs (2,1), (3,1), (3,2) at state 00001 in \"and\" e = 0.0 and \"or\" e = 0.5). Hypotheses committed first (`a433e46e334b01e0658eb9b1d0625b109ad8a6f2`)",
+   "path": "org_frontier/studies/incoming_cut_zero",
+   "reproduce": [
+    "python org_frontier/studies/incoming_cut_zero/run.py --quick"
    ],
    "runtime": "fast"
   },
