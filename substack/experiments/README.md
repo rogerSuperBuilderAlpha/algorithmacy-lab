@@ -5,7 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [The core-to-whole ratio at five answers is thirteen](2026-11-30-the-core-ratio-at-five-answers-is-thirteen.md) | [`org_frontier/studies/median_ratio_k5/`](../../org_frontier/studies/median_ratio_k5/) |
+| 2026-11-30 | [A mixed cut with a two-person outgoing piece still adds backward, at every quota](2026-11-30-a-mixed-cut-with-two-people-still-adds-backward.md) | [`org_frontier/studies/mixed_cause_s2/`](../../org_frontier/studies/mixed_cause_s2/) |
 | 2026-11-30 | [The two-person formula misses when the quota is one](2026-11-30-the-two-person-formula-misses-when-the-quota-is-one.md) | [`org_frontier/studies/people_cause_s2/`](../../org_frontier/studies/people_cause_s2/) |
 | 2026-11-30 | [How large the early-stop score error is on F1](2026-11-30-how-large-the-early-stop-score-error-is-on-f1.md) | [`org_frontier/studies/f1_early_stop_error/`](../../org_frontier/studies/f1_early_stop_error/) |
 | 2026-11-30 | [The three-group rule matched one of ten fresh overlapping cases](2026-11-30-the-three-group-rule-matched-one-of-ten-fresh-overlaps.md) | [`org_frontier/studies/three_group_fresh_overlaps/`](../../org_frontier/studies/three_group_fresh_overlaps/) |
