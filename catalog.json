@@ -9493,6 +9493,17 @@
   },
   {
    "kind": "study",
+   "id": "asymmetric_both_families_cut",
+   "title": "How much a cut of both kinds of links costs when the two kinds of noise are uneven",
+   "finding": "Official 64-network grid. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered in GitHub commit `d6129f8701323b3dce0b14c58f20c28e65f37a9b` before the grid ran. `run.py` was written after that commit and was not changed after the official run. Misses: none. No prediction was refuted",
+   "path": "org_frontier/studies/asymmetric_both_families_cut",
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_both_families_cut/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "asymmetric_cut_cause",
    "title": "How much the other side of a one-person cut costs",
    "finding": "Pre-registration: GitHub commit `df7646e2a78790928e16c087651380e8437aa83d` (hypotheses, laws, predictions; before the official grid ran). `run.py` was written after that commit and was not changed after the official run. Pinned PyPhi 1.2.1.dev1470+gb78d0e342",
@@ -10594,17 +10605,6 @@
    "path": "org_frontier/studies/forgetful_learner",
    "reproduce": [
     "python org_frontier/studies/forgetful_learner/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "forgetful_noisy_readers",
-   "title": "A learner that can forget, in the published noisy-readers networks",
-   "finding": "Hypotheses were committed first at `9d286f09f39b142f785bd48a2a6695c57439ebe3` (`study/nov30-forgetful-noisy-readers-hyp`). The run used that text as written. H1, H3, and H4 SUPPORTED. H2 REFUTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell at f = 0 only",
-   "path": "org_frontier/studies/forgetful_noisy_readers",
-   "reproduce": [
-    "python org_frontier/studies/forgetful_noisy_readers/run.py --quick"
    ],
    "runtime": "fast"
   },
