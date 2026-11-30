@@ -12550,8 +12550,10 @@
    "title": "The two-person formula at quota one uses the flipped mixture weights",
    "finding": "Official grid: 32 all-on networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, quota k = 1, a two-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 0fae660f51a9eaeb96e1604a63b8e640a5004082. All bars held; no predictions refuted. Misses: none",
    "path": "org_frontier/studies/people_cause_s2_k1",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/people_cause_s2_k1/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
