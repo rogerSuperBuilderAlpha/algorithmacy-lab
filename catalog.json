@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 379,
+  "study": 380,
   "foundations": 9,
   "open": 15
  },
@@ -12562,6 +12562,17 @@
    "path": "org_frontier/studies/spare_cause_law",
    "reproduce": [
     "python org_frontier/studies/spare_cause_law/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "spare_cut_value",
+   "title": "How much a one-person cut costs, when it is not free",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit acc2d0f8911970115ab49c41d536b06a016cd34c. All numbers from `results/results.json`",
+   "path": "org_frontier/studies/spare_cut_value",
+   "reproduce": [
+    "python org_frontier/studies/spare_cut_value/run.py --quick"
    ],
    "runtime": "fast"
   },
