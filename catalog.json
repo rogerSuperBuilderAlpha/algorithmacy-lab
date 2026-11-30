@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 429,
+  "study": 430,
   "foundations": 9,
   "open": 15
  },
@@ -12575,6 +12575,17 @@
    "reproduce": [
     "python org_frontier/studies/random_coupling_ensemble/analyze_ensemble.py",
     "python org_frontier/studies/random_coupling_ensemble/analyze_ensemble_n5.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ratio_other_rules",
+   "title": "ratio_other_rules",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11101 on (3,1,1,1), quota 4, and of state 11110 on (2,1,1,1), quota 3. Hypotheses committed first (`c2af2705ecac713362a3202652db706e207cc264`), before any Phi at the new points",
+   "path": "org_frontier/studies/ratio_other_rules",
+   "reproduce": [
+    "python org_frontier/studies/ratio_other_rules/run.py --quick"
    ],
    "runtime": "fast"
   },
