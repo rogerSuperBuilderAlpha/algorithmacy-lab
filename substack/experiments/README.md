@@ -83,6 +83,7 @@ every number in it.
 | 2026-11-28 | [The switch for four, five and six voters, to the fourth decimal](2026-11-28-the-switch-for-four-five-and-six-voters.md) | [`org_frontier/studies/or_switch_fine4/`](../../org_frontier/studies/or_switch_fine4/) |
 | 2026-11-28 | [When PyPhi's search runs long, or never ends early](2026-11-28-when-pyphi-search-runs-long.md) | [`org_frontier/studies/late_stop_classes/`](../../org_frontier/studies/late_stop_classes/) |
 | 2026-11-28 | [Where the loose reading switches back on](2026-11-28-where-the-loose-reading-switches-back-on.md) | [`org_frontier/studies/noisy_readers_fine/`](../../org_frontier/studies/noisy_readers_fine/) |
+| 2026-11-30 | [The free cut only blocks incoming links](2026-11-30-the-free-cut-only-blocks-incoming-links.md) | [`org_frontier/studies/why_peel_cut_free/`](../../org_frontier/studies/why_peel_cut_free/) |
 | 2026-11-28 | [Why PyPhi's second cut never stops it](2026-11-28-why-the-second-cut-never-stops-it.md) | [`org_frontier/studies/position_one_proof/`](../../org_frontier/studies/position_one_proof/) |
 | 2026-11-28 | [When each person's view is usually wrong](2026-11-28-a-view-that-is-usually-wrong.md) | [`org_frontier/studies/noisy_readers_beyond/`](../../org_frontier/studies/noisy_readers_beyond/) |
 | 2026-11-28 | [A plateau that lasts until the memory becomes pure guesswork](2026-11-28-a-plateau-that-ends-at-the-edge.md) | [`org_frontier/studies/noisy_readers_edge/`](../../org_frontier/studies/noisy_readers_edge/) |
