@@ -7,3 +7,5 @@
 Status: none of these has been started yet (as of study/three-group-four-party-seed1).
 
 <!-- ci nudge 2026-11-30 17:35 ET: after open pin -->
+
+<!-- ci nudge 2026-11-30 17:38 ET: after #1302 pin -->
