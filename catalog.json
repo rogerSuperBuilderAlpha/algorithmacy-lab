@@ -10995,6 +10995,17 @@
   },
   {
    "kind": "study",
+   "id": "hub_dependent_incoming_both",
+   "title": "hub_dependent_incoming_both",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/hub_dependent_incoming_both/hypotheses.md) and committed (`a6c4231d3`, branch `study/nov30-topo-batch40`) before any new directed cut was scored for this forward-looking question, and before any one-platform NAND free-cut system, any two-platform not-A free-cut system, any three-platform platform-and-not-A free-cut system, or any…",
+   "path": "org_frontier/studies/hub_dependent_incoming_both",
+   "reproduce": [
+    "python org_frontier/studies/hub_dependent_incoming_both/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "hub_floor_uniqueness",
    "title": "Hub floor uniqueness (#48)",
    "finding": "form achieving Φ = n−1 at the 2(n−1) edge floor. On hub topology the",
@@ -12552,17 +12563,6 @@
    "path": "org_frontier/studies/people_cause_s2",
    "reproduce": [
     "python org_frontier/studies/people_cause_s2/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "people_cause_s2_k1",
-   "title": "The two-person formula at quota one uses the flipped mixture weights",
-   "finding": "Official grid: 32 all-on networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, quota k = 1, a two-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 0fae660f51a9eaeb96e1604a63b8e640a5004082. All bars held; no predictions refuted. Misses: none",
-   "path": "org_frontier/studies/people_cause_s2_k1",
-   "reproduce": [
-    "python org_frontier/studies/people_cause_s2_k1/run.py --quick"
    ],
    "runtime": "fast"
   },
