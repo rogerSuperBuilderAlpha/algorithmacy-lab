@@ -5,3 +5,5 @@
 3. **Why the specified cause state equals the current state at only two L = 1 states per network**, and why the 32-slot cause repertoire is unchanged at 01111 and 11111 in each "and" network. (Carried forward from `why_incoming_zero_cause`; `specified_cause_mode` takes up the first of these if it lands.)
 
 This study tests item 2 of `why_incoming_zero_cause/BACKLOG.md`.
+
+<!-- ci-nudge after pin 7ffea33a -->
