@@ -6,3 +6,5 @@
 - A three-relay chain with a learner is still open; `three_relays` was stopped on a failed control and has no scored result.
 
 Nudge 1 (2026-11-30): trigger CI after the atlas pin; no new results.
+
+Nudge 2 (2026-11-30): trigger CI after the atlas pin; no new results.
