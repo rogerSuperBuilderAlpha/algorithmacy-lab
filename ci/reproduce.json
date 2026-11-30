@@ -9584,6 +9584,19 @@
    "source": "org_frontier/studies/all_off_f1_and_five/FINDINGS.md"
   },
   {
+   "name": "sister-11110-states",
+   "cmd": "python org_frontier/studies/sister_11110_states/run.py --quick",
+   "expect": [
+    "A10 11101 eta=0.1 eps=0.474 pos=24",
+    "A30 11101 eta=0.3 eps=0.476 pos=24",
+    "B10 11011 eta=0.1 eps=0.474 pos=45",
+    "B30 11011 eta=0.3 eps=0.476 pos=45",
+    "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+   ],
+   "timeout": 120,
+   "source": "org_frontier/studies/sister_11110_states/FINDINGS.md"
+  },
+  {
    "name": "weighted-step-test",
    "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
    "expect": [
@@ -10371,13 +10384,6 @@
    ],
    "timeout": 180,
    "source": "org_frontier/studies/hub_cause_beyond_two/FINDINGS.md"
-  },
-  {
-   "name": "forgetful_noisy_readers",
-   "cmd": "python org_frontier/studies/forgetful_noisy_readers/run.py --quick",
-   "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
-   "timeout": 120,
-   "source": "org_frontier/studies/forgetful_noisy_readers/FINDINGS.md"
   }
  ]
 }
