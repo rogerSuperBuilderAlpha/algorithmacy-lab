@@ -9559,6 +9559,17 @@
   },
   {
    "kind": "study",
+   "id": "cause_scale_with_platforms",
+   "title": "cause_scale_with_platforms",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_scale_with_platforms/hypotheses.md) and committed (`5ba9efdf`, branch `study/nov30-topo-batch28`) before any 2-platform or 4-platform system was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/cause_scale_with_platforms",
+   "reproduce": [
+    "python org_frontier/studies/cause_scale_with_platforms/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "cause_selectivity_derivation",
    "title": "Why the cause selectivity is 1/(2^n − n − 1), and why the OR/OR all-ones cause state is (1, 1, 0, ...)",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_selectivity_derivation/hypotheses.md) and committed (98d0d35f, branch `study/nov28-topo-batch16`) before any k = 5 or k = 6 cause readout. PyPhi IIT 4.0 (pin `b78d0e342`)",
