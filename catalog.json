@@ -10335,17 +10335,6 @@
   },
   {
    "kind": "study",
-   "id": "five_party_weighted",
-   "title": "five_party_weighted: the ones-class formula on three new five-party weighted rules",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of the all-on state 111111. Hypotheses committed first (`3ae7a50e9e3003104c5616c16c6629666f66e0d7`)",
-   "path": "org_frontier/studies/five_party_weighted",
-   "reproduce": [
-    "python org_frontier/studies/five_party_weighted/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "five_six_node_quorum_ties",
    "title": "Weighted and five-party quorums under noise, read as tie sets",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Backlog items",
@@ -13090,6 +13079,17 @@
    "path": "org_frontier/studies/twin_effect_ties",
    "reproduce": [
     "python org_frontier/studies/twin_effect_ties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "two_clause_three_nodes",
+   "title": "two_clause_three_nodes: the two-list rule for a state's pair set does not fully carry over to three-node networks",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per network. Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/two_clause_three_nodes",
+   "reproduce": [
+    "python org_frontier/studies/two_clause_three_nodes/score.py"
    ],
    "runtime": "fast"
   },
