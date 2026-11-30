@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [A different missing voter still stops early](2026-11-30-a-different-missing-voter-still-stops-early.md) | [`org_frontier/studies/sister_11110_states/`](../../org_frontier/studies/sister_11110_states/) |
 | 2026-11-30 | [The cost formulas still hold for a group of six people](2026-11-30-whether-the-cost-formulas-still-hold-for-six-people.md) | [`org_frontier/studies/asymmetric_large_hub/`](../../org_frontier/studies/asymmetric_large_hub/) |
 | 2026-11-30 | [Everyone-off jumps at the usual place](2026-11-30-everyone-off-jumps-at-the-usual-place.md) | [`org_frontier/studies/all_off_f1_and_five/`](../../org_frontier/studies/all_off_f1_and_five/) |
 | 2026-11-30 | [The walk stopped at a slightly negative cut](2026-11-30-the-walk-stopped-at-a-slightly-negative-cut.md) | [`org_frontier/studies/why_11110_negative_mip/`](../../org_frontier/studies/why_11110_negative_mip/) |
