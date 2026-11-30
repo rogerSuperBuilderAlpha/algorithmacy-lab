@@ -1,0 +1,218 @@
+{
+ "bars": {
+  "phi_tol": 1e-06,
+  "zero_tol": 1e-09
+ },
+ "n_cells": 96,
+ "n_settings": 8,
+ "cells": {
+  "0.11,0.11,0.13,0.13": {
+   "2": {
+    "km_on": 1.040772713356435,
+    "k1_off": 1.040772713356435,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   },
+   "3": {
+    "km_on": 1.1225305378377126,
+    "k1_off": 1.1225305378377126,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   },
+   "4": {
+    "km_on": 0.8710119828130493,
+    "k1_off": 0.8710119828130493,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   },
+   "5": {
+    "km_on": 0.5644954177241571,
+    "k1_off": 0.5644954177241571,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   }
+  },
+  "0.27,0.27,0.19,0.19": {
+   "2": {
+    "km_on": 0.4147249574327439,
+    "k1_off": 0.4147249574327439,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   },
+   "3": {
+    "km_on": 0.3180979816485135,
+    "k1_off": 0.3180979816485135,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   },
+   "4": {
+    "km_on": 0.1962550475500763,
+    "k1_off": 0.1962550475500763,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   },
+   "5": {
+    "km_on": 0.1090296432603554,
+    "k1_off": 0.1090296432603554,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   }
+  },
+  "0.07,0.24,0.13,0.13": {
+   "2": {
+    "km_on": 0.6466157716373818,
+    "k1_off": 0.9193403565904682,
+    "family_on": "people->hub",
+    "family_off": "hub->people"
+   },
+   "3": {
+    "km_on": 0.5367017544277528,
+    "k1_off": 1.1421266035625501,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   },
+   "4": {
+    "km_on": 0.3520730796276809,
+    "k1_off": 1.1533156584348252,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   },
+   "5": {
+    "km_on": 0.2033265199284014,
+    "k1_off": 0.7918897124398019,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   }
+  },
+  "0.24,0.07,0.13,0.13": {
+   "2": {
+    "km_on": 0.9193403565904682,
+    "k1_off": 0.6466157716373818,
+    "family_on": "hub->people",
+    "family_off": "people->hub"
+   },
+   "3": {
+    "km_on": 1.1421266035625501,
+    "k1_off": 0.5367017544277528,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   },
+   "4": {
+    "km_on": 1.1533156584348252,
+    "k1_off": 0.3520730796276809,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   },
+   "5": {
+    "km_on": 0.7918897124398019,
+    "k1_off": 0.2033265199284014,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   }
+  },
+  "0.11,0.11,0.08,0.25": {
+   "2": {
+    "km_on": 0.8874912124845983,
+    "k1_off": 0.773463669260133,
+    "family_on": "hub->people",
+    "family_off": "people->hub"
+   },
+   "3": {
+    "km_on": 1.0299575455154482,
+    "k1_off": 0.7887449501696241,
+    "family_on": "hub->people",
+    "family_off": "people->hub"
+   },
+   "4": {
+    "km_on": 0.8667202791769649,
+    "k1_off": 0.7003568123787585,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   },
+   "5": {
+    "km_on": 0.5637022303705259,
+    "k1_off": 0.5645296739125195,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   }
+  },
+  "0.11,0.11,0.25,0.08": {
+   "2": {
+    "km_on": 0.773463669260133,
+    "k1_off": 0.8874912124845983,
+    "family_on": "people->hub",
+    "family_off": "hub->people"
+   },
+   "3": {
+    "km_on": 0.7887449501696241,
+    "k1_off": 1.0299575455154482,
+    "family_on": "people->hub",
+    "family_off": "hub->people"
+   },
+   "4": {
+    "km_on": 0.7003568123787585,
+    "k1_off": 0.8667202791769649,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   },
+   "5": {
+    "km_on": 0.5645296739125195,
+    "k1_off": 0.5637022303705259,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   }
+  },
+  "0.07,0.24,0.08,0.25": {
+   "2": {
+    "km_on": 0.615596390504197,
+    "k1_off": 0.7045262719621357,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   },
+   "3": {
+    "km_on": 0.5278996517797545,
+    "k1_off": 0.7317121727280679,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   },
+   "4": {
+    "km_on": 0.3503383235671207,
+    "k1_off": 0.6608277535888476,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   },
+   "5": {
+    "km_on": 0.2030408204892186,
+    "k1_off": 0.550644098933653,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   }
+  },
+  "0.24,0.07,0.25,0.08": {
+   "2": {
+    "km_on": 0.7045262719621357,
+    "k1_off": 0.615596390504197,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   },
+   "3": {
+    "km_on": 0.7317121727280679,
+    "k1_off": 0.5278996517797545,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   },
+   "4": {
+    "km_on": 0.6608277535888476,
+    "k1_off": 0.3503383235671207,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   },
+   "5": {
+    "km_on": 0.550644098933653,
+    "k1_off": 0.2030408204892186,
+    "family_on": "people->hub",
+    "family_off": "people->hub"
+   }
+  }
+ }
+}
