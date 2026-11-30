@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 365,
+  "study": 366,
   "foundations": 9,
   "open": 15
  },
@@ -10007,6 +10007,17 @@
    "path": "org_frontier/studies/dummy_party_noise",
    "reproduce": [
     "python org_frontier/studies/dummy_party_noise/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "early_offset_formula",
+   "title": "early_offset_formula: a table formula for why two states sometimes jump early",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of states 01111 and 10000. Hypotheses committed first (`59e47787f97007991b9d5b3ed29c853138642249`)",
+   "path": "org_frontier/studies/early_offset_formula",
+   "reproduce": [
+    "python org_frontier/studies/early_offset_formula/run.py --quick"
    ],
    "runtime": "fast"
   },
