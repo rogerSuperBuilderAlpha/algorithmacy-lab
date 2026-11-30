@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 373,
+  "study": 374,
   "foundations": 9,
   "open": 15
  },
@@ -9466,6 +9466,17 @@
    "path": "org_frontier/studies/and_readers",
    "reproduce": [
     "python org_frontier/studies/and_readers/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "asymmetric_noise_law",
+   "title": "When the two kinds of noise are uneven, the same formula still works",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 299c157ef53c7bf45bfe0b0893d622d15d459a9d. All numbers from `results/results.json`",
+   "path": "org_frontier/studies/asymmetric_noise_law",
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_noise_law/run.py --quick"
    ],
    "runtime": "fast"
   },
