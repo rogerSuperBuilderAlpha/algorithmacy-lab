@@ -594,7 +594,6 @@ Multi-experiment batteries on one theme.
 - **[Parties that read the learner through different amounts of noise](org_frontier/studies/party_flips/README.md)** — PyPhi pin `b78d0e342`; (2,1), r = 0.1; hypotheses committed in `7d8646ab` before the run. Controls passed (uniform e = 0.1: "and" 0.0104311, "or" 0.0227622)
 - **[The post-hoc party-noise factor, tested on new cases and refuted](org_frontier/studies/party_noise_factor/README.md)** — Both pre-registered hypotheses were refuted. The factor missed 10 of 20 cases; it held exactly for
 - **[Party vs mediator noise (agenda #7)](org_frontier/studies/party_vs_mediator_noise/README.md)** — mediator-column flip-noise collapse the triad at the **same** p*=0.5
-- **[When the other side of a one-person cut is also free](org_frontier/studies/people_cause_mid/README.md)** — Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a one-person outgoing cut…
 - **[When a one-person outgoing cut is free](org_frontier/studies/people_effect_free/README.md)** — Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a one-person outgoing…
 - **[Phase-lock under exact Φ (agenda V4 #2)](org_frontier/studies/phase_lock_exact_phi/README.md)** — multifamily panel (AUC **1.000**) where **alternation** cliffs
 - **[Φ-ascent adaptive mediator (agenda #14)](org_frontier/studies/phi_ascent_mediator/README.md)** — Φ does **not** converge to the conjunctive hub. Under fixed party
@@ -633,6 +632,7 @@ Multi-experiment batteries on one theme.
 - **[Ring-of-hubs with private leaves (V3 #5)](org_frontier/studies/ring_of_hubs/README.md)** — panel every ring-of-hubs cell either **factors** (incomplete core — often
 - **[Which cuts tie in the ring?](org_frontier/studies/ring_ties/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_ties/hypotheses.md) and committed (6a613a51, branch `study/nov28-topo-batch5`) before any per-cut
 - **[Rival platforms (#32)](org_frontier/studies/rival_platforms/README.md)** — a single winner rule. Substitutable `W'=S1∨S2` / XOR → **equal-Φ
+- **[Does the two-ends rule still predict which count profiles bind, at three and six parties?](org_frontier/studies/rule_r_beyond_five/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9 for binding, equality tolerance 1e-6. Hypotheses
 - **[Same-indeg Φ=8 vs 9 band at n=6](org_frontier/studies/same_indeg_band_n6/README.md)** — n=6 fixed_k=4, **Φ=9 iff cycles ∈ {(5,), (2,3)}**; otherwise **Φ=8**. All six
 - **[Sample complexity of the cheap screen (agenda #23)](org_frontier/studies/sample_complexity_screen/README.md)** — family, mean pairwise MI already hits AUC **0.97 at T=125** (noise 0.08
 - **[Scaling laws closed-form (#47)](org_frontier/studies/scaling_laws_closed_form/README.md)** — See [`../mincut_mip/`](org_frontier/studies/mincut_mip) and `FORMAL_THEORY_ARC.md`
