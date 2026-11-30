@@ -1,0 +1,10 @@
+{
+  "profiles": 62,
+  "effect_tie_profiles": 0,
+  "profiles_in_scope": 62,
+  "h1_usual_eq_stored": 62,
+  "h2_flipped_eq_stored_rc": 62,
+  "h3_usual_eq_flipped_iff_stored_eq": 62,
+  "mismatches": [],
+  "seconds": 4548.97
+}
