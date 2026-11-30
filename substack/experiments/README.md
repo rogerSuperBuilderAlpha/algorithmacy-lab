@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The outgoing cut costs one looking forward](2026-11-30-the-outgoing-cut-costs-one-looking-forward.md) | [`org_frontier/studies/outgoing_effect_is_one/`](../../org_frontier/studies/outgoing_effect_is_one/) |
 | 2026-11-30 | [A mixed cut's backward-looking cost is the two costs added together, at every quota](2026-11-30-a-mixed-cut-adds-backward-at-every-quota.md) | [`org_frontier/studies/mixed_cause_any_quota/`](../../org_frontier/studies/mixed_cause_any_quota/) |
 | 2026-11-30 | [How large the early-stop score error is](2026-11-30-how-large-the-early-stop-score-error-is.md) | [`org_frontier/studies/early_stop_error/`](../../org_frontier/studies/early_stop_error/) |
 | 2026-11-30 | [The early stop also changes the score on nearby rules](2026-11-30-the-early-stop-also-changes-the-score-on-nearby-rules.md) | [`org_frontier/studies/f1_g222_census/`](../../org_frontier/studies/f1_g222_census/) |
