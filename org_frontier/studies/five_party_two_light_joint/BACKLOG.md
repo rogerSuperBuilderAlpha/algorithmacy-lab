@@ -5,3 +5,5 @@
 3. A tighter look at η = 0.40, where the two places sit only about 0.0009 apart.
 
 Status: open as of 2026-11-30.
+
+Nudge 1 (2026-11-30): trigger CI after the post-#1253 atlas pin; no new results.
