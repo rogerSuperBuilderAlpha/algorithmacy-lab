@@ -1,0 +1,372 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses_commit": "2a858301798b0634c6e23af1cafb7a526dc7ec94",
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "REFUTED",
+  "H3": "REFUTED",
+  "H4": "NOT COMPUTABLE"
+ },
+ "systems": {
+  "k3_S3_reproduction": {
+   "k": 3,
+   "rules": [
+    "XOR",
+    "XOR",
+    "NOR"
+   ],
+   "place": 2,
+   "pair": [
+    "P3",
+    "E3"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "specified_effect": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "sii_seconds": 0.599,
+   "seconds": 0.006,
+   "directed": [
+    {
+     "direction": "incoming",
+     "raw_phi": 0.0,
+     "normalized": 0.0,
+     "cause_phi": 3.0,
+     "effect_phi": 0.0,
+     "effect_forward_pr": 1.0,
+     "effect_partitioned_pr": 1.0
+    },
+    {
+     "direction": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.1,
+     "cause_phi": 3.0,
+     "effect_phi": 1.0,
+     "effect_forward_pr": 1.0,
+     "effect_partitioned_pr": 0.5
+    },
+    {
+     "direction": "both",
+     "raw_phi": 1.0,
+     "normalized": 0.05,
+     "cause_phi": 6.0,
+     "effect_phi": 1.0,
+     "effect_forward_pr": 1.0,
+     "effect_partitioned_pr": 0.5
+    }
+   ],
+   "incoming": {
+    "direction": "incoming",
+    "raw_phi": 0.0,
+    "normalized": 0.0,
+    "cause_phi": 3.0,
+    "effect_phi": 0.0,
+    "effect_forward_pr": 1.0,
+    "effect_partitioned_pr": 1.0
+   },
+   "outgoing": {
+    "direction": "outgoing",
+    "raw_phi": 1.0,
+    "normalized": 0.1,
+    "cause_phi": 3.0,
+    "effect_phi": 1.0,
+    "effect_forward_pr": 1.0,
+    "effect_partitioned_pr": 0.5
+   },
+   "both": {
+    "direction": "both",
+    "raw_phi": 1.0,
+    "normalized": 0.05,
+    "cause_phi": 6.0,
+    "effect_phi": 1.0,
+    "effect_forward_pr": 1.0,
+    "effect_partitioned_pr": 0.5
+   }
+  },
+  "k1_NOR": {
+   "k": 1,
+   "rules": [
+    "NOR"
+   ],
+   "place": 0,
+   "pair": [
+    "P1",
+    "E1"
+   ],
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "specified_effect": [
+    0,
+    1,
+    0
+   ],
+   "n": 3,
+   "sii_seconds": 0.002,
+   "seconds": 0.003,
+   "directed": [
+    {
+     "direction": "incoming",
+     "raw_phi": 0.0,
+     "normalized": 0.0,
+     "cause_phi": 1.0,
+     "effect_phi": 0.0,
+     "effect_forward_pr": 1.0,
+     "effect_partitioned_pr": 1.0
+    },
+    {
+     "direction": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.5,
+     "cause_phi": 1.0,
+     "effect_phi": 1.0,
+     "effect_forward_pr": 1.0,
+     "effect_partitioned_pr": 0.5
+    },
+    {
+     "direction": "both",
+     "raw_phi": 1.0,
+     "normalized": 0.25,
+     "cause_phi": 2.0,
+     "effect_phi": 1.0,
+     "effect_forward_pr": 1.0,
+     "effect_partitioned_pr": 0.5
+    }
+   ],
+   "incoming": {
+    "direction": "incoming",
+    "raw_phi": 0.0,
+    "normalized": 0.0,
+    "cause_phi": 1.0,
+    "effect_phi": 0.0,
+    "effect_forward_pr": 1.0,
+    "effect_partitioned_pr": 1.0
+   },
+   "outgoing": {
+    "direction": "outgoing",
+    "raw_phi": 1.0,
+    "normalized": 0.5,
+    "cause_phi": 1.0,
+    "effect_phi": 1.0,
+    "effect_forward_pr": 1.0,
+    "effect_partitioned_pr": 0.5
+   },
+   "both": {
+    "direction": "both",
+    "raw_phi": 1.0,
+    "normalized": 0.25,
+    "cause_phi": 2.0,
+    "effect_phi": 1.0,
+    "effect_forward_pr": 1.0,
+    "effect_partitioned_pr": 0.5
+   }
+  },
+  "k3_all_NAND": {
+   "k": 3,
+   "rules": [
+    "NAND",
+    "NAND",
+    "NAND"
+   ],
+   "place": 0,
+   "pair": [
+    "P1",
+    "E1"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "specified_effect": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "sii_seconds": 0.595,
+   "seconds": 0.006,
+   "directed": [
+    {
+     "direction": "incoming",
+     "raw_phi": 1.0,
+     "normalized": 0.1,
+     "cause_phi": 4.0,
+     "effect_phi": 1.0,
+     "effect_forward_pr": 1.0,
+     "effect_partitioned_pr": 0.5
+    },
+    {
+     "direction": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.1,
+     "cause_phi": 3.0,
+     "effect_phi": 1.0,
+     "effect_forward_pr": 1.0,
+     "effect_partitioned_pr": 0.5
+    },
+    {
+     "direction": "both",
+     "raw_phi": 2.0,
+     "normalized": 0.1,
+     "cause_phi": 7.0,
+     "effect_phi": 2.0,
+     "effect_forward_pr": 1.0,
+     "effect_partitioned_pr": 0.25
+    }
+   ],
+   "incoming": {
+    "direction": "incoming",
+    "raw_phi": 1.0,
+    "normalized": 0.1,
+    "cause_phi": 4.0,
+    "effect_phi": 1.0,
+    "effect_forward_pr": 1.0,
+    "effect_partitioned_pr": 0.5
+   },
+   "outgoing": {
+    "direction": "outgoing",
+    "raw_phi": 1.0,
+    "normalized": 0.1,
+    "cause_phi": 3.0,
+    "effect_phi": 1.0,
+    "effect_forward_pr": 1.0,
+    "effect_partitioned_pr": 0.5
+   },
+   "both": {
+    "direction": "both",
+    "raw_phi": 2.0,
+    "normalized": 0.1,
+    "cause_phi": 7.0,
+    "effect_phi": 2.0,
+    "effect_forward_pr": 1.0,
+    "effect_partitioned_pr": 0.25
+   }
+  },
+  "k4_place1_NOR_XOR": {
+   "k": 4,
+   "rules": [
+    "NOR",
+    "XOR",
+    "XOR",
+    "XOR"
+   ],
+   "place": 1,
+   "pair": [
+    "P2",
+    "E2"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "specified_effect": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "n": 9,
+   "sii_seconds": 13.762,
+   "seconds": 0.01,
+   "directed": [
+    {
+     "direction": "incoming",
+     "raw_phi": 1.0,
+     "normalized": 0.07142857142857142,
+     "cause_phi": 5.0,
+     "effect_phi": 1.0,
+     "effect_forward_pr": 1.0,
+     "effect_partitioned_pr": 0.5
+    },
+    {
+     "direction": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.07142857142857142,
+     "cause_phi": 4.0,
+     "effect_phi": 1.0,
+     "effect_forward_pr": 1.0,
+     "effect_partitioned_pr": 0.5
+    },
+    {
+     "direction": "both",
+     "raw_phi": 2.0,
+     "normalized": 0.07142857142857142,
+     "cause_phi": 9.0,
+     "effect_phi": 2.0,
+     "effect_forward_pr": 1.0,
+     "effect_partitioned_pr": 0.25
+    }
+   ],
+   "incoming": {
+    "direction": "incoming",
+    "raw_phi": 1.0,
+    "normalized": 0.07142857142857142,
+    "cause_phi": 5.0,
+    "effect_phi": 1.0,
+    "effect_forward_pr": 1.0,
+    "effect_partitioned_pr": 0.5
+   },
+   "outgoing": {
+    "direction": "outgoing",
+    "raw_phi": 1.0,
+    "normalized": 0.07142857142857142,
+    "cause_phi": 4.0,
+    "effect_phi": 1.0,
+    "effect_forward_pr": 1.0,
+    "effect_partitioned_pr": 0.5
+   },
+   "both": {
+    "direction": "both",
+    "raw_phi": 2.0,
+    "normalized": 0.07142857142857142,
+    "cause_phi": 9.0,
+    "effect_phi": 2.0,
+    "effect_forward_pr": 1.0,
+    "effect_partitioned_pr": 0.25
+   }
+  },
+  "k6_NOR_XOR": {
+   "computable": false,
+   "reason": "intact calculation exceeded 30 minutes"
+  }
+ }
+}
