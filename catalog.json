@@ -13359,6 +13359,17 @@
   },
   {
    "kind": "study",
+   "id": "when_intersection_fires",
+   "title": "when_intersection_fires: the intersection clause fires exactly when one list names everyone",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per network. Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/when_intersection_fires",
+   "reproduce": [
+    "python org_frontier/studies/when_intersection_fires/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "which_cut_wins",
    "title": "Which cut makes the parity hub's repair?",
    "finding": "All six pre-registered hypotheses were supported. For a parity hub (hub plus m = n − 1 people, each person's copy of the hub flipped with rate q, state all-ones), the minimum effect partition is always the complete partition with one of two cut matrices",
