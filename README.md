@@ -729,6 +729,7 @@ Multi-experiment batteries on one theme.
 - **[Update order on quorum hubs](org_frontier/studies/update_order_quorum/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Veto-plus-quorum votes at five parties](org_frontier/studies/veto_hybrids/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), six-node cases, probe 464 input noise η = 0.05 and 0.2. Hypotheses were
 - **[The mirror of the five-party veto votes](org_frontier/studies/veto_mirror/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses were committed first (`58841992`, `hypotheses.md`). The six
+- **[w2111_early_stop_error](org_frontier/studies/w2111_early_stop_error/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all 32 states of (2,1,1,1) quota 3 at η = 0.25, ε = 0.470
 - **[Wageman W × Φ landmark (V3 #14)](org_frontier/studies/wageman_phi_landmark/README.md)** — with form size n predicts the Φ landmarks ring-4 / hub-(n−1) / pool
 - **[Wageman TI → verdict (agenda #44)](org_frontier/studies/wageman_ti_verdict/README.md)** — interdependence index separates dyadic from triadic on the designed
 - **[Weakest Boolean render (V3 #13)](org_frontier/studies/weakest_boolean_render/README.md)** — committed public OSS coordination logs that still recovers the conjunctive
