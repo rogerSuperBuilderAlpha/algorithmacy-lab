@@ -540,6 +540,7 @@ Multi-experiment batteries on one theme.
 - **[Min-cut MIP (#49)](org_frontier/studies/mincut_mip/README.md)** — (Q49 H5). For the #47 families a *normalized GID cut-weight* theorem
 - **[The mirror of a vote under one-sided noise](org_frontier/studies/mirror_one_sided_noise/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2, four parties. Abstention: each party shows "no" instead of copying S with
 - **[Mixed-algebra seats (V3 #3)](org_frontier/studies/mixed_algebra_seats/README.md)** — a single mediator does **not** produce a hybrid signature. Whole-form Φ
+- **[A mixed cut's backward-looking cost is the two costs added together, at every quota](org_frontier/studies/mixed_cause_any_quota/README.md)** — Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a mixed cut of one…
 - **[A mixed cut costs the two cuts added together, at every quota](org_frontier/studies/mixed_effect_any_quota/README.md)** — Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a mixed cut of one…
 - **[mixed_family_b_partners](org_frontier/studies/mixed_family_b_partners/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/mixed_family_b_partners/hypotheses.md) and committed (`077348e2`, branch `study/nov30-topo-batch29`) before…
 - **[Mixed-radix mediator (agenda #3)](org_frontier/studies/mixed_radix_mediator/README.md)** — mediator (`S'=W+C`, alphabets `(2,3,2)`), the extra mid level goes into
@@ -728,7 +729,6 @@ Multi-experiment batteries on one theme.
 - **[Update order on quorum hubs](org_frontier/studies/update_order_quorum/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Veto-plus-quorum votes at five parties](org_frontier/studies/veto_hybrids/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), six-node cases, probe 464 input noise η = 0.05 and 0.2. Hypotheses were
 - **[The mirror of the five-party veto votes](org_frontier/studies/veto_mirror/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses were committed first (`58841992`, `hypotheses.md`). The six
-- **[w2111_early_stop_error](org_frontier/studies/w2111_early_stop_error/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all 32 states of (2,1,1,1) quota 3 at η = 0.25, ε = 0.470
 - **[Wageman W × Φ landmark (V3 #14)](org_frontier/studies/wageman_phi_landmark/README.md)** — with form size n predicts the Φ landmarks ring-4 / hub-(n−1) / pool
 - **[Wageman TI → verdict (agenda #44)](org_frontier/studies/wageman_ti_verdict/README.md)** — interdependence index separates dyadic from triadic on the designed
 - **[Weakest Boolean render (V3 #13)](org_frontier/studies/weakest_boolean_render/README.md)** — committed public OSS coordination logs that still recovers the conjunctive

@@ -11820,6 +11820,17 @@
   },
   {
    "kind": "study",
+   "id": "mixed_cause_any_quota",
+   "title": "A mixed cut's backward-looking cost is the two costs added together, at every quota",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a mixed cut of one hub-to-people link and a one-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at b37c5fcabc0fed45860ccefc5e35692335dee933. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/mixed_cause_any_quota",
+   "reproduce": [
+    "python org_frontier/studies/mixed_cause_any_quota/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "mixed_effect_any_quota",
    "title": "A mixed cut costs the two cuts added together, at every quota",
    "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a mixed cut of one hub-to-people link and one people-outgoing link, plus the two matching one-family cuts. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at f1ed9f609423219b15d6111d243802ce51cc4741. All bars held; no predictions refuted. Misses: none",
@@ -13871,17 +13882,6 @@
    "path": "org_frontier/studies/veto_mirror",
    "reproduce": [
     "python org_frontier/studies/veto_mirror/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "w2111_early_stop_error",
-   "title": "w2111_early_stop_error",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all 32 states of (2,1,1,1) quota 3 at η = 0.25, ε = 0.470. Hypotheses committed first (`c49099a0df372c9cbe42253c4030e773c7d0cb3b`), before any Phi at this (η, ε) of this rule. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
-   "path": "org_frontier/studies/w2111_early_stop_error",
-   "reproduce": [
-    "python org_frontier/studies/w2111_early_stop_error/run.py --quick"
    ],
    "runtime": "fast"
   },
