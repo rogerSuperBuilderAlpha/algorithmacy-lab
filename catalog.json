@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 369,
+  "study": 370,
   "foundations": 9,
   "open": 15
  },
@@ -10858,6 +10858,17 @@
    "path": "org_frontier/studies/irreducibility_catalog",
    "reproduce": [
     "python org_frontier/studies/irreducibility_catalog/build_catalog.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "joint_cut_00000",
+   "title": "joint_cut_00000: where the all-off state jumps from a joint cut of the three light voters",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 00000. Hypotheses committed first (`829f9662d1667b634eeffe7d5261b57b08affbc8`)",
+   "path": "org_frontier/studies/joint_cut_00000",
+   "reproduce": [
+    "python org_frontier/studies/joint_cut_00000/run.py --quick"
    ],
    "runtime": "fast"
   },
