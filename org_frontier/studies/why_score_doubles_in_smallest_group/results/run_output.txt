@@ -1,0 +1,6 @@
+C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS
+C2 k=1 platform-and-not-A reproduction: PASS φ=0.830074998558 part_pr=0.5625 links=['P1->E1', 'A->P1', 'A->E1', 'E1->P1', 'E1->A'] ties=1
+H1 k2_m1_Pi_and_notA 0.308s φ=0.192645077942 expect=0.192645077942 ok parts=[['A', 'E1', 'P2'], ['P1']] singletons=['P1'] ties=1 n_links=3 links=['P2->P1', 'A->P1', 'E1->P1'] e_part=0.875
+H2 k3_m1_Pi_and_notA 1.796s φ=0.093109404391 expect=0.093109404391 ok parts=[['A', 'E1', 'P2', 'P3'], ['P1']] singletons=['P1'] ties=1 n_links=4 links=['P2->P1', 'P3->P1', 'A->P1', 'E1->P1'] e_part=0.9375
+H1: SUPPORTED
+H2: SUPPORTED
