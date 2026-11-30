@@ -12623,17 +12623,6 @@
   },
   {
    "kind": "study",
-   "id": "people_cause_s3_off",
-   "title": "When everyone is off, a three-person outgoing cut is free at quota four or more, and uses weights 1/8, 1/2, and 7/8 at quotas one, two, and three",
-   "finding": "Official grid: 96 all-off networks, eight fresh 4-tuples, m = 3, 4, and 5, every quota k from 1 through m, a three-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at ace5e148d20641d8425edab90b9880922d8b3919. All bars held; no predictions refuted. Misses: none",
-   "path": "org_frontier/studies/people_cause_s3_off",
-   "reproduce": [
-    "python org_frontier/studies/people_cause_s3_off/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "people_effect_free",
    "title": "When a one-person outgoing cut is free",
    "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a one-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 85a8f640af7c1df0b577d182e2930efafa93c125. All bars held; no predictions refuted. Misses: none",
@@ -13640,6 +13629,17 @@
    "path": "org_frontier/studies/three_group_four_party",
    "reproduce": [
     "python org_frontier/studies/three_group_four_party/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "three_group_four_party_seed1",
+   "title": "Three-group rule on a fresh sample of one-sided four-party overlaps",
+   "finding": "New PyPhi runs: 128 one-sided four-party rules, drawn with seed 1 by the same procedure as `four_party_ties.sample` and `three_group_four_party`. The seed-1 sample shares 0 rules with the published seed-0 sample. Hypotheses (`hypotheses.md`, commit `5c351445` on `study/three-group-four-party-seed1`) were fixed before any run of `run.py` or `score.py`",
+   "path": "org_frontier/studies/three_group_four_party_seed1",
+   "reproduce": [
+    "python org_frontier/studies/three_group_four_party_seed1/score.py"
    ],
    "runtime": "fast"
   },
