@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 359,
+  "study": 360,
   "foundations": 9,
   "open": 15
  },
@@ -10957,6 +10957,17 @@
    "path": "org_frontier/studies/listener_rule_sweep",
    "reproduce": [
     "python org_frontier/studies/listener_rule_sweep/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "listener_zero_sweep",
+   "title": "XOR and the other rules the all-on state cannot host",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listener_zero_sweep/hypotheses.md) and committed (301ecfb7, branch `study/nov30-topo-batch23`) before any of these systems was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/listener_zero_sweep",
+   "reproduce": [
+    "python org_frontier/studies/listener_zero_sweep/run.py --quick"
    ],
    "runtime": "fast"
   },
