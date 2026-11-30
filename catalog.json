@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 435,
+  "study": 436,
   "foundations": 9,
   "open": 15
  },
@@ -12244,6 +12244,17 @@
    "path": "org_frontier/studies/outgoing_cause_is_platform_count",
    "reproduce": [
     "python org_frontier/studies/outgoing_cause_is_platform_count/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "outgoing_effect_is_one",
+   "title": "outgoing_effect_is_one",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/outgoing_effect_is_one/hypotheses.md) and committed (`2a858301`, branch `study/nov30-topo-batch37`) before any new directed cut was scored for this forward-looking question, and before any one-platform free-cut system, any all-NAND three-platform free-cut system, any four-platform cut of {P2, E2}, or any six-platform free-cut system was…",
+   "path": "org_frontier/studies/outgoing_effect_is_one",
+   "reproduce": [
+    "python org_frontier/studies/outgoing_effect_is_one/run.py --quick"
    ],
    "runtime": "fast"
   },
