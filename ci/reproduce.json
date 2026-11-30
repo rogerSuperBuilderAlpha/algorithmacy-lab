@@ -9212,6 +9212,23 @@
       "source": "org_frontier/studies/weighted_state_step/FINDINGS.md"
     },
     {
+      "name": "other-state-steps",
+      "cmd": "python org_frontier/studies/other_state_steps/run.py --quick",
+      "expect": [
+        "A15 eta=0.15 state=01111 class=ones predicted eps*=0.4960177",
+        "A40 eta=0.40 state=01111 class=ones predicted eps*=0.4913043",
+        "B40 eta=0.40 state=10000 class=ones predicted eps*=0.4913043",
+        "B15-ones eta=0.15 state=10000 class=ones predicted eps*=0.4960177",
+        "B15-zeros eta=0.15 state=10000 class=zeros predicted eps*=0.4790247",
+        "C15 eta=0.15 state=00000 class=zeros predicted eps*=0.4790247",
+        "C30 eta=0.30 state=00000 class=zeros predicted eps*=0.4809955",
+        "C40 eta=0.40 state=00000 class=zeros predicted eps*=0.4892857",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/other_state_steps/FINDINGS.md"
+    },
+    {
       "name": "weighted-step-test",
       "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
       "expect": [
