@@ -7798,6 +7798,15 @@
    "timeout": 120
   },
   {
+   "name": "why-peel-cut-free",
+   "cmd": "python org_frontier/studies/why_peel_cut_free/run.py --quick",
+   "expect": [
+    "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+   ],
+   "timeout": 300,
+   "source": "org_frontier/studies/why_peel_cut_free/FINDINGS.md"
+  },
+  {
    "name": "reviews-new_form_construct_proliferation-kappa",
    "cmd": "python -m org_frontier.reviews.lib.reliability org_frontier/reviews/new_form_construct_proliferation/coding --categorical label,differentia_mode,parent_form,claim_type",
    "expect": [
