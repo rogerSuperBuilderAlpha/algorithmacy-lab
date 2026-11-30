@@ -5547,6 +5547,15 @@
    "source": "org_frontier/studies/small_world_vs_hierarchy/FINDINGS.md"
   },
   {
+    "name": "off-score-is-listener-count",
+    "cmd": "python org_frontier/studies/off_score_is_listener_count/run.py --quick",
+    "expect": [
+      "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+    ],
+    "timeout": 300,
+    "source": "org_frontier/studies/off_score_is_listener_count/FINDINGS.md"
+  },
+  {
    "name": "interior-ring-pool",
    "cmd": "python org_frontier/studies/interior_ring_pool/analyze_interior.py",
    "expect": [
