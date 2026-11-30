@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 455,
+  "study": 456,
   "foundations": 9,
   "open": 15
  },
@@ -11298,6 +11298,17 @@
    "path": "org_frontier/studies/learning_coordinator",
    "reproduce": [
     "python org_frontier/studies/learning_coordinator/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "leftover_unit_and_peel_at_six",
+   "title": "leftover_unit_and_peel_at_six",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_and_peel_at_six/hypotheses.md) and committed (`61efd3e35`, branch `study/nov30-topo-batch37b`) before any six-platform leftover-unit or six-platform free-cut system was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/leftover_unit_and_peel_at_six",
+   "reproduce": [
+    "python org_frontier/studies/leftover_unit_and_peel_at_six/run.py --quick"
    ],
    "runtime": "fast"
   },
