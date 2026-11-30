@@ -9417,6 +9417,19 @@
    "source": "org_frontier/studies/five_party_joint_cut/FINDINGS.md"
   },
   {
+   "name": "f1-joint-cut",
+   "cmd": "python org_frontier/studies/f1_joint_cut/run.py --quick",
+   "expect": [
+    "A10 eta=0.1 state=11111 pred=0.4713472934 window=(0.47035, 0.47235]",
+    "A15 eta=0.15 state=11111 pred=0.4630541826 window=(0.46205, 0.46405]",
+    "A20 eta=0.2 state=11111 pred=0.4583974397 window=(0.45740, 0.45940]",
+    "A30 eta=0.3 state=11111 pred=0.4593032817 window=(0.45830, 0.46030]",
+    "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+   ],
+   "timeout": 120,
+   "source": "org_frontier/studies/f1_joint_cut/FINDINGS.md"
+  },
+  {
    "name": "weighted-step-test",
    "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
    "expect": [
@@ -10125,16 +10138,13 @@
    "source": "org_frontier/studies/min_triad_core_loss/FINDINGS.md"
   },
   {
-   "name": "min-triad-fine-window",
-   "cmd": "python org_frontier/studies/min_triad_fine_window/run.py --quick",
+   "name": "why_cut_opens_off_path",
+   "cmd": "python org_frontier/studies/why_cut_opens_off_path/run.py --quick",
    "expect": [
-    "C1 r=0.70/0.75/0.95/1.00 controls: PASS",
-    "triad min     k=3 uniform r=0.72 whole=0.028779 full=yes",
-    "triad min     k=3 uniform r=0.73 whole=0.034887 full=no",
-    "triad min     k=3 uniform r=0.99 whole=0.279555 full=no"
+    "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000"
    ],
    "timeout": 120,
-   "source": "org_frontier/studies/min_triad_fine_window/FINDINGS.md"
+   "source": "org_frontier/studies/why_cut_opens_off_path/FINDINGS.md"
   }
  ]
 }
