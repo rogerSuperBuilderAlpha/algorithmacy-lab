@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 433,
+  "study": 434,
   "foundations": 9,
   "open": 15
  },
@@ -11265,6 +11265,17 @@
    "path": "org_frontier/studies/leftover_unit_follows_group_size",
    "reproduce": [
     "python org_frontier/studies/leftover_unit_follows_group_size/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "leftover_unit_isolating_a_later_platform",
+   "title": "leftover_unit_isolating_a_later_platform",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_isolating_a_later_platform/hypotheses.md) and committed (`14964b2f`, branch `study/nov30-topo-batch37c`) before any leftover-unit system whose only listeners sit on a later platform (not P1, or not the first m platforms in label order) was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/leftover_unit_isolating_a_later_platform",
+   "reproduce": [
+    "python org_frontier/studies/leftover_unit_isolating_a_later_platform/run.py --quick"
    ],
    "runtime": "fast"
   },
