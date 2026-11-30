@@ -13077,8 +13077,10 @@
    "title": "two_clause_three_nodes: the two-list rule for a state's pair set does not fully carry over to three-node networks",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per network. Hypotheses (`hypotheses.md`,",
    "path": "org_frontier/studies/two_clause_three_nodes",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/two_clause_three_nodes/score.py"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
