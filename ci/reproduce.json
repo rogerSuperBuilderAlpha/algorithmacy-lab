@@ -10836,14 +10836,11 @@
       "source": "org_frontier/studies/people_cause_s2_off_k2/FINDINGS.md"
     },
     {
-      "name": "w2111-zero-quota5",
-      "cmd": "python org_frontier/studies/w2111_zero_quota5/run.py --quick",
-      "expect": [
-        "w2111_zero_quota5 W=(2, 1, 1, 1) q=5 eta=0.2 eps=0.465 one_light_off=11110,11101 opposite=8 contrast=11011",
-        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
-      ],
+      "name": "allon_pairs_are_zero",
+      "cmd": "python org_frontier/studies/allon_pairs_are_zero/run.py --quick",
+      "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
       "timeout": 120,
-      "source": "org_frontier/studies/w2111_zero_quota5/FINDINGS.md"
+      "source": "org_frontier/studies/allon_pairs_are_zero/FINDINGS.md"
     }
   ]
 }
