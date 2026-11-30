@@ -11578,17 +11578,6 @@
   },
   {
    "kind": "study",
-   "id": "median_ratio_k5",
-   "title": "Fresh test of the 3k − 2 core-to-whole ratio at five answer values",
-   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
-   "path": "org_frontier/studies/median_ratio_k5",
-   "reproduce": [
-    "python org_frontier/studies/median_ratio_k5/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "mediator_also_learns",
    "title": "A mediator that also learns",
    "finding": "Hypotheses were committed first at `a8f6e3eb7e684abc672fe4f748cc86e5e0082d67` (`study/nov30-mediator-also-learns-hyp`). The run used that text as written. H1–H5 all SUPPORTED. No prediction failed. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell only",
@@ -13849,6 +13838,17 @@
    "path": "org_frontier/studies/why_peel_cut_free",
    "reproduce": [
     "python org_frontier/studies/why_peel_cut_free/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_score_doubles_in_smallest_group",
+   "title": "why_score_doubles_in_smallest_group",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/why_score_doubles_in_smallest_group/hypotheses.md) and committed (`4062228b`, branch `study/nov30-topo-batch34`) before any two-platform or three-platform platform-and-not-A listeners-off system was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/why_score_doubles_in_smallest_group",
+   "reproduce": [
+    "python org_frontier/studies/why_score_doubles_in_smallest_group/run.py --quick"
    ],
    "runtime": "fast"
   },
