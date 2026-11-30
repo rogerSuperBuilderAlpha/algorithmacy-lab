@@ -1,0 +1,465 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses_commit": "2d9a1b88a9abc5056327d4fdfea255b90c0510ef",
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED"
+ },
+ "systems": {
+  "k3_S3_reproduction": {
+   "k": 3,
+   "rules": [
+    "XOR",
+    "XOR",
+    "NOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "seconds": 0.007,
+   "directed": [
+    {
+     "direction": "incoming",
+     "raw_phi": 0.0,
+     "normalized": 0.0,
+     "cause_phi": 3.0,
+     "effect_phi": 0.0
+    },
+    {
+     "direction": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.1,
+     "cause_phi": 3.0,
+     "effect_phi": 1.0
+    },
+    {
+     "direction": "both",
+     "raw_phi": 1.0,
+     "normalized": 0.05,
+     "cause_phi": 6.0,
+     "effect_phi": 1.0
+    }
+   ],
+   "incoming": {
+    "direction": "incoming",
+    "raw_phi": 0.0,
+    "normalized": 0.0,
+    "cause_phi": 3.0,
+    "effect_phi": 0.0
+   },
+   "outgoing": {
+    "direction": "outgoing",
+    "raw_phi": 1.0,
+    "normalized": 0.1,
+    "cause_phi": 3.0,
+    "effect_phi": 1.0
+   },
+   "both": {
+    "direction": "both",
+    "raw_phi": 1.0,
+    "normalized": 0.05,
+    "cause_phi": 6.0,
+    "effect_phi": 1.0
+   }
+  },
+  "k5_NOR_XOR": {
+   "k": 5,
+   "rules": [
+    "NOR",
+    "XOR",
+    "XOR",
+    "XOR",
+    "XOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "n": 11,
+   "seconds": 0.025,
+   "directed": [
+    {
+     "direction": "incoming",
+     "raw_phi": 0.0,
+     "normalized": 0.0,
+     "cause_phi": 5.0,
+     "effect_phi": 0.0
+    },
+    {
+     "direction": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.05555555555555555,
+     "cause_phi": 5.0,
+     "effect_phi": 1.0
+    },
+    {
+     "direction": "both",
+     "raw_phi": 1.0,
+     "normalized": 0.027777777777777776,
+     "cause_phi": 10.0,
+     "effect_phi": 1.0
+    }
+   ],
+   "incoming": {
+    "direction": "incoming",
+    "raw_phi": 0.0,
+    "normalized": 0.0,
+    "cause_phi": 5.0,
+    "effect_phi": 0.0
+   },
+   "outgoing": {
+    "direction": "outgoing",
+    "raw_phi": 1.0,
+    "normalized": 0.05555555555555555,
+    "cause_phi": 5.0,
+    "effect_phi": 1.0
+   },
+   "both": {
+    "direction": "both",
+    "raw_phi": 1.0,
+    "normalized": 0.027777777777777776,
+    "cause_phi": 10.0,
+    "effect_phi": 1.0
+   }
+  },
+  "k5_notPi_XOR": {
+   "k": 5,
+   "rules": [
+    "notPi",
+    "XOR",
+    "XOR",
+    "XOR",
+    "XOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "n": 11,
+   "seconds": 0.023,
+   "directed": [
+    {
+     "direction": "incoming",
+     "raw_phi": 0.0,
+     "normalized": 0.0,
+     "cause_phi": 5.0,
+     "effect_phi": 0.0
+    },
+    {
+     "direction": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.05555555555555555,
+     "cause_phi": 5.0,
+     "effect_phi": 1.0
+    },
+    {
+     "direction": "both",
+     "raw_phi": 1.0,
+     "normalized": 0.027777777777777776,
+     "cause_phi": 10.0,
+     "effect_phi": 1.0
+    }
+   ],
+   "incoming": {
+    "direction": "incoming",
+    "raw_phi": 0.0,
+    "normalized": 0.0,
+    "cause_phi": 5.0,
+    "effect_phi": 0.0
+   },
+   "outgoing": {
+    "direction": "outgoing",
+    "raw_phi": 1.0,
+    "normalized": 0.05555555555555555,
+    "cause_phi": 5.0,
+    "effect_phi": 1.0
+   },
+   "both": {
+    "direction": "both",
+    "raw_phi": 1.0,
+    "normalized": 0.027777777777777776,
+    "cause_phi": 10.0,
+    "effect_phi": 1.0
+   }
+  },
+  "k5_A_and_notPi_XOR": {
+   "k": 5,
+   "rules": [
+    "A_and_notPi",
+    "XOR",
+    "XOR",
+    "XOR",
+    "XOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "n": 11,
+   "seconds": 0.023,
+   "directed": [
+    {
+     "direction": "incoming",
+     "raw_phi": 0.0,
+     "normalized": 0.0,
+     "cause_phi": 5.0,
+     "effect_phi": 0.0
+    },
+    {
+     "direction": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.05555555555555555,
+     "cause_phi": 5.0,
+     "effect_phi": 1.0
+    },
+    {
+     "direction": "both",
+     "raw_phi": 1.0,
+     "normalized": 0.027777777777777776,
+     "cause_phi": 10.0,
+     "effect_phi": 1.0
+    }
+   ],
+   "incoming": {
+    "direction": "incoming",
+    "raw_phi": 0.0,
+    "normalized": 0.0,
+    "cause_phi": 5.0,
+    "effect_phi": 0.0
+   },
+   "outgoing": {
+    "direction": "outgoing",
+    "raw_phi": 1.0,
+    "normalized": 0.05555555555555555,
+    "cause_phi": 5.0,
+    "effect_phi": 1.0
+   },
+   "both": {
+    "direction": "both",
+    "raw_phi": 1.0,
+    "normalized": 0.027777777777777776,
+    "cause_phi": 10.0,
+    "effect_phi": 1.0
+   }
+  },
+  "k3_NOR_Pi_and_notA_XOR": {
+   "k": 3,
+   "rules": [
+    "NOR",
+    "Pi_and_notA",
+    "XOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "seconds": 0.006,
+   "directed": [
+    {
+     "direction": "incoming",
+     "raw_phi": 0.0,
+     "normalized": 0.0,
+     "cause_phi": 3.0,
+     "effect_phi": 0.0
+    },
+    {
+     "direction": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.1,
+     "cause_phi": 3.0,
+     "effect_phi": 1.0
+    },
+    {
+     "direction": "both",
+     "raw_phi": 1.0,
+     "normalized": 0.05,
+     "cause_phi": 6.0,
+     "effect_phi": 1.0
+    }
+   ],
+   "incoming": {
+    "direction": "incoming",
+    "raw_phi": 0.0,
+    "normalized": 0.0,
+    "cause_phi": 3.0,
+    "effect_phi": 0.0
+   },
+   "outgoing": {
+    "direction": "outgoing",
+    "raw_phi": 1.0,
+    "normalized": 0.1,
+    "cause_phi": 3.0,
+    "effect_phi": 1.0
+   },
+   "both": {
+    "direction": "both",
+    "raw_phi": 1.0,
+    "normalized": 0.05,
+    "cause_phi": 6.0,
+    "effect_phi": 1.0
+   }
+  },
+  "k2_NOR_NAND": {
+   "k": 2,
+   "rules": [
+    "NOR",
+    "NAND"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "n": 5,
+   "seconds": 0.004,
+   "directed": [
+    {
+     "direction": "incoming",
+     "raw_phi": 0.0,
+     "normalized": 0.0,
+     "cause_phi": 2.0,
+     "effect_phi": 0.0
+    },
+    {
+     "direction": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.16666666666666666,
+     "cause_phi": 2.0,
+     "effect_phi": 1.0
+    },
+    {
+     "direction": "both",
+     "raw_phi": 1.0,
+     "normalized": 0.08333333333333333,
+     "cause_phi": 4.0,
+     "effect_phi": 1.0
+    }
+   ],
+   "incoming": {
+    "direction": "incoming",
+    "raw_phi": 0.0,
+    "normalized": 0.0,
+    "cause_phi": 2.0,
+    "effect_phi": 0.0
+   },
+   "outgoing": {
+    "direction": "outgoing",
+    "raw_phi": 1.0,
+    "normalized": 0.16666666666666666,
+    "cause_phi": 2.0,
+    "effect_phi": 1.0
+   },
+   "both": {
+    "direction": "both",
+    "raw_phi": 1.0,
+    "normalized": 0.08333333333333333,
+    "cause_phi": 4.0,
+    "effect_phi": 1.0
+   }
+  },
+  "k2_NOR_notA": {
+   "k": 2,
+   "rules": [
+    "NOR",
+    "notA"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "n": 5,
+   "seconds": 0.004,
+   "directed": [
+    {
+     "direction": "incoming",
+     "raw_phi": 0.0,
+     "normalized": 0.0,
+     "cause_phi": 2.0,
+     "effect_phi": 0.0
+    },
+    {
+     "direction": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.16666666666666666,
+     "cause_phi": 2.0,
+     "effect_phi": 1.0
+    },
+    {
+     "direction": "both",
+     "raw_phi": 1.0,
+     "normalized": 0.08333333333333333,
+     "cause_phi": 4.0,
+     "effect_phi": 1.0
+    }
+   ],
+   "incoming": {
+    "direction": "incoming",
+    "raw_phi": 0.0,
+    "normalized": 0.0,
+    "cause_phi": 2.0,
+    "effect_phi": 0.0
+   },
+   "outgoing": {
+    "direction": "outgoing",
+    "raw_phi": 1.0,
+    "normalized": 0.16666666666666666,
+    "cause_phi": 2.0,
+    "effect_phi": 1.0
+   },
+   "both": {
+    "direction": "both",
+    "raw_phi": 1.0,
+    "normalized": 0.08333333333333333,
+    "cause_phi": 4.0,
+    "effect_phi": 1.0
+   }
+  }
+ }
+}

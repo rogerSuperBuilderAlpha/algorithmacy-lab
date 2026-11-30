@@ -8059,6 +8059,15 @@
    "source": "org_frontier/studies/ergodic_absorbing_ejection/FINDINGS.md"
   },
   {
+    "name": "outgoing-cause-is-platform-count",
+    "cmd": "python org_frontier/studies/outgoing_cause_is_platform_count/run.py --quick",
+    "expect": [
+      "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+    ],
+    "timeout": 300,
+    "source": "org_frontier/studies/outgoing_cause_is_platform_count/FINDINGS.md"
+  },
+  {
    "name": "ergodic-sticky-returns",
    "cmd": "python org_frontier/studies/ergodic_sticky_returns/analyze_returns.py",
    "expect": [
