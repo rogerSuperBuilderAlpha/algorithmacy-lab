@@ -13517,8 +13517,10 @@
    "title": "why_peel_cut_free",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/why_peel_cut_free/hypotheses.md) and committed (`b2668767`, branch `study/nov30-topo-batch26`) before any new directed-cut measurement or any non-XOR Family B system was scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
    "path": "org_frontier/studies/why_peel_cut_free",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/why_peel_cut_free/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
