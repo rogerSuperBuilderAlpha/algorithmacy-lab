@@ -10344,13 +10344,13 @@
    "source": "org_frontier/studies/min_triad_fine_window/FINDINGS.md"
   },
   {
-   "name": "forgetful_noisy_readers",
-   "cmd": "python org_frontier/studies/forgetful_noisy_readers/run.py --quick",
+   "name": "asymmetric-large-hub",
+   "cmd": "python org_frontier/studies/asymmetric_large_hub/run.py --quick",
    "expect": [
-    "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000"
+    "p10=0.11 p01=0.11 q10=0.15 q01=0.15 m=6 k=6 on sys=0.326025 law=0.326025 s1eff=0.279230 pred=0.279230 e1eff=0.256962 pred=0.256962 e1s1eff=0.536192 pred=0.536192"
    ],
-   "timeout": 120,
-   "source": "org_frontier/studies/forgetful_noisy_readers/FINDINGS.md"
+   "timeout": 300,
+   "source": "org_frontier/studies/asymmetric_large_hub/FINDINGS.md"
   }
  ]
 }
