@@ -11956,8 +11956,10 @@
    "title": "Exploratory census of the 19 published overlap cases",
    "finding": "No new PyPhi. This census rereads the published results of `exclusive_set_one_sided` (the eight seed-0 five-party overlaps also scored in `revised_exclusive_set`), `three_group_fresh_overlaps` (ten seed-1 five-party overlaps), and `three_group_four_party` (one seed-0 four-party overlap)",
    "path": "org_frontier/studies/nineteen_overlap_census",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/nineteen_overlap_census/score.py"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
