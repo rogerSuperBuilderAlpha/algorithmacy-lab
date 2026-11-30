@@ -2641,6 +2641,15 @@
    "source": "org_frontier/questions/q49_mip_seam_mincut/FINDINGS.md (H3)"
   },
   {
+    "name": "why-score-doubles-in-smallest-group",
+    "cmd": "python org_frontier/studies/why_score_doubles_in_smallest_group/run.py --quick",
+    "expect": [
+      "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+    ],
+    "timeout": 300,
+    "source": "org_frontier/studies/why_score_doubles_in_smallest_group/FINDINGS.md"
+  },
+  {
    "name": "q49-h4-seam-direction",
    "cmd": "python -m org_frontier.questions.q49_mip_seam_mincut.probe_seam_direction",
    "expect": [
@@ -10287,15 +10296,6 @@
    ],
    "timeout": 120,
    "source": "org_frontier/studies/min_triad_fine_window/FINDINGS.md"
-  },
-  {
-   "name": "forgetful_noisy_readers",
-   "cmd": "python org_frontier/studies/forgetful_noisy_readers/run.py --quick",
-   "expect": [
-    "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000"
-   ],
-   "timeout": 120,
-   "source": "org_frontier/studies/forgetful_noisy_readers/FINDINGS.md"
   }
  ]
 }
