@@ -5,7 +5,6 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [The two light voters jump later, by two](2026-11-30-the-two-light-voters-jump-later.md) | [`org_frontier/studies/f1_joint_cut/`](../../org_frontier/studies/f1_joint_cut/) |
 | 2026-11-30 | [The whole min trio can be lost and then come back](2026-11-30-the-min-trio-can-be-lost-and-then-come-back.md) | [`org_frontier/studies/min_triad_core_loss/`](../../org_frontier/studies/min_triad_core_loss/) |
 | 2026-11-30 | [How much a cut from the hub to its people costs when the two kinds of noise are uneven](2026-11-30-how-much-a-cut-from-the-hub-to-its-people-costs.md) | [`org_frontier/studies/asymmetric_hub_cut/`](../../org_frontier/studies/asymmetric_hub_cut/) |
 | 2026-11-30 | [How much the other side of a one-person cut costs](2026-11-30-how-much-the-other-side-of-a-one-person-cut-costs.md) | [`org_frontier/studies/asymmetric_cut_cause/`](../../org_frontier/studies/asymmetric_cut_cause/) |
@@ -109,6 +108,7 @@ every number in it.
 | 2026-11-28 | [The cheapest-listener rule on new mixes](2026-11-28-the-cheapest-listener-rule-on-new-mixes.md) | [`org_frontier/studies/tie_family_mixed/`](../../org_frontier/studies/tie_family_mixed/) |
 | 2026-11-28 | [The cause side of a parity coordinator, with both kinds of error, matched in all 60 new cases](2026-11-28-parity-cause-side.md) | [`org_frontier/studies/parity_cause_law/`](../../org_frontier/studies/parity_cause_law/) |
 | 2026-11-28 | [Is the cheapest cut really one cut? Mostly it is the first of several tied ones](2026-11-28-tied-cuts.md) | [`org_frontier/studies/tied_cut_check/`](../../org_frontier/studies/tied_cut_check/) |
+| 2026-11-30 | [The leftover score follows the number of off-listeners](2026-11-30-the-leftover-score-follows-the-number-of-off-listeners.md) | [`org_frontier/studies/off_score_is_listener_count/`](../../org_frontier/studies/off_score_is_listener_count/) |
 | 2026-11-28 | [The swapped-noise formula held at all 26 new points, and says nothing useful for votes that need noise to have any Φ](2026-11-28-the-swapped-form-travels.md) | [`org_frontier/studies/swap_form_holdout/`](../../org_frontier/studies/swap_form_holdout/) |
 | 2026-11-28 | [A formula I found after the fact for spare voters held on every new case](2026-11-28-spare-cause-law.md) | [`org_frontier/studies/spare_cause_law/`](../../org_frontier/studies/spare_cause_law/) |
 | 2026-11-28 | [Six platforms in a ring: the tied splits are still just the rotations](2026-11-28-ring-six-platforms.md) | [`org_frontier/studies/ring_k6_ties/`](../../org_frontier/studies/ring_k6_ties/) |

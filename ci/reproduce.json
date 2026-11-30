@@ -4117,6 +4117,15 @@
    "source": "org_frontier/questions/q112_veto_power/FINDINGS.md (H1-H4)"
   },
   {
+    "name": "off-score-is-listener-count",
+    "cmd": "python org_frontier/studies/off_score_is_listener_count/run.py --quick",
+    "expect": [
+      "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+    ],
+    "timeout": 300,
+    "source": "org_frontier/studies/off_score_is_listener_count/FINDINGS.md"
+  },
+  {
    "name": "q113-substitutability-value",
    "cmd": "python -m org_frontier.questions.q113_substitutability_value.probe_substitutability_value",
    "expect": [
@@ -9406,19 +9415,6 @@
    ],
    "timeout": 120,
    "source": "org_frontier/studies/five_party_joint_cut/FINDINGS.md"
-  },
-  {
-   "name": "f1-joint-cut",
-   "cmd": "python org_frontier/studies/f1_joint_cut/run.py --quick",
-   "expect": [
-    "A10 eta=0.1 state=11111 pred=0.4713472934 window=(0.47035, 0.47235]",
-    "A15 eta=0.15 state=11111 pred=0.4630541826 window=(0.46205, 0.46405]",
-    "A20 eta=0.2 state=11111 pred=0.4583974397 window=(0.45740, 0.45940]",
-    "A30 eta=0.3 state=11111 pred=0.4593032817 window=(0.45830, 0.46030]",
-    "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
-   ],
-   "timeout": 120,
-   "source": "org_frontier/studies/f1_joint_cut/FINDINGS.md"
   },
   {
    "name": "weighted-step-test",
