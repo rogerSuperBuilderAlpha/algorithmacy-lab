@@ -5,3 +5,5 @@ The backward-looking cost of cutting three of the hub's outgoing links to its pe
 Official grid: 192 networks. All bars held; no predictions refuted.
 
 Pre-registered at [`3385378e`](https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/commit/3385378eeb1cbdc37e73cdf616bb857c851a18f2). Files: [hypotheses.md](hypotheses.md), [laws.py](laws.py), [gen_predictions.py](gen_predictions.py), [predictions.json](predictions.json), [run.py](run.py), [results/results.json](results/results.json), [FINDINGS.md](FINDINGS.md), [BACKLOG.md](BACKLOG.md).
+
+<!-- nudge CI after snapshot pin 100193bd -->
