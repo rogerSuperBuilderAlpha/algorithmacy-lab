@@ -9537,6 +9537,15 @@
   },
   {
    "kind": "study",
+   "id": "asymmetric_large_hub",
+   "title": "The cost formulas still hold for a group of six people",
+   "finding": "Official grid: 16 networks, eight fresh 4-tuples, m = 6 only, the all-on case where the hub needs everyone (k = 6) and the all-off twin where the hub needs one person (k = 1). PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 02a5118b00f79fda25f8214173ad51e36bf56d5e. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/asymmetric_large_hub",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "asymmetric_noise_law",
    "title": "When the two kinds of noise are uneven, the same formula still works",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 299c157ef53c7bf45bfe0b0893d622d15d459a9d. All numbers from `results/results.json`",
@@ -13838,17 +13847,6 @@
    "path": "org_frontier/studies/why_peel_cut_free",
    "reproduce": [
     "python org_frontier/studies/why_peel_cut_free/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "why_score_doubles_in_smallest_group",
-   "title": "why_score_doubles_in_smallest_group",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/why_score_doubles_in_smallest_group/hypotheses.md) and committed (`4062228b`, branch `study/nov30-topo-batch34`) before any two-platform or three-platform platform-and-not-A listeners-off system was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
-   "path": "org_frontier/studies/why_score_doubles_in_smallest_group",
-   "reproduce": [
-    "python org_frontier/studies/why_score_doubles_in_smallest_group/run.py --quick"
    ],
    "runtime": "fast"
   },
