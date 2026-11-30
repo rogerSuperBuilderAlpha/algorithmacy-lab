@@ -12623,17 +12623,6 @@
   },
   {
    "kind": "study",
-   "id": "people_cause_s3_off",
-   "title": "When everyone is off, a three-person outgoing cut is free at quota four or more, and uses weights 1/8, 1/2, and 7/8 at quotas one, two, and three",
-   "finding": "Official grid: 96 all-off networks, eight fresh 4-tuples, m = 3, 4, and 5, every quota k from 1 through m, a three-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at ace5e148d20641d8425edab90b9880922d8b3919. All bars held; no predictions refuted. Misses: none",
-   "path": "org_frontier/studies/people_cause_s3_off",
-   "reproduce": [
-    "python org_frontier/studies/people_cause_s3_off/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "people_effect_free",
    "title": "When a one-person outgoing cut is free",
    "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a one-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 85a8f640af7c1df0b577d182e2930efafa93c125. All bars held; no predictions refuted. Misses: none",
@@ -13805,6 +13794,17 @@
    "path": "org_frontier/studies/tied_cut_check",
    "reproduce": [
     "python org_frontier/studies/tied_cut_check/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "tight_other_zeros",
+   "title": "tight_other_zeros",
+   "finding": "Hypotheses were committed first at `f98a3036f9c71975e7bccdcf6ffa49f58d9aa661` (`study/nov30-tight-other-zeros-hyp`). The run used that text as written. H1, H3, H4, and H5 SUPPORTED. H2 REFUTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
+   "path": "org_frontier/studies/tight_other_zeros",
+   "reproduce": [
+    "python org_frontier/studies/tight_other_zeros/run.py --quick"
    ],
    "runtime": "fast"
   },
