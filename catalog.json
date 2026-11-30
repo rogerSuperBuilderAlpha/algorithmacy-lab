@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 367,
+  "study": 368,
   "foundations": 9,
   "open": 15
  },
@@ -10759,6 +10759,17 @@
    "path": "org_frontier/studies/incoming_cut_zero",
    "reproduce": [
     "python org_frontier/studies/incoming_cut_zero/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "incoming_zero_other_states",
+   "title": "Does the incoming-only cut score 0 at every state where the learner is on?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six networks from `incoming_cut_zero` (pairs (2,1), (3,1), (3,2) in \"and\" e = 0.0 and \"or\" e = 0.5). Hypotheses committed first (`ee8bad20d878c4a41c27fca9d9244eab430a5b87`)",
+   "path": "org_frontier/studies/incoming_zero_other_states",
+   "reproduce": [
+    "python org_frontier/studies/incoming_zero_other_states/run.py --quick"
    ],
    "runtime": "fast"
   },
