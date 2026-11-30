@@ -14,3 +14,5 @@ python org_frontier/studies/family_ties_r_ge2/gen_predictions.py       # regener
 - A step of 0.001 off the tie, the undoubled law and the named family still match (50 of 50), and the two sides of the tie are opposite families (people->hub just before, hub->people just after).
 
 Files: [hypotheses.md](hypotheses.md), [laws.py](laws.py), [predictions.json](predictions.json), [gen_predictions.py](gen_predictions.py), [run.py](run.py), [results/results.json](results/results.json), [FINDINGS.md](FINDINGS.md), [BACKLOG.md](BACKLOG.md).
+
+<!-- nudge CI after snapshot pin -->
