@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [A heavier voter hides the predicted jump](2026-11-30-a-heavier-voter-hides-the-predicted-jump.md) | [`org_frontier/studies/five_party_weighted/`](../../org_frontier/studies/five_party_weighted/) |
 | 2026-11-30 | [How much a one-person cut costs, when it is not free](2026-11-30-how-much-a-one-person-cut-costs.md) | [`org_frontier/studies/spare_cut_value/`](../../org_frontier/studies/spare_cut_value/) |
 | 2026-11-30 | [Why the off lists still match](2026-11-30-why-the-off-lists-still-match.md) | [`org_frontier/studies/why_l0_cause_still_matches/`](../../org_frontier/studies/why_l0_cause_still_matches/) |
 | 2026-11-30 | [The past state is the most likely previous state](2026-11-30-the-past-state-is-the-most-likely-one.md) | [`org_frontier/studies/specified_cause_mode/`](../../org_frontier/studies/specified_cause_mode/) |
@@ -218,7 +219,6 @@ every number in it.
 | 2026-11-23 | [How fast a group bounces back doesn't tell you whether it holds together](2026-11-23-bouncing-back.md) | [`org_frontier/studies/flip_recovery/`](../../org_frontier/studies/flip_recovery/) |
 | 2026-11-23 | [A two-sided platform binds one side, the side where every member counts](2026-11-23-which-side-gets-bound.md) | [`org_frontier/studies/asymmetric_sides/`](../../org_frontier/studies/asymmetric_sides/) |
 | 2026-11-23 | [When people are misread by one step, not by a mile](2026-11-23-small-slips.md) | [`org_frontier/studies/ternary_ordinal_noise/`](../../org_frontier/studies/ternary_ordinal_noise/) |
-| 2026-11-30 | [The free cut only blocks incoming links](2026-11-30-the-free-cut-only-blocks-incoming-links.md) | [`org_frontier/studies/why_peel_cut_free/`](../../org_frontier/studies/why_peel_cut_free/) |
 | 2026-11-23 | [When people take turns, no group holds together as a whole](2026-11-23-taking-turns.md) | [`org_frontier/studies/update_order_quorum/`](../../org_frontier/studies/update_order_quorum/) |
 | 2026-11-28 | [Why 12, 20, 30, 42: it is just counting pairs](2026-11-28-counting-pairs.md) | [`org_frontier/studies/pairs_cut/`](../../org_frontier/studies/pairs_cut/) |
 | 2026-11-23 | [No kind of memory makes a majority vote hold together](2026-11-23-memory-that-only-goes-one-way.md) | [`org_frontier/studies/memory_rules/`](../../org_frontier/studies/memory_rules/) |
