@@ -13946,8 +13946,10 @@
    "title": "Why the score is zero when the mediator and all three parties are on",
    "finding": "Hypotheses were committed first at `41eb1079ca964d0c945ac756599bddab7a65ce9f` (`study/nov30-why-allon-zero-hyp`). The run used that text as written. H1, H2, H3, H4, H5, and H6 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
    "path": "org_frontier/studies/why_allon_zero",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/why_allon_zero/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
