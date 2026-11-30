@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 378,
+  "study": 380,
   "foundations": 9,
   "open": 15
  },
@@ -11039,6 +11039,17 @@
   },
   {
    "kind": "study",
+   "id": "listener_zero_any_a",
+   "title": "Is one Family A listener enough to make the listeners-off score zero?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listener_zero_any_a/hypotheses.md) and committed (9177e195, branch `study/nov30-topo-batch25`) before any new one-A-plus-two-B system was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/listener_zero_any_a",
+   "reproduce": [
+    "python org_frontier/studies/listener_zero_any_a/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "listener_zero_families",
    "title": "Do the two listeners-off families depend only on f(1,0)?",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listener_zero_families/hypotheses.md) and committed (ca9abe51, branch `study/nov30-topo-batch24`) before any mixed-rule system was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
@@ -12573,6 +12584,17 @@
    "path": "org_frontier/studies/spare_voter_rule",
    "reproduce": [
     "python org_frontier/studies/spare_voter_rule/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "specified_cause_mode",
+   "title": "Is the specified cause state just the most likely previous state?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published networks from `why_incoming_zero_cause` (pairs (2,1), (3,1), (3,2) in \"and\" e = 0.0 and \"or\" e = 0.5; every reachable state). Hypotheses committed first (`1e4bcfb443af627abac927f47cf96d4282d4859b`)",
+   "path": "org_frontier/studies/specified_cause_mode",
+   "reproduce": [
+    "python org_frontier/studies/specified_cause_mode/run.py --quick"
    ],
    "runtime": "fast"
   },

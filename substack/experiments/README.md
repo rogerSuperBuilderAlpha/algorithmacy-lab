@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The past state is the most likely previous state](2026-11-30-the-past-state-is-the-most-likely-one.md) | [`org_frontier/studies/specified_cause_mode/`](../../org_frontier/studies/specified_cause_mode/) |
 | 2026-11-30 | [Why two quotas give the same score when the learner is off](2026-11-30-why-two-quotas-give-the-same-off-score.md) | [`org_frontier/studies/why_l0_incoming_match/`](../../org_frontier/studies/why_l0_incoming_match/) |
 | 2026-11-30 | [When the two kinds of noise are uneven, the same formula still works](2026-11-30-when-the-two-kinds-of-noise-are-uneven.md) | [`org_frontier/studies/asymmetric_noise_law/`](../../org_frontier/studies/asymmetric_noise_law/) |
 | 2026-11-30 | [The tighter lists are used when one list names everyone](2026-11-30-when-one-list-names-everyone.md) | [`org_frontier/studies/when_intersection_fires/`](../../org_frontier/studies/when_intersection_fires/) |
@@ -163,6 +164,7 @@ every number in it.
 | 2026-11-23 | [Having a voter who can win alone doesn't tell you when the error formula holds](2026-11-23-the-split-failed.md) | [`org_frontier/studies/majority_factor_split/`](../../org_frontier/studies/majority_factor_split/) |
 | 2026-11-23 | [A formula fitted to earlier numbers failed on new cases](2026-11-23-the-factor-failed.md) | [`org_frontier/studies/party_noise_factor/`](../../org_frontier/studies/party_noise_factor/) |
 | 2026-11-23 | [With four people in step, the software's coin-flip decides most close calls](2026-11-23-four-in-step.md) | [`org_frontier/studies/four_party_ties/`](../../org_frontier/studies/four_party_ties/) |
+| 2026-11-30 | [One ignore-listener is enough for a score of zero](2026-11-30-one-ignore-listener-is-enough.md) | [`org_frontier/studies/listener_zero_any_a/`](../../org_frontier/studies/listener_zero_any_a/) |
 | 2026-11-28 | [Why the ring's tie moves from five to six](2026-11-28-ring-five-to-six.md) | [`org_frontier/studies/ring_matrices/`](../../org_frontier/studies/ring_matrices/) |
 | 2026-11-23 | [Reading the hub backwards changes nothing real, but it still moves 80 verdicts in the software](2026-11-23-reading-it-backwards.md) | [`org_frontier/studies/mixed_reads/`](../../org_frontier/studies/mixed_reads/) |
 | 2026-11-23 | [A third guess that didn't hold](2026-11-23-third-guess-wrong.md) | [`org_frontier/studies/echo_switch/`](../../org_frontier/studies/echo_switch/) |
