@@ -8086,6 +8086,15 @@
       "source": "org_frontier/questions/q219_insurance_claim_adjudication/FINDINGS.md"
     },
     {
+      "name": "listener-zero-sweep",
+      "cmd": "python org_frontier/studies/listener_zero_sweep/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listener_zero_sweep/FINDINGS.md"
+    },
+    {
       "name": "q219-h5-liveness",
       "cmd": "python -m org_frontier.questions.q219_insurance_claim_adjudication.probe_461_liveness",
       "expect": [
@@ -9776,6 +9785,24 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/second_negative_cut/FINDINGS.md"
+    },
+    {
+      "name": "why_the_cuts_tie",
+      "cmd": "python org_frontier/studies/why_the_cuts_tie/run.py --quick",
+      "expect": [
+        "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/why_the_cuts_tie/FINDINGS.md"
+    },
+    {
+      "name": "incoming_cut_zero",
+      "cmd": "python org_frontier/studies/incoming_cut_zero/run.py --quick",
+      "expect": [
+        "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/incoming_cut_zero/FINDINGS.md"
     }
   ]
 }
