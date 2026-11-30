@@ -7,6 +7,7 @@ every number in it.
 |---|---|---|
 | 2026-11-30 | [Everyone-off jumps at the usual place](2026-11-30-everyone-off-jumps-at-the-usual-place.md) | [`org_frontier/studies/all_off_f1_and_five/`](../../org_frontier/studies/all_off_f1_and_five/) |
 | 2026-11-30 | [The walk stopped at a slightly negative cut](2026-11-30-the-walk-stopped-at-a-slightly-negative-cut.md) | [`org_frontier/studies/why_11110_negative_mip/`](../../org_frontier/studies/why_11110_negative_mip/) |
+| 2026-11-30 | [The leftover-set rule missed every overlapping case](2026-11-30-the-leftover-set-missed-every-overlap.md) | [`org_frontier/studies/exclusive_set_one_sided/`](../../org_frontier/studies/exclusive_set_one_sided/) |
 | 2026-11-30 | [The min trio is lost at 0.73 and comes back only at complete noise](2026-11-30-the-min-trio-is-lost-at-0-73-and-comes-back-only-at-1.md) | [`org_frontier/studies/min_triad_fine_window/`](../../org_frontier/studies/min_triad_fine_window/) |
 | 2026-11-30 | [The cost of cutting the hub's links to its people does not depend on the quota](2026-11-30-the-hub-cut-does-not-depend-on-the-quota.md) | [`org_frontier/studies/hub_cut_any_quota/`](../../org_frontier/studies/hub_cut_any_quota/) |
 | 2026-11-30 | [A three-and-two rule also jumps later](2026-11-30-a-three-and-two-rule-also-jumps-later.md) | [`org_frontier/studies/three_two_joint_cut/`](../../org_frontier/studies/three_two_joint_cut/) |
