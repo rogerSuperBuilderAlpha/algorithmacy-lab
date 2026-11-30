@@ -411,6 +411,17 @@
       "source": "org_frontier/studies/revised_exclusive_set/FINDINGS.md"
     },
     {
+      "name": "three-group-four-party",
+      "cmd": "python org_frontier/studies/three_group_four_party/score.py",
+      "expect": [
+        "\"h1_overlap_eq\": 0",
+        "\"h2_disjoint_eq\": 182",
+        "\"h3_all_eq\": 182"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/three_group_four_party/FINDINGS.md"
+    },
+    {
       "name": "lockstep-four-parties",
       "cmd": "python org_frontier/studies/lockstep_four_parties/run.py --quick",
       "expect": [
@@ -10601,13 +10612,6 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/people_cause_mid/FINDINGS.md"
-    },
-    {
-      "name": "seven_chain_vs_parts",
-      "cmd": "python org_frontier/studies/seven_chain_vs_parts/run.py --quick",
-      "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
-      "timeout": 120,
-      "source": "org_frontier/studies/seven_chain_vs_parts/FINDINGS.md"
     }
   ]
 }

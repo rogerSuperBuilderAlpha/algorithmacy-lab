@@ -12952,15 +12952,6 @@
   },
   {
    "kind": "study",
-   "id": "seven_chain_vs_parts",
-   "title": "Does the longer chain with a learner hang together?",
-   "finding": "Hypotheses were committed first at `ad23dc8984b9c845888a2dc611efde1be7e1f3b0` (`study/nov30-seven-chain-vs-parts-hyp`). The run used that text as written. H1, H2, H3, H4, and H5 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
-   "path": "org_frontier/studies/seven_chain_vs_parts",
-   "reproduce": [],
-   "runtime": "unregistered"
-  },
-  {
-   "kind": "study",
    "id": "shared_flip",
    "title": "A shared flip across the readers of the learner",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, (2,1), r = 0.1. Hypotheses pushed in",
@@ -13429,6 +13420,17 @@
    "path": "org_frontier/studies/thompson_verdict_bridge",
    "reproduce": [
     "python org_frontier/studies/thompson_verdict_bridge/analyze_thompson.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "three_group_four_party",
+   "title": "Three-group rule, and the containment reading, on one-sided four-party rules",
+   "finding": "New PyPhi runs: 128 one-sided four-party rules, drawn with seed 0 by the same procedure as `four_party_ties.sample`. Hypotheses (`hypotheses.md`, commit `e557ee55` on `study/three-group-four-party`) were fixed before any run of `run.py` or `score.py`. `run.py` and `score.py` were added after that commit and before the run. Wall time 275.62 s with 2 workers. 0 of 128 rules had effect-side ties",
+   "path": "org_frontier/studies/three_group_four_party",
+   "reproduce": [
+    "python org_frontier/studies/three_group_four_party/score.py"
    ],
    "runtime": "fast"
   },
