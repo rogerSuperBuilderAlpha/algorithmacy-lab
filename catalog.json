@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 449,
+  "study": 450,
   "foundations": 9,
   "open": 15
  },
@@ -11839,6 +11839,15 @@
     "python org_frontier/studies/mixed_cause_any_quota/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "mixed_cause_s2",
+   "title": "A mixed cut with a two-person outgoing piece still adds backward, at every quota",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a mixed cut of one hub-to-people link and a two-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at c8839a85913c999734a878f1d305ca3acbe49d97. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/mixed_cause_s2",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
