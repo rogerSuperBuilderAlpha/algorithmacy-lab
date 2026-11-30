@@ -8,7 +8,8 @@ Shape: 3 pieces over two volumes: attack, defense, follow-up
 | id | `laudan-bloor` |
 | cluster | A. Science studies and social epistemology |
 | citation status | **VERIFIED** (checked 2026-11-28) |
-| post status | Not started |
+| post status | Researching (2026-11-30): prompt [laudan-bloor-gemini-prompt.md](laudan-bloor-gemini-prompt.md); research notes [laudan-bloor-brief.md](laudan-bloor-brief.md) |
+| proposed order | 8 (last listed alternate, now taken up) |
 
 ## Papers and citations (APA 7)
 
@@ -28,10 +29,10 @@ Status key: VERIFIED = title, authors, venue, year and volume or issue match a C
   Checked against: Crossref.
   Note: Issue number added.
 
-- **Reprints** [UNVERIFIED]  
+- **Reprints** [VERIFIED, 2026-11-30, except the title-page wording]  
   Brown, J. R. (Ed.). (1984). *Scientific rationality: The sociological turn*. Springer. (Laudan: https://doi.org/10.1007/978-94-015-7688-8_2, pp. 41–73; Bloor: https://doi.org/10.1007/978-94-015-7688-8_3, pp. 75–94.)  
   Checked against: Crossref chapter records.
-  Note: Chapter DOIs resolve in Crossref. The editor's name J. R. Brown is NOT confirmed in this pass; check before citing the reprint.
+  Note: Chapter DOIs resolve in Crossref. Springer's book page (checked 2026-11-30) names James Robert Brown, Department of Philosophy, University of Toronto; The Western Ontario Series in Philosophy of Science, volume 25; viii, 332 pp. Springer and Crossref list him as "author" of what is an edited collection; confirm "edited by" and the original imprint on the title page. Laudan's 1982 "More on Bloor" is not in the volume.
 
 ## What is at stake
 
@@ -43,10 +44,12 @@ The symmetry thesis says explain right and wrong beliefs the same way. Apply it 
 
 ## Sources to obtain
 
-SAGE journal pages (DOIs above); Springer reprint volume.
+SAGE journal pages (DOIs above); Springer reprint volume. Gemini Deep Research prompt: [`laudan-bloor-gemini-prompt.md`](laudan-bloor-gemini-prompt.md). Research notes: [`laudan-bloor-brief.md`](laudan-bloor-brief.md).
 
 ## Open questions
 
-- Is the Springer editor J. R. Brown? Confirm from the book's front matter.
+- Springer editor: James Robert Brown per Springer's book page (2026-11-30); confirm "edited by" on the title page.
+- Issue 11(2) printed Toronto conference proceedings. Laudan (II.1) and Bloor (II.2) open a five-paper session on the strong programme with Collins (II.3), Stehr (II.4) and Turner (II.5). Confirm the session title from the issue.
+- The three journal pieces were not read in the 2026-11-30 pass (SAGE paywall); quotations in the prompt and brief come from the Springer reprint openings and notes.
 
 Back to the [tracker](../TRACKER.md). Build the post from [`../TEMPLATE.md`](../TEMPLATE.md).
