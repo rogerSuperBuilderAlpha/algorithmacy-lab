@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [Why two quotas give the same score when the learner is off](2026-11-30-why-two-quotas-give-the-same-off-score.md) | [`org_frontier/studies/why_l0_incoming_match/`](../../org_frontier/studies/why_l0_incoming_match/) |
 | 2026-11-30 | [The backward-looking zero is a next-state fact](2026-11-30-the-backward-looking-zero-is-a-next-state-fact.md) | [`org_frontier/studies/why_incoming_zero_cause/`](../../org_frontier/studies/why_incoming_zero_cause/) |
 | 2026-11-30 | [Why a hub that needs only some of its people can lose one for free](2026-11-30-why-one-person-can-be-cut-for-free.md) | [`org_frontier/studies/spare_person_cut/`](../../org_frontier/studies/spare_person_cut/) |
 | 2026-11-30 | [When the two lists share a person, the leftover pair is the one that matters](2026-11-30-the-leftover-pair.md) | [`org_frontier/studies/nonshared_pair_three_nodes/`](../../org_frontier/studies/nonshared_pair_three_nodes/) |
