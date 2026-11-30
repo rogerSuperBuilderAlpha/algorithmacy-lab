@@ -10362,16 +10362,15 @@
    "source": "org_frontier/studies/asymmetric_large_hub/FINDINGS.md"
   },
   {
-   "name": "median-ratio-k5",
-   "cmd": "python org_frontier/studies/median_ratio_k5/run.py --quick",
+   "name": "hub-cause-beyond-two",
+   "cmd": "python org_frontier/studies/hub_cause_beyond_two/run.py --quick",
    "expect": [
-    "C1 k=2,3,4 median r=0.1 controls (0.026981/4, 0.022209/7, 0.017985/10): PASS",
-    "median k=2 r=0.1  whole=0.026981 n_peaks=4 best_core={S,P1,P2} best_phi=0.107922 ratio=4.000000",
-    "median k=3 r=0.1  whole=0.022209 n_peaks=6 best_core={S,P1,P2} best_phi=0.155463 ratio=7.000000",
-    "median k=4 r=0.1  whole=0.017985 n_peaks=8 best_core={S,P1,P2} best_phi=0.179851 ratio=10.000000"
+    "p10=0.14 p01=0.14 q10=0.18 q01=0.18 m=4 k=4 on known=1 sys=0.642582 e1cau=0.206877 pred=0.206877 e2cau=0.413754 pred=0.413754",
+    "p10=0.14 p01=0.14 q10=0.18 q01=0.18 m=4 k=3 on known=0 sys=0.000000 e1cau=0.104856 pred=0.206877 e2cau=0.209711 pred=0.413754",
+    "p10=0.07 p01=0.26 q10=0.06 q01=0.3 m=4 k=3 off known=0 sys=0.000000 e1cau=0.076816 pred=0.364340 e2cau=0.153632 pred=0.728679"
    ],
-   "timeout": 600,
-   "source": "org_frontier/studies/median_ratio_k5/FINDINGS.md"
+   "timeout": 180,
+   "source": "org_frontier/studies/hub_cause_beyond_two/FINDINGS.md"
   }
  ]
 }
