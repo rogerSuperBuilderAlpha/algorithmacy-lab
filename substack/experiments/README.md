@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [How much a cut from the hub to its people costs when the two kinds of noise are uneven](2026-11-30-how-much-a-cut-from-the-hub-to-its-people-costs.md) | [`org_frontier/studies/asymmetric_hub_cut/`](../../org_frontier/studies/asymmetric_hub_cut/) |
 | 2026-11-30 | [How much the other side of a one-person cut costs](2026-11-30-how-much-the-other-side-of-a-one-person-cut-costs.md) | [`org_frontier/studies/asymmetric_cut_cause/`](../../org_frontier/studies/asymmetric_cut_cause/) |
 | 2026-11-30 | [The first break sits between 0.200 and 0.202](2026-11-30-the-first-break-is-at-0-202.md) | [`org_frontier/studies/absdiff_fine_grid/`](../../org_frontier/studies/absdiff_fine_grid/) |
 | 2026-11-30 | [The heavier rule jumps later, by five thirds](2026-11-30-the-heavier-rule-jumps-later.md) | [`org_frontier/studies/five_party_joint_cut/`](../../org_frontier/studies/five_party_joint_cut/) |
@@ -156,7 +157,6 @@ every number in it.
 | 2026-11-28 | [We tested our own after-the-fact rule on new votes. It failed, but it pointed to something simpler.](2026-11-28-a-rule-that-failed-its-first-test.md) | [`org_frontier/studies/abstention_prospective/`](../../org_frontier/studies/abstention_prospective/) |
 | 2026-11-28 | [We tested our own three-party findings on 900 new setups. One held, one didn't.](2026-11-28-holdout-connectivity-parity.md) | [`org_frontier/studies/holdout_connectivity_parity/`](../../org_frontier/studies/holdout_connectivity_parity/) |
 | 2026-11-28 | [What the triangle can host](2026-11-28-what-the-triangle-can-host.md) | [`org_frontier/studies/listener_rule_sweep/`](../../org_frontier/studies/listener_rule_sweep/) |
-| 2026-11-30 | [The leftover score follows the number of off-listeners](2026-11-30-the-leftover-score-follows-the-number-of-off-listeners.md) | [`org_frontier/studies/off_score_is_listener_count/`](../../org_frontier/studies/off_score_is_listener_count/) |
 | 2026-11-28 | [Six platforms: we predicted 42 and 0.0227, and both landed](2026-11-28-six-platforms-forty-two.md) | [`org_frontier/studies/triangle_k6/`](../../org_frontier/studies/triangle_k6/) |
 | 2026-11-28 | [Relabel the people, rename yes and no: all 4,096 three-party setups keep their verdict](2026-11-28-same-structure-same-verdict.md) | [`org_frontier/studies/three_node_orbits/`](../../org_frontier/studies/three_node_orbits/) |
 | 2026-11-28 | [Does the software's coin-flip change our counts for random setups? Barely: by 3 to 9 forms](2026-11-28-recounting-the-random-panels.md) | [`org_frontier/studies/tie_aware_panels/`](../../org_frontier/studies/tie_aware_panels/) |
@@ -190,6 +190,7 @@ every number in it.
 | 2026-11-28 | [Two platforms, one shared party: the group binds only when the shared party plays by the platforms' rule](2026-11-28-one-shared-party.md) | [`org_frontier/studies/multihoming_platforms/`](../../org_frontier/studies/multihoming_platforms/) |
 | 2026-11-28 | [Three-answer votes with habits: the middle-answer rule shrugs off a sluggish coordinator, "all must agree" does not](2026-11-28-three-answers-with-habits.md) | [`org_frontier/studies/ternary_lazy/`](../../org_frontier/studies/ternary_lazy/) |
 | 2026-11-28 | [We predicted 30 for five platforms and got exactly 30](2026-11-28-five-platforms-thirty.md) | [`org_frontier/studies/triangle_k5/`](../../org_frontier/studies/triangle_k5/) |
+| 2026-11-30 | [The leftover score follows the number of off-listeners](2026-11-30-the-leftover-score-follows-the-number-of-off-listeners.md) | [`org_frontier/studies/off_score_is_listener_count/`](../../org_frontier/studies/off_score_is_listener_count/) |
 | 2026-11-28 | [A go-between that sometimes flips the message cuts the group's Φ by exactly the flip rate](2026-11-28-a-leaky-go-between.md) | [`org_frontier/studies/noisy_relay/`](../../org_frontier/studies/noisy_relay/) |
 | 2026-11-28 | [We guessed the ring would climb to 7 at six platforms. It stayed at 6.](2026-11-28-the-ring-stays-at-six.md) | [`org_frontier/studies/ring_k6/`](../../org_frontier/studies/ring_k6/) |
 | 2026-11-23 | [Heavy voters, lopsided noise, and a factor of 256/257](2026-11-23-a-clean-factor.md) | [`org_frontier/studies/weighted_swap_symmetry/`](../../org_frontier/studies/weighted_swap_symmetry/) |
