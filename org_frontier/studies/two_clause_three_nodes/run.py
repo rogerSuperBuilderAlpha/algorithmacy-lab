@@ -1,0 +1,252 @@
+"""Two-clause pair-set rule on three-node networks (see hypotheses.md).
+
+Run from the repo root: python org_frontier/studies/two_clause_three_nodes/run.py [--quick] [--write] [--jobs N]
+Stores a tie table per network, then scores H1–H7. No analysis of three-node supports
+was done before the hypotheses commit.
+"""
+import argparse, itertools, json, os, random, sys, time, warnings
+from multiprocessing import Pool
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "org_frontier" / "studies" / "flag_beyond_family"))
+os.environ.setdefault("PYPHI_WELCOME_OFF", "true")
+warnings.filterwarnings("ignore")
+
+import pyphi  # noqa: E402
+
+import run as FB  # noqa: E402  (flag_beyond_family/run.py: random_rules)
+from org_frontier.classifier.classifier import cm_from_rules, tpm_from_rules  # noqa: E402
+from org_frontier.tie_aware.numbering import move_state, tie_table  # noqa: E402
+
+pyphi.config.PROGRESS_BARS = False
+pyphi.config.PARALLEL = False
+HERE = Path(__file__).parent
+EPS = 1e-9
+PERMS = list(itertools.permutations(range(3)))
+FEATS = [(0, 1), (0, 2), (1, 2)]
+N = 1000
+SEEDS = dict(A=6101, B=6102)
+
+
+def nets(seed):
+    rng = random.Random(seed)
+    return [FB.random_rules(3, rng) for _ in range(N)]
+
+
+def bits3(c):
+    return tuple((c >> m) & 1 for m in range(3))
+
+
+def support(s):
+    return frozenset(i for i in range(3) if s[i])
+
+
+def feat_vec(p):
+    return tuple(p[a] < p[b] for a, b in FEATS)
+
+
+def min_feature_set(verdict):
+    for r in range(4):
+        for S in itertools.combinations(range(3), r):
+            seen, ok = {}, True
+            for p, val in zip(PERMS, verdict):
+                key = tuple(feat_vec(p)[i] for i in S)
+                if seen.setdefault(key, val) != val:
+                    ok = False
+                    break
+            if ok:
+                return frozenset(FEATS[i] for i in S)
+
+
+def support_minimal(strings):
+    out = []
+    for s in strings:
+        sup = support(s)
+        if any(t != s and support(t) < sup for t in strings):
+            continue
+        out.append(s)
+    return out
+
+
+def sides_union(mins, in_b):
+    plus, minus = set(), set()
+    for s in mins:
+        (plus if s in in_b else minus).update(support(s))
+    return frozenset(plus), frozenset(minus)
+
+
+def sides_intersection(mins, in_b):
+    plus_sets = [support(s) for s in mins if s in in_b]
+    minus_sets = [support(s) for s in mins if s not in in_b]
+    plus = set.intersection(*plus_sets) if plus_sets else set()
+    minus = set.intersection(*minus_sets) if minus_sets else set()
+    return frozenset(plus), frozenset(minus)
+
+
+def in_scope(st):
+    causes = [t[0] for t in st["ties"]]
+    binding = frozenset(t[0] for t in st["ties"] if t[2] > EPS)
+    return len(set(causes)) >= 2 and bool(binding)
+
+
+def analyse_state(st):
+    ties = st["ties"]
+    causes = list(dict.fromkeys(t[0] for t in ties))
+    binding = frozenset(t[0] for t in ties if t[2] > EPS)
+    winners, verdict = [], []
+    for p in PERMS:
+        pick = min(causes, key=lambda c: move_state(c, p, 3))
+        winners.append(bits3(pick))
+        verdict.append(pick in binding)
+    possible = frozenset(winners)
+    strings = sorted({bits3(c) for c in causes})
+    in_b = {bits3(c) for c in causes if c in binding}
+    mins = frozenset(support_minimal(strings))
+    plus_u, minus_u = sides_union(mins, in_b)
+    disjoint = plus_u.isdisjoint(minus_u)
+    plus, minus = (plus_u, minus_u) if disjoint else sides_intersection(mins, in_b)
+    predicted = frozenset(tuple(sorted((a, b))) for a in plus for b in minus if a != b)
+    actual = frozenset(tuple(sorted(e)) for e in min_feature_set(verdict))
+    n_edges = len(actual)
+    share_ok = n_edges <= 1 or (
+        n_edges == 2 and len({x for e in actual for x in e}) == 3
+    )
+    return dict(
+        state=st["state"],
+        ties=ties,
+        n_true=sum(verdict),
+        winners_eq_minimal=possible == mins,
+        disjoint=disjoint,
+        edges_eq=predicted == actual,
+        plus=sorted(plus),
+        minus=sorted(minus),
+        plus_union=sorted(plus_u),
+        minus_union=sorted(minus_u),
+        both_sides=bool(plus) and bool(minus),
+        always_true=all(verdict),
+        never=not any(verdict),
+        n_edges=n_edges,
+        type_ok=share_ok and n_edges <= 2,
+        actual=sorted(tuple(e) for e in actual),
+    )
+
+
+def job(a):
+    seed_key, k = a
+    rules = nets(SEEDS[seed_key])[k]
+    table = tie_table(tpm_from_rules(rules), cm_from_rules(rules))
+    rec = dict(seed=seed_key, k=k, effect_ties=False, states=[])
+    try:
+        rec["effect_ties"] = any(len({t[1] for t in st["ties"]}) > 1 for st in table)
+        if rec["effect_ties"]:
+            return rec
+        for st in table:
+            if in_scope(st):
+                rec["states"].append(analyse_state(st))
+        rec["binds"] = 0
+        for p in PERMS:
+            ok = False
+            for st in table:
+                if not in_scope(st):
+                    continue
+                causes = [t[0] for t in st["ties"]]
+                binding = frozenset(t[0] for t in st["ties"] if t[2] > EPS)
+                if min(causes, key=lambda c: move_state(c, p, 3)) in binding:
+                    ok = True
+                    break
+            rec["binds"] += int(ok)
+    except ValueError:
+        rec["effect_ties"] = True
+        rec["states"] = []
+    return rec
+
+
+def score_records(recs):
+    n_states = n_w = n_d = n_e = n_t = 0
+    h5_has = h5_ok = h6_has = h6_ok = h7_has = h7_ok = 0
+    n_effect = 0
+    n_sens = 0
+    for rec in recs:
+        if rec["effect_ties"]:
+            n_effect += 1
+            continue
+        has_always = has_both = False
+        for row in rec["states"]:
+            n_states += 1
+            n_w += int(row["winners_eq_minimal"])
+            n_d += int(row["disjoint"])
+            n_e += int(row["edges_eq"])
+            n_t += int(row["type_ok"])
+            if row["always_true"]:
+                has_always = True
+            if row["both_sides"]:
+                has_both = True
+        binds = rec.get("binds", 0)
+        sensitive = 0 < binds < 6
+        if sensitive:
+            n_sens += 1
+            h5_has += 1
+            h5_ok += int(has_both)
+        if has_always:
+            h6_has += 1
+            h6_ok += int(binds == 6)
+        if (not has_always) and (not has_both):
+            h7_has += 1
+            h7_ok += int(binds == 0)
+    return dict(
+        networks=len(recs),
+        effect_tie_networks=n_effect,
+        states_in_scope=n_states,
+        h1_winners_eq_minimal=n_w,
+        h2_disjoint=n_d,
+        h3_edges_eq=n_e,
+        h4_type_ok=n_t,
+        h5_sensitive_networks=h5_has,
+        h5_has_both_sides=h5_ok,
+        h6_always_true_networks=h6_has,
+        h6_all_bind=h6_ok,
+        h7_neither_networks=h7_has,
+        h7_never_bind=h7_ok,
+        n_sensitive=n_sens,
+    )
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--quick", action="store_true")
+    ap.add_argument("--write", action="store_true")
+    ap.add_argument("--jobs", type=int, default=2)
+    a = ap.parse_args()
+    odd = json.loads(
+        (HERE.parent / "odd_counts_three_nodes" / "results" / "results.json").read_text()
+    )["records"]
+    sens_a = [
+        r["k"]
+        for r in odd
+        if not r["effect_ties"] and 0 < sum(x > EPS for x in r["phi"]) < 6
+    ]
+    jobs = [("A", k) for k in sens_a] + [("B", k) for k in range(N)]
+    print(f"A sensitive networks {len(sens_a)}; B networks {N}; jobs {len(jobs)}")
+    if a.quick:
+        return
+    t0 = time.time()
+    with Pool(a.jobs) as pool:
+        recs = pool.map(job, jobs, chunksize=10)
+    seconds = time.time() - t0
+    sc = score_records(recs)
+    sc["seconds"] = round(seconds, 2)
+    print(json.dumps(sc, indent=2))
+    if a.write:
+        (HERE / "results").mkdir(exist_ok=True)
+        # store analysis fields plus ties, drop only nothing
+        (HERE / "results" / "results.json").write_text(
+            json.dumps(dict(records=recs, seconds=seconds))
+        )
+        (HERE / "results" / "score.json").write_text(json.dumps(sc, indent=2) + "\n")
+    print(f"total {seconds:.0f} s")
+
+
+if __name__ == "__main__":
+    main()
