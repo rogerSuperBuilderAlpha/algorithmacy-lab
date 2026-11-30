@@ -14034,8 +14034,10 @@
    "title": "w2111_zero_quota2",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 2 at η = 0.20, ε = 0.465. Hypotheses committed first (`e2f55bdb428abc3624f9df7b24b42c87f54479e2`), before any Phi at this quota and this (η, ε) of this rule. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
    "path": "org_frontier/studies/w2111_zero_quota2",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/w2111_zero_quota2/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
