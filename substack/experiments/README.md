@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [Why two quotas give the same score when the learner is off](2026-11-30-why-two-quotas-give-the-same-off-score.md) | [`org_frontier/studies/why_l0_incoming_match/`](../../org_frontier/studies/why_l0_incoming_match/) |
 | 2026-11-30 | [When the two kinds of noise are uneven, the same formula still works](2026-11-30-when-the-two-kinds-of-noise-are-uneven.md) | [`org_frontier/studies/asymmetric_noise_law/`](../../org_frontier/studies/asymmetric_noise_law/) |
 | 2026-11-30 | [The tighter lists are used when one list names everyone](2026-11-30-when-one-list-names-everyone.md) | [`org_frontier/studies/when_intersection_fires/`](../../org_frontier/studies/when_intersection_fires/) |
 | 2026-11-30 | [The backward-looking zero is a next-state fact](2026-11-30-the-backward-looking-zero-is-a-next-state-fact.md) | [`org_frontier/studies/why_incoming_zero_cause/`](../../org_frontier/studies/why_incoming_zero_cause/) |
@@ -177,7 +178,6 @@ every number in it.
 | 2026-11-23 | [Heavy voters, lopsided noise, and a factor of 256/257](2026-11-23-a-clean-factor.md) | [`org_frontier/studies/weighted_swap_symmetry/`](../../org_frontier/studies/weighted_swap_symmetry/) |
 | 2026-11-23 | [Not just anyone in the loop](2026-11-23-not-any-loop-member.md) | [`org_frontier/studies/switch_loop_member/`](../../org_frontier/studies/switch_loop_member/) |
 | 2026-11-23 | [Extremes don't care where the error is; middles do](2026-11-23-extremes-and-middles.md) | [`org_frontier/studies/swap_symmetry_panel/`](../../org_frontier/studies/swap_symmetry_panel/) |
-| 2026-11-30 | [One ignore-listener is enough for a score of zero](2026-11-30-one-ignore-listener-is-enough.md) | [`org_frontier/studies/listener_zero_any_a/`](../../org_frontier/studies/listener_zero_any_a/) |
 | 2026-11-23 | [It wasn't the delay](2026-11-23-not-just-a-delay.md) | [`org_frontier/studies/switch_delay/`](../../org_frontier/studies/switch_delay/) |
 | 2026-11-23 | [Who works the switch doesn't change who is bound, only how tightly](2026-11-23-who-works-the-switch.md) | [`org_frontier/studies/gate_census_r1/`](../../org_frontier/studies/gate_census_r1/) |
 | 2026-11-28 | [Three platforms listening to each other: 6, 12, 20](2026-11-28-three-platforms-all-listening.md) | [`org_frontier/studies/platform_triangle/`](../../org_frontier/studies/platform_triangle/) |

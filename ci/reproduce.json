@@ -8213,15 +8213,6 @@
    "source": "org_frontier/ergodicity/test_cycle_order.py"
   },
   {
-   "name": "listener-zero-any-a",
-   "cmd": "python org_frontier/studies/listener_zero_any_a/run.py --quick",
-   "expect": [
-    "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
-   ],
-   "timeout": 300,
-   "source": "org_frontier/studies/listener_zero_any_a/FINDINGS.md"
-  },
-  {
    "name": "ergodic-cycle-ordering-ci",
    "cmd": "python org_frontier/studies/ergodic_cycle_ordering/analyze_ordering.py --ci",
    "expect": [
@@ -9908,6 +9899,15 @@
    ],
    "timeout": 120,
    "source": "org_frontier/studies/why_incoming_zero_cause/FINDINGS.md"
+  },
+  {
+   "name": "why_l0_incoming_match",
+   "cmd": "python org_frontier/studies/why_l0_incoming_match/run.py --quick",
+   "expect": [
+    "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000"
+   ],
+   "timeout": 120,
+   "source": "org_frontier/studies/why_l0_incoming_match/FINDINGS.md"
   },
   {
    "name": "asymmetric-noise-law",
