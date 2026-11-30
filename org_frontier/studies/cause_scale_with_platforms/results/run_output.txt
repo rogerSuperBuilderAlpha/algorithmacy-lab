@@ -1,0 +1,11 @@
+C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS
+C2 S3 (XOR, XOR, NOR) incoming-only cause φ is 3, raw φ is 0, effect φ is 0: PASS
+H1/H2 k2_A_NOR_at_E1 NOR/XOR 1.436s incoming=ok whole=ok φ=0.000000000 parts=[['A', 'E2', 'P2'], ['E1', 'P1']] ties=1 both raw=1.000000000 cause=4.0 effect=1.0, incoming raw=0.000000000 cause=2.0 effect=0.0, outgoing raw=1.000000000 cause=2.0 effect=1.0
+H1/H2 k2_A_notPi_at_E1 notPi/XOR 1.386s incoming=ok whole=ok φ=0.000000000 parts=[['A', 'E2', 'P2'], ['E1', 'P1']] ties=1 both raw=1.000000000 cause=4.0 effect=1.0, incoming raw=0.000000000 cause=2.0 effect=0.0, outgoing raw=1.000000000 cause=2.0 effect=1.0
+H1/H2 k2_A_A_and_notPi_at_E1 A_and_notPi/XOR 1.674s incoming=ok whole=ok φ=0.000000000 parts=[['A', 'E2', 'P2'], ['E1', 'P1']] ties=1 both raw=1.000000000 cause=4.0 effect=1.0, incoming raw=0.000000000 cause=2.0 effect=0.0, outgoing raw=1.000000000 cause=2.0 effect=1.0
+H3 k4_A_NOR_at_E1 NOR/XOR/XOR/XOR 0.023s ok both raw=1.000000000 cause=8.0 effect=1.0, incoming raw=0.000000000 cause=4.0 effect=0.0, outgoing raw=1.000000000 cause=4.0 effect=1.0
+H3 k4_A_notPi_at_E1 notPi/XOR/XOR/XOR 0.009s ok both raw=1.000000000 cause=8.0 effect=1.0, incoming raw=0.000000000 cause=4.0 effect=0.0, outgoing raw=1.000000000 cause=4.0 effect=1.0
+H3 k4_A_A_and_notPi_at_E1 A_and_notPi/XOR/XOR/XOR 0.01s ok both raw=1.000000000 cause=8.0 effect=1.0, incoming raw=0.000000000 cause=4.0 effect=0.0, outgoing raw=1.000000000 cause=4.0 effect=1.0
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
