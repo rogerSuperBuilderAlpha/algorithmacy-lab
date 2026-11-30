@@ -5,3 +5,5 @@
 - The six other tight-cell zeros from `learner_two_relays` / `why_allon_zero` are still unnamed.
 
 Nudge 1 (2026-11-30): trigger CI after the atlas pin; no new results.
+
+Nudge 2 (2026-11-30): trigger CI after the atlas pin; no new results.
