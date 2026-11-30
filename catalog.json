@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 372,
+  "study": 373,
   "foundations": 9,
   "open": 15
  },
@@ -11023,6 +11023,17 @@
    "path": "org_frontier/studies/listener_rule_sweep",
    "reproduce": [
     "python org_frontier/studies/listener_rule_sweep/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "listener_zero_families",
+   "title": "Do the two listeners-off families depend only on f(1,0)?",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listener_zero_families/hypotheses.md) and committed (ca9abe51, branch `study/nov30-topo-batch24`) before any mixed-rule system was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/listener_zero_families",
+   "reproduce": [
+    "python org_frontier/studies/listener_zero_families/run.py --quick"
    ],
    "runtime": "fast"
   },
