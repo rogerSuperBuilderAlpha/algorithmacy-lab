@@ -233,6 +233,7 @@ every number in it.
 | 2026-11-28 | [Why so many networks bind under exactly three of six numberings](2026-11-28-why-odd-counts.md) | [`org_frontier/studies/odd_counts_three_nodes/`](../../org_frontier/studies/odd_counts_three_nodes/) |
 | 2026-11-28 | [The odd network out is two simple patterns stacked together](2026-11-28-the-five-of-six-network.md) | [`org_frontier/studies/three_node_state_patterns/`](../../org_frontier/studies/three_node_state_patterns/) |
 | 2026-11-28 | [Why swapping two parties changes nothing](2026-11-28-why-swaps-are-invisible.md) | [`org_frontier/studies/state_pattern_shapes/`](../../org_frontier/studies/state_pattern_shapes/) |
+| 2026-11-30 | [Where the five shapes of a state's pair set come from](2026-11-30-where-the-pair-sets-come-from.md) | [`org_frontier/studies/why_five_shapes/`](../../org_frontier/studies/why_five_shapes/) |
 | 2026-11-28 | [Flip every yes and no, and PyPhi's default can change its answer: the reason is the order of ties](2026-11-28-flip-the-tie-order.md) | [`org_frontier/studies/flip_default_pick/`](../../org_frontier/studies/flip_default_pick/) |
 | 2026-11-28 | [The tie-order explanation holds for all 62 five-voter rules, not just the 24 we tried first](2026-11-28-the-other-thirty-eight.md) | [`org_frontier/studies/flip_default_rest/`](../../org_frontier/studies/flip_default_rest/) |
 
