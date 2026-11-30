@@ -17,3 +17,5 @@ python org_frontier/studies/asymmetric_hub_cut/gen_predictions.py       # regene
 - Smallest one-link effect 0.145110 (m = 5, 0.09 / 0.21 / 0.06 / 0.27, all-off). Largest 0.511172 (m = 2, 0.21 / 0.09 / 0.27 / 0.06, all-off). Smallest one-link cause 0.047419 (m = 5, 0.30 / 0.30 / 0.20 / 0.20). Largest 0.655922 (m = 2, 0.21 / 0.09 / 0.27 / 0.06, all-on).
 
 Files: [hypotheses.md](hypotheses.md), [laws.py](laws.py), [predictions.json](predictions.json), [gen_predictions.py](gen_predictions.py), [run.py](run.py), [results/results.json](results/results.json), [FINDINGS.md](FINDINGS.md), [BACKLOG.md](BACKLOG.md).
+
+<!-- nudge CI after snapshot pin cf0cd06f -->
