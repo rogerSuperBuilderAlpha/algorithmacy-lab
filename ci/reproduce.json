@@ -7536,6 +7536,15 @@
    "source": "org_frontier/studies/hmc_algo_boundary/FINDINGS.md"
   },
   {
+   "name": "listener-zero-any-a",
+   "cmd": "python org_frontier/studies/listener_zero_any_a/run.py --quick",
+   "expect": [
+    "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+   ],
+   "timeout": 300,
+   "source": "org_frontier/studies/listener_zero_any_a/FINDINGS.md"
+  },
+  {
    "name": "encoding-ladder-n5",
    "cmd": "python org_frontier/studies/encoding_ladder_n5/analyze_ladder.py",
    "expect": [
