@@ -180,6 +180,15 @@
       "source": "org_frontier/studies/triad_in_context/FINDINGS.md"
     },
     {
+      "name": "family-ties-r-ge2",
+      "cmd": "python org_frontier/studies/family_ties_r_ge2/run.py --quick",
+      "expect": [
+        "pair p=0.14 q=0.14 phi=1.157339/0110 law=1.157339 triad_tie p=0.14 phi=0.824114/000101110 law=0.824114 triad_step phi=0.820074/011001010 law=0.820074"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/family_ties_r_ge2/FINDINGS.md"
+    },
+    {
       "name": "whole-vs-parts",
       "cmd": "python org_frontier/studies/whole_vs_parts/run.py --quick",
       "expect": [
@@ -8110,6 +8119,15 @@
       "source": "org_frontier/questions/q217_rotating_chair/FINDINGS.md"
     },
     {
+      "name": "listener-zero-sweep",
+      "cmd": "python org_frontier/studies/listener_zero_sweep/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listener_zero_sweep/FINDINGS.md"
+    },
+    {
       "name": "q217-per-state-veto",
       "cmd": "python -m org_frontier.questions.q217_rotating_chair.probe_456_per_state_veto",
       "expect": [
@@ -8880,15 +8898,6 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/dummy_party_noise/FINDINGS.md"
-    },
-    {
-      "name": "listener-zero-sweep",
-      "cmd": "python org_frontier/studies/listener_zero_sweep/run.py --quick",
-      "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
-      ],
-      "timeout": 300,
-      "source": "org_frontier/studies/listener_zero_sweep/FINDINGS.md"
     },
     {
       "name": "noise-swap-symmetry",

@@ -10280,6 +10280,17 @@
   },
   {
    "kind": "study",
+   "id": "family_ties_r_ge2",
+   "title": "When two cut families of a group of three or four tie, the score does not double",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit a93533d414ff66522bb0d77194cd940f8e28ff82. All numbers from `results/results.json`",
+   "path": "org_frontier/studies/family_ties_r_ge2",
+   "reproduce": [
+    "python org_frontier/studies/family_ties_r_ge2/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "fielded_w_landmark",
    "title": "Fielded W × Φ landmark (agenda V4 #6)",
    "finding": "still predicts HUB / RING4 / POOL (acc=1.000), but a **fielded rater-",
@@ -10957,17 +10968,6 @@
    "path": "org_frontier/studies/listener_rule_sweep",
    "reproduce": [
     "python org_frontier/studies/listener_rule_sweep/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "listener_zero_sweep",
-   "title": "XOR and the other rules the all-on state cannot host",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listener_zero_sweep/hypotheses.md) and committed (301ecfb7, branch `study/nov30-topo-batch23`) before any of these systems was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
-   "path": "org_frontier/studies/listener_zero_sweep",
-   "reproduce": [
-    "python org_frontier/studies/listener_zero_sweep/run.py --quick"
    ],
    "runtime": "fast"
   },
