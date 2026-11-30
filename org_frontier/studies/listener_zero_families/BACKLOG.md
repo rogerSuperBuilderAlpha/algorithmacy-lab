@@ -5,3 +5,4 @@
 3. One or two listeners instead of three: is 3 × log2(16/15) the number of platforms or the number of Family B listeners?
 4. The all-zeros fixed point; eight-node subsystem search; listeners that read each other.
 5. Why S3 ties 1 partition and S4 ties 4.
+CI nudge after atlas snapshot pin (main 0f2aa2bb).
