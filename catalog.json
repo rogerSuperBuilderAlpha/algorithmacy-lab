@@ -11259,6 +11259,17 @@
   },
   {
    "kind": "study",
+   "id": "later_a_and_swapped_b",
+   "title": "later_a_and_swapped_b",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/later_a_and_swapped_b/hypotheses.md) and committed (`29de472d3`, branch `study/nov30-topo-batch42`) before any new directed cut was scored for this forward-looking question, and before any system with a Family A listener in a later pair among two different Family B partners was built or scored, and before any swapped-order Family B pair…",
+   "path": "org_frontier/studies/later_a_and_swapped_b",
+   "reproduce": [
+    "python org_frontier/studies/later_a_and_swapped_b/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "lazy_update",
    "title": "Lazy update: nodes that sometimes keep their last state, on quorum hubs",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -12574,17 +12585,6 @@
    "path": "org_frontier/studies/people_cause_s2_k1",
    "reproduce": [
     "python org_frontier/studies/people_cause_s2_k1/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "people_cause_s2_off",
-   "title": "When everyone is off, a two-person outgoing cut is free exactly when the quota is at least three",
-   "finding": "Official grid: 112 all-off networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, a two-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at e9393b03a7eff3583cefd8a36c13a8da2e70e604. All bars held; no predictions refuted. Misses: none",
-   "path": "org_frontier/studies/people_cause_s2_off",
-   "reproduce": [
-    "python org_frontier/studies/people_cause_s2_off/run.py --quick"
    ],
    "runtime": "fast"
   },
