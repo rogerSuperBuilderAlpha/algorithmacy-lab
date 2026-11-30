@@ -8213,6 +8213,15 @@
    "source": "org_frontier/ergodicity/test_cycle_order.py"
   },
   {
+   "name": "listener-zero-any-a",
+   "cmd": "python org_frontier/studies/listener_zero_any_a/run.py --quick",
+   "expect": [
+    "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+   ],
+   "timeout": 300,
+   "source": "org_frontier/studies/listener_zero_any_a/FINDINGS.md"
+  },
+  {
    "name": "ergodic-cycle-ordering-ci",
    "cmd": "python org_frontier/studies/ergodic_cycle_ordering/analyze_ordering.py --ci",
    "expect": [
