@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 428,
+  "study": 429,
   "foundations": 9,
   "open": 15
  },
@@ -13871,6 +13871,17 @@
    "path": "org_frontier/studies/whole_vs_parts",
    "reproduce": [
     "python org_frontier/studies/whole_vs_parts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_11011_cut26",
+   "title": "why_11011_cut26",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11011 on (3,1,1,1), quota 4. Hypotheses committed first (`c831efd503020834a42d71730c877100b51a2e35`), before any Phi at the new η or ε",
+   "path": "org_frontier/studies/why_11011_cut26",
+   "reproduce": [
+    "python org_frontier/studies/why_11011_cut26/run.py --quick"
    ],
    "runtime": "fast"
   },
