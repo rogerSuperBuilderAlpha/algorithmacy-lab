@@ -6,6 +6,7 @@ every number in it.
 | date | post | study |
 |---|---|---|
 | 2026-11-30 | [When two ways of splitting a group cost the same, the score does not double](2026-11-30-when-two-splits-cost-the-same.md) | [`org_frontier/studies/family_ties_r_ge2/`](../../org_frontier/studies/family_ties_r_ge2/) |
+| 2026-11-30 | [The jump is not always in the same place](2026-11-30-the-jump-is-not-always-in-the-same-place.md) | [`org_frontier/studies/other_state_steps/`](../../org_frontier/studies/other_state_steps/) |
 | 2026-11-28 | [PyPhi stops at the first cut that does not count, so its answer depends on the order of its list](2026-11-28-first-cut-that-does-not-count.md) | [`org_frontier/studies/system_phi_any_state/`](../../org_frontier/studies/system_phi_any_state/) |
 | 2026-11-28 | [One formula for the whole system's score, and the noise level where its weakest cut changes sides](2026-11-28-where-the-cut-flips.md) | [`org_frontier/studies/system_phi_closed_form/`](../../org_frontier/studies/system_phi_closed_form/) |
 | 2026-11-28 | [From link values to the one number PyPhi reports, and a prediction of mine that broke on a tie](2026-11-28-the-cut-phi-reports.md) | [`org_frontier/studies/system_phi_from_links/`](../../org_frontier/studies/system_phi_from_links/) |
