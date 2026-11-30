@@ -1,0 +1,406 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses_commit": "9177e19503b7bb9156b7bc07b03d0865241804c9",
+ "state": [
+  1,
+  1,
+  1,
+  1,
+  0,
+  0,
+  0
+ ],
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED"
+ },
+ "systems": {
+  "XOR_control": {
+   "rules": [
+    "XOR",
+    "XOR",
+    "XOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 29,
+   "min_normalized": 0.015518234065246907,
+   "n_at_min": 7,
+   "chosen_raw_phi": 0.2793282131744444,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E2",
+     "E3"
+    ],
+    [
+     "P1"
+    ],
+    [
+     "P2"
+    ],
+    [
+     "P3"
+    ]
+   ],
+   "singles": [
+    "P1",
+    "P2",
+    "P3"
+   ]
+  },
+  "A_NOR_at_E1": {
+   "rules": [
+    "NOR",
+    "XOR",
+    "XOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 27,
+   "min_normalized": 0.0,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.0,
+   "chosen_parts": [
+    [
+     "A",
+     "E2",
+     "E3",
+     "P2",
+     "P3"
+    ],
+    [
+     "E1",
+     "P1"
+    ]
+   ],
+   "singles": [],
+   "place": "E1",
+   "a_rule": "NOR"
+  },
+  "A_notPi_at_E1": {
+   "rules": [
+    "notPi",
+    "XOR",
+    "XOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 27,
+   "min_normalized": 0.0,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.0,
+   "chosen_parts": [
+    [
+     "A",
+     "E2",
+     "E3",
+     "P2",
+     "P3"
+    ],
+    [
+     "E1",
+     "P1"
+    ]
+   ],
+   "singles": [],
+   "place": "E1",
+   "a_rule": "notPi"
+  },
+  "A_A_and_notPi_at_E1": {
+   "rules": [
+    "A_and_notPi",
+    "XOR",
+    "XOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 28,
+   "min_normalized": 0.0,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.0,
+   "chosen_parts": [
+    [
+     "A",
+     "E2",
+     "E3",
+     "P2",
+     "P3"
+    ],
+    [
+     "E1",
+     "P1"
+    ]
+   ],
+   "singles": [],
+   "place": "E1",
+   "a_rule": "A_and_notPi"
+  },
+  "A_NOR_at_E2": {
+   "rules": [
+    "XOR",
+    "NOR",
+    "XOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 27,
+   "min_normalized": 0.0,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.0,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E3",
+     "P1",
+     "P3"
+    ],
+    [
+     "E2",
+     "P2"
+    ]
+   ],
+   "singles": [],
+   "place": "E2",
+   "a_rule": "NOR"
+  },
+  "A_notPi_at_E2": {
+   "rules": [
+    "XOR",
+    "notPi",
+    "XOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 26,
+   "min_normalized": 0.0,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.0,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E3",
+     "P1",
+     "P3"
+    ],
+    [
+     "E2",
+     "P2"
+    ]
+   ],
+   "singles": [],
+   "place": "E2",
+   "a_rule": "notPi"
+  },
+  "A_A_and_notPi_at_E2": {
+   "rules": [
+    "XOR",
+    "A_and_notPi",
+    "XOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 26,
+   "min_normalized": 0.0,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.0,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E3",
+     "P1",
+     "P3"
+    ],
+    [
+     "E2",
+     "P2"
+    ]
+   ],
+   "singles": [],
+   "place": "E2",
+   "a_rule": "A_and_notPi"
+  },
+  "A_NOR_at_E3": {
+   "rules": [
+    "XOR",
+    "XOR",
+    "NOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 29,
+   "min_normalized": 0.0,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.0,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E2",
+     "P1",
+     "P2"
+    ],
+    [
+     "E3",
+     "P3"
+    ]
+   ],
+   "singles": [],
+   "place": "E3",
+   "a_rule": "NOR"
+  },
+  "A_notPi_at_E3": {
+   "rules": [
+    "XOR",
+    "XOR",
+    "notPi"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 33,
+   "min_normalized": 0.0,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.0,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E2",
+     "P1",
+     "P2"
+    ],
+    [
+     "E3",
+     "P3"
+    ]
+   ],
+   "singles": [],
+   "place": "E3",
+   "a_rule": "notPi"
+  },
+  "A_A_and_notPi_at_E3": {
+   "rules": [
+    "XOR",
+    "XOR",
+    "A_and_notPi"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 29,
+   "min_normalized": 0.0,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.0,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E2",
+     "P1",
+     "P2"
+    ],
+    [
+     "E3",
+     "P3"
+    ]
+   ],
+   "singles": [],
+   "place": "E3",
+   "a_rule": "A_and_notPi"
+  }
+ }
+}
