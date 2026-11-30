@@ -10528,21 +10528,15 @@
       "source": "org_frontier/studies/early_stop_census/FINDINGS.md"
     },
     {
-      "name": "other-quotas-early-stop",
-      "cmd": "python org_frontier/studies/other_quotas_early_stop/run.py --quick",
+      "name": "people-effect-free",
+      "cmd": "python org_frontier/studies/people_effect_free/run.py --quick",
       "expect": [
-        "Q3a 11110 Q=3 eta=0.15 eps=0.47",
-        "Q3b 11110 Q=3 eta=0.15 eps=0.49",
-        "Q3c 11110 Q=3 eta=0.3 eps=0.47",
-        "Q3d 11110 Q=3 eta=0.3 eps=0.49",
-        "Q5a 11110 Q=5 eta=0.15 eps=0.47",
-        "Q5b 11110 Q=5 eta=0.15 eps=0.49",
-        "Q5c 11110 Q=5 eta=0.3 eps=0.47",
-        "Q5d 11110 Q=5 eta=0.3 eps=0.49",
-        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+        "p10=0.19 p01=0.19 q10=0.13 q01=0.13 m=4 k=4 on known=1 sys=0.403504 people=0.322974 pred=0.322974",
+        "p10=0.19 p01=0.19 q10=0.13 q01=0.13 m=4 k=3 on known=0 sys=0.000000 people=0.000000 pred=0.322974",
+        "p10=0.11 p01=0.21 q10=0.05 q01=0.29 m=4 k=3 off known=0 sys=0.000000 people=0.000000 pred=0.162996"
       ],
-      "timeout": 120,
-      "source": "org_frontier/studies/other_quotas_early_stop/FINDINGS.md"
+      "timeout": 180,
+      "source": "org_frontier/studies/people_effect_free/FINDINGS.md"
     }
   ]
 }
