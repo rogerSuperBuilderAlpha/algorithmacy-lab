@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The core-to-whole ratio at five answers is thirteen](2026-11-30-the-core-ratio-at-five-answers-is-thirteen.md) | [`org_frontier/studies/median_ratio_k5/`](../../org_frontier/studies/median_ratio_k5/) |
 | 2026-11-30 | [Everyone-off jumps at the usual place](2026-11-30-everyone-off-jumps-at-the-usual-place.md) | [`org_frontier/studies/all_off_f1_and_five/`](../../org_frontier/studies/all_off_f1_and_five/) |
 | 2026-11-30 | [The walk stopped at a slightly negative cut](2026-11-30-the-walk-stopped-at-a-slightly-negative-cut.md) | [`org_frontier/studies/why_11110_negative_mip/`](../../org_frontier/studies/why_11110_negative_mip/) |
 | 2026-11-30 | [The min trio is lost at 0.73 and comes back only at complete noise](2026-11-30-the-min-trio-is-lost-at-0-73-and-comes-back-only-at-1.md) | [`org_frontier/studies/min_triad_fine_window/`](../../org_frontier/studies/min_triad_fine_window/) |
