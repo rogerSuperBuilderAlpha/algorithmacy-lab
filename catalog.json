@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 422,
+  "study": 423,
   "foundations": 9,
   "open": 15
  },
@@ -9620,6 +9620,17 @@
    "path": "org_frontier/studies/cause_mixed_cuts",
    "reproduce": [
     "python org_frontier/studies/cause_mixed_cuts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "cause_ratio_pos24",
+   "title": "cause_ratio_pos24",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11110 on (3,1,1,1), quota 4. Hypotheses committed first (`14d79364487ce17976ebfbcc643b21401b6e1b00`), before any Phi at the new η or ε",
+   "path": "org_frontier/studies/cause_ratio_pos24",
+   "reproduce": [
+    "python org_frontier/studies/cause_ratio_pos24/run.py --quick"
    ],
    "runtime": "fast"
   },
