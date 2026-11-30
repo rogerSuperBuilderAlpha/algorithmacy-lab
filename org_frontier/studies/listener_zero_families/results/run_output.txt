@@ -1,0 +1,9 @@
+C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS
+C2 three XOR listeners, listeners-off whole φ is 0.279328213: PASS (35s parts=[['A', 'E1', 'E2', 'E3'], ['P1'], ['P2'], ['P3']])
+S1 NOR/notPi/A_and_notPi 36s min normalized=0.000000000 at 14; chosen raw φ=0.000000000 parts=[['A'], ['E1', 'E2', 'E3', 'P1', 'P2', 'P3']]
+S2 XOR/NAND/notA 35s min normalized=0.015518234 at 7; chosen raw φ=0.279328213 parts=[['A', 'E1', 'E2', 'E3'], ['P1'], ['P2'], ['P3']]
+S3 XOR/XOR/NOR 39s min normalized=0.000000000 at 1; chosen raw φ=0.000000000 parts=[['A', 'E1', 'E2', 'P1', 'P2'], ['E3', 'P3']]
+S4 NOR/NOR/XOR 38s min normalized=0.000000000 at 4; chosen raw φ=0.000000000 parts=[['A', 'E2', 'E3', 'P2', 'P3'], ['E1', 'P1']]
+H1: SUPPORTED
+H2: SUPPORTED
+H3: REFUTED
