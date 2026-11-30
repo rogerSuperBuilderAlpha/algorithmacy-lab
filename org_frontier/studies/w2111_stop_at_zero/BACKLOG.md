@@ -7,3 +7,5 @@
 <!-- ci nudge 2026-11-30 17:33 ET: after open pin -->
 
 <!-- ci nudge 2026-11-30 17:35 ET: after re-insert pin -->
+
+<!-- ci nudge 2026-11-30 17:37 ET: after #1302 re-insert pin -->
