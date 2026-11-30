@@ -4,6 +4,6 @@
 2. The six-platform free-cut intact calculation was not computable in 30 minutes; a longer cap, or a smaller six-platform peel with fewer listeners, is still open.
 3. A listener whose platform reader is not an AND rule; the all-zeros fixed point; eight-node subsystem search; listeners that read each other.
 
-Status: none of these has been started yet.
+Status: item 1 is being run in a sibling study; the others have not been started yet.
 
-Pinned head after regenerate: `74edb290b87692a82a0c31fbd7ffff369ea7bc2e`.
+Pinned head after regenerate: `1f6e007c753a1e4f28e11399014f27f7e40b05c3`.
