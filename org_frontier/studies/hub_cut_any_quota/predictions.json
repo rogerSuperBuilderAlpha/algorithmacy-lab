@@ -1,0 +1,20 @@
+{
+ "n_networks": 224,
+ "n_on": 112,
+ "n_off": 112,
+ "n_known_cause": 64,
+ "bars": {
+  "c1_linklaw": 1e-09,
+  "c2_cause": 1e-09,
+  "h1_on_effect": 1e-09,
+  "h2_off_effect": 1e-09,
+  "h3_double": 1e-09
+ },
+ "expected": {
+  "C1": "even-rate effect predictions match cause_effect_link_cuts at k=m",
+  "C2": "64/64 known-regime cause at e=1 and e=2",
+  "H1": "112/112 all-on effect at e=1 and e=2, every k",
+  "H2": "112/112 all-off effect at e=1 and e=2, every k",
+  "H3": "224/224 e=2 is 2x e=1"
+ }
+}
