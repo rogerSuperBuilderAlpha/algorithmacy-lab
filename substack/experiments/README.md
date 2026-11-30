@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The longer chain still does not hang together](2026-11-30-the-longer-chain-still-does-not-hang-together.md) | [`org_frontier/studies/seven_chain_vs_parts/`](../../org_frontier/studies/seven_chain_vs_parts/) |
 | 2026-11-30 | [The three-group rule matched one of ten fresh overlapping cases](2026-11-30-the-three-group-rule-matched-one-of-ten-fresh-overlaps.md) | [`org_frontier/studies/three_group_fresh_overlaps/`](../../org_frontier/studies/three_group_fresh_overlaps/) |
 | 2026-11-30 | [A mixed cut's backward-looking cost is the two costs added together, at every quota](2026-11-30-a-mixed-cut-adds-backward-at-every-quota.md) | [`org_frontier/studies/mixed_cause_any_quota/`](../../org_frontier/studies/mixed_cause_any_quota/) |
 | 2026-11-30 | [How large the early-stop score error is](2026-11-30-how-large-the-early-stop-score-error-is.md) | [`org_frontier/studies/early_stop_error/`](../../org_frontier/studies/early_stop_error/) |

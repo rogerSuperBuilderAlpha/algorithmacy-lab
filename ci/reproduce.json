@@ -10665,6 +10665,13 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/mixed_cause_any_quota/FINDINGS.md"
+    },
+    {
+      "name": "seven_chain_vs_parts",
+      "cmd": "python org_frontier/studies/seven_chain_vs_parts/run.py --quick",
+      "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
+      "timeout": 120,
+      "source": "org_frontier/studies/seven_chain_vs_parts/FINDINGS.md"
     }
   ]
 }
