@@ -5,7 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [How large the early-stop score error is](2026-11-30-how-large-the-early-stop-score-error-is.md) | [`org_frontier/studies/early_stop_error/`](../../org_frontier/studies/early_stop_error/) |
+| 2026-11-30 | [When the other side of a one-person cut is also free](2026-11-30-when-the-other-side-of-a-one-person-cut-is-also-free.md) | [`org_frontier/studies/people_cause_mid/`](../../org_frontier/studies/people_cause_mid/) |
 | 2026-11-30 | [The formula still holds at other quotas, but the walk can stop earlier](2026-11-30-the-ratio-formula-still-holds-at-other-quotas.md) | [`org_frontier/studies/other_quotas_early_stop/`](../../org_frontier/studies/other_quotas_early_stop/) |
 | 2026-11-30 | [The slightly-negative-cut formula holds for a whole family of cuts](2026-11-30-the-ratio-formula-holds-for-the-whole-cut-family.md) | [`org_frontier/studies/ratio_cut_family/`](../../org_frontier/studies/ratio_cut_family/) |
 | 2026-11-30 | [A three-group rule recovered four of the eight overlapping cases, including the one the old rule missed](2026-11-30-a-three-group-rule-matched-half-the-overlaps.md) | [`org_frontier/studies/revised_exclusive_set/`](../../org_frontier/studies/revised_exclusive_set/) |
