@@ -1,0 +1,327 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "hypotheses_commit": "e89ceea76e07a9dbe6e3e61d6a4e9a0df657ab5f",
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED"
+ },
+ "cases": [
+  {
+   "variant": "and",
+   "e": 0.0,
+   "n_L0": 2,
+   "tpm_l0_identical": true,
+   "tpm_l0_diff": 0.0,
+   "effect_identical": true,
+   "cause_identical": true,
+   "phi_identical": true,
+   "contrast_21_differs": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "phi_31": 0.00677516898441911,
+     "phi_32": 0.00677516898441911,
+     "phi_21": 0.011352526476231807,
+     "effect_diff": 0,
+     "cause_diff": 0,
+     "phi_diff": 0.0,
+     "contrast_min_diff": 0.004577357491812697
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "phi_31": 0.053404213848457886,
+     "phi_32": 0.053404213848457886,
+     "phi_21": 0.012877396281804211,
+     "effect_diff": 0,
+     "cause_diff": 0,
+     "phi_diff": 0.0,
+     "contrast_min_diff": 0.040526817566653675
+    }
+   ]
+  },
+  {
+   "variant": "or",
+   "e": 0.5,
+   "n_L0": 16,
+   "tpm_l0_identical": true,
+   "tpm_l0_diff": 0.0,
+   "effect_identical": true,
+   "cause_identical": true,
+   "phi_identical": true,
+   "contrast_21_differs": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "phi_31": 0.011627036873386246,
+     "phi_32": 0.011627036873386246,
+     "phi_21": 0.011312792633564996,
+     "effect_diff": 0,
+     "cause_diff": 0,
+     "phi_diff": 0.0,
+     "contrast_min_diff": 0.00031424423982124965
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "phi_31": 0.011533927468994764,
+     "phi_32": 0.011533927468994764,
+     "phi_21": 0.009636823354518329,
+     "effect_diff": 0,
+     "cause_diff": 0,
+     "phi_diff": 0.0,
+     "contrast_min_diff": 0.0018971041144764354
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "phi_31": 0.011533927468994764,
+     "phi_32": 0.011533927468994764,
+     "phi_21": 0.009636823354518329,
+     "effect_diff": 0,
+     "cause_diff": 0,
+     "phi_diff": 0.0,
+     "contrast_min_diff": 0.0018971041144764354
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "phi_31": 0.010695942829471432,
+     "phi_32": 0.010695942829471432,
+     "phi_21": 0.00963682335451833,
+     "effect_diff": 0,
+     "cause_diff": 0,
+     "phi_diff": 0.0,
+     "contrast_min_diff": 0.0010591194749531019
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "phi_31": 0.011533927468994764,
+     "phi_32": 0.011533927468994764,
+     "phi_21": 0.009636823354518329,
+     "effect_diff": 0,
+     "cause_diff": 0,
+     "phi_diff": 0.0,
+     "contrast_min_diff": 0.0018971041144764354
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "phi_31": 0.010695942829471432,
+     "phi_32": 0.010695942829471432,
+     "phi_21": 0.00963682335451833,
+     "effect_diff": 0,
+     "cause_diff": 0,
+     "phi_diff": 0.0,
+     "contrast_min_diff": 0.0010591194749531019
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     "phi_31": 0.010695942829471432,
+     "phi_32": 0.010695942829471432,
+     "phi_21": 0.00963682335451833,
+     "effect_diff": 0,
+     "cause_diff": 0,
+     "phi_diff": 0.0,
+     "contrast_min_diff": 0.0010591194749531019
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "phi_31": 0.008484594475173749,
+     "phi_32": 0.008484594475173749,
+     "phi_21": 0.011312792633565,
+     "effect_diff": 0,
+     "cause_diff": 0,
+     "phi_diff": 0.0,
+     "contrast_min_diff": 0.0028281981583912503
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "phi_31": 0.06787675580138998,
+     "phi_32": 0.06787675580138998,
+     "phi_21": 0.02262558526713,
+     "effect_diff": 0,
+     "cause_diff": 0,
+     "phi_diff": 0.0,
+     "contrast_min_diff": 0.04525117053425998
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "phi_31": 0.06787675580138998,
+     "phi_32": 0.06787675580138998,
+     "phi_21": 0.02262558526713,
+     "effect_diff": 0,
+     "cause_diff": 0,
+     "phi_diff": 0.0,
+     "contrast_min_diff": 0.04525117053425998
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "phi_31": 0.06787675580138998,
+     "phi_32": 0.06787675580138998,
+     "phi_21": 0.02262558526713,
+     "effect_diff": 0,
+     "cause_diff": 0,
+     "phi_diff": 0.0,
+     "contrast_min_diff": 0.04525117053425998
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "phi_31": 0.06787675580138998,
+     "phi_32": 0.06787675580138998,
+     "phi_21": 0.02262558526713,
+     "effect_diff": 0,
+     "cause_diff": 0,
+     "phi_diff": 0.0,
+     "contrast_min_diff": 0.04525117053425998
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "phi_31": 0.06787675580138998,
+     "phi_32": 0.06787675580138998,
+     "phi_21": 0.02262558526713,
+     "effect_diff": 0,
+     "cause_diff": 0,
+     "phi_diff": 0.0,
+     "contrast_min_diff": 0.04525117053425998
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "phi_31": 0.06787675580138998,
+     "phi_32": 0.06787675580138998,
+     "phi_21": 0.02262558526713,
+     "effect_diff": 0,
+     "cause_diff": 0,
+     "phi_diff": 0.0,
+     "contrast_min_diff": 0.04525117053425998
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "phi_31": 0.06787675580138998,
+     "phi_32": 0.06787675580138998,
+     "phi_21": 0.02262558526713,
+     "effect_diff": 0,
+     "cause_diff": 0,
+     "phi_diff": 0.0,
+     "contrast_min_diff": 0.04525117053425998
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "phi_31": 0.02142574362417613,
+     "phi_32": 0.02142574362417613,
+     "phi_21": 0.02185220715310279,
+     "effect_diff": 0,
+     "cause_diff": 0,
+     "phi_diff": 0.0,
+     "contrast_min_diff": 0.00042646352892665787
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "networks": 1000,
+  "effect_tie_networks": 0,
+  "states_in_scope": 423,
+  "h1_winners_eq_minimal": 423,
+  "h2_edges_eq": 423,
+  "h3_type_ok": 423,
+  "h4_intersection_iff_all_three": 423,
+  "overlapping_states": 33,
+  "h5_overlap_is_known_shape": 33,
+  "clauses": {
+    "disjoint_union": 390,
+    "exclusive_pair": 31,
+    "intersection": 2
+  },
+  "seconds": 62.94
+}
