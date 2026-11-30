@@ -5,3 +5,5 @@
 3. Whether the same exact-zero joint cut of two opposite lights appears on nearby rules.
 
 <!-- ci nudge 2026-11-30 17:33 ET: after open pin -->
+
+<!-- ci nudge 2026-11-30 17:35 ET: after re-insert pin -->
