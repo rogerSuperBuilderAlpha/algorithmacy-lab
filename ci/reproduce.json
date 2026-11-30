@@ -313,6 +313,17 @@
       "source": "org_frontier/studies/why_five_shapes/FINDINGS.md"
     },
     {
+      "name": "two-clause-three-nodes",
+      "cmd": "python org_frontier/studies/two_clause_three_nodes/score.py",
+      "expect": [
+        "\"states_in_scope\": 502",
+        "\"h1_winners_eq_minimal\": 502",
+        "\"h3_edges_eq\": 455"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/two_clause_three_nodes/FINDINGS.md"
+    },
+    {
       "name": "lockstep-four-parties",
       "cmd": "python org_frontier/studies/lockstep_four_parties/run.py --quick",
       "expect": [
