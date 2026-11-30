@@ -7,8 +7,8 @@ Shape: 2 pieces, one issue: lecture, reply
 |---|---|
 | id | `hart-fuller` |
 | cluster | D. Political, legal and moral philosophy |
-| citation status | **VERIFIED** (checked 2026-11-28) |
-| post status | Not started |
+| citation status | **VERIFIED** (checked 2026-11-28; end pages confirmed against NYU-posted JSTOR scans 2026-11-30) |
+| post status | Researching (prompt and research notes 2026-11-30) |
 | proposed order | 6 of first six |
 
 ## Papers and citations (APA 7)
@@ -17,13 +17,13 @@ Status key: VERIFIED = title, authors, venue, year and volume or issue match a C
 
 - **Hart** [VERIFIED]  
   Hart, H. L. A. (1958). Positivism and the separation of law and morals. *Harvard Law Review, 71*(4), 593–629. https://doi.org/10.2307/1338225  
-  Checked against: Crossref (starts p. 593; issue lists the next item at p. 630).
-  Note: End page 629 is consistent with the next article starting at 630 and with standard citations. The Crossref record carries only the first page.
+  Checked against: Crossref (starts p. 593; issue lists the next item at p. 630); NYU-posted JSTOR scan source line "pp. 593–629" and last running head 629 (checked 2026-11-30).
+  Note: Crossref still carries only the first page. The end page is now confirmed from the scan, not only inferred from the neighbor's start page.
 
 - **Fuller** [VERIFIED]  
   Fuller, L. L. (1958). Positivism and fidelity to law: A reply to Professor Hart. *Harvard Law Review, 71*(4), 630–672. https://doi.org/10.2307/1338226  
-  Checked against: Crossref (starts p. 630); NYU Law file name for the article reads pp. 630–672; next item starts p. 674.
-  Note: Pages match the pasted list.
+  Checked against: Crossref (starts p. 630); NYU-posted JSTOR scan source line "pp. 630–672" and last running head 672 (checked 2026-11-30).
+  Note: Pages match the pasted list. Crossref still carries only the first page. The printed display title is two lines, without a colon; Crossref and the JSTOR source line use a colon.
 
 ## What is at stake
 
@@ -35,10 +35,13 @@ Fuller's test is whether rules are public, stable and applied as written. Run pl
 
 ## Sources to obtain
 
-JSTOR; the Hart and Fuller articles are widely reprinted. Fuller's PDF is posted by NYU Law.
+JSTOR; the Hart and Fuller articles are widely reprinted. Both JSTOR scans are posted by NYU Law. Fuller's later *The Morality of Law* (1964; rev. ed. 1969) is later work, not part of the 1958 pair.
 
 ## Open questions
 
-- Hart's end page 629 is inferred from the neighbor's start page. Check against a scan.
+- Whether Hart's 1958 article has a section I heading (the NYU scan's extracted text shows headings II–VI only).
+- Confirm quotations in the prompt and brief against the page image rather than extracted text (OCR can garble 1/I and 0/O).
+
+Gemini Deep Research prompt: [`hart-fuller-gemini-prompt.md`](hart-fuller-gemini-prompt.md). Research notes: [`hart-fuller-brief.md`](hart-fuller-brief.md).
 
 Back to the [tracker](../TRACKER.md). Build the post from [`../TEMPLATE.md`](../TEMPLATE.md).
