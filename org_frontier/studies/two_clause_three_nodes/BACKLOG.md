@@ -4,4 +4,4 @@
 2. **Test the original two-clause rule on five-party count profiles**, as `why_five_shapes` also asked. That family should be able to host K_{2,3} if a two-list rule is right. The stored `five_party_ties` rows do not include the tie tables, so a new PyPhi run is required.
 3. **When does the intersection clause actually fire?** Only one of 48 overlaps here; six of six in `why_five_shapes`. Find a testable property of the tied cause states that predicts which overlap repair applies.
 
-Status: none of these has been started yet (as of the atlas pin f8a8402d on PR #1213).
+Status: none of these has been started yet (as of the atlas pin efcc2ceb on PR #1213).
