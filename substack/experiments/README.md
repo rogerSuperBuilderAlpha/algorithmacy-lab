@@ -6,6 +6,7 @@ every number in it.
 | date | post | study |
 |---|---|---|
 | 2026-11-30 | [Why the jump sits a little early](2026-11-30-why-the-jump-sits-a-little-early.md) | [`org_frontier/studies/early_offset_formula/`](../../org_frontier/studies/early_offset_formula/) |
+| 2026-11-30 | [Where the five shapes of a state's pair set come from](2026-11-30-where-the-pair-sets-come-from.md) | [`org_frontier/studies/why_five_shapes/`](../../org_frontier/studies/why_five_shapes/) |
 | 2026-11-30 | [Why cutting only the links in scores zero](2026-11-30-why-cutting-only-the-links-in-scores-zero.md) | [`org_frontier/studies/incoming_cut_zero/`](../../org_frontier/studies/incoming_cut_zero/) |
 | 2026-11-30 | [Why the two cuts cost the same](2026-11-30-why-the-two-cuts-cost-the-same.md) | [`org_frontier/studies/why_the_cuts_tie/`](../../org_frontier/studies/why_the_cuts_tie/) |
 | 2026-11-30 | [The other cut that goes negative](2026-11-30-the-other-cut-that-goes-negative.md) | [`org_frontier/studies/second_negative_cut/`](../../org_frontier/studies/second_negative_cut/) |
