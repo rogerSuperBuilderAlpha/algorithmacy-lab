@@ -750,6 +750,7 @@ Multi-experiment batteries on one theme.
 - **[w2111_stop_at_zero](org_frontier/studies/w2111_stop_at_zero/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 3 at η = 0.20, ε = 0.465
 - **[w2111_zero_quota2](org_frontier/studies/w2111_zero_quota2/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 2 at η = 0.20, ε = 0.465
 - **[w2111_zero_quota4](org_frontier/studies/w2111_zero_quota4/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 4 at η = 0.20, ε = 0.465
+- **[w2111_zero_quota5](org_frontier/studies/w2111_zero_quota5/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 5 at η = 0.20, ε = 0.465
 - **[Wageman W × Φ landmark (V3 #14)](org_frontier/studies/wageman_phi_landmark/README.md)** — with form size n predicts the Φ landmarks ring-4 / hub-(n−1) / pool
 - **[Wageman TI → verdict (agenda #44)](org_frontier/studies/wageman_ti_verdict/README.md)** — interdependence index separates dyadic from triadic on the designed
 - **[Weakest Boolean render (V3 #13)](org_frontier/studies/weakest_boolean_render/README.md)** — committed public OSS coordination logs that still recovers the conjunctive
