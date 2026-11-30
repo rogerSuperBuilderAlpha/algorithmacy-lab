@@ -10753,6 +10753,17 @@
   },
   {
    "kind": "study",
+   "id": "general_hub_cause",
+   "title": "A backward-looking formula that holds at every quota",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, e = 1 and e = 2. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at ae0e1f5cc9ab6f6edd7bb9fdc8bab1b442527154. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/general_hub_cause",
+   "reproduce": [
+    "python org_frontier/studies/general_hub_cause/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "genuine_bistability",
    "title": "Genuine bistability (agenda #13)",
    "finding": "triadic and dyadic attractors — beyond #109's sticky-mediator activity",
@@ -11639,17 +11650,6 @@
    "path": "org_frontier/studies/matched_imputer_exact_phi",
    "reproduce": [
     "python org_frontier/studies/matched_imputer_exact_phi/analyze_matched.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "median_ratio_k5",
-   "title": "Fresh test of the 3k − 2 core-to-whole ratio at five answer values",
-   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
-   "path": "org_frontier/studies/median_ratio_k5",
-   "reproduce": [
-    "python org_frontier/studies/median_ratio_k5/run.py --quick"
    ],
    "runtime": "fast"
   },
