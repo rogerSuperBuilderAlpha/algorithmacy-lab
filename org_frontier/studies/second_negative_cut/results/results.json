@@ -1,0 +1,228 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "REFUTED",
+  "H5": "SUPPORTED"
+ },
+ "cases": [
+  {
+   "reachable": true,
+   "variant": "and",
+   "e": 0.0,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pair": [
+    2,
+    1
+   ],
+   "phi": -0.16212407515427057,
+   "mip_cut": "0000100001000010000111110",
+   "n_partitions": 1061,
+   "n_neg": 2,
+   "negatives": [
+    {
+     "phi": -0.16212407515427057,
+     "cut": "0000100001000010000111110",
+     "cuts_LS": true,
+     "isolates_L": true,
+     "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [1 1 1 1 0]]"
+    },
+    {
+     "phi": -0.16212407515427057,
+     "cut": "0000000000000000000011110",
+     "cuts_LS": true,
+     "isolates_L": true,
+     "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 0]\n [0 0 0 0 0]\n [0 0 0 0 0]\n [0 0 0 0 0]\n [1 1 1 1 0]]"
+    }
+   ]
+  },
+  {
+   "reachable": true,
+   "variant": "and",
+   "e": 0.0,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pair": [
+    3,
+    1
+   ],
+   "phi": -0.17868701092283154,
+   "mip_cut": "0000100001000010000111110",
+   "n_partitions": 1061,
+   "n_neg": 2,
+   "negatives": [
+    {
+     "phi": -0.17868701092283154,
+     "cut": "0000100001000010000111110",
+     "cuts_LS": true,
+     "isolates_L": true,
+     "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [1 1 1 1 0]]"
+    },
+    {
+     "phi": -0.17868701092283154,
+     "cut": "0000000000000000000011110",
+     "cuts_LS": true,
+     "isolates_L": true,
+     "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 0]\n [0 0 0 0 0]\n [0 0 0 0 0]\n [0 0 0 0 0]\n [1 1 1 1 0]]"
+    }
+   ]
+  },
+  {
+   "reachable": true,
+   "variant": "and",
+   "e": 0.0,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pair": [
+    3,
+    2
+   ],
+   "phi": -0.01934236982944921,
+   "mip_cut": "0000100001000010000111110",
+   "n_partitions": 1061,
+   "n_neg": 2,
+   "negatives": [
+    {
+     "phi": -0.01934236982944921,
+     "cut": "0000100001000010000111110",
+     "cuts_LS": true,
+     "isolates_L": true,
+     "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [1 1 1 1 0]]"
+    },
+    {
+     "phi": -0.01934236982944921,
+     "cut": "0000000000000000000011110",
+     "cuts_LS": true,
+     "isolates_L": true,
+     "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 0]\n [0 0 0 0 0]\n [0 0 0 0 0]\n [0 0 0 0 0]\n [1 1 1 1 0]]"
+    }
+   ]
+  },
+  {
+   "reachable": true,
+   "variant": "or",
+   "e": 0.5,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pair": [
+    2,
+    1
+   ],
+   "phi": -0.16212407515427074,
+   "mip_cut": "0000100001000010000111110",
+   "n_partitions": 1061,
+   "n_neg": 2,
+   "negatives": [
+    {
+     "phi": -0.16212407515427074,
+     "cut": "0000100001000010000111110",
+     "cuts_LS": true,
+     "isolates_L": true,
+     "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [1 1 1 1 0]]"
+    },
+    {
+     "phi": -0.16212407515427074,
+     "cut": "0000000000000000000011110",
+     "cuts_LS": true,
+     "isolates_L": true,
+     "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 0]\n [0 0 0 0 0]\n [0 0 0 0 0]\n [0 0 0 0 0]\n [1 1 1 1 0]]"
+    }
+   ]
+  },
+  {
+   "reachable": true,
+   "variant": "or",
+   "e": 0.5,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pair": [
+    3,
+    1
+   ],
+   "phi": -0.1786870109228317,
+   "mip_cut": "0000100001000010000111110",
+   "n_partitions": 1061,
+   "n_neg": 2,
+   "negatives": [
+    {
+     "phi": -0.1786870109228317,
+     "cut": "0000100001000010000111110",
+     "cuts_LS": true,
+     "isolates_L": true,
+     "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [1 1 1 1 0]]"
+    },
+    {
+     "phi": -0.1786870109228317,
+     "cut": "0000000000000000000011110",
+     "cuts_LS": true,
+     "isolates_L": true,
+     "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 0]\n [0 0 0 0 0]\n [0 0 0 0 0]\n [0 0 0 0 0]\n [1 1 1 1 0]]"
+    }
+   ]
+  },
+  {
+   "reachable": true,
+   "variant": "or",
+   "e": 0.5,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pair": [
+    3,
+    2
+   ],
+   "phi": -0.004835592457362302,
+   "mip_cut": "0000100001000010000111110",
+   "n_partitions": 1061,
+   "n_neg": 2,
+   "negatives": [
+    {
+     "phi": -0.004835592457362302,
+     "cut": "0000100001000010000111110",
+     "cuts_LS": true,
+     "isolates_L": true,
+     "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [1 1 1 1 0]]"
+    },
+    {
+     "phi": -0.004835592457362302,
+     "cut": "0000000000000000000011110",
+     "cuts_LS": true,
+     "isolates_L": true,
+     "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 0]\n [0 0 0 0 0]\n [0 0 0 0 0]\n [0 0 0 0 0]\n [1 1 1 1 0]]"
+    }
+   ]
+  }
+ ]
+}
