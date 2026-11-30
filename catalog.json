@@ -12326,6 +12326,17 @@
   },
   {
    "kind": "study",
+   "id": "outgoing_effect_is_one",
+   "title": "outgoing_effect_is_one",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/outgoing_effect_is_one/hypotheses.md) and committed (`2a858301`, branch `study/nov30-topo-batch37`) before any new directed cut was scored for this forward-looking question, and before any one-platform free-cut system, any all-NAND three-platform free-cut system, any four-platform cut of {P2, E2}, or any six-platform free-cut system was…",
+   "path": "org_frontier/studies/outgoing_effect_is_one",
+   "reproduce": [
+    "python org_frontier/studies/outgoing_effect_is_one/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "pair_in_context",
    "title": "A two-party hub alone and inside a bigger hub: why a pair cut from a triad is not the stand-alone pair (and what that says about triads versus dyads)",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 21bc4731d0ea29e216aceb4ef651ef6ceff034b4. All numbers from `results/results.json`",
@@ -13519,17 +13530,6 @@
    "path": "org_frontier/studies/three_group_four_party",
    "reproduce": [
     "python org_frontier/studies/three_group_four_party/score.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "three_group_four_party_seed1",
-   "title": "Three-group rule on a fresh sample of one-sided four-party overlaps",
-   "finding": "New PyPhi runs: 128 one-sided four-party rules, drawn with seed 1 by the same procedure as `four_party_ties.sample` and `three_group_four_party`. The seed-1 sample shares 0 rules with the published seed-0 sample. Hypotheses (`hypotheses.md`, commit `5c351445` on `study/three-group-four-party-seed1`) were fixed before any run of `run.py` or `score.py`",
-   "path": "org_frontier/studies/three_group_four_party_seed1",
-   "reproduce": [
-    "python org_frontier/studies/three_group_four_party_seed1/score.py"
    ],
    "runtime": "fast"
   },
