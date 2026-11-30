@@ -12835,8 +12835,10 @@
    "title": "Does the two-ends rule still predict which count profiles bind, at three and six parties?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9 for binding, equality tolerance 1e-6. Hypotheses",
    "path": "org_frontier/studies/rule_r_beyond_five",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/rule_r_beyond_five/score.py"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
