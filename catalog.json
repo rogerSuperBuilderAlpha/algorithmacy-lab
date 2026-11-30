@@ -9493,17 +9493,6 @@
   },
   {
    "kind": "study",
-   "id": "asymmetric_both_families_cut",
-   "title": "How much a cut of both kinds of links costs when the two kinds of noise are uneven",
-   "finding": "Official 64-network grid. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered in GitHub commit `d6129f8701323b3dce0b14c58f20c28e65f37a9b` before the grid ran. `run.py` was written after that commit and was not changed after the official run. Misses: none. No prediction was refuted",
-   "path": "org_frontier/studies/asymmetric_both_families_cut",
-   "reproduce": [
-    "python org_frontier/studies/asymmetric_both_families_cut/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "asymmetric_cut_cause",
    "title": "How much the other side of a one-person cut costs",
    "finding": "Pre-registration: GitHub commit `df7646e2a78790928e16c087651380e8437aa83d` (hypotheses, laws, predictions; before the official grid ran). `run.py` was written after that commit and was not changed after the official run. Pinned PyPhi 1.2.1.dev1470+gb78d0e342",
@@ -10352,6 +10341,17 @@
    "path": "org_frontier/studies/even_renamings",
    "reproduce": [
     "python org_frontier/studies/even_renamings/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "exclusive_set_five_party",
+   "title": "exclusive_set_five_party: the leftover-set clause had no overlapping cases to test",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per profile. Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/exclusive_set_five_party",
+   "reproduce": [
+    "python org_frontier/studies/exclusive_set_five_party/score.py"
    ],
    "runtime": "fast"
   },
