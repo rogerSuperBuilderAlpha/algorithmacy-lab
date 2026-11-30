@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 460,
+  "study": 461,
   "foundations": 9,
   "open": 15
  },
@@ -11254,6 +11254,17 @@
    "path": "org_frontier/studies/late_stop_prospective",
    "reproduce": [
     "python org_frontier/studies/late_stop_prospective/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "later_a_and_swapped_b",
+   "title": "later_a_and_swapped_b",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/later_a_and_swapped_b/hypotheses.md) and committed (`29de472d3`, branch `study/nov30-topo-batch42`) before any new directed cut was scored for this forward-looking question, and before any system with a Family A listener in a later pair among two different Family B partners was built or scored, and before any swapped-order Family B pair…",
+   "path": "org_frontier/studies/later_a_and_swapped_b",
+   "reproduce": [
+    "python org_frontier/studies/later_a_and_swapped_b/run.py --quick"
    ],
    "runtime": "fast"
   },
