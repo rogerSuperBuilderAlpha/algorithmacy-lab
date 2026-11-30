@@ -5,3 +5,5 @@
 3. **The leftover shape (1, 3)**, which appeared only among strict-superset misses in this table. That is a post-hoc observation from 4 cases and needs a fresh sample before anyone treats it as a clause.
 
 Status: none of these has been started yet (as of study/nineteen-overlap-census).
+
+<!-- ci nudge 2026-11-30 17:23 ET: after #1312 pin -->
