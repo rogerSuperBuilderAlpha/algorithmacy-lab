@@ -12743,6 +12743,17 @@
   },
   {
    "kind": "study",
+   "id": "revised_exclusive_set",
+   "title": "A single three-group clause for overlapping union lists",
+   "finding": "No new PyPhi runs: the published union lists and unique minimal feature sets of `exclusive_set_one_sided` (171 in-scope states, 8 of them overlapping) are the data. Hypotheses (`hypotheses.md`, commit `5724e0d4` on `study/revised-exclusive-set`, with a short README) were fixed before any run of `score.py` or `run.py`",
+   "path": "org_frontier/studies/revised_exclusive_set",
+   "reproduce": [
+    "python org_frontier/studies/revised_exclusive_set/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "ring_gauge",
    "title": "Ring gauge",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 46 test networks (seed 20261201; 30 invertible with 312 tested cells, 16 singular with 176 cells) and 8 control hubs. The derivation, predictions and bars: commit 19cb145a, before any of these networks ran (two earlier looks are disclosed in `hypotheses.md`)",
@@ -12905,15 +12916,6 @@
     "python org_frontier/studies/second_parity_holdout/run.py --quick"
    ],
    "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "seven_chain_vs_parts",
-   "title": "Does the longer chain with a learner hang together?",
-   "finding": "Hypotheses were committed first at `ad23dc8984b9c845888a2dc611efde1be7e1f3b0` (`study/nov30-seven-chain-vs-parts-hyp`). The run used that text as written. H1, H2, H3, H4, and H5 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
-   "path": "org_frontier/studies/seven_chain_vs_parts",
-   "reproduce": [],
-   "runtime": "unregistered"
   },
   {
    "kind": "study",
