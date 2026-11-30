@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 381,
+  "study": 383,
   "foundations": 9,
   "open": 15
  },
@@ -10346,6 +10346,17 @@
   },
   {
    "kind": "study",
+   "id": "five_party_weighted",
+   "title": "five_party_weighted: the ones-class formula on three new five-party weighted rules",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of the all-on state 111111. Hypotheses committed first (`3ae7a50e9e3003104c5616c16c6629666f66e0d7`)",
+   "path": "org_frontier/studies/five_party_weighted",
+   "reproduce": [
+    "python org_frontier/studies/five_party_weighted/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "five_six_node_quorum_ties",
    "title": "Weighted and five-party quorums under noise, read as tie sets",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Backlog items",
@@ -12562,6 +12573,17 @@
    "path": "org_frontier/studies/spare_cause_law",
    "reproduce": [
     "python org_frontier/studies/spare_cause_law/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "spare_cut_value",
+   "title": "How much a one-person cut costs, when it is not free",
+   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit acc2d0f8911970115ab49c41d536b06a016cd34c. All numbers from `results/results.json`",
+   "path": "org_frontier/studies/spare_cut_value",
+   "reproduce": [
+    "python org_frontier/studies/spare_cut_value/run.py --quick"
    ],
    "runtime": "fast"
   },
