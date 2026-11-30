@@ -11,6 +11,7 @@ every number in it.
 | 2026-11-28 | [The switch points to the third decimal: 0.358, 0.321, 0.292 and 0.268, and a tidy pattern that was an illusion](2026-11-28-the-switch-to-the-third-decimal.md) | [`org_frontier/studies/switch_point_fine/`](../../org_frontier/studies/switch_point_fine/) |
 | 2026-11-28 | [Cutting one link at a time: the same ratio, and a surprise about who the coordinator hears](2026-11-28-cut-one-link.md) | [`org_frontier/studies/cause_effect_link_cuts/`](../../org_frontier/studies/cause_effect_link_cuts/) |
 | 2026-11-28 | [The effect side follows the same ratio, and the two sides differ by one number](2026-11-28-effect-side-same-ratio.md) | [`org_frontier/studies/effect_group_cuts/`](../../org_frontier/studies/effect_group_cuts/) |
+| 2026-11-30 | [Why some scores are below zero](2026-11-30-why-some-scores-are-below-zero.md) | [`org_frontier/studies/learner_on_negative_phi/`](../../org_frontier/studies/learner_on_negative_phi/) |
 | 2026-11-28 | [When the learner is on](2026-11-28-when-the-learner-is-on.md) | [`org_frontier/studies/quota_ls_rule_L1_side/`](../../org_frontier/studies/quota_ls_rule_L1_side/) |
 | 2026-11-28 | [The learner rule on other vote counts](2026-11-28-the-rule-on-other-quotas.md) | [`org_frontier/studies/quota_ls_rule_other_pairs/`](../../org_frontier/studies/quota_ls_rule_other_pairs/) |
 | 2026-11-28 | [Why a third relay doubles it](2026-11-28-why-a-third-relay-doubles-it.md) | [`org_frontier/studies/relay_cut_edges/`](../../org_frontier/studies/relay_cut_edges/) |

@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 358,
+  "study": 359,
   "foundations": 9,
   "open": 15
  },
@@ -10880,6 +10880,17 @@
    "path": "org_frontier/studies/lazy_update",
    "reproduce": [
     "python org_frontier/studies/lazy_update/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "learner_on_negative_phi",
+   "title": "Why some whole-group scores are negative when the learner is on",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, two published L = 1 cells from `quota_ls_rule_L1_side` (state 00001; \"and\" e = 0.0 and \"or\" e = 0.5), six quota pairs, plus L = 0 counterparts at state 00000. Hypotheses committed first (`bf2ccfec01a540c78a194b764cc0706c9bdfcd94`)",
+   "path": "org_frontier/studies/learner_on_negative_phi",
+   "reproduce": [
+    "python org_frontier/studies/learner_on_negative_phi/run.py --quick"
    ],
    "runtime": "fast"
   },

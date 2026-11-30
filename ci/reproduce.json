@@ -9711,6 +9711,15 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/quota_ls_rule_L1_side/FINDINGS.md"
+    },
+    {
+      "name": "learner_on_negative_phi",
+      "cmd": "python org_frontier/studies/learner_on_negative_phi/run.py --quick",
+      "expect": [
+        "(2,1) and e=0.0 state=00001 full-group phi=-0.162124"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/learner_on_negative_phi/FINDINGS.md"
     }
   ]
 }
