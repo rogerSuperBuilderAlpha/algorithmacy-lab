@@ -11677,17 +11677,6 @@
   },
   {
    "kind": "study",
-   "id": "median_ratio_k5",
-   "title": "Fresh test of the 3k − 2 core-to-whole ratio at five answer values",
-   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
-   "path": "org_frontier/studies/median_ratio_k5",
-   "reproduce": [
-    "python org_frontier/studies/median_ratio_k5/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "mediator_also_learns",
    "title": "A mediator that also learns",
    "finding": "Hypotheses were committed first at `a8f6e3eb7e684abc672fe4f748cc86e5e0082d67` (`study/nov30-mediator-also-learns-hyp`). The run used that text as written. H1–H5 all SUPPORTED. No prediction failed. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell only",
@@ -11771,6 +11760,17 @@
    "path": "org_frontier/studies/mixed_algebra_seats",
    "reproduce": [
     "python org_frontier/studies/mixed_algebra_seats/analyze_mixed_seats.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "mixed_effect_any_quota",
+   "title": "A mixed cut costs the two cuts added together, at every quota",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a mixed cut of one hub-to-people link and one people-outgoing link, plus the two matching one-family cuts. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at f1ed9f609423219b15d6111d243802ce51cc4741. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/mixed_effect_any_quota",
+   "reproduce": [
+    "python org_frontier/studies/mixed_effect_any_quota/run.py --quick"
    ],
    "runtime": "fast"
   },
