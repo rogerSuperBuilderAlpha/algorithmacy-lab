@@ -5,3 +5,5 @@ When everyone is on, the backward-looking cost of a one-person outgoing cut equa
 Official grid: 112 all-on networks. All bars held; no predictions refuted.
 
 Pre-registered at [`ae013a2e`](https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/commit/ae013a2e2834024f6c21a57d18cbc8be7fe177b6). Files: [hypotheses.md](hypotheses.md), [laws.py](laws.py), [gen_predictions.py](gen_predictions.py), [predictions.json](predictions.json), [run.py](run.py), [results/results.json](results/results.json), [FINDINGS.md](FINDINGS.md), [BACKLOG.md](BACKLOG.md).
+
+<!-- ci nudge -->
