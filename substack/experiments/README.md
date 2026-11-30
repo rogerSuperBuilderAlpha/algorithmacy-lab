@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The min trio is lost at 0.73 and comes back only at complete noise](2026-11-30-the-min-trio-is-lost-at-0-73-and-comes-back-only-at-1.md) | [`org_frontier/studies/min_triad_fine_window/`](../../org_frontier/studies/min_triad_fine_window/) |
 | 2026-11-30 | [The cost of cutting the hub's links to its people does not depend on the quota](2026-11-30-the-hub-cut-does-not-depend-on-the-quota.md) | [`org_frontier/studies/hub_cut_any_quota/`](../../org_frontier/studies/hub_cut_any_quota/) |
 | 2026-11-30 | [A three-and-two rule also jumps later](2026-11-30-a-three-and-two-rule-also-jumps-later.md) | [`org_frontier/studies/three_two_joint_cut/`](../../org_frontier/studies/three_two_joint_cut/) |
 | 2026-11-30 | [The all-off jump holds near the switches; one missing voter did not jump where we said](2026-11-30-all-off-holds-one-missing-voter-did-not.md) | [`org_frontier/studies/other_states_near_switch/`](../../org_frontier/studies/other_states_near_switch/) |
@@ -166,6 +167,7 @@ every number in it.
 | 2026-11-28 | [When the three people sometimes miscopy the go-between, "any yes" loses exactly (1 − p) three times over](2026-11-28-noise-on-the-last-step.md) | [`org_frontier/studies/last_hop_noise/`](../../org_frontier/studies/last_hop_noise/) |
 | 2026-11-28 | [A go-between that only flips one way: "any yes" and "all yes" stop being twins, and a noisy majority loses nothing](2026-11-28-one-way-flips.md) | [`org_frontier/studies/asymmetric_relay/`](../../org_frontier/studies/asymmetric_relay/) |
 | 2026-11-28 | [An outside listener cuts three platforms down to two](2026-11-28-an-extra-listener.md) | [`org_frontier/studies/triangle_exclusive/`](../../org_frontier/studies/triangle_exclusive/) |
+| 2026-11-30 | [The last off-listener rule breaks in the smallest group](2026-11-30-the-last-off-listener-rule-breaks-in-the-smallest-group.md) | [`org_frontier/studies/leftover_unit_platform_and_not_a/`](../../org_frontier/studies/leftover_unit_platform_and_not_a/) |
 | 2026-11-28 | [When one person can block the vote, the coordinator's tightest bond is with that person](2026-11-28-veto-votes.md) | [`org_frontier/studies/veto_hybrids/`](../../org_frontier/studies/veto_hybrids/) |
 | 2026-11-30 | [Two different partner rules still score zero](2026-11-30-two-different-partner-rules-still-score-zero.md) | [`org_frontier/studies/mixed_family_b_partners/`](../../org_frontier/studies/mixed_family_b_partners/) |
 | 2026-11-28 | [We tested our own after-the-fact rule on new votes. It failed, but it pointed to something simpler.](2026-11-28-a-rule-that-failed-its-first-test.md) | [`org_frontier/studies/abstention_prospective/`](../../org_frontier/studies/abstention_prospective/) |
@@ -241,7 +243,6 @@ every number in it.
 | 2026-11-23 | [A platform binds only the people it both listens to and answers](2026-11-23-who-hears-back.md) | [`org_frontier/studies/who_hears_back/`](../../org_frontier/studies/who_hears_back/) |
 | 2026-11-28 | [Seven platforms in a ring: the prediction holds](2026-11-28-ring-seven-prediction.md) | [`org_frontier/studies/ring_matrices_k7/`](../../org_frontier/studies/ring_matrices_k7/) |
 | 2026-11-23 | [Why a veto splits apart: it's about fairness between the parties, not about them moving together](2026-11-23-veto-and-symmetry.md) | [`org_frontier/studies/lockstep_symmetry/`](../../org_frontier/studies/lockstep_symmetry/) |
-| 2026-11-30 | [The last off-listener rule breaks in the smallest group](2026-11-30-the-last-off-listener-rule-breaks-in-the-smallest-group.md) | [`org_frontier/studies/leftover_unit_platform_and_not_a/`](../../org_frontier/studies/leftover_unit_platform_and_not_a/) |
 | 2026-11-28 | [A private listener on every platform: we guessed 2.0 and got 3.0](2026-11-28-a-listener-for-everyone.md) | [`org_frontier/studies/triangle_m3/`](../../org_frontier/studies/triangle_m3/) |
 | 2026-11-30 | [The backward-looking score follows the number of inputs](2026-11-30-the-backward-looking-score-follows-the-number-of-inputs.md) | [`org_frontier/studies/cause_scale_with_platforms/`](../../org_frontier/studies/cause_scale_with_platforms/) |
 | 2026-11-23 | [When buyers and sellers deal directly, the kind of deal decides whether the platform stays in](2026-11-23-off-platform-deals.md) | [`org_frontier/studies/off_platform_deals/`](../../org_frontier/studies/off_platform_deals/) |
