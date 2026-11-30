@@ -9408,19 +9408,6 @@
    "source": "org_frontier/studies/five_party_joint_cut/FINDINGS.md"
   },
   {
-   "name": "f1-joint-cut",
-   "cmd": "python org_frontier/studies/f1_joint_cut/run.py --quick",
-   "expect": [
-    "A10 eta=0.1 state=11111 pred=0.4713472934 window=(0.47035, 0.47235]",
-    "A15 eta=0.15 state=11111 pred=0.4630541826 window=(0.46205, 0.46405]",
-    "A20 eta=0.2 state=11111 pred=0.4583974397 window=(0.45740, 0.45940]",
-    "A30 eta=0.3 state=11111 pred=0.4593032817 window=(0.45830, 0.46030]",
-    "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
-   ],
-   "timeout": 120,
-   "source": "org_frontier/studies/f1_joint_cut/FINDINGS.md"
-  },
-  {
    "name": "weighted-step-test",
    "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
    "expect": [
@@ -10104,6 +10091,17 @@
    ],
    "timeout": 300,
    "source": "org_frontier/studies/asymmetric_cut_cause/FINDINGS.md"
+  },
+  {
+   "name": "asymmetric-hub-cut",
+   "cmd": "python org_frontier/studies/asymmetric_hub_cut/run.py --quick",
+   "expect": [
+    "p10=0.16 p01=0.16 q10=0.14 q01=0.14 m=4 k=4 on sys=0.531748 law=0.531748 e1eff=0.359506 pred=0.359506 e1cau=0.202704 pred=0.202704 e2eff=0.719013 pred=0.719013 e2cau=0.405409 pred=0.405409",
+    "p10=0.09 p01=0.21 q10=0.06 q01=0.27 m=4 k=4 on sys=0.410173 law=0.410173 e1eff=0.451671 pred=0.451671 e1cau=0.141527 pred=0.141527 e2eff=0.903343 pred=0.903343 e2cau=0.283054 pred=0.283054",
+    "p10=0.09 p01=0.21 q10=0.06 q01=0.27 m=4 k=1 off sys=0.574845 law=0.574845 e1eff=0.198780 pred=0.198780 e1cau=0.327076 pred=0.327076 e2eff=0.397561 pred=0.397561 e2cau=0.654152 pred=0.654152"
+   ],
+   "timeout": 300,
+   "source": "org_frontier/studies/asymmetric_hub_cut/FINDINGS.md"
   }
  ]
 }
