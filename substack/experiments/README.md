@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The outgoing cut costs one looking forward](2026-11-30-the-outgoing-cut-costs-one-looking-forward.md) | [`org_frontier/studies/outgoing_effect_is_one/`](../../org_frontier/studies/outgoing_effect_is_one/) |
 | 2026-11-30 | [When a one-person outgoing cut is free](2026-11-30-when-a-one-person-cut-is-free.md) | [`org_frontier/studies/people_effect_free/`](../../org_frontier/studies/people_effect_free/) |
 | 2026-11-30 | [The early stop changes the reported score in most states](2026-11-30-early-stop-changes-the-score-across-states.md) | [`org_frontier/studies/early_stop_census/`](../../org_frontier/studies/early_stop_census/) |
 | 2026-11-30 | [Why the score is zero when the mediator and all three parties are on](2026-11-30-why-the-score-is-zero-when-the-mediator-and-parties-are-on.md) | [`org_frontier/studies/why_allon_zero/`](../../org_frontier/studies/why_allon_zero/) |
