@@ -5,4 +5,4 @@
 3. Two different Family B partners in the same system, rather than both the same rule.
 4. A listener whose platform reader is not an AND rule; the all-zeros fixed point; eight-node subsystem search; listeners that read each other.
 
-Status: none of these has been started yet (as of the atlas pin a9d26b0c on PR #1227).
+Status: none of these has been started yet (as of the atlas pin f28f9823 on PR #1227).
