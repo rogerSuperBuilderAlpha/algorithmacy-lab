@@ -11857,8 +11857,10 @@
    "title": "Are the two equal min-triad scores exact matches?",
    "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
    "path": "org_frontier/studies/min_triad_exact_matches",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/min_triad_exact_matches/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
