@@ -11813,8 +11813,10 @@
    "title": "A mixed cut's backward-looking cost is the two costs added together, at every quota",
    "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a mixed cut of one hub-to-people link and a one-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at b37c5fcabc0fed45860ccefc5e35692335dee933. All bars held; no predictions refuted. Misses: none",
    "path": "org_frontier/studies/mixed_cause_any_quota",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/mixed_cause_any_quota/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
