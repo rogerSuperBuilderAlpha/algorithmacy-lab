@@ -12,3 +12,4 @@ A still-finer grid between 0.200 and 0.202 would only narrow an already 0.002 wi
 next question.
 
 None of these had been started when this study's PR was opened.
+PR note: CI nudge after the 4daf3048 atlas snapshot pin.
