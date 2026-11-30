@@ -6,7 +6,13 @@ every number in it.
 | date | post | study |
 |---|---|---|
 | 2026-11-30 | [A heavier voter hides the predicted jump](2026-11-30-a-heavier-voter-hides-the-predicted-jump.md) | [`org_frontier/studies/five_party_weighted/`](../../org_frontier/studies/five_party_weighted/) |
+| 2026-11-30 | [The past state is the most likely previous state](2026-11-30-the-past-state-is-the-most-likely-one.md) | [`org_frontier/studies/specified_cause_mode/`](../../org_frontier/studies/specified_cause_mode/) |
+| 2026-11-30 | [Why two quotas give the same score when the learner is off](2026-11-30-why-two-quotas-give-the-same-off-score.md) | [`org_frontier/studies/why_l0_incoming_match/`](../../org_frontier/studies/why_l0_incoming_match/) |
+| 2026-11-30 | [When the two kinds of noise are uneven, the same formula still works](2026-11-30-when-the-two-kinds-of-noise-are-uneven.md) | [`org_frontier/studies/asymmetric_noise_law/`](../../org_frontier/studies/asymmetric_noise_law/) |
+| 2026-11-30 | [The tighter lists are used when one list names everyone](2026-11-30-when-one-list-names-everyone.md) | [`org_frontier/studies/when_intersection_fires/`](../../org_frontier/studies/when_intersection_fires/) |
+| 2026-11-30 | [The backward-looking zero is a next-state fact](2026-11-30-the-backward-looking-zero-is-a-next-state-fact.md) | [`org_frontier/studies/why_incoming_zero_cause/`](../../org_frontier/studies/why_incoming_zero_cause/) |
 | 2026-11-30 | [Why a hub that needs only some of its people can lose one for free](2026-11-30-why-one-person-can-be-cut-for-free.md) | [`org_frontier/studies/spare_person_cut/`](../../org_frontier/studies/spare_person_cut/) |
+| 2026-11-30 | [When the two lists share a person, the leftover pair is the one that matters](2026-11-30-the-leftover-pair.md) | [`org_frontier/studies/nonshared_pair_three_nodes/`](../../org_frontier/studies/nonshared_pair_three_nodes/) |
 | 2026-11-30 | [The two-list rule for a state's pair set is not the same on three-node networks](2026-11-30-the-two-list-rule-on-three-nodes.md) | [`org_frontier/studies/two_clause_three_nodes/`](../../org_frontier/studies/two_clause_three_nodes/) |
 | 2026-11-30 | [The all-off jump is smaller](2026-11-30-the-all-off-jump-is-smaller.md) | [`org_frontier/studies/joint_cut_00000/`](../../org_frontier/studies/joint_cut_00000/) |
 | 2026-11-30 | [The zero holds whenever the learner is on](2026-11-30-the-zero-holds-whenever-the-learner-is-on.md) | [`org_frontier/studies/incoming_zero_other_states/`](../../org_frontier/studies/incoming_zero_other_states/) |
@@ -80,6 +86,7 @@ every number in it.
 | 2026-11-28 | [The jump in the three-voter majority is a boundary, and it sits at exactly 0.2](2026-11-28-the-jump-is-a-boundary.md) | [`org_frontier/studies/maj3_jump_location/`](../../org_frontier/studies/maj3_jump_location/) |
 | 2026-11-28 | [I worked out the cause formula by hand: right for the people's cuts, wrong for the coordinator's](2026-11-28-cause-by-hand.md) | [`org_frontier/studies/cause_cut_repertoire/`](../../org_frontier/studies/cause_cut_repertoire/) |
 | 2026-11-28 | [A majority vote that only counts as one thing when its readers make mistakes](2026-11-28-a-vote-that-needs-noise.md) | [`org_frontier/studies/majority_eta_curve/`](../../org_frontier/studies/majority_eta_curve/) |
+| 2026-11-30 | [Mixing the off-listener rules](2026-11-30-mixing-the-off-listener-rules.md) | [`org_frontier/studies/listener_zero_families/`](../../org_frontier/studies/listener_zero_families/) |
 | 2026-11-28 | [The straight line fails at two voters: the switch is at 0.409, not 0.402](2026-11-28-the-line-that-failed-at-two-voters.md) | [`org_frontier/studies/or2_switch_test/`](../../org_frontier/studies/or2_switch_test/) |
 | 2026-11-28 | [The spare-voter formula is about one cut, which is why it looked broken for "everyone must say yes"](2026-11-28-one-cut-not-the-answer.md) | [`org_frontier/studies/cut_level_cause_law/`](../../org_frontier/studies/cut_level_cause_law/) |
 | 2026-11-28 | [A rule for which voting groups ignore missing votes: right for 22 of 24 checks on 12 fresh groups, wrong in a way that is still unexplained](2026-11-28-which-rules-stay-flat.md) | [`org_frontier/studies/flat_rule_holdout/`](../../org_frontier/studies/flat_rule_holdout/) |
@@ -158,6 +165,7 @@ every number in it.
 | 2026-11-23 | [Having a voter who can win alone doesn't tell you when the error formula holds](2026-11-23-the-split-failed.md) | [`org_frontier/studies/majority_factor_split/`](../../org_frontier/studies/majority_factor_split/) |
 | 2026-11-23 | [A formula fitted to earlier numbers failed on new cases](2026-11-23-the-factor-failed.md) | [`org_frontier/studies/party_noise_factor/`](../../org_frontier/studies/party_noise_factor/) |
 | 2026-11-23 | [With four people in step, the software's coin-flip decides most close calls](2026-11-23-four-in-step.md) | [`org_frontier/studies/four_party_ties/`](../../org_frontier/studies/four_party_ties/) |
+| 2026-11-30 | [One ignore-listener is enough for a score of zero](2026-11-30-one-ignore-listener-is-enough.md) | [`org_frontier/studies/listener_zero_any_a/`](../../org_frontier/studies/listener_zero_any_a/) |
 | 2026-11-28 | [Why the ring's tie moves from five to six](2026-11-28-ring-five-to-six.md) | [`org_frontier/studies/ring_matrices/`](../../org_frontier/studies/ring_matrices/) |
 | 2026-11-23 | [Reading the hub backwards changes nothing real, but it still moves 80 verdicts in the software](2026-11-23-reading-it-backwards.md) | [`org_frontier/studies/mixed_reads/`](../../org_frontier/studies/mixed_reads/) |
 | 2026-11-23 | [A third guess that didn't hold](2026-11-23-third-guess-wrong.md) | [`org_frontier/studies/echo_switch/`](../../org_frontier/studies/echo_switch/) |
