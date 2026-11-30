@@ -179,8 +179,10 @@ def main():
     for hyp, name in (("H1", "T15"), ("H2", "T30"), ("H3", "FL20"), ("H4", "GL20")):
         o = cases[name]
         ok = step_ok(o, o["jump_expected"], excluded[name])
-        if o.get("mip_change_in_window"):
+        if o.get("mip_change_in_window") and o.get("jump_factor") is not None:
             msg = f"{name}: bracket ({o['bracket'][0]:.10f}, {o['bracket'][1]:.10f}], jump {o['jump_factor']:.5f}, pred {o['predicted']:.10f}"
+        elif o.get("mip_change_in_window"):
+            msg = f"{name}: MIP-type change in window but no jump factor (scores {o.get('bracket_values')}, pred {o['predicted']:.10f})"
         else:
             msg = f"{name}: no MIP-type change in window (lo parts={o['mip_window_lo']['num_parts']}, hi parts={o['mip_window_hi']['num_parts']}, ratio {o['ratio']})"
         scores[hyp] = ["SUPPORTED" if ok else "REFUTED", msg]
