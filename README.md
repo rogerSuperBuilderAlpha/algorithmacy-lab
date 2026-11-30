@@ -634,6 +634,7 @@ Multi-experiment batteries on one theme.
 - **[Shared-error share sweep and tie enumeration](org_frontier/studies/shared_share_ties/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Backlog items 2 and 4 of `quorum_correlated_noise/`
 - **[Which wirings of an always-off unit lower φ?](org_frontier/studies/silent_gates/README.md)** — PyPhi pin `b78d0e342`; subgroup {S, P1, P2}, "and", (2,1), r = 0.1, state 0,0,0,0,1,0 (S,P1,P2,P3,L,Z). Hypotheses committed in
 - **[Does an always-off unit change PyPhi's verdict about the other units?](org_frontier/studies/silent_unit/README.md)** — PyPhi pin `b78d0e342`; subgroup {S, P1, P2}, "and", (2,1), r = 0.1; hypotheses committed in `7442dd90`, amended in `a4986b77` before any
+- **[sister_11110_states](org_frontier/studies/sister_11110_states/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of states 11101 and 11011 on (3,1,1,1), quota 4
 - **[The quorum ratio law at six voters](org_frontier/studies/six_voter_law/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), seven nodes (coordinator S plus six voters), probe 464 independent input
 - **[Small-world rewire vs hierarchy (agenda #17)](org_frontier/studies/small_world_vs_hierarchy/README.md)** — ring's size-independent Φ = 4 cap with hub growth (Φ = n−1). Interior morphs
 - **[Spanning mediator atop multi-hub (agenda #20)](org_frontier/studies/spanning_mediator_multihub/README.md)** — raise Φ beyond the pool ceiling. Under recurrent hub-span it **recreates the

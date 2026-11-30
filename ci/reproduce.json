@@ -9584,6 +9584,19 @@
    "source": "org_frontier/studies/all_off_f1_and_five/FINDINGS.md"
   },
   {
+   "name": "sister-11110-states",
+   "cmd": "python org_frontier/studies/sister_11110_states/run.py --quick",
+   "expect": [
+    "A10 11101 eta=0.1 eps=0.474 pos=24",
+    "A30 11101 eta=0.3 eps=0.476 pos=24",
+    "B10 11011 eta=0.1 eps=0.474 pos=45",
+    "B30 11011 eta=0.3 eps=0.476 pos=45",
+    "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+   ],
+   "timeout": 120,
+   "source": "org_frontier/studies/sister_11110_states/FINDINGS.md"
+  },
+  {
    "name": "weighted-step-test",
    "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
    "expect": [
