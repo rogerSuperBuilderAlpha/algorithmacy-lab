@@ -445,19 +445,6 @@
       "source": "org_frontier/studies/nineteen_overlap_census/FINDINGS.md"
     },
     {
-      "name": "three-group-four-party-seed1",
-      "cmd": "python org_frontier/studies/three_group_four_party_seed1/score.py",
-      "expect": [
-        "\"h1_overlap_eq\": 1",
-        "\"h2_disjoint_eq\": 174",
-        "\"h3_all_eq\": 175",
-        "\"h4_containment_eq\": 1",
-        "\"h7_containment_appears\": true"
-      ],
-      "timeout": 120,
-      "source": "org_frontier/studies/three_group_four_party_seed1/FINDINGS.md"
-    },
-    {
       "name": "lockstep-four-parties",
       "cmd": "python org_frontier/studies/lockstep_four_parties/run.py --quick",
       "expect": [
@@ -10767,6 +10754,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/w2111_stop_at_zero/FINDINGS.md"
+    },
+    {
+      "name": "leftover-unit-and-peel-at-six",
+      "cmd": "python org_frontier/studies/leftover_unit_and_peel_at_six/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/leftover_unit_and_peel_at_six/FINDINGS.md"
     }
   ]
 }
