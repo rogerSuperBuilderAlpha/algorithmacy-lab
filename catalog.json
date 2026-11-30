@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 445,
+  "study": 446,
   "foundations": 9,
   "open": 15
  },
@@ -11729,6 +11729,15 @@
     "python org_frontier/studies/matched_imputer_exact_phi/analyze_matched.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "median_ratio_k5",
+   "title": "Fresh test of the 3k − 2 core-to-whole ratio at five answer values",
+   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
+   "path": "org_frontier/studies/median_ratio_k5",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
