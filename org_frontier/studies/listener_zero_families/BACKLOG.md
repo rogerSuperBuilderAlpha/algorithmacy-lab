@@ -6,3 +6,4 @@
 4. The all-zeros fixed point; eight-node subsystem search; listeners that read each other.
 5. Why S3 ties 1 partition and S4 ties 4.
 CI nudge after atlas snapshot pin (main 0f2aa2bb).
+CI nudge after pin 20a5b717 (main 4fce6ad7).
