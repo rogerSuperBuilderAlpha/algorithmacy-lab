@@ -6,4 +6,4 @@
 
 Status: none of these has been started yet.
 
-Pinned head after regenerate: `3cd2c93cb3dab8bec33849fdb5c488445bb8d981`.
+Pinned head after regenerate: `59daf34d7065020b26c48b5bbd056706440895c9`.
