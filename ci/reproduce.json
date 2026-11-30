@@ -312,6 +312,17 @@
       "source": "org_frontier/studies/state_pattern_shapes/FINDINGS.md"
     },
     {
+      "name": "why-five-shapes",
+      "cmd": "python org_frontier/studies/why_five_shapes/score.py",
+      "expect": [
+        "\"states_in_scope\": 864",
+        "\"h1_winners_eq_minimal\": 864",
+        "\"h2_disjoint\": 858"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/why_five_shapes/FINDINGS.md"
+    },
+    {
       "name": "lockstep-four-parties",
       "cmd": "python org_frontier/studies/lockstep_four_parties/run.py --quick",
       "expect": [
@@ -9271,6 +9282,19 @@
       "source": "org_frontier/studies/early_offset_formula/FINDINGS.md"
     },
     {
+      "name": "joint-cut-00000",
+      "cmd": "python org_frontier/studies/joint_cut_00000/run.py --quick",
+      "expect": [
+        "C10 eta=0.1 state=00000 pred=0.4892028708 window=(0.4877, 0.4907]",
+        "C15 eta=0.15 state=00000 pred=0.4863030969 window=(0.4848, 0.4878]",
+        "C20 eta=0.2 state=00000 pred=0.4848286331 window=(0.4833, 0.4863]",
+        "C40 eta=0.4 state=00000 pred=0.4908356630 window=(0.4903, 0.4911]",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/joint_cut_00000/FINDINGS.md"
+    },
+    {
       "name": "weighted-step-test",
       "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
       "expect": [
@@ -9815,6 +9839,15 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/incoming_cut_zero/FINDINGS.md"
+    },
+    {
+      "name": "incoming_zero_other_states",
+      "cmd": "python org_frontier/studies/incoming_zero_other_states/run.py --quick",
+      "expect": [
+        "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/incoming_zero_other_states/FINDINGS.md"
     }
   ]
 }
