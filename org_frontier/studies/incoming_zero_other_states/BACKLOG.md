@@ -5,3 +5,5 @@
 3. **The L = 0 incoming scores:** they are small and positive, and in both cells the (3,1) and (3,2) values match exactly. What rule produces them?
 
 This study tests item 1 of `incoming_cut_zero/BACKLOG.md`.
+
+PR note: CI nudge after the atlas snapshot pin (ebcd5c59).
