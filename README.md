@@ -327,6 +327,7 @@ Multi-experiment batteries on one theme.
 - **[Agent tool core (#38)](org_frontier/studies/agent_tool_core/README.md)** — same way an inference model does (#4, #9): unused / read-only stays
 - **[AI fidelity displace (#40)](org_frontier/studies/ai_fidelity_displace/README.md)** — the counterpart’s policy displaces C at **full** fidelity only
 - **[Algorithmic transparency (#34)](org_frontier/studies/algo_transparency/README.md)** — not channel transparency (#24). **Publish-unread** is theater: F stays
+- **[all_off_f1_and_five](org_frontier/studies/all_off_f1_and_five/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of the all-off state of (2,2,1,1), quota 4, and of (2,2,2,1,1), quota 4
 - **[Alphabet ladder: two, three and four possible answers on the same vote hub](org_frontier/studies/alphabet_ladder_hub/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`
 - **[Only some parties read the learner, "and" version](org_frontier/studies/and_readers/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `c3eac45d`
 - **[How much a cut of both kinds of links costs when the two kinds of noise are uneven](org_frontier/studies/asymmetric_both_families_cut/README.md)** — Official 64-network grid. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered in GitHub commit `d6129f8701323b3dce0b14c58f20c28e65f37a9b` before the grid ran
