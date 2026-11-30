@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 469,
+  "study": 470,
   "foundations": 9,
   "open": 15
  },
@@ -14467,6 +14467,15 @@
     "python org_frontier/studies/why_the_cuts_tie/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_two_tight_relay_zeros",
+   "title": "Why two tight-network zeros with the mediator on and the parties off score 0, and the other two do not",
+   "finding": "Hypotheses were fixed in `hypotheses.md` at commit `2c6a4b07c69dcebbc052ba5233cfd166c51e7a97` before any run. The run used PyPhi `1.2.1.dev1470+gb78d0e342`. Controls passed: the C1 gate, and the published five-person (2,1) \"and\" e=0.0 state 00001 control (whole-group φ = −0.16212407515427057, MIP `0000100001000010000111110`, incoming-only φ = 0)",
+   "path": "org_frontier/studies/why_two_tight_relay_zeros",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
