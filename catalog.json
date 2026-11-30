@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 443,
+  "study": 444,
   "foundations": 9,
   "open": 15
  },
@@ -10442,6 +10442,15 @@
     "python org_frontier/studies/extreme_g/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "f1_g222_census",
+   "title": "f1_g222_census",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all 32 states of F1, (2,2,1,1) quota 4, and of eight class representatives of (2,2,2,1,1) quota 4, at η = 0.20, ε = 0.475. Hypotheses committed first (`75ce56ce28ffc6828d7757955b3f24f758edcee9`), before any Phi at this (η, ε) of these rules. Results: `results/results.json`",
+   "path": "org_frontier/studies/f1_g222_census",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
