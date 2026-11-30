@@ -13,3 +13,5 @@ Nudge 2 (2026-11-30): trigger CI after the post-#1243 atlas pin; no new results.
 Nudge 3 (2026-11-30): trigger CI after the post-#1247 atlas pin; no new results.
 
 Nudge 4 (2026-11-30): trigger CI after the post-#1245 atlas pin; no new results.
+
+Nudge 5 (2026-11-30): trigger CI after the post-#1246 atlas pin; no new results.
