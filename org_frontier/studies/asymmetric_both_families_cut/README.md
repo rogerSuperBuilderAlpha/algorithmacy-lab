@@ -18,3 +18,5 @@ python org_frontier/studies/asymmetric_both_families_cut/gen_predictions.py     
 - Smallest one-and-one effect 0.232371 (m = 5, 0.07 / 0.25 / 0.08 / 0.29, all-off). Largest 1.057866 (m = 2, 0.12 / 0.12 / 0.08 / 0.29, all-on). Smallest one-and-one cause 0.093538 (m = 5, 0.28 / 0.28 / 0.19 / 0.19, all-on). Largest 1.324769 (m = 2, 0.07 / 0.25 / 0.08 / 0.29, all-off).
 
 Files: [hypotheses.md](hypotheses.md), [laws.py](laws.py), [predictions.json](predictions.json), [gen_predictions.py](gen_predictions.py), [run.py](run.py), [results/results.json](results/results.json), [FINDINGS.md](FINDINGS.md), [BACKLOG.md](BACKLOG.md).
+
+<!-- nudge CI after snapshot pin b19ae65c -->
