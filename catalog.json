@@ -11710,17 +11710,6 @@
   },
   {
    "kind": "study",
-   "id": "median_ratio_k5",
-   "title": "Fresh test of the 3k − 2 core-to-whole ratio at five answer values",
-   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
-   "path": "org_frontier/studies/median_ratio_k5",
-   "reproduce": [
-    "python org_frontier/studies/median_ratio_k5/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "mediator_also_learns",
    "title": "A mediator that also learns",
    "finding": "Hypotheses were committed first at `a8f6e3eb7e684abc672fe4f748cc86e5e0082d67` (`study/nov30-mediator-also-learns-hyp`). The run used that text as written. H1–H5 all SUPPORTED. No prediction failed. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell only",
@@ -12749,6 +12738,17 @@
    "path": "org_frontier/studies/reverse_complement_default",
    "reproduce": [
     "python org_frontier/studies/reverse_complement_default/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "revised_exclusive_set",
+   "title": "A single three-group clause for overlapping union lists",
+   "finding": "No new PyPhi runs: the published union lists and unique minimal feature sets of `exclusive_set_one_sided` (171 in-scope states, 8 of them overlapping) are the data. Hypotheses (`hypotheses.md`, commit `5724e0d4` on `study/revised-exclusive-set`, with a short README) were fixed before any run of `score.py` or `run.py`",
+   "path": "org_frontier/studies/revised_exclusive_set",
+   "reproduce": [
+    "python org_frontier/studies/revised_exclusive_set/score.py"
    ],
    "runtime": "fast"
   },
