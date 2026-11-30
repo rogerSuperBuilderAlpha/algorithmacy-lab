@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 390,
+  "study": 391,
   "foundations": 9,
   "open": 15
  },
@@ -9479,6 +9479,15 @@
     "python org_frontier/studies/and_readers/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "asymmetric_cut_cause",
+   "title": "How much the other side of a one-person cut costs",
+   "finding": "Pre-registration: GitHub commit `df7646e2a78790928e16c087651380e8437aa83d` (hypotheses, laws, predictions; before the official grid ran). `run.py` was written after that commit and was not changed after the official run. Pinned PyPhi 1.2.1.dev1470+gb78d0e342",
+   "path": "org_frontier/studies/asymmetric_cut_cause",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
