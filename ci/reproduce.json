@@ -10601,6 +10601,16 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/people_cause_mid/FINDINGS.md"
+    },
+    {
+      "name": "f1-g222-census",
+      "cmd": "python org_frontier/studies/f1_g222_census/run.py --quick",
+      "expect": [
+        "f1_g222_census F1 n=32 G_class=8 eta=0.2 eps=0.475 one_light_f1=11110,11101 one_light_g=111110,111101",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/f1_g222_census/FINDINGS.md"
     }
   ]
 }
