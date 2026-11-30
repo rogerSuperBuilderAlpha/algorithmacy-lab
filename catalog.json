@@ -10962,17 +10962,6 @@
   },
   {
    "kind": "study",
-   "id": "listener_zero_sweep",
-   "title": "XOR and the other rules the all-on state cannot host",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listener_zero_sweep/hypotheses.md) and committed (301ecfb7, branch `study/nov30-topo-batch23`) before any of these systems was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
-   "path": "org_frontier/studies/listener_zero_sweep",
-   "reproduce": [
-    "python org_frontier/studies/listener_zero_sweep/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "listeners_k4",
    "title": "Private listeners on the four-platform mismatched triangle",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/listeners_k4/hypotheses.md) and committed (ec261a80) before the full run. All numbers from",
@@ -11716,6 +11705,17 @@
    "path": "org_frontier/studies/other_quota_pairs",
    "reproduce": [
     "python org_frontier/studies/other_quota_pairs/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "other_state_steps",
+   "title": "other_state_steps: do other states of (3,1,1,1) q=4 share the table-derived step?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ. Hypotheses committed first (`edb5bd4381381881696374bd8055a95821fb2a0e`)",
+   "path": "org_frontier/studies/other_state_steps",
+   "reproduce": [
+    "python org_frontier/studies/other_state_steps/run.py --quick"
    ],
    "runtime": "fast"
   },

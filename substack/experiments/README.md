@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The jump is not always in the same place](2026-11-30-the-jump-is-not-always-in-the-same-place.md) | [`org_frontier/studies/other_state_steps/`](../../org_frontier/studies/other_state_steps/) |
 | 2026-11-28 | [PyPhi stops at the first cut that does not count, so its answer depends on the order of its list](2026-11-28-first-cut-that-does-not-count.md) | [`org_frontier/studies/system_phi_any_state/`](../../org_frontier/studies/system_phi_any_state/) |
 | 2026-11-28 | [One formula for the whole system's score, and the noise level where its weakest cut changes sides](2026-11-28-where-the-cut-flips.md) | [`org_frontier/studies/system_phi_closed_form/`](../../org_frontier/studies/system_phi_closed_form/) |
 | 2026-11-28 | [From link values to the one number PyPhi reports, and a prediction of mine that broke on a tie](2026-11-28-the-cut-phi-reports.md) | [`org_frontier/studies/system_phi_from_links/`](../../org_frontier/studies/system_phi_from_links/) |
@@ -28,7 +29,6 @@ every number in it.
 | 2026-11-28 | [Our five-voter formula failed its first real test](2026-11-28-the-five-voter-formula-fails.md) | [`org_frontier/studies/maj5_formula_test/`](../../org_frontier/studies/maj5_formula_test/) |
 | 2026-11-28 | [Two kinds of noise at once: a slipping memory and blurry views of it](2026-11-28-two-kinds-of-noise.md) | [`org_frontier/studies/update_and_reading_noise/`](../../org_frontier/studies/update_and_reading_noise/) |
 | 2026-11-28 | [Four voters step up earlier than three or five, so our "in between" guess was wrong](2026-11-28-the-four-voter-step-comes-early.md) | [`org_frontier/studies/maj4_boundary_scan/`](../../org_frontier/studies/maj4_boundary_scan/) |
-| 2026-11-30 | [When the listeners are off](2026-11-30-when-the-listeners-are-off.md) | [`org_frontier/studies/listener_zero_sweep/`](../../org_frontier/studies/listener_zero_sweep/) |
 | 2026-11-28 | [A finder that ignores the fade confirms the double-vote formula at four new noise levels](2026-11-28-the-fade-proof-finder.md) | [`org_frontier/studies/r3r4_upstep_finder/`](../../org_frontier/studies/r3r4_upstep_finder/) |
 | 2026-11-28 | [When one person's view of the memory is much worse than the others'](2026-11-28-one-bad-reader.md) | [`org_frontier/studies/party_flips/`](../../org_frontier/studies/party_flips/) |
 | 2026-11-28 | [Hubs that need only some of their people](2026-11-28-hubs-that-need-only-some-of-their-people.md) | [`org_frontier/studies/threshold_below_m/`](../../org_frontier/studies/threshold_below_m/) |
@@ -196,6 +196,7 @@ every number in it.
 | 2026-11-23 | [When buyers and sellers deal directly, the kind of deal decides whether the platform stays in](2026-11-23-off-platform-deals.md) | [`org_frontier/studies/off_platform_deals/`](../../org_frontier/studies/off_platform_deals/) |
 | 2026-11-23 | [How fast a group bounces back doesn't tell you whether it holds together](2026-11-23-bouncing-back.md) | [`org_frontier/studies/flip_recovery/`](../../org_frontier/studies/flip_recovery/) |
 | 2026-11-23 | [A two-sided platform binds one side, the side where every member counts](2026-11-23-which-side-gets-bound.md) | [`org_frontier/studies/asymmetric_sides/`](../../org_frontier/studies/asymmetric_sides/) |
+| 2026-11-30 | [When the listeners are off](2026-11-30-when-the-listeners-are-off.md) | [`org_frontier/studies/listener_zero_sweep/`](../../org_frontier/studies/listener_zero_sweep/) |
 | 2026-11-23 | [When people are misread by one step, not by a mile](2026-11-23-small-slips.md) | [`org_frontier/studies/ternary_ordinal_noise/`](../../org_frontier/studies/ternary_ordinal_noise/) |
 | 2026-11-23 | [When people take turns, no group holds together as a whole](2026-11-23-taking-turns.md) | [`org_frontier/studies/update_order_quorum/`](../../org_frontier/studies/update_order_quorum/) |
 | 2026-11-28 | [Why 12, 20, 30, 42: it is just counting pairs](2026-11-28-counting-pairs.md) | [`org_frontier/studies/pairs_cut/`](../../org_frontier/studies/pairs_cut/) |
