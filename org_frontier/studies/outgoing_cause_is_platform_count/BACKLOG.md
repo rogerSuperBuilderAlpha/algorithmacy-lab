@@ -5,3 +5,5 @@
 3. Swap the order of a mixed leftover-unit pair (XOR or NAND at E1, platform-and-not-A at E2).
 
 Status: none of these has been started yet.
+
+Pinned head after regenerate: `f3e5342e`.
