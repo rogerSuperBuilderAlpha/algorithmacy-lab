@@ -8167,6 +8167,15 @@
    "source": "org_frontier/questions/q219_insurance_claim_adjudication/FINDINGS.md"
   },
   {
+   "name": "why-peel-cut-free",
+   "cmd": "python org_frontier/studies/why_peel_cut_free/run.py --quick",
+   "expect": [
+    "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+   ],
+   "timeout": 300,
+   "source": "org_frontier/studies/why_peel_cut_free/FINDINGS.md"
+  },
+  {
    "name": "q217-rotating-chair",
    "cmd": "python -m org_frontier.questions.q217_rotating_chair.probe_453_rotating_chair",
    "expect": [

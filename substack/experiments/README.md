@@ -35,6 +35,7 @@ every number in it.
 | 2026-11-30 | [Why some scores are below zero](2026-11-30-why-some-scores-are-below-zero.md) | [`org_frontier/studies/learner_on_negative_phi/`](../../org_frontier/studies/learner_on_negative_phi/) |
 | 2026-11-28 | [When the learner is on](2026-11-28-when-the-learner-is-on.md) | [`org_frontier/studies/quota_ls_rule_L1_side/`](../../org_frontier/studies/quota_ls_rule_L1_side/) |
 | 2026-11-28 | [The learner rule on other vote counts](2026-11-28-the-rule-on-other-quotas.md) | [`org_frontier/studies/quota_ls_rule_other_pairs/`](../../org_frontier/studies/quota_ls_rule_other_pairs/) |
+| 2026-11-30 | [The free cut only blocks incoming links](2026-11-30-the-free-cut-only-blocks-incoming-links.md) | [`org_frontier/studies/why_peel_cut_free/`](../../org_frontier/studies/why_peel_cut_free/) |
 | 2026-11-28 | [Why a third relay doubles it](2026-11-28-why-a-third-relay-doubles-it.md) | [`org_frontier/studies/relay_cut_edges/`](../../org_frontier/studies/relay_cut_edges/) |
 | 2026-11-28 | [Why two different quota rules give exactly the same score](2026-11-28-why-32-equals-31.md) | [`org_frontier/studies/quota_equality_cause/`](../../org_frontier/studies/quota_equality_cause/) |
 | 2026-11-28 | [Two relays with different noise: the cheaper relay costs 1 minus its noise, and the rule held on twelve new cases](2026-11-28-two-relays-two-rates.md) | [`org_frontier/studies/unequal_relays_v2/`](../../org_frontier/studies/unequal_relays_v2/) |
