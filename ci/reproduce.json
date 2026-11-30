@@ -10509,6 +10509,13 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/why_f1_one_light_no_jump/FINDINGS.md"
+    },
+    {
+      "name": "why_allon_zero",
+      "cmd": "python org_frontier/studies/why_allon_zero/run.py --quick",
+      "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
+      "timeout": 120,
+      "source": "org_frontier/studies/why_allon_zero/FINDINGS.md"
     }
   ]
 }
