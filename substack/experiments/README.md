@@ -5,7 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [When the learner can forget](2026-11-30-when-the-learner-can-forget.md) | [`org_frontier/studies/forgetful_noisy_readers/`](../../org_frontier/studies/forgetful_noisy_readers/) |
+| 2026-11-30 | [A backward-looking formula that holds at every quota](2026-11-30-a-backward-formula-for-every-quota.md) | [`org_frontier/studies/general_hub_cause/`](../../org_frontier/studies/general_hub_cause/) |
 | 2026-11-30 | [The slightly negative cut has a simple formula](2026-11-30-the-slightly-negative-cut-has-a-simple-formula.md) | [`org_frontier/studies/cause_ratio_pos24/`](../../org_frontier/studies/cause_ratio_pos24/) |
 | 2026-11-30 | [A different missing voter still stops early](2026-11-30-a-different-missing-voter-still-stops-early.md) | [`org_frontier/studies/sister_11110_states/`](../../org_frontier/studies/sister_11110_states/) |
 | 2026-11-30 | [The earlier backward-looking cost formula does not hold outside the two already-studied cases](2026-11-30-the-backward-formula-fails-outside-the-two-cases.md) | [`org_frontier/studies/hub_cause_beyond_two/`](../../org_frontier/studies/hub_cause_beyond_two/) |
