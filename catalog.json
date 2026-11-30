@@ -11314,6 +11314,17 @@
   },
   {
    "kind": "study",
+   "id": "leftover_unit_isolating_a_later_platform",
+   "title": "leftover_unit_isolating_a_later_platform",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_isolating_a_later_platform/hypotheses.md) and committed (`14964b2f`, branch `study/nov30-topo-batch37c`) before any leftover-unit system whose only listeners sit on a later platform (not P1, or not the first m platforms in label order) was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/leftover_unit_isolating_a_later_platform",
+   "reproduce": [
+    "python org_frontier/studies/leftover_unit_isolating_a_later_platform/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "leftover_unit_mixed_pi_and_not_a",
    "title": "leftover_unit_mixed_pi_and_not_a",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_mixed_pi_and_not_a/hypotheses.md) and committed (`89c4cba2`, branch `study/nov30-topo-batch35`) before any listeners-off system with two different Family B listener rules, one of them platform-and-not-A, was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
@@ -11738,17 +11749,6 @@
    "path": "org_frontier/studies/matched_imputer_exact_phi",
    "reproduce": [
     "python org_frontier/studies/matched_imputer_exact_phi/analyze_matched.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "median_ratio_k5",
-   "title": "Fresh test of the 3k − 2 core-to-whole ratio at five answer values",
-   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
-   "path": "org_frontier/studies/median_ratio_k5",
-   "reproduce": [
-    "python org_frontier/studies/median_ratio_k5/run.py --quick"
    ],
    "runtime": "fast"
   },
