@@ -9248,6 +9248,19 @@
       "source": "org_frontier/studies/gap_step_10000/FINDINGS.md"
     },
     {
+      "name": "early-offset-formula",
+      "cmd": "python org_frontier/studies/early_offset_formula/run.py --quick",
+      "expect": [
+        "A10 01111 eta=0.1 pred=0.4979098405 ones=0.4979899497 window=(0.4975, 0.4983]",
+        "A20 01111 eta=0.2 pred=0.4938775510 ones=0.4938775510 window=(0.4934, 0.4943]",
+        "B10 10000 eta=0.1 pred=0.4978770462 ones=0.4979899497 window=(0.4975, 0.4983]",
+        "B20 10000 eta=0.2 pred=0.4938519571 ones=0.4938775510 window=(0.4934, 0.4943]",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/early_offset_formula/FINDINGS.md"
+    },
+    {
       "name": "weighted-step-test",
       "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
       "expect": [
