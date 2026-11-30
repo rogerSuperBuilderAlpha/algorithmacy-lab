@@ -3298,6 +3298,15 @@
       "source": "org_frontier/questions/q61_seam_return_typing/FINDINGS.md (H3)"
     },
     {
+      "name": "listener-zero-families",
+      "cmd": "python org_frontier/studies/listener_zero_families/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listener_zero_families/FINDINGS.md"
+    },
+    {
       "name": "q61-h4-seam-not-coarser",
       "cmd": "python -m org_frontier.questions.q61_seam_return_typing.probe_seam_not_coarser",
       "expect": [
