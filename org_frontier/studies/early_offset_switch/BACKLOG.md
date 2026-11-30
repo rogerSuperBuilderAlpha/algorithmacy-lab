@@ -5,3 +5,5 @@
 3. A still tighter walk across each switch, now that the 10^{-6} resolution limit at the switch itself is known.
 
 Status: open as of 2026-11-30.
+
+Nudge 1 (2026-11-30): trigger CI after the atlas pin; no new results.
