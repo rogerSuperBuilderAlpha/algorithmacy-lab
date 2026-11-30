@@ -489,6 +489,7 @@ Multi-experiment batteries on one theme.
 - **[Noise on the last hop](org_frontier/studies/last_hop_noise/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Late-stop classes](org_frontier/studies/late_stop_classes/README.md)** — Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 768 test cells and 6 control cells (grids in `hypotheses.md`)
 - **[Late-stop prospective test](org_frontier/studies/late_stop_prospective/README.md)** — Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342)
+- **[later_a_and_swapped_b](org_frontier/studies/later_a_and_swapped_b/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/later_a_and_swapped_b/hypotheses.md) and committed (`29de472d3`, branch `study/nov30-topo-batch42`) before…
 - **[Lazy update: nodes that sometimes keep their last state, on quorum hubs](org_frontier/studies/lazy_update/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Why some whole-group scores are negative when the learner is on](org_frontier/studies/learner_on_negative_phi/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, two published L = 1 cells from `quota_ls_rule_L1_side` (state 00001; "and" e = 0.0 and "or" e = 0.5), six quota…
 - **[Parties that read the learner](org_frontier/studies/learner_readers/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `664f82d3`
@@ -536,7 +537,6 @@ Multi-experiment batteries on one theme.
 - **[MARL emergent learn (#41)](org_frontier/studies/marl_emergent_learn/README.md)** — predict task learnability (AUC emerg→success 0.555; emerg→easy 0.485)
 - **[Do the three-node match-pattern statements carry to four AND-type nodes?](org_frontier/studies/match_pattern_four_nodes/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by
 - **[Topology-matched imputer under exact Φ (agenda V4 #5)](org_frontier/studies/matched_imputer_exact_phi/README.md)** — ring exact=1.000 on ring triadics) and beat mismatched priors on
-- **[Fresh test of the 3k − 2 core-to-whole ratio at five answer values](org_frontier/studies/median_ratio_k5/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`
 - **[A mediator that also learns](org_frontier/studies/mediator_also_learns/README.md)** — Hypotheses were committed first at `a8f6e3eb7e684abc672fe4f748cc86e5e0082d67` (`study/nov30-mediator-also-learns-hyp`). The run used that text as written
 - **[Mediator hierarchy census (agenda #15)](org_frontier/studies/mediator_hierarchy_census/README.md)** — occupied level** (apex, mid if present, leaf); Φ is **flat in depth** (2.0 at
 - **[Memory rules: deterministic self-loops on quorum hubs](org_frontier/studies/memory_rules/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
