@@ -9430,6 +9430,19 @@
    "source": "org_frontier/studies/f1_joint_cut/FINDINGS.md"
   },
   {
+   "name": "five-party-two-light-joint",
+   "cmd": "python org_frontier/studies/five_party_two_light_joint/run.py --quick",
+   "expect": [
+    "B10 eta=0.1 state=111111 pred=0.4961527325 window=(0.49561, 0.49671]",
+    "B15 eta=0.15 state=111111 pred=0.4929425650 window=(0.49214, 0.49374]",
+    "B20 eta=0.2 state=111111 pred=0.4899275414 window=(0.48893, 0.49093]",
+    "B30 eta=0.3 state=111111 pred=0.4865390908 window=(0.48554, 0.48754]",
+    "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+   ],
+   "timeout": 120,
+   "source": "org_frontier/studies/five_party_two_light_joint/FINDINGS.md"
+  },
+  {
    "name": "weighted-step-test",
    "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
    "expect": [
