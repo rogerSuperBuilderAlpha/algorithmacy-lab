@@ -15,7 +15,7 @@ Worked example, even rates, six people, 0.11/0.11/0.15/0.15: both states have wh
 
 Worked example, uneven rates, six people, 0.06/0.24/0.07/0.28: all-on whole-network score 0.111437, one-person outgoing effect 0.408658, one-link hub-to-people effect 0.377246, mixed (1, 1) effect 0.785903. All-off whole-network score 0.362251, one-person outgoing effect 0.094272, one-link hub-to-people effect 0.091706, mixed (1, 1) effect 0.185978.
 
-`run.py` was written after the hypotheses commit and was not changed after the official run. One exploratory six-person probe used other rates and is not an official case. A seven-person network was not part of the official grid.
+`run.py` was written after the hypotheses commit and was not changed after the official run, except for one later fix: the default cache directory was changed from `/workspace/large-hub-cache` to `/tmp/asymmetric-large-hub-cache` so the published `--quick` check can create the cache on GitHub Actions. The official results, scoring, and predictions were not changed. One exploratory six-person probe used other rates and is not an official case. A seven-person network was not part of the official grid.
 
 `--quick` expect:
 

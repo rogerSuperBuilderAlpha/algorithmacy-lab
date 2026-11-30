@@ -30,7 +30,7 @@ pyphi.config.PARALLEL = False
 HERE = Path(__file__).parent
 PRED = json.loads((HERE / "predictions.json").read_text())
 BARS = PRED["bars"]
-CACHE = Path(os.environ.get("LARGE_HUB_CACHE", "/workspace/large-hub-cache"))
+CACHE = Path(os.environ.get("LARGE_HUB_CACHE", "/tmp/asymmetric-large-hub-cache"))
 
 
 def build(m, k, p10, p01, q10, q01, state):

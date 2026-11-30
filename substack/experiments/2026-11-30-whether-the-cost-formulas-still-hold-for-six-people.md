@@ -12,6 +12,6 @@ A worked uneven-noise example, with six people and rates 0.06/0.24 for the hub a
 
 The smallest whole-group score in the grid was 0.057459 (even rates 0.27 and 0.22). The largest was 0.572731 (rates 0.24/0.06 for the hub and 0.14/0.14 for the people, everyone on).
 
-The hypotheses were posted at [02a5118b](https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/commit/02a5118b00f79fda25f8214173ad51e36bf56d5e) before the official run. The official runner was written after that commit and was not changed after the run. One earlier six-person probe, using other rates, is described in the study notes and was not counted as an official case.
+The hypotheses were posted at [02a5118b](https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/commit/02a5118b00f79fda25f8214173ad51e36bf56d5e) before the official run. The official runner was written after that commit and was not changed after the run, except for one later fix: the default cache directory was changed so the published check can run on GitHub Actions. The official results were not changed. One earlier six-person probe, using other rates, is described in the study notes and was not counted as an official case.
 
 Study files: [`org_frontier/studies/asymmetric_large_hub/`](../../org_frontier/studies/asymmetric_large_hub/).
