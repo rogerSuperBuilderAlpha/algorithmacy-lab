@@ -5,3 +5,5 @@
 3. A listener whose platform reader is not an AND rule.
 4. The all-zeros fixed point for these rules; eight-node subsystem search; listeners that read each other.
 5. Why the φ = 0 family ties 14 partitions and the other family ties 7.
+
+CI nudge after atlas snapshot pin.
