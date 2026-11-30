@@ -5,7 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [The core-to-whole ratio at five answers is thirteen](2026-11-30-the-core-ratio-at-five-answers-is-thirteen.md) | [`org_frontier/studies/median_ratio_k5/`](../../org_frontier/studies/median_ratio_k5/) |
+| 2026-11-30 | [Why two tight-network zeros score 0, and the other two do not](2026-11-30-why-two-tight-zeros-differ.md) | [`org_frontier/studies/why_two_tight_relay_zeros/`](../../org_frontier/studies/why_two_tight_relay_zeros/) |
 | 2026-11-30 | [When everyone is off, a three-person cut is free at a quota of four or more](2026-11-30-when-a-three-person-off-cut-is-free.md) | [`org_frontier/studies/people_cause_s3_off/`](../../org_frontier/studies/people_cause_s3_off/) |
 | 2026-11-30 | [Six other tight-network zeros, and a pattern that only half-fit](2026-11-30-six-other-tight-zeros.md) | [`org_frontier/studies/tight_other_zeros/`](../../org_frontier/studies/tight_other_zeros/) |
 | 2026-11-30 | [The exact-zero stop does not hold at quota 5](2026-11-30-the-exact-zero-stop-does-not-hold-at-quota-5.md) | [`org_frontier/studies/w2111_zero_quota5/`](../../org_frontier/studies/w2111_zero_quota5/) |
