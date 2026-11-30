@@ -5,7 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [The three-group rule matched the one four-party containment case](2026-11-30-the-three-group-rule-matched-the-one-four-party-containment-case.md) | [`org_frontier/studies/three_group_four_party_seed1/`](../../org_frontier/studies/three_group_four_party_seed1/) |
+| 2026-11-30 | [When the listener depends on the hub, the incoming cut costs one and cutting both ways costs two](2026-11-30-when-the-listener-depends-on-the-hub-incoming-costs-one.md) | [`org_frontier/studies/hub_dependent_incoming_both/`](../../org_frontier/studies/hub_dependent_incoming_both/) |
 | 2026-11-30 | [The exact-zero stop does not hold at quota 4](2026-11-30-the-exact-zero-stop-does-not-hold-at-quota-4.md) | [`org_frontier/studies/w2111_zero_quota4/`](../../org_frontier/studies/w2111_zero_quota4/) |
 | 2026-11-30 | [The leftover unit still holds at six platforms](2026-11-30-the-leftover-unit-still-holds-at-six-platforms.md) | [`org_frontier/studies/leftover_unit_and_peel_at_six/`](../../org_frontier/studies/leftover_unit_and_peel_at_six/) |
 | 2026-11-30 | [Why a two-and-ones rule stops at exactly zero](2026-11-30-why-a-two-and-ones-rule-stops-at-exactly-zero.md) | [`org_frontier/studies/w2111_stop_at_zero/`](../../org_frontier/studies/w2111_stop_at_zero/) |

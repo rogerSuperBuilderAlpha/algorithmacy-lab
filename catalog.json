@@ -10995,6 +10995,17 @@
   },
   {
    "kind": "study",
+   "id": "hub_dependent_incoming_both",
+   "title": "hub_dependent_incoming_both",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/hub_dependent_incoming_both/hypotheses.md) and committed (`a6c4231d3`, branch `study/nov30-topo-batch40`) before any new directed cut was scored for this forward-looking question, and before any one-platform NAND free-cut system, any two-platform not-A free-cut system, any three-platform platform-and-not-A free-cut system, or any…",
+   "path": "org_frontier/studies/hub_dependent_incoming_both",
+   "reproduce": [
+    "python org_frontier/studies/hub_dependent_incoming_both/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "hub_floor_uniqueness",
    "title": "Hub floor uniqueness (#48)",
    "finding": "form achieving Φ = n−1 at the 2(n−1) edge floor. On hub topology the",
@@ -13563,17 +13574,6 @@
    "path": "org_frontier/studies/three_group_four_party",
    "reproduce": [
     "python org_frontier/studies/three_group_four_party/score.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "three_group_four_party_seed1",
-   "title": "Three-group rule on a fresh sample of one-sided four-party overlaps",
-   "finding": "New PyPhi runs: 128 one-sided four-party rules, drawn with seed 1 by the same procedure as `four_party_ties.sample` and `three_group_four_party`. The seed-1 sample shares 0 rules with the published seed-0 sample. Hypotheses (`hypotheses.md`, commit `5c351445` on `study/three-group-four-party-seed1`) were fixed before any run of `run.py` or `score.py`",
-   "path": "org_frontier/studies/three_group_four_party_seed1",
-   "reproduce": [
-    "python org_frontier/studies/three_group_four_party_seed1/score.py"
    ],
    "runtime": "fast"
   },
