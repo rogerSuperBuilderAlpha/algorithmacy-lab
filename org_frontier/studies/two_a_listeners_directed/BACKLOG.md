@@ -5,3 +5,5 @@
 3. Whether the same directed scores hold when all three listeners are Family A, or when the cut pair is mixed with a non-AND platform rule.
 
 Status: none of these has been started yet.
+
+Pinned head after regenerate: `feed9b30e9946f0f264893482f69ebca7b22d560`.
