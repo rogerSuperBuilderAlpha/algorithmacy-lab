@@ -9497,8 +9497,10 @@
    "title": "How much a cut of both kinds of links costs when the two kinds of noise are uneven",
    "finding": "Official 64-network grid. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered in GitHub commit `d6129f8701323b3dce0b14c58f20c28e65f37a9b` before the grid ran. `run.py` was written after that commit and was not changed after the official run. Misses: none. No prediction was refuted",
    "path": "org_frontier/studies/asymmetric_both_families_cut",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_both_families_cut/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
