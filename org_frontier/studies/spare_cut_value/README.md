@@ -18,4 +18,4 @@ python org_frontier/studies/spare_cut_value/gen_predictions.py       # regenerat
 
 Files: [hypotheses.md](hypotheses.md), [laws.py](laws.py), [predictions.json](predictions.json), [gen_predictions.py](gen_predictions.py), [run.py](run.py), [results/results.json](results/results.json), [FINDINGS.md](FINDINGS.md), [BACKLOG.md](BACKLOG.md).
 
-<!-- nudge CI after snapshot pin 911c5c86 -->
+<!-- nudge CI after snapshot pin da1b9f18 -->
