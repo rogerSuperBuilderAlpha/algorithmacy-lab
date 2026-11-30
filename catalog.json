@@ -10841,6 +10841,17 @@
   },
   {
    "kind": "study",
+   "id": "hub_cut_any_quota",
+   "title": "The cost of cutting the hub's links to its people does not depend on the quota",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, e = 1 and e = 2. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at c6302f5a9dfd015ee52e6439f8830f1a75d6bfab. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/hub_cut_any_quota",
+   "reproduce": [
+    "python org_frontier/studies/hub_cut_any_quota/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "hub_floor_uniqueness",
    "title": "Hub floor uniqueness (#48)",
    "finding": "form achieving Φ = n−1 at the 2(n−1) edge floor. On hub topology the",
@@ -11155,17 +11166,6 @@
    "path": "org_frontier/studies/leftover_unit_other_family_b",
    "reproduce": [
     "python org_frontier/studies/leftover_unit_other_family_b/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "leftover_unit_platform_and_not_a",
-   "title": "leftover_unit_platform_and_not_a",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_platform_and_not_a/hypotheses.md) and committed (`9475ca67`, branch `study/nov30-topo-batch33`) before any platform-and-not-A listeners-off system was built or scored for this leftover-unit question. PyPhi IIT 4.0 (pin `b78d0e342`)",
-   "path": "org_frontier/studies/leftover_unit_platform_and_not_a",
-   "reproduce": [
-    "python org_frontier/studies/leftover_unit_platform_and_not_a/run.py --quick"
    ],
    "runtime": "fast"
   },
