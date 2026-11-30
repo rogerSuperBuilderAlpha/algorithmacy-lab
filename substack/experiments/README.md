@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [How much a cut of both kinds of links costs when the two kinds of noise are uneven](2026-11-30-how-much-a-cut-of-both-kinds-of-links-costs.md) | [`org_frontier/studies/asymmetric_both_families_cut/`](../../org_frontier/studies/asymmetric_both_families_cut/) |
 | 2026-11-30 | [When the mediator also learns](2026-11-30-when-the-mediator-also-learns.md) | [`org_frontier/studies/mediator_also_learns/`](../../org_frontier/studies/mediator_also_learns/) |
 | 2026-11-30 | [The leftover-set rule had no cases to test](2026-11-30-the-leftover-set-had-no-cases-to-test.md) | [`org_frontier/studies/exclusive_set_five_party/`](../../org_frontier/studies/exclusive_set_five_party/) |
 | 2026-11-30 | [The early jump stops at the predicted switch](2026-11-30-the-early-jump-stops-at-the-predicted-switch.md) | [`org_frontier/studies/early_offset_switch/`](../../org_frontier/studies/early_offset_switch/) |
@@ -110,6 +111,7 @@ every number in it.
 | 2026-11-30 | [Mixing the off-listener rules](2026-11-30-mixing-the-off-listener-rules.md) | [`org_frontier/studies/listener_zero_families/`](../../org_frontier/studies/listener_zero_families/) |
 | 2026-11-28 | [The straight line fails at two voters: the switch is at 0.409, not 0.402](2026-11-28-the-line-that-failed-at-two-voters.md) | [`org_frontier/studies/or2_switch_test/`](../../org_frontier/studies/or2_switch_test/) |
 | 2026-11-28 | [The spare-voter formula is about one cut, which is why it looked broken for "everyone must say yes"](2026-11-28-one-cut-not-the-answer.md) | [`org_frontier/studies/cut_level_cause_law/`](../../org_frontier/studies/cut_level_cause_law/) |
+| 2026-11-30 | [The leftover unit follows the size of the leftover group](2026-11-30-the-leftover-unit-follows-the-size-of-the-leftover-group.md) | [`org_frontier/studies/leftover_unit_follows_group_size/`](../../org_frontier/studies/leftover_unit_follows_group_size/) |
 | 2026-11-28 | [A rule for which voting groups ignore missing votes: right for 22 of 24 checks on 12 fresh groups, wrong in a way that is still unexplained](2026-11-28-which-rules-stay-flat.md) | [`org_frontier/studies/flat_rule_holdout/`](../../org_frontier/studies/flat_rule_holdout/) |
 | 2026-11-28 | [The switch points, pinned down: 0.360, 0.325, 0.295 and 0.270 for 3, 4, 5 and 6 voters](2026-11-28-the-switch-pinned-down.md) | [`org_frontier/studies/swap_switch_point/`](../../org_frontier/studies/swap_switch_point/) |
 | 2026-11-28 | [The cheapest-listener rule on new mixes](2026-11-28-the-cheapest-listener-rule-on-new-mixes.md) | [`org_frontier/studies/tie_family_mixed/`](../../org_frontier/studies/tie_family_mixed/) |

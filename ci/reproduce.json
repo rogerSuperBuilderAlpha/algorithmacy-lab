@@ -6480,6 +6480,15 @@
    "source": "org_frontier/studies/shared_share_ties/FINDINGS.md"
   },
   {
+    "name": "leftover-unit-follows-group-size",
+    "cmd": "python org_frontier/studies/leftover_unit_follows_group_size/run.py --quick",
+    "expect": [
+      "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+    ],
+    "timeout": 300,
+    "source": "org_frontier/studies/leftover_unit_follows_group_size/FINDINGS.md"
+  },
+  {
    "name": "five-six-node-quorum-ties",
    "cmd": "python org_frontier/studies/five_six_node_quorum_ties/run.py --quick",
    "expect": [
@@ -10200,6 +10209,16 @@
    ],
    "timeout": 120,
    "source": "org_frontier/studies/mediator_also_learns/FINDINGS.md"
-  }
- ]
+  },
+  {
+   "name": "asymmetric-both-families-cut",
+   "cmd": "python org_frontier/studies/asymmetric_both_families_cut/run.py --quick",
+   "expect": [
+    "p10=0.12 p01=0.12 q10=0.17 q01=0.17 m=4 k=4 on sys=0.784493 law=0.784493 e1s1eff=0.645978 pred=0.645978 e1s1cau=0.506999 pred=0.506999 e2s1eff=0.951344 pred=0.951344 e1s2eff=0.934003 pred=0.934003",
+    "p10=0.07 p01=0.25 q10=0.08 q01=0.29 m=4 k=4 on sys=0.328377 law=0.328377 e1s1eff=0.840278 pred=0.840278 e1s1cau=0.248176 pred=0.248176 e2s1eff=1.243156 pred=1.243156 e1s2eff=1.166956 pred=1.166956",
+    "p10=0.07 p01=0.25 q10=0.08 q01=0.29 m=4 k=1 off sys=0.521632 law=0.521632 e1s1eff=0.327283 pred=0.327283 e1s1cau=0.715398 pred=0.715398 e2s1eff=0.488514 pred=0.488514 e1s2eff=0.474529 pred=0.474529"
+   ],
+   "timeout": 300,
+   "source": "org_frontier/studies/asymmetric_both_families_cut/FINDINGS.md"
+  } ]
 }
