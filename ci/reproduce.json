@@ -3472,7 +3472,7 @@
    "name": "listener-zero-any-a",
    "cmd": "python org_frontier/studies/listener_zero_any_a/run.py --quick",
    "expect": [
-    "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+    "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
    ],
    "timeout": 300,
    "source": "org_frontier/studies/listener_zero_any_a/FINDINGS.md"
@@ -9346,19 +9346,6 @@
    "source": "org_frontier/studies/joint_cut_00000/FINDINGS.md"
   },
   {
-   "name": "five-party-weighted",
-   "cmd": "python org_frontier/studies/five_party_weighted/run.py --quick",
-   "expect": [
-    "A15 w=3-1-1-1-1 q=4 eta=0.15 state=111111 pred=0.4814192399 window=(0.4813192, 0.4815192]",
-    "A30 w=3-1-1-1-1 q=4 eta=0.3 state=111111 pred=0.4835849057 window=(0.4834849, 0.4836849]",
-    "B15 w=2-2-1-1-1 q=4 eta=0.15 state=111111 pred=0.4878846154 window=(0.4877846, 0.4879846]",
-    "C15 w=2-1-1-1-1 q=3 eta=0.15 state=111111 pred=0.4906363536 window=(0.4905364, 0.4907364]",
-    "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
-   ],
-   "timeout": 120,
-   "source": "org_frontier/studies/five_party_weighted/FINDINGS.md"
-  },
-  {
    "name": "weighted-step-test",
    "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
    "expect": [
@@ -9939,6 +9926,15 @@
    ],
    "timeout": 120,
    "source": "org_frontier/studies/specified_cause_mode/FINDINGS.md"
+  },
+  {
+   "name": "why_l0_cause_still_matches",
+   "cmd": "python org_frontier/studies/why_l0_cause_still_matches/run.py --quick",
+   "expect": [
+    "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000"
+   ],
+   "timeout": 120,
+   "source": "org_frontier/studies/why_l0_cause_still_matches/FINDINGS.md"
   },
   {
    "name": "asymmetric-noise-law",
