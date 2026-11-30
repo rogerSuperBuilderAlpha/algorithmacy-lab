@@ -9471,17 +9471,6 @@
   },
   {
    "kind": "study",
-   "id": "asymmetric_noise_law",
-   "title": "When the two kinds of noise are uneven, the same formula still works",
-   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 299c157ef53c7bf45bfe0b0893d622d15d459a9d. All numbers from `results/results.json`",
-   "path": "org_frontier/studies/asymmetric_noise_law",
-   "reproduce": [
-    "python org_frontier/studies/asymmetric_noise_law/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "asymmetric_relay",
    "title": "One-way relay",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -13420,6 +13409,17 @@
    "path": "org_frontier/studies/why_five_shapes",
    "reproduce": [
     "python org_frontier/studies/why_five_shapes/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_incoming_zero_cause",
+   "title": "Why is the backward-looking score also 0 after the incoming-only cut?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published networks from `incoming_zero_other_states` (pairs (2,1), (3,1), (3,2) in \"and\" e = 0.0 and \"or\" e = 0.5; every reachable state). Hypotheses committed first (`a2ab442add63add35f412a16599feecb9a972b37`)",
+   "path": "org_frontier/studies/why_incoming_zero_cause",
+   "reproduce": [
+    "python org_frontier/studies/why_incoming_zero_cause/run.py --quick"
    ],
    "runtime": "fast"
   },
