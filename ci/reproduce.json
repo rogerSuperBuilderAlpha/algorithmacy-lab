@@ -10765,11 +10765,14 @@
       "source": "org_frontier/studies/leftover_unit_and_peel_at_six/FINDINGS.md"
     },
     {
-      "name": "allon_pairs_are_zero",
-      "cmd": "python org_frontier/studies/allon_pairs_are_zero/run.py --quick",
-      "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
+      "name": "w2111-zero-quota4",
+      "cmd": "python org_frontier/studies/w2111_zero_quota4/run.py --quick",
+      "expect": [
+        "w2111_zero_quota4 W=(2, 1, 1, 1) q=4 eta=0.2 eps=0.465 one_light_off=11110,11101 opposite=8 contrast=11011",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
       "timeout": 120,
-      "source": "org_frontier/studies/allon_pairs_are_zero/FINDINGS.md"
+      "source": "org_frontier/studies/w2111_zero_quota4/FINDINGS.md"
     }
   ]
 }
