@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 472,
+  "study": 473,
   "foundations": 9,
   "open": 15
  },
@@ -11850,6 +11850,15 @@
     "python org_frontier/studies/min_triad_core_loss/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "min_triad_exact_matches",
+   "title": "Are the two equal min-triad scores exact matches?",
+   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
+   "path": "org_frontier/studies/min_triad_exact_matches",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
