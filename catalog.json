@@ -9350,6 +9350,17 @@
   },
   {
    "kind": "study",
+   "id": "absdiff_fine_grid",
+   "title": "A finer grid for where the |W − C| triad loses its full core",
+   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
+   "path": "org_frontier/studies/absdiff_fine_grid",
+   "reproduce": [
+    "python org_frontier/studies/absdiff_fine_grid/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "abstention_factor",
    "title": "Abstention and the party-noise factor",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a",
