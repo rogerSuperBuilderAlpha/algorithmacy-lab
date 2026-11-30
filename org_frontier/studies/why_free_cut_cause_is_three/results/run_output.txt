@@ -1,0 +1,22 @@
+C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS
+C2 S3 (XOR, XOR, NOR) incoming-only cause φ is 3, raw φ is 0, effect φ is 0: PASS
+H1 A_NOR_at_E1 NOR/XOR/XOR directed=3 ok other raw=1.000000000 cause=6.0 effect=1.0, incoming raw=0.000000000 cause=3.0 effect=0.0, outgoing raw=1.000000000 cause=3.0 effect=1.0
+H1 A_notPi_at_E1 notPi/XOR/XOR directed=3 ok other raw=1.000000000 cause=6.0 effect=1.0, incoming raw=0.000000000 cause=3.0 effect=0.0, outgoing raw=1.000000000 cause=3.0 effect=1.0
+H1 A_A_and_notPi_at_E1 A_and_notPi/XOR/XOR directed=3 ok other raw=1.000000000 cause=6.0 effect=1.0, incoming raw=0.000000000 cause=3.0 effect=0.0, outgoing raw=1.000000000 cause=3.0 effect=1.0
+H1 A_NOR_at_E2 XOR/NOR/XOR directed=3 ok other raw=1.000000000 cause=6.0 effect=1.0, incoming raw=0.000000000 cause=3.0 effect=0.0, outgoing raw=1.000000000 cause=3.0 effect=1.0
+H1 A_notPi_at_E2 XOR/notPi/XOR directed=3 ok other raw=1.000000000 cause=6.0 effect=1.0, incoming raw=0.000000000 cause=3.0 effect=0.0, outgoing raw=1.000000000 cause=3.0 effect=1.0
+H1 A_A_and_notPi_at_E2 XOR/A_and_notPi/XOR directed=3 ok other raw=1.000000000 cause=6.0 effect=1.0, incoming raw=0.000000000 cause=3.0 effect=0.0, outgoing raw=1.000000000 cause=3.0 effect=1.0
+H1 A_NOR_at_E3 XOR/XOR/NOR directed=3 reproduction other raw=1.000000000 cause=6.0 effect=1.0, outgoing raw=1.000000000 cause=3.0 effect=1.0, incoming raw=0.000000000 cause=3.0 effect=0.0
+H1 A_notPi_at_E3 XOR/XOR/notPi directed=3 ok other raw=1.000000000 cause=6.0 effect=1.0, outgoing raw=1.000000000 cause=3.0 effect=1.0, incoming raw=0.000000000 cause=3.0 effect=0.0
+H1 A_A_and_notPi_at_E3 XOR/XOR/A_and_notPi directed=3 ok other raw=1.000000000 cause=6.0 effect=1.0, outgoing raw=1.000000000 cause=3.0 effect=1.0, incoming raw=0.000000000 cause=3.0 effect=0.0
+H2 A_NOR_B_NAND_at_E1 NOR/NAND/NAND directed=3 ok other raw=1.000000000 cause=6.0 effect=1.0, incoming raw=0.000000000 cause=3.0 effect=0.0, outgoing raw=1.000000000 cause=3.0 effect=1.0
+H2 A_notPi_B_NAND_at_E1 notPi/NAND/NAND directed=3 ok other raw=1.000000000 cause=6.0 effect=1.0, incoming raw=0.000000000 cause=3.0 effect=0.0, outgoing raw=1.000000000 cause=3.0 effect=1.0
+H2 A_A_and_notPi_B_NAND_at_E1 A_and_notPi/NAND/NAND directed=3 ok other raw=1.000000000 cause=6.0 effect=1.0, incoming raw=0.000000000 cause=3.0 effect=0.0, outgoing raw=1.000000000 cause=3.0 effect=1.0
+H2 A_NOR_B_notA_at_E1 NOR/notA/notA directed=3 ok other raw=1.000000000 cause=6.0 effect=1.0, incoming raw=0.000000000 cause=3.0 effect=0.0, outgoing raw=1.000000000 cause=3.0 effect=1.0
+H2 A_notPi_B_notA_at_E1 notPi/notA/notA directed=3 ok other raw=1.000000000 cause=6.0 effect=1.0, incoming raw=0.000000000 cause=3.0 effect=0.0, outgoing raw=1.000000000 cause=3.0 effect=1.0
+H2 A_A_and_notPi_B_notA_at_E1 A_and_notPi/notA/notA directed=3 ok other raw=1.000000000 cause=6.0 effect=1.0, incoming raw=0.000000000 cause=3.0 effect=0.0, outgoing raw=1.000000000 cause=3.0 effect=1.0
+H2 A_NOR_B_Pi_and_notA_at_E1 NOR/Pi_and_notA/Pi_and_notA directed=3 ok other raw=1.000000000 cause=6.0 effect=1.0, incoming raw=0.000000000 cause=3.0 effect=0.0, outgoing raw=1.000000000 cause=3.0 effect=1.0
+H2 A_notPi_B_Pi_and_notA_at_E1 notPi/Pi_and_notA/Pi_and_notA directed=3 ok other raw=1.000000000 cause=6.0 effect=1.0, incoming raw=0.000000000 cause=3.0 effect=0.0, outgoing raw=1.000000000 cause=3.0 effect=1.0
+H2 A_A_and_notPi_B_Pi_and_notA_at_E1 A_and_notPi/Pi_and_notA/Pi_and_notA directed=3 ok other raw=1.000000000 cause=6.0 effect=1.0, incoming raw=0.000000000 cause=3.0 effect=0.0, outgoing raw=1.000000000 cause=3.0 effect=1.0
+H1: SUPPORTED
+H2: SUPPORTED
