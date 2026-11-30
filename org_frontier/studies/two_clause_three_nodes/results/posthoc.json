@@ -1,0 +1,48 @@
+{
+  "states": 502,
+  "two_clause_ok": 455,
+  "overlap_states": 48,
+  "overlap_two_clause_ok": 1,
+  "overlap_two_clause_fail": 47,
+  "graph_types": {
+    "vee": 85,
+    "empty": 301,
+    "single": 116
+  },
+  "overlap_match": [
+    {
+      "seed": "A",
+      "k": 693,
+      "state": 1,
+      "plus": [
+        1
+      ],
+      "minus": [
+        0,
+        2
+      ],
+      "plus_union": [
+        0,
+        1,
+        2
+      ],
+      "minus_union": [
+        0,
+        2
+      ],
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "n_true": 4,
+      "n_edges": 2
+    }
+  ],
+  "fail_pattern": "In all 47 misses, the union lists each have two parties and share one; the true feature is the single pair of the two unshared parties; the intersection clause does not change the lists because each side has one support-minimal string."
+}

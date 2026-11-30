@@ -1,0 +1,21 @@
+{
+  "networks": 1000,
+  "effect_tie_networks": 0,
+  "states_in_scope": 416,
+  "h1_winners_eq_minimal": 416,
+  "h2_edges_eq": 416,
+  "h3_type_ok": 416,
+  "h4_sensitive_networks": 118,
+  "h4_has_both_sides": 118,
+  "h5_always_true_networks": 181,
+  "h5_all_bind": 181,
+  "h6_neither_networks": 701,
+  "h6_never_bind": 701,
+  "n_sensitive": 118,
+  "clauses": {
+    "disjoint_union": 384,
+    "exclusive_pair": 31,
+    "intersection": 1
+  },
+  "seconds": 47.79
+}
