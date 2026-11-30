@@ -11512,6 +11512,17 @@
   },
   {
    "kind": "study",
+   "id": "mixed_family_b_partners",
+   "title": "mixed_family_b_partners",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/mixed_family_b_partners/hypotheses.md) and committed (`077348e2`, branch `study/nov30-topo-batch29`) before any system whose two Family B listeners use different rules was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/mixed_family_b_partners",
+   "reproduce": [
+    "python org_frontier/studies/mixed_family_b_partners/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "mixed_radix_mediator",
    "title": "Mixed-radix mediator (agenda #3)",
    "finding": "mediator (`S'=W+C`, alphabets `(2,3,2)`), the extra mid level goes into",
