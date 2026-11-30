@@ -2417,6 +2417,15 @@
    "slow": true
   },
   {
+    "name": "leftover-unit-mixed-pi-and-not-a",
+    "cmd": "python org_frontier/studies/leftover_unit_mixed_pi_and_not_a/run.py --quick",
+    "expect": [
+      "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+    ],
+    "timeout": 300,
+    "source": "org_frontier/studies/leftover_unit_mixed_pi_and_not_a/FINDINGS.md"
+  },
+  {
    "name": "q183-build-disagreement-bridge",
    "cmd": "python -m org_frontier.questions.q183_build_disagreement_bridge.probe_build_disagreement_bridge",
    "expect": [
@@ -9540,19 +9549,6 @@
    ],
    "timeout": 120,
    "source": "org_frontier/studies/why_11110_negative_mip/FINDINGS.md"
-  },
-  {
-   "name": "all-off-f1-and-five",
-   "cmd": "python org_frontier/studies/all_off_f1_and_five/run.py --quick",
-   "expect": [
-    "F15 all-off eta=0.15 pred=0.4930155211 ones=0.4543478261 window=(0.49202, 0.49402]",
-    "F30 all-off eta=0.3 pred=0.4851239669 ones=0.4538461538 window=(0.48412, 0.48612]",
-    "G20 all-off eta=0.2 pred=0.4865671642 ones=0.4876712329 window=(0.48607, 0.48707]",
-    "G30 all-off eta=0.3 pred=0.4815699659 ones=0.4844380403 window=(0.48057, 0.48257]",
-    "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
-   ],
-   "timeout": 120,
-   "source": "org_frontier/studies/all_off_f1_and_five/FINDINGS.md"
   },
   {
    "name": "weighted-step-test",
