@@ -19,6 +19,6 @@ two party lists are always disjoint, and that the feature graph is always the co
 failed in 6 of 864 states. In those six the unions overlap, and a post-hoc two-clause rule that switches to
 intersections of supports matches all 864.
 
-Files: [hypotheses.md](hypotheses.md) (first pushed as commit `2420106b`), [FINDINGS.md](FINDINGS.md),
+Files: [hypotheses.md](hypotheses.md) (first pushed as commit `2e34c14c`), [FINDINGS.md](FINDINGS.md),
 [results/results.json](results/results.json), [results/score.json](results/score.json),
 [results/posthoc.json](results/posthoc.json), [BACKLOG.md](BACKLOG.md).

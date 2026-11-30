@@ -1,7 +1,7 @@
 # The determining pair set is the complete bipartite graph of two support lists, except in six states
 
 Analysis of the real PyPhi results stored by `state_pattern_shapes` (pin `b78d0e342`), threshold 1e-9. Hypotheses
-(`hypotheses.md`, first pushed as commit `2420106b` on `study/why-five-shapes`, together with `run.py` and `score.py`;
+(`hypotheses.md`, first pushed as commit `2e34c14c` on `study/why-five-shapes`, together with `run.py` and `score.py`;
 none edited afterwards) were fixed before `run.py` produced any number for the 548 classes. Disclosure: the rule was
 formed on the 128 no-symmetry classes of `numbering_anatomy` (168 of 168 in-scope states); I knew from
 `state_pattern_shapes` and `default_flag` that the 548 classes have 864 in-scope states, five feature-graph types, and
