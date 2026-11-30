@@ -1,0 +1,4685 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "hypotheses_commit": "1e4bcfb443af627abac927f47cf96d4282d4859b",
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "REFUTED",
+  "H4": "REFUTED"
+ },
+ "cases": [
+  {
+   "variant": "and",
+   "e": 0.0,
+   "pair": [
+    2,
+    1
+   ],
+   "n_reachable": 6,
+   "n_L1": 4,
+   "n_L0": 2,
+   "all_uniform": true,
+   "L1_all_specified_eq_mode": true,
+   "L0_all_specified_eq_mode": false,
+   "all_unique": false,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.011352526476231807,
+     "maximizer_mass": 0.12192674360260913,
+     "n_maximizers": 2,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": false,
+     "mode": null,
+     "specified_equals_mode": false,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.012877396281804211,
+     "maximizer_mass": 0.1383039271485487,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.7091439688715964,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.12531359759157049,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.7290000000000006,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       1,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.14271428571428568,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    }
+   ]
+  },
+  {
+   "variant": "and",
+   "e": 0.0,
+   "pair": [
+    3,
+    1
+   ],
+   "n_reachable": 6,
+   "n_L1": 4,
+   "n_L0": 2,
+   "all_uniform": true,
+   "L1_all_specified_eq_mode": true,
+   "L0_all_specified_eq_mode": false,
+   "all_unique": false,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.00677516898441911,
+     "maximizer_mass": 0.07276567849078593,
+     "n_maximizers": 2,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": false,
+     "mode": null,
+     "specified_equals_mode": false,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.053404213848457886,
+     "maximizer_mass": 0.5735641227380015,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.5735641227380022,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.12925346099107257,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.7290000000000006,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       1,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.14271428571428568,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    }
+   ]
+  },
+  {
+   "variant": "and",
+   "e": 0.0,
+   "pair": [
+    3,
+    2
+   ],
+   "n_reachable": 6,
+   "n_L1": 4,
+   "n_L0": 2,
+   "all_uniform": true,
+   "L1_all_specified_eq_mode": true,
+   "L0_all_specified_eq_mode": false,
+   "all_unique": false,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.00677516898441911,
+     "maximizer_mass": 0.07276567849078593,
+     "n_maximizers": 2,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": false,
+     "mode": null,
+     "specified_equals_mode": false,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.053404213848457886,
+     "maximizer_mass": 0.5735641227380015,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.22758136267852966,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.20554028335800378,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.24300000000000002,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       1,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.24300000000000005,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    }
+   ]
+  },
+  {
+   "variant": "or",
+   "e": 0.5,
+   "pair": [
+    2,
+    1
+   ],
+   "n_reachable": 32,
+   "n_L1": 16,
+   "n_L0": 16,
+   "all_uniform": true,
+   "L1_all_specified_eq_mode": true,
+   "L0_all_specified_eq_mode": false,
+   "all_unique": false,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.011312792633564996,
+     "maximizer_mass": 0.24300000000000002,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.02262558526713,
+     "maximizer_mass": 0.24300000000000005,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.009636823354518329,
+     "maximizer_mass": 0.24300000000000002,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.02262558526713,
+     "maximizer_mass": 0.24300000000000005,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.009636823354518329,
+     "maximizer_mass": 0.24300000000000002,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.02262558526713,
+     "maximizer_mass": 0.24300000000000005,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.00963682335451833,
+     "maximizer_mass": 0.24300000000000002,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.02262558526713,
+     "maximizer_mass": 0.24300000000000005,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.009636823354518329,
+     "maximizer_mass": 0.24300000000000002,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.02262558526713,
+     "maximizer_mass": 0.24300000000000005,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.00963682335451833,
+     "maximizer_mass": 0.24300000000000002,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.02262558526713,
+     "maximizer_mass": 0.24300000000000005,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.00963682335451833,
+     "maximizer_mass": 0.24300000000000002,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.02262558526713,
+     "maximizer_mass": 0.24300000000000005,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.011312792633565,
+     "maximizer_mass": 0.21735241502683364,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       1,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "incoming_phi": 0.02185220715310279,
+     "maximizer_mass": 0.23469387755102042,
+     "n_maximizers": 3,
+     "maximizers": [
+      [
+       1,
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": false,
+     "mode": null,
+     "specified_equals_mode": false,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.7290000000000006,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.14271428571428568,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.7290000000000006,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.14271428571428568,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.7290000000000006,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.14271428571428568,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.7290000000000006,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.14271428571428568,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.7290000000000006,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.14271428571428568,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.7290000000000006,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.14271428571428568,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.7290000000000006,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.14271428571428568,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.6322636600173469,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       1,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.11291963377416073,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    }
+   ]
+  },
+  {
+   "variant": "or",
+   "e": 0.5,
+   "pair": [
+    3,
+    1
+   ],
+   "n_reachable": 32,
+   "n_L1": 16,
+   "n_L0": 16,
+   "all_uniform": true,
+   "L1_all_specified_eq_mode": true,
+   "L0_all_specified_eq_mode": true,
+   "all_unique": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.011627036873386246,
+     "maximizer_mass": 0.1427142857142857,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.06787675580138998,
+     "maximizer_mass": 0.729,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.011533927468994764,
+     "maximizer_mass": 0.1427142857142857,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.06787675580138998,
+     "maximizer_mass": 0.729,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.011533927468994764,
+     "maximizer_mass": 0.1427142857142857,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.06787675580138998,
+     "maximizer_mass": 0.729,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.010695942829471432,
+     "maximizer_mass": 0.1427142857142857,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.06787675580138998,
+     "maximizer_mass": 0.729,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.011533927468994764,
+     "maximizer_mass": 0.1427142857142857,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.06787675580138998,
+     "maximizer_mass": 0.729,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.010695942829471432,
+     "maximizer_mass": 0.1427142857142857,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.06787675580138998,
+     "maximizer_mass": 0.729,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.010695942829471432,
+     "maximizer_mass": 0.1427142857142857,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.06787675580138998,
+     "maximizer_mass": 0.729,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.008484594475173749,
+     "maximizer_mass": 0.13137822198842714,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       1,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.02142574362417613,
+     "maximizer_mass": 0.23011363636363638,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.7290000000000006,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.14271428571428568,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.7290000000000006,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.14271428571428568,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.7290000000000006,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.14271428571428568,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.7290000000000006,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.14271428571428568,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.7290000000000006,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.14271428571428568,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.7290000000000006,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.14271428571428568,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.7290000000000006,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.14271428571428568,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.5222063037249287,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       1,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.11610878661087867,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    }
+   ]
+  },
+  {
+   "variant": "or",
+   "e": 0.5,
+   "pair": [
+    3,
+    2
+   ],
+   "n_reachable": 32,
+   "n_L1": 16,
+   "n_L0": 16,
+   "all_uniform": true,
+   "L1_all_specified_eq_mode": true,
+   "L0_all_specified_eq_mode": true,
+   "all_unique": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.011627036873386246,
+     "maximizer_mass": 0.1427142857142857,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.06787675580138998,
+     "maximizer_mass": 0.729,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.011533927468994764,
+     "maximizer_mass": 0.1427142857142857,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.06787675580138998,
+     "maximizer_mass": 0.729,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.011533927468994764,
+     "maximizer_mass": 0.1427142857142857,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.06787675580138998,
+     "maximizer_mass": 0.729,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.010695942829471432,
+     "maximizer_mass": 0.1427142857142857,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.06787675580138998,
+     "maximizer_mass": 0.729,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.011533927468994764,
+     "maximizer_mass": 0.1427142857142857,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.06787675580138998,
+     "maximizer_mass": 0.729,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.010695942829471432,
+     "maximizer_mass": 0.1427142857142857,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.06787675580138998,
+     "maximizer_mass": 0.729,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.010695942829471432,
+     "maximizer_mass": 0.1427142857142857,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.06787675580138998,
+     "maximizer_mass": 0.729,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "incoming_phi": 0.008484594475173749,
+     "maximizer_mass": 0.13137822198842714,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       1,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "incoming_phi": 0.02142574362417613,
+     "maximizer_mass": 0.23011363636363638,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.24300000000000002,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.24300000000000005,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.24300000000000002,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.24300000000000005,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.24300000000000002,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.24300000000000005,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.24300000000000002,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.24300000000000005,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.24300000000000002,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.24300000000000005,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.24300000000000002,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.24300000000000005,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.24300000000000002,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.24300000000000005,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.20373087403060158,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       1,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "incoming_phi": 0.0,
+     "maximizer_mass": 0.18588640275387264,
+     "n_maximizers": 1,
+     "maximizers": [
+      [
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "unique_maximizer": true,
+     "mode": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_mode": true,
+     "unconstrained_uniform": true,
+     "unconstrained_diff_from_uniform": 0.0
+    }
+   ]
+  }
+ ]
+}
