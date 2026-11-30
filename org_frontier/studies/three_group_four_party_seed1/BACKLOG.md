@@ -1,3 +1,4 @@
+<!-- ci nudge 2026-11-30 17:50 ET: after #1324 re-insert pin -->
 # Backlog after three_group_four_party_seed1
 
 1. **The repeated proper-overlap miss** with unions {0, 1, 2} and {0, 2, 3}, extras {0, 1} and {1, 2}. This is the same pattern as the seed-0 four-party miss (rule 1113356928, state 31). It appeared twice in seed 1, at state 31 and at state 15.
