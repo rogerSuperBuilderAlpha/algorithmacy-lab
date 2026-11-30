@@ -10357,6 +10357,17 @@
   },
   {
    "kind": "study",
+   "id": "exclusive_set_five_party",
+   "title": "exclusive_set_five_party: the leftover-set clause had no overlapping cases to test",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per profile. Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/exclusive_set_five_party",
+   "reproduce": [
+    "python org_frontier/studies/exclusive_set_five_party/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "extreme_g",
    "title": "The extra factor g(ε) on the extreme votes",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), party-side flips ε on 1-of-n (OR_n) and n-of-n (AND_n) rules. Hypotheses",
@@ -11144,17 +11155,6 @@
    "path": "org_frontier/studies/leftover_unit_other_family_b",
    "reproduce": [
     "python org_frontier/studies/leftover_unit_other_family_b/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "leftover_unit_platform_and_not_a",
-   "title": "leftover_unit_platform_and_not_a",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_platform_and_not_a/hypotheses.md) and committed (`9475ca67`, branch `study/nov30-topo-batch33`) before any platform-and-not-A listeners-off system was built or scored for this leftover-unit question. PyPhi IIT 4.0 (pin `b78d0e342`)",
-   "path": "org_frontier/studies/leftover_unit_platform_and_not_a",
-   "reproduce": [
-    "python org_frontier/studies/leftover_unit_platform_and_not_a/run.py --quick"
    ],
    "runtime": "fast"
   },
