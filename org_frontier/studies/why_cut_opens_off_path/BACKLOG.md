@@ -9,3 +9,5 @@ This study tests item 1 of `why_cut_on_lists_hold/BACKLOG.md`.
 CI was nudged after the snapshot pin.
 
 CI was nudged after the snapshot pin.
+
+CI was nudged after the snapshot pin.
