@@ -5,7 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [At everyone-on, every pair also scores zero](2026-11-30-at-everyone-on-every-pair-also-scores-zero.md) | [`org_frontier/studies/allon_pairs_are_zero/`](../../org_frontier/studies/allon_pairs_are_zero/) |
+| 2026-11-30 | [The exact-zero stop does not hold at quota 2](2026-11-30-the-exact-zero-stop-does-not-hold-at-quota-2.md) | [`org_frontier/studies/w2111_zero_quota2/`](../../org_frontier/studies/w2111_zero_quota2/) |
 | 2026-11-30 | [When everyone is off, a two-person outgoing cut is free exactly when the quota is at least three](2026-11-30-when-a-two-person-off-cut-is-free.md) | [`org_frontier/studies/people_cause_s2_off/`](../../org_frontier/studies/people_cause_s2_off/) |
 | 2026-11-30 | [A later ignore cut is still free, and swapping the other rules keeps the score](2026-11-30-a-later-ignore-cut-is-still-free-and-swapping-rules-keeps-the-score.md) | [`org_frontier/studies/later_a_and_swapped_b/`](../../org_frontier/studies/later_a_and_swapped_b/) |
 | 2026-11-30 | [The two-person formula at quota one uses the flipped weights](2026-11-30-the-two-person-formula-at-quota-one.md) | [`org_frontier/studies/people_cause_s2_k1/`](../../org_frontier/studies/people_cause_s2_k1/) |
