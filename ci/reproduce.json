@@ -323,6 +323,17 @@
       "source": "org_frontier/studies/why_five_shapes/FINDINGS.md"
     },
     {
+      "name": "two-clause-three-nodes",
+      "cmd": "python org_frontier/studies/two_clause_three_nodes/score.py",
+      "expect": [
+        "\"states_in_scope\": 502",
+        "\"h1_winners_eq_minimal\": 502",
+        "\"h3_edges_eq\": 455"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/two_clause_three_nodes/FINDINGS.md"
+    },
+    {
       "name": "lockstep-four-parties",
       "cmd": "python org_frontier/studies/lockstep_four_parties/run.py --quick",
       "expect": [
@@ -3287,6 +3298,15 @@
       "source": "org_frontier/questions/q61_seam_return_typing/FINDINGS.md (H3)"
     },
     {
+      "name": "listener-zero-families",
+      "cmd": "python org_frontier/studies/listener_zero_families/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/listener_zero_families/FINDINGS.md"
+    },
+    {
       "name": "q61-h4-seam-not-coarser",
       "cmd": "python -m org_frontier.questions.q61_seam_return_typing.probe_seam_not_coarser",
       "expect": [
@@ -3563,15 +3583,6 @@
       ],
       "timeout": 300,
       "source": "org_frontier/questions/q69_two_sided_agents/FINDINGS.md (H1-H4)"
-    },
-    {
-      "name": "listener-zero-families",
-      "cmd": "python org_frontier/studies/listener_zero_families/run.py --quick",
-      "expect": [
-        "C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS"
-      ],
-      "timeout": 300,
-      "source": "org_frontier/studies/listener_zero_families/FINDINGS.md"
     },
     {
       "name": "q70-agent-substitutability",
