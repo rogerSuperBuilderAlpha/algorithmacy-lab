@@ -14,3 +14,5 @@ PR note: CI nudge after the a732bb3b pin that followed the catalog-stale README 
 PR note: CI nudge after the 73886e78 atlas snapshot pin.
 
 PR note: CI nudge after the d3d39bc9 atlas snapshot pin.
+
+PR note: CI nudge after the bb2ee246 atlas snapshot pin.
