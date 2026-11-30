@@ -10614,14 +10614,15 @@
       "source": "org_frontier/studies/people_cause_mid/FINDINGS.md"
     },
     {
-      "name": "f1-g222-census",
-      "cmd": "python org_frontier/studies/f1_g222_census/run.py --quick",
+      "name": "people-cause-any-quota",
+      "cmd": "python org_frontier/studies/people_cause_any_quota/run.py --quick",
       "expect": [
-        "f1_g222_census F1 n=32 G_class=8 eta=0.2 eps=0.475 one_light_f1=11110,11101 one_light_g=111110,111101",
-        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+        "p10=0.21 p01=0.21 q10=0.1 q01=0.1 m=4 k=4 on sys=0.337148 cau=0.132300 pred=0.132300",
+        "p10=0.21 p01=0.21 q10=0.1 q01=0.1 m=4 k=3 on sys=0.000000 cau=0.083269 pred=0.083269",
+        "p10=0.08 p01=0.24 q10=0.06 q01=0.27 m=4 k=1 on sys=0.000000 cau=0.043319 pred=0.043319"
       ],
-      "timeout": 120,
-      "source": "org_frontier/studies/f1_g222_census/FINDINGS.md"
+      "timeout": 180,
+      "source": "org_frontier/studies/people_cause_any_quota/FINDINGS.md"
     }
   ]
 }
