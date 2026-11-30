@@ -7,3 +7,5 @@
 This study tests item 1 of `incoming_cut_zero/BACKLOG.md`.
 
 PR note: CI nudge after the atlas snapshot pin (ebcd5c59).
+
+<!-- ci-nudge after pin 6e91f82e -->
