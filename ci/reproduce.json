@@ -10575,11 +10575,21 @@
       "source": "org_frontier/studies/ratio_cut_family/FINDINGS.md"
     },
     {
-      "name": "seven_chain_vs_parts",
-      "cmd": "python org_frontier/studies/seven_chain_vs_parts/run.py --quick",
-      "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
+      "name": "other-quotas-early-stop",
+      "cmd": "python org_frontier/studies/other_quotas_early_stop/run.py --quick",
+      "expect": [
+        "Q3a 11110 Q=3 eta=0.15 eps=0.47",
+        "Q3b 11110 Q=3 eta=0.15 eps=0.49",
+        "Q3c 11110 Q=3 eta=0.3 eps=0.47",
+        "Q3d 11110 Q=3 eta=0.3 eps=0.49",
+        "Q5a 11110 Q=5 eta=0.15 eps=0.47",
+        "Q5b 11110 Q=5 eta=0.15 eps=0.49",
+        "Q5c 11110 Q=5 eta=0.3 eps=0.47",
+        "Q5d 11110 Q=5 eta=0.3 eps=0.49",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
       "timeout": 120,
-      "source": "org_frontier/studies/seven_chain_vs_parts/FINDINGS.md"
+      "source": "org_frontier/studies/other_quotas_early_stop/FINDINGS.md"
     }
   ]
 }

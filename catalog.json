@@ -12216,6 +12216,17 @@
   },
   {
    "kind": "study",
+   "id": "other_quotas_early_stop",
+   "title": "other_quotas_early_stop",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11110 of (3,1,1,1) at quotas 3 and 5. Hypotheses committed first (`5cec69ede88fa88856918e058a1fcc55594b485e`), before any Phi at these quotas. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/other_quotas_early_stop",
+   "reproduce": [
+    "python org_frontier/studies/other_quotas_early_stop/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "other_state_steps",
    "title": "other_state_steps: do other states of (3,1,1,1) q=4 share the table-derived step?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ. Hypotheses committed first (`edb5bd4381381881696374bd8055a95821fb2a0e`)",
@@ -12927,15 +12938,6 @@
     "python org_frontier/studies/second_parity_holdout/run.py --quick"
    ],
    "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "seven_chain_vs_parts",
-   "title": "Does the longer chain with a learner hang together?",
-   "finding": "Hypotheses were committed first at `ad23dc8984b9c845888a2dc611efde1be7e1f3b0` (`study/nov30-seven-chain-vs-parts-hyp`). The run used that text as written. H1, H2, H3, H4, and H5 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
-   "path": "org_frontier/studies/seven_chain_vs_parts",
-   "reproduce": [],
-   "runtime": "unregistered"
   },
   {
    "kind": "study",
