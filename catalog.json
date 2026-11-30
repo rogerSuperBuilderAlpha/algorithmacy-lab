@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 414,
+  "study": 415,
   "foundations": 9,
   "open": 15
  },
@@ -13730,6 +13730,15 @@
     "python org_frontier/studies/whole_vs_parts/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_11110_negative_mip",
+   "title": "why_11110_negative_mip",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11110 on (3,1,1,1), quota 4. Hypotheses committed first (`2e3b37c2f4dfc3bd044dc8d3757d61958d278761`), before any Phi at the new η or ε",
+   "path": "org_frontier/studies/why_11110_negative_mip",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
