@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 385,
+  "study": 386,
   "foundations": 9,
   "open": 15
  },
@@ -10266,6 +10266,15 @@
     "python org_frontier/studies/even_renamings/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "exclusive_set_five_party",
+   "title": "exclusive_set_five_party: the leftover-set clause had no overlapping cases to test",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per profile. Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/exclusive_set_five_party",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
