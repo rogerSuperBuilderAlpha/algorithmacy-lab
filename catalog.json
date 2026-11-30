@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 416,
+  "study": 417,
   "foundations": 9,
   "open": 15
  },
@@ -10363,6 +10363,17 @@
    "path": "org_frontier/studies/exclusive_set_five_party",
    "reproduce": [
     "python org_frontier/studies/exclusive_set_five_party/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "exclusive_set_one_sided",
+   "title": "Exclusive-set clause on one-sided five-party rules",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per rule. Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/exclusive_set_one_sided",
+   "reproduce": [
+    "python org_frontier/studies/exclusive_set_one_sided/score.py"
    ],
    "runtime": "fast"
   },
