@@ -1,0 +1,279 @@
+{
+ "pyphi": "1.2.1.dev1470+gb78d0e342",
+ "hypotheses_commit": "592f62e93a4644744c5bb2fe54f261cec2da2d5e",
+ "control": {
+  "measured": [
+   0.019032913055999065,
+   0.0758625366469742
+  ],
+  "stored": [
+   0.019033,
+   0.075863
+  ]
+ },
+ "cases": {
+  "Z17": {
+   "case": "Z17",
+   "kind": "00000",
+   "eta": 0.17,
+   "state": "00000",
+   "predicted": 0.48555056402036434,
+   "ones_class": 0.49516158490183154,
+   "window": [
+    0.48455,
+    0.48655
+   ],
+   "a": 0.007132851743297636,
+   "b": 0.008736622838244636,
+   "ratio": 1.2248429033246035,
+   "mip_window_lo": {
+    "num_parts": 4,
+    "rows": [
+     2,
+     3,
+     4
+    ]
+   },
+   "mip_window_hi": {
+    "num_parts": 5,
+    "rows": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "zeros_class": 0.4782527672691607,
+   "mip_change_in_window": true,
+   "bracket": [
+    0.48555,
+    0.4855509765625
+   ],
+   "bracket_values": [
+    0.007082715299118672,
+    0.009443289243035238
+   ],
+   "jump_factor": 1.3332865778482301,
+   "mip_below": {
+    "num_parts": 4,
+    "rows": [
+     2,
+     3,
+     4
+    ]
+   },
+   "mip_above": {
+    "num_parts": 5,
+    "rows": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "Z206": {
+   "case": "Z206",
+   "kind": "00000",
+   "eta": 0.206,
+   "state": "00000",
+   "predicted": 0.48474070815791825,
+   "ones_class": 0.49362667887231276,
+   "window": [
+    0.48374,
+    0.48574
+   ],
+   "a": 0.007323837333781591,
+   "b": 0.009006915813808303,
+   "ratio": 1.2298082826421366,
+   "mip_window_lo": {
+    "num_parts": 4,
+    "rows": [
+     2,
+     3,
+     4
+    ]
+   },
+   "mip_window_hi": {
+    "num_parts": 5,
+    "rows": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "zeros_class": 0.4777737954597137,
+   "mip_change_in_window": true,
+   "bracket": [
+    0.48474,
+    0.48474097656250004
+   ],
+   "bracket_values": [
+    0.007272725443014091,
+    0.009696732617112907
+   ],
+   "jump_factor": 1.3333010702923245,
+   "mip_below": {
+    "num_parts": 4,
+    "rows": [
+     2,
+     3,
+     4
+    ]
+   },
+   "mip_above": {
+    "num_parts": 5,
+    "rows": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "L17": {
+   "case": "L17",
+   "kind": "11110",
+   "eta": 0.17,
+   "state": "11110",
+   "predicted": 0.47495131529399104,
+   "ones_class": 0.49516158490183154,
+   "window": [
+    0.47395,
+    0.47595
+   ],
+   "a": -0.00025538064186478093,
+   "b": -0.00021606304604129473,
+   "ratio": null,
+   "mip_window_lo": {
+    "num_parts": 2,
+    "rows": [
+     0,
+     1,
+     2
+    ]
+   },
+   "mip_window_hi": {
+    "num_parts": 2,
+    "rows": [
+     0,
+     1,
+     2
+    ]
+   },
+   "mip_change_in_window": false
+  },
+  "L18": {
+   "case": "L18",
+   "kind": "11110",
+   "eta": 0.18,
+   "state": "11110",
+   "predicted": 0.4745022673288707,
+   "ones_class": 0.49473063630819275,
+   "window": [
+    0.4735,
+    0.4755
+   ],
+   "a": -0.00026128896947834914,
+   "b": -0.00022168875980138316,
+   "ratio": null,
+   "mip_window_lo": {
+    "num_parts": 2,
+    "rows": [
+     0,
+     1,
+     2
+    ]
+   },
+   "mip_window_hi": {
+    "num_parts": 2,
+    "rows": [
+     0,
+     1,
+     2
+    ]
+   },
+   "mip_change_in_window": false
+  }
+ },
+ "scores": {
+  "H1": [
+   "SUPPORTED",
+   "Z17: bracket (0.4855500000, 0.4855509766], jump 1.33329, pred 0.4855505640, ones 0.4951615849"
+  ],
+  "H2": [
+   "SUPPORTED",
+   "Z206: bracket (0.4847400000, 0.4847409766], jump 1.33330, pred 0.4847407082, ones 0.4936266789"
+  ],
+  "H3": [
+   "REFUTED",
+   "L17: no MIP-type change in window (lo parts=2, hi parts=2, ratio None)"
+  ],
+  "H4": [
+   "REFUTED",
+   "L18: no MIP-type change in window (lo parts=2, hi parts=2, ratio None)"
+  ],
+  "H5": [
+   "REFUTED",
+   {
+    "Z17": [
+     {
+      "num_parts": 4,
+      "rows": [
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "num_parts": 5,
+      "rows": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     }
+    ],
+    "Z206": [
+     {
+      "num_parts": 4,
+      "rows": [
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "num_parts": 5,
+      "rows": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     }
+    ],
+    "L17": [
+     null,
+     null
+    ],
+    "L18": [
+     null,
+     null
+    ]
+   }
+  ]
+ },
+ "counts": {
+  "SUPPORTED": 2,
+  "REFUTED": 3
+ }
+}
