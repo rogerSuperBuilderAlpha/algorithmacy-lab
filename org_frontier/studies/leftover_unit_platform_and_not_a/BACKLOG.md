@@ -10,3 +10,4 @@ Status: none of these has been started yet.
 Pinned head after regenerate: `efff31cf`.
 Pinned head after rematch to main #1263: `13a6fa3a`.
 Pinned head after rematch to main #1261: `d58d18f6`.
+Pinned head after rematch to main #1267: `a81a9619`.
