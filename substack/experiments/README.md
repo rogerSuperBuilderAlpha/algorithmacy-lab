@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [When the on-list stays the same after the cut](2026-11-30-when-the-on-list-stays-the-same.md) | [`org_frontier/studies/why_cut_on_lists_hold/`](../../org_frontier/studies/why_cut_on_lists_hold/) |
 | 2026-11-30 | [Why some on-states come only from on](2026-11-30-why-some-on-states-come-only-from-on.md) | [`org_frontier/studies/why_on_mass_is_one/`](../../org_frontier/studies/why_on_mass_is_one/) |
 | 2026-11-30 | [A heavier voter hides the predicted jump](2026-11-30-a-heavier-voter-hides-the-predicted-jump.md) | [`org_frontier/studies/five_party_weighted/`](../../org_frontier/studies/five_party_weighted/) |
 | 2026-11-30 | [How much a one-person cut costs, when it is not free](2026-11-30-how-much-a-one-person-cut-costs.md) | [`org_frontier/studies/spare_cut_value/`](../../org_frontier/studies/spare_cut_value/) |
@@ -99,7 +100,6 @@ every number in it.
 | 2026-11-28 | [Is the cheapest cut really one cut? Mostly it is the first of several tied ones](2026-11-28-tied-cuts.md) | [`org_frontier/studies/tied_cut_check/`](../../org_frontier/studies/tied_cut_check/) |
 | 2026-11-28 | [The swapped-noise formula held at all 26 new points, and says nothing useful for votes that need noise to have any Φ](2026-11-28-the-swapped-form-travels.md) | [`org_frontier/studies/swap_form_holdout/`](../../org_frontier/studies/swap_form_holdout/) |
 | 2026-11-28 | [A formula I found after the fact for spare voters held on every new case](2026-11-28-spare-cause-law.md) | [`org_frontier/studies/spare_cause_law/`](../../org_frontier/studies/spare_cause_law/) |
-| 2026-11-30 | [The free cut only blocks incoming links](2026-11-30-the-free-cut-only-blocks-incoming-links.md) | [`org_frontier/studies/why_peel_cut_free/`](../../org_frontier/studies/why_peel_cut_free/) |
 | 2026-11-28 | [Six platforms in a ring: the tied splits are still just the rotations](2026-11-28-ring-six-platforms.md) | [`org_frontier/studies/ring_k6_ties/`](../../org_frontier/studies/ring_k6_ties/) |
 | 2026-11-28 | [Three after-the-fact guesses about spare voters held on bigger groups, and the smallest case broke one](2026-11-28-spare-voters-again.md) | [`org_frontier/studies/spare_voter_rule/`](../../org_frontier/studies/spare_voter_rule/) |
 | 2026-11-28 | [A formula that only half travels, and a simpler one hiding in the rest](2026-11-28-a-formula-that-only-half-travels.md) | [`org_frontier/studies/floor_formula_holdout/`](../../org_frontier/studies/floor_formula_holdout/) |
