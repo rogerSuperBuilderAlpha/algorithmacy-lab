@@ -10707,6 +10707,17 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/w2111_early_stop_error/FINDINGS.md"
+    },
+    {
+      "name": "people-cause-s2-k1",
+      "cmd": "python org_frontier/studies/people_cause_s2_k1/run.py --quick",
+      "expect": [
+        "p10=0.18 p01=0.18 q10=0.11 q01=0.11 m=4 k=1 on sys=-0.000000 cau=0.020571 pred=0.020571 old=0.083432",
+        "p10=0.18 p01=0.18 q10=0.11 q01=0.11 m=5 k=1 on sys=0.000000 cau=0.010031 pred=0.010031 old=0.040681",
+        "p10=0.09 p01=0.23 q10=0.06 q01=0.26 m=4 k=1 on sys=0.000000 cau=0.019446 pred=0.019446 old=0.077295"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/people_cause_s2_k1/FINDINGS.md"
     }
   ]
 }
