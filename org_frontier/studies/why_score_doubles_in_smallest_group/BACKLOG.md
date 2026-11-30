@@ -6,3 +6,4 @@
 
 Status: the mixed leftover-unit study was started in parallel.
 
+Pinned head after regenerate: `9ec5b9b2`.
