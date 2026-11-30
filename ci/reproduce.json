@@ -10863,6 +10863,16 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/two_a_listeners_directed/FINDINGS.md"
+    },
+    {
+      "name": "w2111-zero-quota5",
+      "cmd": "python org_frontier/studies/w2111_zero_quota5/run.py --quick",
+      "expect": [
+        "w2111_zero_quota5 W=(2, 1, 1, 1) q=5 eta=0.2 eps=0.465 one_light_off=11110,11101 opposite=8 contrast=11011",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/w2111_zero_quota5/FINDINGS.md"
     }
   ]
 }
