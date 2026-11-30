@@ -10775,11 +10775,13 @@
       "source": "org_frontier/studies/w2111_zero_quota4/FINDINGS.md"
     },
     {
-      "name": "allon_pairs_are_zero",
-      "cmd": "python org_frontier/studies/allon_pairs_are_zero/run.py --quick",
-      "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
-      "timeout": 120,
-      "source": "org_frontier/studies/allon_pairs_are_zero/FINDINGS.md"
+      "name": "hub-dependent-incoming-both",
+      "cmd": "python org_frontier/studies/hub_dependent_incoming_both/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/hub_dependent_incoming_both/FINDINGS.md"
     }
   ]
 }
