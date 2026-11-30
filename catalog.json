@@ -9625,6 +9625,17 @@
   },
   {
    "kind": "study",
+   "id": "cause_ratio_pos24",
+   "title": "cause_ratio_pos24",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11110 on (3,1,1,1), quota 4. Hypotheses committed first (`14d79364487ce17976ebfbcc643b21401b6e1b00`), before any Phi at the new η or ε",
+   "path": "org_frontier/studies/cause_ratio_pos24",
+   "reproduce": [
+    "python org_frontier/studies/cause_ratio_pos24/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "cause_scale_with_platforms",
    "title": "cause_scale_with_platforms",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_scale_with_platforms/hypotheses.md) and committed (`5ba9efdf`, branch `study/nov30-topo-batch28`) before any 2-platform or 4-platform system was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
@@ -10737,17 +10748,6 @@
    "path": "org_frontier/studies/gate_source",
    "reproduce": [
     "python org_frontier/studies/gate_source/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "general_hub_cause",
-   "title": "A backward-looking formula that holds at every quota",
-   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, e = 1 and e = 2. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at ae0e1f5cc9ab6f6edd7bb9fdc8bab1b442527154. All bars held; no predictions refuted. Misses: none",
-   "path": "org_frontier/studies/general_hub_cause",
-   "reproduce": [
-    "python org_frontier/studies/general_hub_cause/run.py --quick"
    ],
    "runtime": "fast"
   },
