@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 457,
+  "study": 458,
   "foundations": 9,
   "open": 15
  },
@@ -10992,6 +10992,15 @@
     "python org_frontier/studies/hub_cut_any_quota/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "hub_dependent_incoming_both",
+   "title": "hub_dependent_incoming_both",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/hub_dependent_incoming_both/hypotheses.md) and committed (`a6c4231d3`, branch `study/nov30-topo-batch40`) before any new directed cut was scored for this forward-looking question, and before any one-platform NAND free-cut system, any two-platform not-A free-cut system, any three-platform platform-and-not-A free-cut system, or any…",
+   "path": "org_frontier/studies/hub_dependent_incoming_both",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
