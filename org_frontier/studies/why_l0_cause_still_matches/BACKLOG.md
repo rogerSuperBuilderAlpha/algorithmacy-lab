@@ -5,3 +5,5 @@
 3. **Why the 32-slot cause repertoire is unchanged at 01111 and 11111 in each "and" network.** (Carried forward from `why_incoming_zero_cause`.) If `specified_cause_mode` has landed, a remaining question is why those particular previous states have the most mass, including the four L = 0 ties.
 
 This study tests item 1 of `why_l0_incoming_match/BACKLOG.md`.
+
+CI was nudged after the snapshot pin.
