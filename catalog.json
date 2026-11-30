@@ -9339,6 +9339,17 @@
   },
   {
    "kind": "study",
+   "id": "absdiff_core_loss",
+   "title": "Where the |W − C| triad loses its full core",
+   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
+   "path": "org_frontier/studies/absdiff_core_loss",
+   "reproduce": [
+    "python org_frontier/studies/absdiff_core_loss/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "abstention_factor",
    "title": "Abstention and the party-noise factor",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a",
@@ -10341,17 +10352,6 @@
    "path": "org_frontier/studies/five_count_profiles",
    "reproduce": [
     "python org_frontier/studies/five_count_profiles/score.py"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
-   "id": "five_party_joint_cut",
-   "title": "five_party_joint_cut: where the all-on state of (3,1,1,1,1) jumps from a three-light-voter cut to the full split",
-   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 111111 on (3,1,1,1,1), quota 4. Hypotheses committed first (`5d5fde58cad29935e4a296d412e851333d591551`)",
-   "path": "org_frontier/studies/five_party_joint_cut",
-   "reproduce": [
-    "python org_frontier/studies/five_party_joint_cut/run.py --quick"
    ],
    "runtime": "fast"
   },

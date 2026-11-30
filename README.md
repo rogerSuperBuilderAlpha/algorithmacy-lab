@@ -315,6 +315,7 @@ Deep single-question dives, each driven by its own results.
 Multi-experiment batteries on one theme.
 
 - **[Which cut decides the whole φ when the A-copying listener is added?](org_frontier/studies/a_copy_listener_cuts/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/a_copy_listener_cuts/hypotheses.md) and committed (5de3b644, branch `study/nov28-topo-batch17`) before any…
+- **[Where the |W − C| triad loses its full core](org_frontier/studies/absdiff_core_loss/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`
 - **[Abstention and the party-noise factor](org_frontier/studies/abstention_factor/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows "no" instead of copying S with probability a
 - **[The floor state and the abstention ratio: prospective test on 14 new rules](org_frontier/studies/abstention_floor_rule/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows "no" instead of copying S with probability a. Hypotheses
 - **[Prospective test of the abstention state rule](org_frontier/studies/abstention_prospective/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows "no" instead of copying S with probability a
@@ -406,7 +407,6 @@ Multi-experiment batteries on one theme.
 - **[When two cut families of a group of three or four tie, the score does not double](org_frontier/studies/family_ties_r_ge2/README.md)** — Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit a93533d414ff66522bb0d77194cd940f8e28ff82
 - **[Fielded W × Φ landmark (agenda V4 #6)](org_frontier/studies/fielded_w_landmark/README.md)** — still predicts HUB / RING4 / POOL (acc=1.000), but a **fielded rater-
 - **[five_count_profiles: which five-party count-only rules hang together?](org_frontier/studies/five_count_profiles/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; numbers are the stored rows of `five_party_ties/results/results.json`
-- **[five_party_joint_cut: where the all-on state of (3,1,1,1,1) jumps from a three-light-voter cut to the full split](org_frontier/studies/five_party_joint_cut/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 111111 on (3,1,1,1,1), quota 4
 - **[Five identical parties: every one-sided verdict depends on PyPhi's tie-break](org_frontier/studies/five_party_ties/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9. Hypotheses pushed in
 - **[five_party_weighted: the ones-class formula on three new five-party weighted rules](org_frontier/studies/five_party_weighted/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of the all-on state 111111. Hypotheses committed first (`3ae7a50e9e3003104c5616c16c6629666f66e0d7`)
 - **[Weighted and five-party quorums under noise, read as tie sets](org_frontier/studies/five_six_node_quorum_ties/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Backlog items
