@@ -11160,17 +11160,6 @@
   },
   {
    "kind": "study",
-   "id": "leftover_unit_mixed_pi_and_not_a",
-   "title": "leftover_unit_mixed_pi_and_not_a",
-   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_mixed_pi_and_not_a/hypotheses.md) and committed (`89c4cba2`, branch `study/nov30-topo-batch35`) before any listeners-off system with two different Family B listener rules, one of them platform-and-not-A, was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
-   "path": "org_frontier/studies/leftover_unit_mixed_pi_and_not_a",
-   "reproduce": [
-    "python org_frontier/studies/leftover_unit_mixed_pi_and_not_a/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "leftover_unit_other_family_b",
    "title": "leftover_unit_other_family_b",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_other_family_b/hypotheses.md) and committed (`9eb42f13`, branch `study/nov30-topo-batch32`) before any NAND or not-A listeners-off system was built or scored for this leftover-unit question. PyPhi IIT 4.0 (pin `b78d0e342`)",
@@ -13739,6 +13728,17 @@
    "path": "org_frontier/studies/whole_vs_parts",
    "reproduce": [
     "python org_frontier/studies/whole_vs_parts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_11110_negative_mip",
+   "title": "why_11110_negative_mip",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11110 on (3,1,1,1), quota 4. Hypotheses committed first (`2e3b37c2f4dfc3bd044dc8d3757d61958d278761`), before any Phi at the new η or ε",
+   "path": "org_frontier/studies/why_11110_negative_mip",
+   "reproduce": [
+    "python org_frontier/studies/why_11110_negative_mip/run.py --quick"
    ],
    "runtime": "fast"
   },

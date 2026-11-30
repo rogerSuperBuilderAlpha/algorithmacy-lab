@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The walk stopped at a slightly negative cut](2026-11-30-the-walk-stopped-at-a-slightly-negative-cut.md) | [`org_frontier/studies/why_11110_negative_mip/`](../../org_frontier/studies/why_11110_negative_mip/) |
 | 2026-11-30 | [The min trio is lost at 0.73 and comes back only at complete noise](2026-11-30-the-min-trio-is-lost-at-0-73-and-comes-back-only-at-1.md) | [`org_frontier/studies/min_triad_fine_window/`](../../org_frontier/studies/min_triad_fine_window/) |
 | 2026-11-30 | [The cost of cutting the hub's links to its people does not depend on the quota](2026-11-30-the-hub-cut-does-not-depend-on-the-quota.md) | [`org_frontier/studies/hub_cut_any_quota/`](../../org_frontier/studies/hub_cut_any_quota/) |
 | 2026-11-30 | [A three-and-two rule also jumps later](2026-11-30-a-three-and-two-rule-also-jumps-later.md) | [`org_frontier/studies/three_two_joint_cut/`](../../org_frontier/studies/three_two_joint_cut/) |
@@ -173,7 +174,6 @@ every number in it.
 | 2026-11-28 | [We tested our own after-the-fact rule on new votes. It failed, but it pointed to something simpler.](2026-11-28-a-rule-that-failed-its-first-test.md) | [`org_frontier/studies/abstention_prospective/`](../../org_frontier/studies/abstention_prospective/) |
 | 2026-11-28 | [We tested our own three-party findings on 900 new setups. One held, one didn't.](2026-11-28-holdout-connectivity-parity.md) | [`org_frontier/studies/holdout_connectivity_parity/`](../../org_frontier/studies/holdout_connectivity_parity/) |
 | 2026-11-28 | [What the triangle can host](2026-11-28-what-the-triangle-can-host.md) | [`org_frontier/studies/listener_rule_sweep/`](../../org_frontier/studies/listener_rule_sweep/) |
-| 2026-11-30 | [A mixed pair still uses the leftover unit](2026-11-30-a-mixed-pair-still-uses-the-leftover-unit.md) | [`org_frontier/studies/leftover_unit_mixed_pi_and_not_a/`](../../org_frontier/studies/leftover_unit_mixed_pi_and_not_a/) |
 | 2026-11-28 | [Six platforms: we predicted 42 and 0.0227, and both landed](2026-11-28-six-platforms-forty-two.md) | [`org_frontier/studies/triangle_k6/`](../../org_frontier/studies/triangle_k6/) |
 | 2026-11-28 | [Relabel the people, rename yes and no: all 4,096 three-party setups keep their verdict](2026-11-28-same-structure-same-verdict.md) | [`org_frontier/studies/three_node_orbits/`](../../org_frontier/studies/three_node_orbits/) |
 | 2026-11-28 | [Does the software's coin-flip change our counts for random setups? Barely: by 3 to 9 forms](2026-11-28-recounting-the-random-panels.md) | [`org_frontier/studies/tie_aware_panels/`](../../org_frontier/studies/tie_aware_panels/) |
@@ -197,6 +197,7 @@ every number in it.
 | 2026-11-23 | [Having a voter who can win alone doesn't tell you when the error formula holds](2026-11-23-the-split-failed.md) | [`org_frontier/studies/majority_factor_split/`](../../org_frontier/studies/majority_factor_split/) |
 | 2026-11-23 | [A formula fitted to earlier numbers failed on new cases](2026-11-23-the-factor-failed.md) | [`org_frontier/studies/party_noise_factor/`](../../org_frontier/studies/party_noise_factor/) |
 | 2026-11-23 | [With four people in step, the software's coin-flip decides most close calls](2026-11-23-four-in-step.md) | [`org_frontier/studies/four_party_ties/`](../../org_frontier/studies/four_party_ties/) |
+| 2026-11-30 | [A mixed pair still uses the leftover unit](2026-11-30-a-mixed-pair-still-uses-the-leftover-unit.md) | [`org_frontier/studies/leftover_unit_mixed_pi_and_not_a/`](../../org_frontier/studies/leftover_unit_mixed_pi_and_not_a/) |
 | 2026-11-30 | [One ignore-listener is enough for a score of zero](2026-11-30-one-ignore-listener-is-enough.md) | [`org_frontier/studies/listener_zero_any_a/`](../../org_frontier/studies/listener_zero_any_a/) |
 | 2026-11-28 | [Why the ring's tie moves from five to six](2026-11-28-ring-five-to-six.md) | [`org_frontier/studies/ring_matrices/`](../../org_frontier/studies/ring_matrices/) |
 | 2026-11-23 | [Reading the hub backwards changes nothing real, but it still moves 80 verdicts in the software](2026-11-23-reading-it-backwards.md) | [`org_frontier/studies/mixed_reads/`](../../org_frontier/studies/mixed_reads/) |
