@@ -9471,17 +9471,6 @@
   },
   {
    "kind": "study",
-   "id": "asymmetric_noise_law",
-   "title": "When the two kinds of noise are uneven, the same formula still works",
-   "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json`: 1.2.1.dev1470+gb78d0e342). Pre-registration commit 299c157ef53c7bf45bfe0b0893d622d15d459a9d. All numbers from `results/results.json`",
-   "path": "org_frontier/studies/asymmetric_noise_law",
-   "reproduce": [
-    "python org_frontier/studies/asymmetric_noise_law/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "asymmetric_relay",
    "title": "One-way relay",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -11639,6 +11628,17 @@
    "path": "org_frontier/studies/noisy_relay",
    "reproduce": [
     "python org_frontier/studies/noisy_relay/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "nonshared_pair_three_nodes",
+   "title": "nonshared_pair_three_nodes: the leftover-pair reading of overlapping lists holds on a fresh three-node sample",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per network. Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/nonshared_pair_three_nodes",
+   "reproduce": [
+    "python org_frontier/studies/nonshared_pair_three_nodes/score.py"
    ],
    "runtime": "fast"
   },
