@@ -8,3 +8,5 @@
    had a mean rule; that has not been re-tested with the all-states procedure at k = 5.
 
 None of these had been started when this study's PR was opened.
+
+PR note: CI nudge after the 968c600f atlas snapshot pin.
