@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 455,
+  "study": 456,
   "foundations": 9,
   "open": 15
  },
@@ -13981,6 +13981,17 @@
    "path": "org_frontier/studies/w2111_early_stop_error",
    "reproduce": [
     "python org_frontier/studies/w2111_early_stop_error/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "w2111_stop_at_zero",
+   "title": "w2111_stop_at_zero",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 3 at η = 0.20, ε = 0.465. Hypotheses committed first (`cd0390c71729f23788fc4d1d1ed5b849f007f82b`), before any Phi at this (η, ε) of this rule. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/w2111_stop_at_zero",
+   "reproduce": [
+    "python org_frontier/studies/w2111_stop_at_zero/run.py --quick"
    ],
    "runtime": "fast"
   },
