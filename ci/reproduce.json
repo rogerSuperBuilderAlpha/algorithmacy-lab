@@ -10485,6 +10485,17 @@
    "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
    "timeout": 120,
    "source": "org_frontier/studies/learner_two_relays/FINDINGS.md"
+  },
+  {
+   "name": "people-effect-free",
+   "cmd": "python org_frontier/studies/people_effect_free/run.py --quick",
+   "expect": [
+    "p10=0.19 p01=0.19 q10=0.13 q01=0.13 m=4 k=4 on known=1 sys=0.403504 people=0.322974 pred=0.322974",
+    "p10=0.19 p01=0.19 q10=0.13 q01=0.13 m=4 k=3 on known=0 sys=0.000000 people=0.000000 pred=0.322974",
+    "p10=0.11 p01=0.21 q10=0.05 q01=0.29 m=4 k=3 off known=0 sys=0.000000 people=0.000000 pred=0.162996"
+   ],
+   "timeout": 180,
+   "source": "org_frontier/studies/people_effect_free/FINDINGS.md"
   }
  ]
 }
