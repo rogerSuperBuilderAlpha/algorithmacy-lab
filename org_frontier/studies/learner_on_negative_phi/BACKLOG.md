@@ -6,3 +6,5 @@
 4. **Other L = 1 states**, other e and r values, and whether both sides stay negative there.
 
 This study tests item 3 of `quota_ls_rule_L1_side/BACKLOG.md` and, in a new model, the same signed-GID question as item 2 of `negative_phi_source/BACKLOG.md`.
+
+PR note: CI nudge after the atlas snapshot pin (c8349224).
