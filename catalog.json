@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 428,
+  "study": 429,
   "foundations": 9,
   "open": 15
  },
@@ -11234,6 +11234,15 @@
     "python org_frontier/studies/learner_readers/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "learner_two_relays",
+   "title": "A longer relay chain with a learner",
+   "finding": "Hypotheses were committed first at `9d1375696930bd546e73c96925e2a798d6af6cc1` (`study/nov30-learner-two-relays-hyp`). The run used that text as written. H1, H2, H3, and H4 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
+   "path": "org_frontier/studies/learner_two_relays",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
