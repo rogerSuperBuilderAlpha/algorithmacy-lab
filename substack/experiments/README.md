@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [How much a one-person cut costs, when it is not free](2026-11-30-how-much-a-one-person-cut-costs.md) | [`org_frontier/studies/spare_cut_value/`](../../org_frontier/studies/spare_cut_value/) |
 | 2026-11-30 | [Why two quotas give the same score when the learner is off](2026-11-30-why-two-quotas-give-the-same-off-score.md) | [`org_frontier/studies/why_l0_incoming_match/`](../../org_frontier/studies/why_l0_incoming_match/) |
 | 2026-11-30 | [When the two kinds of noise are uneven, the same formula still works](2026-11-30-when-the-two-kinds-of-noise-are-uneven.md) | [`org_frontier/studies/asymmetric_noise_law/`](../../org_frontier/studies/asymmetric_noise_law/) |
 | 2026-11-30 | [The tighter lists are used when one list names everyone](2026-11-30-when-one-list-names-everyone.md) | [`org_frontier/studies/when_intersection_fires/`](../../org_frontier/studies/when_intersection_fires/) |
