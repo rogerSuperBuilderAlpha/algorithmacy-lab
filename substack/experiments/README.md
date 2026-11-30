@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [The all-off jump holds near the switches; one missing voter did not jump where we said](2026-11-30-all-off-holds-one-missing-voter-did-not.md) | [`org_frontier/studies/other_states_near_switch/`](../../org_frontier/studies/other_states_near_switch/) |
 | 2026-11-30 | [How much a cut of both kinds of links costs when the two kinds of noise are uneven](2026-11-30-how-much-a-cut-of-both-kinds-of-links-costs.md) | [`org_frontier/studies/asymmetric_both_families_cut/`](../../org_frontier/studies/asymmetric_both_families_cut/) |
 | 2026-11-30 | [When the mediator also learns](2026-11-30-when-the-mediator-also-learns.md) | [`org_frontier/studies/mediator_also_learns/`](../../org_frontier/studies/mediator_also_learns/) |
 | 2026-11-30 | [The leftover-set rule had no cases to test](2026-11-30-the-leftover-set-had-no-cases-to-test.md) | [`org_frontier/studies/exclusive_set_five_party/`](../../org_frontier/studies/exclusive_set_five_party/) |
@@ -135,7 +136,6 @@ every number in it.
 | 2026-11-28 | [Mixing the readers](2026-11-28-mixing-the-readers.md) | [`org_frontier/studies/reader_mixes/`](../../org_frontier/studies/reader_mixes/) |
 | 2026-11-28 | [Some votes can't lose value to abstention; for the rest, the loss follows a curve we only spotted afterwards](2026-11-28-the-floor-and-the-fall.md) | [`org_frontier/studies/abstention_floor_rule/`](../../org_frontier/studies/abstention_floor_rule/) |
 | 2026-11-28 | [A gate on the memory](2026-11-28-a-gate-on-the-memory.md) | [`org_frontier/studies/and_readers/`](../../org_frontier/studies/and_readers/) |
-| 2026-11-30 | [The last off-listener rule breaks in the smallest group](2026-11-30-the-last-off-listener-rule-breaks-in-the-smallest-group.md) | [`org_frontier/studies/leftover_unit_platform_and_not_a/`](../../org_frontier/studies/leftover_unit_platform_and_not_a/) |
 | 2026-11-28 | [One reader is enough](2026-11-28-one-reader-is-enough.md) | [`org_frontier/studies/partial_readers/`](../../org_frontier/studies/partial_readers/) |
 | 2026-11-28 | [People who read the learner](2026-11-28-people-who-read-the-learner.md) | [`org_frontier/studies/learner_readers/`](../../org_frontier/studies/learner_readers/) |
 | 2026-11-28 | [Where a listener's price comes from](2026-11-28-where-a-listeners-price-comes-from.md) | [`org_frontier/studies/listener_cost_derivation/`](../../org_frontier/studies/listener_cost_derivation/) |
@@ -222,6 +222,7 @@ every number in it.
 | 2026-11-23 | [The go-between's switch may need to work the same way the platform does](2026-11-23-gate-must-match.md) | [`org_frontier/studies/or_gate_source/`](../../org_frontier/studies/or_gate_source/) |
 | 2026-11-23 | [Who flips the switch decides whether the group holds together](2026-11-23-gate-source.md) | [`org_frontier/studies/gate_source/`](../../org_frontier/studies/gate_source/) |
 | 2026-11-23 | [Nobody was dropped: the shrinking groups were ties](2026-11-23-ties-not-cores.md) | [`org_frontier/studies/tie_set_membership/`](../../org_frontier/studies/tie_set_membership/) |
+| 2026-11-30 | [The last off-listener rule breaks in the smallest group](2026-11-30-the-last-off-listener-rule-breaks-in-the-smallest-group.md) | [`org_frontier/studies/leftover_unit_platform_and_not_a/`](../../org_frontier/studies/leftover_unit_platform_and_not_a/) |
 | 2026-11-28 | [Every way of splitting the group costs the same, and we had been quoting the biggest one](2026-11-28-every-cut-ties.md) | [`org_frontier/studies/cut_catalogue/`](../../org_frontier/studies/cut_catalogue/) |
 | 2026-11-23 | [A go-between who reverses the message changes nothing; one with an outside switch splits the group](2026-11-23-relay-flips.md) | [`org_frontier/studies/relay_flips/`](../../org_frontier/studies/relay_flips/) |
 | 2026-11-23 | [The party nobody needs, and why vote weights don't matter](2026-11-23-the-party-nobody-needs.md) | [`org_frontier/studies/weighted_equivalence/`](../../org_frontier/studies/weighted_equivalence/) |
