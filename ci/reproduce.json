@@ -10813,6 +10813,13 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/people_cause_s2_off/FINDINGS.md"
+    },
+    {
+      "name": "allon_pairs_are_zero",
+      "cmd": "python org_frontier/studies/allon_pairs_are_zero/run.py --quick",
+      "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
+      "timeout": 120,
+      "source": "org_frontier/studies/allon_pairs_are_zero/FINDINGS.md"
     }
   ]
 }
