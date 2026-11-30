@@ -9529,6 +9529,19 @@
    "source": "org_frontier/studies/three_two_joint_cut/FINDINGS.md"
   },
   {
+   "name": "why-11110-negative-mip",
+   "cmd": "python org_frontier/studies/why_11110_negative_mip/run.py --quick",
+   "expect": [
+    "A10a 11110 eta=0.1 eps=0.474 pos=24",
+    "A10b 11110 eta=0.1 eps=0.476 pos=24",
+    "A30a 11110 eta=0.3 eps=0.474 pos=24",
+    "A30b 11110 eta=0.3 eps=0.476 pos=24",
+    "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+   ],
+   "timeout": 120,
+   "source": "org_frontier/studies/why_11110_negative_mip/FINDINGS.md"
+  },
+  {
    "name": "weighted-step-test",
    "cmd": "python org_frontier/studies/weighted_step_test/run.py --quick",
    "expect": [
