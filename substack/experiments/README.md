@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-11-30 | [How much a one-person cut costs, when it is not free](2026-11-30-how-much-a-one-person-cut-costs.md) | [`org_frontier/studies/spare_cut_value/`](../../org_frontier/studies/spare_cut_value/) |
 | 2026-11-30 | [Why the off lists still match](2026-11-30-why-the-off-lists-still-match.md) | [`org_frontier/studies/why_l0_cause_still_matches/`](../../org_frontier/studies/why_l0_cause_still_matches/) |
 | 2026-11-30 | [The past state is the most likely previous state](2026-11-30-the-past-state-is-the-most-likely-one.md) | [`org_frontier/studies/specified_cause_mode/`](../../org_frontier/studies/specified_cause_mode/) |
 | 2026-11-30 | [Why two quotas give the same score when the learner is off](2026-11-30-why-two-quotas-give-the-same-off-score.md) | [`org_frontier/studies/why_l0_incoming_match/`](../../org_frontier/studies/why_l0_incoming_match/) |
@@ -120,7 +121,6 @@ every number in it.
 | 2026-11-28 | [Why the odd fraction, and why that odd starting state](2026-11-28-why-the-odd-fraction.md) | [`org_frontier/studies/cause_selectivity_derivation/`](../../org_frontier/studies/cause_selectivity_derivation/) |
 | 2026-11-28 | [A learner that forgets](2026-11-28-a-learner-that-forgets.md) | [`org_frontier/studies/forgetful_learner/`](../../org_frontier/studies/forgetful_learner/) |
 | 2026-11-28 | [The odd fraction at eight and nine parts](2026-11-28-the-odd-fraction-at-eight-and-nine-parts.md) | [`org_frontier/studies/cause_selectivity_k7/`](../../org_frontier/studies/cause_selectivity_k7/) |
-| 2026-11-30 | [The free cut only blocks incoming links](2026-11-30-the-free-cut-only-blocks-incoming-links.md) | [`org_frontier/studies/why_peel_cut_free/`](../../org_frontier/studies/why_peel_cut_free/) |
 | 2026-11-28 | [The swap rule for two kinds of noise breaks when the strongest state changes; one formula with the roles reversed fits all 27 cases](2026-11-28-where-the-swap-rule-breaks.md) | [`org_frontier/studies/swap_state_switch/`](../../org_frontier/studies/swap_state_switch/) |
 | 2026-11-28 | [With four voters, we checked all 65,536 final rules. Two of our ten predictions were wrong.](2026-11-28-lockstep-four-parties.md) | [`org_frontier/studies/lockstep_four_parties/`](../../org_frontier/studies/lockstep_four_parties/) |
 | 2026-11-28 | [The weakest seam switches when a different state takes over, and we predicted the rate for six and seven people](2026-11-28-the-switch-point.md) | [`org_frontier/studies/switch_law/`](../../org_frontier/studies/switch_law/) |
