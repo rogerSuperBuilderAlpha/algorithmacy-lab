@@ -10784,16 +10784,15 @@
       "source": "org_frontier/studies/hub_dependent_incoming_both/FINDINGS.md"
     },
     {
-      "name": "median-ratio-k5",
-      "cmd": "python org_frontier/studies/median_ratio_k5/run.py --quick",
+      "name": "people-cause-s2-k1",
+      "cmd": "python org_frontier/studies/people_cause_s2_k1/run.py --quick",
       "expect": [
-        "C1 k=2,3,4 median r=0.1 controls (0.026981/4, 0.022209/7, 0.017985/10): PASS",
-        "median k=2 r=0.1  whole=0.026981 n_peaks=4 best_core={S,P1,P2} best_phi=0.107922 ratio=4.000000",
-        "median k=3 r=0.1  whole=0.022209 n_peaks=6 best_core={S,P1,P2} best_phi=0.155463 ratio=7.000000",
-        "median k=4 r=0.1  whole=0.017985 n_peaks=8 best_core={S,P1,P2} best_phi=0.179851 ratio=10.000000"
+        "p10=0.18 p01=0.18 q10=0.11 q01=0.11 m=4 k=1 on sys=-0.000000 cau=0.020571 pred=0.020571 old=0.083432",
+        "p10=0.18 p01=0.18 q10=0.11 q01=0.11 m=5 k=1 on sys=0.000000 cau=0.010031 pred=0.010031 old=0.040681",
+        "p10=0.09 p01=0.23 q10=0.06 q01=0.26 m=4 k=1 on sys=0.000000 cau=0.019446 pred=0.019446 old=0.077295"
       ],
-      "timeout": 600,
-      "source": "org_frontier/studies/median_ratio_k5/FINDINGS.md"
+      "timeout": 180,
+      "source": "org_frontier/studies/people_cause_s2_k1/FINDINGS.md"
     }
   ]
 }
