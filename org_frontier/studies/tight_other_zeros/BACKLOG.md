@@ -5,3 +5,5 @@
 - This study scored only tight cells and only whole-group φ. Loose cells, and pair or single-person scores at the newly named zeros, are still open.
 
 Nudge 1 (2026-11-30): trigger CI after the atlas pin; no new results.
+
+Nudge 2 (2026-11-30): trigger CI after the atlas pin; no new results.
