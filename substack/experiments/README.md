@@ -5,7 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-11-30 | [The slightly-negative-cut formula holds for a whole family of cuts](2026-11-30-the-ratio-formula-holds-for-the-whole-cut-family.md) | [`org_frontier/studies/ratio_cut_family/`](../../org_frontier/studies/ratio_cut_family/) |
+| 2026-11-30 | [When a one-person outgoing cut is free](2026-11-30-when-a-one-person-cut-is-free.md) | [`org_frontier/studies/people_effect_free/`](../../org_frontier/studies/people_effect_free/) |
 | 2026-11-30 | [The early stop changes the reported score in most states](2026-11-30-early-stop-changes-the-score-across-states.md) | [`org_frontier/studies/early_stop_census/`](../../org_frontier/studies/early_stop_census/) |
 | 2026-11-30 | [Why the score is zero when the mediator and all three parties are on](2026-11-30-why-the-score-is-zero-when-the-mediator-and-parties-are-on.md) | [`org_frontier/studies/why_allon_zero/`](../../org_frontier/studies/why_allon_zero/) |
 | 2026-11-30 | [The numbering tool's flip still explains the sixteen default-score gaps](2026-11-30-the-flip-explains-the-sixteen-default-gaps.md) | [`org_frontier/studies/reverse_complement_default/`](../../org_frontier/studies/reverse_complement_default/) |
