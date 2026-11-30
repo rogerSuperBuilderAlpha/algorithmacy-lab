@@ -1,3 +1,4 @@
+<!-- ci nudge 2026-11-30 18:18 ET: after #1329 re-insert pin -->
 <!-- ci nudge 2026-11-30 18:15 ET: after #1317 re-insert pin -->
 <!-- ci nudge 2026-11-30 18:11 ET: after #1330 re-insert pin -->
 <!-- ci nudge 2026-11-30 18:06 ET: after #1327 re-insert pin -->
