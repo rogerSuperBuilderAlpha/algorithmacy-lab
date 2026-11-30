@@ -11743,17 +11743,6 @@
   },
   {
    "kind": "study",
-   "id": "median_ratio_k5",
-   "title": "Fresh test of the 3k − 2 core-to-whole ratio at five answer values",
-   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
-   "path": "org_frontier/studies/median_ratio_k5",
-   "reproduce": [
-    "python org_frontier/studies/median_ratio_k5/run.py --quick"
-   ],
-   "runtime": "fast"
-  },
-  {
-   "kind": "study",
    "id": "mediator_also_learns",
    "title": "A mediator that also learns",
    "finding": "Hypotheses were committed first at `a8f6e3eb7e684abc672fe4f748cc86e5e0082d67` (`study/nov30-mediator-also-learns-hyp`). The run used that text as written. H1–H5 all SUPPORTED. No prediction failed. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell only",
@@ -11958,6 +11947,17 @@
    "path": "org_frontier/studies/negative_phi_survey",
    "reproduce": [
     "python org_frontier/studies/negative_phi_survey/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "nineteen_overlap_census",
+   "title": "Exploratory census of the 19 published overlap cases",
+   "finding": "No new PyPhi. This census rereads the published results of `exclusive_set_one_sided` (the eight seed-0 five-party overlaps also scored in `revised_exclusive_set`), `three_group_fresh_overlaps` (ten seed-1 five-party overlaps), and `three_group_four_party` (one seed-0 four-party overlap)",
+   "path": "org_frontier/studies/nineteen_overlap_census",
+   "reproduce": [
+    "python org_frontier/studies/nineteen_overlap_census/score.py"
    ],
    "runtime": "fast"
   },
