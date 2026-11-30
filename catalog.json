@@ -10012,6 +10012,17 @@
   },
   {
    "kind": "study",
+   "id": "early_offset_formula",
+   "title": "early_offset_formula: a table formula for why two states sometimes jump early",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of states 01111 and 10000. Hypotheses committed first (`59e47787f97007991b9d5b3ed29c853138642249`)",
+   "path": "org_frontier/studies/early_offset_formula",
+   "reproduce": [
+    "python org_frontier/studies/early_offset_formula/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "early_stop_rule",
    "title": "Early-stop rule",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 640 fresh cells (noise settings not used in an earlier study): m = 2 (k = 1, 2; (p,q) = (.03,.25), (.10,.30), (.20,.10), (.15,.45)), m = 3 (k = 1..3; the same four), m = 4 (k = 1..4; (.03,.25), (.20,.10)), m = 5 (k = 2, 4; (.10,.30)); every present state. Predictions: `predictions.json`, commit 48e4b740, written before any PyPhi run",
