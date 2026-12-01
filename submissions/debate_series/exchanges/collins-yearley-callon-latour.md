@@ -8,16 +8,16 @@ Shape: 4 chapters in one edited volume: charge, third-party reply, reply, rejoin
 | id | `collins-yearley-callon-latour` |
 | cluster | A. Science studies and social epistemology |
 | citation status | **VERIFIED** (checked 2026-11-28) |
-| post status | Not started |
+| post status | Researching (2026-12-01); Gemini prompt: [`collins-yearley-callon-latour-gemini-prompt.md`](collins-yearley-callon-latour-gemini-prompt.md); research notes: [`collins-yearley-callon-latour-brief.md`](collins-yearley-callon-latour-brief.md) |
 
 ## Papers and citations (APA 7)
 
 Status key: VERIFIED = title, authors, venue, year and volume or issue match a Crossref, publisher, PubMed or library record found in this check, and the pages agree with every record found. A gap inside a verified entry (an end page, an initial) is named in its note. CORRECTED = the pasted list was wrong or incomplete here. UNVERIFIED = rests on a single secondary summary or an inference; the note says what is missing.
 
 - **Collins and Yearley charge** [VERIFIED]  
-  Collins, H. M., & Yearley, S. (1992). Epistemological chicken. In A. Pickering (Ed.), *Science as practice and culture* (pp. 301–326). University of Chicago Press. https://doi.org/10.7208/9780226668208-011  
-  Checked against: De Gruyter chapter page; PhilPapers.
-  Note: End page 326 follows from Woolgar starting at 327.
+  Collins, H. M., & Yearley, S. (1992). Epistemological chicken. In A. Pickering (Ed.), *Science as practice and culture* (pp. 301–326). University of Chicago Press.  
+  Checked against: De Gruyter chapter page; PhilPapers; printed contents page; Cardiff ORCA 89408.
+  Note: End page 326 follows from Woolgar starting at 327. The DOI previously listed here (10.7208/9780226668208-011) is a De Gruyter URL string that returns 404 at doi.org (checked 2026-12-01); removed.
 
 - **Woolgar reply** [VERIFIED]  
   Woolgar, S. (1992). Some remarks about positionism: A reply to Collins and Yearley. In A. Pickering (Ed.), *Science as practice and culture* (pp. 327–342). University of Chicago Press.  
@@ -32,7 +32,7 @@ Status key: VERIFIED = title, authors, venue, year and volume or issue match a C
 - **Collins and Yearley rejoinder** [VERIFIED]  
   Collins, H. M., & Yearley, S. (1992). Journey into space. In A. Pickering (Ed.), *Science as practice and culture* (pp. 369–389). University of Chicago Press.  
   Checked against: De Gruyter and PhilPapers (start page 369).
-  Note: End page 389 comes from a search summary only. Start page is confirmed. Check the end page.
+  Note: End page 389 confirmed 2026-12-01: Fuller's chapter 14 begins on p. 390 (printed contents page, De Gruyter), and Cardiff ORCA 89407 gives pp. 369-389.
 
 ## What is at stake
 
@@ -48,7 +48,8 @@ University of Chicago Press (print); De Gruyter eBook. Part 2 of the volume ("Ar
 
 ## Open questions
 
-- Confirm end page of "Journey into Space" (389).
-- Add the Woolgar chapter DOI if one exists.
+- Confirm end page of "Journey into Space" (389). (Done 2026-12-01; see above.)
+- Add the Woolgar chapter DOI if one exists. (No registered chapter DOI found for any of the four chapters, 2026-12-01.)
+- Read "Epistemological Chicken," Woolgar and "Journey into Space" (paywalled; unread). Callon and Latour's reply was read in full from the book-paginated scan on bruno-latour.fr; see the brief.
 
 Back to the [tracker](../TRACKER.md). Build the post from [`../TEMPLATE.md`](../TEMPLATE.md).

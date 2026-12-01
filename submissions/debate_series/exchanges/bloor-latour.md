@@ -8,7 +8,7 @@ Shape: 3 pieces, one issue: critique, reply, reply to reply
 | id | `bloor-latour` |
 | cluster | A. Science studies and social epistemology |
 | citation status | **VERIFIED** (checked 2026-11-28) |
-| post status | Final copy ready (2026-12-01): post [`bloor-latour-post-FINAL.md`](bloor-latour-post-FINAL.md); table [`bloor-latour-table.md`](bloor-latour-table.md), [`bloor-latour-table.html`](bloor-latour-table.html); verification [`bloor-latour-verification.md`](bloor-latour-verification.md); Gemini raw [`bloor-latour-gemini-raw.md`](bloor-latour-gemini-raw.md); Gemini prompt: [`bloor-latour-gemini-prompt.md`](bloor-latour-gemini-prompt.md); research notes: [`bloor-latour-brief.md`](bloor-latour-brief.md) |
+| post status | Posted (2026-12-01; live URL not yet recorded: the post was not in the public Substack archive, sitemap or feed on 2026-12-01); post [`bloor-latour-post-FINAL.md`](bloor-latour-post-FINAL.md); table [`bloor-latour-table.md`](bloor-latour-table.md), [`bloor-latour-table.html`](bloor-latour-table.html); verification [`bloor-latour-verification.md`](bloor-latour-verification.md); Gemini raw [`bloor-latour-gemini-raw.md`](bloor-latour-gemini-raw.md); Gemini prompt: [`bloor-latour-gemini-prompt.md`](bloor-latour-gemini-prompt.md); research notes: [`bloor-latour-brief.md`](bloor-latour-brief.md) |
 
 ## Papers and citations (APA 7)
 
