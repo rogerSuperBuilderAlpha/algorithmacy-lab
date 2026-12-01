@@ -8,7 +8,7 @@ Shape: 3 pieces over two volumes: attack, defense, follow-up
 | id | `laudan-bloor` |
 | cluster | A. Science studies and social epistemology |
 | citation status | **VERIFIED** (checked 2026-11-28) |
-| post status | Final copy ready (2026-12-01): post [laudan-bloor-post-FINAL.md](laudan-bloor-post-FINAL.md); table [laudan-bloor-table.md](laudan-bloor-table.md), [laudan-bloor-table.html](laudan-bloor-table.html); verification [laudan-bloor-verification.md](laudan-bloor-verification.md); Gemini raw [laudan-bloor-gemini-raw.md](laudan-bloor-gemini-raw.md); prompt [laudan-bloor-gemini-prompt.md](laudan-bloor-gemini-prompt.md); research notes [laudan-bloor-brief.md](laudan-bloor-brief.md) |
+| post status | Posted (2026-12-01): live [https://rogerhuntphdcand.substack.com/p/does-truth-explain-itself](https://rogerhuntphdcand.substack.com/p/does-truth-explain-itself); post [laudan-bloor-post-FINAL.md](laudan-bloor-post-FINAL.md); table [laudan-bloor-table.md](laudan-bloor-table.md), [laudan-bloor-table.html](laudan-bloor-table.html); verification [laudan-bloor-verification.md](laudan-bloor-verification.md); Gemini raw [laudan-bloor-gemini-raw.md](laudan-bloor-gemini-raw.md); prompt [laudan-bloor-gemini-prompt.md](laudan-bloor-gemini-prompt.md); research notes [laudan-bloor-brief.md](laudan-bloor-brief.md) |
 | proposed order | 8 (last listed alternate, now taken up) |
 
 ## Papers and citations (APA 7)
