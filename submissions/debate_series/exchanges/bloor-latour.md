@@ -8,7 +8,7 @@ Shape: 3 pieces, one issue: critique, reply, reply to reply
 | id | `bloor-latour` |
 | cluster | A. Science studies and social epistemology |
 | citation status | **VERIFIED** (checked 2026-11-28) |
-| post status | Not started |
+| post status | Researching (2026-12-01); Gemini prompt: [`bloor-latour-gemini-prompt.md`](bloor-latour-gemini-prompt.md); research notes: [`bloor-latour-brief.md`](bloor-latour-brief.md) |
 
 ## Papers and citations (APA 7)
 
@@ -43,6 +43,6 @@ Publisher pages (Elsevier DOIs above). Latour's reply is posted by Latour at htt
 
 ## Open questions
 
-- Read Bloor's piece for the exact formulation of the subject/object point before paraphrasing.
+- Read Bloor's piece for the exact formulation of the subject/object point before paraphrasing. (Done 2026-12-01: the sentence is on p. 94 of "Anti-Latour"; see the brief. Bloor's "Reply to Bruno Latour" is still unread.)
 
 Back to the [tracker](../TRACKER.md). Build the post from [`../TEMPLATE.md`](../TEMPLATE.md).
