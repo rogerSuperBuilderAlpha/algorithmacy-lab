@@ -8,7 +8,7 @@ Shape: 4 chapters in one edited volume: charge, third-party reply, reply, rejoin
 | id | `collins-yearley-callon-latour` |
 | cluster | A. Science studies and social epistemology |
 | citation status | **VERIFIED** (checked 2026-11-28) |
-| post status | Researching (2026-12-01); Gemini prompt: [`collins-yearley-callon-latour-gemini-prompt.md`](collins-yearley-callon-latour-gemini-prompt.md); research notes: [`collins-yearley-callon-latour-brief.md`](collins-yearley-callon-latour-brief.md) |
+| post status | Final copy ready (2026-12-01); post [`collins-yearley-callon-latour-post-FINAL.md`](collins-yearley-callon-latour-post-FINAL.md); table [`collins-yearley-callon-latour-table.md`](collins-yearley-callon-latour-table.md), [`collins-yearley-callon-latour-table.html`](collins-yearley-callon-latour-table.html); verification [`collins-yearley-callon-latour-verification.md`](collins-yearley-callon-latour-verification.md); Gemini raw [`collins-yearley-callon-latour-gemini-raw.md`](collins-yearley-callon-latour-gemini-raw.md); Gemini prompt: [`collins-yearley-callon-latour-gemini-prompt.md`](collins-yearley-callon-latour-gemini-prompt.md); research notes: [`collins-yearley-callon-latour-brief.md`](collins-yearley-callon-latour-brief.md) |
 
 ## Papers and citations (APA 7)
 
@@ -50,6 +50,6 @@ University of Chicago Press (print); De Gruyter eBook. Part 2 of the volume ("Ar
 
 - Confirm end page of "Journey into Space" (389). (Done 2026-12-01; see above.)
 - Add the Woolgar chapter DOI if one exists. (No registered chapter DOI found for any of the four chapters, 2026-12-01.)
-- Read "Epistemological Chicken," Woolgar and "Journey into Space" (paywalled; unread). Callon and Latour's reply was read in full from the book-paginated scan on bruno-latour.fr; see the brief.
+- Read "Epistemological Chicken," Woolgar and "Journey into Space" (paywalled; still unread at final copy, 2026-12-01; see the verification log's open checks). Callon and Latour's reply was read in full from the book-paginated scan on bruno-latour.fr; see the brief.
 
 Back to the [tracker](../TRACKER.md). Build the post from [`../TEMPLATE.md`](../TEMPLATE.md).
