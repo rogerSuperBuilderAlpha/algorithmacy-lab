@@ -8,7 +8,7 @@ Shape: 3 chapters in one edited volume: position paper (Lynch), reply (Bloor), r
 | id | `bloor-lynch` |
 | cluster | A. Science studies and social epistemology |
 | citation status | **VERIFIED** (checked 2026-11-28; 2026-12-02: opening chapter added, chapter DOI removed, Bloor end page confirmed) |
-| post status | Researching (2026-12-02); Gemini prompt: [`bloor-lynch-gemini-prompt.md`](bloor-lynch-gemini-prompt.md); research notes: [`bloor-lynch-brief.md`](bloor-lynch-brief.md) |
+| post status | Final copy ready (2026-12-02); post [`bloor-lynch-post-FINAL.md`](bloor-lynch-post-FINAL.md); table [`bloor-lynch-table.md`](bloor-lynch-table.md), [`bloor-lynch-table.html`](bloor-lynch-table.html); verification [`bloor-lynch-verification.md`](bloor-lynch-verification.md); Gemini raw [`bloor-lynch-gemini-raw.md`](bloor-lynch-gemini-raw.md); Gemini prompt: [`bloor-lynch-gemini-prompt.md`](bloor-lynch-gemini-prompt.md); research notes: [`bloor-lynch-brief.md`](bloor-lynch-brief.md) |
 
 ## Papers and citations (APA 7)
 
