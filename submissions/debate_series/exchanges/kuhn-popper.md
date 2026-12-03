@@ -8,7 +8,7 @@ Shape: Hub, not a pair: Kuhn opens, Popper contributes a short piece, Kuhn close
 | id | `kuhn-popper` |
 | cluster | A. Science studies and social epistemology |
 | citation status | **VERIFIED** (checked 2026-11-28; 2026-12-02: all nine chapters listed, colloquium confirmed from the Preface, all chapter DOIs resolve, Kuhn opening pages corrected to 1–23) |
-| post status | Researching (2026-12-02); Gemini prompt: [`kuhn-popper-gemini-prompt.md`](kuhn-popper-gemini-prompt.md); research notes: [`kuhn-popper-brief.md`](kuhn-popper-brief.md) |
+| post status | Final copy ready (2026-12-02); post [`kuhn-popper-post-FINAL.md`](kuhn-popper-post-FINAL.md); table [`kuhn-popper-table.md`](kuhn-popper-table.md), [`kuhn-popper-table.html`](kuhn-popper-table.html); verification [`kuhn-popper-verification.md`](kuhn-popper-verification.md); Gemini raw [`kuhn-popper-gemini-raw.md`](kuhn-popper-gemini-raw.md); Gemini prompt: [`kuhn-popper-gemini-prompt.md`](kuhn-popper-gemini-prompt.md); research notes: [`kuhn-popper-brief.md`](kuhn-popper-brief.md) |
 
 ## Papers and citations (APA 7)
 
