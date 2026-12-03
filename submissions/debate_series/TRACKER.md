@@ -48,4 +48,14 @@ Post 0 is already out: the Longino/Kitcher post, "Are texts knowledge?" (https:/
 7. **Fodor / Churchland** ([Philosophy of Science 51(1), 1984 and 55(2), June 1988](exchanges/fodor-churchland.md)). The first listed alternate, now taken up because items 1 to 6 are in hand. The anchor post's first section is already "observation is theory-laden"; this is the primary debate behind it.
 8. **Laudan / Bloor** ([Philosophy of the Social Sciences 11(2), 1981 and 12(1), 1982](exchanges/laudan-bloor.md)). The last listed alternate. The symmetry thesis maps onto correct versus invented citations from one mechanism. The prompt adds a Strong Programme set-up section (the four tenets) before the exchange.
 
-9. **Bloor / Latour** ([Studies in History and Philosophy of Science Part A 30(1), March 1999](exchanges/bloor-latour.md)). Not a listed alternate: the first row in the full table still marked Not started once items 1 to 8 were in hand. Three pieces in one issue (critique, reply, rejoinder). Follows Laudan / Bloor directly, so the strong programme is already[+1454 bytes at .content[1].resource.text]
+9. **Bloor / Latour** ([Studies in History and Philosophy of Science Part A 30(1), March 1999](exchanges/bloor-latour.md)). Not a listed alternate: the first row in the full table still marked Not started once items 1 to 8 were in hand. Three pieces in one issue (critique, reply, rejoinder). Follows Laudan / Bloor directly, so the strong programme is already set up; the prompt adds a set-up section on the two symmetry principles (Bloor's and Latour's generalized one) before the exchange. Angle: the *Moffatt v. Air Canada* chatbot ruling.
+
+10. **Collins and Yearley / Callon and Latour** ([Science as Practice and Culture, ed. Andrew Pickering (University of Chicago Press, 1992)](exchanges/collins-yearley-callon-latour.md)). The first row in the full table still marked Not started once items 1 to 9 were in hand. Four chapters in one volume (charge, Woolgar's reply, Callon and Latour's reply, rejoinder). Latour calls it the earlier, "largely parallel" debate to Bloor / Latour (1999, p. 126 n. 14), so it follows item 9 directly; the prompt adds a set-up section on the three schools (Edinburgh, Bath, Paris). Angle: who gets to say what a model "really" did, using Anthropic's 2025 tracing of how Claude 3.5 Haiku adds 36+59 against its own account.
+
+No listed alternates remain. After item 10, the next rows in table order still marked Not started are Bloor / Lynch (row 6) and Kuhn / Popper (row 7).
+
+Weakest fit with the series premise, to place late: Kitcher/Sober (a dispute about species taxonomy) and Salmon/Dowe (a dispute about physical causation). Both are internal philosophy-of-science debates, and their hooks in the table reach for the link to texts and platforms.
+
+## How to update this file
+
+When a post moves, change its row here and in `tracker.[+91 bytes at .content[1].resource.text]
