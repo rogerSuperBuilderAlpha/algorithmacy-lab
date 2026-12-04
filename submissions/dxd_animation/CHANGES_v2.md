@@ -78,3 +78,24 @@
   corrections made at check (Zindulka 37.7% wording; Zhang "expert-benchmarked", correlational; Rauchfleisch
   identity label; Zacks & Tversky secondary-citation form).
 - Not yet run: the `auditing-citations` skill on the whole draft; Roger's read-aloud.
+
+## G. PAPER_v2 (TIES) changes and checks (2026-12-04)
+
+- Same claims, citations and marked edits as COURSE_v2 (parts A–E), plus: abstract; relevance-to-HF/E statement;
+  §1.1 sources; §2 at full depth (v1 Setting and Perception/Action/Cognition definitions, DeVito, Leveson,
+  Vaithilingam); §4 What animators know (Lasseter, McLaren via Joubert-Laurencin, Frank, Chang & Ungar, Thomas &
+  Calder, Gonzalez, Dragicevic, May & Gamble, Schulz, Takayama, Szafir, Dragan 2014); §5.2 the three moves at
+  full depth (v1 design-move paragraphs, revised per D5, D8, D9, D3); §6 twelve propositions with fail condition,
+  measure and support; §7 discussion (contrasts, surprise gag, analogy, first test, limits).
+- Removed from v1 at check: Lasseter's "wild, scrambling actions" quotation (not in the Lasseter card's loci);
+  the drafted Stark & Vanden Broeck quotation in §2 (no card; replaced by a paraphrase and Note 12); the claim
+  that Szafir et al. measured confidence (D5: confidence rests on Takayama et al. alone).
+- Length against the 10,000-word cap (references, tables and captions included): main text 6,260 + references
+  1,638 = 7,898. About 2,100 words of room.
+- Every reference entry cited; every author-year citation has an entry (McLaren 1957 through Joubert-Laurencin;
+  Charlot through Frank; Thomas & Johnston named without a year, as cited by Lasseter).
+- New anchors checked against cards this session: Farmer & Harding (profit motive lowers willingness to pay);
+  Frank p. 3 and p. 85; Lewis et al. p. 8; May, Dean & Barnard p. 332; Kahneman & Klein p. 524; Zacks et al.
+  locus 21 (recall before a boundary); Wallat et al. entry from the card.
+- Open for submission: anonymise self-citations (Hunt 2026b–d) for double-anonymous review; British spelling and
+  single quotes at copyedit; the TIES AI-use rule (venue/TIES.md §7).

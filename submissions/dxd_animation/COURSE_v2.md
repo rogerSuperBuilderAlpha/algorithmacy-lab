@@ -165,7 +165,7 @@ The study carries the course's four topics in one design: perception in where bo
 1. VERIFY: instructor's name and title as the course lists them, and the due date.
 2. FLAG (S10 §2): "Designer and buyer both knew the end goal" — Lee & Ariely (2006) show shoppers arriving with unformed goals long before agents. The drafted paragraph after it reframes the case as goal formation (R16); you may prefer to cut or soften this sentence.
 3. FLAG (S10 §2): Weinmann et al. (2016) is cited for a site "engineered to push raincoat conversions"; the IS nudging literature separates sales recommenders and dark patterns from nudging (bartosiak2026toward, §2.3.1, p. 7).
-4. FLAG F7–F10 (carried from v1): Burrell's term is "technical illiteracy"; D. Stark & Vanden Broeck write "activities"; give initials for the two Starks; Ananny & Crawford's argument concerns accountability (abstract read only).
+4. FLAG F7–F10 (carried from v1): Burrell's term is "technical illiteracy"; D. Stark & Vanden Broeck write "activities"; give initials for the two Starks; Ananny & Crawford's argument concerns accountability (abstract read only). Stark & Vanden Broeck (2024) and Burrell (2016) have no cards in this paper's library; check these sentences against the sources before submission.
 5. FLAG F2–F3: Stark argues rather than demonstrates (changed); Silvio's definition reaches the library only through Stark (Silvio unread).
 6. VERIFY: Hunt (2026c) is a manuscript; give page or section numbers for the two quotations.
 7. FLAG: Saenger (1997) is not held (no Bentley e-book); it is cited only for the history, as the proposal cites it. Rayner, Fischer & Pollatsek (1998) is owed (ScienceDirect CAPTCHA) and is not cited until read.
