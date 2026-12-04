@@ -45,7 +45,7 @@ Depth upgrades here: `thomas1981illusion`, `silvio2019puppets`, `silvio2010anima
 | F24 | Jarrahi & Sutherland 2019 | jarrahi2019algorithmic | monograph | full_text |
 | F24 | Jarrahi & Sutherland 2019 | jarrahi2021algorithmic | monograph | full_text |
 | F25 | Sarter & Woods 1995 | sarterwoods1995 | designeth | abstract_only |
-| F25 | Lee & See 2004 | — | — | — |
+| F25 | Lee & See 2004 | lee2004trust; leesee2004 | dxdfound; designeth | full_text (corrected at S1: S0's title pattern missed it) |
 | F25 | Endsley 1995 | — | — | — |
 | F25 | Wickens MRT 2002 | — | — | — |
 | F25 | Wickens SEEV | — | — | — |
