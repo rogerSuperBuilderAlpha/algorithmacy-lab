@@ -2,7 +2,7 @@
 
 *Written by `tools/check_dois.py`. Metadata only: the registered title and year against the card.*
 
-Cards with a DOI: 223. ok: 223. year differs: 0; TITLE MISMATCH: 0; NOT FOUND: 0; ERROR: 0. Cards with no DOI: 15.
+Cards with a DOI: 240. ok: 240. year differs: 0; TITLE MISMATCH: 0; NOT FOUND: 0; ERROR: 0. Cards with no DOI: 16.
 
 ## Rows needing a look
 
@@ -24,6 +24,7 @@ Cards with a DOI: 223. ok: 223. year differs: 0; TITLE MISMATCH: 0; NOT FOUND: 0
 | `mccloud1993understanding` | https://openlibrary.org/works/OL276032W |
 | `mumaw2001analysis` | (no identifier) |
 | `sheridan2002humans` | https://openlibrary.org/works/OL4274945W |
+| `sun2026when` | https://arxiv.org/abs/2606.25489 |
 | `thomas1981illusion` | (no identifier) |
 | `vaithilingam2025semantic` | https://arxiv.org/abs/2504.09283 |
 | `wells1998understanding` | https://openlibrary.org/works/OL2708440W |
