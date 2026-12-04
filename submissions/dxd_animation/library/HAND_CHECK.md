@@ -228,3 +228,4 @@ Detail in `hand_check/part7.md`.
 |---|---|---|---|
 | F23 batch 1 | 2026-12-04 | hur2026converting, zhu2026just, sun2026when, xiao2025streaming, epstein2015search, zacks2009segmentation, zhou2025thoughtful, ploetzner2021when | 8 index |
 | F23 batch 2 | 2026-12-04 | rayner2016so, harvey2018reading, kang1989reading, masson1983conceptual, berney2016does | 5 index |
+| F25/F24 batch 3 | 2026-12-04 | berger2026beyond, marusich2026human, benk2026same, peters2025interacting, inderst2012competition | 5 index |

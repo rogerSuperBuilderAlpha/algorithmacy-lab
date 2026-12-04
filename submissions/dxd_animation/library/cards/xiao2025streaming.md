@@ -17,7 +17,7 @@ role: support
 load: load-bearing
 read_depth: full_text
 object_read: "version: arXiv preprint v2, not the ACM version of record (page 1 margin stamp 'arXiv:2504.17999v2 [cs.HC] 23 Jul 2025'; 13 pages by form-feed count; printed byline 'Chang Xiao' and 'Brenda Z. Yang'; two-column ACM layout); the APA and metadata are from the Crossref record for the UIST '25 paper (crossref.json); place: ~/iit-playground/dxd_animation_local/pdfs/xiao2025streaming/ (xiao2025streaming.pdf + xiao2025streaming.txt + crossref.json + sha256.txt); date: 2026-12-04; sha256: aa4e954db0bdd2d809dd9a838d892744be833da522a228e50a221f729edaf408 (recomputed with shasum -a 256; matches sha256.txt); card written by an Opus 5.5 writer (S5, run dxda-lib-2026-12e)"
-verified: yes
+verified: verified
 verified_against: "arXiv v2 PDF (sha256 aa4e954d…, recomputed, matches sha256.txt) with the held layout layer (sha256 48544298…, recomputed) and a fresh reading-order pdftotext layer split by page; crossref.json (UIST '25 record); ../PAPER_v3.md §3, §6 and README.md claim tags; 2026-12-04, S6 verifier, Opus 5.5"
 prior_cards: [xiaoyang2025 (spaces)]
 status: candidate

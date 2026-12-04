@@ -36,3 +36,19 @@ Quote check: 99 found, 0 problems. Decisive loci hand-checked with lines joined:
 **Lead decisions on the verifier's items.** (1) Schotter: as above. (2) Berney Table A1 pacing labels: left [unverified] on the card; the review cites only the Table 3 values and the between-study limit. (3) Bétrancourt & Tversky (2000) wording: goes to the review as a check Roger owes before PAPER §3.1 quotes it (the original is not held). (4) H2 clause-break control: goes to the review as a design fix (Masson p. 273; Zhu loci 17–18).
 
 Verdicts: 5 index, 0 hold.
+
+## Batch 3 (S5 writer batch 3; S6 verifier: 5 corrected)
+
+Quote check: 143 found, 3 found-partial, 15 not-found before ligature mapping. Every Inderst miss is the working paper's font encoding (… = fi, ¤ = ff, ¢ = ffi, ‡ = fl); with that map applied, 35 of 35 quotations are found, and the 3 remaining "misses" are the card's own note fragments. The one Peters miss is a card note. Decisive loci hand-checked with lines joined: Berger "no clear overall patterns" (p. 12); Marusich "Exploratory results" heading; Benk "significantly lowered their thresholds" (text, contradicted by Fig. 3 per S6); Peters "small tendency to worsen" (p. 10); Inderst "crucially depends" (p. 21).
+
+| key | read_depth | verdict | note for the review |
+|---|---|---|---|
+| berger2026beyond | full_text (arXiv v2) | index | low d′ across 10 datasets; the gain came from a procedure (independent judgment first), not a display; explanations gave no clear d′ pattern → raises the bar for P5b |
+| marusich2026human | full_text (arXiv v1) | index | explanations raised reliance without accuracy; discrimination result exploratory; explanation arms also streamed (display confound) |
+| benk2026same | full_text (arXiv v1) | index | design moves c with d′ fixed → supports scoring c; do not cite the over-time threshold claim (text and Fig. 3 disagree) |
+| peters2025interacting | full_text (corrected version) | index | one-time scepticism instruction did not help; a 90→75% accuracy drop went unnoticed in self-reported trust → supports passive notices adding nothing; does not test P4a's staged cue |
+| inderst2012competition | full_text (2011 working paper; WP pages) | index | rival formal account of the triad; disclosure lowers commissions but can lower efficiency and the adviser's information investment (Prop. 7) even with symmetric sellers; customer is a rational Bayesian, so opacity is assumed away |
+
+**Lead decisions on the verifier's items.** Marusich second-author form stays [unverified] on the card (not cited in either paper yet). Peters correction date rests on the PDF; acceptable for a card, check the publisher page before any citation. Benk over-time claim: not to be cited. Index rebuild: S8.
+
+Verdicts: 5 index, 0 hold.
