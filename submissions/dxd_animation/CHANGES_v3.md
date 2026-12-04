@@ -61,3 +61,13 @@ Cut for length, PAPER: Leveson, Vaithilingam et al., Wu & Masson, May & Gamble, 
 - Quotations: every quotation of four or more words in both files (43 COURSE, 71 PAPER) was matched by script against the card loci, the source text layers, the published DXD post and the proposal PDF. The two algorithmacy quotations match `algorithmacy_ot/manuscript/sbs_schoeneborn2026/ASSEMBLED_2026-10-10.md`; "Get to work dry" is not a quotation.
 - References: every entry cited, and every citation has an entry, in both files (Boltz and Charlot cited through secondary sources by design).
 - Not yet run: `auditing-citations` on the whole of both drafts; Roger's read-aloud.
+
+## H. Ruling R24 (4 Dec 2026)
+
+| Ruling | Applied |
+|---|---|
+| The attached proposal (PHD1750 Paper Proposal v2, *Spaces in the Stream*) is the approved one | D1 closed; COURSE Note 11 now asks only for the proposal's date |
+| "algorithmacy is navigating opaque, cooptive, irreducibly triadic environments" | carried into both papers as Roger's sentence, "cooptive" → "co-optive" marked; the PAPER abstract uses it; the Paper 2 divergence flag withdrawn |
+| DXD is this paper's concept, derived from algorithmacy, not part of the dissertation | the "design arm of my dissertation" sentence and its [NEEDS] removed. The Agenda now quotes the approved proposal: its question "sits at the center of my dissertation, which examines how individuals navigate opaque and cooptive environments, a phenomenon I call algorithmacy" (matched to the proposal PDF). A drafted sentence in each paper's algorithmacy section says DXD derives from it |
+
+Counts after R24: COURSE 4,079 body words (Wolfe sentence cut for length); PAPER 9,989 including references.

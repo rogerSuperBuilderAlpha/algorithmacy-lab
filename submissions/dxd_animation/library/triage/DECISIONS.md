@@ -821,3 +821,9 @@ Plan: ~/.claude/plans/agile-prancing-flamingo-of-d2b974b1-0aac-4a41-abdb-b727e47
 Verbatim: "animation means pixelated images telling a story.  the way the user enages is through an image, even when its an image of text.  how that text is displayed, in what order, with what content is animation.  write up both papers. the ournal article AND the paper that confroms to teh course requiremetns"
 
 Applied: the thesis defines animation as a sequence of rendered images that tells a story; text on a screen is an image of text; display, order and content are together the animation. The "no seat for the pacer" argument is withdrawn (SYNTHESIS B1). Both papers rewritten as v3. Open decisions D1, D3, D4, D5 proceed on SYNTHESIS's recommended options and are flagged in the drafts: D1 [NEEDS]; D3 option (c), bounded compatible update with the cue as auxiliary, the "passes Hunt 2026b's test" claim dropped; D4 the R17 names kept, Paper 2's divergence flagged; D5 [NEEDS], study described as a course-scale test, not the triad test.
+
+## R24 (Roger, 4 Dec 2026, on D1, D4, D5)
+
+Verbatim: "the one i attacehd is the approved one.  algorithmacy is navigating opaque, cooptive, irreducibly triadic environments.  DXD is a concept for this paper, not the dissertation and its derivatvie of algorithmacy."
+
+Applied: D1 — the attached PHD1750 Paper Proposal v2 (Spaces in the Stream) is the approved proposal; Note 11 withdrawn. D4 — algorithmacy defined as navigating opaque, co-optive, irreducibly triadic environments, in both papers; the Paper 2 divergence flag withdrawn. D5 — DXD is this paper's concept, derived from algorithmacy, not a dissertation paper; the "design arm of my dissertation" sentence and its [NEEDS] withdrawn.
