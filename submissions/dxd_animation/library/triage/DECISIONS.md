@@ -846,3 +846,10 @@ Applied: D1 — the attached PHD1750 Paper Proposal v2 (Spaces in the Stream) is
 - **Upgrades (2):** U1 bernheim1986common (the research note is "reconstructed from working knowledge"; it must not be cited until this upgrade is read); U2 luguri2021shining (OA). U3 hargittai2020black is held at full text in monograph → pointer, not upgrade.
 - **Pointers that bear on P2a and must reach the review:** salvi2026, wadi2026whom, tang2025ads, wu2026ads, loewenstein2014disclosure, plus the 46 keys in RUN7_B's pointer list.
 - Running tally against the run ceiling of 50: F23 15 + 4, F24 8 + 2 = 29.
+
+### F25 (`triage/RUN7_C.md`)
+
+- **Approved as new cards (9):** ranks 1–8 (sorkin1985systems, berger2026beyond, stanislaw1999calculation, sarter1995how, endsley1995out, marusich2026human, benk2026same, endsley1995toward) and rank 12 peters2025interacting (it cuts against vigilance notices, which the review must weigh against vicente2026warning-type evidence).
+- **Reserve:** ranks 9–10 (Wickens et al. 2003 SEEV; Wickens 2002). **Skip:** rank 11 Green & Swets 1966 (book; Stanislaw & Todorov 1999 carries the computations the study needs).
+- **Upgrades:** none this run. U1 norman1986cognitive needs the CRC e-book chapter (Bentley coverage unchecked) → owed in POINTERS; U2 mosier1998automation skipped.
+- Tally: F23 15+4, F24 8+2, F25 9 = 38 of the ceiling of 50; F26–F29 get at most 12.

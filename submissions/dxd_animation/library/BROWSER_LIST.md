@@ -126,3 +126,16 @@ After five downloads Chrome stopped saving script- and navigation-triggered down
 | qin2026when | 10.2139/ssrn.6469218 | AI ad disclosure placement | SSRN download (free account may be required: Roger only) |
 | bernheim1986common | 10.2307/1912844 | common agency (triad structure) | JSTOR via proxy |
 | luguri2021shining | 10.1093/jla/laaa006 | dark patterns, experimental | open access at OUP; scripted fetch refused — save in browser |
+
+## Run 7, F25 (4 Dec 2026)
+
+Held by open route: berger2026beyond, marusich2026human, benk2026same (arXiv), peters2025interacting (Frontiers, CC BY). Bentley proxy for *Human Factors* 1995 (Sarter & Woods) redirected to the abstract page (no full text, or no 1995 coverage). Owed, one save each in Roger's browser or interlibrary loan:
+
+| key | DOI | for | route |
+|---|---|---|---|
+| sorkin1985systems | 10.1207/s15327051hci0101_2 | SDT for monitoring automation (the study's d′/c framing) | T&F via proxy |
+| stanislaw1999calculation | 10.3758/bf03207704 | computing d′ and c (study method) | Springer via proxy (Masson 1983 came this way today) |
+| sarter1995how | 10.1518/001872095779049516 | mode awareness (cognition move, P4) | SAGE: proxy gave abstract only; check Primo for another platform |
+| endsley1995out | 10.1518/001872095779064555 | out-of-the-loop (action move) | SAGE, as above |
+| endsley1995toward | 10.1518/001872095779049543 | situation awareness theory | SAGE, as above |
+| norman1986cognitive (upgrade) | 10.1201/9780367807320-3 | gulfs of execution and evaluation | CRC e-book chapter; Primo |

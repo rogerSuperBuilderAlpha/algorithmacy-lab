@@ -1493,3 +1493,40 @@ F29 note: the novelty sentence must now be read against González & Kasper (1997
 | 2026-12-04 | F24 | crossref | algorithmic awareness literacy measurement scale | 20 | 10.33767/osf.io/yhf4a_v1; 10.1080/15456870.2026.2766888; 10.2478/bsrj-2026-0009 |
 | 2026-12-04 | F24 | semanticscholar | algorithmic awareness literacy measurement scale | 0 | HTTPError: HTTP Error 429:  |
 | 2026-12-04 | F24 | arxiv | algorithmic awareness literacy measurement scale | 10 | arxiv:2603.29238v1; arxiv:2604.15320v1; arxiv:2212.01569v1 |
+
+### F25 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F25 | openalex | mode awareness mode error automation supervisory control | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F25 | crossref | mode awareness mode error automation supervisory control | 20 | 10.1201/9781315568935-15; 10.1518/001872095779049516; 10.1201/9780203910856.ch9 |
+| 2026-12-04 | F25 | semanticscholar | mode awareness mode error automation supervisory control | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F25 | arxiv | mode awareness mode error automation supervisory control | 10 | arxiv:2506.14195v3; arxiv:1504.07702v4; arxiv:1506.01665v2 |
+| 2026-12-04 | F25 | openalex | trust in automation appropriate reliance calibration | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F25 | crossref | trust in automation appropriate reliance calibration | 20 | 10.1080/00140139.2026.2767601; 10.1518/hfes.46.1.50.30392; 10.2139/ssrn.6976919 |
+| 2026-12-04 | F25 | semanticscholar | trust in automation appropriate reliance calibration | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F25 | arxiv | trust in automation appropriate reliance calibration | 10 | arxiv:2203.12318v1; arxiv:2106.16106v1; arxiv:2009.11890v1 |
+| 2026-12-04 | F25 | openalex | situation awareness theory dynamic systems | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F25 | crossref | situation awareness theory dynamic systems | 20 | 10.4324/9781315087924-3; 10.4324/9781315092898-13; 10.1201/9781315577654-6 |
+| 2026-12-04 | F25 | semanticscholar | situation awareness theory dynamic systems | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F25 | arxiv | situation awareness theory dynamic systems | 10 | arxiv:9311011v2; arxiv:2406.04956v1; arxiv:1804.05119v2 |
+| 2026-12-04 | F25 | openalex | out-of-the-loop performance problem automation | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F25 | crossref | out-of-the-loop performance problem automation | 20 | 10.1016/b978-0-12-811926-6.00075-0; 10.1016/b978-0-12-811926-6.00054-3; 10.1518/001872095779064555 |
+| 2026-12-04 | F25 | semanticscholar | out-of-the-loop performance problem automation | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F25 | arxiv | out-of-the-loop performance problem automation | 10 | arxiv:2308.13875v1; arxiv:1002.1149v1; arxiv:2011.03117v3 |
+| 2026-12-04 | F25 | openalex | multiple resource theory attention performance prediction | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F25 | crossref | multiple resource theory attention performance prediction | 20 | 10.1201/9781420063363.ch8; 10.1201/9780429059261-8; 10.4135/9781483328768.n6 |
+| 2026-12-04 | F25 | semanticscholar | multiple resource theory attention performance prediction | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F25 | arxiv | multiple resource theory attention performance prediction | 10 | arxiv:1002.1144v1; arxiv:9707234v2; arxiv:1705.02544v3 |
+| 2026-12-04 | F25 | openalex | SEEV model attention allocation salience effort expectancy value | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F25 | crossref | SEEV model attention allocation salience effort expectancy value | 20 | 10.1177/00187208211060586; 10.17077/drivingassessment.1509; 10.1177/1071181320641081 |
+| 2026-12-04 | F25 | semanticscholar | SEEV model attention allocation salience effort expectancy value | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F25 | arxiv | SEEV model attention allocation salience effort expectancy value | 10 | arxiv:2604.11501v2; arxiv:2505.10574v2; arxiv:2210.12330v1 |
+| 2026-12-04 | F25 | openalex | signal detection theory human monitor automated aid | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F25 | crossref | signal detection theory human monitor automated aid | 20 | 10.62717/2221-4550-2025-1-098; 10.4135/9781483380810.n557; 10.1007/978-1-4612-0187-8_3 |
+| 2026-12-04 | F25 | semanticscholar | signal detection theory human monitor automated aid | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F25 | arxiv | signal detection theory human monitor automated aid | 10 | arxiv:2609.02455v1; arxiv:2202.04977v3; arxiv:2209.09724v1 |
+| 2026-12-04 | F25 | openalex | signal detection human oversight AI output error detection | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F25 | crossref | signal detection human oversight AI output error detection | 20 | 10.31234/osf.io/ke256; 10.1007/s11023-024-09701-0; 10.64388/ire1725653 |
+| 2026-12-04 | F25 | semanticscholar | signal detection human oversight AI output error detection | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F25 | arxiv | signal detection human oversight AI output error detection | 10 | arxiv:2605.16278v1; arxiv:2504.16770v1; arxiv:2504.14689v1 |
