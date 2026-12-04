@@ -853,3 +853,14 @@ Applied: D1 — the attached PHD1750 Paper Proposal v2 (Spaces in the Stream) is
 - **Reserve:** ranks 9–10 (Wickens et al. 2003 SEEV; Wickens 2002). **Skip:** rank 11 Green & Swets 1966 (book; Stanislaw & Todorov 1999 carries the computations the study needs).
 - **Upgrades:** none this run. U1 norman1986cognitive needs the CRC e-book chapter (Bentley coverage unchecked) → owed in POINTERS; U2 mosier1998automation skipped.
 - Tally: F23 15+4, F24 8+2, F25 9 = 38 of the ceiling of 50; F26–F29 get at most 12.
+
+### F26 (`triage/RUN7_D.md`)
+
+- **Cards approved (3):** lachman1997animist (novelty check, F29's anchor; MIT DSpace needs Roger's browser), rayner1998unspaced (spaces removed → rate fell; ScienceDirect CAPTCHA → Roger or ILL, never attempted), kaplin1999puppet (card if a copy can be had; else pointer).
+- **Upgrades:** U1 silvio2019puppets (ch. 1 with notes) and U2 silvio2010animation approved, owed to the browser list: they settle where the definition the papers attribute to Silvio actually appears (p. 52 is the last page of ch. 1; neither record contains the words). Until read, the papers should cite the definition "as quoted in Stark, 2024".
+- **U3 thomas1981illusion: D5 governs** (cited only through Lasseter 1987 and Chang & Ungar 1993; no copy). The brief's "prefer upgrades" yields to D5. U4 lamarre2009anime skipped (not cited).
+- **Correction to D5's wording:** D5 says Silvio 2019 and 2010 are "held and carded"; they are carded at metadata and abstract depth only, not held in full. D5's conclusion for Thomas & Johnston stands; for Silvio it is superseded by U1–U2 above.
+- **Pointers:** saenger1997space (history only), stark2024principles and burrell2016how (both full_text in the monograph library). Those two cards confirm PAPER_v3/COURSE_v3 §1 Note 3: the sources say "activities" (Stark & Vanden Broeck, abstract) and "technical illiteracy" (Burrell, abstract), not "behaviors" and "technical specialization". Already flagged in Note 3 (F7–F10); the review restates it as a confirmed wrong fact.
+- **Metadata fixes owed (no copy needed, S8):** thomas1981illusion subtitle and publisher (Abbeville, OL4266737M); lamarre2009anime subtitle (OL24115832M).
+- **Git:** RUN7_B/C paraphrase D2 as "commit nothing"; D2 is "commit locally per stage, never push". Lead commits at stage end.
+- Tally: 38 + 3 = 41 of 50; F27–F29 get at most 9.

@@ -139,3 +139,13 @@ Held by open route: berger2026beyond, marusich2026human, benk2026same (arXiv), p
 | endsley1995out | 10.1518/001872095779064555 | out-of-the-loop (action move) | SAGE, as above |
 | endsley1995toward | 10.1518/001872095779049543 | situation awareness theory | SAGE, as above |
 | norman1986cognitive (upgrade) | 10.1201/9780367807320-3 | gulfs of execution and evaluation | CRC e-book chapter; Primo |
+
+## Run 7, F26 (4 Dec 2026)
+
+| key | id | for | route |
+|---|---|---|---|
+| lachman1997animist | hdl 1721.1/61831 | novelty check (§8): animism in interface design | MIT DSpace, open; repository refused scripted requests (429) — save PDF in browser |
+| rayner1998unspaced | 10.1016/s0042-6989(97)00274-5 | spaces removed slows reading ~50% (§3.2 premise) | ScienceDirect via proxy (bot check shown to scripts; Roger's browser) |
+| kaplin1999puppet | see RUN7_D | many animators per object (c7) | Bentley Primo / ILL |
+| silvio2019puppets (ch. 1 + notes) | 10.1515/9780824880989 | where the animation definition appears (p. 52?) | De Gruyter e-book via Primo |
+| silvio2010animation | 10.1111/j.1548-1395.2010.01078.x | same | Wiley via proxy |
