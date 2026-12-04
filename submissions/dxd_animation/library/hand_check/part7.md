@@ -52,3 +52,18 @@ Quote check: 143 found, 3 found-partial, 15 not-found before ligature mapping. E
 **Lead decisions on the verifier's items.** Marusich second-author form stays [unverified] on the card (not cited in either paper yet). Peters correction date rests on the PDF; acceptable for a card, check the publisher page before any citation. Benk over-time claim: not to be cited. Index rebuild: S8.
 
 Verdicts: 5 index, 0 hold.
+
+## Batch 4 (F27; S6 verifier: 4 corrected)
+
+Quote check: 98 found, 3 found-nospace, 3 found-partial, 12 not-found. Every miss read: Yildirim's 9 are ligature renderings (U+FFFD; with ligatures mapped, 27 of 27 found); Erlei's and Biswas's are the cards' own notes on line-end hyphens and page breaks, or quotations split across a page break whose halves the verifier found on each page. Numbers hand-checked: Erlei 12.5% (Table 2 layout line 478); Hale "The buyer was AI." (p. 4); Biswas Table 9 β = 0.041, "n.s. effect: 𝑝 = .414" (p. 18, per-page layer; the italic-maths characters defeat a plain grep on the full layer).
+
+| key | read_depth | verdict | note for the review |
+|---|---|---|---|
+| hale2026ai | full_text (arXiv v1) | index | not a test of P6: one human per dispute (buyer always GPT-4o); joint gains marginal (p = .056), impasse unchanged |
+| erlei2022for | full_text (ACM, CC BY) | index | shapes the P6 design, not its direction: measure acceptance first (12.5% chose the AI delegate), count failed deals, do not assign counterparts |
+| yildirim2023investigating | full_text (arXiv copy, version [unverified]) | index | P7 premise narrowed: guidelines used after testing and for teaching and persuasion; no comparison condition |
+| biswas2026belief | full_text main text (arXiv v1) | index | supports P4c's premise (updating at 0.52 of the Bayesian step) but tests neither announced nor unannounced within-task change; within-person carry-over not detected (p = .414) |
+
+**Lead decisions.** (1) Biswas instructions on OSF: leave [unverified]; the review cites Biswas only for the updating rate. (2) Erlei: the review uses it for P6's design, not as counter-evidence to P6's direction. (3) Hale and Biswas versions: cite as arXiv preprints, or check the published text first.
+
+Verdicts: 4 index, 0 hold.
