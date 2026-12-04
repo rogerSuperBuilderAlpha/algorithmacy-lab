@@ -110,3 +110,19 @@ Bentley session in Chrome. Held: rayner2016so, harvey2018reading (SAGE), kang198
 | huff2012visual | 10.1080/13506285.2012.705359 | p4b/p5b: detection impaired at event boundaries (counter-case) | **not licensed** (T&F "Get Access"): interlibrary loan or author copy |
 | tversky2002animation | 10.1006/ijhc.2002.1017 | r23/m1: animation vs static | **not licensed** (ScienceDirect, no full-text access): interlibrary loan or author copy |
 | simons2005change | 10.1016/j.tics.2004.11.006 | p4b: change blindness review | **not licensed** ("Bentley University does not subscribe"): interlibrary loan or author copy |
+
+## Run 7, F24 (4 Dec 2026)
+
+After five downloads Chrome stopped saving script- and navigation-triggered downloads in this session (no prompt was shown, and none was answered). Held by open route: inderst2012competition (open copy, 47 pp; the writer confirms the version). The rest need one save each in Roger's browser via the Bentley proxy, or interlibrary loan:
+
+| key | DOI | for | route |
+|---|---|---|---|
+| cain2005dirt | 10.1086/426699 | P2a rival: perverse effects of disclosing conflicts | U Chicago Press via proxy (`www-journals-uchicago-edu.ezp.bentley.edu/doi/pdf/10.1086/426699`) |
+| loewenstein2011limits | 10.1257/aer.101.3.423 | P2a rival: limits of disclosure | AEA via proxy (`pdfplus` path returned 404; use the article page's PDF link) |
+| sah2019understanding | 10.1016/j.joep.2018.10.010 | replication of the disclosure effect | ScienceDirect via proxy |
+| benshahar2014more | 10.1515/9781400850389-005 | P2a rival: mandated disclosure fails (ch. 4) | De Gruyter e-book via Primo (holding unchecked) |
+| inderst2012how | 10.1016/j.jfineco.2012.01.006 | conflicted advice and regulation | ScienceDirect via proxy |
+| cain2011when | 10.1086/656252 | mechanism of the perverse effect | Journal of Consumer Research (OUP/Chicago) via proxy |
+| qin2026when | 10.2139/ssrn.6469218 | AI ad disclosure placement | SSRN download (free account may be required: Roger only) |
+| bernheim1986common | 10.2307/1912844 | common agency (triad structure) | JSTOR via proxy |
+| luguri2021shining | 10.1093/jla/laaa006 | dark patterns, experimental | open access at OUP; scripted fetch refused — save in browser |

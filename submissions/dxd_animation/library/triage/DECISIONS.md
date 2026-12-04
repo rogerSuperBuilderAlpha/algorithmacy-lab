@@ -838,3 +838,11 @@ Applied: D1 — the attached PHD1750 Paper Proposal v2 (Spaces in the Stream) is
 - **Pointers:** steyvers2025large, fernandes2026explaining, salvi2026, tan2026impact, gonzalez1996does.
 - **Open item 1** (OpenAlex/S2 rerun) is queued for 00:15 GMT 5 Dec (task bpr6nxk3o); hits are screened as a supplement, not a re-triage.
 - **Git (open item 5):** standing ruling D2 (local commits, never push) governs this run over the repo CLAUDE.md push rule.
+
+### F24 (`triage/RUN7_B.md`)
+
+- **Approved as new cards (8):** ranks 1–8: cain2005dirt, loewenstein2011limits, sah2019understanding, inderst2012competition, benshahar2014more (ch. 4), qin2026when, inderst2012how, cain2011when. These are the conflicted-advice and disclosure rivals the papers do not yet name.
+- **Held in reserve (ceiling):** ranks 9–12 (peer2021improving, lacko2010failure, hong2026user, park2026awareness) — carded only if the run ends under its ceiling of 50; ranks 13–14 skipped.
+- **Upgrades (2):** U1 bernheim1986common (the research note is "reconstructed from working knowledge"; it must not be cited until this upgrade is read); U2 luguri2021shining (OA). U3 hargittai2020black is held at full text in monograph → pointer, not upgrade.
+- **Pointers that bear on P2a and must reach the review:** salvi2026, wadi2026whom, tang2025ads, wu2026ads, loewenstein2014disclosure, plus the 46 keys in RUN7_B's pointer list.
+- Running tally against the run ceiling of 50: F23 15 + 4, F24 8 + 2 = 29.
