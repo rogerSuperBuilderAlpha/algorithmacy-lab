@@ -219,3 +219,12 @@ Run 3 total at S7: 65 cards hand-checked (31 batch 1 + 34 batch 2), 65 index (ch
 | owed (writer Fable, verifier Fable, different agents) | 2026-12-03 | jiang2026design, zachary1986cognitively, novick2011communicative, garciagarcia2018seeing | 4 index (jiang, novick: reading-order layers added; zachary: a scan, OCR layer added at S4; garciagarcia: filing under character vs decision craft is Roger's call) |
 
 Run 3 total after the owed cards: 69 cards hand-checked, 69 index (ceiling 70).
+
+## Run 7 (`dxda-lib-2026-12e`), lead Opus 5.5
+
+Detail in `hand_check/part7.md`.
+
+| batch | date | cards | verdicts |
+|---|---|---|---|
+| F23 batch 1 | 2026-12-04 | hur2026converting, zhu2026just, sun2026when, xiao2025streaming, epstein2015search, zacks2009segmentation, zhou2025thoughtful, ploetzner2021when | 8 index |
+| F23 batch 2 | 2026-12-04 | rayner2016so, harvey2018reading, kang1989reading, masson1983conceptual, berney2016does | 5 index |

@@ -18,3 +18,21 @@ Quote check after reading-order layers: 218 found, 4 found-partial, 24 not-found
 | ploetzner2021when | full_text | d = 2.33; "rather limited" (attributed to earlier meta-analyses) | index | animation wins for motion, static for arrangement: display choice depends on what must be seen |
 
 Verdicts: 8 index, 0 hold. No card text changed at S7.
+
+## Batch 2 (S5 writer batch 2; S6 verifier: 5 corrected)
+
+Quote check: 99 found, 0 problems. Decisive loci hand-checked with lines joined: Rayner "do not markedly undermine text understanding" (p. 27); Harvey F = 32.33, t = 4.78; Kang F = 33.48; Masson F = 5.42 and "could produce even better comprehension" (p. 273); Berney g = 0.309, −0.120, 0.226, 59.3%.
+
+| key | read_depth | verdict | note for the review |
+|---|---|---|---|
+| rayner2016so | full_text | index | narrows P0: at normal rates, losing look-back and preview barely hurts understanding; costs come from rate and lost sentence-end pauses |
+| harvey2018reading | full_text | index | supports the display arm on inference, but static was also reader-paced (pace and visibility confounded) |
+| kang1989reading | full_text (OCR) | index | against display form (52–57%, n.s.), for rate (confounded with time); preference moved without comprehension (P5a's shape) |
+| masson1983conceptual | full_text (OCR) | index | sentence-end pauses improved comprehension at equal word time; Masson's untested suggestion that clause breaks could help more bears on §7.4's clause-break control |
+| berney2016does | full_text (HTML, section loci) | index | small, heterogeneous animation effect (g = 0.226); system pacing helped, learner control did not → no support for H5, between-study only |
+
+**Schotter discrepancy, resolved by reading the primary.** Rayner et al. (2016, p. 18) retell Schotter et al. (2014) as "75% accuracy" against "around 50% accuracy—chance performance". Schotter et al.'s own text gives 84% (normal reading, with a regression) against 71% (trailing mask, no regression; b = −0.75, z = 4.03, p < .001), and, in the speculative ambiguous-sentence discussion, 84% against 56% (p. 1224). The Rayner retelling matches neither. Neither PAPER_v3 nor COURSE_v3 cites these figures (grep for "75%", "50%": no hits), so no fix is owed in the papers; cite Schotter directly, never through Rayner. Note kept on the Rayner card.
+
+**Lead decisions on the verifier's items.** (1) Schotter: as above. (2) Berney Table A1 pacing labels: left [unverified] on the card; the review cites only the Table 3 values and the between-study limit. (3) Bétrancourt & Tversky (2000) wording: goes to the review as a check Roger owes before PAPER §3.1 quotes it (the original is not held). (4) H2 clause-break control: goes to the review as a design fix (Masson p. 273; Zhu loci 17–18).
+
+Verdicts: 5 index, 0 hold.
