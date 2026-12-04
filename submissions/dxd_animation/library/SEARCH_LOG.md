@@ -1395,3 +1395,64 @@ are these 27, run through `tools/search.py`'s own `main()` with its source list 
 session scratchpad, not in the repo); 568 new hits were appended to `search/<facet>.jsonl`. Semantic Scholar still
 answered HTTP 429 at 19:32 EST; its 54 legs are not run.
 | 2026-12-03 | — | semanticscholar | probe ×3, 20 s apart (19:34–19:35 EST) | 0 | HTTP 429 each time (unauthenticated pool); 54 owed legs not run |
+
+## Run 7 (`dxda-lib-2026-12e`), Consensus legs, 2026-12-04 (lead)
+
+Leads only (abstract records; nothing here may enter a draft until carded). Top records by facet:
+
+| facet | query | n | top records (DOI) |
+|---|---|---|---|
+| F23 | effect of LLM chatbot streaming speed or token-by-token display on user reading, comprehension or trust | 15 | Zhu et al. 2026 Just-in-Time tokens 10.1145/3772363.3798936; Zhou, Gallagher & Sterman 2025 text presentation speed 10.1145/3698061.3726907; Xiao & Yang 2025 10.1145/3746059.3747721; Liu et al. 2024 Andes 10.48550/arxiv.2404.16283; Sun et al. 2026 rationale format 10.1145/3772363.3798613; Fernandes et al. 2026 reasoning traces 10.48550/arxiv.2605.25856; Steyvers et al. 2025 calibration gap 10.1038/s42256-024-00976-7; Ding et al. 2025 citations and trust 10.1609/aaai.v39i22.34550; Villavicencio et al. 2026 uncertainty granularity 10.1145/3805689.3812329 |
+| F25 | signal detection theory sensitivity and response bias in human evaluation of AI advice errors | 15 | Langer et al. 2024 10.1007/s11023-024-09701-0 (pointer `langer2024effective`?); Berger et al. 2026 10.48550/arxiv.2603.29866; Peters & Scharlau 2025 10.3389/fpsyg.2025.1574809; Benk & Miller 2026 10.48550/arxiv.2603.15824; Zijlstra & Payne 2025 10.1080/0144929x.2025.2478277; Vicente & Matute 2026 10.1186/s41235-026-00726-w; Braun et al. 2023 10.1080/12460125.2023.2260518 |
+| F23/F24 | position and order effects in LLM or conversational agent product recommendations on consumer choice | 15 | Salvi, Cuevas & Horta Ribeiro 2026 commercial persuasion 10.48550/arxiv.2604.04263; Wadi & Ma 2026b position bias 10.48550/arxiv.2608.22697; Allouah et al. 2026 ACES 10.1145/3774904.3792943; Guo et al. 2023 order effects in recommenders 10.1145/3557886; Hur, Woolley & Tu 2026 presentation order and commitment 10.1007/s11747-026-01150-8; Hong et al. 2026 agentic recommendation markets 10.48550/arxiv.2607.25253; Yin et al. 2026 10.1093/pnasnexus/pgag246 |
+
+## Run 7, Scholar Gateway leg, 2026-12-04 (lead)
+
+Three queries (F23 animation vs static and segmenting; F24 conflicted intermediaries and disclosure; F25 mode awareness and automation surprises) returned `ACCESS_DENIED: Access denied`. Leg not run. Not retried; logged as a gap.
+
+## Run 7, Consensus legs F27–F29, 2026-12-04 (lead)
+
+| facet | query | n | in registry | new leads (DOI) |
+|---|---|---|---|---|
+| F29 | selecting animation techniques or principles for user interface design based on the user's decision-making needs | 20 | gonzalez1996does, novick2011communicative | **González & Kasper 1997 Decision Sciences 10.1111/j.1540-5915.1997.tb01332.x (nearest neighbour: animation properties chosen for decision quality)**; Schlienger et al. 2007 10.1007/978-3-540-74796-3_20 (comprehension of changes); Ávila Muñoz et al. 2021 10.12840/issn.2255-4165.030; Liddle 2016 10.1145/2987592.2987614; Almaral Martínez et al. 2023 10.1145/3591156.3591180; Jiang et al. 2026 10.1186/s41235-026-00724-y; Aysolmaz & Reijers 2021 10.1016/j.im.2021.103478; Lanini-Maggi et al. 2015 10.3138/cart.51.1.3176 |
+| F27 | how consumers update mental models of an AI agent or recommender's behavior over repeated interactions | 15 | — | Biswas, Erlei & Gadiraju 2026 CHI 10.1145/3772318.3790775 (conservative updating, beliefs carry across tasks); Li & Steyvers 2026 10.48550/arxiv.2603.22634; Kahr et al. 2024 10.1145/3686164; Gero et al. 2020 10.1145/3313831.3376316; Bilgihan et al. 2026 10.1002/mar.70165 |
+| F28 | screen reader users' access to streamed or dynamically updated text from conversational AI and ARIA live regions | 14 | — | Choi & Fischer 2026 CUI 10.1145/3816046.3816209; Thiessen & Treviranus 2010 10.1080/15367960903385813; Kanchi, So & Gajos 2026 10.48550/arxiv.2609.22799; Phutane et al. 2023 10.1145/3597638.3608404 |
+
+F29 note: the novelty sentence must now be read against González & Kasper (1997) as well as Lachman (1997). González (1996) is already carded (`gonzalez1996does`).
+
+### F23 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F23 | openalex | rapid serial visual presentation reading comprehension regressions | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F23 | crossref | rapid serial visual presentation reading comprehension regressions | 20 | 10.4324/9780429505379-5; 10.1007/978-1-4939-2993-1_4; 10.1364/navs.1988.thd2 |
+| 2026-12-04 | F23 | semanticscholar | rapid serial visual presentation reading comprehension regressions | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F23 | arxiv | rapid serial visual presentation reading comprehension regressions | 10 | arxiv:1908.01699v1; arxiv:2404.07720v2; arxiv:2211.07040v2 |
+| 2026-12-04 | F23 | openalex | dynamically displayed text scrolling reading comprehension | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F23 | crossref | dynamically displayed text scrolling reading comprehension | 20 | 10.1364/vsia.1995.sub4; 10.1080/01449298908914536; 10.1080/17470218.2017.1363258 |
+| 2026-12-04 | F23 | semanticscholar | dynamically displayed text scrolling reading comprehension | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F23 | arxiv | dynamically displayed text scrolling reading comprehension | 10 | arxiv:2404.07720v2; arxiv:2211.07040v2; arxiv:1909.07145v1 |
+| 2026-12-04 | F23 | openalex | kinetic typography comprehension reading | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F23 | crossref | kinetic typography comprehension reading | 20 | 10.1037/e535242006-001; 10.4324/9780367029302-3; 10.1036/1097-8542.yb110184 |
+| 2026-12-04 | F23 | semanticscholar | kinetic typography comprehension reading | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F23 | arxiv | kinetic typography comprehension reading | 10 | arxiv:2407.14774v1; arxiv:2404.07720v2; arxiv:2211.07040v2 |
+| 2026-12-04 | F23 | openalex | streaming LLM response token rate user comprehension | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F23 | crossref | streaming LLM response token rate user comprehension | 20 | 10.1109/iwqos65803.2025.11143346; 10.1145/3746059.3747721; 10.15439/2024f7639 |
+| 2026-12-04 | F23 | semanticscholar | streaming LLM response token rate user comprehension | 20 | 10.48550/arXiv.2401.12961; 10.1145/3746059.3747721; 10.1109/ICCV51701.2025.01249 |
+| 2026-12-04 | F23 | arxiv | streaming LLM response token rate user comprehension | 10 | arxiv:2606.05868v1; arxiv:2605.11733v1; arxiv:2401.12961v2 |
+| 2026-12-04 | F23 | openalex | animation versus static graphics meta-analysis learning | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F23 | crossref | animation versus static graphics meta-analysis learning | 20 | 10.1016/j.learninstruc.2007.09.013; 10.1111/jcal.12086; 10.1201/b11922-15 |
+| 2026-12-04 | F23 | semanticscholar | animation versus static graphics meta-analysis learning | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F23 | arxiv | animation versus static graphics meta-analysis learning | 10 | arxiv:2502.13372v2; arxiv:1810.08553v4; arxiv:2406.03241v1 |
+| 2026-12-04 | F23 | openalex | segmentation principle learning from animations pausing | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F23 | crossref | segmentation principle learning from animations pausing | 20 | 10.1016/j.compedu.2011.12.024; 10.26481/dis.20120705is; 10.37514/wln-j.2014.39.3.02 |
+| 2026-12-04 | F23 | semanticscholar | segmentation principle learning from animations pausing | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F23 | arxiv | segmentation principle learning from animations pausing | 10 | arxiv:1909.06684v1; arxiv:2011.11052v1; arxiv:2305.09946v3 |
+| 2026-12-04 | F23 | openalex | position bias search results ranking click choice | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F23 | crossref | position bias search results ranking click choice | 20 | 10.17485/ijst/2014/v7i10.32; 10.1145/1341531.1341545; 10.1007/978-3-031-22789-9_5 |
+| 2026-12-04 | F23 | semanticscholar | position bias search results ranking click choice | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F23 | arxiv | position bias search results ranking click choice | 10 | arxiv:2002.12528v1; arxiv:2007.15066v1; arxiv:2307.16060v1 |
+| 2026-12-04 | F23 | openalex | change blindness dynamic scenes film edits detection | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F23 | crossref | change blindness dynamic scenes film edits detection | 20 | 10.16910/jemr.2.2.6; 10.1016/j.aap.2017.01.011; 10.5244/c.27.6 |
+| 2026-12-04 | F23 | semanticscholar | change blindness dynamic scenes film edits detection | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F23 | arxiv | change blindness dynamic scenes film edits detection | 10 | arxiv:1807.04970v1; arxiv:2302.01204v1; arxiv:2509.11168v1 |

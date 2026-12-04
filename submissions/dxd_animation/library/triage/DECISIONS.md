@@ -827,3 +827,14 @@ Applied: the thesis defines animation as a sequence of rendered images that tell
 Verbatim: "the one i attacehd is the approved one.  algorithmacy is navigating opaque, cooptive, irreducibly triadic environments.  DXD is a concept for this paper, not the dissertation and its derivatvie of algorithmacy."
 
 Applied: D1 — the attached PHD1750 Paper Proposal v2 (Spaces in the Stream) is the approved proposal; Note 11 withdrawn. D4 — algorithmacy defined as navigating opaque, co-optive, irreducibly triadic environments, in both papers; the Paper 2 divergence flag withdrawn. D5 — DXD is this paper's concept, derived from algorithmacy, not a dissertation paper; the "design arm of my dissertation" sentence and its [NEEDS] withdrawn.
+
+## Run 7 (`dxda-lib-2026-12e`), S3 approvals (lead, 4 Dec 2026)
+
+### F23 (`triage/RUN7_A.md`)
+
+- **Approved as new cards (15):** ranks 1–15. Pre-approved targets: Rayner 2016, Epstein & Robertson 2015, Ursu 2018, Harvey & Walker 2018, Kang & Muter 1989, Berney & Bétrancourt 2016, Spanjers 2012, Huff et al. 2012, Zhou et al. 2025, Tversky et al. 2002, Guo et al. 2023, Hur et al. 2026, Ploetzner et al. 2021, Simons & Rensink 2005, Masson 1983. Order of carding follows rank. Rows that cut against P0/P4b/P5b (Ursu, Huff, Tversky) are carded *because* they cut against; the cards must state the direction from the text, not from the triage guess.
+- **Skipped:** rank 16 `lee2006using` (manner/emotion, not comprehension or choice).
+- **Upgrades (4):** U1 `zacks2009segmentation` (local text ~/phd1750-litreview/texts/zacks2009.txt); U2 `zhu2026just` (local text ~/phd1750-litreview/texts/zhu2026.txt); U3 `sun2026when`, one card naming both the CHI EA record 10.1145/3772363.3798613 and arXiv:2606.25489, loci from the arXiv text, with the card saying which version each locus comes from; U4 `xiao2025streaming` from arXiv:2504.17999 (the Spaces note's full-text claim is not backed by a held text, so it is carded here).
+- **Pointers:** steyvers2025large, fernandes2026explaining, salvi2026, tan2026impact, gonzalez1996does.
+- **Open item 1** (OpenAlex/S2 rerun) is queued for 00:15 GMT 5 Dec (task bpr6nxk3o); hits are screened as a supplement, not a re-triage.
+- **Git (open item 5):** standing ruling D2 (local commits, never push) governs this run over the repo CLAUDE.md push rule.
