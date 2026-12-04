@@ -1658,3 +1658,106 @@ F29 note: the novelty sentence must now be read against González & Kasper (1997
 | 2026-12-04 | F29 | crossref | character animation mapped to computer interface | 20 | 10.5220/0005672501890197; 10.1002/cav.1824; 10.1002/cav.1693 |
 | 2026-12-04 | F29 | semanticscholar | character animation mapped to computer interface | 0 | HTTPError: HTTP Error 429:  |
 | 2026-12-04 | F29 | arxiv | character animation mapped to computer interface | 10 | arxiv:2504.19056v1; arxiv:2511.22940v3; arxiv:1508.03840v1 |
+
+### F14 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F14 | semanticscholar | goal change during conversational search | 20 | 10.48550/arXiv.2301.04098; 10.3390/mti5090056; 10.48550/arXiv.2406.14051 |
+| 2026-12-04 | F14 | semanticscholar | evolving information need exploratory search | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F14 | semanticscholar | anomalous state of knowledge information need | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F14 | semanticscholar | intent shift multi-turn conversation large language model | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F14 | semanticscholar | preference discovery during choice consumer | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F14 | semanticscholar | goal discovery replanning naturalistic decision making | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F14 | semanticscholar | conversational shopping assistant LLM consumer needs elicitation | 19 | 10.1145/3626772.3661371; 10.1109/ICADEIS65852.2025.10933248; 10.1145/3773078.3841297 |
+| 2026-12-04 | F14 | semanticscholar | ill-defined goals problem solution co-evolution | 20 | 10.1109/TVCG.2025.3633866; 10.1080/10447318.2025.2453003; 10.3390/app10186303 |
+
+### F16 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F16 | semanticscholar | multistakeholder recommender systems | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F16 | semanticscholar | AI shopping agent delegation consumer experiment | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F16 | semanticscholar | agentic commerce platform intermediary | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F16 | semanticscholar | AI agent loyalty conflict of interest user deployer | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F16 | semanticscholar | sponsored recommendations conversational assistant advertising trust | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F16 | semanticscholar | biased intermediary steering consumers platform | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F16 | semanticscholar | algorithmic consumers delegated purchase decisions | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F16 | semanticscholar | human factors multiple stakeholders automation third party | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F16 | semanticscholar | multi-principal AI assistant conflicting interests | 0 | HTTPError: HTTP Error 429:  |
+
+### F20 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F20 | semanticscholar | design by analogy far analogies | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F20 | semanticscholar | structure-mapping analogy | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F20 | semanticscholar | theatre metaphor human-computer interaction design | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F20 | semanticscholar | film techniques interaction design cinematic | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F20 | semanticscholar | craft knowledge interaction design intermediate-level knowledge | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F20 | semanticscholar | game design lessons for user interface design | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F20 | semanticscholar | theory in human factors and ergonomics discipline | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F20 | semanticscholar | theory building ergonomics science conceptual model propositions | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F20 | semanticscholar | design guidelines versus principles designers use study | 20 | 10.1177/19375867231163338; 10.1145/3626464; 10.1115/dmd2024-1044 |
+
+### F15 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F15 | semanticscholar | mode awareness automation surprises mode transition annunciation | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F15 | semanticscholar | AI model update human-AI team backward compatibility user study | 20 | 10.48550/arXiv.2404.05238; 10.48550/arXiv.1906.01148; 10.1145/3696630.3730566 |
+| 2026-12-04 | F15 | semanticscholar | algorithm change announcement platform users awareness adaptation | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F15 | semanticscholar | advance notice automation reliability change trust calibration | 0 | HTTPError: HTTP Error 429:  |
+
+### F17 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F17 | semanticscholar | source attribution citations LLM responses user trust verification | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F17 | semanticscholar | generative search engine citation accuracy user perception | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F17 | semanticscholar | sponsored content disclosure label recognition native advertising | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F17 | semanticscholar | advertising in LLM chatbot responses disclosure user detection | 6 | 10.1145/3770640; 10.2196/92817; 10.48550/arXiv.2409.15436 |
+| 2026-12-04 | F17 | semanticscholar | responsibility attribution AI agent developer user blame experiment | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F17 | semanticscholar | inconsistency across multiple LLM responses user perception reliance | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F17 | semanticscholar | why am I seeing this explanation recommender ad transparency user understanding | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F17 | semanticscholar | process transparency versus outcome explanation algorithmic decision user comprehension | 20 | 10.1007/s10676-022-09623-4; 10.67224/ioasdjbms.2026.v03i02.003; 10.58812/esiscs.v1i02.1073 |
+| 2026-12-04 | F17 | semanticscholar | AI assistant conflict of interest disclosure on whose behalf users | 0 |  |
+
+### F18 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F18 | semanticscholar | mixed-initiative interaction user control commitment agent | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F18 | semanticscholar | co-planning human-AI agents steering verification | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F18 | semanticscholar | intent elicitation clarifying questions LLM agent task specification | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F18 | semanticscholar | user constraints preserved across LLM generation pinned requirements interface | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F18 | semanticscholar | commitment device precommitment decision support system | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F18 | semanticscholar | uncertainty highlighting provisional AI output overreliance | 20 | 10.1145/3706598.3714103; 10.18653/v1/2025.acl-long.1399; 10.48550/arXiv.2601.18033 |
+| 2026-12-04 | F18 | semanticscholar | underspecified prompts LLM user intent requirements specification | 0 | HTTPError: HTTP Error 429:  |
+
+### F19 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F19 | semanticscholar | sycophancy language model user confidence reliance experiment | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F19 | semanticscholar | subjective measures versus objective performance human-AI decision making | 0 | HTTPError: HTTP Error 429:  |
+
+### F21 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F21 | semanticscholar | limited animation key frames in-betweening anime | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F21 | semanticscholar | key animator in-between animator division of labour studio | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F21 | semanticscholar | pose to pose straight ahead animation staging Disney studio history | 0 | HTTPError: HTTP Error 429:  |
+
+### G3 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | G3 | semanticscholar | chatbot as animated character design implications for user decisions | 0 |  |
+| 2026-12-04 | G3 | semanticscholar | selecting animation techniques by user task requirements decision support interface | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | G3 | semanticscholar | animating AI agent actions preview before commit human oversight | 0 | HTTPError: HTTP Error 429:  |
+
+## 2026-12-04, Semantic Scholar owed legs (earlier runs F21, G3, …)
+
+Retry loop got HTTP 200 once on its probe, then 429 on the owed queries themselves; 0 new hits. The legs stay owed; the 5 Dec rerun covers run-7 facets only.
