@@ -144,10 +144,12 @@ Held by open route: berger2026beyond, marusich2026human, benk2026same (arXiv), p
 
 | key | id | for | route |
 |---|---|---|---|
-| lachman1997animist | hdl 1721.1/61831 | novelty check (§8): animism in interface design | MIT DSpace, open; repository refused scripted requests (429) — save PDF in browser |
+| ~~lachman1997animist~~ | held 4 Dec (MIT Media Lab IC open copy) | — | — |
 | rayner1998unspaced | 10.1016/s0042-6989(97)00274-5 | spaces removed slows reading ~50% (§3.2 premise) | ScienceDirect via proxy (bot check shown to scripts; Roger's browser) |
 | kaplin1999puppet | see RUN7_D | many animators per object (c7) | Bentley Primo / ILL |
 | silvio2019puppets (ch. 1 + notes) | 10.1515/9780824880989 | where the animation definition appears (p. 52?) | De Gruyter e-book via Primo |
 | silvio2010animation | 10.1111/j.1548-1395.2010.01078.x | same | Wiley via proxy |
 | halbauer2022brand | 10.1016/j.jretai.2022.06.002 | voice shopping: brand order changes choice without a screen (P0 in sound) | ScienceDirect via proxy; else reserve sollfrank2026 (CC BY) |
 | choi2026im | 10.1145/3816046.3816209 | screen-reader and voice users of ChatGPT (R23 "image" scope) | ACM DL, CC BY per triage, but scripted fetch refused; save in browser |
+| gonzalez1997animation | 10.1111/j.1540-5915.1997.tb01332.x | novelty check: animation properties judged by decision quality | Wiley via proxy |
+| henzluehrmann1989pilot | 10.1177/003754978905300403 | second test of animation against decision quality (kills PAPER l. 97 "the one test") | SAGE via proxy |

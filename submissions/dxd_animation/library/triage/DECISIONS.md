@@ -878,3 +878,10 @@ Applied: D1 — the attached PHD1750 Paper Proposal v2 (Spaces in the Stream) is
 - **Pointers the review uses:** zhu2025automated (agent-to-agent sales; buyer agents reveal budgets; P3b), schimmelpfennig2025humanlike (culture), jones2026animating (Silvio's animation applied to voice). 
 - Owed to the SEARCH_LOG: Consensus legs from RUN7_E and RUN7_F (lead logs at S10).
 - Tally: 45 + 2 = 47 of 50; F29 gets at most 3.
+
+### F29 (`triage/RUN7_G.md`, novelty check)
+
+- **Lachman 1997 obtained** (MIT Media Lab IC group's open copy; DSpace refused with 429, not bypassed). Stored as `lachman1997animist` with sha256 0a43e880…; text layer decoded (29-code-point shift). Lead hand-checked the two decisive p. 36 passages ("negotiates with the site-based agent", "how much it wanted to reveal about its user") and the citation of Gonzalez 1996 in the decoded layer: all present. Card approved in F26; to be written now.
+- **Cards approved (3):** gonzalez1997animation (Wiley; browser list), jaiswal2026decision (open preprint), henzluehrmann1989pilot (SAGE; browser list), in place of dessart2011showing (title only), because "the one test" sentence should die on a text read in full, not an abstract. Dessart → reserve.
+- **Verdicts adopted for the review (to be re-checked when the cards are read):** PAPER l. 97 "the one test against decisions" dies as worded; l. 113 and 115 narrow (Lachman's user agent negotiates with a site agent and chooses how much to reveal); l. 133 and 205 / COURSE l. 172 precedent lists narrow (add Lachman, González & Kasper); the final "I found none" clause survives with all three terms.
+- Tally: 47 + 3 = 50 of 50. Ceiling reached; further items go to POINTERS (owed).
