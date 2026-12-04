@@ -71,3 +71,9 @@ Cut for length, PAPER: Leveson, Vaithilingam et al., Wu & Masson, May & Gamble, 
 | DXD is this paper's concept, derived from algorithmacy, not part of the dissertation | the "design arm of my dissertation" sentence and its [NEEDS] removed. The Agenda now quotes the approved proposal: its question "sits at the center of my dissertation, which examines how individuals navigate opaque and cooptive environments, a phenomenon I call algorithmacy" (matched to the proposal PDF). A drafted sentence in each paper's algorithmacy section says DXD derives from it |
 
 Counts after R24: COURSE 4,079 body words (Wolfe sentence cut for length); PAPER 9,989 including references.
+
+## I. "You write it up" (4 Dec 2026): every [NEEDS] drafted
+
+Roger will rewrite the whole text, so every [NEEDS] is now a [DRAFTED] stand-in: the thesis paragraphs (tag removed; the drafted argument stands), algorithmacy offered as May & Barnard's intermediate account, the anonymised title-page note, an adoption-route sentence (regulation, procurement, competition; untested; Hunt 2026a l. 146 on costless exit), and a T&F-compliant AI declaration (venue/TIES.md §8).
+Fixes found while drafting: the idempotent-interpretation gloss now follows Hunt (2026b, Introduction), "interpret idempotent outputs to determine the variable inputs": "idempotent" describes the outputs, not the reading, as v2 and v3 had said. Hunt (2026b) quotations located (Introduction ¶2). Joubert-Laurencin's editor taken from Crossref's book record (K. Redrobe; the verifier fetched it on 3 Dec, and the title page is not held). Proposal quotation located on p. 1.
+Counts: COURSE 4,092 body words; PAPER 10,001 including references (two sentences cut). Quotations: 43 and 72 checked, all matched.
