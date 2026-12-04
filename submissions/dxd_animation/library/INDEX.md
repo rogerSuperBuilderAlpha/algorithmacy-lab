@@ -45,7 +45,7 @@ Vocabularies and the card format are in `README.md`. `TRACKER.tsv` holds the sam
 | [cholodenko2014first](cards/cholodenko2014first.md) | Cholodenko, Alan (2014). “First Principles” of Animation | support | exists | abstract | corrected |
 | [furniss2008art](cards/furniss2008art.md) | Furniss, Maureen (2008). Art in Motion, Revised Edition | support | exists | metadata | verified |
 | [joubertlaurencin2014andre](cards/joubertlaurencin2014andre.md) | Joubert-Laurencin, Hervé (2014). André Martin, Inventor of Animation Cinema: Prolegomena for a History… | support | load-bearing | full_text | corrected |
-| [lamarre2009anime](cards/lamarre2009anime.md) | LaMarre, Thomas (2009). The Anime Machine | support | exists | metadata | verified |
+| [lamarre2009anime](cards/lamarre2009anime.md) | LaMarre, Thomas (2009). The Anime Machine: A Media Theory of Animation | support | exists | metadata | verified |
 | [lasseter1987principles](cards/lasseter1987principles.md) | Lasseter, John (1987). Principles of traditional animation applied to 3D computer animation | anchor | load-bearing | full_text | corrected |
 | [maeda2025anthropomorphism](cards/maeda2025anthropomorphism.md) | Maeda, Takuya; Stark, Luke (2025). Anthropomorphism as Social Affordance: Charting the Co-Animation of C… | contrast | load-bearing | full_text | corrected |
 | [mccloud1993understanding](cards/mccloud1993understanding.md) | McCloud, Scott (1993). Understanding Comics | support | exists | metadata | verified |
@@ -54,7 +54,7 @@ Vocabularies and the card format are in `README.md`. `TRACKER.tsv` holds the sam
 | [silvio2010animation](cards/silvio2010animation.md) | Silvio, Teri (2010). Animation: The New Performance? | anchor | load-bearing | abstract | verified |
 | [silvio2019puppets](cards/silvio2019puppets.md) | Silvio, Teri J. (2019). Puppets, Gods, and Brands: Theorizing the Age of Animation from Taiwan | anchor | load-bearing | metadata | verified |
 | [stark2024animation](cards/stark2024animation.md) | Stark, Luke (2024). Animation and Artificial Intelligence | anchor | load-bearing | full_text | verified |
-| [thomas1981illusion](cards/thomas1981illusion.md) | Thomas, Frank; Johnston, Ollie (1981). Disney Animation [subtitle 'The Illusion of Life' unchecked] | anchor | load-bearing | metadata | corrected |
+| [thomas1981illusion](cards/thomas1981illusion.md) | Thomas, Frank; Johnston, Ollie (1981). Disney Animation: The Illusion of Life | anchor | load-bearing | metadata | corrected |
 | [wells1998understanding](cards/wells1998understanding.md) | Wells, Paul (1998). Understanding Animation | support | exists | metadata | verified |
 
 ### F2 — Apparent motion and film perception (10)
@@ -738,7 +738,7 @@ Vocabularies and the card format are in `README.md`. `TRACKER.tsv` holds the sam
 | [gnewuch2018faster](cards/gnewuch2018faster.md) | Gnewuch, Ulrich; Morana, Stefan; Adam, … (2018). Faster is Not Always Better: Understanding the Effect of Dynamic Resp… | contrast | load-bearing | abstract | corrected |
 | [gnewuch2022opposing](cards/gnewuch2022opposing.md) | Gnewuch, Ulrich; Morana, Stefan; Adam, … (2022). Opposing Effects of Response Time in Human–Chatbot Interaction | anchor | load-bearing | full_text | verified |
 | [joubertlaurencin2014andre](cards/joubertlaurencin2014andre.md) | Joubert-Laurencin, Hervé (2014). André Martin, Inventor of Animation Cinema: Prolegomena for a History… | support | load-bearing | full_text | corrected |
-| [lamarre2009anime](cards/lamarre2009anime.md) | LaMarre, Thomas (2009). The Anime Machine | support | exists | metadata | verified |
+| [lamarre2009anime](cards/lamarre2009anime.md) | LaMarre, Thomas (2009). The Anime Machine: A Media Theory of Animation | support | exists | metadata | verified |
 | [lasseter1987principles](cards/lasseter1987principles.md) | Lasseter, John (1987). Principles of traditional animation applied to 3D computer animation | anchor | load-bearing | full_text | corrected |
 | [may2003using](cards/may2003using.md) | May, Jon; Dean, Michael P.; Barnard, Ph… (2003). Using Film Cutting Techniques in Interface Design | support | load-bearing | full_text | corrected |
 | [ruddell2008from](cards/ruddell2008from.md) | Ruddell, Caroline (2008). From the 'Cinematic' to the 'Anime-ic': Issues of Movement in Anime | support | exists | full_text | corrected |
@@ -815,12 +815,12 @@ Vocabularies and the card format are in `README.md`. `TRACKER.tsv` holds the sam
 | [heer2007animated](cards/heer2007animated.md) | Heer, Jeffrey; Robertson, George (2007). Animated Transitions in Statistical Data Graphics | support | exists | metadata | verified |
 | [hollanek2023ai](cards/hollanek2023ai.md) | Hollanek, Tomasz (2023). AI transparency: a matter of reconciling design with critique | support | load-bearing | full_text | corrected |
 | [horvitz1999principles](cards/horvitz1999principles.md) | Horvitz, Eric (1999). Principles of Mixed-Initiative User Interfaces | support | exists | metadata | verified |
-| [lamarre2009anime](cards/lamarre2009anime.md) | LaMarre, Thomas (2009). The Anime Machine | support | exists | metadata | verified |
+| [lamarre2009anime](cards/lamarre2009anime.md) | LaMarre, Thomas (2009). The Anime Machine: A Media Theory of Animation | support | exists | metadata | verified |
 | [lasseter1987principles](cards/lasseter1987principles.md) | Lasseter, John (1987). Principles of traditional animation applied to 3D computer animation | anchor | load-bearing | full_text | corrected |
 | [may2003using](cards/may2003using.md) | May, Jon; Dean, Michael P.; Barnard, Ph… (2003). Using Film Cutting Techniques in Interface Design | support | load-bearing | full_text | corrected |
 | [ruddell2008from](cards/ruddell2008from.md) | Ruddell, Caroline (2008). From the 'Cinematic' to the 'Anime-ic': Issues of Movement in Anime | support | exists | full_text | corrected |
 | [siskind2024would](cards/siskind2024would.md) | Siskind, Sarah Rose; Nichols, Eric; Gom… (2024). Would you be impressed: applying principles of magic to chatbot conve… | contrast | load-bearing | full_text | corrected |
-| [thomas1981illusion](cards/thomas1981illusion.md) | Thomas, Frank; Johnston, Ollie (1981). Disney Animation [subtitle 'The Illusion of Life' unchecked] | anchor | load-bearing | metadata | corrected |
+| [thomas1981illusion](cards/thomas1981illusion.md) | Thomas, Frank; Johnston, Ollie (1981). Disney Animation: The Illusion of Life | anchor | load-bearing | metadata | corrected |
 | [thomas2001applying](cards/thomas2001applying.md) | Thomas, Bruce H.; Calder, Paul (2001). Applying cartoon animation techniques to graphical user interfaces | anchor | load-bearing | full_text | corrected |
 | [wu2026ainimation](cards/wu2026ainimation.md) | Wu, Jiaqi; Masson, Damien (2026). AInimation: Animating from Prompt to AI-Generated Responses | contrast | load-bearing | full_text | corrected |
 
@@ -1478,7 +1478,7 @@ Vocabularies and the card format are in `README.md`. `TRACKER.tsv` holds the sam
 | [kulms2019more](cards/kulms2019more.md) | 2019 | More Human-Likeness, More Trust? The Effect of Anthropomorphism on Self-Reporte… | F19 | p5, m5 | candidate |
 | [kurian2025once](cards/kurian2025once.md) | 2025 | Once upon an AI: Six scaffolds for child-AI interaction design, inspired by Dis… | F12, G2 | m1, m3, m4, m5, m6, m7 | candidate |
 | [lachman1997animist](cards/lachman1997animist.md) | 1997 | Animist interface: Experiments in mapping character animation to computer inter… | F26, F29 | m7, m6, m5 | candidate |
-| [lamarre2009anime](cards/lamarre2009anime.md) | 2009 | The Anime Machine | F1 | c5, c8 | candidate |
+| [lamarre2009anime](cards/lamarre2009anime.md) | 2009 | The Anime Machine: A Media Theory of Animation | F1 | c5, c8 | candidate |
 | [lange2026unilateral](cards/lange2026unilateral.md) | 2026 | Unilateral Relationship Revision Power in Human-AI Companion Interaction | F16, F15 | c3, m3, m1, m6 | candidate |
 | [lasseter1987principles](cards/lasseter1987principles.md) | 1987 | Principles of traditional animation applied to 3D computer animation | F1, F9, F11 | c5, c8, m1, m2, m3, m4, m5 | candidate |
 | [lee2006shopping](cards/lee2006shopping.md) | 2006 | Shopping Goals, Goal Concreteness, and Conditional Promotions | F14 | c1, c3 | candidate |
@@ -1575,7 +1575,7 @@ Vocabularies and the card format are in `README.md`. `TRACKER.tsv` holds the sam
 | [takayama2011expressing](cards/takayama2011expressing.md) | 2011 | Expressing Thought: Improving Robot Readability with Animation Principles | F12, F11 | m5, m3, m1, m4, m2 | candidate |
 | [tan2026impact](cards/tan2026impact.md) | 2026 | The Impact of Response Latency and Task Type on Human-LLM Interaction and Perce… | F4 | c5, c6 | candidate |
 | [tang2025ads](cards/tang2025ads.md) | 2025 | Ads that Talk Back: Implications and Perceptions of Injecting Personalized Adve… | F17, F16, F19 | m1, p2, c3, m5 | candidate |
-| [thomas1981illusion](cards/thomas1981illusion.md) | 1981 | Disney Animation [subtitle 'The Illusion of Life' unchecked] | F1 | c8 | cited |
+| [thomas1981illusion](cards/thomas1981illusion.md) | 1981 | Disney Animation: The Illusion of Life | F1 | c8 | cited |
 | [thomas2001applying](cards/thomas2001applying.md) | 2001 | Applying cartoon animation techniques to graphical user interfaces | F9, F12 | c8, m1, m2, m4, m5 | candidate |
 | [trippas2024re](cards/trippas2024re.md) | 2024 | Re-evaluating the Command-and-Control Paradigm in Conversational Search Interac… | F14, G4 | c1 | candidate |
 | [tschang2010outsourcing](cards/tschang2010outsourcing.md) | 2010 | The Outsourcing of “Creative” Work and the Limits of Capability: The Case of th… | F21, F11 | m2 | candidate |
