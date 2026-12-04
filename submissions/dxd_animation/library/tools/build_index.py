@@ -61,6 +61,14 @@ FACETS = {
     "G3": "Gap check 3: all legs, including 2026 preprints",
     # run 4 (dxda-lib-2026-12b), added 2026-12-03: leads from the Gemini Deep Research report (R18)
     "G4": "Gemini leads (run 4): Q1-Q9 of GEMINI_BRIEF.md, each fetched, carded and verified here",
+    # run 7 (dxda-lib-2026-12e), added 2026-12-04: under-researched topics after v3 (R23, R24)
+    "F23": "Dynamic and generated text as display: RSVP, scrolling, kinetic type, token pacing, animated vs static, segmenting, position and order effects",
+    "F24": "Rival accounts: dark patterns, mandated disclosure, common agency, algorithmic management and competencies, folk theories",
+    "F25": "Human factors foundations: mode awareness, trust in automation, situation awareness, attention theory, signal detection, Norman's gulfs",
+    "F26": "Primary craft and theory sources: Thomas & Johnston, Silvio, Saenger, Rayner, Lachman, Stark & Vanden Broeck, Burrell, Kaplin, Lamarre",
+    "F27": "Gaps in the model: goal formation, counterpart inference, operator incentives and ranking rules, learning over time, designers, the triad in people, measuring algorithmacy",
+    "F28": "Scope: voice agents and screen-reader access, agent-to-agent negotiation, culture and anthropomorphism",
+    "F29": "Novelty check 7: selection of animation techniques by decision competencies",
 }
 CLAIMS = {
     "c1": "a moving goal breaks conversion-era design",
@@ -88,6 +96,9 @@ CLAIMS = {
     "p5": "P5 dissociation: character craft raises liking and confidence, decision craft raises quality",
     "p6": "P6 boundary: gains are larger when the intermediary binds a counterpart",
     "p7": "P7 designers: competencies beat a principles list for designers",
+    # run 7: R23 thesis and the v3 propositions not covered by p1-p7
+    "p0": "P0 medium: display, order and content selection change detection and choice, not only ratings",
+    "r23": "R23 thesis: on-screen text is an image; display, order and content are the animation",
 }
 
 

@@ -542,6 +542,34 @@ Vocabularies and the card format are in `README.md`. `TRACKER.tsv` holds the sam
 | [zarouali2021recommended](cards/zarouali2021recommended.md) | Zarouali, Brahim; Boerman, Sophie C.; d… (2021). Is This Recommended by an Algorithm? The Development and Validation o… | contrast | exists | full_text | corrected |
 | [zhu2025automated](cards/zhu2025automated.md) | Zhu, Shenzhe; Sun, Jiao; Nian, Yi; Sout… (2025). The Automated but Risky Game: Modeling and Benchmarking Agent-to-Agen… | support | load-bearing | full_text | corrected |
 
+### F23 — Dynamic and generated text as display: RSVP, scrolling, kinetic type, token pacing, animated vs static, segmenting, position and order effects (0)
+
+*No cards yet.*
+
+### F24 — Rival accounts: dark patterns, mandated disclosure, common agency, algorithmic management and competencies, folk theories (0)
+
+*No cards yet.*
+
+### F25 — Human factors foundations: mode awareness, trust in automation, situation awareness, attention theory, signal detection, Norman's gulfs (0)
+
+*No cards yet.*
+
+### F26 — Primary craft and theory sources: Thomas & Johnston, Silvio, Saenger, Rayner, Lachman, Stark & Vanden Broeck, Burrell, Kaplin, Lamarre (0)
+
+*No cards yet.*
+
+### F27 — Gaps in the model: goal formation, counterpart inference, operator incentives and ranking rules, learning over time, designers, the triad in people, measuring algorithmacy (0)
+
+*No cards yet.*
+
+### F28 — Scope: voice agents and screen-reader access, agent-to-agent negotiation, culture and anthropomorphism (0)
+
+*No cards yet.*
+
+### F29 — Novelty check 7: selection of animation techniques by decision competencies (0)
+
+*No cards yet.*
+
 ## By claim
 
 ### c1 — a moving goal breaks conversion-era design (34)
@@ -1203,6 +1231,14 @@ Vocabularies and the card format are in `README.md`. `TRACKER.tsv` holds the sam
 | [poornikoo2023model](cards/poornikoo2023model.md) | Poornikoo, Mehdi; Øvergård, Kjell Ivar (2024). Model evaluation in human factors and ergonomics (HFE) sciences; case… | support | exists | full_text | corrected |
 | [stanton2002developing](cards/stanton2002developing.md) | Stanton, Neville A. (2002). Developing and validating theory in ergonomics science | support | exists | full_text | corrected |
 | [zachary1986cognitively](cards/zachary1986cognitively.md) | Zachary, Wayne (1986). A Cognitively Based Functional Taxonomy of Decision Support Techniques | contrast | load-bearing | full_text | corrected |
+
+### p0 — P0 medium: display, order and content selection change detection and choice, not only ratings (0)
+
+*No cards yet.*
+
+### r23 — R23 thesis: on-screen text is an image; display, order and content are the animation (0)
+
+*No cards yet.*
 
 ## All cards, A–Z
 
