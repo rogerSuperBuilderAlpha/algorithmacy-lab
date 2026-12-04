@@ -111,3 +111,16 @@ the S6 verifier and, where named in the hand-check, the lead. Result: 0 quotatio
 | zindulka2026ai | 1 | locus 16 split by the running head; confirmed on the p. 16 image |
 | konopka2026explainability | 4 | three are fragments of the card's Loci note (not quotations); one is the apology stimulus in a Table 2 cell, matched on the p. 9 image |
 0 unsupported.
+
+## Run 7 (`dxda-lib-2026-12e`), 2026-12-04
+
+Run-7 cards: 696 quotation rows; 648 found, 6 found-nospace, 6 found-partial, 34 not-found. Every non-found row was read by eye at S7 (`hand_check/part7.md`, batches 1–5):
+
+- inderst2012competition (17): working-paper font encoding (… = fi, ¤ = ff, ¢ = ffi, ‡ = fl); with the map applied, 35 of 35 quotations found; the rest are the card's own notes.
+- yildirim2023investigating (9): ligatures rendered as U+FFFD; with ligatures mapped, 27 of 27 found.
+- erlei2022for (6), biswas2026belief (3): line-end hyphens the layer drops, quotations split by a page break (each half found on its page), or the card's notes.
+- zhu2026just (4): found-nospace or found-partial against the two-column layer; all resolve in the PDF reading-order layer.
+- lachman1997animist (2), xiao2025streaming (2), zacks2009segmentation (1), peters2025interacting (1): the card's own notes or section headings in quotation marks.
+- hur2026converting (1): split by a footnote marker across a column; verbatim (p. 950).
+
+No unexplained problem row from run 7.

@@ -554,3 +554,35 @@ one-tailed t-tests unstated. Parasuraman & Manzey 2010: Molloy & Parasuraman 200
 perceived as units (Zacks); pair gaze outcomes with a recall or processing measure (Parasuraman & Manzey); keep
 earlier content on screen in the staged arm (Schotter); score checking against what a calibrated supervisor
 would check, not detection alone.
+
+## Run 7 (`dxda-lib-2026-12e`), S0–S10, 2026-12-04 (lead, Claude Opus 5.5)
+
+**Why.** Roger asked for a deep research pass on the six groups of topics the v3 papers leave under-researched, adding cards, and for a review of the papers based on what it found (plan `agile-prancing-flamingo`). Seven facets, F23–F29. Target 40 new cards and 6 upgrades; ceiling 50.
+
+**Searched (S2).** `tools/search.py` over Crossref, arXiv, Semantic Scholar and OpenAlex for F23–F29 (F23 to F29 jsonl files in `search/`), plus Consensus legs logged in SEARCH_LOG.md and in the triage notes RUN7_E–G. OpenAlex returned 429 (quota) and Semantic Scholar mostly 429 all day; Scholar Gateway returned ACCESS_DENIED. A full rerun is queued for after 00:15 GMT, 5 Dec; it is a supplement and is not screened in this report.
+
+**Approved (S3).** 50 against the ceiling (DECISIONS.md, "Run 7 S3 approvals" and the F25–F29 entries), counting upgrades.
+
+**Fetched (S4).** Open copies through `tools/fetch.py` (arXiv, Frontiers, PMC, ACM open, Cambridge Engage, an Inderst & Ottaviani working paper); Bentley proxy downloads through Chrome for SAGE, T&F and Springer items until Chrome stopped saving script- and navigation-triggered downloads (no prompt was shown or answered); ScienceDirect article HTML for berney2016does; Lachman 1997 from the MIT Media Lab IC group's open copy after DSpace refused with 429 (not bypassed).
+
+**Not fetched.** 28 approved works: `BROWSER_LIST.md`, "Run 7" tables (one save each in Roger's browser; Huff, Tversky and Simons need interlibrary loan; Rayner et al. 1998 sits behind a bot check never attempted).
+
+**Cards (S5 Opus writers, S6 separate Opus verifiers, S7 lead hand-check).** 24 written; 23 corrected and 1 verified at S6; 24 index at S7 (`hand_check/part7.md`). 20 new keys and 4 upgrades (zhu2026just, sun2026when, xiao2025streaming, zacks2009segmentation). Short of the target of 40 because of fetch limits, not ceiling.
+
+| facet | cards |
+|---|---|
+| F23 | hur2026converting, zhu2026just, sun2026when, xiao2025streaming, epstein2015search, zacks2009segmentation, zhou2025thoughtful, ploetzner2021when, rayner2016so, harvey2018reading, kang1989reading, masson1983conceptual, berney2016does |
+| F24 | inderst2012competition |
+| F25 | berger2026beyond, marusich2026human, benk2026same, peters2025interacting |
+| F26/F29 | lachman1997animist, jaiswal2026decision |
+| F27 | hale2026ai, erlei2022for, yildirim2023investigating, biswas2026belief |
+
+**Checks (S8).** `build_index.py` rebuilt; `--check`: 262 cards, 0 malformed, 0 stale. `check_dois.py`: 245/245 ok. `quote_check.py`: 4,521 rows, 174 problems; run 7's 46 non-found rows all traced (QUOTE_CHECK_NOTES.md, run 7).
+
+**Gap check (S9).** `GAP_CHECK_7.md`.
+
+**What run 7 changes in the argument.** Order and content selection now have behavioural support (Epstein & Robertson; Hur et al.; Sun et al.); display timing and form are mostly null at normal reading rates (Sun et al.; Kang & Muter; Rayner et al.; Zhou et al.; Zhu et al.), with effects when rate or control is taken from the reader (Harvey et al.; Masson). P3b's fail condition is observed in agent-only settings (pointers alavi2026when, liu2026sovereignnegotiation, zhu2025automated). The "one test against decisions" sentence is wrong as worded; the counterpart and keys sentences narrow under Lachman 1997; the final novelty clause survives. Full argument: `../reviews/2026-12-04/REVIEW_RUN7.md`.
+
+**Wrong facts found in sources.** Rayner et al. 2016 retell Schotter et al. 2014 as 75% vs about 50%; Schotter's own text gives 84% vs 71% (and 84% vs 56% in a speculative passage). Berney & Bétrancourt 2016: text and Table 3 disagree on several values (pacing p .003 vs .03; recomputed .030). Kang & Muter 1989 cite Masson 1983 for a result Masson does not report. Benk & Miller 2026: text says thresholds fell, Figure 3 shows them rising. Erlei et al. 2022: t = 0.95 reported with p < .001 (two-sided p ≈ .34). Berger et al. 2026: minimum tiebreak rate 22% in Results, 20% in Discussion and Table S2. Biswas et al. 2026: introduction and Table 5 disagree on confidence; Fig. 2a 0.425 vs text 0.432.
+
+**For Roger.** The review's §7 lists six decisions. The browser list is the main owed work: González & Kasper 1997, Henz Luehrmann & Byrkett 1989 and the two Silvio items bear directly on sentences in the papers.

@@ -1530,3 +1530,131 @@ F29 note: the novelty sentence must now be read against González & Kasper (1997
 | 2026-12-04 | F25 | crossref | signal detection human oversight AI output error detection | 20 | 10.31234/osf.io/ke256; 10.1007/s11023-024-09701-0; 10.64388/ire1725653 |
 | 2026-12-04 | F25 | semanticscholar | signal detection human oversight AI output error detection | 0 | HTTPError: HTTP Error 429:  |
 | 2026-12-04 | F25 | arxiv | signal detection human oversight AI output error detection | 10 | arxiv:2605.16278v1; arxiv:2504.16770v1; arxiv:2504.14689v1 |
+
+### F26 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F26 | openalex | Silvio animation projection of qualities perceived as human | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F26 | crossref | Silvio animation projection of qualities perceived as human | 20 | 10.1386/ap3.7.1.11_1; 10.64864/e042e0c3-71fa-4b3c-b8a3-566d50090c4e; 10.1515/9780824880989 |
+| 2026-12-04 | F26 | semanticscholar | Silvio animation projection of qualities perceived as human | 0 |  |
+| 2026-12-04 | F26 | arxiv | Silvio animation projection of qualities perceived as human | 10 | arxiv:2609.02455v1; arxiv:2407.17438v3; arxiv:2202.04977v3 |
+| 2026-12-04 | F26 | openalex | Thomas Johnston illusion of life principles of animation | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F26 | crossref | Thomas Johnston illusion of life principles of animation | 20 | 10.1177/1746847710377574; 10.1145/2157689.2157814; 10.1177/1746847719831398 |
+| 2026-12-04 | F26 | semanticscholar | Thomas Johnston illusion of life principles of animation | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F26 | arxiv | Thomas Johnston illusion of life principles of animation | 10 | arxiv:2201.04891v3; arxiv:2406.13037v1; arxiv:2204.10041v1 |
+| 2026-12-04 | F26 | openalex | Lachman animist interface character animation computer interface | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F26 | crossref | Lachman animist interface character animation computer interface | 20 | 10.5220/0005672501890197; 10.1002/cav.1824; 10.1002/cav.1693 |
+| 2026-12-04 | F26 | semanticscholar | Lachman animist interface character animation computer interface | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F26 | arxiv | Lachman animist interface character animation computer interface | 10 | arxiv:2506.14610v2; arxiv:2411.09211v1; arxiv:2412.02784v1 |
+| 2026-12-04 | F26 | openalex | limited animation LaMarre anime machine | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F26 | crossref | limited animation LaMarre anime machine | 20 | 10.1177/1746847706065841; 10.1177/1746847706068899; 10.5749/j.ctt21c4stv |
+| 2026-12-04 | F26 | semanticscholar | limited animation LaMarre anime machine | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F26 | arxiv | limited animation LaMarre anime machine | 10 | arxiv:2511.22940v3; arxiv:2104.06215v1; arxiv:2605.13693v2 |
+| 2026-12-04 | F26 | openalex | Kaplin puppet theatre distance ratio | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F26 | crossref | Kaplin puppet theatre distance ratio | 20 | 10.1162/105420499760347306; 10.1093/gmo/9781561592630.article.22559; 10.1007/978-1-137-33845-7_1 |
+| 2026-12-04 | F26 | semanticscholar | Kaplin puppet theatre distance ratio | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F26 | arxiv | Kaplin puppet theatre distance ratio | 10 | arxiv:2010.01981v1; arxiv:1608.04999v4; arxiv:1902.04285v1 |
+| 2026-12-04 | F26 | openalex | unspaced text reading rate eye movements | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F26 | crossref | unspaced text reading rate eye movements | 20 | 10.1016/0042-6989(94)90130-9; 10.1037/e520562012-317; 10.1027/1618-3169/a000207 |
+| 2026-12-04 | F26 | semanticscholar | unspaced text reading rate eye movements | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F26 | arxiv | unspaced text reading rate eye movements | 10 | arxiv:2604.05475v2; arxiv:2306.07455v1; arxiv:1805.02399v1 |
+
+### F27 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F27 | openalex | constructed preferences goal formation during choice | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F27 | crossref | constructed preferences goal formation during choice | 20 | 10.2139/ssrn.301511; 10.2139/ssrn.419180; 10.1080/15582159.2026.2770286 |
+| 2026-12-04 | F27 | semanticscholar | constructed preferences goal formation during choice | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F27 | arxiv | constructed preferences goal formation during choice | 10 | arxiv:1109.1545v2; arxiv:2606.11600v2; arxiv:2007.01795v5 |
+| 2026-12-04 | F27 | openalex | inferring reservation price from buyer messages negotiation agent | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F27 | crossref | inferring reservation price from buyer messages negotiation agent | 20 | 10.2139/ssrn.6666060; 10.2139/ssrn.6938098; 10.1098/rsos.250554/v1/review1 |
+| 2026-12-04 | F27 | semanticscholar | inferring reservation price from buyer messages negotiation agent | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F27 | arxiv | inferring reservation price from buyer messages negotiation agent | 10 | arxiv:1902.09457v1; arxiv:2604.11840v3; arxiv:1604.04736v1 |
+| 2026-12-04 | F27 | openalex | personalized pricing conversational data price discrimination | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F27 | crossref | personalized pricing conversational data price discrimination | 20 | 10.2139/ssrn.7717161; 10.1007/978-3-030-16465-2_14; 10.2139/ssrn.5005391 |
+| 2026-12-04 | F27 | semanticscholar | personalized pricing conversational data price discrimination | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F27 | arxiv | personalized pricing conversational data price discrimination | 10 | arxiv:1911.12598v1; arxiv:1906.06483v1; arxiv:1907.02664v2 |
+| 2026-12-04 | F27 | openalex | ranking transparency platform to business regulation main parameters | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F27 | crossref | ranking transparency platform to business regulation main parameters | 20 | 10.1787/888933003440; 10.5040/9781509959808.ch-023; 10.1177/00076503261440889 |
+| 2026-12-04 | F27 | semanticscholar | ranking transparency platform to business regulation main parameters | 8 | 10.1145/3639475.3640112; 10.1007/978-3-030-48210-7_5; 10.31891/2307-5740-2026-350-13 |
+| 2026-12-04 | F27 | arxiv | ranking transparency platform to business regulation main parameters | 10 | arxiv:0307039v1; arxiv:2401.12334v1; arxiv:1902.03854v2 |
+| 2026-12-04 | F27 | openalex | longitudinal trust mental model AI system over time | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F27 | crossref | longitudinal trust mental model AI system over time | 20 | 10.2139/ssrn.6966064; 10.17918/00010927; 10.7717/peerj-cs.3774/fig-7 |
+| 2026-12-04 | F27 | semanticscholar | longitudinal trust mental model AI system over time | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F27 | arxiv | longitudinal trust mental model AI system over time | 10 | arxiv:2203.12318v1; arxiv:2204.13480v1; arxiv:2510.15769v1 |
+| 2026-12-04 | F27 | openalex | designers use of human-AI interaction guidelines practitioner study | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F27 | crossref | designers use of human-AI interaction guidelines practitioner study | 20 | 10.1080/10447318.2024.2331881; 10.1037/e590862009-001; 10.1145/3511605 |
+| 2026-12-04 | F27 | semanticscholar | designers use of human-AI interaction guidelines practitioner study | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F27 | arxiv | designers use of human-AI interaction guidelines practitioner study | 10 | arxiv:2504.16770v1; arxiv:2504.14689v1; arxiv:2504.15647v2 |
+| 2026-12-04 | F27 | openalex | AI mediator between two human negotiators experiment | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F27 | crossref | AI mediator between two human negotiators experiment | 20 | 10.1515/9781400874255-021; 10.4135/9798348850692; 10.21203/rs.3.rs-9110143/v1 |
+| 2026-12-04 | F27 | semanticscholar | AI mediator between two human negotiators experiment | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F27 | arxiv | AI mediator between two human negotiators experiment | 10 | arxiv:2504.14689v1; arxiv:2504.16770v1; arxiv:2202.04977v3 |
+| 2026-12-04 | F27 | openalex | algorithmic literacy scale development validation | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F27 | crossref | algorithmic literacy scale development validation | 20 | 10.56278/pnu_po.1533; 10.1016/j.techsoc.2026.103237; 10.1108/oir-10-2021-0532/v1/review2 |
+| 2026-12-04 | F27 | semanticscholar | algorithmic literacy scale development validation | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F27 | arxiv | algorithmic literacy scale development validation | 10 | arxiv:2603.29238v1; arxiv:2610.30195v1; arxiv:2503.12921v2 |
+
+### F28 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F28 | openalex | screen reader users generative AI chatbot accessibility | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F28 | crossref | screen reader users generative AI chatbot accessibility | 20 | 10.1145/3663547.3746353; 10.1007/978-3-032-07186-6_2; 10.20944/preprints202103.0218.v1 |
+| 2026-12-04 | F28 | semanticscholar | screen reader users generative AI chatbot accessibility | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F28 | arxiv | screen reader users generative AI chatbot accessibility | 10 | arxiv:2205.04917v1; arxiv:2501.02842v1; arxiv:2603.28944v2 |
+| 2026-12-04 | F28 | openalex | ARIA live regions screen reader dynamic content | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F28 | crossref | ARIA live regions screen reader dynamic content | 20 | 10.1145/1969289.1969324; 10.1145/1243441.1243448; 10.6019/s-biad145 |
+| 2026-12-04 | F28 | semanticscholar | ARIA live regions screen reader dynamic content | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F28 | arxiv | ARIA live regions screen reader dynamic content | 10 | arxiv:2205.04917v1; arxiv:2510.16134v1; arxiv:2612.00553v1 |
+| 2026-12-04 | F28 | openalex | voice shopping sequential product presentation order | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F28 | crossref | voice shopping sequential product presentation order | 20 | 10.1016/j.jretai.2022.06.002; 10.31274/itaa.11855; 10.17918/kpjb-1b41 |
+| 2026-12-04 | F28 | semanticscholar | voice shopping sequential product presentation order | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F28 | arxiv | voice shopping sequential product presentation order | 10 | arxiv:2502.18614v1; arxiv:1803.11139v3; arxiv:2404.06017v1 |
+| 2026-12-04 | F28 | openalex | voice assistant recommendations consumer choice experiment | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F28 | crossref | voice assistant recommendations consumer choice experiment | 20 | 10.1111/ijcs.70128; 10.1002/mar.21765; 10.1016/j.jretconser.2020.102283 |
+| 2026-12-04 | F28 | semanticscholar | voice assistant recommendations consumer choice experiment | 20 | 10.1111/ijcs.70128; 10.1080/19368623.2025.2484282; 10.1109/GINOTECH63460.2025.11076664 |
+| 2026-12-04 | F28 | arxiv | voice assistant recommendations consumer choice experiment | 10 | arxiv:2303.00164v2; arxiv:1103.1984v1; arxiv:2610.04230v1 |
+| 2026-12-04 | F28 | openalex | LLM agents negotiate with each other buyer seller | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F28 | crossref | LLM agents negotiate with each other buyer seller | 20 | 10.21884/ijmter.2018.5010.5vypm; 10.64917/feaiml/volume02issue12-05; 10.1007/978-3-322-81833-1_2 |
+| 2026-12-04 | F28 | semanticscholar | LLM agents negotiate with each other buyer seller | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F28 | arxiv | LLM agents negotiate with each other buyer seller | 10 | arxiv:2004.02363v2; arxiv:2509.06341v1; arxiv:2607.05863v1 |
+| 2026-12-04 | F28 | openalex | cross-cultural anthropomorphism chatbot experiment | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F28 | crossref | cross-cultural anthropomorphism chatbot experiment | 20 | 10.2139/ssrn.4296708; 10.31234/osf.io/dkryz_v1; 10.1108/ccsm-06-2020-0125 |
+| 2026-12-04 | F28 | semanticscholar | cross-cultural anthropomorphism chatbot experiment | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F28 | arxiv | cross-cultural anthropomorphism chatbot experiment | 10 | arxiv:1103.1984v1; arxiv:2503.07237v1; arxiv:2605.28225v1 |
+
+### F29 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F29 | openalex | animation principles large language model interface decision making | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F29 | crossref | animation principles large language model interface decision making | 20 | 10.14264/eefc46a; 10.14293/pr2199.003509.v1; 10.20944/preprints202607.0315.v1 |
+| 2026-12-04 | F29 | semanticscholar | animation principles large language model interface decision making | 20 | 10.48550/arXiv.2510.03514; 10.54254/2755-2721/2025.21389; 10.1145/3775073.3775105 |
+| 2026-12-04 | F29 | arxiv | animation principles large language model interface decision making | 10 | arxiv:1202.4918v2; arxiv:2608.22483v1; arxiv:2110.10980v1 |
+| 2026-12-04 | F29 | openalex | selecting animation techniques by user decision needs | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F29 | crossref | selecting animation techniques by user decision needs | 20 | 10.32920/ryerson.14647251; 10.32920/ryerson.14647251.v1; 10.1016/0167-9236(87)90107-2 |
+| 2026-12-04 | F29 | semanticscholar | selecting animation techniques by user decision needs | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F29 | arxiv | selecting animation techniques by user decision needs | 10 | arxiv:2511.22940v3; arxiv:2104.06215v1; arxiv:1202.4918v2 |
+| 2026-12-04 | F29 | openalex | Disney principles of animation conversational agent interface | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F29 | crossref | Disney principles of animation conversational agent interface | 20 | 10.1145/964528.964536; 10.3366/edinburgh/9781474476126.003.0002; 10.3366/edinburgh/9781474476126.003.0009 |
+| 2026-12-04 | F29 | semanticscholar | Disney principles of animation conversational agent interface | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F29 | arxiv | Disney principles of animation conversational agent interface | 10 | arxiv:2103.08733v1; arxiv:2510.08912v1; arxiv:1910.07514v1 |
+| 2026-12-04 | F29 | openalex | animated transitions AI generated response user verification | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F29 | crossref | animated transitions AI generated response user verification | 20 | 10.1016/j.procs.2026.10.647; 10.32657/10356/219044; 10.1088/1361-6552/ae1344 |
+| 2026-12-04 | F29 | semanticscholar | animated transitions AI generated response user verification | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F29 | arxiv | animated transitions AI generated response user verification | 10 | arxiv:2611.09870v1; arxiv:2501.02842v1; arxiv:2603.28944v2 |
+| 2026-12-04 | F29 | openalex | animation design guidelines human-AI interaction | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F29 | crossref | animation design guidelines human-AI interaction | 20 | 10.1002/9781394266401.ch4; 10.1007/978-981-95-5585-7_16; 10.1080/10447318.2023.2235882 |
+| 2026-12-04 | F29 | semanticscholar | animation design guidelines human-AI interaction | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F29 | arxiv | animation design guidelines human-AI interaction | 10 | arxiv:2504.16770v1; arxiv:2504.14689v1; arxiv:2504.15647v2 |
+| 2026-12-04 | F29 | openalex | functional animation taxonomy user interface | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F29 | crossref | functional animation taxonomy user interface | 20 | 10.18848/2325-1581/cgp/v18i02/1-21; 10.1201/b17533-7; 10.1145/168642.168647 |
+| 2026-12-04 | F29 | semanticscholar | functional animation taxonomy user interface | 20 | 10.18848/2325-1581/cgp/v18i02/1-21; 10.12840/issn.2255-4165.030; 10.47055/19904126_2026_2(94)_27 |
+| 2026-12-04 | F29 | arxiv | functional animation taxonomy user interface | 10 | arxiv:1812.04186v1; arxiv:2412.02784v1; arxiv:1404.6757v1 |
+| 2026-12-04 | F29 | openalex | character animation mapped to computer interface | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F29 | crossref | character animation mapped to computer interface | 20 | 10.5220/0005672501890197; 10.1002/cav.1824; 10.1002/cav.1693 |
+| 2026-12-04 | F29 | semanticscholar | character animation mapped to computer interface | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F29 | arxiv | character animation mapped to computer interface | 10 | arxiv:2504.19056v1; arxiv:2511.22940v3; arxiv:1508.03840v1 |

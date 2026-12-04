@@ -2,7 +2,7 @@
 
 *Written by `tools/check_dois.py`. Metadata only: the registered title and year against the card.*
 
-Cards with a DOI: 240. ok: 240. year differs: 0; TITLE MISMATCH: 0; NOT FOUND: 0; ERROR: 0. Cards with no DOI: 16.
+Cards with a DOI: 245. ok: 245. year differs: 0; TITLE MISMATCH: 0; NOT FOUND: 0; ERROR: 0. Cards with no DOI: 17.
 
 ## Rows needing a look
 
@@ -20,6 +20,7 @@ Cards with a DOI: 240. ok: 240. year differs: 0; TITLE MISMATCH: 0; NOT FOUND: 0
 | `flyverbom2016transparency` | https://ijoc.org/index.php/ijoc/article/view/4490 |
 | `furniss2008art` | https://openlibrary.org/works/OL25196771W |
 | `gnewuch2018faster` | https://aisel.aisnet.org/ecis2018_rp/113 |
+| `lachman1997animist` | https://ic.media.mit.edu/Publications/Thesis/richlachMS/PDF/richMS.pdf |
 | `lamarre2009anime` | https://openlibrary.org/works/OL17203968W |
 | `mccloud1993understanding` | https://openlibrary.org/works/OL276032W |
 | `mumaw2001analysis` | (no identifier) |
