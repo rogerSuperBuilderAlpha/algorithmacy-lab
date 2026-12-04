@@ -230,3 +230,4 @@ Detail in `hand_check/part7.md`.
 | F23 batch 2 | 2026-12-04 | rayner2016so, harvey2018reading, kang1989reading, masson1983conceptual, berney2016does | 5 index |
 | F25/F24 batch 3 | 2026-12-04 | berger2026beyond, marusich2026human, benk2026same, peters2025interacting, inderst2012competition | 5 index |
 | F27 batch 4 | 2026-12-04 | hale2026ai, erlei2022for, yildirim2023investigating, biswas2026belief | 4 index |
+| F29 batch 5 | 2026-12-04 | lachman1997animist, jaiswal2026decision | 2 index |

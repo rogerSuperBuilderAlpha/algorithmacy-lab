@@ -4,9 +4,8 @@ Written by Claude (Opus 5.5) by hand, 4 Dec 2026, from the run-7 cards (`dxda-li
 held texts they point to. Every factual claim is in the verification table (§8) with a card key and locus. This
 review edits neither paper. The fixes in §6 are for Roger to apply, change or decline.
 
-Card status at writing: 24 run-7 cards written, verified by an independent S6 agent and hand-checked by me
-(`library/hand_check/part7.md`), except `lachman1997animist` and `jaiswal2026decision`, whose S6 check is
-still running; the Lachman passages this review relies on I checked myself against the decoded text. 28 more
+Card status: 24 run-7 cards written, verified by an independent S6 agent and hand-checked by me
+(`library/hand_check/part7.md`). 28 more
 approved works were not fetched: most wait on one save in Roger's browser, three need interlibrary loan
 (`library/BROWSER_LIST.md`). Where a point
 rests on an abstract only, it says so.
@@ -241,16 +240,16 @@ screened as a supplement.
 | PAPER l. 97 "Gonzalez (1996) supplies the one test against decisions" | **Wrong as worded** | González & Kasper 1997 and Henz Luehrmann & Byrkett 1989 also test animation against decision quality (abstracts; both on the browser list) |
 | PAPER l. 85 and COURSE l. 63 (González 1996 transition result) | Stands, with a flag | González & Kasper (1997, abstract): for one task "decision quality did not vary by transition effect"; for the other, gradual transitions beat abrupt ones. Whether 1997 reports the 1996 data is [unverified] |
 | PAPER l. 113 (perception move: label whose interest) | Stands | Lachman's animation shows how strong a recommendation is, not whose interest produced it |
-| PAPER l. 115 (keys; counterpart; shared notes) | **Narrows** | Lachman's user agent "negotiates with the site-based agent" and chooses "how much it wanted to reveal about its user" (PDF p. 36). What stays new: the person, not the agent, sets the keys |
+| PAPER l. 115 (keys; counterpart; shared notes) | **Narrows** | Lachman's user agent "negotiates with the site-based agent" and chooses "how much it wanted to reveal about its user" (PDF p. 36). What stays new: the person, not the agent, sets the keys. A caution: in Lachman's email sketch the author wrote the sender priorities by hand (p. 34), so a person setting an agent's inputs is not new either; what is new is keys split into private and shared |
 | PAPER l. 133 precedent list; COURSE equivalent | **Narrows** | Must add Lachman 1997 (agent animation with a counterpart) and González & Kasper 1997 (a framework of animation properties judged by decision quality) |
-| PAPER l. 205 final clause | **Survives** | Needs all three terms: animation craft, decision competencies, an interested intermediary that binds a counterpart. Jaiswal 2026 selects chart types by the decision (static, no intermediary); Lachman selects prominence by message importance (no decision competencies) |
+| PAPER l. 205 final clause | **Survives, with less margin than it looks** | Needs all three terms: animation craft, decision competencies, an interested intermediary that binds a counterpart. Jaiswal 2026 selects chart types by the decision and calls a chart "good or bad for a particular decision, task and reader" (static, no intermediary, no data); a referee could read that as selection by the reader, and the defence is that Jaiswal never makes the reader's competencies the selection rule. Lachman selects prominence by message importance (no decision competencies); his p. 36 "how much it wanted to reveal" implies a site agent whose interests differ, so do not claim he has no interested counterpart |
 | COURSE l. 172 final clause | Survives, thinner | It lacks "binds a counterpart"; Lachman's negotiating agent comes closer to it than to PAPER's |
 
 A safe form (a note for Roger, not manuscript prose): "I found no work that selects animation techniques by the
 competencies a person needs to decide through an intermediary that serves another party, in Crossref, arXiv,
 Semantic Scholar and Consensus searches (3–4 Dec 2026) and Lachman (1997)."
 
-Notes 11 (PAPER) and 12 (COURSE) can close once Lachman's S6 check returns: the thesis has been read.
+Notes 11 (PAPER) and 12 (COURSE) can close: the thesis has been read in full and its card verified. One page ("Overview of Thesis") is missing from the copy held; the MIT DSpace copy would close that.
 
 ## 6. Ranked fixes
 
@@ -348,6 +347,7 @@ Pointer cards outside this library are named by path.
 | Lachman cites González 1996 for smooth transitions | `lachman1997animist` | PDF p. 45; matched today |
 | González & Kasper: one task "decision quality did not vary by transition effect" | Crossref abstract, 10.1111/j.1540-5915.1997.tb01332.x | fetched and read today |
 | Henz Luehrmann & Byrkett test animation against decision quality | `triage/RUN7_G.md` row R1 | abstract only (Consensus record); [unverified] beyond it |
-| Jaiswal: selects chart types by decision; static only | `jaiswal2026decision` | pp. 7, 9 (S6 pending) |
+| Jaiswal: selects chart types by decision; static only; "decision, task and reader" | `jaiswal2026decision` | pp. 7, 9; loci 30–32 (Conclusion); I matched the last string today |
+| Lachman: author set sender priorities by hand (p. 34); one page missing from the copy | `lachman1997animist` | S6 notes |
 | Choi & Fischer: "compete for the auditory channel" | `triage/RUN7_F.md` row 1 | abstract only (Consensus record) |
 | PAPER at 9,997 words; COURSE at 4,092 | `CHANGES_v3.md` §I | — |

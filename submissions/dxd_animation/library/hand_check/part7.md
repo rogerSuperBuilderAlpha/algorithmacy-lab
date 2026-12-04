@@ -67,3 +67,14 @@ Quote check: 98 found, 3 found-nospace, 3 found-partial, 12 not-found. Every mis
 **Lead decisions.** (1) Biswas instructions on OSF: leave [unverified]; the review cites Biswas only for the updating rate. (2) Erlei: the review uses it for P6's design, not as counter-evidence to P6's direction. (3) Hale and Biswas versions: cite as arXiv preprints, or check the published text first.
 
 Verdicts: 4 index, 0 hold.
+
+## Batch 5 (F29; S6 verifier: 2 corrected)
+
+Quote check: 70 found, 2 not-found; both misses are the Lachman card's own note on decoded punctuation (· for ’; ´ and µ for quotation marks), not quotations. Decisive loci hand-checked: Lachman PDF p. 27 "scale presence to match importance", p. 36 "negotiates with the site-based agent" and "how much it wanted to reveal about its user", p. 45 citation of Gonzalez 1996 (decoded layer, lines joined; S6 also checked against page images); Jaiswal "it is good or bad for a particular decision, task and reader" (Conclusion).
+
+| key | read_depth | verdict | note for the review |
+|---|---|---|---|
+| lachman1997animist | full_text (this copy; one page, "Overview of Thesis", apparently missing) | index | narrows PAPER l. 115 and both precedent lists; no user study or decision measure; GuardDog a proposed study only; a person set sender priorities by hand in the Genie sketch (p. 34) |
+| jaiswal2026decision | full_text | index | static charts only, a framework with no data; the reader appears as an input and a test of fit, so the final novelty clause survives with less margin: it holds on "competencies a person needs to decide" and "intermediary" |
+
+Verdicts: 2 index, 0 hold. Review §5 amended for both S6 points.
