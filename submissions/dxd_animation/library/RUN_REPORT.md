@@ -504,3 +504,53 @@ give the computation.
 
 **Owed.** Lachman 1997 (MIT DSpace, retry; needed before any novelty sentence about mapping character animation onto
 interfaces). Semantic Scholar's 54 legs (background retry running). Pointers unchanged from run 4 except as D4 rules.
+
+## Run 6 (`dxda-lib-2026-12d`), S4–S8, 2026-12-04
+
+**Why.** Rulings R20–R22 (`triage/DECISIONS.md`): the paper takes Roger's PHD1750 proposal ("Spaces in the
+Stream: How People See AI") into its research-agenda section and argues that deciding through the intermediary is
+predominantly an animation problem rather than a text problem. Run 6 cards the proposal's sources the paper will
+cite. Ceiling 9; six carded. New facet F22 (watching the stream).
+
+**Fetched (S4).** Parasuraman & Manzey 2010 (copy from the Spaces research store; original route unrecorded);
+Schotter, Tran & Rayner 2014 (Bentley EZproxy, SAGE); Zacks et al. 2007 (Bentley Primo → ProQuest, APA
+PsycArticles); Wolfe 2021 and Cho & Lim 2026 (`tools/fetch.py`, open copies); Park & Lee 2024 (publisher
+full-text HTML, Korean body). Three of the Spaces store's "PDFs" (zacks2007, parklee2024, cholim2026) were HTML
+pages, one a reCAPTCHA page; none was used.
+
+**Not fetched (POINTERS.md, run 6).** Rayner, Fischer & Pollatsek 1998 (ScienceDirect bot check and CAPTCHA, not
+completed); Saenger 1997 (no e-book at Bentley); Lachman 1997 (DSpace bitstream still HTTP 429).
+
+**Cards (S5 Opus writer, S6 separate Opus verifier, S7 lead hand-check).** All six verified "corrected"; all
+indexed. One lead change: `cho2026how` loses the p2 tag (index after fix).
+
+| key | role | claims | what it allows the paper to say |
+|---|---|---|---|
+| wolfe2021guided | support (narrowed) | c6 | attention follows a priority map with five sources; salience is stimulus-driven and short-lived. Not "onset/motion captures", not "locks in" |
+| schotter2014dont | support | c4, m1, p2 | a display that removes words already read cuts regressions and comprehension. Not timing, streaming or RSVP |
+| cho2026how | support | m1 | source-cue placement decides whether and when it is seen; trust ratings did not move. Static screens |
+| parasuraman2010complacency | support | c2, c3, p4, m3 | complacency and bias are attentional; failure experience raises checking. Contrast for P4a's cue; fixation ≠ processing |
+| zacks2007event | support for m1; **contrast** for c4/R21 | m1, c4, c5 | perceived boundaries help memory, imposed ones can hurt; one segmentation mechanism for film and narrative text |
+| park2024effect | support | c4, c2 | bottom-origin streaming raises fixations and saccade amplitude (Tables 11–13 only; topic confounded). Moving text, not animation |
+
+**Checks (S8).** `build_index.py` rebuilt; `--check`: 238 cards, 0 malformed, 0 stale. `check_dois.py`: 223/223
+ok. `quote_check.py`: 3,827 rows, 140 problems, all from earlier runs and traced (QUOTE_CHECK_NOTES.md); none
+from run 6. Park & Lee's 21 Korean loci were matched by exact string by the writer and the verifier (the tool
+folds to ASCII).
+
+**What run 6 changes in the argument.** None of the six cards supports "predominantly an animation problem"
+directly. Three support "not only a text problem" (Schotter, Park & Lee; Zacks for the event as unit). Zacks
+applies one mechanism to film and to narrative text, so the event-boundary argument cannot carry the
+animation-over-text claim. That claim rests on the argument that the timing, order and staging of the frames
+are set by a party with interests of its own (`stark2024animation`, `tan2026impact`, `bhat2025dynamic`,
+`garciagarcia2018seeing`). SKELETON_v2.md §3.1 is revised to put that argument first.
+
+**Wrong facts in sources (for citing sentences).** Park & Lee 2024: §5.2(1) swaps two F rows against Table 11;
+a p of .060 (printed .052) counted as an effect, including in the abstract; sphericity df printed 3 for 5;
+one-tailed t-tests unstated. Parasuraman & Manzey 2010: Molloy & Parasuraman 2006 vs 1996; May et al. 1993 vs
+1983. Zacks et al. 2007: "error prediction" for "prediction error" (p. 275).
+
+**For the Spaces study design (SKELETON_v2 §5.3).** Add a segmentation check that the planted decision units are
+perceived as units (Zacks); pair gaze outcomes with a recall or processing measure (Parasuraman & Manzey); keep
+earlier content on screen in the staged arm (Schotter); score checking against what a calibrated supervisor
+would check, not detection alone.

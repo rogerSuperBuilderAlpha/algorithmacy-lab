@@ -801,3 +801,17 @@ Dragan et al. (2015) as a contrast. This entry goes into `CHANGES_v2.md`.
 **D8. Semantic Scholar legs.** The API still returned 429 at 05:40 ET on 4 Dec. A background loop retries every
 20 minutes and runs the 54 owed legs when the API answers. The draft does not wait for them; any hit that bears on a
 claim is screened and, if it matters, reported to Roger before the draft is final.
+
+## R20–R22 (Roger, 4 Dec 2026, on the paper plan)
+
+Plan: ~/.claude/plans/agile-prancing-flamingo-of-d2b974b1-0aac-4a41-abdb-b727e474cfbb.md (approved).
+- **R20.** Write COURSE_v2 and PAPER_v2 together (R12 stands). The course paper follows the PHD1750/HF700 Final
+  Scholarly Paper requirements: six sections (Introduction; Relevant Theoretical Foundations; Analysis and
+  Synthesis; Implications; Connection to Research Agenda; Conclusion), APA, 10–15 pages of body text.
+- **R21.** "Algorithmacy is the foundational framework for DXD." The paper argues that deciding through the
+  intermediary is predominantly an animation problem rather than a text problem, then shows how that takes up the
+  course's topics.
+- **R22.** The research-agenda section is written into the paper and connects to both the Algorithmacy dissertation
+  and the Spaces in the Stream programme; Roger's PHD1750 proposal v2 ("Spaces in the Stream: How People See AI",
+  ~/Downloads/PHD1750 Paper Proposal v2.pdf) goes into it, reframed from text to animation.
+- Run 6 (`dxda-lib-2026-12d`, ceiling 9) cards the proposal's sources the paper will cite.

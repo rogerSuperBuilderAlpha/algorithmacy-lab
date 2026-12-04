@@ -310,3 +310,11 @@ ref. [134] of `sharma2023it`. Its title fits Q8 better than Sharma 2023, which m
 |---|---|---|---|---|
 | lachman1997animist | MIT thesis, hdl 1721.1/61831 (OpenAlex W2229141576) | m7, c9: maps character animation onto the interface; read before any novelty sentence | MIT DSpace web firewall (HTTP 429) to script and browser; not bypassed | retry DSpace later, or Roger downloads it |
 | gielniak2011generating | 10.1109/roman.2011.6005255 | row 3: generating anticipation in robot motion | no open copy (CiteSeerX not archived); IEEE not licensed at Bentley | pointer under D4 |
+
+## Run 6 (`dxda-lib-2026-12d`), 2026-12-04: owed from the Spaces proposal
+
+| key | record | used for | why not carded | next |
+|---|---|---|---|---|
+| rayner1998unspaced | Rayner, Fischer & Pollatsek 1998, *Vision Research* 38(8), 1129–1144, 10.1016/S0042-6989(97)00274-5 | §2 "the stream as text": unspaced text slows reading and moves landing sites | ScienceDirect returned a bot error to the Bentley proxy and a Cloudflare CAPTCHA to the open-archive page; not completed or bypassed | Roger downloads the PDF to ~/Downloads; lead imports and cards it |
+| saenger1997space | Saenger 1997, *Space Between Words*, Stanford UP, 10.1515/9781503619081 | the proposal's scriptura continua analogy | Bentley holds no e-book (Primo lists only reviews) | cite only for the history, flagged `[NEEDS: page]`, or Roger supplies a chapter |
+| lachman1997animist | MIT thesis, hdl 1721.1/61831 | c9/m7 novelty sentence | DSpace record page now loads, but the bitstream download still returns HTTP 429; not bypassed | Roger downloads it from https://dspace.mit.edu/handle/1721.1/61831 |

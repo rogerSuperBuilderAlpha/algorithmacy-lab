@@ -57,6 +57,7 @@ FACETS = {
     "F19": "Character versus decision craft: LLM anthropomorphism, persona, trust and accuracy",
     "F20": "Method warrant: cross-domain design transfer and theory-building in HF/E",
     "F21": "Animation craft, the unread core: Silvio, Thomas & Johnston, Williams, Lamarre",
+    "F22": "Watching the stream: eye movements in reading, event segmentation, attention and automation monitoring (Spaces proposal)",
     "G3": "Gap check 3: all legs, including 2026 preprints",
     # run 4 (dxda-lib-2026-12b), added 2026-12-03: leads from the Gemini Deep Research report (R18)
     "G4": "Gemini leads (run 4): Q1-Q9 of GEMINI_BRIEF.md, each fetched, carded and verified here",
