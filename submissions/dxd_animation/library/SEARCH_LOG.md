@@ -1456,3 +1456,40 @@ F29 note: the novelty sentence must now be read against González & Kasper (1997
 | 2026-12-04 | F23 | crossref | change blindness dynamic scenes film edits detection | 20 | 10.16910/jemr.2.2.6; 10.1016/j.aap.2017.01.011; 10.5244/c.27.6 |
 | 2026-12-04 | F23 | semanticscholar | change blindness dynamic scenes film edits detection | 0 | HTTPError: HTTP Error 429:  |
 | 2026-12-04 | F23 | arxiv | change blindness dynamic scenes film edits detection | 10 | arxiv:1807.04970v1; arxiv:2302.01204v1; arxiv:2509.11168v1 |
+
+### F24 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F24 | openalex | dark patterns online manipulation consumer experiment | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F24 | crossref | dark patterns online manipulation consumer experiment | 20 | 10.58830/ozgur.pub710.c3029; 10.2139/ssrn.7665119; 10.2139/ssrn.7325838 |
+| 2026-12-04 | F24 | semanticscholar | dark patterns online manipulation consumer experiment | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F24 | arxiv | dark patterns online manipulation consumer experiment | 10 | arxiv:0510346v1; arxiv:1211.0310v1; arxiv:1103.1984v1 |
+| 2026-12-04 | F24 | openalex | failure of mandated disclosure consumer | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F24 | crossref | failure of mandated disclosure consumer | 20 | 10.2307/j.ctt5hhrqj.6; 10.1515/9781400850389-004; 10.23943/princeton/9780691161709.003.0003 |
+| 2026-12-04 | F24 | semanticscholar | failure of mandated disclosure consumer | 20 | 10.2139/SSRN.1567284; 10.1257/AER.100.2.516; 10.2139/SSRN.2462818 |
+| 2026-12-04 | F24 | arxiv | failure of mandated disclosure consumer | 10 | arxiv:2609.33220v1; arxiv:2610.04230v1; arxiv:2510.07109v1 |
+| 2026-12-04 | F24 | openalex | disclosing conflicts of interest advice perverse effects | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F24 | crossref | disclosing conflicts of interest advice perverse effects | 20 | 10.2139/ssrn.480121; 10.1037/e683332011-031; 10.1016/j.joep.2018.10.010 |
+| 2026-12-04 | F24 | semanticscholar | disclosing conflicts of interest advice perverse effects | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F24 | arxiv | disclosing conflicts of interest advice perverse effects | 10 | arxiv:2401.08251v1; arxiv:1510.06918v2; arxiv:2403.02212v2 |
+| 2026-12-04 | F24 | openalex | common agency multiple principals intermediary | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F24 | crossref | common agency multiple principals intermediary | 20 | 10.1093/acprof:oso/9780198738473.003.0004; 10.5465/ambpp.2018.10665abstract; 10.2307/2555808 |
+| 2026-12-04 | F24 | semanticscholar | common agency multiple principals intermediary | 20 | 10.1287/opre.2023.2475; 10.5465/AMBPP.2018.10665abstract; 10.1145/3465456.3467608 |
+| 2026-12-04 | F24 | arxiv | common agency multiple principals intermediary | 10 | arxiv:2401.12917v1; arxiv:2503.08946v1; arxiv:2007.15942v1 |
+| 2026-12-04 | F24 | openalex | commissions kickbacks financial advice consumer protection | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F24 | crossref | commissions kickbacks financial advice consumer protection | 20 | 10.70675/1130a39cz84e9z4acfz8a97za4f2923e0033; 10.2139/ssrn.5313676; 10.64628/aa.4y6fc7v6s |
+| 2026-12-04 | F24 | semanticscholar | commissions kickbacks financial advice consumer protection | 20 | 10.47348/samlj/v36/i2a2; 10.1515/ercl-2025-2012; 10.30574/ijsra.2025.16.2.2416 |
+| 2026-12-04 | F24 | arxiv | commissions kickbacks financial advice consumer protection | 10 | arxiv:1907.07908v4; arxiv:2610.04230v1; arxiv:2109.14906v1 |
+| 2026-12-04 | F24 | openalex | algorithmic competencies gig workers algorithmic management | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F24 | crossref | algorithmic competencies gig workers algorithmic management | 20 | 10.4324/9781003161875-23; 10.55776/p35031; 10.4324/9781003161875-6 |
+| 2026-12-04 | F24 | semanticscholar | algorithmic competencies gig workers algorithmic management | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F24 | arxiv | algorithmic competencies gig workers algorithmic management | 10 | arxiv:0804.0735v2; arxiv:2606.19975v1; arxiv:2512.22290v1 |
+| 2026-12-04 | F24 | openalex | folk theories of algorithms users adaptation | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F24 | crossref | folk theories of algorithms users adaptation | 20 | 10.31235/osf.io/z3nqd; 10.37099/mtu.dc.etdr/2204; 10.1177/20563051251313610 |
+| 2026-12-04 | F24 | semanticscholar | folk theories of algorithms users adaptation | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F24 | arxiv | folk theories of algorithms users adaptation | 10 | arxiv:2411.12725v2; arxiv:2602.07312v1; arxiv:1209.4560v1 |
+| 2026-12-04 | F24 | openalex | algorithmic awareness literacy measurement scale | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-04 | F24 | crossref | algorithmic awareness literacy measurement scale | 20 | 10.33767/osf.io/yhf4a_v1; 10.1080/15456870.2026.2766888; 10.2478/bsrj-2026-0009 |
+| 2026-12-04 | F24 | semanticscholar | algorithmic awareness literacy measurement scale | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F24 | arxiv | algorithmic awareness literacy measurement scale | 10 | arxiv:2603.29238v1; arxiv:2604.15320v1; arxiv:2212.01569v1 |

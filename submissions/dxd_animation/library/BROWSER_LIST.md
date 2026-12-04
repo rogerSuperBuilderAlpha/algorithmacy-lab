@@ -97,3 +97,16 @@ Two are not the version of record (Parmar: PMC author manuscript; Bates: author'
 Ostinelli 2024 is the one still missing; it needs interlibrary loan or an author copy.
 
 **Added 3 Dec (S7):** cheng2026sycophantic, *Science* version of record (10.1126/science.aec8352; three experiments, N = 2,405 per its Crossref abstract). Bentley does not license *Science* (the proxy passes through to science.org). The card cites the arXiv v1 preprint that was read (two experiments, N = 1,604). Interlibrary loan or an author copy.
+
+## Run 7 (`dxda-lib-2026-12e`), F23, 4 Dec 2026
+
+Bentley session in Chrome. Held: rayner2016so, harvey2018reading (SAGE), kang1989reading (T&F), masson1983conceptual (Springer), berney2016does (ScienceDirect article HTML; no page numbers). Chrome then blocked further script-triggered downloads on ScienceDirect and ACM, so two licensed items wait for one click by Roger:
+
+| key | DOI | for | route |
+|---|---|---|---|
+| spanjers2012explaining | 10.1016/j.compedu.2011.12.024 | p5: pause vs cue in segmentation | **Bentley holds it** ("Full text access"): ScienceDirect via proxy, View PDF → save to ~/Downloads |
+| guo2023first | 10.1145/3557886 | p0: order effects in recommender lists | **Bentley holds it**: dl-acm-org.ezp.bentley.edu/doi/pdf/10.1145/3557886 → save |
+| ursu2018power | 10.1287/mksc.2017.1072 | p0: rank changes search, not purchase (counter-case) | INFORMS via proxy returns the ePDF viewer, not a PDF; try Download in the viewer, else interlibrary loan |
+| huff2012visual | 10.1080/13506285.2012.705359 | p4b/p5b: detection impaired at event boundaries (counter-case) | **not licensed** (T&F "Get Access"): interlibrary loan or author copy |
+| tversky2002animation | 10.1006/ijhc.2002.1017 | r23/m1: animation vs static | **not licensed** (ScienceDirect, no full-text access): interlibrary loan or author copy |
+| simons2005change | 10.1016/j.tics.2004.11.006 | p4b: change blindness review | **not licensed** ("Bentley University does not subscribe"): interlibrary loan or author copy |
