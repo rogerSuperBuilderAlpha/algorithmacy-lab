@@ -871,3 +871,10 @@ Applied: D1 — the attached PHD1750 Paper Proposal v2 (Spaces in the Stream) is
 - **Reserve:** nolteernsting2025european (ranking-transparency rules), li2026learning, kobiella2025when (counter to hale).
 - **Pointers that the review must use:** alavi2026when (monograph and dxdfound, full_text: seller-side inference recovers willingness to pay "nearly one-for-one", slope 1.00; leakage "cannot be mitigated at the prompt level", p. 1) and liu2026sovereignnegotiation (dxdfound, full_text v2: agents disclose the principal's reservation value). These are direct evidence against P3b's "untested" status; P3b wording is Roger's call. zhu2026choose stays a pointer (main text read).
 - Tally: 41 + 4 = 45 of 50; F28–F29 get at most 5.
+
+### F28 (`triage/RUN7_F.md`)
+
+- **Cards approved (2):** choi2026im (CC BY; screen-reader and voice users of ChatGPT; bears on R23's "image" wording) and halbauer2022brand (closed; voice-shopping order effects; browser list; swap to reserve R4 sollfrank2026 if Bentley fails).
+- **Pointers the review uses:** zhu2025automated (agent-to-agent sales; buyer agents reveal budgets; P3b), schimmelpfennig2025humanlike (culture), jones2026animating (Silvio's animation applied to voice). 
+- Owed to the SEARCH_LOG: Consensus legs from RUN7_E and RUN7_F (lead logs at S10).
+- Tally: 45 + 2 = 47 of 50; F29 gets at most 3.

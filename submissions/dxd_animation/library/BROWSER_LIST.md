@@ -149,3 +149,5 @@ Held by open route: berger2026beyond, marusich2026human, benk2026same (arXiv), p
 | kaplin1999puppet | see RUN7_D | many animators per object (c7) | Bentley Primo / ILL |
 | silvio2019puppets (ch. 1 + notes) | 10.1515/9780824880989 | where the animation definition appears (p. 52?) | De Gruyter e-book via Primo |
 | silvio2010animation | 10.1111/j.1548-1395.2010.01078.x | same | Wiley via proxy |
+| halbauer2022brand | 10.1016/j.jretai.2022.06.002 | voice shopping: brand order changes choice without a screen (P0 in sound) | ScienceDirect via proxy; else reserve sollfrank2026 (CC BY) |
+| choi2026im | 10.1145/3816046.3816209 | screen-reader and voice users of ChatGPT (R23 "image" scope) | ACM DL, CC BY per triage, but scripted fetch refused; save in browser |
