@@ -864,3 +864,10 @@ Applied: D1 — the attached PHD1750 Paper Proposal v2 (Spaces in the Stream) is
 - **Metadata fixes owed (no copy needed, S8):** thomas1981illusion subtitle and publisher (Abbeville, OL4266737M); lamarre2009anime subtitle (OL24115832M).
 - **Git:** RUN7_B/C paraphrase D2 as "commit nothing"; D2 is "commit locally per stage, never push". Lead commits at stage end.
 - Tally: 38 + 3 = 41 of 50; F27–F29 get at most 9.
+
+### F27 (`triage/RUN7_E.md`)
+
+- **Cards approved (4):** hale2026ai (P6, AI mediator), erlei2022for (P6/P3b, counterparts refuse or tax an AI delegate), yildirim2023investigating (P7, guideline use), biswas2026belief (P4c and §7.5, belief updating at about half the Bayesian rate).
+- **Reserve:** nolteernsting2025european (ranking-transparency rules), li2026learning, kobiella2025when (counter to hale).
+- **Pointers that the review must use:** alavi2026when (monograph and dxdfound, full_text: seller-side inference recovers willingness to pay "nearly one-for-one", slope 1.00; leakage "cannot be mitigated at the prompt level", p. 1) and liu2026sovereignnegotiation (dxdfound, full_text v2: agents disclose the principal's reservation value). These are direct evidence against P3b's "untested" status; P3b wording is Roger's call. zhu2026choose stays a pointer (main text read).
+- Tally: 41 + 4 = 45 of 50; F28–F29 get at most 5.
