@@ -286,3 +286,20 @@ Not counted, but flagged:
 7. Claim tags are stated only for `natale2021` (c4, c6) and `reeves1996` (c6) in FACETS F3, `hancock2020ai` and `elish2019moral` (c7) in FACETS F8, and O'Neill et al. 2022 (c9, under test per DECISIONS finding a). Every other row reads "none stated".
 8. CITED_WORKS row 19 lists `burrell2016opacity` (hospitality) as "the card CHECK F7 cites". It is included as a card of P50.
 9. CITED_WORKS row 40 gives "Chen, C. et al. 2026" for `chen2026comparing` (dxd_foundation, full_text) and `chen2026cua` (spaces, full text body). These are one paper. Its pointers are listed together (P79).
+
+## Run 4 (`dxda-lib-2026-12b`): leads on the R18 list with no card (lead, 2026-12-03)
+
+Six of the 66 leads on the run-4 list (`triage/DECISIONS.md`) are not carded, because no full text was fetched.
+None is cited until a copy is read.
+
+| # | key | identifier | question | fetch outcome (`FETCH_LOG.tsv`) | route to a copy |
+|---|---|---|---|---|---|
+| 14 | gielniak2011generating | 10.1109/roman.2011.6005255 | Q3 | no candidates | IEEE Xplore through Bentley |
+| 23 | ostinelli2024unintended | 10.1002/jcpy.1416 | Q4 | no candidates | interlibrary loan (owed since run 3) |
+| 26 | anonymous2026evaluating | OpenReview PDF 59ee8682… (no DOI) | Q4 | not fetched (login) | Roger, from OpenReview; card as an anonymous preprint |
+| 47 | avilamunoz2021communicative | 10.12840/issn.2255-4165.030 | Q7 | 200 non-PDF (3,221 bytes) | journal site by hand; a secondary account of Novick, which is carded |
+| 50 | kahneman2009conditions | 10.1037/a0016755 | Q8 | no candidates | APA PsycNet through Bentley |
+| 52 | hogarth2003deciding | 10.2139/ssrn.394920 | Q8 | HTTP 403 | SSRN by hand |
+
+A lead found by a card rather than by Gemini: Sharma et al., "Romancing the Algorithm" (*PACM HCI* 6, CSCW2, 2022),
+ref. [134] of `sharma2023it`. Its title fits Q8 better than Sharma 2023, which mentions changing algorithms in one anecdote.

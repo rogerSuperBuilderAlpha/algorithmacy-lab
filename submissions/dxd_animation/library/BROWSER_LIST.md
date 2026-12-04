@@ -68,3 +68,32 @@ Copies obtained and not listed here: `weinmann2016digital` (seed row 23) and `jo
 (HAL), `chevalier2016animations` (HAL). Struck from the list. Still 403 to scripts but listed as open
 copies a browser can reach: `ash2018digital` (Durham repository accepted MS), `magliano2011impact`
 (PMC3208769), `siles2019mutual` (OUP PDF), `lipshitz2001taking` (UCF STARS).
+
+## Run 3 (`dxda-lib-2026-12`, 2026-12-02): works only the author can open
+
+The S4 fetcher (Fable, through the author's Chrome session) found no institutional sign-in at any
+publisher. Signed in through the library proxy, these should open. Save each PDF to
+`~/iit-playground/dxd_animation_local/inbox/`.
+
+| key | DOI | why it matters | blocked by — outcome |
+|---|---|---|---|
+| lee2006shopping | 10.1086/504136 | c1: goals formed during shopping (the moving goal's best candidate) | paywall (OUP) — **got 3 Dec**: OUP via Bentley proxy |
+| klein2007flexecution | 10.1109/mis.2007.4338498 | c1: goals revised during execution (NDM) | IEEE login — **got 3 Dec**: IEEE, Institutional Sign In |
+| pattabhiramaiah2026agentic | 10.1177/00222429261481116 | c3, m6: agentic commerce, the triad's interested intermediary | paywall (SAGE) — **got 3 Dec**: SAGE via proxy (online first) |
+| farmer2026artificial | 10.1080/08853134.2026.2688067 | c3: AI agents in selling | paywall (T&F) — **got 3 Dec**: T&F via proxy |
+| perry2020investigating | 10.1177/1071181320641307 | p4: cueing and interruptions in change detection (the one supportive result) | paywall (SAGE) — **got 3 Dec**: SAGE via proxy |
+| perry2022impact | 10.1177/1071181322661398 | p4: the same cue failing under natural interruptions | paywall (SAGE) — **got 3 Dec**: SAGE via proxy |
+| powers2021examining | 10.1177/00187208211009010 | p4: interruptions at breakpoints (change between moves) | paywall (SAGE) — **got 3 Dec**: SAGE via proxy |
+| bowden2021detecting | 10.1177/00187208211037188 | p4: detecting a single automation failure | SAGE: readable online, download blocked — **got 3 Dec**: SAGE via proxy |
+| ma2020take | 10.1080/10447318.2020.1860514 | p4: two-stage warnings before takeover | paywall (T&F) — **got 3 Dec**: EBSCOhost (T&F itself not licensed) |
+| ostinelli2024unintended | 10.1002/jcpy.1416 | p2: the prospect of an explanation breeds an illusion of understanding | paywall (Wiley) — **not held by Bentley** (Wiley abstract only; no Primo record): interlibrary loan |
+| bates1989design | 10.1108/eb024320 | c1: berrypicking, a query that evolves | paywall (Emerald) — **got 3 Dec**: author's HTML copy, UCLA page (no page numbers; Emerald not licensed) |
+| mckendree1991film | 10.1109/hicss.1991.183959 | m4: film technique in interface design | IEEE login — **got 3 Dec**: IEEE, Institutional Sign In |
+| parmar2022designing | 10.1007/s10458-021-09539-1 | p5: empathic agents | Springer paywall; PMC copy behind reCAPTCHA — **got 3 Dec**: PMC author manuscript, not version of record (Springer not licensed) |
+
+**3 Dec 2026, Bentley session (Claude in Roger's Chrome):** 12 of 13 now held in
+`~/iit-playground/dxd_animation_local/pdfs/<key>/` with `provenance.txt`, each logged in `FETCH_LOG.tsv`.
+Two are not the version of record (Parmar: PMC author manuscript; Bates: author's HTML, cite by section).
+Ostinelli 2024 is the one still missing; it needs interlibrary loan or an author copy.
+
+**Added 3 Dec (S7):** cheng2026sycophantic, *Science* version of record (10.1126/science.aec8352; three experiments, N = 2,405 per its Crossref abstract). Bentley does not license *Science* (the proxy passes through to science.org). The card cites the arXiv v1 preprint that was read (two experiments, N = 1,604). Interlibrary loan or an author copy.

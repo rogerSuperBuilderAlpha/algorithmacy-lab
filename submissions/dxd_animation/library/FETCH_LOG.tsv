@@ -84,3 +84,243 @@ chevalier2016animations	10.1145/2909132.2909255	explicit_url_curl	https://enac.h
 hoerl2015seeing	10.1111/j.1468-0378.2012.00565.x	explicit_url_curl (S7 follow-up)	https://wrap.warwick.ac.uk/50746/1/WRAP_Hoerl_ejop565.pdf	200	374419	6f1939bfe0d53373465e6f9cbdbc6e0bd96c8e37b67b37c44d4c777ab5cc6e67	96032	28	ok (accepted version)
 gnewuch2018faster		explicit_url_curl (S7 follow-up)	https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1112&context=ecis2018_rp	200					fail: HTML, not PDF; browser list
 wu2026ainimation	10.48550/arxiv.2607.18507	arxiv_pdf (post-S10, author request)	https://arxiv.org/pdf/2607.18507	200	6347829	99afbd26650775f5ef47ff7e15ebf28c15f1aa5a725e993d264a1c63e6e85f47	131724	12	ok (arXiv v1)
+klein2007flexecution	10.1109/mis.2007.4338498			no candidates	0		0		closed
+kim2026discoverllm	10.48550/arXiv.2602.03429	arxiv_preprint	https://arxiv.org/pdf/2602.03429	200	7970991	22bc0640827b35f310a81c6fb178cf5cc381033d49ce29810954dd4f51b4d5c5	204370	39	open
+lee2006shopping	10.1086/504136			no candidates	0		0		closed
+vonhippel2016identifying	10.1287/orsc.2015.1023		https://dspace.mit.edu/entities/publication/fbeddbf6-0fcc-46f9-b04e-83b3a9205678	200 non-pdf (566306 bytes)	0		0		closed
+tack2026llms	10.48550/arXiv.2607.20734	arxiv_preprint	https://arxiv.org/pdf/2607.20734	200	2585537	c92672cf834d6c156ca5976833a20c5786af4a401d1c2f52bda6da4c5dd2d9fe	105220	20	open
+bates1989design	10.1108/eb024320			no candidates	0		0		closed
+pattabhiramaiah2026agentic	10.1177/00222429261481116			no candidates	0		0		closed
+balaskas2026when	10.3390/mti10030022	openalex_best_oa_pdf	https://www.mdpi.com/2414-4088/10/3/22/pdf?version=1772360754	200	1049681	7e06e3ca4fbe2f5a4d9cf345e8c48162495c9cac03769c4d7eb15cc2145a9d89	158866	28	open
+wu2026ads	10.48550/arXiv.2604.08525	arxiv_preprint	https://arxiv.org/pdf/2604.08525	200	2611763	7775c9695858b4de8d3a2800fee7b0b0bbce80cc6c22a60145ce6efca0afa606	175983	39	open
+lange2026unilateral	10.48550/arXiv.2603.23315	arxiv_preprint	https://arxiv.org/pdf/2603.23315	200	217863	b14bfe14de3ee5eb0b31daeb170650c5a73153fb680522241d64abd67b0c41aa	89023	33	open
+manzini2024should	10.1145/3630106.3658964		https://doi.org/10.1145/3630106.3658964	HTTP Error 403: Forbidden	0		0		closed
+abdollahpouri2020multistakeholder	10.1007/s11257-019-09256-1	openalex_best_oa_pdf	https://arxiv.org/pdf/1905.01986	200	1570066	1f941d91cb8f470b7c325bdd446e6360edced88f88e7a946d7b899366848b295	159099	64	open
+wadi2026whom	10.48550/arXiv.2609.17989	arxiv_preprint	https://arxiv.org/pdf/2609.17989	200	2442054	da48293a856d9b0fd1b1662f2a18c58074fa261bd8657e34d16ca739a5f9be94	192062	46	open
+hermann2026uncertainty	10.1002/jcpy.70049		https://doi.org/10.2139/ssrn.6103206	HTTP Error 403: Forbidden	0		0		closed
+farmer2026artificial	10.1080/08853134.2026.2688067			no candidates	0		0		closed
+may2014collocating	10.1145/2556288.2557279	openalex_location_pdf	https://purehost.bath.ac.uk/ws/files/115511965/Accepted_version.pdf	200	1765415	419f70672995b3dc3256f6e82e1f3cac04e36878fd0cecf41d058978be119da2	60010	11	open
+gamble2016transitions	10.1155/2016/5916843	openalex_location_pdf	https://eprints.bournemouth.ac.uk/34509/1/Gamble%20%26%20May%202016.pdf	200	2348798	b9b7a8770b7c6afcd7c490fb557397071b032827725cd5685b8c034864b06a4d	35166	6	open
+beaudouinlafon2021generative	10.1145/3468505		https://hal.science/hal-03434142	200 non-pdf (12613 bytes)	0		0		closed
+poornikoo2023model	10.1080/1463922x.2023.2233591		https://openarchive.usn.no/index.html	200 non-pdf (2032 bytes)	0		0		closed
+stanton2002developing	10.1080/14639220210124085		http://bura.brunel.ac.uk/handle/2438/1735	URLError: <urlopen error [Errno 61] Connection refused>	0		0		closed
+hook2012strong	10.1145/2362364.2362371			no candidates	0		0		closed
+gentner1983structure	10.1207/s15516709cog0702_3		https://doi.org/10.1016/s0364-0213(83)80009-3	HTTP Error 403: Forbidden	0		0		closed
+dewinter2024ergonomics	10.1080/00140139.2024.2416553		https://doi.org/10.1080/00140139.2024.2416553	HTTP Error 403: Forbidden	0		0		closed
+mckendree1991film	10.1109/hicss.1991.183959			no candidates	0		0		closed
+perry2020investigating	10.1177/1071181320641307			no candidates	0		0		closed
+perry2022impact	10.1177/1071181322661398			no candidates	0		0		closed
+riggs2016development	10.1177/0018720815625739		https://zenodo.org/records/896805	HTTP Error 403: Forbidden	0		0		closed
+bowden2021detecting	10.1177/00187208211037188			no candidates	0		0		closed
+solomon2025assessing	10.48550/arXiv.2510.10616	arxiv_preprint	https://arxiv.org/pdf/2510.10616	200	531251	b19fa76745e5ebb248bfbb3146a0042fa35792b082ad69e68470ba2743364537	56029	16	open
+ma2020take	10.1080/10447318.2020.1860514			no candidates	0		0		closed
+balebako2015impact	10.1145/2808117.2808119		https://kilthub.cmu.edu/articles/conference_contribution/The_impact_of_timing_on_the_salience_of_smartphone_app_privacy_notices/14108927/1	202 non-pdf (1995 bytes)	0		0		closed
+powers2021examining	10.1177/00187208211009010		https://digitalcommons.odu.edu/psychology_etds/339/	200 non-pdf (40370 bytes)	0		0		closed
+vallieres2016supporting	10.1186/s41235-016-0033-4	openalex_best_oa_pdf	https://link.springer.com/content/pdf/10.1186/s41235-016-0033-4.pdf?error=cookies_not_supported&code=81ce3b01-b3bd-4f73-986a-6d800cef345d	200	3023602	45687c8842806bfba16b03a456a93ab6bcc42c7bcffac9b878b7d441e692036e	130010	20	open
+wang2023watch	10.1145/3544548.3581366		https://doi.org/10.1145/3544548.3581366	HTTP Error 403: Forbidden	0		0		closed
+rauchfleisch2026toward	10.48550/arXiv.2608.11794	arxiv_preprint	https://arxiv.org/pdf/2608.11794	200	7123988	bb90faa53a8149d9679e160aebd9791b07ab99eabb5433f4152f3387aa0a4783	92912	30	open
+tang2025ads	10.1145/3770640	openalex_location_pdf	https://arxiv.org/pdf/2409.15436	200	2437962	335c67460fab5715a48521b2c1f1ec76d3acf665286cb218b37a2c90b129d1f0	211069	47	open
+lima2023blaming	10.1145/3544548.3580953	openalex_location_pdf	https://arxiv.org/pdf/2304.02176	200	957795	c01e90f3e3f8e60951d766de3405a1003dcdaafb4aa79f525efa7dbcaa2f3b97	180194	26	open
+lee2024one	10.1145/3630106.3662681	openalex_location_pdf	https://arxiv.org/pdf/2405.05581	200	2446594	e912ba03b8ba703c0499714f64328b8d1bd041093f246b23dc0d9586947c9273	105751	14	open
+gallegos2026labeling	10.1093/pnasnexus/pgag008	openalex_location_pdf	https://arxiv.org/pdf/2504.09865	200	558592	c795d219f609e3ecc0a2698704b651a8b10f96c1bc39ed67311959096f5a0596	79509	20	open
+eisend2020meta	10.1080/00913367.2020.1765909		https://research.wur.nl/en/publications/a-meta-analysis-of-the-effects-of-disclosing-sponsored-content/	200 non-pdf (49834 bytes)	0		0		closed
+carro2026human	10.48550/arXiv.2603.13236	arxiv_preprint	https://arxiv.org/pdf/2603.13236	200	1262129	e528bd08193931f7a19a44f22a3389baaba4c2c154c9a22ab2898e9300f77161	126222	27	open
+ostinelli2024unintended	10.1002/jcpy.1416		https://doi.org/10.1002/jcpy.1416	HTTP Error 403: Forbidden	0		0		closed
+kazemitabaar2024improving	10.1145/3654777.3676345	openalex_best_oa_pdf	https://arxiv.org/pdf/2407.02651	200	6047159	3adc73f5c4854024b338b412efe58952d7cb9e6164830a4b05306b90fee0c361	160357	19	open
+wu2022ai	10.1145/3491102.3517582	openalex_location_pdf	https://arxiv.org/pdf/2110.01691	200	2761394	f3d6154c002ff00cca3478f722eebd14ed41536d478c8927d19d9dbd127f1872	218234	22	open
+feng2026cocoa	10.1145/3772318.3791673	openalex_location_pdf	https://arxiv.org/pdf/2412.10999	200	8188505	5ce167c58abe3f3d7d332b839b16fad9b624c8ced4ba6970ed67a310434c714e	171175	22	open
+ma2026zoro	10.1145/3830398.3830629	openalex_location_pdf	https://arxiv.org/pdf/2604.15625	200	3913361	37a430d2d107324a4279fbcbb0ec8d1ad57289b26fffee293abc622a5230cdd2	136799	18	open
+yang2026what	10.18653/v1/2026.findings-acl.441	openalex_best_oa_pdf	https://aclanthology.org/2026.findings-acl.441.pdf	200	717898	72024f4041b0ab22be3a48dfc1b3a43937ff12dce418898ebdd5a3444105c4e6	130324	30	open
+mizrak2026social	10.3390/jintelligence14100248	openalex_location_pdf	https://acikerisim.kent.edu.tr/server/api/core/bitstreams/406d751b-d556-4b41-a334-c7ce7420d964/content	200	3763939	31ab4d9bf124947994eccda0b32b8e6edef908d916038f691da531cf8a75a090	232838	41	open
+cheng2026sycophantic	10.1126/science.aec8352	openalex_best_oa_pdf	https://arxiv.org/pdf/2505.13995	200	831494	15690d14e764cd9a2b81b3c3420e33b7f6b6632a967893feae8d532672615782	198621	34	open
+batista2026rational	10.48550/arXiv.2602.14270	arxiv_preprint	https://arxiv.org/pdf/2602.14270	200	523212	574d9489104a12b2d1a1a0ae991f0dba3d7b45167fc489c491d18a560058091e	48008	7	open
+fernandes2026explaining	10.48550/arXiv.2605.25856	arxiv_preprint	https://arxiv.org/pdf/2605.25856	200	35347121	1b00d4295890af7f64ce7b38596dccb5d78d218b635a42949bd29588cc16d30b	154328	27	open
+yazan2026decision	10.48550/arXiv.2605.28498	arxiv_preprint	https://arxiv.org/pdf/2605.28498	200	3235056	fa2816dc3a5f62fb531dd0fe798ba80cc7020021c19fd314b7c4baf69e6dce75	124415	59	open
+parmar2022designing	10.1007/s10458-021-09539-1		https://pmc.ncbi.nlm.nih.gov/articles/PMC8979496/	200 non-pdf (20635 bytes)	0		0		closed
+kramer2025tricking	10.1145/3771844		https://osf.io/78nft	200 non-pdf (4207 bytes)	0		0		closed
+cohn2024believing	10.1145/3613905.3650818	openalex_best_oa_pdf	https://arxiv.org/pdf/2405.06079	200	1353011	fe561e43184d60a5b116e23bcfb6ec9d49ba26b121168686d100f4e985e38728	71423	19	open
+bucinca2020proxy	10.1145/3377325.3377498	openalex_best_oa_pdf	https://arxiv.org/pdf/2001.08298	200	2417094	2a8bd6c795f8048cc35b708b64f0f010a532a7fb9a390ebd9df5d48b8105d208	82437	11	open
+colombatto2025influence	10.1038/s44271-025-00262-1	openalex_best_oa_pdf	https://www.nature.com/articles/s44271-025-00262-1.pdf?error=cookies_not_supported&code=059f79d4-ceec-4c0c-bea7-f8fca5c35c32	200	9335733	12d8e9d1c03f91161f1c26613b28b412ab9de37a333e99a0b638bebd936b0636	57635	7	open
+schimmelpfennig2025humanlike	10.48550/arXiv.2512.17898	arxiv_preprint	https://arxiv.org/pdf/2512.17898	200	1421047	fce220822c0bedaff1750200337534e2b388ec3d9f44b2b7310181ae86c25070	69734	26	open
+kulms2019more	10.1145/3340764.3340793			no candidates	0		0		closed
+joubertlaurencin2014andre	10.1515/9781478091950-007		https://www.degruyterbrill.com:443/document/doi/10.1515/9781478091950-007/html	202 non-pdf (2019 bytes)	0		0		closed
+century2022norman	10.7551/mitpress/10818.003.0005		https://doi.org/10.7551/mitpress/10818.003.0005	HTTP Error 403: Forbidden	0		0		closed
+frank2019frame	10.1525/luminos.65		https://knowledge.uchicago.edu/records/s6y6z-gwj39	200 non-pdf (77547 bytes)	0		0		closed
+tschang2010outsourcing	10.1109/tem.2009.2028325		https://ink.library.smu.edu.sg/lkcsb_research/1460	200 non-pdf (212 bytes)	0		0		closed
+bartosiak2026toward				openalex W7225988149 200	0		0		records-only
+cavez2026tellimation	10.48550/arXiv.2610.07039	arxiv_preprint	https://arxiv.org/pdf/2610.07039	200	48174750	127ee9ade20652f518e4a5722787e39958e3c564d740a9418aa0d88159fe4fc5	144658	23	open
+klein2007flexecution	10.1109/mis.2007.4338498			no candidates	0		0		closed
+lee2006shopping	10.1086/504136			no candidates	0		0		closed
+vonhippel2016identifying	10.1287/orsc.2015.1023		https://dspace.mit.edu/entities/publication/fbeddbf6-0fcc-46f9-b04e-83b3a9205678	200 non-pdf (566306 bytes)	0		0		closed
+bates1989design	10.1108/eb024320			no candidates	0		0		closed
+pattabhiramaiah2026agentic	10.1177/00222429261481116			no candidates	0		0		closed
+manzini2024should	10.1145/3630106.3658964		https://doi.org/10.1145/3630106.3658964	HTTP Error 403: Forbidden	0		0		closed
+hermann2026uncertainty	10.1002/jcpy.70049		https://doi.org/10.2139/ssrn.6103206	HTTP Error 403: Forbidden	0		0		closed
+farmer2026artificial	10.1080/08853134.2026.2688067			no candidates	0		0		closed
+beaudouinlafon2021generative	10.1145/3468505		https://hal.science/hal-03434142	200 non-pdf (12612 bytes)	0		0		closed
+poornikoo2023model	10.1080/1463922x.2023.2233591		https://openarchive.usn.no/index.html	200 non-pdf (2032 bytes)	0		0		closed
+stanton2002developing	10.1080/14639220210124085		http://bura.brunel.ac.uk/handle/2438/1735	URLError: <urlopen error [Errno 61] Connection refused>	0		0		closed
+hook2012strong	10.1145/2362364.2362371			no candidates	0		0		closed
+gentner1983structure	10.1207/s15516709cog0702_3		https://doi.org/10.1016/s0364-0213(83)80009-3	HTTP Error 403: Forbidden	0		0		closed
+dewinter2024ergonomics	10.1080/00140139.2024.2416553		https://doi.org/10.1080/00140139.2024.2416553	HTTP Error 403: Forbidden	0		0		closed
+mckendree1991film	10.1109/hicss.1991.183959			no candidates	0		0		closed
+perry2020investigating	10.1177/1071181320641307			no candidates	0		0		closed
+perry2022impact	10.1177/1071181322661398			no candidates	0		0		closed
+riggs2016development	10.1177/0018720815625739		https://zenodo.org/records/896805	HTTP Error 403: Forbidden	0		0		closed
+bowden2021detecting	10.1177/00187208211037188			no candidates	0		0		closed
+ma2020take	10.1080/10447318.2020.1860514			no candidates	0		0		closed
+balebako2015impact	10.1145/2808117.2808119		https://kilthub.cmu.edu/articles/conference_contribution/The_impact_of_timing_on_the_salience_of_smartphone_app_privacy_notices/14108927/1	202 non-pdf (1995 bytes)	0		0		closed
+powers2021examining	10.1177/00187208211009010		https://digitalcommons.odu.edu/psychology_etds/339/	200 non-pdf (40370 bytes)	0		0		closed
+wang2023watch	10.1145/3544548.3581366		https://doi.org/10.1145/3544548.3581366	HTTP Error 403: Forbidden	0		0		closed
+eisend2020meta	10.1080/00913367.2020.1765909		https://research.wur.nl/en/publications/a-meta-analysis-of-the-effects-of-disclosing-sponsored-content/	200 non-pdf (49834 bytes)	0		0		closed
+ostinelli2024unintended	10.1002/jcpy.1416		https://doi.org/10.1002/jcpy.1416	HTTP Error 403: Forbidden	0		0		closed
+parmar2022designing	10.1007/s10458-021-09539-1		https://pmc.ncbi.nlm.nih.gov/articles/PMC8979496/	200 non-pdf (20636 bytes)	0		0		closed
+kramer2025tricking	10.1145/3771844		https://osf.io/78nft	200 non-pdf (4207 bytes)	0		0		closed
+kulms2019more	10.1145/3340764.3340793			no candidates	0		0		closed
+joubertlaurencin2014andre	10.1515/9781478091950-007		https://www.degruyterbrill.com:443/document/doi/10.1515/9781478091950-007/html	202 non-pdf (2019 bytes)	0		0		closed
+century2022norman	10.7551/mitpress/10818.003.0005		https://doi.org/10.7551/mitpress/10818.003.0005	HTTP Error 403: Forbidden	0		0		closed
+frank2019frame	10.1525/luminos.65		https://knowledge.uchicago.edu/records/s6y6z-gwj39	200 non-pdf (77547 bytes)	0		0		closed
+tschang2010outsourcing	10.1109/tem.2009.2028325		https://ink.library.smu.edu.sg/lkcsb_research/1460	200 non-pdf (845 bytes)	0		0		closed
+riggs2016development	10.1177/0018720815625739		https://zenodo.org/records/896805	HTTP Error 403: Forbidden; HTTP Error 403: Forbidden	0		0		closed
+frank2019frame	10.1525/luminos.65		https://knowledge.uchicago.edu/records/s6y6z-gwj39	HTTP Error 308: Resume Incomplete; 200 non-pdf (77547 bytes)	0		0		closed
+beaudouinlafon2021generative	10.1145/3468505		https://hal.science/hal-03434142	200 non-pdf (12613 bytes); 200 non-pdf (12613 bytes)	0		0		closed
+parmar2022designing	10.1007/s10458-021-09539-1		https://pmc.ncbi.nlm.nih.gov/articles/PMC8979496/	200 non-pdf (20646 bytes); 200 non-pdf (20636 bytes)	0		0		closed
+kramer2025tricking	10.1145/3771844		https://osf.io/78nft	HTTP Error 308: PERMANENT REDIRECT; 200 non-pdf (4207 bytes)	0		0		closed
+joubertlaurencin2014andre	10.1515/9781478091950-007		https://www.degruyterbrill.com:443/document/doi/10.1515/9781478091950-007/html	202 non-pdf (2019 bytes); 202 non-pdf (2019 bytes)	0		0		closed
+balebako2015impact	10.1145/2808117.2808119	chrome	https://dl.acm.org/doi/pdf/10.1145/2808117.2808119?download=true	browser	994967	1693513ecc97225540ee79a0cbfa6e63f6d4c81198e73a122d6ca6b715ea8dd7	99196	12	browser
+beaudouinlafon2021generative	10.1145/3468505	chrome	https://dl.acm.org/doi/pdf/10.1145/3468505?download=true	browser	7348388	2e96003c97c03945d607f15ebd8782c553eac05dfcfda44d42ef75b1bb4b7a29	223351	54	browser
+hook2012strong	10.1145/2362364.2362371	chrome	https://dl.acm.org/doi/pdf/10.1145/2362364.2362371?download=true	browser	252007	bbe62d4264a95f7cbbdc33e524926634d41ed8d55e9360db36223ebc41ba752a	72949	18	browser
+kramer2025tricking	10.1145/3771844	chrome	https://dl.acm.org/doi/pdf/10.1145/3771844?download=true	browser	30967914	47ba1fdad7f3eff307d61aabe7672d312a7d61a9409e88afb71ac276295baa27	72374	17	browser
+kulms2019more	10.1145/3340764.3340793	chrome	https://dl.acm.org/doi/pdf/10.1145/3340764.3340793?download=true	browser	3660557	6a667c6f4e790f9c7107b49470d0b7c9ca88e45226103f605a3dd26f0ed17c35	80690	12	browser
+manzini2024should	10.1145/3630106.3658964	chrome	https://dl.acm.org/doi/pdf/10.1145/3630106.3658964?download=true	browser	511002	4abc94f04b8825da9dea35c239e0ebbf8fc4add0781c0678166a74299d9839a3	131200	13	browser
+wang2023watch	10.1145/3544548.3581366	chrome	https://dl.acm.org/doi/pdf/10.1145/3544548.3581366?download=true	browser	1657855	a0e4a425f3fa708d1d15ba1633f27184d02648d399115ae319dd8d4982a3a595	164909	19	browser
+dewinter2024ergonomics	10.1080/00140139.2024.2416553	chrome	https://www.tandfonline.com/doi/pdf/10.1080/00140139.2024.2416553?download=true	browser	1056581	ebd9eb1f2c4978fbc052de9abc6ca92c9c66943a1eeb33376e181864beefff9a	59669	10	browser
+eisend2020meta	10.1080/00913367.2020.1765909	chrome	https://www.tandfonline.com/doi/pdf/10.1080/00913367.2020.1765909?download=true	browser	947639	b8961e082b4a66d64d75482dbfdf888b24c59f1d46e884701e33dc09ba295974	145088	24	browser
+poornikoo2023model	10.1080/1463922x.2023.2233591	chrome	https://www.tandfonline.com/doi/pdf/10.1080/1463922X.2023.2233591?download=true	browser	2859806	4d727e75b14bb61df433f1944b19d489c153bb9370814f6838b2b3c65f69c49f	140314	38	browser
+stanton2002developing	10.1080/14639220210124085	chrome	https://www.tandfonline.com/doi/pdf/10.1080/14639220210124085?download=true	browser	297000	5eb497838e5b2dc5414efe42864d27f70bf45f498f2f01163b3eaab0693ce325	17830	5	browser
+riggs2016development	10.1177/0018720815625739	chrome	https://zenodo.org/records/896805/files/article.pdf?download=1	browser	572617	94ae488af0c3107dc7e2827bce540b7fc75dfcc258ad1113818348b4cf7f4a1d	65841	37	browser
+hermann2026uncertainty	10.1002/jcpy.70049	chrome	https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jcpy.70049?download=true	browser	367743	dd5df3210238cadf8ff5124a53c032bc3f1405cfadbdb17129eaac117959c5f1	145445	19	browser
+gentner1983structure	10.1207/s15516709cog0702_3	chrome	https://onlinelibrary.wiley.com/doi/pdfdirect/10.1207/s15516709cog0702_3?download=true	browser	955191	0b4fc8f12331a768fbb3268c84faf119fa73cb56ede70c3a74c05967f1561d9d	59045	16	browser
+vonhippel2016identifying	10.1287/orsc.2015.1023	chrome	https://pubsonline.informs.org/doi/pdf/10.1287/orsc.2015.1023?download=true	browser	353230	89224da4401c6e4ab3de672454bfe621091bf2fdc37659e598b7969a9e2dee4e	238939	16	browser
+cheng2026sycophantic	10.1126/science.aec8352	arxiv_preprint	https://arxiv.org/pdf/2510.01395	200	5416796	b8cd2afbbc06ed1d40c5c1e92e497203d4c302b034b8b592dee9044f946b3bd2	171494	46	open
+tschang2010outsourcing	10.1109/tem.2009.2028325	chrome	https://ink.library.smu.edu.sg/lkcsb_research/1460 (file link viewcontent.cgi?article=2459&context=lkcsb_research)	browser	515366	49d371ff8afb3323349cf7fa945fc59d8563fa962cd9623acae431e69282afb0	87006	13	browser
+frank2019frame	10.1525/luminos.65	chrome	https://luminosoa.org/books/m/10.1525/luminos.65 (PDF link /books/m/82/files/6340dbad-2bd9-4adb-8983-4c4c76248e71.pdf, served from storage.googleapis.com/rua-ucp)	browser	11751178	074a41663c219534cdce3827f7ae5cfa8bda425c70358f5f3a197ad35b4c8d4c	812372	278	browser
+century2022norman	10.7551/mitpress/10818.003.0005	chrome	https://direct.mit.edu/books/oa-monograph/chapter-pdf/2032688/c001000_9780262361736.pdf (served from watermark02.silverchair.com)	browser	1205539	82c8f73fcfbd082fd34d645f2c33bb8b043e27fd590d2f0916545cc1762ed6b4	97154	30	browser
+joubertlaurencin2014andre	10.1515/9781478091950-007	chrome	https://www.degruyter.com/document/doi/10.1515/9781478091950-007/pdf (redirects to www.degruyterbrill.com)	browser	107019	74e67d9b09e4b5d795135ddf18ec6c787ec3d25ba829d50ca6d459fb8bba4aa3	35460	15	browser
+bartosiak2026toward		chrome	https://aisel.aisnet.org/jais_preprints/277 (file link viewcontent.cgi on aisel.aisnet.org)	browser	925037	7c237229acdef1790fe70d5bea90ee7dc714a0df1a9c964b8b66cb9ac80c04ee	198281	33	browser
+lee2006shopping	10.1086/504136	chrome-bentley	academic.oup.com/jcr/article/33/1/60 (Oxford Academic)	browser	253180	457343c84be2abeb43cc3b29bebbd1c0765229e87135458d0a85f3136abc680f	78430	11	browser
+perry2020investigating	10.1177/1071181320641307	chrome-bentley	journals.sagepub.com/doi/pdf/10.1177/1071181320641307 (SAGE)	browser	273025	25381bd21612c5206645fba0d82da0b16b0d42a6f3a9b5c50aaa39bd7d50c8cf	58983	5	browser
+klein2007flexecution	10.1109/mis.2007.4338498	chrome-bentley	ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4338498 (IEEE Xplore, after Institutional Sign In → Bentley University)	browser	450229	aaf1b341afe61a36a22dcbb19add480cc4fd306d480401bf613538f37e5ad0e0	39619	5	browser
+mckendree1991film	10.1109/hicss.1991.183959	chrome-bentley	ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=183959 (IEEE Xplore, Bentley University institutional access)	browser	954571	549bb8ca73ee35fef9fa0f20e62416e30fb168f92866dd0ba763159f67594a98	62658	10	browser
+perry2022impact	10.1177/1071181322661398	chrome-bentley	journals.sagepub.com/doi/pdf/10.1177/1071181322661398 (SAGE)	browser	1406476	ec60efbd6102a78fa87c434d62f4fd177b7191b7222e8135f65de4c2977311a3	70192	5	browser
+powers2021examining	10.1177/00187208211009010	chrome-bentley	journals.sagepub.com/doi/pdf/10.1177/00187208211009010 (SAGE, Human Factors)	browser	1307790	dda9cfcd64dcca18cccd907498a9624033eca4f9805e49e25b35ba4010ea4dab	79220	15	browser
+bowden2021detecting	10.1177/00187208211037188	chrome-bentley	journals.sagepub.com/doi/pdf/10.1177/00187208211037188 (SAGE, Human Factors)	browser	966859	d47cb9fad6163933d4b9b632b640c26d7f1e622983030eac10e053d6d832f44b	66267	13	browser
+pattabhiramaiah2026agentic	10.1177/00222429261481116	chrome-bentley	journals.sagepub.com/doi/pdf/10.1177/00222429261481116 (SAGE, Journal of Marketing)	browser	937746	06ae8bc968bbc8f2976a74ef977ab26e8e75eb7450bc4eff73f1235a9e658b33	174993	26	browser
+farmer2026artificial	10.1080/08853134.2026.2688067	chrome-bentley	tandfonline.com/doi/pdf/10.1080/08853134.2026.2688067 (Taylor & Francis, JPSSM)	browser	2937658	bea356009f5999e164e87c28470064f64c34c8caa41f501e5c9a553a029278f2	155596	22	browser
+ma2020take	10.1080/10447318.2020.1860514	chrome-bentley	EBSCOhost Academic Search Complete, via Primo (T&F page showed no access)	browser	1593628	704a535454bed1b596f3645d32ff71fa41d0155a8df35b85d42e6004cb9b7465	69792	12	browser
+parmar2022designing	10.1007/s10458-021-09539-1	chrome-pmc	pmc.ncbi.nlm.nih.gov/articles/PMC8979496/pdf/nihms-1788878.pdf (PMC; Springer showed no Bentley access)	browser	2166339	9f13ca3f75635aaa98564f4d7084965771864c030825e76c395078cc8ae927bc	105882	31	browser
+bates1989design	10.1108/eb024320	author-page	https://pages.gseis.ucla.edu/faculty/bates/berrypicking.html	200	63695	fc68319065dbbe28276fcbf3b42d20b6b44de9c1fabc4aee711218f12925aae1	55147	0	html-author-copy
+ostinelli2024unintended	10.1002/jcpy.1416	none	Wiley via ezp (abstract only); Primo: no record	-	-	-	-	-	not-held
+ai2026llmadbench	10.48550/arxiv.2609.32533	arxiv	https://arxiv.org/pdf/2609.32533v1	200	1011706	27be381432f678a70d6a15bc674b253e1c4f725daf7b46cc33bbb238f555b610	126566	34	ok
+jiang2026design	10.1186/s41235-026-00724-y	explicit_url	https://link.springer.com/content/pdf/10.1186/s41235-026-00724-y.pdf?error=cookies_not_supported&code=90d81772-2f74-47c4-89e5-f9af2075b123	200	1529754	83428d62005682c0cee0baefcacff0160685a68964c0b609efa5d334ef9f0238	93967	14	open
+novick2011communicative	10.1145/2038476.2038478			Crossref 200; records only	0		0		records-only
+zachary1986cognitively	10.1207/s15327051hci0201_2			Crossref 200; records only	0		0		records-only
+garciagarcia2018seeing	10.1080/07370024.2018.1453815		https://discovery.ucl.ac.uk/id/eprint/10046779/	HTTP Error 403: Forbidden; HTTP Error 403: Forbidden	0		0		closed
+novick2011communicative	10.1145/2038476.2038478	chrome-acm	dl.acm.org/doi/pdf/10.1145/2038476.2038478?download=true (ACM DL)	browser	1173870	ba0d44668358083e04c132dd495e44a052590a4a89dd2c1c91ac00d6c7f78188	58223	8	browser
+zachary1986cognitively	10.1207/s15327051hci0201_2	chrome-bentley	EBSCOhost Academic Search Complete, via Primo (T&F page showed no access); OCR layer	browser	2118494	2d8ebfd2f2eb926e6f3958bc9932bbd5e71a13a0cec2f53b2c655a1e99f0af91	107406	40	browser
+garciagarcia2018seeing	10.1080/07370024.2018.1453815	chrome-bentley	EBSCOhost Academic Search Complete, via Primo (T&F page showed no access; UCL copy server error)	browser	2316677	f42cc53770fe3a71db2dae4db965aa93bc3ab3fd77c81e2418cc5b9b9bd6a92d	121972	52	browser
+zhu2025automated	10.48550/arXiv.2506.00073	openalex_best_oa_pdf	https://arxiv.org/pdf/2506.00073	200	1838932	8f41e381273068c279bfb2383cdb5aa5a4a050b60a14a8373510b19eb1aaed71	98478	18	open
+hamman2010self	10.1257/aer.100.4.1826	explicit_url	https://myweb.fsu.edu/jhamman/doc/Agency-AER.pdf	200	761329	ace7dda29815e9ceebb3df3c8923d9ea8d6ae7237d59103e6c31f3fabd58790d	92129	22	open
+wheeler2026what	10.48550/arXiv.2611.09730	openalex_best_oa_pdf	https://arxiv.org/pdf/2611.09730	200	2339390	ae1d66e39ea685253d218ecc289134baf2e963c2bb489e8c1598ff1b22fd2e55	129705	35	open
+schelble2026human	10.1177/15553434261434613	explicit_url	https://beauschelble.com/files/papers/schelble-2026-human-or-ai-advice.pdf	200	1482056	56780c56e8861947f8fee120306411f5bb7d9bebf99c0df9f7205ef011dd71f4	115937	25	open
+lee2018understanding	10.1177/2053951718756684	explicit_url	https://minlee.net/materials/Publication/2018-AlgoManagePerception.pdf	200	186827	3b830fa688cda10d5c5625ebc4b4d0fb4c2ed07fe5da44fce4160c40cbf2818f	96845	16	open
+kellij2025judging	10.31234/osf.io/dyxam_v1		https://osf.io/dyxam	200 non-pdf (4207 bytes)	0		0		closed
+roethlingshoefer2026whats	10.48550/arXiv.2611.21379	openalex_best_oa_pdf	https://arxiv.org/pdf/2611.21379	200	698094	5eedbaf526cc1aa220f9460175ee5ce68c20194c56f5e83d3d219e29badf5933	105885	11	open
+olszewski2024designing	10.48550/arXiv.2404.00634	openalex_best_oa_pdf	https://arxiv.org/pdf/2404.00634	200	678931	f99f79dbc0a38d8dba19c440444db4b2d7d4bf2c5c0f7e1b46eed9fc21af16db	68167	23	open
+mao2026how	10.48550/arXiv.2609.09713	openalex_best_oa_pdf	https://arxiv.org/pdf/2609.09713	200	3366117	4eb79b0750ed541af17dd6feda0f14ba0c845142cae06af2f6e35a689421bb96	103564	27	open
+kosch2022placebo	10.1145/3529225	arxiv_preprint	https://arxiv.org/pdf/2204.04935	200	1193745	1d622779777807bd0d04ff35eda97ec9cf51dc6c38bd16739ee244b7dbac24fe	145997	32	open
+ma2025effect	10.3389/fcomp.2025.1531976	openalex_best_oa_pdf	https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2025.1531976/pdf	200	1732394	2530d18fef8088e48689d57fabbda1e8d37d82f6b2f0cabfb236da308b7ed22f	126939	17	open
+yan2026anthropomorphic	10.3389/fpsyg.2026.1896807	openalex_best_oa_pdf	https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1896807/pdf	200	971295	cb225819b02569838e4863df2b2bd1d4c96d5a907b036e3ad3ae0532cb91ba9e	79558	12	open
+gielniak2011generating	10.1109/roman.2011.6005255			no candidates	0		0		closed
+dragan2015effects	10.1145/2696454.2696473	explicit_url	https://publications.ri.cmu.edu/storage/publications/pub_files/2015/3/collaboration_study.pdf	200	9841554	19f771cd1f2eaff61cd4a2457517118ccda7d61475f7ffaa2f44beb441fe3fd6	63125	8	open
+bjorklund2006mode	10.1207/s15327108ijap1603_2	dspace_rest	https://research-repository.griffith.edu.au/server/api/core/bitstreams/e8bafbeb-390b-5c50-8c4d-97d1c8cd5346/content	200	108159	7ca0f196a079e2121e90d3bb2651554e27810f2e34f1a73b8e1c38915a36da9c	30648	12	open
+bartlett2018no	10.1177/0018720818802961			no candidates	0		0		closed
+bogunovich2011effects	10.1145/1978942.1979404	explicit_url	https://www.cs.drexel.edu/~dds26/publications/Bogunovich-CHI11.pdf	200	287305	3fc4385b5c3b0bc196d0c00567ebd0c517e6c2df0a2e133b61acbc68ddc45420	32822	4	open
+iqbal2008effects	10.1145/1357054.1357070			no candidates	0		0		closed
+bansal2019updates	10.1609/aaai.v33i01.33012429		https://ojs.aaai.org/index.php/AAAI/article/view/4087	200 non-pdf (7113 bytes)	0		0		closed
+holland2025influence	10.1177/10711813251367370		https://pmc.ncbi.nlm.nih.gov:443/articles/12646391	200 non-pdf (20650 bytes); 200 non-pdf (20625 bytes)	0		0		closed
+ostinelli2024unintended	10.1002/jcpy.1416			no candidates	0		0		closed
+luo2019frontiers	10.1287/mksc.2019.1192	explicit_url	https://www.fox.temple.edu/sites/fox/files/Frontiers-Machines-versus-Humans-The-Impact-of-Artificial-Intelligence-Chatbot-Disclosure-on-Customer-Purchases.pdf	200	963735	da7ae8b8e95ddd6bb11ea8979b1b5f26a814b78967be66206044661f7cfb0cec	70968	11	open
+schilke2025transparency	10.1016/j.obhdp.2025.104405	explicit_url	https://par.nsf.gov/servlets/purl/10597787	200	964793	0edbdbb20b8be6f56ca23e4944090ebf32c6c49168f0450c209b5ce676f66967	206572	77	open
+vasconcelos2023explanations	10.1145/3579605	explicit_url	https://hci.stanford.edu/publications/2023/xai-cscw-2023.pdf	200	2234028	ed2c698282ed76244d8fc4c0b95c7367c20bd23bb6ac3dd025271858d7aed0f9	141836	38	open
+liu2023evaluating	10.18653/v1/2023.findings-emnlp.467	explicit_url	https://aclanthology.org/2023.findings-emnlp.467.pdf	200	1178258	2ca08791359f27082d6210b4dec0ed84fe8c7ad6dc70fa57030f1d0066a28c87	101927	25	open
+jakesch2023cowriting	10.1145/3544548.3581196	arxiv_preprint	https://arxiv.org/pdf/2302.00560	200	1285718	77f1c11765f3dd7cfb590ac956260858df2613cd765a0fff05c111767a6586f6	93022	22	open
+kaurnagpal2026human	10.1002/mar.70174		https://doi.org/10.1002/mar.70174	HTTP Error 403: Forbidden	0		0		closed
+he2025plan	10.1145/3706598.3713218	arxiv_preprint	https://arxiv.org/pdf/2502.01390	200	1581004	27a1e07c3a7887484df644796175ffee1758f256f25675226c88575af82302b9	179234	22	open
+hancock2020ai	10.1093/jcmc/zmz022			no candidates	0		0		closed
+jakesch2019ai	10.1145/3290605.3300469	explicit_url	https://maxiao.info/papers/jakesch2019ai.pdf	200	1563399	73e3c8389c7a2a24d329d72d2280c1953c9a14dbd580d88027d76b4112bee5f8	93563	13	open
+jakesch2023human	10.1073/pnas.2208839120	openalex_location_pdf	https://arxiv.org/pdf/2206.07271	200	1100743	d1639a01dac57ad81799739417d1a78a68590a2a11b23dffb8c22ede214609e6	88030	32	open
+mieczkowski2021ai	10.1145/3449091	explicit_url	https://www.hnmiecz.com/media/AI_MC_CSCW_website.pdf	200	540964	9bd6ddb42651f12676e71130ec8b73432833e782c0d770811afaabc1197f5602	55644	14	open
+liu2022will	10.1145/3491102.3517731	explicit_url	https://cs.stanford.edu/~diyiy/docs/chi22_perception.pdf	200	581833	3a6acfcfda87550d3a140471786aee187ee73e37890dfb1074fe67c9d95222b3	88023	20	open
+purcell2025writing	10.1016/j.isci.2025.114092		https://nbn-resolving.org/urn:nbn:de:gbv:wim2-dbt-70589-9	200 non-pdf (20650 bytes); 200 non-pdf (4481 bytes)	0		0		closed
+navajasfernandez2026through	10.48550/arXiv.2603.18868	openalex_location_pdf	https://arxiv.org/pdf/2603.18868	200	2746998	d49a686c36678b86a4217dd25273703c6311cb36b9099f574b847f901f468bf9	150178	19	open
+dissanayake2026looks	10.48550/arXiv.2610.27801	openalex_best_oa_pdf	https://arxiv.org/pdf/2610.27801	200	2720682	4c1dcd944d0f69fc0904536dae11e736bb70e34cfe75d9f71b70b43902638c70	120296	16	open
+amershi2019guidelines	10.1145/3290605.3300233	explicit_url	http://teevan.org/publications/papers/chi19-guidelines.pdf	200	1531302	a9c255faa45d0f3bf4b9adc2728461312dfca584d604985ff8b0556963ab4d0c	80923	13	open
+colusso2017translational	10.1145/3064663.3064667	explicit_url	https://faculty.washington.edu/garyhs/docs/colusso_dis2017_researchpractice.pdf	200	1995493	5d8dda90769c08c75fe912444f391e43f56b2791713f50f2dab2ef592354be09	82618	12	open
+colusso2019translational	10.1145/3290605.3300231	explicit_url	https://faculty.washington.edu/garyhs/docs/colusso-chi2019-translationalmodel.pdf	200	503541	6be8bc47ae572d38bb17b5867303e9908207febfee13f51f7790ad28204b40d5	93981	13	open
+gray2023scaffolding	10.1145/3563657.3596111	explicit_url	https://colingray.me/wp-content/uploads/2023/05/2023_Grayetal_DIS_ScaffoldingEthicFocusedMethodsResonance.pdf	200	2585304	25b66b715020099dc83cc94e8da3c8cdc92a47b0cf2e8a640ffe8d533c2112b8	135143	17	open
+chilana2015user	10.1145/2702123.2702412			no candidates	0		0		closed
+grella2026signal	10.48550/arXiv.2608.10689	openalex_best_oa_pdf	https://arxiv.org/pdf/2608.10689	200	161152	091d3d13fb0aa2b3e3cc947943710a16f4f8cddc910545ed5da4a56eab539b7a	54648	16	open
+avilamunoz2021communicative	10.12840/issn.2255-4165.030		https://rcommunicationr.org/index.php/rcr/article/view/17/17	200 non-pdf (3221 bytes)	0		0		closed
+bates1994role	10.1145/176789.176803		https://doi.org/10.1145/176789.176803	HTTP Error 403: Forbidden	0		0		closed
+harrison2011kineticons	10.1145/1978942.1979232			no candidates	0		0		closed
+kahneman2009conditions	10.1037/a0016755			no candidates	0		0		closed
+hogarth2015two	10.1177/0963721415591878		https://hdl.handle.net/11858/00-001M-0000-0028-ECFF-A	HTTP Error 403: Forbidden	0		0		closed
+hogarth2003deciding	10.2139/ssrn.394920		https://doi.org/10.2139/ssrn.394920	HTTP Error 403: Forbidden	0		0		closed
+devito2021adaptive	10.1145/3476080		https://doi.org/10.1145/3476080	HTTP Error 403: Forbidden	0		0		closed
+cotter2022practical	10.1177/14614448221081802	explicit_url	https://kelleycotter.com/wp-content/uploads/2022/08/NMS_PracticalKnowledge.pdf	200	528219	6acd9e7cbd941c4b6ed25ae96bbd2f260c7d64d8c1f79b5547f5c260d6f1014b	66943	20	open
+sharma2023it	10.1145/3544548.3580709		https://doi.org/10.1145/3544548.3580709	HTTP Error 403: Forbidden	0		0		closed
+dogruel2021development	10.1080/19312458.2021.1968361		https://research.vu.nl/en/publications/development-and-validation-of-an-algorithm-literacy-scale-for-int/	200 non-pdf (49822 bytes)	0		0		closed
+zarouali2021recommended	10.1016/j.tele.2021.101607	openalex_location_pdf	https://pure.uva.nl/ws/files/62327390/1_s2.0_S0736585321000460_main.pdf	200	832320	9521a10887a54a92a8dc6c83479b83556143274957762adcde0e3caf33b6dfa9	73775	13	open
+sotero2026development	10.1016/j.techsoc.2026.103237	dspace_rest	https://run.unl.pt/server/api/core/bitstreams/e339dd0b-b7b1-4835-8a77-d1757c25474c/content	200	1853262	b5d49eddc8b320ec79dc97cf9940077140cf74f6c23d5e5d54c65c173fef0c31	137182	13	open
+harteis2013intuitive	10.1016/j.edurev.2013.02.001	dspace_rest	https://research-repository.griffith.edu.au/server/api/core/bitstreams/5dcd95f3-aa2b-5190-92dd-4f672a1467d9/content	200	289197	5472f14f041bb35b43ac293c77cd7264f03d501047e4fed63eab750617a0abbf	90858	27	open
+popowski2026people	10.48550/arXiv.2601.18966	openalex_location_pdf	https://arxiv.org/pdf/2601.18966	200	2307172	01585ca9cfbd10e4649fe11acda601d2f6b876a2a0f57b624c8991956f1420af	159272	41	open
+trippas2024re	10.1145/3627673.3679588	explicit_url	https://jmmackenzie.io/pdf/tgm24-cikm.pdf	200	699080	dbd05833c2d8c18d166483faa34a4df487b8e71829b4f7ce021b406d7853193b	92587	11	open
+shen2016asymmetric	10.1017/s1930297500003065	openalex_best_oa_pdf	https://www.cambridge.org/core/services/aop-cambridge-core/content/view/25158EBCA3790FC55E46038F40851773/S1930297500003065a.pdf/div-class-title-asymmetric-dominance-and-the-stability-of-constructed-preferences-div.pdf	200	126295	50fee3ff55a8542d0c6a4afe9f7346924a14a1915d0d82404ff003720797638a	74267	10	open
+shah2025using	10.1145/3732294	openalex_location_pdf	https://arxiv.org/pdf/2309.13063	200	773154	1ac3aecde9a24ebb7a29ff1a11d988e18e5ea65d7ec50585a848bd5fd9004534	95638	11	open
+yang2026realworldshop	10.18653/2026.findings-emnlp.740	explicit_url	https://aclanthology.org/2026.findings-emnlp.740.pdf	200	4888795	1ea91bfa0f50b24cc8e370422c700c62883c589f8b558580beaed52089e4a122	171479	33	open
+guo2025vogue	10.48550/arXiv.2510.21151	openalex_location_pdf	https://arxiv.org/pdf/2510.21151	200	1107114	dcf0fd583e7d1a67c41571cbcb6dfa71b94b3c5c9f169741fa5eb344c49da876	84146	9	open
+wen2026made	10.1080/10447318.2026.2719171		https://tandf.figshare.com/articles/journal_contribution/I_Made_the_Choice_Did_I_Exploring_the_Influence_of_Goal-Directed_AI_on_Human_Decision-Making/33416094/1	202 non-pdf (1995 bytes)	0		0		closed
+holland2025influence	10.1177/10711813251367370		https://pmc.ncbi.nlm.nih.gov:443/articles/12646391	HTTP Error 403: Forbidden; 200 non-pdf (20631 bytes)	0		0		closed
+purcell2025writing	10.1016/j.isci.2025.114092	html	https://pmc.ncbi.nlm.nih.gov/articles/PMC12765382/	200	199548	c75c05437c1bc0a3163f58a110d22b2c23b997b47886f398f72733552c548fb3	59912		open
+kellij2025judging	10.31234/osf.io/dyxam_v1	explicit_url	https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/108c19c1a4593d6b536c9be7d4e2355822a29f1a8cb1caad8426754400b384a3?response-content-disposition=attachment%3B+filename%3D%22Judging+interactions+of+a+Chatbot+V251125.pdf%22%3B+filename%2A%3DUTF-8%27%27Judging%2520interactions%2520of%2520a%2520Chatbot%2520V251125.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261203%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T234546Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=3738c375d2bf7a41d12d92d381adb2be9fe902003b943cc51858b7dec0c3827b	200	900147	108c19c1a4593d6b536c9be7d4e2355822a29f1a8cb1caad8426754400b384a3	61299	25	open
+bansal2019updates	10.1609/aaai.v33i01.33012429		https://ojs.aaai.org/index.php/AAAI/article/view/4087	200 non-pdf (7114 bytes); 200 non-pdf (7114 bytes)	0		0		closed
+purcell2025writing	10.1016/j.isci.2025.114092		https://nbn-resolving.org/urn:nbn:de:gbv:wim2-dbt-70589-9	HTTP Error 403: Forbidden; 200 non-pdf (4481 bytes)	0		0		closed
+gielniak2011generating	10.1109/roman.2011.6005255			no candidates	0		0		closed
+bartlett2018no	10.1177/0018720818802961			no candidates	0		0		closed
+iqbal2008effects	10.1145/1357054.1357070			no candidates	0		0		closed
+bansal2019updates	10.1609/aaai.v33i01.33012429		https://ojs.aaai.org/index.php/AAAI/article/view/4087	200 non-pdf (7114 bytes)	0		0		closed
+holland2025influence	10.1177/10711813251367370		https://pmc.ncbi.nlm.nih.gov:443/articles/12646391	200 non-pdf (20626 bytes)	0		0		closed
+kaurnagpal2026human	10.1002/mar.70174		https://doi.org/10.1002/mar.70174	HTTP Error 403: Forbidden	0		0		closed
+hancock2020ai	10.1093/jcmc/zmz022			no candidates	0		0		closed
+chilana2015user	10.1145/2702123.2702412			no candidates	0		0		closed
+avilamunoz2021communicative	10.12840/issn.2255-4165.030		https://rcommunicationr.org/index.php/rcr/article/view/17/17	200 non-pdf (3221 bytes)	0		0		closed
+bates1994role	10.1145/176789.176803		https://doi.org/10.1145/176789.176803	HTTP Error 403: Forbidden	0		0		closed
+harrison2011kineticons	10.1145/1978942.1979232			no candidates	0		0		closed
+kahneman2009conditions	10.1037/a0016755			no candidates	0		0		closed
+hogarth2015two	10.1177/0963721415591878		https://hdl.handle.net/11858/00-001M-0000-0028-ECFF-A	HTTP Error 403: Forbidden	0		0		closed
+hogarth2003deciding	10.2139/ssrn.394920		https://doi.org/10.2139/ssrn.394920	HTTP Error 403: Forbidden	0		0		closed
+devito2021adaptive	10.1145/3476080		https://doi.org/10.1145/3476080	HTTP Error 403: Forbidden	0		0		closed
+sharma2023it	10.1145/3544548.3580709		https://doi.org/10.1145/3544548.3580709	HTTP Error 403: Forbidden	0		0		closed
+dogruel2021development	10.1080/19312458.2021.1968361		https://research.vu.nl/en/publications/development-and-validation-of-an-algorithm-literacy-scale-for-int/	200 non-pdf (49822 bytes)	0		0		closed
+wen2026made	10.1080/10447318.2026.2719171		https://tandf.figshare.com/articles/journal_contribution/I_Made_the_Choice_Did_I_Exploring_the_Influence_of_Goal-Directed_AI_on_Human_Decision-Making/33416094/1	202 non-pdf (1995 bytes)	0		0		closed
+baker2013data		chrome	rosap.ntl.bts.gov/view/dot/62280/dot_62280_DS1.pdf	200	1346936	addc36b90c3196c04b72abecdd1697a1aa9457a891d6e7a35e8d5db4ba523870	163581	85	ok
+bartlett2018no	10.1177/0018720818802961	chrome	journals-sagepub-com.ezp.bentley.edu/doi/pdf/10.1177/0018720818802961?download=true	200	748538	c1667fd1dcaf7e591da449576ff7f0138e02fd61a4951db7dc37cbec632efbc4	105114	22	ok
+bansal2019updates	10.1609/aaai.v33i01.33012429	chrome	ojs.aaai.org/index.php/AAAI/article/download/4087/3965	200	1990928	859f6ac55de9ca75c6972136962dada80b2a47279a137c3b917f5d9afc25ece5	68622	9	ok
+hogarth2015two	10.1177/0963721415591878	chrome	journals-sagepub-com.ezp.bentley.edu/doi/pdf/10.1177/0963721415591878?download=true	200	259350	544da8bbc489910ebea9acc77129f14ec6049fcfabcb6e79c0309836fc88ffc3	40724	7	ok
+holland2025influence	10.1177/10711813251367370	chrome	journals-sagepub-com.ezp.bentley.edu/doi/pdf/10.1177/10711813251367370?download=true	200	1449852	132e8a207af2e187ecf3617748bc7dd6804617846c48e61db89a1503599e9cc1	29351	5	ok
+avilamunoz2023principles		chrome	sciencevalue.udit.es (articulos_cientificos)	200	515433	4281f21602d5246fe0c5e888bab8c489dc44ce77ab3cf105e41e60c7c3f2f8f6	61075	17	ok
+dogruel2021development	10.1080/19312458.2021.1968361	chrome	www-tandfonline-com.ezp.bentley.edu/doi/pdf/10.1080/19312458.2021.1968361?download=true	200	1810864	bb75c217e5d7774d3fa87c4761b91c10836dbc30fd20cf919d8c56c0cc51c699	83743	20	ok
+wen2026made	10.1080/10447318.2026.2719171	chrome	www-tandfonline-com.ezp.bentley.edu/doi/pdf/10.1080/10447318.2026.2719171?download=true	200	3168323	e5d999ed2131ea1ae01a14f709ab41ef851cf34583caf79114e57d2eceada8aa	155997	37	ok
+kaurnagpal2026human	10.1002/mar.70174	chrome	onlinelibrary-wiley-com.ezp.bentley.edu/doi/pdfdirect/10.1002/mar.70174?download=true	200	728811	8c0394cab25393971a58a7cc24d304d5dbf43ad75774ab93d37f4ed958f49709	111110	12	ok
+hancock2020ai	10.1093/jcmc/zmz022	chrome	academic-oup-com.ezp.bentley.edu/jcmc/article-pdf/25/1/89/... -> watermark02.silverchair.com/zmz022.pdf (token not recorded)	200	305820	2c21e68d000cae6593d52eab9fc9ba6a15df9702035451c74f9de33dcf5f544e	47199	12	ok

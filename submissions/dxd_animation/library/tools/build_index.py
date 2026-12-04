@@ -48,6 +48,18 @@ FACETS = {
     "F12": "Animation principles carried to interfaces, robots and agents",
     "F13": "Competence and intuition under opaque, changing rules",
     "G2": "Gap check 2: prior work selecting animation craft for decision design",
+    # run 3 (dxda-lib-2026-12), added 2026-12-02 for the full rewrite (R9-R12)
+    "F14": "Emergent goals: goal discovery in conversational search and agent-assisted choice",
+    "F15": "Anticipated change: change blindness, rule-change notification, warning cues, calibration",
+    "F16": "Triadic intermediaries: agentic commerce, multi-stakeholder recommenders, AI principal-agent",
+    "F17": "Attribution and provenance in LLM output; stability across regenerations",
+    "F18": "Commitments and provisional output: mixed initiative, editable plans, keyframed LLM work",
+    "F19": "Character versus decision craft: LLM anthropomorphism, persona, trust and accuracy",
+    "F20": "Method warrant: cross-domain design transfer and theory-building in HF/E",
+    "F21": "Animation craft, the unread core: Silvio, Thomas & Johnston, Williams, Lamarre",
+    "G3": "Gap check 3: all legs, including 2026 preprints",
+    # run 4 (dxda-lib-2026-12b), added 2026-12-03: leads from the Gemini Deep Research report (R18)
+    "G4": "Gemini leads (run 4): Q1-Q9 of GEMINI_BRIEF.md, each fetched, carded and verified here",
 }
 CLAIMS = {
     "c1": "a moving goal breaks conversion-era design",
@@ -67,6 +79,14 @@ CLAIMS = {
     "m5": "dissociation: craft spent on the character versus craft spent on the decision",
     "m6": "boundary: the model applies where an intermediary binds a counterpart",
     "m7": "gap: no prior model selects animation craft through decision competencies",
+    # run 3 (dxda-lib-2026-12): the propositions as claims, so cards can be tagged against P1-P7
+    "p1": "P1 selection: techniques passing the selection rule beat principles applied wholesale",
+    "p2": "P2 staged seats: labelled staging stabilises attribution across regenerations",
+    "p3": "P3 key poses: fixed commitments with provisional in-betweens raise decision quality",
+    "p4": "P4 anticipated change: a cued, between-decision rule change is detected and calibrated",
+    "p5": "P5 dissociation: character craft raises liking and confidence, decision craft raises quality",
+    "p6": "P6 boundary: gains are larger when the intermediary binds a counterpart",
+    "p7": "P7 designers: competencies beat a principles list for designers",
 }
 
 

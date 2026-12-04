@@ -192,3 +192,30 @@ Four wording updates, all small, for the author to make or decline:
 4. The §6 sentence "Interface research animates LLM output to help users review it (Wu & Masson, 2026)" is accurate, but the card's Caution asks §6 to say outright that "animation" there means UI transitions, not Stark's sense, so a reviewer does not read the sentence as the animation reading already taken. One clause would do it.
 
 One addition beyond c9. Wu and Masson pose the pacing question directly — "Should AI answers be shown as fast as possible using technology-driven animations, or would slower but well-crafted animations be preferable?" (PDF p. 2, §2.1) — and answer it with the only lab datum the library holds for a crafted, slower display beating an instant one (n = 16, review tasks). That bears on c8 and OUTLINE §4.1/§5 more than on c9, as GAP_CHECK's "For the author" already notes.
+
+# S7 hand-check, run 3 (`dxda-lib-2026-12`, lead Claude Opus 5.5)
+
+Each verdict is also written at the foot of its card (`## Hand-check`). Method: every locus traced against the
+text layer (`tools/quote_check.py`, then the lead's normalised check, which strips manuscript line numbers and
+normalises soft hyphens and quotation marks; anything still missing read by eye); every "What the paper uses it
+for" bullet read against the Loci and the verifier's paragraph; numbers that carry a claim re-found in the source.
+
+| batch | date | cards | verdict |
+|---|---|---|---|
+| 1 (W1–W4, V-W1–V-W4) | 2026-12-02 | 31 (listed in `RUN_REPORT.md`, run 3) | 31 index |
+| 2, written before the pause (V-B) | 2026-12-03 | frank2019frame, century2022norman, joubertlaurencin2014andre, tschang2010outsourcing, balebako2015impact, riggs2016development | 6 index |
+| 2, F19 (W8, V-W8) | 2026-12-03 | cheng2026sycophantic, kramer2025tricking, kulms2019more, parmar2022designing | 3 index; cheng index after fix (now cites the arXiv preprint read; *Science* version unread and not licensed by Bentley) |
+| 2, F14 (W5, V-W5) | 2026-12-03 | klein2007flexecution, lee2006shopping, vonhippel2016identifying, bartosiak2026toward, bates1989design | 5 index (bartosiak: DOI not yet deposited; bates: section locators, printed pages needed before quoting) |
+| 2, F15 (W6, V-W6) | 2026-12-03 | perry2020investigating, perry2022impact, powers2021examining, bowden2021detecting, ma2020take, wang2023watch | 6 index (OCR layers added: SAGE/T&F text layers partly use a shifted font encoding) |
+| 2, F16/F17 (W7, V-W7) | 2026-12-03 | pattabhiramaiah2026agentic, farmer2026artificial, hermann2026uncertainty, manzini2024should, eisend2020meta, ai2026llmadbench | 6 index |
+| 2, F20 (W9, V-W9) | 2026-12-03 | beaudouinlafon2021generative, hook2012strong, stanton2002developing, gentner1983structure, dewinter2024ergonomics, poornikoo2023model, mckendree1991film | 7 index |
+
+Run 3 total at S7: 65 cards hand-checked (31 batch 1 + 34 batch 2), 65 index (cheng2026sycophantic after a citation fix). Not carded: ostinelli2024unintended (not held by Bentley).
+
+### Run 3, owed cards (S5–S7 after the S9 gap check), 2026-12-03
+
+| batch | date | cards | verdict |
+|---|---|---|---|
+| owed (writer Fable, verifier Fable, different agents) | 2026-12-03 | jiang2026design, zachary1986cognitively, novick2011communicative, garciagarcia2018seeing | 4 index (jiang, novick: reading-order layers added; zachary: a scan, OCR layer added at S4; garciagarcia: filing under character vs decision craft is Roger's call) |
+
+Run 3 total after the owed cards: 69 cards hand-checked, 69 index (ceiling 70).
