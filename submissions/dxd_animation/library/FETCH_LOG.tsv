@@ -324,3 +324,23 @@ dogruel2021development	10.1080/19312458.2021.1968361	chrome	www-tandfonline-com.
 wen2026made	10.1080/10447318.2026.2719171	chrome	www-tandfonline-com.ezp.bentley.edu/doi/pdf/10.1080/10447318.2026.2719171?download=true	200	3168323	e5d999ed2131ea1ae01a14f709ab41ef851cf34583caf79114e57d2eceada8aa	155997	37	ok
 kaurnagpal2026human	10.1002/mar.70174	chrome	onlinelibrary-wiley-com.ezp.bentley.edu/doi/pdfdirect/10.1002/mar.70174?download=true	200	728811	8c0394cab25393971a58a7cc24d304d5dbf43ad75774ab93d37f4ed958f49709	111110	12	ok
 hancock2020ai	10.1093/jcmc/zmz022	chrome	academic-oup-com.ezp.bentley.edu/jcmc/article-pdf/25/1/89/... -> watermark02.silverchair.com/zmz022.pdf (token not recorded)	200	305820	2c21e68d000cae6593d52eab9fc9ba6a15df9702035451c74f9de33dcf5f544e	47199	12	ok
+pak2024polite	10.1080/00140139.2024.2434604	openalex_best_oa_pdf	https://files.osf.io/v1/resources/hg76p_v1/providers/osfstorage/66fdd30f90696c8ee932d457?action=download&direct&version=2	200	1659961	bbf3a9197ee2f6e5e2cdf510cacce2f138d622510d8c4ce3e097ae9c8e7df1a9	62717	31	open
+zindulka2026ai	10.1145/3772318.3791494	openalex_location_pdf	https://arxiv.org/pdf/2509.11851	200	2988750	2137e2fbe0548d421a0917ee9a1a30e509c2fd9e85af80baadfd18d01abe7343	169092	22	open
+bo2025to	10.1145/3706598.3714097	openalex_best_oa_pdf	https://arxiv.org/pdf/2412.15584	200	5162174	4a10c4620215e714764af4479614a5415e4dc81c1e9d7719e9e9e7582934499b	159946	24	open
+knor2026determinants	10.1016/j.chbr.2026.101056	openalex_location_pdf	https://epub.ub.uni-muenchen.de/135471/1/1-s2.0-S2451958826001302-main.pdf	200	2895229	04597b9cac34485c42cb3c1608de5fbe899421b7bfc8d5f9067d3d2fa9ad7f4f	113477	12	open
+zhang2026ai	10.3390/bs16081269		https://pmc.ncbi.nlm.nih.gov/articles/PMC13509328/	200 non-pdf (20638 bytes)	0		0		closed
+kramer2025my	10.1145/3717511.3747077		https://doi.org/10.1145/3717511.3747077	HTTP Error 403: Forbidden	0		0		closed
+konopka2026explainability	10.1007/s10796-026-10751-1	openalex_best_oa_pdf	https://link.springer.com/content/pdf/10.1007/s10796-026-10751-1.pdf?error=cookies_not_supported&code=3436e31e-b621-4a10-a58b-8c6326982ad6	200	1921456	735604d9a33facd8a3e90afb820861cd1d22278a68246ea8e329b3bfcb3f86c9	193841	26	open
+gomez2024how	10.3389/fcomp.2024.1427463	openalex_best_oa_pdf	https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2024.1427463/pdf	200	4069788	8f0c2e6d3d4e6458309426b17234a51f3a6d5f487a614c7534b911cb1f0a553c	93651	12	open
+kruse2022how	10.17705/1jais.00759		https://aisel.aisnet.org/jais/vol23/iss5/3/	200 non-pdf (64309 bytes)	0		0		closed
+wallat2025correctness	10.1145/3731120.3744592	openalex_best_oa_pdf	https://arxiv.org/pdf/2412.18004	200	253295	df752ea1ca3199bd4e4f4a653df72b57095dc525851ce3c7b364c3d2fdeae6e4	58169	19	open
+sharma2022romancing	10.1145/3555651		https://doi.org/10.1145/3555651	HTTP Error 403: Forbidden	0		0		closed
+kahneman2009conditions	10.1037/a0016755			no candidates	0		0		closed
+zhang2026ai	10.3390/bs16081269	html	https://pmc.ncbi.nlm.nih.gov/articles/PMC13509328/	200	395560	44227cd16335af19c80cab9c2f77330b1339630d2972c847f5e037440e0f8087	147140		open
+kruse2022how	10.17705/1jais.00759		https://aisel.aisnet.org/jais/vol23/iss5/3/	HTTP Error 403: Forbidden; 200 non-pdf (64309 bytes)	0		0		closed
+gielniak2011generating	10.1109/roman.2011.6005255		https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=10.1.1.648.117	HTTP Error 429: Too Many Requests	0		0		closed
+lachman1997animist				openalex W2229141576 200	0		0		records-only
+kramer2025my	10.1145/3717511.3747077	chrome	dl-acm-org.ezp.bentley.edu/doi/pdf/10.1145/3717511.3747077?download=true	200	388573	18e622f56bc8b41700194ffb809a7cd92be3bad4a88438d148cc0f1e6479b0c8	58354	8	ok
+sharma2022romancing	10.1145/3555651	chrome	dl-acm-org.ezp.bentley.edu/doi/pdf/10.1145/3555651?download=true	200	633364	0912bc9a0199314de3e5897fe63a4396d33cbee80d1074e31f7e708cd1bc65b5	135488	29	ok
+kahneman2009conditions	10.1037/a0016755	chrome	www.proquest.com/docview/614512461 (Download PDF), via Bentley Primo	200	151674	4e75c4361faed91254d3795d50c7e60f6052a9665da9d22b0b7729d788bd4bd9	183966	13	ok
+kruse2022how	10.17705/1jais.00759	chrome	aisel.aisnet.org/cgi/viewcontent.cgi?article=2085&context=jais	200	984018	ef7a085e897f0a86d395876a99d5c7f4ce36c1e6a449ef6930b62df3dbaf4d21	180912	37	ok

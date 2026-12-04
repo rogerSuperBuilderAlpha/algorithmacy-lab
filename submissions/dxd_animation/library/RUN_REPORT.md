@@ -448,3 +448,59 @@ schilke2025transparency (forest-plot intervals 3–12 times too narrow); bartlet
 - Q10 books need library copies (Thomas & Johnston, Williams, Silvio 2019).
 - `provenance.txt` in four folders (kosch, roethlingshoefer, yan, mao) still holds text from the interrupted Fable
   writers; stray `<key>.ro.txt` layers from those writers sit in several source folders (harmless).
+
+## Run 5 (`dxda-lib-2026-12c`), S4–S8, 2026-12-04 (lead, Claude Opus 5.5)
+
+**What ran.** Decision D6 (`triage/DECISIONS.md`, delegated decisions of 4 Dec) set a ceiling of 15: eight works from
+the OpenAlex screen that bear against or test P2, P4 or P5, four needed for novelty or a comparison condition, and two
+from D4. Each went through S4 fetch, S5 writer, S6 verifier (a different agent) and S7 hand-check in the main session,
+all on Opus 5.5 (R19). Writers and verifiers were barred from the OpenAlex screen and the Gemini files.
+
+**Result.** 12 carded and indexed; library 232 cards. All 12 S6 verdicts were "corrected". At S7, 10 were indexed as
+they stood and 2 after a fix by the lead: `gomez2024how` (a locator) and `knor2026determinants` (claim p4 and facet F15
+removed: a static disclaimer is not a cue that a rule will change; D6 had listed it for P4).
+Not carded: `lachman1997animist` (MIT DSpace web firewall, HTTP 429; not bypassed; retry owed) and
+`gielniak2011generating` (no copy found; IEEE not licensed; stays a pointer under D4). One slot of 15 is unused.
+
+**Checks (S8).** `build_index.py`: full rebuild; `--check` gives 232 cards, 0 malformed, 0 stale. `check_dois.py`:
+217 of 217 ok. `quote_check.py`: 140 not-found, the 134 of earlier runs (traced) and 6 on run 5, each traced in its
+card's hand-check (gomez 1 and zindulka 1, split by running heads; konopka 4, three of them fragments of the card's own
+Loci note and one a table cell matched on the page image). The lead added reading-order layers (`<key>.ro.txt`) for
+every run-5 PDF, because the `-layout` layers interleave two-column pages.
+
+**What the cards change in the brief (for drafting).**
+- **P5 is weaker than run 4 left it.** `pak2024polite` is a direct contrast: with only politeness markers varied, the
+  polite arm told hallucinated from correct answers slightly better (A′ 0.79 against 0.80) while trust and ratings
+  stayed flat. `zhang2026ai` correlates perceived anthropomorphism with decision quality (r = .18–.24) but reports no
+  quality result by randomised condition, and its peaks do not follow from its coefficients. `kramer2025my` and
+  `gomez2024how` are weak nulls on the first clause (cues or persona did not raise trust or liking; both manipulations
+  were partly not perceived). `konopka2026explainability` splits rated trust from continued use (apology raised the
+  first only). `bo2025to` is a null for P5(b): no reliance intervention raised accuracy. P5 needs to be stated as a
+  testable bet, with these as its contrasts, not as the best-supported proposition.
+- **P2 / row 1.** `zindulka2026ai` gives an unaided baseline on P2's outcome (attribution of self against AI degrades
+  over a week, with overconfidence). `knor2026determinants` shows a source label can reassure rather than inform.
+  `wallat2025correctness` shows a correct-looking citation can be post hoc, so the known source in a P2 test must be
+  fixed by the experimenter. None tests a seat label.
+- **P4.** `bo2025to` (confidence rose more after wrong than right reliance on LSAT) and `kahneman2009conditions`
+  (confidence is not a guide to accuracy) support P4(c)'s confidence-against-accuracy measure; neither tests a cue.
+  `sharma2022romancing` describes unannounced rule changes from the workers' side (premise only).
+- **R17.** `kahneman2009conditions` is the account the naming sentence for "intuitive governance tracking" must stand
+  beside. Reading an operator-changed rule as a "wicked" environment is the card's reading, not the article's.
+- **P7.** `kruse2022how` describes the comparison arm: designers given a principles list applied a principle as given
+  in about half the coded uses (47%), modified it in 39%, ignored it in 14%.
+- **Corrections to earlier cards.** `harteis2013intuitive` locus 14 attributes to Kahneman and Klein (2009) an
+  explanation that article does not contain (correction entry on the card). `sharma2023it` and `sharma2022romancing`
+  are one study (same 124 respondents, 15 interviews, NSF IIS 1937207): never cite them as independent evidence.
+- **Flags for CHANGES_v2.** §5.4's "intuition learns only from valid cues" overstates Kahneman and Klein (skilled
+  intuition only); §6 line 235 (D7, Dragan et al. 2015).
+
+**Wrong or inconsistent numbers in sources (cite with care).** bo2025to (LSAT second-stage accuracy 46.1% in the text
+against 49.6% from Figure 4); konopka2026explainability (H3 χ² = 10.89 matches neither 71/88, χ² = 13.50, nor 69/88,
+11.05); zhang2026ai (reported peaks 4.62 and 4.31 against 4.10 and 3.43 from Table 12); zindulka2026ai (Table 2 row 1,
+97.6% [97.6, 98.8]); gomez2024how (t(46) for 21 + 28; pooled t 2.16 against 2.26); pak2024polite (accuracy called both
+"significantly higher" and "similar"); kramer2025my (abstract "neither influenced" against a reported drop in use
+intention); kruse2022how (Table 12 column, 37/28/17 against Figure 5's 39/32/11). Each card's Caution and Hand-check
+give the computation.
+
+**Owed.** Lachman 1997 (MIT DSpace, retry; needed before any novelty sentence about mapping character animation onto
+interfaces). Semantic Scholar's 54 legs (background retry running). Pointers unchanged from run 4 except as D4 rules.

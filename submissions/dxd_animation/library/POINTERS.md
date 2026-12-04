@@ -303,3 +303,10 @@ None is cited until a copy is read.
 
 A lead found by a card rather than by Gemini: Sharma et al., "Romancing the Algorithm" (*PACM HCI* 6, CSCW2, 2022),
 ref. [134] of `sharma2023it`. Its title fits Q8 better than Sharma 2023, which mentions changing algorithms in one anecdote.
+
+## Run 5 (`dxda-lib-2026-12c`): not carded (lead, 2026-12-04)
+
+| key | identifier | why listed | outcome | route |
+|---|---|---|---|---|
+| lachman1997animist | MIT thesis, hdl 1721.1/61831 (OpenAlex W2229141576) | m7, c9: maps character animation onto the interface; read before any novelty sentence | MIT DSpace web firewall (HTTP 429) to script and browser; not bypassed | retry DSpace later, or Roger downloads it |
+| gielniak2011generating | 10.1109/roman.2011.6005255 | row 3: generating anticipation in robot motion | no open copy (CiteSeerX not archived); IEEE not licensed at Bentley | pointer under D4 |

@@ -101,3 +101,13 @@ this run are on its path. Causes:
 
 Found-partial rows on run-4 cards (30) are quotations across a page or column break, matched in halves by the writer,
 the S6 verifier and, where named in the hand-check, the lead. Result: 0 quotations unsupported by the held text.
+
+## Run 5 (`dxda-lib-2026-12c`), 2026-12-04
+
+140 not-found overall: 134 from earlier runs (traced above) and 6 on run-5 cards, all traced at S7.
+| key | misses | cause |
+|---|---|---|
+| gomez2024how | 1 | locus 18 split by p. 10's running head; both halves found |
+| zindulka2026ai | 1 | locus 16 split by the running head; confirmed on the p. 16 image |
+| konopka2026explainability | 4 | three are fragments of the card's Loci note (not quotations); one is the apology stimulus in a Table 2 cell, matched on the p. 9 image |
+0 unsupported.
