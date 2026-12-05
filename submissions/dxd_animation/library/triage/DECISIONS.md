@@ -907,3 +907,22 @@ Applied: D1 — the attached PHD1750 Paper Proposal v2 (Spaces in the Stream) is
   - **Set aside until Roger says otherwise:** the selection rule, the placement rule, the three moves, P0–P7, the study design, and OUTLINE_v3 as the plan for the rewrite. COURSE_v3, PAPER_v3 and OUTLINE_v3 stay on `main` as the record. R23's definition of animation is neither kept nor withdrawn; stop motion is now the case.
   - **Not ruled:** whether the restart covers the course paper (due 15 Dec, tied to the approved proposal), the TIES paper, or both.
   - **First search, same day** (`library/SEARCH_LOG.md`, section H). The library held no card on stop motion. Sources found and their reading status are in the log. Three findings for Roger: (1) puppet scholarship describes the audience's state as "double vision" (Tillis, 1992, as reported by Grant, 2020; Tillis not read), not as disbelief suspended; (2) in the puppet triangle the animator stands behind the puppet (Flabat, 2022; Stark, 2024, p. 1668), which is the operator's seat in algorithmacy and not the navigator's; (3) I found no work that applies stop-motion craft to human–AI interaction in Consensus (29 records) or OpenAlex (seven phrase pairs) on 5 Dec, while puppetry and animation in general are already applied to chatbots and robots (Bates, 1994; Ribeiro & Paiva, 2012; Pinhanez, 2017; Lewis et al., 2026, all held).
+
+## Run 8 (`dxda-lib-2026-12f`), 5 Dec 2026: deep research for R34
+
+Roger asked for a plan of deep research "to track down all these issues" and approved it the same day
+(`~/.claude/plans/purrfect-prancing-torvalds-…md`). His four answers, verbatim where quoted:
+
+- **R35 (size):** "45 cards, 1 day". Target 45 counting depth upgrades; ceiling 50. Cards the lead has not
+  hand-checked by the end of the day stay unindexed and are listed in the run report.
+- **R36 (seeds):** "Laika (wildwood), The Proud Family, Chris Lavis". Read first in F30 and F31. Flag for
+  Roger: *The Proud Family* appears to be drawn animation, not stop motion (`RUN8_S0.md` §4); the run uses it
+  as the drawn-animation contrast unless he meant something else.
+- **R37 (trade sources):** trade press and published interviews are admitted, labelled as testimony
+  (`type: web`, URL and page date), and kept apart from scholarship in every verdict.
+- **R38 (paywalled copies):** Roger allows automatic downloads for the Bentley proxy in Chrome himself; the
+  lead saves copies to the local folder. Until the setting changes: read in the page, one PDF a site.
+
+Issues q0–q12 and their rival answers are fixed in `RUN8_S0.md` §2, written before run 8's searches.
+Four rows (q3, q5, q6, and belief against double vision in q7 and q9) are modelling choices that reading
+cannot settle; the review will report the evidence under each answer and leave the ruling to Roger.
