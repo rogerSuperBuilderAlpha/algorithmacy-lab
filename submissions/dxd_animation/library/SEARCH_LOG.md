@@ -2000,3 +2000,27 @@ Retry loop got HTTP 200 once on its probe, then 429 on the owed queries themselv
 | 2026-12-04 | F29 | crossref | character animation mapped to computer interface | 20 | 10.5220/0005672501890197; 10.1002/cav.1824; 10.1002/cav.1693 |
 | 2026-12-04 | F29 | semanticscholar | character animation mapped to computer interface | 0 | HTTPError: HTTP Error 429:  |
 | 2026-12-04 | F29 | arxiv | character animation mapped to computer interface | 10 | arxiv:2504.19056v1; arxiv:2511.22940v3; arxiv:1508.03840v1 |
+
+### H — stop-motion restart, first pass, 2026-12-05 (main thread, under R34)
+
+Raw results: `~/iit-playground/dxd_animation_local/consensus/2026-12-05_H*.{txt,json}`. Every record was
+triaged by title and the opening of its abstract. Nine abstracts were read whole: Barker (2019), Bernini
+(2025), Darlington (2018), Díaz Barriga (2024), Diefenbach and Ullrich (2026), Gambrell (2011), Hamilton
+(2015), MacKinnon (2019) and So et al. (2026).
+Scholar Gateway refused both queries (ACCESS_DENIED). Crossref, Semantic Scholar and arXiv were not searched.
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-05 | H1 | consensus | stop-motion puppet animation craft practice animator performance frame by frame | 40 | 10.5040/9781474222365; 10.4324/9780080555799; 10.37390/avancacinema.2023.a544; 10.11648/j.ijla.20180603.12; 10.5040/9781501347894.ch-005 |
+| 2026-12-05 | H2 | consensus | suspension of disbelief puppet animation audience believes inanimate object alive | 40 | 10.1111/jola.12227; 10.1080/13528165.2015.1026731; 10.7208/chicago/9780226309606.001.0001; 10.20381/ruor-5577 |
+| 2026-12-05 | H3 | consensus | suspension of disbelief conversational agents chatbots large language models human-AI interaction | 40 | 10.5325/style.59.3.0466; 10.1038/s41586-023-06647-8; 10.48550/arxiv.2603.16633 |
+| 2026-12-05 | H4 | consensus | stop-motion animation as metaphor or design framework for large language models, generative AI or human-AI interaction | 29 | none on stop motion; nearest 10.1145/3630106.3658995 (held) and So, Cheng and Murthy (2026, CHI EA) |
+| 2026-12-05 | H4 | openalex | seven phrase pairs: "stop motion" with "large language model", chatbot, "human-AI interaction", "conversational agent", "artificial intelligence" metaphor; "puppet animation" "language model"; "suspension of disbelief" "stop motion" | 159; 109; 12; 31; 364; 8; 118 | full-text matches; the top 8 titles of each were read; none applies stop-motion craft to human–AI interaction |
+| 2026-12-05 | H5 | consensus | stop-motion handmade imperfection fingerprints visible trace of animator's hand materiality audience | 30 | 10.1386/ap3.1.1.107_1; 10.1080/1369118x.2018.1476571; 10.1007/978-3-030-13943-8_2; 10.1007/978-3-030-13943-8_5; 10.5040/9781501347894 |
+| 2026-12-05 | H6 | consensus | visible puppeteer bunraku double vision audience awareness of puppet as object and as character | 30 | 10.1386/atr_00023_1; 10.1353/tt.2024.a942001; 10.35218/tco.2022.12.1.02 |
+
+Read today, none carded: Lepot (2023), characters 0–39,649 of 55,458; Grant (2020), Flabat (2022) and Maselli
+(2018), the passages a keyword search located, full texts held in the folder above; Coleridge, *Biographia
+Literaria*, ch. XIV, the one sentence (Project Gutenberg no. 6081). Could not be read: Gambrell (2011), not
+open access; Mihailova (2021), open access but the publisher's page needs a browser and OAPEN's API refused
+the request; Purves (2012, 2014), not open access.
