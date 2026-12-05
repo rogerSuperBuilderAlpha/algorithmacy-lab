@@ -588,3 +588,102 @@ would check, not detection alone.
 **For Roger.** The review's §7 lists six decisions. The browser list is the main owed work: González & Kasper 1997, Henz Luehrmann & Byrkett 1989 and the two Silvio items bear directly on sentences in the papers.
 
 **Addendum (2026-12-05 00:50 GMT).** The OpenAlex rerun finished: 1,336 new hits across F23–F29. F29 screened by the lead (167 titles, five abstracts; `triage/RUN7_G.md` addendum): novelty verdicts unchanged. The F23–F28 additions (1,169 hits) are not screened; with the ceiling reached they can only become pointers or feed a later run.
+
+## Run 8 (`dxda-lib-2026-12f`), S0–S10, 2026-12-05 (lead, Claude Fable 5.2)
+
+**Why.** Roger restarted the paper on 5 Dec (R34): AI interaction as animation; AI as opaque, co-optive and triadic; stop-motion animators as experts in such conditions; which of their strategies carry to human–AI interaction. He asked for a plan of deep research "to track down all these issues", approved it the same day (plan `purrfect-prancing-torvalds`) and gave four answers (R35–R38). Thirteen issues, q0–q12, each with an answer and a rival answer fixed before the run's reading (`RUN8_S0.md` §2). Seven facets, F30–F36. Target 45 cards counting upgrades; ceiling 50; one day.
+
+**Searched (S2).** `tools/search.py` over Crossref, arXiv, Semantic Scholar and OpenAlex for F30–F36: 262, 227, 248, 190, 286, 280 and 277 lines (`search/F30.jsonl` to `F36.jsonl`). OpenAlex answered HTTP 429 to every facet query and Semantic Scholar to most, and each facet took ten minutes or more. Consensus: nine queries (H1–H6 and three more). OpenAlex: seven full-text phrase searches in the morning, before the refusals. Scholar Gateway: ACCESS_DENIED. All in `SEARCH_LOG.md`.
+
+**Chosen (S3).** Selection followed access, not triage: to keep the one-day limit I chose works from the decisive list, the facet writers' confirmed anchors and Roger's seeds before the searches finished (`triage/DECISIONS.md`, "what was carded and why"). Three Opus agents then screened the hits for misses (`triage/RUN8_A.md`, F30–F31; `RUN8_B.md`, F32; `RUN8_C.md`, F36, briefed to break the novelty claim). I screened F33, F34 and F35 by title. Two works from triage C were carded as wave 3. 47 against the ceiling of 50.
+
+**Fetched (S4).** `FETCH_LOG.tsv` records an open copy for 15 of the 47 keys. The other 32 were read in Roger's Chrome or held from the morning's reading (`triage/FETCH_2026-12-05.tsv`): a Bentley e-book (Purves), O'Reilly through the Bentley sign-on (Gasek, Shaw), Project MUSE, SAGE, ProQuest (Clark and Fischer), Bloomsbury Collections open access (five parts of the *Coraline* volume), three ACM full-text pages, and seven open web pages for the testimony cards. No bot check was answered, no paywall was passed and no credential was entered.
+
+**Not fetched.** 66 works in `BROWSER_LIST.md`, "Run 8". The ones that bear on a verdict: Tillis 1992 (interlibrary loan), Walton 1990 (print, on the shelf at Bentley), Crafton 2012, Gambrell 2011, four chapters of *The Crafty Animator*, Purves 2014, two measured studies of operator visibility found late (Kotsios et al. 2024; Song et al. 2022), and two surveys of companion-chatbot users found in the last screen (Liu et al. 2024; Guingrich and Graziano 2023; both open access). SAGE paused the session after seven PDF requests. IEEE Xplore answered error 418 to my tab.
+
+**Cards (S5 Opus writers, S6 separate Opus verifiers, S7 lead hand-check).** 47 written in ten batches; 39 corrected and 8 verified at S6; 47 index at S7 (`hand_check/part8.md`), five after a field fix. 45 new keys and two depth upgrades of ptanim keys (clark2023social, kaplin1999puppet). Seven are testimony (`type: web`, R37). Eight are `partial`. Agents: 2 facet writers, 10 card writers, 10 verifiers and 3 triage agents, all on Opus.
+
+| first-listed facet | cards |
+|---|---|
+| F30 | purves2012stop, gasek2013frame, shaw2017stop, lepot2023understanding, coyle2026fall, pearson2026wildwood, bennett2026behind, sarto2026why, mitchell2025girl, davis2025chris, guillen2007madame, mihailova2021coraline |
+| F31 | torre2021replacing, harris2021mixing, mihailova2021armatures, owen2021world, frank2016traces, voci2023paraanimation, wilson2018diagrams, maselli2018evolution, livingstone2025virtual, livingstone2026virtual, tillis1999art |
+| F32 | omidvarnia2025dichotomies |
+| F33 | grant2020objects, flabat2022experience, barker2019intersubjective, tillis1996actor, kaplin1999puppet |
+| F34 | diazbarriga2024in, sussman1999performing, clark2023social, kuhn2005magic, hetherington2017make, korywestlund2016transparency |
+| F35 | peter2025benefits, diefenbach2026why, so2026beyond, maeda2024when, metzger2024empowering, coghlan2024anthropomorphizing, osler2026hallucinating, ivarsson2023suspicious, jaidka2026why, nasir2022questioning |
+| F36 | albadry2019possibilities, madill2025playing |
+
+**Checks (S8, rerun after wave 3).** `build_index.py` rebuilt; `--check`: 309 cards, 0 malformed, 0 stale. `check_dois.py`: 285 DOIs, 284 ok and 1 ok by year convention (gasek2013frame); 24 cards have no DOI. `quote_check.py`: 5,475 rows and 189 problems across the library; run 8 has 954 rows, 925 found, 8 found-nospace, 6 found-partial and 15 not-found, each read at S7 (`QUOTE_CHECK_NOTES.md`, run 8).
+
+**Gap check (S9).** `GAP_CHECK_8.md`.
+
+**What run 8 found.** The findings and the wording they bear are in `../reviews/2026-12-05/REVIEW_RUN8.md`. In four sentences: the stop-motion sources describe a teachable craft of ten strategies, none of them carried to AI by any source. Opaque, co-optive and triadic hold in stop motion for the audience's position, and the sources do not show them for the animator's, so R34's third sentence does not hold as worded. Whether showing an operator keeps the operator in mind is contested on three small studies of three different outcomes. I found no work applying stop-motion craft to conversational AI; stop motion has been used to prototype tangible interfaces and robot group movement.
+
+**Wrong or inconsistent facts found in sources (flagged, none corrected in a card).**
+- Maselli 2018 names "The director Jason Walker" for *Madame Tutli-Putli*; the 2007 interview with the film's directors, Lavis and Szczerbowski, contradicts it (`guillen2007madame`).
+- Metzger et al. 2024 print 47.74% for the failed manipulation check; 282 of 594 is 47.47%.
+- Nasir et al. 2022 call two results significant at "p-value = 0.05"; the printed H values give .0526 and .0547 with one degree of freedom. Their discipline shares (35, 35 and 30%) do not fit 29 participants.
+- Madill et al. 2025 print "95% of movements" for twelve movements, where 11 of 12 is 91.7%. One correlation printed as p < 0.05 gives .052 if n = 20, which the paper does not state.
+- Kuhn and Tatler 2005 give sixteen participants in the text and seventeen in the captions for the second trial.
+- Owen 2021 dates video assist to the 1990s in one sentence with no source.
+- The four Knight pieces disagree on Laika's founding year (2003, 2005).
+
+**Mistakes on my side.**
+1. I ran `quote_check.py --help`; the tool has no help flag and rewrote `QUOTE_CHECK.md` mid-run. Regenerated at S8.
+2. I re-ran `fetch.py` on `siskind2024would`, a card from an earlier run; the script replaced its saved copy with a new download of the same length and a different hash. The card's 11 quotations are still found; `FETCH_LOG.tsv` has both rows.
+3. Each browser copy passed through the system clipboard and overwrote Roger's clipboard, several times.
+4. I did not save the results of one Consensus query; the triage agent re-found nine of its works.
+5. I wrote the per-facet table in `DECISIONS.md` from memory and then corrected it from the frontmatter.
+6. I wrote "IEEE, not licensed" for Song et al. 2022 without trying the route, and corrected it the same day.
+7. `fetch.py` wrote two repository download addresses with an expiring signed query string into `FETCH_LOG.tsv` (korywestlund2016transparency, nasir2022questioning). They are addresses of public files, not credentials of Roger's. I removed the query strings from both rows before this commit; the earlier commit of 5 Dec still holds the first. One row from an earlier run (kellij2025judging) has the same form and is on main; I left it.
+
+**Not done.**
+- The OpenAlex and Semantic Scholar legs of every facet (refused all day). A rerun is owed.
+- F35 finished last and I screened it by title after the cards were chosen. It returned two of the 13 cards tagged F35 and, by title, surveys of companion-chatbot users that no card covers. Two are known by abstract (Liu et al. 2024; Guingrich and Graziano 2023) and are first in line for q9.
+- In hand and not carded: deloache1997credible, bell1999puppets, and five PDFs fetched for run 7.
+- No paper prose and no outline. The review edits no draft.
+
+**For Roger.** The review's §5 lists five rulings: the seat, co-optive, why stop motion, belief against double awareness (with the phrase "suspend belief"), and *The Proud Family*. From the loan list, the works most likely to change a row: Kotsios et al. 2024 and Song et al. 2022 (q8; one save each in his browser), Walton 1990 (on the shelf), Tillis 1992 and Gambrell 2011 (interlibrary loan). `fetch.py` should strip query strings before it logs an address.
+
+## Run 9 (`dxda-lib-2026-12g`), S4–S8, 2026-12-05 (lead, Claude Fable 5.2)
+
+**Why.** On 5 Dec Roger pasted an outside deep-research report that stress-tests `ARGUMENT_250_R34.md`. I triaged it against the library, corrected my own Status sentence, and recommended carding three of the works it names. Roger answered "go" (R39). The report is saved outside the repository and is a list of leads, not a source.
+
+**Searched.** Nothing. Each work was named by the report, and I found each in an arXiv or Crossref record before fetching it. The run has no triage stage and no gap check.
+
+**Fetched (S4).** Chen, Zhu and Zheng (2026) from arXiv, v1, 25 pp. Gnewuch et al. (2024) from the KIT repository through OpenAlex: the INFORMS online-first PDF, 21 pp., without the 22 online appendices. Ivins-Hulley (2008) is an open-access web page with no PDF; `tools/fetch.py` logged it closed, so I saved the page with a plain request and made a text layer with numbered paragraphs (`provenance.txt` in its local folder).
+
+**Cards (S5 Opus writers, S6 separate Opus verifiers, S7 lead hand-check).** Three written, one writer and one verifier a card; 3 corrected at S6; 3 index at S7 (`hand_check/part9.md`). All three are `full_text`.
+
+| key | facets | issues | what the review takes from it |
+|---|---|---|---|
+| chen2026worth | F23 | q0 | A stored answer shown at once lost 25.8 points of its chance of winning a blind vote; nothing measures understanding; R28 stands |
+| gnewuch2024more | F35 | q8 | One sentence announcing a "human colleague" changed how 8,966 customers wrote; the human was never shown and belief was not measured in the field |
+| ivinshulley2008ontology | F33, F34, F31 | q2, q3, q6, q7 | The handprint case; the audience knows the animator and need not acknowledge him; the hidden act extended to animated film in general |
+
+**Checks (S8).** `build_index.py` rebuilt; `--check`: 312 cards, 0 malformed, 0 stale. `check_dois.py`: 288 DOIs, 287 ok and 1 ok by year convention (gasek2013frame); the three new DOIs match their records; 24 cards have no DOI. `quote_check.py`: 5,528 rows and 189 problems across the library, the same 189 as after run 8; run 9 has 53 rows, 37 found and 16 found without spaces (the Gnewuch layer runs words together), none not found.
+
+**What run 9 found.** No verdict in the review's ledger changes. Dated additions carry the three cards into `../reviews/2026-12-05/REVIEW_RUN8.md` (§1, q0, q2, q7, q8, §5.1, §5.3, §7 and fifteen rows of the verification table) and into the foot of `../ARGUMENT_250_R34.md`.
+- q0 stays qualified. Chen et al. show display changing a preference vote in one field case and measure nothing about understanding.
+- q8 stays contested. Gnewuch et al. add a field experiment in which an announced human changed what users did. Like Nasir et al. (2022), they announced the human and showed no one.
+- §5.1 and §5.3 gain a scholar on each side. Ivins-Hulley supports the hidden operator and the dyad at viewing, and she states the hidden act while giving it to animated film generally.
+
+**The outside report against the three sources.** The cards test thirteen of its statements. Nine are supported, most with a correction or an omission; three are partly supported; one is not supported (it gives Buchan's sentence about shifting between worlds to a Goffman frame). The omissions matter: the online disclosure in Gnewuch et al. was false and no human took part; Chen et al.'s 57% against 29% is not a randomised comparison; "paradoxical indexicality" occurs once in Ivins-Hulley and she builds nothing on it.
+
+**Wrong or inconsistent facts found in sources (flagged, none corrected in a card).**
+- Gnewuch et al. give the interaction on impression-management concerns as p < 0.001 in the text (p. 15) and mark it p < 0.01 in Table 5 (p. 16); −0.291 with SE 0.101 gives .004. In the same table "Need for human interaction", 0.148 (0.063), carries no star and gives .019. In Table 3, 0.049 (0.026) carries a star and gives .060.
+- Chen et al. count 644 voted appearances of the 265 texts (§4.4) and "1,336 decisive votes on stored texts" in the notes to Table 5; the two are different quantities and the paper does not derive the second.
+- Ivins-Hulley's reference list spells Tillis "Tilles" and omits Purves (2008), whom she quotes. The page header prints her name "Ivins Hulley"; her author note prints "Ivins-Hulley", which the card follows.
+
+**Mistakes on my side.**
+1. My first text layer of the Ivins-Hulley page ended in a stray HTML fragment. I trimmed it and re-hashed the layer before the writer read it.
+2. My first draft of the review's q0 note gave 62.5% as the share of all eligible answers with no vote. The figure is for conversations in which neither answer was replayed, a point the verifier had already corrected in the card. I fixed the note before this commit.
+3. The Loci note of `gnewuch2024more` put two signs in quotation marks, and `quote_check.py` read the words between them as a quotation. I reworded the note; no locus changed.
+
+**Not done.**
+- Gnewuch et al.'s online appendices and issue version. How the chatbot in their online experiment introduced itself is in Online Appendix B.1.
+- The nine other leads from the outside report (`BROWSER_LIST.md`), each read at most by abstract.
+- The report's studio figures, 2026 legal claims and experiment blueprint, which I did not check.
+- No paper prose and no outline.
+
+**For Roger.** The five rulings in the review's §5 are still open, and run 9 adds evidence to two of them (§5.1, §5.3). `tools/check_dois.py` sends a client name that contains the project's name; I ran it with a generic name and left the tool as it is. Nothing is pushed (D2).

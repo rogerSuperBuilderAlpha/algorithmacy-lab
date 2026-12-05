@@ -899,3 +899,267 @@ Applied: D1 — the attached PHD1750 Paper Proposal v2 (Spaces in the Stream) is
 - **D5:** treated as answered by R24 (DXD is this paper's concept, not a dissertation paper). The [NEEDS] item becomes a sentence saying so; the study is not "the model's first test" (SYNTHESIS D5, last bullet).
 - **R33 (5 Dec, outline):** review and refine the course-paper (HF700) outline into OUTLINE_v3, with better language for the issues and built to stand in any doctoral course. Written by hand in a session Roger switches to Fable (`/model`), not by a subagent; the by-hand rule holds (as R10). Today's browser fetches are in `library/triage/FETCH_2026-12-05.tsv`; the browser work is paused.
 - **R33, done (5 Dec):** `OUTLINE_v3.md` written by hand on Fable 5.2 in the main session. It reviews COURSE_v3's structure (ten findings), states the thesis as four claims with fail conditions, fixes one definition per term, lists wording changes (Roger's sentences flagged only), outlines the six sections with a word budget, and specifies the study. New findings for Roger: the approved proposal's Gibson (1979), O'Regan (2011) and Wolfe (2021) are absent from v3; P0 holds "information" constant while varying content selection; H3 predicts a null and needs an equivalence bound; with two primary contrasts the sample is 41 (dz 0.5) to 109 (dz 0.3), not 34 to 90; PAPER_v3 l. 195 mislabels its figures "normal approximation". Open items are in the outline's §9.
+
+## Roger's ruling, 5 Dec 2026 (afternoon): start from scratch
+
+- **R34 (restart).** Roger, verbatim: "we need to start from scratch. teh observation is that AI interaction is more about animation rather than text. AI is opaque, cooptive, and fundamentally triadic. Animators are experts at naviagting those environments when they use stop motion animation. what strategies do they use to get their story and help the audeience suspend belief, and how can we apply those saem techiqnues to Human AI interactions".
+  - **Kept:** the observation (R21's thesis wording) and R24's sentence on algorithmacy.
+  - **Set aside until Roger says otherwise:** the selection rule, the placement rule, the three moves, P0–P7, the study design, and OUTLINE_v3 as the plan for the rewrite. COURSE_v3, PAPER_v3 and OUTLINE_v3 stay on `main` as the record. R23's definition of animation is neither kept nor withdrawn; stop motion is now the case.
+  - **Not ruled:** whether the restart covers the course paper (due 15 Dec, tied to the approved proposal), the TIES paper, or both.
+  - **First search, same day** (`library/SEARCH_LOG.md`, section H). The library held no card on stop motion. Sources found and their reading status are in the log. Three findings for Roger: (1) puppet scholarship describes the audience's state as "double vision" (Tillis, 1992, as reported by Grant, 2020; Tillis not read), not as disbelief suspended; (2) in the puppet triangle the animator stands behind the puppet (Flabat, 2022; Stark, 2024, p. 1668), which is the operator's seat in algorithmacy and not the navigator's; (3) I found no work that applies stop-motion craft to human–AI interaction in Consensus (29 records) or OpenAlex (seven phrase pairs) on 5 Dec, while puppetry and animation in general are already applied to chatbots and robots (Bates, 1994; Ribeiro & Paiva, 2012; Pinhanez, 2017; Lewis et al., 2026, all held).
+
+## Run 8 (`dxda-lib-2026-12f`), 5 Dec 2026: deep research for R34
+
+Roger asked for a plan of deep research "to track down all these issues" and approved it the same day
+(`~/.claude/plans/purrfect-prancing-torvalds-…md`). His four answers, verbatim where quoted:
+
+- **R35 (size):** "45 cards, 1 day". Target 45 counting depth upgrades; ceiling 50. Cards the lead has not
+  hand-checked by the end of the day stay unindexed and are listed in the run report.
+- **R36 (seeds):** "Laika (wildwood), The Proud Family, Chris Lavis". Read first in F30 and F31. Flag for
+  Roger: *The Proud Family* appears to be drawn animation, not stop motion (`RUN8_S0.md` §4); the run uses it
+  as the drawn-animation contrast unless he meant something else.
+- **R37 (trade sources):** trade press and published interviews are admitted, labelled as testimony
+  (`type: web`, URL and page date), and kept apart from scholarship in every verdict.
+- **R38 (paywalled copies):** Roger allows automatic downloads for the Bentley proxy in Chrome himself; the
+  lead saves copies to the local folder. Until the setting changes: read in the page, one PDF a site.
+
+Issues q0–q12 and their rival answers are fixed in `RUN8_S0.md` §2, written before run 8's searches.
+Four rows (q3, q5, q6, and belief against double vision in q7 and q9) are modelling choices that reading
+cannot settle; the review will report the evidence under each answer and leave the ruling to Roger.
+
+### Run 8, S3–S4: what was carded and why (lead, 5 Dec 2026)
+
+**Selection followed access, not triage.** The database search (S2) was slow: Semantic Scholar returned
+HTTP 429 on most requests and each facet took about ten minutes. To hold the one-day limit (R35) I chose
+works to card from three lists that existed before the search finished: the decisive list in `RUN8_S0.md`
+§6, the anchors the facet writers confirmed by record in `FACETS_8_A.md` and `FACETS_8_B.md`, and Roger's
+seeds (R36). A work was carded if a full or partial copy could be had on 5 Dec through an open copy,
+Project MUSE, SAGE, ProQuest or the ACM full-text page. Triage of the search hits (`triage/RUN8_A.md`,
+`RUN8_B.md`, `RUN8_C.md`) is therefore a check for misses made after carding, and its ranked misses are
+reserves, not approvals.
+
+**Carded: 45 of a target of 45; ceiling 50.** By facet of first listing:
+
+| Facet | Cards | Keys |
+|---|---|---|
+| F30 craft in practitioners' words | 12 | purves2012stop, gasek2013frame, shaw2017stop, lepot2023understanding, coyle2026fall, pearson2026wildwood, bennett2026behind, sarto2026why, mitchell2025girl, davis2025chris, guillen2007madame, mihailova2021coraline |
+| F31 what only stop motion has | 11 | torre2021replacing, harris2021mixing, mihailova2021armatures, owen2021world, frank2016traces, voci2023paraanimation, wilson2018diagrams, maselli2018evolution, livingstone2025virtual, livingstone2026virtual, tillis1999art |
+| F32 working conditions | 1 | omidvarnia2025dichotomies |
+| F33 the triangle and the seat | 5 | grant2020objects, flabat2022experience, barker2019intersubjective, tillis1996actor, kaplin1999puppet |
+| F34 what the audience does | 6 | diazbarriga2024in, sussman1999performing, clark2023social, kuhn2005magic, hetherington2017make, korywestlund2016transparency |
+| F35 belief in AI characters | 9 | peter2025benefits, diefenbach2026why, so2026beyond, maeda2024when, metzger2024empowering, coghlan2024anthropomorphizing, osler2026hallucinating, ivarsson2023suspicious, jaidka2026why |
+| F36 prior transfers | 1 | albadry2019possibilities |
+
+The counts are by each card's first-listed facet, computed from the frontmatter; most cards list two.
+
+Two of the 45 are depth upgrades of keys held in the sibling library ptanim (`clark2023social`, abstract to
+full text; `kaplin1999puppet`). Seven are testimony (R37).
+
+**The weak side.** Sixteen cards list F32, one of them first; none is a labour study: no source read today describes who
+approves, schedules and pays a stop-motion animator from the animator's side except passages in Purves,
+Shaw and Livingstone. Gambrell (2011), the one article on the work process of stop motion, is not licensed.
+q5 therefore rests on thin evidence whatever Roger rules.
+
+**In hand, not carded.** `deloache1997credible` (SAGE PDF, 6 pp.) and `bell1999puppets` (Project MUSE
+text): fetched as background for F34 and F33 and set aside when the count reached 45. Five PDFs fetched in
+the morning for run 7 also await cards (`gonzalez1997animation`, `guo2023first`, `choi2026im`,
+`cain2005dirt`, `bernheim1986common`).
+
+**Not obtained.** Listed with identifiers and reasons in `BROWSER_LIST.md`, "Run 8". The ones that bear on
+a verdict: Tillis (1992), so "double vision" has no source read in this library; Walton (1990), in print on
+the shelf at Bentley; Crafton (2012); Gambrell (2011); the four *Crafty Animator* chapters; Purves (2014);
+Hamilton (2015); Darlington (2018); Bernini (2025).
+
+**Seed check (R36).** *The Proud Family*: no source read today names its technique, and nothing found
+describes it as stop motion. No card uses it. It stays a question for Roger.
+
+**Mistakes on my side, corrected or recorded.** (1) I ran `quote_check.py --help`; the flag is not a help
+flag and the tool rewrote `QUOTE_CHECK.md` mid-run. The file was regenerated at S8. (2) I re-ran `fetch.py`
+on `siskind2024would`, a card from run `dxda-lib-2026-11`; the script replaced its saved HTML copy with a
+new download of the same length and a different hash. The card's 11 quotations are all still found in the
+new copy, and `FETCH_LOG.tsv` has both rows. (3) Each browser copy passed through the system clipboard,
+which overwrote Roger's clipboard several times.
+
+### Run 8, S3: triage A (F30–F31), checked by the lead (5 Dec 2026)
+
+`triage/RUN8_A.md` (Opus agent) screened 489 lines: F30 has 262 (Crossref 152, arXiv 72, Semantic Scholar
+38) and F31 has 227 (138, 68, 21). OpenAlex returned HTTP 429 on all 18 queries and Semantic Scholar on 13,
+so both facets rest mainly on Crossref. About 45 distinct works are on topic, most of them chapters of books
+the run already holds. The seed queries found nothing on Lavis or on *The Proud Family*.
+
+**My check.** I looked up four of the ten ranked records myself: Holliday 2018 (Crossref abstract), Linhart
+2020 (DataCite), Sawicki 2012 and Choi and Ok 2026 (Crossref records; abstracts in OpenAlex). Titles, years,
+authors and the quoted abstract lines match the note.
+
+**Decisions.**
+1. No card is added. The run is at its target of 45, and each further card costs a writer, a verifier and
+   a hand-check.
+2. Reserves, in order: `linhart2020how` (open access thesis, 10.25904/1912/5; q3, q4), `sawicki2012animating`
+   (10.4324/9780080959405; q4, would date capture software), `giesen2017stop` (10.4324/9781315155036; q1,
+   interviews with several animators).
+3. q4: the note found no record against the reading that preview and clean-up are ordinary practice. One
+   publisher's blurb supports it (Sawicki). It is a blurb and is cited as nothing more.
+4. q3: two abstracts cut against answer A and go into the review as unread counter-cases: Holliday 2018
+   (10.3366/EDINBURGH/9781474427883.003.0007) claims puppet-like acting for computer animation, and Choi and
+   Ok 2026 (10.9728/dcs.2026.27.10.3075) describe a stop-motion look made with generative tools, with bad
+   frames regenerated.
+5. The rival queries for q1 and q2 found no work on the rival claims themselves. One title is unread:
+   Guzmán 2018, "Acting as an Invisible Force in Animation".
+6. Reruns owed: OpenAlex for the 18 queries after its daily budget resets; Semantic Scholar for the 13 that
+   failed.
+
+### Run 8, S3: triage B (F32) and triage C (F36), checked by the lead (5 Dec 2026)
+
+**Triage B, F32** (`triage/RUN8_B.md`, Opus agent). 248 lines (Crossref 158, arXiv 70, Semantic Scholar 20,
+OpenAlex 0); about 35 distinct works on topic. Nothing in it breaks the reading of q4 (preview and clean-up
+are ordinary practice) or of q5 (direction and commissioning, no evaluating device that binds two parties).
+It cannot show that no such device exists: OpenAlex answered nothing and Semantic Scholar one query of
+nine. I looked up two of its records in Crossref (Traldi and Zuanon 2012; Okeda and Koike 2011) and read
+loci 11 and 14 of the held card `tschang2010outsourcing`, which the note cites; all match. Gambrell 2011
+does not appear in the F32 results.
+
+Decisions: no card added from F32. Reserves: `traldi2012stop` (open access, Portuguese; three Wallace and
+Gromit films from 1989 to 2005, so it could date the tools at Aardman), the post-production chapters of the
+Gasek and Shaw books already held in part, `okeda2011working` (a survey of Japanese animators' working
+conditions; drawn animation). q5 is worded "none found", never "none exists".
+
+**Triage C, F36** (`triage/RUN8_C.md`, Opus agent, briefed to break the novelty claim). 37 queries of its own
+in Crossref, arXiv, Consensus and the web, a citation snowball in OpenCitations, and the 277 lines of the
+facet search. It found no work applying stop-motion craft to conversational agents, chatbots or language-model
+interfaces. It flagged one robot paper it could not confirm: Madill et al. 2025 (CHI, 10.1145/3706598.3713996).
+
+**My check of the flag.** I opened the article's full-text page in Chrome (the page is marked free access),
+saved its text to the local folder (sha256 5ef697d9…, 17,470 words including page furniture) and read every
+passage that mentions stop motion. The flag is confirmed: the authors made stop-motion animations with
+3D-printed robot figurines and a wooden mannequin to prototype twelve movement patterns before programming
+the robots, and §7.1.2 argues that stop motion is underused in HCI and HRI as a prototyping tool. The text
+has no instance of "chatbot", "conversational" or "language model". I also read the abstracts of Bonanni and
+Ishii 2009 and Kotsios et al. 2024 on their ACM pages; both match the note.
+
+Decisions.
+1. **q11 is narrowed.** The gap sentence is scoped to conversational AI and names Madill et al. 2025 and
+   Bonanni and Ishii 2009 as stop motion used for prototyping.
+2. **Wave 3, two cards**, taking the count to 47 against the ceiling of 50: `madill2025playing` (q10, q11;
+   full text in hand) and `nasir2022questioning` (q8, q10; an open repository copy fetched by `tools/fetch.py`;
+   the nearest measured test of revealing a hidden robot operator). Writer W10 and a separate verifier, then
+   my hand-check.
+3. Not carded: `kotsios2024only` (the ACM page gives the abstract only; the PDF is refused to scripts),
+   `song2022costume` (IEEE; not tried at this point), `bonanni2009stop` (abstract only). All three go to the loan list.
+   Correction, same day: I first wrote "IEEE, not licensed" for Song without trying it. The loan list
+   shows that the IEEE institutional sign-in worked for two items on 3 Dec.
+4. One mistake of mine that the note exposed: I ran my first Consensus query of 12:33 without saving its
+   results; only the second and third were saved to the local folder. The query text is in `SEARCH_LOG.md`.
+
+### Run 8, S3: F33 screened by the lead (5 Dec 2026)
+
+`search/F33.jsonl`: 190 lines (Crossref 133, arXiv 52, Semantic Scholar 5, OpenAlex 0), 177 distinct titles.
+I read every title. Most are noise: "puppet" as a configuration language, a political metaphor or a robot
+platform. On topic and not held:
+
+- Kruger 2006, "The Power of Double Vision: Tradition and Social Intervention in African Puppet Performance",
+  *New Theatre Quarterly* 22(4), 324–335, 10.1017/s0266464x06000510. Crossref abstract read: the puppet is "at
+  once a representative object without life" and enacts an imagined life. A second route to "double vision"
+  for q7. Loan list.
+- Coetzee 1998, "Visibly Invisible", *South African Theatre Journal* 12(1–2), 35–51,
+  10.1080/10137548.1998.9687664: the conventions of the invisible puppeteer (title only; q6, q8). Loan list.
+- Meerzon 2008, *Semiotica*, 10.1515/sem.2008.011: actor, puppet, video projection and spectator (title
+  only; q6).
+- Orenstein 2023, "A Puppet Being and a Puppet Doing", 10.4324/9781003096627-2 (title only; q6).
+- Panagiotidis 2025, "Theatre in the Loop", arXiv 2508.03514: a rehearsal-based workflow for robot behaviour
+  (title only; q10).
+
+Held elsewhere: line 185 is Sun and Gualeni, held in ptanim as `sun2026between` (full text); it is a
+pointer. No title places the stop-motion animator in a three-party relation, and none treats the animator's
+seat. No card is added from F33.
+
+### Run 8, S3: F34 screened by the lead (5 Dec 2026)
+
+`search/F34.jsonl`: 286 lines (Crossref 171, arXiv 83, Semantic Scholar 32, OpenAlex 0), nine queries, 273
+distinct titles. I read every title. Semantic Scholar answered three of the nine queries and OpenAlex none.
+
+- **q12, gaze.** No title is an eye-movement study of viewers of stop motion or of a puppet film. The nearest
+  is Batty, Dyer, Perkins and Sita 2016, "Seeing Animated Worlds", in *Making Sense of Cinema*,
+  10.5040/9781501302978.ch-009: eye tracking of spectators watching the non-dialogue montage from *Up*
+  (OpenAlex abstract, read by me; closed). The abstract calls *Up* an "animation film" and names no
+  technique. Also returned: studies of gaze in live-action
+  film viewing (Loschky et al. 2015, 10.1371/journal.pone.0142474; Hutson et al. 2017,
+  10.1186/s41235-017-0080-5; titles only) and one chapter on shot scale in animated films (Bálint 2018,
+  10.4324/9780203731253-9; title only).
+- **q8, the fade.** The query on a visible puppeteer whom the audience stops noticing returned reference
+  entries on bunraku and nothing measured. Six titles treat gaze and misdirection in stage magic (Barnhart
+  2014 and 2016; Kuhn 2008; Hergovich 2016; a 2010 article on inattentional blindness; Dwyer 2017); the
+  library holds Kuhn and Tatler 2005 for that rival.
+- **q7.** Kruger 2006 again (recorded under F33). One chapter of *Acting for Animators* pairs the willing
+  suspension of disbelief with the uncanny valley (Hooks 2023, 10.4324/9781003289753-6; title only). DeLoache
+  2000, 10.1111/1467-8624.00148, is the dual-representation study; `deloache1997credible` is in hand and
+  not carded.
+
+No card is added from F34. Batty et al. 2016 goes to the loan list as the first reserve for q12.
+
+### Run 8, S3: F35 screened by the lead (5 Dec 2026)
+
+`search/F35.jsonl`: 280 lines (Crossref 179, arXiv 81, Semantic Scholar 20, OpenAlex 0), nine queries, 266
+distinct titles. I read every title. OpenAlex answered no query. Semantic Scholar answered one of the nine,
+the ELIZA query, and its 20 records are off topic.
+
+- **Recall is low.** Of the 13 cards tagged F35, the search returned two by DOI: Peter et al. 2025 and
+  Metzger et al. 2024. It also returned the held Shanahan et al. 2023 and two seamful-design works in the
+  lab registry (Chalmers 2003; Ehsan et al. 2024). It did not return Diefenbach and Ullrich, So et al.,
+  Maeda and Quan-Haase, Osler, Ivarsson and Lindwall, Jaidka and Cai or Coghlan, and it did not return
+  Pataranutaporn et al. 2023. A "none found" for q9 from this search carries little weight.
+- **q9, measured studies exist and are unread.** By title the search returned surveys and studies of
+  companion-chatbot users. I read two arXiv abstracts.
+  - Liu, Pataranutaporn and Maes 2024 (arXiv:2410.21596): a survey of 404 regular users of companion
+    chatbots. Usage did not directly predict loneliness, and outcomes differed across seven user profiles.
+  - Guingrich and Graziano 2023 (arXiv:2311.10599; journal reference *Oxford Intersections: AI in Society*,
+    2025): users reported the relationships as beneficial to their social health, and perceiving the chatbot
+    as more conscious and humanlike correlated with more reported benefit.
+  - Titles only: Brandtzaeg 2022 (10.1093/hcr/hqac008); Wang 2026 (10.1016/j.chbr.2026.101386); Youn 2021
+    (10.1016/j.chb.2021.106721); Brailovskaia (10.1016/j.chb.2026.109199; Crossref gives 2027); Budde 2026
+    (10.1145/3820253.3831388); and seven titles on "AI psychosis" and delusion, among them Hudon 2025
+    (10.2196/preprints.85799), Shimgekar 2026 (10.18653/2026.emnlp-main.20), Yeung 2025 (arXiv:2509.10970)
+    and Mehta 2026 (arXiv:2604.25096).
+- **q8, notices and seams.** Metzger et al. 2024 is carded. Titles only: Zhang 2024, "Explaining the Wait:
+  How Justifying Chatbot Response Delays Impact User Trust" (10.1145/3640794.3665550), which also bears on
+  q0; Dubiel 2022, "Conversational Agents Trust Calibration" (10.1145/3543829.3544518); Al-Othmani 2025, a
+  scoping review of trust and conversational agent design (10.1145/3750069.3750090). The seamful-design
+  query returned the two registry works and applications to software engineering and visualization. No
+  title tests showing seams to users of a conversational agent.
+- **The rival, attribution with no craft.** Xu 2022, "Deep mind in social responses to technologies"
+  (10.1016/j.chb.2022.107321); Johnson, a thesis on mindlessness and the media equation
+  (10.14264/uql.2017.397); Riehm 2026, "The Interpersonal ELIZA Effect" (10.3389/fpsyg.2026.1869060);
+  Shrager 2024, "ELIZA Reinterpreted" (arXiv:2406.17650). Titles only. The library has `reeves1996media` as a
+  pointer and `weizenbaum1966eliza` at abstract depth.
+- **q0 and q12.** Zhou 2025, "Beyond Words: Infusing Conversational Agents with Human-like Typing Behaviors"
+  (arXiv:2510.08912); Ouyang 2026, eye-tracked attention to the appearance of medical conversational agents
+  (10.3390/jemr19020038). Titles only.
+
+No card is added from F35: q9 already has more than the six cards the plan allows an issue. Liu et al. 2024
+and Guingrich and Graziano 2023 go to the reserve list as first in line for q9; both are open access. The
+review's q9 row now says "nothing measured in the works read in full" and reports the two abstracts.
+
+## Run 9 (`dxda-lib-2026-12g`), 5 Dec 2026: three cards after an outside report
+
+- **R39 (go):** Roger: "go", in answer to my recommendation of "a small card run on Chen, Ivins-Hulley and
+  Gnewuch et al. (2024)". The three works are leads from an outside deep-research report on
+  `ARGUMENT_250_R34.md` that Roger pasted the same day. The report is saved outside the repository and is not
+  a source. The run has no search stage: each work was named, and I found each in an arXiv or Crossref record
+  before fetching it.
+- **What each card can change.** The issues and their two answers stand as fixed in `RUN8_S0.md` §2.
+  - Chen, Zhu and Zheng (2026) bears on q0 and on the limitation ruled in R28. Its abstract reports that the
+    same stored answer won fewer blind votes when shown at once than when streamed.
+  - Gnewuch et al. (2024) bears on q8: it discloses human involvement behind a service chatbot.
+  - Ivins-Hulley (2008) bears on q3, q6 and q7: it asks who performs in a stop-animated film. The run-8
+    searches did not return it.
+- **Pipeline.** As run 8: one Opus writer and one separate Opus verifier a card (R19), then my hand-check
+  before indexing. Brief: `triage/RUN9_BRIEF.md`.
+- **Fetched.** Chen from arXiv (v1, 25 pp.). Gnewuch from the KIT repository through OpenAlex (the INFORMS
+  "Articles in Advance" PDF, 21 pp., marked "Copyright © 2023 The Author(s)"). Ivins-Hulley is an open-access
+  web page with no PDF: `tools/fetch.py` logged it closed, so I saved the page with a plain request and made a
+  text layer with numbered paragraphs (`provenance.txt` in its local folder).
+- **Outcome (5 Dec).** Three cards written, verified (3 corrected) and hand-checked (3 index;
+  `hand_check/part9.md`). Index: 312 cards. No verdict in the review's ledger changes; dated additions are in
+  `../reviews/2026-12-05/REVIEW_RUN8.md`. Decisions I took at S7, each recorded in the card's Hand-check
+  section: cite the author as Ivins-Hulley; treat Chen's blind vote as a judgement of the answer and leave R28
+  as ruled; leave `registered_year` unset on `gnewuch2024more`; follow Table 5 where Gnewuch's text and table
+  disagree.
