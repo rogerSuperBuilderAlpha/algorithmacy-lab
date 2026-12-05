@@ -644,3 +644,46 @@ would check, not detection alone.
 - No paper prose and no outline. The review edits no draft.
 
 **For Roger.** The review's §5 lists five rulings: the seat, co-optive, why stop motion, belief against double awareness (with the phrase "suspend belief"), and *The Proud Family*. From the loan list, the works most likely to change a row: Kotsios et al. 2024 and Song et al. 2022 (q8; one save each in his browser), Walton 1990 (on the shelf), Tillis 1992 and Gambrell 2011 (interlibrary loan). `fetch.py` should strip query strings before it logs an address.
+
+## Run 9 (`dxda-lib-2026-12g`), S4–S8, 2026-12-05 (lead, Claude Fable 5.2)
+
+**Why.** On 5 Dec Roger pasted an outside deep-research report that stress-tests `ARGUMENT_250_R34.md`. I triaged it against the library, corrected my own Status sentence, and recommended carding three of the works it names. Roger answered "go" (R39). The report is saved outside the repository and is a list of leads, not a source.
+
+**Searched.** Nothing. Each work was named by the report, and I found each in an arXiv or Crossref record before fetching it. The run has no triage stage and no gap check.
+
+**Fetched (S4).** Chen, Zhu and Zheng (2026) from arXiv, v1, 25 pp. Gnewuch et al. (2024) from the KIT repository through OpenAlex: the INFORMS online-first PDF, 21 pp., without the 22 online appendices. Ivins-Hulley (2008) is an open-access web page with no PDF; `tools/fetch.py` logged it closed, so I saved the page with a plain request and made a text layer with numbered paragraphs (`provenance.txt` in its local folder).
+
+**Cards (S5 Opus writers, S6 separate Opus verifiers, S7 lead hand-check).** Three written, one writer and one verifier a card; 3 corrected at S6; 3 index at S7 (`hand_check/part9.md`). All three are `full_text`.
+
+| key | facets | issues | what the review takes from it |
+|---|---|---|---|
+| chen2026worth | F23 | q0 | A stored answer shown at once lost 25.8 points of its chance of winning a blind vote; nothing measures understanding; R28 stands |
+| gnewuch2024more | F35 | q8 | One sentence announcing a "human colleague" changed how 8,966 customers wrote; the human was never shown and belief was not measured in the field |
+| ivinshulley2008ontology | F33, F34, F31 | q2, q3, q6, q7 | The handprint case; the audience knows the animator and need not acknowledge him; the hidden act extended to animated film in general |
+
+**Checks (S8).** `build_index.py` rebuilt; `--check`: 312 cards, 0 malformed, 0 stale. `check_dois.py`: 288 DOIs, 287 ok and 1 ok by year convention (gasek2013frame); the three new DOIs match their records; 24 cards have no DOI. `quote_check.py`: 5,528 rows and 189 problems across the library, the same 189 as after run 8; run 9 has 53 rows, 37 found and 16 found without spaces (the Gnewuch layer runs words together), none not found.
+
+**What run 9 found.** No verdict in the review's ledger changes. Dated additions carry the three cards into `../reviews/2026-12-05/REVIEW_RUN8.md` (§1, q0, q2, q7, q8, §5.1, §5.3, §7 and fifteen rows of the verification table) and into the foot of `../ARGUMENT_250_R34.md`.
+- q0 stays qualified. Chen et al. show display changing a preference vote in one field case and measure nothing about understanding.
+- q8 stays contested. Gnewuch et al. add a field experiment in which an announced human changed what users did. Like Nasir et al. (2022), they announced the human and showed no one.
+- §5.1 and §5.3 gain a scholar on each side. Ivins-Hulley supports the hidden operator and the dyad at viewing, and she states the hidden act while giving it to animated film generally.
+
+**The outside report against the three sources.** The cards test thirteen of its statements. Nine are supported, most with a correction or an omission; three are partly supported; one is not supported (it gives Buchan's sentence about shifting between worlds to a Goffman frame). The omissions matter: the online disclosure in Gnewuch et al. was false and no human took part; Chen et al.'s 57% against 29% is not a randomised comparison; "paradoxical indexicality" occurs once in Ivins-Hulley and she builds nothing on it.
+
+**Wrong or inconsistent facts found in sources (flagged, none corrected in a card).**
+- Gnewuch et al. give the interaction on impression-management concerns as p < 0.001 in the text (p. 15) and mark it p < 0.01 in Table 5 (p. 16); −0.291 with SE 0.101 gives .004. In the same table "Need for human interaction", 0.148 (0.063), carries no star and gives .019. In Table 3, 0.049 (0.026) carries a star and gives .060.
+- Chen et al. count 644 voted appearances of the 265 texts (§4.4) and "1,336 decisive votes on stored texts" in the notes to Table 5; the two are different quantities and the paper does not derive the second.
+- Ivins-Hulley's reference list spells Tillis "Tilles" and omits Purves (2008), whom she quotes. The page header prints her name "Ivins Hulley"; her author note prints "Ivins-Hulley", which the card follows.
+
+**Mistakes on my side.**
+1. My first text layer of the Ivins-Hulley page ended in a stray HTML fragment. I trimmed it and re-hashed the layer before the writer read it.
+2. My first draft of the review's q0 note gave 62.5% as the share of all eligible answers with no vote. The figure is for conversations in which neither answer was replayed, a point the verifier had already corrected in the card. I fixed the note before this commit.
+3. The Loci note of `gnewuch2024more` put two signs in quotation marks, and `quote_check.py` read the words between them as a quotation. I reworded the note; no locus changed.
+
+**Not done.**
+- Gnewuch et al.'s online appendices and issue version. How the chatbot in their online experiment introduced itself is in Online Appendix B.1.
+- The nine other leads from the outside report (`BROWSER_LIST.md`), each read at most by abstract.
+- The report's studio figures, 2026 legal claims and experiment blueprint, which I did not check.
+- No paper prose and no outline.
+
+**For Roger.** The five rulings in the review's §5 are still open, and run 9 adds evidence to two of them (§5.1, §5.3). `tools/check_dois.py` sends a client name that contains the project's name; I ran it with a generic name and left the tool as it is. Nothing is pushed (D2).

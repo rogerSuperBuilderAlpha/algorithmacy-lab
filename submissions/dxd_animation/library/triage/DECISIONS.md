@@ -1137,3 +1137,29 @@ the ELIZA query, and its 20 records are off topic.
 No card is added from F35: q9 already has more than the six cards the plan allows an issue. Liu et al. 2024
 and Guingrich and Graziano 2023 go to the reserve list as first in line for q9; both are open access. The
 review's q9 row now says "nothing measured in the works read in full" and reports the two abstracts.
+
+## Run 9 (`dxda-lib-2026-12g`), 5 Dec 2026: three cards after an outside report
+
+- **R39 (go):** Roger: "go", in answer to my recommendation of "a small card run on Chen, Ivins-Hulley and
+  Gnewuch et al. (2024)". The three works are leads from an outside deep-research report on
+  `ARGUMENT_250_R34.md` that Roger pasted the same day. The report is saved outside the repository and is not
+  a source. The run has no search stage: each work was named, and I found each in an arXiv or Crossref record
+  before fetching it.
+- **What each card can change.** The issues and their two answers stand as fixed in `RUN8_S0.md` §2.
+  - Chen, Zhu and Zheng (2026) bears on q0 and on the limitation ruled in R28. Its abstract reports that the
+    same stored answer won fewer blind votes when shown at once than when streamed.
+  - Gnewuch et al. (2024) bears on q8: it discloses human involvement behind a service chatbot.
+  - Ivins-Hulley (2008) bears on q3, q6 and q7: it asks who performs in a stop-animated film. The run-8
+    searches did not return it.
+- **Pipeline.** As run 8: one Opus writer and one separate Opus verifier a card (R19), then my hand-check
+  before indexing. Brief: `triage/RUN9_BRIEF.md`.
+- **Fetched.** Chen from arXiv (v1, 25 pp.). Gnewuch from the KIT repository through OpenAlex (the INFORMS
+  "Articles in Advance" PDF, 21 pp., marked "Copyright © 2023 The Author(s)"). Ivins-Hulley is an open-access
+  web page with no PDF: `tools/fetch.py` logged it closed, so I saved the page with a plain request and made a
+  text layer with numbered paragraphs (`provenance.txt` in its local folder).
+- **Outcome (5 Dec).** Three cards written, verified (3 corrected) and hand-checked (3 index;
+  `hand_check/part9.md`). Index: 312 cards. No verdict in the review's ledger changes; dated additions are in
+  `../reviews/2026-12-05/REVIEW_RUN8.md`. Decisions I took at S7, each recorded in the card's Hand-check
+  section: cite the author as Ivins-Hulley; treat Chen's blind vote as a judgement of the answer and leave R28
+  as ruled; leave `registered_year` unset on `gnewuch2024more`; follow Table 5 where Gnewuch's text and table
+  disagree.

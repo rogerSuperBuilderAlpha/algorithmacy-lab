@@ -252,3 +252,31 @@ cards quote at second hand (`maselli2018evolution`, and through it the *Madame T
 | riehm2026interpersonal | 10.3389/fpsyg.2026.1869060 | q9 rival: over-attribution of understanding, the ELIZA effect (title only) | Frontiers, open access |
 | xu2022deep | 10.1016/j.chb.2022.107321 | q9 rival: an account of the computers-are-social-actors findings (title only) | Elsevier journal; not tried |
 | zhou2025beyond | arXiv:2510.08912 | q0: human-like typing behaviour for conversational agents (title only) | arXiv, open |
+
+### Leads from an outside report on `ARGUMENT_250_R34.md`, 5 Dec; record checked, nothing read beyond an abstract
+
+The report is saved outside the repository (`~/iit-playground/dxd_animation_local/gemini/2026-12-05_stopmotion_report.txt`).
+I checked each row below against an arXiv or Crossref record on 5 Dec. A record shows that the work exists;
+it does not show that the report describes it correctly.
+
+Carded in run 9 (`dxda-lib-2026-12g`) on 5 Dec and removed from the table: `chen2026worth` (arXiv PDF, v1),
+`gnewuch2024more` (the online-first copy from the KIT repository; its online appendices and the issue version
+are not held) and `ivinshulley2008ontology` (the journal's HTML page, which is the only form it offers). The
+nine rows below remain unread beyond an abstract.
+
+| key | id | for | route |
+|---|---|---|---|
+| yin2024ai | 10.1073/pnas.2319112121 | q8, q9: an AI label and feeling heard (title only) | PNAS; not tried |
+| wiese2012i | 10.1371/journal.pone.0045391 | q8: ascribing intentions and attention (title only) | PLoS ONE, open access |
+| neumann2026who | 10.1145/3772318.3791726 | q4: users' views of system prompts (title only) | ACM PDF |
+| diep2025ai | arXiv:2511.21569 | q8: professional personas and a model's acknowledgment that it is an AI; v10 gives 36.2% under personas against 99.8–99.9% under neutral prompts (abstract). The outside report quotes figures from v3 | arXiv, open |
+| dejong2025cognitive | 10.1145/3710946 | strategy "leave gaps": partial explanations and overreliance (title only) | ACM PDF |
+| nourani2021anchoring | 10.1145/3397481.3450639 | q0: anchoring on early impressions of an AI system (title only) | ACM PDF |
+| huang2024how | arXiv:2404.17025 | q0, against: conversation length; quality "does not differ drastically" across conditions (abstract) | arXiv, open |
+| piris2014copresence | 10.4324/9781315850115.ch2 | q7: co-presence of puppet and performer (title only; the record gives no year, 2014 is the report's) | Routledge chapter; Bentley or loan |
+| trimingham2011how | 10.1353/fmt.2011.0008 | q7: "How to think a puppet" (title only) | Forum Modernes Theater; not tried |
+
+Not found by my Crossref query: Bo, Kumar, Liut and Anderson (HCOMP 2024), on disclosing a tutor's system
+prompt. Already on this list: Gambrell (2011) and Pataranutaporn et al. (2023). Held elsewhere in the lab:
+Goffman (1979), "Footing", at full text in the lima library (`goffman1979`), for the roles of animator,
+author and principal.

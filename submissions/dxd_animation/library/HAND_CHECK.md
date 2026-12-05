@@ -255,3 +255,15 @@ form on `kaplin1999puppet` and `clark2023social`. Seven cards are testimony (`ty
 `partial`: three practitioners' books read by chapters and five texts that lack notes, references or
 figures; each card lists what it lacks. S6 verdicts: 39 corrected, 8 verified. The last two cards
 (wave 3) came from the novelty check.
+
+## Run 9 (`dxda-lib-2026-12g`), lead Fable 5.2
+
+Detail in `hand_check/part9.md`.
+
+| batch | date | cards | verdicts |
+|---|---|---|---|
+| F23/F35/F33 (leads from an outside report) | 2026-12-05 | chen2026worth, gnewuch2024more, ivinshulley2008ontology | 3 index |
+
+3 cards, 3 index, 0 hold. No field fixes. All three are `full_text`: a preprint eleven days old on the day
+of reading, an online-first copy of a journal article with its appendices not held, and an HTML article with
+no page numbers. S6 verdicts: 3 corrected.

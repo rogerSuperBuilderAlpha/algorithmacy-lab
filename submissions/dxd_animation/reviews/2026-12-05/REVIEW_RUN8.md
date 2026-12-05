@@ -11,6 +11,12 @@ part of a book or article and list the part read. Seven are trade press or publi
 as testimony (R37). Four works that bear on a verdict could not be obtained: Tillis (1992), Walton (1990),
 Crafton (2012) and Gambrell (2011) (§7).
 
+Run 9 (`dxda-lib-2026-12g`) added three cards on 5 Dec, after this review was committed: Chen, Zhu and Zheng
+(2026, a preprint), Gnewuch et al. (2024) and Ivins-Hulley (2008). An outside report on the 250-word summary
+named the three works as leads. Each card had its own writer and verifier, and I checked each against its
+source (`library/hand_check/part9.md`). Their findings enter below as dated additions to §1, q0, q2, q7, q8,
+§5.1, §5.3 and §7. No verdict in the ledger changes.
+
 R34, as Roger wrote it on 5 Dec:
 
 > we need to start from scratch. teh observation is that AI interaction is more about animation rather than
@@ -70,6 +76,14 @@ the audience sees a real object and never sees it being moved, because the hand 
 I found no work that applies stop-motion craft to interaction with conversational AI. The claim does not
 extend to robots: Madill et al. (2025) used stop motion to prototype robot group movement (§6).
 
+**Added on 5 Dec, from run 9.** Three further sources bear on this summary. Chen, Zhu and Zheng (2026), in a
+preprint, report that a stored answer shown all at once lost about 26 points of its chance of winning a blind
+vote against an answer written out on screen; they measure the vote and not what readers understood (q0).
+Gnewuch et al. (2024) told a telecommunications company's customers that a "human colleague" stood behind
+its chatbot, and the customers wrote longer messages; the human was again announced and never shown (q8).
+Ivins-Hulley (2008) is a second scholar who states the hidden act, in her own terms: the puppet exists
+outside the film and its movement does not. She extends the point to animated film in general (§5.3).
+
 Three things need Roger before any outline: a ruling on the seat (§5.1), the phrase "suspend belief"
 (§5.4), and *The Proud Family* (§5.5).
 
@@ -80,7 +94,7 @@ step of the chain a source covers: puppet theatre (PT), stop motion (SM) or AI.
 
 | Tag | Issue | Verdict | Links covered | Strongest source against the verdict |
 |---|---|---|---|---|
-| q0 | AI interaction as animation, not text | qualified (run-7 evidence; R28 stands) | AI | Sun et al. (2026); Rayner et al. (2016) |
+| q0 | AI interaction as animation, not text | qualified (run-7 evidence; R28 stands). A field study of display was added from run 9 on 5 Dec | AI | Sun et al. (2026); Rayner et al. (2016) |
 | q1 | Strategies for carrying a story | supported, on testimony and teaching books | SM | Lepot (2023) |
 | q2 | What makes the audience accept the puppet | A (hide the making) challenged; "both by design" supported | SM | Lavis in Davis (2025); Calder in Purves (2012, p. 26) |
 | q3 | Why stop motion | needs Roger's ruling (§5.3) | SM, PT | — |
@@ -88,7 +102,7 @@ step of the chain a source covers: puppet theatre (PT), stop motion (SM) or AI.
 | q5 | Co-optive | needs Roger's ruling (§5.2) | SM | — |
 | q6 | Triadic, and the seat | needs Roger's ruling (§5.1) | PT, SM, AI | — |
 | q7 | The audience's state | contested; A (suspended disbelief) as the only account is challenged (§5.4) | PT, SM, AI | Purves (2012, p. 4); Pinhanez (2017, p. 31) |
-| q8 | Does showing the operator keep the operator in mind | contested: gaze persists (one study); a notice did not move rated trust (one study); an announced robot operator made no difference to ratings (one study) | PT, robots, AI | Lewis et al. (2026, p. 8); Nasir et al. (2022, Table II) |
+| q8 | Does showing the operator keep the operator in mind | contested: gaze persists (one study); a notice did not move rated trust (one study); an announced robot operator made no difference to ratings (one study). Five disclosure studies held from runs 3 and 4 were added to the section on 5 Dec, and a field experiment on an announced human behind a chatbot from run 9 | PT, robots, AI | Lewis et al. (2026, p. 8); Nasir et al. (2022, Table II) |
 | q9 | What belief in an AI character does | contested; nothing measured in the works read in full; two surveys known by abstract | AI | Coghlan (2024); Guingrich and Graziano (2023, abstract) |
 | q10 | What has been carried to agents and robots | B supported: much carried, little tested | AI, robots | Takayama et al. (2011); Thomas and Calder (2001) |
 | q11 | Stop-motion craft applied to human–AI interaction | not found after search for conversational AI; found for robots, as a prototyping method (§6) | robots | Madill et al. (2025); Bonanni and Ishii (2009) |
@@ -106,6 +120,28 @@ first, a sequence staged in time. The second is Silvio's, taken up by L. Stark (
 life projected into a figure by many hands. Both papers are conceptual and report no study. Character
 animation of any kind joins the two senses, so the second sense supports "animation" and not stop motion in
 particular.
+
+**Added on 5 Dec, from run 9.** Chen, Zhu and Zheng (2026) posted a preprint on 24 Nov 2026 that tests display
+in the field. Their first case is compar:IA, a public chatbot arena run by the French Ministry of Culture, in
+which a visitor puts one prompt to two anonymous models and votes between the answers (§1, p. 2). From March
+2026 the platform stored first answers and, by a random draw, replayed a stored answer in place of a fresh
+one. The code meant the replay to imitate streaming. In practice its pauses were cut short, so the median
+replay filled the screen in 0.3 seconds while the median fresh answer took 4.3 seconds to write out (§4.1,
+p. 7). Within the same prompt, a replay lowered an answer's chance of winning a decisive vote by 25.8 points
+(SE 4.4; 1,005 decisive votes; Table 3, p. 9). The same stored text won 57% of its decisive votes when it was
+written out and 29% when it was replayed (265 texts); the authors note that this second comparison holds the
+words fixed and does not draw the delivery at random (§4.4, p. 10). Voters less often called a replayed
+answer complete (by 21.0 points) and more often called it superficial (12.7) or incorrect (8.0).
+
+Three limits keep the row where it is. First, the outcome is a preference vote between two answers. Nothing
+in the paper measures understanding, recall or the detection of an error, and the authors write that the tags
+show how voters justify a choice, not what they believe about a claim (§4.4, p. 10). Second, the contrast is
+an answer that unfolds against one that appears faster than anyone reads, so the study varies no pace against
+a reading rate. Among answers that were written out, taking longer earned no detectable credit in the vote
+(§5.2, p. 13). Third, the size depends on what is counted. Across all 11,699 eligible answers, most of which
+drew no final vote (62.5% where neither answer was replayed), a replay moved net preference by 3.8 points
+(Table 4a, p. 11). R28 stands. The preprint adds a case in which a platform's cache removed the unfolding
+and the same words were judged worse.
 
 ### q1. Strategies
 
@@ -132,6 +168,13 @@ the credits. Voci (2023) locates wonder in a process that is partly disclosed.
 Knight says both things. The hands should be seen (Coyle, 2026; Sarto, 2026), and the joins should not
 (Pearson, 2026; Bennett, 2026). I report both and do not reconcile them. No source measures what either
 choice does to an audience.
+
+**Added on 5 Dec, from run 9.** Ivins-Hulley (2008) reads one film in which the maker's trace is shown and the
+maker is not. In the clay sequence of Švankmajer's *The Fall of the House of Usher* (1981) his handprints
+stay on the clay. She writes that he "inscribes himself as a performer within the film" and that "his body
+must remain invisible" (¶20). She treats concealment as the medium's default: outside the credits, the
+animator's existence is "disavowed" (¶20). Her article is a close reading of two films and observes no
+viewer.
 
 ### q4. Opaque
 
@@ -183,6 +226,13 @@ does not use "double vision". A second route to the term turned up in the search
 her title for the puppet's dual nature, and I read her abstract only. Coleridge's chapter is held in the
 sibling library at partial depth.
 
+**Added on 5 Dec, from run 9.** Ivins-Hulley (2008) gives a tenth account, written about the stop-motion
+viewer and the animator. Viewers are "always aware of the animator" while their attention is on the figure
+(¶2). They know an animator made the film and "need not acknowledge it" as they follow the story (¶21). She
+does not reconcile the two statements, and a quotation of either alone misstates her. She cites Tillis's
+"double-vision" without a page and takes "collaborators in unreality" from Goffman's *Frame Analysis* (¶12).
+Like the other nine accounts, hers rests on no measurement of viewers.
+
 ### q8. Showing the operator
 
 Three claims were in play. Pinhanez (2017, p. 31) holds that exposing the puppeteer, or a bot's limits,
@@ -227,6 +277,64 @@ the automaton chess player historically: printed exposés did not diminish its p
 Stop motion has no visible operator in the frame, so this row has no SM link. The nearest thing is the
 making shown around the film (q2). The row stays contested: one study each for gaze, a written notice and a
 spoken announcement, on three different outcomes, and none of them on a viewer's memory of the operator.
+
+**Added on 5 Dec, after this review was committed.** An outside report on the 250-word summary pointed to
+experiments that disclose something about the source of a reply. Five such studies were already in this
+library, carded in runs 3 and 4 for the earlier paper's labelling claims; the report names two of them (Luo
+et al.; Rauchfleisch and Jungherr). I had not crossed any of the five with this row. I take the figures below
+from the cards, which were hand-checked on 2 and 3 Dec, and did not reopen the PDFs today. None of the five
+shows an operator. Each discloses something and measures an outcome.
+
+- *That the speaker is an AI.* Luo et al. (2019) report a field experiment in which a company randomly
+  assigned 6,255 customers to sales calls from chatbots or human workers. Telling the customer before the
+  conversation that the caller was a chatbot cut the purchase rate by 79.7%, from 0.237 to 0.048 (p. 942).
+  Gallegos et al. (2026) told 1,601 readers that a persuasive message came from an AI model or from a human
+  expert, or told them nothing. Readers believed the labels (94.6% and 89.3%), and the labels changed neither
+  attitude, judged accuracy nor the intention to share (§3, p. 4).
+- *What the AI was instructed to do.* Rauchfleisch and Jungherr (2026), in a preprint, gave 1,500 UK adults a
+  chat with a chatbot prompted to persuade them. A label saying that the partner was an AI left the shift in
+  attitude where it was: 13.1 points, against 12.6 with no label. A disclosure of the instruction, with the
+  first paragraph of the prompt, cut the shift to 6.3 points (pp. 1, 5). The disclosure names nobody who gave
+  the instruction, and 98 to 99% of participants in every arm already knew they were talking to an AI (p. 6).
+- *That a person stands behind the output.* Kaur Nagpal and Cotte (2026) varied the stated source of one
+  investment report. The version presented as AI output reviewed by a named analyst drew the lowest
+  credibility of four (abstract, p. 2305); the groups compared are the sources participants perceived, not
+  the ones assigned (§3.4). In their second study, naming an accountable analyst with a contact email
+  changed neither credibility nor the investment decision (§4.4.3, p. 2312).
+- *What disclosure costs the discloser.* Schilke and Reimann (2025) report that people who disclose using AI
+  are trusted less. Their abstract counts thirteen experiments (p. 1), and twelve of them vary the disclosure.
+
+These studies change the AI side of the row, which no longer rests on one study of a notice. An identity
+label left persuasion unchanged in two studies and cut purchases in a third. A disclosure of the instruction
+halved persuasion in one preprint. A label naming a human reviewer lowered credibility in one study. None of
+the five measures whether people keep the source in mind afterwards, which is what the row asks, and none
+takes its disclosure from a craft. The row stays contested.
+
+**Added on 5 Dec, from run 9.** Gnewuch et al. (2024) tested telling customers that people work behind a
+chatbot. Their field experiment ran for two weeks in February 2019 on the website chat of a multinational
+telecommunications company, where a chatbot introduced as "Lisa, an automated chatbot" answered what it
+could and employees answered the rest (§4, p. 7; §4.1.4, p. 8). The chat assigned 8,966 customers at random
+to four arms. An up-front sentence in the welcome message said that "my human colleague will read your
+message" if the chatbot did not know the answer, and a step-in message announced the colleague at the moment
+an employee took over (§4.1.1, p. 7). Customers who received the up-front sentence alone wrote 8.75 words a
+message against 7.12 with no disclosure, and employees answered 1.03 times a chat against 0.74 (Table 2,
+p. 10). In the authors' model the up-front sentence shifted writing style more than the step-in message did
+(b = 0.143 against 0.066; §4.2.2, p. 9), and the model ties employees' workload to that style (b = 0.380;
+p. 10).
+
+Nobody asked these customers what they believed. Belief was measured in a second, online experiment
+(N = 288) in which no employee took part: a 50-second delay after the step-in message was made to look like a
+hand-over, and participants were debriefed afterwards (§5.1.2, pp. 13–14). Asked after the chat, participants
+who had seen only the up-front sentence put their belief that a human was involved at 3.50 on a 7-point
+scale, against 2.01 with no disclosure and 5.36 after the step-in message (§5.1.5, p. 14). Both disclosures
+raised self-reported concern about the impression made on that human (Table 5, p. 16).
+
+For this row the study shows that an announced human changed what users did over one short chat, at a cost
+in staff time that the authors advise firms to plan for (§6.2, p. 17). Like Nasir et al. (2022), it announced
+the human and showed no one, and it asked about belief once, at the end. It measured neither trust nor a
+decision nor memory of the human. Its measures of style are averages over a customer's messages in a chat
+(pp. 8–9), so it cannot show whether the effect lasted through the chat or faded. The row stays contested.
+The page numbers are those of the online-first copy (pp. 1–20); the issue paginates the article 936–955.
 
 ### q9. Belief in an AI character
 
@@ -377,6 +485,17 @@ Quan-Haase (2024) each make the user a co-producer of the character. On that rea
 animator's seat without the animator's tools: no replay, no frame against frame, no view of the other hands.
 No source states this.
 
+*Added on 5 Dec, from run 9.* Ivins-Hulley (2008) supplies evidence on both sides. For the hidden operator:
+the animator is an actor who "displaces his performance" onto objects (¶11), and where Švankmajer's
+handprints show, "his body must remain invisible" (¶20). For two terms at the moment of viewing: she defines
+performance by Hymes's "emergence", which for cinema occurs "when the film and audience are co-present" (¶4),
+and she holds that viewers "need not acknowledge" the animator (¶21). She names figure, animator and audience
+and never calls them a triad. On the AI side, Gnewuch et al. (2024) describe two parties behind one
+interface. The step-in message, they write, signals to customers that they are "engaging with two immediate
+addressees (a chatbot and an employee)" and not in a "dyadic conversation with a chatbot" (§3.1, p. 5). Their
+unseen employee answers in the chatbot's place when it fails; the chatbot's own lines are predefined
+responses that the company wrote (§4.1.3, p. 8).
+
 The ruling: is the paper addressed to designers, who hold the animator's seat, or to users, who hold the
 audience's? The strategies in §4 are the designer's. If the paper speaks for users, its use of the craft is
 to tell them what an animator does to an audience.
@@ -428,6 +547,16 @@ describe a stop-motion look made with generative tools, in which a bad frame is 
 being made (Tillis, 1999, p. 191; Purves, p. 9). That is a claim about the hidden act, not about the hand's
 trace or the lack of undo. It matches a generated reply, where the reader sees the result and never the
 production; the match is my reading.
+
+*Added on 5 Dec, from run 9.* Ivins-Hulley (2008) is a second scholar who states the property both sides
+leave standing, and she does not confine it to stop motion. For "many forms of stop motion" she writes that
+"the puppet tangibly exists outside the film, but its movement does not", and she calls this a "paradoxical
+indexicality" (¶6). The phrase occurs once and she builds nothing on it. Her conclusion gives the same
+property to "the animated film", where performance is "rendered frame by frame, giving it no profilmic
+existence" (¶21). She also holds that the cues marking a film as fiction are "even more pronounced" in
+animation, whether the figure is hand-drawn or a puppet (¶6). She therefore supports resting the choice on
+the hidden act and counts against calling that act stop motion's alone. Her article does not discuss computer
+animation.
 
 The ruling: rest the choice of stop motion on the hidden act between frames; rest it on the seeds Roger
 knows (Laika, Lavis) as cases; or widen the craft to puppetry and animation generally, where prior
@@ -515,6 +644,13 @@ bear on a verdict:
 Partial reads: Purves (Introduction and 8 of 16 chapters), Shaw (6 chapters), Gasek (front matter and two
 chapters), Kaplin, Sussman and Tillis (1999) (body without notes), Díaz Barriga (body and notes without
 figures), Maselli (no notes or page numbers; low weight, used for nothing alone).
+
+Run 9, added 5 Dec. I read Gnewuch et al. (2024) in its online-first copy, without its online appendices or
+the issue version; how the chatbot in their online experiment introduced itself is in an appendix I did not
+fetch. Chen, Zhu and Zheng (2026) describe the replay from the platform's public code, which I did not read.
+Ivins-Hulley quotes Purves (2008, p. 194), a work her reference list omits; the library holds his 2012 book.
+Nine further leads from the outside report are on `library/BROWSER_LIST.md`; I have read no more than an
+abstract of any.
 
 ## 8. Verification table
 
@@ -609,3 +745,23 @@ checked at S6 and S7. Keys without a library name are in `submissions/dxd_animat
 | Coleridge's phrase | `coleridge1817biographia` (ptanim library) | Vol. II, p. 2, as quoted in that card |
 | Triage A: no record against the q4 reading; Holliday 2018 and Choi and Ok 2026 (abstracts) | `library/triage/RUN8_A.md`; my lookups in Crossref, DataCite and OpenAlex, 5 Dec | "Does any hit cut against"; ranked rows 6, 7 |
 | Run-7 counts for q0; R28 | `reviews/2026-12-04/REVIEW_RUN7.md`; `library/triage/DECISIONS.md` | F23 section; R28 |
+| q8 addendum. Luo et al.: 6,255 customers; 79.7%, from 0.237 to 0.048 | `luo2019frontiers` | loci 3, 10 (pp. 938, 942); card not re-read against the PDF today |
+| q8 addendum. Gallegos et al.: 1,601 readers; three labels; 94.6% and 89.3%; no effect on attitude, accuracy or sharing | `gallegos2026labeling` | loci 2–5 (pp. 1, 3, 4); card not re-read against the PDF today |
+| q8 addendum. Rauchfleisch and Jungherr: N = 1,500; 12.6, 13.1 and 6.3 points; first paragraph of the prompt; no giver named; 98–99% | `rauchfleisch2026toward` | loci 1, 8 (pp. 1, 6); card body (pp. 3, 5) and Caution; card not re-read against the PDF today |
+| q8 addendum. Kaur Nagpal and Cotte: lowest credibility; perceived-source groups; the accountability disclosure changed nothing | `kaurnagpal2026human` | loci 2, 5, 7, 11; card body (§4.4.3, p. 2312); card not re-read against the PDF today |
+| q8 addendum. Schilke and Reimann: thirteen experiments in the abstract, twelve varying disclosure | `schilke2025transparency` | locus 1 (p. 1); card body; card not re-read against the PDF today |
+| q0 addendum (run 9). Chen et al.: the arena; the random replay; medians 0.3 s and 4.3 s; the code meant to mimic streaming | `chen2026worth` | pp. 2, 7; loci 2, 3; read against the PDF text, 5 Dec |
+| q0 addendum (run 9). −25.8 points (SE 4.4) on 1,005 decisive votes | `chen2026worth` | locus 1 (p. 1); Table 3 (p. 9) |
+| q0 addendum (run 9). 57% against 29% on 265 texts; words held fixed, delivery not drawn at random | `chen2026worth` | loci 5, 6 (§4.4, p. 10) |
+| q0 addendum (run 9). Tags: complete −21.0, superficial +12.7, incorrect +8.0; tags show how voters justify a choice | `chen2026worth` | §4.4 (p. 10); locus 7 |
+| q0 addendum (run 9). No measure of understanding, recall or error detection; "far faster than a reader can follow"; no detectable credit for time | `chen2026worth` | card body ("Comprehension or memory"; S6-checked); p. 7; locus 9 (§5.2, p. 13) |
+| q0 addendum (run 9). Net preference −3.8 points across 11,699 eligible answers; 62.5% with no final vote where neither answer was replayed | `chen2026worth` | Table 4a (p. 11) |
+| q2 and §5.1 addenda (run 9). Ivins-Hulley: the handprints; "inscribes himself as a performer"; "his body must remain invisible"; "disavowed"; "displaces his performance" | `ivinshulley2008ontology` | loci 8, 14, 15 (¶11, ¶20); card body (¶20); the article read whole, 5 Dec |
+| q7 addendum (run 9). "always aware of the animator"; "need not acknowledge it"; Tillis without a page; "collaborators in unreality" quoted from Goffman | `ivinshulley2008ontology` | loci 1, 9, 11, 16 (¶2, ¶12, ¶21) |
+| §5.1 addendum (run 9). Emergence "when the film and audience are co-present"; the word "triad" absent | `ivinshulley2008ontology` | locus 4 (¶4); my count and the S6 count (0) |
+| §5.3 addendum (run 9). "paradoxical indexicality" once, for "many forms"; keying for hand-drawn and puppet figures; "no profilmic existence" for "the animated film"; no computer animation | `ivinshulley2008ontology` | loci 6, 7, 17 (¶6, ¶21); the card's count table |
+| q8 addendum (run 9). Gnewuch et al.: February 2019; 8,966 customers in four arms; "Lisa, an automated chatbot"; the two disclosure messages | `gnewuch2024more` | loci 1–4 (pp. 7–8, online-first pages); Table 2 (p. 10) |
+| q8 addendum (run 9). 8.75 against 7.12 words; 1.03 against 0.74 responses; b = 0.143 and 0.066; style to workload b = 0.380 | `gnewuch2024more` | Table 2 (p. 10); locus 5 (p. 9); p. 10 and Table 3 (p. 11) |
+| q8 addendum (run 9). Online experiment: N = 288; no human; 50-second delay; debriefing; belief 2.01, 3.50, 5.36; both disclosures raised concerns | `gnewuch2024more` | locus 9 (p. 13); pp. 13–14; locus 11 (p. 14); Table 5 (p. 16) |
+| q8 addendum (run 9). Style measured as averages over a chat; no outcome is trust, a decision or memory of the human; advice to add staff | `gnewuch2024more` | pp. 8–9; card Caution (S6-checked); §6.2 (p. 17) |
+| §5.1 addendum (run 9). "two immediate addressees"; predefined responses refined by the company | `gnewuch2024more` | locus 16 (§3.1, p. 5); §4.1.3 (p. 8) |
