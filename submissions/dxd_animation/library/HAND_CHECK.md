@@ -231,3 +231,39 @@ Detail in `hand_check/part7.md`.
 | F25/F24 batch 3 | 2026-12-04 | berger2026beyond, marusich2026human, benk2026same, peters2025interacting, inderst2012competition | 5 index |
 | F27 batch 4 | 2026-12-04 | hale2026ai, erlei2022for, yildirim2023investigating, biswas2026belief | 4 index |
 | F29 batch 5 | 2026-12-04 | lachman1997animist, jaiswal2026decision | 2 index |
+
+## Run 8 (`dxda-lib-2026-12f`), lead Fable 5.2
+
+Detail in `hand_check/part8.md`.
+
+| batch | date | cards | verdicts |
+|---|---|---|---|
+| F30 batch 1 | 2026-12-05 | purves2012stop, gasek2013frame | 2 index |
+| F30/F31 batch 2 | 2026-12-05 | shaw2017stop, lepot2023understanding, coyle2026fall, pearson2026wildwood, bennett2026behind, sarto2026why | 6 index (1 after fix) |
+| F30/F31 batch 3 | 2026-12-05 | mitchell2025girl, davis2025chris, guillen2007madame, torre2021replacing, harris2021mixing | 5 index |
+| F31/F33 batch 4 | 2026-12-05 | mihailova2021armatures, mihailova2021coraline, owen2021world, grant2020objects, flabat2022experience, barker2019intersubjective | 6 index (1 after fix) |
+| F35 batch 5 | 2026-12-05 | peter2025benefits, diefenbach2026why, so2026beyond | 3 index |
+| F33/F34 batch 6 | 2026-12-05 | diazbarriga2024in, tillis1996actor, tillis1999art, kaplin1999puppet, sussman1999performing | 5 index (1 after fix) |
+| F31/F32 batch 7 | 2026-12-05 | frank2016traces, voci2023paraanimation, livingstone2025virtual, wilson2018diagrams, omidvarnia2025dichotomies, hetherington2017make | 6 index |
+| F34/F35 batch 8 | 2026-12-05 | clark2023social, kuhn2005magic, ivarsson2023suspicious, coghlan2024anthropomorphizing, osler2026hallucinating, jaidka2026why | 6 index (1 after fix) |
+| F32/F35/F36 batch 9 | 2026-12-05 | metzger2024empowering, maselli2018evolution, livingstone2026virtual, korywestlund2016transparency, albadry2019possibilities, maeda2024when | 6 index |
+| F35/F36 batch 10 (wave 3) | 2026-12-05 | madill2025playing, nasir2022questioning | 2 index (1 after fix) |
+
+47 cards, 47 index, 0 hold. Five field fixes: claim tags dropped on `coyle2026fall` (q5),
+`mihailova2021armatures` (q4, q5) and `nasir2022questioning` (q10); `prior_cards` rewritten in the house
+form on `kaplin1999puppet` and `clark2023social`. Seven cards are testimony (`type: web`). Eight are
+`partial`: three practitioners' books read by chapters and five texts that lack notes, references or
+figures; each card lists what it lacks. S6 verdicts: 39 corrected, 8 verified. The last two cards
+(wave 3) came from the novelty check.
+
+## Run 9 (`dxda-lib-2026-12g`), lead Fable 5.2
+
+Detail in `hand_check/part9.md`.
+
+| batch | date | cards | verdicts |
+|---|---|---|---|
+| F23/F35/F33 (leads from an outside report) | 2026-12-05 | chen2026worth, gnewuch2024more, ivinshulley2008ontology | 3 index |
+
+3 cards, 3 index, 0 hold. No field fixes. All three are `full_text`: a preprint eleven days old on the day
+of reading, an online-first copy of a journal article with its appendices not held, and an HTML article with
+no page numbers. S6 verdicts: 3 corrected.

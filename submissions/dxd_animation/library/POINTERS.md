@@ -318,3 +318,23 @@ ref. [134] of `sharma2023it`. Its title fits Q8 better than Sharma 2023, which m
 | rayner1998unspaced | Rayner, Fischer & Pollatsek 1998, *Vision Research* 38(8), 1129–1144, 10.1016/S0042-6989(97)00274-5 | §2 "the stream as text": unspaced text slows reading and moves landing sites | ScienceDirect returned a bot error to the Bentley proxy and a Cloudflare CAPTCHA to the open-archive page; not completed or bypassed | Roger downloads the PDF to ~/Downloads; lead imports and cards it |
 | saenger1997space | Saenger 1997, *Space Between Words*, Stanford UP, 10.1515/9781503619081 | the proposal's scriptura continua analogy | Bentley holds no e-book (Primo lists only reviews) | cite only for the history, flagged `[NEEDS: page]`, or Roger supplies a chapter |
 | lachman1997animist | MIT thesis, hdl 1721.1/61831 | c9/m7 novelty sentence | DSpace record page now loads, but the bitstream download still returns HTTP 429; not bypassed | Roger downloads it from https://dspace.mit.edu/handle/1721.1/61831 |
+
+## Run 8 (`dxda-lib-2026-12f`), 2026-12-05: works held in other lab libraries
+
+Matched in `registry.tsv` on 5 Dec (`RUN8_S0.md` §3). A pointer is a work another lab library holds; this
+library adds no card. I confirmed each card's `read_depth` and `verified` fields today and did not re-read
+the cards against their sources.
+
+| issue | work | key | library | depth | use in run 8 |
+|---|---|---|---|---|---|
+| q7 | Coleridge 1817, *Biographia Literaria*, ch. XIV | `coleridge1817biographia` | ptanim | partial (ch. XIV read whole; verified) | the source of "willing suspension of disbelief"; answer A's primary text |
+| q5 | D. Stark & Vanden Broeck 2024 | `starkvandenbroeck2024` | lima, research, monograph | full_text | the definition of "co-opt" (P49 above) |
+| q8, q9 | Chalmers & Galani 2004, seamful design | `chalmersgalani2004` | designeth | full_text | showing the seams as a design position |
+| q10 | Sun 2026 | `sun2026between` | ptanim | full_text (verified) | a prior transfer; pointer only |
+| q9 | Reeves & Nass 1996, *The Media Equation* | `reeves1996media` | dxdanimator | partial | social responses to media without craft |
+
+Held in ptanim at metadata or abstract depth, so **not** usable as pointers and still owed: Tillis 1992
+(`tillis1992toward`, metadata), Walton 1990 (`walton1990mimesis`, metadata), Crafton 2012
+(`crafton2012shadow`), Purves 2014 (`purves2014stopmotion`), Hayes-Roth & van Gent (`hayesroth2006puppetry`,
+abstract), Govind 2026 (`govind2026illusion`, abstract), Bernini 2025 (`bernini2025ai`, abstract). See
+`BROWSER_LIST.md`, "Run 8".

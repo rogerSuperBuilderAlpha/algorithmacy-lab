@@ -69,6 +69,14 @@ FACETS = {
     "F27": "Gaps in the model: goal formation, counterpart inference, operator incentives and ranking rules, learning over time, designers, the triad in people, measuring algorithmacy",
     "F28": "Scope: voice agents and screen-reader access, agent-to-agent negotiation, culture and anthropomorphism",
     "F29": "Novelty check 7: selection of animation techniques by decision competencies",
+    # run 8 (dxda-lib-2026-12f), added 2026-12-05: the restart on stop motion (R34)
+    "F30": "Stop-motion craft in practitioners' words: Purves, Shaw, Gasek; Laika and Knight; Lavis and Szczerbowski; trade interviews as testimony",
+    "F31": "What only stop motion has: the hand's trace, replacement faces, seams, real material; against drawn and computer animation",
+    "F32": "The animator's working conditions: what cannot be seen or undone, preview tools; who judges and binds the animator",
+    "F33": "The puppet triangle and the animator's seat; the animator as performer",
+    "F34": "What the audience does: disbelief, double vision, make-believe, depiction; stage magic and ventriloquism; eye-movement studies",
+    "F35": "Belief in AI characters: benefit and harm; fiction and role-play accounts; disclosure and breaking the illusion",
+    "F36": "Prior transfers from animation and puppetry to agents and robots; novelty check 8: stop-motion craft applied to human-AI interaction",
 }
 CLAIMS = {
     "c1": "a moving goal breaks conversion-era design",
@@ -99,6 +107,20 @@ CLAIMS = {
     # run 7: R23 thesis and the v3 propositions not covered by p1-p7
     "p0": "P0 medium: display, order and content selection change detection and choice, not only ratings",
     "r23": "R23 thesis: on-screen text is an image; display, order and content are the animation",
+    # run 8: the issues of RUN8_S0.md section 2, each with answer A and rival answer B fixed before reading
+    "q0": "Q0: is AI interaction animation rather than text?",
+    "q1": "Q1: how stop-motion animators carry a story frame by frame",
+    "q2": "Q2: what makes an audience accept the puppet: hiding the making, showing it, or both",
+    "q3": "Q3: why stop motion and not drawn or computer animation",
+    "q4": "Q4 opaque: what the animator cannot see or undo",
+    "q5": "Q5 co-optive: whether anything evaluates and binds the animator with another party",
+    "q6": "Q6 triadic: who the three parties are and where the animator sits",
+    "q7": "Q7: the audience's state: suspended disbelief, double vision, make-believe, depiction",
+    "q8": "Q8: whether showing the operator keeps the operator in mind",
+    "q9": "Q9: what belief in an AI character does to people",
+    "q10": "Q10: what has been carried from animation and puppetry to agents and robots, and what was tested",
+    "q11": "Q11 gap: whether anyone has applied stop-motion craft to human-AI interaction",
+    "q12": "Q12: where audiences of puppets and animation look",
 }
 
 

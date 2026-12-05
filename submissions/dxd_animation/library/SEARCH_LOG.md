@@ -2000,3 +2000,337 @@ Retry loop got HTTP 200 once on its probe, then 429 on the owed queries themselv
 | 2026-12-04 | F29 | crossref | character animation mapped to computer interface | 20 | 10.5220/0005672501890197; 10.1002/cav.1824; 10.1002/cav.1693 |
 | 2026-12-04 | F29 | semanticscholar | character animation mapped to computer interface | 0 | HTTPError: HTTP Error 429:  |
 | 2026-12-04 | F29 | arxiv | character animation mapped to computer interface | 10 | arxiv:2504.19056v1; arxiv:2511.22940v3; arxiv:1508.03840v1 |
+
+### H — stop-motion restart, first pass, 2026-12-05 (main thread, under R34)
+
+Raw results: `~/iit-playground/dxd_animation_local/consensus/2026-12-05_H*.{txt,json}`. Every record was
+triaged by title and the opening of its abstract. Nine abstracts were read whole: Barker (2019), Bernini
+(2025), Darlington (2018), Díaz Barriga (2024), Diefenbach and Ullrich (2026), Gambrell (2011), Hamilton
+(2015), MacKinnon (2019) and So et al. (2026).
+Scholar Gateway refused both queries (ACCESS_DENIED). Crossref, Semantic Scholar and arXiv were not searched.
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-05 | H1 | consensus | stop-motion puppet animation craft practice animator performance frame by frame | 40 | 10.5040/9781474222365; 10.4324/9780080555799; 10.37390/avancacinema.2023.a544; 10.11648/j.ijla.20180603.12; 10.5040/9781501347894.ch-005 |
+| 2026-12-05 | H2 | consensus | suspension of disbelief puppet animation audience believes inanimate object alive | 40 | 10.1111/jola.12227; 10.1080/13528165.2015.1026731; 10.7208/chicago/9780226309606.001.0001; 10.20381/ruor-5577 |
+| 2026-12-05 | H3 | consensus | suspension of disbelief conversational agents chatbots large language models human-AI interaction | 40 | 10.5325/style.59.3.0466; 10.1038/s41586-023-06647-8; 10.48550/arxiv.2603.16633 |
+| 2026-12-05 | H4 | consensus | stop-motion animation as metaphor or design framework for large language models, generative AI or human-AI interaction | 29 | none on stop motion; nearest 10.1145/3630106.3658995 (held) and So, Cheng and Murthy (2026, CHI EA) |
+| 2026-12-05 | H4 | openalex | seven phrase pairs: "stop motion" with "large language model", chatbot, "human-AI interaction", "conversational agent", "artificial intelligence" metaphor; "puppet animation" "language model"; "suspension of disbelief" "stop motion" | 159; 109; 12; 31; 364; 8; 118 | full-text matches; the top 8 titles of each were read; none applies stop-motion craft to human–AI interaction |
+| 2026-12-05 | H5 | consensus | stop-motion handmade imperfection fingerprints visible trace of animator's hand materiality audience | 30 | 10.1386/ap3.1.1.107_1; 10.1080/1369118x.2018.1476571; 10.1007/978-3-030-13943-8_2; 10.1007/978-3-030-13943-8_5; 10.5040/9781501347894 |
+| 2026-12-05 | H6 | consensus | visible puppeteer bunraku double vision audience awareness of puppet as object and as character | 30 | 10.1386/atr_00023_1; 10.1353/tt.2024.a942001; 10.35218/tco.2022.12.1.02 |
+
+Read today, none carded: Lepot (2023), characters 0–39,649 of 55,458; Grant (2020), Flabat (2022) and Maselli
+(2018), the passages a keyword search located, full texts held in the folder above; Coleridge, *Biographia
+Literaria*, ch. XIV, the one sentence (Project Gutenberg no. 6081). Could not be read: Gambrell (2011), not
+open access; Mihailova (2021), open access but the publisher's page needs a browser and OAPEN's API refused
+the request; Purves (2012, 2014), not open access.
+
+### F36 — API searches, 2026-12-05 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-05 | F36 | openalex | stop-motion animation human-AI interaction | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F36 | crossref | stop-motion animation human-AI interaction | 20 | 10.2307/j.ctt2005zgm.11; 10.1145/1868914.1868992; 10.5040/9781474222402.ch-009 |
+| 2026-12-05 | F36 | semanticscholar | stop-motion animation human-AI interaction | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F36 | arxiv | stop-motion animation human-AI interaction | 10 | arxiv:2504.16770v1; arxiv:2504.14689v1; arxiv:2504.15647v2 |
+| 2026-12-05 | F36 | openalex | stop motion large language model conversational agent | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F36 | crossref | stop motion large language model conversational agent | 20 | 10.1021/acsnano.5c04880.s001; 10.1021/acsnano.5c04880.s004; 10.1021/acsnano.5c04880.s003 |
+| 2026-12-05 | F36 | semanticscholar | stop motion large language model conversational agent | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F36 | arxiv | stop motion large language model conversational agent | 10 | arxiv:2402.11651v2; arxiv:2405.17013v3; arxiv:2512.13930v1 |
+| 2026-12-05 | F36 | openalex | stop-motion animation principles applied to robot behavior design | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F36 | crossref | stop-motion animation principles applied to robot behavior design | 20 | 10.5040/9781474268066.ch-002; 10.2307/j.ctt2005zgm.11; 10.70675/84ac2483z2e56z4817z94e8z241e40f99ed1 |
+| 2026-12-05 | F36 | semanticscholar | stop-motion animation principles applied to robot behavior design | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F36 | arxiv | stop-motion animation principles applied to robot behavior design | 10 | arxiv:1806.05157v1; arxiv:1806.07419v1; arxiv:1907.10163v1 |
+| 2026-12-05 | F36 | openalex | animator frame by frame posing applied to chatbot or agent design | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F36 | crossref | animator frame by frame posing applied to chatbot or agent design | 20 | 10.1515/9783110755145-006; 10.1201/9781315155036-67; 10.14359/5537 |
+| 2026-12-05 | F36 | semanticscholar | animator frame by frame posing applied to chatbot or agent design | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F36 | arxiv | animator frame by frame posing applied to chatbot or agent design | 10 | arxiv:2503.07783v1; arxiv:2203.03621v1; arxiv:1504.02023v3 |
+| 2026-12-05 | F36 | openalex | users perceived agent as animated character stop-motion study results | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F36 | crossref | users perceived agent as animated character stop-motion study results | 20 | 10.4324/9781315155036-59; 10.1201/9781315155036-58; 10.1201/9781315155036-59 |
+| 2026-12-05 | F36 | semanticscholar | users perceived agent as animated character stop-motion study results | 5 | s2:e300d24717d42684d8535218f28588081937cb7f; s2:8638ff5788fdfa11da7bc0148eba069360d90736; 10.3389/fpsyg.2014.01280 |
+| 2026-12-05 | F36 | arxiv | users perceived agent as animated character stop-motion study results | 10 | arxiv:1907.10163v1; arxiv:2310.17300v1; arxiv:2609.21267v1 |
+| 2026-12-05 | F36 | openalex | straight ahead versus pose to pose animation token-by-token generation | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F36 | crossref | straight ahead versus pose to pose animation token-by-token generation | 20 | 10.1201/9781315795614-13; 10.4324/9780080969602-13; 10.1016/b978-0-12-385222-9.00008-1 |
+| 2026-12-05 | F36 | semanticscholar | straight ahead versus pose to pose animation token-by-token generation | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F36 | arxiv | straight ahead versus pose to pose animation token-by-token generation | 10 | arxiv:1202.1464v1; arxiv:2306.17140v2; arxiv:1909.13476v1 |
+| 2026-12-05 | F36 | openalex | replacement animation regeneration language model responses | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F36 | crossref | replacement animation regeneration language model responses | 20 | 10.1002/reg2.31; 10.1016/b978-0-240-52054-4.50013-5; 10.1109/ca.1996.540501 |
+| 2026-12-05 | F36 | semanticscholar | replacement animation regeneration language model responses | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F36 | arxiv | replacement animation regeneration language model responses | 10 | arxiv:2304.05302v3; arxiv:2503.21676v2; arxiv:2608.05850v2 |
+| 2026-12-05 | F36 | openalex | Wizard of Oz method puppetry hidden operator | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F36 | crossref | Wizard of Oz method puppetry hidden operator | 20 | 10.1093/oso/9780190663179.003.0006; 10.1093/oso/9780190663179.003.0001; 10.1093/oso/9780190663179.003.0012 |
+| 2026-12-05 | F36 | semanticscholar | Wizard of Oz method puppetry hidden operator | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F36 | arxiv | Wizard of Oz method puppetry hidden operator | 10 | arxiv:2402.14563v1; arxiv:1912.05566v2; arxiv:2304.08693v1 |
+| 2026-12-05 | F36 | openalex | animation principles applied to robots user study evaluation | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F36 | crossref | animation principles applied to robots user study evaluation | 20 | 10.1109/iros.2006.282225; 10.1109/iros.2004.1389845; 10.5040/bci-0khx.ch-045 |
+| 2026-12-05 | F36 | semanticscholar | animation principles applied to robots user study evaluation | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F36 | arxiv | animation principles applied to robots user study evaluation | 10 | arxiv:1904.02898v3; arxiv:1812.06784v4; arxiv:2009.02846v1 |
+| 2026-12-05 | F36 | openalex | puppetry principles conversational agents social robots | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F36 | crossref | puppetry principles conversational agents social robots | 20 | 10.1145/3643834.3660733; 10.1007/978-3-319-32967-3_13; 10.1007/978-3-540-79037-2_10 |
+| 2026-12-05 | F36 | semanticscholar | puppetry principles conversational agents social robots | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F36 | arxiv | puppetry principles conversational agents social robots | 10 | arxiv:1910.07514v1; arxiv:1912.05566v2; arxiv:2109.01729v1 |
+
+### F30 — API searches, 2026-12-05 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-05 | F30 | openalex | stop-motion animator interview performance puppet acting frame by frame | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F30 | crossref | stop-motion animator interview performance puppet acting frame by frame | 20 | 10.1201/9781315155166-2; 10.1201/9781003509790-3; 10.1201/9781315155166 |
+| 2026-12-05 | F30 | semanticscholar | stop-motion animator interview performance puppet acting frame by frame | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F30 | arxiv | stop-motion animator interview performance puppet acting frame by frame | 10 | arxiv:2503.07783v1; arxiv:2203.03621v1; arxiv:1504.02023v3 |
+| 2026-12-05 | F30 | openalex | Barry Purves stop motion performance animator | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F30 | crossref | Barry Purves stop motion performance animator | 20 | 10.1016/b978-0-240-52060-5.50003-x; 10.1016/b978-0-240-52060-5.50019-3; 10.4324/9780080555799 |
+| 2026-12-05 | F30 | semanticscholar | Barry Purves stop motion performance animator | 20 | 10.4324/9780080555799; 10.18817/rlj.v7i2.3438; 10.1016/B978-0-240-52060-5.50010-7 |
+| 2026-12-05 | F30 | arxiv | Barry Purves stop motion performance animator | 10 | arxiv:1908.05718v1; arxiv:2006.04708v2; arxiv:1401.7989v4 |
+| 2026-12-05 | F30 | openalex | Laika Wildwood Travis Knight stop-motion animators interview | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F30 | crossref | Laika Wildwood Travis Knight stop-motion animators interview | 20 | 10.1145/3587421.3595453; 10.1145/3721239.3734073; 10.1145/3641233.3664348 |
+| 2026-12-05 | F30 | semanticscholar | Laika Wildwood Travis Knight stop-motion animators interview | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F30 | arxiv | Laika Wildwood Travis Knight stop-motion animators interview | 10 | arxiv:2610.23149v1; arxiv:1907.10163v1; arxiv:2610.30998v2 |
+| 2026-12-05 | F30 | openalex | Clyde Henry Productions Lavis Szczerbowski stop-motion puppets interview | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F30 | crossref | Clyde Henry Productions Lavis Szczerbowski stop-motion puppets interview | 20 | 10.5040/9781474268066.ch-001; 10.5040/9781474222365.0005; 10.1016/b978-0-240-52060-5.50011-9 |
+| 2026-12-05 | F30 | semanticscholar | Clyde Henry Productions Lavis Szczerbowski stop-motion puppets interview | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F30 | arxiv | Clyde Henry Productions Lavis Szczerbowski stop-motion puppets interview | 10 | arxiv:2209.09019v1; arxiv:2610.23149v1; arxiv:0502169v2 |
+| 2026-12-05 | F30 | openalex | stop-motion practitioner account making puppet appear alive | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F30 | crossref | stop-motion practitioner account making puppet appear alive | 20 | 10.5040/9781474268066.pt-001; 10.3384/diss.diva-173038; 10.1201/9781315155166 |
+| 2026-12-05 | F30 | semanticscholar | stop-motion practitioner account making puppet appear alive | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F30 | arxiv | stop-motion practitioner account making puppet appear alive | 10 | arxiv:2602.08682v2; arxiv:2610.08779v1; arxiv:1902.04285v1 |
+| 2026-12-05 | F30 | openalex | practice-based research stop-motion animation process reflection | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F30 | crossref | practice-based research stop-motion animation process reflection | 20 | 10.4324/9780080560878-16; 10.1386/ap3.3.1-2.133_1; 10.1386/ap3.1.1.107_1 |
+| 2026-12-05 | F30 | semanticscholar | practice-based research stop-motion animation process reflection | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F30 | arxiv | practice-based research stop-motion animation process reflection | 10 | arxiv:1907.10163v1; arxiv:2104.06215v1; arxiv:2511.22940v3 |
+| 2026-12-05 | F30 | openalex | stop-motion animators believability character performance audience | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F30 | crossref | stop-motion animators believability character performance audience | 20 | 10.1201/9781003775355-2; 10.4324/9781003289753-13; 10.31274/cc-20240624-95 |
+| 2026-12-05 | F30 | semanticscholar | stop-motion animators believability character performance audience | 20 | 10.25394/PGS.9108635.V1; 10.33093/ijcm.2023.4.2.2; 10.1145/3721245.3734051 |
+| 2026-12-05 | F30 | arxiv | stop-motion animators believability character performance audience | 10 | arxiv:1907.10163v1; arxiv:2308.13875v1; arxiv:1502.02065v1 |
+| 2026-12-05 | F30 | openalex | stop-motion making-of promotional discourse studio publicity critique | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F30 | crossref | stop-motion making-of promotional discourse studio publicity critique | 20 | 10.2139/ssrn.3928487; 10.14418/qq7ftu0a; 10.5040/9781501347894-006 |
+| 2026-12-05 | F30 | semanticscholar | stop-motion making-of promotional discourse studio publicity critique | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F30 | arxiv | stop-motion making-of promotional discourse studio publicity critique | 10 | arxiv:2602.00041v2; arxiv:1710.01504v1; arxiv:1911.12547v1 |
+| 2026-12-05 | F30 | openalex | animation acting invisible technique audience forgets animator | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F30 | crossref | animation acting invisible technique audience forgets animator | 20 | 10.4324/9781315155036-65; 10.4324/9781315155036-57; 10.1201/9781315155036-64 |
+| 2026-12-05 | F30 | semanticscholar | animation acting invisible technique audience forgets animator | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F30 | arxiv | animation acting invisible technique audience forgets animator | 10 | arxiv:2104.06215v1; arxiv:2511.22940v3; arxiv:2504.19056v1 |
+
+### F31 — API searches, 2026-12-05 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-05 | F31 | openalex | stop-motion animation materiality handmade trace animator's hand | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F31 | crossref | stop-motion animation materiality handmade trace animator's hand | 20 | 10.1007/978-3-030-13943-8_5; 10.1007/978-3-030-13943-8_2; 10.1007/978-3-030-13943-8_6 |
+| 2026-12-05 | F31 | semanticscholar | stop-motion animation materiality handmade trace animator's hand | 17 | s2:47cbcc4053ab0f6ed834112dcb605b66c60f6eea; 10.37390/avancacinema.2023.a544; s2:74d8427953f55a69aba51ade82b767638171c126 |
+| 2026-12-05 | F31 | arxiv | stop-motion animation materiality handmade trace animator's hand | 10 | arxiv:1907.10163v1; arxiv:1102.4992v1; arxiv:2511.22940v3 |
+| 2026-12-05 | F31 | openalex | replacement animation faces 3D printing Laika Coraline | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F31 | crossref | replacement animation faces 3D printing Laika Coraline | 20 | 10.5040/9798881822101-0274; 10.5040/9798881822101-0179; 10.26686/wgtn.17135192 |
+| 2026-12-05 | F31 | semanticscholar | replacement animation faces 3D printing Laika Coraline | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F31 | arxiv | replacement animation faces 3D printing Laika Coraline | 10 | arxiv:1907.10163v1; arxiv:2407.12501v1; arxiv:2011.01000v1 |
+| 2026-12-05 | F31 | openalex | stop motion versus computer animation texture tactile audience perception | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F31 | crossref | stop motion versus computer animation texture tactile audience perception | 20 | 10.2307/j.ctt2005zgm.11; 10.1016/b978-0-12-127950-9.50013-7; 10.4135/9781412972000.n316 |
+| 2026-12-05 | F31 | semanticscholar | stop motion versus computer animation texture tactile audience perception | 1 | s2:6d575a553344c45ff4ae976b11bce5512b63a88f |
+| 2026-12-05 | F31 | arxiv | stop motion versus computer animation texture tactile audience perception | 10 | arxiv:1403.5869v1; arxiv:1904.06554v1; arxiv:2606.26663v3 |
+| 2026-12-05 | F31 | openalex | indexicality photography stop-motion animation real objects | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F31 | crossref | indexicality photography stop-motion animation real objects | 20 | 10.1201/9781315155166-6; 10.2307/j.ctt2005zgm.11; 10.1201/9781003509790-8 |
+| 2026-12-05 | F31 | semanticscholar | indexicality photography stop-motion animation real objects | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F31 | arxiv | indexicality photography stop-motion animation real objects | 10 | arxiv:2609.01077v1; arxiv:2006.11840v1; arxiv:1907.10163v1 |
+| 2026-12-05 | F31 | openalex | cel animation drawn animation versus stop motion medium specificity | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F31 | crossref | cel animation drawn animation versus stop motion medium specificity | 20 | 10.5040/9781474222402.ch-008; 10.2307/j.ctt2005zgm.11; 10.5040/9781474222402.ch-009 |
+| 2026-12-05 | F31 | semanticscholar | cel animation drawn animation versus stop motion medium specificity | 3 | s2:a1173820f64f84819d5e8c69102b17000ebd908c; s2:12f84e4f5ffb6224aaba1813b7812468b9cbdb2d; s2:d07d3c7282b1b164cc1a51da1bd3fc97577541b9 |
+| 2026-12-05 | F31 | arxiv | cel animation drawn animation versus stop motion medium specificity | 10 | arxiv:2511.22940v3; arxiv:2104.06215v1; arxiv:2111.13907v2 |
+| 2026-12-05 | F31 | openalex | The Proud Family animation production Jambalaya Studio 2D | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F31 | crossref | The Proud Family animation production Jambalaya Studio 2D | 20 | 10.4324/9780080514956-54; 10.1201/b17533-8; 10.4324/9780080951720-17 |
+| 2026-12-05 | F31 | semanticscholar | The Proud Family animation production Jambalaya Studio 2D | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F31 | arxiv | The Proud Family animation production Jambalaya Studio 2D | 10 | arxiv:2405.11098v2; arxiv:1209.4982v1; arxiv:2104.06215v1 |
+| 2026-12-05 | F31 | openalex | hybrid stop motion digital visual effects Laika no longer stop motion | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F31 | crossref | hybrid stop motion digital visual effects Laika no longer stop motion | 20 | 10.1145/3587421.3595453; 10.4324/9780080560991-8; 10.4324/9780240814742-9 |
+| 2026-12-05 | F31 | semanticscholar | hybrid stop motion digital visual effects Laika no longer stop motion | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F31 | arxiv | hybrid stop motion digital visual effects Laika no longer stop motion | 10 | arxiv:1908.06601v2; arxiv:1212.6847v2; arxiv:1710.03337v2 |
+| 2026-12-05 | F31 | openalex | digital cinema all cinema is animation medium specificity collapse | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F31 | crossref | digital cinema all cinema is animation medium specificity collapse | 20 | 10.1093/oso/9780190628079.003.0005; 10.1515/9780773558106-033; 10.5353/th_b4308574 |
+| 2026-12-05 | F31 | semanticscholar | digital cinema all cinema is animation medium specificity collapse | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F31 | arxiv | digital cinema all cinema is animation medium specificity collapse | 10 | arxiv:2604.06276v1; arxiv:1506.06001v1; arxiv:0901.3504v1 |
+| 2026-12-05 | F31 | openalex | virtual production stop-motion digital tools convergence | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F31 | crossref | virtual production stop-motion digital tools convergence | 20 | 10.14400/jdc.2016.14.11.489; 10.4324/9781003449492-9; 10.1016/b978-0-240-52060-5.50023-5 |
+| 2026-12-05 | F31 | semanticscholar | virtual production stop-motion digital tools convergence | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F31 | arxiv | virtual production stop-motion digital tools convergence | 10 | arxiv:2103.10093v1; arxiv:2107.08351v2; arxiv:2307.09558v1 |
+
+### F32 — API searches, 2026-12-05 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-05 | F32 | openalex | stop-motion animation shooting straight ahead no undo animator | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F32 | crossref | stop-motion animation shooting straight ahead no undo animator | 20 | 10.1007/978-3-030-13943-8_5; 10.4324/9781315155036-51; 10.1201/9781315155036-50 |
+| 2026-12-05 | F32 | semanticscholar | stop-motion animation shooting straight ahead no undo animator | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F32 | arxiv | stop-motion animation shooting straight ahead no undo animator | 10 | arxiv:1907.10163v1; arxiv:2104.06215v1; arxiv:2511.22940v3 |
+| 2026-12-05 | F32 | openalex | frame grabber video assist stop-motion animation history | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F32 | crossref | frame grabber video assist stop-motion animation history | 20 | 10.5040/9781474222365.0012; 10.5040/9781474222365.0005; 10.1201/9781315155166 |
+| 2026-12-05 | F32 | semanticscholar | frame grabber video assist stop-motion animation history | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F32 | arxiv | frame grabber video assist stop-motion animation history | 10 | arxiv:2506.01061v3; arxiv:1907.10163v1; arxiv:1709.06342v4 |
+| 2026-12-05 | F32 | openalex | stop-motion animator production schedule seconds per week studio | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F32 | crossref | stop-motion animator production schedule seconds per week studio | 20 | 10.1093/ww/9780199540884.013.u30044; 10.1093/ww/9780199540884.013.30044; 10.14418/qq7ftu0a |
+| 2026-12-05 | F32 | semanticscholar | stop-motion animator production schedule seconds per week studio | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F32 | arxiv | stop-motion animator production schedule seconds per week studio | 10 | arxiv:1907.10163v1; arxiv:1812.00773v1; arxiv:2602.00041v2 |
+| 2026-12-05 | F32 | openalex | animation industry labour conditions animators studio control | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F32 | crossref | animation industry labour conditions animators studio control | 20 | 10.1201/9780080475851-14; 10.1016/b978-0-240-80474-3.50006-4; 10.4324/9780080499130-8 |
+| 2026-12-05 | F32 | semanticscholar | animation industry labour conditions animators studio control | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F32 | arxiv | animation industry labour conditions animators studio control | 10 | arxiv:2511.22940v3; arxiv:2104.06215v1; arxiv:2508.18525v1 |
+| 2026-12-05 | F32 | openalex | production culture animation workers creative labour | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F32 | crossref | production culture animation workers creative labour | 20 | 10.4324/9781315108780; 10.1177/1746847719856176; 10.4324/9781315108780-2 |
+| 2026-12-05 | F32 | semanticscholar | production culture animation workers creative labour | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F32 | arxiv | production culture animation workers creative labour | 10 | arxiv:1704.05056v2; arxiv:2412.14077v1; arxiv:2611.40771v1 |
+| 2026-12-05 | F32 | openalex | animation director approval dailies animator performance | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F32 | crossref | animation director approval dailies animator performance | 20 | 10.5040/9781474222402.ch-007; 10.4324/9781315155036-51; 10.1201/9781315155036-50 |
+| 2026-12-05 | F32 | semanticscholar | animation director approval dailies animator performance | 20 | 10.35218/tco.2024.14.2.07; 10.51584/ijrias.2025.100800163; 10.1386/ap3_000028_1 |
+| 2026-12-05 | F32 | arxiv | animation director approval dailies animator performance | 10 | arxiv:2408.09787v1; arxiv:2104.06215v1; arxiv:2511.22940v3 |
+| 2026-12-05 | F32 | openalex | digital frame grabber onion skin stop motion animator can review frames | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F32 | crossref | digital frame grabber onion skin stop motion animator can review frames | 20 | 10.1016/b978-0-240-81728-6.00002-6; 10.1201/9781315155166-11; 10.1016/b978-0-240-81728-6.00016-6 |
+| 2026-12-05 | F32 | semanticscholar | digital frame grabber onion skin stop motion animator can review frames | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F32 | arxiv | digital frame grabber onion skin stop motion animator can review frames | 10 | arxiv:2203.03621v1; arxiv:1504.02023v3; arxiv:2202.04901v4 |
+| 2026-12-05 | F32 | openalex | digital rig removal post-production stop motion corrections | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F32 | crossref | digital rig removal post-production stop motion corrections | 20 | 10.1016/b978-0-240-52055-1.50016-1; 10.4324/9780080560878-17; 10.1201/9781315771366-18 |
+| 2026-12-05 | F32 | semanticscholar | digital rig removal post-production stop motion corrections | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F32 | arxiv | digital rig removal post-production stop motion corrections | 10 | arxiv:2107.08351v2; arxiv:2005.00559v2; arxiv:2309.07064v2 |
+| 2026-12-05 | F32 | openalex | creative labour autonomy animators self-direction studio | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F32 | crossref | creative labour autonomy animators self-direction studio | 20 | 10.4324/9781003127123-8; 10.5040/9798765107454.0011; 10.1016/b978-0-240-80474-3.50006-4 |
+| 2026-12-05 | F32 | semanticscholar | creative labour autonomy animators self-direction studio | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F32 | arxiv | creative labour autonomy animators self-direction studio | 10 | arxiv:2611.40771v1; arxiv:2601.22125v2; arxiv:2602.00041v2 |
+
+### F33 — API searches, 2026-12-05 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-05 | F33 | openalex | puppeteer puppet spectator triangle double vision | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F33 | crossref | puppeteer puppet spectator triangle double vision | 20 | 10.1057/9780230613768_4; 10.1163/2468-1733_shafr_sim140160751; 10.4324/9781315610566-9 |
+| 2026-12-05 | F33 | semanticscholar | puppeteer puppet spectator triangle double vision | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F33 | arxiv | puppeteer puppet spectator triangle double vision | 10 | arxiv:2508.10898v1; arxiv:1608.04999v4; arxiv:1902.04285v1 |
+| 2026-12-05 | F33 | openalex | visible puppeteer bunraku audience attention | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F33 | crossref | visible puppeteer bunraku audience attention | 20 | 10.1093/gmo/9781561592630.article.04322; 10.5040/9781350910935; 10.1093/oed/7927589292 |
+| 2026-12-05 | F33 | semanticscholar | visible puppeteer bunraku audience attention | 5 | 10.35562/rma.1271; 10.1017/CBO9781139525336.014; 10.1080/10486800108568611 |
+| 2026-12-05 | F33 | arxiv | visible puppeteer bunraku audience attention | 10 | arxiv:2508.10898v1; arxiv:1502.02065v1; arxiv:1603.03370v1 |
+| 2026-12-05 | F33 | openalex | participation framework puppet ventriloquism animator principal author | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F33 | crossref | participation framework puppet ventriloquism animator principal author | 20 | 10.1515/9781478062837-004; 10.1093/oso/9780197563625.003.0012; 10.4324/9781315155036-65 |
+| 2026-12-05 | F33 | semanticscholar | participation framework puppet ventriloquism animator principal author | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F33 | arxiv | participation framework puppet ventriloquism animator principal author | 10 | arxiv:1401.2781v4; arxiv:2606.21665v2; arxiv:1608.04999v4 |
+| 2026-12-05 | F33 | openalex | animator as actor performer character animation | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F33 | crossref | animator as actor performer character animation | 20 | 10.5040/9781474222402.ch-005; 10.4324/9780080514956-58; 10.1109/vr.2004.1310065 |
+| 2026-12-05 | F33 | semanticscholar | animator as actor performer character animation | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F33 | arxiv | animator as actor performer character animation | 10 | arxiv:2504.19056v1; arxiv:2511.22940v3; arxiv:1502.06419v1 |
+| 2026-12-05 | F33 | openalex | stop-motion animator performance through puppet embodiment | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F33 | crossref | stop-motion animator performance through puppet embodiment | 20 | 10.1093/ww/9780199540884.013.u30044; 10.1093/ww/9780199540884.013.30044; 10.5040/9781474268066.pt-001 |
+| 2026-12-05 | F33 | semanticscholar | stop-motion animator performance through puppet embodiment | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F33 | arxiv | stop-motion animator performance through puppet embodiment | 10 | arxiv:1907.10163v1; arxiv:1202.0440v1; arxiv:2308.13875v1 |
+| 2026-12-05 | F33 | openalex | puppet theatre semiotics performing object spectator | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F33 | crossref | puppet theatre semiotics performing object spectator | 20 | 10.30970/vas.25.2024.159-168; 10.5840/cpsem198145; 10.1093/gmo/9781561592630.article.22559 |
+| 2026-12-05 | F33 | semanticscholar | puppet theatre semiotics performing object spectator | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F33 | arxiv | puppet theatre semiotics performing object spectator | 10 | arxiv:2501.09630v4; arxiv:1608.04999v4; arxiv:1902.04285v1 |
+| 2026-12-05 | F33 | openalex | puppeteer merges with puppet über-marionette actor disappears | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F33 | crossref | puppeteer merges with puppet über-marionette actor disappears | 20 | 10.5965/2595034702142015038; 10.1163/9789047418139_004; 10.4324/9780203124291-47 |
+| 2026-12-05 | F33 | semanticscholar | puppeteer merges with puppet über-marionette actor disappears | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F33 | arxiv | puppeteer merges with puppet über-marionette actor disappears | 10 | arxiv:2508.10898v1; arxiv:2501.15346v1; arxiv:1608.04999v4 |
+| 2026-12-05 | F33 | openalex | animation audience character relation animator absent dyadic | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F33 | crossref | animation audience character relation animator absent dyadic | 20 | 10.4324/9780080514956-58; 10.1109/vr.2004.1310065; 10.4324/9781315155036-65 |
+| 2026-12-05 | F33 | semanticscholar | animation audience character relation animator absent dyadic | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F33 | arxiv | animation audience character relation animator absent dyadic | 10 | arxiv:2504.19056v1; arxiv:2511.22940v3; arxiv:1502.06419v1 |
+
+### F34 — API searches, 2026-12-05 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-05 | F34 | openalex | double vision puppet audience object and character simultaneously | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F34 | crossref | double vision puppet audience object and character simultaneously | 20 | 10.1167/12.9.518; 10.3366/edinburgh/9781399543699.003.0001; 10.4324/9781315831589-47 |
+| 2026-12-05 | F34 | semanticscholar | double vision puppet audience object and character simultaneously | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F34 | arxiv | double vision puppet audience object and character simultaneously | 10 | arxiv:2212.09408v3; arxiv:2508.19294v2; arxiv:2504.09480v1 |
+| 2026-12-05 | F34 | openalex | willing suspension of disbelief puppetry spectator | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F34 | crossref | willing suspension of disbelief puppetry spectator | 20 | 10.5040/9781474218627.ch-001; 10.5422/fordham/9780823271030.003.0015; 10.5040/9781474218627.ch-003 |
+| 2026-12-05 | F34 | semanticscholar | willing suspension of disbelief puppetry spectator | 11 | 10.53397/hunnu.jflc.202402006; 10.33682/fxfe-15uq; 10.5920/JPM.2018.05 |
+| 2026-12-05 | F34 | arxiv | willing suspension of disbelief puppetry spectator | 10 | arxiv:1912.05566v2; arxiv:2107.06567v2; arxiv:1209.6542v3 |
+| 2026-12-05 | F34 | openalex | make-believe depiction theory puppets animated characters | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F34 | crossref | make-believe depiction theory puppets animated characters | 20 | 10.1057/9781137263292.0009; 10.1057/9781137263292_4; 10.24415/9789400600577-018 |
+| 2026-12-05 | F34 | semanticscholar | make-believe depiction theory puppets animated characters | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F34 | arxiv | make-believe depiction theory puppets animated characters | 10 | arxiv:9707234v2; arxiv:2207.11357v1; arxiv:9311011v2 |
+| 2026-12-05 | F34 | openalex | dual representation young children symbolic object scale model | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F34 | crossref | dual representation young children symbolic object scale model | 20 | 10.3102/2284265; 10.4324/9781351216784-5; 10.14357/19922264140107 |
+| 2026-12-05 | F34 | semanticscholar | dual representation young children symbolic object scale model | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F34 | arxiv | dual representation young children symbolic object scale model | 10 | arxiv:2205.09052v1; arxiv:2205.09055v1; arxiv:2405.02711v1 |
+| 2026-12-05 | F34 | openalex | eye tracking audience puppet theatre gaze puppeteer | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F34 | crossref | eye tracking audience puppet theatre gaze puppeteer | 20 | 10.1057/9780230613768_4; 10.5965/2595034702142015038; 10.1080/10137548.1998.9687664 |
+| 2026-12-05 | F34 | semanticscholar | eye tracking audience puppet theatre gaze puppeteer | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F34 | arxiv | eye tracking audience puppet theatre gaze puppeteer | 10 | arxiv:1805.02399v1; arxiv:2204.13494v1; arxiv:2306.07455v1 |
+| 2026-12-05 | F34 | openalex | eye movements viewers animated film attention narrative | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F34 | crossref | eye movements viewers animated film attention narrative | 20 | 10.33915/etd.11230; 10.1167/15.12.116; 10.22521/unibulletin.2024.131.1 |
+| 2026-12-05 | F34 | semanticscholar | eye movements viewers animated film attention narrative | 20 | 10.1177/13548565241267720; 10.1111/cogs.13131; 10.3389/fpsyg.2026.1919138 |
+| 2026-12-05 | F34 | arxiv | eye movements viewers animated film attention narrative | 10 | arxiv:2410.05252v1; arxiv:2008.07961v1; arxiv:2004.02873v1 |
+| 2026-12-05 | F34 | openalex | magic misdirection eye movements attention visible performer | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F34 | crossref | magic misdirection eye movements attention visible performer | 20 | 10.3389/fpsyg.2014.01461; 10.16995/intransition.11445; 10.1080/13506280701479750 |
+| 2026-12-05 | F34 | semanticscholar | magic misdirection eye movements attention visible performer | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F34 | arxiv | magic misdirection eye movements attention visible performer | 10 | arxiv:1708.04043v2; arxiv:0809.2998v2; arxiv:1709.05063v1 |
+| 2026-12-05 | F34 | openalex | ventriloquism voice attribution audience visible operator | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F34 | crossref | ventriloquism voice attribution audience visible operator | 20 | 10.3828/liverpool/9781802070156.003.0008; 10.1093/oso/9780197563625.003.0012; 10.59350/c0kgp-r0h91 |
+| 2026-12-05 | F34 | semanticscholar | ventriloquism voice attribution audience visible operator | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F34 | arxiv | ventriloquism voice attribution audience visible operator | 10 | arxiv:9906169v1; arxiv:2603.20322v2; arxiv:2010.03717v1 |
+| 2026-12-05 | F34 | openalex | visible puppeteer audience stops noticing manipulator bunraku | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F34 | crossref | visible puppeteer audience stops noticing manipulator bunraku | 20 | 10.1093/gmo/9781561592630.article.04322; 10.5040/9781350910935; 10.16995/labphon.6441 |
+| 2026-12-05 | F34 | semanticscholar | visible puppeteer audience stops noticing manipulator bunraku | 1 | 10.1017/CBO9781139525336.014 |
+| 2026-12-05 | F34 | arxiv | visible puppeteer audience stops noticing manipulator bunraku | 10 | arxiv:2508.10898v1; arxiv:1502.02065v1; arxiv:1603.03370v1 |
+
+### F35 — API searches, 2026-12-05 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-05 | F35 | openalex | parasocial relationship chatbot companion harms users | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F35 | crossref | parasocial relationship chatbot companion harms users | 20 | 10.59075/2p57hb95; 10.31235/osf.io/gvn45_v1; 10.4324/9781003608493-11 |
+| 2026-12-05 | F35 | semanticscholar | parasocial relationship chatbot companion harms users | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F35 | arxiv | parasocial relationship chatbot companion harms users | 10 | arxiv:2508.15748v5; arxiv:2410.21596v3; arxiv:2411.07042v3 |
+| 2026-12-05 | F35 | openalex | anthropomorphic conversational agents benefits and risks | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F35 | crossref | anthropomorphic conversational agents benefits and risks | 20 | 10.1073/pnas.2415898122; 10.1080/00140139.2026.2748363; 10.1089/jpm.2023.0534 |
+| 2026-12-05 | F35 | semanticscholar | anthropomorphic conversational agents benefits and risks | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F35 | arxiv | anthropomorphic conversational agents benefits and risks | 10 | arxiv:1910.07514v1; arxiv:2109.01729v1; arxiv:1909.13443v1 |
+| 2026-12-05 | F35 | openalex | AI psychosis delusion chatbot users | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F35 | crossref | AI psychosis delusion chatbot users | 20 | 10.31234/osf.io/fcg7s_v2; 10.2196/preprints.85799; 10.2139/ssrn.7683188 |
+| 2026-12-05 | F35 | semanticscholar | AI psychosis delusion chatbot users | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F35 | arxiv | AI psychosis delusion chatbot users | 10 | arxiv:2509.10970v2; arxiv:2603.19574v2; arxiv:2603.28944v2 |
+| 2026-12-05 | F35 | openalex | role-play fiction account of large language model characters | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F35 | crossref | role-play fiction account of large language model characters | 20 | 10.5220/0013235000004558; 10.18653/v1/2024.acl-long.423; 10.5204/thesis.eprints.242728 |
+| 2026-12-05 | F35 | semanticscholar | role-play fiction account of large language model characters | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F35 | arxiv | role-play fiction account of large language model characters | 10 | arxiv:2406.17260v2; arxiv:2405.11357v3; arxiv:2401.12474v1 |
+| 2026-12-05 | F35 | openalex | destroy the illusion of speaking to a human LLM interface ethics | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F35 | crossref | destroy the illusion of speaking to a human LLM interface ethics | 20 | 10.1007/s43681-026-01053-y; 10.2139/ssrn.7448978; 10.1002/eahr.500205 |
+| 2026-12-05 | F35 | semanticscholar | destroy the illusion of speaking to a human LLM interface ethics | 0 |  |
+| 2026-12-05 | F35 | arxiv | destroy the illusion of speaking to a human LLM interface ethics | 10 | arxiv:1411.4413v2; arxiv:0901.0512v4; arxiv:2601.07595v3 |
+| 2026-12-05 | F35 | openalex | limitation disclaimer conversational agent user trust experiment | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F35 | crossref | limitation disclaimer conversational agent user trust experiment | 20 | 10.31274/itaa.15924; 10.1145/3543829.3544518; 10.1145/3719160.3728630 |
+| 2026-12-05 | F35 | semanticscholar | limitation disclaimer conversational agent user trust experiment | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F35 | arxiv | limitation disclaimer conversational agent user trust experiment | 10 | arxiv:2510.08912v1; arxiv:2507.22352v1; arxiv:2103.08733v1 |
+| 2026-12-05 | F35 | openalex | seamful design AI showing seams users | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F35 | crossref | seamful design AI showing seams users | 20 | 10.1049/ic:20030140; 10.21606/drs.2018.359; 10.1145/3637396 |
+| 2026-12-05 | F35 | semanticscholar | seamful design AI showing seams users | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F35 | arxiv | seamful design AI showing seams users | 10 | arxiv:2211.06753v2; arxiv:2203.02241v1; arxiv:1912.13214v1 |
+| 2026-12-05 | F35 | openalex | computers are social actors mindless social responses minimal cues | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F35 | crossref | computers are social actors mindless social responses minimal cues | 20 | 10.1016/j.chb.2022.107321; 10.1016/j.chb.2016.11.022; 10.1016/b978-155860643-2/50007-x |
+| 2026-12-05 | F35 | semanticscholar | computers are social actors mindless social responses minimal cues | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-05 | F35 | arxiv | computers are social actors mindless social responses minimal cues | 10 | arxiv:1303.0093v1; arxiv:2409.07720v1; arxiv:1708.08134v1 |
+| 2026-12-05 | F35 | openalex | ELIZA effect attribution of understanding simple program | 0 | HTTPError: HTTP Error 429: Too Many Requests |
+| 2026-12-05 | F35 | crossref | ELIZA effect attribution of understanding simple program | 20 | 10.3389/fpsyg.2026.1869060; 10.1002/9781118673560.ch3; 10.1002/9781119206309.app1 |
+| 2026-12-05 | F35 | semanticscholar | ELIZA effect attribution of understanding simple program | 20 | 10.1016/j.aap.2023.107397; s2:33921a2b37f16baf6a380e8c0fae5fe53f2ee1c0; 10.30736/ktb.v8i1.2030 |
+| 2026-12-05 | F35 | arxiv | ELIZA effect attribution of understanding simple program | 10 | arxiv:2311.03386v1; arxiv:2411.05227v2; arxiv:2406.17650v2 |
+
+### Run 8, legs outside tools/search.py, 2026-12-05 (main thread and triage C)
+
+Logged by the lead at S10, after the facet job ended.
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-05 | F36 | consensus | stop-motion animation techniques applied to the design of human-AI interaction or conversational agents | 20 | run at 12:33 local; **results not saved**; triage C re-found nine of its works (`triage/RUN8_C.md`) |
+| 2026-12-05 | F36 | consensus | puppetry principles for designing conversational agents, chatbots or social robots | 20 | saved: `~/iit-playground/dxd_animation_local/consensus/2026-12-05_run8_q10_puppetry_principles_agents.json` |
+| 2026-12-05 | F34 | consensus | eye tracking of audience attention to visible puppeteer versus puppet | 20 | saved: `…/consensus/2026-12-05_run8_q12_eye_tracking_puppeteer.json`; nearest is Díaz Barriga 2024 (carded) |
+| 2026-12-05 | F36 | crossref, arxiv, consensus, web, opencitations | 37 queries and one citation snowball by triage C | see note | listed one by one in `triage/RUN8_C.md` §1; its five Semantic Scholar and OpenAlex queries were refused (429) |
+| 2026-12-05 | F35 | arxiv | id lookup: 2410.21596, 2311.10599 | 2 | abstracts read by the lead after the F35 screen; not carded |
+
+Source failures on 5 Dec. OpenAlex answered HTTP 429 to all 63 facet queries of F30–F36. Semantic Scholar
+answered some: 38, 21, 20, 5, 32, 20 and 5 records for F30 to F36, and 429 to the rest. Scholar Gateway
+refused both queries of section H (ACCESS_DENIED). OpenAlex did answer single-record lookups by DOI and
+the seven phrase searches of H4 in the morning. A rerun of the OpenAlex and Semantic Scholar legs of F30–F36
+is owed.
+
+Single-record lookups by the lead, for facts in the review and the gap check: Crossref for 10.1145/1925820.1925833
+(Fallman and Moussette 2011) and 10.1017/s0266464x06000510 (Kruger 2006); OpenAlex for W2606256873 (Batty et
+al. 2016) and 10.1109/hri53351.2022.9889665 (Song et al. 2022); the ACM pages for 10.1145/3640792.3675738
+(Kotsios et al. 2024) and 10.1145/1517664.1517729 (Bonanni and Ishii 2009), read in the browser.
