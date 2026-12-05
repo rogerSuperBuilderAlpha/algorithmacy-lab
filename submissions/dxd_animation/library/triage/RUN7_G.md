@@ -258,3 +258,16 @@ Approved under F26 (DECISIONS, F26 entry). A copy now exists outside DSpace:
 8. **Git.** Nothing committed. D2 (commit locally per stage, never push) is the lead's to apply.
 9. **Not done.** No card written; González & Kasper, Dessart and Jaiswal not read beyond records; Lachman's IJCAI paper not
    fetched; Bentley access not checked.
+
+## Addendum, OpenAlex leg (lead, 2026-12-05 00:50 GMT)
+
+The rerun queued for after the quota reset ran all seven F29 queries against OpenAlex: 167 new hits appended to `search/F29.jsonl` (the other sources re-ran too; 1,336 new hits across F23–F29). I read all 167 titles. Already held: stark2024animation, kurian2025once, lewis2026invisible, schulz2019animation, lachman1997animist (the OpenAlex record of the thesis). I read the OpenAlex abstracts of the five nearest unheld records (fetched 2026-12-05):
+
+| Record | What it does | Bearing on the novelty verdicts |
+|---|---|---|
+| Ávila Muñoz, Clemente Mediavilla & Pérez-Luque 2021, 10.12840/issn.2255-4165.030; and their 2024 expert validation, 10.18848/2325-1581/cgp/v18i02/1-21 | A taxonomy of "functional animation" in interfaces, built from Jakobson's communication functions and the mobile platforms' design guidelines; aims to prevent "gratuitous and unwarranted use of animation" (2024 abstract) | A further precedent for choosing interface animation by its function, which PAPER l. 133's list could name. No decision competencies, no intermediary: the final clause survives |
+| Ploetzner, Berney & Bétrancourt 2020, 10.1111/jcal.12476 | A review of 194 studies; re-analyses one meta-analysis with a moderator for whether "the features of the displayed changes were relevant to learning" (abstract) | This is the re-analysis the `berney2016does` card marked [unverified]; it supports the selection rule (animate what must be seen to change). No bearing on novelty |
+| Aysolmaz & Reijers 2021, 10.1016/j.im.2021.103478 | Adaptive animation improved process-model comprehension, moderated by modelling expertise (U-shape) (abstract) | Expertise moderates animation's benefit; no selection by decision competencies. No bearing on novelty |
+| Duman 2017, 10.17760/d20253675 | Thesis on helping users make security decisions against deceptive banners and email (abstract) | Not animation. None |
+
+Verdicts unchanged. The OpenAlex leg is now run; the final clause of PAPER l. 205 survives it. All four records are pointers (ceiling reached); none carded.

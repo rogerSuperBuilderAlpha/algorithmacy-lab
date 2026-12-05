@@ -232,8 +232,11 @@ paper names none of the three.
 
 Sources searched and dates are in `library/triage/RUN7_G.md` ("Gap search record"): Crossref, arXiv and
 Semantic Scholar through `tools/search.py`; four Consensus searches; the MIT Media Lab thesis page; the run-3
-gap check of 3 Dec. OpenAlex was rate-limited all day; its rerun runs after 00:15 GMT on 5 Dec and will be
-screened as a supplement.
+gap check of 3 Dec; and OpenAlex, rerun after its quota reset on 5 Dec (167 new F29 hits, all titles read, the
+five nearest abstracts read; `RUN7_G.md`, addendum). The OpenAlex leg changed no verdict. It adds one precedent
+PAPER l. 133 could name: a taxonomy of functional interface animation built from communication functions and
+platform guidelines (Ávila Muñoz et al., 2021; abstract only), which selects animation by function but not by
+decision competencies and has no intermediary.
 
 | Sentence | Verdict | Basis |
 |---|---|---|
