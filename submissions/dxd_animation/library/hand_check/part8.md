@@ -196,3 +196,27 @@ second-hand and are labelled so in the review.
 Verdicts: 6 index (1 after fix), 0 hold.
 
 **Wave 2 total: 23 cards, 23 index (2 after fix), 0 hold. Run 8 total: 45 cards, 45 index.**
+
+## Wave 3, batch 10: the two works the novelty check turned up (writer W10; S6: 2 corrected)
+
+Both works came from triage C (`triage/RUN8_C.md`). I read Nasir et al. whole in the reading-order layer and,
+in Madill et al., every line that mentions stop motion and §6 whole. Quote check by a locating script: 31
+found (one with the inner quotation marks changed to single, as the card says). Nasir's eight PDF page
+numbers confirmed page by page.
+
+| key | read_depth | decisive loci hand-checked | verdict | note for the review |
+|---|---|---|---|---|
+| madill2025playing | full_text (publisher's full-text page; no page numbers; figures as captions) | §5.1.2, "without programming robots" and the 3D-printed models with a wooden figure; §5.2, "After finalizing movement patterns through stop-motion"; §7.1.2, "underutilized in HCI and HRI research"; §6.1, "20 voluntary participants"; reference [82], Purves 2014 | index | q11: stop motion used to prototype robot group movement before programming. The animations were fitted to the performance's story (locus 5); nothing on an audience's belief or the making. No conversational AI in the text. q10: the transfer is from theatre |
+| nasir2022questioning | full_text (authors' manuscript; plots not read) | §III-C, the two spoken sentences; §IV-A, the wizard in a booth behind the participant, and 9, 11 and 9 participants; Table II (rows 12, 9, 8; columns 9, 11, 9); §V-A, H = 3.756, 3.691, 4.265; §V-A.3 and §V-C, no difference in perception | index after fix | q8: an operator announced and never shown; 3 of the 11 told of the operator rated the robot as controlled at the end; ratings did not differ by condition. Belief asked once |
+
+**Lead decisions.** (1) Nasir: q10 tag dropped; the paper traces Wizard of Oz to a design method, not to
+puppetry. (2) Nasir's two following-index results are printed as "p-value = 0.05"; from the printed H with
+one degree of freedom they are .0526 and .0547 (my arithmetic, the writer's and the verifier's agree). The
+review gives both figures. (3) Madill: `type: proceedings` stays. (4) Madill's "95% of movements" cannot be
+a share of twelve movements and is not used. (5) Whether robot work counts as human–AI interaction for q11
+goes to Roger; the gap sentence is scoped to conversational AI.
+
+Verdicts: 2 index (1 after fix), 0 hold.
+
+**Wave 3 total: 2 cards, 2 index. Run 8 total: 47 cards, 47 index.**
+

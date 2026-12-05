@@ -124,3 +124,22 @@ Run-7 cards: 696 quotation rows; 648 found, 6 found-nospace, 6 found-partial, 34
 - hur2026converting (1): split by a footnote marker across a column; verbatim (p. 950).
 
 No unexplained problem row from run 7.
+
+## Run 8 (`dxda-lib-2026-12f`), 2026-12-05
+
+Run-8 cards (47): 954 quotation rows; 925 found, 8 found-nospace, 6 found-partial, 15 not-found. I read every
+non-found row at S7; each is recorded under its batch in `hand_check/part8.md` (the "Quote check:" lines).
+
+- Fragments of the cards' own notes and locator lists, caught between quotation marks (13 not-found rows):
+  shaw2017stop (2), sarto2026why, torre2021replacing, grant2020objects, flabat2022experience,
+  peter2025benefits, livingstone2025virtual, albadry2019possibilities, coghlan2024anthropomorphizing,
+  osler2026hallucinating, jaidka2026why, and in wave 3 nasir2022questioning.
+- Quotations that run across a page mark, each exact in the text: purves2012stop, gasek2013frame and
+  shaw2017stop (found-partial); tillis1996actor and tillis1999art (not-found); sussman1999performing
+  (found-partial).
+- Text layers that run words together: so2026beyond (4 found-nospace, 1 found-partial), jaidka2026why
+  (2 found-nospace), and one found-nospace row each for barker2019intersubjective and
+  albadry2019possibilities.
+- barker2019intersubjective (found-partial): the quotation is interrupted by the preprint's page footer.
+
+No unexplained problem row from run 8.

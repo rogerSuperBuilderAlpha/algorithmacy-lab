@@ -247,9 +247,11 @@ Detail in `hand_check/part8.md`.
 | F31/F32 batch 7 | 2026-12-05 | frank2016traces, voci2023paraanimation, livingstone2025virtual, wilson2018diagrams, omidvarnia2025dichotomies, hetherington2017make | 6 index |
 | F34/F35 batch 8 | 2026-12-05 | clark2023social, kuhn2005magic, ivarsson2023suspicious, coghlan2024anthropomorphizing, osler2026hallucinating, jaidka2026why | 6 index (1 after fix) |
 | F32/F35/F36 batch 9 | 2026-12-05 | metzger2024empowering, maselli2018evolution, livingstone2026virtual, korywestlund2016transparency, albadry2019possibilities, maeda2024when | 6 index |
+| F35/F36 batch 10 (wave 3) | 2026-12-05 | madill2025playing, nasir2022questioning | 2 index (1 after fix) |
 
-45 cards, 45 index, 0 hold. Four field fixes: claim tags dropped on `coyle2026fall` (q5) and
-`mihailova2021armatures` (q4, q5); `prior_cards` rewritten in the house form on `kaplin1999puppet` and
-`clark2023social`. Seven cards are testimony (`type: web`). Eight are `partial`: three practitioners'
-books read by chapters and five texts that lack notes, references or figures; each card lists what it
-lacks. S6 verdicts: 37 corrected, 8 verified.
+47 cards, 47 index, 0 hold. Five field fixes: claim tags dropped on `coyle2026fall` (q5),
+`mihailova2021armatures` (q4, q5) and `nasir2022questioning` (q10); `prior_cards` rewritten in the house
+form on `kaplin1999puppet` and `clark2023social`. Seven cards are testimony (`type: web`). Eight are
+`partial`: three practitioners' books read by chapters and five texts that lack notes, references or
+figures; each card lists what it lacks. S6 verdicts: 39 corrected, 8 verified. The last two cards
+(wave 3) came from the novelty check.

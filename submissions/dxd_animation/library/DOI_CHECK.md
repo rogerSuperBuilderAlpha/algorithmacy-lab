@@ -2,7 +2,7 @@
 
 *Written by `tools/check_dois.py`. Metadata only: the registered title and year against the card.*
 
-Cards with a DOI: 283. ok: 282. year differs: 0; TITLE MISMATCH: 0; NOT FOUND: 0; ERROR: 0. Cards with no DOI: 24.
+Cards with a DOI: 285. ok: 284. year differs: 0; TITLE MISMATCH: 0; NOT FOUND: 0; ERROR: 0. Cards with no DOI: 24.
 
 ## Rows needing a look
 
