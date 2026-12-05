@@ -5,8 +5,8 @@ from their origin arms (see `../PROVENANCE.md`); fields are parsed from each car
 Basis is normalized: full, partial, abstract, secondary, adapted. Verified is the card's own
 field (Y format) or its S2 verdict (H format). Flags mark abstract-only, secondary, unverified cards.
 
-Cards: 796 — algorithmacy_design_ethics 188, algorithmacy_scaffolding 6, berthon_ethics_course 193, berthon_ethics_paper 145, dxd_foundation 196, run_2026_11 68.
-Basis: abstract 53, adapted 2, full 443, partial 269, record 2, reviews/secondary 1, secondary 26.
+Cards: 971 — algorithmacy_design_ethics 188, algorithmacy_scaffolding 6, berthon_ethics_course 193, berthon_ethics_paper 145, dxd_foundation 196, run_2026_11 68, run_2026_12 62, run_2026_12g 50, run_2026_12r 63.
+Basis: abstract 65, adapted 2, full 519, partial 355, record 2, reviews/secondary 1, secondary 27.
 
 ## algorithmacy_design_ethics (188)
 
@@ -833,3 +833,193 @@ Basis: abstract 53, adapted 2, full 443, partial 269, record 2, reviews/secondar
 | [yannakakis2021interpreters](cards/run_2026_11/yannakakis2021interpreters.md) | Yannakakis, Yanna | 2021 | Interpreters and the Deep Layer of Spanish Colonial Justice | 10.1353/jem.2021.a899634 | abstract | corrected | abstract |
 | [yilmaz2011learning](cards/run_2026_11/yilmaz2011learning.md) | Yılmaz, Hale | 2011 | Learning to Read (Again): The Social Experiences of Turkey's 1928 Alphabet Reform | 10.1017/s0020743811000900 | abstract | corrected | abstract |
 | [yorta2002members](cards/run_2026_11/yorta2002members.md) | High Court of Australia (Gleeson CJ, Gummow and Hayne JJ joi | 2002 | Members of the Yorta Yorta Aboriginal Community v Victoria |  | partial | corrected |  |
+
+## run_2026_12 (62)
+
+| card | authors | year | title | DOI | basis | verified | flags |
+|---|---|---|---|---|---|---|---|
+| [aft2025aft](cards/run_2026_12/aft2025aft.md) | American Federation of Teachers | 2025 | AFT to Launch National Academy for AI Instruction with Microsoft, OpenAI, Anthropic and Un |  | full | corrected |  |
+| [aft2026ai](cards/run_2026_12/aft2026ai.md) | National Academy for AI Instruction (American Federation of | 2026 | AI Safety & Privacy Standard for Schools: Memorandum of Agreement (National AI Safety & Pr |  | full | corrected |  |
+| [altman2025gentle](cards/run_2026_12/altman2025gentle.md) | Altman, Sam | 2025 | The Gentle Singularity |  | full | corrected |  |
+| [amodei2024machines](cards/run_2026_12/amodei2024machines.md) | Amodei, Dario | 2024 | Machines of Loving Grace: How AI Could Transform the World for the Better |  | partial | corrected |  |
+| [amodei2026adolescence](cards/run_2026_12/amodei2026adolescence.md) | Amodei, Dario | 2026 | The Adolescence of Technology: Confronting and Overcoming the Risks of Powerful AI |  | partial | corrected |  |
+| [anthropic2025economic](cards/run_2026_12/anthropic2025economic.md) | Appel, Ruth; McCrory, Peter; Tamkin, Alex; Stern, Michael; M | 2025 | Anthropic Economic Index report: Uneven geographic and enterprise AI adoption |  | partial | corrected |  |
+| [barakat2016improving](cards/run_2026_12/barakat2016improving.md) | Barakat, Bilal | 2016 | Improving Adult Literacy Without Improving The Literacy of Adults? A Cross-National Cohort | 10.1016/j.worlddev.2016.06.015 | partial | corrected |  |
+| [bhola1984campaigning](cards/run_2026_12/bhola1984campaigning.md) | Bhola, H. S. | 1984 | Campaigning for Literacy: Eight National Experiences of the Twentieth Century, with a Memo |  | partial | corrected |  |
+| [bick2024rapid](cards/run_2026_12/bick2024rapid.md) | Bick, Alexander; Blandin, Adam; Deming, David J. | 2024 | The Rapid Adoption of Generative AI | 10.3386/w32966 | partial | corrected |  |
+| [brynjolfsson2025generative](cards/run_2026_12/brynjolfsson2025generative.md) | Brynjolfsson, Erik; Li, Danielle; Raymond, Lindsey R. | 2025 | Generative AI at Work | 10.1093/qje/qjae044 | partial | corrected |  |
+| [chamberlain2014looking](cards/run_2026_12/chamberlain2014looking.md) | Chamberlain, Ava | 2014 | Looking for Stories of Inarticulate Women | 10.5250/legacy.31.1.0033 | abstract | corrected | abstract |
+| [chatterji2025how](cards/run_2026_12/chatterji2025how.md) | Chatterji, Aaron; Cunningham, Thomas; Deming, David J.; Hitz | 2025 | How People Use ChatGPT | 10.3386/w34255 | partial | corrected |  |
+| [desimone2025from](cards/run_2026_12/desimone2025from.md) | De Simone, Martín; Tiberti, Federico; Barron Rodriguez, Mari | 2025 | From Chalkboards to Chatbots: Evaluating the Impact of Generative AI on Learning Outcomes | 10.1596/1813-9450-11125 | partial | corrected |  |
+| [dol2026artificial](cards/run_2026_12/dol2026artificial.md) | U.S. Department of Labor, Employment and Training Administra | 2026 | Training and Employment Notice No. 07-25: The U.S. Department of Labor's Artificial Intell |  | full | corrected |  |
+| [elman2014unintended](cards/run_2026_12/elman2014unintended.md) | Elman, Benjamin A. | 2014 | Unintended Consequences of Classical Literacies for the Early Modern Chinese Civil Examina | 10.1163/9789004279278_009 | full | corrected |  |
+| [emberson2026plunging](cards/run_2026_12/emberson2026plunging.md) | Emberson, Luke; Roodman, David | 2026 | The plunging price of thought |  | partial | corrected |  |
+| [eo14277](cards/run_2026_12/eo14277.md) | Trump, Donald J. | 2025 | Executive Order 14277 of April 23, 2025: Advancing Artificial Intelligence Education for A |  | full | corrected |  |
+| [europeancommission2026ai](cards/run_2026_12/europeancommission2026ai.md) | European Commission, Directorate-General for Communications | 2026 | AI Literacy - Questions & Answers |  | full | corrected |  |
+| [ferguson2015womens](cards/run_2026_12/ferguson2015womens.md) | Ferguson, Margaret W.; Suzuki, Mihoko | 2015 | Women's Literacies and Social Hierarchy in Early Modern England | 10.1111/lic3.12281 | abstract | corrected | abstract |
+| [fraillon2025international](cards/run_2026_12/fraillon2025international.md) | Fraillon, Julian (ed.) | 2025 | An International Perspective on Digital Literacy: Results from ICILS 2023 | 10.1007/978-3-031-87722-3 | partial | corrected |  |
+| [girdharry2026literacy](cards/run_2026_12/girdharry2026literacy.md) | Girdharry, Kristi | 2026 | Literacy Sponsorship, GenAI, and the Entangled Economies of Experiential Learning | 10.21623/1.12.2.3 | full | corrected |  |
+| [hanemann2005nicaraguas](cards/run_2026_12/hanemann2005nicaraguas.md) | Hanemann, Ulrike | 2005 | Nicaragua's literacy campaign |  | full | corrected |  |
+| [hassabis2026ai](cards/run_2026_12/hassabis2026ai.md) | Hassabis, Demis; Manyika, James | 2026 | AI as the Ultimate Tool for Science: A Conversation with Demis Hassabis | 10.1162/daed.a.971 | full | corrected |  |
+| [hoffman2026echoes](cards/run_2026_12/hoffman2026echoes.md) | Hoffman, Alexander M. | 2026 | Echoes of Urgency: Comparing Calls for AI Literacy, Financial Literacy, and Digital Litera | 10.3102/2281796 | abstract | true | abstract |
+| [huang2026transcript](cards/run_2026_12/huang2026transcript.md) | Huang, Jensen | 2026 | Transcript: NVIDIA GTC 2026 Keynote with Jensen Huang |  | partial | corrected |  |
+| [hubbard2015reading](cards/run_2026_12/hubbard2015reading.md) | Hubbard, Eleanor | 2015 | Reading, Writing, and Initialing: Female Literacy in Early Modern London | 10.1017/jbr.2015.61 | abstract | corrected | abstract |
+| [kalantzis2024literacy](cards/run_2026_12/kalantzis2024literacy.md) | Kalantzis, Mary; Cope, Bill | 2025 | Literacy in the Time of Artificial Intelligence | 10.1002/rrq.591 | partial | true |  |
+| [keele2021suppressing](cards/run_2026_12/keele2021suppressing.md) | Keele, Luke; Cubbison, William; White, Ismail | 2021 | Suppressing Black Votes: A Historical Case Study of Voting Restrictions in Louisiana | 10.1017/s0003055421000034 | abstract | corrected | abstract |
+| [koreatimes2025national](cards/run_2026_12/koreatimes2025national.md) | Yonhap News Agency | 2025 | National Assembly passes bill to switch AI-driven textbooks into 'education materials' |  | full | corrected |  |
+| [liu2026who](cards/run_2026_12/liu2026who.md) | Liu, Yan; Wang, He | 2026 | Who on earth is using Generative AI? | 10.1016/j.worlddev.2025.107260 | partial | corrected |  |
+| [marsden2026school](cards/run_2026_12/marsden2026school.md) | Marsden, Beth | 2026 | School strikes for segregation: settler protests and First Nations access to education in | 10.1080/14490854.2026.2624731 | full | corrected |  |
+| [martin2022algorithmic](cards/run_2026_12/martin2022algorithmic.md) | Martin, Kirsten; Waldman, Ari | 2023 | Are Algorithmic Decisions Legitimate? The Effect of Process and Outcomes on Perceptions of | 10.1007/s10551-021-05032-7 | partial | corrected |  |
+| [meierzuselhausen2019missions](cards/run_2026_12/meierzuselhausen2019missions.md) | Meier zu Selhausen, Felix | 2019 | Missions, Education and Conversion in Colonial Africa | 10.1007/978-3-030-25417-9_2 | partial | corrected |  |
+| [microsoft2026global](cards/run_2026_12/microsoft2026global.md) | Microsoft | 2026 | Global AI Adoption in 2025 — A Widening Digital Divide |  | full | corrected |  |
+| [microsoft2026services](cards/run_2026_12/microsoft2026services.md) | Microsoft | 2026 | Microsoft Services Agreement |  | partial | corrected |  |
+| [moe2025guide](cards/run_2026_12/moe2025guide.md) | Ministry of Education of the People's Republic of China, Ste | 2025 | Guide to Using Generative Artificial Intelligence in Primary and Secondary Schools (2025 E |  | full | corrected |  |
+| [nadella2025how](cards/run_2026_12/nadella2025how.md) | Nadella, Satya; Patel, Dwarkesh (interviewer); Patel, Dylan | 2025 | Satya Nadella — How Microsoft is preparing for AGI |  | partial | corrected |  |
+| [nadella2025microsofts](cards/run_2026_12/nadella2025microsofts.md) | Nadella, Satya; Patel, Dwarkesh (interviewer) | 2025 | Satya Nadella — Microsoft’s AGI plan & quantum breakthrough |  | partial | corrected |  |
+| [nadella2025shareholder](cards/run_2026_12/nadella2025shareholder.md) | Nadella, Satya | 2025 | Shareholder Letter, Microsoft 2025 Annual Report |  | full | corrected |  |
+| [nadella2026building](cards/run_2026_12/nadella2026building.md) | Nadella, Satya | 2026 | Building the Frontier Ecosystem (Shareholder Letter, Microsoft 2026 Annual Report) |  | full | corrected |  |
+| [nama2026agentic](cards/run_2026_12/nama2026agentic.md) | Nama, Rohith | 2026 | Agentic literacy debt: a structural problem the AI literacy field has not yet named | 10.1007/s43681-026-01152-w | full | corrected |  |
+| [oecd2026empowering](cards/run_2026_12/oecd2026empowering.md) | OECD; European Commission | 2026 | Empowering Learners for the Age of AI: An AI Literacy Framework for Primary and Secondary | 10.1787/65cd27d4-en | partial | corrected |  |
+| [oleart2026why](cards/run_2026_12/oleart2026why.md) | Oleart, Alvaro; Flores Moleón, Alejandro | 2026 | Why the EU's Technosolutionist Focus on AI and Media 'Literacy' Empowers Big Tech: Centeri | 10.3390/socsci15070430 | partial | corrected |  |
+| [openai2025ai](cards/run_2026_12/openai2025ai.md) | OpenAI | 2025 | AI at Work: OpenAI's Workforce Blueprint |  | full | corrected |  |
+| [otis2025uneven](cards/run_2026_12/otis2025uneven.md) | Otis, Nicholas G.; Clarke, Rowan; Delecourt, Solène; Holtz, | 2025 | The Uneven Impact of Generative AI on Entrepreneurial Performance | 10.31219/osf.io/hdjpk_v3 | partial | corrected |  |
+| [paljor2026preparing](cards/run_2026_12/paljor2026preparing.md) | Paljor, Yeshi; Proctor, Chris; Xing, Grace Yaxin; Decker, Ad | 2026 | Preparing for Compliance or Critical Participation? Ethics and AI Literacy in Computing Ed | 10.1145/3796496.3811753 | abstract | corrected | abstract |
+| [pib2025soar](cards/run_2026_12/pib2025soar.md) | Press Information Bureau, Government of India | 2025 | SOAR: Fostering AI-Driven Education and Skill Development |  | full | corrected |  |
+| [pichai2025remarks](cards/run_2026_12/pichai2025remarks.md) | Pichai, Sundar | 2025 | CEO Sundar Pichai's remarks at the White House AI Education Taskforce |  | full | true |  |
+| [proctor2025song](cards/run_2026_12/proctor2025song.md) | Proctor, Christopher; Rish, Ryan M. | 2025 | The Song Need Not Remain the Same: AI Literacies in the Lives of Youth | 10.1201/9781003510635-11 | full | corrected |  |
+| [sanders2002literacies](cards/run_2026_12/sanders2002literacies.md) | Sanders, Eve Rachele; Ferguson, Margaret W. | 2002 | Literacies in Early Modern England | 10.3167/001115702782352169 | full | corrected |  |
+| [schade2023dark](cards/run_2026_12/schade2023dark.md) | Schade, Frederik | 2023 | Dark Sides of Data Transparency: Organized Immaturity After GDPR? | 10.1017/beq.2022.30 | partial | corrected |  |
+| [smith2025golden](cards/run_2026_12/smith2025golden.md) | Smith, Brad | 2025 | The golden opportunity for American AI |  | full | corrected |  |
+| [smith2026we](cards/run_2026_12/smith2026we.md) | Smith, Brad; Crampton, Natasha | 2026 | We need to act with urgency to address the growing AI divide |  | full | corrected |  |
+| [spelhaug2026ai](cards/run_2026_12/spelhaug2026ai.md) | Spelhaug, Justin | 2026 | AI for schools: What families and schools can expect from Microsoft (with the guide it pub |  | full | corrected |  |
+| [spelhaug2026microsofts](cards/run_2026_12/spelhaug2026microsofts.md) | Spelhaug, Justin | 2026 | Microsoft’s commitment for AI in education: Protecting students, strengthening learning |  | full | corrected |  |
+| [unesco2024students](cards/run_2026_12/unesco2024students.md) | Miao, Fengchun; Shiohira, Kelly; Lao, Natalie | 2024 | AI competency framework for students | 10.54675/jkjb9835 | partial | corrected |  |
+| [unescoundp1976critical](cards/run_2026_12/unescoundp1976critical.md) | UNESCO; UNDP | 1976 | The Experimental World Literacy Programme: A Critical Assessment |  | partial | corrected |  |
+| [wang2025artificial](cards/run_2026_12/wang2025artificial.md) | Wang, Chenyue; Boerman, Sophie C.; Kroon, Anne C.; Möller, J | 2025 | The artificial intelligence divide: Who is the most vulnerable? | 10.1177/14614448241232345 | partial | corrected |  |
+| [whitehouse2025americas](cards/run_2026_12/whitehouse2025americas.md) | The White House (Executive Office of the President); Kratsio | 2025 | Winning the Race: America's AI Action Plan |  | partial | corrected |  |
+| [you2022resurgence](cards/run_2026_12/you2022resurgence.md) | You, Yun; Nussey, Charlotte | 2022 | The resurgence of 'ignorance is women's virtue': 'Leftover women' and constructing 'ideal' | 10.1080/09540253.2022.2123897 | partial | corrected |  |
+| [zuckerberg2024open](cards/run_2026_12/zuckerberg2024open.md) | Zuckerberg, Mark | 2024 | Open Source AI is the Path Forward |  | full | corrected |  |
+| [zuckerberg2025personal](cards/run_2026_12/zuckerberg2025personal.md) | Zuckerberg, Mark | 2025 | Personal Superintelligence |  | full | corrected |  |
+
+## run_2026_12g (50)
+
+| card | authors | year | title | DOI | basis | verified | flags |
+|---|---|---|---|---|---|---|---|
+| [acostanavas2026ethics](cards/run_2026_12g/acostanavas2026ethics.md) | Acosta-Navas, Diana | 2026 | The Ethics of Artificial Intelligence: Principles, Challenges, and Opportunities, by Lucia | 10.1017/beq.2026.10108 | abstract | corrected | abstract |
+| [ahern2026directors](cards/run_2026_12g/ahern2026directors.md) | Ahern, Deirdre | 2026 | Directors' duties in the age of agentic artificial intelligence: How can boards navigate c | 10.1017/cfl.2026.10049 | partial | corrected |  |
+| [altman2026people](cards/run_2026_12g/altman2026people.md) | Altman, Sam; Brockman, Greg; OpenAI | 2026 | People must remain in control of the future |  | full | corrected |  |
+| [amodei2026pace](cards/run_2026_12g/amodei2026pace.md) | Amodei, Dario | 2026 | We Must Pace the Frontier |  | full | corrected |  |
+| [amodei2026pace2](cards/run_2026_12g/amodei2026pace2.md) | Amodei, Dario | 2026 | We Must Pace the Frontier, Part 2 |  | full | corrected |  |
+| [anthropic2026response](cards/run_2026_12g/anthropic2026response.md) | Anthropic | 2026 | Response to NIST CAISI Request for Information: Security Considerations for Artificial Int |  | partial | corrected |  |
+| [anthropic2026trustworthy](cards/run_2026_12g/anthropic2026trustworthy.md) | Anthropic | 2026 | Trustworthy agents in practice |  | full | corrected |  |
+| [arnold1889reports](cards/run_2026_12g/arnold1889reports.md) | Arnold, Matthew; Sandford, Francis (ed.) | 1889 | Reports on Elementary Schools 1852-1882 |  | partial | corrected |  |
+| [bale1546first](cards/run_2026_12g/bale1546first.md) | Askew, Anne; Bale, John (ed.); Basu, Debapriya (modern ed.) | 1546 | The first examinacyon of Anne Askew, latelye martyred in Smythfelde, by the Romyssh popes |  | partial | corrected |  |
+| [bender2025ai](cards/run_2026_12g/bender2025ai.md) | Bender, Emily M.; Hanna, Alex | 2025 | The AI Con: How to Fight Big Tech's Hype and Create the Future We Want |  | secondary | corrected | secondary |
+| [brynjolfsson2025generative](cards/run_2026_12g/brynjolfsson2025generative.md) | Brynjolfsson, Erik; Li, Danielle; Raymond, Lindsey | 2025 | Generative AI at Work | 10.1093/qje/qjae044 | partial | corrected |  |
+| [casar2026letter](cards/run_2026_12g/casar2026letter.md) | Casar, Greg; Balint, Becca; Jayapal, Pramila; et al. (39 Mem | 2026 | Letter to Sundar Pichai in response to Google's plan to disable Search in K-12 schools tha |  | full | corrected |  |
+| [epoch2026five](cards/run_2026_12g/epoch2026five.md) | Emberson, Luke; You, Josh; Somala, Venkat | 2026 | Five hyperscalers now own over two-thirds of global AI compute |  | full | corrected |  |
+| [gallup2026most](cards/run_2026_12g/gallup2026most.md) | Malek Ash, Andrea; Senseman, Katherine | 2026 | Most Teachers Receive No Formal Guidance on AI Use |  | full | corrected |  |
+| [google2025how](cards/run_2026_12g/google2025how.md) | Kotsovinos, Evan; Flynn, Four | 2025 | How we’re securing the AI frontier |  | full | corrected |  |
+| [gundlach2025price](cards/run_2026_12g/gundlach2025price.md) | Gundlach, Hans; Lynch, Jayson; Mertens, Matthias; Thompson, | 2025 | The Price of Progress: Price Performance and the Future of AI |  | full | true |  |
+| [hao2025empire](cards/run_2026_12g/hao2025empire.md) | Hao, Karen | 2025 | Empire of AI: Dreams and Nightmares in Sam Altman's OpenAI |  | abstract | corrected | abstract |
+| [hassabis2024transcript](cards/run_2026_12g/hassabis2024transcript.md) | Hassabis, Demis | 2024 | Transcript from an interview with Demis Hassabis |  | full | corrected |  |
+| [himmelreich2023against](cards/run_2026_12g/himmelreich2023against.md) | Himmelreich, Johannes | 2023 | Against "Democratizing AI | 10.1007/s00146-021-01357-z | abstract | corrected | abstract |
+| [holdsworth1920press](cards/run_2026_12g/holdsworth1920press.md) | Holdsworth, W. S. | 1920 | Press Control and Copyright in the 16th and 17th Centuries | 10.2307/786947 | partial | corrected |  |
+| [hunter1883report](cards/run_2026_12g/hunter1883report.md) | Indian Education Commission (W. W. Hunter, President) | 1883 | Report of the Indian Education Commission, appointed by the Resolution of the Government o |  | partial | corrected |  |
+| [iapqb2026proving](cards/run_2026_12g/iapqb2026proving.md) | IAPQB (International AI Practice Qualification Board) | 2026 | Proving AI literacy under the EU AI Act: What supervisors advise organisations to keep on |  | full | true |  |
+| [kenez1980origins](cards/run_2026_12g/kenez1980origins.md) | Kenez, Peter | 1980 | The Origins of the Soviet Press (Kennan Institute for Advanced Russian Studies, Occasional |  | partial | corrected |  |
+| [korea2025framework](cards/run_2026_12g/korea2025framework.md) | Republic of Korea, National Assembly; English translation by | 2025 | Framework Act on the Development of Artificial Intelligence and the Creation of a Foundati |  | full | corrected |  |
+| [korea2026enforcement](cards/run_2026_12g/korea2026enforcement.md) | Republic of Korea (President); English translation by the Ko | 2026 | Enforcement Decree of the Framework Act on the Development of Artificial Intelligence and |  | partial | corrected |  |
+| [lang2026ai](cards/run_2026_12g/lang2026ai.md) | Lang, Guido; SaCouto, Luis; Etim, Vivian; Asare, Anthony; Sh | 2026 | AI Literacy in the Wild: What Anthropic, OpenAI, and Google Teach in Their AI Academies |  | full | true |  |
+| [learnlm2026measuring](cards/run_2026_12g/learnlm2026measuring.md) | LearnLM Team, Google; Eedi | 2026 | Measuring the impact of AI tutoring, from near transfer to standardised tests: An expanded |  | full | true |  |
+| [lee2026google](cards/run_2026_12g/lee2026google.md) | Lee, Victor R.; Madaio, Michael; Garside, Ben; Welch, Aimee; | 2026 | Google, AI literacy, and the learning sciences: Multiple modes of research, industry, and | 10.22318/icls2026.981329 | full | corrected |  |
+| [lowe1862revised](cards/run_2026_12g/lowe1862revised.md) | Lowe, Robert (speaker); House of Commons | 1862 | Education—The Revised Code of Regulations (HC Deb 13 February 1862, vol. 165, cc. 191-257) |  | partial | corrected |  |
+| [markey2026letter](cards/run_2026_12g/markey2026letter.md) | Markey, Edward J. | 2026 | Letter to Sundar Pichai on Google's K-12 AI opt-out policy (9 November 2026) |  | full | true |  |
+| [meity2025india](cards/run_2026_12g/meity2025india.md) | Ministry of Electronics and Information Technology, Governme | 2025 | India AI Governance Guidelines: Enabling Safe and Trusted AI Innovation |  | partial | true |  |
+| [microsoft2026data](cards/run_2026_12g/microsoft2026data.md) | Microsoft | 2026 | Data, Privacy, and Security for Microsoft Copilot |  | full | corrected |  |
+| [microsoft2026product](cards/run_2026_12g/microsoft2026product.md) | Microsoft | 2026 | Microsoft Product Terms (Universal License Terms for Online Services; Product Terms change |  | partial | corrected |  |
+| [mla2026ai](cards/run_2026_12g/mla2026ai.md) | MLA Task Force on AI in Research and Teaching | 2026 | AI Literacy Initiatives and the Circulation of Power |  | full | corrected |  |
+| [moe2026notice](cards/run_2026_12g/moe2026notice.md) | 教育部办公厅 (General Office, Ministry of Education of the People' | 2026 | 教育部办公厅关于印发《中小学生人工智能素养框架（2026年版）》的通知 [Notice of the General Office of the Ministry of Educa |  | full | true |  |
+| [msit2026ai](cards/run_2026_12g/msit2026ai.md) | Ministry of Science and ICT (Republic of Korea) | 2026 | The AI Basic Act Comes into Force to Lay the Foundation for Korea to Become an AI G3 |  | full | corrected |  |
+| [nama2026from](cards/run_2026_12g/nama2026from.md) | Nama, Rohith | 2026 | From evaluator to principal: the agentic AI literacy framework (AALF) for delegated autono | 10.1007/s43681-026-01167-3 | abstract | true | abstract |
+| [oleart2026how](cards/run_2026_12g/oleart2026how.md) | Oleart, Alvaro; Flores Moleón, Alejandro | 2026 | How Brussels reproduces Silicon Valley technosolutionism: Sociotechnical imaginaries in th | 10.14763/2026.3.2111 | full | corrected |  |
+| [openai2025korea](cards/run_2026_12g/openai2025korea.md) | OpenAI | 2025 | AI in South Korea: OpenAI’s Economic Blueprint |  | partial | corrected |  |
+| [operationhope2026ai](cards/run_2026_12g/operationhope2026ai.md) | Operation HOPE | 2026 | AI Ethics Council (AIEC®) |  | full | corrected |  |
+| [phule1873slavery](cards/run_2026_12g/phule1873slavery.md) | Phule, Jotirao | 1873 | Slavery, in the civilised British Government under the cloak of Brahmanism (Gulamgiri), En |  | partial | corrected |  |
+| [pib2026yuva](cards/run_2026_12g/pib2026yuva.md) | Press Information Bureau, Ministry of Electronics & IT (Gove | 2026 | YUVA AI for All a significant step towards democratising access to AI Knowledge |  | full | true |  |
+| [pichai2026ai](cards/run_2026_12g/pichai2026ai.md) | Pichai, Sundar | 2026 | No technology has me dreaming bigger than AI" (Sundar Pichai's remarks at the opening cere |  | full | corrected |  |
+| [pole1815history](cards/run_2026_12g/pole1815history.md) | Pole, Thomas | 1815 | A History of the Origin and Progress of Adult Schools: with an Account of Some of the Bene |  | partial | corrected |  |
+| [quigley2021naming](cards/run_2026_12g/quigley2021naming.md) | Quigley, B. Allan | 2021 | Naming the Elephant": Literacy Classism, Human Rights and the Need for a New Conversation | 10.35847/bquigley.3.3.41 | full | corrected |  |
+| [richey1922selections](cards/run_2026_12g/richey1922selections.md) | Richey, J. A. (ed.) | 1922 | Selections from Educational Records, Part II, 1840-1859 |  | partial | true |  |
+| [sharp1920selections](cards/run_2026_12g/sharp1920selections.md) | Sharp, H. (ed.) | 1920 | Selections from Educational Records, Part I, 1781-1839 |  | partial | true |  |
+| [sophia2026complaint](cards/run_2026_12g/sophia2026complaint.md) | McKool Smith; Tech Justice Law; EdTech Law Center; Social Me | 2026 | Sophia et al. v. Google LLC, DeepMind Technologies Limited and Alphabet Inc., No. 2:26-cv- |  | partial | corrected |  |
+| [washington1899future](cards/run_2026_12g/washington1899future.md) | Washington, Booker T. | 1899 | The Future of the American Negro |  | partial | corrected |  |
+| [worldbank2026world](cards/run_2026_12g/worldbank2026world.md) | World Bank | 2026 | World Development Report 2026: The Promise of Artificial Intelligence | 10.1596/978-1-4648-2331-2 | partial | corrected |  |
+
+## run_2026_12r (63)
+
+| card | authors | year | title | DOI | basis | verified | flags |
+|---|---|---|---|---|---|---|---|
+| [antonio1672bibliotheca](cards/run_2026_12r/antonio1672bibliotheca.md) | Antonio, Nicolás | 1672 | Bibliotheca Hispana sive Hispanorum, qui usquam unquamve sive Latina sive populari sive al |  | partial | corrected |  |
+| [au2024continental](cards/run_2026_12r/au2024continental.md) | African Union Commission | 2024 | Continental Artificial Intelligence Strategy: Harnessing AI for Africa's Development and P |  | partial | true |  |
+| [ausloos2018shattering](cards/run_2026_12r/ausloos2018shattering.md) | Ausloos, Jef; Dewitte, Pierre | 2018 | Shattering one-way mirrors – data subject access rights in practice | 10.1093/idpl/ipy001 | full | corrected |  |
+| [balan2026skills](cards/run_2026_12r/balan2026skills.md) | Balán, Laura | 2026 | The "skills-first" illusion: a critical discourse analysis of Microsoft's AI skilling init | 10.3389/feduc.2026.1702457 | full | corrected |  |
+| [beuc2026consumers](cards/run_2026_12r/beuc2026consumers.md) | BEUC, The European Consumer Organisation | 2026 | Consumers’ right to explanation under AI decision making (Position paper, BEUC-X-2026-003) |  | full | corrected |  |
+| [birkholz2026architecture](cards/run_2026_12r/birkholz2026architecture.md) | Birkholz, Henk; Delignat-Lavaud, Antoine; Fournet, Cédric; D | 2026 | An Architecture for Trustworthy and Transparent Digital Supply Chains |  | partial | corrected |  |
+| [branch2015mockery](cards/run_2026_12r/branch2015mockery.md) | Branch, Kirk | 2015 | A Mockery in the Name of a Barrier": Literacy Test Debates in the Reconstruction Era Congr | 10.21623/1.3.2.4 | partial | corrected |  |
+| [brenoe2026using](cards/run_2026_12r/brenoe2026using.md) | Brenøe, Anne; Thieme, Albert | 2026 | Using Generative AI Well: AI Skill Training and School-to-Work Transitions | 10.1257/rct.17760-1.1 | full | corrected |  |
+| [castillogomez2024writing](cards/run_2026_12r/castillogomez2024writing.md) | Castillo Gómez, Antonio; Martínez, Miguel | 2024 | Writing, Memory and Subalternity in the Early Modern World | 10.36253/jems-2279-7149-15269 | partial | true |  |
+| [chile2024aprueba](cards/run_2026_12r/chile2024aprueba.md) | Ministerio de Ciencia, Tecnología, Conocimiento e Innovación | 2024 | Aprueba actualización de la "Política Nacional de Inteligencia Artificial" (Decreto Núm. 1 |  | partial | true |  |
+| [cjeu2023ff](cards/run_2026_12r/cjeu2023ff.md) | Court of Justice of the European Union (First Chamber) | 2023 | Judgment of the Court (First Chamber) of 4 May 2023, F.F. v Österreichische Datenschutzbeh |  | full | corrected |  |
+| [cjeu2023ft](cards/run_2026_12r/cjeu2023ft.md) | Court of Justice of the European Union (First Chamber) | 2023 | Judgment of the Court (First Chamber) of 26 October 2023, FT v DW, Case C-307/22 |  | full | corrected |  |
+| [cjeu2026brillen](cards/run_2026_12r/cjeu2026brillen.md) | Court of Justice of the European Union (Fourth Chamber) | 2026 | Judgment of the Court (Fourth Chamber) of 19 March 2026, Brillen Rottler GmbH & Co. KG v T |  | full | corrected |  |
+| [congress1866globe](cards/run_2026_12r/congress1866globe.md) | United States. Congress | 1866 | The Congressional Globe: Containing the Debates and Proceedings of the First Session of th |  | partial | corrected |  |
+| [dexe2022explaining](cards/run_2026_12r/dexe2022explaining.md) | Dexe, Jacob; Franke, Ulrik; Söderlund, Kasia; van Berkel, Ni | 2022 | Explaining automated decision-making: a multinational study of the GDPR right to meaningfu | 10.1057/s41288-022-00271-9 | full | corrected |  |
+| [dominguez2023responsible](cards/run_2026_12r/dominguez2023responsible.md) | Domínguez Figaredo, Daniel; Stoyanovich, Julia | 2023 | Responsible AI literacy: A stakeholder-first approach | 10.1177/20539517231219958 | partial | true |  |
+| [dsit2026evaluation](cards/run_2026_12r/dsit2026evaluation.md) | Department for Science, Innovation and Technology (UK); Ipso | 2026 | Evaluation of the Flexible AI Upskilling Fund on small and medium-sized enterprises in the |  | partial | corrected |  |
+| [edpb2023guidelines](cards/run_2026_12r/edpb2023guidelines.md) | European Data Protection Board | 2023 | Guidelines 01/2022 on data subject rights - Right of access, Version 2.1 |  | partial | corrected |  |
+| [edpb2025implementation](cards/run_2026_12r/edpb2025implementation.md) | European Data Protection Board | 2025 | 2024 Coordinated Enforcement Action: Implementation of the right of access by controllers |  | full | true |  |
+| [fmcide2025national](cards/run_2026_12r/fmcide2025national.md) | Federal Ministry of Communications, Innovation and Digital E | 2025 | National Artificial Intelligence Strategy |  | partial | corrected |  |
+| [fpf2022automated](cards/run_2026_12r/fpf2022automated.md) | Barros Vale, Sebastião; Zanfir-Fortuna, Gabriela | 2022 | Automated Decision-Making Under the GDPR: Practical Cases from Courts and Data Protection |  | partial | corrected |  |
+| [galeano2025degrees](cards/run_2026_12r/galeano2025degrees.md) | Galeano, Sergio; Hodge, Nyerere; Ruder, Alexander | 2025 | By Degree(s): Measuring Employer Demand for AI Skills by Educational Requirements | 10.29338/wc2025-01 | full | corrected |  |
+| [garante2021foodinho](cards/run_2026_12r/garante2021foodinho.md) | Garante per la protezione dei dati personali | 2021 | Ordinanza ingiunzione nei confronti di Foodinho s.r.l. - 10 giugno 2021 [doc. web n. 96754 |  | partial | corrected |  |
+| [garante2024foodinho](cards/run_2026_12r/garante2024foodinho.md) | Garante per la protezione dei dati personali | 2024 | Provvedimento del 13 novembre 2024 [doc. web n. 10074601] (Registro dei provvedimenti n. 6 |  | partial | corrected |  |
+| [gluschenko2015sovetskiy](cards/run_2026_12r/gluschenko2015sovetskiy.md) | Глущенко, Ирина Викторовна (Gluschenko, Irina V.) | 2015 | Советский просветительский проект: ликвидация неграмотности среди взрослых в 1920–1930-е г | 10.17323/1814-9545-2015-3-246-282 | partial | true |  |
+| [google2026cloud](cards/run_2026_12r/google2026cloud.md) | Google | 2026 | Cloud Data Processing Addendum (Customers) |  | partial | corrected |  |
+| [hansard1807poorlaws](cards/run_2026_12r/hansard1807poorlaws.md) | House of Commons (Hansard) | 1807 | Poor-Laws Bill, HC Deb 19 February 1807 vol 8 cc865-921 |  | partial | corrected |  |
+| [humlum2025unequal](cards/run_2026_12r/humlum2025unequal.md) | Humlum, Anders; Vestergaard, Emilie | 2025 | The unequal adoption of ChatGPT exacerbates existing inequalities among workers | 10.1073/pnas.2414972121 | full | corrected |  |
+| [hyman2025how](cards/run_2026_12r/hyman2025how.md) | Hyman, Benjamin; Lahey, Benjamin; Ni, Karen; Pilossoph, Laur | 2025 | How Retrainable Are AI-Exposed Workers? | 10.59576/sr.1165 | partial | true |  |
+| [ivic2026building](cards/run_2026_12r/ivic2026building.md) | Ivic, Rebecca K.; Ratzan, Scott C.; Parker, Ruth M. | 2026 | Building health-literate artificial intelligence | 10.1038/s41562-026-02595-1 | abstract | corrected | abstract |
+| [japan2025act](cards/run_2026_12r/japan2025act.md) | Japan (Diet); text from e-Gov 法令検索, Digital Agency | 2025 | 人工知能関連技術の研究開発及び活用の推進に関する法律 [Act on Promotion of Research and Development, and Utilization |  | full | true |  |
+| [jcwyh2025shiyong](cards/run_2026_12r/jcwyh2025shiyong.md) | 教育部基础教育教学指导委员会 [MoE Steering Committee on Basic Education an | 2025 | 中小学生成式人工智能使用指南(2025年版) [Guide to Using Generative AI in Primary and Secondary Schools (202 |  | full | true |  |
+| [jcwyh2025tongshi](cards/run_2026_12r/jcwyh2025tongshi.md) | 教育部基础教育教学指导委员会 [MoE Steering Committee on Basic Education an | 2025 | 中小学人工智能通识教育指南(2025年版) [Guide to General AI Education in Primary and Secondary Schools (202 |  | full | corrected |  |
+| [kallaway2022knowledge](cards/run_2026_12r/kallaway2022knowledge.md) | Kallaway, Peter | 2022 | Knowledge for the people: Understanding the complex heritage of colonial education in Sout | 10.17159/2223-0386/2022/n28a2 | partial | corrected |  |
+| [kenya2025ai](cards/run_2026_12r/kenya2025ai.md) | Ministry of Information, Communications and the Digital Econ | 2025 | Kenya Artificial Intelligence Strategy 2025-2030 |  | partial | corrected |  |
+| [knaus2025why](cards/run_2026_12r/knaus2025why.md) | Knaus, Thomas | 2025 | Why AI matters for education—an exploration in seven arguments | 10.1007/s35834-025-00511-7 | partial | true |  |
+| [lazar2024automatic](cards/run_2026_12r/lazar2024automatic.md) | Lazar, Seth | 2024 | Automatic Authorities: Power and AI | 10.7551/mitpress/14962.003.0004 | partial | corrected |  |
+| [li2026accountability](cards/run_2026_12r/li2026accountability.md) | Li, Alex Chengyu | 2026 | Accountability arbitrage: ethical tensions in AI agent accountability infrastructure | 10.1007/s43681-026-01369-9 | partial | true |  |
+| [maas2022machine](cards/run_2026_12r/maas2022machine.md) | Maas, Jonne | 2022 | Machine learning and power relations | 10.1007/s00146-022-01400-7 | full | corrected |  |
+| [maas2025making](cards/run_2026_12r/maas2025making.md) | Maas, Jonne | 2025 | Making Sense of Digital Domination | 10.1609/aies.v7i2.31902 | full | true |  |
+| [mastercard2025unveils](cards/run_2026_12r/mastercard2025unveils.md) | Mastercard | 2025 | Mastercard unveils Agent Pay, pioneering agentic payments technology to power commerce in |  | full | true |  |
+| [mcti2025ai](cards/run_2026_12r/mcti2025ai.md) | Ministry of Science, Technology and Innovation (MCTI); Cente | 2025 | AI for the Good of All: Brazilian Artificial Intelligence Plan |  | partial | corrected |  |
+| [microsoft2024ai](cards/run_2026_12r/microsoft2024ai.md) | Microsoft; LinkedIn | 2024 | AI at Work Is Here. Now Comes the Hard Part (2024 Work Trend Index Annual Report) |  | full | corrected |  |
+| [microsoft2026products](cards/run_2026_12r/microsoft2026products.md) | Microsoft | 2026 | Microsoft Products and Services Data Protection Addendum (DPA) |  | partial | corrected |  |
+| [microsoft2026request](cards/run_2026_12r/microsoft2026request.md) | Microsoft | 2026 | Request information from human review in agent flows - Microsoft Copilot Studio |  | full | corrected |  |
+| [murdoch1912duties](cards/run_2026_12r/murdoch1912duties.md) | Murdoch, John | 1912 | My Duties: A Junior Moral Textbook, with an Address to Teachers |  | partial | corrected |  |
+| [openai2026data](cards/run_2026_12r/openai2026data.md) | OpenAI | 2026 | OpenAI Data Processing Addendum |  | full | true |  |
+| [openai2026services](cards/run_2026_12r/openai2026services.md) | OpenAI | 2026 | OpenAI Services Agreement |  | partial | corrected |  |
+| [phule1991slavery](cards/run_2026_12r/phule1991slavery.md) | Phule, Jotirao Govindrao; Patil, P. G. (trans.) | 1991 | Slavery (In the Civilised British Government under the Cloak of Brahmanism), trans. P. G. |  | partial | true |  |
+| [pi2026push](cards/run_2026_12r/pi2026push.md) | Pi, Yulu; Lichner, Lucas; Lee, Jae Woo; Xiao, Sijia; Zhang, | 2026 | Push and Pushback in Contesting AI: Demands for and Resistance to Accountability | 10.1145/3805689.3812323 | partial | corrected |  |
+| [rcrobodebt2023report](cards/run_2026_12r/rcrobodebt2023report.md) | Royal Commission into the Robodebt Scheme (Commissioner Cath | 2023 | Royal Commission into the Robodebt Scheme: Report, Volume 1 |  | partial | corrected |  |
+| [roodman2026reviewing](cards/run_2026_12r/roodman2026reviewing.md) | Roodman, David; Massenkoff, Maxim | 2026 | An evidence review of worker retraining (web post: Reviewing the evidence on worker retrai |  | partial | corrected |  |
+| [shapiro2026metacognitive](cards/run_2026_12r/shapiro2026metacognitive.md) | Shapiro, Hanne; Souto-Otero, Manuel; Watermeyer, Richard | 2026 | Metacognitive AI literacy: going beyond the AI skills gap agenda | 10.1080/17439884.2026.2652638 | abstract | true | abstract |
+| [snk1919dekret](cards/run_2026_12r/snk1919dekret.md) | Совет Народных Комиссаров РСФСР (Ульянов (Ленин), В.; Бонч-Б | 1919 | Декрет Совета Народных Комиссаров «О ликвидации безграмотности среди населения Р.С.Ф.С.Р.» |  | full | corrected |  |
+| [south2025authenticated](cards/run_2026_12r/south2025authenticated.md) | South, Tobin; Marro, Samuele; Hardjono, Thomas; Mahari, Robe | 2025 | Authenticated Delegation and Authorized AI Agents |  | partial | corrected |  |
+| [sporny2025verifiable](cards/run_2026_12r/sporny2025verifiable.md) | Sporny, Manu; Thibodeau Jr, Ted; Herman, Ivan; Cohen, Gabe; | 2025 | Verifiable Credentials Data Model v2.0 |  | partial | corrected |  |
+| [stephany2026ai](cards/run_2026_12r/stephany2026ai.md) | Stephany, Fabian; Teutloff, Ole; Leone, Angelo | 2026 | AI Skills Improve Job Prospects: Causal Evidence from a Hiring Experiment | 10.2139/ssrn.6097566 | partial | corrected |  |
+| [tk2020ongekend](cards/run_2026_12r/tk2020ongekend.md) | Tweede Kamer der Staten-Generaal, Parlementaire ondervraging | 2020 | Verslag Parlementaire ondervragingscommissie Kinderopvangtoeslag «Ongekend onrecht» (Kamer |  | partial | corrected |  |
+| [vaccaro2021contestability](cards/run_2026_12r/vaccaro2021contestability.md) | Vaccaro, Kristen; Xiao, Ziang; Hamilton, Kevin; Karahalios, | 2021 | Contestability For Content Moderation | 10.1145/3476059 | partial | corrected |  |
+| [visa2025introduces](cards/run_2026_12r/visa2025introduces.md) | Visa Inc. | 2025 | Visa Introduces Trusted Agent Protocol: An Ecosystem-Led Framework for AI Commerce |  | full | true |  |
+| [visa2026expands](cards/run_2026_12r/visa2026expands.md) | Visa Inc. | 2026 | CORRECTING and REPLACING Visa Expands Agentic Ready to Help Scale Trusted AI Commerce Glob |  | full | corrected |  |
+| [wp292018guidelines](cards/run_2026_12r/wp292018guidelines.md) | Article 29 Data Protection Working Party | 2018 | Guidelines on Automated individual decision-making and Profiling for the purposes of Regul |  | partial | true |  |
+| [yurrita2023disentangling](cards/run_2026_12r/yurrita2023disentangling.md) | Yurrita, Mireia; Draws, Tim; Balayn, Agathe; Murray-Rust, Da | 2023 | Disentangling Fairness Perceptions in Algorithmic Decision-Making: the Effects of Explanat | 10.1145/3544548.3581161 | partial | corrected |  |
