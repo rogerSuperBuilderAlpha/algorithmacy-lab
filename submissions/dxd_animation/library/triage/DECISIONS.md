@@ -540,3 +540,348 @@ defaults (D-c, D-d, D-e, D-f, D-h, D-i, D-j, D-k), and adding a drafted AI-use d
 sentence is true only after his revision. Both were uploaded to his Google Drive as Google Docs, with
 his text in black and Claude's in blue. The Drive links are not recorded here because this repository
 is public.
+
+## Run 3 (`dxda-lib-2026-12`, from 2026-12-02)
+
+On 2 Dec 2026 Roger asked: "use fable to do a full deep research overhaul of our paper and thesis,
+expanding the research base", then "use plan mode". Asked through four multiple-choice questions whose
+options I worded; the choices are his.
+
+| # | Question | His choice |
+|---|---|---|
+| R9 | How far may the overhaul go? | "Full rewrite" — as with Berthon v3: his introduction, thesis and model may change where the evidence calls for it; everything is marked. For this paper this replaces the standing rule "keep his wording; targeted edits only". |
+| R10 | Where does Fable work? | "Switch session" — Fable 5.2 subagents search, fetch, read and write cards under the 27 Oct guards; he switches the session to Fable before drafting, so the hand-written draft is Fable's. "Writing by hand" stays intact. |
+| R11 | Orchestration | "Agent waves" — about 12–14 Fable subagents, not a Workflow; writer ≠ verifier; lead hand-checks every card. |
+| R12 | Versions | "Both together" — PAPER_v2.md and COURSE_v2.md in the same pass; PAPER.md and COURSE_PAPER.md stay untouched for comparison. |
+
+Run 3 facets F14–F21 and G3, and claims p1–p7 (the propositions), are in `tools/build_index.py`. The
+registry now also reads the sibling P&T library (`wt-pt-animation`, 79 cards) and this worktree's cards.
+
+### Run 3, S3: the approved list (lead, 2026-12-02)
+
+Inputs: `RUN3_A.md`, `RUN3_B.md`, `RUN3_C.md` (Fable subagents; abstracts and records only). Ceiling 70
+new cards; approved **65**. Each cut names its reason. Pointers (registry hits) are not re-carded.
+
+| Facet | Approved for a card | Cut, and why |
+|---|---|---|
+| F14 (c1) | klein2007flexecution, kim2026discoverllm, lee2006shopping, vonhippel2016identifying, tack2026llms, bartosiak2026toward, bates1989design | lawson1997consumer, carlson2013goal (older consumer-goal work; Klein and Lee & Ariely carry the point); the three subagent skips |
+| F16 (c3, m6, p6) | pattabhiramaiah2026agentic, balaskas2026when, wu2026ads, lange2026unilateral, manzini2024should, abdollahpouri2020multistakeholder, wadi2026whom, hermann2026uncertainty, farmer2026artificial | chang2024dynamic, balaskas2026from (second paper from the same group; the first carries it) |
+| F20 (m4, p7) | may2014collocating, gamble2016transitions, beaudouinlafon2021generative, poornikoo2023model, stanton2002developing, hook2012strong, gentner1983structure, dewinter2024ergonomics, mckendree1991film | kruse2022how (overlaps Höök & Löwgren); subagent skips |
+| F15 (m3, p4) | perry2020investigating, perry2022impact, riggs2016development, bowden2021detecting, solomon2025assessing, ma2020take, balebako2015impact, powers2021examining, vallieres2016supporting, wang2023watch | kiesel2010control (task-switching review; one step removed from the proposition) |
+| F17 (m1, p2) | rauchfleisch2026toward, tang2025ads (also F16), lima2023blaming, lee2024one, gallegos2026labeling, eisend2020meta, carro2026human, ostinelli2024unintended | zelch2024user (overlaps Tang et al.), schreiner2026made (marketing disclosure; Gallegos and Eisend carry it) |
+| F18 (m2, p3) | kazemitabaar2024improving, wu2022ai, feng2026cocoa, ma2026zoro, yang2026what | yang2026task, oota2026do (agent-engineering, no user outcome), kim2026exploring (extended abstract), gang2026evaluating (low priority, author record unclear) |
+| F19 (m5, p5) | mizrak2026social, cheng2026sycophantic, batista2026rational, fernandes2026explaining, yazan2026decision, parmar2022designing, kramer2025tricking, cohn2024believing, bucinca2020proxy, colombatto2025influence, schimmelpfennig2025humanlike, kulms2019more (late find; both measures in one sample) | tang2026how, spillner2026linguistic (late finds; reserve) |
+| F21 (c4–c8) | joubertlaurencin2014andre (McLaren 1957, Note 10), century2022norman, frank2019frame, tschang2010outsourcing | matsunaga2020cooperation (Japanese full text; no reader); dobson2017norman → pointer unless the definition's history is in it |
+| G3 (m7) | cavez2026tellimation | — |
+
+**Pointers (registry hits, no new card):** mohanty2025what, salvi2026, kim2025, kasibatla2026, chen2026comparing,
+he2025plan, ibrahim2026training, and the pointer lists in RUN3_A/B/C.
+
+**Browser list (Roger's Chrome session or a loan; R2):** Thomas & Johnston 1981 (Internet Archive loan);
+anon1959film (*Film. Book 1*), anon1962craft (*Film Quarterly* McLaren lecture), thesen2020reviewing,
+lamarre2002animation, pinhanez2019personality; Kurian 2025 version of record (ScienceDirect CAPTCHA).
+Library copy only: Williams, Whitaker & Halas, Lamarre 2009, Wells, Furniss. Closed, no author copy:
+Silvio 2010 (*Journal of Linguistic Anthropology* 20(2), not the venue PAPER.md gives) and Silvio 2019.
+
+**Reruns owed:** OpenAlex legs for F20 q3–10 and 14 G3/F19/F21 legs (budget resets 00:00 UTC);
+Semantic Scholar 429s; Scholar Gateway ACCESS_DENIED on every call (3 runs running: a connector access
+problem, for Roger).
+
+**For the rewrite (wrong facts in PAPER.md, flagged not fixed):** §4.4 "never on an interface" (May &
+Gamble ran five interface experiments, RUN3_A); the McLaren sentence is a paraphrase of a January 1957
+text (Joubert-Laurencin 2014), not a 1968 source; Silvio 2010's venue.
+
+### Run 3, R13: pause for Fable (2026-12-02, evening)
+
+All three batch-2 Fable writers stopped on "You've hit your Fable limit · resets Dec 9 at 2pm
+(America/New_York)" (HTTP 429). Asked whether to continue on Opus, Roger chose **"Wait for Fable"**:
+run 3 pauses until 9 Dec, 2 pm, then resumes on Fable. R10 stands unchanged. Research and both drafts
+must fit 9–15 Dec (COURSE_v2 due 15 Dec).
+
+### Run 3, resumed 2026-12-03 (lead)
+
+- **Fable available again** (a probe answered at 08:00 ET, 3 Dec), so R13's wait ended early; S5 batch 2 resumed
+  with Fable writers W5–W9 (27 cards: 15 unwritten from batch 2 plus the 12 fetched through Bentley) and verifier V-B
+  for the 6 cards written before the pause.
+- **S2 reruns, 3 Dec:** the 6 arXiv legs that failed with HTTP 429 reran over https (60 hits, 24 new). OpenAlex still
+  answers 429 (daily budget; `retry-after` about 11 h) and Semantic Scholar's unauthenticated pool answers 429; their
+  123 failed legs stay owed.
+- **Triage of the 24 new arXiv hits (titles and abstracts only):**
+  - **ai2026llmadbench** (arXiv 2609.32533) → **card** (#66 of the 70 ceiling), F16/F17: 18,000+ human pairwise
+    judgments of ad placement in LLM answers, under two disclosure conditions; serves c3 and p2.
+  - yang2026realworldshop (arXiv 2609.38974) → pointer only: its "users" are a simulator built to reveal and revise
+    constraints, so it assumes c1's moving goal rather than measuring it. Useful only as evidence that benchmark
+    designers build that assumption in.
+  - landerberg2026trust (arXiv 2604.22417) → pointer, F19 reserve: qualitative, N = 27, Snapchat My AI.
+  - The other 21 are off topic (physics, MPI, character pose transfer, general advertising CTR).
+- **Ostinelli 2024** is not held by Bentley (Wiley showed abstract only; no Primo record): interlibrary loan or an author
+  copy. Its card waits.
+
+**Correction (lead, 2026-12-03, from CRITIC_3 §3):** the run-3 S3 entries above that list "Silvio 2010's venue" as a
+wrong fact in PAPER.md ("not the venue PAPER.md gives") are wrong. PAPER.md prints no venue for Silvio 2010; its
+reference list has only Silvio (2019), and Note 9 mentions 2010 without a venue. If the rewrite cites the article,
+the cards give *Journal of Linguistic Anthropology*, 20(2), 422–438 (`silvio2010animation`). The entries are left as
+written above.
+
+### Run 3, S9 gap check → carding decisions (lead, 2026-12-03)
+
+From `GAP_CHECK_3.md`, "Hits the lead may want carded" (records and abstracts as the gap checker read them):
+
+| key | DOI | decision | why |
+|---|---|---|---|
+| jiang2026design | 10.1186/s41235-026-00724-y | **card** (open access) | nearest prior on m7's selection move: viewer task → capacity limit → technique, offered as hypotheses; a reviewer will set it beside P1–P7 |
+| novick2011communicative | 10.1145/2038476.2038478 | **card** (ACM; browser) | first function-by-animation-type matrix for interfaces; falsifies any loose wording of m7 |
+| zachary1986cognitively | 10.1207/s15327051hci0201_2 | **card** (T&F; Bentley) | needs → technique in decision support; the HF precedent for the competency-selects-technique logic |
+| garciagarcia2018seeing | 10.1080/07370024.2018.1453815 | **card** (T&F; Bentley) | eight experiments in which motion raised the attributed performance of an automatic system, even when performance fell: direct evidence for P5's first half |
+| grella2026signal | arXiv 2608.10689 | pointer | contrast case for c9 (motion grammar for agent state, against character); sole-author preprint, no user study |
+| avilamunoz2021communicative | 10.12840/issn.2255-4165.030 | stays reserve R5 | secondary account of Novick; read Novick itself |
+
+With these four, run 3 holds 69 of its 70-card ceiling. They are owed before drafting (S5–S7 for four cards).
+
+### Run 3, S10 thesis-brief rulings (Roger, 2026-12-03)
+
+Roger's answers to RUN_REPORT.md, "S10 — thesis brief", §10:
+
+- **R14, propositions.** Split P2–P5 into about eleven propositions, each with its own evidence status, within the 10,000-word limit.
+- **R15, P7.** Keep P7 with a new outcome that does not presume P1–P4 (for example, designers' agreement on technique selection, or the legibility of their designs). Cite `may2014collocating` (designers did not adopt the published account).
+- **R16, opening.** Keep the raincoat-to-umbrella opening, reframed as goal formation during the search, with the c1 sources behind it (`lee2006shopping`, `bates1989design`).
+- **R17, "intuitive".** Row 3 keeps "intuitive governance tracking" as Roger's coined term; the text says it is a name, not an empirical claim about intuition.
+
+**Fetch, 3 Dec (S4 for the four owed cards):** jiang2026design (open access, publisher); novick2011communicative (ACM DL, version of record); zachary1986cognitively (EBSCOhost via Bentley; a scan, OCR layer added); garciagarcia2018seeing (EBSCOhost via Bentley; T&F not licensed, UCL copy down). Provenance in each `pdfs/<key>/provenance.txt`.
+
+### Run 4, Gemini intake: ruling R18 and the card list (2026-12-03)
+
+**R18 (Roger, 3 Dec).** On the Gemini report (`triage/GEMINI_TRIAGE.md`), asked how many leads to card against
+run 3's one remaining slot: "run them all and treat the same way as everything else." Read as follows. Every new
+main-table lead is carded in a new run, **dxda-lib-2026-12b** (run 4), and goes through S4 fetch, S5 writer, S6 verifier
+(not the writer) and S7 hand-check before indexing, as in run 3. Run 3's ceiling of 70 is unchanged. Run 4's
+ceiling is the list below. Nearest misses and quarantined works are resolved and logged as pointers, unless a
+card makes one load-bearing. This supersedes the triage tiers in `GEMINI_TRIAGE.md`, which stay as a reading of
+priority. Q10 books (Thomas & Johnston, Williams) still need a library copy; no card is written from Gemini's
+locators, which came from unauthorised copies.
+
+Records resolved by the lead on Crossref, arXiv and the PMC id converter (2026-12-03). The records correct
+Gemini in places: Schilke & Reimann is *OBHDP* 2025, not an NSF manuscript; Purcell et al. is *iScience* 2025;
+Shah et al. is *ACM TWeb* 2025; Kosch et al. is *TOCHI* 2022. Gemini's unnamed items resolve to Holland & Neyedli
+2025, Yan 2026, Ma et al. 2025, Wen et al. 2026, Kaur Nagpal & Cotte 2026, Popowski et al. 2026, Navajas Fernández et al.
+2026 and Dissanayake et al. 2026.
+
+| # | key | record | Q | note |
+|---|---|---|---|---|
+| 1 | zhu2025automated | arXiv 2506.00073 (v4) | Q1 | simulation only |
+| 2 | hamman2010self | 10.1257/aer.100.4.1826 | Q1 | |
+| 3 | wheeler2026what | arXiv 2611.09730 | Q1 | stated preferences |
+| 4 | schelble2026human | 10.1177/15553434261434613 | Q1 | |
+| 5 | baker2013data | FAA report GMU-TR-2012-06 rev. 2; rosap.ntl.bts.gov/view/dot/62280 | Q1 | no DOI |
+| 6 | lee2018understanding | 10.1177/2053951718756684 | Q1 | |
+| 7 | kellij2025judging | 10.31234/osf.io/dyxam_v1 | Q2 | preprint |
+| 8 | roethlingshoefer2026whats | arXiv 2611.21379 | Q2 | |
+| 9 | olszewski2024designing | arXiv 2404.00634 (v2) | Q2 | |
+| 10 | mao2026how | arXiv 2609.09713 | Q2 | |
+| 11 | kosch2022placebo | 10.1145/3529225 (arXiv 2204.04935) | Q2 | |
+| 12 | ma2025effect | 10.3389/fcomp.2025.1531976 | Q2 | |
+| 13 | yan2026anthropomorphic | 10.3389/fpsyg.2026.1896807 (PMC13574978) | Q2 | |
+| 14 | gielniak2011generating | 10.1109/roman.2011.6005255 | Q3 | IEEE; Bentley |
+| 15 | dragan2015effects | 10.1145/2696454.2696473 | Q3 | |
+| 16 | mumaw2001analysis | ISAP 2001 proceedings; no DOI | Q3 | journal version 10.1518/001872007x196685 is a pointer |
+| 17 | bjorklund2006mode | 10.1207/s15327108ijap1603_2 | Q3 | |
+| 18 | bartlett2018no | 10.1177/0018720818802961 | Q3 | |
+| 19 | bogunovich2011effects | 10.1145/1978942.1979404 | Q3 | |
+| 20 | iqbal2008effects | 10.1145/1357054.1357070 | Q3 | |
+| 21 | bansal2019updates | 10.1609/aaai.v33i01.33012429 | Q3 | |
+| 22 | holland2025influence | 10.1177/10711813251367370 (PMC12646391) | Q3 | |
+| 23 | ostinelli2024unintended | 10.1002/jcpy.1416 | Q4 | already owed; ILL |
+| 24 | luo2019frontiers | 10.1287/mksc.2019.1192 | Q4 | |
+| 25 | schilke2025transparency | 10.1016/j.obhdp.2025.104405 | Q4 | |
+| 26 | anonymous2026evaluating | openreview.net/pdf/59ee8682ffec7bd24e746e79a784d70d605298c7.pdf | Q4 | anonymous submission; no DOI |
+| 27 | vasconcelos2023explanations | 10.1145/3579605 | Q4 | |
+| 28 | liu2023evaluating | 10.18653/v1/2023.findings-emnlp.467 | Q4 | |
+| 29 | jakesch2023cowriting | 10.1145/3544548.3581196 | Q4 | |
+| 30 | kaurnagpal2026human | 10.1002/mar.70174 | Q4 | |
+| 31 | he2025plan | 10.1145/3706598.3713218 | Q5 | |
+| 32 | hancock2020ai | 10.1093/jcmc/zmz022 | Q5 | |
+| 33 | jakesch2019ai | 10.1145/3290605.3300469 | Q5 | |
+| 34 | jakesch2023human | 10.1073/pnas.2208839120 | Q5 | |
+| 35 | mieczkowski2021ai | 10.1145/3449091 | Q5 | |
+| 36 | liu2022will | 10.1145/3491102.3517731 | Q5 | |
+| 37 | purcell2025writing | 10.1016/j.isci.2025.114092 (PMC12765382) | Q5 | |
+| 38 | navajasfernandez2026through | arXiv 2603.18868 | Q5 | |
+| 39 | dissanayake2026looks | arXiv 2610.27801 | Q5 | |
+| 40 | amershi2019guidelines | 10.1145/3290605.3300233 | Q6 | |
+| 41 | colusso2017translational | 10.1145/3064663.3064667 | Q6 | |
+| 42 | colusso2019translational | 10.1145/3290605.3300231 | Q6 | |
+| 43 | gray2023scaffolding | 10.1145/3563657.3596111 | Q6 | |
+| 44 | avilamunoz2023principles | *New Design Ideas* 7(2); sciencevalue.udit.es article 1061 | Q6 | no DOI found |
+| 45 | chilana2015user | 10.1145/2702123.2702412 | Q6 | |
+| 46 | grella2026signal | arXiv 2608.10689 | Q7 | was pointer; carded under R18 |
+| 47 | avilamunoz2021communicative | 10.12840/issn.2255-4165.030 | Q7 | was reserve R5; carded under R18 |
+| 48 | bates1994role | 10.1145/176789.176803 | Q7 | |
+| 49 | harrison2011kineticons | 10.1145/1978942.1979232 | Q7 | |
+| 50 | kahneman2009conditions | 10.1037/a0016755 | Q8 | |
+| 51 | hogarth2015two | 10.1177/0963721415591878 | Q8 | |
+| 52 | hogarth2003deciding | 10.2139/ssrn.394920 | Q8 | open working-paper version of Gemini's "Hogarth 2005" chapter; the chapter is a pointer until a record is found |
+| 53 | devito2021adaptive | 10.1145/3476080 | Q8 | |
+| 54 | cotter2022practical | 10.1177/14614448221081802 | Q8 | |
+| 55 | sharma2023it | 10.1145/3544548.3580709 | Q8 | |
+| 56 | dogruel2021development | 10.1080/19312458.2021.1968361 | Q8 | |
+| 57 | zarouali2021recommended | 10.1016/j.tele.2021.101607 | Q8 | |
+| 58 | sotero2026development | 10.1016/j.techsoc.2026.103237 | Q8 | |
+| 59 | harteis2013intuitive | 10.1016/j.edurev.2013.02.001 | Q8 | |
+| 60 | popowski2026people | arXiv 2601.18966 | Q8 | |
+| 61 | trippas2024re | 10.1145/3627673.3679588 | Q9 | |
+| 62 | shen2016asymmetric | 10.1017/s1930297500003065 | Q9 | |
+| 63 | shah2025using | 10.1145/3732294 | Q9 | |
+| 64 | yang2026realworldshop | 10.18653/2026.findings-emnlp.740 | Q9 | was pointer; carded under R18 |
+| 65 | guo2025vogue | arXiv 2510.21151 | Q9 | |
+| 66 | wen2026made | 10.1080/10447318.2026.2719171 | Q9 | |
+
+Q10: no new card. Silvio 2010 and 2019 are held; Thomas & Johnston and Williams need library copies.
+
+**R19 (Roger, 3 Dec, evening).** "use opus 5.5 if you hit fable limits." Amends R10 for subagents: a search, fetch,
+writer or verifier step that hits a Fable usage limit is rerun on Opus 5.5, and the card's Verification section names
+the model. The writer and verifier of one card stay different agents. Drafting by hand in the main session is not
+covered by this ruling.
+
+## Delegated decisions, 4 Dec 2026 (lead, Claude Opus 5.5)
+
+Roger, 4 Dec, on the open list in the lead's report of 3 Dec night: "do research and make the best decision". Each
+decision below is the lead's under that delegation. Roger can reverse any of them; a reversal is recorded as a new ruling.
+
+**D1. Drafting model: draft on Opus 5.5, starting now.** Replaces R10's clause that Roger switches the session to Fable
+before drafting. Reasons: the course is due 15 Dec and Fable is limited until 9 Dec 2pm ET, which would leave about five
+days for two full rewrites and Roger's read-aloud, the last gate. Waiting buys a different drafting model, not a check:
+the 29 Sep Pangram test scored Claude's prose as machine-made whatever the model, so the protection is the marked
+`[NEEDS: …]` places and Roger's read-aloud, and both need time. Everything else in R9–R17 stands: the draft is written
+by hand in the main session; no subagent writes prose.
+
+**D2. Commit locally, at the end of each stage; never push.** Settles the conflict between the repo CLAUDE.md (commit
+after every step) and the global rule (commit only when asked) for this branch. A local commit is reversible and
+protects about 220 cards of uncommitted work in a worktree whose stash stack is shared with other sessions. Pushing,
+merging and any PR stay Roger's call. Before each commit the staged diff is scanned for secrets, and no PDF enters the repo.
+
+**D3. P5's line: García García (2018) and Bhat (2025) go together, under the system's manner, not under character.**
+Both vary only how unchanged output arrives (one word or one step at a time against all at once), and neither interface
+has a persona. García García's authors rejected a human-likeness account on one study of 16 (`garciagarcia2018seeing`,
+locus 10). Filing Bhat under character and García García elsewhere would split two like cases. So P5(a) is stated over
+*manner* (the S10 brief's word: persona, apparent thought, a process shown working), and character is one kind of
+manner. Consequence for row 1: a visible passage between states can raise a rating without informing (García García, m1
+use), so P2 is tested on attribution accuracy against a known source, with ratings reported beside it.
+
+**D4. The six uncarded run-4 leads.** Card two; leave four as pointers.
+- Card `kahneman2009conditions` (Bentley, through Roger's Chrome): R17 names "intuitive governance tracking" as a coined
+  term, and the standard account of when intuition can be trusted is the work the naming sentence must stand beside.
+- Card `gielniak2011generating` if an author copy or a Bentley route is found: it is the robot work that generates
+  anticipation, the technique row 3 adapts. If neither is found, it stays a pointer.
+- Pointers only: `hogarth2003deciding` (Hogarth's own later statement, `hogarth2015two`, is carded); `avilamunoz2021communicative`
+  (a secondary account of Novick et al. 2011, which is carded); `anonymous2026evaluating` (an anonymous submission under
+  review, which a submitted paper should not rest on); `ostinelli2024unintended` (an interlibrary loan would not arrive
+  in time for 15 Dec, and the request is Roger's to make).
+
+**D5. Q10 books: no library copies needed.** Silvio (2019) and Silvio (2010) are held and carded. Thomas and Johnston
+(1981) stays cited only as Lasseter (1987) and Chang and Ungar (1993) quote it, as `../COURSE_PAPER.md` already says;
+no page of it is cited. Williams is not cited. Gemini's Q10 page numbers are never used.
+
+**D6. Run 5 (`dxda-lib-2026-12c`), ceiling 15.** The OpenAlex screen found evidence against P2, P4 and P5 as drafted;
+a draft that does not meet it would overstate. Carded through S4–S8 like every other run, on Opus 5.5 (R19):
+- Against or testing a proposition: Pak 2024 (P5), Zhang & Abdullah 2026 (P5), Krämer 2025 IVA (P5), Knor 2026 (P2, P4),
+  Bo 2025 (P4, P5), Zindulka 2026 (P2), Konopka 2026 (P5), Gómez 2024 (P5).
+- Needed for a claim of novelty or a comparison condition: Lachman 1997 (m7, c9; checked before any gap sentence),
+  Kruse 2022 (P7), Wallat 2025 (row 1, label faithfulness), Sharma et al. 2022 "Romancing the Algorithm" (Q8).
+- From D4: Kahneman & Klein 2009, Gielniak & Thomaz 2011.
+- One slot is spare. The other shortlist entries and the near misses stay in `triage/SCREEN_openalex_rerun.md`.
+
+**D7. PAPER.md line 235 (§6), flagged for v2; not a wrong fact, an overreach.** "P4 bets on an explicit cue about the
+rule doing what motion cues did not" overstates. Its first clause is right: neither read test found an anticipatory cue
+that raised accuracy (Szafir et al., 2014; Takayama et al., 2011). But motion shaped for the watcher's inference has
+sped correct inference: legible against predictable motion cut coordination time by 33%, with 17 of 18 participants
+faster (Dragan, Bauman, Forlizzi & Srinivasa, 2015, §5.1, p. 6; `dragan2015effects`, loci 12 and 17). That study
+measured speed to a correct inference, not accuracy, and changed no rule. v2 narrows the clause to accuracy and cites
+Dragan et al. (2015) as a contrast. This entry goes into `CHANGES_v2.md`.
+
+**D8. Semantic Scholar legs.** The API still returned 429 at 05:40 ET on 4 Dec. A background loop retries every
+20 minutes and runs the 54 owed legs when the API answers. The draft does not wait for them; any hit that bears on a
+claim is screened and, if it matters, reported to Roger before the draft is final.
+
+## R20–R22 (Roger, 4 Dec 2026, on the paper plan)
+
+Plan: ~/.claude/plans/agile-prancing-flamingo-of-d2b974b1-0aac-4a41-abdb-b727e474cfbb.md (approved).
+- **R20.** Write COURSE_v2 and PAPER_v2 together (R12 stands). The course paper follows the PHD1750/HF700 Final
+  Scholarly Paper requirements: six sections (Introduction; Relevant Theoretical Foundations; Analysis and
+  Synthesis; Implications; Connection to Research Agenda; Conclusion), APA, 10–15 pages of body text.
+- **R21.** "Algorithmacy is the foundational framework for DXD." The paper argues that deciding through the
+  intermediary is predominantly an animation problem rather than a text problem, then shows how that takes up the
+  course's topics.
+- **R22.** The research-agenda section is written into the paper and connects to both the Algorithmacy dissertation
+  and the Spaces in the Stream programme; Roger's PHD1750 proposal v2 ("Spaces in the Stream: How People See AI",
+  ~/Downloads/PHD1750 Paper Proposal v2.pdf) goes into it, reframed from text to animation.
+- Run 6 (`dxda-lib-2026-12d`, ceiling 9) cards the proposal's sources the paper will cite.
+
+## R23 (Roger, 4 Dec 2026, on the review package's D2)
+
+Verbatim: "animation means pixelated images telling a story.  the way the user enages is through an image, even when its an image of text.  how that text is displayed, in what order, with what content is animation.  write up both papers. the ournal article AND the paper that confroms to teh course requiremetns"
+
+Applied: the thesis defines animation as a sequence of rendered images that tells a story; text on a screen is an image of text; display, order and content are together the animation. The "no seat for the pacer" argument is withdrawn (SYNTHESIS B1). Both papers rewritten as v3. Open decisions D1, D3, D4, D5 proceed on SYNTHESIS's recommended options and are flagged in the drafts: D1 [NEEDS]; D3 option (c), bounded compatible update with the cue as auxiliary, the "passes Hunt 2026b's test" claim dropped; D4 the R17 names kept, Paper 2's divergence flagged; D5 [NEEDS], study described as a course-scale test, not the triad test.
+
+## R24 (Roger, 4 Dec 2026, on D1, D4, D5)
+
+Verbatim: "the one i attacehd is the approved one.  algorithmacy is navigating opaque, cooptive, irreducibly triadic environments.  DXD is a concept for this paper, not the dissertation and its derivatvie of algorithmacy."
+
+Applied: D1 — the attached PHD1750 Paper Proposal v2 (Spaces in the Stream) is the approved proposal; Note 11 withdrawn. D4 — algorithmacy defined as navigating opaque, co-optive, irreducibly triadic environments, in both papers; the Paper 2 divergence flag withdrawn. D5 — DXD is this paper's concept, derived from algorithmacy, not a dissertation paper; the "design arm of my dissertation" sentence and its [NEEDS] withdrawn.
+
+## Run 7 (`dxda-lib-2026-12e`), S3 approvals (lead, 4 Dec 2026)
+
+### F23 (`triage/RUN7_A.md`)
+
+- **Approved as new cards (15):** ranks 1–15. Pre-approved targets: Rayner 2016, Epstein & Robertson 2015, Ursu 2018, Harvey & Walker 2018, Kang & Muter 1989, Berney & Bétrancourt 2016, Spanjers 2012, Huff et al. 2012, Zhou et al. 2025, Tversky et al. 2002, Guo et al. 2023, Hur et al. 2026, Ploetzner et al. 2021, Simons & Rensink 2005, Masson 1983. Order of carding follows rank. Rows that cut against P0/P4b/P5b (Ursu, Huff, Tversky) are carded *because* they cut against; the cards must state the direction from the text, not from the triage guess.
+- **Skipped:** rank 16 `lee2006using` (manner/emotion, not comprehension or choice).
+- **Upgrades (4):** U1 `zacks2009segmentation` (local text ~/phd1750-litreview/texts/zacks2009.txt); U2 `zhu2026just` (local text ~/phd1750-litreview/texts/zhu2026.txt); U3 `sun2026when`, one card naming both the CHI EA record 10.1145/3772363.3798613 and arXiv:2606.25489, loci from the arXiv text, with the card saying which version each locus comes from; U4 `xiao2025streaming` from arXiv:2504.17999 (the Spaces note's full-text claim is not backed by a held text, so it is carded here).
+- **Pointers:** steyvers2025large, fernandes2026explaining, salvi2026, tan2026impact, gonzalez1996does.
+- **Open item 1** (OpenAlex/S2 rerun) is queued for 00:15 GMT 5 Dec (task bpr6nxk3o); hits are screened as a supplement, not a re-triage.
+- **Git (open item 5):** standing ruling D2 (local commits, never push) governs this run over the repo CLAUDE.md push rule.
+
+### F24 (`triage/RUN7_B.md`)
+
+- **Approved as new cards (8):** ranks 1–8: cain2005dirt, loewenstein2011limits, sah2019understanding, inderst2012competition, benshahar2014more (ch. 4), qin2026when, inderst2012how, cain2011when. These are the conflicted-advice and disclosure rivals the papers do not yet name.
+- **Held in reserve (ceiling):** ranks 9–12 (peer2021improving, lacko2010failure, hong2026user, park2026awareness) — carded only if the run ends under its ceiling of 50; ranks 13–14 skipped.
+- **Upgrades (2):** U1 bernheim1986common (the research note is "reconstructed from working knowledge"; it must not be cited until this upgrade is read); U2 luguri2021shining (OA). U3 hargittai2020black is held at full text in monograph → pointer, not upgrade.
+- **Pointers that bear on P2a and must reach the review:** salvi2026, wadi2026whom, tang2025ads, wu2026ads, loewenstein2014disclosure, plus the 46 keys in RUN7_B's pointer list.
+- Running tally against the run ceiling of 50: F23 15 + 4, F24 8 + 2 = 29.
+
+### F25 (`triage/RUN7_C.md`)
+
+- **Approved as new cards (9):** ranks 1–8 (sorkin1985systems, berger2026beyond, stanislaw1999calculation, sarter1995how, endsley1995out, marusich2026human, benk2026same, endsley1995toward) and rank 12 peters2025interacting (it cuts against vigilance notices, which the review must weigh against vicente2026warning-type evidence).
+- **Reserve:** ranks 9–10 (Wickens et al. 2003 SEEV; Wickens 2002). **Skip:** rank 11 Green & Swets 1966 (book; Stanislaw & Todorov 1999 carries the computations the study needs).
+- **Upgrades:** none this run. U1 norman1986cognitive needs the CRC e-book chapter (Bentley coverage unchecked) → owed in POINTERS; U2 mosier1998automation skipped.
+- Tally: F23 15+4, F24 8+2, F25 9 = 38 of the ceiling of 50; F26–F29 get at most 12.
+
+### F26 (`triage/RUN7_D.md`)
+
+- **Cards approved (3):** lachman1997animist (novelty check, F29's anchor; MIT DSpace needs Roger's browser), rayner1998unspaced (spaces removed → rate fell; ScienceDirect CAPTCHA → Roger or ILL, never attempted), kaplin1999puppet (card if a copy can be had; else pointer).
+- **Upgrades:** U1 silvio2019puppets (ch. 1 with notes) and U2 silvio2010animation approved, owed to the browser list: they settle where the definition the papers attribute to Silvio actually appears (p. 52 is the last page of ch. 1; neither record contains the words). Until read, the papers should cite the definition "as quoted in Stark, 2024".
+- **U3 thomas1981illusion: D5 governs** (cited only through Lasseter 1987 and Chang & Ungar 1993; no copy). The brief's "prefer upgrades" yields to D5. U4 lamarre2009anime skipped (not cited).
+- **Correction to D5's wording:** D5 says Silvio 2019 and 2010 are "held and carded"; they are carded at metadata and abstract depth only, not held in full. D5's conclusion for Thomas & Johnston stands; for Silvio it is superseded by U1–U2 above.
+- **Pointers:** saenger1997space (history only), stark2024principles and burrell2016how (both full_text in the monograph library). Those two cards confirm PAPER_v3/COURSE_v3 §1 Note 3: the sources say "activities" (Stark & Vanden Broeck, abstract) and "technical illiteracy" (Burrell, abstract), not "behaviors" and "technical specialization". Already flagged in Note 3 (F7–F10); the review restates it as a confirmed wrong fact.
+- **Metadata fixes owed (no copy needed, S8):** thomas1981illusion subtitle and publisher (Abbeville, OL4266737M); lamarre2009anime subtitle (OL24115832M).
+- **Git:** RUN7_B/C paraphrase D2 as "commit nothing"; D2 is "commit locally per stage, never push". Lead commits at stage end.
+- Tally: 38 + 3 = 41 of 50; F27–F29 get at most 9.
+
+### F27 (`triage/RUN7_E.md`)
+
+- **Cards approved (4):** hale2026ai (P6, AI mediator), erlei2022for (P6/P3b, counterparts refuse or tax an AI delegate), yildirim2023investigating (P7, guideline use), biswas2026belief (P4c and §7.5, belief updating at about half the Bayesian rate).
+- **Reserve:** nolteernsting2025european (ranking-transparency rules), li2026learning, kobiella2025when (counter to hale).
+- **Pointers that the review must use:** alavi2026when (monograph and dxdfound, full_text: seller-side inference recovers willingness to pay "nearly one-for-one", slope 1.00; leakage "cannot be mitigated at the prompt level", p. 1) and liu2026sovereignnegotiation (dxdfound, full_text v2: agents disclose the principal's reservation value). These are direct evidence against P3b's "untested" status; P3b wording is Roger's call. zhu2026choose stays a pointer (main text read).
+- Tally: 41 + 4 = 45 of 50; F28–F29 get at most 5.
+
+### F28 (`triage/RUN7_F.md`)
+
+- **Cards approved (2):** choi2026im (CC BY; screen-reader and voice users of ChatGPT; bears on R23's "image" wording) and halbauer2022brand (closed; voice-shopping order effects; browser list; swap to reserve R4 sollfrank2026 if Bentley fails).
+- **Pointers the review uses:** zhu2025automated (agent-to-agent sales; buyer agents reveal budgets; P3b), schimmelpfennig2025humanlike (culture), jones2026animating (Silvio's animation applied to voice). 
+- Owed to the SEARCH_LOG: Consensus legs from RUN7_E and RUN7_F (lead logs at S10).
+- Tally: 45 + 2 = 47 of 50; F29 gets at most 3.
+
+### F29 (`triage/RUN7_G.md`, novelty check)
+
+- **Lachman 1997 obtained** (MIT Media Lab IC group's open copy; DSpace refused with 429, not bypassed). Stored as `lachman1997animist` with sha256 0a43e880…; text layer decoded (29-code-point shift). Lead hand-checked the two decisive p. 36 passages ("negotiates with the site-based agent", "how much it wanted to reveal about its user") and the citation of Gonzalez 1996 in the decoded layer: all present. Card approved in F26; to be written now.
+- **Cards approved (3):** gonzalez1997animation (Wiley; browser list), jaiswal2026decision (open preprint), henzluehrmann1989pilot (SAGE; browser list), in place of dessart2011showing (title only), because "the one test" sentence should die on a text read in full, not an abstract. Dessart → reserve.
+- **Verdicts adopted for the review (to be re-checked when the cards are read):** PAPER l. 97 "the one test against decisions" dies as worded; l. 113 and 115 narrow (Lachman's user agent negotiates with a site agent and chooses how much to reveal); l. 133 and 205 / COURSE l. 172 precedent lists narrow (add Lachman, González & Kasper); the final "I found none" clause survives with all three terms.
+- Tally: 47 + 3 = 50 of 50. Ceiling reached; further items go to POINTERS (owed).

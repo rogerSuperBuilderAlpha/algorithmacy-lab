@@ -68,3 +68,88 @@ Copies obtained and not listed here: `weinmann2016digital` (seed row 23) and `jo
 (HAL), `chevalier2016animations` (HAL). Struck from the list. Still 403 to scripts but listed as open
 copies a browser can reach: `ash2018digital` (Durham repository accepted MS), `magliano2011impact`
 (PMC3208769), `siles2019mutual` (OUP PDF), `lipshitz2001taking` (UCF STARS).
+
+## Run 3 (`dxda-lib-2026-12`, 2026-12-02): works only the author can open
+
+The S4 fetcher (Fable, through the author's Chrome session) found no institutional sign-in at any
+publisher. Signed in through the library proxy, these should open. Save each PDF to
+`~/iit-playground/dxd_animation_local/inbox/`.
+
+| key | DOI | why it matters | blocked by — outcome |
+|---|---|---|---|
+| lee2006shopping | 10.1086/504136 | c1: goals formed during shopping (the moving goal's best candidate) | paywall (OUP) — **got 3 Dec**: OUP via Bentley proxy |
+| klein2007flexecution | 10.1109/mis.2007.4338498 | c1: goals revised during execution (NDM) | IEEE login — **got 3 Dec**: IEEE, Institutional Sign In |
+| pattabhiramaiah2026agentic | 10.1177/00222429261481116 | c3, m6: agentic commerce, the triad's interested intermediary | paywall (SAGE) — **got 3 Dec**: SAGE via proxy (online first) |
+| farmer2026artificial | 10.1080/08853134.2026.2688067 | c3: AI agents in selling | paywall (T&F) — **got 3 Dec**: T&F via proxy |
+| perry2020investigating | 10.1177/1071181320641307 | p4: cueing and interruptions in change detection (the one supportive result) | paywall (SAGE) — **got 3 Dec**: SAGE via proxy |
+| perry2022impact | 10.1177/1071181322661398 | p4: the same cue failing under natural interruptions | paywall (SAGE) — **got 3 Dec**: SAGE via proxy |
+| powers2021examining | 10.1177/00187208211009010 | p4: interruptions at breakpoints (change between moves) | paywall (SAGE) — **got 3 Dec**: SAGE via proxy |
+| bowden2021detecting | 10.1177/00187208211037188 | p4: detecting a single automation failure | SAGE: readable online, download blocked — **got 3 Dec**: SAGE via proxy |
+| ma2020take | 10.1080/10447318.2020.1860514 | p4: two-stage warnings before takeover | paywall (T&F) — **got 3 Dec**: EBSCOhost (T&F itself not licensed) |
+| ostinelli2024unintended | 10.1002/jcpy.1416 | p2: the prospect of an explanation breeds an illusion of understanding | paywall (Wiley) — **not held by Bentley** (Wiley abstract only; no Primo record): interlibrary loan |
+| bates1989design | 10.1108/eb024320 | c1: berrypicking, a query that evolves | paywall (Emerald) — **got 3 Dec**: author's HTML copy, UCLA page (no page numbers; Emerald not licensed) |
+| mckendree1991film | 10.1109/hicss.1991.183959 | m4: film technique in interface design | IEEE login — **got 3 Dec**: IEEE, Institutional Sign In |
+| parmar2022designing | 10.1007/s10458-021-09539-1 | p5: empathic agents | Springer paywall; PMC copy behind reCAPTCHA — **got 3 Dec**: PMC author manuscript, not version of record (Springer not licensed) |
+
+**3 Dec 2026, Bentley session (Claude in Roger's Chrome):** 12 of 13 now held in
+`~/iit-playground/dxd_animation_local/pdfs/<key>/` with `provenance.txt`, each logged in `FETCH_LOG.tsv`.
+Two are not the version of record (Parmar: PMC author manuscript; Bates: author's HTML, cite by section).
+Ostinelli 2024 is the one still missing; it needs interlibrary loan or an author copy.
+
+**Added 3 Dec (S7):** cheng2026sycophantic, *Science* version of record (10.1126/science.aec8352; three experiments, N = 2,405 per its Crossref abstract). Bentley does not license *Science* (the proxy passes through to science.org). The card cites the arXiv v1 preprint that was read (two experiments, N = 1,604). Interlibrary loan or an author copy.
+
+## Run 7 (`dxda-lib-2026-12e`), F23, 4 Dec 2026
+
+Bentley session in Chrome. Held: rayner2016so, harvey2018reading (SAGE), kang1989reading (T&F), masson1983conceptual (Springer), berney2016does (ScienceDirect article HTML; no page numbers). Chrome then blocked further script-triggered downloads on ScienceDirect and ACM, so two licensed items wait for one click by Roger:
+
+| key | DOI | for | route |
+|---|---|---|---|
+| spanjers2012explaining | 10.1016/j.compedu.2011.12.024 | p5: pause vs cue in segmentation | **Bentley holds it** ("Full text access"): ScienceDirect via proxy, View PDF → save to ~/Downloads |
+| guo2023first | 10.1145/3557886 | p0: order effects in recommender lists | **Bentley holds it**: dl-acm-org.ezp.bentley.edu/doi/pdf/10.1145/3557886 → save |
+| ursu2018power | 10.1287/mksc.2017.1072 | p0: rank changes search, not purchase (counter-case) | INFORMS via proxy returns the ePDF viewer, not a PDF; try Download in the viewer, else interlibrary loan |
+| huff2012visual | 10.1080/13506285.2012.705359 | p4b/p5b: detection impaired at event boundaries (counter-case) | **not licensed** (T&F "Get Access"): interlibrary loan or author copy |
+| tversky2002animation | 10.1006/ijhc.2002.1017 | r23/m1: animation vs static | **not licensed** (ScienceDirect, no full-text access): interlibrary loan or author copy |
+| simons2005change | 10.1016/j.tics.2004.11.006 | p4b: change blindness review | **not licensed** ("Bentley University does not subscribe"): interlibrary loan or author copy |
+
+## Run 7, F24 (4 Dec 2026)
+
+After five downloads Chrome stopped saving script- and navigation-triggered downloads in this session (no prompt was shown, and none was answered). Held by open route: inderst2012competition (open copy, 47 pp; the writer confirms the version). The rest need one save each in Roger's browser via the Bentley proxy, or interlibrary loan:
+
+| key | DOI | for | route |
+|---|---|---|---|
+| cain2005dirt | 10.1086/426699 | P2a rival: perverse effects of disclosing conflicts | U Chicago Press via proxy (`www-journals-uchicago-edu.ezp.bentley.edu/doi/pdf/10.1086/426699`) |
+| loewenstein2011limits | 10.1257/aer.101.3.423 | P2a rival: limits of disclosure | AEA via proxy (`pdfplus` path returned 404; use the article page's PDF link) |
+| sah2019understanding | 10.1016/j.joep.2018.10.010 | replication of the disclosure effect | ScienceDirect via proxy |
+| benshahar2014more | 10.1515/9781400850389-005 | P2a rival: mandated disclosure fails (ch. 4) | De Gruyter e-book via Primo (holding unchecked) |
+| inderst2012how | 10.1016/j.jfineco.2012.01.006 | conflicted advice and regulation | ScienceDirect via proxy |
+| cain2011when | 10.1086/656252 | mechanism of the perverse effect | Journal of Consumer Research (OUP/Chicago) via proxy |
+| qin2026when | 10.2139/ssrn.6469218 | AI ad disclosure placement | SSRN download (free account may be required: Roger only) |
+| bernheim1986common | 10.2307/1912844 | common agency (triad structure) | JSTOR via proxy |
+| luguri2021shining | 10.1093/jla/laaa006 | dark patterns, experimental | open access at OUP; scripted fetch refused — save in browser |
+
+## Run 7, F25 (4 Dec 2026)
+
+Held by open route: berger2026beyond, marusich2026human, benk2026same (arXiv), peters2025interacting (Frontiers, CC BY). Bentley proxy for *Human Factors* 1995 (Sarter & Woods) redirected to the abstract page (no full text, or no 1995 coverage). Owed, one save each in Roger's browser or interlibrary loan:
+
+| key | DOI | for | route |
+|---|---|---|---|
+| sorkin1985systems | 10.1207/s15327051hci0101_2 | SDT for monitoring automation (the study's d′/c framing) | T&F via proxy |
+| stanislaw1999calculation | 10.3758/bf03207704 | computing d′ and c (study method) | Springer via proxy (Masson 1983 came this way today) |
+| sarter1995how | 10.1518/001872095779049516 | mode awareness (cognition move, P4) | SAGE: proxy gave abstract only; check Primo for another platform |
+| endsley1995out | 10.1518/001872095779064555 | out-of-the-loop (action move) | SAGE, as above |
+| endsley1995toward | 10.1518/001872095779049543 | situation awareness theory | SAGE, as above |
+| norman1986cognitive (upgrade) | 10.1201/9780367807320-3 | gulfs of execution and evaluation | CRC e-book chapter; Primo |
+
+## Run 7, F26 (4 Dec 2026)
+
+| key | id | for | route |
+|---|---|---|---|
+| ~~lachman1997animist~~ | held 4 Dec (MIT Media Lab IC open copy) | — | — |
+| rayner1998unspaced | 10.1016/s0042-6989(97)00274-5 | spaces removed slows reading ~50% (§3.2 premise) | ScienceDirect via proxy (bot check shown to scripts; Roger's browser) |
+| kaplin1999puppet | see RUN7_D | many animators per object (c7) | Bentley Primo / ILL |
+| silvio2019puppets (ch. 1 + notes) | 10.1515/9780824880989 | where the animation definition appears (p. 52?) | De Gruyter e-book via Primo |
+| silvio2010animation | 10.1111/j.1548-1395.2010.01078.x | same | Wiley via proxy |
+| halbauer2022brand | 10.1016/j.jretai.2022.06.002 | voice shopping: brand order changes choice without a screen (P0 in sound) | ScienceDirect via proxy; else reserve sollfrank2026 (CC BY) |
+| choi2026im | 10.1145/3816046.3816209 | screen-reader and voice users of ChatGPT (R23 "image" scope) | ACM DL, CC BY per triage, but scripted fetch refused; save in browser |
+| gonzalez1997animation | 10.1111/j.1540-5915.1997.tb01332.x | novelty check: animation properties judged by decision quality | Wiley via proxy |
+| henzluehrmann1989pilot | 10.1177/003754978905300403 | second test of animation against decision quality (kills PAPER l. 97 "the one test") | SAGE via proxy |
