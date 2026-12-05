@@ -1761,3 +1761,242 @@ F29 note: the novelty sentence must now be read against González & Kasper (1997
 ## 2026-12-04, Semantic Scholar owed legs (earlier runs F21, G3, …)
 
 Retry loop got HTTP 200 once on its probe, then 429 on the owed queries themselves; 0 new hits. The legs stay owed; the 5 Dec rerun covers run-7 facets only.
+
+### F23 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F23 | openalex | rapid serial visual presentation reading comprehension regressions | 25 | 10.1016/j.chb.2014.12.043; 10.1177/0956797614531148; https://openalex.org/W2175733570 |
+| 2026-12-04 | F23 | crossref | rapid serial visual presentation reading comprehension regressions | 20 | 10.4324/9780429505379-5; 10.1007/978-1-4939-2993-1_4; 10.1364/navs.1988.thd2 |
+| 2026-12-04 | F23 | semanticscholar | rapid serial visual presentation reading comprehension regressions | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F23 | arxiv | rapid serial visual presentation reading comprehension regressions | 10 | arxiv:1908.01699v1; arxiv:2404.07720v2; arxiv:2211.07040v2 |
+| 2026-12-04 | F23 | openalex | dynamically displayed text scrolling reading comprehension | 25 | 10.1080/10494820.2014.891526; 10.1080/01449298908914536; 10.2466/pms.100.3.865-873 |
+| 2026-12-04 | F23 | crossref | dynamically displayed text scrolling reading comprehension | 20 | 10.1364/vsia.1995.sub4; 10.1080/01449298908914536; 10.1080/17470218.2017.1363258 |
+| 2026-12-04 | F23 | semanticscholar | dynamically displayed text scrolling reading comprehension | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F23 | arxiv | dynamically displayed text scrolling reading comprehension | 10 | arxiv:2404.07720v2; arxiv:2211.07040v2; arxiv:1909.07145v1 |
+| 2026-12-04 | F23 | openalex | kinetic typography comprehension reading | 25 | https://openalex.org/W3202484610; 10.58989/plj.v1i2.15; 10.1057/s41599-023-01646-6 |
+| 2026-12-04 | F23 | crossref | kinetic typography comprehension reading | 20 | 10.1037/e535242006-001; 10.4324/9780367029302-3; 10.1036/1097-8542.yb110184 |
+| 2026-12-04 | F23 | semanticscholar | kinetic typography comprehension reading | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F23 | arxiv | kinetic typography comprehension reading | 10 | arxiv:2407.14774v1; arxiv:2404.07720v2; arxiv:2211.07040v2 |
+| 2026-12-04 | F23 | openalex | streaming LLM response token rate user comprehension | 25 | 10.48550/arxiv.2506.16584; 10.18653/v1/2025.findings-emnlp.1027; 10.48550/arxiv.2510.17364 |
+| 2026-12-04 | F23 | crossref | streaming LLM response token rate user comprehension | 20 | 10.1109/iwqos65803.2025.11143346; 10.1145/3746059.3747721; 10.15439/2024f7639 |
+| 2026-12-04 | F23 | semanticscholar | streaming LLM response token rate user comprehension | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F23 | arxiv | streaming LLM response token rate user comprehension | 10 | arxiv:2606.05868v1; arxiv:2605.11733v1; arxiv:2401.12961v2 |
+| 2026-12-04 | F23 | openalex | animation versus static graphics meta-analysis learning | 25 | 10.1016/j.compedu.2019.103636; 10.1007/s11251-021-09541-w; 10.13097/archive-ouverte/unige:35259 |
+| 2026-12-04 | F23 | crossref | animation versus static graphics meta-analysis learning | 20 | 10.1016/j.learninstruc.2007.09.013; 10.1111/jcal.12086; 10.1201/b11922-15 |
+| 2026-12-04 | F23 | semanticscholar | animation versus static graphics meta-analysis learning | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F23 | arxiv | animation versus static graphics meta-analysis learning | 10 | arxiv:2502.13372v2; arxiv:1810.08553v4; arxiv:2406.03241v1 |
+| 2026-12-04 | F23 | openalex | segmentation principle learning from animations pausing | 25 | 10.1186/s40359-023-01489-5; 10.1111/jcal.12476; 10.34917/1884997 |
+| 2026-12-04 | F23 | crossref | segmentation principle learning from animations pausing | 20 | 10.1016/j.compedu.2011.12.024; 10.26481/dis.20120705is; 10.37514/wln-j.2014.39.3.02 |
+| 2026-12-04 | F23 | semanticscholar | segmentation principle learning from animations pausing | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F23 | arxiv | segmentation principle learning from animations pausing | 10 | arxiv:1909.06684v1; arxiv:2011.11052v1; arxiv:2305.09946v3 |
+| 2026-12-04 | F23 | openalex | position bias search results ranking click choice | 25 | 10.1145/3539618.3591963; 10.1287/mksc.2017.1072; 10.5281/zenodo.19878416 |
+| 2026-12-04 | F23 | crossref | position bias search results ranking click choice | 20 | 10.17485/ijst/2014/v7i10.32; 10.1145/1341531.1341545; 10.1007/978-3-031-22789-9_5 |
+| 2026-12-04 | F23 | semanticscholar | position bias search results ranking click choice | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F23 | arxiv | position bias search results ranking click choice | 10 | arxiv:2002.12528v1; arxiv:2007.15066v1; arxiv:2307.16060v1 |
+| 2026-12-04 | F23 | openalex | change blindness dynamic scenes film edits detection | 25 | 10.16910/jemr.2.2.6; 10.1146/annurev.psych.53.100901.135125; 10.1167/17.1.12 |
+| 2026-12-04 | F23 | crossref | change blindness dynamic scenes film edits detection | 20 | 10.16910/jemr.2.2.6; 10.1016/j.aap.2017.01.011; 10.5244/c.27.6 |
+| 2026-12-04 | F23 | semanticscholar | change blindness dynamic scenes film edits detection | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F23 | arxiv | change blindness dynamic scenes film edits detection | 10 | arxiv:1807.04970v1; arxiv:2302.01204v1; arxiv:2509.11168v1 |
+
+### F24 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F24 | openalex | dark patterns online manipulation consumer experiment | 25 | 10.1017/bpp.2024.49; 10.1145/3479516; 10.1108/ejm-04-2023-0302 |
+| 2026-12-04 | F24 | crossref | dark patterns online manipulation consumer experiment | 20 | 10.58830/ozgur.pub710.c3029; 10.2139/ssrn.7665119; 10.65219/sjcm.20260204027 |
+| 2026-12-04 | F24 | semanticscholar | dark patterns online manipulation consumer experiment | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F24 | arxiv | dark patterns online manipulation consumer experiment | 10 | arxiv:0510346v1; arxiv:1211.0310v1; arxiv:1103.1984v1 |
+| 2026-12-04 | F24 | openalex | failure of mandated disclosure consumer | 25 | 10.1257/aer.100.2.516; 10.2139/ssrn.1567284; 10.1515/9781400850389-004 |
+| 2026-12-04 | F24 | crossref | failure of mandated disclosure consumer | 20 | 10.2307/j.ctt5hhrqj.6; 10.1515/9781400850389-004; 10.23943/princeton/9780691161709.003.0003 |
+| 2026-12-04 | F24 | semanticscholar | failure of mandated disclosure consumer | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F24 | arxiv | failure of mandated disclosure consumer | 10 | arxiv:2609.33220v1; arxiv:2610.04230v1; arxiv:2510.07109v1 |
+| 2026-12-04 | F24 | openalex | disclosing conflicts of interest advice perverse effects | 25 | 10.1086/426699; 10.2139/ssrn.480121; 10.1086/656252 |
+| 2026-12-04 | F24 | crossref | disclosing conflicts of interest advice perverse effects | 20 | 10.2139/ssrn.480121; 10.1037/e683332011-031; 10.1016/j.joep.2018.10.010 |
+| 2026-12-04 | F24 | semanticscholar | disclosing conflicts of interest advice perverse effects | 20 | 10.1086/426699; 10.1016/J.JOEP.2018.10.010; 10.1086/656252 |
+| 2026-12-04 | F24 | arxiv | disclosing conflicts of interest advice perverse effects | 10 | arxiv:2401.08251v1; arxiv:1510.06918v2; arxiv:2403.02212v2 |
+| 2026-12-04 | F24 | openalex | common agency multiple principals intermediary | 25 | https://openalex.org/W2112738115; 10.1068/a4116; 10.1111/j.1468-0262.2004.00525.x |
+| 2026-12-04 | F24 | crossref | common agency multiple principals intermediary | 20 | 10.1093/acprof:oso/9780198738473.003.0004; 10.5465/ambpp.2018.10665abstract; 10.2307/2555808 |
+| 2026-12-04 | F24 | semanticscholar | common agency multiple principals intermediary | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F24 | arxiv | common agency multiple principals intermediary | 10 | arxiv:2401.12917v1; arxiv:2503.08946v1; arxiv:2007.15942v1 |
+| 2026-12-04 | F24 | openalex | commissions kickbacks financial advice consumer protection | 25 | 10.1016/j.jfineco.2012.01.006; 10.1257/jel.50.2.494; https://openalex.org/W321117628 |
+| 2026-12-04 | F24 | crossref | commissions kickbacks financial advice consumer protection | 20 | 10.70675/1130a39cz84e9z4acfz8a97za4f2923e0033; 10.2139/ssrn.5313676; 10.64628/aa.4y6fc7v6s |
+| 2026-12-04 | F24 | semanticscholar | commissions kickbacks financial advice consumer protection | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F24 | arxiv | commissions kickbacks financial advice consumer protection | 10 | arxiv:1907.07908v4; arxiv:2610.04230v1; arxiv:2109.14906v1 |
+| 2026-12-04 | F24 | openalex | algorithmic competencies gig workers algorithmic management | 25 | 10.1007/978-3-030-15742-5_55; 10.1080/09585192.2021.1953565; 10.1145/3491102.3501866 |
+| 2026-12-04 | F24 | crossref | algorithmic competencies gig workers algorithmic management | 20 | 10.4324/9781003161875-23; 10.4324/9781003161875-6; 10.55776/p35031 |
+| 2026-12-04 | F24 | semanticscholar | algorithmic competencies gig workers algorithmic management | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F24 | arxiv | algorithmic competencies gig workers algorithmic management | 10 | arxiv:0804.0735v2; arxiv:2606.19975v1; arxiv:2512.22290v1 |
+| 2026-12-04 | F24 | openalex | folk theories of algorithms users adaptation | 25 | 10.1177/20563051251313610; 10.1177/20594364231209354; 10.1145/3476080 |
+| 2026-12-04 | F24 | crossref | folk theories of algorithms users adaptation | 20 | 10.31235/osf.io/z3nqd; 10.37099/mtu.dc.etdr/2204; 10.1177/20563051251313610 |
+| 2026-12-04 | F24 | semanticscholar | folk theories of algorithms users adaptation | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F24 | arxiv | folk theories of algorithms users adaptation | 10 | arxiv:2411.12725v2; arxiv:2602.07312v1; arxiv:1209.4560v1 |
+| 2026-12-04 | F24 | openalex | algorithmic awareness literacy measurement scale | 25 | 10.1016/j.tele.2021.101607; 10.1080/19312458.2021.1968361; 10.2478/bsrj-2026-0009 |
+| 2026-12-04 | F24 | crossref | algorithmic awareness literacy measurement scale | 20 | 10.33767/osf.io/yhf4a_v1; 10.1080/15456870.2026.2766888; 10.2478/bsrj-2026-0009 |
+| 2026-12-04 | F24 | semanticscholar | algorithmic awareness literacy measurement scale | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F24 | arxiv | algorithmic awareness literacy measurement scale | 10 | arxiv:2603.29238v1; arxiv:2604.15320v1; arxiv:2212.01569v1 |
+
+### F25 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F25 | openalex | mode awareness mode error automation supervisory control | 25 | 10.1518/001872095779049516; 10.1201/9781315568935-15; 10.1515/itit-2020-0020 |
+| 2026-12-04 | F25 | crossref | mode awareness mode error automation supervisory control | 20 | 10.1201/9781315568935-15; 10.1518/001872095779049516; 10.1201/9780203910856.ch9 |
+| 2026-12-04 | F25 | semanticscholar | mode awareness mode error automation supervisory control | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F25 | arxiv | mode awareness mode error automation supervisory control | 10 | arxiv:2506.14195v3; arxiv:1504.07702v4; arxiv:1506.01665v2 |
+| 2026-12-04 | F25 | openalex | trust in automation appropriate reliance calibration | 25 | 10.1080/00140139.2026.2767601; 10.1109/mis.2013.24; 10.3389/frobt.2021.652776 |
+| 2026-12-04 | F25 | crossref | trust in automation appropriate reliance calibration | 20 | 10.1080/00140139.2026.2767601; 10.1518/hfes.46.1.50.30392; 10.2139/ssrn.6976919 |
+| 2026-12-04 | F25 | semanticscholar | trust in automation appropriate reliance calibration | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F25 | arxiv | trust in automation appropriate reliance calibration | 10 | arxiv:2203.12318v1; arxiv:2106.16106v1; arxiv:2009.11890v1 |
+| 2026-12-04 | F25 | openalex | situation awareness theory dynamic systems | 25 | 10.1518/001872095779049543; 10.4324/9781315087924-3; 10.4324/9781315092898-13 |
+| 2026-12-04 | F25 | crossref | situation awareness theory dynamic systems | 20 | 10.4324/9781315087924-3; 10.4324/9781315092898-13; 10.1201/9781315577654-6 |
+| 2026-12-04 | F25 | semanticscholar | situation awareness theory dynamic systems | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F25 | arxiv | situation awareness theory dynamic systems | 10 | arxiv:9311011v2; arxiv:2406.04956v1; arxiv:1804.05119v2 |
+| 2026-12-04 | F25 | openalex | out-of-the-loop performance problem automation | 25 | 10.1518/001872095779064555; 10.1002/prs.680160304; 10.3389/fnins.2017.00541 |
+| 2026-12-04 | F25 | crossref | out-of-the-loop performance problem automation | 20 | 10.1016/b978-0-12-811926-6.00075-0; 10.1016/b978-0-12-811926-6.00054-3; 10.1518/001872095779064555 |
+| 2026-12-04 | F25 | semanticscholar | out-of-the-loop performance problem automation | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F25 | arxiv | out-of-the-loop performance problem automation | 10 | arxiv:2308.13875v1; arxiv:1002.1149v1; arxiv:2011.03117v3 |
+| 2026-12-04 | F25 | openalex | multiple resource theory attention performance prediction | 25 | 10.1201/9780429059261-8; 10.5281/zenodo.18818344; 10.1103/revmodphys.91.025001 |
+| 2026-12-04 | F25 | crossref | multiple resource theory attention performance prediction | 20 | 10.1201/9781420063363.ch8; 10.1201/9780429059261-8; 10.4135/9781483328768.n6 |
+| 2026-12-04 | F25 | semanticscholar | multiple resource theory attention performance prediction | 20 | 10.1002/hfm.21018; 10.1080/1463922X.2021.1981483; 10.1109/TPDS.2025.3577796 |
+| 2026-12-04 | F25 | arxiv | multiple resource theory attention performance prediction | 10 | arxiv:1002.1144v1; arxiv:9707234v2; arxiv:1705.02544v3 |
+| 2026-12-04 | F25 | openalex | SEEV model attention allocation salience effort expectancy value | 25 | https://openalex.org/W2891706441; 10.1177/1071181320641081; 10.17077/drivingassessment.1509 |
+| 2026-12-04 | F25 | crossref | SEEV model attention allocation salience effort expectancy value | 20 | 10.1177/00187208211060586; 10.17077/drivingassessment.1509; 10.1177/1071181320641081 |
+| 2026-12-04 | F25 | semanticscholar | SEEV model attention allocation salience effort expectancy value | 20 | 10.1177/1071181320641081; 10.17077/DRIVINGASSESSMENT.1560; 10.1002/hfm.21017 |
+| 2026-12-04 | F25 | arxiv | SEEV model attention allocation salience effort expectancy value | 10 | arxiv:2604.11501v2; arxiv:2505.10574v2; arxiv:2210.12330v1 |
+| 2026-12-04 | F25 | openalex | signal detection theory human monitor automated aid | 25 | 10.1016/j.seizure.2015.01.012; 10.1002/rse2.201; 10.1007/s11023-024-09701-0 |
+| 2026-12-04 | F25 | crossref | signal detection theory human monitor automated aid | 20 | 10.62717/2221-4550-2025-1-098; 10.4135/9781483380810.n557; 10.1007/978-1-4612-0187-8_3 |
+| 2026-12-04 | F25 | semanticscholar | signal detection theory human monitor automated aid | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F25 | arxiv | signal detection theory human monitor automated aid | 10 | arxiv:2609.02455v1; arxiv:2202.04977v3; arxiv:2209.09724v1 |
+| 2026-12-04 | F25 | openalex | signal detection human oversight AI output error detection | 25 | 10.1007/s11023-024-09701-0; 10.5281/zenodo.23321194; https://openalex.org/W7221450088 |
+| 2026-12-04 | F25 | crossref | signal detection human oversight AI output error detection | 20 | 10.31234/osf.io/ke256; 10.1007/s11023-024-09701-0; 10.64388/ire1725653 |
+| 2026-12-04 | F25 | semanticscholar | signal detection human oversight AI output error detection | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F25 | arxiv | signal detection human oversight AI output error detection | 10 | arxiv:2605.16278v1; arxiv:2504.16770v1; arxiv:2504.14689v1 |
+
+### F26 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F26 | openalex | Silvio animation projection of qualities perceived as human | 25 | 10.1145/3630106.3658995; 10.1111/cgf.14426; 10.48550/arxiv.2603.25734 |
+| 2026-12-04 | F26 | crossref | Silvio animation projection of qualities perceived as human | 20 | 10.1386/ap3.7.1.11_1; 10.64864/e042e0c3-71fa-4b3c-b8a3-566d50090c4e; 10.1515/9780824880989 |
+| 2026-12-04 | F26 | semanticscholar | Silvio animation projection of qualities perceived as human | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F26 | arxiv | Silvio animation projection of qualities perceived as human | 10 | arxiv:2609.02455v1; arxiv:2407.17438v3; arxiv:2202.04977v3 |
+| 2026-12-04 | F26 | openalex | Thomas Johnston illusion of life principles of animation | 25 | 10.1145/37401.37407; https://openalex.org/W2504294352; 10.5281/zenodo.18859161 |
+| 2026-12-04 | F26 | crossref | Thomas Johnston illusion of life principles of animation | 20 | 10.1177/1746847710377574; 10.1145/2157689.2157814; 10.1177/1746847719831398 |
+| 2026-12-04 | F26 | semanticscholar | Thomas Johnston illusion of life principles of animation | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F26 | arxiv | Thomas Johnston illusion of life principles of animation | 10 | arxiv:2201.04891v3; arxiv:2406.13037v1; arxiv:2204.10041v1 |
+| 2026-12-04 | F26 | openalex | Lachman animist interface character animation computer interface | 2 | https://openalex.org/W2229141576; https://openalex.org/W2255370415 |
+| 2026-12-04 | F26 | crossref | Lachman animist interface character animation computer interface | 20 | 10.5220/0005672501890197; 10.1002/cav.1824; 10.1002/cav.1693 |
+| 2026-12-04 | F26 | semanticscholar | Lachman animist interface character animation computer interface | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F26 | arxiv | Lachman animist interface character animation computer interface | 10 | arxiv:2506.14610v2; arxiv:2411.09211v1; arxiv:2412.02784v1 |
+| 2026-12-04 | F26 | openalex | limited animation LaMarre anime machine | 25 | 10.1017/s0021911810001142; 10.5749/mech.12.2.0024; 10.32926/2023.11.7 |
+| 2026-12-04 | F26 | crossref | limited animation LaMarre anime machine | 20 | 10.1177/1746847706065841; 10.1177/1746847706068899; 10.5749/j.ctt21c4stv |
+| 2026-12-04 | F26 | semanticscholar | limited animation LaMarre anime machine | 13 | 10.5860/choice.47-4242; 10.1145/3706599.3716296; s2:66436399a37cdaed6355c99a6acd7594b70dd5bd |
+| 2026-12-04 | F26 | arxiv | limited animation LaMarre anime machine | 10 | arxiv:2511.22940v3; arxiv:2104.06215v1; arxiv:2605.13693v2 |
+| 2026-12-04 | F26 | openalex | Kaplin puppet theatre distance ratio | 9 | 10.1162/105420499760347306; 10.5642/mimejournal.20172601.012; 10.26503/dl.v2018i1.953 |
+| 2026-12-04 | F26 | crossref | Kaplin puppet theatre distance ratio | 20 | 10.1162/105420499760347306; 10.1093/gmo/9781561592630.article.22559; 10.1007/978-1-137-33845-7_1 |
+| 2026-12-04 | F26 | semanticscholar | Kaplin puppet theatre distance ratio | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F26 | arxiv | Kaplin puppet theatre distance ratio | 10 | arxiv:2010.01981v1; arxiv:1608.04999v4; arxiv:1902.04285v1 |
+| 2026-12-04 | F26 | openalex | unspaced text reading rate eye movements | 25 | 10.1016/s0042-6989(01)00132-8; 10.1016/j.visres.2013.04.007; https://openalex.org/W3186220505 |
+| 2026-12-04 | F26 | crossref | unspaced text reading rate eye movements | 20 | 10.1016/0042-6989(94)90130-9; 10.1037/e520562012-317; 10.1027/1618-3169/a000207 |
+| 2026-12-04 | F26 | semanticscholar | unspaced text reading rate eye movements | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F26 | arxiv | unspaced text reading rate eye movements | 10 | arxiv:2604.05475v2; arxiv:2306.07455v1; arxiv:1805.02399v1 |
+
+### F27 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F27 | openalex | constructed preferences goal formation during choice | 25 | https://openalex.org/W7217842241; 10.1111/gwao.12150; 10.1086/522322 |
+| 2026-12-04 | F27 | crossref | constructed preferences goal formation during choice | 20 | 10.2139/ssrn.301511; 10.2139/ssrn.419180; 10.1080/15582159.2026.2770286 |
+| 2026-12-04 | F27 | semanticscholar | constructed preferences goal formation during choice | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F27 | arxiv | constructed preferences goal formation during choice | 10 | arxiv:1109.1545v2; arxiv:2606.11600v2; arxiv:2007.01795v5 |
+| 2026-12-04 | F27 | openalex | inferring reservation price from buyer messages negotiation agent | 25 | 10.48550/arxiv.2607.05863; 10.4995/thesis/10251/21570; 10.1016/j.engappai.2013.07.006 |
+| 2026-12-04 | F27 | crossref | inferring reservation price from buyer messages negotiation agent | 20 | 10.2139/ssrn.6666060; 10.2139/ssrn.6938098; 10.1098/rsos.250554/v1/review1 |
+| 2026-12-04 | F27 | semanticscholar | inferring reservation price from buyer messages negotiation agent | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F27 | arxiv | inferring reservation price from buyer messages negotiation agent | 10 | arxiv:1902.09457v1; arxiv:2604.11840v3; arxiv:1604.04736v1 |
+| 2026-12-04 | F27 | openalex | personalized pricing conversational data price discrimination | 25 | 10.1016/j.jbusres.2022.04.036; 10.1007/s41055-024-00142-0; 10.58830/ozgur.pub710.c3027 |
+| 2026-12-04 | F27 | crossref | personalized pricing conversational data price discrimination | 20 | 10.2139/ssrn.7717161; 10.1007/978-3-030-16465-2_14; 10.2139/ssrn.5005391 |
+| 2026-12-04 | F27 | semanticscholar | personalized pricing conversational data price discrimination | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F27 | arxiv | personalized pricing conversational data price discrimination | 10 | arxiv:1911.12598v1; arxiv:1906.06483v1; arxiv:1907.02664v2 |
+| 2026-12-04 | F27 | openalex | ranking transparency platform to business regulation main parameters | 25 | 10.1596/978-1-4648-1440-2; 10.1145/3639475.3640112; 10.1007/s40319-025-01625-1 |
+| 2026-12-04 | F27 | crossref | ranking transparency platform to business regulation main parameters | 20 | 10.1787/888933003440; 10.5040/9781509959808.ch-023; 10.1177/00076503261440889 |
+| 2026-12-04 | F27 | semanticscholar | ranking transparency platform to business regulation main parameters | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F27 | arxiv | ranking transparency platform to business regulation main parameters | 10 | arxiv:0307039v1; arxiv:2401.12334v1; arxiv:1902.03854v2 |
+| 2026-12-04 | F27 | openalex | longitudinal trust mental model AI system over time | 25 | 10.3389/fcomp.2023.1096257; 10.1016/j.mcpdig.2026.100430; https://openalex.org/W4389500060 |
+| 2026-12-04 | F27 | crossref | longitudinal trust mental model AI system over time | 20 | 10.2139/ssrn.6966064; 10.17918/00010927; 10.7717/peerj-cs.3774/fig-7 |
+| 2026-12-04 | F27 | semanticscholar | longitudinal trust mental model AI system over time | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F27 | arxiv | longitudinal trust mental model AI system over time | 10 | arxiv:2203.12318v1; arxiv:2204.13480v1; arxiv:2510.15769v1 |
+| 2026-12-04 | F27 | openalex | designers use of human-AI interaction guidelines practitioner study | 25 | 10.1145/3544548.3580900; 10.1145/3511605; 10.1145/3613904.3642040 |
+| 2026-12-04 | F27 | crossref | designers use of human-AI interaction guidelines practitioner study | 20 | 10.1080/10447318.2024.2331881; 10.1037/e590862009-001; 10.1145/3511605 |
+| 2026-12-04 | F27 | semanticscholar | designers use of human-AI interaction guidelines practitioner study | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F27 | arxiv | designers use of human-AI interaction guidelines practitioner study | 10 | arxiv:2504.16770v1; arxiv:2504.14689v1; arxiv:2504.15647v2 |
+| 2026-12-04 | F27 | openalex | AI mediator between two human negotiators experiment | 25 | 10.1145/3706599.3719900; 10.1093/jcmc/zmaf013; 10.1145/3579505 |
+| 2026-12-04 | F27 | crossref | AI mediator between two human negotiators experiment | 20 | 10.1515/9781400874255-021; 10.4135/9798348850692; 10.21203/rs.3.rs-9110143/v1 |
+| 2026-12-04 | F27 | semanticscholar | AI mediator between two human negotiators experiment | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F27 | arxiv | AI mediator between two human negotiators experiment | 10 | arxiv:2504.14689v1; arxiv:2504.16770v1; arxiv:2202.04977v3 |
+| 2026-12-04 | F27 | openalex | algorithmic literacy scale development validation | 25 | 10.1080/19312458.2021.1968361; 10.1016/j.techsoc.2026.103237; 10.1016/j.tele.2021.101607 |
+| 2026-12-04 | F27 | crossref | algorithmic literacy scale development validation | 20 | 10.56278/pnu_po.1533; 10.1016/j.techsoc.2026.103237; 10.1108/oir-10-2021-0532/v1/review1 |
+| 2026-12-04 | F27 | semanticscholar | algorithmic literacy scale development validation | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F27 | arxiv | algorithmic literacy scale development validation | 10 | arxiv:2603.29238v1; arxiv:2610.30195v1; arxiv:2503.12921v2 |
+
+### F28 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F28 | openalex | screen reader users generative AI chatbot accessibility | 25 | 10.55041/ijsrem11418; 10.1145/3733155.3737910; 10.1145/3706598.3713634 |
+| 2026-12-04 | F28 | crossref | screen reader users generative AI chatbot accessibility | 20 | 10.1145/3663547.3746353; 10.1007/978-3-032-07186-6_2; 10.20944/preprints202103.0218.v1 |
+| 2026-12-04 | F28 | semanticscholar | screen reader users generative AI chatbot accessibility | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F28 | arxiv | screen reader users generative AI chatbot accessibility | 10 | arxiv:2205.04917v1; arxiv:2501.02842v1; arxiv:2603.28944v2 |
+| 2026-12-04 | F28 | openalex | ARIA live regions screen reader dynamic content | 25 | 10.1111/cgf.14519; 10.52088/ijesty.v5i3.1562; 10.1145/3377325.3377540 |
+| 2026-12-04 | F28 | crossref | ARIA live regions screen reader dynamic content | 20 | 10.1145/1969289.1969324; 10.1145/1243441.1243448; 10.6019/s-biad145 |
+| 2026-12-04 | F28 | semanticscholar | ARIA live regions screen reader dynamic content | 20 | 10.36948/ijfmr.2025.v07i06.64850; 10.52088/ijesty.v5i3.1562; 10.1080/17483100902903325 |
+| 2026-12-04 | F28 | arxiv | ARIA live regions screen reader dynamic content | 10 | arxiv:2205.04917v1; arxiv:2510.16134v1; arxiv:2612.00553v1 |
+| 2026-12-04 | F28 | openalex | voice shopping sequential product presentation order | 25 | 10.1016/j.jretai.2022.06.002; 10.1177/10949968251410949; 10.24251/hicss.2021.495 |
+| 2026-12-04 | F28 | crossref | voice shopping sequential product presentation order | 20 | 10.1016/j.jretai.2022.06.002; 10.31274/itaa.11855; 10.17918/kpjb-1b41 |
+| 2026-12-04 | F28 | semanticscholar | voice shopping sequential product presentation order | 20 | 10.1016/j.jretai.2022.06.002; 10.1177/10949968251410949; 10.1080/10447318.2026.2619617 |
+| 2026-12-04 | F28 | arxiv | voice shopping sequential product presentation order | 10 | arxiv:2502.18614v1; arxiv:1803.11139v3; arxiv:2404.06017v1 |
+| 2026-12-04 | F28 | openalex | voice assistant recommendations consumer choice experiment | 25 | 10.1002/mar.21765; 10.1016/j.jbusres.2024.114566; 10.1111/ijcs.70128 |
+| 2026-12-04 | F28 | crossref | voice assistant recommendations consumer choice experiment | 20 | 10.1111/ijcs.70128; 10.1016/j.jretconser.2020.102283; 10.1002/mar.21765 |
+| 2026-12-04 | F28 | semanticscholar | voice assistant recommendations consumer choice experiment | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F28 | arxiv | voice assistant recommendations consumer choice experiment | 10 | arxiv:2303.00164v2; arxiv:1103.1984v1; arxiv:2610.04230v1 |
+| 2026-12-04 | F28 | openalex | LLM agents negotiate with each other buyer seller | 25 | 10.48550/arxiv.2604.04468; 10.18653/v1/2024.findings-acl.213; 10.18653/v1/2025.acl-long.421 |
+| 2026-12-04 | F28 | crossref | LLM agents negotiate with each other buyer seller | 20 | 10.21884/ijmter.2018.5010.5vypm; 10.64917/feaiml/volume02issue12-05; 10.1007/978-3-322-81833-1_2 |
+| 2026-12-04 | F28 | semanticscholar | LLM agents negotiate with each other buyer seller | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F28 | arxiv | LLM agents negotiate with each other buyer seller | 10 | arxiv:2004.02363v2; arxiv:2509.06341v1; arxiv:2607.05863v1 |
+| 2026-12-04 | F28 | openalex | cross-cultural anthropomorphism chatbot experiment | 25 | 10.1002/mar.21882; 10.1145/3472307.3484686; 10.5204/thesis.eprints.121188 |
+| 2026-12-04 | F28 | crossref | cross-cultural anthropomorphism chatbot experiment | 20 | 10.2139/ssrn.4296708; 10.31234/osf.io/dkryz_v1; 10.1108/ccsm-06-2020-0125 |
+| 2026-12-04 | F28 | semanticscholar | cross-cultural anthropomorphism chatbot experiment | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F28 | arxiv | cross-cultural anthropomorphism chatbot experiment | 10 | arxiv:1103.1984v1; arxiv:2503.07237v1; arxiv:2605.28225v1 |
+
+### F29 — API searches, 2026-12-04 (tools/search.py)
+
+| date | facet | source | query | n | top ids / note |
+|---|---|---|---|---|---|
+| 2026-12-04 | F29 | openalex | animation principles large language model interface decision making | 25 | 10.48550/arxiv.2311.08732; https://openalex.org/W2160307208; 10.1016/j.jmsy.2026.02.014 |
+| 2026-12-04 | F29 | crossref | animation principles large language model interface decision making | 20 | 10.14264/eefc46a; 10.14293/pr2199.003509.v1; 10.20944/preprints202607.0315.v1 |
+| 2026-12-04 | F29 | semanticscholar | animation principles large language model interface decision making | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F29 | arxiv | animation principles large language model interface decision making | 10 | arxiv:1202.4918v2; arxiv:2608.22483v1; arxiv:2110.10980v1 |
+| 2026-12-04 | F29 | openalex | selecting animation techniques by user decision needs | 25 | 10.1111/1467-8659.00523; 10.70675/0f98cc1ez1123z49b7zb092z644973aaabe8; 10.1016/j.im.2021.103478 |
+| 2026-12-04 | F29 | crossref | selecting animation techniques by user decision needs | 20 | 10.32920/ryerson.14647251; 10.32920/ryerson.14647251.v1; 10.1016/0167-9236(87)90107-2 |
+| 2026-12-04 | F29 | semanticscholar | selecting animation techniques by user decision needs | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F29 | arxiv | selecting animation techniques by user decision needs | 10 | arxiv:2511.22940v3; arxiv:2104.06215v1; arxiv:1202.4918v2 |
+| 2026-12-04 | F29 | openalex | Disney principles of animation conversational agent interface | 25 | 10.1145/332051.332075; https://openalex.org/W614766349; https://openalex.org/W2229141576 |
+| 2026-12-04 | F29 | crossref | Disney principles of animation conversational agent interface | 20 | 10.1145/964528.964536; 10.3366/edinburgh/9781474476126.003.0002; 10.3366/edinburgh/9781474476126.003.0009 |
+| 2026-12-04 | F29 | semanticscholar | Disney principles of animation conversational agent interface | 2 | s2:c5a6f25e9245464866e3002bba3ff1a8e7158e14; s2:e513ca661a13a8d31ae71f87a3069c774647c0df |
+| 2026-12-04 | F29 | arxiv | Disney principles of animation conversational agent interface | 10 | arxiv:2103.08733v1; arxiv:2510.08912v1; arxiv:1910.07514v1 |
+| 2026-12-04 | F29 | openalex | animated transitions AI generated response user verification | 25 | 10.48550/arxiv.2607.18507; https://openalex.org/W7165506662; 10.1145/3434073.3444657 |
+| 2026-12-04 | F29 | crossref | animated transitions AI generated response user verification | 20 | 10.1016/j.procs.2026.10.647; 10.32657/10356/219044; 10.1088/1361-6552/ae1344 |
+| 2026-12-04 | F29 | semanticscholar | animated transitions AI generated response user verification | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F29 | arxiv | animated transitions AI generated response user verification | 10 | arxiv:2611.09870v1; arxiv:2501.02842v1; arxiv:2603.28944v2 |
+| 2026-12-04 | F29 | openalex | animation design guidelines human-AI interaction | 25 | 10.4018/ijkm.388183; 10.1145/3519026; 10.36948/ijfmr.2024.v06i05.28024 |
+| 2026-12-04 | F29 | crossref | animation design guidelines human-AI interaction | 20 | 10.1002/9781394266401.ch4; 10.1007/978-981-95-5585-7_16; 10.1080/10447318.2023.2235882 |
+| 2026-12-04 | F29 | semanticscholar | animation design guidelines human-AI interaction | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F29 | arxiv | animation design guidelines human-AI interaction | 10 | arxiv:2504.16770v1; arxiv:2504.14689v1; arxiv:2504.15647v2 |
+| 2026-12-04 | F29 | openalex | functional animation taxonomy user interface | 25 | 10.18848/2325-1581/cgp/v18i02/1-21; 10.12840/issn.2255-4165.030; 10.70675/0f98cc1ez1123z49b7zb092z644973aaabe8 |
+| 2026-12-04 | F29 | crossref | functional animation taxonomy user interface | 20 | 10.18848/2325-1581/cgp/v18i02/1-21; 10.1201/b17533-7; 10.1145/168642.168647 |
+| 2026-12-04 | F29 | semanticscholar | functional animation taxonomy user interface | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F29 | arxiv | functional animation taxonomy user interface | 10 | arxiv:1812.04186v1; arxiv:2412.02784v1; arxiv:1404.6757v1 |
+| 2026-12-04 | F29 | openalex | character animation mapped to computer interface | 25 | https://openalex.org/W2229141576; 10.1145/280814.280826; 10.1109/access.2019.2939427 |
+| 2026-12-04 | F29 | crossref | character animation mapped to computer interface | 20 | 10.5220/0005672501890197; 10.1002/cav.1824; 10.1002/cav.1693 |
+| 2026-12-04 | F29 | semanticscholar | character animation mapped to computer interface | 0 | HTTPError: HTTP Error 429:  |
+| 2026-12-04 | F29 | arxiv | character animation mapped to computer interface | 10 | arxiv:2504.19056v1; arxiv:2511.22940v3; arxiv:1508.03840v1 |
