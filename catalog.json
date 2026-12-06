@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 386,
+  "study": 473,
   "foundations": 9,
   "open": 15
  },
@@ -9339,6 +9339,28 @@
   },
   {
    "kind": "study",
+   "id": "absdiff_core_loss",
+   "title": "Where the |W − C| triad loses its full core",
+   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
+   "path": "org_frontier/studies/absdiff_core_loss",
+   "reproduce": [
+    "python org_frontier/studies/absdiff_core_loss/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "absdiff_fine_grid",
+   "title": "A finer grid for where the |W − C| triad loses its full core",
+   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
+   "path": "org_frontier/studies/absdiff_fine_grid",
+   "reproduce": [
+    "python org_frontier/studies/absdiff_fine_grid/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "abstention_factor",
    "title": "Abstention and the party-noise factor",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows \"no\" instead of copying S with probability a",
@@ -9449,6 +9471,39 @@
   },
   {
    "kind": "study",
+   "id": "all_off_f1_and_five",
+   "title": "all_off_f1_and_five",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of the all-off state of (2,2,1,1), quota 4, and of (2,2,2,1,1), quota 4. Hypotheses committed first (`348e5b8c7c1b691136305346b924d5063aa227fe`), before any Phi for these all-off states",
+   "path": "org_frontier/studies/all_off_f1_and_five",
+   "reproduce": [
+    "python org_frontier/studies/all_off_f1_and_five/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "alloff_tt_and_other_states",
+   "title": "alloff_tt_and_other_states",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all-off of (3,2,1,1,1), quota 5, and of one-light-off of (2,2,1,1) and of (2,2,2,1,1). Hypotheses committed first (`76a4d621f5890981a1dc2d6cfc24a37dc50a4538`), before any Phi for these states",
+   "path": "org_frontier/studies/alloff_tt_and_other_states",
+   "reproduce": [
+    "python org_frontier/studies/alloff_tt_and_other_states/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "allon_pairs_are_zero",
+   "title": "allon_pairs_are_zero",
+   "finding": "Hypotheses were committed first at `a9eaecddf57a9ab11b8c967a9d469e7dbbedfa7e` (`study/nov30-allon-pairs-are-zero-hyp`). The run used that text as written. H1, H2, H3, H4, and H5 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
+   "path": "org_frontier/studies/allon_pairs_are_zero",
+   "reproduce": [
+    "python org_frontier/studies/allon_pairs_are_zero/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "alphabet_ladder_hub",
    "title": "Alphabet ladder: two, three and four possible answers on the same vote hub",
    "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
@@ -9466,6 +9521,61 @@
    "path": "org_frontier/studies/and_readers",
    "reproduce": [
     "python org_frontier/studies/and_readers/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "asymmetric_both_families_cut",
+   "title": "How much a cut of both kinds of links costs when the two kinds of noise are uneven",
+   "finding": "Official 64-network grid. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered in GitHub commit `d6129f8701323b3dce0b14c58f20c28e65f37a9b` before the grid ran. `run.py` was written after that commit and was not changed after the official run. Misses: none. No prediction was refuted",
+   "path": "org_frontier/studies/asymmetric_both_families_cut",
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_both_families_cut/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "asymmetric_cut_cause",
+   "title": "How much the other side of a one-person cut costs",
+   "finding": "Pre-registration: GitHub commit `df7646e2a78790928e16c087651380e8437aa83d` (hypotheses, laws, predictions; before the official grid ran). `run.py` was written after that commit and was not changed after the official run. Pinned PyPhi 1.2.1.dev1470+gb78d0e342",
+   "path": "org_frontier/studies/asymmetric_cut_cause",
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_cut_cause/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "asymmetric_cut_value",
+   "title": "How much a one-person cut costs when the two kinds of noise are uneven",
+   "finding": "Pre-registration: GitHub commit `0503f54ff8eb00fa3ca192b0d9ae15d9cecd305a` (hypotheses, laws, predictions; before the official grid ran). `run.py` was written after that commit and was not changed after the official run. Pinned PyPhi 1.2.1.dev1470+gb78d0e342",
+   "path": "org_frontier/studies/asymmetric_cut_value",
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_cut_value/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "asymmetric_hub_cut",
+   "title": "How much a cut from the hub to its people costs when the two kinds of noise are uneven",
+   "finding": "Pre-registration: GitHub commit `7822760cb3f700e4700dce9c740ecb121255959b` (hypotheses, laws, predictions; before the official grid ran). `run.py` was written after that commit and was not changed after the official run. Pinned PyPhi 1.2.1.dev1470+gb78d0e342",
+   "path": "org_frontier/studies/asymmetric_hub_cut",
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_hub_cut/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "asymmetric_large_hub",
+   "title": "The cost formulas still hold for a group of six people",
+   "finding": "Official grid: 16 networks, eight fresh 4-tuples, m = 6 only, the all-on case where the hub needs everyone (k = 6) and the all-off twin where the hub needs one person (k = 1). PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 02a5118b00f79fda25f8214173ad51e36bf56d5e. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/asymmetric_large_hub",
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_large_hub/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -9532,6 +9642,28 @@
    "path": "org_frontier/studies/cause_mixed_cuts",
    "reproduce": [
     "python org_frontier/studies/cause_mixed_cuts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "cause_ratio_pos24",
+   "title": "cause_ratio_pos24",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11110 on (3,1,1,1), quota 4. Hypotheses committed first (`14d79364487ce17976ebfbcc643b21401b6e1b00`), before any Phi at the new η or ε",
+   "path": "org_frontier/studies/cause_ratio_pos24",
+   "reproduce": [
+    "python org_frontier/studies/cause_ratio_pos24/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "cause_scale_with_platforms",
+   "title": "cause_scale_with_platforms",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_scale_with_platforms/hypotheses.md) and committed (`5ba9efdf`, branch `study/nov30-topo-batch28`) before any 2-platform or 4-platform system was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/cause_scale_with_platforms",
+   "reproduce": [
+    "python org_frontier/studies/cause_scale_with_platforms/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10034,6 +10166,39 @@
   },
   {
    "kind": "study",
+   "id": "early_offset_switch",
+   "title": "early_offset_switch: a tight check of where the early jump gives way",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of states 01111 and 10000 on (3,1,1,1), quota 4. Hypotheses committed first (`c55832c1d58e3fd3a3118d61734814e19485a5bc`), before any Phi at the four new η",
+   "path": "org_frontier/studies/early_offset_switch",
+   "reproduce": [
+    "python org_frontier/studies/early_offset_switch/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "early_stop_census",
+   "title": "early_stop_census",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all 32 states of (3,1,1,1) quota 4 at η = 0.20, ε = 0.475. Hypotheses committed first (`29f714ca20c13c09ac5f07fb9b500400f174c172`), before any Phi at this (η, ε). Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/early_stop_census",
+   "reproduce": [
+    "python org_frontier/studies/early_stop_census/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "early_stop_error",
+   "title": "early_stop_error",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all 32 states of (3,1,1,1) quota 4 at η = 0.25, ε = 0.470. Hypotheses committed first (`2de4286b6e662f7cb9d2d4f13379c864223cfce7`), before any Phi at this (η, ε). Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/early_stop_error",
+   "reproduce": [
+    "python org_frontier/studies/early_stop_error/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "early_stop_rule",
    "title": "Early-stop rule",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 640 fresh cells (noise settings not used in an earlier study): m = 2 (k = 1, 2; (p,q) = (.03,.25), (.10,.30), (.20,.10), (.15,.45)), m = 3 (k = 1..3; the same four), m = 4 (k = 1..4; (.03,.25), (.20,.10)), m = 5 (k = 2, 4; (.10,.30)); every present state. Predictions: `predictions.json`, commit 48e4b740, written before any PyPhi run",
@@ -10273,8 +10438,21 @@
    "title": "exclusive_set_five_party: the leftover-set clause had no overlapping cases to test",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per profile. Hypotheses (`hypotheses.md`,",
    "path": "org_frontier/studies/exclusive_set_five_party",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/exclusive_set_five_party/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "exclusive_set_one_sided",
+   "title": "Exclusive-set clause on one-sided five-party rules",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per rule. Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/exclusive_set_one_sided",
+   "reproduce": [
+    "python org_frontier/studies/exclusive_set_one_sided/score.py"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
@@ -10284,6 +10462,39 @@
    "path": "org_frontier/studies/extreme_g",
    "reproduce": [
     "python org_frontier/studies/extreme_g/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "f1_early_stop_error",
+   "title": "f1_early_stop_error",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all 32 states of F1, (2,2,1,1) quota 4, at η = 0.25, ε = 0.470. Hypotheses committed first (`0c743644245c404ab572307c0a29db731c248005`), before any Phi at this (η, ε) of F1. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/f1_early_stop_error",
+   "reproduce": [
+    "python org_frontier/studies/f1_early_stop_error/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "f1_g222_census",
+   "title": "f1_g222_census",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all 32 states of F1, (2,2,1,1) quota 4, and of eight class representatives of (2,2,2,1,1) quota 4, at η = 0.20, ε = 0.475. Hypotheses committed first (`75ce56ce28ffc6828d7757955b3f24f758edcee9`), before any Phi at this (η, ε) of these rules. Results: `results/results.json`",
+   "path": "org_frontier/studies/f1_g222_census",
+   "reproduce": [
+    "python org_frontier/studies/f1_g222_census/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "f1_joint_cut",
+   "title": "f1_joint_cut",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11111 on (2,2,1,1), quota 4. Hypotheses committed first (`d555d559ef4cd8b6ff020d6e3f86aecca7db273e`)",
+   "path": "org_frontier/studies/f1_joint_cut",
+   "reproduce": [
+    "python org_frontier/studies/f1_joint_cut/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10344,12 +10555,34 @@
   },
   {
    "kind": "study",
+   "id": "five_party_joint_cut",
+   "title": "five_party_joint_cut: where the all-on state of (3,1,1,1,1) jumps from a three-light-voter cut to the full split",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 111111 on (3,1,1,1,1), quota 4. Hypotheses committed first (`5d5fde58cad29935e4a296d412e851333d591551`)",
+   "path": "org_frontier/studies/five_party_joint_cut",
+   "reproduce": [
+    "python org_frontier/studies/five_party_joint_cut/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "five_party_ties",
    "title": "Five identical parties: every one-sided verdict depends on PyPhi's tie-break",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9. Hypotheses pushed in",
    "path": "org_frontier/studies/five_party_ties",
    "reproduce": [
     "python org_frontier/studies/five_party_ties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "five_party_two_light_joint",
+   "title": "five_party_two_light_joint",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 111111 on (2,2,2,1,1), quota 4. Hypotheses committed first (`ed13ecf6eafb28bf4798b5e03b1fc64979fa1b4e`), before any Phi for this rule",
+   "path": "org_frontier/studies/five_party_two_light_joint",
+   "reproduce": [
+    "python org_frontier/studies/five_party_two_light_joint/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10498,6 +10731,17 @@
   },
   {
    "kind": "study",
+   "id": "forgetful_noisy_readers",
+   "title": "A learner that can forget, in the published noisy-readers networks",
+   "finding": "Hypotheses were committed first at `9d286f09f39b142f785bd48a2a6695c57439ebe3` (`study/nov30-forgetful-noisy-readers-hyp`). The run used that text as written. H1, H3, and H4 SUPPORTED. H2 REFUTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell at f = 0 only",
+   "path": "org_frontier/studies/forgetful_noisy_readers",
+   "reproduce": [
+    "python org_frontier/studies/forgetful_noisy_readers/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "formal_informal_cut",
    "title": "Formal vs informal cut (agenda #46)",
    "finding": "map onto dyadic/triadic. Formal spans both (commit gate vs",
@@ -10581,6 +10825,17 @@
    "path": "org_frontier/studies/gate_source",
    "reproduce": [
     "python org_frontier/studies/gate_source/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "general_hub_cause",
+   "title": "A backward-looking formula that holds at every quota",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, e = 1 and e = 2. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at ae0e1f5cc9ab6f6edd7bb9fdc8bab1b442527154. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/general_hub_cause",
+   "reproduce": [
+    "python org_frontier/studies/general_hub_cause/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10713,6 +10968,50 @@
    "path": "org_frontier/studies/holistic_residual_n5_unconstrained",
    "reproduce": [
     "python org_frontier/studies/holistic_residual_n5_unconstrained/analyze_unconstrained_n5.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "hub_cause_beyond_two",
+   "title": "The earlier backward-looking cost formula does not hold outside the two already-studied cases",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, e = 1 and e = 2. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 15956b743260a2c703d0e23fd718edecb58ecc7a. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/hub_cause_beyond_two",
+   "reproduce": [
+    "python org_frontier/studies/hub_cause_beyond_two/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "hub_cause_three_links",
+   "title": "A three-link cut costs three times a one-link cut",
+   "finding": "Official grid: 192 networks, eight fresh 4-tuples, m = 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, e = 1 and e = 3. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 3385378eeb1cbdc37e73cdf616bb857c851a18f2. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/hub_cause_three_links",
+   "reproduce": [
+    "python org_frontier/studies/hub_cause_three_links/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "hub_cut_any_quota",
+   "title": "The cost of cutting the hub's links to its people does not depend on the quota",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, e = 1 and e = 2. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at c6302f5a9dfd015ee52e6439f8830f1a75d6bfab. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/hub_cut_any_quota",
+   "reproduce": [
+    "python org_frontier/studies/hub_cut_any_quota/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "hub_dependent_incoming_both",
+   "title": "hub_dependent_incoming_both",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/hub_dependent_incoming_both/hypotheses.md) and committed (`a6c4231d3`, branch `study/nov30-topo-batch40`) before any new directed cut was scored for this forward-looking question, and before any one-platform NAND free-cut system, any two-platform not-A free-cut system, any three-platform platform-and-not-A free-cut system, or any…",
+   "path": "org_frontier/studies/hub_dependent_incoming_both",
+   "reproduce": [
+    "python org_frontier/studies/hub_dependent_incoming_both/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -10971,6 +11270,17 @@
   },
   {
    "kind": "study",
+   "id": "later_a_and_swapped_b",
+   "title": "later_a_and_swapped_b",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/later_a_and_swapped_b/hypotheses.md) and committed (`29de472d3`, branch `study/nov30-topo-batch42`) before any new directed cut was scored for this forward-looking question, and before any system with a Family A listener in a later pair among two different Family B partners was built or scored, and before any swapped-order Family B pair…",
+   "path": "org_frontier/studies/later_a_and_swapped_b",
+   "reproduce": [
+    "python org_frontier/studies/later_a_and_swapped_b/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "lazy_update",
    "title": "Lazy update: nodes that sometimes keep their last state, on quorum hubs",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -11004,12 +11314,89 @@
   },
   {
    "kind": "study",
+   "id": "learner_two_relays",
+   "title": "A longer relay chain with a learner",
+   "finding": "Hypotheses were committed first at `9d1375696930bd546e73c96925e2a798d6af6cc1` (`study/nov30-learner-two-relays-hyp`). The run used that text as written. H1, H2, H3, and H4 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
+   "path": "org_frontier/studies/learner_two_relays",
+   "reproduce": [
+    "python org_frontier/studies/learner_two_relays/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "learning_coordinator",
    "title": "A coordinator that learns to trust",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in",
    "path": "org_frontier/studies/learning_coordinator",
    "reproduce": [
     "python org_frontier/studies/learning_coordinator/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "leftover_unit_and_peel_at_six",
+   "title": "leftover_unit_and_peel_at_six",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_and_peel_at_six/hypotheses.md) and committed (`61efd3e35`, branch `study/nov30-topo-batch37b`) before any six-platform leftover-unit or six-platform free-cut system was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/leftover_unit_and_peel_at_six",
+   "reproduce": [
+    "python org_frontier/studies/leftover_unit_and_peel_at_six/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "leftover_unit_follows_group_size",
+   "title": "leftover_unit_follows_group_size",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_follows_group_size/hypotheses.md) and committed (`d69aada8`, branch `study/nov30-topo-batch31`) before any system with a leftover group of size other than 3 or 4 was built or scored in the listeners-off state. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/leftover_unit_follows_group_size",
+   "reproduce": [
+    "python org_frontier/studies/leftover_unit_follows_group_size/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "leftover_unit_isolating_a_later_platform",
+   "title": "leftover_unit_isolating_a_later_platform",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_isolating_a_later_platform/hypotheses.md) and committed (`14964b2f`, branch `study/nov30-topo-batch37c`) before any leftover-unit system whose only listeners sit on a later platform (not P1, or not the first m platforms in label order) was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/leftover_unit_isolating_a_later_platform",
+   "reproduce": [
+    "python org_frontier/studies/leftover_unit_isolating_a_later_platform/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "leftover_unit_mixed_pi_and_not_a",
+   "title": "leftover_unit_mixed_pi_and_not_a",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_mixed_pi_and_not_a/hypotheses.md) and committed (`89c4cba2`, branch `study/nov30-topo-batch35`) before any listeners-off system with two different Family B listener rules, one of them platform-and-not-A, was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/leftover_unit_mixed_pi_and_not_a",
+   "reproduce": [
+    "python org_frontier/studies/leftover_unit_mixed_pi_and_not_a/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "leftover_unit_other_family_b",
+   "title": "leftover_unit_other_family_b",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_other_family_b/hypotheses.md) and committed (`9eb42f13`, branch `study/nov30-topo-batch32`) before any NAND or not-A listeners-off system was built or scored for this leftover-unit question. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/leftover_unit_other_family_b",
+   "reproduce": [
+    "python org_frontier/studies/leftover_unit_other_family_b/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "leftover_unit_platform_and_not_a",
+   "title": "leftover_unit_platform_and_not_a",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/leftover_unit_platform_and_not_a/hypotheses.md) and committed (`9475ca67`, branch `study/nov30-topo-batch33`) before any platform-and-not-A listeners-off system was built or scored for this leftover-unit question. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/leftover_unit_platform_and_not_a",
+   "reproduce": [
+    "python org_frontier/studies/leftover_unit_platform_and_not_a/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11411,6 +11798,28 @@
   },
   {
    "kind": "study",
+   "id": "median_ratio_k5",
+   "title": "Fresh test of the 3k − 2 core-to-whole ratio at five answer values",
+   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
+   "path": "org_frontier/studies/median_ratio_k5",
+   "reproduce": [
+    "python org_frontier/studies/median_ratio_k5/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "mediator_also_learns",
+   "title": "A mediator that also learns",
+   "finding": "Hypotheses were committed first at `a8f6e3eb7e684abc672fe4f748cc86e5e0082d67` (`study/nov30-mediator-also-learns-hyp`). The run used that text as written. H1–H5 all SUPPORTED. No prediction failed. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell only",
+   "path": "org_frontier/studies/mediator_also_learns",
+   "reproduce": [
+    "python org_frontier/studies/mediator_also_learns/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "mediator_hierarchy_census",
    "title": "Mediator hierarchy census (agenda #15)",
    "finding": "occupied level** (apex, mid if present, leaf); Φ is **flat in depth** (2.0 at",
@@ -11428,6 +11837,39 @@
    "path": "org_frontier/studies/memory_rules",
    "reproduce": [
     "python org_frontier/studies/memory_rules/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "min_triad_core_loss",
+   "title": "Does the min triad ever lose its full core, and at what rate?",
+   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
+   "path": "org_frontier/studies/min_triad_core_loss",
+   "reproduce": [
+    "python org_frontier/studies/min_triad_core_loss/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "min_triad_exact_matches",
+   "title": "Are the two equal min-triad scores exact matches?",
+   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
+   "path": "org_frontier/studies/min_triad_exact_matches",
+   "reproduce": [
+    "python org_frontier/studies/min_triad_exact_matches/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "min_triad_fine_window",
+   "title": "A tighter placement of where the min triad loses its full core and gets it back",
+   "finding": "Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`",
+   "path": "org_frontier/studies/min_triad_fine_window",
+   "reproduce": [
+    "python org_frontier/studies/min_triad_fine_window/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11461,6 +11903,50 @@
    "path": "org_frontier/studies/mixed_algebra_seats",
    "reproduce": [
     "python org_frontier/studies/mixed_algebra_seats/analyze_mixed_seats.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "mixed_cause_any_quota",
+   "title": "A mixed cut's backward-looking cost is the two costs added together, at every quota",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a mixed cut of one hub-to-people link and a one-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at b37c5fcabc0fed45860ccefc5e35692335dee933. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/mixed_cause_any_quota",
+   "reproduce": [
+    "python org_frontier/studies/mixed_cause_any_quota/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "mixed_cause_s2",
+   "title": "A mixed cut with a two-person outgoing piece still adds backward, at every quota",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a mixed cut of one hub-to-people link and a two-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at c8839a85913c999734a878f1d305ca3acbe49d97. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/mixed_cause_s2",
+   "reproduce": [
+    "python org_frontier/studies/mixed_cause_s2/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "mixed_effect_any_quota",
+   "title": "A mixed cut costs the two cuts added together, at every quota",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a mixed cut of one hub-to-people link and one people-outgoing link, plus the two matching one-family cuts. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at f1ed9f609423219b15d6111d243802ce51cc4741. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/mixed_effect_any_quota",
+   "reproduce": [
+    "python org_frontier/studies/mixed_effect_any_quota/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "mixed_family_b_partners",
+   "title": "mixed_family_b_partners",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/mixed_family_b_partners/hypotheses.md) and committed (`077348e2`, branch `study/nov30-topo-batch29`) before any system whose two Family B listeners use different rules was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/mixed_family_b_partners",
+   "reproduce": [
+    "python org_frontier/studies/mixed_family_b_partners/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11538,6 +12024,17 @@
    "path": "org_frontier/studies/negative_phi_survey",
    "reproduce": [
     "python org_frontier/studies/negative_phi_survey/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "nineteen_overlap_census",
+   "title": "Exploratory census of the 19 published overlap cases",
+   "finding": "No new PyPhi. This census rereads the published results of `exclusive_set_one_sided` (the eight seed-0 five-party overlaps also scored in `revised_exclusive_set`), `three_group_fresh_overlaps` (ten seed-1 five-party overlaps), and `three_group_four_party` (one seed-0 four-party overlap)",
+   "path": "org_frontier/studies/nineteen_overlap_census",
+   "reproduce": [
+    "python org_frontier/studies/nineteen_overlap_census/score.py"
    ],
    "runtime": "fast"
   },
@@ -11730,6 +12227,17 @@
   },
   {
    "kind": "study",
+   "id": "off_score_is_listener_count",
+   "title": "off_score_is_listener_count",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/off_score_is_listener_count/hypotheses.md) and committed (`c115c10d`, branch `study/nov30-topo-batch30`) before any system with fewer than three Family B listeners, or with two platforms, was built or scored in the listeners-off state. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/off_score_is_listener_count",
+   "reproduce": [
+    "python org_frontier/studies/off_score_is_listener_count/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "omit_cycle_band_n89",
    "title": "Omit cycle band grammar at n=8–9 (agenda V4 #8)",
    "finding": "that stabilized at n=7 cannot be re-adjudicated by exact IIT-4.0 core-Φ",
@@ -11851,12 +12359,56 @@
   },
   {
    "kind": "study",
+   "id": "other_quotas_early_stop",
+   "title": "other_quotas_early_stop",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11110 of (3,1,1,1) at quotas 3 and 5. Hypotheses committed first (`5cec69ede88fa88856918e058a1fcc55594b485e`), before any Phi at these quotas. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/other_quotas_early_stop",
+   "reproduce": [
+    "python org_frontier/studies/other_quotas_early_stop/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "other_state_steps",
    "title": "other_state_steps: do other states of (3,1,1,1) q=4 share the table-derived step?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ. Hypotheses committed first (`edb5bd4381381881696374bd8055a95821fb2a0e`)",
    "path": "org_frontier/studies/other_state_steps",
    "reproduce": [
     "python org_frontier/studies/other_state_steps/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "other_states_near_switch",
+   "title": "other_states_near_switch: all-off and one-missing-voter, near the early-jump switches",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of states 00000 and 11110 on (3,1,1,1), quota 4. Hypotheses committed first (`592f62e93a4644744c5bb2fe54f261cec2da2d5e`), before any Phi at the new η or for state 11110",
+   "path": "org_frontier/studies/other_states_near_switch",
+   "reproduce": [
+    "python org_frontier/studies/other_states_near_switch/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "outgoing_cause_is_platform_count",
+   "title": "outgoing_cause_is_platform_count",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/outgoing_cause_is_platform_count/hypotheses.md) and committed (`2d9a1b88`, branch `study/nov30-topo-batch36`) before any five-platform free-cut system was built or scored, and before any outgoing or both-ways cut was scored on a system that uses a platform-and-not-A partner or a NAND or not-A partner at a size other than three platforms",
+   "path": "org_frontier/studies/outgoing_cause_is_platform_count",
+   "reproduce": [
+    "python org_frontier/studies/outgoing_cause_is_platform_count/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "outgoing_effect_is_one",
+   "title": "outgoing_effect_is_one",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/outgoing_effect_is_one/hypotheses.md) and committed (`2a858301`, branch `study/nov30-topo-batch37`) before any new directed cut was scored for this forward-looking question, and before any one-platform free-cut system, any all-NAND three-platform free-cut system, any four-platform cut of {P2, E2}, or any six-platform free-cut system was…",
+   "path": "org_frontier/studies/outgoing_effect_is_one",
+   "reproduce": [
+    "python org_frontier/studies/outgoing_effect_is_one/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -12022,6 +12574,94 @@
    "path": "org_frontier/studies/party_vs_mediator_noise",
    "reproduce": [
     "python org_frontier/studies/party_vs_mediator_noise/analyze_locus.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "people_cause_any_quota",
+   "title": "A backward-looking formula for the all-on people-outgoing cut, at every quota",
+   "finding": "Official grid: 112 all-on networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, a one-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at ae013a2e2834024f6c21a57d18cbc8be7fe177b6. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/people_cause_any_quota",
+   "reproduce": [
+    "python org_frontier/studies/people_cause_any_quota/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "people_cause_mid",
+   "title": "When the other side of a one-person cut is also free",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a one-person outgoing cut looking backward. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 0face6e6a8ed5eb4e2446f36f63fcf1e6ebad3eb. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/people_cause_mid",
+   "reproduce": [
+    "python org_frontier/studies/people_cause_mid/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "people_cause_s2",
+   "title": "The two-person formula misses when the quota is one",
+   "finding": "Official grid: 112 all-on networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, a two-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 9bfb3bf1d260f91ca1085650b4b6e9df1895162e. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/people_cause_s2",
+   "reproduce": [
+    "python org_frontier/studies/people_cause_s2/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "people_cause_s2_k1",
+   "title": "The two-person formula at quota one uses the flipped mixture weights",
+   "finding": "Official grid: 32 all-on networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, quota k = 1, a two-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 0fae660f51a9eaeb96e1604a63b8e640a5004082. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/people_cause_s2_k1",
+   "reproduce": [
+    "python org_frontier/studies/people_cause_s2_k1/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "people_cause_s2_off",
+   "title": "When everyone is off, a two-person outgoing cut is free exactly when the quota is at least three",
+   "finding": "Official grid: 112 all-off networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, a two-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at e9393b03a7eff3583cefd8a36c13a8da2e70e604. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/people_cause_s2_off",
+   "reproduce": [
+    "python org_frontier/studies/people_cause_s2_off/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "people_cause_s2_off_k2",
+   "title": "The two-person formula at quota two, when everyone is off, uses the flipped mixture weights",
+   "finding": "Official grid: 32 all-off networks at quota 2, eight fresh 4-tuples, m = 2, 3, 4, and 5. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at fec299f3ba6b17bab8d471b0faa6b44a51c2ce8b. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/people_cause_s2_off_k2",
+   "reproduce": [
+    "python org_frontier/studies/people_cause_s2_off_k2/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "people_cause_s3_off",
+   "title": "When everyone is off, a three-person outgoing cut is free at quota four or more, and uses weights 1/8, 1/2, and 7/8 at quotas one, two, and three",
+   "finding": "Official grid: 96 all-off networks, eight fresh 4-tuples, m = 3, 4, and 5, every quota k from 1 through m, a three-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at ace5e148d20641d8425edab90b9880922d8b3919. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/people_cause_s3_off",
+   "reproduce": [
+    "python org_frontier/studies/people_cause_s3_off/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "people_effect_free",
+   "title": "When a one-person outgoing cut is free",
+   "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, a one-person outgoing cut. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 85a8f640af7c1df0b577d182e2930efafa93c125. All bars held; no predictions refuted. Misses: none",
+   "path": "org_frontier/studies/people_effect_free",
+   "reproduce": [
+    "python org_frontier/studies/people_effect_free/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -12215,6 +12855,28 @@
   },
   {
    "kind": "study",
+   "id": "ratio_cut_family",
+   "title": "ratio_cut_family",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, `evaluate_partition` on the named family cuts, with `sia` reported only as context. Hypotheses committed first (`4b38a880975482f3d407c8112d0d47b44faf5cf8`), before any Phi at the new (η, ε), rules, or states. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/ratio_cut_family",
+   "reproduce": [
+    "python org_frontier/studies/ratio_cut_family/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ratio_other_rules",
+   "title": "ratio_other_rules",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11101 on (3,1,1,1), quota 4, and of state 11110 on (2,1,1,1), quota 3. Hypotheses committed first (`c2af2705ecac713362a3202652db706e207cc264`), before any Phi at the new points",
+   "path": "org_frontier/studies/ratio_other_rules",
+   "reproduce": [
+    "python org_frontier/studies/ratio_other_rules/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "reader_mixes",
    "title": "Mixed readers of the learner",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `6f979c63`",
@@ -12323,6 +12985,28 @@
   },
   {
    "kind": "study",
+   "id": "reverse_complement_default",
+   "title": "Why a count profile and its reverse-complement can have different default scores",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), equality tolerance 1e-6; one full tie table per profile. Hypotheses (`hypotheses.md`,",
+   "path": "org_frontier/studies/reverse_complement_default",
+   "reproduce": [
+    "python org_frontier/studies/reverse_complement_default/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "revised_exclusive_set",
+   "title": "A single three-group clause for overlapping union lists",
+   "finding": "No new PyPhi runs: the published union lists and unique minimal feature sets of `exclusive_set_one_sided` (171 in-scope states, 8 of them overlapping) are the data. Hypotheses (`hypotheses.md`, commit `5724e0d4` on `study/revised-exclusive-set`, with a short README) were fixed before any run of `score.py` or `run.py`",
+   "path": "org_frontier/studies/revised_exclusive_set",
+   "reproduce": [
+    "python org_frontier/studies/revised_exclusive_set/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "ring_gauge",
    "title": "Ring gauge",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f. 46 test networks (seed 20261201; 30 invertible with 312 tested cells, 16 singular with 176 cells) and 8 control hubs. The derivation, predictions and bars: commit 19cb145a, before any of these networks ran (two earlier looks are disclosed in `hypotheses.md`)",
@@ -12411,6 +13095,17 @@
   },
   {
    "kind": "study",
+   "id": "rule_r_beyond_five",
+   "title": "Does the two-ends rule still predict which count profiles bind, at three and six parties?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9 for binding, equality tolerance 1e-6. Hypotheses",
+   "path": "org_frontier/studies/rule_r_beyond_five",
+   "reproduce": [
+    "python org_frontier/studies/rule_r_beyond_five/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "same_indeg_band_n6",
    "title": "Same-indeg Φ=8 vs 9 band at n=6",
    "finding": "n=6 fixed_k=4, **Φ=9 iff cycles ∈ {(5,), (2,3)}**; otherwise **Φ=8**. All six",
@@ -12444,6 +13139,17 @@
   },
   {
    "kind": "study",
+   "id": "second_latch_learner",
+   "title": "A second, easier-to-trigger learner",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, six new six-node networks: pairs (2,1), (3,1), (3,2) in \"and\" e = 0.0 and \"or\" e = 0.5, with a unanimous latch L1 and a majority latch L2. Hypotheses committed first (`bbfc1c3ecb18a4286d9fae4273202e908ff46c30`)",
+   "path": "org_frontier/studies/second_latch_learner",
+   "reproduce": [
+    "python org_frontier/studies/second_latch_learner/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "second_negative_cut",
    "title": "What is the other negative cut when the learner is on?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published-negative cases from `learner_on_negative_phi` (pairs (2,1), (3,1), (3,2) at state 00001 in \"and\" e = 0.0 and \"or\" e = 0.5). Hypotheses committed first (`14e9be4f92c30f2aa381baeac7e4bd5b74d3314d`)",
@@ -12461,6 +13167,17 @@
    "path": "org_frontier/studies/second_parity_holdout",
    "reproduce": [
     "python org_frontier/studies/second_parity_holdout/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "seven_chain_vs_parts",
+   "title": "Does the longer chain with a learner hang together?",
+   "finding": "Hypotheses were committed first at `ad23dc8984b9c845888a2dc611efde1be7e1f3b0` (`study/nov30-seven-chain-vs-parts-hyp`). The run used that text as written. H1, H2, H3, H4, and H5 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
+   "path": "org_frontier/studies/seven_chain_vs_parts",
+   "reproduce": [
+    "python org_frontier/studies/seven_chain_vs_parts/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -12538,6 +13255,17 @@
    "path": "org_frontier/studies/silent_unit",
    "reproduce": [
     "python org_frontier/studies/silent_unit/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "sister_11110_states",
+   "title": "sister_11110_states",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of states 11101 and 11011 on (3,1,1,1), quota 4. Hypotheses committed first (`6a520691ff1a2ee56d12cf5c4a1122e64db07cc6`), before any Phi for these states",
+   "path": "org_frontier/studies/sister_11110_states",
+   "reproduce": [
+    "python org_frontier/studies/sister_11110_states/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -12928,6 +13656,39 @@
   },
   {
    "kind": "study",
+   "id": "three_group_four_party",
+   "title": "Three-group rule, and the containment reading, on one-sided four-party rules",
+   "finding": "New PyPhi runs: 128 one-sided four-party rules, drawn with seed 0 by the same procedure as `four_party_ties.sample`. Hypotheses (`hypotheses.md`, commit `e557ee55` on `study/three-group-four-party`) were fixed before any run of `run.py` or `score.py`. `run.py` and `score.py` were added after that commit and before the run. Wall time 275.62 s with 2 workers. 0 of 128 rules had effect-side ties",
+   "path": "org_frontier/studies/three_group_four_party",
+   "reproduce": [
+    "python org_frontier/studies/three_group_four_party/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "three_group_four_party_seed1",
+   "title": "Three-group rule on a fresh sample of one-sided four-party overlaps",
+   "finding": "New PyPhi runs: 128 one-sided four-party rules, drawn with seed 1 by the same procedure as `four_party_ties.sample` and `three_group_four_party`. The seed-1 sample shares 0 rules with the published seed-0 sample. Hypotheses (`hypotheses.md`, commit `5c351445` on `study/three-group-four-party-seed1`) were fixed before any run of `run.py` or `score.py`",
+   "path": "org_frontier/studies/three_group_four_party_seed1",
+   "reproduce": [
+    "python org_frontier/studies/three_group_four_party_seed1/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "three_group_fresh_overlaps",
+   "title": "Three-group rule on a fresh sample of one-sided five-party overlaps",
+   "finding": "New PyPhi runs: 128 one-sided five-party rules, drawn with seed 1 by the same procedure as `five_party_ties.sample` and `exclusive_set_one_sided`. The seed-1 sample shares 0 rules with the published seed-0 sample. Hypotheses (`hypotheses.md`, commit `d3f7009d` on `study/three-group-fresh-overlaps`) were fixed before any run of `run.py` or `score.py`",
+   "path": "org_frontier/studies/three_group_fresh_overlaps",
+   "reproduce": [
+    "python org_frontier/studies/three_group_fresh_overlaps/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "three_node_orbits",
    "title": "Three-node family, symmetry orbits: do verdicts depend only on structure?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by",
@@ -12956,6 +13717,17 @@
    "path": "org_frontier/studies/three_node_state_patterns",
    "reproduce": [
     "python org_frontier/studies/three_node_state_patterns/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "three_two_joint_cut",
+   "title": "three_two_joint_cut: the all-on joint-cut formula for (3,2,1,1,1), quota 5",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 111111 on (3,2,1,1,1), quota 5. Hypotheses committed first (`96dd419d7dfc6804166d89b6674c4787040d03e9`), before any Phi for this rule",
+   "path": "org_frontier/studies/three_two_joint_cut",
+   "reproduce": [
+    "python org_frontier/studies/three_two_joint_cut/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -13055,6 +13827,17 @@
    "path": "org_frontier/studies/tied_cut_check",
    "reproduce": [
     "python org_frontier/studies/tied_cut_check/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "tight_other_zeros",
+   "title": "tight_other_zeros",
+   "finding": "Hypotheses were committed first at `f98a3036f9c71975e7bccdcf6ffa49f58d9aa661` (`study/nov30-tight-other-zeros-hyp`). The run used that text as written. H1, H3, H4, and H5 SUPPORTED. H2 REFUTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
+   "path": "org_frontier/studies/tight_other_zeros",
+   "reproduce": [
+    "python org_frontier/studies/tight_other_zeros/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -13165,6 +13948,17 @@
    "path": "org_frontier/studies/twin_effect_ties",
    "reproduce": [
     "python org_frontier/studies/twin_effect_ties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "two_a_listeners_directed",
+   "title": "two_a_listeners_directed",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/two_a_listeners_directed/hypotheses.md) and committed (`ba3bd494e`, branch `study/nov30-topo-batch43`) before any new directed cut was scored for this forward-looking question, and before any system with two Family A listeners was built or scored for these three directed effect scores. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/two_a_listeners_directed",
+   "reproduce": [
+    "python org_frontier/studies/two_a_listeners_directed/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -13324,6 +14118,61 @@
   },
   {
    "kind": "study",
+   "id": "w2111_early_stop_error",
+   "title": "w2111_early_stop_error",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all 32 states of (2,1,1,1) quota 3 at η = 0.25, ε = 0.470. Hypotheses committed first (`c49099a0df372c9cbe42253c4030e773c7d0cb3b`), before any Phi at this (η, ε) of this rule. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/w2111_early_stop_error",
+   "reproduce": [
+    "python org_frontier/studies/w2111_early_stop_error/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "w2111_stop_at_zero",
+   "title": "w2111_stop_at_zero",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 3 at η = 0.20, ε = 0.465. Hypotheses committed first (`cd0390c71729f23788fc4d1d1ed5b849f007f82b`), before any Phi at this (η, ε) of this rule. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/w2111_stop_at_zero",
+   "reproduce": [
+    "python org_frontier/studies/w2111_stop_at_zero/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "w2111_zero_quota2",
+   "title": "w2111_zero_quota2",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 2 at η = 0.20, ε = 0.465. Hypotheses committed first (`e2f55bdb428abc3624f9df7b24b42c87f54479e2`), before any Phi at this quota and this (η, ε) of this rule. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/w2111_zero_quota2",
+   "reproduce": [
+    "python org_frontier/studies/w2111_zero_quota2/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "w2111_zero_quota4",
+   "title": "w2111_zero_quota4",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 4 at η = 0.20, ε = 0.465. Hypotheses committed first (`af472d159bf8aa3d2b4aeaaceed64c62eec61693`), before any Phi at this quota and this (η, ε) of this rule. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/w2111_zero_quota4",
+   "reproduce": [
+    "python org_frontier/studies/w2111_zero_quota4/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "w2111_zero_quota5",
+   "title": "w2111_zero_quota5",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 5 at η = 0.20, ε = 0.465. Hypotheses committed first (`28a67675a6ba3b97b7f1daa327af67c028291b34`), before any Phi at this quota and this (η, ε) of this rule. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
+   "path": "org_frontier/studies/w2111_zero_quota5",
+   "reproduce": [
+    "python org_frontier/studies/w2111_zero_quota5/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "wageman_phi_landmark",
    "title": "Wageman W × Φ landmark (V3 #14)",
    "finding": "with form size n predicts the Φ landmarks ring-4 / hub-(n−1) / pool",
@@ -13478,6 +14327,50 @@
   },
   {
    "kind": "study",
+   "id": "why_11011_cut26",
+   "title": "why_11011_cut26",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11011 on (3,1,1,1), quota 4. Hypotheses committed first (`c831efd503020834a42d71730c877100b51a2e35`), before any Phi at the new η or ε",
+   "path": "org_frontier/studies/why_11011_cut26",
+   "reproduce": [
+    "python org_frontier/studies/why_11011_cut26/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_11110_negative_mip",
+   "title": "why_11110_negative_mip",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11110 on (3,1,1,1), quota 4. Hypotheses committed first (`2e3b37c2f4dfc3bd044dc8d3757d61958d278761`), before any Phi at the new η or ε",
+   "path": "org_frontier/studies/why_11110_negative_mip",
+   "reproduce": [
+    "python org_frontier/studies/why_11110_negative_mip/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_11110_points_opposite",
+   "title": "Why does 11110 point at opposite states in the two setups?",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published networks from `why_on_mass_is_one` (pairs (2,1), (3,1), (3,2) in \"and\" e = 0.0 and \"or\" e = 0.5). Hypotheses committed first (`7279d15e3a5d15bb44f7ba57be3a78072522cd04`)",
+   "path": "org_frontier/studies/why_11110_points_opposite",
+   "reproduce": [
+    "python org_frontier/studies/why_11110_points_opposite/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_allon_zero",
+   "title": "Why the score is zero when the mediator and all three parties are on",
+   "finding": "Hypotheses were committed first at `41eb1079ca964d0c945ac756599bddab7a65ce9f` (`study/nov30-why-allon-zero-hyp`). The run used that text as written. H1, H2, H3, H4, H5, and H6 SUPPORTED. PyPhi 1.2.1.dev1470+gb78d0e342. The `--quick` control is the published five-node (2,1) \"and\" e=0.0 cell",
+   "path": "org_frontier/studies/why_allon_zero",
+   "reproduce": [
+    "python org_frontier/studies/why_allon_zero/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "why_cut_on_lists_hold",
    "title": "Why is the previous-state list unchanged at some on-states after the incoming-only cut?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published networks from `why_l0_cause_still_matches` (pairs (2,1), (3,1), (3,2) in \"and\" e = 0.0 and \"or\" e = 0.5; every reachable L = 1 state). Hypotheses committed first (`db961a8e14498f4381c9de2e0c4c0a6029b95346`)",
@@ -13489,12 +14382,45 @@
   },
   {
    "kind": "study",
+   "id": "why_cut_opens_off_path",
+   "title": "Why the cut opens an off-path",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published networks from `why_cut_on_lists_hold` (pairs (2,1), (3,1), (3,2) in \"and\" e = 0.0 and \"or\" e = 0.5). Hypotheses committed first (`b785f119ee1a582e5ce1c5d87811e28930d06ccf`)",
+   "path": "org_frontier/studies/why_cut_opens_off_path",
+   "reproduce": [
+    "python org_frontier/studies/why_cut_opens_off_path/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_f1_one_light_no_jump",
+   "title": "why_f1_one_light_no_jump",
+   "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11110 on F1, (2,2,1,1), quota 4. Hypotheses committed first (`7ef6f5623c95e0fdae912c22201017cce8198c75`), before any Phi at the new η or ε",
+   "path": "org_frontier/studies/why_f1_one_light_no_jump",
+   "reproduce": [
+    "python org_frontier/studies/why_f1_one_light_no_jump/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "why_five_shapes",
    "title": "Why are there only five shapes of pair sets?",
    "finding": "Analysis of the real PyPhi results stored by `state_pattern_shapes` (pin `b78d0e342`), threshold 1e-9. Hypotheses",
    "path": "org_frontier/studies/why_five_shapes",
    "reproduce": [
     "python org_frontier/studies/why_five_shapes/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_free_cut_cause_is_three",
+   "title": "why_free_cut_cause_is_three",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/why_free_cut_cause_is_three/hypotheses.md) and committed (`20bee56e`, branch `study/nov30-topo-batch27`) before any new cause-side measurement or any reading of saved `cause_phi` values from `why_peel_cut_free`. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/why_free_cut_cause_is_three",
+   "reproduce": [
+    "python org_frontier/studies/why_free_cut_cause_is_three/run.py --quick"
    ],
    "runtime": "fast"
   },
@@ -13544,12 +14470,45 @@
   },
   {
    "kind": "study",
+   "id": "why_peel_cut_free",
+   "title": "why_peel_cut_free",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/why_peel_cut_free/hypotheses.md) and committed (`b2668767`, branch `study/nov30-topo-batch26`) before any new directed-cut measurement or any non-XOR Family B system was scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/why_peel_cut_free",
+   "reproduce": [
+    "python org_frontier/studies/why_peel_cut_free/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_score_doubles_in_smallest_group",
+   "title": "why_score_doubles_in_smallest_group",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/why_score_doubles_in_smallest_group/hypotheses.md) and committed (`4062228b`, branch `study/nov30-topo-batch34`) before any two-platform or three-platform platform-and-not-A listeners-off system was built or scored. PyPhi IIT 4.0 (pin `b78d0e342`)",
+   "path": "org_frontier/studies/why_score_doubles_in_smallest_group",
+   "reproduce": [
+    "python org_frontier/studies/why_score_doubles_in_smallest_group/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "why_the_cuts_tie",
    "title": "Why do the two-way cut and the outgoing-only cut have the same score?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published-negative cases from `second_negative_cut` (pairs (2,1), (3,1), (3,2) at state 00001 in \"and\" e = 0.0 and \"or\" e = 0.5). Hypotheses committed first (`7b2c4613a5970d5296f46a673789497963d447a5`)",
    "path": "org_frontier/studies/why_the_cuts_tie",
    "reproduce": [
     "python org_frontier/studies/why_the_cuts_tie/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "why_two_tight_relay_zeros",
+   "title": "Why two tight-network zeros with the mediator on and the parties off score 0, and the other two do not",
+   "finding": "Hypotheses were fixed in `hypotheses.md` at commit `2c6a4b07c69dcebbc052ba5233cfd166c51e7a97` before any run. The run used PyPhi `1.2.1.dev1470+gb78d0e342`. Controls passed: the C1 gate, and the published five-person (2,1) \"and\" e=0.0 state 00001 control (whole-group φ = −0.16212407515427057, MIP `0000100001000010000111110`, incoming-only φ = 0)",
+   "path": "org_frontier/studies/why_two_tight_relay_zeros",
+   "reproduce": [
+    "python org_frontier/studies/why_two_tight_relay_zeros/run.py --quick"
    ],
    "runtime": "fast"
   },

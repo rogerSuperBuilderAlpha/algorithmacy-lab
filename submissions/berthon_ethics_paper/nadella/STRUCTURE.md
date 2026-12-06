@@ -1,3 +1,28 @@
+# STRUCTURE v6 (3 Dec 2026): the distribution of AI against the distribution of literacy
+
+*Lead's plan for DRAFT_v4, by hand, after run_2026_12. Thesis and premises: ARGUMENT_AND_OUTLINE.md v5. v5 of this
+file follows below and governs only where v6 is silent. Target about 11,500 words (BEQ limit 12,000); abstract 150
+or fewer.*
+
+| § | Title | Job | Main material | Words |
+|---|---|---|---|---|
+| — | Abstract | Thesis; five goods; which errors repeat; duties | ARGUMENT v5 | ≤150 |
+| Intro | — | Nadella's firm as distributor and controller; the distribution now (Elevate, OpenAI, EO 14277, EU art. 4, UNESCO); the remedy (author's list, verbatim); prior work, dated; thesis; road map | `smith2025` (Elevate), `openai2025ai` p. 5, `eo14277` Sec. 1, `europeancommission2026ai`, `proctor2025song` p. 136, `kamperman2026ai` p. 36, `girdharry2026literacy` p. 46 | 1,300 |
+| 1 | Algorithmacy and the precedent of literacy | Author's definition (verbatim); the affected person; five goods; why literacy is the precedent | v3 §1 kept; five-goods ¶ added (VM §7) | 1,000 |
+| 2 | How to judge a design by its history | Easton; three tests; Bartha; standards: actors' own (now incl. Nadella's "how widely its benefits are shared") and republican; sources | v3 §2; `nadella2026building` l. 115 | 1,100 |
+| 3 | Fourteen errors, then and now | v3's errors with each present side rewritten against the voices; E3 moves to §5 (CALLS_RULED 4); E6 and E12 lose Microsoft cells (R2, R3); E10 narrowed (R5); E13 a pledge under test (R4); line fixes from ADJUDICATION | VM §§1-5; R1-R21; CONF-1, -11 to -15 | 4,600 |
+| 4 | The distribution now | Table 1 (five goods by voice); Table 2 (errors by voice, empty cells shown); Microsoft's architecture as the controls case, narrowed (R8, R17) | VM §§6-7 | 1,300 |
+| 5 | Where the comparison breaks | gate vs brake; intent; scale; adaptation; **falling skill demand** (new); candidates that fail (competence as cover, protective withholding, taxation, **accommodated veto**); compulsion (1919 ages corrected); contested history narrowed (Elman, Soviet, missions) | R13, R20, CONF-1, CONF-18 | 1,100 |
+| 6 | Objections | v3's eight, plus "the least skilled gain most" (Brynjolfsson vs Otis, by task) and "the divide is closing" (points vs ratio) | R9, R11 | 1,100 |
+| 7 | Duties | v3 Table 2 with D08 "built; not owed" and a measure duty; design vs law; envelope; reader; self-citation cut | ARGUMENT v5 B | 1,200 |
+| — | Conclusion | The primer and the pen | — | 300 |
+
+Author's calls carried as `[NEEDS: …]` in the draft: 1 (count wording), 6 (L289-290 sentence), 7 ("widening"),
+8 ("training the user" vs EU art. 4), 9 (novelty), 11 ("my translation"), 12 (algorithmacy, "distributing"),
+13 (attributions), 14 (library note, declaration, subtitle).
+
+---
+
 <!--
 DRAFTED BY CLAUDE (Opus 5.5), 2026-11-19, by hand. Not the author's wording. Where the author's own words are used
 they are quoted and their file named. v5 replaces v4 (in git history at commit 70d58144) on the author's
@@ -75,8 +100,9 @@ literacy, and the AI-ethics movement has answered with literacy's own remedies: 
 people. The author's sentence carries the limit, in his wording (05:11): "As Berthon, Pitt, and Campbell (2019,
 p. 457) observe of digital addiction, 'information is necessary, but not sufficient to change behavior'." Thesis as
 above. Contributions: (1) an error-by-error account of literacy's distribution as design ethics; (2) the mapping of
-each error onto the AI-ethics remedies, which the gap check found in no prior work (Report, "AI scholarship holds both
-halves"); (3) a case showing one firm's architecture making the errors; (4) duties, each the inverse of an error. One
+each error onto the AI-ethics remedies, which no work found in the sources searched on 2-3 Dec 2026 does (dated form,
+run_2026_12 ruling 16; run_2026_12g ADJUDICATION G14: the MLA essay makes the sponsorship comparison, and Nama 2026,
+read at abstract only, takes the burden point); (3) a case showing one firm's architecture making the errors; (4) duties, each the inverse of an error. One
 roadmap paragraph, first person.
 
 ### 1. Algorithmacy and why literacy is the precedent (~1,000)
