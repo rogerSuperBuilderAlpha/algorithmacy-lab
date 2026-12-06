@@ -1,0 +1,155 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "unit": 0.09310940439148145,
+ "hypotheses_commit": "c115c10d3aa01af382c64d0cee75de43b22d10ff",
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "REFUTED"
+ },
+ "systems": {
+  "k3_m3_XOR_reproduction": {
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_partitions": 61888,
+   "seconds": 150.996,
+   "min_normalized": 0.015518234065246907,
+   "n_at_min": 7,
+   "chosen_raw_phi": 0.2793282131744444,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E2",
+     "E3"
+    ],
+    [
+     "P1"
+    ],
+    [
+     "P2"
+    ],
+    [
+     "P3"
+    ]
+   ],
+   "k": 3,
+   "m": 3,
+   "rules": [
+    "XOR",
+    "XOR",
+    "XOR"
+   ]
+  },
+  "k3_m2_XOR": {
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "n": 6,
+   "n_partitions": 7896,
+   "seconds": 18.591,
+   "min_normalized": 0.01862188087829629,
+   "n_at_min": 3,
+   "chosen_raw_phi": 0.18621880878296293,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E2",
+     "P3"
+    ],
+    [
+     "P1"
+    ],
+    [
+     "P2"
+    ]
+   ],
+   "k": 3,
+   "m": 2,
+   "rules": [
+    "XOR",
+    "XOR"
+   ]
+  },
+  "k3_m1_XOR": {
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "n": 5,
+   "n_partitions": 1061,
+   "seconds": 1.323,
+   "min_normalized": 0.023277351097870363,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.09310940439148145,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "P2",
+     "P3"
+    ],
+    [
+     "P1"
+    ]
+   ],
+   "k": 3,
+   "m": 1,
+   "rules": [
+    "XOR"
+   ]
+  },
+  "k2_m2_XOR": {
+   "state": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "n": 5,
+   "n_partitions": 1061,
+   "seconds": 1.438,
+   "min_normalized": 0.048161269485598956,
+   "n_at_min": 3,
+   "chosen_raw_phi": 0.38529015588479165,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "E2"
+    ],
+    [
+     "P1"
+    ],
+    [
+     "P2"
+    ]
+   ],
+   "k": 2,
+   "m": 2,
+   "rules": [
+    "XOR",
+    "XOR"
+   ]
+  }
+ }
+}

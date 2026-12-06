@@ -1,0 +1,11 @@
+{
+ "bars": {
+  "c1_formula": 1e-09,
+  "h1_free": 1e-09,
+  "h2_positive": 1e-09
+ },
+ "n": 112,
+ "n_c1": 32,
+ "n_free": 48,
+ "n_positive": 32
+}

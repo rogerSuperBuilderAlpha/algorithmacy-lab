@@ -1,0 +1,33 @@
+{
+  "rules": 128,
+  "effect_tie_rules": 0,
+  "states_in_scope": 171,
+  "h1_winners_eq_minimal": 171,
+  "h2_edges_eq": 163,
+  "h3_type_ok": 165,
+  "h4_intersection_iff_all_five": 170,
+  "overlapping_states": 8,
+  "h5_overlap_is_known_shape": 7,
+  "exclusive_set_overlaps": 6,
+  "mixed_verdicts": 38,
+  "always_binding": 71,
+  "never_binding": 62,
+  "clauses": {
+    "disjoint_union": 163,
+    "exclusive_set": 6,
+    "intersection": 2
+  },
+  "graphs": {
+    "e0": 133,
+    "e4": 22,
+    "e6": 7,
+    "e5": 3,
+    "e8": 2,
+    "e2": 1,
+    "e1": 1,
+    "e3": 2
+  },
+  "seconds": 1784.07,
+  "h6_exclusive_set_appears": true,
+  "h7_mixed_verdict_appears": true
+}
