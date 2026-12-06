@@ -11,7 +11,7 @@ Predictor v2 is a logistic regression fitted by `fit_v2.py` on the 677 stopped r
 | H3 v2 recall >= 55% and precision >= 70% | caught 202 of 293 = 68.9%; precision 202/272 = 74.3% (R: 90 of 293 = 30.7%, precision 90/92) |
 | H4 accuracy at 4 nodes >= 65%, at 5 nodes >= 60% | 222/310 = 71.6% (R 182 = 58.7%); 81/120 = 67.5% (R 63 = 52.5%) |
 | H5 beats the majority class by >= 10 points | 436 vs 304 of 597 (50.9%): +22.1 points |
-| H6 structured networks, v2 accuracy >= 60% (testable: 202 stopped scored) | 182/202 = 90.1% (see below: not informative) |
+| H6 structured networks, v2 accuracy >= 60% (testable: 202 stopped scored) | 182/202 = 90.1% as scored; 28 of the 202 are floating-point noise, see Correction (154/174 = 88.5% without them) |
 | C1 (control) no stop means PyPhi equals the full search | 269/269 |
 | C2 (control) label-shuffled fit has accuracy <= 60% on the test | 348/597 = 58.3% (passed, but see below) |
 
@@ -27,7 +27,7 @@ Predictor v2 is a logistic regression fitted by `fit_v2.py` on the 677 stopped r
 C1 passed as in PR #1132. C2 passed as written (58.3% < 60%) but it is a weak control: a shuffled-label fit is a random line through the same features, and the features are strongly related to the label on this test set, so a random fit that happens to point the right way scores well. Post-hoc (not pre-registered, `posthoc.py`, 300 shuffled fits, seeds 1000 to 1299, on the same 597 test networks): mean accuracy 49.5%, sd 10.6 points, minimum 29.1%, 95th percentile 66.0%, maximum 74.5%; 2 of 300 shuffles scored at least v2's 73.0%. So v2's accuracy is above the 95th percentile of random fits but not beyond all of them, and the pre-registered C2 should have been a permutation distribution with a percentile bar.
 
 ## Structured networks (post-hoc description, partly H6)
-- Line (node 0 copies itself, node i copies node i - 1): PyPhi's walk stopped in all 168; for 70 of them the reported score was negative and all 70 disagree with the full search (v2 70/70, but "always disagree" also scores 70/70). The other 98 have a reducible whole (phi 0 or about 1e-16).
+- Line (node 0 copies itself, node i copies node i - 1): PyPhi's walk stopped in all 168. **Corrected (see Correction below):** 42 of them have a truly negative reported score (all 42 disagree with the full search; v2 42/42, and "always disagree" also 42/42); the other 126 have a reducible whole (phi exactly 0 or about +-1e-16), of which 28 were scored in the table above because their reported score happened to be about -1e-16. The original text said 70 and 98.
 - Parity hub (hub = parity of the people, people copy the hub): 132 stopped with a negative reported score; 124 disagree. v2 was right in 112 of 132 (84.8%); "always disagree" would be right in 124 (93.9%). So H6 passed on a bar of 60%, and v2 does worse than a constant guess on this family.
 - Two disjoint pairs: reported phi 0 in all 48 (the whole is disconnected), so nothing to score.
 - H6 is therefore a pass as written and not evidence that v2 transfers: in the structured families nearly every stopped network with a negative reported phi disagrees.
@@ -45,3 +45,6 @@ C1 passed as in PR #1132. C2 passed as written (58.3% < 60%) but it is a weak co
 
 ## Disclosure
 Before registration I explored only the 677 training rows (thresholds, trees, logistic and boosted models with cross-validation; see `hypotheses.md`). The test networks were drawn from `laws.py` with a new seed and not looked at before registration. No hypothesis, bar, coefficient or network was changed after the commit.
+
+## Correction (added in the PR for `line_position_one`, after this study was merged)
+In the structured-network text above, 28 of the 70 line networks counted as "scored, negative reported score, disagree" have a reported score of about 1e-16 (floating-point noise from a cut whose phi is exactly 0, see `line_position_one`), and their "disagree" comes from differences of that size. `results.json` is unchanged; it records these 28 rows with `v2` and `disagree` both true. Counting them out: scored structured networks are 174 (132 parity hub, 42 line), v2 is right in 154 (88.5%), and always guessing "disagree" is right in 166 (95.4%); the line family has 42 real disagreements, not 70, and 126 line networks (not 98) had a reported phi of 0 or about 1e-16. H6 still passes on its 60% bar either way, and the conclusion that it is not evidence of transfer is unchanged. No random-network number (H1 to H5, C1, C2) is affected: none of the 717 scored random networks has a reported score below 1e-9 in magnitude. I should have excluded reported scores at floating-point noise in `run.py`.
