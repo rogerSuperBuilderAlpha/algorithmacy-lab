@@ -1,0 +1,31 @@
+{
+ "n_networks": 1000,
+ "n_effect_tie_networks": 0,
+ "n_sensitive": 58,
+ "count_distribution": {
+  "2": 15,
+  "3": 29,
+  "4": 13,
+  "5": 1
+ },
+ "h1_in_2_3_4": 57,
+ "h2_k3": 29,
+ "h3_k3_pair": 29,
+ "h3_n": 29,
+ "h4_k24_top": 25,
+ "h4_n": 28,
+ "pattern_by_count": {
+  "2:other": 3,
+  "2:top": 12,
+  "3:pair": 29,
+  "4:top": 13,
+  "5:other": 1
+ },
+ "other_networks": [
+  313,
+  464,
+  582,
+  730
+ ],
+ "h7_mean_seconds_per_table": 0.066
+}
