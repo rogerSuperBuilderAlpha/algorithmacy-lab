@@ -8,7 +8,7 @@ Shape: 3 pieces over two volumes: attack, defense, follow-up
 | id | `laudan-bloor` |
 | cluster | A. Science studies and social epistemology |
 | citation status | **VERIFIED** (checked 2026-11-28) |
-| post status | Researching (2026-11-30): prompt [laudan-bloor-gemini-prompt.md](laudan-bloor-gemini-prompt.md); research notes [laudan-bloor-brief.md](laudan-bloor-brief.md) |
+| post status | Posted (2026-12-01): live [https://rogerhuntphdcand.substack.com/p/does-truth-explain-itself](https://rogerhuntphdcand.substack.com/p/does-truth-explain-itself); post [laudan-bloor-post-FINAL.md](laudan-bloor-post-FINAL.md); table [laudan-bloor-table.md](laudan-bloor-table.md), [laudan-bloor-table.html](laudan-bloor-table.html); verification [laudan-bloor-verification.md](laudan-bloor-verification.md); Gemini raw [laudan-bloor-gemini-raw.md](laudan-bloor-gemini-raw.md); prompt [laudan-bloor-gemini-prompt.md](laudan-bloor-gemini-prompt.md); research notes [laudan-bloor-brief.md](laudan-bloor-brief.md) |
 | proposed order | 8 (last listed alternate, now taken up) |
 
 ## Papers and citations (APA 7)
@@ -50,6 +50,6 @@ SAGE journal pages (DOIs above); Springer reprint volume. Gemini Deep Research p
 
 - Springer editor: James Robert Brown per Springer's book page (2026-11-30); confirm "edited by" on the title page.
 - Issue 11(2) printed Toronto conference proceedings. Laudan (II.1) and Bloor (II.2) open a five-paper session on the strong programme with Collins (II.3), Stehr (II.4) and Turner (II.5). Confirm the session title from the issue.
-- The three journal pieces were not read in the 2026-11-30 pass (SAGE paywall); quotations in the prompt and brief come from the Springer reprint openings and notes.
+- The three journal pieces were not read in the 2026-11-30 pass (SAGE paywall); quotations in the prompt and brief come from the Springer reprint openings and notes. Update 2026-12-01: all three were read in full for the final copy; see [laudan-bloor-verification.md](laudan-bloor-verification.md).
 
 Back to the [tracker](../TRACKER.md). Build the post from [`../TEMPLATE.md`](../TEMPLATE.md).

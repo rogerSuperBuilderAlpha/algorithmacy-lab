@@ -10910,6 +10910,21 @@
       ],
       "timeout": 600,
       "source": "org_frontier/studies/median_ratio_k5/FINDINGS.md"
+    },
+    {
+      "name": "min-triad-exact-matches",
+      "cmd": "python org_frontier/studies/min_triad_exact_matches/run.py --quick",
+      "expect": [
+        "C1 four published cells (0.610558/0.292481): PASS",
+        "diff_H1=0.000e+00",
+        "diff_H2=0.000e+00",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED",
+        "H4: SUPPORTED"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/min_triad_exact_matches/FINDINGS.md"
     }
   ]
 }

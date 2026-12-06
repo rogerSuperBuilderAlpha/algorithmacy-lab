@@ -5,3 +5,5 @@
    0.2924812503605781. I have not derived either identity.
 2. **Other six-digit ties.** The earlier min-triad grids may have other cells that agree to six
    digits. Those have not been retested at 1e-12.
+
+PR note: CI nudge after the 03a1ab6ab atlas snapshot pin.
