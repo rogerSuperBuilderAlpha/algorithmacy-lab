@@ -49,7 +49,7 @@ Checked by searching the publisher PDF or the lab's text copy for the exact stri
 | "distributed, deflected, and denied" | Stark & Vanden Broeck, p. 14 | Exact. |
 | "not merely a human trait or skill" | Stelmaszak et al., p. 346 | Exact. |
 | "communicative subjects, instead of mere interactive objects" | Guzman & Lewis, p. 71 | Exact. |
-| "understanding of platform algorithms … navigate those algorithms" | Zhou et al. | Words exact. **Page wrong and unverified:** the lab holds only the working paper, where it is on printed p. 3; I had "p. 2". The published page is unknown. Flagged in the text. |
+| "understanding of platform algorithms … navigate those algorithms" | Zhou et al., p. 2 | Exact. **Page settled 10 October** from the published PDF the author supplied (read in full): the definition is on p. 2 of 15. The working-paper page is no longer cited. |
 | Simmel block quotation; "have put this ultimate decision out of their own hands" | Simmel 1902b, p. 172 | Exact, per two reviewers who read the archive.org scan. I did not re-open the scan today. |
 | "absorbing new elements into the leadership or policy-determining structure of an organization" | Selznick, p. 13 | Exact in the lab's scan. |
 | "the responsibility for power rather than power itself" | Selznick, p. 14 | Exact; I read the scan today. |
@@ -125,3 +125,5 @@ Three sentences generalize from a narrower source and say so imperfectly:
 | Rochet & Tirole (2006) | An operator sets its terms for each side "so as to bring both on board" | Full text (working-paper version) | Wording read in the local text today; Crossref record matches. Paraphrased, because the working paper's pages are not the journal's. |
 | Braverman (1974) | "managerial control removes skill from the task" | **Reconstruction only.** No one in the lab has read the book; the card rests on Thompson (2010) and Gandini (2019). | Not checked against the book. |
 | Gandini (2019) | "see also", labour process theory applied to platforms | Full text in the dissertation library | Crossref record matches. |
+| Burrell (2016) | Opacity "in principle" as the third of three forms of opacity (secrecy; technical illiteracy; opacity arising from machine learning and scale) | Abstract only | Crossref record and abstract read 10 October. |
+| Zhou et al. (2025) | Definition quoted from p. 2; scale item 6 quoted from Table 2, p. 8 | Full text, published version | The text said the scale has "an item on putting right an unfair result". No item says that. Item 6 reads "I can use platform APP functions (i.e., reporting exceptions and appealing) to resolve vulnerabilities in AM" (p. 8); the unfair-rating appeal is an interview example in Table 1 (p. 5). Sentence reworded to the item. Volume 63, issue 2, e70004 confirmed on the PDF. |
