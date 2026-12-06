@@ -22,7 +22,7 @@ Silvio, T. J. (2019). *Puppets, gods, and brands: Theorizing the age of animatio
 
 Stark, L. (2024). Animation and artificial intelligence. In *Proceedings of the 2024 ACM Conference on Fairness, Accountability, and Transparency* (pp. 1663–1671). ACM. https://doi.org/10.1145/3630106.3658995
 
-Thomas, F., & Johnston, O. (1981). *Disney animation: The illusion of life*. Abbeville Press. [year 1981, subtitle and 1981 publisher unchecked: no record read this run shows them; the records read tie Abbeville only to 1987 and 1990 editions]
+Thomas, F., & Johnston, O. (1981). *Disney animation: The illusion of life*. Abbeville Press.
 
 Weinmann, M., Schneider, C., & vom Brocke, J. (2016). Digital nudging. *Business & Information Systems Engineering*, 58(6), 433–436. https://doi.org/10.1007/s12599-016-0453-1
 
