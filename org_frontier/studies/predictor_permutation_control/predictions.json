@@ -1,0 +1,47 @@
+{
+ "random_seed": 20261204,
+ "random_counts": {
+  "3": 500,
+  "4": 500,
+  "5": 150
+ },
+ "n_cases": 1150,
+ "cases_sha256": "7dc4571f66f8a5af3cc35654c437f959cc3b5f695e44f2cf7cd98380785287ab",
+ "v2": {
+  "intercept": -5.186142605061104,
+  "coef": [
+   -5.389735809835255,
+   4.363637589429283,
+   -0.8426338142216785,
+   -1.192626506458213
+  ],
+  "note": "frozen, imported from disagreement_predictor_v2/laws.py; not refitted"
+ },
+ "score_eps": 1e-09,
+ "permutation": {
+  "label_perm_seed": 11,
+  "n_label_perms": 10000,
+  "refit_seeds": "5000..5999",
+  "n_refits": 1000,
+  "importance_seed": 13,
+  "n_importance": 200,
+  "placebo_seed": 17,
+  "n_placebo": 200
+ },
+ "bars": {
+  "H1_accuracy_random_3_4": 0.68,
+  "H2_max_perms_at_least_v2": 10,
+  "H3_min_refits_below_v2": 975,
+  "H4_accuracy_random_5": 0.6,
+  "H4_min_stopped_5": 40,
+  "H5_mean_drop_points": 2.0,
+  "H5_min_features": 2,
+  "H6_recall": 0.55,
+  "H6_precision": 0.7,
+  "C2_ruleR_max_perms_at_least": 10,
+  "C3_placebo_rejections_min": 2,
+  "C3_placebo_rejections_max": 20,
+  "C4_refit_mean_min": 0.45,
+  "C4_refit_mean_max": 0.55
+ }
+}

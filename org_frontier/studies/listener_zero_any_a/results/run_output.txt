@@ -1,0 +1,13 @@
+C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS
+C2 three XOR listeners, listeners-off whole φ is 0.279328213: PASS (29s parts=[['A', 'E1', 'E2', 'E3'], ['P1'], ['P2'], ['P3']])
+A_NOR_at_E1 NOR/XOR/XOR 27s φ=0.000000000 ok parts=[['A', 'E2', 'E3', 'P2', 'P3'], ['E1', 'P1']] pair=ok ties=1
+A_notPi_at_E1 notPi/XOR/XOR 27s φ=0.000000000 ok parts=[['A', 'E2', 'E3', 'P2', 'P3'], ['E1', 'P1']] pair=ok ties=1
+A_A_and_notPi_at_E1 A_and_notPi/XOR/XOR 28s φ=0.000000000 ok parts=[['A', 'E2', 'E3', 'P2', 'P3'], ['E1', 'P1']] pair=ok ties=1
+A_NOR_at_E2 XOR/NOR/XOR 27s φ=0.000000000 ok parts=[['A', 'E1', 'E3', 'P1', 'P3'], ['E2', 'P2']] pair=ok ties=1
+A_notPi_at_E2 XOR/notPi/XOR 26s φ=0.000000000 ok parts=[['A', 'E1', 'E3', 'P1', 'P3'], ['E2', 'P2']] pair=ok ties=1
+A_A_and_notPi_at_E2 XOR/A_and_notPi/XOR 26s φ=0.000000000 ok parts=[['A', 'E1', 'E3', 'P1', 'P3'], ['E2', 'P2']] pair=ok ties=1
+A_NOR_at_E3 XOR/XOR/NOR 29s φ=0.000000000 ok parts=[['A', 'E1', 'E2', 'P1', 'P2'], ['E3', 'P3']] pair=ok ties=1
+A_notPi_at_E3 XOR/XOR/notPi 33s φ=0.000000000 ok parts=[['A', 'E1', 'E2', 'P1', 'P2'], ['E3', 'P3']] pair=ok ties=1
+A_A_and_notPi_at_E3 XOR/XOR/A_and_notPi 29s φ=0.000000000 ok parts=[['A', 'E1', 'E2', 'P1', 'P2'], ['E3', 'P3']] pair=ok ties=1
+H1: SUPPORTED
+H2: SUPPORTED
