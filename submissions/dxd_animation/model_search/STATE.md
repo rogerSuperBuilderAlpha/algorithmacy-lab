@@ -2,12 +2,12 @@
 
 Read this file first after any break. Then read `SPEC.md` and `LEDGER.tsv`. Do not rely on the chat.
 
-- **Stage:** S1 done; S2 (recall test) failed the rule, 3 of 5; wave 1b running since 10:45 on 6 Dec.
-- **Spec:** frozen in `SPEC.md`. Controls confirmed from abstracts for seven of nine; two have no abstract in OpenAlex.
-- **Exclusions:** 16 chosen models by author and year (SPEC §3) and 50 DOIs in `excluded_dois.tsv`.
-- **Counts:** long list 28 (A 4, B1 15, B2 3, C 14, D 8, E 3, F 4, before merging duplicates); screened 0; skimmed 0; read in full 0; shortlisted 0.
-- **What went wrong in S1:** OpenAlex's free daily budget for list queries ran out (it resets at midnight UTC; single-record lookups still answer). B1 ran 11 of 20 crafts, B2 10 of 24 sources, E 6 of 24 venues. Scholar Gateway refused every call; Consensus worked.
-- **Recall test:** controls 1, 2 and 6 returned; 3 and 5 not. Control 3 has 135 citations and every wave-1 query carried the floor of 150, so it could not return. Control 5's venue and source were in no query.
-- **Wave 1b (the one revision the spec allows):** three searchers on Crossref (`tools/cr.py`) with OpenAlex single-record lookups (`tools/oa.py rec`): B3 (crafts not yet run), E2 (venues not yet run, plus human-factors and intelligent-systems venues), G (crafts carried to the design of machines and interfaces).
-- **Departures from the plan:** channel B split in two; raw returns kept outside the repository; wave 1b searches Crossref, whose citation counts are lower, so every kept row is checked against OpenAlex by DOI.
-- **Next action:** when B3, E2 and G return, run `python3 -I tools/merge.py`, record the recall result, then screen the long list by hand (S3). Screening starts whatever the recall result: the spec allows one revision only.
+- **Stage:** S3 done (6 Dec 2026, 11:20). S4 next: fetch full texts of the 12 skim papers, then four readers.
+- **Spec:** frozen in `SPEC.md`.
+- **Recall test:** 3 of 5 after wave 1 (the blind figure); 5 of 5 after wave 1b, which was written knowing the misses. Detail in `SEARCH_LOG.md`.
+- **Counts:** long list 63; screened 63 (12 to skim, 28 in reserve, 23 out); skimmed 0; read in full 0; shortlisted 0.
+- **The 12 to skim (ledger keys):** L01, L09, L11, L14, L18, L19, L21, L22, L26, L32, L41, L58. First reserves: L31, L38, L06, L20.
+- **Searching is closed.** The spec allows one revision and it has run. OpenAlex list queries are blocked until midnight UTC; single-record lookups work. Setting `OPENALEX_API_KEY` in the environment would lift the block (`tools/oa.py` reads it).
+- **Departures from the plan:** channel B split in two; raw returns kept outside the repository; wave 1b searched Crossref; ten searchers in all, not seven.
+- **Access so far:** OpenAlex marks 10 of the 12 as closed; L26 is free at the publisher and L14 has a repository copy.
+- **Next action:** fetch the 12 (open copies first, then the Bentley proxy in Chrome under R38) into `~/iit-playground/dxd_animation_local/pdfs/model_search/`; then launch four readers, three papers each, to fill `reads/<key>.md`.

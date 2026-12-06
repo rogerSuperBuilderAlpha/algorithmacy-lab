@@ -17,3 +17,60 @@ abstracts.
 | Control abstracts | `_controls/records.tsv` in the raw folder: the nine DOIs in one request | 9 records; 7 abstracts |
 
 The pilots shaped the channels (SPEC §5): a craft named in the title is sharp, and a bare phrase is not.
+
+## Wave 1 (6 Dec 2026, 10:05 to 10:35): seven searchers, OpenAlex and Consensus
+
+Every OpenAlex query carried a floor of 150 citations and was sorted by citations. The filter string of each
+query is in `SEARCH_LOG_queries.tsv`.
+
+| Channel | Source | Queries | Covered | Rows kept |
+|---|---|---|---|---|
+| A, fenced phrases | OpenAlex | 8 | all 8 planned | 4 |
+| B1, performing and making crafts | OpenAlex | 16 | 11 of 20 crafts | 15 |
+| B2, operations and professions | OpenAlex | 20 | 10 of 24 sources | 3 |
+| C, finding aids | OpenAlex | 11 | 5 searches; reference lists of 6 aids | 14 |
+| D, snowball from controls 1 and 2 | OpenAlex | 8 | both seeds and two second hops | 8 |
+| E, venues | OpenAlex | 7 | 6 of 24 venues | 3 |
+| F, semantic | Consensus | 6 | three fixed descriptions, three by target field | 4 |
+
+- **OpenAlex stopped answering list queries at about 10:30.** Its message: requests with no key draw on a free
+  daily budget shared by the IP address, and the budget was used up; it resets at midnight UTC. Single-record
+  lookups by DOI kept answering. Channels B1, B2 and E were cut short.
+- **Scholar Gateway refused all four calls** ("ACCESS_DENIED"), so channel F ran on Consensus alone.
+- **Aids used by channel C:** 10.5465/amr.2005.18378876; 10.1046/j.1467-6486.2003.00410.x; 10.1111/ijmr.12047;
+  10.1136/qhc.12.suppl_1.i7; 10.1111/j.1467-9310.2010.00591.x; 10.1136/qshc.2005.016444.
+- **Channel F also listed 13 plausible papers under the citation floor**, in the comment lines of `rows/F.tsv`.
+
+**Recall test after wave 1: 3 of 5** (controls 1, 2 and 6 returned; 3 and 5 not). The rule asks for 4.
+- Control 3 has 135 citations. Every wave-1 query carried the floor of 150, so no query could return it. I
+  set the floor and the test set on the same day and did not see the clash.
+- Control 5 sits in a venue and carries a source (human teamwork) that no wave-1 query named.
+
+## Wave 1b (6 Dec 2026, 10:45 to 11:05): three searchers, Crossref with OpenAlex single records
+
+Crossref ranks by relevance and cannot filter on citations. `tools/cr.py` fetched 100 results a query and
+showed the searcher those with 60 or more Crossref citations (50 for channel G). Each kept row's citation
+count is OpenAlex's, fetched by DOI.
+
+| Channel | Source | Queries | Covered | Rows kept |
+|---|---|---|---|---|
+| B3, crafts not yet run | Crossref | 104 | 40 sources | 16 |
+| E2, venues not yet run | Crossref | 70 | 28 venues, two queries each | 15 |
+| G, crafts carried to machines and interfaces | Crossref | 25 | 20 planned pairings and 5 more | 9 |
+
+- **What I changed after seeing the misses.** I added channel G, and I added human-factors and
+  intelligent-systems venues to E2. I wrote G's query words knowing which controls had been missed, so wave 1b
+  is not a blind test.
+- **One slip.** The E2 searcher read the first three lines of `rows/A.tsv` to check the format. It reports that
+  nothing from that file entered its rows.
+- **One near miss, left out by gate 2:** 10.2307/41165914 (*California Management Review*, 1997), 148 citations.
+
+**Recall test after wave 1b: 5 of 5.** Control 3 came back in G's raw return and was not kept, because it is
+under the floor. The blind figure is wave 1's: 3 of 5, or 3 of the 4 controls that a query with the floor
+could return.
+
+## Long list and screen (S3)
+
+63 papers after merging the ten channels (`LONGLIST.tsv`). I screened them by hand on 6 Dec against gates 1 to
+3 and the six moves, from the abstract where OpenAlex had one: 12 go to the skim, 28 are kept in reserve and 23
+are out. Each row's reason is in `LEDGER.tsv`. No row matched the exclusion list.
