@@ -1,0 +1,107 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses_commit": "9475ca678be269f9b5aaed84f2d9f61fa7f6971c",
+ "hypotheses": {
+  "H1": "REFUTED",
+  "H2": "SUPPORTED"
+ },
+ "systems": {
+  "k3_m1_XOR_reproduction": {
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "n": 5,
+   "n_partitions": 1061,
+   "seconds": 1.333,
+   "min_normalized": 0.023277351097870363,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.09310940439148145,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "P2",
+     "P3"
+    ],
+    [
+     "P1"
+    ]
+   ],
+   "k": 3,
+   "m": 1,
+   "r_leftover": 4,
+   "rules": [
+    "XOR"
+   ]
+  },
+  "k1_m1_Pi_and_notA": {
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "n": 3,
+   "n_partitions": 22,
+   "seconds": 0.018,
+   "min_normalized": 0.16601499971153752,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.8300749985576875,
+   "chosen_parts": [
+    [
+     "A"
+    ],
+    [
+     "E1"
+    ],
+    [
+     "P1"
+    ]
+   ],
+   "k": 1,
+   "m": 1,
+   "r_leftover": 2,
+   "rules": [
+    "Pi_and_notA"
+   ]
+  },
+  "k4_m1_Pi_and_notA": {
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "n": 6,
+   "n_partitions": 7896,
+   "seconds": 10.953,
+   "min_normalized": 0.00916073792262495,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.045803689613124754,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "P2",
+     "P3",
+     "P4"
+    ],
+    [
+     "P1"
+    ]
+   ],
+   "k": 4,
+   "m": 1,
+   "r_leftover": 5,
+   "rules": [
+    "Pi_and_notA"
+   ]
+  }
+ }
+}

@@ -1,0 +1,4578 @@
+{
+  "study": "tight_other_zeros",
+  "hypotheses_commit": "f98a3036f9c71975e7bccdcf6ffa49f58d9aa661",
+  "pyphi": "1.2.1.dev1470+gb78d0e342",
+  "ident": 1e-12,
+  "control": {
+    "phi": -0.16212407515427057,
+    "mip": "0000100001000010000111110",
+    "incoming_on": 0.0
+  },
+  "cases": [
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "0000001",
+      "buildable": true,
+      "whole_phi": -0.1313205008749592,
+      "exactly_zero": false,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "0000011",
+      "buildable": true,
+      "whole_phi": -0.1305892013474137,
+      "exactly_zero": false,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "0000101",
+      "buildable": true,
+      "whole_phi": -0.1313205008749592,
+      "exactly_zero": false,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "0000111",
+      "buildable": true,
+      "whole_phi": -0.12501951720769178,
+      "exactly_zero": false,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "0001001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "0001011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "0001101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "0001111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "0010001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "0010011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "0010101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "0010111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "0011001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "0011011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "0011101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "0011111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "0100001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "0100011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "0100101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "0100111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "0101001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "0101011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "0101101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "0101111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "0110001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "0110011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "0110101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "0110111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "0111001",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": true
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "0111011",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": true
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "0111101",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": true
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "0111111",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": true
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "1000001",
+      "buildable": true,
+      "whole_phi": -0.1313205008749591,
+      "exactly_zero": false,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "1000011",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "1000101",
+      "buildable": true,
+      "whole_phi": -0.1313205008749591,
+      "exactly_zero": false,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "1000111",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "1001001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "1001011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "1001101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "1001111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "1010001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "1010011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "1010101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "1010111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "1011001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "1011011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "1011101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "1011111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "1100001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "1100011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "1100101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "1100111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "1101001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "1101011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "1101101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "1101111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "1110001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "1110011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "1110101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "1110111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "1111001",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": true,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "1111011",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": true,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "1111101",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": true,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "1111111",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": true,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "0000001",
+      "buildable": true,
+      "whole_phi": -0.1447364788474935,
+      "exactly_zero": false,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "0000011",
+      "buildable": true,
+      "whole_phi": -0.13729508522812883,
+      "exactly_zero": false,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "0000101",
+      "buildable": true,
+      "whole_phi": -0.1447364788474935,
+      "exactly_zero": false,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "0000111",
+      "buildable": true,
+      "whole_phi": -0.09728221457688786,
+      "exactly_zero": false,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "0001001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "0001011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "0001101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "0001111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "0010001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "0010011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "0010101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "0010111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "0011001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "0011011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "0011101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "0011111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "0100001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "0100011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "0100101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "0100111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "0101001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "0101011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "0101101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "0101111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "0110001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "0110011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "0110101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "0110111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "0111001",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": true
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "0111011",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": true
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "0111101",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": true
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "0111111",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": true
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "1000001",
+      "buildable": true,
+      "whole_phi": -0.14473647884749347,
+      "exactly_zero": false,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "1000011",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "1000101",
+      "buildable": true,
+      "whole_phi": -0.14473647884749347,
+      "exactly_zero": false,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "1000111",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "1001001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "1001011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "1001101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "1001111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "1010001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "1010011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "1010101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "1010111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "1011001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "1011011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "1011101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "1011111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "1100001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "1100011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "1100101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "1100111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "1101001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "1101011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "1101101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "1101111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "1110001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "1110011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "1110101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "1110111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "1111001",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": true,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "1111011",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": true,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "1111101",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": true,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "1111111",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": true,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "0000001",
+      "buildable": true,
+      "whole_phi": -0.01566731956185386,
+      "exactly_zero": false,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "0000011",
+      "buildable": true,
+      "whole_phi": -0.0038644663711345875,
+      "exactly_zero": false,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "0000101",
+      "buildable": true,
+      "whole_phi": -0.01566731956185386,
+      "exactly_zero": false,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "0000111",
+      "buildable": true,
+      "whole_phi": -0.0034910913057297544,
+      "exactly_zero": false,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "0001001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "0001011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "0001101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "0001111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "0010001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "0010011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "0010101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "0010111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "0011001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "0011011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "0011101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "0011111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "0100001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "0100011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "0100101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "0100111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "0101001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "0101011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "0101101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "0101111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "0110001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "0110011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "0110101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "0110111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "0111001",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": true
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "0111011",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": true
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "0111101",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": true
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "0111111",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": true
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "1000001",
+      "buildable": true,
+      "whole_phi": -0.01566731956185397,
+      "exactly_zero": false,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "1000011",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "1000101",
+      "buildable": true,
+      "whole_phi": -0.01566731956185397,
+      "exactly_zero": false,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "1000111",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": false,
+      "parties_unanimous": true,
+      "parties_all_off": true,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "1001001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "1001011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "1001101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "1001111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "1010001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "1010011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "1010101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "1010111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "1011001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "1011011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "1011101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "1011111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "1100001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "1100011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "1100101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "1100111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "1101001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "1101011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "1101101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "1101111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bits": "1110001",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bits": "1110011",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bits": "1110101",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "bits": "1110111",
+      "buildable": false,
+      "named": false,
+      "parties_unanimous": false,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bits": "1111001",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": true,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "bits": "1111011",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": true,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bits": "1111101",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": true,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "bits": "1111111",
+      "buildable": true,
+      "whole_phi": 0.0,
+      "exactly_zero": true,
+      "named": true,
+      "parties_unanimous": true,
+      "parties_all_off": false,
+      "mediator_off_parties_on": false
+    }
+  ],
+  "verdicts": {
+    "H1": true,
+    "H2": false,
+    "H3": true,
+    "H4": true,
+    "H5": true
+  },
+  "counts": {
+    "named": 12,
+    "parties_all_off": 24,
+    "mediator_off_parties_on": 12,
+    "built": 48,
+    "other_zeros": 0
+  },
+  "other_zero_states": [],
+  "zero_states_by_pair": {
+    "(2, 1)": [
+      "0111001",
+      "0111011",
+      "0111101",
+      "0111111",
+      "1000011",
+      "1000111",
+      "1111001",
+      "1111011",
+      "1111101",
+      "1111111"
+    ],
+    "(3, 1)": [
+      "0111001",
+      "0111011",
+      "0111101",
+      "0111111",
+      "1000011",
+      "1000111",
+      "1111001",
+      "1111011",
+      "1111101",
+      "1111111"
+    ],
+    "(3, 2)": [
+      "0111001",
+      "0111011",
+      "0111101",
+      "0111111",
+      "1000011",
+      "1000111",
+      "1111001",
+      "1111011",
+      "1111101",
+      "1111111"
+    ]
+  }
+}
