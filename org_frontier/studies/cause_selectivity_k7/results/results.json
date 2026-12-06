@@ -1,0 +1,129 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED"
+ },
+ "repertoire_checks": [
+  {
+   "op": "AND",
+   "k": 7,
+   "n": 8,
+   "state": 0,
+   "n_impossible": 9,
+   "rep_ok": true,
+   "cause_state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cause_state_ok": true,
+   "predicted_selectivity": 0.004048582995951417
+  },
+  {
+   "op": "AND",
+   "k": 8,
+   "n": 9,
+   "state": 0,
+   "n_impossible": 10,
+   "rep_ok": true,
+   "cause_state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cause_state_ok": true,
+   "predicted_selectivity": 0.00199203187250996
+  },
+  {
+   "op": "OR",
+   "k": 7,
+   "n": 8,
+   "state": 1,
+   "n_impossible": 9,
+   "rep_ok": true,
+   "cause_state": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cause_state_ok": true,
+   "predicted_selectivity": 0.004048582995951417
+  },
+  {
+   "op": "OR",
+   "k": 8,
+   "n": 9,
+   "state": 1,
+   "n_impossible": 10,
+   "rep_ok": true,
+   "cause_state": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cause_state_ok": true,
+   "predicted_selectivity": 0.00199203187250996
+  }
+ ],
+ "partition_checks": [
+  {
+   "op": "AND",
+   "k": 7,
+   "n": 8,
+   "state": 0,
+   "n_partitions": 510313,
+   "selectivities": [
+    0.004048583
+   ],
+   "n_sel_pred": 510313,
+   "n_cause_formula": 510313,
+   "n_cause_le_effect": 510313,
+   "n_cause_gt_effect": 0,
+   "n_equal_and_positive": 0,
+   "n_effect_formula": 510313
+  },
+  {
+   "op": "OR",
+   "k": 7,
+   "n": 8,
+   "state": 1,
+   "n_partitions": 510313,
+   "selectivities": [
+    0.004048583
+   ],
+   "n_sel_pred": 510313,
+   "n_cause_formula": 510313,
+   "n_cause_le_effect": 465323,
+   "n_cause_gt_effect": 44990,
+   "n_equal_and_positive": 0,
+   "n_effect_formula": 510313
+  }
+ ]
+}
