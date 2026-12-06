@@ -2,6 +2,8 @@
 
 *Algorithmacy Lab, foundations stream. Study: `org_frontier/studies/maj5_boundary_scan/`.*
 
+*Update 2026-11-28, evening: the "voters minus one" divisor suggested below was tested ahead of time and refuted for five voters; see [the five-voter formula fails](2026-11-28-the-five-voter-formula-fails.md).*
+
 The three-voter majority rule has a sudden jump in its score as the flipping noise rises. We asked whether the five-voter majority has one too, and where. Each score for five voters takes about two minutes to compute exactly, so we looked at one misreading level (0.25) and wrote seven predictions first. Φ is computed exactly with IIT 4.0 in PyPhi.
 
 ## What we found
