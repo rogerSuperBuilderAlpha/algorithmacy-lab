@@ -1163,3 +1163,21 @@ review's q9 row now says "nothing measured in the works read in full" and report
   section: cite the author as Ivins-Hulley; treat Chen's blind vote as a judgement of the answer and leave R28
   as ruled; leave `registered_year` unset on `gnewuch2024more`; follow Table 5 where Gnewuch's text and table
   disagree.
+
+## Model-paper search (`dxda-model-2026-12`), 6 Dec 2026
+
+- **R39 (a model for the form).** Roger, verbatim: "Ok, now I want you to use Fable to plan out a search for a
+  model paper.  We need to find a published, peer reviewed, well cited paper that makes this KIND of argument.
+  it doesnt need to be related content wise at all, so dont limit to the current literature domain.  and avoid
+  previosuly selected model papers, those are not good.  look far and wide.  plan out the search so that we dont
+  get lost in context". He approved the plan the same day
+  (`~/.claude/plans/purrfect-prancing-torvalds-of-3786a30d-4bd8-4b27-8c38-d6e4f696d448.md`).
+  - **What I took "this kind of argument" to mean:** the R34 argument as written in `ARGUMENT_250_R34.md`.
+    Roger saw that reading in the plan and did not change it.
+  - **Where the run lives:** `../../model_search/`. `SPEC.md` there fixes the six moves, the gates, the
+    scorecard, the exclusion list and the controls before the first query; `STATE.md` says where the run stands.
+  - **What it is not:** a library run. It writes no cards and changes no outline or draft, and it ends with a
+    shortlist for Roger to choose from.
+  - **Defaults Roger saw and left as they were:** a floor of 150 citations (15 a year from 2017 on); full papers
+    in archival proceedings count as peer reviewed; papers already in this library lose two points for
+    distance; 5,000 to 14,000 words.
