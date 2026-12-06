@@ -33,7 +33,7 @@ ring `P1 | P2 | A P3..Pk`. The lowest-raw-φ cut of the complete OR/OR and the r
   OR/OR), and a handful of partitions in the ring. They are absent for the mismatched complete triangle, where its small whole Φ
   (0.192645, 0.093109, 0.045804) is the true minimum.
 - So "the cut" quoted in `cut_shapes` is the largest-φ member of a tie for the ring and for matching-rule complete triangles. The
-  shape P1 | P2 | rest is one of several tied cuts at the ring's minimum; I did not list the others.
+  shape P1 | P2 | rest is one of several tied cuts at the ring's minimum. `ring_ties` lists them: the k rotations of that grouping, two cut matrices each at k = 3 and 4, one at k = 5.
 
 ## Not tested
 

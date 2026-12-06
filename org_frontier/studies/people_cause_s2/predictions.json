@@ -1,0 +1,9 @@
+{
+ "bars": {
+  "c1_formula": 1e-09,
+  "h1_k_ge_2": 1e-09,
+  "h2_k1_miss": 1e-09
+ },
+ "c1_formula_holds": true,
+ "n": 112
+}

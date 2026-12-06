@@ -1,0 +1,258 @@
+# Lead's hand dispositions for the Gemini works-cited rows not matched to a card by URL/DOI (3 Dec 2026).
+# n|code|key-or-facet|note.  C carded, S secondary page of a carded work (or of another row), N new source to card,
+# L lead (press/blog; seek the primary behind it), X drop, R resolve (scout to identify).
+1|X|our own brief
+2|S|eu2024aiact
+3|S|eu2024aiact
+5|S|eu2024aiact
+6|S|eu2024aiact
+7|S|eu2024aiact
+8|L|GV|Anthropic primary at 15
+10|N|GH|scholarly
+11|N|GH|scholarly
+12|N|GH|scholarly
+13|N|GV|primary firm terms
+15|N|GV|primary firm doc (Apr 2026), distinct from anthropic2025safeagents
+18|R|GV|court exhibit; find what Gemini used it for
+20|X|staff profile
+22|S|microsoft2026global
+23|C|brynjolfsson2025generative|VoR page; library if needed
+24|S|brynjolfsson2025generative
+25|C|otis2025uneven|VoR page; library if needed
+26|S|otis2025uneven
+27|S|otis2025uneven
+28|S|kamperman2026ai
+29|L|GD|study behind the briefing
+30|C|kamperman2026ai|Gemini URL has wrong DOI 2706419
+31|S|proctor2025song
+33|L|GS|symposium blog
+34|S|kalantzis2024literacy
+35|X|issue table of contents
+36|C|girdharry2026literacy
+37|N|GS|scholarly (LiCS 12.2 editors' intro)
+38|N|GS|MLA essay 10 Jul 2026, saved uncarded
+39|C|lund2026powerknowledge
+40|S|lund2026powerknowledge
+41|N|GS|scholarly (Internet Policy Review 2026)
+42|S|oleart2026why
+44|N|GS|scholarly (Nama 2026b AALF)
+45|X|author profile
+46|R|GS|arXiv id only
+47|N|GS|scholarly
+48|L|GD|summary page
+49|L|GV|press
+50|L|GV|press
+51|L|GV|programme page
+52|N|GS|scholarly (AIES)
+53|C|martin2019ethical
+54|S|martin2019ethical
+55|C|kim2022why
+56|N|GS|scholarly (arXiv)
+57|N|GS|thesis
+58|S|row59
+59|N|GS|scholarly (BEQ)
+61|N|GV|primary (Pichai, AI Impact Summit 2026)
+62|S|row61
+63|N|GP|primary court filing
+64|N|GP|primary letter
+65|N|GP|primary letter 30 Nov 2026
+67|C|hassabis2026ai|VoR
+68|N|GV|primary transcript (Nobel 2024)
+69|N|GV|primary interview; transcript needed
+70|L|GV|press on GTC 2026
+71|L|GV|paywalled transcript of GTC 2026
+72|N|GV|primary video; captioned transcript needed
+73|L|GV|press, primary at 72
+74|L|GV|press
+75|L|GV|press, primary at 72
+76|S|altman2025gentle
+77|X|blog archive page
+79|S|altman2025gentle
+80|L|GV|press; OpenAI primary of 30 Nov 2026 sought
+81|L|GV|press
+82|L|GV|press
+83|L|GV|commentary; Amodei primary sought
+84|L|GP|press
+85|L|GP|copy of PIB release
+86|N|GS|grey literature (IAPQB 15)
+87|L|GP|PIB release, no URL given
+88|L|GP|press
+89|L|GP|press
+90|L|GP|consultancy report
+91|L|GP|press
+92|L|GD|consultancy report
+93|L|GP|PIB release, no URL given
+94|L|GP|press
+95|N|GV|primary firm doc (OpenAI Korea blueprint)
+96|N|GP|primary ministry release
+97|L|GP|commentary; statute text sought
+98|L|GP|law-firm note
+99|L|GP|vendor note
+101|L|GP|press; MOE primary sought
+102|L|GP|press
+103|L|GP|press
+104|S|microsoft2026services
+105|L|GV|bar note, primary at 13
+106|L|GV|blog; Anthropic NIST filing sought
+107|N|GV|primary firm doc (Google Cloud)
+108|N|GS|scholarly (arXiv)
+109|S|imda2026agentic
+110|S|imda2026agentic
+111|C|eu2024aiact|consolidated text 2026; use for arts. 26, 86
+112|S|eu2024aiact
+113|S|eu2024aiact
+114|S|eu2024aiact
+115|S|eu2024aiact
+116|S|eu2024aiact
+117|N|GS|scholarly (ISCAP 6753)
+118|N|GS|grey literature (IAPQB 34)
+119|N|GS|scholarly; check authorship
+122|S|nadella2025shareholder
+124|N|GV|primary (Microsoft submission 183)
+125|S|aft2026ai
+126|S|aft2026ai
+127|S|aft2026ai
+130|S|amodei2026adolescence
+131|L|GV|press; Microsoft primary sought
+133|L|GV|summary; Zuckerberg primary sought
+134|X|newsletter
+135|X|resource list
+136|N|GS|scholarly (Himmelreich)
+138|L|GD|press; Epoch primary sought
+139|C|arbel2022contracts
+140|N|GS|book (Hao 2025)
+141|S|row140
+142|S|row140
+143|X|author site
+144|N|GS|book (Bender & Hanna 2025)
+145|S|row144
+146|L|GH|blog
+147|N|GH|scholarly chapter (Askew)
+148|R|GH|thesis, topic unknown
+149|X|encyclopedia
+150|R|GH|Elman paper; check against cards
+151|L|GH|copy; primary or scholarly sought
+152|X|catalogue page
+153|N|GH|primary (Washington)
+154|C|davis1949davis
+155|R|GH|court filing; check relevance
+156|L|GH|commentary
+157|L|GH|advocacy report
+158|L|GH|exhibition essay
+159|N|GH|scholarly (Kenez 1980)
+160|N|GH|book (Fitzpatrick 1970)
+161|N|GH|scholarly chapter
+162|X|encyclopedia
+163|N|GH|scholarly
+164|L|GH|exam-prep page; Macaulay 1835, Wood 1854 sought
+165|L|GH|course unit
+166|L|GH|exam-prep page
+167|L|GH|copy
+168|N|GH|primary (Phule, Slavery)
+169|S|brynjolfsson2025generative
+170|S|brynjolfsson2025generative
+171|S|liu2026who
+172|X|author profile
+173|X|author profile
+174|N|GH|primary (UNESCO)
+176|S|barakat2016improving
+177|X|blog
+178|L|GP|blog; primary at euomnibus2026
+179|S|unesco2024students
+180|N|GD|policy paper (GIGA)
+181|N|GH|scholarly
+182|N|GH|scholarly (Graff 2011)
+183|C|spencer1973signature
+184|S|lestrange1934graucob
+185|R|GH|copy, title unclear
+186|R|GH|copy, title unclear
+187|N|GV|primary firm doc (Microsoft security blog)
+188|S|nadella2026models
+189|S|nadella2026models
+191|S|nadella2026models
+192|S|nadella2026models
+193|X|personal blog
+194|S|nadella2026models
+198|S|amodei2024machines
+199|S|amodei2024machines
+200|R|GP|court exhibit
+201|L|GV|press
+202|L|GV|forum thread
+203|N|GS|scholarly (law review)
+205|C|eo14277
+206|S|eo14277
+207|S|eo14277
+208|C|euomnibus2026
+209|S|unesco2024students
+210|S|unesco2024students
+211|C|oecd2026empowering
+212|S|oecd2026empowering
+213|S|oecd2026empowering
+214|S|oecd2026empowering
+215|S|oecd2026empowering
+216|S|jobin2019global
+217|S|jobin2019global
+218|S|jobin2019global
+219|X|vendor blog
+221|N|GS|scholarly
+222|N|GS|scholarly
+223|L|GS|university news
+224|L|GH|case summary; primary sought
+225|S|keele2021suppressing
+226|S|keele2021suppressing
+228|N|GH|primary (Indian Education Commission 1882/1883)
+229|N|GH|scholarly
+230|L|GH|copy
+232|S|marsden2026school
+233|S|row168
+234|C|chamberlain2014looking
+235|N|GH|scholarly (method)
+236|C|unescoundp1976critical
+237|N|GH|scholarly
+238|C|milton1644areopagitica
+239|N|GH|scholarly
+240|N|GH|scholarly
+241|S|manuzio1564index
+242|S|thomson1759enquiry
+243|N|GH|scholarly
+244|N|GH|thesis (Barton, Askew)
+245|S|lestrange1934graucob
+246|S|lestrange1934graucob
+247|L|GH|web page
+248|C|unesco2015efa
+249|S|unesco2015efa
+250|X|blog
+251|L|GH|history web book
+252|N|GH|primary (Arnold, Reports)
+253|C|jones1899meehan
+254|N|GH|scholarly (law review)
+255|X|CV
+256|N|GS|scholarly, low priority
+257|X|vendor page
+258|N|GH|book (Paxton Boys)
+259|N|GS|scholarly, low priority
+260|N|GH|scholarly (law review)
+261|N|GH|scholarly (law review)
+262|N|GH|primary (UNESCO EWLP)
+263|S|manuzio1564index
+264|L|GH|catalogue
+265|L|GV|blog; Microsoft Product Terms sought
+266|L|GV|blog; Microsoft Product Terms sought
+267|L|GV|blog
+268|X|vendor blog
+269|X|encyclopedia
+270|X|encyclopedia
+271|L|GH|local history page
+272|X|blog
+273|R|GP|court filing
+274|C|bhola1984campaigning
+275|X|encyclopedia
+276|N|GH|book (Cuba 1961)
+277|S|liu2026who
+278|N|GD|primary (World Bank WDR 2026 package)
+279|N|GH|book (Arnold)
+280|N|GS|reference work (SEP Domination)
+281|X|author profile
+282|N|GV|primary firm report (Google, OECD.AI)
+283|S|row136
+285|N|GS|book
