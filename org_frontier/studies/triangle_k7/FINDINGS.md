@@ -27,9 +27,11 @@ claimed here.
 - AND/OR ratio to the previous size is 0.49803 (k = 6 value 0.022720077), a distance of 0.00197 below one half. The
   distances at k = 4, 5, 6, 7 are 0.0167, 0.0081, 0.0040, 0.0020, each about half the one before. This is a pattern in
   four numbers, not a derivation.
-- The first copy of `run.py` was deleted by a file-cleanup accident while the run was in progress; the process kept
-  running and wrote results.json, and the script in this directory was rewritten with the same logic and output format.
-  Its `--quick` control reproduces the 12.0 line; the three k = 7 values have not been recomputed by the rewritten file.
+- The first copy of `run.py` was deleted by a file-cleanup accident while the run was in progress; the process kept running
+  and wrote results.json, and the script in this directory was rewritten with the same logic and output format. **Recomputed
+  2026-11-28 14:25 ET with the committed script** (`python org_frontier/studies/triangle_k7/run.py --write --procs 3`, about 35
+  minutes wall-clock on a loaded machine): 56.000000, 56.000000 and 0.011315 again, H1-H4 all SUPPORTED, and the rewritten
+  results.json is identical to the committed one (every row, to full float precision).
 
 ## Not tested
 

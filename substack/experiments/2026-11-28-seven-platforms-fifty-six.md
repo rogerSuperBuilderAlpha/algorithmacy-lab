@@ -35,12 +35,12 @@ and six platforms was 0.0167, 0.0081 and 0.0040, so it has about halved each tim
 
 The k × (k + 1) rule has now been right three times in advance, which makes it much harder to call a coincidence, though
 we have not derived it. Added after the fact: the gap below one half halving each time is a pattern in four numbers,
-nothing more. One caution on the record: the first copy of our script was deleted by accident while it was running. The
-run finished and its numbers were saved, and we rewrote the script with the same logic, but we have not yet recomputed
-the three big numbers with the rewritten one.
+nothing more. One note on the record: the first copy of our script was deleted by accident while it was running. The run finished and its
+numbers were saved, we rewrote the script with the same logic, and we have now recomputed all three big numbers with the rewritten
+script, which took about 35 minutes. The results came out identical to the digit.
 
 ## Reproduce it
 
 Everything is in the lab repo at
 [`org_frontier/studies/triangle_k7/`](../../org_frontier/studies/triangle_k7/), with the predictions in `hypotheses.md`
-and every number in `results/results.json`. The quick check there only runs the three-platform control.
+and every number in `results/results.json`. The quick check there only runs the three-platform control; the full run takes about half an hour.
