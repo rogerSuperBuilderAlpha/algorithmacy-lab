@@ -1,0 +1,21 @@
+C1 k=3 complete AND/AND all-ones: 150 partitions, raw φ = cut count in all: True, reported φ=12.000000: PASS
+AND/AND state=0 k=2 impossible=4 repertoire matches=True cause state=[0, 0, 0] as predicted=True 1/4
+AND/AND state=0 k=3 impossible=5 repertoire matches=True cause state=[0, 0, 0, 0] as predicted=True 1/11
+AND/AND state=0 k=4 impossible=6 repertoire matches=True cause state=[0, 0, 0, 0, 0] as predicted=True 1/26
+AND/AND state=0 k=5 impossible=7 repertoire matches=True cause state=[0, 0, 0, 0, 0, 0] as predicted=True 1/57
+AND/AND state=0 k=6 impossible=8 repertoire matches=True cause state=[0, 0, 0, 0, 0, 0, 0] as predicted=True 1/120
+OR/OR state=1 k=2 impossible=4 repertoire matches=True cause state=[1, 1, 0] as predicted=True 1/4
+OR/OR state=1 k=3 impossible=5 repertoire matches=True cause state=[1, 1, 0, 0] as predicted=True 1/11
+OR/OR state=1 k=4 impossible=6 repertoire matches=True cause state=[1, 1, 0, 0, 0] as predicted=True 1/26
+OR/OR state=1 k=5 impossible=7 repertoire matches=True cause state=[1, 1, 0, 0, 0, 0] as predicted=True 1/57
+OR/OR state=1 k=6 impossible=8 repertoire matches=True cause state=[1, 1, 0, 0, 0, 0, 0] as predicted=True 1/120
+AND/AND k=5 partitions=7896 4.7s selectivities=[0.01754386] sel=pred:7896 cause=sel*log:7896 cause=effect:851 effect=formula:7896
+OR/OR k=5 partitions=7896 4.2s selectivities=[0.01754386] sel=pred:7896 cause=sel*log:7896 cause=effect:51 effect=formula:7896
+k=5 partition runs took 10s
+AND/AND k=6 partitions=61888 40.2s selectivities=[0.008333333] sel=pred:61888 cause=sel*log:61888
+OR/OR k=6 partitions=61888 38.5s selectivities=[0.008333333] sel=pred:61888 cause=sel*log:61888
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: REFUTED
+H5: SUPPORTED

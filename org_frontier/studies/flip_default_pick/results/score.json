@@ -1,0 +1,15 @@
+{
+ "h1": 16,
+ "n_diff": 16,
+ "h2": 8,
+ "n_ctrl": 8,
+ "h3": 24,
+ "n_all": 24,
+ "h4_effect_tie_profiles": 0,
+ "h5_diff_low_high_differ": 16,
+ "h5_ctrl_low_high_differ": 0,
+ "h6_seconds": 1320.301525592804,
+ "h1_failures": [],
+ "h2_failures": [],
+ "h3_failures": []
+}

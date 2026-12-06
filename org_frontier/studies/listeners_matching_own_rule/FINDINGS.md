@@ -37,3 +37,9 @@ question is that the whole-system score does depend on the listener being a pure
 ## Not tested
 
 XOR listener rule; listeners that read each other; k = 4 matching triangle; whether the per-listener increments (1 and log2(4/3)) hold at m > 3.
+
+## Note added 2026-11-28 (wiring clarification)
+
+In `run.py` (`system`), platform Pi reads A, the other two platforms and, for i <= m, its own listener Ei, as in `triangle_exclusive` (whose docstring says
+"Pi also reads Ei"). So the listeners are inputs of the platforms' AND rules, not passive watchers, for the own-rule listeners here and for the copy listeners they are compared with.
+This was not stated in the README, the post or the sections above. No number changes; text-only note, written while running `listeners_matching_four`.

@@ -48,6 +48,35 @@ FACETS = {
     "F12": "Animation principles carried to interfaces, robots and agents",
     "F13": "Competence and intuition under opaque, changing rules",
     "G2": "Gap check 2: prior work selecting animation craft for decision design",
+    # run 3 (dxda-lib-2026-12), added 2026-12-02 for the full rewrite (R9-R12)
+    "F14": "Emergent goals: goal discovery in conversational search and agent-assisted choice",
+    "F15": "Anticipated change: change blindness, rule-change notification, warning cues, calibration",
+    "F16": "Triadic intermediaries: agentic commerce, multi-stakeholder recommenders, AI principal-agent",
+    "F17": "Attribution and provenance in LLM output; stability across regenerations",
+    "F18": "Commitments and provisional output: mixed initiative, editable plans, keyframed LLM work",
+    "F19": "Character versus decision craft: LLM anthropomorphism, persona, trust and accuracy",
+    "F20": "Method warrant: cross-domain design transfer and theory-building in HF/E",
+    "F21": "Animation craft, the unread core: Silvio, Thomas & Johnston, Williams, Lamarre",
+    "F22": "Watching the stream: eye movements in reading, event segmentation, attention and automation monitoring (Spaces proposal)",
+    "G3": "Gap check 3: all legs, including 2026 preprints",
+    # run 4 (dxda-lib-2026-12b), added 2026-12-03: leads from the Gemini Deep Research report (R18)
+    "G4": "Gemini leads (run 4): Q1-Q9 of GEMINI_BRIEF.md, each fetched, carded and verified here",
+    # run 7 (dxda-lib-2026-12e), added 2026-12-04: under-researched topics after v3 (R23, R24)
+    "F23": "Dynamic and generated text as display: RSVP, scrolling, kinetic type, token pacing, animated vs static, segmenting, position and order effects",
+    "F24": "Rival accounts: dark patterns, mandated disclosure, common agency, algorithmic management and competencies, folk theories",
+    "F25": "Human factors foundations: mode awareness, trust in automation, situation awareness, attention theory, signal detection, Norman's gulfs",
+    "F26": "Primary craft and theory sources: Thomas & Johnston, Silvio, Saenger, Rayner, Lachman, Stark & Vanden Broeck, Burrell, Kaplin, Lamarre",
+    "F27": "Gaps in the model: goal formation, counterpart inference, operator incentives and ranking rules, learning over time, designers, the triad in people, measuring algorithmacy",
+    "F28": "Scope: voice agents and screen-reader access, agent-to-agent negotiation, culture and anthropomorphism",
+    "F29": "Novelty check 7: selection of animation techniques by decision competencies",
+    # run 8 (dxda-lib-2026-12f), added 2026-12-05: the restart on stop motion (R34)
+    "F30": "Stop-motion craft in practitioners' words: Purves, Shaw, Gasek; Laika and Knight; Lavis and Szczerbowski; trade interviews as testimony",
+    "F31": "What only stop motion has: the hand's trace, replacement faces, seams, real material; against drawn and computer animation",
+    "F32": "The animator's working conditions: what cannot be seen or undone, preview tools; who judges and binds the animator",
+    "F33": "The puppet triangle and the animator's seat; the animator as performer",
+    "F34": "What the audience does: disbelief, double vision, make-believe, depiction; stage magic and ventriloquism; eye-movement studies",
+    "F35": "Belief in AI characters: benefit and harm; fiction and role-play accounts; disclosure and breaking the illusion",
+    "F36": "Prior transfers from animation and puppetry to agents and robots; novelty check 8: stop-motion craft applied to human-AI interaction",
 }
 CLAIMS = {
     "c1": "a moving goal breaks conversion-era design",
@@ -67,6 +96,31 @@ CLAIMS = {
     "m5": "dissociation: craft spent on the character versus craft spent on the decision",
     "m6": "boundary: the model applies where an intermediary binds a counterpart",
     "m7": "gap: no prior model selects animation craft through decision competencies",
+    # run 3 (dxda-lib-2026-12): the propositions as claims, so cards can be tagged against P1-P7
+    "p1": "P1 selection: techniques passing the selection rule beat principles applied wholesale",
+    "p2": "P2 staged seats: labelled staging stabilises attribution across regenerations",
+    "p3": "P3 key poses: fixed commitments with provisional in-betweens raise decision quality",
+    "p4": "P4 anticipated change: a cued, between-decision rule change is detected and calibrated",
+    "p5": "P5 dissociation: character craft raises liking and confidence, decision craft raises quality",
+    "p6": "P6 boundary: gains are larger when the intermediary binds a counterpart",
+    "p7": "P7 designers: competencies beat a principles list for designers",
+    # run 7: R23 thesis and the v3 propositions not covered by p1-p7
+    "p0": "P0 medium: display, order and content selection change detection and choice, not only ratings",
+    "r23": "R23 thesis: on-screen text is an image; display, order and content are the animation",
+    # run 8: the issues of RUN8_S0.md section 2, each with answer A and rival answer B fixed before reading
+    "q0": "Q0: is AI interaction animation rather than text?",
+    "q1": "Q1: how stop-motion animators carry a story frame by frame",
+    "q2": "Q2: what makes an audience accept the puppet: hiding the making, showing it, or both",
+    "q3": "Q3: why stop motion and not drawn or computer animation",
+    "q4": "Q4 opaque: what the animator cannot see or undo",
+    "q5": "Q5 co-optive: whether anything evaluates and binds the animator with another party",
+    "q6": "Q6 triadic: who the three parties are and where the animator sits",
+    "q7": "Q7: the audience's state: suspended disbelief, double vision, make-believe, depiction",
+    "q8": "Q8: whether showing the operator keeps the operator in mind",
+    "q9": "Q9: what belief in an AI character does to people",
+    "q10": "Q10: what has been carried from animation and puppetry to agents and robots, and what was tested",
+    "q11": "Q11 gap: whether anyone has applied stop-motion craft to human-AI interaction",
+    "q12": "Q12: where audiences of puppets and animation look",
 }
 
 
