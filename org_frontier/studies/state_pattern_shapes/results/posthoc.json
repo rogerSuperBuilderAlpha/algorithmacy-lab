@@ -1,0 +1,58 @@
+{
+ "graph_types": {
+  "0,0": {
+   "0 edges, degrees []": 274
+  },
+  "4,4": {
+   "4 edges, degrees [2, 2, 2, 2]": 16
+  },
+  "6,3": {
+   "3 edges, degrees [3, 1, 1, 1]": 82
+  },
+  "8,2": {
+   "2 edges, degrees [2, 1, 1]": 18
+  },
+  "10,3": {
+   "3 edges, degrees [3, 1, 1, 1]": 8
+  },
+  "12,1": {
+   "1 edges, degrees [1, 1]": 4
+  },
+  "12,3": {
+   "3 edges, degrees [3, 1, 1, 1]": 8
+  },
+  "12,4": {
+   "4 edges, degrees [2, 2, 2, 2]": 38
+  },
+  "14,3": {
+   "3 edges, degrees [3, 1, 1, 1]": 4
+  },
+  "16,2": {
+   "2 edges, degrees [2, 1, 1]": 6
+  },
+  "20,4": {
+   "4 edges, degrees [2, 2, 2, 2]": 2
+  },
+  "24,0": {
+   "0 edges, degrees []": 404
+  }
+ },
+ "distinct_verdict_functions": 53,
+ "functions_whose_complement_also_occurs": 28,
+ "shapes_whose_complement_shape_occurs": [
+  "0,0",
+  "10,3",
+  "12,1",
+  "12,3",
+  "12,4",
+  "14,3",
+  "16,2",
+  "20,4",
+  "24,0",
+  "4,4",
+  "8,2"
+ ],
+ "shapes_whose_complement_shape_absent": [
+  "6,3"
+ ]
+}

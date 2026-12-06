@@ -1,0 +1,10 @@
+{
+ "pairs": 38,
+ "per_state_invariant_M3": 38,
+ "multiset_invariant": 38,
+ "binding_states": 58,
+ "g_maps_T_to_itself": 0,
+ "g_maps_binding_subset_to_itself": 40,
+ "g_fixes_every_binding_choice": 34,
+ "identity_sanity_ok": true
+}

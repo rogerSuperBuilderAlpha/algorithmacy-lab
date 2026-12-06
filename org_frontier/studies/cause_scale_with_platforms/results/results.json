@@ -1,0 +1,389 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses_commit": "5ba9efdf2ed9a52ac04831e59be26c3500c92ac4",
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED"
+ },
+ "systems": {
+  "S3_reproduction": {
+   "k": 3,
+   "rules": [
+    "XOR",
+    "XOR",
+    "NOR"
+   ],
+   "place": "E3",
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "n_directed": 3,
+   "seconds": 0.006,
+   "directed": [
+    {
+     "direction": "both",
+     "requested": "both",
+     "raw_phi": 1.0,
+     "normalized": 0.05,
+     "cause_phi": 6.0,
+     "effect_phi": 1.0
+    },
+    {
+     "direction": "incoming",
+     "requested": "incoming",
+     "raw_phi": 0.0,
+     "normalized": 0.0,
+     "cause_phi": 3.0,
+     "effect_phi": 0.0
+    },
+    {
+     "direction": "outgoing",
+     "requested": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.1,
+     "cause_phi": 3.0,
+     "effect_phi": 1.0
+    }
+   ]
+  },
+  "k2_A_NOR_at_E1": {
+   "k": 2,
+   "rules": [
+    "NOR",
+    "XOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "n": 5,
+   "n_partitions": 1061,
+   "seconds": 1.436,
+   "min_normalized": 0.0,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.0,
+   "chosen_parts": [
+    [
+     "A",
+     "E2",
+     "P2"
+    ],
+    [
+     "E1",
+     "P1"
+    ]
+   ],
+   "a_rule": "NOR",
+   "directed": [
+    {
+     "direction": "both",
+     "requested": "both",
+     "raw_phi": 1.0,
+     "normalized": 0.08333333333333333,
+     "cause_phi": 4.0,
+     "effect_phi": 1.0
+    },
+    {
+     "direction": "incoming",
+     "requested": "incoming",
+     "raw_phi": 0.0,
+     "normalized": 0.0,
+     "cause_phi": 2.0,
+     "effect_phi": 0.0
+    },
+    {
+     "direction": "outgoing",
+     "requested": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.16666666666666666,
+     "cause_phi": 2.0,
+     "effect_phi": 1.0
+    }
+   ],
+   "n_directed": 3
+  },
+  "k2_A_notPi_at_E1": {
+   "k": 2,
+   "rules": [
+    "notPi",
+    "XOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "n": 5,
+   "n_partitions": 1061,
+   "seconds": 1.386,
+   "min_normalized": 0.0,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.0,
+   "chosen_parts": [
+    [
+     "A",
+     "E2",
+     "P2"
+    ],
+    [
+     "E1",
+     "P1"
+    ]
+   ],
+   "a_rule": "notPi",
+   "directed": [
+    {
+     "direction": "both",
+     "requested": "both",
+     "raw_phi": 1.0,
+     "normalized": 0.08333333333333333,
+     "cause_phi": 4.0,
+     "effect_phi": 1.0
+    },
+    {
+     "direction": "incoming",
+     "requested": "incoming",
+     "raw_phi": 0.0,
+     "normalized": 0.0,
+     "cause_phi": 2.0,
+     "effect_phi": 0.0
+    },
+    {
+     "direction": "outgoing",
+     "requested": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.16666666666666666,
+     "cause_phi": 2.0,
+     "effect_phi": 1.0
+    }
+   ],
+   "n_directed": 3
+  },
+  "k2_A_A_and_notPi_at_E1": {
+   "k": 2,
+   "rules": [
+    "A_and_notPi",
+    "XOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "n": 5,
+   "n_partitions": 1061,
+   "seconds": 1.674,
+   "min_normalized": 0.0,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.0,
+   "chosen_parts": [
+    [
+     "A",
+     "E2",
+     "P2"
+    ],
+    [
+     "E1",
+     "P1"
+    ]
+   ],
+   "a_rule": "A_and_notPi",
+   "directed": [
+    {
+     "direction": "both",
+     "requested": "both",
+     "raw_phi": 1.0,
+     "normalized": 0.08333333333333333,
+     "cause_phi": 4.0,
+     "effect_phi": 1.0
+    },
+    {
+     "direction": "incoming",
+     "requested": "incoming",
+     "raw_phi": 0.0,
+     "normalized": 0.0,
+     "cause_phi": 2.0,
+     "effect_phi": 0.0
+    },
+    {
+     "direction": "outgoing",
+     "requested": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.16666666666666666,
+     "cause_phi": 2.0,
+     "effect_phi": 1.0
+    }
+   ],
+   "n_directed": 3
+  },
+  "k4_A_NOR_at_E1": {
+   "k": 4,
+   "rules": [
+    "NOR",
+    "XOR",
+    "XOR",
+    "XOR"
+   ],
+   "place": "E1",
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "n": 9,
+   "n_directed": 3,
+   "seconds": 0.023,
+   "directed": [
+    {
+     "direction": "both",
+     "requested": "both",
+     "raw_phi": 1.0,
+     "normalized": 0.03571428571428571,
+     "cause_phi": 8.0,
+     "effect_phi": 1.0
+    },
+    {
+     "direction": "incoming",
+     "requested": "incoming",
+     "raw_phi": 0.0,
+     "normalized": 0.0,
+     "cause_phi": 4.0,
+     "effect_phi": 0.0
+    },
+    {
+     "direction": "outgoing",
+     "requested": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.07142857142857142,
+     "cause_phi": 4.0,
+     "effect_phi": 1.0
+    }
+   ],
+   "a_rule": "NOR"
+  },
+  "k4_A_notPi_at_E1": {
+   "k": 4,
+   "rules": [
+    "notPi",
+    "XOR",
+    "XOR",
+    "XOR"
+   ],
+   "place": "E1",
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "n": 9,
+   "n_directed": 3,
+   "seconds": 0.009,
+   "directed": [
+    {
+     "direction": "both",
+     "requested": "both",
+     "raw_phi": 1.0,
+     "normalized": 0.03571428571428571,
+     "cause_phi": 8.0,
+     "effect_phi": 1.0
+    },
+    {
+     "direction": "incoming",
+     "requested": "incoming",
+     "raw_phi": 0.0,
+     "normalized": 0.0,
+     "cause_phi": 4.0,
+     "effect_phi": 0.0
+    },
+    {
+     "direction": "outgoing",
+     "requested": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.07142857142857142,
+     "cause_phi": 4.0,
+     "effect_phi": 1.0
+    }
+   ],
+   "a_rule": "notPi"
+  },
+  "k4_A_A_and_notPi_at_E1": {
+   "k": 4,
+   "rules": [
+    "A_and_notPi",
+    "XOR",
+    "XOR",
+    "XOR"
+   ],
+   "place": "E1",
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "n": 9,
+   "n_directed": 3,
+   "seconds": 0.01,
+   "directed": [
+    {
+     "direction": "both",
+     "requested": "both",
+     "raw_phi": 1.0,
+     "normalized": 0.03571428571428571,
+     "cause_phi": 8.0,
+     "effect_phi": 1.0
+    },
+    {
+     "direction": "incoming",
+     "requested": "incoming",
+     "raw_phi": 0.0,
+     "normalized": 0.0,
+     "cause_phi": 4.0,
+     "effect_phi": 0.0
+    },
+    {
+     "direction": "outgoing",
+     "requested": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.07142857142857142,
+     "cause_phi": 4.0,
+     "effect_phi": 1.0
+    }
+   ],
+   "a_rule": "A_and_notPi"
+  }
+ }
+}

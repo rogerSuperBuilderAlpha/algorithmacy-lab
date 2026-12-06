@@ -1,0 +1,36 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "REFUTED",
+  "H4": "REFUTED"
+ },
+ "rows": [
+  {
+   "listener_rule": "AND",
+   "reader": "P1",
+   "n": 8,
+   "whole_phi_all_ones": 4.0
+  },
+  {
+   "listener_rule": "OR",
+   "reader": "P1",
+   "n": 8,
+   "whole_phi_all_ones": 1.2451124978365313
+  },
+  {
+   "listener_rule": "AND",
+   "reader": "A",
+   "n": 8,
+   "whole_phi_all_ones": 4.0
+  },
+  {
+   "listener_rule": "OR",
+   "reader": "A",
+   "n": 8,
+   "whole_phi_all_ones": 1.2451124978365313
+  }
+ ]
+}
