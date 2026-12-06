@@ -1181,3 +1181,40 @@ review's q9 row now says "nothing measured in the works read in full" and report
   - **Defaults Roger saw and left as they were:** a floor of 150 citations (15 a year from 2017 on); full papers
     in archival proceedings count as peer reviewed; papers already in this library lose two points for
     distance; 5,000 to 14,000 words.
+
+### The model, chosen by the lead on Roger's delegation (7 Dec 2026)
+
+- **R40 (delegation).** Roger, verbatim: "you evaluate them all and make the call". It hands the choice of
+  model to me. It replaces "Roger picks" in `../../model_search/SHORTLIST.md` and `STATE.md`.
+- **M1, the model: Vera and Crossan (2004), *Organization Studies* 25(5), 727–749.** It is the one model for
+  both form and words, for the course paper and the TIES paper.
+  - **Why this one.** It scores 19 of 20 and meets every gate (`SHORTLIST.md`). Its sentences are the
+    plainest of the three that clear the bar. Its evidence is practitioners' own books, which is what R34
+    rests on. It gives the reason for its craft over the nearest rival (p. 728), and it states where the
+    analogy stops (pp. 737, 743) and what is untested (p. 744). It is 8,700 words, under TIES's 10,000.
+    Cornelissen (2004), from the same issue, judges theatre as a metaphor and does not count against this
+    use of a craft's practice (`reads/cornelissen2004what.md`).
+  - **How its structure carries R34.** Its three lessons map onto our three groups of strategies. Each
+    lesson gives the craft first and the field second, so each group gives the animators' practice and then
+    its design counterpart. Its Lesson 3, four techniques under headings that name both ends, is the form
+    for the strategies inside a group.
+  - **Against the others.** Kamoche and Cunha (19) gives every move its own passage, but its prose scored
+    1, it is 11,600 words, and a quarter of it reviews earlier models that R34 has no counterpart for.
+    Barrett (18) has our outline's order, but it is 13,350 words and its framing relies on epigraphs and
+    exhortation. Chang and Ungar (17) has the nearest structure and the course paper's length. It is a source
+    this paper cites, though, so a rebuild on its sentences would sit too close to it. Weick (16) carries
+    properties of improvising, not practices.
+- **M2, what is borrowed from elsewhere: structure only, no sentences.** Two devices that Vera and Crossan
+  lack come from Chang and Ungar (1993): one table that pairs each strategy with its design counterpart
+  (their p. 52), and a section of its own on where the transfer stops (their p. 53). Kamoche and Cunha's
+  Table 3 is the second precedent for the table.
+- **M3, the order of strategies and transfer: interleaved.** R34 carries each group across as soon as the
+  group is described, as Vera and Crossan do. This replaces the strategies-then-transfer order of the
+  earlier outline. The word budget decides it. At the 400 to 610 words an item that the papers in this run
+  spend (`STRUCTURES.md`), ten strategies in two blocks would fill the course paper. Interleaving puts the
+  ten in the table and spends the prose on three groups.
+- **M4, the course paper.** The same model at about two thirds of its length: each lesson's share is cut in
+  proportion, and the table carries what the prose cannot.
+- **What stays open.** No paper of the 25 turns each strategy into a question for a designer, so R34 has no
+  model for that step. Vera and Crossan turn each technique into a property a firm should have. The
+  sentence-by-sentence rebuild needs a draft from Roger and starts only when he asks for it.

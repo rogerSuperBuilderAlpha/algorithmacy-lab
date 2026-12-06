@@ -2,7 +2,7 @@
 
 Read this file first after any break. Then read `SPEC.md` and `LEDGER.tsv`. Do not rely on the chat.
 
-- **Stage:** done, twice (6 Dec 2026). Round one produced `SHORTLIST.md`. Round two, which Roger asked for the same day, skimmed 13 more papers, updated `SHORTLIST.md` and added `STRUCTURES.md`. Roger picks.
+- **Stage:** done, twice (6 Dec 2026). Round one produced `SHORTLIST.md`. Round two, which Roger asked for the same day, skimmed 13 more papers, updated `SHORTLIST.md` and added `STRUCTURES.md`. On 7 Dec Roger delegated the choice; the model is Vera and Crossan (2004) (`../library/triage/DECISIONS.md`, R40, M1–M4).
 - **Spec:** frozen in `SPEC.md`. One departure by Roger's instruction: the cap of 12 on the skim was lifted for round two.
 - **Shortlist:** 1 Vera and Crossan 2004 (19 of 20); 2 Kamoche and Cunha 2001 (19); 3 Barrett 1998 (18). Alternates, both new in round two: Chang and Ungar 1993 (17; carded in the DXD library, distance 0); Weick 1998 (16). Displaced: Singh and Sonnenburg 2012 (16); Sawyer 2004 (16). Nearest miss: Hatch 1999 (15).
 - **Recommendation:** Vera and Crossan as the model, with Chang and Ungar read beside it for the strategies section (`STRUCTURES.md`, "Which one to explore").
@@ -14,4 +14,4 @@ Read this file first after any break. Then read `SPEC.md` and `LEDGER.tsv`. Do n
 - **Departures from the plan:** channel B split in two; raw returns kept outside the repository; wave 1b searched Crossref; ten searchers, not seven; five skim papers replaced by reserves for want of a copy; a second skim round; eight full reads, not six.
 - **Fetching, for the next run:** publishers, PubMed Central and Europe PMC refuse scripted requests; PubMed Central opens in the browser. The browser saves one scripted download a tab. `tools/fetch_ms.py` now sends a generic client name; round one's fetches sent the library tool's name, which names this project.
 - **Commits:** local only, on `submission/dxd-animation-model`; nothing pushed.
-- **Next action:** none in this run. Open for Roger: the pick; the 15 unread papers (six he can download, nine by interlibrary loan). Cornelissen (2004) was read on 7 Dec: it does not count against Vera and Crossan's form, but it sets two tests R34's opening reframe should answer (`STRUCTURES.md`).
+- **Next action:** none in this run. Open for Roger: the 15 unread papers (six he can download, nine by interlibrary loan). Cornelissen (2004) was read on 7 Dec: it does not count against Vera and Crossan's form, but it sets two tests R34's opening reframe should answer (`STRUCTURES.md`).

@@ -2,7 +2,12 @@
 
 Run `dxda-model-2026-12`, 6 Dec 2026. Written by hand by Claude (Fable 5.2), who read all eight papers
 scored below in full. The spec is `SPEC.md`; every paper's row is in `LEDGER.tsv`; the reading notes are in
-`reads/`. Roger picks. This file proposes no outline and writes no prose for the paper.
+`reads/`. This file proposes no outline and writes no prose for the paper.
+
+**Decision, 7 Dec 2026.** Roger delegated the choice ("you evaluate them all and make the call"). The model is
+**Vera and Crossan (2004)**, for form and words, for both papers. Chang and Ungar (1993) lends two devices,
+structure only: the table of pairs and the section on limits. Reasons and terms: `../library/triage/DECISIONS.md`,
+R40 and M1 to M4.
 
 **Updated the same day after a second skim round.** Roger asked for the rest of the papers to be scanned,
 which replaced the spec's cap of 12 on the skim. I obtained 13 of the 28 papers the first round left unread,
