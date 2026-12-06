@@ -1,0 +1,130 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses_commit": "4062228be1ca4e88f2db57db5a5ffb69a0ae4f4a",
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED"
+ },
+ "systems": {
+  "k1_m1_Pi_and_notA_reproduction": {
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "n": 3,
+   "n_partitions": 22,
+   "seconds": 0.039,
+   "min_normalized": 0.16601499971153752,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.8300749985576875,
+   "chosen_parts": [
+    [
+     "A"
+    ],
+    [
+     "E1"
+    ],
+    [
+     "P1"
+    ]
+   ],
+   "chosen_links": [
+    "P1->E1",
+    "A->P1",
+    "A->E1",
+    "E1->P1",
+    "E1->A"
+   ],
+   "effect_partitioned_forward_pr": 0.5625,
+   "cause_phi": 2.415037499278844,
+   "effect_phi": 0.8300749985576875,
+   "k": 1,
+   "m": 1,
+   "r_leftover": 2,
+   "rules": [
+    "Pi_and_notA"
+   ]
+  },
+  "k2_m1_Pi_and_notA": {
+   "state": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "n": 4,
+   "n_partitions": 150,
+   "seconds": 0.308,
+   "min_normalized": 0.0642150259807986,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.19264507794239583,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "P2"
+    ],
+    [
+     "P1"
+    ]
+   ],
+   "chosen_links": [
+    "P2->P1",
+    "A->P1",
+    "E1->P1"
+   ],
+   "effect_partitioned_forward_pr": 0.875,
+   "cause_phi": 3.0,
+   "effect_phi": 0.19264507794239583,
+   "k": 2,
+   "m": 1,
+   "r_leftover": 3,
+   "rules": [
+    "Pi_and_notA"
+   ]
+  },
+  "k3_m1_Pi_and_notA": {
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "n": 5,
+   "n_partitions": 1061,
+   "seconds": 1.796,
+   "min_normalized": 0.023277351097870363,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.09310940439148145,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "P2",
+     "P3"
+    ],
+    [
+     "P1"
+    ]
+   ],
+   "chosen_links": [
+    "P2->P1",
+    "P3->P1",
+    "A->P1",
+    "E1->P1"
+   ],
+   "effect_partitioned_forward_pr": 0.9375,
+   "cause_phi": 4.0,
+   "effect_phi": 0.09310940439148145,
+   "k": 3,
+   "m": 1,
+   "r_leftover": 4,
+   "rules": [
+    "Pi_and_notA"
+   ]
+  }
+ }
+}

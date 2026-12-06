@@ -1,0 +1,16 @@
+C1 k=3 complete AND/AND: 150 of 150 partitions have raw φ = cut count, reported φ=12.000000: PASS
+AND/AND k=2 partitions=22 effect=count:22 cause=count:22 raw=count:22 p_unpart=1:0 p_part=2^-count:0
+AND/AND k=3 partitions=150 effect=count:150 cause=count:150 raw=count:150 p_unpart=1:0 p_part=2^-count:0
+AND/AND k=4 partitions=1061 effect=count:1061 cause=count:1061 raw=count:1061 p_unpart=1:0 p_part=2^-count:0
+AND/AND k=5 partitions=7896 effect=count:7896 cause=count:7896 raw=count:7896 p_unpart=1:0 p_part=2^-count:0
+OR/OR k=2 partitions=22 effect=count:22 cause=count:22 raw=count:22 p_unpart=1:0 p_part=2^-count:0
+OR/OR k=3 partitions=150 effect=count:150 cause=count:150 raw=count:150 p_unpart=1:0 p_part=2^-count:0
+OR/OR k=4 partitions=1061 effect=count:1061 cause=count:1061 raw=count:1061 p_unpart=1:0 p_part=2^-count:0
+OR/OR k=5 partitions=7896 effect=count:7896 cause=count:7896 raw=count:7896 p_unpart=1:0 p_part=2^-count:0
+scope AND/AND zeros k=2 partitions=22 effect=formula:22 raw!=count:22 cause!=count:22 effect!=count:22
+scope AND/AND zeros k=3 partitions=150 effect=formula:150 raw!=count:150 cause!=count:150 effect!=count:150
+scope AND/AND zeros k=4 partitions=1061 effect=formula:1061 raw!=count:1061 cause!=count:1061 effect!=count:1061
+H1: SUPPORTED
+H2: SUPPORTED
+H3: REFUTED
+H4: SUPPORTED
