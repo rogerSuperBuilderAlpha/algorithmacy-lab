@@ -1,0 +1,49 @@
+{
+ "scored": {
+  "classes": 676,
+  "states": 2704,
+  "classes_b": 48,
+  "tables_b": 1152,
+  "cause_default_is_first": 2704,
+  "effect_default_is_first": 2704,
+  "cause_default_in_ties": 2704,
+  "effect_default_in_ties": 2704,
+  "cause_default_is_min_index": 2704,
+  "effect_default_is_min_index": 2704,
+  "cause_ties_ascending": 2704,
+  "effect_ties_ascending": 2704,
+  "phi_some_constant_classes": 48,
+  "phi_every_constant_classes": 48,
+  "default_verdict_mixed_classes": 12,
+  "default_binds_tables": 736,
+  "default_binds_share": 0.638889
+ },
+ "post_hoc": {
+  "default_binds_per_class": {
+   "0": 10,
+   "4": 2,
+   "8": 3,
+   "10": 3,
+   "12": 3,
+   "14": 1,
+   "24": 26
+  },
+  "tied_effect_states": 0,
+  "tied_cause_states": 2696,
+  "phi_some_tables_binding": 1152,
+  "phi_default_values": [
+   0.0,
+   0.084759,
+   0.092231,
+   0.096867,
+   0.125,
+   0.166667,
+   0.170378,
+   0.2,
+   0.23584,
+   0.335614,
+   0.353759
+  ],
+  "default_phi_above_some": 0
+ }
+}

@@ -8,7 +8,7 @@ Shape: 4 pieces, one issue: essay, essay, response, response (twin of Longino/Ki
 | id | `mcdowell-dreyfus` |
 | cluster | C. Mind, language, truth |
 | citation status | **VERIFIED** (checked 2026-11-28) |
-| post status | Not started |
+| post status | Researching (prompt: [`mcdowell-dreyfus-gemini-prompt.md`](mcdowell-dreyfus-gemini-prompt.md); notes: [`mcdowell-dreyfus-brief.md`](mcdowell-dreyfus-brief.md)) |
 | proposed order | 3 of first six |
 
 ## Papers and citations (APA 7)

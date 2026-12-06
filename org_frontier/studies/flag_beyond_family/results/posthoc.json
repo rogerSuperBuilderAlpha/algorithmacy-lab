@@ -1,0 +1,80 @@
+{
+ "rand3": {
+  "sensitive": 9,
+  "counts": [
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   4,
+   4,
+   4
+  ],
+  "total": 6,
+  "all_counts_even": false,
+  "never_bind": 99,
+  "always_bind": 92,
+  "tied_state_networks": 199,
+  "sensitive_phi_some": [
+   0.1383,
+   0.2075,
+   0.2075,
+   0.2075,
+   0.2767,
+   0.415,
+   0.415,
+   0.6667,
+   0.8301
+  ]
+ },
+ "rand4": {
+  "sensitive": 1,
+  "counts": [
+   12
+  ],
+  "total": 24,
+  "all_counts_even": true,
+  "never_bind": 1,
+  "always_bind": 38,
+  "tied_state_networks": 40,
+  "sensitive_phi_some": [
+   0.3333
+  ]
+ },
+ "ring": {
+  "sensitive": 2,
+  "counts": [
+   40,
+   40
+  ],
+  "h_ids": [
+   106,
+   135
+  ],
+  "total": 120,
+  "phi_some": [
+   0.25,
+   0.25
+  ],
+  "binders_phi_some": [
+   [
+    0.4717,
+    12
+   ],
+   [
+    1.0,
+    6
+   ],
+   [
+    0.25,
+    6
+   ],
+   [
+    0.5,
+    4
+   ]
+  ]
+ }
+}

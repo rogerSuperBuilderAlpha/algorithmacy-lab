@@ -1,0 +1,102 @@
+{
+ "scan": {
+  "0.408": {
+   "quiet": 0.1707944815839412,
+   "target": 0.05541020503578244,
+   "strongest": "000",
+   "quiet_is_strongest": true
+  },
+  "0.409": {
+   "quiet": 0.16851413606974044,
+   "target": 0.0549326500195006,
+   "strongest": "000",
+   "quiet_is_strongest": true
+  },
+  "0.4095": {
+   "quiet": -0.13257199709657533,
+   "target": 0.0546927971912141,
+   "strongest": "011",
+   "quiet_is_strongest": false
+  },
+  "0.41": {
+   "quiet": -0.13184020408800767,
+   "target": 0.05445222805002342,
+   "strongest": "011",
+   "quiet_is_strongest": false
+  },
+  "0.43": {
+   "quiet": -0.10247300819456223,
+   "target": 0.04424722444680296,
+   "strongest": "011",
+   "quiet_is_strongest": false
+  },
+  "0.45": {
+   "quiet": -0.07302642162001877,
+   "target": 0.032927346271278905,
+   "strongest": "011",
+   "quiet_is_strongest": false
+  },
+  "0.47": {
+   "quiet": -0.043648065480917556,
+   "target": 0.0205283243168671,
+   "strongest": "011",
+   "quiet_is_strongest": false
+  },
+  "0.49": {
+   "quiet": -0.014472663624752578,
+   "target": 0.007092096040395447,
+   "strongest": "011",
+   "quiet_is_strongest": false
+  },
+  "0.51": {
+   "quiet": 0.007092096040395447,
+   "target": -0.014472663624752578,
+   "strongest": "000",
+   "quiet_is_strongest": true
+  },
+  "0.53": {
+   "quiet": 0.0205283243168671,
+   "target": -0.043648065480917556,
+   "strongest": "000",
+   "quiet_is_strongest": true
+  },
+  "0.55": {
+   "quiet": 0.032927346271278905,
+   "target": -0.07302642162001853,
+   "strongest": "000",
+   "quiet_is_strongest": true
+  },
+  "0.57": {
+   "quiet": 0.044247224446802944,
+   "target": -0.1024730081945621,
+   "strongest": "000",
+   "quiet_is_strongest": true
+  },
+  "0.59": {
+   "quiet": 0.054452228050023414,
+   "target": -0.13184020408800767,
+   "strongest": "000",
+   "quiet_is_strongest": true
+  }
+ },
+ "or2_switch_between": [
+  0.4090621948242188,
+  0.409062255859375
+ ],
+ "or3_switch_between": [
+  0.3579892578125,
+  0.357990234375
+ ],
+ "inv_or2": 2.4446156683391833,
+ "inv_or3": 2.7933722877828155,
+ "step_inv_2_to_3": 0.34875661944363223,
+ "steps_inv_3_to_6_from_grid": [
+  0.32196870812231326,
+  0.30939273673878764,
+  0.3066857493355135
+ ],
+ "line_prediction_n2": [
+  0.4022,
+  0.4024
+ ]
+}
