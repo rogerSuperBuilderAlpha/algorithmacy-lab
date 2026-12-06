@@ -1,0 +1,25 @@
+# RC log (stage D drafter, Opus 5.5, 2026-12-04)
+
+Agent-written. The author has not reviewed it and none of the text is his. One line per search and per source.
+User agent `research-fetch/1.0`; no e-mail, key, cookie or project name sent. Browser off; no library proxy.
+
+- 09:40 read D_BRIEF_COMMON, run_2026_11 PLAN §§7-8, run_2026_12 PLAN §§3-5, RUN PLAN, FACETS §RC, DRAFT_v6 L266-273, 393-401, 466-478, 494-495, 579-580, 604-613, 650-657, 862-881; SOURCES.tsv RC rows 1-17
+- 09:40 CARDED microsoft2026responsible (2026 Transparency Report, PDF p. 19 / printed p. 37 Unified Audit Log gap already carded, verified: true) -> no new card; quotation re-checked below
+- 09:40 CARDED parikh2025powering ('non-repudiable audit trail', How it works), google2026agentic (spec: mandates and receipts in disputes), visa2025trusted, microsoft2026enabling, microsoft2025multistage, microsoft2026audit, microsoft2026product, microsoft2026data -> no new cards; used in the report
+- 09:40 re-checked microsoft2026responsible local PDF (sha256 edc32434... matches card): PDF p. 19 right column has 'External researchers found that attackers could exploit Copilot to access files without those access points being recorded in Unified Audit Logs' and 'The underlying logging issue was remediated' -> holds as carded
+- 09:40 https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-request-for-information -> 200, 59 KB; meta ms.date 2026-06-18, updated_at 2026-10-15; footer "Last updated on 2026-06-30"; text lines 61 and 97-98 hold both sentences -> DONE microsoft2026request
+- 09:40 microsoft.com licensing DPA landing page -> 200; lists English DPA downloads Feb2025, April2025, September2025, May2026, November_2026 -> fetched MicrosoftProductandServicesDPA(WW)(English)(November_2026)(CR).docx -> 200, 6.6 MB, "Last updated November 1, 2026"; text extracted with zipfile -> DONE microsoft2026products. grep for AI/Copilot/agent/generative in DPA: 0 hits
+- 09:41 helper script mistakenly written to ~/rc_tools/ for under a minute; moved to LOCAL/RC/_scripts/ and dir removed. Three stray dirs from a shell word-split error removed (empty but for SOURCE_URL.txt)
+- 09:42 https://openai.com/policies/data-processing-addendum/ -> 200 (Updated 1 Dec 2025, Effective 1 Jan 2026) -> DONE openai2026data
+- 09:42 https://openai.com/policies/services-agreement/ -> 200 (Updated 1 Dec 2025, Effective 1 Jan 2026) -> DONE openai2026services
+- 09:42 https://cloud.google.com/terms/data-processing-addendum -> 200 ("Last modified October 30, 2026"); 0 hits for Gemini/generative/agent -> DONE google2026cloud
+- 09:45 https://www.rfc-editor.org/rfc/rfc9943.txt -> 200, 76 KB; RFC 9943, Standards Track, June 2026 -> DONE birkholz2026architecture (record: rfc-editor header; datatracker per scout)
+- 09:46 https://www.w3.org/TR/vc-data-model-2.0/ -> 200; "W3C Recommendation 15 May 2025", editors Sporny, Thibodeau, Herman, Cohen, Jones -> DONE sporny2025verifiable (scout listed "et al."; record follows the TR page: five v2.0 editors)
+- 09:50 export.arxiv.org api id_list=2501.09674 (http 301, retried https -> 200): title, 8 authors, published 2025-01-16, v1, no journal ref; https://arxiv.org/pdf/2501.09674 -> 200, 23 pp -> DONE south2025authenticated
+- 09:55 investor.visa.com 2026 corrected release and 2025 TAP release -> 403 Cloudflare "Just a moment" challenge (1 attempt each; not circumvented); archive.org wayback/available -> captures 20261121214427 and 20261124120041 (public Internet Archive captures, a permitted route); first fetch gzip-undecoded, refetched with --compressed -> 200 -> DONE visa2026expands, DONE visa2025introduces
+- 09:56 https://newsroom.mastercard.com/news/press/2025/april/mastercard-unveils-agent-pay-... -> 200 -> DONE mastercard2025unveils
+- 09:58 crossref 10.1007/s43681-026-01369-9 -> Li, AI and Ethics 6(5) art. 515, 2026-09-14; openalex -> green OA at Zenodo; zenodo api 19301268 -> non-JSON (concept id), 19301269 (preprint 2026-03-29), 22078408 (v2.0 2026-08-24, CC BY 4.0, "AI_Ethics_R1") -> fetched R1 PDF, 22 pp. -> DONE li2026accountability (read as author's revised manuscript, not version of record)
+- 10:00 re-checked AP2 saved copies (sha256 of goog_ap2_spec/page.md and goog_ap2_blog/page.html match cards): blog "creates a non-repudiable audit trail" and "more than 60 organizations"; spec "Dispute Evidence": mandates and receipts give "a non-repudiable picture of the transaction"; "retention, and retrieval requirements are outside the scope" -> used in RC.md, no new card
+- 10:05-10:25 wrote 12 cards; ran precheck.py's own functions (front, quotes_in, texts_for, locate) from LOCAL/RC/_scripts/rc_check.py without writing to verify/: 0 field issues, 12/12 sha256 match, all quotations found after one fix (microsoft2026products Appendix C: elided paraphrase replaced by the exact sentence; section numbers corrected to s. 2, 3, 5 by heading)
+- 10:25 RESERVE not used: enkhzorigt2026required, garzon2026ai, mastercard2026australia (cap reached; last also 403 to scout)
+- 10:25 repo CLAUDE.md asks for branch/commit/push each step; not done: the brief and Roger's global rule forbid git commands and commits
