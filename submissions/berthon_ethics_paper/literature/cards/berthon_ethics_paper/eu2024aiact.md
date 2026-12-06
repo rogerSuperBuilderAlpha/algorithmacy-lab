@@ -70,3 +70,11 @@ Three findings. (1) The incident regime runs from provider to authority and from
 **What was checked:** existence against Crossref or the official record; sha256 of the file at `local_path` recomputed; every quotation string-matched against that file with its locator; each quotation read against the claim hung on it. Audit: `nadella/facets/AUDIT_N7b.md`.
 
 **Findings:** No issues found.
+
+Added by the lead (run_2026_12g, stage J, 3 Dec 2026), from the consolidated text of 27 July 2026
+(GP/eu2024aiact_consol/02024R1689-20260727.html, tags stripped): art. 86(2): "Paragraph 1 shall not apply to the use
+of AI systems for which exceptions from, or restrictions to, the obligation under that paragraph follow from Union or
+national law in compliance with Union law." [quote] Art. 86 carries no amendment marker and keeps the general date of
+application, 2 August 2026 (art. 113); arts. 26(6)-(7) apply from 2 December 2027 (Annex III) and 2 August 2028
+(Annex I) under amended art. 113(c). Whether art. 86(1) can be invoked before Annex III classification applies is a
+legal reading the texts do not settle: UNVERIFIED.
