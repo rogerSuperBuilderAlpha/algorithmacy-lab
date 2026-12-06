@@ -192,3 +192,78 @@ Four wording updates, all small, for the author to make or decline:
 4. The §6 sentence "Interface research animates LLM output to help users review it (Wu & Masson, 2026)" is accurate, but the card's Caution asks §6 to say outright that "animation" there means UI transitions, not Stark's sense, so a reviewer does not read the sentence as the animation reading already taken. One clause would do it.
 
 One addition beyond c9. Wu and Masson pose the pacing question directly — "Should AI answers be shown as fast as possible using technology-driven animations, or would slower but well-crafted animations be preferable?" (PDF p. 2, §2.1) — and answer it with the only lab datum the library holds for a crafted, slower display beating an instant one (n = 16, review tasks). That bears on c8 and OUTLINE §4.1/§5 more than on c9, as GAP_CHECK's "For the author" already notes.
+
+# S7 hand-check, run 3 (`dxda-lib-2026-12`, lead Claude Opus 5.5)
+
+Each verdict is also written at the foot of its card (`## Hand-check`). Method: every locus traced against the
+text layer (`tools/quote_check.py`, then the lead's normalised check, which strips manuscript line numbers and
+normalises soft hyphens and quotation marks; anything still missing read by eye); every "What the paper uses it
+for" bullet read against the Loci and the verifier's paragraph; numbers that carry a claim re-found in the source.
+
+| batch | date | cards | verdict |
+|---|---|---|---|
+| 1 (W1–W4, V-W1–V-W4) | 2026-12-02 | 31 (listed in `RUN_REPORT.md`, run 3) | 31 index |
+| 2, written before the pause (V-B) | 2026-12-03 | frank2019frame, century2022norman, joubertlaurencin2014andre, tschang2010outsourcing, balebako2015impact, riggs2016development | 6 index |
+| 2, F19 (W8, V-W8) | 2026-12-03 | cheng2026sycophantic, kramer2025tricking, kulms2019more, parmar2022designing | 3 index; cheng index after fix (now cites the arXiv preprint read; *Science* version unread and not licensed by Bentley) |
+| 2, F14 (W5, V-W5) | 2026-12-03 | klein2007flexecution, lee2006shopping, vonhippel2016identifying, bartosiak2026toward, bates1989design | 5 index (bartosiak: DOI not yet deposited; bates: section locators, printed pages needed before quoting) |
+| 2, F15 (W6, V-W6) | 2026-12-03 | perry2020investigating, perry2022impact, powers2021examining, bowden2021detecting, ma2020take, wang2023watch | 6 index (OCR layers added: SAGE/T&F text layers partly use a shifted font encoding) |
+| 2, F16/F17 (W7, V-W7) | 2026-12-03 | pattabhiramaiah2026agentic, farmer2026artificial, hermann2026uncertainty, manzini2024should, eisend2020meta, ai2026llmadbench | 6 index |
+| 2, F20 (W9, V-W9) | 2026-12-03 | beaudouinlafon2021generative, hook2012strong, stanton2002developing, gentner1983structure, dewinter2024ergonomics, poornikoo2023model, mckendree1991film | 7 index |
+
+Run 3 total at S7: 65 cards hand-checked (31 batch 1 + 34 batch 2), 65 index (cheng2026sycophantic after a citation fix). Not carded: ostinelli2024unintended (not held by Bentley).
+
+### Run 3, owed cards (S5–S7 after the S9 gap check), 2026-12-03
+
+| batch | date | cards | verdict |
+|---|---|---|---|
+| owed (writer Fable, verifier Fable, different agents) | 2026-12-03 | jiang2026design, zachary1986cognitively, novick2011communicative, garciagarcia2018seeing | 4 index (jiang, novick: reading-order layers added; zachary: a scan, OCR layer added at S4; garciagarcia: filing under character vs decision craft is Roger's call) |
+
+Run 3 total after the owed cards: 69 cards hand-checked, 69 index (ceiling 70).
+
+## Run 7 (`dxda-lib-2026-12e`), lead Opus 5.5
+
+Detail in `hand_check/part7.md`.
+
+| batch | date | cards | verdicts |
+|---|---|---|---|
+| F23 batch 1 | 2026-12-04 | hur2026converting, zhu2026just, sun2026when, xiao2025streaming, epstein2015search, zacks2009segmentation, zhou2025thoughtful, ploetzner2021when | 8 index |
+| F23 batch 2 | 2026-12-04 | rayner2016so, harvey2018reading, kang1989reading, masson1983conceptual, berney2016does | 5 index |
+| F25/F24 batch 3 | 2026-12-04 | berger2026beyond, marusich2026human, benk2026same, peters2025interacting, inderst2012competition | 5 index |
+| F27 batch 4 | 2026-12-04 | hale2026ai, erlei2022for, yildirim2023investigating, biswas2026belief | 4 index |
+| F29 batch 5 | 2026-12-04 | lachman1997animist, jaiswal2026decision | 2 index |
+
+## Run 8 (`dxda-lib-2026-12f`), lead Fable 5.2
+
+Detail in `hand_check/part8.md`.
+
+| batch | date | cards | verdicts |
+|---|---|---|---|
+| F30 batch 1 | 2026-12-05 | purves2012stop, gasek2013frame | 2 index |
+| F30/F31 batch 2 | 2026-12-05 | shaw2017stop, lepot2023understanding, coyle2026fall, pearson2026wildwood, bennett2026behind, sarto2026why | 6 index (1 after fix) |
+| F30/F31 batch 3 | 2026-12-05 | mitchell2025girl, davis2025chris, guillen2007madame, torre2021replacing, harris2021mixing | 5 index |
+| F31/F33 batch 4 | 2026-12-05 | mihailova2021armatures, mihailova2021coraline, owen2021world, grant2020objects, flabat2022experience, barker2019intersubjective | 6 index (1 after fix) |
+| F35 batch 5 | 2026-12-05 | peter2025benefits, diefenbach2026why, so2026beyond | 3 index |
+| F33/F34 batch 6 | 2026-12-05 | diazbarriga2024in, tillis1996actor, tillis1999art, kaplin1999puppet, sussman1999performing | 5 index (1 after fix) |
+| F31/F32 batch 7 | 2026-12-05 | frank2016traces, voci2023paraanimation, livingstone2025virtual, wilson2018diagrams, omidvarnia2025dichotomies, hetherington2017make | 6 index |
+| F34/F35 batch 8 | 2026-12-05 | clark2023social, kuhn2005magic, ivarsson2023suspicious, coghlan2024anthropomorphizing, osler2026hallucinating, jaidka2026why | 6 index (1 after fix) |
+| F32/F35/F36 batch 9 | 2026-12-05 | metzger2024empowering, maselli2018evolution, livingstone2026virtual, korywestlund2016transparency, albadry2019possibilities, maeda2024when | 6 index |
+| F35/F36 batch 10 (wave 3) | 2026-12-05 | madill2025playing, nasir2022questioning | 2 index (1 after fix) |
+
+47 cards, 47 index, 0 hold. Five field fixes: claim tags dropped on `coyle2026fall` (q5),
+`mihailova2021armatures` (q4, q5) and `nasir2022questioning` (q10); `prior_cards` rewritten in the house
+form on `kaplin1999puppet` and `clark2023social`. Seven cards are testimony (`type: web`). Eight are
+`partial`: three practitioners' books read by chapters and five texts that lack notes, references or
+figures; each card lists what it lacks. S6 verdicts: 39 corrected, 8 verified. The last two cards
+(wave 3) came from the novelty check.
+
+## Run 9 (`dxda-lib-2026-12g`), lead Fable 5.2
+
+Detail in `hand_check/part9.md`.
+
+| batch | date | cards | verdicts |
+|---|---|---|---|
+| F23/F35/F33 (leads from an outside report) | 2026-12-05 | chen2026worth, gnewuch2024more, ivinshulley2008ontology | 3 index |
+
+3 cards, 3 index, 0 hold. No field fixes. All three are `full_text`: a preprint eleven days old on the day
+of reading, an online-first copy of a journal article with its appendices not held, and an HTML article with
+no page numbers. S6 verdicts: 3 corrected.

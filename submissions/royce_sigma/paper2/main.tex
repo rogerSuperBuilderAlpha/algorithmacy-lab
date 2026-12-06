@@ -1,0 +1,375 @@
+% =====================================================================================
+% Paper 2 of the Royce Sigma series. DRAFTED BY CLAUDE, 4 Dec 2026, at Roger's request
+% ("a full paper ... in the same style as the other royce paper; focus on premise premise
+% conclusion and analyzing the premises and the logic"). Every sentence in this file is
+% Claude's. Roger's rule (CLAUDE.md, Pangram test 29 Sep 2026) is that Claude's sentences read
+% as machine-made; this draft is material to cut and rewrite, not a finished text.
+%
+% Markers:
+%   \needs{...}    a sentence, judgement or case only Roger can supply
+%   \unchecked     a claim resting on an agent's notes, not yet matched against the source by hand
+% Every quotation without \unchecked was matched by hand against the copy named in
+% paper2_litreview/AUDIT.md (runs 1, 2 and the 4 Dec library pass) and notes/H.
+% Sources per section and open items: DRAFT_NOTES.md in this folder.
+% =====================================================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsfonts,amsthm}
+\usepackage{mathtools}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\usepackage{microtype}
+
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\newcommand{\needs}[1]{\textcolor{red}{[NEEDS: #1]}}
+\newcommand{\unchecked}{\textsuperscript{\textcolor{orange!80!black}{[UNCHECKED]}}}
+
+\title{\textbf{Who Guards the Border? The Verificationist Account of Human Judgment over AI Outputs, Reconstructed and Steelmanned}}
+
+\author{
+  Roger B. Hunt III \\
+  Bentley University \\
+  Waltham, Massachusetts, USA
+}
+
+\date{December 2026 \\ \textcolor{red}{\small DRAFT (Claude, 4 Dec 2026). Not for circulation.}}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Policy, alignment research and human-computer interaction assign the human a fixed place in AI-assisted decisions: the model produces a candidate output $Y$, and the human checks $Y$ against a standard before it is acted on. An earlier paper in this series reconstructed that verificationist account as three arguments and criticized it from Josiah Royce's System~$\Sigma$ \citep{hunt2026customs}. This paper asks whether the account deserves the criticism in its strongest form. I reconstruct each argument in standard form from its named proponents, test each premise against the sources that state or attack it, and test whether the conclusions follow. Three results follow. First, none of the three arguments is valid as usually stated. Argument~I (truth gatekeeping) needs a premise it never states: that for the human, checking an output costs less than producing one. Argument~II (reasonableness auditing) is valid only because its third premise already contains its conclusion. Argument~III (terminal ratification) concludes that ratification is optimal and the human's sole role from premises that establish at most that it is permissible. Second, the unstated premise of Argument~I, that evaluation is easier than generation, is the common root of all three. The alignment literature cites it as an observation rather than testing it, and recent evidence confines it to tasks whose answers come with a cheap certificate of correctness. Third, the repaired arguments are valid and, within that class of tasks, sound. What survives is a \emph{bounded verificationism}: check outputs where a demonstrable answer exists and checking is cheaper than producing; judge the reasons offered for an output where it does not; and give the overseer the competence and authority to change the decision. Every version of the account, including the bounded one, takes the unit of judgment to be a finished candidate $Y$. That assumption is the one the next paper in the series contests.
+\end{abstract}
+
+\section{Introduction}
+
+A human who reviews an AI output before it takes effect is doing something the governing documents describe precisely. Canada's Directive on Automated Decision-Making requires, for its two highest impact levels, that ``The final decision must be made by a human'' and that ``Humans review the decisions or recommendations made by the system for accuracy and appropriateness'' \citep{tbs2025dadm}. The Article~29 Working Party required that human involvement in automated decisions be ``meaningful, rather than just a token gesture'', exercised by someone with the ``authority and competence to change the decision'' \citep[p.~21]{wp29_2018adm}. Researchers who study reliance state the same model as a rule of performance: the human ``needs to adhere to AI recommendations if and only if these recommendations are correct, and override them otherwise'' \citep[p.~2]{Schoffer2025}.
+
+The first paper in this series called this the verificationist account and set it out as three arguments, one about truth, one about norms and one about authority \citep{hunt2026customs}. It then argued from Royce's System~$\Sigma$ that judgment orders modes of action rather than checking propositions \citep{royce1905relations,hunt2026customs}. A critique is only as strong as the position it defeats. The criticisms of human oversight that already exist mostly show that people perform the checking role badly: they defer to automation, rubber-stamp outputs, or absorb blame for failures they could not prevent \citep{Green2022,Elish2019,Laux2023}. Those findings leave the account of judgment untouched, because a defender can answer that the role is right and the institutions are wrong.
+
+This paper therefore does the work a critic owes first. It states the verificationist account in its strongest form, from the authors who hold it, and examines its logic before attacking any of its conclusions. The method is the standard one for argument reconstruction: put each argument in premise--premise--conclusion form, ask of each premise who asserts it and on what evidence, and ask whether the conclusion follows from the premises as stated. Where an argument fails, I repair it with the weakest additional premise that makes it valid, and then ask whether that premise is true.
+
+The paper makes four claims.
+\begin{enumerate}[label=(\roman*)]
+  \item None of the three arguments, as reconstructed in the first paper, is valid. Each fails differently: Argument~I has a missing premise, Argument~II has a premise that contains its conclusion, and Argument~III has a conclusion stronger than its premises (Sections~\ref{sec:argI}--\ref{sec:argIII}).
+  \item One missing premise is common to all three: for the human, evaluating an output is easier than generating one. The alignment literature treats this premise as an observation. The evidence supports it only for tasks whose outputs carry a cheap certificate of correctness (Section~\ref{sec:premiseE}).
+  \item Repaired, the arguments are valid and, within that class of tasks, sound. The strongest defensible position is a bounded verificationism, which I state as a single thesis with its conditions (Section~\ref{sec:bounded}).
+  \item Bounded verificationism keeps one assumption that none of its proponents defends: the object of judgment is a finished candidate output $Y$. Whether that assumption holds is the question for the next paper (Section~\ref{sec:unit}).
+\end{enumerate}
+
+Claims (i)--(iii) concede ground the first paper did not concede. Within its bounds, the account is right, and the series is stronger for saying so. \needs{Roger: one or two sentences in your own voice on why the series concedes this ground, and what the concession costs the Roycean program, if anything.}
+
+\section{Method: Reconstruction, Charity and the Tests Applied}
+\label{sec:method}
+
+\subsection{Sources}
+
+I searched for proponents and critics of each argument between 3 and 4 December 2026. Sources that answered were Consensus, Crossref, OpenAlex (search and forward citations), the arXiv API and OpenCitations. Semantic Scholar answered one of six queries; the other five were rate-limited. PhilPapers was not reached. The forward-citation step screened 222 unique citing works of five anchor papers by title. A second pass checked the leads from an independent Gemini Deep Research report against the primary sources. In that pass, Gemini's report invented no source, but its page locators and quotations were often wrong. A third pass read paywalled sources through a university library proxy. Every quotation in this paper was matched by hand against the copy named in the search audit. \needs{Decide whether this section stays in the paper or moves to an appendix; the venue decides.}
+
+\subsection{Charity and its limit}
+
+A reconstruction is charitable when it states each premise in the form its best defender would accept and supplies the missing premises that defender would grant. It is uncharitable to attribute to a position a premise its proponents explicitly reject. The verificationist literature contains such rejections. Proponents of Argument~I confine it to tasks with a demonstrable answer \citep{Fok2024}. Proponents of Argument~II concede that humans often cannot judge outputs directly \citep{Irving2018}. Proponents of Argument~III require the veto to be meaningful \citep{wp29_2018adm}. The steelman must start from these bounded versions. A critique of the unbounded versions in the first paper would attack a position its own authors have already left.
+
+\subsection{Three tests}
+
+Each argument is put through three tests.
+\begin{description}[leftmargin=2em]
+  \item[Validity.] Does the conclusion follow from the premises as stated, by a recognized rule of inference? If not, what is the weakest premise that, added, makes it follow?
+  \item[Support.] For each premise, including any added one, who asserts it, and what evidence or argument do they give? A premise that its users cite but nobody tests is marked as assumed.
+  \item[Scope.] Over which tasks, institutions and agents does the premise hold? A premise true of one class of tasks and false of another yields a conclusion bounded to that class.
+\end{description}
+
+Throughout, $Y$ is a candidate output of an AI system, $T$ is the relevant factual standard, $R$ is the relevant normative standard (``reasonableness''), and $H$ is the human overseer. For a task $k$, $c_H(\mathrm{gen},k)$ is the human's cost of producing an acceptable answer to $k$ unaided, and $c_H(\mathrm{ver},Y,k)$ is the cost of determining whether a given $Y$ is acceptable. Costs include time, attention and expertise.
+
+\section{The Verificationist Account and Its Proponents}
+\label{sec:proponents}
+
+The account has three parts. A model generates $Y$. The human inspects $Y$ against $T$, $R$ or an internal model of the task. The human then either ratifies $Y$ or rejects it \citep{hunt2026customs}. Each part has defenders who state it outright. Table~\ref{tab:proponents} gives the strongest statement found for each argument, with its locator.
+
+\begin{table}[htbp]
+\centering
+\caption{Proponents of the three verificationist arguments, with the strongest statement located for each. All quotations hand-checked against the copy named in the audit.}
+\label{tab:proponents}
+\small
+\begin{tabularx}{\textwidth}{p{2.3cm} Y p{3.4cm}}
+\toprule
+\textbf{Argument} & \textbf{Strongest statement found} & \textbf{Source} \\
+\midrule
+I. Truth gatekeeping & The human ``needs to adhere to AI recommendations if and only if these recommendations are correct, and override them otherwise''; human oversight as the ``last line of defense against AI failures'' (quoting Passi and Vorvoreanu, 2022) & \citet[pp.~1--2]{Schoffer2025} \\
+\addlinespace
+& ``explanations are only useful to the extent that they allow a human decision maker to verify the correctness of the AI's prediction'' (they reject grading reliance by the correctness of each outcome, Fig.~6) & \citet[p.~1, arXiv version]{Fok2024} \\
+\addlinespace
+& ``effective human oversight equals effective error detection in combination with an effective intervention'' & \citet[\S2]{Langer2024} \\
+\addlinespace
+II. Reasonableness auditing & ``The winner is the agent who said the most useful true thing'' (a human judge decides, including on open questions such as where to go on vacation) & \citet[p.~3]{Irving2018} \\
+\addlinespace
+& A first attempt of ``accepting only answers that the model gives consistently on the basis of consistent and reasonable-sounding evidence, though this technique is not guaranteed to succeed across the board'' (offered to motivate stronger methods) & \citet[p.~3]{Bowman2022} \\
+\addlinespace
+& AI-assisted decisions ``involve some degree of human oversight or engagement during the decision-making process beyond mere cursory approval'' & \citet[p.~418]{henderson2025legitimacy} \\
+\addlinespace
+III. Terminal ratification & ``The final decision must be made by a human''; humans review recommendations ``for accuracy and appropriateness'' & \citet{tbs2025dadm} (Appendix~C, Levels III--IV) \\
+\addlinespace
+& Involvement must be ``meaningful, rather than just a token gesture'', by someone with ``authority and competence to change the decision'' & \citet[p.~21]{wp29_2018adm} \\
+\addlinespace
+& Even ``if $\alpha = 1$ and there is goal congruence, the principal may not prefer a better $E$'' (an economic case for keeping decision authority with the human when the AI is imperfect) & \citet{Athey2020} (NBER version) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Three features of this literature shape the reconstruction. First, Argument~I is stated most sharply in the reliance literature, where ``appropriate reliance'' is scored decision by decision against a ground-truth label \citep{Schemmer2023}. On the standard definition, ``Appropriate reliance occurs when the human accepts a correct AI prediction or corrects an incorrect AI prediction'' \citep[Fig.~1, p.~129:2]{Vasconcelos2023}. Lee and See's 2004 paper is the common ancestor. It is about calibrating trust to the automation's capability, and in it ``highly trusted automation may be monitored less frequently'' \citep[manuscript p.~21]{Lee2004}. It is not a defence of checking each output for truth. Second, Argument~II is held mainly in alignment research, where human preference data make $R$ operational \citep{Ouyang2022,Bai2022}, and in administrative law, where reasonableness review is a legal standard \citep{Oswald2018,Cobbe2019,henderson2025legitimacy}. Third, Argument~III is held mainly in policy texts \citep{tbs2025dadm,eu2024aiact,wp29_2018adm}. Its one formal defence found here is economic \citep{Athey2020}.
+
+\section{The Hidden Common Premise: Evaluation Is Easier than Generation}
+\label{sec:premiseE}
+
+The three arguments share one premise that the first paper never stated. I give it a name, because the analysis of each argument turns on it.
+
+\begin{definition}[Premise E]
+For a task $k$ and a candidate output $Y$, $c_H(\mathrm{ver},Y,k) < c_H(\mathrm{gen},k)$: determining whether $Y$ is an acceptable answer to $k$ costs the human less than producing an acceptable answer unaided.
+\end{definition}
+
+Premise~E justifies the division of labour that all three arguments assume. If it fails for a task, having the machine generate and the human check is no cheaper than having the human do the task, and the case for the verificationist arrangement over unaided human work has to be made on other grounds.
+
+\subsection{Who asserts it}
+
+The alignment literature uses Premise~E as an assumption. Leike and colleagues list it as an explicit assumption of reward modelling: ``For many tasks we want to solve, evaluation of outcomes is easier than producing the correct behavior'' \citep[Assumption~2, p.~3]{Leike2018}. They name an exception, tasks with yes-or-no answers, and hold that the assumption is ``recovered as soon as the user also desires an explanation'' \citep[p.~3]{Leike2018}. Sun and colleagues build easy-to-hard generalization on ``the observation that evaluation is easier than generation'' \citep[\S1]{Sun2024}, and they cite Naor's STOC 1996 extended abstract of that title for it. The scalable-oversight programme assumes a version of it at one remove: a human who cannot judge an answer may still judge a debate about it \citep{Irving2018}. In each case the premise is cited rather than tested.
+
+\subsection{What the complexity analogy does and does not show}
+
+The analogy behind Premise~E comes from complexity theory. For problems in NP, a proposed solution can be checked in polynomial time even when finding one may not be possible in polynomial time. The analogy carries two conditions that the verificationist arrangement does not meet.
+
+The first condition is that the problem is one for which verification is easy. Wentworth states the limit directly: the analogy holds only ``among problems for which verification is easy'', and for some problems generation is trivial while ``The verification problem is uncomputable'' \citep{wentworth2022verification}. Wentworth's argument appeared on a forum and has not been peer-reviewed, but the point follows from the definitions. The class NP is defined by having efficient verifiers, so evidence about NP says nothing about tasks outside it.
+
+The second condition is that the solution comes with a certificate. An NP verifier checks a witness: a satisfying assignment, a path, a proof. An AI output in an open task rarely carries one. A recommendation to adopt a software architecture, a diagnosis or a draft policy arrives with no witness whose checking settles its acceptability. The human must reconstruct the grounds, and reconstruction can cost as much as generation. Fok and Weld reach the same limit from the explanation side. They distinguish intellective tasks from ``judgmental tasks, where no demonstrable (i.e., verifiable) solution may exist'' \citep[p.~9, arXiv version]{Fok2024}, and they observe that ``most tasks fundamentally do not allow easy verification'' \citep[p.~1]{Fok2024}.
+
+\subsection{Evidence on Premise E for AI outputs}
+
+The proponents themselves concede that Premise~E fails in places. Saunders and colleagues, who rely on it for self-critiquing models, write: ``Evaluation is not always easier than generation'' \citep[p.~19]{Saunders2022}.
+
+Two recent results test the premise against AI outputs rather than assume it.
+\begin{itemize}
+  \item \textbf{Verifiability does not track accuracy.} Zhu and colleagues measure the verifiability of an output: ``the degree to which a justification $j$ enables a rater to assess the correctness of $a$'' \citep[\S4, p.~4]{ZhuX2026}. They report that ``Post-training and model scaling greatly improve accuracy but do not change or worsen verifiability. This degradation is concentrated on wrong answers'' \citep[\S1]{ZhuX2026}. On GSM8K, the balanced score of Tulu3.1-8B changed little from supervised fine-tuning to preference optimization (0.854 to 0.823), while its score on the FP cell, one of the two cells for incorrect answers, fell from 0.717 to 0.602 \citep[\S7.1; App.~A, Table~3]{ZhuX2026}. The study is a preprint. Its raters are language models, validated by a human-subject study that found ``high agreement between human raters and LLMs'' \citep[p.~2]{ZhuX2026}. The post-training it tests is direct preference optimization.
+  \item \textbf{Persuasiveness lowers judge accuracy when one side speaks.} Khan and colleagues found that ``judge accuracy decreases as consultants are more persuasive'' \citep[\S1]{Khan2024}. When two models debate, the same work found judge accuracy rises, so the result cuts against single-output checking and for adversarial formats.
+\end{itemize}
+A third result is often cited for the claim that preference training teaches models to mislead human evaluators \citep{Wen2024}. A 2026 re-analysis found bugs in its experimental pipeline. Fixing two of them in one experiment ``completely reverses the results of the paper'', although its authors describe their evidence as ``only partial'' \citep{chandna2026mislead}. The original result should not be cited on its own.
+
+\subsection{The scope of Premise E}
+
+On this evidence, Premise~E is true for a class of tasks and unsupported outside it. I define the class as follows.
+
+\begin{definition}[Demonstrable class $\mathcal{D}$]
+A task $k$ is in $\mathcal{D}$ when (a) an acceptable answer to $k$ is fixed by a standard the overseer can apply, and (b) a candidate $Y$ for $k$ comes with, or cheaply admits, a certificate whose checking settles whether $Y$ meets that standard.
+\end{definition}
+
+Arithmetic with shown working, code with tests, citations with retrievable sources and extracted facts with a source passage are in $\mathcal{D}$. Strategy, design, policy and most judgments of fit to purpose are not, because condition~(a) or condition~(b) fails. For tasks in $\mathcal{D}$, Premise~E is well supported, and the evidence above does not touch it. Outside $\mathcal{D}$, Premise~E is assumed, and the two tests reviewed here count against it. \needs{Roger: a case from your own work (teaching, the hospitality papers, client software) of a task that looks demonstrable but fails condition (b). One case would anchor this section.}
+
+\section{Argument I: Truth Gatekeeping}
+\label{sec:argI}
+
+\subsection{The argument as stated}
+
+The first paper reconstructed Argument~I as follows \citep{hunt2026customs}.
+
+\begin{enumerate}[label=\textbf{P1.\arabic*:}, ref=P1.\arabic*, leftmargin=4.5em]
+  \item \label{p11} A generative model optimizes for plausibility rather than truth, so any output $Y$ may be true ($T$) or a fabrication ($\neg T$).
+  \item \label{p12} Rational action requires that an agent act only on propositions verified as true.
+  \item \label{p13} Human judgment can compare a candidate $Y$ against reality to determine whether $Y$ is true.
+  \item[\textbf{C1:}] The proper function of human judgment in AI workflows is post-hoc gatekeeping: admit only outputs verified as true and discard the rest.
+\end{enumerate}
+
+\subsection{Validity}
+
+Write $\mathrm{Act}(Y)$ for acting on $Y$, $\mathrm{Ver}_X(Y)$ for $Y$'s being verified by agent $X$, and $\mathrm{Cap}_H(Y)$ for the human's being able to verify $Y$. P1.2 is then $\forall Y\,(\mathrm{Act}(Y) \rightarrow \exists X\,\mathrm{Ver}_X(Y))$ and P1.3 is $\forall Y\,\mathrm{Cap}_H(Y)$. From P1.1--P1.3 it follows that every AI output must be verified by someone before it is acted on, and that the human can be that someone. C1 says more, in three ways.
+\begin{enumerate}[label=(\alph*)]
+  \item \textbf{The verifier is the human.} P1.2 requires that someone verifies, and P1.3 says the human can. Neither says the human must. A retrieval check, a test suite or a second model also verifies. The step to C1 needs a premise that the human is the best available verifier.
+  \item \textbf{Generation goes to the machine.} P1.2 applies to every proposition acted on, including the human's own conclusions. Read literally, it requires verification of whatever the human would have produced unaided, so it gives no reason to assign generation to the machine and verification to the human rather than the reverse. That assignment follows only with Premise~E: the human's checking of $Y$ costs less than the human's producing an answer.
+  \item \textbf{It is the proper function.} C1 names gatekeeping as \emph{the} function of judgment. The premises establish at most that gatekeeping is one function judgment can serve.
+\end{enumerate}
+Argument~I is therefore invalid as stated. The weakest repair adds Premise~E and a comparative premise about verifiers:
+
+\begin{enumerate}[label=\textbf{P1.\arabic*:}, ref=P1.\arabic*, leftmargin=4.5em, start=4]
+  \item \label{p14} (Premise~E) For the tasks in question, $c_H(\mathrm{ver},Y,k) < c_H(\mathrm{gen},k)$.
+  \item \label{p15} For those tasks, no cheaper verifier achieves the human's accuracy.
+\end{enumerate}
+With P1.4 and P1.5, the conclusion that the human should check rather than generate follows for the tasks those premises cover. The word ``proper'' in C1 still does not follow and should be dropped.
+
+\subsection{The premises}
+
+\paragraph{P1.1 is true and is not in dispute.} The critics of verificationism accept it, and so do its defenders. Nothing turns on whether ``optimizes for plausibility'' is the best description of training. The premise needs only that a fluent output can be false, which no one contests.
+
+\paragraph{P1.2 is false as a universal and true as a conditional.} No theory of rational choice requires that an agent act only on verified propositions. Expected-value reasoning acts on uncertain beliefs whenever the expected cost of error is lower than the cost of reducing it. Read literally, P1.2 would forbid most action, including the human's. Its defenders do not hold it in this form. The reliance literature asks for adherence ``if and only if these recommendations are correct'' \citep[p.~2]{Schoffer2025}. That is a standard for scoring decisions after the fact, not a rule that each output be verified before action. The steelman is a conditional:
+\begin{enumerate}[label=\textbf{P1.2*:}, leftmargin=4.5em]
+  \item[\textbf{P1.2*:}] Where the expected loss that checking $Y$ would prevent exceeds the cost of checking $Y$, the agent should check $Y$ before acting.
+\end{enumerate}
+P1.2* is a theorem of expected-value reasoning, not a substantive epistemic claim, and it is true. The loss a check prevents is not the expected cost of acting on a false $Y$. It is that cost multiplied by the probability that the check catches the error, less the cost of false alarms. With an error rate of 0.1, a loss of 100 from acting on a false $Y$, a check costing 5 and no false alarms, checking pays when the check catches every error and does not pay when it catches three in ten. P1.2* therefore depends on P1.3.
+
+\paragraph{P1.3 is a graded empirical claim, not a capacity.} The strongest formal treatment models oversight with signal detection theory, where the human's ability to separate correct from incorrect outputs is a sensitivity parameter and their tendency to intervene is a response criterion \citep{Langer2024}. On that model, P1.3 is never simply true or false. It is true to a degree, which varies with the task, the output and the overseer. The evidence of Section~\ref{sec:premiseE} bears directly on that degree. Where outputs carry certificates, sensitivity can be high. Where verifiability falls as accuracy rises \citep{ZhuX2026}, sensitivity falls exactly on the wrong answers the gatekeeper exists to catch.
+
+\paragraph{P1.4 (Premise E) and P1.5 hold in $\mathcal{D}$.} Section~\ref{sec:premiseE} showed that Premise~E is supported for tasks in $\mathcal{D}$ and assumed outside it. P1.5 is weaker in $\mathcal{D}$ than it looks, because tasks with cheap certificates are also the tasks for which automatic checking works best. Code with tests is checked by running the tests. Where a machine can check the certificate, P1.5 fails and the human's gatekeeping role shrinks to checking the checker.
+
+\subsection{The steelman}
+
+\begin{enumerate}[label=\textbf{I*:}, leftmargin=3em]
+  \item[\textbf{I*:}] For tasks in $\mathcal{D}$, where the expected cost of acting on a false output exceeds the cost of checking it, and where the human's sensitivity is adequate and no cheaper verifier matches it, a human should check each output against its certificate before it takes effect.
+\end{enumerate}
+I* is valid from P1.1, P1.2*, P1.3 (graded), P1.4 and P1.5. Its premises are true within its scope. Within its scope, I~accept it. It is much narrower than C1. It does not say what judgment \emph{is}. It does not cover tasks outside $\mathcal{D}$. And where machine checking is available, it is a claim about checking the checker.
+
+\section{Argument II: Reasonableness Auditing}
+\label{sec:argII}
+
+\subsection{The argument as stated}
+
+\begin{enumerate}[label=\textbf{P2.\arabic*:}, ref=P2.\arabic*, leftmargin=4.5em]
+  \item \label{p21} In open domains where factual truth is unavailable, right action is governed by pre-established intersubjective norms of reasonableness $R$.
+  \item \label{p22} An AI output $Y$ is one candidate sampled from a distribution and may deviate from $R$.
+  \item \label{p23} To judge an open-ended artifact is to evaluate its conformity to the user's pre-existing standard $R$.
+  \item[\textbf{C2:}] In open domains, human judgment of AI consists in auditing whether $Y \in R$ before adopting it.
+\end{enumerate}
+
+\subsection{Validity}
+
+C2 follows from P2.3 alone. P2.3 says that judging an open-ended artifact is evaluating its conformity to $R$. An AI output in an open domain is an open-ended artifact. So judging it is evaluating whether $Y \in R$, which is C2. P2.1 and P2.2 do no work in the derivation. The argument is valid, but only because P2.3 is C2 stated in general form. An argument whose conclusion is an instance of one of its premises begs the question against anyone who doubts that premise. Whoever denies C2 denies P2.3, and the argument offers them no reason to accept it.
+
+The repair is not to add a premise but to replace P2.3 with something that does not presuppose the conclusion. Two literatures offer replacements: alignment research and administrative law.
+
+\subsection{The premises}
+
+\paragraph{P2.1: the norm $R$ is local and made, not pre-established.} The alignment researchers who make $R$ operational describe it as the preference of particular people. Askell and colleagues write that ``those who deploy an AI will need to take responsibility for the way that alignment is defined'' \citep[p.~5]{Askell2021}. The InstructGPT procedure ``aligns the behavior of GPT-3 to the stated preferences of a specific group of people (mostly our labelers and researchers), rather than any broader notion of `human values' '' \citep[p.~2]{Ouyang2022}. The word ``pre-established'' in P2.1 therefore misdescribes the practice it is drawn from. $R$ is constructed for a deployment, by named parties, and can be contested. The steelman drops ``pre-established'' and keeps ``norm'': right action in open domains is governed by norms that some party is accountable for defining.
+
+\paragraph{P2.2 is true and uncontroversial.}
+
+\paragraph{P2.3: the alignment replacement moves the human from judging $Y$ to judging arguments about $Y$.} The scalable-oversight programme begins from the concession that P2.3 cannot be met directly: ``A human may be unable to judge whether an explained answer or exhibited behavior is correct'' \citep[p.~2]{Irving2018}. Its remedy is a debate between two models, which the human judges by deciding who ``said the most useful true thing'' \citep[p.~3]{Irving2018}. Its authors leave the decisive question open: ``whether humans are sufficient judges is an empirical question'' \citep[p.~15]{Irving2018}. The resulting replacement for P2.3 is:
+\begin{enumerate}[label=\textbf{P2.3a:}, leftmargin=4.5em]
+  \item[\textbf{P2.3a:}] To judge an open-ended output that cannot be assessed directly is to assess, against $R$, the arguments offered for and against it.
+\end{enumerate}
+P2.3a no longer contains C2, because the object judged has changed from $Y$ to arguments about $Y$. The argument from P2.1*, P2.2 and P2.3a is valid. But its conclusion is verificationism at one remove. The human still checks a given object against a given standard; only the object has moved. Khan and colleagues' result that debate raises judge accuracy where a single advocate lowers it \citep[\S1]{Khan2024} supports P2.3a over P2.3 for the tasks they tested.
+
+\paragraph{P2.3: the administrative-law replacement requires the decision-maker's own judgment.} Administrative law offers the most developed doctrine of reasonableness, and it is the strongest source for Argument~II. It does not support P2.3, however. It supports something closer to its denial. Oswald applies the English rule against fettering discretion to algorithmic tools: ``A public body whose staff come to rely unthinkingly upon an algorithmic result in the exercise of discretionary power could be illegally `fettering its discretion' \ldots{} or having pre-determined its decision by surrendering its judgement'' \citep[\S5(a)]{Oswald2018}. A decision that conforms to $R$ can still be unlawful if the decision-maker's own discretion was not exercised in reaching it. Conformity of the output is not sufficient. Henderson asks whether AI-assisted and AI-generated decisions are likely to ``withstand reasonableness review, where reasons are required'' \citep[pp.~417--418]{henderson2025legitimacy}. He defines AI-assisted decisions by human engagement ``beyond mere cursory approval'' \citep[p.~418]{henderson2025legitimacy}. Binns grounds the human role in individual justice: ``the notion that each case needs to be assessed on its own merits, without comparison to, or generalization from, previous cases'', which on his argument ``can only be meaningfully served through human judgment'' \citep[abstract and introduction]{Binns2020}. The legal replacement for P2.3 is:
+\begin{enumerate}[label=\textbf{P2.3b:}, leftmargin=4.5em]
+  \item[\textbf{P2.3b:}] To judge an output in a domain of discretion is to exercise one's own discretion on the case and to be able to give reasons for the result, which may then be reviewed for reasonableness.
+\end{enumerate}
+P2.3b is not a verificationist premise. On it, checking $Y$ against $R$ is neither necessary (the decision-maker may reach the result without $Y$) nor sufficient (conformity reached by deference is unlawful). The argument from P2.1*, P2.2 and P2.3b does not yield C2. It yields the conclusion that the human must decide, with $Y$ as one input among several.
+
+A judicial design study points the same way. Li and Ma propose what they call a ``Judge-as-Verifier'' model for AI in Chinese criminal proceedings. Under it, judges ``will verify the outcomes of AI functions after they have independently made decisions on certain legal matters'' \citep[\S5.3]{Li2026}. The word is verificationist, but the order is reversed. The human produces the decision first, and the machine's output is then compared against it. The design also splits the task into stages and asks judges to ``verify the AI's contribution at each stage against stage-specific criteria rather than evaluating a monolithic algorithmic output as a whole'' \citep[\S5.2]{Li2026}. Li and Ma show that the word ``verifier'' already names a design in judicial AI. A critique of verificationism must say which arrangement it targets.
+
+\subsection{The steelman}
+
+\begin{enumerate}[label=\textbf{II*:}, leftmargin=3em]
+  \item[\textbf{II*:}] Where an output cannot be assessed directly, the overseer should assess the arguments offered for and against it, against a norm whose definition some party is accountable for; and in domains of legal discretion, the overseer must also reach and be able to justify the decision independently of the output.
+\end{enumerate}
+The first clause of II* is the alignment steelman and is still verificationist. The second clause is the legal steelman and is not. The strongest version of Argument~II thus divides against itself. Its best institutional source, administrative law, rejects the identification of judgment with conformity checking that its original third premise asserted. \needs{Roger: does Paper 2 claim the legal clause as evidence against verificationism, or treat it as a separate position? This choice decides how Section~\ref{sec:bounded} reads.}
+
+\section{Argument III: Terminal Ratification}
+\label{sec:argIII}
+
+\subsection{The argument as stated}
+
+\begin{enumerate}[label=\textbf{P3.\arabic*:}, ref=P3.\arabic*, leftmargin=4.5em]
+  \item \label{p31} A decision problem has a fixed objective $G$ and can be decomposed into generating candidate solutions and certifying the final choice.
+  \item \label{p32} AI can substitute for human labour in generating a candidate $Y$, provided the human retains terminal authority to approve or veto $Y$.
+  \item \label{p33} Exercising terminal veto over a pre-packaged $Y$ preserves human agency and accountability.
+  \item[\textbf{C3:}] Optimal human--AI collaboration occurs when the AI compresses the possibilities into a single best recommendation $Y$ and the human acts solely as terminal ratifier.
+\end{enumerate}
+
+\subsection{Validity}
+
+C3 contains three terms that do not occur in the premises.
+\begin{enumerate}[label=(\alph*)]
+  \item \textbf{``Optimal.''} P3.2 and P3.3 establish that a design with a human veto is permissible: substitution is acceptable provided there is a veto, and the veto preserves agency. Permissibility does not entail optimality. A different design, such as one in which the human generates and the machine critiques, may also preserve agency and do better.
+  \item \textbf{``A single best recommendation.''} Nothing in P3.1--P3.3 requires the machine to compress its candidates to one. A veto can be exercised over a ranked list or a set of options as well as over a single output. Compression enters only in the conclusion.
+  \item \textbf{``Solely.''} The premises give the human a veto. They do not exclude other roles. To infer that ratification is the human's only role from the premise that it is one of them is a non sequitur.
+\end{enumerate}
+Argument~III is therefore invalid, and at three points. A charitable repair can supply premises for (a) and (c) but not for (b). For (a), it needs an optimality premise. For (c), it needs a premise that any further human role adds cost without benefit. No defender of the argument found in this review defends compression to a single output as such. The policy texts require a human decision and a human review \citep{tbs2025dadm}. They say nothing about how many candidates the machine presents.
+
+\subsection{The premises}
+
+\paragraph{P3.1 holds where $G$ is fixed, and the economic defence assumes it.} The decomposition into generation and certification presupposes that the objective is given before generation starts. Section~\ref{sec:unit} returns to this assumption.
+
+\paragraph{P3.2 and the optimality premise: the economic case.} Athey, Bryan and Gans give the one formal defence of keeping decision authority with the human found in this review. In their principal--agent model, ``the human's marginal benefit of learning is higher when they hold decision rights'', and when the AI holds them, ``the agent is tempted to `fall asleep at the wheel' '' \citep[NBER working paper 26673, p.~5]{Athey2020}. The human in this model is not a ratifier of a finished output. Decision rights are allocated first, the agent then chooses how much effort to exert, and the non-delegated party reports what it learned to the one holding authority (p.~4). The authority itself sustains the effort that makes the human useful. They draw a consequence that a defender of Argument~III should notice: even ``if $\alpha = 1$ and there is goal congruence, the principal may not prefer a better $E$'' \citep[NBER working paper 26673 version]{Athey2020}, ``if this has a sufficiently adverse effect on agent incentives'' (p.~6). Here $\alpha$ is a congruence parameter between the human agent's and the principal's preferred projects, and $E$ is the AI's capability: the probability that it learns the value of every project. The abstract states the design consequence: when agent effort is desired, the principal is more likely to ``give that agent decision authority, reduce investment in AI reliability and adopt an AI that may be biased''. A more reliable AI can lower the human's incentive to stay engaged, so a principal may rationally prefer a less reliable one. That result supports the optimality of human authority, which is half of C3. It counts against the other half. On this model, if the machine's single recommendation is good enough, the human stops attending, and a design that keeps the human engaged must give them something to do beyond ratifying. The economic steelman of P3.2 therefore supports authority and tells against compression. It is conditional: when a high-performing, unbiased AI is available ($E$ close to 1), ``the AI should hold decision rights'' (``Replacement AI'', pp.~7--8).
+
+\paragraph{P3.3 is the premise the policy texts state, and they bound it.} The Article~29 Working Party's requirement that the reviewer have ``authority and competence to change the decision'' \citep[p.~21]{wp29_2018adm} is P3.3 with a condition attached. The veto preserves agency only if the person holding it can use it. Santoni de Sio and van den Hoven go further: ``simple human presence or `being in the loop' is not a sufficient condition for being in control of a (military) activity'' \citep[p.~4]{SantonidiSio2018}. Self-report evidence on the agency half of P3.3 is mixed. In one convenience survey of 153 frequent chatbot users, task satisfaction exceeded felt control with Cohen's $d = 0.72$ \citep[\S IV.D]{Pyae2026}. That is a single preprint study, and it does not show that ratifiers lack agency. It shows that ratification and the feeling of control can come apart.
+
+\paragraph{The role of ``solely'': the human in the loop has more than one role.} Crootof, Kaminski and Price list nine roles that law and design assign to the human in a human--machine system: corrective, resilience, justificatory, dignitary, accountability, stand-in, friction, ``warm body'' and interface roles \citep[pp.~473--487]{crootof2023humans}. They also name the ``MABA-MABA trap'', which ``occurs when policymakers attempt to address concerns about algorithmic incapacities by inserting a human into a decisionmaking process'' \citep[abstract; Part III from p.~460]{crootof2023humans}. On their account, terminal ratification can serve several roles at once, and a design that serves only one has chosen to. The premise needed to infer ``solely'' is that the other roles add nothing. Crootof and colleagues conclude the opposite: ``rather than carelessly placing a human in the loop, policymakers should regulate the human-in-the-loop system'' \citep[abstract]{crootof2023humans}. In de V\'ericourt and Gurkan's model, a supervisor learns about the machine only from tasks they act on, and there are situations in which ``the DM hesitates forever whether the machine is better'' \citep[abstract]{deVericourt2026}. In a field study of three radiology departments, Lebovitz and colleagues found that only one consistently incorporated AI results, through ``AI interrogation practices''. The other two ``did not incorporate AI inputs into their final decisions'' \citep[abstract]{Lebovitz2022}.
+
+\subsection{The steelman}
+
+\begin{enumerate}[label=\textbf{III*:}, leftmargin=3em]
+  \item[\textbf{III*:}] Decision authority should remain with a human who has the competence, information and institutional standing to change the outcome, because that authority sustains the human's engagement; the machine's output is one input to a decision the human makes.
+\end{enumerate}
+III* is valid from P3.1, the economic optimality premise and P3.3 as bounded by the Working Party. Its premises are defended in the literature. It drops compression and ``solely''. III* no longer describes the human as a ratifier. It describes a decision-maker who receives advice.
+
+\section{Bounded Verificationism}
+\label{sec:bounded}
+
+The three steelmen can be stated as one position.
+
+\begin{proposition}[Bounded verificationism]
+\label{prop:bv}
+(1) For tasks in $\mathcal{D}$, where checking costs less than error, a human should check each output against its certificate, unless a machine verifier matches the human's accuracy at lower cost, in which case the human should check the verifier. (2) Outside $\mathcal{D}$, where an output cannot be assessed directly, the human should assess the arguments offered for and against it against a norm for which some party is accountable. (3) In every case, decision authority should rest with a human who has the competence, information and standing to change the outcome.
+\end{proposition}
+
+Table~\ref{tab:status} summarizes the status of each premise of the original arguments.
+
+\begin{table}[htbp]
+\centering
+\caption{Status of the verificationist premises after reconstruction. ``Assumed'' means cited by its users but not tested by them.}
+\label{tab:status}
+\small
+\begin{tabularx}{\textwidth}{p{1.2cm} Y p{2.6cm} Y}
+\toprule
+\textbf{Premise} & \textbf{Content (short)} & \textbf{Status} & \textbf{Strongest source and limit} \\
+\midrule
+P1.1 & Outputs may be false & True & Uncontested \\
+P1.2 & Act only on verified propositions & False as universal; true as P1.2* & Expected-value reasoning \\
+P1.3 & Human can verify $Y$ & Graded & \citet{Langer2024}; \citet{ZhuX2026} \\
+E (P1.4) & Checking cheaper than producing & True in $\mathcal{D}$; assumed outside & \citet{Sun2024}; \citet{Saunders2022}; \citet{wentworth2022verification} \\
+P1.5 & Human is the best verifier & Doubtful in $\mathcal{D}$ & Machine checking of certificates \\
+C1 & Gatekeeping is \emph{the} function & Does not follow & --- \\
+\addlinespace
+P2.1 & Norms are pre-established & ``Pre-established'' false & \citet{Askell2021} \\
+P2.2 & $Y$ may deviate from $R$ & True & Uncontested; idle in the inference \\
+P2.3 & Judging is conformity checking & Contains C2 & Replaced by P2.3a or P2.3b \\
+C2 & Judgment is auditing $Y \in R$ & Follows only by begging the question & \citet{Irving2018}; \citet{Oswald2018} \\
+\addlinespace
+P3.1 & Fixed objective $G$ & Assumed & Section~\ref{sec:unit} \\
+P3.2 & Substitution with veto & Supported (authority) & \citet{Athey2020} \\
+P3.3 & Veto preserves agency & True only if veto is meaningful & \citet{wp29_2018adm} \\
+C3 & Optimal; single $Y$; solely & Does not follow (three gaps) & \citet{crootof2023humans} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Proposition~\ref{prop:bv} is narrower than the account the first paper attacked, and three of the first paper's objections do not touch it. The objection that verifying a proposition against $T$ misses what an output does to the space of action \citep{hunt2026customs} has no purchase on clause~(1). Clause~(1) concerns tasks whose acceptable answers are fixed and certifiable. The objection that ``reasonableness'' suppresses a governing parameter \citep{hunt2026customs} is met by clause~(2), which requires the norm to be owned by an accountable party. That requirement makes the parameter explicit. And the objection that terminal ratification of a compressed output hides the choice of origin \citep{hunt2026customs} is met by clause~(3), which does not require compression.
+
+The first paper also cited empirical findings that bear on this narrower position, and their status has changed on reading the sources. The figures it gave for the decoupling of trust and verification ($r = 0.01$; 36.6\% and 8.5\%) and for the satisfaction--control gap ($d = 0.72$) all come from one convenience survey of 153 users, published as a preprint \citep{Pyae2026}. Its claim that Lee and See treat trust and verification as ``opposite ends of a single continuum'' is Pyae's framing of the literature after Lee and See, not Lee and See's own \citep[\S\S I, II.A]{Pyae2026}. Its figure of roughly 90\% retention of generated output was not found in the study it is attributed to. The nearest figure there is a modal retainment index of about 0.87 on one task, in the working-paper version (Harvard Business School Working Paper 24-013, App.~C) \citep{DellAcqua2026}. These corrections matter here because Proposition~\ref{prop:bv} cannot be refuted by evidence that does not measure what it is cited for. \needs{Roger: whether these corrections belong in Paper 2 at all, or only in the Paper 1 revision (CHANGES\_v2.md F1--F5).}
+
+\section{What Every Version Assumes: The Unit of Judgment}
+\label{sec:unit}
+
+One assumption survives every repair. In Argument~I and in I*, the human checks an output $Y$. In P2.3a, the human checks arguments about $Y$. In P2.3b, the human decides with $Y$ as an input. In III*, the human decides with the machine's output as advice. Throughout, what reaches the human is a finished candidate: a proposition, a recommendation or an argument, fully formed before judgment begins. P3.1 states the assumption for the economic case, since the objective $G$ is fixed before the machine generates anything. None of the proponents reviewed here argues for it, because none of them treats it as a choice.
+
+Three recent works reject parts of the assumption without replacing it. Salloch and Eriksen argue that patients should be ``fellow workers'' and ``epistemic partners in the interpretation of ML\_CDSS outputs'' \citep[abstract]{Salloch2024}. Omar and AlAhmad hold that oversight ``is an epistemological requirement because the meaning and validity of AI-generated outputs emerge only through interpretive practices conducted within communities of inquiry'' \citep[\S\,``Comparison with mainstream explainable AI approaches'']{Omar2026}. Yet their framework keeps a step in which claims are verified, and it draws on Peirce, not Royce. Graves draws on ``Josiah Royce's pragmatic philosophy of interpretive community'' to describe communities affected by AI \citep[abstract]{Graves2024}. He does not apply it to oversight of individual outputs. I found no work, in the sources and on the dates given in Section~\ref{sec:method}, that names the verificationist account of judgment as such and contests its unit.
+
+Royce's 1905 memoir supplies a reason to suspect the assumption. Royce held that ``logical relations can be indifferently stated as $O$-relations, or stated as $F$-relations'', and he also held that ``the $F$-relations are the only natural means of expressing the geometrical ordinal relations'' \citep[p.~361]{royce1905relations}. His student Sheffer showed that an unsymmetric order relation cannot be defined in the 1905 system from its symmetric $O$-relation. As Scanlan reconstructs Sheffer's objection, the antecedent--consequent relations of the system ``only arise when an element is `chosen' as the origin of the ordering'' \citep[pp.~178, 181]{Scanlan2010}. If ordering requires a chosen origin, then a finished candidate $Y$ arrives with its origin already chosen by whoever produced it. A human who checks $Y$, or the arguments for $Y$, judges an order whose origin they did not choose. That is a hypothesis about the unit of judgment, not a result of this paper. The next paper in the series takes it up: whether the unit of judgment is the proposition or the mode of action, and how an AI output can be translated into the latter.
+
+\section{Conclusion}
+
+Reconstructed from its proponents, the verificationist account fails as an argument at specific points. Argument~I omits the premise that checking costs the human less than producing, and that premise is true only for tasks whose outputs carry a cheap certificate. Argument~II reaches its conclusion only by stating it as a premise. Its strongest institutional source, the law of reasonableness review, requires the decision-maker's own judgment rather than conformity checking. Argument~III infers optimality, compression and an exclusive role from premises that support only a meaningful human authority, and its best formal defence shows that a good enough single recommendation erodes the engagement that authority is meant to secure. Repaired, the three arguments yield bounded verificationism. Its clause about certifiable tasks is correct, and a critique of human--AI judgment should leave it standing. Its other clauses keep the finished candidate output as the object of judgment, and that is the assumption a critique should contest. \needs{Roger: the last sentence of the paper, in your voice.}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}
