@@ -1,0 +1,57 @@
+# RA log (stage D drafter, Opus 5.5, 4 Dec 2026)
+
+Agent-drafted working log. One line per search and per source.
+
+- 09:40 read D_BRIEF_COMMON, run_2026_11 PLAN §§7-8, run_2026_12 PLAN §§3-5, RUN PLAN, FACETS §RA, DRAFT_v6 L225-240, 280-295, 336-352, 570-600, 676-712, SOURCES.tsv RA rows, SCOUT.log RA lines
+- 09:40 dedupe: grep CARD_INDEX.md, references.bib, literature/cards/ for all 12 CARD keys, DOIs, titles -> none carded (roodman hit is emberson2026plunging, a different work; vaccaro hit is eslami2015, a different work; microsoft2024 hit is microsoft2024responsible, a different work)
+- 09:41 openalex doi lookups (6 DOIs: ssrn.6097566, 3476059, 2396621, 3581161, pnas.2414972121, wc2025-01) -> OA locations listed
+- 09:42 curl dl.acm.org/doi/pdf/10.1145/3476059 -> 403 (vaccaro, attempt 1)
+- 09:42 curl dl.acm.org/doi/pdf/10.1145/3544548.3581161 -> 403 (yurrita, attempt 1)
+- 09:42 curl pmc.ncbi.nlm.nih.gov PMC11725873 pdf -> 200 but 1.8 kB HTML challenge stub (humlum, attempt 1)
+- 09:42 curl atlantafed.org by-degrees pdf -> 404 (galeano, attempt 1)
+- 09:42 curl newyorkfed.org sr1165.pdf -> 200 PDF 38 pp (hyman)
+- 09:42 curl tandfonline.com pdf 10.1080/1369118X.2024.2396621 -> 403 (are, attempt 1)
+- 09:42 curl zoek.officielebekendmakingen.nl/kst-35510-2.pdf -> 200 PDF 118 pp (tk2020ongekend)
+- 09:42 curl gov.uk evaluation-of-the-flexible-ai-upskilling-fund -> 200 record page; report HTML linked
+- 09:42 curl anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs -> 200
+- 09:42 curl microsoft.com worklab WTI 2024 page -> 200
+- 09:42 curl robodebt.royalcommission.gov.au/publications/report -> HTTP/2 stream error (attempt 1)
+- 09:43 arXiv API title search vaccaro -> no hit; zenodo record 8116443 -> chi23-478.pdf (Yurrita author copy)
+- 09:43 curl zenodo 8116443 chi23-478.pdf -> 200 PDF 21 pp (yurrita, attempt 2 OK)
+- 09:43 curl europepmc fullTextXML PMC11725873 -> 200 XML (humlum, attempt 2 OK)
+- 09:43 curl robodebt site --http1.1 -> timeout 120 s (attempt 2)
+- 09:43 openalex search -> 429 daily budget exhausted; OpenAlex searches stop for this run
+- 09:44 websearch "Royal Commission into the Robodebt Scheme report PDF" -> 18 hits; apo.org.au node 323427 -> 403
+- 09:44 websearch "AI Skills Improve Job Prospects ... pdf" -> arXiv 2601.13286 found
+- 09:44 websearch "Carolina Are Dysfunctional appeals repository pdf" -> Northumbria research portal record
+- 09:44 curl arxiv.org/pdf/2601.13286 -> 200 PDF 57 pp (stephany)
+- 09:44 curl Northumbria portal file 204660087 -> 403 (are, attempt 2)
+- 09:44 archive.org wayback available robodebt.../publications/report -> capture 20261202141535; page lists vol 1-3 + corrigendum
+- 09:44 curl web.archive.org id_ capture robodebt_report_volume_1.pdf -> 200 PDF 364 pp (attempt 3 route: public Internet Archive capture of the Commission's own file)
+- 09:46 curl gov.uk FAIUF evaluation report HTML -> 200 (Ipsos named as evaluator in text)
+- 09:50 arXiv API id_list 2601.13286 -> v2 2026-03-04, title match
+- 09:55 DONE stephany2026ai (partial-text: pdf pp. 1-4, 8-11, 18-19)
+- 10:00 DONE microsoft2024ai (full-text web report)
+- 10:10 DONE rcrobodebt2023report (partial-text: vol 1 pp. iv-v, xvi, xxiii-xxix)
+- 10:15 DONE tk2020ongekend (partial-text: pp. 1, 6-7, 11, 19, 25-26, 56-57; Dutch original quoted, renderings the drafter's)
+- 10:25 DONE dsit2026evaluation (partial-text: Executive summary, §§1-2, §3 funding para, §7)
+- 10:30 curl assets.claude.com report PDF linked from the Anthropic post -> 200, 124 pp.
+- 10:35 DONE roodman2026reviewing (partial-text: post in full, report Executive summary pp. 1-2; post's 2-3 pp/$1,000 vs report's 1.7 pp/$800 discrepancy logged in card)
+- 10:40 crossref doi 10.59576/sr.1165 -> title, authors, 2025-08 match
+- 10:42 DONE hyman2025how (partial-text: pdf pp. 1-4)
+- 10:44 curl doi.org/10.29338/wc2025-01 -> Atlanta Fed page; PDF link found (/-/media/Project/Atlanta/...); curl -> 200 PDF 13 pp (galeano, attempt 2 OK); crossref doi -> title match
+- 10:50 DONE galeano2025degrees (full-text)
+- 10:58 DONE yurrita2023disentangling (partial-text: pp. 1-3, 6-9, 15; Zenodo author copy)
+- 11:05 DONE humlum2025unequal (full-text main article via Europe PMC XML; SI not read)
+- 11:08 websearch "Contestability For Content Moderation ... pdf" -> first author's own S3 copy found
+- 11:08 websearch "figshare northumbria Dysfunctional appeals" -> only the interview-transcript dataset (not the article; not used: interviewees' data)
+- 11:09 curl s3.amazonaws.com/kvaccaro.com/.../Contestability_For_Content_Moderation_CSCW_21.pdf -> 200 PDF 28 pp (vaccaro, attempt 2 OK)
+- 11:15 DONE vaccaro2021contestability (partial-text: pp. 318:1-6, 318:18-19)
+- 11:15 BLOCKED are2024dysfunctional: tandfonline PDF 403; Northumbria research-portal file 403 (bot wall, not circumvented); websearch for another open copy found none (3 attempts). Where to find: Information, Communication & Society 28(11):1997-2014, DOI 10.1080/1369118X.2024.2396621 (publisher site, open access per OpenAlex; Northumbria research portal file 204660087)
+- 11:16 RESERVE used in place of are2024dysfunctional: brenoe2026using (bears on L234). crossref doi 10.1257/rct.17760-1.1 -> title, 2026-01-26, Brenøe, Thieme match
+- 11:17 curl socialscienceregistry.org/trials/17760 -> 200
+- 11:20 DONE brenoe2026using (full-text registry entry)
+- 11:22 precheck.py RA run on a /tmp copy of tools+cards (so nothing is written to RUN/verify): first pass 12 quotations NOT FOUND (English renderings in double quotes; one line-end hyphen; one omitted word in brenoe; two two-column interleavings in yurrita); fixed cards (renderings now in single quotes, brenoe word restored, yurrita: non-layout extraction yurrita_raw.txt saved beside the PDF); second pass: 0 field issues, 0 sha256 mismatches, 0 NOT FOUND, 7 DOIs resolve to matching titles
+- SKIPPED (cap of 12 reached): alekseeva2021demand, stephany2024price, lightcast2025beyond, openai2026new (RESERVE); dsit2026skillsboost (DROP)
+- NOT SEARCHED (cap): a present voice faulting the person for not understanding (L289-291 second half); public AI-skilling budgets by beneficiary beyond the UK fund (L700-708)
+- 11:25 wrote RA.md
