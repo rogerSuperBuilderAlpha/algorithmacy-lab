@@ -1,5 +1,7 @@
 # The quiet state stops being strongest at x = 0.360, 0.325, 0.295 and 0.270 for 3, 4, 5 and 6 voters, with the gaps shrinking by exactly 0.005 each time
 
+**Correction (added later, 2026-11-28).** The switch points above are the first 0.005 grid points at which the quiet state is not strongest, so each true switch lies in the 0.005 interval just below. `switch_point_fine` located them to 0.001 (OR3 0.358, OR4 0.321, OR5 0.292, OR6 0.268; gaps 0.037, 0.029, 0.024; see `org_frontier/studies/switch_point_fine/FINDINGS.md`). The title's "gaps shrinking by exactly 0.005" was an artefact of the coarse grid and is refuted there (H3 of `switch_point_fine`).
+
 Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`6feeb104a70a40892da8d8e0175081bdbe393143`). OR_n groups, reading noise x, no flip noise (`dummy_party_noise.noisy_tpm(w, 1, x, 0)`).
 Grid step 0.005. n = 3, 4, 5: six points each with every reachable state; n = 6: 13 points (0.240 … 0.300) with two states per point (quiet = all nodes 0; target = S 0, all parties 1), because a full run takes hours.
 Switch point = first x at which the quiet state is not a strongest state (n = 6: first x at which the target state's Φ exceeds the quiet state's). Control gate passed.

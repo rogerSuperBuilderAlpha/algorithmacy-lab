@@ -33,7 +33,7 @@ supported.
 Our first analysis lumped together different ways of cutting the same groups. It said one prediction had failed, and that was our
 error. We fixed it after seeing that output and reran; both outputs are in the repo. Added after the fact: we did not explain why the
 tied cuts sever 8, 11 and 17 connections, or why only one way of cutting each grouping ties with five platforms. We did not try six
-platforms.
+platforms in this study; [the next one](2026-11-28-ring-six-platforms.md) did.
 
 ## Reproduce it
 

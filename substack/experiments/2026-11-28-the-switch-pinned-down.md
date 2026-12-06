@@ -2,6 +2,8 @@
 
 *Algorithmacy Lab, foundations stream. Study: `org_frontier/studies/swap_switch_point/`.*
 
+> **Correction, added later the same day.** The four levels in this post (0.360, 0.325, 0.295, 0.270) are the first points on a coarse 0.005 grid where the quiet state was no longer strongest, so each true switch lies up to 0.005 *below* them. A finer run found them to 0.001: 0.358, 0.321, 0.292 and 0.268, with gaps of 0.037, 0.029 and 0.024. The "gaps shrink by exactly 0.005" pattern noticed here was an artefact of the coarse grid and did not survive. See [The switch points to the third decimal](https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/blob/main/substack/experiments/2026-11-28-the-switch-to-the-third-decimal.md).
+
 In groups where any one voter's yes is enough, there is a level of reading noise (how often a voter misreads the coordinator) past which the whole group's strongest state changes. Below it the strongest state is the quiet one, with everyone at 0. Above it, it is the state where the coordinator is 0 and every voter is 1. An earlier study found this only to within 0.025. Here we pinned it to 0.005 for groups of 3, 4, 5 and 6 voters, with predictions written down first. Φ is computed exactly with IIT 4.0 in PyPhi. For 6 voters each state takes about two and a half minutes, so we compared only the two states that matter. That is a shortcut, and for 3, 4 and 5 voters we checked that it gives the same answer as the full run.
 
 ## What we predicted, and what happened

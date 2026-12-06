@@ -41,4 +41,4 @@ and the reported φ is the raw φ of the tied partition with the largest value.
 
 ## Not tested
 
-Other rule pairs and states, the ring wiring, k = 6 (n = 7, about 50 000 partitions), whether the tie holds for XOR rules.
+Whether the tie holds for XOR rules. Done elsewhere: other rule pairs and the ring (`cut_ties`, `ring_ties`), k = 6 (`ring_k6_ties`, `pairs_cut`), and why the reported value is k(k + 1) (`pairs_cut`: raw φ equals the cut count for every partition, so it is the count of ordered node pairs).

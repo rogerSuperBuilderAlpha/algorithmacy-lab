@@ -1,0 +1,491 @@
+{
+ "pyphi": "1.2.1.dev1470+gb78d0e342",
+ "hypotheses_commit": "cd0390c71729f23788fc4d1d1ed5b849f007f82b",
+ "control": {
+  "measured": [
+   0.019032913055999065,
+   0.0758625366469742
+  ],
+  "stored": [
+   0.019033,
+   0.075863
+  ]
+ },
+ "eta": 0.2,
+ "eps": 0.465,
+ "q": 3,
+ "cases": {
+  "00001": {
+   "state": "00001",
+   "eta": 0.2,
+   "eps": 0.465,
+   "mip": {
+    "phi": 0.0,
+    "nphi": 0.0,
+    "num_parts": 2,
+    "ones": 6,
+    "rows": [
+     3,
+     4
+    ],
+    "parts": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "cause_ratio": 1.1199999999999999,
+    "stop_pos": 23
+   },
+   "walk": {
+    "n": 1061,
+    "min_pos": 152,
+    "min_nphi": -0.0016699695528878148,
+    "min_phi": -0.006679878211551259,
+    "n_at_min": 1
+   },
+   "error": 0.0016699695528878148,
+   "later_cheaper": true,
+   "hypotheses_commit": "cd0390c71729f23788fc4d1d1ed5b849f007f82b"
+  },
+  "00010": {
+   "state": "00010",
+   "eta": 0.2,
+   "eps": 0.465,
+   "mip": {
+    "phi": 0.0,
+    "nphi": 0.0,
+    "num_parts": 2,
+    "ones": 6,
+    "rows": [
+     3,
+     4
+    ],
+    "parts": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "cause_ratio": 1.1199999999999999,
+    "stop_pos": 23
+   },
+   "walk": {
+    "n": 1061,
+    "min_pos": 301,
+    "min_nphi": -0.0016699695528878148,
+    "min_phi": -0.006679878211551259,
+    "n_at_min": 1
+   },
+   "error": 0.0016699695528878148,
+   "later_cheaper": true,
+   "hypotheses_commit": "cd0390c71729f23788fc4d1d1ed5b849f007f82b"
+  },
+  "01101": {
+   "state": "01101",
+   "eta": 0.2,
+   "eps": 0.465,
+   "mip": {
+    "phi": 0.0,
+    "nphi": 0.0,
+    "num_parts": 2,
+    "ones": 6,
+    "rows": [
+     3,
+     4
+    ],
+    "parts": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "cause_ratio": 1.1199999999999999,
+    "stop_pos": 23
+   },
+   "walk": {
+    "n": 1061,
+    "min_pos": 301,
+    "min_nphi": -0.0016699695528878096,
+    "min_phi": -0.0066798782115512385,
+    "n_at_min": 1
+   },
+   "error": 0.0016699695528878096,
+   "later_cheaper": true,
+   "hypotheses_commit": "cd0390c71729f23788fc4d1d1ed5b849f007f82b"
+  },
+  "01110": {
+   "state": "01110",
+   "eta": 0.2,
+   "eps": 0.465,
+   "mip": {
+    "phi": 0.0,
+    "nphi": 0.0,
+    "num_parts": 2,
+    "ones": 6,
+    "rows": [
+     3,
+     4
+    ],
+    "parts": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "cause_ratio": 1.12,
+    "stop_pos": 23
+   },
+   "walk": {
+    "n": 1061,
+    "min_pos": 152,
+    "min_nphi": -0.0016699695528878096,
+    "min_phi": -0.0066798782115512385,
+    "n_at_min": 1
+   },
+   "error": 0.0016699695528878096,
+   "later_cheaper": true,
+   "hypotheses_commit": "cd0390c71729f23788fc4d1d1ed5b849f007f82b"
+  },
+  "10001": {
+   "state": "10001",
+   "eta": 0.2,
+   "eps": 0.465,
+   "mip": {
+    "phi": 0.0,
+    "nphi": 0.0,
+    "num_parts": 2,
+    "ones": 6,
+    "rows": [
+     3,
+     4
+    ],
+    "parts": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "cause_ratio": 1.1199999999999999,
+    "stop_pos": 23
+   },
+   "walk": {
+    "n": 1061,
+    "min_pos": 152,
+    "min_nphi": -0.0016699695528878144,
+    "min_phi": -0.006679878211551258,
+    "n_at_min": 1
+   },
+   "error": 0.0016699695528878144,
+   "later_cheaper": true,
+   "hypotheses_commit": "cd0390c71729f23788fc4d1d1ed5b849f007f82b"
+  },
+  "10010": {
+   "state": "10010",
+   "eta": 0.2,
+   "eps": 0.465,
+   "mip": {
+    "phi": 0.0,
+    "nphi": 0.0,
+    "num_parts": 2,
+    "ones": 6,
+    "rows": [
+     3,
+     4
+    ],
+    "parts": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "cause_ratio": 1.1199999999999999,
+    "stop_pos": 23
+   },
+   "walk": {
+    "n": 1061,
+    "min_pos": 301,
+    "min_nphi": -0.0016699695528878144,
+    "min_phi": -0.006679878211551258,
+    "n_at_min": 1
+   },
+   "error": 0.0016699695528878144,
+   "later_cheaper": true,
+   "hypotheses_commit": "cd0390c71729f23788fc4d1d1ed5b849f007f82b"
+  },
+  "11101": {
+   "state": "11101",
+   "eta": 0.2,
+   "eps": 0.465,
+   "mip": {
+    "phi": 0.0,
+    "nphi": 0.0,
+    "num_parts": 2,
+    "ones": 6,
+    "rows": [
+     3,
+     4
+    ],
+    "parts": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "cause_ratio": 1.12,
+    "stop_pos": 23
+   },
+   "walk": {
+    "n": 1061,
+    "min_pos": 301,
+    "min_nphi": -0.0016699695528878092,
+    "min_phi": -0.006679878211551237,
+    "n_at_min": 1
+   },
+   "error": 0.0016699695528878092,
+   "later_cheaper": true,
+   "hypotheses_commit": "cd0390c71729f23788fc4d1d1ed5b849f007f82b"
+  },
+  "11110": {
+   "state": "11110",
+   "eta": 0.2,
+   "eps": 0.465,
+   "mip": {
+    "phi": 0.0,
+    "nphi": 0.0,
+    "num_parts": 2,
+    "ones": 6,
+    "rows": [
+     3,
+     4
+    ],
+    "parts": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "cause_ratio": 1.1199999999999999,
+    "stop_pos": 23
+   },
+   "walk": {
+    "n": 1061,
+    "min_pos": 152,
+    "min_nphi": -0.0016699695528878092,
+    "min_phi": -0.006679878211551237,
+    "n_at_min": 1
+   },
+   "error": 0.0016699695528878092,
+   "later_cheaper": true,
+   "hypotheses_commit": "cd0390c71729f23788fc4d1d1ed5b849f007f82b"
+  },
+  "11011": {
+   "state": "11011",
+   "eta": 0.2,
+   "eps": 0.465,
+   "mip": {
+    "phi": -0.00045213648677754596,
+    "nphi": -7.535608112959099e-05,
+    "num_parts": 2,
+    "ones": 6,
+    "rows": [
+     0,
+     3,
+     4
+    ],
+    "parts": [
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3,
+      4
+     ]
+    ],
+    "cause_ratio": 0.9951,
+    "stop_pos": 26
+   },
+   "walk": {
+    "n": 1061,
+    "min_pos": 45,
+    "min_nphi": -0.0016699695528878092,
+    "min_phi": -0.006679878211551237,
+    "n_at_min": 1
+   },
+   "error": 0.0015946134717582181,
+   "later_cheaper": true,
+   "hypotheses_commit": "cd0390c71729f23788fc4d1d1ed5b849f007f82b"
+  }
+ },
+ "scores": {
+  "H1": [
+   "SUPPORTED",
+   {
+    "11110": 0.0,
+    "11101": 0.0
+   }
+  ],
+  "H2": [
+   "SUPPORTED",
+   {
+    "11110": {
+     "stop": 23,
+     "rows": [
+      3,
+      4
+     ],
+     "parts": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    },
+    "11101": {
+     "stop": 23,
+     "rows": [
+      3,
+      4
+     ],
+     "parts": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    }
+   }
+  ],
+  "H3": [
+   "SUPPORTED",
+   {
+    "00001": {
+     "phi": 0.0,
+     "stop": 23,
+     "rows": [
+      3,
+      4
+     ]
+    },
+    "00010": {
+     "phi": 0.0,
+     "stop": 23,
+     "rows": [
+      3,
+      4
+     ]
+    },
+    "01101": {
+     "phi": 0.0,
+     "stop": 23,
+     "rows": [
+      3,
+      4
+     ]
+    },
+    "01110": {
+     "phi": 0.0,
+     "stop": 23,
+     "rows": [
+      3,
+      4
+     ]
+    },
+    "10001": {
+     "phi": 0.0,
+     "stop": 23,
+     "rows": [
+      3,
+      4
+     ]
+    },
+    "10010": {
+     "phi": 0.0,
+     "stop": 23,
+     "rows": [
+      3,
+      4
+     ]
+    }
+   }
+  ],
+  "H4": [
+   "SUPPORTED",
+   {
+    "11011": {
+     "phi": -0.00045213648677754596,
+     "stop": 26
+    }
+   }
+  ],
+  "H5": [
+   "SUPPORTED",
+   {
+    "11110": {
+     "later": true,
+     "min_pos": 152
+    },
+    "11101": {
+     "later": true,
+     "min_pos": 301
+    }
+   }
+  ]
+ },
+ "counts": {
+  "SUPPORTED": 5,
+  "REFUTED": 0
+ }
+}

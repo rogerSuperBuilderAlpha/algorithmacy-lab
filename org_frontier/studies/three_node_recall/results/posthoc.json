@@ -1,0 +1,65 @@
+{
+ "mcnemar": {
+  "m1_right_m0_wrong": 181,
+  "m0_right_m1_wrong": 149,
+  "exact_two_sided_p": 0.0877627671537547
+ },
+ "m1_threshold_sweep_on_test": {
+  "0.5": {
+   "acc": 0.7633461750137589,
+   "recall": 0.6537610619469026,
+   "precision": 0.8347457627118644,
+   "predicted": 708
+  },
+  "0.45": {
+   "acc": 0.7660979636763896,
+   "recall": 0.7311946902654868,
+   "precision": 0.7841043890865955,
+   "predicted": 843
+  },
+  "0.4": {
+   "acc": 0.7705008255365988,
+   "recall": 0.8241150442477876,
+   "precision": 0.7427716849451645,
+   "predicted": 1003
+  },
+  "0.35": {
+   "acc": 0.7435332966428179,
+   "recall": 0.8871681415929203,
+   "precision": 0.6878216123499142,
+   "predicted": 1166
+  },
+  "0.3": {
+   "acc": 0.7215189873417721,
+   "recall": 0.9303097345132744,
+   "precision": 0.6549844236760125,
+   "predicted": 1284
+  }
+ },
+ "by_stop_position": {
+  "stop 0-0": {
+   "n": 252,
+   "disagree": 252,
+   "m0_correct": 252,
+   "m1_correct": 252
+  },
+  "stop 1-2": {
+   "n": 843,
+   "disagree": 408,
+   "m0_correct": 501,
+   "m1_correct": 526
+  },
+  "stop 3-6": {
+   "n": 500,
+   "disagree": 237,
+   "m0_correct": 405,
+   "m1_correct": 408
+  },
+  "stop 7-21": {
+   "n": 222,
+   "disagree": 7,
+   "m0_correct": 210,
+   "m1_correct": 214
+  }
+ }
+}
