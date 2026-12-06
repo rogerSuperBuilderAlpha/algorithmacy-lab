@@ -18,7 +18,7 @@ abstracts.
 
 The pilots shaped the channels (SPEC §5): a craft named in the title is sharp, and a bare phrase is not.
 
-## Wave 1 (6 Dec 2026, 10:05 to 10:35): seven searchers, OpenAlex and Consensus
+## Wave 1 (6 Dec 2026, 09:52 to 09:56 EST): seven searchers, OpenAlex and Consensus
 
 Every OpenAlex query carried a floor of 150 citations and was sorted by citations. The filter string of each
 query is in `SEARCH_LOG_queries.tsv`.
@@ -33,7 +33,7 @@ query is in `SEARCH_LOG_queries.tsv`.
 | E, venues | OpenAlex | 7 | 6 of 24 venues | 3 |
 | F, semantic | Consensus | 6 | three fixed descriptions, three by target field | 4 |
 
-- **OpenAlex stopped answering list queries at about 10:30.** Its message: requests with no key draw on a free
+- **OpenAlex stopped answering list queries at about 09:54.** Its message: requests with no key draw on a free
   daily budget shared by the IP address, and the budget was used up; it resets at midnight UTC. Single-record
   lookups by DOI kept answering. Channels B1, B2 and E were cut short.
 - **Scholar Gateway refused all four calls** ("ACCESS_DENIED"), so channel F ran on Consensus alone.
@@ -46,7 +46,7 @@ query is in `SEARCH_LOG_queries.tsv`.
   set the floor and the test set on the same day and did not see the clash.
 - Control 5 sits in a venue and carries a source (human teamwork) that no wave-1 query named.
 
-## Wave 1b (6 Dec 2026, 10:45 to 11:05): three searchers, Crossref with OpenAlex single records
+## Wave 1b (6 Dec 2026, 10:01 to 10:15 EST): three searchers, Crossref with OpenAlex single records
 
 Crossref ranks by relevance and cannot filter on citations. `tools/cr.py` fetched 100 results a query and
 showed the searcher those with 60 or more Crossref citations (50 for channel G). Each kept row's citation
@@ -74,3 +74,7 @@ could return.
 63 papers after merging the ten channels (`LONGLIST.tsv`). I screened them by hand on 6 Dec against gates 1 to
 3 and the six moves, from the abstract where OpenAlex had one: 12 go to the skim, 28 are kept in reserve and 23
 are out. Each row's reason is in `LEDGER.tsv`. No row matched the exclusion list.
+
+**Correction, 6 Dec 10:30 EST.** The clock times in the two wave headings and in the OpenAlex note were
+estimates when I first wrote them, and they were wrong by up to an hour. I replaced them with the times of the
+saved query files.
