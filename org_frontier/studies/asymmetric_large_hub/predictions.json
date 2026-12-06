@@ -1,0 +1,22 @@
+{
+ "n_networks": 16,
+ "m": 6,
+ "n_even_tuples": 2,
+ "bars": {
+  "c1_linklaw": 1e-09,
+  "c2_system_phi": 1e-09,
+  "h1_people": 1e-09,
+  "h2_hub": 1e-09,
+  "h2_double": 1e-09,
+  "h3_mixed": 1e-09,
+  "h4_people_cells": 0.0
+ },
+ "expected": {
+  "C1": "even-rate predictions match the even-rate laws at m=6",
+  "C2": "16/16 system phi",
+  "H1": "16/16 people s=1 and 16/16 people s=2, both sides",
+  "H2": "16/16 hub e=1 and 16/16 hub e=2, both sides; e=2 is 2x e=1",
+  "H3": "16/16 mixed (1,1), both sides",
+  "H4": "exact 0.0 people-to-people cells, people and mixed, both sides, 16 networks"
+ }
+}

@@ -18,4 +18,4 @@ python org_frontier/studies/asymmetric_cut_cause/gen_predictions.py       # rege
 
 Files: [hypotheses.md](hypotheses.md), [laws.py](laws.py), [predictions.json](predictions.json), [gen_predictions.py](gen_predictions.py), [run.py](run.py), [results/results.json](results/results.json), [FINDINGS.md](FINDINGS.md), [BACKLOG.md](BACKLOG.md).
 
-<!-- nudge CI after snapshot pin 70ef3810 -->
+<!-- nudge CI after snapshot pin 8778aff7 -->
