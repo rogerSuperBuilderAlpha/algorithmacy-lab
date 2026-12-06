@@ -1,0 +1,6 @@
+C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS
+C2 k=3 one XOR listeners-off whole φ is log2(16/15), isolates only P1: PASS φ=0.093109404391 parts=[['A', 'E1', 'P2', 'P3'], ['P1']]
+H1 k1_m1_Pi_and_notA 0.018s φ=0.830074998558 expect=0.415037499279 MISS parts=[['A'], ['E1'], ['P1']] singletons=['A', 'E1', 'P1'] ties=1
+H2 k4_m1_Pi_and_notA 10.953s φ=0.045803689613 expect=0.045803689613 ok parts=[['A', 'E1', 'P2', 'P3', 'P4'], ['P1']] singletons=['P1'] ties=1
+H1: REFUTED
+H2: SUPPORTED
