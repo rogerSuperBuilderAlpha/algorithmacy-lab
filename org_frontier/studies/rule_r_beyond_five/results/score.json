@@ -1,0 +1,27 @@
+{
+ "n_six": 48,
+ "n_three": 14,
+ "h1_r_fail_nonbinding": 24,
+ "h1_n": 24,
+ "h2_r_pass_binding": 24,
+ "h2_n": 24,
+ "h3_three_matches": 14,
+ "h3_n": 14,
+ "h3_three_nonbinders": [
+  "0011",
+  "1100"
+ ],
+ "h4_pairs": 24,
+ "h4_equal": 24,
+ "h5_corners_six": [
+  6.0,
+  6.0,
+  6.0,
+  6.0
+ ],
+ "h6_effect_tie_profiles": 0,
+ "h7_seconds": 272043.46710395813,
+ "h1_failures": [],
+ "h2_failures": [],
+ "distinct_phi_six_binders": 10
+}

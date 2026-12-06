@@ -286,3 +286,55 @@ Not counted, but flagged:
 7. Claim tags are stated only for `natale2021` (c4, c6) and `reeves1996` (c6) in FACETS F3, `hancock2020ai` and `elish2019moral` (c7) in FACETS F8, and O'Neill et al. 2022 (c9, under test per DECISIONS finding a). Every other row reads "none stated".
 8. CITED_WORKS row 19 lists `burrell2016opacity` (hospitality) as "the card CHECK F7 cites". It is included as a card of P50.
 9. CITED_WORKS row 40 gives "Chen, C. et al. 2026" for `chen2026comparing` (dxd_foundation, full_text) and `chen2026cua` (spaces, full text body). These are one paper. Its pointers are listed together (P79).
+
+## Run 4 (`dxda-lib-2026-12b`): leads on the R18 list with no card (lead, 2026-12-03)
+
+Six of the 66 leads on the run-4 list (`triage/DECISIONS.md`) are not carded, because no full text was fetched.
+None is cited until a copy is read.
+
+| # | key | identifier | question | fetch outcome (`FETCH_LOG.tsv`) | route to a copy |
+|---|---|---|---|---|---|
+| 14 | gielniak2011generating | 10.1109/roman.2011.6005255 | Q3 | no candidates | IEEE Xplore through Bentley |
+| 23 | ostinelli2024unintended | 10.1002/jcpy.1416 | Q4 | no candidates | interlibrary loan (owed since run 3) |
+| 26 | anonymous2026evaluating | OpenReview PDF 59ee8682… (no DOI) | Q4 | not fetched (login) | Roger, from OpenReview; card as an anonymous preprint |
+| 47 | avilamunoz2021communicative | 10.12840/issn.2255-4165.030 | Q7 | 200 non-PDF (3,221 bytes) | journal site by hand; a secondary account of Novick, which is carded |
+| 50 | kahneman2009conditions | 10.1037/a0016755 | Q8 | no candidates | APA PsycNet through Bentley |
+| 52 | hogarth2003deciding | 10.2139/ssrn.394920 | Q8 | HTTP 403 | SSRN by hand |
+
+A lead found by a card rather than by Gemini: Sharma et al., "Romancing the Algorithm" (*PACM HCI* 6, CSCW2, 2022),
+ref. [134] of `sharma2023it`. Its title fits Q8 better than Sharma 2023, which mentions changing algorithms in one anecdote.
+
+## Run 5 (`dxda-lib-2026-12c`): not carded (lead, 2026-12-04)
+
+| key | identifier | why listed | outcome | route |
+|---|---|---|---|---|
+| lachman1997animist | MIT thesis, hdl 1721.1/61831 (OpenAlex W2229141576) | m7, c9: maps character animation onto the interface; read before any novelty sentence | MIT DSpace web firewall (HTTP 429) to script and browser; not bypassed | retry DSpace later, or Roger downloads it |
+| gielniak2011generating | 10.1109/roman.2011.6005255 | row 3: generating anticipation in robot motion | no open copy (CiteSeerX not archived); IEEE not licensed at Bentley | pointer under D4 |
+
+## Run 6 (`dxda-lib-2026-12d`), 2026-12-04: owed from the Spaces proposal
+
+| key | record | used for | why not carded | next |
+|---|---|---|---|---|
+| rayner1998unspaced | Rayner, Fischer & Pollatsek 1998, *Vision Research* 38(8), 1129–1144, 10.1016/S0042-6989(97)00274-5 | §2 "the stream as text": unspaced text slows reading and moves landing sites | ScienceDirect returned a bot error to the Bentley proxy and a Cloudflare CAPTCHA to the open-archive page; not completed or bypassed | Roger downloads the PDF to ~/Downloads; lead imports and cards it |
+| saenger1997space | Saenger 1997, *Space Between Words*, Stanford UP, 10.1515/9781503619081 | the proposal's scriptura continua analogy | Bentley holds no e-book (Primo lists only reviews) | cite only for the history, flagged `[NEEDS: page]`, or Roger supplies a chapter |
+| lachman1997animist | MIT thesis, hdl 1721.1/61831 | c9/m7 novelty sentence | DSpace record page now loads, but the bitstream download still returns HTTP 429; not bypassed | Roger downloads it from https://dspace.mit.edu/handle/1721.1/61831 |
+
+## Run 8 (`dxda-lib-2026-12f`), 2026-12-05: works held in other lab libraries
+
+Matched in `registry.tsv` on 5 Dec (`RUN8_S0.md` §3). A pointer is a work another lab library holds; this
+library adds no card. I confirmed each card's `read_depth` and `verified` fields today and did not re-read
+the cards against their sources.
+
+| issue | work | key | library | depth | use in run 8 |
+|---|---|---|---|---|---|
+| q7 | Coleridge 1817, *Biographia Literaria*, ch. XIV | `coleridge1817biographia` | ptanim | partial (ch. XIV read whole; verified) | the source of "willing suspension of disbelief"; answer A's primary text |
+| q5 | D. Stark & Vanden Broeck 2024 | `starkvandenbroeck2024` | lima, research, monograph | full_text | the definition of "co-opt" (P49 above) |
+| q8, q9 | Chalmers & Galani 2004, seamful design | `chalmersgalani2004` | designeth | full_text | showing the seams as a design position |
+| q10 | Sun 2026 | `sun2026between` | ptanim | full_text (verified) | a prior transfer; pointer only |
+| q9 | Reeves & Nass 1996, *The Media Equation* | `reeves1996media` | dxdanimator | partial | social responses to media without craft |
+
+Held in ptanim at metadata or abstract depth, so **not** usable as pointers and still owed: Tillis 1992
+(`tillis1992toward`, metadata), Walton 1990 (`walton1990mimesis`, metadata), Crafton 2012
+(`crafton2012shadow`), Purves 2014 (`purves2014stopmotion`), Hayes-Roth & van Gent (`hayesroth2006puppetry`,
+abstract), Govind 2026 (`govind2026illusion`, abstract), Bernini 2025 (`bernini2025ai`, abstract). See
+`BROWSER_LIST.md`, "Run 8".
