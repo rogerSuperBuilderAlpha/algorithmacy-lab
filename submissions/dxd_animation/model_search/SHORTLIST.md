@@ -146,11 +146,14 @@ Studies*, 25(5), 727–749. DOI 10.1177/0170840604042412. Note: `reads/vera2004t
   - A rule for choosing the strategies. It does not say why these four.
 - **Peer review.** The paper prints no acknowledgment. Two other papers of this run, in the same journal,
   thank its anonymous reviewers (Kamoche and Cunha 2001, p. 758; Hatch 1999, p. 97).
-- **Three siblings from its venue** (Crossref records, 6 Dec 2026; none read). All are in the same issue,
+- **Three siblings from its venue** (Crossref records, 6 Dec 2026; Cornelissen read in full on 7 Dec, the
+  other two not read). All are in the same issue,
   which opens with an editorial introduction titled "Theatre and Organization" (10.1177/0170840604042410).
   - Cornelissen (2004), What are we playing at? Theatre, organization, and the use of metaphor, 25(5),
-    705–726, 10.1177/0170840604042411. By its title it examines the theatre metaphor itself. Read it before
-    leaning on this form: it may criticise this kind of argument. That is my inference from the title alone.
+    705–726, 10.1177/0170840604042411. Read in full on 7 Dec (`reads/cornelissen2004what.md`). It does not
+    criticise Vera and Crossan's form: it judges theatre as a metaphor for describing organizations, and sets
+    aside theatre used as a practice (pp. 713–714). It does give a test for R34's first move (see
+    `STRUCTURES.md`). Its note thanks two anonymous reviewers (p. 723).
   - Westwood (2004), Comic relief: Subversion and catharsis in organizational comedic theatre, 25(5),
     775–795, 10.1177/0170840604042414.
   - Meisiek (2004), Which catharsis do they mean? Aristotle, Moreno, Boal and organization theatre, 25(5),
@@ -176,7 +179,7 @@ Kamoche, K., and Cunha, M. P. e (2001). Minimal structures: From jazz improvisat
 - **Copy.** A scan; my text is OCR. Any sentence taken from it as a frame must be checked against the page
   image first. I checked one (p. 754).
 - **Three siblings from its venue.** Vera and Crossan (2004) and Hatch (1999), both read in full in this
-  run; Cornelissen (2004), record only, as above.
+  run; Cornelissen (2004), read in full on 7 Dec, as above.
 
 ### 3. Barrett (1998)
 

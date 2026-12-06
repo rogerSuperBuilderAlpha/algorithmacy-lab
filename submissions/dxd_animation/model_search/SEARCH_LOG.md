@@ -122,3 +122,10 @@ skim. No new search was run; this round fetched and read papers already in the l
   obtained (authors, year, pages). They sought no new candidate, so they are not in
   `SEARCH_LOG_queries.tsv`.
 - **Outputs.** `STRUCTURES.md` (new); `SHORTLIST.md`, `LEDGER.tsv` and `STATE.md` (updated).
+
+## Cornelissen (2004), read on 7 Dec
+
+One sibling paper, flagged in `SHORTLIST.md` as possibly critical of this kind of argument. The PDF came
+through the Bentley proxy in Chrome; the proxy then asked for a fresh university sign-in, which I did not
+attempt, but the file had already saved. OpenAlex lists no open copy. I read it in full and wrote
+`reads/cornelissen2004what.md` by hand. It was not a candidate and was not scored.

@@ -209,8 +209,18 @@ section.**
   Barrett turns some characteristics into questions (pp. 612, 619), and questions follow Hatch's table of
   parallels (p. 81).
 
-**Before leaning on Vera and Crossan's form,** read Cornelissen (2004), in the same issue. By its title it
-examines the theatre metaphor itself and may criticise this kind of argument. I have its record only.
+**Cornelissen (2004), read on 7 Dec, does not count against Vera and Crossan's form.** It is in the same
+issue and judges "organization as theatre" as a metaphor for describing organizations. It sets aside theatre
+used as a practice (pp. 713–714), and it does not cite Vera and Crossan. Its verdict is that the theatre
+metaphor is apt but has added little, because theatre and organization are near domains (pp. 719–720).
+
+It does bear on R34's first move, the claim that an AI reply is closer to animation than to text. Cornelissen
+gives two tests a reviewer could apply (p. 719): are the two domains distant, and can a correspondence be
+built between them at the level of structure? If animation and AI interaction read as two kinds of screen
+display, the reframe risks being what he calls a relabelling of one field in the other's terms (p. 719).
+R34 should answer both tests in its opening. One caution for citing him: his Reflections section numbers the
+two rules the other way round from the section that sets them out (pp. 719, 722), so cite them by content.
+Notes: `reads/cornelissen2004what.md`.
 
 ## Still out of reach
 
