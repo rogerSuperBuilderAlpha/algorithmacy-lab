@@ -1,0 +1,196 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED",
+  "H6": "SUPPORTED",
+  "H7": "SUPPORTED"
+ },
+ "system": {
+  "k": 6,
+  "n": 7,
+  "n_partitions": 61888,
+  "min_norm_phi": 0.2857142857142857,
+  "reported_phi": 6.0,
+  "reported_parts": [
+   "P1",
+   "P2",
+   "AP3P4P5P6"
+  ],
+  "n_tied": 6,
+  "n_rotations": 6,
+  "tied": [
+   {
+    "parts": [
+     "P1",
+     "P2",
+     "AP3P4P5P6"
+    ],
+    "phi": 6.0,
+    "order": 17,
+    "cut_pairs": 21,
+    "phi_over_norm": 21.0
+   },
+   {
+    "parts": [
+     "P2",
+     "P3",
+     "AP1P4P5P6"
+    ],
+    "phi": 6.0,
+    "order": 94,
+    "cut_pairs": 21,
+    "phi_over_norm": 21.0
+   },
+   {
+    "parts": [
+     "P3",
+     "P4",
+     "AP1P2P5P6"
+    ],
+    "phi": 6.0,
+    "order": 620,
+    "cut_pairs": 21,
+    "phi_over_norm": 21.0
+   },
+   {
+    "parts": [
+     "P4",
+     "P5",
+     "AP1P2P3P6"
+    ],
+    "phi": 6.0,
+    "order": 4407,
+    "cut_pairs": 21,
+    "phi_over_norm": 21.0
+   },
+   {
+    "parts": [
+     "P1",
+     "P6",
+     "AP2P3P4P5"
+    ],
+    "phi": 6.0,
+    "order": 15799,
+    "cut_pairs": 21,
+    "phi_over_norm": 21.0
+   },
+   {
+    "parts": [
+     "P5",
+     "P6",
+     "AP1P2P3P4"
+    ],
+    "phi": 6.0,
+    "order": 33116,
+    "cut_pairs": 21,
+    "phi_over_norm": 21.0
+   }
+  ],
+  "shapes": [
+   [
+    1,
+    1,
+    5
+   ]
+  ],
+  "all_rotations_tied": true,
+  "tied_equals_rotations": true,
+  "rotation_phis": [
+   6.0,
+   6.0,
+   6.0,
+   6.0,
+   6.0,
+   6.0
+  ],
+  "variants_per_grouping": [
+   1
+  ],
+  "variants_all_partitions": [
+   13
+  ],
+  "distinct_cut_matrices_in_tied": 6,
+  "reported_cm": [
+   [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "extras_below_reported": true,
+  "n_extras": 0,
+  "n_at_max": 6,
+  "reported_is_first_at_max": true,
+  "reported_order": 17,
+  "first_at_max_order": 17,
+  "lowest_raw_phi": 2.0,
+  "lowest_raw_parts": [
+   "P1",
+   "AP2P3P4P5P6"
+  ],
+  "lowest_in_tied": false
+ }
+}

@@ -1,0 +1,289 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses_commit": "61efd3e35caae0911f282fd9827fe7e51d2fb0fe",
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "NOT COMPUTABLE"
+ },
+ "systems": {
+  "k3_m1_XOR_reproduction": {
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "n": 5,
+   "n_partitions": 1061,
+   "n_evaluated": 1061,
+   "sii_seconds": 0.028,
+   "list_seconds": 0.047,
+   "seconds": 1.372,
+   "full_scan": true,
+   "timed_out": false,
+   "min_normalized": 0.023277351097870363,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.09310940439148145,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "P2",
+     "P3"
+    ],
+    [
+     "P1"
+    ]
+   ],
+   "k": 3,
+   "m": 1,
+   "r_leftover": 4,
+   "rules": [
+    "XOR"
+   ]
+  },
+  "k3_S3_reproduction": {
+   "k": 3,
+   "rules": [
+    "XOR",
+    "XOR",
+    "NOR"
+   ],
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "n": 7,
+   "sii_seconds": 0.581,
+   "seconds": 0.006,
+   "directed": [
+    {
+     "direction": "incoming",
+     "raw_phi": 0.0,
+     "normalized": 0.0,
+     "cause_phi": 3.0,
+     "effect_phi": 0.0
+    },
+    {
+     "direction": "outgoing",
+     "raw_phi": 1.0,
+     "normalized": 0.1,
+     "cause_phi": 3.0,
+     "effect_phi": 1.0
+    },
+    {
+     "direction": "both",
+     "raw_phi": 1.0,
+     "normalized": 0.05,
+     "cause_phi": 6.0,
+     "effect_phi": 1.0
+    }
+   ],
+   "incoming": {
+    "direction": "incoming",
+    "raw_phi": 0.0,
+    "normalized": 0.0,
+    "cause_phi": 3.0,
+    "effect_phi": 0.0
+   },
+   "outgoing": {
+    "direction": "outgoing",
+    "raw_phi": 1.0,
+    "normalized": 0.1,
+    "cause_phi": 3.0,
+    "effect_phi": 1.0
+   },
+   "both": {
+    "direction": "both",
+    "raw_phi": 1.0,
+    "normalized": 0.05,
+    "cause_phi": 6.0,
+    "effect_phi": 1.0
+   }
+  },
+  "k6_m1_XOR": {
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "n": 8,
+   "n_partitions": 510313,
+   "n_evaluated": 510313,
+   "sii_seconds": 2.898,
+   "list_seconds": 26.464,
+   "seconds": 1204.612,
+   "full_scan": true,
+   "timed_out": false,
+   "min_normalized": 0.001616473318262018,
+   "n_at_min": 1,
+   "chosen_raw_phi": 0.011315313227834127,
+   "chosen_parts": [
+    [
+     "A",
+     "E1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6"
+    ],
+    [
+     "P1"
+    ]
+   ],
+   "k": 6,
+   "m": 1,
+   "r_leftover": 7,
+   "rules": [
+    "XOR"
+   ],
+   "mode": "full_scan"
+  },
+  "k6_m2_XOR": {
+   "k": 6,
+   "m": 2,
+   "r_leftover": 7,
+   "rules": [
+    "XOR",
+    "XOR"
+   ],
+   "n": 9,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "mode": "targeted",
+   "targeted": {
+    "isolate_P1_P2": {
+     "raw_phi": 0.02263062645566843,
+     "normalized": 0.001414414153479277,
+     "cause_phi": 14.0,
+     "effect_phi": 0.02263062645566843,
+     "parts": [
+      [
+       "A",
+       "E1",
+       "E2",
+       "P3",
+       "P4",
+       "P5",
+       "P6"
+      ],
+      [
+       "P1"
+      ],
+      [
+       "P2"
+      ]
+     ]
+    },
+    "isolate_P1": {
+     "raw_phi": 0.011315313227834127,
+     "normalized": 0.0014144141534792659,
+     "cause_phi": 7.0,
+     "effect_phi": 0.011315313227834127,
+     "parts": [
+      [
+       "A",
+       "E1",
+       "E2",
+       "P2",
+       "P3",
+       "P4",
+       "P5",
+       "P6"
+      ],
+      [
+       "P1"
+      ]
+     ]
+    },
+    "isolate_P1_P2_P3": {
+     "raw_phi": 6.022630626455668,
+     "normalized": 0.25094294276898615,
+     "cause_phi": 20.0,
+     "effect_phi": 6.022630626455668,
+     "parts": [
+      [
+       "A",
+       "E1",
+       "E2",
+       "P4",
+       "P5",
+       "P6"
+      ],
+      [
+       "P1"
+      ],
+      [
+       "P2"
+      ],
+      [
+       "P3"
+      ]
+     ]
+    },
+    "all_singletons": {
+     "raw_phi": 32.022630626455665,
+     "normalized": 0.4447587587007731,
+     "cause_phi": 46.0,
+     "effect_phi": 32.022630626455665,
+     "parts": [
+      [
+       "A"
+      ],
+      [
+       "E1"
+      ],
+      [
+       "E2"
+      ],
+      [
+       "P1"
+      ],
+      [
+       "P2"
+      ],
+      [
+       "P3"
+      ],
+      [
+       "P4"
+      ],
+      [
+       "P5"
+      ],
+      [
+       "P6"
+      ]
+     ]
+    }
+   }
+  },
+  "k6_peel": {
+   "computable": false,
+   "reason": "intact calculation exceeded 30 minutes"
+  }
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "k5_seconds": 10.2,
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "REFUTED",
+  "H5": "SUPPORTED"
+ },
+ "repertoire_checks": [
+  {
+   "op": "AND",
+   "k": 2,
+   "n": 3,
+   "state": 0,
+   "n_impossible": 4,
+   "rep_ok": true,
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_state_ok": true,
+   "predicted_selectivity": 0.25
+  },
+  {
+   "op": "AND",
+   "k": 3,
+   "n": 4,
+   "state": 0,
+   "n_impossible": 5,
+   "rep_ok": true,
+   "cause_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "cause_state_ok": true,
+   "predicted_selectivity": 0.09090909090909091
+  },
+  {
+   "op": "AND",
+   "k": 4,
+   "n": 5,
+   "state": 0,
+   "n_impossible": 6,
+   "rep_ok": true,
+   "cause_state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cause_state_ok": true,
+   "predicted_selectivity": 0.038461538461538464
+  },
+  {
+   "op": "AND",
+   "k": 5,
+   "n": 6,
+   "state": 0,
+   "n_impossible": 7,
+   "rep_ok": true,
+   "cause_state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cause_state_ok": true,
+   "predicted_selectivity": 0.017543859649122806
+  },
+  {
+   "op": "AND",
+   "k": 6,
+   "n": 7,
+   "state": 0,
+   "n_impossible": 8,
+   "rep_ok": true,
+   "cause_state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cause_state_ok": true,
+   "predicted_selectivity": 0.008333333333333333
+  },
+  {
+   "op": "OR",
+   "k": 2,
+   "n": 3,
+   "state": 1,
+   "n_impossible": 4,
+   "rep_ok": true,
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_state_ok": true,
+   "predicted_selectivity": 0.25
+  },
+  {
+   "op": "OR",
+   "k": 3,
+   "n": 4,
+   "state": 1,
+   "n_impossible": 5,
+   "rep_ok": true,
+   "cause_state": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "cause_state_ok": true,
+   "predicted_selectivity": 0.09090909090909091
+  },
+  {
+   "op": "OR",
+   "k": 4,
+   "n": 5,
+   "state": 1,
+   "n_impossible": 6,
+   "rep_ok": true,
+   "cause_state": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "cause_state_ok": true,
+   "predicted_selectivity": 0.038461538461538464
+  },
+  {
+   "op": "OR",
+   "k": 5,
+   "n": 6,
+   "state": 1,
+   "n_impossible": 7,
+   "rep_ok": true,
+   "cause_state": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cause_state_ok": true,
+   "predicted_selectivity": 0.017543859649122806
+  },
+  {
+   "op": "OR",
+   "k": 6,
+   "n": 7,
+   "state": 1,
+   "n_impossible": 8,
+   "rep_ok": true,
+   "cause_state": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cause_state_ok": true,
+   "predicted_selectivity": 0.008333333333333333
+  }
+ ],
+ "partition_checks": [
+  {
+   "op": "AND",
+   "k": 5,
+   "n": 6,
+   "state": 0,
+   "n_partitions": 7896,
+   "seconds": 4.7,
+   "selectivities": [
+    0.01754386
+   ],
+   "n_sel_pred": 7896,
+   "n_cause_formula": 7896,
+   "n_cause_eq_effect": 851,
+   "n_effect_formula": 7896
+  },
+  {
+   "op": "OR",
+   "k": 5,
+   "n": 6,
+   "state": 1,
+   "n_partitions": 7896,
+   "seconds": 4.2,
+   "selectivities": [
+    0.01754386
+   ],
+   "n_sel_pred": 7896,
+   "n_cause_formula": 7896,
+   "n_cause_eq_effect": 51,
+   "n_effect_formula": 7896
+  },
+  {
+   "op": "AND",
+   "k": 6,
+   "n": 7,
+   "state": 0,
+   "n_partitions": 61888,
+   "seconds": 40.2,
+   "selectivities": [
+    0.008333333
+   ],
+   "n_sel_pred": 61888,
+   "n_cause_formula": 61888,
+   "n_cause_eq_effect": 6097,
+   "n_effect_formula": 61888
+  },
+  {
+   "op": "OR",
+   "k": 6,
+   "n": 7,
+   "state": 1,
+   "n_partitions": 61888,
+   "seconds": 38.5,
+   "selectivities": [
+    0.008333333
+   ],
+   "n_sel_pred": 61888,
+   "n_cause_formula": 61888,
+   "n_cause_eq_effect": 202,
+   "n_effect_formula": 61888
+  }
+ ]
+}
