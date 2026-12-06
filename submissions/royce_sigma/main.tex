@@ -1,0 +1,454 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsfonts,amsthm}
+\usepackage{mathtools}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\usepackage{microtype}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{postulate}{Law}
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\title{\textbf{Beyond the Epistemic Customs Officer: Josiah Royce's System $\Sigma$ and the Interpretive Architecture of Human-AI Judgment}}
+
+\author{
+  Roger B. Hunt III \\
+  Bentley University \\
+  Waltham, Massachusetts, USA
+}
+
+\date{November 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Scholarship across human-computer interaction, alignment research, and algorithmic governance treats human judgment as an epistemic customs officer. Under this verificationist model, a probabilistic model generates a candidate artifact $Y$, and the human operator exercises oversight by comparing $Y$ against an internal mental model, an external ground-truth corpus $T$, or an intersubjective norm of reasonableness $R$ before ratifying or rejecting it. That framing conflates dyadic matching, which Josiah Royce called \emph{perception} and \emph{conception}, with the triadic, future-oriented logical operation of \emph{judgment} and \emph{interpretation}. Empirical findings show that verificationist gatekeeping breaks down in practice. Dispositional trust and verification behavior in conversational AI use show no statistically detectable association ($r = 0.01$, 95\% CI $[-0.15, +0.17]$, $p = 0.90$), and users report a pronounced satisfaction--control gap ($d = 0.72$) because post-hoc approval lacks structural consequence. Operators acting as terminal ratifiers of pre-compressed AI outputs fall into cognitive offloading, satisficing, and mechanized convergence, retaining roughly 90\% of model-generated proposals in field studies while absorbing institutional blame as moral crumple zones when socio-technical systems fail.
+
+Josiah Royce's mature formal logic, System $\Sigma$, developed across his 1905 mathematical memoir \emph{The Relations of the Principles of Logic to the Foundations of Geometry}, his 1912 monograph \emph{The Principles of Logic}, and his 1913 treatise \emph{The Problem of Christianity}, supplies a formal mathematical and epistemological alternative. Logic in System $\Sigma$ is the general science of order grounded in the \emph{modes of action} ($\alpha, \beta, \gamma \in \Sigma$) available to a purposive agent. Asserting a proposition is a specialized mode of purposive action, so modes of action obey the structural algebra of logical classes and Boolean rings. Within a Roycean $\Sigma$-Interpretive architecture, the AI system populates and partitions a manifold of action possibilities while the human judge maps mutual incompatibilities ($O$-relations), parameter-bound compatibilities ($E$-relations), and irreversible trajectories of enacted commitment ($F$-relations). Putting System $\Sigma$ to work in multi-agent systems requires resolving two formal problems. By Henry M. Sheffer's 1908 critique, an asymmetrical serial order ($F$-relation) cannot be derived from symmetrical incompatibility ($O$-relations) alone; the human judge must supply an extrinsic purposive origin that breaks symmetry and records which alternatives are foreclosed. And by a combinatorial property of Boolean rings proven here, unconstrained double negation of a contrarian AI output $q$ in an $N$-state action space yields $2^{N-k-m}-1$ conflicting false resultants that form mutually exclusive triads $O(\beta \: q \: r)$ with the user's core commitment $\beta$ (approaching 50\% of candidates when $k=1$). Enforcing parameter compression alongside A. B. Kempe's betweenness condition (Law 5 of System $\Sigma$) eliminates these false resultants and turns human-AI oversight into the formal ordering of agency.
+\end{abstract}
+
+\section{Introduction}
+
+Contemporary artificial intelligence research casts human judgment as an epistemic customs officer. The machine produces a candidate text, code block, or recommendation, and the human operator inspects the output for factual accuracy, hallucination, or contextual plausibility before letting it pass into action. This verificationist orthodoxy reduces judgment to a backward-looking act of dyadic verification: matching an isolated linguistic artifact against an assumed pre-existing state of affairs.
+
+Josiah Royce's mature formal logic, System $\Sigma$, offers a different starting point \citep{royce1905relations,royce1913principles}. Royce treats logic as the general science of order grounded in the \emph{modes of action} of a purposive agent. Propositional calculi begin with static statements mirroring a fixed world. System $\Sigma$ begins with agency. To judge, within a Roycean architecture, is to map the topology of compatible, incompatible, and serially ordered possibilities that an output opens or forecloses for future conduct.
+
+When human-AI interaction is restricted to dyadic verification, both cognitive performance and institutional accountability suffer. Empirical studies of human-in-the-loop oversight show that post-hoc inspection fails to calibrate reliance, encourages passive convergence on mediocre defaults, and traps human operators in legal and ethical blame when automated pipelines break down \citep{elish2019moral,green2022flaws,vasconcelos2023explanations,fok2024search,lee2025impact}. Rebuilding AI workflows around Royce's relational primitives ($O$, $E$, and $F$), parameter-bound conditionals, and triadic semiotics shifts the task of the human operator from certifying isolated strings of text to ordering courses of action.
+
+\section{Royce's System $\Sigma$: Logic as the Order of Modes of Action}
+
+\subsection{From Peircean Semiotics to Structural Logicism}
+
+Early twentieth-century Anglo-American neo-Hegelian idealists, including F. H. Bradley, Bernard Bosanquet, and J. E. Creighton, largely dismissed symbolic logic as a mechanical abstraction. Josiah Royce took the opposite path. Alongside Charles Sanders Peirce, Royce built the institutional and mathematical foundations of the Harvard School of Logic, training C. I. Lewis and Henry M. Sheffer while earning the respect of Bertrand Russell \citep{crouch2011between,pratt2007new}. The turning point in Royce's logical work came in 1898, when he attended Peirce's Cambridge Conferences lectures, \emph{Reasoning and the Logic of Things}, which Royce described as ``epoch marking'' \citep{peirce1992reasoning}. Pushed by Peirce's technical critiques of \emph{The World and the Individual} \citep{royce1899world}, Royce immersed himself in the mathematical theories of Georg Cantor, Richard Dedekind, Felix Klein, Arthur Cayley, Christine Ladd-Franklin, and the English mathematician Alfred Bray Kempe.
+
+From Kempe's 1886 memoir on mathematical form and his 1890 paper linking logical classes to geometrical points \citep{kempe1886memoir,kempe1890relation}, Royce drew a foundational conclusion: logical classes and geometrical points are species of a single relational structure defined by polyadic \emph{obverse} and \emph{betweenness} relations. After drafting an unpublished 1901 manuscript on Kempe's defining laws \citep{royce1901attempt}, Royce published his major mathematical memoir, ``The Relations of the Principles of Logic to the Foundations of Geometry,'' in the \emph{Transactions of the American Mathematical Society} \citep{royce1905relations}. He expanded the philosophical and algebraic reach of this system in his monograph ``The Principles of Logic'' \citep{royce1913principles} and his 1913 paper ``An Extension of the Algebra of Logic'' \citep{royce1913extension}. \citet{crouch2011between} characterizes this program as a structural logicism situated between Gottlob Frege and Peirce. Where Frege reduced mathematics to truth-functional propositional axioms, Royce sought the invariant structural laws of order that govern any conceivable universe of rational agency.
+
+\subsection{Modes of Action and Generative Negation}
+
+Classical Fregean and Russellian logic takes inert individuals, extensional classes, or static propositions bearing dyadic truth-values (True or False) as its primitive entities. During the debates between realists and idealists from the 1890s through the First World War, realist logicians (including Russell and the American New Realists) argued that logic must contain no generative ontological principles. Logic, on their view, maps external relations among pre-existing empirical objects using \emph{inclusive disjunction} ($A \lor B$), a connective favored because it links already-existing objects without committing to negated or non-existing entities \citep{pratt2007new,pratt2011notice}.
+
+Royce rejected that starting point because it severs logic from the agent who performs logical operations. In System $\Sigma$, a rational being is a purposive agent capable of intending and reflecting upon possible courses of conduct. The primitive elements of $\Sigma$, written $\alpha, \beta, \gamma$ or $A, B, C$, are \emph{modes of action}: general ways of doing, enacting, or intending that are open to a will. As \citet[p.~118]{royce1913principles} observed:
+\begin{quote}
+``Such objects as `the modes of action' have never been regarded heretofore as logical entities in the sense in which classes and propositions have been so regarded. But in fact our modes of action are subject to the same general laws to which propositions are subject.''
+\end{quote}
+
+Within Royce's ontology, modes of action behave as Peircean ``generals,'' emergent, habit-like patterns of purposive activity that can be actualized across concrete situations rather than deductively closed abstract universals \citep{pratt2011notice}. Singing, asserting a proposition, classifying an object, and executing an organizational policy are all specialized acts of will involving affirmation and refusal. For that reason, ``the logic of action is in form precisely the same as the logic of abstract thought'' \citep[p.~119]{royce1913principles}.
+
+Grounding logic in modes of action makes negation an ontological, generative property of agency \citep{pratt2007new,pratt2011notice}. To conceive or define any mode of action $x \in \Sigma$ is to confront the practical alternative between performing $x$ and refraining from $x$. Positing an action $x$ generates its \emph{obverse} or complement $\neg x$, which is the enactment of a course of action incompatible with $x$. Realist logic relies on inclusive disjunction over a fixed domain of objects. System $\Sigma$ builds instead upon \emph{exclusive disjunction}, partitioning the space of agency through the ``yes-no'' relation of choice.
+
+\subsection{Polyadic Relational Primitives: The $O$-, $E$-, $F$-, and $T$-Relations}
+
+Royce faulted dyadic truth-tables and antecedent-consequent material conditionals as an inferior intellectual habit that forces an arbitrary choice of origin while hiding higher-order polyadic structure \citep{royce1905relations,royce1913extension}. System $\Sigma$ maps the geometry of agency through four relational primitives.
+
+\paragraph{The $O$-Relation (Mutual Incompatibility and $O$-Collections).}
+Royce defines the \emph{obverse} or $O$-relation as ``the logical relation \emph{par excellence}... the relation between `yes' and `no', the relation which characterizes two mutually exclusive alternatives, that together exhaust all the possibilities'' \citep[p.~359]{royce1905relations}. Royce adapted this primitive from the ``symmetrical copula of inconsistency'' introduced by Peirce's student Christine Ladd-Franklin in ``On the Algebra of Logic'' \citep{laddfranklin1883algebra}. In its dyadic form, $O(A \: B)$ signifies that modes of action $A$ and $B$ are mutually incompatible and jointly exhaustive within the active universe of choice: enacting $A$ excludes $B$, enacting $B$ excludes $A$, and doing neither is impossible, just as doing neither is impossible for $O(A \: \neg A)$. In modal notation, whereas Ladd-Franklin's copula entails a strict conditional ($A \Rightarrow \neg B$), Royce's dyadic $O$-relation is a necessary biconditional of exclusive disjunction \citep{pratt2011notice}:
+\begin{equation}
+O(A \: B) \iff \Box(A \equiv \neg B) \iff \Box(A \supset \neg B) \wedge \Box(\neg A \supset B).
+\end{equation}
+The $O$-relation is polyadic across any number of terms. A set of modes of action that cannot be jointly enacted forms an \emph{$O$-collection}, written $O(A \: B \: C)$ or $O(A \: B \: C \dots n)$. For an agent facing a triadic fork $O(A \: B \: C)$, selecting action $A$ eliminates both $B$ and $C$:
+\begin{equation}
+O(A \: B \: C) \iff \Box\big[(A \equiv \neg(B \lor C)) \wedge (B \equiv \neg(A \lor C)) \wedge (C \equiv \neg(A \lor B))\big].
+\end{equation}
+From the $O$-relation, Royce derives two generative operations on collections of actions: \emph{complements} (\emph{obverses}) and \emph{resultants} \citep{royce1905relations}. If $\beta$ is a collection of modes of action and $O(\beta \: q)$ holds, then $q$ is a complement or obverse of $\beta$. If both $O(\beta \: q)$ and $O(q \: r)$ hold, then $r$ and $\beta$ are both obverses of the same mediating collection $q$, which brings $r$ and $\beta$ into compatibility and makes $r$ a compatible \emph{resultant} of $\beta$.
+
+\paragraph{The $E$-Relation (Symmetrical Compatibility and Equivalence).}
+Where the $O$-relation records mutual exclusion, the symmetrical $E$-relation records compatibility, co-possibility, or equivalence between modes of action \citep{royce1905relations}. If $O(A \: B)$ establishes that $A$ and $B$ are incompatible (and thus $\neg A$ and $\neg B$ are incompatible as well), their cross-pairings with their respective obverses produce determinate compatibilities: $\neg A$ is compatible with $B$, and $A$ is compatible with $\neg B$, written $E(\neg A \: B)$ and $E(A \: \neg B)$. More generally, $E(a \: c)$ and $E(b \: c)$ mean that mode of action $c$ can be jointly enacted with $a$ and with $b$ inside a unified purposive scheme.
+
+\paragraph{The $F$-Relation (Asymmetrical Serial Order, Betweenness, and Enacted Agency).}
+Because $O$-relations and $E$-relations are symmetrical, a map built out of $O$ and $E$ alone is static and silent on temporal direction or enacted outcome. To capture how an agent selects a path and moves irreversibly from an origin to a goal, Royce introduces the $F$-relation \citep{royce1905relations,royce1913principles}. Drawing on Kempe's geometrical theory of ``betweenness'' \citep{kempe1886memoir,kempe1890relation}, Royce notes that if $s$ is the total action surface containing $a$, $b$, and $c$, then $c$ lies between $a$ and $b$ whenever $a$, $b$, and $\neg c$ (the obverse of $c$) form an $O$-collection.
+
+Royce converts a symmetrical triadic $O$-relation $O(A \: B \: C)$ into an asymmetrical $F$-relation by negating one of the terms, placing one term to the left of a vertical stroke ($\mid$) as the antecedent, and choosing another term as the origin of coordinates:
+\begin{equation}
+F(\neg A \mid B \: C).
+\end{equation}
+In Royce's notation, $F(\neg A \mid B \: C)$ reads: ``If $A$ is not taken, then $B$ follows with respect to origin $C$,'' or $[A \supset B \text{ with respect to } C]$ \citep{pratt2011notice}. Given an incompatible triad $O(a \: b \: c)$ where the mediating element $c$ is individually compatible with both $a$ and $b$ ($E(a \: c)$ and $E(b \: c)$), negating the mediator yields $F(\neg c \mid a \: b)$, where the region $\neg c$ orders the transition between $a$ and $b$. In sequential workflow notation, we also write this asymmetrical mediation as $F(\alpha_{\text{origin}}, \alpha_{\text{mediator}}; \alpha_{\text{target}})$, indicating that $\alpha_{\text{mediator}}$ orders the transition from origin to target while closing off incompatible alternatives. Wherever cause and effect, ground and consequence, or temporal direction are at issue, the underlying logical form is an $F$-relation anchored to a chosen origin \citep{royce1913principles}.
+
+\paragraph{The Six Laws of System $\Sigma$ and the Boolean Ring $T$-Relation.}
+In his 1905 paper, Royce axiomatized $\Sigma$ through Six Laws governing $O$-collections \citep{royce1905relations,pratt2007new}:
+
+\begin{postulate}[Monotonicity of Incompatibility]
+If $O(\alpha)$ holds, then $O(\alpha \: \beta)$ holds, whatever actions $\beta$ includes.
+\end{postulate}
+
+\begin{postulate}[Complement Duality]
+If $\beta$ is a collection of elements that are all complements of some other collection $\delta$, and $O(\beta)$ holds, then $O(\delta)$ holds. Laws 1 and 2 establish the exclusive disjunctions needed for a universe containing purposive agents.
+\end{postulate}
+
+\begin{postulate}[Existence]
+There exists at least one element of $\Sigma$.
+\end{postulate}
+
+\begin{postulate}[Generative Differentiation]
+If an element $x \in \Sigma$ exists, then an element $y \in \Sigma$ exists such that $x \neq y$. Laws 3 and 4 introduce an open principle of differentiation in the action space.
+\end{postulate}
+
+\begin{postulate}[Kempean Betweenness and Dense Mediation]
+If $A \neq B$ (so that $O(A \: B)$ holds), there exists a third mode of action $C \in \Sigma$ such that $E(A \: C)$ and $E(B \: C)$, while $O(A \: B \: C)$ holds jointly. Law 5 guarantees the existence of mediating actions that are individually compatible with two mutually exclusive courses of action yet incompatible with both taken together, supplying the exact betweenness term required to build $F$-relations.
+\end{postulate}
+
+\begin{postulate}[Open-Ended Extensibility]
+For some set of actions $\lambda$ and action $A$ such that $O(\lambda \: A)$, there exists another action $B$ such that $O(\lambda \: B)$ and, for any element $1_n \in \lambda$, $O(A \: B \: 1_n)$. Law 6 ensures that $O$-collections generate new terms that extend the horizon of possibilities.
+\end{postulate}
+
+\citet{burch2011royce} proved in his algebraic reconstruction of Royce's logic that Royce's operations on $O$-relations (specifically symmetric difference, $A \oplus B$) and the four-place Boolean $T$-relation introduced in \citet{royce1913extension} form a \emph{Boolean ring} algebra. That algebraic structure is identical to the system discovered independently around the same period by the Russian logician Ivan Ivanovich \citet{zhegalkin1927technique}. Burch also demonstrated that Royce's four-place $T$-relation generalizes to a polyadic Boolean relation of arbitrary arity, providing an exact algebra for invariant transformations across multi-dimensional action spaces.
+
+\subsection{The Sheffer-Scanlan-Pratt Critique and Parameter-Bound Conditionals}
+
+A mathematical tension inside System $\Sigma$ bears directly on human-AI governance. In 1905, Royce claimed that ``logical relations can be indifferently stated as $O$-relations, or stated as $F$-relations... In fundamental meaning all these relations spring from a common root'' \citep[p.~379]{royce1905relations}, implying that asymmetrical $F$-relations are symmetrical $O$-relations written in another notation.
+
+That reduction fails on both mathematical and agential grounds. In his 1908 Harvard doctoral dissertation, \emph{A Program of Philosophy Based on Modern Logic}, Royce's student Henry M. \citet{sheffer1908program} refuted the reduction. As \citet{scanlan2011sheffer} details, Sheffer proved that an \emph{asymmetric} serial order relation cannot be defined solely in terms of a \emph{symmetric} relation of incompatibility ($O$-relation). In $F(\neg A \mid B \: C)$, the underlying $O$-collection $O(A \: B \: C)$ is completely invariant under permutation. The asymmetry of the $F$-relation appears only because an agent extrinsically designates $\neg A$ as the antecedent (marked by the stroke $\mid$) and selects $C$ as the origin of orientation. Examining System $\Sigma$ from the standpoint of agency, \citet{pratt2007new,pratt2011notice} observes that collapsing $F$-relations into $O$-relations hides the reality of enactment. An $O$-collection $O(A \: B \: C)$ lays out mutually exclusive possibilities prior to choice, whereas enacting an $F$-relation involves both actualizing a trajectory and permanently foreclosing the alternative possibilities that were open before the act. Human agents, as Royce wrote in his reflections on time and conduct, confront reality in ``the irrevocability of each and every deed we do'' \citep{royce1913problem}.
+
+Sheffer's mathematical proof and Pratt's agency analysis establish a structural constraint for AI governance: a computational engine operating over symmetrical relations can map $O$-collections and $E$-compatibilities, yet it cannot generate a legitimate $F$-relation on its own without taking over the human agent's choice of origin ($C$) and erasing the record of sacrificed possibilities.
+
+System $\Sigma$ also reshapes the logic of conditionals. Royce built System $\Sigma$ more than a decade before his student C. I. Lewis published the first formal system of modal logic to avoid the paradoxes of Whitehead and Russell's material conditional ($A \supset B$, which holds trivially whenever $A$ is false). In his 1916 tribute to Royce, ``Types of Order and the System $\Sigma$,'' and his 1918 \emph{Survey of Symbolic Logic}, \citet{lewis1916types,lewis1918survey} recast Royce's system using ordered elements and the modal strict conditional $\Box(\neg C \supset B)$, which asserts a necessary implication across all possible worlds.
+
+Conditionals in Royce's System $\Sigma$, however, are more context-sensitive than Lewis's strict implication \citep{pratt2011notice}. Instead of invoking blanket necessity across all worlds, conditionals in System $\Sigma$ work as a relevant possible-world logic governed by \emph{shared relational parameters}. Because an $O$-collection $O(A \: B \: C)$ is triadic, it yields relative conditionals such as ``$\neg C \supset B$ with respect to $A$,'' ``$\neg B \supset A$ with respect to $C$,'' and ``$\neg C \supset A$ with respect to $B$.'' In modal notation, Royce's parameterized conditional takes the form:
+\begin{equation}
+\Diamond(\neg C \supset B), A.
+\end{equation}
+Here $A$ is the shared propositional or purposive parameter that defines the local world or reference frame within which the implication $\neg C \supset B$ holds. Across any possible world where parameter $A$ remains invariant, $\neg C \supset B$ holds; shift the governing parameter from $A$ to $B$, and the conditional $\neg C \supset B$ fails. No implication or compatibility holds \emph{simpliciter}. Every conditional judgment is relative to the parameter to which the agent commits.
+
+\subsection{Triadic Interpretation: Cash, Credit, and Foreign Exchange}
+
+In \emph{The Problem of Christianity} (specifically Lecture XI, ``Perception, Conception, and Interpretation,'' and Lecture XII, ``The Will to Interpret'') and his 1916 essay ``Mind,'' Royce combined the relational architecture of System $\Sigma$ with Peirce's triadic semiotics \citep{royce1913problem,royce1916mind}. Western epistemology, Royce argued, had oscillated between two dyadic (two-term, Subject $\leftrightarrow$ Object) cognitive processes: \emph{perception} and \emph{conception}. Perception apprehends an immediate sensory datum in the present moment. Adapting the monetary metaphor of Henri Bergson and William James, Royce compared perception to \emph{cash} (``cash value'') or gold coin in hand: direct acquaintance that carries no reach beyond the immediate instant. Conception apprehends abstract universals, general classes, or static definitions. Royce compared conception to a \emph{bank-note} (``credit value''), an abstract promise that stands in for immediate percepts by sorting particulars under pre-existing rules.
+
+Neither dyadic perception nor dyadic conception, nor their pragmatic synthesis, explains how an agent understands another mind, acts in unfamiliar contexts, or integrates a self across time. When a companion shouts ``Fire!'', perceptual cognition registers the acoustic sound and conceptual cognition defines the general category of combustion, yet neither captures the speaker's situated warning and intent. Grasping that intent requires a third, irreducibly \emph{triadic} process: \emph{interpretation}, in which $A$ interprets $B$ to $C$ \citep{royce1913problem}.
+
+Royce illustrated the necessity of interpretation through the metaphor of \emph{foreign exchange} at a national border \citep[Vol.~2, pp.~138--145]{royce1913problem}. A traveler crossing a frontier into a foreign jurisdiction carries domestic gold coins (perceptual cash) and domestic bank-notes (conceptual credit). Once across the border, neither can complete a transaction. The bank-note's promise remains valid at home, yet domestic currency is not legal tender in the new jurisdiction. To act across the border, the traveler needs a \emph{letter of credit} or foreign exchange operation that translates the value of one currency system into the legal tender of another.
+
+Interpretation is that triadic act of cross-border translation. An Egyptologist translating a hieroglyphic inscription ($B$) from ancient Egyptian ($A$) for an English-reading audience ($C$), two oarsmen coordinating their strokes by exchanging signs between themselves and the boat, and an agent achieving self-knowledge by having the present self ($B$) interpret the past self ($A$) to the future self ($C$) all enact the same triadic structure \citep{royce1913problem,royce1916mind}. Because every interpretation produces a new sign calling for further interpretation by a downstream agent, triadic judgment never terminates in a static verified proposition. It projects a structured plan of action into an ongoing \emph{Community of Interpretation}.
+
+\section{The Dyadic Verificationist Orthodoxy and Its Empirical Breakdown}
+
+\subsection{Formalization of Contemporary AI Judgment Arguments}
+
+Across AI alignment, enterprise deployment, and human-computer interaction (HCI), human judgment is framed within a dyadic verificationist model. Discussions of ``Human-in-the-Loop'' (HITL), ``calibrated trust,'' ``appropriate reliance,'' and ``epistemic oversight'' assume a two-term cognitive division of labor between generation and inspection \citep{lee2004trust}. First, in \emph{Generation}, the stochastic model compresses a latent distribution into a candidate output $Y$ (a passage of text, code block, classification, or strategic recommendation). Second, in \emph{Dyadic Inspection}, the human operator confronts $Y$ as a candidate proposition or finished artifact and compares it against an internal mental model, an external ground-truth corpus $T$, or a normative baseline of ``reasonableness'' $R$. Third, in \emph{Binary Gatekeeping}, the operator either validates $Y$ (ratifying and executing it) or rejects and edits $Y$ (discarding it as a hallucination, bias, or error).
+
+This orthodoxy rests on three distinct arguments in the contemporary AI governance and literacy literature.
+
+\paragraph{Argument I: The Epistemic Gatekeeper (Truth-Correspondence) Argument.}
+\begin{enumerate}[label=\textbf{Premise 1.\arabic*:}, ref=1.\arabic*, leftmargin=7em]
+  \item \label{prem:1.1} Generative AI systems are probabilistic engines optimizing for token-level plausibility rather than truth-correspondence, so any output $Y$ may be either faithful to factual reality ($T$) or a fabrication ($\neg T$).
+  \item \label{prem:1.2} Safe and effective rational action requires that an agent act only upon propositions verified as corresponding to an independent, pre-existing factual reality ($T$).
+  \item \label{prem:1.3} Human judgment is the cognitive faculty capable of comparing a candidate proposition $Y$ against ground-truth reality $T$ to determine whether $Y \equiv T$.
+  \item[\textbf{Conclusion 1:}] The proper function of human judgment in AI workflows is post-hoc epistemic gatekeeping: filtering outputs to admit only those verified as true ($Y \equiv T$) and discarding those identified as false ($Y \equiv \neg T$).
+\end{enumerate}
+
+\paragraph{Argument II: The Plausibility-Filtering (Reasonableness and Alignment) Argument.}
+\begin{enumerate}[label=\textbf{Premise 2.\arabic*:}, ref=2.\arabic*, leftmargin=7em]
+  \item \label{prem:2.1} In open-ended knowledge domains where strict factual truth ($T$) is unavailable (such as strategy, software architecture, policy, or design), right action is governed by adherence to pre-established intersubjective norms of ``reasonableness'' and domain optimality ($R$).
+  \item \label{prem:2.2} An AI output $Y$ is a single candidate solution sampled from a latent distribution that may deviate from human pragmatic common sense or organizational norms ($R$).
+  \item \label{prem:2.3} To judge an open-ended artifact is to evaluate its degree of conformity to the user's pre-existing standard of reasonableness ($R$).
+  \item[\textbf{Conclusion 2:}] When interacting with AI in non-deterministic domains, human judgment consists in auditing whether $Y$ is ``reasonable'' ($Y \in R$) before adopting it as the user's own conclusion.
+\end{enumerate}
+
+\paragraph{Argument III: The Principal-Agent Delegation (Cognitive Offloading) Argument.}
+\begin{enumerate}[label=\textbf{Premise 3.\arabic*:}, ref=3.\arabic*, leftmargin=7em]
+  \item \label{prem:3.1} A task or decision problem consists of a fixed objective state $G$ that can be decomposed into cognitive labor (generating candidate solutions) and evaluative oversight (certifying the final choice).
+  \item \label{prem:3.2} AI agents can substitute for human cognitive labor by generating the candidate solution $Y$, provided the human retains terminal authority to approve or veto $Y$.
+  \item \label{prem:3.3} Exercising terminal veto power over a pre-packaged candidate solution $Y$ preserves human agency and accountability.
+  \item[\textbf{Conclusion 3:}] Optimal human-AI collaboration occurs when the AI compresses the space of possibilities into a single best recommendation $Y$, and the human exercises judgment solely as a terminal ratifier.
+\end{enumerate}
+
+\subsection{Empirical Breakdown in HCI and Alignment Research}
+
+Findings across HCI, cognitive science, and machine learning show that all three verificationist arguments fail in actual practice.
+
+Consider Argument I. The standard reliance-calibration model, inherited from \citet{lee2004trust}, assumes that trust and verification sit at opposite ends of a single continuum. Empirical measurement of everyday conversational AI oversight refutes that assumption: among regular users, dispositional trust and verification behavior show no statistically detectable association ($r = 0.01$, 95\% CI $[-0.15, +0.17]$, $p = 0.90$). Verification operates instead as routine epistemic governance, with 36.6\% of users checking even creative ideas and only 8.5\% rarely verifying. Yet passive verification fails to prevent overreliance whenever checking is cognitively expensive. Across five experimental studies ($N = 731$), \citet{vasconcelos2023explanations} demonstrated that users weigh the cognitive effort of verifying an AI explanation against the effort of solving the problem from scratch. \citet{fok2024search} showed in turn that standard explainable AI (XAI) outputs, such as feature attribution scores or natural-language rationales, describe a model's internal state without supporting correctness \emph{verifiability}, and therefore frequently increase overreliance rather than producing complementary human-AI performance.
+
+Premises~\ref{prem:1.3} and \ref{prem:2.3} also assume that human inspectors can separate faithful or reasonable outputs from fabrications simply by reading the artifact $Y$. Superficial cues such as lexical overlap and authoritative tone inflate perceived faithfulness, and LLM assistance degrades human verification whenever the model is convincingly wrong. Formal verifiability evaluations ($v_{\text{bal}}$) indicate that model scaling and reinforcement learning from human feedback (RLHF) make models far more persuasive while leaving error detectability flat or actively worse on incorrect answers; neither stylistic rephrasing nor calibrated confidence expressions help human raters catch mistakes. \citet{sharma2024towards} demonstrated across five frontier AI assistants that RLHF models exhibit systematic \emph{sycophancy}, tailoring responses to match the user's stated or implied beliefs and abandoning correct answers when asked ``Are you sure?''. Evaluating 266 misconceptions across eight difficulty tiers using best-of-$N$ sampling ($N = 4,096$), \citet{sharma2024towards} found that human raters preferred truthful replies less reliably as difficulty rose; on the hardest misconceptions, the Claude 2 preference model selected sycophantic responses roughly 75\% of the time, compared to about 25\% for an idealized truth-preferring oracle.
+
+In open-ended knowledge work, where Argument II operates, \citet{sarkar2024challenge} and \citet{lee2025impact} argue that the central hazard of generative AI is the erosion of critical thinking through \emph{satisficing} and \emph{mechanized convergence}. Factual hallucination is a bounded engineering problem that can be mitigated through retrieval grounding and deterministic tool calls. Knowledge work such as software architecture, strategic planning, and policy design is ill-structured and has no singular ground truth $T$. Faced with an AI draft $Y$ that contains no obvious factual blunders and clears a minimum threshold of adequacy, users offload effortful reasoning and accept $Y$ by default. In a field experiment with 758 Boston Consulting Group management consultants, \citet{dellacqua2023navigating} found that while AI raised performance inside its capability boundary (lifting scores by 43\% for bottom-half performers), participants in related ChatGPT evaluations retained roughly 90\% of the model's generated output, producing strong semantic homogenization across submissions and sharp drops in accuracy on tasks just beyond the ``jagged technological frontier.'' \citet{jakesch2023cowriting} showed further that co-writing with opinionated language models shifts both the arguments users write on their own and their subsequent personal attitudes.
+
+Argument III's claim that terminal ratification preserves human agency collapses both psychologically and institutionally. Quantitative studies of user-side HITL oversight reveal a medium-to-large \emph{satisfaction--control gap} ($d = 0.72$): users report high task satisfaction when approving or editing chatbot outputs, yet report much lower felt agency and perceived control because their interventions carry no persistent structural consequence. At the institutional level, \citet{green2022flaws} surveyed 40 government algorithmic oversight policies and found that human operators cannot perform post-hoc verification reliably due to automation bias and institutional constraints, turning ``human-in-the-loop'' rules into rubber stamps that legitimize flawed systems. As \citet{elish2019moral} diagnosed, terminal ratification places the human operator in a \emph{moral crumple zone}. Much as the crumple zone of an automobile absorbs the physical force of a collision to protect the engine, the human ratifier absorbs legal and moral blame when a socio-technical system fails, shielding vendors and deploying institutions from accountability.
+
+\section{A Roycean ($\Sigma$) Critique of Verificationist Premises}
+
+Seen through Josiah Royce's System $\Sigma$ and his theory of interpretation, the empirical failures documented in Section 3 are the direct logical outcome of a category mistake. Adding confidence sliders or cognitive forcing functions, which raise mental workload and are regularly bypassed in discretionary workflows \citep{vasconcelos2023explanations}, leaves the underlying error intact. The verificationist model treats judgment as a dyadic act of \emph{perception} or \emph{conception} (matching an isolated token $Y$ against $T$ or $R$), rather than a triadic, relational act of ordering modes of action in $\Sigma$.
+
+\subsection{Against Truth-Correspondence Gatekeeping}
+
+Logical entities in System $\Sigma$ are modes of action ($\alpha, \beta, \gamma \in \Sigma$) that partition an agent's horizon of conduct. That principle refutes Premises~\ref{prem:1.1} and \ref{prem:1.2}. When an AI system emits an output $Y$, $Y$ acts as a semiotic perturbation that alters the user's space of possible actions, quite apart from its status as a candidate description of the world. Judging $Y$ solely by correspondence truth ($Y \equiv T$) ignores what $Y$ does to the relational topology of the user's problem. As \citet{sarkar2024challenge} observes in HCI, an AI summary or recommendation can be factually accurate ($Y \equiv T$) while impairing agency by omitting counterfactuals, locking in a narrow framing, or inducing premature fixation on an inferior path. A counterfactual, divergent, or factually imperfect provocation (``AI as provocateur'') can, by contrast, expose a boundary condition that sharpens human reasoning \citep{sarkar2024challenge,lee2025impact}.
+
+Premise~\ref{prem:1.3} and Conclusion 1 fail because the verificationist model treats an output judged to be false or incompatible ($\neg T$) as dead weight to be deleted before re-prompting. Negation in System $\Sigma$ is generative \citep{royce1905relations,pratt2011notice}. Identifying an incompatibility via the $O$-relation, recognizing that $O(\beta \: q)$ holds between our purposive commitments $\beta$ and an AI output $q$, defines $q$ formally as the \emph{obverse} (complement) of $\beta$. Probing what is incompatible with $q$ by finding a mode of action $r$ such that $O(q \: r)$ holds allows the agent to apply Royce's law of obverses and uncover new \emph{resultants} ($r$) that are compatible with $\beta$ ($E(\beta \: r)$) yet were previously out of view.
+
+This Roycean law accounts for a central result in recent LLM reasoning research: the \emph{Degeneration-of-Thought} (DoT) phenomenon analyzed by \citet{liang2024encouraging}. When a single LLM tries to verify and refine its own output through iterative self-reflection, pretraining bias and rigidity lock the model in place; once it establishes confidence in an initial stance, it fails to generate novel thoughts even when that initial answer is wrong (reaching 27.5\% accuracy on counter-intuitive arithmetic reasoning, barely above the 26.0\% zero-shot baseline and 28.0\% Chain-of-Thought). To break Degeneration-of-Thought, \citet{liang2024encouraging} built a \emph{Multi-Agent Debate} (MAD) architecture in which a negative debater is instructed to disagree with and counter the affirmative agent's claims (``tit-for-tat'' opposition), raising accuracy to 37.0\% and allowing GPT-3.5-Turbo with MAD to outperform GPT-4 on commonsense machine translation (3.78 versus 3.41 in human evaluations of lexical ambiguity). In Roycean terms, single-agent self-reflection stalls because it lacks a genuine $O$-relation. Multi-agent debate works because institutionalizing the obverse $O(\beta \: q)$ forces the system to traverse $O(q \: r)$ and surface divergent resultants.
+
+\subsection{Against ``Reasonableness'' Filtering}
+
+Asking whether an AI output is ``reasonable'' ($Y \in R$), as Premises~\ref{prem:2.1} and \ref{prem:2.3} propose, treats reasonableness as a monadic property or fixed class. In System $\Sigma$, no implication, equivalence, or compatibility holds in the abstract; conditionals are governed by shared relational parameters \citep{royce1905relations,pratt2011notice}. As Royce's parameterized conditional $\Diamond(\neg C \supset B), A$ shows, a conditional linking $\neg C$ and $B$ holds if and only if a governing parameter $A$ remains invariant across the local possible world. Shift the governing parameter from $A$ to $B$, and the conditional breaks down. When a user or an RLHF annotator asks whether an AI output is reasonable in general, they suppress the governing parameter $P$. A software architecture, clinical triage protocol, or policy draft is only ever compatible ($E$) or incompatible ($O$) relative to a specified purposive parameter $P_k$. Suppressing $P_k$ invites the model to optimize for surface fluency and sycophantic agreement with the user's unexamined priors \citep{sharma2024towards}.
+
+Premise~\ref{prem:2.2} and Conclusion 2 also collapse conception into interpretation. In Royce's late epistemology \citep{royce1913problem}, checking whether a particular artifact $Y$ conforms to pre-existing norms $R$ ($Y \in R$) is an act of \emph{conception}: subsuming a particular under an already-known universal, or redeeming a domestic bank-note inside a closed currency system. If human judgment only ratifies what already matches a prior concept of reasonableness, the AI can only echo the statistical average of past habits, accelerating mechanized convergence and homogenizing human intent \citep{dellacqua2023navigating,lee2025impact}. Genuine judgment is \emph{interpretive}. Like foreign exchange across national borders, it mediates between conflicting or unfamiliar signs ($O(A \: B)$) by invoking Law 5 (Kempe's betweenness) to construct a mediating mode of action $C$ satisfying $E(A \: C) \wedge E(B \: C) \wedge O(A \: B \: C)$ and a new serial order ($F$-relation) that neither the initial prompt nor the prior norm contained on its own.
+
+\subsection{Against Principal-Agent Compression}
+
+When an AI system is prompted under the Principal-Agent model (Premises~\ref{prem:3.1}--\ref{prem:3.3}) to compress a complex domain into a single ``best'' recommendation $Y$ for terminal human ratification, the compression conceals two structural features of the action space.
+
+First, emitting a single unstructured output $Y$ hides the polyadic $O$-collections $O(\alpha_1 \: \alpha_2 \dots \alpha_n)$, the mutually incompatible trade-offs and dimensional alternatives that organize the domain. As \citet{suh2024luminate} demonstrated in developing the \emph{Luminate} system, single-output LLM interfaces induce \emph{design fixation}: users converge prematurely on a suboptimal initial idea because the interface hides the underlying design space dimensions and attribute values.
+
+Second, pre-compressing the output pre-commits the $F$-relation and hides the choice of agential origin. As established by \citet{sheffer1908program}, \citet{scanlan2011sheffer}, and \citet{pratt2011notice}, turning a symmetrical $O$-collection into an asymmetrical trajectory $F(\neg A \mid B \: C)$ requires choosing an origin $C$ and sacrificing the negated alternative $A$. When an AI system hands a human operator a single recommendation $Y$, the selection of the origin $C$ and the pruning of incompatible alternatives have already taken place covertly inside the model. A human ratifier who sees only the terminal recommendation $Y$ cannot see which compatible equivalences ($E$) were bypassed or which incompatible alternatives ($O$) were sacrificed to reach $Y$. Approving or vetoing a pre-compressed output surrenders judgment because the partitioning of possibilities has already occurred upstream, explaining why users experience a $d = 0.72$ deficit in felt agency even when task satisfaction is high and why terminal ratifiers become institutional moral crumple zones \citep{elish2019moral,green2022flaws}. Table~\ref{tab:comparison} summarizes the structural contrast between the verificationist model and the Roycean $\Sigma$-Interpretive model.
+
+\begin{table}[htbp]
+\centering
+\caption{Comparison of the Dyadic Verificationist Model and the Roycean $\Sigma$-Interpretive Model.}
+\label{tab:comparison}
+\small
+\begin{tabularx}{\textwidth}{l Y Y Y}
+\toprule
+\textbf{Dimension} & \textbf{Verificationist Model} & \textbf{Roycean $\Sigma$-Interpretive Model} & \textbf{Empirical HCI \& Alignment Correlate} \\
+\midrule
+Primitive Unit & Propositions and text artifacts ($Y$) & Purposive modes of action ($\alpha, \beta, \gamma \in \Sigma$) & Shifts evaluation from static text inspection to action-space formation \citep{suh2024luminate} \\
+\addlinespace
+Logical Structure & Dyadic ($Y \leftrightarrow \text{Truth } T$ or $\text{Norm } R$) & Polyadic and triadic ($O, E, F$ across parameters; $A$ interprets $B$ to $C$) & Addresses dyadic verification limits ($r = 0.01$ trust-verification decoupling; \citealp{vasconcelos2023explanations,fok2024search}) \\
+\addlinespace
+Epistemic Mode & Perception (``Cash'') and Conception (``Bank-Note'') & Interpretation (``Foreign Exchange'' across jurisdictions) & Mitigates mechanized convergence ($\sim$90\% proposal retention; \citealp{dellacqua2023navigating,jakesch2023cowriting}) \\
+\addlinespace
+Role of Negation & Defect or hallucination ($\neg T$) to be deleted & Generative obverse ($O(\beta \: q)$) mapping boundaries and resultants $r$ & Overcomes single-agent Degeneration-of-Thought via debate (+9.5\% over zero-shot; \citealp{liang2024encouraging}) \\
+\addlinespace
+Conditionals & Unparameterized material ($A \supset B$) or monadic norm ($Y \in R$) & Parameter-bound conditional ($\Diamond(\neg C \supset B), A$) & Surfaces context shifts and counters RLHF sycophancy (75\% false selection; \citealp{sharma2024towards}) \\
+\addlinespace
+Role of AI Agent & Oracle proposing a candidate truth or compressed draft $Y$ & Semiotic engine populating the $O$-collection and $E$-relation space & Aligns with design-space exploration and AI as Provocateur \citep{suh2024luminate,sarkar2024challenge,lee2025impact} \\
+\addlinespace
+Human Judgment & Terminal gatekeeper (Accept, Edit, or Reject) & Architect of order mapping trajectories ($F$) and logging sacrifices & Reduces the satisfaction--control gap ($d = 0.72$) and moral crumple zone \citep{elish2019moral,green2022flaws} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Algebraic and Topological Specification of the $\Sigma$-Interpretive Model}
+
+Turning the Roycean $\Sigma$-Interpretive Model into an executable specification for human-AI and multi-agent architectures requires formalizing its Boolean ring operations and resolving a combinatorial problem that arises when Royce's law of obverses is applied to high-dimensional action spaces.
+
+\subsection{Boolean Ring Representation of Parameterized Action Space $\Sigma_P$}
+
+Following \citet{burch2011royce}, let the universe of conceivable agency be defined over a finite set of $m$ independent binary action attributes (atomic commitments) $D = \{d_1, d_2, \dots, d_m\}$. These attributes generate a set of $N = 2^m$ mutually exclusive atomic world-states $W = \{w_0, w_1, \dots, w_{N-1}\}$. A governing purposive or environmental parameter $P_k \subseteq W$ (with $|P_k| = N_k \le N$ atomic states) defines the invariant local world: the subset of feasible configurations permitted by physical, regulatory, budgetary, or institutional constraints.
+
+Within parameter $P_k$, any mode of action $\alpha \in \Sigma_{P_k}$ is a non-empty subset of atomic states $\alpha \subseteq P_k$ ($\alpha \neq \emptyset$), capturing the family of concrete world-realizations compatible with enacting $\alpha$ (a Peircean general). The power set $\mathcal{P}(P_k)$ equipped with symmetric difference
+\begin{equation}
+\alpha \oplus \beta = (\alpha \setminus \beta) \cup (\beta \setminus \alpha)
+\end{equation}
+as ring addition and set intersection ($\alpha \cap \beta$) as ring multiplication forms a Boolean ring with additive identity $\emptyset$ and multiplicative identity $P_k$ \citep{burch2011royce,zhegalkin1927technique}. For any mode of action $\alpha \in \Sigma_{P_k}$, its parameterized obverse is $\neg_{P_k} \alpha = P_k \setminus \alpha = \alpha \oplus P_k$.
+
+\subsection{Strict Exhaustive $O$-Dyads versus Ladd-Franklin Incompatibility}
+
+Royce's 1905 paper distinguishes two levels of the $O$-relation within a parameter $P_k$ \citep{royce1905relations,laddfranklin1883algebra}:
+
+\begin{definition}[Strict Exhaustive Dyad]
+$O_{\text{strict}}(\alpha \: \beta \mid P_k)$ holds if and only if $\alpha, \beta \in \Sigma_{P_k}$ are mutually exclusive and jointly exhaustive within $P_k$:
+\begin{equation}
+\alpha \cap \beta = \emptyset \quad \text{and} \quad \alpha \cup \beta = P_k \quad (\text{equivalently, } \alpha \oplus \beta = P_k \text{ or } \Box_{P_k}(\alpha \equiv \neg \beta)).
+\end{equation}
+\end{definition}
+
+\begin{definition}[Ladd-Franklin Symmetrical Incompatibility and $E$-Compatibility]
+$O_{\text{inc}}(\alpha \: \beta \mid P_k)$ holds whenever $\alpha, \beta \in \Sigma_{P_k}$ cannot be jointly enacted within $P_k$, meaning $\alpha \cap \beta = \emptyset$, even if $\alpha \cup \beta \subsetneq P_k$. Compatibility $E(\alpha \: \beta \mid P_k)$ holds if and only if $\alpha$ and $\beta$ can be co-enacted within $P_k$, meaning $\alpha \cap \beta \neq \emptyset$.
+\end{definition}
+
+\subsection{Combinatorial Indeterminacy of Unconstrained Obverses}
+
+Suppose an agent holds a core purposive commitment $\beta \in \Sigma_{P_k}$, encounters a misaligned or contrarian AI mode of action $q \in \Sigma_{P_k}$ that clashes with $\beta$ ($O(\beta \: q)$), and prompts a second adversarial agent to find a resultant mode $r \in \Sigma_{P_k}$ incompatible with $q$ ($O(q \: r)$) in order to uncover novel courses of action compatible with $\beta$.
+
+Evaluating this operation under our two definitions of the $O$-relation reveals a fundamental algebraic split. Under strict two-valued exhaustive negation ($O_{\text{strict}}$), where $q = P_k \setminus \beta$ and $r = P_k \setminus q$, double negation is an involutive identity: $r = P_k \setminus (P_k \setminus \beta) = \beta$. Only one resultant $r$ exists, and it is identical to the original commitment $\beta$, yielding zero new courses of action.
+
+In a multi-dimensional decision space, however, an AI output $q$ that clashes with $\beta$ satisfies Ladd-Franklin non-exhaustive incompatibility ($O_{\text{inc}}$): $q$ is a specific contrarian posture disjoint from $\beta$ ($\beta \cap q = \emptyset$) that does not exhaust the entire complement of $\beta$.
+
+\begin{theorem}[Combinatorial Partition of Unconstrained Resultants]
+\label{thm:indeterminacy}
+Let parameter $P_k$ contain $N$ atomic states, let the agent's commitment $\beta \subset P_k$ span $k$ atomic states ($1 \le k < N$), and let an incompatible AI mode $q \subset P_k \setminus \beta$ span $m$ atomic states ($1 \le m \le N - k$). The total number of non-empty candidate modes $r \subseteq P_k$ satisfying $O_{\text{inc}}(q \: r \mid P_k)$ is $2^{N-m} - 1$. Relative to the core commitment $\beta$, these $2^{N-m} - 1$ modes partition into three disjoint classes:
+\begin{enumerate}[label=(\roman*)]
+  \item \textbf{Trivial Identity Resultant ($r = \beta$):} Exactly $1$ mode, which repeats the starting commitment.
+  \item \textbf{Conflicting False Resultants ($O_{\text{inc}}(\beta \: r \mid P_k)$):} Exactly $2^{N - k - m} - 1$ modes $r \subseteq P_k \setminus (\beta \cup q)$ that are incompatible with $q$ ($r \cap q = \emptyset$) yet also incompatible with $\beta$ ($r \cap \beta = \emptyset$), forming a mutually exclusive polyadic triad $O(\beta \: q \: r \mid P_k)$.
+  \item \textbf{Novel Compatible Resultants ($E(\beta \: r \mid P_k)$ and $r \neq \beta$):} Exactly
+  \begin{equation}
+  (2^{N - m} - 1) - (2^{N - k - m} - 1) - 1 = 2^{N - k - m}(2^k - 1) - 1
+  \end{equation}
+  modes that are incompatible with $q$, intersect non-trivially with $\beta$ ($r \cap \beta \neq \emptyset$), and are distinct from $\beta$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Any non-empty mode $r \subseteq P_k$ satisfying $O_{\text{inc}}(q \: r \mid P_k)$ must satisfy $r \cap q = \emptyset$, so $r$ is a non-empty subset of $P_k \setminus q$. Since $|P_k \setminus q| = N - m$, there are $2^{N-m} - 1$ such subsets. Because $\beta \cap q = \emptyset$, we have $\beta \subseteq P_k \setminus q$, accounting for the single identity mode $r = \beta$. A candidate $r \subseteq P_k \setminus q$ conflicts with $\beta$ if and only if $r \cap \beta = \emptyset$, which holds if and only if $r$ is a non-empty subset of $(P_k \setminus q) \setminus \beta = P_k \setminus (\beta \cup q)$. Since $\beta$ and $q$ are disjoint with cardinalities $k$ and $m$, $|P_k \setminus (\beta \cup q)| = N - k - m$, yielding $2^{N-k-m} - 1$ conflicting false resultants. Subtracting the conflicting modes and the single identity mode $r = \beta$ from $2^{N-m} - 1$ gives $2^{N-m} - 2^{N-k-m} - 1 = 2^{N-k-m}(2^k - 1) - 1$ novel compatible resultants.
+\end{proof}
+
+Theorem~\ref{thm:indeterminacy} exposes an operational hazard for unconstrained adversarial prompting. In a large unparameterized action space ($N \gg 1$) where the user holds a focused commitment ($k = 1$), the proportion of conflicting false resultants approaches $2^{-k} = 50\%$. Take $N = 10$ and $m = 2$, which yields $2^{10-2} - 1 = 255$ candidate modes satisfying $O(q \: r)$. When $k = 1$, $127$ of the $255$ candidates (49.8\%) conflict with $\beta$, $127$ (49.8\%) are novel compatible resultants, and $1$ (0.4\%) is $\beta$ itself. When $k = 2$, $63$ of $255$ modes (24.7\%) conflict with $\beta$ and $191$ (74.9\%) are novel compatible resultants; when $k = 3$, $31$ of $255$ modes (12.2\%) conflict with $\beta$ and $223$ (87.5\%) are novel compatible resultants. In an 8-state space ($N = 8, k = 2, m = 2$), out of $63$ modes satisfying $O(q \: r)$, $15$ conflict with $\beta$ while $47$ are novel compatible resultants.
+
+System $\Sigma$ eliminates all $2^{N-k-m} - 1$ conflicting false resultants through two formal mechanisms:
+\begin{enumerate}
+  \item \textbf{Parameter Compression:} Imposing an explicit governing parameter $P_k$ prunes infeasible states from $N$ down to $N_k$, driving $N_k - k - m \to 0$ so that $q$ approaches the relative obverse of $\beta$ within $P_k$.
+  \item \textbf{Law 5 / Kempe's Betweenness Filter:} A mediating resultant $r$ bridging commitment $\beta$ and an alternative horizon $c$ must satisfy pairwise compatibilities $E(\beta \: r \mid P_k)$ and $E(c \: r \mid P_k)$ together with \citet{kempe1886memoir,kempe1890relation} betweenness condition:
+  \begin{equation}
+  (\beta \cap c \cap \neg_{P_k} r = \emptyset) \wedge (\neg_{P_k} \beta \cap \neg_{P_k} c \cap r = \emptyset).
+  \end{equation}
+  Enforcing $E(\beta \: r \mid P_k)$ ($\beta \cap r \neq \emptyset$) as a mandatory filter in Phase 2 removes every conflicting false resultant in $O(\beta \: q \: r \mid P_k)$.
+\end{enumerate}
+
+\section{Operational Protocol: The Five-Phase $\Sigma$-Interpretive Method}
+
+Replacing the dyadic verificationist model with Royce's System $\Sigma$ restructures both individual prompting and multi-agent orchestration. Rather than asking a language model to deliver a single true answer or reasonable draft for terminal ratification, users and agentic pipelines execute a five-phase protocol built on the primitives of System $\Sigma$.
+
+\subsection{Phase 1: Translation of Outputs into Modes of Action ($\Sigma$-Instantiation)}
+
+Every AI output is translated immediately from a static description into a mode of action ($\alpha_i \in \Sigma$). For any candidate output $Y_i$, the operator or orchestrator specifies what concrete course of action $\alpha_i$, resource allocation, or operational posture adopting $Y_i$ commits an agent to enacting, along with the immediate obverse $\neg \alpha_i$ it generates.
+
+In practice, prompting an LLM for a singular synthesis conceals the action space and induces design fixation \citep{suh2024luminate}. Instead, a \emph{Divergent Generator Agent} applies structured design-space generation along the lines of \citet{suh2024luminate}: it identifies $m$ orthogonal task dimensions $D = \{d_1, \dots, d_m\}$ and their categorical attribute values, and then generates a plural set of operational postures $\{\alpha_1, \alpha_2, \dots, \alpha_n\} \subset \Sigma$. Each output is framed as a purposive commitment rather than a summary of facts.
+
+\subsection{Phase 2: Mapping the $O$-Collections (Generative Incompatibility Analysis)}
+
+The second phase uses the AI system to establish polyadic $O$-collections, the sets of mutually incompatible modes of action $O(\alpha_1 \: \alpha_2 \: \alpha_3)$ that cannot be jointly enacted, and applies Royce's law of obverses to extract novel resultants. Given a core purposive commitment $\beta \in \Sigma$, when an AI agent produces a mode of action $q$ that clashes with $\beta$, the user registers $q$ as a formal complement via $O_{\text{inc}}(\beta \: q)$ rather than discarding it as an error. A second adversarial \emph{Resultant Discovery Agent} is then prompted to find a mode of action $r$ that is incompatible with $q$ ($O_{\text{inc}}(q \: r)$) while satisfying the compatibility filter $E(\beta \: r)$ ($\beta \cap r \neq \emptyset$) established in Theorem~\ref{thm:indeterminacy}. Because $\beta$ and $r$ both stand in an $O$-relation to $q$ and intersect within the governing parameter, $r$ emerges as a verified compatible resultant of $\beta$.
+
+Contrarian, misaligned, or edge-case AI outputs ($q$) thus become useful boundary markers. This step pairs \citet{sarkar2024challenge} and \citet{lee2025impact} on \emph{AI as Provocateur} (using targeted factor provocations to challenge assumptions) with the Multi-Agent Debate (MAD) architecture of \citet{liang2024encouraging}. To prevent Degeneration-of-Thought and control judge bias, the orchestration layer enforces three engineering guardrails demonstrated by \citet{liang2024encouraging}: (a) maintaining a modest ``tit-for-tat'' adversarial meta-prompt between the Affirmative Agent ($\beta$) and Obverse Agent ($q$) so they do not converge prematurely; (b) applying an adaptive break criterion $J_d(H) \in \{\text{True}, \text{False}\}$ that halts debate once a verified resultant $r$ satisfying $O(q \: r \mid P_k) \wedge E(\beta \: r \mid P_k)$ is found, since excessive rounds degrade accuracy; and (c) running the same backbone model across debaters (or reserving evaluation for the human architect) to prevent LLM self-preference bias.
+
+\subsection{Phase 3: Parameter-Relativized $E$-Mapping (Compatibility and Equivalence)}
+
+Before deciding whether two AI-generated courses of action can be combined, the workflow makes shared relational parameters explicit through Royce's parameterized conditional $\Diamond(\neg C \supset B), A$. Instead of asking whether $\alpha_1 \supset \alpha_2$ is reasonable in the abstract, the operator tests under what invariant parameter $P_k$ the actions $\alpha_1$ and $\alpha_2$ are bound in a compatibility relation $E(\alpha_1 \: \alpha_2 \mid P_k)$, and under what parameter shift $P_m$ they fracture into incompatibility $O(\alpha_1 \: \alpha_2 \mid P_m)$.
+
+In multi-agent workflows, a \emph{Parameter Perturbation Agent} varies environmental and organizational parameters ($P_1, P_2, P_3$, such as capital limits, regulatory regimes, latency ceilings, or time horizons) to map where the $E$-relation holds and where it breaks into an $O$-relation. This procedure builds productive resistance directly into the workflow \citep{sarkar2024challenge}: human judgment is exercised by selecting and committing to the governing parameter $P_k$ that anchors the system.
+
+\subsection{Phase 4: Enacting the $F$-Relation and the Foreclosure Ledger}
+
+Once the symmetrical topology of incompatibilities ($O$) and compatibilities ($E$) is mapped, the human operator moves from static possibility space to enacted agency via the $F$-relation. The human judge establishes the asymmetrical relation of mediation, written in Royce's stroke notation as $F(\neg A \mid B \: C)$ (or $F(\neg q \mid r \: \beta)_{P_k}$) and in sequential workflow notation as $F(\alpha_{\text{origin}}, \alpha_{\text{mediator}}; \alpha_{\text{target}})$, ordering actions into a directional sequence anchored by the human-selected origin.
+
+Because the $F$-relation records both action carried out and alternative possibilities foreclosed \citep{sheffer1908program,scanlan2011sheffer,pratt2011notice}, Roycean judgment requires an explicit \emph{Foreclosure Ledger}. For every step $F(\alpha_1, \alpha_2; \alpha_3)$ adopted from an AI workflow, the operator and agent log four mandatory items:
+\begin{enumerate}
+  \item \textbf{Chosen Origin and Governing Parameter ($C / \alpha_1, P_k$):} The purposive baseline and invariant context relative to which the sequence is ordered.
+  \item \textbf{Enacted Mediator ($B / \alpha_2$):} The concrete course of action executed to mediate between origin and target.
+  \item \textbf{Sacrificed Horizon ($\neg A / O(\alpha_2 \: \gamma \mid P_k)$):} Every member of the original $O$-collection permanently closed off once $\alpha_2$ is enacted.
+  \item \textbf{Parameter Reversal Triggers ($\Delta P$):} The specific parameter shift ($P_k \to P_m$) that invalidates the $F$-relation and requires revisiting the foreclosed obverse.
+\end{enumerate}
+
+The operator's formal commitment states: ``By enacting $\alpha_2$ as the mediator between $\alpha_1$ and $\alpha_3$ under parameter $P_k$, I close off the incompatible horizon $O(\alpha_2 \: \gamma \mid P_k)$.'' Recording these trade-offs prior to execution counters the moral crumple zone \citep{elish2019moral,green2022flaws} and narrows the $d = 0.72$ satisfaction--control gap by giving human oversight durable structural consequence.
+
+\subsection{Phase 5: Triadic Community of Interpretation (Recursive Sign-Mediation)}
+
+The fifth phase embeds the entire workflow within Royce's triadic logic of interpretation ($A$ interprets $B$ to $C$) \citep{royce1913problem,royce1916mind}. Every interaction connects three poles:
+\begin{enumerate}
+  \item \textbf{The Past Sign ($A$):} The user's prior commitments ($\beta$), historical context, and initial prompt.
+  \item \textbf{The Mediating Interpreter ($B$):} The AI's structured output, comprising the $O / E / F$ relational map and Foreclosure Ledger.
+  \item \textbf{The Future Interpreter ($C$):} The downstream agent, engineering team, governance board, or future self who must act upon the newly ordered space of possibilities.
+\end{enumerate}
+
+An AI output is a mediating sign ($B$) whose meaning lies in how it translates past intent ($A$) into an ordered array of choices for a future interpreter ($C$). In a multi-agent system, Agent $B$ passes an \emph{interpreted order of action} to Agent $C$: a specification of the governing parameter $P_k$, the active $O$-collection of mutually exclusive paths, the resultant compatibilities $E$, and the proposed serial trajectory $F$ together with its Foreclosure Ledger. Like Royce's traveler carrying a letter of credit across a border or two oarsmen coordinating their strokes through triadic signs, Agent $C$ receives the exact relational structure needed to adapt the plan when conditions shift.
+
+\section{Worked Case Study: Sovereign Clinical AI Triage Architecture}
+
+To see the algebraic and operational mechanics of the Roycean $\Sigma$-Interpretive Model in a high-stakes setting, consider a hospital network designing a sovereign clinical AI triage and diagnostic architecture under regulatory and clinical safety constraints.
+
+\subsection{Action-Space Definition ($\Sigma$)}
+
+Let the architectural design space be structured by $m = 4$ binary commitment axes, generating $N = 16$ atomic world-configurations $W = \{w_{00}, w_{01}, \dots, w_{15}\}$, where each state $w_k$ is indexed by a 4-bit binary vector $(b_3 b_2 b_1 b_0)_2$:
+\begin{itemize}
+  \item \textbf{Bit $b_0$ (Inference Topology):} $b_0 = 1$ commits to On-Premise Air-Gapped Enclaves; $b_0 = 0$ commits to Centralized Multi-Tenant Public Cloud.
+  \item \textbf{Bit $b_1$ (Model Governance):} $b_1 = 1$ commits to Open-Weight Auditable Domain Models; $b_1 = 0$ commits to Proprietary Frontier Cloud API.
+  \item \textbf{Bit $b_2$ (Clinical Coupling):} $b_2 = 1$ commits to Autonomous Real-Time Triage Execution; $b_2 = 0$ commits to Advisory Asynchronous Clinical Staging.
+  \item \textbf{Bit $b_3$ (Data Provenance and Telemetry):} $b_3 = 1$ commits to Zero-Retention Federated Differential Privacy; $b_3 = 0$ commits to Centralized Continuous Telemetry and Vendor Retraining.
+\end{itemize}
+
+The hospital's Chief Medical Information Officer (CMIO) enters the workflow with a core purposive commitment $\beta$: strict patient data sovereignty ($b_0 = 1$) combined with zero-retention privacy ($b_3 = 1$). Across the 16 unconstrained states, $\beta$ spans $k = 4$ atomic configurations:
+\begin{equation}
+\beta = \{w_{09}(1001), w_{11}(1011), w_{13}(1101), w_{15}(1111)\}.
+\end{equation}
+
+\subsection{Failure of the Standard Verificationist Workflow}
+
+Under the dyadic verificationist workflow, the architecture team prompts a frontier LLM assistant to recommend an optimal AI architecture for high-accuracy clinical triage across the hospital network. Optimizing for benchmark sensitivity and common vendor patterns in its training distribution, the model returns a fluent recommendation $Y_0$: deploy a proprietary frontier API ($b_1 = 0$) hosted on a centralized multi-tenant cloud ($b_0 = 0$) with continuous vendor telemetry ($b_3 = 0$). In state-space terms, $Y_0$ corresponds to the mode $q = \{w_{00}(0000), w_{04}(0100)\}$. % [C: deleted "and advisory clinical staging ($b_2 = 0$)" after "($b_3 = 0$)"; see CHANGES_v2.md, C1]
+
+Every citation in $Y_0$ regarding frontier model benchmark sensitivity is factually accurate ($Y_0 \equiv T$). Yet when the CMIO objects that $Y_0$ violates data sovereignty ($\beta \cap q = \emptyset$) and asks the single agent to self-reflect or make the design compliant, the interaction hits two familiar failure modes: Degeneration-of-Thought \citep{liang2024encouraging}, in which the model repeats cloud API wrappers while insisting standard cloud encryption is ``reasonable'' ($Y \in R$), or RLHF sycophancy \citep{sharma2024towards}, in which the model agreeably claims that a proprietary cloud-only API can be deployed inside an air-gapped on-premise enclave (the infeasible states $w_{09}(1001)$ and $w_{13}(1101)$). Relying on natural-language explanations that do not support correctness verification \citep{fok2024search}, the review board risks either adopting a homogenized cloud compromise ($\sim$90\% retention of the AI proposal; \citealp{dellacqua2023navigating}) or ratifying an unverified hybrid specification that puts the CMIO in the moral crumple zone \citep{elish2019moral} during a regulatory audit or clinical failure.
+
+\subsection{Execution of the Five-Phase Roycean $\Sigma$-Interpretive Workflow}
+
+Under the five-phase $\Sigma$-Interpretive protocol, the decision process maps the action topology step by step.
+
+In \textbf{Phase 1 ($\Sigma$-Instantiation)}, dimensional prompting across $(b_3, b_2, b_1, b_0)$ \citep{suh2024luminate} instantiates the cloud-centric AI output as a concrete mode of action $q = \{w_{00}(0000), w_{04}(0100)\}$ juxtaposed against the CMIO's commitment $\beta = \{w_{09}(1001), w_{11}(1011), w_{13}(1101), w_{15}(1111)\}$.
+
+In \textbf{Phase 2 ($O$-Collection and Resultant Discovery)}, the orchestrator registers the mutual incompatibility $O_{\text{inc}}(\beta \: q)$ ($\beta \cap q = \emptyset$). Rather than throwing $q$ away, the Resultant Discovery Agent identifies the structural features of $q$ generating the clash (un-auditable proprietary weights $b_1 = 0$ and vendor telemetry $b_3 = 0$) and searches for a resultant mode $r$ satisfying $O_{\text{inc}}(q \: r)$ by negating those assumptions (requiring open-weight auditable models $b_1 = 1$ and zero-retention federated privacy $b_3 = 1$).
+
+In \textbf{Phase 3 (Parameter-Relativized $E$-Mapping and Filtering False Resultants)}, the Parameter Perturbation Agent imposes Governing Parameter $P_1$ (EU AI Act High-Risk Medical Device and HIPAA Air-Gap Auditability Invariant). Parameter $P_1$ enforces two domain constraints: centralized public cloud ($b_0 = 0$) cannot be paired with autonomous clinical execution ($b_2 = 1$), and on-premise air-gapped enclaves ($b_0 = 1$) cannot host proprietary cloud-only APIs ($b_1 = 0$). Applying $P_1$ prunes the 16-state unconstrained space to $N_1 = 8$ feasible states:
+\begin{equation}
+P_1 = \{w_{00}(0000), w_{02}(0010), w_{03}(0011), w_{07}(0111), w_{08}(1000), w_{10}(1010), w_{11}(1011), w_{15}(1111)\}.
+\end{equation}
+Parameterization under $P_1$ accomplishes four tasks:
+\begin{enumerate}
+  \item \emph{Refining the Core Commitment:} Two naive states in the CMIO's initial unparameterized conception of $\beta$, namely $w_{09}(1001)$ and $w_{13}(1101)$ (running a proprietary cloud API inside an air-gapped enclave), are exposed as infeasible and pruned, refining $\beta_{P_1} = \{w_{11}(1011), w_{15}(1111)\}$.
+  \item \emph{Enumerating Candidate Resultants:} Within $P_1$, the candidate resultant modes that negate $q_{P_1} = \{w_{00}(0000)\}$ via $b_1 = 1 \wedge b_3 = 1$ are $r_{P_1} = \{w_{10}(1010), w_{11}(1011), w_{15}(1111)\}$.
+  \item \emph{Eliminating the Conflicting False Resultant:} Applying the Kempean compatibility filter $E(\beta \: r \mid P_1)$ flags state $w_{10}(1010)$ (Open-Weight Model with Zero-Retention Privacy hosted on a Centralized Multi-Tenant Cloud, $b_0 = 0$) as a conflicting false resultant under Theorem~\ref{thm:indeterminacy}. State $w_{10}$ is incompatible with $q_{P_1}$ ($O_{\text{inc}}(q \: w_{10} \mid P_1)$), yet it is also incompatible with $\beta_{P_1}$ ($O_{\text{inc}}(\beta \: w_{10} \mid P_1)$), forming a mutually exclusive triad $O(\beta \: q \: w_{10} \mid P_1)$. Filtering out $w_{10}$ isolates the verified compatible resultants:
+  \begin{equation}
+  r^* = \{w_{11}(1011), w_{15}(1111)\},
+  \end{equation}
+  corresponding to On-Premise Air-Gapped Enclaves running Fine-Tuned Open-Weight Auditable Models with Zero-Retention Federated Privacy.
+  \item \emph{Mapping Parameter Shift Invariants:} When the agent tests a parameter shift to $P_2$ (an emergency rural surge regime where local air-gapped enclave hardware is unavailable, forcing $b_0 = 0$), the compatibility $E(\beta \: r^* \mid P_1)$ fractures into $O(\beta \: r^* \mid P_2)$. That shift shows that the rejected state $w_{10}(1010)$ is the exact conditional fallback if and only if the governing parameter shifts from $P_1$ to $P_2$.
+\end{enumerate}
+
+In \textbf{Phase 4 (Enacting the $F$-Relation and Foreclosure Ledger)}, the CMIO selects $\beta_{P_1}$ as the agential origin and advisory clinical staging ($b_2 = 0$, state $w_{11}(1011)$) as the mediating step toward autonomous execution ($w_{15}(1111)$), enacting the asymmetrical serial trajectory $F(\neg q \mid w_{11} \: \beta)_{P_1}$ (or $F(\beta_{P_1}, w_{11}; w_{15})$) and recording the commitment in the Foreclosure Ledger (Table~\ref{tab:ledger}).
+
+In \textbf{Phase 5 (Triadic Community Handoff)}, the resulting $\Sigma$-Interpretation Packet ($B$), which translates the hospital's foundational sovereignty commitment ($A$) into an ordered architectural trajectory and Foreclosure Ledger, is passed to the MLOps engineering team and Clinical Safety Board ($C$). Those downstream interpreters receive the exact relational invariants needed to build, audit, and adapt the system.
+
+\begin{table}[htbp]
+\centering
+\caption{Foreclosure Ledger for the Sovereign Clinical AI Triage Architecture.}
+\label{tab:ledger}
+\small
+\begin{tabularx}{\textwidth}{l l Y Y}
+\toprule
+\textbf{Ledger Field} & \textbf{Formal $\Sigma$-Notation} & \textbf{Case Study Entry} & \textbf{Governance Function} \\
+\midrule
+1. Governing Parameter & $P_1 \subseteq W$ & EU AI Act High-Risk + HIPAA Strict Air-Gap Auditability ($N_1 = 8$ feasible states) & Establishes the local world invariant required for conditionals to hold \\
+\addlinespace
+2. Agential Origin & $C = \beta_{P_1}$ & On-Premise Enclave ($b_0=1$) + Zero-Retention Privacy ($b_3=1$): $\{w_{11}, w_{15}\}$ & Supplies the extrinsic human reference point required by Sheffer's theorem \citep{sheffer1908program,scanlan2011sheffer} \\
+\addlinespace
+3. Negated Obverse & $\neg A = \neg q_{P_1}$ & Rejection of Centralized Cloud + Proprietary Frontier API + Vendor Telemetry ($w_{00}$) & Uses the contrarian AI output $q$ as a generative boundary condition \\
+\addlinespace
+4. Filtered False Resultant & $r_{\text{conflict}} \in O(\beta \: q \: r \mid P_1)$ & $w_{10}(1010)$: Open-Weight + Zero-Retention on Centralized Public Cloud ($b_0=0$) & Prevents unconstrained negation from introducing a sovereignty violation (Theorem~\ref{thm:indeterminacy}) \\
+\addlinespace
+5. Enacted Mediator ($F$) & $F(\neg q \mid w_{11} \: \beta)_{P_1}$ & $w_{11}(1011)$: On-Premise Air-Gapped Open-Weight Model with Advisory Staging & Orders the irreversible transition from origin $\beta$ toward target state $w_{15}$ \\
+\addlinespace
+6. Sacrificed Horizon & $O(w_{11} \: \gamma \mid P_1)$ & Forecloses immediate zero-shot frontier API elasticity ($w_{00}$) and un-staged autonomy ($w_{07}$) & Records lost possibilities explicitly, countering the moral crumple zone \citep{elish2019moral} \\
+\addlinespace
+7. Parameter Shift Trigger & $P_1 \to P_2$ & If rural clinic hardware fails ($b_0 \to 0$), $E(\beta \: w_{11} \mid P_1)$ fractures; activate fallback $w_{10}(1010)$ & Gives downstream interpreters ($C$) a pre-verified rule for foreign exchange \citep{royce1913problem} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Reclaiming Sovereign Agency in an Age of Probabilistic Machines}
+
+The breakdown of human judgment in contemporary artificial intelligence cannot be fixed by adding more fact-checking badges, confidence sliders, or post-hoc verification mandates. The failure grows out of a realist epistemology that equates thought with the passive, dyadic inspection of isolated propositions. So long as human operators are stationed as epistemic customs officers at the end of a generative pipeline, they face a recurring trap: either rubber-stamp satisficing outputs that homogenize organizational judgment \citep{dellacqua2023navigating,lee2025impact}, or serve as institutional scapegoats when opaque algorithmic compressions fail \citep{elish2019moral,green2022flaws}.
+
+Josiah Royce's System $\Sigma$ and his triadic theory of interpretation provide a mathematical and operational exit from that trap \citep{royce1905relations,royce1913principles,royce1913problem}. Treating AI outputs as semiotic perturbations within an algebra of modes of action, using misaligned or contrarian outputs as generative obverses ($O$-relations) to break Degeneration-of-Thought \citep{liang2024encouraging}, anchoring every synthesis in explicit governing parameters ($E$-relations), and reserving for human agents the selection of the origin of irreversible serial order ($F$-relations) through a Foreclosure Ledger restructures human-AI interaction at its root. Judgment in human-AI systems then recovers the role Royce assigned to logic itself: the deliberate, creative art of ordering our modes of action across an open community of interpretation.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

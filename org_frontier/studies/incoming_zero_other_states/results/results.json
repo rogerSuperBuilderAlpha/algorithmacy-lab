@@ -1,0 +1,8663 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "hypotheses_commit": "ee8bad20d878c4a41c27fca9d9244eab430a5b87",
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED"
+ },
+ "cases": [
+  {
+   "variant": "and",
+   "e": 0.0,
+   "pair": [
+    2,
+    1
+   ],
+   "n_reachable": 6,
+   "n_L1": 4,
+   "n_L0": 2,
+   "L1_all_zero": true,
+   "L1_all_fwd_eq": true,
+   "L0_all_zero": false,
+   "L0_n_nonzero": 2,
+   "states": [
+    {
+     "phi": 0.011352526476231807,
+     "cause": {
+      "phi": 0.011352526476231807,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.12192674360260913,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.011352526476231807,
+      "forward_at_state": 0.972,
+      "partitioned_at_state": 0.91125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.972
+      ],
+      "partitioned": [
+       0.91125
+      ]
+     },
+     "effect": {
+      "phi": 0.09050234106851997,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.972,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.09050234106851997,
+      "forward_at_state": 0.972,
+      "partitioned_at_state": 0.91125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.972
+      ],
+      "partitioned": [
+       0.91125
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.012877396281804211,
+     "cause": {
+      "phi": 0.012877396281804211,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1383039271485487,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.012877396281804211,
+      "forward_at_state": 0.9720000000000002,
+      "partitioned_at_state": 0.9112500000000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.9720000000000002
+      ],
+      "partitioned": [
+       0.9112500000000002
+      ]
+     },
+     "effect": {
+      "phi": 0.09050234106851997,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.972,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.09050234106851997,
+      "forward_at_state": 0.972,
+      "partitioned_at_state": 0.91125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.972
+      ],
+      "partitioned": [
+       0.91125
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7091439688715964,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.7289999999999999,
+      "partitioned_at_state": 0.7289999999999999,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.7289999999999999
+      ],
+      "partitioned": [
+       0.7289999999999999
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7289999999999999,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.7289999999999999,
+      "partitioned_at_state": 0.7289999999999999,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.7289999999999999
+      ],
+      "partitioned": [
+       0.7289999999999999
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.12531359759157049,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9990000000000001,
+      "partitioned_at_state": 0.9990000000000001,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9990000000000001
+      ],
+      "partitioned": [
+       0.9990000000000001
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7289999999999999,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.7289999999999999,
+      "partitioned_at_state": 0.7289999999999999,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.7289999999999999
+      ],
+      "partitioned": [
+       0.7289999999999999
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7290000000000006,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.7289999999999999,
+      "partitioned_at_state": 0.7289999999999999,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.7289999999999999
+      ],
+      "partitioned": [
+       0.7289999999999999
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9990000000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9990000000000001,
+      "partitioned_at_state": 0.9990000000000001,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.9990000000000001
+      ],
+      "partitioned": [
+       0.9990000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.14271428571428568,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.999,
+      "partitioned_at_state": 0.999,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.999
+      ],
+      "partitioned": [
+       0.999
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9990000000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9990000000000001,
+      "partitioned_at_state": 0.9990000000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9990000000000001
+      ],
+      "partitioned": [
+       0.9990000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    }
+   ]
+  },
+  {
+   "variant": "and",
+   "e": 0.0,
+   "pair": [
+    3,
+    1
+   ],
+   "n_reachable": 6,
+   "n_L1": 4,
+   "n_L0": 2,
+   "L1_all_zero": true,
+   "L1_all_fwd_eq": true,
+   "L0_all_zero": false,
+   "L0_n_nonzero": 2,
+   "states": [
+    {
+     "phi": 0.00677516898441911,
+     "cause": {
+      "phi": 0.00677516898441911,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.07276567849078593,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.00677516898441911,
+      "forward_at_state": 0.999,
+      "partitioned_at_state": 0.9365625,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.999
+      ],
+      "partitioned": [
+       0.9365625
+      ]
+     },
+     "effect": {
+      "phi": 0.09301629498708996,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.999,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.09301629498708996,
+      "forward_at_state": 0.999,
+      "partitioned_at_state": 0.9365625,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.999
+      ],
+      "partitioned": [
+       0.9365625
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.053404213848457886,
+     "cause": {
+      "phi": 0.053404213848457886,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.5735641227380015,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.053404213848457886,
+      "forward_at_state": 0.7290000000000001,
+      "partitioned_at_state": 0.6834375000000001,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.7290000000000001
+      ],
+      "partitioned": [
+       0.6834375000000001
+      ]
+     },
+     "effect": {
+      "phi": 0.09301629498708996,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.999,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.09301629498708996,
+      "forward_at_state": 0.999,
+      "partitioned_at_state": 0.9365625,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.999
+      ],
+      "partitioned": [
+       0.9365625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.5735641227380022,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.7289999999999999,
+      "partitioned_at_state": 0.7289999999999999,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.7289999999999999
+      ],
+      "partitioned": [
+       0.7289999999999999
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7289999999999999,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.7289999999999999,
+      "partitioned_at_state": 0.7289999999999999,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.7289999999999999
+      ],
+      "partitioned": [
+       0.7289999999999999
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.12925346099107257,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9990000000000001,
+      "partitioned_at_state": 0.9990000000000001,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9990000000000001
+      ],
+      "partitioned": [
+       0.9990000000000001
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7289999999999999,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.7289999999999999,
+      "partitioned_at_state": 0.7289999999999999,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.7289999999999999
+      ],
+      "partitioned": [
+       0.7289999999999999
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7290000000000006,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.7289999999999999,
+      "partitioned_at_state": 0.7289999999999999,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.7289999999999999
+      ],
+      "partitioned": [
+       0.7289999999999999
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9990000000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9990000000000001,
+      "partitioned_at_state": 0.9990000000000001,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.9990000000000001
+      ],
+      "partitioned": [
+       0.9990000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.14271428571428568,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.999,
+      "partitioned_at_state": 0.999,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.999
+      ],
+      "partitioned": [
+       0.999
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9990000000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9990000000000001,
+      "partitioned_at_state": 0.9990000000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9990000000000001
+      ],
+      "partitioned": [
+       0.9990000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    }
+   ]
+  },
+  {
+   "variant": "and",
+   "e": 0.0,
+   "pair": [
+    3,
+    2
+   ],
+   "n_reachable": 6,
+   "n_L1": 4,
+   "n_L0": 2,
+   "L1_all_zero": true,
+   "L1_all_fwd_eq": true,
+   "L0_all_zero": false,
+   "L0_n_nonzero": 2,
+   "states": [
+    {
+     "phi": 0.00677516898441911,
+     "cause": {
+      "phi": 0.00677516898441911,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.07276567849078593,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.00677516898441911,
+      "forward_at_state": 0.999,
+      "partitioned_at_state": 0.9365625,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.999
+      ],
+      "partitioned": [
+       0.9365625
+      ]
+     },
+     "effect": {
+      "phi": 0.09301629498708996,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.999,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.09301629498708996,
+      "forward_at_state": 0.999,
+      "partitioned_at_state": 0.9365625,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.999
+      ],
+      "partitioned": [
+       0.9365625
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.053404213848457886,
+     "cause": {
+      "phi": 0.053404213848457886,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.5735641227380015,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.053404213848457886,
+      "forward_at_state": 0.7290000000000001,
+      "partitioned_at_state": 0.6834375000000001,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.7290000000000001
+      ],
+      "partitioned": [
+       0.6834375000000001
+      ]
+     },
+     "effect": {
+      "phi": 0.09301629498708996,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.999,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.09301629498708996,
+      "forward_at_state": 0.999,
+      "partitioned_at_state": 0.9365625,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.999
+      ],
+      "partitioned": [
+       0.9365625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.22758136267852966,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.972,
+      "partitioned_at_state": 0.972,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.972
+      ],
+      "partitioned": [
+       0.972
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.972,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.972,
+      "partitioned_at_state": 0.972,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.972
+      ],
+      "partitioned": [
+       0.972
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.20554028335800378,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9720000000000001,
+      "partitioned_at_state": 0.9720000000000001,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9720000000000001
+      ],
+      "partitioned": [
+       0.9720000000000001
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.972,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.972,
+      "partitioned_at_state": 0.972,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.972
+      ],
+      "partitioned": [
+       0.972
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.972,
+      "partitioned_at_state": 0.972,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.972
+      ],
+      "partitioned": [
+       0.972
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9720000000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9720000000000002,
+      "partitioned_at_state": 0.9720000000000002,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.9720000000000002
+      ],
+      "partitioned": [
+       0.9720000000000002
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000005,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9720000000000002,
+      "partitioned_at_state": 0.9720000000000002,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9720000000000002
+      ],
+      "partitioned": [
+       0.9720000000000002
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9720000000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9720000000000002,
+      "partitioned_at_state": 0.9720000000000002,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9720000000000002
+      ],
+      "partitioned": [
+       0.9720000000000002
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    }
+   ]
+  },
+  {
+   "variant": "or",
+   "e": 0.5,
+   "pair": [
+    2,
+    1
+   ],
+   "n_reachable": 32,
+   "n_L1": 16,
+   "n_L0": 16,
+   "L1_all_zero": true,
+   "L1_all_fwd_eq": true,
+   "L0_all_zero": false,
+   "L0_n_nonzero": 16,
+   "states": [
+    {
+     "phi": 0.011312792633564996,
+     "cause": {
+      "phi": 0.022625585267129995,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000002,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.022625585267129995,
+      "forward_at_state": 0.1215,
+      "partitioned_at_state": 0.11390625,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.1215
+      ],
+      "partitioned": [
+       0.11390625
+      ]
+     },
+     "effect": {
+      "phi": 0.011312792633564996,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1215,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.011312792633564996,
+      "forward_at_state": 0.1215,
+      "partitioned_at_state": 0.11390625,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.1215
+      ],
+      "partitioned": [
+       0.11390625
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.02262558526713,
+     "cause": {
+      "phi": 0.02262558526713,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000005,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.02262558526713,
+      "forward_at_state": 0.12150000000000002,
+      "partitioned_at_state": 0.11390625000000003,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.12150000000000002
+      ],
+      "partitioned": [
+       0.11390625000000003
+      ]
+     },
+     "effect": {
+      "phi": 0.09050234106851997,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.972,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.09050234106851997,
+      "forward_at_state": 0.972,
+      "partitioned_at_state": 0.91125,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.972
+      ],
+      "partitioned": [
+       0.91125
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.009636823354518329,
+     "cause": {
+      "phi": 0.022625585267129995,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000002,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.022625585267129995,
+      "forward_at_state": 0.1215,
+      "partitioned_at_state": 0.11390625,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.1215
+      ],
+      "partitioned": [
+       0.11390625
+      ]
+     },
+     "effect": {
+      "phi": 0.009636823354518329,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1035,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.009636823354518329,
+      "forward_at_state": 0.1035,
+      "partitioned_at_state": 0.09703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.1035
+      ],
+      "partitioned": [
+       0.09703125
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.02262558526713,
+     "cause": {
+      "phi": 0.02262558526713,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000005,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.02262558526713,
+      "forward_at_state": 0.12150000000000002,
+      "partitioned_at_state": 0.11390625000000003,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.12150000000000002
+      ],
+      "partitioned": [
+       0.11390625000000003
+      ]
+     },
+     "effect": {
+      "phi": 0.07709458683614663,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.828,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.07709458683614663,
+      "forward_at_state": 0.828,
+      "partitioned_at_state": 0.77625,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.828
+      ],
+      "partitioned": [
+       0.77625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.009636823354518329,
+     "cause": {
+      "phi": 0.022625585267129995,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000002,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.022625585267129995,
+      "forward_at_state": 0.1215,
+      "partitioned_at_state": 0.11390625,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.1215
+      ],
+      "partitioned": [
+       0.11390625
+      ]
+     },
+     "effect": {
+      "phi": 0.009636823354518329,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1035,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.009636823354518329,
+      "forward_at_state": 0.1035,
+      "partitioned_at_state": 0.09703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.1035
+      ],
+      "partitioned": [
+       0.09703125
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.02262558526713,
+     "cause": {
+      "phi": 0.02262558526713,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000005,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.02262558526713,
+      "forward_at_state": 0.12150000000000002,
+      "partitioned_at_state": 0.11390625000000003,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.12150000000000002
+      ],
+      "partitioned": [
+       0.11390625000000003
+      ]
+     },
+     "effect": {
+      "phi": 0.07709458683614663,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.828,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.07709458683614663,
+      "forward_at_state": 0.828,
+      "partitioned_at_state": 0.77625,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.828
+      ],
+      "partitioned": [
+       0.77625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.00963682335451833,
+     "cause": {
+      "phi": 0.022625585267129995,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000002,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.022625585267129995,
+      "forward_at_state": 0.1215,
+      "partitioned_at_state": 0.11390625,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.1215
+      ],
+      "partitioned": [
+       0.11390625
+      ]
+     },
+     "effect": {
+      "phi": 0.00963682335451833,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.10350000000000001,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.00963682335451833,
+      "forward_at_state": 0.10350000000000001,
+      "partitioned_at_state": 0.09703125000000001,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.10350000000000001
+      ],
+      "partitioned": [
+       0.09703125000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.02262558526713,
+     "cause": {
+      "phi": 0.02262558526713,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000005,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.02262558526713,
+      "forward_at_state": 0.12150000000000002,
+      "partitioned_at_state": 0.11390625000000003,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.12150000000000002
+      ],
+      "partitioned": [
+       0.11390625000000003
+      ]
+     },
+     "effect": {
+      "phi": 0.07709458683614664,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.8280000000000001,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.07709458683614664,
+      "forward_at_state": 0.8280000000000001,
+      "partitioned_at_state": 0.7762500000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.8280000000000001
+      ],
+      "partitioned": [
+       0.7762500000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.009636823354518329,
+     "cause": {
+      "phi": 0.022625585267129995,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000002,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.022625585267129995,
+      "forward_at_state": 0.1215,
+      "partitioned_at_state": 0.11390625,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.1215
+      ],
+      "partitioned": [
+       0.11390625
+      ]
+     },
+     "effect": {
+      "phi": 0.009636823354518329,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1035,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.009636823354518329,
+      "forward_at_state": 0.1035,
+      "partitioned_at_state": 0.09703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.1035
+      ],
+      "partitioned": [
+       0.09703125
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.02262558526713,
+     "cause": {
+      "phi": 0.02262558526713,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000005,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.02262558526713,
+      "forward_at_state": 0.12150000000000002,
+      "partitioned_at_state": 0.11390625000000003,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.12150000000000002
+      ],
+      "partitioned": [
+       0.11390625000000003
+      ]
+     },
+     "effect": {
+      "phi": 0.07709458683614663,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.828,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.07709458683614663,
+      "forward_at_state": 0.828,
+      "partitioned_at_state": 0.77625,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.828
+      ],
+      "partitioned": [
+       0.77625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.00963682335451833,
+     "cause": {
+      "phi": 0.022625585267129995,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000002,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.022625585267129995,
+      "forward_at_state": 0.1215,
+      "partitioned_at_state": 0.11390625,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.1215
+      ],
+      "partitioned": [
+       0.11390625
+      ]
+     },
+     "effect": {
+      "phi": 0.00963682335451833,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.10350000000000001,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.00963682335451833,
+      "forward_at_state": 0.10350000000000001,
+      "partitioned_at_state": 0.09703125000000001,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.10350000000000001
+      ],
+      "partitioned": [
+       0.09703125000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.02262558526713,
+     "cause": {
+      "phi": 0.02262558526713,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000005,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.02262558526713,
+      "forward_at_state": 0.12150000000000002,
+      "partitioned_at_state": 0.11390625000000003,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.12150000000000002
+      ],
+      "partitioned": [
+       0.11390625000000003
+      ]
+     },
+     "effect": {
+      "phi": 0.07709458683614664,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.8280000000000001,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.07709458683614664,
+      "forward_at_state": 0.8280000000000001,
+      "partitioned_at_state": 0.7762500000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.8280000000000001
+      ],
+      "partitioned": [
+       0.7762500000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.00963682335451833,
+     "cause": {
+      "phi": 0.022625585267129995,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000002,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.022625585267129995,
+      "forward_at_state": 0.1215,
+      "partitioned_at_state": 0.11390625,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.1215
+      ],
+      "partitioned": [
+       0.11390625
+      ]
+     },
+     "effect": {
+      "phi": 0.00963682335451833,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.10350000000000001,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.00963682335451833,
+      "forward_at_state": 0.10350000000000001,
+      "partitioned_at_state": 0.09703125000000001,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.10350000000000001
+      ],
+      "partitioned": [
+       0.09703125000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.02262558526713,
+     "cause": {
+      "phi": 0.02262558526713,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000005,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.02262558526713,
+      "forward_at_state": 0.12150000000000002,
+      "partitioned_at_state": 0.11390625000000003,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.12150000000000002
+      ],
+      "partitioned": [
+       0.11390625000000003
+      ]
+     },
+     "effect": {
+      "phi": 0.07709458683614664,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.8280000000000001,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.07709458683614664,
+      "forward_at_state": 0.8280000000000001,
+      "partitioned_at_state": 0.7762500000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.8280000000000001
+      ],
+      "partitioned": [
+       0.7762500000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.011312792633565,
+     "cause": {
+      "phi": 0.020237553906198563,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.21735241502683364,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.020237553906198563,
+      "forward_at_state": 0.972,
+      "partitioned_at_state": 0.91125,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.972
+      ],
+      "partitioned": [
+       0.91125
+      ]
+     },
+     "effect": {
+      "phi": 0.011312792633565,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.12150000000000002,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.011312792633565,
+      "forward_at_state": 0.12150000000000002,
+      "partitioned_at_state": 0.11390625000000003,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.12150000000000002
+      ],
+      "partitioned": [
+       0.11390625000000003
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.02185220715310279,
+     "cause": {
+      "phi": 0.02185220715310279,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.23469387755102042,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.02185220715310279,
+      "forward_at_state": 0.8280000000000001,
+      "partitioned_at_state": 0.7762500000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       0,
+       0
+      ],
+      "forward": [
+       0.8280000000000001
+      ],
+      "partitioned": [
+       0.7762500000000001
+      ]
+     },
+     "effect": {
+      "phi": 3.888000000000001,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9720000000000002,
+      "informativeness": 4.0,
+      "gid_product": 3.888000000000001,
+      "forward_at_state": 0.9720000000000002,
+      "partitioned_at_state": 0.06075000000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9720000000000002
+      ],
+      "partitioned": [
+       0.06075000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7290000000000006,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.09112499999999998,
+      "partitioned_at_state": 0.09112499999999998,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.09112499999999998
+      ],
+      "partitioned": [
+       0.09112499999999998
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.09112499999999998,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.09112499999999998,
+      "partitioned_at_state": 0.09112499999999998,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.09112499999999998
+      ],
+      "partitioned": [
+       0.09112499999999998
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.14271428571428568,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.124875,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.124875
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7289999999999999,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.7289999999999999,
+      "partitioned_at_state": 0.7289999999999999,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.7289999999999999
+      ],
+      "partitioned": [
+       0.7289999999999999
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7290000000000006,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.09112499999999998,
+      "partitioned_at_state": 0.09112499999999998,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.09112499999999998
+      ],
+      "partitioned": [
+       0.09112499999999998
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.11487500000000003,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.11487500000000003,
+      "partitioned_at_state": 0.11487500000000003,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.11487500000000003
+      ],
+      "partitioned": [
+       0.11487500000000003
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.14271428571428568,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.124875,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.124875
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9190000000000003,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9190000000000003,
+      "partitioned_at_state": 0.9190000000000003,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9190000000000003
+      ],
+      "partitioned": [
+       0.9190000000000003
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7290000000000006,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.09112499999999998,
+      "partitioned_at_state": 0.09112499999999998,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.09112499999999998
+      ],
+      "partitioned": [
+       0.09112499999999998
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.11487500000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.11487500000000002,
+      "partitioned_at_state": 0.11487500000000002,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.11487500000000002
+      ],
+      "partitioned": [
+       0.11487500000000002
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.14271428571428568,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.124875,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.124875
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9190000000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9190000000000002,
+      "partitioned_at_state": 0.9190000000000002,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9190000000000002
+      ],
+      "partitioned": [
+       0.9190000000000002
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7290000000000006,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.09112499999999998,
+      "partitioned_at_state": 0.09112499999999998,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.09112499999999998
+      ],
+      "partitioned": [
+       0.09112499999999998
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.12387500000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.12387500000000001,
+      "partitioned_at_state": 0.12387500000000001,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.12387500000000001
+      ],
+      "partitioned": [
+       0.12387500000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.14271428571428568,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.124875,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.124875
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9910000000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9910000000000001,
+      "partitioned_at_state": 0.9910000000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9910000000000001
+      ],
+      "partitioned": [
+       0.9910000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7290000000000006,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.09112499999999998,
+      "partitioned_at_state": 0.09112499999999998,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.09112499999999998
+      ],
+      "partitioned": [
+       0.09112499999999998
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.11487500000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.11487500000000002,
+      "partitioned_at_state": 0.11487500000000002,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.11487500000000002
+      ],
+      "partitioned": [
+       0.11487500000000002
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.14271428571428568,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.124875,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.124875
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9190000000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9190000000000002,
+      "partitioned_at_state": 0.9190000000000002,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9190000000000002
+      ],
+      "partitioned": [
+       0.9190000000000002
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7290000000000006,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.09112499999999998,
+      "partitioned_at_state": 0.09112499999999998,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.09112499999999998
+      ],
+      "partitioned": [
+       0.09112499999999998
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.12387500000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.12387500000000001,
+      "partitioned_at_state": 0.12387500000000001,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.12387500000000001
+      ],
+      "partitioned": [
+       0.12387500000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.14271428571428568,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.124875,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.124875
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9910000000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9910000000000001,
+      "partitioned_at_state": 0.9910000000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9910000000000001
+      ],
+      "partitioned": [
+       0.9910000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7290000000000006,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.09112499999999998,
+      "partitioned_at_state": 0.09112499999999998,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.09112499999999998
+      ],
+      "partitioned": [
+       0.09112499999999998
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.12387500000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.12387500000000001,
+      "partitioned_at_state": 0.12387500000000001,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.12387500000000001
+      ],
+      "partitioned": [
+       0.12387500000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.14271428571428568,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.124875,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.124875
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9910000000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9910000000000001,
+      "partitioned_at_state": 0.9910000000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9910000000000001
+      ],
+      "partitioned": [
+       0.9910000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.6322636600173469,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.7289999999999999,
+      "partitioned_at_state": 0.7289999999999999,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.7289999999999999
+      ],
+      "partitioned": [
+       0.7289999999999999
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.12487500000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.12487500000000001,
+      "partitioned_at_state": 0.12487500000000001,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.12487500000000001
+      ],
+      "partitioned": [
+       0.12487500000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.11291963377416073,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9990000000000001,
+      "partitioned_at_state": 0.9990000000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9990000000000001
+      ],
+      "partitioned": [
+       0.9990000000000001
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9990000000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9990000000000001,
+      "partitioned_at_state": 0.9990000000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9990000000000001
+      ],
+      "partitioned": [
+       0.9990000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    }
+   ]
+  },
+  {
+   "variant": "or",
+   "e": 0.5,
+   "pair": [
+    3,
+    1
+   ],
+   "n_reachable": 32,
+   "n_L1": 16,
+   "n_L0": 16,
+   "L1_all_zero": true,
+   "L1_all_fwd_eq": true,
+   "L0_all_zero": false,
+   "L0_n_nonzero": 16,
+   "states": [
+    {
+     "phi": 0.011627036873386246,
+     "cause": {
+      "phi": 0.013288042141012852,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1427142857142857,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.013288042141012852,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.1170703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.1170703125
+      ]
+     },
+     "effect": {
+      "phi": 0.011627036873386246,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.124875,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.011627036873386246,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.1170703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.1170703125
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.06787675580138998,
+     "cause": {
+      "phi": 0.06787675580138998,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.729,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.06787675580138998,
+      "forward_at_state": 0.09112500000000001,
+      "partitioned_at_state": 0.08542968750000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.09112500000000001
+      ],
+      "partitioned": [
+       0.08542968750000002
+      ]
+     },
+     "effect": {
+      "phi": 0.09301629498708996,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.999,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.09301629498708996,
+      "forward_at_state": 0.999,
+      "partitioned_at_state": 0.9365625,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.999
+      ],
+      "partitioned": [
+       0.9365625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.011533927468994764,
+     "cause": {
+      "phi": 0.013288042141012852,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1427142857142857,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.013288042141012852,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.1170703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.1170703125
+      ]
+     },
+     "effect": {
+      "phi": 0.011533927468994764,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.123875,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.011533927468994764,
+      "forward_at_state": 0.123875,
+      "partitioned_at_state": 0.1161328125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.123875
+      ],
+      "partitioned": [
+       0.1161328125
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.06787675580138998,
+     "cause": {
+      "phi": 0.06787675580138998,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.729,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.06787675580138998,
+      "forward_at_state": 0.09112500000000001,
+      "partitioned_at_state": 0.08542968750000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.09112500000000001
+      ],
+      "partitioned": [
+       0.08542968750000002
+      ]
+     },
+     "effect": {
+      "phi": 0.09227141975195811,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.991,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.09227141975195811,
+      "forward_at_state": 0.991,
+      "partitioned_at_state": 0.9290625,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.991
+      ],
+      "partitioned": [
+       0.9290625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.011533927468994764,
+     "cause": {
+      "phi": 0.013288042141012852,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1427142857142857,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.013288042141012852,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.1170703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.1170703125
+      ]
+     },
+     "effect": {
+      "phi": 0.011533927468994764,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.123875,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.011533927468994764,
+      "forward_at_state": 0.123875,
+      "partitioned_at_state": 0.1161328125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.123875
+      ],
+      "partitioned": [
+       0.1161328125
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.06787675580138998,
+     "cause": {
+      "phi": 0.06787675580138998,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.729,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.06787675580138998,
+      "forward_at_state": 0.09112500000000001,
+      "partitioned_at_state": 0.08542968750000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.09112500000000001
+      ],
+      "partitioned": [
+       0.08542968750000002
+      ]
+     },
+     "effect": {
+      "phi": 0.09227141975195811,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.991,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.09227141975195811,
+      "forward_at_state": 0.991,
+      "partitioned_at_state": 0.9290625,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.991
+      ],
+      "partitioned": [
+       0.9290625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.010695942829471432,
+     "cause": {
+      "phi": 0.013288042141012852,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1427142857142857,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.013288042141012852,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.1170703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.1170703125
+      ]
+     },
+     "effect": {
+      "phi": 0.010695942829471432,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.114875,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.010695942829471432,
+      "forward_at_state": 0.114875,
+      "partitioned_at_state": 0.1076953125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.114875
+      ],
+      "partitioned": [
+       0.1076953125
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.06787675580138998,
+     "cause": {
+      "phi": 0.06787675580138998,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.729,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.06787675580138998,
+      "forward_at_state": 0.09112500000000001,
+      "partitioned_at_state": 0.08542968750000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.09112500000000001
+      ],
+      "partitioned": [
+       0.08542968750000002
+      ]
+     },
+     "effect": {
+      "phi": 0.08556754263577146,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.919,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.08556754263577146,
+      "forward_at_state": 0.919,
+      "partitioned_at_state": 0.8615625,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.919
+      ],
+      "partitioned": [
+       0.8615625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.011533927468994764,
+     "cause": {
+      "phi": 0.013288042141012852,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1427142857142857,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.013288042141012852,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.1170703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.1170703125
+      ]
+     },
+     "effect": {
+      "phi": 0.011533927468994764,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.123875,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.011533927468994764,
+      "forward_at_state": 0.123875,
+      "partitioned_at_state": 0.1161328125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.123875
+      ],
+      "partitioned": [
+       0.1161328125
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.06787675580138998,
+     "cause": {
+      "phi": 0.06787675580138998,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.729,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.06787675580138998,
+      "forward_at_state": 0.09112500000000001,
+      "partitioned_at_state": 0.08542968750000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.09112500000000001
+      ],
+      "partitioned": [
+       0.08542968750000002
+      ]
+     },
+     "effect": {
+      "phi": 0.09227141975195811,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.991,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.09227141975195811,
+      "forward_at_state": 0.991,
+      "partitioned_at_state": 0.9290625,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.991
+      ],
+      "partitioned": [
+       0.9290625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.010695942829471432,
+     "cause": {
+      "phi": 0.013288042141012852,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1427142857142857,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.013288042141012852,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.1170703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.1170703125
+      ]
+     },
+     "effect": {
+      "phi": 0.010695942829471432,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.114875,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.010695942829471432,
+      "forward_at_state": 0.114875,
+      "partitioned_at_state": 0.1076953125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.114875
+      ],
+      "partitioned": [
+       0.1076953125
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.06787675580138998,
+     "cause": {
+      "phi": 0.06787675580138998,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.729,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.06787675580138998,
+      "forward_at_state": 0.09112500000000001,
+      "partitioned_at_state": 0.08542968750000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.09112500000000001
+      ],
+      "partitioned": [
+       0.08542968750000002
+      ]
+     },
+     "effect": {
+      "phi": 0.08556754263577146,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.919,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.08556754263577146,
+      "forward_at_state": 0.919,
+      "partitioned_at_state": 0.8615625,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.919
+      ],
+      "partitioned": [
+       0.8615625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.010695942829471432,
+     "cause": {
+      "phi": 0.013288042141012852,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1427142857142857,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.013288042141012852,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.1170703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.1170703125
+      ]
+     },
+     "effect": {
+      "phi": 0.010695942829471432,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.114875,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.010695942829471432,
+      "forward_at_state": 0.114875,
+      "partitioned_at_state": 0.1076953125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.114875
+      ],
+      "partitioned": [
+       0.1076953125
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.06787675580138998,
+     "cause": {
+      "phi": 0.06787675580138998,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.729,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.06787675580138998,
+      "forward_at_state": 0.09112500000000001,
+      "partitioned_at_state": 0.08542968750000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.09112500000000001
+      ],
+      "partitioned": [
+       0.08542968750000002
+      ]
+     },
+     "effect": {
+      "phi": 0.08556754263577146,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.919,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.08556754263577146,
+      "forward_at_state": 0.919,
+      "partitioned_at_state": 0.8615625,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.919
+      ],
+      "partitioned": [
+       0.8615625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.008484594475173749,
+     "cause": {
+      "phi": 0.012232547999354283,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.13137822198842714,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.012232547999354283,
+      "forward_at_state": 0.999,
+      "partitioned_at_state": 0.9365625,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.999
+      ],
+      "partitioned": [
+       0.9365625
+      ]
+     },
+     "effect": {
+      "phi": 0.008484594475173749,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.09112500000000001,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.008484594475173749,
+      "forward_at_state": 0.09112500000000001,
+      "partitioned_at_state": 0.08542968750000002,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.09112500000000001
+      ],
+      "partitioned": [
+       0.08542968750000002
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.02142574362417613,
+     "cause": {
+      "phi": 0.02142574362417613,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.23011363636363638,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.02142574362417613,
+      "forward_at_state": 0.09112500000000001,
+      "partitioned_at_state": 0.08542968750000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.09112500000000001
+      ],
+      "partitioned": [
+       0.08542968750000002
+      ]
+     },
+     "effect": {
+      "phi": 2.9160000000000004,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7290000000000001,
+      "informativeness": 4.0,
+      "gid_product": 2.9160000000000004,
+      "forward_at_state": 0.7290000000000001,
+      "partitioned_at_state": 0.045562500000000006,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.7290000000000001
+      ],
+      "partitioned": [
+       0.045562500000000006
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7290000000000006,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.09112499999999998,
+      "partitioned_at_state": 0.09112499999999998,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.09112499999999998
+      ],
+      "partitioned": [
+       0.09112499999999998
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.09112499999999998,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.09112499999999998,
+      "partitioned_at_state": 0.09112499999999998,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.09112499999999998
+      ],
+      "partitioned": [
+       0.09112499999999998
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.14271428571428568,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.124875,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.124875
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7289999999999999,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.7289999999999999,
+      "partitioned_at_state": 0.7289999999999999,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.7289999999999999
+      ],
+      "partitioned": [
+       0.7289999999999999
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7290000000000006,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.09112499999999998,
+      "partitioned_at_state": 0.09112499999999998,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.09112499999999998
+      ],
+      "partitioned": [
+       0.09112499999999998
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.11487500000000003,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.11487500000000003,
+      "partitioned_at_state": 0.11487500000000003,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.11487500000000003
+      ],
+      "partitioned": [
+       0.11487500000000003
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.14271428571428568,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.124875,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.124875
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9190000000000003,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9190000000000003,
+      "partitioned_at_state": 0.9190000000000003,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9190000000000003
+      ],
+      "partitioned": [
+       0.9190000000000003
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7290000000000006,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.09112499999999998,
+      "partitioned_at_state": 0.09112499999999998,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.09112499999999998
+      ],
+      "partitioned": [
+       0.09112499999999998
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.11487500000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.11487500000000002,
+      "partitioned_at_state": 0.11487500000000002,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.11487500000000002
+      ],
+      "partitioned": [
+       0.11487500000000002
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.14271428571428568,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.124875,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.124875
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9190000000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9190000000000002,
+      "partitioned_at_state": 0.9190000000000002,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9190000000000002
+      ],
+      "partitioned": [
+       0.9190000000000002
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7290000000000006,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.09112499999999998,
+      "partitioned_at_state": 0.09112499999999998,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.09112499999999998
+      ],
+      "partitioned": [
+       0.09112499999999998
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.12387500000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.12387500000000001,
+      "partitioned_at_state": 0.12387500000000001,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.12387500000000001
+      ],
+      "partitioned": [
+       0.12387500000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.14271428571428568,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.124875,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.124875
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9910000000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9910000000000001,
+      "partitioned_at_state": 0.9910000000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9910000000000001
+      ],
+      "partitioned": [
+       0.9910000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7290000000000006,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.09112499999999998,
+      "partitioned_at_state": 0.09112499999999998,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.09112499999999998
+      ],
+      "partitioned": [
+       0.09112499999999998
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.11487500000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.11487500000000002,
+      "partitioned_at_state": 0.11487500000000002,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.11487500000000002
+      ],
+      "partitioned": [
+       0.11487500000000002
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.14271428571428568,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.124875,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.124875
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9190000000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9190000000000002,
+      "partitioned_at_state": 0.9190000000000002,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9190000000000002
+      ],
+      "partitioned": [
+       0.9190000000000002
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7290000000000006,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.09112499999999998,
+      "partitioned_at_state": 0.09112499999999998,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.09112499999999998
+      ],
+      "partitioned": [
+       0.09112499999999998
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.12387500000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.12387500000000001,
+      "partitioned_at_state": 0.12387500000000001,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.12387500000000001
+      ],
+      "partitioned": [
+       0.12387500000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.14271428571428568,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.124875,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.124875
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9910000000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9910000000000001,
+      "partitioned_at_state": 0.9910000000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9910000000000001
+      ],
+      "partitioned": [
+       0.9910000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7290000000000006,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.09112499999999998,
+      "partitioned_at_state": 0.09112499999999998,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.09112499999999998
+      ],
+      "partitioned": [
+       0.09112499999999998
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.12387500000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.12387500000000001,
+      "partitioned_at_state": 0.12387500000000001,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.12387500000000001
+      ],
+      "partitioned": [
+       0.12387500000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.14271428571428568,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.124875,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.124875
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9910000000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9910000000000001,
+      "partitioned_at_state": 0.9910000000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9910000000000001
+      ],
+      "partitioned": [
+       0.9910000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.5222063037249287,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.7289999999999999,
+      "partitioned_at_state": 0.7289999999999999,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.7289999999999999
+      ],
+      "partitioned": [
+       0.7289999999999999
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.12487500000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.12487500000000001,
+      "partitioned_at_state": 0.12487500000000001,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.12487500000000001
+      ],
+      "partitioned": [
+       0.12487500000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.11610878661087867,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9990000000000002,
+      "partitioned_at_state": 0.9990000000000002,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9990000000000002
+      ],
+      "partitioned": [
+       0.9990000000000002
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9990000000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9990000000000001,
+      "partitioned_at_state": 0.9990000000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9990000000000001
+      ],
+      "partitioned": [
+       0.9990000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    }
+   ]
+  },
+  {
+   "variant": "or",
+   "e": 0.5,
+   "pair": [
+    3,
+    2
+   ],
+   "n_reachable": 32,
+   "n_L1": 16,
+   "n_L0": 16,
+   "L1_all_zero": true,
+   "L1_all_fwd_eq": true,
+   "L0_all_zero": false,
+   "L0_n_nonzero": 16,
+   "states": [
+    {
+     "phi": 0.011627036873386246,
+     "cause": {
+      "phi": 0.013288042141012852,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1427142857142857,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.013288042141012852,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.1170703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.1170703125
+      ]
+     },
+     "effect": {
+      "phi": 0.011627036873386246,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.124875,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.011627036873386246,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.1170703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.1170703125
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.06787675580138998,
+     "cause": {
+      "phi": 0.06787675580138998,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.729,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.06787675580138998,
+      "forward_at_state": 0.09112500000000001,
+      "partitioned_at_state": 0.08542968750000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.09112500000000001
+      ],
+      "partitioned": [
+       0.08542968750000002
+      ]
+     },
+     "effect": {
+      "phi": 0.09301629498708996,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.999,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.09301629498708996,
+      "forward_at_state": 0.999,
+      "partitioned_at_state": 0.9365625,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.999
+      ],
+      "partitioned": [
+       0.9365625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.011533927468994764,
+     "cause": {
+      "phi": 0.013288042141012852,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1427142857142857,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.013288042141012852,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.1170703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.1170703125
+      ]
+     },
+     "effect": {
+      "phi": 0.011533927468994764,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.123875,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.011533927468994764,
+      "forward_at_state": 0.123875,
+      "partitioned_at_state": 0.1161328125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.123875
+      ],
+      "partitioned": [
+       0.1161328125
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.06787675580138998,
+     "cause": {
+      "phi": 0.06787675580138998,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.729,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.06787675580138998,
+      "forward_at_state": 0.09112500000000001,
+      "partitioned_at_state": 0.08542968750000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.09112500000000001
+      ],
+      "partitioned": [
+       0.08542968750000002
+      ]
+     },
+     "effect": {
+      "phi": 0.09227141975195811,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.991,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.09227141975195811,
+      "forward_at_state": 0.991,
+      "partitioned_at_state": 0.9290625,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.991
+      ],
+      "partitioned": [
+       0.9290625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.011533927468994764,
+     "cause": {
+      "phi": 0.013288042141012852,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1427142857142857,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.013288042141012852,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.1170703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.1170703125
+      ]
+     },
+     "effect": {
+      "phi": 0.011533927468994764,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.123875,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.011533927468994764,
+      "forward_at_state": 0.123875,
+      "partitioned_at_state": 0.1161328125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.123875
+      ],
+      "partitioned": [
+       0.1161328125
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.06787675580138998,
+     "cause": {
+      "phi": 0.06787675580138998,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.729,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.06787675580138998,
+      "forward_at_state": 0.09112500000000001,
+      "partitioned_at_state": 0.08542968750000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.09112500000000001
+      ],
+      "partitioned": [
+       0.08542968750000002
+      ]
+     },
+     "effect": {
+      "phi": 0.09227141975195811,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.991,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.09227141975195811,
+      "forward_at_state": 0.991,
+      "partitioned_at_state": 0.9290625,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.991
+      ],
+      "partitioned": [
+       0.9290625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.010695942829471432,
+     "cause": {
+      "phi": 0.013288042141012852,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1427142857142857,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.013288042141012852,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.1170703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.1170703125
+      ]
+     },
+     "effect": {
+      "phi": 0.010695942829471432,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.114875,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.010695942829471432,
+      "forward_at_state": 0.114875,
+      "partitioned_at_state": 0.1076953125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.114875
+      ],
+      "partitioned": [
+       0.1076953125
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.06787675580138998,
+     "cause": {
+      "phi": 0.06787675580138998,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.729,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.06787675580138998,
+      "forward_at_state": 0.09112500000000001,
+      "partitioned_at_state": 0.08542968750000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.09112500000000001
+      ],
+      "partitioned": [
+       0.08542968750000002
+      ]
+     },
+     "effect": {
+      "phi": 0.08556754263577146,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.919,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.08556754263577146,
+      "forward_at_state": 0.919,
+      "partitioned_at_state": 0.8615625,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.919
+      ],
+      "partitioned": [
+       0.8615625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.011533927468994764,
+     "cause": {
+      "phi": 0.013288042141012852,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1427142857142857,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.013288042141012852,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.1170703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.1170703125
+      ]
+     },
+     "effect": {
+      "phi": 0.011533927468994764,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.123875,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.011533927468994764,
+      "forward_at_state": 0.123875,
+      "partitioned_at_state": 0.1161328125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.123875
+      ],
+      "partitioned": [
+       0.1161328125
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.06787675580138998,
+     "cause": {
+      "phi": 0.06787675580138998,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.729,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.06787675580138998,
+      "forward_at_state": 0.09112500000000001,
+      "partitioned_at_state": 0.08542968750000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.09112500000000001
+      ],
+      "partitioned": [
+       0.08542968750000002
+      ]
+     },
+     "effect": {
+      "phi": 0.09227141975195811,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.991,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.09227141975195811,
+      "forward_at_state": 0.991,
+      "partitioned_at_state": 0.9290625,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.991
+      ],
+      "partitioned": [
+       0.9290625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.010695942829471432,
+     "cause": {
+      "phi": 0.013288042141012852,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1427142857142857,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.013288042141012852,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.1170703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.1170703125
+      ]
+     },
+     "effect": {
+      "phi": 0.010695942829471432,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.114875,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.010695942829471432,
+      "forward_at_state": 0.114875,
+      "partitioned_at_state": 0.1076953125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.114875
+      ],
+      "partitioned": [
+       0.1076953125
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.06787675580138998,
+     "cause": {
+      "phi": 0.06787675580138998,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.729,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.06787675580138998,
+      "forward_at_state": 0.09112500000000001,
+      "partitioned_at_state": 0.08542968750000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.09112500000000001
+      ],
+      "partitioned": [
+       0.08542968750000002
+      ]
+     },
+     "effect": {
+      "phi": 0.08556754263577146,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.919,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.08556754263577146,
+      "forward_at_state": 0.919,
+      "partitioned_at_state": 0.8615625,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.919
+      ],
+      "partitioned": [
+       0.8615625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.010695942829471432,
+     "cause": {
+      "phi": 0.013288042141012852,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1427142857142857,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.013288042141012852,
+      "forward_at_state": 0.124875,
+      "partitioned_at_state": 0.1170703125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.124875
+      ],
+      "partitioned": [
+       0.1170703125
+      ]
+     },
+     "effect": {
+      "phi": 0.010695942829471432,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.114875,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.010695942829471432,
+      "forward_at_state": 0.114875,
+      "partitioned_at_state": 0.1076953125,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.114875
+      ],
+      "partitioned": [
+       0.1076953125
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.06787675580138998,
+     "cause": {
+      "phi": 0.06787675580138998,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.729,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.06787675580138998,
+      "forward_at_state": 0.09112500000000001,
+      "partitioned_at_state": 0.08542968750000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.09112500000000001
+      ],
+      "partitioned": [
+       0.08542968750000002
+      ]
+     },
+     "effect": {
+      "phi": 0.08556754263577146,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.919,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.08556754263577146,
+      "forward_at_state": 0.919,
+      "partitioned_at_state": 0.8615625,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.919
+      ],
+      "partitioned": [
+       0.8615625
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.008484594475173749,
+     "cause": {
+      "phi": 0.012232547999354283,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.13137822198842714,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.012232547999354283,
+      "forward_at_state": 0.999,
+      "partitioned_at_state": 0.9365625,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.999
+      ],
+      "partitioned": [
+       0.9365625
+      ]
+     },
+     "effect": {
+      "phi": 0.008484594475173749,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.09112500000000001,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.008484594475173749,
+      "forward_at_state": 0.09112500000000001,
+      "partitioned_at_state": 0.08542968750000002,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "forward": [
+       0.09112500000000001
+      ],
+      "partitioned": [
+       0.08542968750000002
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.02142574362417613,
+     "cause": {
+      "phi": 0.02142574362417613,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.23011363636363638,
+      "informativeness": 0.09310940439148145,
+      "gid_product": 0.02142574362417613,
+      "forward_at_state": 0.09112500000000001,
+      "partitioned_at_state": 0.08542968750000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "forward": [
+       0.09112500000000001
+      ],
+      "partitioned": [
+       0.08542968750000002
+      ]
+     },
+     "effect": {
+      "phi": 2.9160000000000004,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.7290000000000001,
+      "informativeness": 4.0,
+      "gid_product": 2.9160000000000004,
+      "forward_at_state": 0.7290000000000001,
+      "partitioned_at_state": 0.045562500000000006,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.7290000000000001
+      ],
+      "partitioned": [
+       0.045562500000000006
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "cause_fwd_eq_part": false,
+     "effect_fwd_eq_part": false,
+     "is_zero": false
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.1215,
+      "partitioned_at_state": 0.1215,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.1215
+      ],
+      "partitioned": [
+       0.1215
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1215,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.1215,
+      "partitioned_at_state": 0.1215,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.1215
+      ],
+      "partitioned": [
+       0.1215
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000005,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.12150000000000002,
+      "partitioned_at_state": 0.12150000000000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.12150000000000002
+      ],
+      "partitioned": [
+       0.12150000000000002
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.972,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.972,
+      "partitioned_at_state": 0.972,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.972
+      ],
+      "partitioned": [
+       0.972
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.1215,
+      "partitioned_at_state": 0.1215,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.1215
+      ],
+      "partitioned": [
+       0.1215
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1035,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.1035,
+      "partitioned_at_state": 0.1035,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.1035
+      ],
+      "partitioned": [
+       0.1035
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000005,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.12150000000000002,
+      "partitioned_at_state": 0.12150000000000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.12150000000000002
+      ],
+      "partitioned": [
+       0.12150000000000002
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.828,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.828,
+      "partitioned_at_state": 0.828,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.828
+      ],
+      "partitioned": [
+       0.828
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.1215,
+      "partitioned_at_state": 0.1215,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.1215
+      ],
+      "partitioned": [
+       0.1215
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1035,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.1035,
+      "partitioned_at_state": 0.1035,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.1035
+      ],
+      "partitioned": [
+       0.1035
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000005,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.12150000000000002,
+      "partitioned_at_state": 0.12150000000000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.12150000000000002
+      ],
+      "partitioned": [
+       0.12150000000000002
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.828,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.828,
+      "partitioned_at_state": 0.828,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.828
+      ],
+      "partitioned": [
+       0.828
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.1215,
+      "partitioned_at_state": 0.1215,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.1215
+      ],
+      "partitioned": [
+       0.1215
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.10350000000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.10350000000000001,
+      "partitioned_at_state": 0.10350000000000001,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.10350000000000001
+      ],
+      "partitioned": [
+       0.10350000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000005,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.12150000000000002,
+      "partitioned_at_state": 0.12150000000000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.12150000000000002
+      ],
+      "partitioned": [
+       0.12150000000000002
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.8280000000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.8280000000000001,
+      "partitioned_at_state": 0.8280000000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.8280000000000001
+      ],
+      "partitioned": [
+       0.8280000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.1215,
+      "partitioned_at_state": 0.1215,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.1215
+      ],
+      "partitioned": [
+       0.1215
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.1035,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.1035,
+      "partitioned_at_state": 0.1035,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.1035
+      ],
+      "partitioned": [
+       0.1035
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000005,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.12150000000000002,
+      "partitioned_at_state": 0.12150000000000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.12150000000000002
+      ],
+      "partitioned": [
+       0.12150000000000002
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.828,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.828,
+      "partitioned_at_state": 0.828,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.828
+      ],
+      "partitioned": [
+       0.828
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.1215,
+      "partitioned_at_state": 0.1215,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.1215
+      ],
+      "partitioned": [
+       0.1215
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.10350000000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.10350000000000001,
+      "partitioned_at_state": 0.10350000000000001,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.10350000000000001
+      ],
+      "partitioned": [
+       0.10350000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000005,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.12150000000000002,
+      "partitioned_at_state": 0.12150000000000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.12150000000000002
+      ],
+      "partitioned": [
+       0.12150000000000002
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.8280000000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.8280000000000001,
+      "partitioned_at_state": 0.8280000000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.8280000000000001
+      ],
+      "partitioned": [
+       0.8280000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.1215,
+      "partitioned_at_state": 0.1215,
+      "specified_state": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.1215
+      ],
+      "partitioned": [
+       0.1215
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.10350000000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.10350000000000001,
+      "partitioned_at_state": 0.10350000000000001,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.10350000000000001
+      ],
+      "partitioned": [
+       0.10350000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.24300000000000005,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.12150000000000002,
+      "partitioned_at_state": 0.12150000000000002,
+      "specified_state": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.12150000000000002
+      ],
+      "partitioned": [
+       0.12150000000000002
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.8280000000000001,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.8280000000000001,
+      "partitioned_at_state": 0.8280000000000001,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.8280000000000001
+      ],
+      "partitioned": [
+       0.8280000000000001
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.20373087403060158,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.972,
+      "partitioned_at_state": 0.972,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.972
+      ],
+      "partitioned": [
+       0.972
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.12150000000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.12150000000000002,
+      "partitioned_at_state": 0.12150000000000002,
+      "specified_state": [
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "forward": [
+       0.12150000000000002
+      ],
+      "partitioned": [
+       0.12150000000000002
+      ]
+     },
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    },
+    {
+     "phi": 0.0,
+     "cause": {
+      "phi": 0.0,
+      "direction": "CAUSE",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.18588640275387264,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9720000000000002,
+      "partitioned_at_state": 0.9720000000000002,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9720000000000002
+      ],
+      "partitioned": [
+       0.9720000000000002
+      ]
+     },
+     "effect": {
+      "phi": 0.0,
+      "direction": "EFFECT",
+      "purview": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "partition": "2 parts: {SP1P2P3,L}\n[[0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 1]\n [0 0 0 0 0]]",
+      "selectivity": 0.9720000000000002,
+      "informativeness": 0.0,
+      "gid_product": 0.0,
+      "forward_at_state": 0.9720000000000002,
+      "partitioned_at_state": 0.9720000000000002,
+      "specified_state": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "forward": [
+       0.9720000000000002
+      ],
+      "partitioned": [
+       0.9720000000000002
+      ]
+     },
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "cause_fwd_eq_part": true,
+     "effect_fwd_eq_part": true,
+     "is_zero": true
+    }
+   ]
+  }
+ ]
+}

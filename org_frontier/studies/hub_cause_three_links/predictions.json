@@ -1,0 +1,23 @@
+{
+ "n_networks": 192,
+ "n_on": 96,
+ "n_off": 96,
+ "n_known_cause": 48,
+ "n_other": 144,
+ "bars": {
+  "c1_D": 1e-09,
+  "c2_effect": 1e-09,
+  "c3_cause": 1e-09,
+  "h1_e1": 1e-09,
+  "h2_e3": 1e-09,
+  "h3_triple": 1e-09
+ },
+ "expected": {
+  "C1": "in the two known regimes, D equals the earlier D",
+  "C2": "192/192 measured forward-looking cost matches the quota-independent formula at e=1 and e=3",
+  "C3": "48/48 known-regime cause matches the earlier formula at e=1 and e=3",
+  "H1": "192/192 one-link cause equals effect / D",
+  "H2": "192/192 three-link cause equals effect / D",
+  "H3": "192/192 e=3 cause is 3x e=1 cause"
+ }
+}

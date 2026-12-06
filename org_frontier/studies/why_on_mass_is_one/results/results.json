@@ -1,0 +1,2199 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "hypotheses_commit": "1e496f20e55648b0cc1d31ad8022c369b8c3e0fa",
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED"
+ },
+ "cases": [
+  {
+   "variant": "and",
+   "e": 0.0,
+   "n_L1": 12,
+   "n_mass_one": 6,
+   "H1": true,
+   "H2": true,
+   "H3": true,
+   "states": [
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "l1_mass": 0.972762645914397,
+     "p_current_from_11110": 0.027999999999999803,
+     "mass_is_one": false,
+     "p_is_zero": false,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": [
+      {
+       "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        0,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        0,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 1.0
+      }
+     ]
+    },
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "l1_mass": 0.8780732563973909,
+     "p_current_from_11110": 0.9720000000000002,
+     "mass_is_one": false,
+     "p_is_zero": false,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "l1_mass": 0.7867820613690008,
+     "p_current_from_11110": 0.2709999999999999,
+     "mass_is_one": false,
+     "p_is_zero": false,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": [
+      {
+       "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        0,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        0,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 1.0
+      }
+     ]
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "l1_mass": 0.9056799068443524,
+     "p_current_from_11110": 0.7290000000000001,
+     "mass_is_one": false,
+     "p_is_zero": false,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "l1_mass": 0.936548817607118,
+     "p_current_from_11110": 0.2709999999999999,
+     "mass_is_one": false,
+     "p_is_zero": false,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": [
+      {
+       "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        0,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        0,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 1.0
+      }
+     ]
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "l1_mass": 0.845844787481497,
+     "p_current_from_11110": 0.7290000000000001,
+     "mass_is_one": false,
+     "p_is_zero": false,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    }
+   ]
+  },
+  {
+   "variant": "or",
+   "e": 0.5,
+   "n_L1": 48,
+   "n_mass_one": 42,
+   "H1": true,
+   "H2": true,
+   "H3": null,
+   "states": [
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": [
+      {
+       "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        0,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        0,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 1.0
+      }
+     ]
+    },
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l1_mass": 0.9757155247181268,
+     "p_current_from_11110": 0.027999999999999803,
+     "mass_is_one": false,
+     "p_is_zero": false,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      2,
+      1
+     ],
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l1_mass": 0.8901322482197354,
+     "p_current_from_11110": 0.9720000000000002,
+     "mass_is_one": false,
+     "p_is_zero": false,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": [
+      {
+       "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        0,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        0,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 1.0
+      }
+     ]
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l1_mass": 0.8058739255014324,
+     "p_current_from_11110": 0.2709999999999999,
+     "mass_is_one": false,
+     "p_is_zero": false,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      1
+     ],
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l1_mass": 0.9152719665271967,
+     "p_current_from_11110": 0.7290000000000001,
+     "mass_is_one": false,
+     "p_is_zero": false,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": [
+      {
+       "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        0,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        0,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        0,
+        1,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        0,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        0,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        0,
+        1,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        1,
+        0,
+        0
+       ],
+       "p_L_next": 0.0
+      },
+      {
+       "state": [
+        1,
+        1,
+        1,
+        1,
+        0
+       ],
+       "p_L_next": 1.0
+      }
+     ]
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "l1_mass": 1.0,
+     "p_current_from_11110": 0.0,
+     "mass_is_one": true,
+     "p_is_zero": true,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l1_mass": 0.9431984908824147,
+     "p_current_from_11110": 0.2709999999999999,
+     "mass_is_one": false,
+     "p_is_zero": false,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    },
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l1_mass": 0.8605851979345954,
+     "p_current_from_11110": 0.7290000000000001,
+     "mass_is_one": false,
+     "p_is_zero": false,
+     "iff_holds": true,
+     "l0_only_11110_turns_on": true,
+     "l0_rows": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "0.0": {
+  "states": 1454,
+  "effect_tied_states": 1454,
+  "networks_with_effect_tie": 200,
+  "effect_tied_with_phi_spread": 0,
+  "max_effect_ties": 2
+ },
+ "0.1": {
+  "states": 1600,
+  "effect_tied_states": 1600,
+  "networks_with_effect_tie": 200,
+  "effect_tied_with_phi_spread": 0,
+  "max_effect_ties": 2
+ }
+}

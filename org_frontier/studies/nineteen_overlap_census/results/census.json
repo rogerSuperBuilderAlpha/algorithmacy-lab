@@ -1,0 +1,1834 @@
+{
+  "n_overlaps": 19,
+  "n_matches": 5,
+  "n_strict_superset_misses": 13,
+  "n_other_misses": 1,
+  "c1_checksum_ok": true,
+  "n_containment": 6,
+  "n_proper_overlap": 13,
+  "c2_containment_plus_proper": 19,
+  "matches_split": {
+    "n": 5,
+    "containment": 2,
+    "proper_overlap": 3
+  },
+  "strict_superset_misses_split": {
+    "n": 13,
+    "containment": 4,
+    "proper_overlap": 9
+  },
+  "c5_other_miss_is_published_proper_overlap": true,
+  "intersection_size_distribution": {
+    "1": 5,
+    "2": 14
+  },
+  "leftover_shape_distribution": {
+    "(0, 2)": 1,
+    "(0, 3)": 5,
+    "(1, 1)": 2,
+    "(1, 2)": 7,
+    "(1, 3)": 4
+  },
+  "leftover_shape_distribution_by_verdict": {
+    "match": {
+      "(0, 2)": 1,
+      "(0, 3)": 1,
+      "(1, 1)": 1,
+      "(1, 2)": 2
+    },
+    "strict_superset_miss": {
+      "(0, 3)": 4,
+      "(1, 1)": 1,
+      "(1, 2)": 4,
+      "(1, 3)": 4
+    },
+    "other_miss": {
+      "(1, 2)": 1
+    }
+  },
+  "mediator_on_count": 11,
+  "mediator_on_by_verdict": {
+    "match": 1,
+    "match_n": 5,
+    "strict_superset_miss": 9,
+    "strict_superset_miss_n": 13,
+    "other_miss": 1,
+    "other_miss_n": 1
+  },
+  "all_matches_share_one_leftover_shape": false,
+  "match_leftover_shapes": [
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "all_strict_superset_misses_share_one_leftover_shape": false,
+  "strict_superset_miss_leftover_shapes": [
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "cases": [
+    {
+      "study": "exclusive_set_one_sided",
+      "family": "five-party-seed0",
+      "m": 1791337568,
+      "state": 63,
+      "mediator_on": true,
+      "plus_union": [
+        1,
+        3
+      ],
+      "minus_union": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "plus_size": 2,
+      "minus_size": 4,
+      "intersection_size": 1,
+      "leftover_plus": 1,
+      "leftover_minus": 3,
+      "leftover_shape": [
+        1,
+        3
+      ],
+      "containment": false,
+      "proper_overlap": true,
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "n_extras": 2,
+      "n_dropped": 0,
+      "extras": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dropped": [],
+      "verdict": "strict-superset-miss"
+    },
+    {
+      "study": "exclusive_set_one_sided",
+      "family": "five-party-seed0",
+      "m": 1793699015,
+      "state": 31,
+      "mediator_on": false,
+      "plus_union": [
+        0,
+        1,
+        4
+      ],
+      "minus_union": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "plus_size": 3,
+      "minus_size": 4,
+      "intersection_size": 2,
+      "leftover_plus": 1,
+      "leftover_minus": 2,
+      "leftover_shape": [
+        1,
+        2
+      ],
+      "containment": false,
+      "proper_overlap": true,
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "n_extras": 0,
+      "n_dropped": 0,
+      "extras": [],
+      "dropped": [],
+      "verdict": "match"
+    },
+    {
+      "study": "exclusive_set_one_sided",
+      "family": "five-party-seed0",
+      "m": 1822791274,
+      "state": 63,
+      "mediator_on": true,
+      "plus_union": [
+        1,
+        2,
+        3
+      ],
+      "minus_union": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "plus_size": 3,
+      "minus_size": 4,
+      "intersection_size": 2,
+      "leftover_plus": 1,
+      "leftover_minus": 2,
+      "leftover_shape": [
+        1,
+        2
+      ],
+      "containment": false,
+      "proper_overlap": true,
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "n_extras": 0,
+      "n_dropped": 0,
+      "extras": [],
+      "dropped": [],
+      "verdict": "match"
+    },
+    {
+      "study": "exclusive_set_one_sided",
+      "family": "five-party-seed0",
+      "m": 2046290323,
+      "state": 31,
+      "mediator_on": false,
+      "plus_union": [
+        0,
+        2,
+        3
+      ],
+      "minus_union": [
+        0,
+        1,
+        3
+      ],
+      "plus_size": 3,
+      "minus_size": 3,
+      "intersection_size": 2,
+      "leftover_plus": 1,
+      "leftover_minus": 1,
+      "leftover_shape": [
+        1,
+        1
+      ],
+      "containment": false,
+      "proper_overlap": true,
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "n_extras": 0,
+      "n_dropped": 0,
+      "extras": [],
+      "dropped": [],
+      "verdict": "match"
+    },
+    {
+      "study": "exclusive_set_one_sided",
+      "family": "five-party-seed0",
+      "m": 2091239837,
+      "state": 31,
+      "mediator_on": false,
+      "plus_union": [
+        1,
+        3
+      ],
+      "minus_union": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "plus_size": 2,
+      "minus_size": 5,
+      "intersection_size": 2,
+      "leftover_plus": 0,
+      "leftover_minus": 3,
+      "leftover_shape": [
+        0,
+        3
+      ],
+      "containment": true,
+      "proper_overlap": false,
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "n_extras": 1,
+      "n_dropped": 0,
+      "extras": [
+        [
+          3,
+          4
+        ]
+      ],
+      "dropped": [],
+      "verdict": "strict-superset-miss"
+    },
+    {
+      "study": "exclusive_set_one_sided",
+      "family": "five-party-seed0",
+      "m": 2420385866,
+      "state": 63,
+      "mediator_on": true,
+      "plus_union": [
+        2,
+        3,
+        4
+      ],
+      "minus_union": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "plus_size": 3,
+      "minus_size": 4,
+      "intersection_size": 2,
+      "leftover_plus": 1,
+      "leftover_minus": 2,
+      "leftover_shape": [
+        1,
+        2
+      ],
+      "containment": false,
+      "proper_overlap": true,
+      "actual": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "n_extras": 2,
+      "n_dropped": 0,
+      "extras": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "dropped": [],
+      "verdict": "strict-superset-miss"
+    },
+    {
+      "study": "exclusive_set_one_sided",
+      "family": "five-party-seed0",
+      "m": 2468945839,
+      "state": 31,
+      "mediator_on": false,
+      "plus_union": [
+        0,
+        4
+      ],
+      "minus_union": [
+        1,
+        2,
+        4
+      ],
+      "plus_size": 2,
+      "minus_size": 3,
+      "intersection_size": 1,
+      "leftover_plus": 1,
+      "leftover_minus": 2,
+      "leftover_shape": [
+        1,
+        2
+      ],
+      "containment": false,
+      "proper_overlap": true,
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "n_extras": 2,
+      "n_dropped": 0,
+      "extras": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "dropped": [],
+      "verdict": "strict-superset-miss"
+    },
+    {
+      "study": "exclusive_set_one_sided",
+      "family": "five-party-seed0",
+      "m": 2505670391,
+      "state": 31,
+      "mediator_on": false,
+      "plus_union": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "minus_union": [
+        0,
+        4
+      ],
+      "plus_size": 4,
+      "minus_size": 2,
+      "intersection_size": 2,
+      "leftover_plus": 2,
+      "leftover_minus": 0,
+      "leftover_shape": [
+        0,
+        2
+      ],
+      "containment": true,
+      "proper_overlap": false,
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "n_extras": 0,
+      "n_dropped": 0,
+      "extras": [],
+      "dropped": [],
+      "verdict": "match"
+    },
+    {
+      "study": "three_group_fresh_overlaps",
+      "family": "five-party-seed1",
+      "m": 1753521664,
+      "state": 63,
+      "mediator_on": true,
+      "plus_union": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "minus_union": [
+        0,
+        1,
+        3
+      ],
+      "plus_size": 4,
+      "minus_size": 3,
+      "intersection_size": 2,
+      "leftover_plus": 2,
+      "leftover_minus": 1,
+      "leftover_shape": [
+        1,
+        2
+      ],
+      "containment": false,
+      "proper_overlap": true,
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "n_extras": 4,
+      "n_dropped": 1,
+      "extras": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "dropped": [
+        [
+          1,
+          3
+        ]
+      ],
+      "verdict": "other-miss"
+    },
+    {
+      "study": "three_group_fresh_overlaps",
+      "family": "five-party-seed1",
+      "m": 1790573511,
+      "state": 31,
+      "mediator_on": false,
+      "plus_union": [
+        0,
+        1,
+        4
+      ],
+      "minus_union": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "plus_size": 3,
+      "minus_size": 4,
+      "intersection_size": 2,
+      "leftover_plus": 1,
+      "leftover_minus": 2,
+      "leftover_shape": [
+        1,
+        2
+      ],
+      "containment": false,
+      "proper_overlap": true,
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "n_extras": 2,
+      "n_dropped": 0,
+      "extras": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "dropped": [],
+      "verdict": "strict-superset-miss"
+    },
+    {
+      "study": "three_group_fresh_overlaps",
+      "family": "five-party-seed1",
+      "m": 1855881964,
+      "state": 63,
+      "mediator_on": true,
+      "plus_union": [
+        2,
+        4
+      ],
+      "minus_union": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "plus_size": 2,
+      "minus_size": 5,
+      "intersection_size": 2,
+      "leftover_plus": 0,
+      "leftover_minus": 3,
+      "leftover_shape": [
+        0,
+        3
+      ],
+      "containment": true,
+      "proper_overlap": false,
+      "actual": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "n_extras": 2,
+      "n_dropped": 0,
+      "extras": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "dropped": [],
+      "verdict": "strict-superset-miss"
+    },
+    {
+      "study": "three_group_fresh_overlaps",
+      "family": "five-party-seed1",
+      "m": 2022935618,
+      "state": 63,
+      "mediator_on": true,
+      "plus_union": [
+        1,
+        2
+      ],
+      "minus_union": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "plus_size": 2,
+      "minus_size": 4,
+      "intersection_size": 1,
+      "leftover_plus": 1,
+      "leftover_minus": 3,
+      "leftover_shape": [
+        1,
+        3
+      ],
+      "containment": false,
+      "proper_overlap": true,
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "n_extras": 2,
+      "n_dropped": 0,
+      "extras": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dropped": [],
+      "verdict": "strict-superset-miss"
+    },
+    {
+      "study": "three_group_fresh_overlaps",
+      "family": "five-party-seed1",
+      "m": 2028389108,
+      "state": 63,
+      "mediator_on": true,
+      "plus_union": [
+        0,
+        3
+      ],
+      "minus_union": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "plus_size": 2,
+      "minus_size": 4,
+      "intersection_size": 1,
+      "leftover_plus": 1,
+      "leftover_minus": 3,
+      "leftover_shape": [
+        1,
+        3
+      ],
+      "containment": false,
+      "proper_overlap": true,
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "n_extras": 2,
+      "n_dropped": 0,
+      "extras": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "dropped": [],
+      "verdict": "strict-superset-miss"
+    },
+    {
+      "study": "three_group_fresh_overlaps",
+      "family": "five-party-seed1",
+      "m": 2030031488,
+      "state": 63,
+      "mediator_on": true,
+      "plus_union": [
+        0,
+        3
+      ],
+      "minus_union": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "plus_size": 2,
+      "minus_size": 5,
+      "intersection_size": 2,
+      "leftover_plus": 0,
+      "leftover_minus": 3,
+      "leftover_shape": [
+        0,
+        3
+      ],
+      "containment": true,
+      "proper_overlap": false,
+      "actual": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "n_extras": 1,
+      "n_dropped": 0,
+      "extras": [
+        [
+          0,
+          1
+        ]
+      ],
+      "dropped": [],
+      "verdict": "strict-superset-miss"
+    },
+    {
+      "study": "three_group_fresh_overlaps",
+      "family": "five-party-seed1",
+      "m": 2123348391,
+      "state": 31,
+      "mediator_on": false,
+      "plus_union": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "minus_union": [
+        1,
+        2,
+        3
+      ],
+      "plus_size": 4,
+      "minus_size": 3,
+      "intersection_size": 2,
+      "leftover_plus": 2,
+      "leftover_minus": 1,
+      "leftover_shape": [
+        1,
+        2
+      ],
+      "containment": false,
+      "proper_overlap": true,
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "n_extras": 1,
+      "n_dropped": 0,
+      "extras": [
+        [
+          3,
+          4
+        ]
+      ],
+      "dropped": [],
+      "verdict": "strict-superset-miss"
+    },
+    {
+      "study": "three_group_fresh_overlaps",
+      "family": "five-party-seed1",
+      "m": 2216194758,
+      "state": 63,
+      "mediator_on": true,
+      "plus_union": [
+        2,
+        4
+      ],
+      "minus_union": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "plus_size": 2,
+      "minus_size": 4,
+      "intersection_size": 1,
+      "leftover_plus": 1,
+      "leftover_minus": 3,
+      "leftover_shape": [
+        1,
+        3
+      ],
+      "containment": false,
+      "proper_overlap": true,
+      "actual": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "n_extras": 2,
+      "n_dropped": 0,
+      "extras": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "dropped": [],
+      "verdict": "strict-superset-miss"
+    },
+    {
+      "study": "three_group_fresh_overlaps",
+      "family": "five-party-seed1",
+      "m": 2234255064,
+      "state": 63,
+      "mediator_on": true,
+      "plus_union": [
+        0,
+        3
+      ],
+      "minus_union": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "plus_size": 2,
+      "minus_size": 5,
+      "intersection_size": 2,
+      "leftover_plus": 0,
+      "leftover_minus": 3,
+      "leftover_shape": [
+        0,
+        3
+      ],
+      "containment": true,
+      "proper_overlap": false,
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "n_extras": 1,
+      "n_dropped": 0,
+      "extras": [
+        [
+          3,
+          4
+        ]
+      ],
+      "dropped": [],
+      "verdict": "strict-superset-miss"
+    },
+    {
+      "study": "three_group_fresh_overlaps",
+      "family": "five-party-seed1",
+      "m": 2254909335,
+      "state": 31,
+      "mediator_on": false,
+      "plus_union": [
+        0,
+        2
+      ],
+      "minus_union": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "plus_size": 2,
+      "minus_size": 5,
+      "intersection_size": 2,
+      "leftover_plus": 0,
+      "leftover_minus": 3,
+      "leftover_shape": [
+        0,
+        3
+      ],
+      "containment": true,
+      "proper_overlap": false,
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "n_extras": 0,
+      "n_dropped": 0,
+      "extras": [],
+      "dropped": [],
+      "verdict": "match"
+    },
+    {
+      "study": "three_group_four_party",
+      "family": "four-party-seed0",
+      "m": 1113356928,
+      "state": 31,
+      "mediator_on": true,
+      "plus_union": [
+        0,
+        1,
+        2
+      ],
+      "minus_union": [
+        0,
+        2,
+        3
+      ],
+      "plus_size": 3,
+      "minus_size": 3,
+      "intersection_size": 2,
+      "leftover_plus": 1,
+      "leftover_minus": 1,
+      "leftover_shape": [
+        1,
+        1
+      ],
+      "containment": false,
+      "proper_overlap": true,
+      "actual": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "predicted": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "n_extras": 2,
+      "n_dropped": 0,
+      "extras": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "dropped": [],
+      "verdict": "strict-superset-miss"
+    }
+  ]
+}
