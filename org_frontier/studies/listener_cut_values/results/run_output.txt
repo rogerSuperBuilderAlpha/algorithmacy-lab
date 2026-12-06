@@ -1,0 +1,12 @@
+C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS
+Sa E1: inputs: n=1 raw=[2.0] cause=[2.0] effect=[2.0]; outputs: n=1 raw=[1.0] cause=[1.0] effect=[1.0]; outputsinputs: n=1 raw=[3.0] cause=[3.0] effect=[3.0]
+Sa E2: inputs: n=1 raw=[0.415037] cause=[0.415037] effect=[0.415037]; outputs: n=1 raw=[1.0] cause=[1.0] effect=[1.0]; outputsinputs: n=1 raw=[1.415037] cause=[1.415037] effect=[1.415037]
+Sa E3: inputs: n=1 raw=[1.0] cause=[1.0] effect=[1.0]; outputs: n=1 raw=[1.0] cause=[1.0] effect=[1.0]; outputsinputs: n=1 raw=[2.0] cause=[2.0] effect=[2.0]
+Sb E1: inputs: n=1 raw=[0.192645] cause=[0.192645] effect=[0.192645]; outputs: n=1 raw=[1.0] cause=[1.0] effect=[1.0]; outputsinputs: n=1 raw=[1.192645] cause=[1.192645] effect=[1.192645]
+Sb E2: inputs: n=1 raw=[2.0] cause=[2.0] effect=[2.0]; outputs: n=1 raw=[1.0] cause=[1.0] effect=[1.0]; outputsinputs: n=1 raw=[3.0] cause=[3.0] effect=[3.0]
+Sb E3: inputs: n=1 raw=[2.0] cause=[2.0] effect=[2.0]; outputs: n=1 raw=[1.0] cause=[1.0] effect=[1.0]; outputsinputs: n=1 raw=[3.0] cause=[3.0] effect=[3.0]
+Sb E4: inputs: n=1 raw=[1.0] cause=[1.0] effect=[1.0]; outputs: n=1 raw=[1.0] cause=[1.0] effect=[1.0]; outputsinputs: n=1 raw=[2.0] cause=[2.0] effect=[2.0]
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: SUPPORTED

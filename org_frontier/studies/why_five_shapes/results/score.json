@@ -1,0 +1,14 @@
+{
+ "classes": 548,
+ "states_in_scope": 864,
+ "h1_winners_eq_minimal": 864,
+ "h2_disjoint": 858,
+ "h3_edges_eq": 858,
+ "h4_always_true_classes": 336,
+ "h4_all_bind": 336,
+ "h5_sensitive_classes": 78,
+ "h5_has_both_sides": 78,
+ "h6_neither_classes": 134,
+ "h6_never_bind": 134,
+ "seconds": 0.88
+}
