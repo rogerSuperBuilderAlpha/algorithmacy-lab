@@ -1,9 +1,9 @@
 ---
 key: thomas1981illusion
-apa: "Thomas, F., & Johnston, O. (1981). *Disney animation: The illusion of life*. Abbeville Press. [year 1981, subtitle and 1981 publisher unchecked: no record read this run shows them; the records read tie Abbeville only to 1987 and 1990 editions]"
+apa: "Thomas, F., & Johnston, O. (1981). *Disney animation: The illusion of life*. Abbeville Press."
 authors: "Thomas, Frank; Johnston, Ollie"
 year: 1981
-title: "Disney Animation [subtitle 'The Illusion of Life' unchecked]"
+title: "Disney Animation: The Illusion of Life"
 venue: ""
 volume: ""
 issue: ""
@@ -55,3 +55,7 @@ None.
 - Checked: 0/0 loci (None, correct for metadata); the Open Library search JSON holds exactly the three hits the card lists (OL34586365W Abbeville 1990, OL31195516W Abbeville 1987, OL7810929M BDD 1989), each crediting Frank Thomas and Ollie Johnston, none with 1981 or the subtitle; sha256 recomputed and matches; the 1981 year, subtitle and publisher are marked unchecked in the APA string, title and Caution, which is right; metadata depth honest; the c8 use is stated as resting on an unread book.
 - Changed: nothing.
 - For the author: the citation year 1981 and the subtitle "The Illusion of Life" have no record behind them in this run (OL2924612W, named in DECISIONS, is not in the folder). Supply the 1981 Abbeville edition or the chapter on the principles (BROWSER_LIST row 24), or accept the entry as marked.
+
+## Metadata note (run 7, S8, lead, 2026-12-04)
+
+Title, subtitle, publisher (Abbeville Press) and year (1981) confirmed against Open Library edition record OL4266737M (fetched 2026-12-04; ISBN 0896592324, 0896592332). The book itself is not held; ruling D5 stands.
