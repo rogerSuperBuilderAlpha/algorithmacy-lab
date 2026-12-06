@@ -93,3 +93,32 @@ saved query files.
 | *Organization Science* (1047-7039) | every item published in September or October 1998 | 14 |
 | *Organization Studies* (0170-8406) | "improvisation", 1999 to 2006 | 2 |
 | *Organization Studies* (0170-8406) | "metaphor theatre lessons organizations", 1999 to 2006 | 51; I read the first 12 |
+
+## Second skim round (6 Dec)
+
+Roger asked for the rest of the papers to be scanned. That instruction replaced the spec's cap of 12 on the
+skim. No new search was run; this round fetched and read papers already in the ledger.
+
+- **Pool.** The 28 papers round one left unread: 23 reserves and 5 held for want of a copy.
+- **Scripted fetch.** `tools/fetch_ms.py` looked for an open copy of each of the 23 reserves. It found one:
+  the arXiv preprint of L62. For 16 it found no candidate. For six it found an address and was refused: five
+  at PubMed Central, which returned a web page in place of the PDF, and one at a university repository
+  (403). A second try at the five through Europe PMC was refused as well. Every attempt is a row in
+  `FETCH_LOG.tsv`.
+- **Browser fetch.** Through Chrome, with the Bentley proxy for publishers (R38): three papers from
+  publishers (L06, L23, L37); six free or open copies from PubMed Central, which opens normally in the
+  browser (L02, L05, L07, L25, L40, and L26, which was held in round one); and the publisher's version of
+  L15 from the University of Michigan's repository. I accepted no terms page, passed no bot check and
+  approved no browser prompt.
+- **Library copies.** L16 and L42 are sources in the DXD library; I copied their PDFs from its local store.
+- **Not obtained: 15.** The reason for each is in its `LEDGER.tsv` row and in `STRUCTURES.md`.
+- **Client name.** The library's fetch tool sends a client name that names this project, and round one's
+  fetches went out with it. `tools/fetch_ms.py` now replaces it with a generic name.
+- **Skim.** Four readers wrote one note for each of the 13 papers, on round one's template plus a section on
+  what each section does. All 13 notes pass `tools/qc.py`.
+- **Scores.** By hand. Seven papers fail the length gate. Six were scored: 17, 16, 15, 14, 13 and 13.
+- **Full reads.** I read L42 and L06 in full and added a section to each note.
+- **Lookups.** Crossref by DOI, for the 13 obtained papers (type, pages, update notices) and for the 15 not
+  obtained (authors, year, pages). They sought no new candidate, so they are not in
+  `SEARCH_LOG_queries.tsv`.
+- **Outputs.** `STRUCTURES.md` (new); `SHORTLIST.md`, `LEDGER.tsv` and `STATE.md` (updated).

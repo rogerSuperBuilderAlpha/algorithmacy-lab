@@ -1,8 +1,14 @@
 # Shortlist: a model paper for the kind of argument R34 makes
 
-Run `dxda-model-2026-12`, 6 Dec 2026. Written by hand by Claude (Fable 5.2), who read all six papers below
-in full. The spec is `SPEC.md`; every paper's row is in `LEDGER.tsv`; the reading notes are in `reads/`.
-Roger picks. This file proposes no outline and writes no prose for the paper.
+Run `dxda-model-2026-12`, 6 Dec 2026. Written by hand by Claude (Fable 5.2), who read all eight papers
+scored below in full. The spec is `SPEC.md`; every paper's row is in `LEDGER.tsv`; the reading notes are in
+`reads/`. Roger picks. This file proposes no outline and writes no prose for the paper.
+
+**Updated the same day after a second skim round.** Roger asked for the rest of the papers to be scanned,
+which replaced the spec's cap of 12 on the skim. I obtained 13 of the 28 papers the first round left unread,
+four readers skimmed them, and I read two of them in full. The top three did not change; both alternates
+did. `STRUCTURES.md` compares how all 25 skimmed papers are built and gives the scores of all 17 that were
+scored.
 
 ## Result
 
@@ -11,30 +17,44 @@ Roger picks. This file proposes no outline and writes no prose for the paper.
 | 1 | Vera and Crossan 2004, *Organization Studies* 25(5) | improvised theatre → organizations | 19 | 466 | about 8,700 |
 | 2 | Kamoche and Cunha 2001, *Organization Studies* 22(5) | jazz → new product development | 19 | 489 | about 11,600 |
 | 3 | Barrett 1998, *Organization Science* 9(5) | jazz → organizational learning | 18 | 821 | about 13,350 |
-| Alternate | Singh and Sonnenburg 2012, *Journal of Interactive Marketing* 26(4) | improvised theatre → brands in social media | 16 | 668 | about 5,160 |
-| Alternate | Sawyer 2004, *Educational Researcher* 33(2) | improvised theatre → teaching | 16 | 993 | about 7,150 |
+| Alternate | Chang and Ungar 1993, *Proceedings of UIST '93* | cartoon animation → the user interface | 17 | 234 | about 5,900 |
+| Alternate | Weick 1998, *Organization Science* 9(5) | jazz → organizational analysis | 16 | 1,516 | about 9,590 |
 
 The first three clear the bar the spec set: 15 or more, with the three required moves (source craft,
-strategies, transfer) each made in the open. The two alternates do not: each scores 1 on at least one
-required move.
+strategies, transfer) each made in the open. Chang and Ungar clear it too. They rank fourth because the paper
+is carded in the DXD library and so scores 0 on distance. Weick does not clear it: the essay scores 1 on
+source craft.
 
-Three things about this result should weigh on the choice.
+Both alternates are new in the second round. Singh and Sonnenburg (2012) and Sawyer (2004), the alternates
+of the first round, also score 16. The spec breaks the tie by citations a year, and Weick leads on that.
 
-1. **All five draw on improvisation, and all were published between 1998 and 2012.** The search covered 63
-   papers from many crafts (aviation, architecture, stage magic, sport, poetry, board games, apprenticeship).
-   Among the papers I could get, the ones that name a set of practitioners' principles and carry each across
-   were the improvisation papers. I could not fetch five papers from other crafts (listed below), and I never
-   skimmed 21 screened papers, because the spec capped the skim at 12.
-2. **Ranks 1 and 3 are the two positive controls I named in the plan.** The search confirmed them; it did not
-   discover them. Rank 2 came through two channels: the finding aids, and the works that cite or are cited by
-   those controls. No paper from outside this family scored above 15.
-3. **None of the three matches our length.** Only Vera and Crossan fits under the 10,000 words TIES allows,
-   and all three are longer than the 5,000 to 6,000 words of the course paper.
+Four things about this result should weigh on the choice.
+
+1. **Four of the five draw on improvisation, and the fifth comes from our own field.** All five were
+   published between 1993 and 2004. The search covered 63 papers from many crafts (aviation, architecture,
+   stage magic, sport, poetry, board games, apprenticeship). Among the papers I could get from outside our
+   field, the ones that name a set of practitioners' principles and carry each across were the improvisation
+   papers. I skimmed 25 of the 40 papers that passed the screen; the other 15 were out of reach.
+2. **Three of the five were controls I named in the plan** (ranks 1 and 3, and Chang and Ungar, which the
+   plan marked as already in our library). The search confirmed them; it did not discover them. Rank 2 came
+   through two channels: the finding aids, and the works that cite or are cited by those controls. Outside
+   improvisation and outside our own field, no paper scored above 15.
+3. **None of the three ranked papers matches our length.** Only Vera and Crossan fits under the 10,000 words
+   TIES allows, and all three are longer than the 5,000 to 6,000 words of the course paper. Chang and Ungar,
+   at about 5,900 words, is the only bar-clearing paper near the course paper's length.
+4. **Seven of the 13 papers skimmed in the second round are under 5,000 words.** Five of the seven carry
+   another industry's practice to health care.
 
 **My recommendation:** Vera and Crossan (2004) as the model. It has the plainest prose of the three, it rests
 on practitioners' own books as R34 does, and it states both where the analogy stops and what is untested. It
 carries only four techniques, in prose, and that form will not hold ten strategies. For those, borrow Kamoche
 and Cunha's two tables: the strategies in groups, then each paired with its counterpart.
+
+**What the second round adds:** read Chang and Ungar (1993) beside Vera and Crossan for the strategies
+section. It announces three groups, pairs every principle with its use in one table, gives the reason for
+its craft a section, and gives the limit of the transfer a section. It should not be the only model: it is a
+source this paper cites, so sentences rebuilt on it would sit close to its own. `STRUCTURES.md` sets the two
+side by side under "Which one to explore".
 
 ## Scores
 
@@ -46,14 +66,19 @@ score is in the move map of the paper's note.
 | Vera and Crossan 2004 | 2 | 1 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 19 |
 | Kamoche and Cunha 2001 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 2 | 19 |
 | Barrett 1998 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 1 | 2 | 2 | 18 |
+| Chang and Ungar 1993 | 2 | 1 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 0 | 17 |
+| Weick 1998 | 2 | 1 | 1 | 2 | 2 | 2 | 2 | 1 | 1 | 2 | 16 |
 | Singh and Sonnenburg 2012 | 2 | 2 | 2 | 1 | 2 | 1 | 2 | 1 | 1 | 2 | 16 |
 | Sawyer 2004 | 2 | 2 | 1 | 1 | 1 | 2 | 2 | 2 | 1 | 2 | 16 |
 | Hatch 1999 (nearest miss) | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 1 | 2 | 15 |
 
 - **Ties.** The spec breaks a tie by citations a year. Vera and Crossan: 466 over 22 years, 21.2 a year.
-  Kamoche and Cunha: 489 over 25 years, 19.6. Singh and Sonnenburg: 47.7; Sawyer: 45.1.
+  Kamoche and Cunha: 489 over 25 years, 19.6. Weick: 1,516 over 28 years, 54.1. Singh and Sonnenburg: 47.7.
+  Sawyer: 45.1.
 - **Two scores changed after the full read.** Kamoche and Cunha's prose went from 2 to 1, and Hatch's
-  skeleton from 2 to 1. The other skim scores stood.
+  skeleton from 2 to 1. The other skim scores stood, Weick's among them. I scored Chang and Ungar once,
+  after the full read.
+- **The nine papers scored from a skim only** are in `STRUCTURES.md`. None scores above 15.
 
 **Where each required and wanted move is made, in the three ranked papers** (printed pages):
 
@@ -177,14 +202,37 @@ organizational learning. *Organization Science*, 9(5), 605–622. DOI 10.1287/or
   - Crossan (1998), Improvisation in action, 9(5), 593–599, 10.1287/orsc.9.5.593.
   - Mirvis (1998), Variations on a theme—Practice improvisation, 9(5), 586–592, 10.1287/orsc.9.5.586.
 
-## The two alternates and the nearest miss
+## The two alternates, the two they displaced, and the nearest miss
 
-- **Singh and Sonnenburg (2012).** Brand performances in social media. *Journal of Interactive Marketing*,
+- **Chang and Ungar (1993), alternate.** Animation: from cartoons to the user interface. *Proceedings of the
+  6th annual ACM symposium on User interface software and technology* (UIST '93), 45–55. DOI
+  10.1145/168642.168647. Note: `reads/chang1993animation.md`. Crossref records it as a proceedings article
+  with no update notice.
+  - *What it gives us.* The structure nearest to R34's. Principles in three groups, each given first in
+    the craft and then in the interface (pp. 46–51). One table that pairs every principle's examples in
+    both (p. 52). A section on why this craft and not strictly realistic animation (pp. 52–53). A section
+    on where the transfer stops and what is not carried (p. 53). About 5,900 words.
+  - *What it cannot supply.* Distance: it is carded in the DXD library and cited in `OUTLINE_v3.md`, so R34
+    has to cite it and say what R34 adds. Practitioners' words: the craft is reported from one book.
+    Design questions: each principle becomes a technique built into one system. A conditions section. A
+    journal's form: it has a section of implementation notes.
+  - *Copy.* A scan; my text is OCR. Any sentence taken from it as a frame must be checked against the page
+    image first.
+- **Weick (1998), alternate.** Introductory essay—Improvisation as a mindset for organizational analysis.
+  *Organization Science*, 9(5), 543–555. DOI 10.1287/orsc.9.5.543. Note: `reads/weick1998introductory.md`.
+  It is in the same issue as Barrett (1998) and is headed Introductory Essay. It takes three properties of
+  improvising from musicians' accounts, turns each toward organizations inside its own section, and later
+  lists thirteen characteristics of groups that improvise well (p. 552). It has a section on limits
+  (pp. 552–553). It falls short in four ways: it gives no reason for jazz over the fourteen other
+  things it says improvisation is likened to (p. 548, my count); its three items are properties, not
+  practices; its transfer runs through many settings; and it prints no thanks to reviewers, so its peer
+  review is not attested.
+- **Singh and Sonnenburg (2012), displaced.** Brand performances in social media. *Journal of Interactive Marketing*,
   26(4), 189–197. DOI 10.1016/j.intmar.2012.04.001. Useful for two passages: one sentence on how a metaphor
   argument works, and a role map in which each seat is paired in a single paragraph (PDF pp. 6, 11). It
   falls short on strategies: its principles are textbook categories, and no practitioner speaks. My copy is
   the accepted manuscript; I could not reach the printed version, which a rebuild would need.
-- **Sawyer (2004).** Creative teaching: Collaborative discussion as disciplined improvisation. *Educational
+- **Sawyer (2004), displaced.** Creative teaching: Collaborative discussion as disciplined improvisation. *Educational
   Researcher*, 33(2), 12–20. DOI 10.3102/0013189x033002012. A model for our step 1 only: it repairs an older
   metaphor (teaching as performance) by naming a nearer one, in the plainest prose of the six. It names two
   rules of the craft, late (p. 18 of a body that ends on p. 19), and transfers by setting transcripts side by
@@ -196,8 +244,9 @@ organizational learning. *Organization Science*, 9(5), 605–622. DOI 10.1287/or
 
 ## Outside improvisation
 
-These are the best of the skimmed papers from other crafts. I scored them from the readers' notes and did
-not read them in full.
+These are the skimmed papers from other crafts that passed the length gate, apart from Chang and Ungar. I
+scored them from the readers' notes and did not read them in full. The last four rows are from the second
+round.
 
 | Paper | Craft → field | Skim score | Why it falls short |
 |---|---|---|---|
@@ -206,6 +255,13 @@ not read them in full.
 | Zagal, Rick and Hsi 2006, *Simulation & Gaming* 37(1), 24–40 | board games → computer games | 15 | Lessons from the authors' own play of one game; the two fields are close |
 | Dorst 2015, *She Ji* 1(1), 22–33 | design practice → other professions | 14 | A nine-step model from the author's own work, shown on one case |
 | Cahnmann 2003, *Educational Researcher* 32(3), 29–36 | poetry → research writing | 14 | Printed under Research News and Comment; reframe and conditions thin |
+| Hudson 2003, *Quality and Safety in Health Care* 12(suppl 1), i7–i12 | aviation, oil and gas → health care | 15 | Three quarters of the body describes the source industries; the transfer is one section of about 700 words |
+| Tremmel 1993, *Harvard Educational Review* 63(4), 434–459 (Crossref; the text ends on p. 458) | Zen practice → reflective teaching | 14 | One practice carried, not a set; the teaching ways come from the author's own classes |
+| Burke and colleagues 2004, *Quality and Safety in Health Care* 13(suppl 1), i96–i104 | military and aviation team training → medical teams | 13 | Ten guidelines in three themes, from published studies; no account of the craft; no practitioner speaks |
+| Lasseter 1987, *ACM SIGGRAPH Computer Graphics* 21(4), 35–44 | hand-drawn animation → 3D computer animation | 13 | Carded in the DXD library (distance 0); gives no reason for the craft against its neighbours; nothing on what is untested |
+
+Eight skimmed papers were under 5,000 words and were not scored: seven in the second round and one in the
+first. `STRUCTURES.md` lists them with their lengths.
 
 ## The funnel
 
@@ -220,6 +276,14 @@ not read them in full.
 | Scored | 11 |
 | Read in full by the lead | 6 |
 | Shortlisted | 3 ranked, 2 alternates |
+| **Second round.** Left unread by the first: reserves and held papers | 28 |
+| Copies obtained | 13 |
+| Skimmed by four more readers | 13 |
+| Out at the skim (under 5,000 words) | 7 |
+| Scored | 6 |
+| Read in full by the lead | 2 |
+| **Both rounds.** Skimmed; out on length; scored; read in full | 25; 8; 17; 8 |
+| Shortlisted after both rounds | 3 ranked (unchanged), 2 alternates (both new) |
 
 **Recall test.** The blind searchers returned 3 of the 5 test controls. After the one revision the spec
 allows, 5 of 5 came back; I wrote that revision knowing the misses, so it is not a blind figure
@@ -227,35 +291,50 @@ allows, 5 of 5 came back; I wrote that revision knowing the misses, so it is not
 
 ## Papers I could not get
 
-| Paper | Craft → field | Why |
-|---|---|---|
-| Zachman 1987, *IBM Systems Journal*, 10.1147/sj.263.0276 | architecture → information systems | No Bentley licence at IEEE Xplore |
-| Collins and colleagues 1988, *Thinking*, 10.5840/thinking19888129 | apprenticeship → teaching | Purchase page; also a reprint whose standing I doubt |
-| Burke and colleagues 2004, *Quality and Safety in Health Care*, 10.1136/qshc.2004.009829 | aviation and military teams → medical teams | Bot checks at the open copy and at the publisher; I do not pass those |
-| Macknik and colleagues 2008, *Nature Reviews Neuroscience*, 10.1038/nrn2473 | stage magic → attention research | No Bentley licence |
-| Katz 2001, *Academy of Management Perspectives* (the record's name for the journal), 10.5465/ame.2001.5229533 | sport → workplace teams | Publisher not in the proxy; JSTOR copy sits behind a terms page that only Roger can accept |
-| Two reserves tried as substitutes: 10.3102/0013189x024005005 and 10.1002/jhm.68 | health professions → assessment; car making → hospitals | Restricted at the publisher; no licence for that year |
+Fifteen, after both rounds. The table, with the reason for each and what would release it, is in
+`STRUCTURES.md` under "Still out of reach".
+
+- **By Roger's hand:** Katz 2001 and Roberts and Bea 2001 (a JSTOR terms page stands before Katz, and only
+  Roger can accept it); Klein and colleagues 2004, Kornfeld and Hewitt 1981, and Mendonça and Wallace 2007
+  (IEEE Xplore shows the automated tab an error page); Solnet and colleagues 2019 (Emerald, the same).
+- **By interlibrary loan:** Crossan 1998; Kamoche, Cunha and Cunha 2003; Eisenberg 1990; Kuhn and colleagues
+  2008; Sawyer and Deering 2013; Macknik and colleagues 2008; Zachman 1987; Collins and colleagues 1988;
+  Swanson and colleagues 1995.
+- **Obtained in the second round, after failing in the first:** Burke and colleagues 2004 (the open copy at
+  PubMed Central opened in the browser, without a bot check this time) and Kim and colleagues 2006 (the
+  publisher's version, from the University of Michigan's repository).
 
 ## Limits
 
-- **One family.** The result says the improvisation papers are the best models I could get. It does not say
-  no better model exists in another craft: five such papers were out of reach, and 21 screened papers were
-  not skimmed.
+- **One family, plus our own field.** The result says the improvisation papers are the best models I could
+  get from outside our field. It does not say no better model exists in another craft: fifteen papers stayed
+  out of reach.
 - **Index, not full text.** The search ran on titles, abstracts and reference lists. A paper that makes this
   argument without saying so in its title or abstract would be missed.
 - **OpenAlex stopped early.** Its free daily budget ran out during wave 1, so wave 1b searched Crossref,
   which cannot filter on citations.
-- **Two scans.** Kamoche and Cunha (2001) and Hatch (1999) were read from OCR text.
-- **Scores are one reader's.** I scored alone. The skim notes were written by four subagents; every
-  quotation in all twelve notes passes the checker against the local text.
+- **Five scans.** Kamoche and Cunha (2001), Hatch (1999), Chang and Ungar (1993), Lasseter (1987) and Tremmel
+  (1993) were read from OCR text.
+- **One preprint.** Sellen and Horvitz (2024) was read as the arXiv version, and its length was judged on
+  that.
+- **Scores are one reader's.** I scored alone. The skim notes were written by eight subagents over the two
+  rounds; every quotation in all 25 notes passes the checker against the local text.
+- **Nine scores rest on a skim.** I did not read those papers in full. None of the nine is on the shortlist.
 
 ## Checks run
 
-- Crossref record, type and update notices for each of the 12 skimmed papers: all journal articles, none
-  retracted or corrected (6 Dec 2026).
+- Crossref record, type and update notices for each of the 25 skimmed papers: 24 journal articles and one
+  proceedings article (Chang and Ungar), none retracted or corrected (6 Dec 2026).
 - OpenAlex citation counts fetched by DOI on 6 Dec 2026.
-- Exclusion list: no author of a skimmed or held paper appears in the earlier model-choice files, and none
-  of the papers is carded in the DXD library.
-- `python3 -I tools/qc.py --all` on 6 Dec 2026, after the full reads: 12 notes, 0 quotations not found. The
-  six notes for the papers read in full match whole. Four notes for papers not on the shortlist hold partial
-  matches, where two-column text interleaves; the readers report checking those against reading-order text.
+- Exclusion list: none of the 25 DOIs is among the 50 DOIs gathered from the earlier model-choice files.
+  No author of a first-round paper appears in those files.
+- DXD library: two second-round papers are carded there, Lasseter (1987) and Chang and Ungar (1993). Both
+  score 0 on distance. None of the other 23 is carded.
+- `python3 -I -B tools/qc.py --all` on 6 Dec 2026, after the second round: 25 notes, 0 quotations not found.
+  The eight notes for the papers read in full match whole, one of them (Vera and Crossan) with one quotation
+  matched only when spaces are ignored. Six notes for papers not read in full hold partial matches, where
+  two-column text interleaves; the readers report checking those against reading-order text. The first
+  version of this file counted four such notes; the count was five then (Boland, Cahnmann, Dorst, Kapur,
+  Miller), and Sellen and Horvitz makes six.
+- Section order of the 11 second-round papers I did not read in full: each heading the readers reported
+  was found in the local text, in the reported order.

@@ -16,6 +16,9 @@ import fetch  # noqa: E402
 
 fetch.PDF_ROOT = os.path.expanduser("~/iit-playground/dxd_animation_local/pdfs/model_search")
 fetch.LOG_PATH = os.path.join(HERE, "FETCH_LOG.tsv")
+# The library tool names its project in the client string; this run sends a generic one.
+fetch.API_HEADERS["User-Agent"] = "lit-search/1.0"
+fetch.CSL_HEADERS["User-Agent"] = "lit-search/1.0"
 
 if __name__ == "__main__":
     sys.exit(fetch.main(sys.argv[1:]))
