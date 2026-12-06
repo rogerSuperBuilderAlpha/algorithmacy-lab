@@ -1,0 +1,266 @@
+[
+ {
+  "op": "AND",
+  "state": 1,
+  "k": 2,
+  "n_partitions": 22,
+  "cause_state": [
+   1,
+   1,
+   1
+  ],
+  "n_match_col": 22,
+  "n_match_row": 22,
+  "cause_selectivity": [
+   1.0
+  ],
+  "effect_selectivity": [
+   1.0
+  ],
+  "n_cause_eq_sel_log": 22,
+  "n_effect_eq_sel_log": 22
+ },
+ {
+  "op": "AND",
+  "state": 1,
+  "k": 3,
+  "n_partitions": 150,
+  "cause_state": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "n_match_col": 150,
+  "n_match_row": 150,
+  "cause_selectivity": [
+   1.0
+  ],
+  "effect_selectivity": [
+   1.0
+  ],
+  "n_cause_eq_sel_log": 150,
+  "n_effect_eq_sel_log": 150
+ },
+ {
+  "op": "AND",
+  "state": 1,
+  "k": 4,
+  "n_partitions": 1061,
+  "cause_state": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "n_match_col": 1061,
+  "n_match_row": 1061,
+  "cause_selectivity": [
+   1.0
+  ],
+  "effect_selectivity": [
+   1.0
+  ],
+  "n_cause_eq_sel_log": 1061,
+  "n_effect_eq_sel_log": 1061
+ },
+ {
+  "op": "OR",
+  "state": 0,
+  "k": 2,
+  "n_partitions": 22,
+  "cause_state": [
+   0,
+   0,
+   0
+  ],
+  "n_match_col": 22,
+  "n_match_row": 22,
+  "cause_selectivity": [
+   1.0
+  ],
+  "effect_selectivity": [
+   1.0
+  ],
+  "n_cause_eq_sel_log": 22,
+  "n_effect_eq_sel_log": 22
+ },
+ {
+  "op": "OR",
+  "state": 0,
+  "k": 3,
+  "n_partitions": 150,
+  "cause_state": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "n_match_col": 150,
+  "n_match_row": 150,
+  "cause_selectivity": [
+   1.0
+  ],
+  "effect_selectivity": [
+   1.0
+  ],
+  "n_cause_eq_sel_log": 150,
+  "n_effect_eq_sel_log": 150
+ },
+ {
+  "op": "OR",
+  "state": 0,
+  "k": 4,
+  "n_partitions": 1061,
+  "cause_state": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "n_match_col": 1061,
+  "n_match_row": 1061,
+  "cause_selectivity": [
+   1.0
+  ],
+  "effect_selectivity": [
+   1.0
+  ],
+  "n_cause_eq_sel_log": 1061,
+  "n_effect_eq_sel_log": 1061
+ },
+ {
+  "op": "AND",
+  "state": 0,
+  "k": 2,
+  "n_partitions": 22,
+  "cause_state": [
+   0,
+   0,
+   0
+  ],
+  "n_match_col": 22,
+  "n_match_row": 10,
+  "cause_selectivity": [
+   0.25
+  ],
+  "effect_selectivity": [
+   1.0
+  ],
+  "n_cause_eq_sel_log": 22,
+  "n_effect_eq_sel_log": 22
+ },
+ {
+  "op": "AND",
+  "state": 0,
+  "k": 3,
+  "n_partitions": 150,
+  "cause_state": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "n_match_col": 150,
+  "n_match_row": 74,
+  "cause_selectivity": [
+   0.090909091
+  ],
+  "effect_selectivity": [
+   1.0
+  ],
+  "n_cause_eq_sel_log": 150,
+  "n_effect_eq_sel_log": 150
+ },
+ {
+  "op": "AND",
+  "state": 0,
+  "k": 4,
+  "n_partitions": 1061,
+  "cause_state": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "n_match_col": 1061,
+  "n_match_row": 391,
+  "cause_selectivity": [
+   0.038461538
+  ],
+  "effect_selectivity": [
+   1.0
+  ],
+  "n_cause_eq_sel_log": 1061,
+  "n_effect_eq_sel_log": 1061
+ },
+ {
+  "op": "OR",
+  "state": 1,
+  "k": 2,
+  "n_partitions": 22,
+  "cause_state": [
+   1,
+   1,
+   0
+  ],
+  "n_match_col": 22,
+  "n_match_row": 6,
+  "cause_selectivity": [
+   0.25
+  ],
+  "effect_selectivity": [
+   1.0
+  ],
+  "n_cause_eq_sel_log": 22,
+  "n_effect_eq_sel_log": 22
+ },
+ {
+  "op": "OR",
+  "state": 1,
+  "k": 3,
+  "n_partitions": 150,
+  "cause_state": [
+   1,
+   1,
+   0,
+   0
+  ],
+  "n_match_col": 150,
+  "n_match_row": 30,
+  "cause_selectivity": [
+   0.090909091
+  ],
+  "effect_selectivity": [
+   1.0
+  ],
+  "n_cause_eq_sel_log": 150,
+  "n_effect_eq_sel_log": 150
+ },
+ {
+  "op": "OR",
+  "state": 1,
+  "k": 4,
+  "n_partitions": 1061,
+  "cause_state": [
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "n_match_col": 1061,
+  "n_match_row": 115,
+  "cause_selectivity": [
+   0.038461538
+  ],
+  "effect_selectivity": [
+   1.0
+  ],
+  "n_cause_eq_sel_log": 1061,
+  "n_effect_eq_sel_log": 1061
+ }
+]

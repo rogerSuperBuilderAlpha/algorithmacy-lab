@@ -1,0 +1,352 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED",
+  "H6": "SUPPORTED"
+ },
+ "system": {
+  "k": 7,
+  "n": 8,
+  "n_partitions": 13,
+  "post_hoc_by_raw_phi": {
+   "4.0": {
+    "n_matrices": 2,
+    "max_pairs": 14,
+    "n_at_max_pairs": 2,
+    "best_norm_phi": 0.2857142857142857
+   },
+   "5.0": {
+    "n_matrices": 6,
+    "max_pairs": 20,
+    "n_at_max_pairs": 2,
+    "best_norm_phi": 0.25
+   },
+   "6.0": {
+    "n_matrices": 3,
+    "max_pairs": 25,
+    "n_at_max_pairs": 1,
+    "best_norm_phi": 0.24
+   },
+   "7.0": {
+    "n_matrices": 2,
+    "max_pairs": 26,
+    "n_at_max_pairs": 1,
+    "best_norm_phi": 0.2692307692307692
+   }
+  },
+  "n_distinct_matrices": 13,
+  "n_distinct_phi": 4,
+  "min_norm_phi": 0.24,
+  "n_tied": 1,
+  "next_norm_phi": 0.25,
+  "tied_pairs": [
+   25
+  ],
+  "tied_phi": [
+   6.0
+  ],
+  "tied_kform": [
+   true
+  ],
+  "tied_row_sums": [
+   [
+    7,
+    6,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  "tied_swap_related": false,
+  "reported_in_tied": true,
+  "all_partitions": [
+   {
+    "phi": 6.0,
+    "norm_phi": 0.24,
+    "pairs": 25,
+    "row_sums": [
+     7,
+     6,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "phi": 5.0,
+    "norm_phi": 0.25,
+    "pairs": 20,
+    "row_sums": [
+     1,
+     7,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "phi": 5.0,
+    "norm_phi": 0.25,
+    "pairs": 20,
+    "row_sums": [
+     7,
+     7,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "phi": 5.0,
+    "norm_phi": 0.2631578947368421,
+    "pairs": 19,
+    "row_sums": [
+     6,
+     7,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "phi": 5.0,
+    "norm_phi": 0.2631578947368421,
+    "pairs": 19,
+    "row_sums": [
+     0,
+     7,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "phi": 5.0,
+    "norm_phi": 0.2631578947368421,
+    "pairs": 19,
+    "row_sums": [
+     7,
+     6,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "phi": 5.0,
+    "norm_phi": 0.2631578947368421,
+    "pairs": 19,
+    "row_sums": [
+     7,
+     0,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "phi": 7.0,
+    "norm_phi": 0.2692307692307693,
+    "pairs": 26,
+    "row_sums": [
+     7,
+     7,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "phi": 7.0,
+    "norm_phi": 0.28,
+    "pairs": 25,
+    "row_sums": [
+     6,
+     7,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "phi": 4.0,
+    "norm_phi": 0.2857142857142857,
+    "pairs": 14,
+    "row_sums": [
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "phi": 4.0,
+    "norm_phi": 0.2857142857142857,
+    "pairs": 14,
+    "row_sums": [
+     7,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "phi": 6.0,
+    "norm_phi": 0.30000000000000004,
+    "pairs": 20,
+    "row_sums": [
+     7,
+     7,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "phi": 6.0,
+    "norm_phi": 0.30000000000000004,
+    "pairs": 20,
+    "row_sums": [
+     7,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "tied_cms": [
+   [
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  ]
+ }
+}

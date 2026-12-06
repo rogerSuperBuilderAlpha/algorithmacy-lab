@@ -1,0 +1,3541 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "hypotheses_commit": "a2ab442add63add35f412a16599feecb9a972b37",
+ "hypotheses": {
+  "H1": "REFUTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "REFUTED",
+  "H5": "SUPPORTED"
+ },
+ "cases": [
+  {
+   "variant": "and",
+   "e": 0.0,
+   "pair": [
+    2,
+    1
+   ],
+   "n_reachable": 6,
+   "n_L1": 4,
+   "n_L0": 2,
+   "L1_all_specified_eq": false,
+   "L1_all_effect_identical": true,
+   "L1_all_fwd_identical": true,
+   "L1_all_cause_not_identical": false,
+   "L0_all_effect_not_identical": true,
+   "states": [
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": true,
+     "phi": 0.011352526476231807,
+     "is_zero": false,
+     "effect_diff": 0.06075,
+     "effect_identical": false,
+     "cause_diff": 0.0034999999999999754,
+     "cause_identical": false,
+     "fwd_cause": 0.972,
+     "fwd_cause_cut": 0.91125,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.972,
+     "cause_partitioned_at_state": 0.91125
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.012877396281804211,
+     "is_zero": false,
+     "effect_diff": 0.06075,
+     "effect_identical": false,
+     "cause_diff": 0.1215,
+     "cause_identical": false,
+     "fwd_cause": 0.02800000000000001,
+     "fwd_cause_cut": 0.02625000000000001,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.9720000000000002,
+     "cause_partitioned_at_state": 0.9112500000000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": true,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.22314396887159593,
+     "cause_identical": false,
+     "fwd_cause": 0.7289999999999999,
+     "fwd_cause_cut": 0.7289999999999999,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.7289999999999999,
+     "cause_partitioned_at_state": 0.7289999999999999
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.11382674360260914,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.9990000000000001,
+     "cause_partitioned_at_state": 0.9990000000000001
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.7289999999999999,
+     "cause_partitioned_at_state": 0.7289999999999999
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": true,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.999,
+     "fwd_cause_cut": 0.999,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.999,
+     "cause_partitioned_at_state": 0.999
+    }
+   ]
+  },
+  {
+   "variant": "and",
+   "e": 0.0,
+   "pair": [
+    3,
+    1
+   ],
+   "n_reachable": 6,
+   "n_L1": 4,
+   "n_L0": 2,
+   "L1_all_specified_eq": false,
+   "L1_all_effect_identical": true,
+   "L1_all_fwd_identical": true,
+   "L1_all_cause_not_identical": false,
+   "L0_all_effect_not_identical": true,
+   "states": [
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": true,
+     "phi": 0.00677516898441911,
+     "is_zero": false,
+     "effect_diff": 0.062437500000000035,
+     "effect_identical": false,
+     "cause_diff": 0.01935714285714285,
+     "cause_identical": false,
+     "fwd_cause": 0.999,
+     "fwd_cause_cut": 0.9365625,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.999,
+     "cause_partitioned_at_state": 0.9365625
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.053404213848457886,
+     "is_zero": false,
+     "effect_diff": 0.062437500000000035,
+     "effect_identical": false,
+     "cause_diff": 0.36450000000000005,
+     "cause_identical": false,
+     "fwd_cause": 0.0010000000000000002,
+     "fwd_cause_cut": 0.0009375000000000002,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.7290000000000001,
+     "cause_partitioned_at_state": 0.6834375000000001
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": true,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.20418460529766605,
+     "cause_identical": false,
+     "fwd_cause": 0.7289999999999999,
+     "fwd_cause_cut": 0.7289999999999999,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.7289999999999999,
+     "cause_partitioned_at_state": 0.7289999999999999
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.0879253563135423,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.9990000000000001,
+     "cause_partitioned_at_state": 0.9990000000000001
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.7289999999999999,
+     "cause_partitioned_at_state": 0.7289999999999999
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": true,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.999,
+     "fwd_cause_cut": 0.999,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.999,
+     "cause_partitioned_at_state": 0.999
+    }
+   ]
+  },
+  {
+   "variant": "and",
+   "e": 0.0,
+   "pair": [
+    3,
+    2
+   ],
+   "n_reachable": 6,
+   "n_L1": 4,
+   "n_L0": 2,
+   "L1_all_specified_eq": false,
+   "L1_all_effect_identical": true,
+   "L1_all_fwd_identical": true,
+   "L1_all_cause_not_identical": false,
+   "L0_all_effect_not_identical": true,
+   "states": [
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": true,
+     "phi": 0.00677516898441911,
+     "is_zero": false,
+     "effect_diff": 0.062437500000000035,
+     "effect_identical": false,
+     "cause_diff": 0.01935714285714285,
+     "cause_identical": false,
+     "fwd_cause": 0.999,
+     "fwd_cause_cut": 0.9365625,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.999,
+     "cause_partitioned_at_state": 0.9365625
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.053404213848457886,
+     "is_zero": false,
+     "effect_diff": 0.062437500000000035,
+     "effect_identical": false,
+     "cause_diff": 0.36450000000000005,
+     "cause_identical": false,
+     "fwd_cause": 0.0010000000000000002,
+     "fwd_cause_cut": 0.0009375000000000002,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.7290000000000001,
+     "cause_partitioned_at_state": 0.6834375000000001
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": true,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.05997682341852325,
+     "cause_identical": false,
+     "fwd_cause": 0.972,
+     "fwd_cause_cut": 0.972,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.972,
+     "cause_partitioned_at_state": 0.972
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.14310975797304828,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.9720000000000001,
+     "cause_partitioned_at_state": 0.9720000000000001
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.972,
+     "cause_partitioned_at_state": 0.972
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": true,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.9720000000000002,
+     "fwd_cause_cut": 0.9720000000000002,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.9720000000000002,
+     "cause_partitioned_at_state": 0.9720000000000002
+    }
+   ]
+  },
+  {
+   "variant": "or",
+   "e": 0.5,
+   "pair": [
+    2,
+    1
+   ],
+   "n_reachable": 32,
+   "n_L1": 16,
+   "n_L0": 16,
+   "L1_all_specified_eq": false,
+   "L1_all_effect_identical": true,
+   "L1_all_fwd_identical": true,
+   "L1_all_cause_not_identical": true,
+   "L0_all_effect_not_identical": true,
+   "states": [
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": true,
+     "phi": 0.011312792633564996,
+     "is_zero": false,
+     "effect_diff": 0.00759375,
+     "effect_identical": false,
+     "cause_diff": 2.7755575615628914e-17,
+     "cause_identical": true,
+     "fwd_cause": 0.1215,
+     "fwd_cause_cut": 0.11390625,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.1215,
+     "cause_partitioned_at_state": 0.11390625
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.02262558526713,
+     "is_zero": false,
+     "effect_diff": 0.06075,
+     "effect_identical": false,
+     "cause_diff": 5.551115123125783e-17,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.12150000000000002,
+     "cause_partitioned_at_state": 0.11390625000000003
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.009636823354518329,
+     "is_zero": false,
+     "effect_diff": 0.00646875,
+     "effect_identical": false,
+     "cause_diff": 2.7755575615628914e-17,
+     "cause_identical": true,
+     "fwd_cause": 0.1035,
+     "fwd_cause_cut": 0.09703125,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.1215,
+     "cause_partitioned_at_state": 0.11390625
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.02262558526713,
+     "is_zero": false,
+     "effect_diff": 0.05175,
+     "effect_identical": false,
+     "cause_diff": 5.551115123125783e-17,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.12150000000000002,
+     "cause_partitioned_at_state": 0.11390625000000003
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.009636823354518329,
+     "is_zero": false,
+     "effect_diff": 0.00646875,
+     "effect_identical": false,
+     "cause_diff": 2.7755575615628914e-17,
+     "cause_identical": true,
+     "fwd_cause": 0.1035,
+     "fwd_cause_cut": 0.09703125,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.1215,
+     "cause_partitioned_at_state": 0.11390625
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.02262558526713,
+     "is_zero": false,
+     "effect_diff": 0.05175,
+     "effect_identical": false,
+     "cause_diff": 5.551115123125783e-17,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.12150000000000002,
+     "cause_partitioned_at_state": 0.11390625000000003
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.00963682335451833,
+     "is_zero": false,
+     "effect_diff": 0.0064687500000000005,
+     "effect_identical": false,
+     "cause_diff": 2.7755575615628914e-17,
+     "cause_identical": true,
+     "fwd_cause": 0.02149999999999999,
+     "fwd_cause_cut": 0.020156249999999994,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.1215,
+     "cause_partitioned_at_state": 0.11390625
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.02262558526713,
+     "is_zero": false,
+     "effect_diff": 0.051750000000000004,
+     "effect_identical": false,
+     "cause_diff": 5.551115123125783e-17,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.12150000000000002,
+     "cause_partitioned_at_state": 0.11390625000000003
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.009636823354518329,
+     "is_zero": false,
+     "effect_diff": 0.00646875,
+     "effect_identical": false,
+     "cause_diff": 2.7755575615628914e-17,
+     "cause_identical": true,
+     "fwd_cause": 0.1035,
+     "fwd_cause_cut": 0.09703125,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.1215,
+     "cause_partitioned_at_state": 0.11390625
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.02262558526713,
+     "is_zero": false,
+     "effect_diff": 0.05175,
+     "effect_identical": false,
+     "cause_diff": 5.551115123125783e-17,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.12150000000000002,
+     "cause_partitioned_at_state": 0.11390625000000003
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.00963682335451833,
+     "is_zero": false,
+     "effect_diff": 0.0064687500000000005,
+     "effect_identical": false,
+     "cause_diff": 2.7755575615628914e-17,
+     "cause_identical": true,
+     "fwd_cause": 0.02149999999999999,
+     "fwd_cause_cut": 0.020156249999999994,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.1215,
+     "cause_partitioned_at_state": 0.11390625
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.02262558526713,
+     "is_zero": false,
+     "effect_diff": 0.051750000000000004,
+     "effect_identical": false,
+     "cause_diff": 5.551115123125783e-17,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.12150000000000002,
+     "cause_partitioned_at_state": 0.11390625000000003
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.00963682335451833,
+     "is_zero": false,
+     "effect_diff": 0.0064687500000000005,
+     "effect_identical": false,
+     "cause_diff": 2.7755575615628914e-17,
+     "cause_identical": true,
+     "fwd_cause": 0.02149999999999999,
+     "fwd_cause_cut": 0.020156249999999994,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.1215,
+     "cause_partitioned_at_state": 0.11390625
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.02262558526713,
+     "is_zero": false,
+     "effect_diff": 0.051750000000000004,
+     "effect_identical": false,
+     "cause_diff": 5.551115123125783e-17,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.12150000000000002,
+     "cause_partitioned_at_state": 0.11390625000000003
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.011312792633565,
+     "is_zero": false,
+     "effect_diff": 0.0075937500000000015,
+     "effect_identical": false,
+     "cause_diff": 0.0062222222222221785,
+     "cause_identical": false,
+     "fwd_cause": 0.0034999999999999754,
+     "fwd_cause_cut": 0.003281249999999977,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.972,
+     "cause_partitioned_at_state": 0.91125
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.02185220715310279,
+     "is_zero": false,
+     "effect_diff": 0.9112500000000002,
+     "effect_identical": false,
+     "cause_diff": 0.216,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.9112500000000002,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.8280000000000001,
+     "cause_partitioned_at_state": 0.7762500000000001
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": true,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.14580000000000026,
+     "cause_identical": false,
+     "fwd_cause": 0.09112499999999998,
+     "fwd_cause_cut": 0.09112499999999998,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112499999999998,
+     "cause_partitioned_at_state": 0.09112499999999998
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.008379310344827588,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.124875
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.14580000000000026,
+     "cause_identical": false,
+     "fwd_cause": 0.010124999999999967,
+     "fwd_cause_cut": 0.010124999999999967,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112499999999998,
+     "cause_partitioned_at_state": 0.09112499999999998
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.008379310344827588,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.124875
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.14580000000000026,
+     "cause_identical": false,
+     "fwd_cause": 0.010124999999999981,
+     "fwd_cause_cut": 0.010124999999999981,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112499999999998,
+     "cause_partitioned_at_state": 0.09112499999999998
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.008379310344827588,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.124875
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.14580000000000026,
+     "cause_identical": false,
+     "fwd_cause": 0.0011249999999999871,
+     "fwd_cause_cut": 0.0011249999999999871,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112499999999998,
+     "cause_partitioned_at_state": 0.09112499999999998
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.008379310344827588,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.124875
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.14580000000000026,
+     "cause_identical": false,
+     "fwd_cause": 0.010124999999999981,
+     "fwd_cause_cut": 0.010124999999999981,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112499999999998,
+     "cause_partitioned_at_state": 0.09112499999999998
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.008379310344827588,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.124875
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.14580000000000026,
+     "cause_identical": false,
+     "fwd_cause": 0.0011249999999999871,
+     "fwd_cause_cut": 0.0011249999999999871,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112499999999998,
+     "cause_partitioned_at_state": 0.09112499999999998
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.008379310344827588,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.124875
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.14580000000000026,
+     "cause_identical": false,
+     "fwd_cause": 0.0011249999999999871,
+     "fwd_cause_cut": 0.0011249999999999871,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112499999999998,
+     "cause_partitioned_at_state": 0.09112499999999998
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.008379310344827588,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.124875
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.11386366001734649,
+     "cause_identical": false,
+     "fwd_cause": 0.0001250000000000001,
+     "fwd_cause_cut": 0.0001250000000000001,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.7289999999999999,
+     "cause_partitioned_at_state": 0.7289999999999999
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": true,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.10241947591819554,
+     "cause_identical": false,
+     "fwd_cause": 0.9990000000000001,
+     "fwd_cause_cut": 0.9990000000000001,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.9990000000000001,
+     "cause_partitioned_at_state": 0.9990000000000001
+    }
+   ]
+  },
+  {
+   "variant": "or",
+   "e": 0.5,
+   "pair": [
+    3,
+    1
+   ],
+   "n_reachable": 32,
+   "n_L1": 16,
+   "n_L0": 16,
+   "L1_all_specified_eq": false,
+   "L1_all_effect_identical": true,
+   "L1_all_fwd_identical": true,
+   "L1_all_cause_not_identical": true,
+   "L0_all_effect_not_identical": true,
+   "states": [
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": true,
+     "phi": 0.011627036873386246,
+     "is_zero": false,
+     "effect_diff": 0.007804687500000004,
+     "effect_identical": false,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.124875,
+     "fwd_cause_cut": 0.1170703125,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.1170703125
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.06787675580138998,
+     "is_zero": false,
+     "effect_diff": 0.062437500000000035,
+     "effect_identical": false,
+     "cause_diff": 1.1102230246251565e-16,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112500000000001,
+     "cause_partitioned_at_state": 0.08542968750000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.011533927468994764,
+     "is_zero": false,
+     "effect_diff": 0.0077421875,
+     "effect_identical": false,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.123875,
+     "fwd_cause_cut": 0.1161328125,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.1170703125
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.06787675580138998,
+     "is_zero": false,
+     "effect_diff": 0.0619375,
+     "effect_identical": false,
+     "cause_diff": 1.1102230246251565e-16,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112500000000001,
+     "cause_partitioned_at_state": 0.08542968750000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.011533927468994764,
+     "is_zero": false,
+     "effect_diff": 0.0077421875,
+     "effect_identical": false,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.123875,
+     "fwd_cause_cut": 0.1161328125,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.1170703125
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.06787675580138998,
+     "is_zero": false,
+     "effect_diff": 0.0619375,
+     "effect_identical": false,
+     "cause_diff": 1.1102230246251565e-16,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112500000000001,
+     "cause_partitioned_at_state": 0.08542968750000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.010695942829471432,
+     "is_zero": false,
+     "effect_diff": 0.007179687500000004,
+     "effect_identical": false,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.11487499999999999,
+     "fwd_cause_cut": 0.10769531249999999,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.1170703125
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.06787675580138998,
+     "is_zero": false,
+     "effect_diff": 0.05743750000000003,
+     "effect_identical": false,
+     "cause_diff": 1.1102230246251565e-16,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112500000000001,
+     "cause_partitioned_at_state": 0.08542968750000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.011533927468994764,
+     "is_zero": false,
+     "effect_diff": 0.0077421875,
+     "effect_identical": false,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.123875,
+     "fwd_cause_cut": 0.1161328125,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.1170703125
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.06787675580138998,
+     "is_zero": false,
+     "effect_diff": 0.0619375,
+     "effect_identical": false,
+     "cause_diff": 1.1102230246251565e-16,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112500000000001,
+     "cause_partitioned_at_state": 0.08542968750000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.010695942829471432,
+     "is_zero": false,
+     "effect_diff": 0.007179687500000004,
+     "effect_identical": false,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.11487499999999999,
+     "fwd_cause_cut": 0.10769531249999999,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.1170703125
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.06787675580138998,
+     "is_zero": false,
+     "effect_diff": 0.05743750000000003,
+     "effect_identical": false,
+     "cause_diff": 1.1102230246251565e-16,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112500000000001,
+     "cause_partitioned_at_state": 0.08542968750000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.010695942829471432,
+     "is_zero": false,
+     "effect_diff": 0.007179687500000004,
+     "effect_identical": false,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.11487499999999999,
+     "fwd_cause_cut": 0.10769531249999999,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.1170703125
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.06787675580138998,
+     "is_zero": false,
+     "effect_diff": 0.05743750000000003,
+     "effect_identical": false,
+     "cause_diff": 1.1102230246251565e-16,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112500000000001,
+     "cause_partitioned_at_state": 0.08542968750000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.008484594475173749,
+     "is_zero": false,
+     "effect_diff": 0.005695312500000001,
+     "effect_identical": false,
+     "cause_diff": 0.0344126984126984,
+     "cause_identical": false,
+     "fwd_cause": 0.03387499999999999,
+     "fwd_cause_cut": 0.03175781249999999,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.999,
+     "cause_partitioned_at_state": 0.9365625
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.02142574362417613,
+     "is_zero": false,
+     "effect_diff": 0.6834375000000001,
+     "effect_identical": false,
+     "cause_diff": 0.648,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.6834375000000001,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.09112500000000001,
+     "cause_partitioned_at_state": 0.08542968750000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": true,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.22186956521739165,
+     "cause_identical": false,
+     "fwd_cause": 0.09112499999999998,
+     "fwd_cause_cut": 0.09112499999999998,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112499999999998,
+     "cause_partitioned_at_state": 0.09112499999999998
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.00645132743362832,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.124875
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.22186956521739165,
+     "cause_identical": false,
+     "fwd_cause": 0.010124999999999967,
+     "fwd_cause_cut": 0.010124999999999967,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112499999999998,
+     "cause_partitioned_at_state": 0.09112499999999998
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.00645132743362832,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.124875
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.22186956521739165,
+     "cause_identical": false,
+     "fwd_cause": 0.010124999999999981,
+     "fwd_cause_cut": 0.010124999999999981,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112499999999998,
+     "cause_partitioned_at_state": 0.09112499999999998
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.00645132743362832,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.124875
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.22186956521739165,
+     "cause_identical": false,
+     "fwd_cause": 0.0011249999999999871,
+     "fwd_cause_cut": 0.0011249999999999871,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112499999999998,
+     "cause_partitioned_at_state": 0.09112499999999998
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.00645132743362832,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.124875
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.22186956521739165,
+     "cause_identical": false,
+     "fwd_cause": 0.010124999999999981,
+     "fwd_cause_cut": 0.010124999999999981,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112499999999998,
+     "cause_partitioned_at_state": 0.09112499999999998
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.00645132743362832,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.124875
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.22186956521739165,
+     "cause_identical": false,
+     "fwd_cause": 0.0011249999999999871,
+     "fwd_cause_cut": 0.0011249999999999871,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112499999999998,
+     "cause_partitioned_at_state": 0.09112499999999998
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.00645132743362832,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.124875
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.22186956521739165,
+     "cause_identical": false,
+     "fwd_cause": 0.0011249999999999871,
+     "fwd_cause_cut": 0.0011249999999999871,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112499999999998,
+     "cause_partitioned_at_state": 0.09112499999999998
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.00645132743362832,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.124875
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.18365264454687663,
+     "cause_identical": false,
+     "fwd_cause": 0.0001250000000000001,
+     "fwd_cause_cut": 0.0001250000000000001,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.7289999999999999,
+     "cause_partitioned_at_state": 0.7289999999999999
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": true,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.07899352019846706,
+     "cause_identical": false,
+     "fwd_cause": 0.9990000000000002,
+     "fwd_cause_cut": 0.9990000000000002,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.9990000000000002,
+     "cause_partitioned_at_state": 0.9990000000000002
+    }
+   ]
+  },
+  {
+   "variant": "or",
+   "e": 0.5,
+   "pair": [
+    3,
+    2
+   ],
+   "n_reachable": 32,
+   "n_L1": 16,
+   "n_L0": 16,
+   "L1_all_specified_eq": false,
+   "L1_all_effect_identical": true,
+   "L1_all_fwd_identical": true,
+   "L1_all_cause_not_identical": true,
+   "L0_all_effect_not_identical": true,
+   "states": [
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": true,
+     "phi": 0.011627036873386246,
+     "is_zero": false,
+     "effect_diff": 0.007804687500000004,
+     "effect_identical": false,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.124875,
+     "fwd_cause_cut": 0.1170703125,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.1170703125
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.06787675580138998,
+     "is_zero": false,
+     "effect_diff": 0.062437500000000035,
+     "effect_identical": false,
+     "cause_diff": 1.1102230246251565e-16,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112500000000001,
+     "cause_partitioned_at_state": 0.08542968750000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.011533927468994764,
+     "is_zero": false,
+     "effect_diff": 0.0077421875,
+     "effect_identical": false,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.123875,
+     "fwd_cause_cut": 0.1161328125,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.1170703125
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.06787675580138998,
+     "is_zero": false,
+     "effect_diff": 0.0619375,
+     "effect_identical": false,
+     "cause_diff": 1.1102230246251565e-16,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112500000000001,
+     "cause_partitioned_at_state": 0.08542968750000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.011533927468994764,
+     "is_zero": false,
+     "effect_diff": 0.0077421875,
+     "effect_identical": false,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.123875,
+     "fwd_cause_cut": 0.1161328125,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.1170703125
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.06787675580138998,
+     "is_zero": false,
+     "effect_diff": 0.0619375,
+     "effect_identical": false,
+     "cause_diff": 1.1102230246251565e-16,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112500000000001,
+     "cause_partitioned_at_state": 0.08542968750000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.010695942829471432,
+     "is_zero": false,
+     "effect_diff": 0.007179687500000004,
+     "effect_identical": false,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.11487499999999999,
+     "fwd_cause_cut": 0.10769531249999999,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.1170703125
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.06787675580138998,
+     "is_zero": false,
+     "effect_diff": 0.05743750000000003,
+     "effect_identical": false,
+     "cause_diff": 1.1102230246251565e-16,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112500000000001,
+     "cause_partitioned_at_state": 0.08542968750000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.011533927468994764,
+     "is_zero": false,
+     "effect_diff": 0.0077421875,
+     "effect_identical": false,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.123875,
+     "fwd_cause_cut": 0.1161328125,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.1170703125
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.06787675580138998,
+     "is_zero": false,
+     "effect_diff": 0.0619375,
+     "effect_identical": false,
+     "cause_diff": 1.1102230246251565e-16,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112500000000001,
+     "cause_partitioned_at_state": 0.08542968750000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.010695942829471432,
+     "is_zero": false,
+     "effect_diff": 0.007179687500000004,
+     "effect_identical": false,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.11487499999999999,
+     "fwd_cause_cut": 0.10769531249999999,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.1170703125
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.06787675580138998,
+     "is_zero": false,
+     "effect_diff": 0.05743750000000003,
+     "effect_identical": false,
+     "cause_diff": 1.1102230246251565e-16,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112500000000001,
+     "cause_partitioned_at_state": 0.08542968750000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.010695942829471432,
+     "is_zero": false,
+     "effect_diff": 0.007179687500000004,
+     "effect_identical": false,
+     "cause_diff": 0.0,
+     "cause_identical": true,
+     "fwd_cause": 0.11487499999999999,
+     "fwd_cause_cut": 0.10769531249999999,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.124875,
+     "cause_partitioned_at_state": 0.1170703125
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.06787675580138998,
+     "is_zero": false,
+     "effect_diff": 0.05743750000000003,
+     "effect_identical": false,
+     "cause_diff": 1.1102230246251565e-16,
+     "cause_identical": true,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.09112500000000001,
+     "cause_partitioned_at_state": 0.08542968750000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.008484594475173749,
+     "is_zero": false,
+     "effect_diff": 0.005695312500000001,
+     "effect_identical": false,
+     "cause_diff": 0.0344126984126984,
+     "cause_identical": false,
+     "fwd_cause": 0.03387499999999999,
+     "fwd_cause_cut": 0.03175781249999999,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.999,
+     "cause_partitioned_at_state": 0.9365625
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "specified_equals_current": false,
+     "phi": 0.02142574362417613,
+     "is_zero": false,
+     "effect_diff": 0.6834375000000001,
+     "effect_identical": false,
+     "cause_diff": 0.648,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.6834375000000001,
+     "fwd_cause_identical": false,
+     "cause_forward_at_state": 0.09112500000000001,
+     "cause_partitioned_at_state": 0.08542968750000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": true,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.023957746478873165,
+     "cause_identical": false,
+     "fwd_cause": 0.1215,
+     "fwd_cause_cut": 0.1215,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.1215,
+     "cause_partitioned_at_state": 0.1215
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.011215384615384617,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.12150000000000002,
+     "cause_partitioned_at_state": 0.12150000000000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.023957746478873165,
+     "cause_identical": false,
+     "fwd_cause": 0.1035,
+     "fwd_cause_cut": 0.1035,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.1215,
+     "cause_partitioned_at_state": 0.1215
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.011215384615384617,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.12150000000000002,
+     "cause_partitioned_at_state": 0.12150000000000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.023957746478873165,
+     "cause_identical": false,
+     "fwd_cause": 0.1035,
+     "fwd_cause_cut": 0.1035,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.1215,
+     "cause_partitioned_at_state": 0.1215
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.011215384615384617,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.12150000000000002,
+     "cause_partitioned_at_state": 0.12150000000000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.023957746478873165,
+     "cause_identical": false,
+     "fwd_cause": 0.02149999999999999,
+     "fwd_cause_cut": 0.02149999999999999,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.1215,
+     "cause_partitioned_at_state": 0.1215
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.011215384615384617,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.12150000000000002,
+     "cause_partitioned_at_state": 0.12150000000000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.023957746478873165,
+     "cause_identical": false,
+     "fwd_cause": 0.1035,
+     "fwd_cause_cut": 0.1035,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.1215,
+     "cause_partitioned_at_state": 0.1215
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.011215384615384617,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.12150000000000002,
+     "cause_partitioned_at_state": 0.12150000000000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.023957746478873165,
+     "cause_identical": false,
+     "fwd_cause": 0.02149999999999999,
+     "fwd_cause_cut": 0.02149999999999999,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.1215,
+     "cause_partitioned_at_state": 0.1215
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.011215384615384617,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.12150000000000002,
+     "cause_partitioned_at_state": 0.12150000000000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.023957746478873165,
+     "cause_identical": false,
+     "fwd_cause": 0.02149999999999999,
+     "fwd_cause_cut": 0.02149999999999999,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.1215,
+     "cause_partitioned_at_state": 0.1215
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.011215384615384617,
+     "cause_identical": false,
+     "fwd_cause": 0.0,
+     "fwd_cause_cut": 0.0,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.12150000000000002,
+     "cause_partitioned_at_state": 0.12150000000000002
+    },
+    {
+     "missing": false,
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "specified_equals_current": false,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.05340870786562923,
+     "cause_identical": false,
+     "fwd_cause": 0.0034999999999999615,
+     "fwd_cause_cut": 0.0034999999999999615,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.972,
+     "cause_partitioned_at_state": 0.972
+    },
+    {
+     "missing": false,
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "specified_cause": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "specified_equals_current": true,
+     "phi": 0.0,
+     "is_zero": true,
+     "effect_diff": 0.0,
+     "effect_identical": true,
+     "cause_diff": 0.1294455712961737,
+     "cause_identical": false,
+     "fwd_cause": 0.9720000000000002,
+     "fwd_cause_cut": 0.9720000000000002,
+     "fwd_cause_identical": true,
+     "cause_forward_at_state": 0.9720000000000002,
+     "cause_partitioned_at_state": 0.9720000000000002
+    }
+   ]
+  }
+ ]
+}

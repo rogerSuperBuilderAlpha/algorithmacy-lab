@@ -1,0 +1,82 @@
+{
+ "w0_for_nonextreme": {
+  "112q2@0.31": 0.0,
+  "112q2@0.44": 0.0,
+  "MAJ3@0.31": 0.0,
+  "MAJ3@0.44": 0.0
+ },
+ "eps_ratio": [
+  {
+   "form": "MAJ3",
+   "eta": 0.05,
+   "whole_eps44_over_eps31": 0.7344395061628831
+  },
+  {
+   "form": "MAJ3",
+   "eta": 0.15,
+   "whole_eps44_over_eps31": 0.7344395061628826
+  },
+  {
+   "form": "112q2",
+   "eta": 0.05,
+   "whole_eps44_over_eps31": 0.5345850494202562
+  },
+  {
+   "form": "112q2",
+   "eta": 0.15,
+   "whole_eps44_over_eps31": 0.5345850494202612
+  }
+ ],
+ "eta_ratio": [
+  {
+   "form": "MAJ3",
+   "eps": 0.31,
+   "whole_eta15_over_eta05": 2.1460991235561746
+  },
+  {
+   "form": "MAJ3",
+   "eps": 0.44,
+   "whole_eta15_over_eta05": 2.1460991235561733
+  },
+  {
+   "form": "112q2",
+   "eps": 0.31,
+   "whole_eta15_over_eta05": 2.219734103832002
+  },
+  {
+   "form": "112q2",
+   "eps": 0.44,
+   "whole_eta15_over_eta05": 2.219734103832023
+  }
+ ],
+ "eta_candidates": [
+  {
+   "b": 0,
+   "eta_times_one_minus_eta_pow_b_ratio": 2.9999999999999996
+  },
+  {
+   "b": 1,
+   "eta_times_one_minus_eta_pow_b_ratio": 2.684210526315789
+  },
+  {
+   "b": 2,
+   "eta_times_one_minus_eta_pow_b_ratio": 2.4016620498614953
+  },
+  {
+   "b": 3,
+   "eta_times_one_minus_eta_pow_b_ratio": 2.1488555182971276
+  },
+  {
+   "b": 4,
+   "eta_times_one_minus_eta_pow_b_ratio": 1.9226602005816404
+  },
+  {
+   "b": 5,
+   "eta_times_one_minus_eta_pow_b_ratio": 1.7202749163098887
+  },
+  {
+   "b": 6,
+   "eta_times_one_minus_eta_pow_b_ratio": 1.5391933461720058
+  }
+ ]
+}

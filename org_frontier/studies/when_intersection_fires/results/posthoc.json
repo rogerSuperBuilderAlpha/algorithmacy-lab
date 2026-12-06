@@ -1,0 +1,79 @@
+{
+  "states": 423,
+  "three_clause_ok": 423,
+  "overlapping_states": 33,
+  "clauses": {
+    "disjoint_union": 390,
+    "exclusive_pair": 31,
+    "intersection": 2
+  },
+  "graph_types": {
+    "empty": 290,
+    "single": 67,
+    "vee": 66
+  },
+  "intersection_states": [
+    {
+      "k": 66,
+      "state": 4,
+      "plus": [
+        0,
+        1
+      ],
+      "minus": [
+        2
+      ],
+      "plus_union": [
+        0,
+        1
+      ],
+      "minus_union": [
+        0,
+        1,
+        2
+      ],
+      "actual": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "n_edges": 2
+    },
+    {
+      "k": 465,
+      "state": 1,
+      "plus": [
+        0,
+        1
+      ],
+      "minus": [
+        2
+      ],
+      "plus_union": [
+        0,
+        1
+      ],
+      "minus_union": [
+        0,
+        1,
+        2
+      ],
+      "actual": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "n_edges": 2
+    }
+  ]
+}
