@@ -1,0 +1,286 @@
+n	disposition	existing_key	facet	note	gemini_title	url
+1	DROP			our own brief	GEMINI\_BRIEF\_2026-12-03.md	
+2	SECONDARY_OF	eu2024aiact			EU AI Act vs GDPR — Comparison for AI Systems Processing	https://docs.modulos.ai/frameworks/comparison/eu-ai-act-vs-gdpr
+3	SECONDARY_OF	eu2024aiact			EU AI Act AI Literacy (Article 4): Employer Guide - OneRange	https://onerange.ai/blog/eu-ai-act-ai-literacy-requirement
+4	CARDED	europeancommission2026ai		matched by URL/DOI		https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+5	SECONDARY_OF	eu2024aiact			Article 86 — Your Right to an AI Explanation - regulation-ai.eu	https://www.regulation-ai.eu/en/articles/article-86/
+6	SECONDARY_OF	eu2024aiact			EU AI Act Art.86: Right to explanation of individual decision-making	https://ai-act-obligations.theartofservice.com/obligation/art-86-right-to-explanation-of-individual-decision-making/
+7	SECONDARY_OF	eu2024aiact			Article 26 — What Deployers of High-Risk AI Owe - regulation-ai.eu	https://www.regulation-ai.eu/en/articles/article-26/
+8	LEAD		GV	Anthropic primary at 15	Anthropic's Shared Responsibility Security Model for AI Agents	https://www.backslash.security/blog/anthropics-shared-responsibility-security-model-for-ai-agents
+9	CARDED	felt2015improving		matched by URL/DOI		https://research.google.com/pubs/archive/43265.pdf
+10	NEW		GH	scholarly	"“Islands of the Ocean Sea"": The Requerimiento and European"	https://shc.stanford.edu/arcade/publications/rofl/issues/volume-5-issue-3/islands-ocean-sea-requerimiento-and-european
+11	NEW		GH	scholarly	Coronado and Conquest - UNM Digital Repository	https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=2870&context=nmhr
+12	NEW		GH	scholarly	The Conquest of Language and the Language of Conquest	https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=1368&context=dlls
+13	NEW		GV	primary firm terms	Data, Privacy, and Security for Microsoft Copilot	https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy
+14	CARDED	openai2025ai		matched by URL/DOI	AI at Work: OpenAI's Workforce Blueprint	https://cdn.openai.com/global-affairs/f319686f-cf21-4b8e-b8bc-84dd9bbfb999/oai-workforce-blueprint-oct-2025.pdf
+15	NEW		GV	primary firm doc (Apr 2026), distinct from anthropic2025safeagents	Trustworthy agents in practice - Anthropic	https://www.anthropic.com/research/trustworthy-agents
+16	CARDED	imda2026agentic		matched by URL/DOI	MODEL AI GOVERNANCE FRAMEWORK FOR AGENTIC AI - IMDA	https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf
+17	CARDED	microsoft2026services		matched by URL/DOI	Microsoft Services Agreement	https://www.microsoft.com/en-us/servicesagreement
+18	RESOLVE		GV	court exhibit; find what Gemini used it for	Exhibit 2 - Microsoft	https://www.microsoft.com/en-us/corporate-responsibility/customer-security-trust/digital-crimes-unit/notice-of-pleadings/wp-content/uploads/2026/06/St1152_Exhibit-2-2023.12.13-ECF-Nos.-12-19-TRO-Motion-P.pdf
+19	CARDED	emberson2026plunging		matched by URL/DOI	The plunging price of thought | Epoch AI	https://epoch.ai/publications/the-plunging-price-of-thought
+20	DROP			staff profile	Luke Emberson - Epoch AI	https://epoch.ai/about/team/luke-emberson
+21	CARDED	microsoft2026global		matched by URL/DOI	Global AI Adoption in 2025 - A Widening Digital Divide - Microsoft	https://www.microsoft.com/en-us/research/wp-content/uploads/2026/01/Microsoft-AI-Diffusion-Report-2025-H2.pdf
+22	SECONDARY_OF	microsoft2026global			Global AI Adoption in 2025 — A Widening Digital Divide	https://sgai.md/microsoft-global-ai-adoption-2025/
+23	CARDED	brynjolfsson2025generative		VoR page; library if needed	Generative AI at Work\* | The Quarterly Journal of Economics	https://academic.oup.com/qje/article/140/2/889/7990658
+24	SECONDARY_OF	brynjolfsson2025generative			Generative AI at Work: Brynjolfsson's study of 5,172 support agents	https://www.ai-first.company/evidence/studies/generative-ai-at-work/
+25	CARDED	otis2025uneven		VoR page; library if needed	The Uneven Impact of Generative Artificial Intelligence on	https://pubsonline.informs.org/doi/10.1287/mnsc.2024.06909
+26	SECONDARY_OF	otis2025uneven			The Uneven Impact of Generative AI on Entrepreneurial Performance	https://www.hbs.edu/ris/download.aspx?name=24-042.pdf
+27	SECONDARY_OF	otis2025uneven			The Uneven Impact of Generative Artificial Intelligence on	https://escholarship.org/uc/item/0fb001r8
+28	SECONDARY_OF	kamperman2026ai			Change: The Magazine of Higher Learning, Volume 58, Issue 4 (2026)	https://www.tandfonline.com/toc/vchn20/58/4
+29	LEAD		GD	study behind the briefing	Briefing 10/2/26: 'AI tutors match expert human tutors'	https://etcjournal.com/2026/10/02/briefing-10-2-26-ai-tutors-match-expert-human-tutors/
+30	CARDED	kamperman2026ai		Gemini URL has wrong DOI 2706419	Full article: Centering Our Humanness in GenAI	https://www.tandfonline.com/doi/full/10.1080/00091383.2026.2706419
+31	SECONDARY_OF	proctor2025song			The Song Need Not Remain the Same - Computational Literacies Lab	https://computationalliteracies.net/publications/proctor-2025-song/
+32	CARDED	proctor2025song		matched by URL/DOI	The Song Need Not - Remain the Same - Chris Proctor	https://chrisproctor.net/research/proctor_2025_song/proctor_2025_song.pdf
+33	LEAD		GS	symposium blog	Literacies SIG Symposium 2025-Literacies and artificial intelligence	https://literaciessig.wordpress.com/2025/01/23/literacies-sig-symposium/
+34	SECONDARY_OF	kalantzis2024literacy			Literacy in the Age of Generative AI | Artificial Intelligence - Scribd	https://www.scribd.com/document/878212030/Literacy-in-the-Time-of-AI-KALANTZIS-AND-COPE
+35	DROP			issue table of contents	Vol. 12 No. 2 (2026): 12.2 - Literacy in Composition Studies	https://licsjournal.org/index.php/LiCS/issue/current
+36	CARDED	girdharry2026literacy			Literacy Sponsorship, GenAI, and the Entangled Economies of	https://licsjournal.org/index.php/LiCS/article/view/3401
+37	NEW		GS	scholarly (LiCS 12.2 editors' intro)	View of Editors' Introduction to 12.2 - Literacy in Composition Studies	https://licsjournal.org/index.php/LiCS/article/view/3617/3364
+38	NEW		GS	MLA essay 10 Jul 2026, saved uncarded	AI Literacy Initiatives and the Circulation of Power	https://mlaai.hcommons.org/2026/07/10/ai-literacy-initiatives-and-the-circulation-of-power/
+39	CARDED	lund2026powerknowledge			\[2607.27547\] AI Literacy: An Exercise in Power-Knowledge - arXiv	https://arxiv.org/abs/2607.27547
+40	SECONDARY_OF	lund2026powerknowledge			AI Literacy: An Exercise in Power-Knowledge	https://ojs.aaai.org/index.php/AIES/article/download/43263/50823/47369
+41	NEW		GS	scholarly (Internet Policy Review 2026)	Sociotechnical imaginaries in the EU's regulatory approach to AI (20	https://policyreview.info/pdf/policyreview-2026-3-2111.pdf
+42	SECONDARY_OF	oleart2026why			Why the EU's Technosolutionist Focus on AI and Media 'Literacy	https://ideas.repec.org/a/gam/jscscx/v15y2026i7p430-d1978637.html
+43	CARDED	oleart2026why		matched by URL/DOI	Why the EU's Technosolutionist Focus on AI and Media 'Literacy	https://www.mdpi.com/2076-0760/15/7/430
+44	NEW		GS	scholarly (Nama 2026b AALF)	From evaluator to principal: the agentic AI literacy framework (AALF	https://www.researchgate.net/publication/404769287_From_evaluator_to_principal_the_agentic_AI_literacy_framework_AALF_for_delegated_autonomy
+45	DROP			author profile	Rohith Nama - dblp	https://dblp.org/pid/436/7807.html
+46	RESOLVE		GS	arXiv id only		https://arxiv.org/abs/2605.27396
+47	NEW		GS	scholarly	Generative AI literacy measurement in higher education is ... - Frontiers	https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1962462/full
+48	LEAD		GD	summary page	How AI is Changing Student Cheating | Victor R. Lee, PhD	https://www.childrenandscreens.org/learn-explore/research/how-ai-is-changing-student-cheating-victor-r-lee-phd/
+49	LEAD		GV	press	Oprah, T.D. Jakes to appear at HOPE Global Forums - SaportaReport	https://saportareport.com/oprah-t-d-jakes-to-appear-at-hope-global-forums/columnists/adrianne-murchison/
+50	LEAD		GV	press	Capitalism for All - Bryant Group Ventures	https://bryantgroupventures.com/capitalism-for-all/
+51	LEAD		GV	programme page	AI Ethics Council (AIEC®) - Operation HOPE	https://operationhope.org/initiatives/ai-ethics-council/
+52	NEW		GS	scholarly (AIES)	A Closer Look at the Existing Risks of Generative AI	https://ojs.aaai.org/index.php/AIES/article/view/36655
+53	CARDED	martin2019ethical			Ethical Implications and Accountability of Algorithms - IDEAS/RePEc	https://ideas.repec.org/a/kap/jbuset/v160y2019i4d10.1007_s10551-018-3921-3.html
+54	SECONDARY_OF	martin2019ethical			Ethical Implications and Accountability of Algorithms	https://d-nb.info/1164357069/34
+55	CARDED	kim2022why			Why a Right to an Explanation of Algorithmic Decision-Making	https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C620A6A5FCB781384D20E08BE4CD09BC/S1052150X21000038a.pdf/why_a_right_to_an_explanation_of_algorithmic_decisionmaking_should_exist_a_trustbased_approach.pdf
+56	NEW		GS	scholarly (arXiv)	Directors' duties in the age of agentic Artificial Intelligence - arXiv	https://arxiv.org/pdf/2606.20453
+57	NEW		GS	thesis	Justin Pfeifer. Algorithmic Opacity Meeting Organizational Opacity	https://cdr.lib.unc.edu/downloads/mp48sq19j
+58	SECONDARY_OF	row59			The Ethics of Artificial Intelligence: Principles & Challenges - Studylib	https://studylib.net/doc/27747270/the-ethics-of-artificial-intelligence-principles-challeng...
+59	NEW		GS	scholarly (BEQ)	The Ethics of Artificial Intelligence: Principles, Challenges, and	https://www.cambridge.org/core/journals/business-ethics-quarterly/article/abs/ethics-of-artificial-intelligence-principles-challenges-and-opportunities-by-luciano-floridi-oxford-university-press-2023-272-pp/422F5DC69A8353DE9FB2F8E8D6434747
+60	CARDED	pichai2025remarks		matched by URL/DOI		https://blog.google/products-and-platforms/products/education/ai-education-efforts/
+61	NEW		GV	primary (Pichai, AI Impact Summit 2026)	Sundar Pichai at the AI Impact Summit 2026 - Google Blog	https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/
+62	SECONDARY_OF	row61			AI Impact Summit 2026: 4 highlights from Google CEO Sundar Pichai	https://mashable.com/article/4-takeaways-google-ceo-sundar-pichai-ai-impact-summit-2026
+63	NEW		GP	primary court filing	Google LLC Class Action — Complaint - McKool Smith	https://www.mckoolsmith.com/assets/htmldocuments/noindex/Google%20LLC%20Class%20Action%20%E2%80%94%20Complaint.pdf
+64	NEW		GP	primary letter	Letter to Google on AI and Schools - Edward Markey - Senate.gov	https://www.markey.senate.gov/imo/media/doc/letter_to_google_on_ai_and_schools.pdf
+65	NEW		GP	primary letter 30 Nov 2026	November 30, 2026 Mr. Sundar Pichai Chief Executive Officer	https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/congressional-letter-in-response-to-googles-plan-to-disable-search-in-k-12-schools-who-ban-ai.pdf
+66	CARDED	hassabis2026ai		matched by URL/DOI	AI as the Ultimate Tool for Science: A Conversation with Demis	https://www.amacad.org/publication/daedalus/ai-ultimate-tool-science-conversation-demis-hassabis
+67	CARDED	hassabis2026ai		VoR	AI as the Ultimate Tool for Science: A Conversation with Demis	https://direct.mit.edu/daed/article/155/1-2/34/137129/AI-as-the-Ultimate-Tool-for-Science-A-Conversation
+68	NEW		GV	primary transcript (Nobel 2024)	Transcript from an interview with Demis Hassabis - NobelPrize.org	https://www.nobelprize.org/prizes/chemistry/2024/hassabis/1924974-transcript-from-an-interview-with-demis-hassabis/
+69	NEW		GV	primary interview; transcript needed	Demis Hassabis: Society is “not ready” for the AI future	https://mastersofscale.com/demis-hassabis-society-is-not-ready-for-the-ai-future/
+70	LEAD		GV	press on GTC 2026	Nvidia GTC 2026 Unveils Vera Rubin, NemoClaw Agent Platform	https://www.implicator.ai/nvidia-didnt-just-launch-chips-at-gtc-it-launched-a-lock-in-machine/
+71	LEAD		GV	paywalled transcript of GTC 2026	NVIDIA Corporation (NVDA) Presents at NVIDIA GTC AI Conference	https://seekingalpha.com/article/4882990-nvidia-corporation-nvda-presents-at-nvidia-gtc-ai-conference-2026-prepared-remarks-transcript
+72	NEW		GV	primary video; captioned transcript needed	AI 讓你成為程式設計師 - YouTube	https://www.youtube.com/watch?v=efawthuaX98
+73	LEAD		GV	press, primary at 72	"CEO of NVIDIA states AI is a ""reinvention of computing"" | AI Magazine"	https://aimagazine.com/articles/ceo-of-nvidia-states-ai-is-a-reinvention-of-computing
+74	LEAD		GV	press	Nvidia CEO says companies, people who take advantage of AI will	https://www.foxbusiness.com/technology/nvidia-ceo-grads-learn-ai-not-left-behind
+75	LEAD		GV	press, primary at 72	AI will touch every industry and can turn anyone into a programmer	https://www.indiatoday.in/technology/news/story/ai-will-touch-every-industry-and-can-turn-anyone-into-a-programmer-says-nvidia-ceo-jensen-huang-2386295-2023-05-30
+76	SECONDARY_OF	altman2025gentle			The Gentle Singularity: Sam Altman's Vision for the Next Era of AI	https://rits.shanghai.nyu.edu/ai/the-gentle-singularity-sam-altmans-vision-for-the-next-era-of-ai/
+77	DROP			blog archive page	Post Archive - Sam Altman	https://blog.samaltman.com/archive?date=1748736000
+78	CARDED	altman2025gentle		matched by URL/DOI	The Gentle Singularity - Sam Altman	https://blog.samaltman.com/the-gentle-singularity
+79	SECONDARY_OF	altman2025gentle			"Embracing the ""Gentle Singularity"" - Our Journey Into the Artificial"	https://www.university-365.com/post/embracing-the-gentle-singularity-our-journey-into-the-artificial-intelligence-future
+80	LEAD		GV	press; OpenAI primary of 30 Nov 2026 sought	Altman and Brockman propose caps on AI intelligence	https://www.therundown.ai/news/openai-altman-brockman-ai-intelligence-caps
+81	LEAD		GV	press	Sam Altman and Dario Amodei propose limits on superintelligence	https://kingy.ai/blog/anthropic-claude-pretraining-delay/
+82	LEAD		GV	press	OpenAI: Human Control Over Superintelligence (Nov 30) - explainx.ai	https://explainx.ai/blog/openai-superintelligence-capability-limits-human-control-november-2026
+83	LEAD		GV	commentary; Amodei primary sought	On Dario's Second Pacing the Frontier Essay - LessWrong	https://www.lesswrong.com/posts/bvqZHuGPcPM9cqRAs/on-dario-s-second-pacing-the-frontier-essay
+84	LEAD		GP	press	Free Government Courses With Certificate in India (2026) - Simpliaxis	https://www.simpliaxis.com/resources/free-government-courses-with-certificate
+85	LEAD		GP	copy of PIB release	Empowering India's Skill Ecosystem | PDF | Skill | Workforce - Scribd	https://www.scribd.com/document/1067500459/Empowering-India-s-Skill-Ecosystem
+86	NEW		GS	grey literature (IAPQB 15)	India's AI skills push, from sign-up to certificate · IAPQB Report No. 15	https://iapqb.org/research/015-india-ai-skilling.html
+87	LEAD		GP	PIB release, no URL given	Empowering India's Skill Ecosystem, [https://www.pib.gov.in/PressReleasePage.aspx?PRID=2284941®=3\&lang=1](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2284941&reg=3&lang=1)	
+88	LEAD		GP	press	Empowering India's Skill Ecosystem - Drishti IAS	https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-indias-skill-ecosystem
+89	LEAD		GP	press	Free AI Course by Government of India (2026) - Build Fast with AI	https://www.buildfastwithai.com/best/free-ai-courses-government-of-india
+90	LEAD		GP	consultancy report	Artificial Intelligence (AI) for Bharat: Innovation and inclusion at scale	https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2026/02/artificial-intelligence-for-bharat-innovation-and-inclusion-at-scale.pdf
+91	LEAD		GP	press	Top 10 Latest AI Developments in India (2025) Shaping Careers	https://latestainews.in/latest-ai-developments-in-india-2025/
+92	LEAD		GD	consultancy report	India's Triple AI Imperative - Boston Consulting Group	https://web-assets.bcg.com/e4/14/440d165648a29f02376854919b4d/indias-triple-ai-imperative.pdf
+93	LEAD		GP	PIB release, no URL given	AI@Work: Driving Productivity, Jobs, and Innovation, [https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2226912®=1\&lang=1](https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2226912&reg=1&lang=1)	
+94	LEAD		GP	press	South Korea Digital Economy 2026: Platforms, Technology and	https://digitalinasia.com/south-korea-digital-market-overview-2026/
+95	NEW		GV	primary firm doc (OpenAI Korea blueprint)	AI in South Korea OpenAI's Economic Blueprint	https://cdn.openai.com/global-affairs/f9361fe7-e452-4c78-94dc-e6946c73c858/openai-south-korea-economic-blueprint-october-2025.pdf
+96	NEW		GP	primary ministry release	The AI Basic Act Comes into Force to Lay the Foundation for Korea	https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&mId=4&bbsSeqNo=42&nttSeqNo=1214
+97	LEAD		GP	commentary; statute text sought	South Korea's AI Basic Act: Seeking Balance Between Industry	https://www.stimson.org/2026/south-koreas-ai-basic-act-seeking-balance-between-industry-innovation-and-social-risk/
+98	LEAD		GP	law-firm note	South Korea's AI Basic Act: Overview and Key Takeaways ... - Cooley	https://www.cooley.com/news/insight/2026/2026-01-27-south-koreas-ai-basic-act-overview-and-key-takeaways
+99	LEAD		GP	vendor note	South Korea's Basic AI Act: AI Development & a Trust Base - Securiti	https://securiti.ai/south-korea-basic-act-on-development-of-ai/
+100	CARDED	moe2025guide		matched by URL/DOI	Translation Guide to Using Generative Artificial Intelligence in	https://cset.georgetown.edu/wp-content/uploads/t0646_education_GenAI_use_guide_EN.pdf
+101	LEAD		GP	press; MOE primary sought	China Issues AI Literacy Requirements for K-12 Students	https://www.sixthtone.com/news/1019341/china-issues-ai-literacy-requirements-for-k-12-students
+102	LEAD		GP	press	AI education in schools streamlined	https://global.chinadaily.com.cn/a/202612/01/WS6b0e1be0e4b03ebf8519f87d.html
+103	LEAD		GP	press	‘Tech for good’: China launches nationwide AI education campaign in schools	https://www.channelnewsasia.com/east-asia/china-launches-ai-education-school-campaign-6597831
+104	SECONDARY_OF	microsoft2026services			List of products and services with forced arbitration - Consumer	https://consumerrights.wiki/w/List_of_products_and_services_with_forced_arbitration
+105	LEAD		GV	bar note, primary at 13	Microsoft Copilot Privacy Guide - Bar Association of the District of	https://www.badc.org/young-lawyers-section/ai-committee/ai-privacy-tracker/microsoft-copilot/
+106	LEAD		GV	blog; Anthropic NIST filing sought	Anthropic tells NIST that agent security needs a shared	https://theweatherreport.ai/posts/anthropic-trustworthy-agents/
+107	NEW		GV	primary firm doc (Google Cloud)	AI Trust & Transparency - Google Cloud	https://cloud.google.com/security/compliance/ai-trust-and-transparency
+108	NEW		GS	scholarly (arXiv)	Trust Without Trusting A Recomputable Trust Protocol for ... - arXiv	https://arxiv.org/html/2605.06738v2
+109	SECONDARY_OF	imda2026agentic			IMDA Model AI Governance Framework for Agentic AI | Modulos	https://docs.modulos.ai/frameworks/singapore-mgf-agentic
+110	SECONDARY_OF	imda2026agentic			IMDA AI Governance Framework for Agentic AI | Protiviti Singapore	https://www.protiviti.com/sg-en/blogs/governing-rise-ai-agents-understanding-imdas-model
+111	CARDED	eu2024aiact		consolidated text 2026; use for arts. 26, 86	B REGULATION (EU) 2024/1689 OF THE EUROPEAN ... - EUR-Lex	https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:02024R1689-20260727
+112	SECONDARY_OF	eu2024aiact			Article 26: Obligations of deployers of high-risk AI systems	https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26
+113	SECONDARY_OF	eu2024aiact			AI at Work: When Employers Must Inform Employees in the EU	https://www.freshlab.es/blog/ai-at-work-inform-employees-eu
+114	SECONDARY_OF	eu2024aiact			Article 86, Right to explanation of individual decision-making	https://www.artificial-intelligence-act.com/Artificial_Intelligence_Act_Article_86.html
+115	SECONDARY_OF	eu2024aiact			Article 86: Right to explanation of individual decision-making | AI Act	https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-86
+116	SECONDARY_OF	eu2024aiact			Article 86 AI Act	https://ai-act-text.com/article-86-ai-act
+117	NEW		GS	scholarly (ISCAP 6753)	What Anthropic, OpenAI, and Google Teach in Their AI Academies	https://iscap.us/proceedings/2026/pdf/6753.pdf
+118	NEW		GS	grey literature (IAPQB 34)	Proving AI literacy under the EU AI Act · IAPQB Report No. 34	https://iapqb.org/research/034-proving-ai-literacy.html
+119	NEW		GS	scholarly; check authorship	Google, AI Literacy, and the Learning Sciences: Multiple Modes of	https://www.researchgate.net/publication/403682528_Google_AI_Literacy_and_the_Learning_Sciences_Multiple_Modes_of_Research_Industry_and_Practice_Partnerships
+120	CARDED	smith2025microsoft		matched by URL/DOI	Microsoft Elevate: Putting people first	https://blogs.microsoft.com/on-the-issues/2025/07/09/elevate/
+121	CARDED	nadella2025shareholder		matched by URL/DOI	Microsoft 2025 Annual Report	https://www.microsoft.com/investor/reports/ar25/index.html
+122	SECONDARY_OF	nadella2025shareholder			$QQXDO 5HSRUW - Microsoft Corporation	https://microsoft.gcs-web.com/static-files/b5c63022-7297-47b7-8bd0-f430269f1f49
+123	CARDED	spelhaug2026microsofts		matched by URL/DOI		https://blogs.microsoft.com/blog/2026/09/16/microsofts-commitment-for-ai-in-education/
+124	NEW		GV	primary (Microsoft submission 183)	Submission 183 - Microsoft - Public inquiry - Productivity Commission	https://assets.pc.gov.au/2026-08/sub183-resilient-economy.pdf?VersionId=j2M9xPAIH.TUWgPwBIJkviLW3RJwjGal
+125	SECONDARY_OF	aft2026ai			Student Safety: What Microsoft's New AI Standard Entails - aivancity	https://aivancity.ai/blog/en/student-safety-what-microsofts-new-ai-standard-entails/
+126	SECONDARY_OF	aft2026ai			The AI Safety Standard for Schools: What It Actually Binds | HiWave	https://hiwavemakers.com/blog/microsoft-aft-ai-safety-privacy-standard-schools-parents/
+127	SECONDARY_OF	aft2026ai			AFT, UFT and Microsoft announce 'National AI Safety & Privacy	https://news.microsoft.com/source/2026/09/09/aft-uft-and-microsoft-announce-national-ai-safety-privacy-standard-for-schools-to-protect-students-families-and-educators/
+128	CARDED	aft2026ai		matched by URL/DOI	AI SAFETY & PRIVACY STANDARD FOR SCHOOLS	https://www.aft.org/sites/default/files/media/documents/2026/NAfAI-School_AI_Privacy_Standards.pdf
+129	CARDED	amodei2026adolescence		matched by URL/DOI	The Adolescence of Technology - Dario Amodei	https://darioamodei.com/essay/the-adolescence-of-technology
+130	SECONDARY_OF	amodei2026adolescence			Will AI Replace My Job in 2026? What Anthropic's CEO Really Said	https://www.zemith.com/en/contents/will-ai-replace-my-job-2026
+131	LEAD		GV	press; Microsoft primary sought	Microsoft to Invest $50 Billion to Help Bring AI to Global South	https://avenuemail.in/microsoft-50-billion-ai-investment-global-south-elevate-india/
+132	CARDED	smith2026we		matched by URL/DOI	We need to act with urgency to address the growing AI divide	https://blogs.microsoft.com/on-the-issues/2026/02/17/acting-with-urgency-to-address-the-growing-ai-divide/
+133	LEAD		GV	summary; Zuckerberg primary sought	Personal superintelligence - Persuasion Atlas	https://persuasionatlas.com/personal-superintelligence/
+134	DROP			newsletter	dc (mjias) newsletter 2026 - AWS	https://jgu.s3.ap-south-1.amazonaws.com/mjias/Newsletter+Dec-Jan.pdf
+135	DROP			resource list	AI Resources: Grants, Standards & Toolkits - AI Ready America	https://www.aireadyamerica.org/resources
+136	NEW		GS	scholarly (Himmelreich)	Against “Democratizing AI” | Request PDF - ResearchGate	https://www.researchgate.net/publication/358162393_Against_Democratizing_AI
+137	CARDED	bick2024rapid		matched by URL/DOI	The Rapid Adoption of Generative AI - NBER	https://www.nber.org/system/files/working_papers/w32966/w32966.pdf
+138	LEAD		GD	press; Epoch primary sought	Epoch AI finds benchmark costs falling 47% per quarter | Magica	https://magica.com/news/epoch-ai-benchmark-performance-cost-decline
+139	CARDED	arbel2022contracts			Contracts in the Age of Smart Readers	https://openaccess.wgtn.ac.nz/articles/journal_contribution/Contracts_in_the_Age_of_Smart_Readers/21078382
+140	NEW		GS	book (Hao 2025)	Empire of AI by Karen Hao - Penguin Random House	https://www.penguinrandomhouse.com/books/743569/empire-of-ai-by-karen-hao/
+141	SECONDARY_OF	row140			Empire of AI - Wikipedia	https://en.wikipedia.org/wiki/Empire_of_AI
+142	SECONDARY_OF	row140			Review of Empire of AI by Karen Hao - Nocode Functions	https://nocodefunctions.com/blog/karen-hao-empire-of-ai/
+143	DROP			author site	Karen Hao	https://karendhao.com/
+144	NEW		GS	book (Bender & Hanna 2025)	Emily M. Bender and Alex Hanna to present The AI Con	https://linguistics.washington.edu/news/2025/08/05/emily-m-bender-and-alex-hanna-present-ai-con
+145	SECONDARY_OF	row144			The AI con : how to fight big tech's hype and create the	https://catalog.library.nashville.gov/Record/CARL0001069435
+146	LEAD		GH	blog	Anne Askew – History… the interesting bits\!	https://historytheinterestingbits.com/tag/anne-askew/
+147	NEW		GH	scholarly chapter (Askew)	Recanting and rewriting Anne Askew, 1540–1546 (Chapter 3)	https://www.cambridge.org/core/books/heresy-trials-and-english-women-writers-14001670/recanting-and-rewriting-anne-askew-15401546/601FAE493723ABE32E321BCFAFCBF7DD
+148	RESOLVE		GH	thesis, topic unknown	DEAR DISSERTATION FINAL - Bibliothèque et Archives Canada	https://www.collectionscanada.gc.ca/obj/thesescanada/vol2/002/NR89534.PDF
+149	DROP			encyclopedia	Imperial examination - Wikipedia	https://en.wikipedia.org/wiki/Imperial_examination
+150	RESOLVE		GH	Elman paper; check against cards	Eight-Legged Essay - Princeton University	https://www.princeton.edu/~elman/documents/Eight-Legged%20Essay.pdf
+151	LEAD		GH	copy; primary or scholarly sought	Gu Yanwu | PDF | China | World Politics - Scribd	https://www.scribd.com/document/1060338743/Gu-Yanwu
+152	DROP			catalogue page	The Scholars by Wu Jingzi | Goodreads	https://www.goodreads.com/book/show/1320199.The_Scholars
+153	NEW		GH	primary (Washington)	The Future of the American Negro - Booker T. Washington - Troy Spier	http://troyspier.com/OER/texts/The%20Future%20of%20the%20American%20Negro%20-%20Booker%20T.%20Washington.pdf
+154	CARDED	davis1949davis			Davis v. Schnell, 81 F. Supp. 872 (S.D. Ala. 1949) - Justia Law	https://law.justia.com/cases/federal/district-courts/FSupp/81/872/1394865/
+155	RESOLVE		GH	court filing; check relevance	Multiple Documents - Major Pending Election Cases	https://electioncases.osu.edu/wp-content/uploads/2022/09/Amended-Complaint-of-Plaintiff-Poder-Latinx.pdf
+156	LEAD		GH	commentary	How Louisiana Disenfranchised Black Voters for Over a Century	https://www.democracydocket.com/analysis/how-louisiana-disenfranchised-black-voters-for-over-a-century/
+157	LEAD		GH	advocacy report	Louisiana - The Leadership Conference on Civil and Human Rights	https://civilrightsdocs.info/pdf/voting/vra/2021/VRAA-2021-StateReport-Louisiana-SPLC.pdf
+158	LEAD		GH	exhibition essay	1 Introductory Essay Illuminating Socialist Literacy in Soviet	https://www.posterplakat.com/content/poster-exhibits/literacy-poster-essay.pdf
+159	NEW		GH	scholarly (Kenez 1980)	Peter Kenez Colloquium Paper presented July 10, 1980 at Kennan	https://www.wilsoncenter.org/sites/default/files/media/documents/publication/op121_origins_soviet_press_Kenez_1980.pdf
+160	NEW		GH	book (Fitzpatrick 1970)	The Commissariat of Enlightenment - Internet Archive	https://ia601404.us.archive.org/13/items/union-sovietica/Fitzpatrick.%20The%20Commissariat%20of%20Enlightenment.pdf
+161	NEW		GH	scholarly chapter	Chapter 1 Children's Literature in Soviet Russia in - Brill	https://brill.com/display/book/9783657791842/BP000011.xml?language=en
+162	DROP			encyclopedia	Cuban literacy campaign - Wikipedia	https://en.wikipedia.org/wiki/Cuban_literacy_campaign
+163	NEW		GH	scholarly	(PDF) The Cuban Literacy Campaign of 1961: Humanitarian Effort or	https://www.researchgate.net/publication/392268274_The_Cuban_Literacy_Campaign_of_1961_Humanitarian_Effort_or_Political_Strategy
+164	LEAD		GH	exam-prep page; Macaulay 1835, Wood 1854 sought	Downward Filtration Theory: Meaning, Features & Failure For UPSC\!	https://testbook.com/ias-preparation/downward-filtration-theory
+165	LEAD		GH	course unit	UNIT 26 EXTENT OF COLONIAL INTERVENTION: EDUCATION	https://egyankosh.ac.in/bitstream/123456789/22088/1/Unit-26.pdf
+166	LEAD		GH	exam-prep page	English Education Act and Colonial Education Policy - GKToday	https://www.gktoday.in/english-education-act-and-colonial-education-policy/
+167	LEAD		GH	copy	English in India | PDF | Vocational Education - Scribd	https://www.scribd.com/document/993328764/English-in-India
+168	NEW		GH	primary (Phule, Slavery)	'Slavery' by Mahatma Phule: Preface - Round Table India	https://www.roundtableindia.co.in/slavery-by-mahatma-phule-preface-3/
+169	SECONDARY_OF	brynjolfsson2025generative			\[2304.11771\] Generative AI at Work - arXiv	https://arxiv.org/abs/2304.11771
+170	SECONDARY_OF	brynjolfsson2025generative			Generative AI at Work - EconPapers	https://econpapers.repec.org/RePEc:oup:qjecon:v:140:y:2025:i:2:p:889-942.
+171	SECONDARY_OF	liu2026who			Who on earth is using Generative AI? - IDEAS/RePEc	https://ideas.repec.org/a/eee/wdevel/v199y2026ics0305750x25003468.html
+172	DROP			author profile	‪Yan Liu‬ - ‪Google Scholar‬	https://scholar.google.com/citations?user=FH2cEKoAAAAJ&hl=en
+173	DROP			author profile	Research - He Wang | World Bank	https://www.wang-he.com/research
+174	NEW		GH	primary (UNESCO)	is the objective of literacy for all by the year 2000 statistically	https://unesdoc.unesco.org/ark:/48223/pf0000209535
+175	CARDED	barakat2016improving		matched by URL/DOI	Improving Adult Literacy Without Improving The Literacy of Adults? A	https://pure.iiasa.ac.at/id/eprint/13384/1/Improving%20Adult%20Literacy%20Without%20Improving%20The%20Literacy%20of%20Adults.pdf
+176	SECONDARY_OF	barakat2016improving			Improving adult literacy without improving the literacy of adults? A	https://unesdoc.unesco.org/ark:/48223/pf0000232473
+177	DROP			blog	AI in Education, Learning & Training | Prowad	https://prowad.pro/blog/
+178	LEAD		GP	blog; primary at euomnibus2026	The AI Act's AI literacy duty still applies to companies whose staff	https://lawcel.com/blog/ai-literacy-article-4-after-digital-omnibus
+179	SECONDARY_OF	unesco2024students				https://virtuva.uva.es/site/wp-content/uploads/2024/11/AIFramework4students.pdf
+180	NEW		GD	policy paper (GIGA)	AI in Africa: Diffuse Widely, Build Selectively - Giga- Hamburg	https://www.giga-hamburg.de/en/publications/giga-focus/ai-in-africa-diffuse-widely-build-selectively
+181	NEW		GH	scholarly	Dropouts from literacy - University of Cape Town	https://open.uct.ac.za/server/api/core/bitstreams/ea336271-35e9-4cdc-934a-b8174bdfa85d/content
+182	NEW		GH	scholarly (Graff 2011)	Literacy Myths, Legacies, & Lessons: New Studies on Literacy	https://www.researchgate.net/publication/345685360_Literacy_Myths_Legacies_Lessons_New_Studies_on_Literacy
+183	CARDED	spencer1973signature			Signature, Consent, and the Rule in L'Estrange v. Graucob	https://www.cambridge.org/core/journals/cambridge-law-journal/article/signature-consent-and-the-rule-in-lestrange-v-graucob/DC50E91BC51C2191A9B67BD34D028D18
+184	SECONDARY_OF	lestrange1934graucob			Precious Caseapp is now Lawexa AI - Case App | Home	https://www.preciouscaseapp.com/case.html?title=lestrange-v-graucob-1934-2-kb-394-2999
+185	RESOLVE		GH	copy, title unclear	Collision Course | PDF | Affirmative Action | Immigration - Scribd	https://www.scribd.com/document/588532001/Collision-Course-The-Strange-Convergence-of-Affirmative-Action-and-Immigration-Policy-in-America-2002-by-Hugh-Davis-Graham
+186	RESOLVE		GH	copy, title unclear	Immigration - PDF Free Download - EPDF	https://epdf.pub/immigration.html
+187	NEW		GV	primary firm doc (Microsoft security blog)	How post-training supply chain attacks hijack coding agents - Microsoft	https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/
+188	SECONDARY_OF	nadella2026models			Models as Insider Risks in the Super Intelligence Era | Waydev	https://waydev.co/models-as-insider-risks-in-the-super-intelligence-era/
+189	SECONDARY_OF	nadella2026models			Nadella's 'Models as Insider Risks' Essay: Seven Principles for	https://www.metirai.com/blog/microsoft-nadella-models-insider-risks-superintelligence-2026
+190	CARDED	above2026satya		matched by URL/DOI	Satya Nadella Is Right: We Need to Treat AI Models as Insider Risks	https://www.above.security/blog-posts/satya-nadella-ai-models-insider-risks
+191	SECONDARY_OF	nadella2026models			Models as 'Insider Risks' in the AI Era: Toward the Era of Super	https://note.com/77777777777/n/na258d5c5deef?hl=en
+192	SECONDARY_OF	nadella2026models			Microsoft CEO Wants Emergency Brake for 'Super Intelligence'	https://favtutor.com/microsoft-ceo-emergency-brake-super-intelligence/
+193	DROP			personal blog	Before Using Copilot Images and Text for Store POPs or Products	https://note.com/amano_hn/n/n45b33187f577?hl=en
+194	SECONDARY_OF	nadella2026models			Satya Nadella Just Described the Trust Architecture AI Needs. We	https://liora-ai.co/insights/nadella-ai-trust-architecture-mira-msep
+195	CARDED	nadella2025microsofts		matched by URL/DOI	Satya Nadella — Microsoft's AGI plan & quantum breakthrough	https://www.dwarkesh.com/p/satya-nadella
+196	CARDED	nadella2025how		matched by URL/DOI	Satya Nadella — How Microsoft is preparing for AGI	https://www.dwarkesh.com/p/satya-nadella-2
+197	CARDED	amodei2024machines		matched by URL/DOI	Machines of Loving Grace - Dario Amodei	https://darioamodei.com/essay/machines-of-loving-grace
+198	SECONDARY_OF	amodei2024machines			Machines of Loving Grace: Summary & Guide - Dario Amodei	https://www.darioamodei.me/machines-of-loving-grace.html
+199	SECONDARY_OF	amodei2024machines			Dario Amodei's Essay on AI, 'Machines of Loving Grace,' Is Like a	https://edrm.net/2024/10/dario-amodeis-essay-on-ai-machines-of-loving-grace-is-like-a-breath-of-fresh-air/
+200	RESOLVE		GP	court exhibit	EXHIBIT 3 - PayAuthors	https://payauthors.com/court/68889092/gov.uscourts.cand.431519.815.5.pdf
+201	LEAD		GV	press	Were You Wrong to Sell Nvidia? Here's What GTC 2026 Revealed	https://www.fool.com/investing/2026/04/05/were-you-wrong-to-sell-nvidia-heres-what-gtc-2026/
+202	LEAD		GV	forum thread	Meta's Vision for Superintelligence | Hacker News	https://news.ycombinator.com/item?id=44733706
+203	NEW		GS	scholarly (law review)	Untangling AI Openness - Scholarship Repository	https://scholarship.law.umn.edu/cgi/viewcontent.cgi?article=2212&context=faculty_articles
+204	CARDED	zuckerberg2024open		matched by URL/DOI	Open Source AI is the Path Forward - About Meta	https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/
+205	CARDED	eo14277			Advancing Artificial Intelligence Education for American Youth	https://www.federalregister.gov/documents/2025/04/28/2025-07368/advancing-artificial-intelligence-education-for-american-youth
+206	SECONDARY_OF	eo14277			Executive Order 14277: Advancing Artificial Intelligence Education	https://www.hsdl.org/document/897132
+207	SECONDARY_OF	eo14277			Executive Order 14277: Advancing Artificial Intelligence Education	https://redsaysbluesays.com/Details/77644/executive-order-14277-advancing-artificial-intelligence-education-american-youth
+208	CARDED	euomnibus2026			Regulation (EU) 2026/1744 of the European Parliament ... - EUR-Lex	https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601744
+209	SECONDARY_OF	unesco2024students			UNESCO AI competency framework for students: full text	https://artificialintelligence.com.ua/?view=full&doc=unesco-students&lang=en
+210	SECONDARY_OF	unesco2024students			AI Competency Framework For Students | PDF - Scribd	https://www.scribd.com/document/887714876/AI-competency-framework-for-Students
+211	CARDED	oecd2026empowering			Empowering Learners for the Age of AI - OECD	https://www.oecd.org/en/publications/empowering-learners-for-the-age-of-ai_65cd27d4-en.html
+212	SECONDARY_OF	oecd2026empowering			Empowering Learners for the Age of AI: Presenting the Finalised AI	https://ailiteracyframework.org/blog/empowering-learners-for-the-age-of-ai-literacy-framework/
+213	SECONDARY_OF	oecd2026empowering			European AI Literacy Framework for Schools 2026	https://instituteofinnertechnology.com/learning-hub/european-ai-literacy-framework-for-schools-2026/
+214	SECONDARY_OF	oecd2026empowering			Empowering learners for the age of AI - Australian Policy Online	https://apo.org.au/node/334878
+215	SECONDARY_OF	oecd2026empowering			AI Literacy Framework for K-12: AILit and What It Asks	https://mytelo.ai/ai-in-education/ai-literacy-framework/
+216	SECONDARY_OF	jobin2019global			The global landscape of AI ethics guidelines - ResearchGate	https://www.researchgate.net/publication/335579286_The_global_landscape_of_AI_ethics_guidelines
+217	SECONDARY_OF	jobin2019global			The global landscape of AI ethics guidelines - ChapterPal	https://www.chapterpal.com/s/ry6usr0g/the-global-landscape-of-ai-ethics-guidelines
+218	SECONDARY_OF	jobin2019global			The Global Landscape of AI Ethics Guidelines (Nature Machine	https://www.scribd.com/document/593030879/The-global-landscape-of-AI-ethics-guidelines-Nature-Machine-Intelligence-2019
+219	DROP			vendor blog	AI Ethics and AI Governance - The Social Responsibility of AI | Blog	https://www.samsungsds.com/us/blog/ai_governance.html
+220	CARDED	bartha2019analogy		matched by URL/DOI	Analogy and Analogical Reasoning	https://plato.stanford.edu/entries/reasoning-analogy/
+221	NEW		GS	scholarly	Intergenerational Domination - TUprints	https://tuprints.ulb.tu-darmstadt.de/bitstreams/3f022647-532a-41e7-bd02-e3377e51ba50/download
+222	NEW		GS	scholarly	Digital Sovereignty, the Private Sector, and a Social Republican	https://www.researchgate.net/publication/384615815_Digital_Sovereignty_the_Private_Sector_and_a_Social_Republican_Alternative
+223	LEAD		GS	university news	Higher education needs 'AI literacy' when integrating ... - KU News	https://news.ku.edu/news/article/higher-education-needs-better-understanding-of-relationship-between-ai-and-literacy-article-argues
+224	LEAD		GH	case summary; primary sought	U.S. v. State of La. | Practical Law	https://uk.practicallaw.thomsonreuters.com/Document/I66da202554c211d9a99c85a9e6023ffa/View/FullText.html?originationContext=docHeader&contextData=(sc.PracticalLaw)&transitionType=Document&needToInjectTerms=False&docSource=810ab4f08fd241f6a9c8353c753f74db&ppcid=60bf90a7c3b94c1989b988e203a68db4
+225	SECONDARY_OF	keele2021suppressing			A Historical Case Study of Voting Restrictions in Louisiana	https://ideas.repec.org/a/cup/apsrev/v115y2021i2p694-700_23.html
+226	SECONDARY_OF	keele2021suppressing			A Historical Case Study of Voting Restrictions in Louisiana	https://www.cambridge.org/core/journals/american-political-science-review/article/suppressing-black-votes-a-historical-case-study-of-voting-restrictions-in-louisiana/662970B089BC99495ADC2F6E3CBF61FD
+227	CARDED	keele2021suppressing		matched by URL/DOI	A Historical Case Study of Voting Restrictions in Louisiana	https://static.cambridge.org/content/id/urn:cambridge.org:id:article:S0003055421000034/resource/name/S0003055421000034sup001.pdf
+228	NEW		GH	primary (Indian Education Commission 1882/1883)	"Full text of ""Report of the Indian Education Commission 1882"""	https://archive.org/stream/ReportOfTheIndianEducationCommission/99999990316603-ReportOfTheIndianEducationCommission_djvu.txt
+229	NEW		GH	scholarly	DISPARITIES OF 'CASTE' AND 'CLASS' IN COLONIAL	https://tssreview.in/wp-content/uploads/2026/01/24-Sounak-Roy.pdf
+230	LEAD		GH	copy	Colonial Impact on Indian Education | PDF | Knowledge - Scribd	https://www.scribd.com/document/901461721/Suman-A-K-Educating-India-Colonialism-and-Indigenous-Knowledge-Traditions-c-1780-1900
+231	CARDED	marsden2026school		matched by URL/DOI	School strikes for segregation: settler protests and First Nations	https://www.tandfonline.com/doi/full/10.1080/14490854.2026.2624731
+232	SECONDARY_OF	marsden2026school			School strikes for segregation: settler protests and First Nations	https://findanexpert.unimelb.edu.au/scholarlywork/2274740-school-strikes-for-segregation--settler-protests-and-first-nations-access-to-education-in-western-australia--victoria-and-new-south-wales
+233	SECONDARY_OF	row168			Jotirao-Phule-Slavery-Government-of-Maharashtra-1991.pdf	https://thesatyashodhak.com/wp-content/uploads/2020/05/Jotirao-Phule-Slavery-Government-of-Maharashtra-1991.pdf
+234	CARDED	chamberlain2014looking			Looking for Stories of Inarticulate Women - Project MUSE	https://muse.jhu.edu/article/546733/summary
+235	NEW		GH	scholarly (method)	Microhistory and the Post-Modern Challenge - ResearchGate	https://www.researchgate.net/publication/265358036_Microhistory_and_the_Post-Modern_Challenge
+236	CARDED	unescoundp1976critical			The Experimental World Literacy Programme: a critical assessment	https://unesdoc.unesco.org/ark:/48223/pf0000016574
+237	NEW		GH	scholarly	The Impact of Educational Broadcasting on Adult Literacy	https://discovery.researcher.life/article/the-impact-of-educational-broadcasting-on-adult-literacy-development-in-abraka-delta-state/bf8ce526e3e533b2a62dd334a58de967
+238	CARDED	milton1644areopagitica			Milton and Freedom of Speech | Online Library of Liberty	https://oll.libertyfund.org/pages/milton-and-freedom-of-speech
+239	NEW		GH	scholarly	Navigating Precarity in the Sixteenth-century Print Trade | English	https://academic.oup.com/english/article/73/282/111/8069826
+240	NEW		GH	scholarly	PRESS CONTROL AND COPYRIGHT IN THE 16TH AND 17TH	https://openyls.law.yale.edu/server/api/core/bitstreams/214d4e45-5b84-486f-a741-3a10bce508b6/content
+241	SECONDARY_OF	manuzio1564index			Index Librorum Prohibitorum - Wikipedia	https://en.wikipedia.org/wiki/Index_Librorum_Prohibitorum
+242	SECONDARY_OF	thomson1759enquiry			November Highlight: Charles Thomson	https://declaration.fas.harvard.edu/blog/november-thomson
+243	NEW		GH	scholarly	THE RELIGION OF HENRY VIII\* | The Historical Journal	https://www.cambridge.org/core/journals/historical-journal/article/religion-of-henry-viii/E9A46207CD664360B001892A4BE12138
+244	NEW		GH	thesis (Barton, Askew)	The Analysis of Elizabeth Barton (1506-1534) and Anne Askew	https://eprints.hud.ac.uk/id/eprint/35548/1/FINAL%20THESIS%20-%20Dashwood.pdf
+245	SECONDARY_OF	lestrange1934graucob			L'Estrange v F Graucob Ltd - Wikipedia	https://en.wikipedia.org/wiki/L%27Estrange_v_F_Graucob_Ltd
+246	SECONDARY_OF	lestrange1934graucob			9\. Incorporation of Terms | Law Trove	https://www.oxfordlawtrove.com/view/10.1093/he/9780198898047.001.0001/he-9780198898047-chapter-9
+247	LEAD		GH	web page	NCSALL: Printable page	https://ncsall.net/index.html@id=771&pid=1105.html
+248	CARDED	unesco2015efa			EFA Global Monitoring Report 2015.pdf - Right to Education Initiative |	https://www.right-to-education.org/sites/right-to-education.org/files/resource-attachments/EFA%20Global%20Monitoring%20Report%202015.pdf
+249	SECONDARY_OF	unesco2015efa			EFA Global Monitoring Report 2015 EDUCATION FOR ALL 2000	https://apfstatic.s3.ap-south-1.amazonaws.com/s3fs-public/EFA%20GEM_2015.pdf
+250	DROP			blog	Two speed mediation | Kluwer Mediation Blog - Wolters Kluwer	https://legalblogs.wolterskluwer.com/mediation-blog/two-speed-mediation/
+251	LEAD		GH	history web book	a history - Chapter 6 - Education in the UK	https://education-uk.org/history/chapter06.html
+252	NEW		GH	primary (Arnold, Reports)	Arnold - Reports on Elementary Schools (1908) - Education in the UK	https://education-uk.org/documents/arnold1908/arnold.html
+253	CARDED	jones1899meehan			Jones v. Meehan, 175 U.S. 1 (1899). - Loc	https://tile.loc.gov/storage-services/service/ll/usrep/usrep175/usrep175001/usrep175001.pdf
+254	NEW		GH	scholarly (law review)	analyzing the implications of the supreme court's application of the	https://digitalcommons.law.seattleu.edu/cgi/viewcontent.cgi?article=1244&context=ailj
+255	DROP			CV	SEAN KAMPERMAN - KU's English department	https://english.ku.edu/sites/english/files/attached-files/Kamperman%20S.%20CV%202026.pdf
+256	NEW		GS	scholarly, low priority	Cognitive Dimensions of Artificial Intelligence Literacy and Financial	https://www.researchgate.net/publication/414260766_Cognitive_Dimensions_of_Artificial_Intelligence_Literacy_and_Financial_Decision-Making_Exploring_the_Mediating_Role_of_Digital_Self-Efficacy
+257	DROP			vendor page	GDPR Articles | Osano	https://www.osano.com/gdpr-articles
+258	NEW		GH	book (Paxton Boys)	Peaceable Kingdom Lost: The Paxton Boys and the Destruction of	https://dokumen.pub/peaceable-kingdom-lost-the-paxton-boys-and-the-destruction-of-william-penns-holy-experiment-0195331508-9780195331509.html
+259	NEW		GS	scholarly, low priority	Divine domination | Religious Studies | Cambridge Core	https://www.cambridge.org/core/journals/religious-studies/article/divine-domination/58913FD17CB1C5B1AC14686C4705F1D0
+260	NEW		GH	scholarly (law review)	The Supreme Court and Racial Discrimination	https://scholarship.law.vanderbilt.edu/cgi/viewcontent.cgi?article=4160&context=vlr
+261	NEW		GH	scholarly (law review)	Race Relations - LSU Law Digital Commons	https://digitalcommons.law.lsu.edu/cgi/viewcontent.cgi?article=2879&context=lalrev
+262	NEW		GH	primary (UNESCO EWLP)	The Operational seminar: a pioneering method of training for	https://unesdoc.unesco.org/ark:/48223/pf0000018083
+263	SECONDARY_OF	manuzio1564index			Book censorship and banned books - Europeana	https://www.europeana.eu/en/stories/book-censorship-and-banned-books-the-index-librorum-prohibitorum
+264	LEAD		GH	catalogue	Books on the Run	https://sparrow-bullfrog-hy6z.squarespace.com/s/Books-on-the-Run-Final-Catalogue-lr-c62b.pdf
+265	LEAD		GV	blog; Microsoft Product Terms sought	Microsoft Product Terms June 2026: What Changed | SAMexpert Blog	https://samexpert.com/microsoft-product-terms-june-2026/
+266	LEAD		GV	blog; Microsoft Product Terms sought	Microsoft Product Terms Update: October 2026 - SAMexpert	https://samexpert.com/microsoft-product-terms-october-2026/
+267	LEAD		GV	blog	Google's Learning League: The Other Side of AI Parents Must See	https://medium.com/the-ai-entrepreneurs/googles-learning-league-the-other-side-of-ai-parents-must-see-6adcff0410e2
+268	DROP			vendor blog	Microsoft 365 HIPAA Compliance: The BAA and Setup for 2026	https://hipaacomplianthosting.com/blog/microsoft-365-hipaa
+269	DROP			encyclopedia	Spanish Requirement - World History Encyclopedia	https://www.worldhistory.org/Spanish_Requirement/
+270	DROP			encyclopedia	The Age of Exploration - Encyclopedia Virginia	https://encyclopediavirginia.org/entries/exploration-the-age-of/
+271	LEAD		GH	local history page	North Mymms Schools & their Children 1700-1964	https://www.northmymmshistory.uk/2018/01/north-mymms-schools-their-children-1700.html
+272	DROP			blog	AI Literacy for Students: A Grade-by-Grade Guide - edCircuit	https://edcircuit.com/ai-literacy-for-students-a-grade-by-grade-guide/
+273	RESOLVE		GP	court filing	Jared S. Pettinato, DC Bar No. 496901 The Pettinato Firm 3416 13th	https://vhdshf2oms2wcnsvk7sdv3so.blob.core.windows.net/thearp-media/documents/Amended_Complaint_3.21.22.pdf
+274	CARDED	bhola1984campaigning			Campaigning for literacy: eight national experiences of the twentieth	https://unesdoc.unesco.org/ark:/48223/pf0000062893
+275	DROP			encyclopedia	History of Soviet Russia and the Soviet Union (1917–1927)	https://en.wikipedia.org/wiki/History_of_Soviet_Russia_and_the_Soviet_Union_(1917%E2%80%931927)
+276	NEW		GH	book (Cuba 1961)	Cuba's National Literacy Campaign and Critical Global Citizenship	https://litwinbooks.com/rebel-literacy-cubas-national-literacy-campaign-and-critical-global-citizenship/
+277	SECONDARY_OF	liu2026who			Reproducibility package for Who On Earth Is Using Generative AI	https://reproducibility.worldbank.org/catalog/332
+278	NEW		GD	primary (World Bank WDR 2026 package)	Reproducibility package for World Development Report 2026	https://reproducibility.worldbank.org/catalog/624
+279	NEW		GH	book (Arnold)	The Origins of Culture & Anarchy: Matthew Arnold & Popular	https://dokumen.pub/the-origins-of-culture-amp-anarchy-matthew-arnold-amp-popular-education-in-england-9781487575724.html
+280	NEW		GS	reference work (SEP Domination)	Domination - Stanford Encyclopedia of Philosophy	https://plato.stanford.edu/entries/domination/
+281	DROP			author profile	Kristi Girdharry - ORCID	https://orcid.org/0009-0004-0887-1668
+282	NEW		GV	primary firm report (Google, OECD.AI)	Transparency Report - Google - OECD.AI	https://oecd.ai/en/transparency/reports/138
+283	SECONDARY_OF	row136			Johannes Himmelreich - iSchool | Syracuse University	https://ischool.syracuse.edu/johannes-himmelreich/
+284	CARDED	lovett2026republicanism		matched by URL/DOI	Republicanism - Stanford Encyclopedia of Philosophy	https://plato.stanford.edu/entries/republicanism/
+285	NEW		GS	book	Reimagining Literacy in the Age of AI: Theory and Practice - Routledge	https://www.routledge.com/Reimagining-Literacy-in-the-Age-of-AI-Theory-and-Practice/DeHart-Abas-Mora-GibbonsPyles/p/book/9781032839813

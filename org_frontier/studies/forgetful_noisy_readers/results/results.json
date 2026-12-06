@@ -1,0 +1,3408 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "hypotheses_commit": "9d286f09f39b142f785bd48a2a6695c57439ebe3",
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "REFUTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED"
+ },
+ "cases": [
+  {
+   "pair": [
+    2,
+    1
+   ],
+   "variant": "and",
+   "e": 0.0,
+   "f": 0.1,
+   "n_forward": 2,
+   "n_forward_L": 0,
+   "decays_from_on": false,
+   "n_reachable": 8,
+   "n_L": 4,
+   "phi_00001": -0.15770824431349295,
+   "stored_00001": -0.16212407515427057,
+   "found_incoming": true,
+   "H1": true,
+   "H2": true,
+   "H3": null,
+   "H4": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.010054082033801407
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.010374776568846757
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": false,
+     "whole_phi": -0.019342369829449053,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": -0.15770824431349295,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    }
+   ]
+  },
+  {
+   "pair": [
+    2,
+    1
+   ],
+   "variant": "and",
+   "e": 0.0,
+   "f": 0.5,
+   "n_forward": 2,
+   "n_forward_L": 0,
+   "decays_from_on": false,
+   "n_reachable": 8,
+   "n_L": 4,
+   "phi_00001": -0.15770824431349303,
+   "stored_00001": -0.16212407515427057,
+   "found_incoming": true,
+   "H1": true,
+   "H2": true,
+   "H3": null,
+   "H4": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.005246427799193645
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.004042235909202585
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": false,
+     "whole_phi": -0.019342369829449053,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": -0.15770824431349303,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    }
+   ]
+  },
+  {
+   "pair": [
+    3,
+    1
+   ],
+   "variant": "and",
+   "e": 0.0,
+   "f": 0.1,
+   "n_forward": 2,
+   "n_forward_L": 0,
+   "decays_from_on": false,
+   "n_reachable": 8,
+   "n_L": 4,
+   "phi_00001": -0.16081830983054837,
+   "stored_00001": -0.17868701092283154,
+   "found_incoming": true,
+   "H1": true,
+   "H2": true,
+   "H3": null,
+   "H4": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0060218843835365835
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.02979036459949348
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": false,
+     "whole_phi": -0.11779848471792681,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": -0.16081830983054837,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    }
+   ]
+  },
+  {
+   "pair": [
+    3,
+    1
+   ],
+   "variant": "and",
+   "e": 0.0,
+   "f": 0.5,
+   "n_forward": 2,
+   "n_forward_L": 0,
+   "decays_from_on": false,
+   "n_reachable": 8,
+   "n_L": 4,
+   "phi_00001": -0.1405877347937307,
+   "stored_00001": -0.17868701092283154,
+   "found_incoming": true,
+   "H1": true,
+   "H2": true,
+   "H3": null,
+   "H4": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0031854840699997652
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.006501974438315246
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": false,
+     "whole_phi": -0.14529612119486346,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": -0.1405877347937307,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    }
+   ]
+  },
+  {
+   "pair": [
+    3,
+    2
+   ],
+   "variant": "and",
+   "e": 0.0,
+   "f": 0.1,
+   "n_forward": 2,
+   "n_forward_L": 0,
+   "decays_from_on": false,
+   "n_reachable": 8,
+   "n_L": 4,
+   "phi_00001": -0.017408132846504144,
+   "stored_00001": -0.01934236982944921,
+   "found_incoming": true,
+   "H1": true,
+   "H2": true,
+   "H3": null,
+   "H4": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.005894266938402616
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.034915147775047145
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": false,
+     "whole_phi": -0.10123554894936584,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": -0.017408132846504144,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    }
+   ]
+  },
+  {
+   "pair": [
+    3,
+    2
+   ],
+   "variant": "and",
+   "e": 0.0,
+   "f": 0.5,
+   "n_forward": 2,
+   "n_forward_L": 0,
+   "decays_from_on": false,
+   "n_reachable": 8,
+   "n_L": 4,
+   "phi_00001": -0.009671184914724604,
+   "stored_00001": -0.01934236982944921,
+   "found_incoming": true,
+   "H1": true,
+   "H2": true,
+   "H3": null,
+   "H4": true,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.002884294237039404
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.009184676035749675
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": false,
+     "whole_phi": -0.12873318542630266,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": -0.009671184914724604,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": false,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    }
+   ]
+  },
+  {
+   "pair": [
+    2,
+    1
+   ],
+   "variant": "or",
+   "e": 0.5,
+   "f": 0.1,
+   "n_forward": 32,
+   "n_forward_L": 16,
+   "decays_from_on": true,
+   "n_reachable": 32,
+   "n_L": 16,
+   "phi_00001": -0.16212407515427077,
+   "stored_00001": -0.16212407515427074,
+   "found_incoming": true,
+   "H1": true,
+   "H2": false,
+   "H3": true,
+   "H4": null,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": 0.010148087700817451,
+     "incoming_phi": 0.010148087700817451
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.00411539783605299,
+     "incoming_phi": 0.017273340767348853
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.11235636952661089,
+     "incoming_phi": 0.008644667300696346
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.09801300320406482,
+     "incoming_phi": 0.017273340767348853
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.11235636952661089,
+     "incoming_phi": 0.008644667300696346
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.09801300320406477,
+     "incoming_phi": 0.017273340767348853
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.04028465887851891,
+     "incoming_phi": 0.008644667300696348
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.013627574023066361,
+     "incoming_phi": 0.017273340767348853
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.0023669595347776567,
+     "incoming_phi": 0.008644667300696346
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.07774989839510567,
+     "incoming_phi": 0.017273340767348853
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.04028465887851891,
+     "incoming_phi": 0.008644667300696348
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.013627574023066361,
+     "incoming_phi": 0.017273340767348853
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.04028465887851891,
+     "incoming_phi": 0.008644667300696348
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.12146403466991958,
+     "incoming_phi": 0.017273340767348853
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.0024177962286811316,
+     "incoming_phi": 0.010148087700817453
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.003088262067003443,
+     "incoming_phi": 0.015672340835672215
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.16212407515427077,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.14591166763884353,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.4264376630257232,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.08265645343019849,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.005731376178568081,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.04585100942854465,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.12387532605144577,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.024250725205838562,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.005731376178568081,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.04585100942854465,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.12387532605144577,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.024250725205838562,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.12387532605144577,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.024250725205838562,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.14061064627430245,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    }
+   ]
+  },
+  {
+   "pair": [
+    2,
+    1
+   ],
+   "variant": "or",
+   "e": 0.5,
+   "f": 0.5,
+   "n_forward": 32,
+   "n_forward_L": 16,
+   "decays_from_on": true,
+   "n_reachable": 32,
+   "n_L": 16,
+   "phi_00001": -0.16212407515427074,
+   "stored_00001": -0.16212407515427074,
+   "found_incoming": true,
+   "H1": true,
+   "H2": false,
+   "H3": true,
+   "H4": null,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": 0.005565148287994657,
+     "incoming_phi": 0.005565148287994657
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.00257898264392654,
+     "incoming_phi": 0.005936158173860969
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.10236913667980103,
+     "incoming_phi": 0.004740681874958412
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.061421482007880626,
+     "incoming_phi": 0.005936158173860969
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.10236913667980103,
+     "incoming_phi": 0.004740681874958412
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.061421482007880626,
+     "incoming_phi": 0.005936158173860969
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.036703800311539456,
+     "incoming_phi": 0.004740681874958412
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.013627574023066361,
+     "incoming_phi": 0.005936158173860969
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.0021565631316863795,
+     "incoming_phi": 0.004740681874958412
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.05897094526139225,
+     "incoming_phi": 0.005936158173860969
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.036703800311539456,
+     "incoming_phi": 0.004740681874958412
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.013627574023066361,
+     "incoming_phi": 0.005936158173860969
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.036703800311539456,
+     "incoming_phi": 0.004740681874958412
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.0988086988964116,
+     "incoming_phi": 0.005936158173860969
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.0024177962286811316,
+     "incoming_phi": 0.005565148287994659
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.0017138368890229972,
+     "incoming_phi": 0.0047695975601669246
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.16212407515427074,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.08106203757713529,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.42643766302572317,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.08265645343019845,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.003184097876982277,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.025472783015858216,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.12387532605144574,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.02425072520583856,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.003184097876982277,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.025472783015858216,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.12387532605144574,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.02425072520583856,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.12387532605144574,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.02425072520583856,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.14061064627430253,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    }
+   ]
+  },
+  {
+   "pair": [
+    3,
+    1
+   ],
+   "variant": "or",
+   "e": 0.5,
+   "f": 0.1,
+   "n_forward": 32,
+   "n_forward_L": 16,
+   "decays_from_on": true,
+   "n_reachable": 32,
+   "n_L": 16,
+   "phi_00001": -0.17868701092283173,
+   "stored_00001": -0.1786870109228317,
+   "found_incoming": true,
+   "H1": true,
+   "H2": false,
+   "H3": true,
+   "H4": null,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": 0.0007227955261307357,
+     "incoming_phi": 0.010429979025840157
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.06929322630466282,
+     "incoming_phi": 0.03581678012053218
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.08149227802977314,
+     "incoming_phi": 0.010346455670277874
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.2508456841327782,
+     "incoming_phi": 0.03581678012053218
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.08149227802977314,
+     "incoming_phi": 0.010346455670277874
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.2508456841327782,
+     "incoming_phi": 0.03581678012053218
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.02390916569589718,
+     "incoming_phi": 0.009594745470217323
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.2508456841327782,
+     "incoming_phi": 0.03581678012053218
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.010107170706521874,
+     "incoming_phi": 0.010346455670277874
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.1518968554959879,
+     "incoming_phi": 0.03581678012053218
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.02390916569589718,
+     "incoming_phi": 0.009594745470217323
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.2508456841327782,
+     "incoming_phi": 0.03581678012053218
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.02390916569589718,
+     "incoming_phi": 0.009594745470217323
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.223518648451618,
+     "incoming_phi": 0.03581678012053218
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.014724810589740851,
+     "incoming_phi": 0.00761106577561309
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.1608183098305482,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.17868701092283173,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.16081830983054837,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.4264376630257232,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.08265645343019849,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.005731376178568081,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.04585100942854465,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.12387532605144577,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.024250725205838562,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.005731376178568081,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.04585100942854465,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.12387532605144577,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.024250725205838562,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.12387532605144577,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.024250725205838562,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.1279992914919997,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    }
+   ]
+  },
+  {
+   "pair": [
+    3,
+    1
+   ],
+   "variant": "or",
+   "e": 0.5,
+   "f": 0.5,
+   "n_forward": 32,
+   "n_forward_L": 16,
+   "decays_from_on": true,
+   "n_reachable": 32,
+   "n_L": 16,
+   "phi_00001": -0.1786870109228317,
+   "stored_00001": -0.1786870109228317,
+   "found_incoming": true,
+   "H1": true,
+   "H2": false,
+   "H3": true,
+   "H4": null,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": 0.0007227955261307357,
+     "incoming_phi": 0.005719735740438953
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.03228802693219188,
+     "incoming_phi": 0.007420197717326209
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.07714602320151857,
+     "incoming_phi": 0.005673932050825829
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.09476392511682731,
+     "incoming_phi": 0.007420197717326209
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.07714602320151857,
+     "incoming_phi": 0.005673932050825829
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.09476392511682731,
+     "incoming_phi": 0.007420197717326209
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.022634010192115996,
+     "incoming_phi": 0.005261698844307707
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.09476392511682731,
+     "incoming_phi": 0.007420197717326209
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.00956812160217404,
+     "incoming_phi": 0.005673932050825829
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.07019285102128073,
+     "incoming_phi": 0.007420197717326209
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.022634010192115996,
+     "incoming_phi": 0.005261698844307707
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.09476392511682731,
+     "incoming_phi": 0.007420197717326209
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.022634010192115996,
+     "incoming_phi": 0.005261698844307707
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.11280442476635535,
+     "incoming_phi": 0.007420197717326209
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.018162015149357932,
+     "incoming_phi": 0.004173861215995994
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.08934350546141573,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.1786870109228317,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.08934350546141577,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.42643766302572317,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.08265645343019845,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.003184097876982277,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.025472783015858216,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.12387532605144574,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.02425072520583856,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.003184097876982277,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.025472783015858216,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.12387532605144574,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.02425072520583856,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.12387532605144574,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.02425072520583856,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.12799929149199976,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    }
+   ]
+  },
+  {
+   "pair": [
+    3,
+    2
+   ],
+   "variant": "or",
+   "e": 0.5,
+   "f": 0.1,
+   "n_forward": 32,
+   "n_forward_L": 16,
+   "decays_from_on": true,
+   "n_reachable": 32,
+   "n_L": 16,
+   "phi_00001": -0.004835592457362263,
+   "stored_00001": -0.004835592457362302,
+   "found_incoming": true,
+   "H1": true,
+   "H2": false,
+   "H3": true,
+   "H4": null,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": 0.0007227955261307357,
+     "incoming_phi": 0.010429979025840157
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.07231110639240418,
+     "incoming_phi": 0.043491804432074795
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.07818853702856611,
+     "incoming_phi": 0.010346455670277874
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.3045983307326593,
+     "incoming_phi": 0.043491804432074795
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.07818853702856611,
+     "incoming_phi": 0.010346455670277874
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.3045983307326593,
+     "incoming_phi": 0.043491804432074795
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.02293987519471215,
+     "incoming_phi": 0.009594745470217323
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.3045983307326593,
+     "incoming_phi": 0.043491804432074795
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.0686615084082709,
+     "incoming_phi": 0.010346455670277874
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.13165771892124614,
+     "incoming_phi": 0.043491804432074795
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.02293987519471215,
+     "incoming_phi": 0.009594745470217323
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.3045983307326593,
+     "incoming_phi": 0.043491804432074795
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.02293987519471215,
+     "incoming_phi": 0.009594745470217323
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.07588253063252298,
+     "incoming_phi": 0.043491804432074795
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.01265444361867073,
+     "incoming_phi": 0.00761106577561309
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.14591166763884358,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.004835592457362263,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.017408132846504144,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.11516527876477617,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.11516527876477611,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.0015331020775949506,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.012264816620759605,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.04129177535048188,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.04129177535048188,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.0015331020775949506,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.012264816620759605,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.04129177535048188,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.04129177535048188,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.04129177535048188,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.04129177535048188,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.0040541542296057545,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    }
+   ]
+  },
+  {
+   "pair": [
+    3,
+    2
+   ],
+   "variant": "or",
+   "e": 0.5,
+   "f": 0.5,
+   "n_forward": 32,
+   "n_forward_L": 16,
+   "decays_from_on": true,
+   "n_reachable": 32,
+   "n_L": 16,
+   "phi_00001": -0.004835592457362302,
+   "stored_00001": -0.004835592457362302,
+   "found_incoming": true,
+   "H1": true,
+   "H2": false,
+   "H3": true,
+   "H4": null,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": 0.0006424849121162095,
+     "incoming_phi": 0.005084209547056848
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.0429110618087675,
+     "incoming_phi": 0.011130296575989315
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.06428835266793215,
+     "incoming_phi": 0.005084209547056848
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.14214588767524097,
+     "incoming_phi": 0.011130296575989315
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.06428835266793215,
+     "incoming_phi": 0.005084209547056848
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.14214588767524097,
+     "incoming_phi": 0.011130296575989315
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.018861675160096663,
+     "incoming_phi": 0.005084209547056848
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.14214588767524097,
+     "incoming_phi": 0.011130296575989315
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.05645501802457831,
+     "incoming_phi": 0.005084209547056848
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.08065466058077624,
+     "incoming_phi": 0.011130296575989315
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.018861675160096663,
+     "incoming_phi": 0.005084209547056848
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.14214588767524097,
+     "incoming_phi": 0.011130296575989315
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.018861675160096663,
+     "incoming_phi": 0.005084209547056848
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.07795791732212685,
+     "incoming_phi": 0.011130296575989315
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.016091648178287832,
+     "incoming_phi": 0.004173861215995994
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "L": 0,
+     "on_forward": true,
+     "whole_phi": -0.08106203757713532,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.004835592457362302,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.009671184914724604,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.11516527876477617,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.11516527876477618,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.0008517233764416392,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.006813787011533114,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.04129177535048188,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.04129177535048189,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.0008517233764416392,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.006813787011533114,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.04129177535048188,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.04129177535048189,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.04129177535048188,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.04129177535048189,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": -0.004054154229605787,
+     "incoming_phi": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "L": 1,
+     "on_forward": true,
+     "whole_phi": 0.0,
+     "incoming_phi": 0.0
+    }
+   ]
+  }
+ ]
+}
