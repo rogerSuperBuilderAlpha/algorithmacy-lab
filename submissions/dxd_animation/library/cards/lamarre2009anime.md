@@ -1,9 +1,9 @@
 ---
 key: lamarre2009anime
-apa: "LaMarre, T. (2009). *The anime machine*. University of Minnesota Press. [subtitle unchecked: the records read give none]"
+apa: "LaMarre, T. (2009). *The anime machine: A media theory of animation*. University of Minnesota Press."
 authors: "LaMarre, Thomas"
 year: 2009
-title: "The Anime Machine"
+title: "The Anime Machine: A Media Theory of Animation"
 venue: ""
 volume: ""
 issue: ""
@@ -56,3 +56,7 @@ None.
 - Checked: 0/0 loci (None, correct for a metadata card); three Open Library work records (OL17203968W, OL15639738W, OL5846964W), author 'Thomas LaMarre', University of Minnesota Press, first publish year 2009, ISBNs 9780816651559 and 9780816651542 and sha256 against openlibrary_search.json; subtitle correctly left out; c5 and c8 uses limited to 'exists'.
 - Changed: nothing.
 - For the author: the chapter(s) on limited animation (browser list row 25); Ruddell (2008) carries the claim meanwhile, per DECISIONS.
+
+## Metadata note (run 7, S8, lead, 2026-12-04)
+
+Subtitle and publisher confirmed against Open Library edition record OL24115832M (fetched 2026-12-04; ISBN 9780816651542). The book is not held.
