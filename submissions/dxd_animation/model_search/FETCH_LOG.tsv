@@ -1,0 +1,71 @@
+key	doi	oa_route	url	http	bytes	sha256	txt_bytes	pages	status
+zachman1987framework	10.1147/sj.263.0276			no candidates	0		0		closed
+sawyer2004creative	10.3102/0013189x033002012			no candidates	0		0		closed
+barrett1998codacreativity	10.1287/orsc.9.5.605			no candidates	0		0		closed
+singh2012brand	10.1016/j.intmar.2012.04.001		https://nva.sikt.no/registration/0198cc3cb2de-046cc8f7-5f08-4309-aec4-f7df5437cacf	200 non-pdf (3145 bytes)	0		0		closed
+collins1988cognitive	10.5840/thinking19888129			no candidates	0		0		closed
+miller2007designing	10.1518/001872007779598037			no candidates	0		0		closed
+kamoche2001minimal	10.1177/0170840601225001			no candidates	0		0		closed
+vera2004theatrical	10.1177/0170840604042412			no candidates	0		0		closed
+burke2004how	10.1136/qshc.2004.009829		https://pmc.ncbi.nlm.nih.gov/articles/PMC1765796/	200 non-pdf (105267 bytes)	0		0		closed
+cahnmann2003craft	10.3102/0013189x032003029			no candidates	0		0		closed
+macknik2008attention	10.1038/nrn2473			no candidates	0		0		closed
+katz2001sports	10.5465/ame.2001.5229533			no candidates	0		0		closed
+dorst2015frame	10.1016/j.sheji.2015.07.003		https://research.tue.nl/en/publications/9f560906-2a30-4af8-94f0-e1f9aa785eb7	HTTP Error 308: Permanent Redirect	0		0		closed
+dorst2015frame	10.1016/j.sheji.2015.07.003	explicit_url	https://pure.tue.nl/ws/files/110137429/fraME.pdf	200	355541	17b6bedd2b455d7e031f5cd514a582dabf61f2efd76a736e897d174457f46b93	62292	13	open
+zagal2006collaborative	10.1177/1046878105282279			Crossref 200; records only	0		0		records-only
+hatch1999exploring	10.1177/0170840699201004			Crossref 200; records only	0		0		records-only
+kapur2016aviation	10.1177/2054270415616548			Crossref 200; records only	0		0		records-only
+boland2008managing	10.1162/desi.2008.24.1.10			Crossref 200; records only	0		0		records-only
+sawyer2004creative	10.3102/0013189x033002012	bentley_proxy	https://journals.sagepub.com/doi/10.3102/0013189X033002012	200	78475	a52f8cecda5a9765d940f35e90736490fe0011228da3e63711dd242ec93f5980	74938	9	copy
+barrett1998codacreativity	10.1287/orsc.9.5.605	bentley_proxy	https://pubsonline.informs.org/doi/10.1287/orsc.9.5.605	200	163741	b3cdc0268455ce7da8a5c6b6f9a76936d3e5d1a25eea3db195fc3314b9586665	248385	19	copy
+miller2007designing	10.1518/001872007779598037	bentley_proxy	https://journals.sagepub.com/doi/10.1518/001872007779598037	200	506778	7c1c062bb48589a8e5e217a89e2ffa49152a1f5be0f24ca4e2a9dee3d2bec6fb	103239	19	copy
+kamoche2001minimal	10.1177/0170840601225001	bentley_proxy	https://journals.sagepub.com/doi/10.1177/0170840601225001	200	4006841	83ec06201194fc331660546388cf670c39bba328dfde6d2fce81c7030863f542	2481	32	copy
+vera2004theatrical	10.1177/0170840604042412	bentley_proxy	https://journals.sagepub.com/doi/10.1177/0170840604042412	200	175419	760de6af261f5f3e44e45e02d2cf8569bc231d2bd4b0cdd38338950b4f0e1b1a	82351	23	copy
+cahnmann2003craft	10.3102/0013189x032003029	bentley_proxy	https://journals.sagepub.com/doi/10.3102/0013189X032003029	200	85993	2ae8e97a8b66588ecb33362c610748a46f133cab2ca2fb898e95aad2437e4cca	70052	8	copy
+zagal2006collaborative	10.1177/1046878105282279	bentley_proxy	https://journals.sagepub.com/doi/10.1177/1046878105282279	200	132283	095070bd528faa9467bffaa23a7b780a82edee0701011b50e0f0bee444d94b8a	56914	17	copy
+hatch1999exploring	10.1177/0170840699201004	bentley_proxy	https://journals.sagepub.com/doi/10.1177/0170840699201004	200	3222482	a92e1b958b0c40657cf4a29dc103747988ad432c564d6039a19ab1e93b7f8874	2037	26	copy
+kapur2016aviation	10.1177/2054270415616548	publisher_open_access	https://journals.sagepub.com/doi/10.1177/2054270415616548	200	374232	3a8f9a98dba1215cc5c3df7de5925a5f40af8b96aab3e4de8b234ef24d08f515	64812	10	copy
+boland2008managing	10.1162/desi.2008.24.1.10	publisher_free	https://direct.mit.edu/desi/article-pdf/24/1/10/1714402/desi.2008.24.1.10.pdf	200	1829354	6b8a41e278c6be88886cfcdbd25743653477fcbddbed1f57ee90fbaf35fea155	70961	16	copy
+singh2012brand	10.1016/j.intmar.2012.04.001	repository_accepted_manuscript	https://api.nva.unit.no/publication/0198cc3cb2de-046cc8f7-5f08-4309-aec4-f7df5437cacf/filelink/8bb0e2a1-d9fd-49b5-bddb-f2df20633532	200	513353	3bf644338aab09e6306f496b0c344beebe0d063276eefffa17a8c4116edc6d1e	46237	29	copy
+leonard2004human	10.1136/qshc.2004.010033		https://pmc.ncbi.nlm.nih.gov/articles/PMC1765783/	200 non-pdf (95819 bytes)	0		0		closed
+helmreich2000on	10.1136/bmj.320.7237.781		https://pmc.ncbi.nlm.nih.gov/articles/PMC1117774/	200 non-pdf (121176 bytes)	0		0		closed
+weick1998introductory	10.1287/orsc.9.5.543			no candidates	0		0		closed
+barach2000reporting	10.1136/bmj.320.7237.759		https://pmc.ncbi.nlm.nih.gov/articles/PMC1117768/	200 non-pdf (20635 bytes)	0		0		closed
+klein2004ten	10.1109/mis.2004.74			no candidates	0		0		closed
+kim2006lean	10.1002/jhm.68		https://hdl.handle.net/2027.42/50679	HTTP Error 403: Forbidden	0		0		closed
+lasseter1987principles	10.1145/37402.37407			no candidates	0		0		closed
+gershon2001what	10.1145/381641.381653			no candidates	0		0		closed
+roberts2001must	10.5465/ame.2001.5229613			no candidates	0		0		closed
+hudson2003applying	10.1136/qhc.12.suppl_1.i7		https://pmc.ncbi.nlm.nih.gov/articles/PMC1765769/	200 non-pdf (93350 bytes)	0		0		closed
+crossan1998improvisation	10.1287/orsc.9.5.593			no candidates	0		0		closed
+kamoche2003towards	10.1046/j.1467-6486.2003.00410.x			no candidates	0		0		closed
+swanson1995performancebased	10.3102/0013189x024005005			no candidates	0		0		closed
+eisenberg1990jamming	10.1177/009365090017002001			no candidates	0		0		closed
+kornfeld1981scientific	10.1109/tsmc.1981.4308575			no candidates	0		0		closed
+tremmel1993zen	10.17763/haer.63.4.m42704n778561176			no candidates	0		0		closed
+kuhn2008towards	10.1016/j.tics.2008.05.008			no candidates	0		0		closed
+claywilliams2015back	10.1136/bmjqs-2015-003957		https://pmc.ncbi.nlm.nih.gov/articles/PMC4484042/	200 non-pdf (20635 bytes)	0		0		closed
+chang1993animation	10.1145/168642.168647			no candidates	0		0		closed
+mendonca2007cognitive	10.1109/tsmca.2007.897581			no candidates	0		0		closed
+solnet2019leveraging	10.1108/josm-12-2018-0380			no candidates	0		0		closed
+sawyer2013adaptation	10.1097/sih.0b013e31829ac85c			no candidates	0		0		closed
+sellen2024rise	10.1145/3637865	openalex_location_pdf	https://arxiv.org/pdf/2311.14713	200	264691	a36f01186353049eef93790d02b718e33fe07f7b4d8da156abec19f05986e58e	35591	5	open
+leonard2004human	10.1136/qshc.2004.010033		https://pmc.ncbi.nlm.nih.gov/articles/PMC1765783/	HTTP Error 403: Forbidden; 200 non-pdf (20635 bytes)	0		0		closed
+helmreich2000on	10.1136/bmj.320.7237.781		https://pmc.ncbi.nlm.nih.gov/articles/PMC1117774/	HTTP Error 403: Forbidden; 200 non-pdf (121176 bytes)	0		0		closed
+barach2000reporting	10.1136/bmj.320.7237.759		https://pmc.ncbi.nlm.nih.gov/articles/PMC1117768/	HTTP Error 403: Forbidden; 200 non-pdf (162242 bytes)	0		0		closed
+hudson2003applying	10.1136/qhc.12.suppl_1.i7		https://pmc.ncbi.nlm.nih.gov/articles/PMC1765769/	HTTP Error 403: Forbidden; 200 non-pdf (93350 bytes)	0		0		closed
+claywilliams2015back	10.1136/bmjqs-2015-003957		https://pmc.ncbi.nlm.nih.gov/articles/PMC4484042/	HTTP Error 403: Forbidden; 200 non-pdf (127628 bytes)	0		0		closed
+weick1998introductory	10.1287/orsc.9.5.543	bentley_proxy	https://pubsonline.informs.org/doi/10.1287/orsc.9.5.543	200	138814	6d9b58898841d1780f66b14acd8e2160cc9807b92b9abeac834bf207502c1553	190377	14	copy
+gershon2001what	10.1145/381641.381653	bentley_proxy	https://dl.acm.org/doi/10.1145/381641.381653	200	138766	9942b6b59f68445022c97465d09fef7536833ff5eb3c6148b3deeb9cfa174d9d	38904	7	copy
+leonard2004human	10.1136/qshc.2004.010033	pmc_free	https://pmc.ncbi.nlm.nih.gov/articles/PMC1765783/	200	99054	d8b6e8a2de2ca207ed348e562c1a1e73b1da4fde6fbd910bc1e0a52229b0c803	49234	6	copy
+helmreich2000on	10.1136/bmj.320.7237.781	pmc_free	https://pmc.ncbi.nlm.nih.gov/articles/PMC1117774/	200	248815	6b75c28a0aadc7c4b4830edf135a6e392f784caf75b4645e1bb4823d0eec7773	46688	5	copy
+barach2000reporting	10.1136/bmj.320.7237.759	pmc_free	https://pmc.ncbi.nlm.nih.gov/articles/PMC1117768/	200	235102	de01a3ca02241f12e4b2a852dff540459fc9406690ef93fcbdd8f813ffc824d2	50910	5	copy
+hudson2003applying	10.1136/qhc.12.suppl_1.i7	pmc_free	https://pmc.ncbi.nlm.nih.gov/articles/PMC1765769/	200	148487	d3e1f777ab4dd4ae903316c79efa7b4b92b16a79363c541d20957d4a7fd5e071	54878	6	copy
+claywilliams2015back	10.1136/bmjqs-2015-003957	pmc_open_access	https://pmc.ncbi.nlm.nih.gov/articles/PMC4484042/	200	398017	c8b4c316fa533b5ae8146c1b1131784b3f6e5214e25915b9bc79b403fcd11831	30130	4	copy
+burke2004how	10.1136/qshc.2004.009829	pmc_free	https://pmc.ncbi.nlm.nih.gov/articles/PMC1765796/	200	113898	2b6cc153e22c52f5cd3ce60058e3bc1b139250abed59501151c1fe626a8cde93	87132	9	copy
+kim2006lean	10.1002/jhm.68	repository_publisher_version	https://deepblue.lib.umich.edu/handle/2027.42/50679	200	420140	3a80f2ec2c0c443c7dc5de6946cafeaacb926918c45035b04b14420022a76595	46496	9	copy
+tremmel1993zen	10.17763/haer.63.4.m42704n778561176	bentley_proxy	https://doi.org/10.17763/haer.63.4.m42704n778561176	200	3251679	f89d12375792ef8e242a97e69cb5356fafddb6e55af14612be853ef04f4d0b3f	96375	26	copy
+lasseter1987principles	10.1145/37402.37407	library_copy	https://dl.acm.org/doi/10.1145/37402.37407	200	1212544	b99cde55f501ee7588e78142443605f82d6ab7b14e8011d7274037bd0c40a730	71741	10	copy
+chang1993animation	10.1145/168642.168647	library_copy	https://dl.acm.org/doi/10.1145/168642.168647	200	1352470	7e7bdd5b80ec62478ca6b151e40f3ad55df47bc7f225b076b8f077d1bfd460cc	65660	11	copy
+cornelissen2004what	10.1177/0170840604042411	bentley_proxy	https://journals.sagepub.com/doi/10.1177/0170840604042411	200	179449	5e5acd9444652a5bac77d007dd9b04f8dfcadd9c6f4179bd3a00012229316888	81773	22	copy
