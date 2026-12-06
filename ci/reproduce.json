@@ -378,6 +378,86 @@
       "source": "org_frontier/studies/exclusive_set_one_sided/FINDINGS.md"
     },
     {
+      "name": "reverse-complement-default",
+      "cmd": "python org_frontier/studies/reverse_complement_default/score.py",
+      "expect": [
+        "\"profiles\": 62",
+        "\"h1_usual_eq_stored\": 62",
+        "\"h2_flipped_eq_stored_rc\": 62"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/reverse_complement_default/FINDINGS.md"
+    },
+    {
+      "name": "rule-r-beyond-five",
+      "cmd": "python org_frontier/studies/rule_r_beyond_five/score.py",
+      "expect": [
+        "\"h1_r_fail_nonbinding\": 24",
+        "\"h2_r_pass_binding\": 24",
+        "\"h3_three_matches\": 14"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/rule_r_beyond_five/FINDINGS.md"
+    },
+    {
+      "name": "revised-exclusive-set",
+      "cmd": "python org_frontier/studies/revised_exclusive_set/score.py",
+      "expect": [
+        "\"h1_overlap_eq\": 4",
+        "\"h2_disjoint_eq\": 163",
+        "\"h3_all_eq\": 167"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/revised_exclusive_set/FINDINGS.md"
+    },
+    {
+      "name": "three-group-four-party",
+      "cmd": "python org_frontier/studies/three_group_four_party/score.py",
+      "expect": [
+        "\"h1_overlap_eq\": 0",
+        "\"h2_disjoint_eq\": 182",
+        "\"h3_all_eq\": 182"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/three_group_four_party/FINDINGS.md"
+    },
+    {
+      "name": "three-group-fresh-overlaps",
+      "cmd": "python org_frontier/studies/three_group_fresh_overlaps/score.py",
+      "expect": [
+        "\"h1_overlap_eq\": 1",
+        "\"h2_disjoint_eq\": 155",
+        "\"h3_all_eq\": 156"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/three_group_fresh_overlaps/FINDINGS.md"
+    },
+    {
+      "name": "nineteen-overlap-census",
+      "cmd": "python org_frontier/studies/nineteen_overlap_census/score.py",
+      "expect": [
+        "\"c1_checksum_ok\": true",
+        "\"n_containment\": 6",
+        "\"n_proper_overlap\": 13",
+        "\"c5_other_miss_is_published_proper_overlap\": true"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/nineteen_overlap_census/FINDINGS.md"
+    },
+    {
+      "name": "three-group-four-party-seed1",
+      "cmd": "python org_frontier/studies/three_group_four_party_seed1/score.py",
+      "expect": [
+        "\"h1_overlap_eq\": 1",
+        "\"h2_disjoint_eq\": 174",
+        "\"h3_all_eq\": 175",
+        "\"h4_containment_eq\": 1",
+        "\"h7_containment_appears\": true"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/three_group_four_party_seed1/FINDINGS.md"
+    },
+    {
       "name": "lockstep-four-parties",
       "cmd": "python org_frontier/studies/lockstep_four_parties/run.py --quick",
       "expect": [
@@ -10500,6 +10580,176 @@
       "source": "org_frontier/studies/why_f1_one_light_no_jump/FINDINGS.md"
     },
     {
+      "name": "why_allon_zero",
+      "cmd": "python org_frontier/studies/why_allon_zero/run.py --quick",
+      "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
+      "timeout": 120,
+      "source": "org_frontier/studies/why_allon_zero/FINDINGS.md"
+    },
+    {
+      "name": "early-stop-census",
+      "cmd": "python org_frontier/studies/early_stop_census/run.py --quick",
+      "expect": [
+        "census (3,1,1,1) q=4 eta=0.2 eps=0.475 n_states=32 one_light_off=11110,11101,11011",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/early_stop_census/FINDINGS.md"
+    },
+    {
+      "name": "people-effect-free",
+      "cmd": "python org_frontier/studies/people_effect_free/run.py --quick",
+      "expect": [
+        "p10=0.19 p01=0.19 q10=0.13 q01=0.13 m=4 k=4 on known=1 sys=0.403504 people=0.322974 pred=0.322974",
+        "p10=0.19 p01=0.19 q10=0.13 q01=0.13 m=4 k=3 on known=0 sys=0.000000 people=0.000000 pred=0.322974",
+        "p10=0.11 p01=0.21 q10=0.05 q01=0.29 m=4 k=3 off known=0 sys=0.000000 people=0.000000 pred=0.162996"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/people_effect_free/FINDINGS.md"
+    },
+    {
+      "name": "ratio-cut-family",
+      "cmd": "python org_frontier/studies/ratio_cut_family/run.py --quick",
+      "expect": [
+        "C20a 11110 W=(3, 1, 1, 1) Q=4 eta=0.2 eps=0.46 family=[24, 171, 280, 203, 412, 511]",
+        "C20b 11110 W=(3, 1, 1, 1) Q=4 eta=0.2 eps=0.49 family=[24, 171, 280, 203, 412, 511]",
+        "F20a 11110 W=(2, 2, 1, 1) Q=4 eta=0.2 eps=0.46 family=[24, 171, 280, 203, 412, 511]",
+        "W20a 11110 W=(4, 1, 1, 1) Q=5 eta=0.2 eps=0.46 family=[24, 171, 280, 203, 412, 511]",
+        "H20a 10111 W=(3, 1, 1, 1) Q=4 eta=0.2 eps=0.46 family=[26, 171, 282, 87, 203, 343]",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/ratio_cut_family/FINDINGS.md"
+    },
+    {
+      "name": "other-quotas-early-stop",
+      "cmd": "python org_frontier/studies/other_quotas_early_stop/run.py --quick",
+      "expect": [
+        "Q3a 11110 Q=3 eta=0.15 eps=0.47",
+        "Q3b 11110 Q=3 eta=0.15 eps=0.49",
+        "Q3c 11110 Q=3 eta=0.3 eps=0.47",
+        "Q3d 11110 Q=3 eta=0.3 eps=0.49",
+        "Q5a 11110 Q=5 eta=0.15 eps=0.47",
+        "Q5b 11110 Q=5 eta=0.15 eps=0.49",
+        "Q5c 11110 Q=5 eta=0.3 eps=0.47",
+        "Q5d 11110 Q=5 eta=0.3 eps=0.49",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/other_quotas_early_stop/FINDINGS.md"
+    },
+    {
+      "name": "people-cause-mid",
+      "cmd": "python org_frontier/studies/people_cause_mid/run.py --quick",
+      "expect": [
+        "p10=0.13 p01=0.13 q10=0.11 q01=0.11 m=4 k=4 on known=1 sys=0.710455 cau=0.246469 pred=0.246469",
+        "p10=0.13 p01=0.13 q10=0.11 q01=0.11 m=4 k=3 on known=0 sys=0.000000 cau=0.120250 pred=0.246469",
+        "p10=0.07 p01=0.19 q10=0.06 q01=0.25 m=4 k=3 off known=0 sys=0.000000 cau=0.000000 pred=0.383392"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/people_cause_mid/FINDINGS.md"
+    },
+    {
+      "name": "people-cause-any-quota",
+      "cmd": "python org_frontier/studies/people_cause_any_quota/run.py --quick",
+      "expect": [
+        "p10=0.21 p01=0.21 q10=0.1 q01=0.1 m=4 k=4 on sys=0.337148 cau=0.132300 pred=0.132300",
+        "p10=0.21 p01=0.21 q10=0.1 q01=0.1 m=4 k=3 on sys=0.000000 cau=0.083269 pred=0.083269",
+        "p10=0.08 p01=0.24 q10=0.06 q01=0.27 m=4 k=1 on sys=0.000000 cau=0.043319 pred=0.043319"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/people_cause_any_quota/FINDINGS.md"
+    },
+    {
+      "name": "f1-g222-census",
+      "cmd": "python org_frontier/studies/f1_g222_census/run.py --quick",
+      "expect": [
+        "f1_g222_census F1 n=32 G_class=8 eta=0.2 eps=0.475 one_light_f1=11110,11101 one_light_g=111110,111101",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/f1_g222_census/FINDINGS.md"
+    },
+    {
+      "name": "early-stop-error",
+      "cmd": "python org_frontier/studies/early_stop_error/run.py --quick",
+      "expect": [
+        "early_stop_error (3,1,1,1) q=4 eta=0.25 eps=0.47 n_states=32 one_light_off=11110,11101,11011",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/early_stop_error/FINDINGS.md"
+    },
+    {
+      "name": "mixed-cause-any-quota",
+      "cmd": "python org_frontier/studies/mixed_cause_any_quota/run.py --quick",
+      "expect": [
+        "p10=0.2 p01=0.2 q10=0.14 q01=0.14 m=4 k=4 on sys=0.368599 hub=0.164602 people=0.142652 mixed=0.307254 sum=0.307254",
+        "p10=0.2 p01=0.2 q10=0.14 q01=0.14 m=4 k=3 on sys=0.000000 hub=0.100885 people=0.087432 mixed=0.188317 sum=0.188317",
+        "p10=0.09 p01=0.23 q10=0.08 q01=0.26 m=4 k=3 off sys=0.000000 hub=0.073529 people=0.000000 mixed=0.073529 sum=0.073529"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/mixed_cause_any_quota/FINDINGS.md"
+    },
+    {
+      "name": "f1-early-stop-error",
+      "cmd": "python org_frontier/studies/f1_early_stop_error/run.py --quick",
+      "expect": [
+        "f1_early_stop_error F1 W=(2, 2, 1, 1) q=4 eta=0.25 eps=0.47 n_states=32 one_light_off=11110,11101",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/f1_early_stop_error/FINDINGS.md"
+    },
+    {
+      "name": "people-cause-s2",
+      "cmd": "python org_frontier/studies/people_cause_s2/run.py --quick",
+      "expect": [
+        "p10=0.22 p01=0.22 q10=0.12 q01=0.12 m=4 k=4 on sys=0.308257 cau=0.213179 pred=0.213179",
+        "p10=0.22 p01=0.22 q10=0.12 q01=0.12 m=4 k=3 on sys=0.000000 cau=0.137622 pred=0.137622",
+        "p10=0.1 p01=0.22 q10=0.07 q01=0.28 m=4 k=1 on sys=-0.000000 cau=0.019651 pred=0.078495"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/people_cause_s2/FINDINGS.md"
+    },
+    {
+      "name": "mixed-cause-s2",
+      "cmd": "python org_frontier/studies/mixed_cause_s2/run.py --quick",
+      "expect": [
+        "p10=0.16 p01=0.16 q10=0.1 q01=0.1 m=4 k=4 on sys=0.532040 hub=0.219818 people=0.349408 mixed=0.569226 sum=0.569226",
+        "p10=0.16 p01=0.16 q10=0.1 q01=0.1 m=4 k=3 on sys=0.000000 hub=0.119498 people=0.189947 mixed=0.309445 sum=0.309445",
+        "p10=0.12 p01=0.22 q10=0.07 q01=0.25 m=4 k=3 off sys=0.000000 hub=0.074024 people=0.000000 mixed=0.074024 sum=0.074024"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/mixed_cause_s2/FINDINGS.md"
+    },
+    {
+      "name": "w2111-early-stop-error",
+      "cmd": "python org_frontier/studies/w2111_early_stop_error/run.py --quick",
+      "expect": [
+        "w2111_early_stop_error W=(2, 1, 1, 1) q=3 eta=0.25 eps=0.47 n_states=32 one_light_off=11110,11101,11011",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/w2111_early_stop_error/FINDINGS.md"
+    },
+    {
+      "name": "outgoing-effect-is-one",
+      "cmd": "python org_frontier/studies/outgoing_effect_is_one/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/outgoing_effect_is_one/FINDINGS.md"
+    },
+    {
+      "name": "seven_chain_vs_parts",
+      "cmd": "python org_frontier/studies/seven_chain_vs_parts/run.py --quick",
+      "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
+      "timeout": 120,
+      "source": "org_frontier/studies/seven_chain_vs_parts/FINDINGS.md"
+    },
+    {
       "name": "leftover-unit-isolating-a-later-platform",
       "cmd": "python org_frontier/studies/leftover_unit_isolating_a_later_platform/run.py --quick",
       "expect": [
@@ -10507,6 +10757,174 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/leftover_unit_isolating_a_later_platform/FINDINGS.md"
+    },
+    {
+      "name": "w2111-stop-at-zero",
+      "cmd": "python org_frontier/studies/w2111_stop_at_zero/run.py --quick",
+      "expect": [
+        "w2111_stop_at_zero W=(2, 1, 1, 1) q=3 eta=0.2 eps=0.465 one_light_off=11110,11101 opposite=8 contrast=11011",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/w2111_stop_at_zero/FINDINGS.md"
+    },
+    {
+      "name": "leftover-unit-and-peel-at-six",
+      "cmd": "python org_frontier/studies/leftover_unit_and_peel_at_six/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/leftover_unit_and_peel_at_six/FINDINGS.md"
+    },
+    {
+      "name": "w2111-zero-quota4",
+      "cmd": "python org_frontier/studies/w2111_zero_quota4/run.py --quick",
+      "expect": [
+        "w2111_zero_quota4 W=(2, 1, 1, 1) q=4 eta=0.2 eps=0.465 one_light_off=11110,11101 opposite=8 contrast=11011",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/w2111_zero_quota4/FINDINGS.md"
+    },
+    {
+      "name": "hub-dependent-incoming-both",
+      "cmd": "python org_frontier/studies/hub_dependent_incoming_both/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/hub_dependent_incoming_both/FINDINGS.md"
+    },
+    {
+      "name": "people-cause-s2-k1",
+      "cmd": "python org_frontier/studies/people_cause_s2_k1/run.py --quick",
+      "expect": [
+        "p10=0.18 p01=0.18 q10=0.11 q01=0.11 m=4 k=1 on sys=-0.000000 cau=0.020571 pred=0.020571 old=0.083432",
+        "p10=0.18 p01=0.18 q10=0.11 q01=0.11 m=5 k=1 on sys=0.000000 cau=0.010031 pred=0.010031 old=0.040681",
+        "p10=0.09 p01=0.23 q10=0.06 q01=0.26 m=4 k=1 on sys=0.000000 cau=0.019446 pred=0.019446 old=0.077295"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/people_cause_s2_k1/FINDINGS.md"
+    },
+    {
+      "name": "later-a-and-swapped-b",
+      "cmd": "python org_frontier/studies/later_a_and_swapped_b/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/later_a_and_swapped_b/FINDINGS.md"
+    },
+    {
+      "name": "people-cause-s2-off",
+      "cmd": "python org_frontier/studies/people_cause_s2_off/run.py --quick",
+      "expect": [
+        "p10=0.14 p01=0.14 q10=0.09 q01=0.09 m=4 k=4 off sys=0.000000 cau=0.000000 pred=na",
+        "p10=0.14 p01=0.14 q10=0.09 q01=0.09 m=4 k=2 off sys=0.000000 cau=0.049887 pred=na",
+        "p10=0.11 p01=0.25 q10=0.08 q01=0.3 m=4 k=1 off sys=0.418121 cau=0.460525 pred=0.460525"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/people_cause_s2_off/FINDINGS.md"
+    },
+    {
+      "name": "w2111-zero-quota2",
+      "cmd": "python org_frontier/studies/w2111_zero_quota2/run.py --quick",
+      "expect": [
+        "w2111_zero_quota2 W=(2, 1, 1, 1) q=2 eta=0.2 eps=0.465 one_light_off=11110,11101 opposite=8 contrast=11011",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/w2111_zero_quota2/FINDINGS.md"
+    },
+    {
+      "name": "people-cause-s2-off-k2",
+      "cmd": "python org_frontier/studies/people_cause_s2_off_k2/run.py --quick",
+      "expect": [
+        "p10=0.13 p01=0.13 q10=0.1 q01=0.1 m=4 k=2 off sys=0.000000 cau=0.051908 pred=0.051908 old=0.220577",
+        "p10=0.13 p01=0.13 q10=0.1 q01=0.1 m=5 k=2 off sys=0.000000 cau=0.034892 pred=0.034892 old=0.148268",
+        "p10=0.1 p01=0.26 q10=0.07 q01=0.29 m=4 k=2 off sys=0.000000 cau=0.054180 pred=0.054180 old=0.232618"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/people_cause_s2_off_k2/FINDINGS.md"
+    },
+    {
+      "name": "allon_pairs_are_zero",
+      "cmd": "python org_frontier/studies/allon_pairs_are_zero/run.py --quick",
+      "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
+      "timeout": 120,
+      "source": "org_frontier/studies/allon_pairs_are_zero/FINDINGS.md"
+    },
+    {
+      "name": "two-a-listeners-directed",
+      "cmd": "python org_frontier/studies/two_a_listeners_directed/run.py --quick",
+      "expect": [
+        "C1 m=2 AND-rule listeners, all-ones whole \u03c6 is 2.0: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/two_a_listeners_directed/FINDINGS.md"
+    },
+    {
+      "name": "w2111-zero-quota5",
+      "cmd": "python org_frontier/studies/w2111_zero_quota5/run.py --quick",
+      "expect": [
+        "w2111_zero_quota5 W=(2, 1, 1, 1) q=5 eta=0.2 eps=0.465 one_light_off=11110,11101 opposite=8 contrast=11011",
+        "MAJ3 eta=0.25 eps=0.43 whole=0.025077"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/w2111_zero_quota5/FINDINGS.md"
+    },
+    {
+      "name": "tight_other_zeros",
+      "cmd": "python org_frontier/studies/tight_other_zeros/run.py --quick",
+      "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
+      "timeout": 120,
+      "source": "org_frontier/studies/tight_other_zeros/FINDINGS.md"
+    },
+    {
+      "name": "people-cause-s3-off",
+      "cmd": "python org_frontier/studies/people_cause_s3_off/run.py --quick",
+      "expect": [
+        "p10=0.15 p01=0.15 q10=0.11 q01=0.11 m=4 k=4 off sys=0.000000 cau=0.000000 pred=na",
+        "p10=0.15 p01=0.15 q10=0.11 q01=0.11 m=4 k=3 off sys=0.000000 cau=0.013187 pred=0.013187",
+        "p10=0.09 p01=0.27 q10=0.06 q01=0.28 m=4 k=2 off sys=0.000000 cau=0.130933 pred=0.130933"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/people_cause_s3_off/FINDINGS.md"
+    },
+    {
+      "name": "why_two_tight_relay_zeros",
+      "cmd": "python org_frontier/studies/why_two_tight_relay_zeros/run.py --quick",
+      "expect": "(2,1) and e=0.0 state=00001 full-group phi=-0.162124 mip=0000100001000010000111110 incoming_phi=0.000000",
+      "timeout": 120,
+      "source": "org_frontier/studies/why_two_tight_relay_zeros/FINDINGS.md"
+    },
+    {
+      "name": "median-ratio-k5",
+      "cmd": "python org_frontier/studies/median_ratio_k5/run.py --quick",
+      "expect": [
+        "C1 k=2,3,4 median r=0.1 controls (0.026981/4, 0.022209/7, 0.017985/10): PASS",
+        "median k=2 r=0.1  whole=0.026981 n_peaks=4 best_core={S,P1,P2} best_phi=0.107922 ratio=4.000000",
+        "median k=3 r=0.1  whole=0.022209 n_peaks=6 best_core={S,P1,P2} best_phi=0.155463 ratio=7.000000",
+        "median k=4 r=0.1  whole=0.017985 n_peaks=8 best_core={S,P1,P2} best_phi=0.179851 ratio=10.000000"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/median_ratio_k5/FINDINGS.md"
+    },
+    {
+      "name": "min-triad-exact-matches",
+      "cmd": "python org_frontier/studies/min_triad_exact_matches/run.py --quick",
+      "expect": [
+        "C1 four published cells (0.610558/0.292481): PASS",
+        "diff_H1=0.000e+00",
+        "diff_H2=0.000e+00",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED",
+        "H4: SUPPORTED"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/min_triad_exact_matches/FINDINGS.md"
     }
   ]
 }
