@@ -7,6 +7,7 @@ Every query is saved in full and logged, so the lead can test recall on the raw 
   python3 -I tools/oa.py show CHANNEL QID I [I ...]   print the saved abstracts of rows I of that query
   python3 -I tools/oa.py id DOI                        print the OpenAlex work id of a DOI
   python3 -I tools/oa.py source 'Journal name'         print matching OpenAlex source ids
+  python3 -I tools/oa.py rec CHANNEL DOI [DOI ...]     fetch single records (citations, type, venue, abstract)
 
 FILTER is an OpenAlex filter string, for example
   'title.search:jazz,abstract.search:lessons OR implications,cited_by_count:>150,type:article|review'
@@ -36,15 +37,23 @@ SELECT = "id,doi,display_name,publication_year,cited_by_count,type,primary_locat
 
 
 def get(url):
+    # Without a key OpenAlex charges a small daily budget shared by the whole IP address (found 6 Dec 2026).
+    # If OPENALEX_API_KEY is set in the environment it is sent as a header; it is never printed or saved.
+    headers = dict(UA)
+    if os.environ.get("OPENALEX_API_KEY"):
+        headers["Authorization"] = "Bearer " + os.environ["OPENALEX_API_KEY"]
     for attempt in range(5):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=60) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
+            body = e.read()[:300].decode("utf-8", "replace")
+            if e.code == 429 and "budget" in body.lower():
+                sys.exit("OpenAlex daily budget used up (resets at midnight UTC). Stop querying and report this.")
             if e.code in (429, 500, 502, 503, 504) and attempt < 4:
                 time.sleep(3 * (attempt + 1))
                 continue
-            sys.exit(f"HTTP {e.code} from OpenAlex: {e.read()[:300].decode('utf-8', 'replace')}")
+            sys.exit(f"HTTP {e.code} from OpenAlex: {body}")
         except (urllib.error.URLError, TimeoutError) as e:
             if attempt < 4:
                 time.sleep(3 * (attempt + 1))
@@ -105,6 +114,27 @@ def cmd_id(doi):
     print(w["id"].rsplit("/", 1)[-1], "|", w.get("publication_year"), "|", w.get("cited_by_count"), "|", clean(w.get("display_name")))
 
 
+def cmd_rec(channel, dois):
+    """Single-record lookups. These still answer when the daily budget for list queries is spent."""
+    d = os.path.join(RAW, channel)
+    os.makedirs(d, exist_ok=True)
+    with open(os.path.join(d, "_rec.tsv"), "a", encoding="utf-8") as f:
+        for doi in dois:
+            doi = doi.replace("https://doi.org/", "").lower()
+            try:
+                w = get(API + "works/https://doi.org/" + urllib.parse.quote(doi, safe="/") + "?select=" + SELECT)
+            except SystemExit as e:
+                print(f"--- {doi}: no OpenAlex record ({str(e)[:60]})")
+                continue
+            time.sleep(0.3)
+            src = ((w.get("primary_location") or {}).get("source") or {}).get("display_name")
+            ab = clean(abstract_of(w.get("abstract_inverted_index")))
+            f.write("\t".join([doi, str(w.get("publication_year") or ""), str(w.get("cited_by_count") or 0),
+                               clean(w.get("type")), clean(src), clean(w.get("display_name")), ab]) + "\n")
+            print(f"--- {doi} | {w.get('publication_year')} | OpenAlex cites {w.get('cited_by_count')} | {w.get('type')} | {clean(src)}\n"
+                  f"{clean(w.get('display_name'))}\nABSTRACT: {ab or '(none in OpenAlex)'}\n")
+
+
 def cmd_source(name):
     data = get(API + "sources?" + urllib.parse.urlencode({"search": name, "per-page": 5, "select": "id,display_name,works_count,type"}))
     for s in data.get("results", []):
@@ -118,6 +148,8 @@ def main(argv):
         cmd_show(argv[1], argv[2], argv[3:])
     elif len(argv) == 2 and argv[0] == "id":
         cmd_id(argv[1])
+    elif len(argv) >= 3 and argv[0] == "rec":
+        cmd_rec(argv[1], argv[2:])
     elif len(argv) == 2 and argv[0] == "source":
         cmd_source(argv[1])
     else:
