@@ -1,0 +1,50 @@
+{
+ "pyphi": "1.2.1.dev1470+gb78d0e342",
+ "hypotheses_commit": "7b577f9eb9a6cedfaeff9bc5c172ca6c9388b2f2",
+ "rows": [
+  {
+   "n": 6,
+   "placement": "mediator",
+   "r": 0.26,
+   "parts": 7,
+   "effect_state": "0000000",
+   "effect_ii": 0.7214548527788756,
+   "cause_phi": 0.557248362602857,
+   "effect_phi": 0.557248362602874,
+   "system_phi": 0.557248362602857
+  },
+  {
+   "n": 6,
+   "placement": "mediator",
+   "r": 0.27,
+   "parts": 2,
+   "effect_state": "1000000",
+   "effect_ii": 0.6670415189891924,
+   "cause_phi": 0.49574220430091775,
+   "effect_phi": -0.1816242547218095,
+   "system_phi": -0.1816242547218095
+  },
+  {
+   "n": 7,
+   "placement": "mediator",
+   "r": 0.24,
+   "parts": 8,
+   "effect_state": "00000000",
+   "effect_ii": 0.7657238906430168,
+   "cause_phi": 0.6192719449252844,
+   "effect_phi": 0.6192719449252572,
+   "system_phi": 0.6192719449252844
+  },
+  {
+   "n": 7,
+   "placement": "mediator",
+   "r": 0.25,
+   "parts": 2,
+   "effect_state": "10000000",
+   "effect_ii": 0.6972108188377029,
+   "cause_phi": 0.5465814772668567,
+   "effect_phi": -0.16930529444354714,
+   "system_phi": -0.16930529444354714
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+# Hypotheses (committed before any test network ran): a tighter permutation control for predictor v2, on a fresh set
+
+Predictor v2 (`disagreement_predictor_v2`, PR #1145) predicts which random networks the full search scores lower than PyPhi's reported cut. It scored 73.0% on its test set (bar 68%). The control I pre-registered there was weak: a refit on shuffled training labels is a random line through the features, and 300 such refits spanned 29% to 75% accuracy on that test set (post-hoc: 2 of 300 refits matched or beat v2, `posthoc.json`; a 58.3% pass of "at most 60%" says little). This study tests v2 again, **unchanged**, on a fresh set, and judges it against permutation nulls that are tight and calibrated.
+
+**Frozen:** v2's intercept and four coefficients (imported from `disagreement_predictor_v2/laws.py`, not refitted; see `predictions.json`). **Fresh set:** seed 20261204 (not used anywhere else in the repo; hash in `predictions.json`): 500 three-node, 500 four-node and 150 five-node random networks, every TPM entry uniform on [0.02, 0.98], a random present state (same generator as before). No test network has been run or looked at. "Disagree" = the smallest `sia_minimization_key` over all cuts is below the key of PyPhi's reported cut, as in #1132 and #1145. **Scored** networks: PyPhi's walk stopped, the reported cut exists and the reported score is below -1e-9 (this keeps floating-point noise out, the flaw found in #1145's line networks).
+
+**Disclosure of exploration:** I have seen #1145's results on its own test set (including the posthoc refit spread: mean 49.5%, sd 10.6 points, range 29.1% to 74.5%), and I used that to choose the bars below. I have not looked at any network from this set.
+
+**The nulls** (all computed from the stored rows, no PyPhi): (a) *label permutation*: 10,000 random permutations of the test labels (numpy seed 11) over the scored 3- and 4-node networks, keeping v2's predictions fixed; (b) *refit null*: 1,000 refits of the same four-feature model on the 677 training rows with the labels permuted (numpy seeds 5000 to 5999, same fitting code `fit_v2.py`), each scored on the test set; (c) *feature permutation importance*: v2's test accuracy after permuting one feature column across the test networks (200 permutations per feature, seed 13).
+
+- **H1 (replication).** v2's accuracy over scored random 3- and 4-node networks is at least 68%.
+- **H2 (label-permutation test).** At most 10 of the 10,000 label permutations give an accuracy at least as high as v2's (p <= 0.001).
+- **H3 (refit null).** v2's test accuracy is strictly above at least 975 of the 1,000 shuffled-label refits (97.5th percentile). From #1145's post-hoc, I expect it to be near 99%; this bar is deliberately tighter than the old "at most 60%".
+- **H4.** v2's accuracy over scored random 5-node networks is at least 60% (judged only if at least 40 of them are scored).
+- **H5 (which features carry it).** Permuting a feature column lowers v2's mean accuracy by at least 2.0 percentage points for at least 2 of the 4 features. I have no prediction of which.
+- **H6 (replication of #1145's H3).** Over scored random 3- and 4-node networks v2's recall of disagreements is at least 55% with precision at least 70%.
+- **C1 (control, as before).** Networks where PyPhi read every cut equal the full search: 100%. Failure means the comparison code is wrong; I stop.
+- **C2 (positive control for the test).** Rule R (reported cut severs at least 2(n-1) links), which has precision 92/92 and recall about 30%, must itself pass the label-permutation test of H2 on the same networks (at most 10 of 10,000 permutations at least as accurate). If a known-real predictor cannot pass, the test has no power: I stop and write no result.
+- **C3 (negative control for the test, calibration).** 200 placebo copies of the test labels (each a random permutation, seed 17) are each scored by v2 against its own label-permutation null at p <= 0.05; between 2 and 20 of the 200 may reject (about 10 expected). Outside that range the permutation test is miscalibrated: I stop.
+- **C4 (refit null sanity).** The mean accuracy of the 1,000 refits is between 45% and 55%. Outside that range the refit null is biased: I stop.
+
+Refutation: any H bar missed counts as refuted as written and the post says so. A failed control means I stop and do not write the post as a result. A post-hoc look at the errors is allowed and will be labelled.

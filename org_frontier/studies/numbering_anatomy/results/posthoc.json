@@ -1,0 +1,36 @@
+{
+ "scored": {
+  "tables": 1152,
+  "verdict_match": 1152,
+  "phi_match_1e6": 1152,
+  "classes_count_match": 48,
+  "sensitive_classes_sample": 12,
+  "never_classes_sample": 10,
+  "sensitive_with_partial_state": 12,
+  "allbind_classes_sample": 0,
+  "allbind_binding_24": 0,
+  "never_without_allbind": 10,
+  "never_with_partial": 10,
+  "classes_all": 128,
+  "sensitive_all": 26,
+  "never_all": 38,
+  "even_counts_all": 128,
+  "sia_calls_model": 4608
+ },
+ "post_hoc": {
+  "count_distribution_all": {
+   "0": 38,
+   "4": 6,
+   "8": 8,
+   "10": 6,
+   "12": 4,
+   "14": 2,
+   "24": 64
+  },
+  "anatomy_all": {
+   "no_allbind|partial|count=0": 38,
+   "no_allbind|partial|count=24": 64,
+   "no_allbind|partial|mixed": 26
+  }
+ }
+}

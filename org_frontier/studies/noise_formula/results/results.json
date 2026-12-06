@@ -1,0 +1,4542 @@
+{
+ "pyphi": "1.2.1.dev1470+gb78d0e342",
+ "tol": 1e-06,
+ "dual_tol": 1e-09,
+ "hypotheses_commit": "acb88ba986c19f46900752ebe8c323083f62e486",
+ "scores": {
+  "H1": {
+   "held": 28,
+   "of": 28
+  },
+  "H2": {
+   "held": 28,
+   "of": 28
+  },
+  "H3": {
+   "held": 28,
+   "of": 28
+  },
+  "H4": {
+   "held": 28,
+   "of": 28
+  },
+  "H7a": {
+   "held": 15,
+   "of": 16
+  },
+  "H8": {
+   "held": 8,
+   "of": 9
+  },
+  "H10": {
+   "held": 8,
+   "of": 8
+  },
+  "H6a": {
+   "held": 12,
+   "of": 12
+  },
+  "H6b": {
+   "held": 7,
+   "of": 8
+  },
+  "H7b": {
+   "held": 7,
+   "of": 8
+  },
+  "P1_posthoc": {
+   "held": 21,
+   "of": 21
+  },
+  "H5": {
+   "held": 42,
+   "of": 42
+  },
+  "H9": {
+   "held": 6,
+   "of": 6
+  }
+ },
+ "misses": {
+  "H7a": [
+   "n=2 r=0.0 parts=2"
+  ],
+  "H8": [
+   "n=2 r=0.0"
+  ],
+  "H6b": [
+   "n=2 r=0.4"
+  ],
+  "H7b": [
+   "n=2 r=0.4 parts=3"
+  ]
+ },
+ "rows": [
+  {
+   "form": "any2",
+   "placement": "party",
+   "r": 0.0,
+   "state": "000",
+   "system_phi": 2.0,
+   "mip": "2 parts: {SP1,P2}\n[[0 0 1]\n [0 0 1]\n [1 1 0]]",
+   "cause": {
+    "phi": 2.0,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "2 parts: {SP1,P2}\n[[0 0 1]\n [0 0 1]\n [1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 1.0
+   },
+   "effect": {
+    "phi": 2.0,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "2 parts: {SP1,P2}\n[[0 0 1]\n [0 0 1]\n [1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 1.0
+   },
+   "rule": "any",
+   "n": 2,
+   "parts": 2
+  },
+  {
+   "form": "any2",
+   "placement": "party",
+   "r": 0.05,
+   "state": "000",
+   "system_phi": 1.6714289504939828,
+   "mip": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+   "cause": {
+    "phi": 1.8468828182253951,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.9025
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.9972375690607734
+   },
+   "effect": {
+    "phi": 1.6714289504939828,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.9025
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.9025
+   },
+   "rule": "any",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "any2",
+   "placement": "party",
+   "r": 0.1,
+   "state": "000",
+   "system_phi": 1.3737549886190192,
+   "mip": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+   "cause": {
+    "phi": 1.675310961730511,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.81
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.9878048780487805
+   },
+   "effect": {
+    "phi": 1.3737549886190192,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.81
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.81
+   },
+   "rule": "any",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "any2",
+   "placement": "party",
+   "r": 0.2,
+   "state": "000",
+   "system_phi": 0.8679320385441766,
+   "mip": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+   "cause": {
+    "phi": 1.2763706449179064,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.6400000000000001
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.9411764705882353
+   },
+   "effect": {
+    "phi": 0.8679320385441766,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.6400000000000001
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.6400000000000001
+   },
+   "rule": "any",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "any2",
+   "placement": "party",
+   "r": 0.3,
+   "state": "000",
+   "system_phi": 0.47571829062683674,
+   "mip": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+   "cause": {
+    "phi": 0.8202039493566151,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.48999999999999994
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.8448275862068965
+   },
+   "effect": {
+    "phi": 0.47571829062683674,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.48999999999999994
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.48999999999999994
+   },
+   "rule": "any",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "any2",
+   "placement": "party",
+   "r": 0.4,
+   "state": "000",
+   "system_phi": 0.1893847722003315,
+   "mip": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+   "cause": {
+    "phi": 0.36420148500063754,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.36
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.6923076923076923
+   },
+   "effect": {
+    "phi": 0.1893847722003315,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.36
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.36
+   },
+   "rule": "any",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "any2",
+   "placement": "party",
+   "r": 0.45,
+   "state": "000",
+   "system_phi": 0.0831896318687107,
+   "mip": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+   "cause": {
+    "phi": 0.16473194429447663,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.30250000000000005
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.5990099009900991
+   },
+   "effect": {
+    "phi": 0.0831896318687107,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.30250000000000005
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.30250000000000005
+   },
+   "rule": "any",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "any2",
+   "placement": "mediator",
+   "r": 0.0,
+   "state": "000",
+   "system_phi": 2.0,
+   "mip": "2 parts: {SP1,P2}\n[[0 0 1]\n [0 0 1]\n [1 1 0]]",
+   "cause": {
+    "phi": 2.0,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "2 parts: {SP1,P2}\n[[0 0 1]\n [0 0 1]\n [1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 1.0
+   },
+   "effect": {
+    "phi": 2.0,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "2 parts: {SP1,P2}\n[[0 0 1]\n [0 0 1]\n [1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 1.0
+   },
+   "rule": "any",
+   "n": 2,
+   "parts": 2
+  },
+  {
+   "form": "any2",
+   "placement": "mediator",
+   "r": 0.05,
+   "state": "000",
+   "system_phi": 1.6714289504939817,
+   "mip": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+   "cause": {
+    "phi": 1.6714289504939817,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.9025
+    ],
+    "partitioned_repertoire": [
+     0.2500000000000001
+    ],
+    "selectivity": 0.9024999999999997
+   },
+   "effect": {
+    "phi": 1.671428950493982,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.9025
+    ],
+    "partitioned_repertoire": [
+     0.2500000000000001
+    ],
+    "selectivity": 0.9025
+   },
+   "rule": "any",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "any2",
+   "placement": "mediator",
+   "r": 0.1,
+   "state": "000",
+   "system_phi": 1.3737549886190192,
+   "mip": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+   "cause": {
+    "phi": 1.3737549886190192,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.8099999999999999
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.8100000000000002
+   },
+   "effect": {
+    "phi": 1.3737549886190188,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.8099999999999999
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.8099999999999999
+   },
+   "rule": "any",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "any2",
+   "placement": "mediator",
+   "r": 0.2,
+   "state": "000",
+   "system_phi": 0.867932038544177,
+   "mip": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+   "cause": {
+    "phi": 0.867932038544177,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.6399999999999999
+    ],
+    "partitioned_repertoire": [
+     0.2499999999999999
+    ],
+    "selectivity": 0.6400000000000003
+   },
+   "effect": {
+    "phi": 0.8679320385441764,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.6399999999999999
+    ],
+    "partitioned_repertoire": [
+     0.2499999999999999
+    ],
+    "selectivity": 0.6399999999999999
+   },
+   "rule": "any",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "any2",
+   "placement": "mediator",
+   "r": 0.3,
+   "state": "000",
+   "system_phi": 0.4757182906268365,
+   "mip": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+   "cause": {
+    "phi": 0.4757182906268365,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.49
+    ],
+    "partitioned_repertoire": [
+     0.2500000000000001
+    ],
+    "selectivity": 0.4899999999999999
+   },
+   "effect": {
+    "phi": 0.4757182906268366,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.49
+    ],
+    "partitioned_repertoire": [
+     0.2500000000000001
+    ],
+    "selectivity": 0.49
+   },
+   "rule": "any",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "any2",
+   "placement": "mediator",
+   "r": 0.4,
+   "state": "000",
+   "system_phi": 0.1893847722003315,
+   "mip": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+   "cause": {
+    "phi": 0.1893847722003315,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.36
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.36
+   },
+   "effect": {
+    "phi": 0.1893847722003315,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.36
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.36
+   },
+   "rule": "any",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "any2",
+   "placement": "mediator",
+   "r": 0.45,
+   "state": "000",
+   "system_phi": -0.07302642162001877,
+   "mip": "2 parts: {S,P1P2}\n[[0 0 0]\n [1 0 0]\n [1 0 0]]",
+   "cause": {
+    "phi": 0.0831896318687108,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "2 parts: {S,P1P2}\n[[0 0 0]\n [1 0 0]\n [1 0 0]]",
+    "repertoire": [
+     0.3025
+    ],
+    "partitioned_repertoire": [
+     0.2499999999999999
+    ],
+    "selectivity": 0.3025000000000001
+   },
+   "effect": {
+    "phi": -0.07302642162001877,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "2 parts: {S,P1P2}\n[[0 0 0]\n [1 0 0]\n [1 0 0]]",
+    "repertoire": [
+     0.6975
+    ],
+    "partitioned_repertoire": [
+     0.7500000000000001
+    ],
+    "selectivity": 0.6975
+   },
+   "rule": "any",
+   "n": 2,
+   "parts": 2
+  },
+  {
+   "form": "any3",
+   "placement": "party",
+   "r": 0.0,
+   "state": "0000",
+   "system_phi": 3.0,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+   "cause": {
+    "phi": 3.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 1.0
+   },
+   "effect": {
+    "phi": 3.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 1.0
+   },
+   "rule": "any",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "any3",
+   "placement": "party",
+   "r": 0.05,
+   "state": "0000",
+   "system_phi": 2.381786254453925,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+   "cause": {
+    "phi": 2.7775932996547232,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.8573749999999999
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.9998542274052478
+   },
+   "effect": {
+    "phi": 2.381786254453925,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.8573749999999999
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.8573749999999999
+   },
+   "rule": "any",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "any3",
+   "placement": "party",
+   "r": 0.1,
+   "state": "0000",
+   "system_phi": 1.8545692346356761,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+   "cause": {
+    "phi": 2.540505800870789,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.7290000000000001
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.9986301369863013
+   },
+   "effect": {
+    "phi": 1.8545692346356761,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.7290000000000001
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.7290000000000001
+   },
+   "rule": "any",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "any3",
+   "placement": "party",
+   "r": 0.2,
+   "state": "0000",
+   "system_phi": 1.041518446253012,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+   "cause": {
+    "phi": 2.002920088948099,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.5120000000000001
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.9846153846153846
+   },
+   "effect": {
+    "phi": 1.041518446253012,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.5120000000000001
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.5120000000000001
+   },
+   "rule": "any",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "any3",
+   "placement": "party",
+   "r": 0.3,
+   "state": "0000",
+   "system_phi": 0.4995042051581785,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+   "cause": {
+    "phi": 1.3500113652923749,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.3429999999999999
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.9270270270270271
+   },
+   "effect": {
+    "phi": 0.4995042051581785,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.3429999999999999
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.3429999999999999
+   },
+   "rule": "any",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "any3",
+   "placement": "party",
+   "r": 0.4,
+   "state": "0000",
+   "system_phi": 0.1704462949802986,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+   "cause": {
+    "phi": 0.6087367677867804,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.21600000000000008
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.7714285714285715
+   },
+   "effect": {
+    "phi": 0.1704462949802986,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.21600000000000008
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.21600000000000008
+   },
+   "rule": "any",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "any3",
+   "placement": "party",
+   "r": 0.45,
+   "state": "0000",
+   "system_phi": 0.06863144629168615,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+   "cause": {
+    "phi": 0.2665298885114026,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.16637499999999994
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.6461165048543688
+   },
+   "effect": {
+    "phi": 0.06863144629168615,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.16637499999999994
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.16637499999999994
+   },
+   "rule": "any",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "any3",
+   "placement": "mediator",
+   "r": 0.0,
+   "state": "0000",
+   "system_phi": 3.0,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+   "cause": {
+    "phi": 3.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 1.0
+   },
+   "effect": {
+    "phi": 3.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 1.0
+   },
+   "rule": "any",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "any3",
+   "placement": "mediator",
+   "r": 0.05,
+   "state": "0000",
+   "system_phi": 2.381786254453921,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+   "cause": {
+    "phi": 2.381786254453921,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     0.857375
+    ],
+    "partitioned_repertoire": [
+     0.12500000000000022
+    ],
+    "selectivity": 0.8573749999999992
+   },
+   "effect": {
+    "phi": 2.3817862544539232,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     0.857375
+    ],
+    "partitioned_repertoire": [
+     0.12500000000000022
+    ],
+    "selectivity": 0.857375
+   },
+   "rule": "any",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "any3",
+   "placement": "mediator",
+   "r": 0.1,
+   "state": "0000",
+   "system_phi": 1.8545692346356781,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+   "cause": {
+    "phi": 1.8545692346356781,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     0.7289999999999999
+    ],
+    "partitioned_repertoire": [
+     0.12499999999999989
+    ],
+    "selectivity": 0.7290000000000006
+   },
+   "effect": {
+    "phi": 1.8545692346356761,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     0.7289999999999999
+    ],
+    "partitioned_repertoire": [
+     0.12499999999999989
+    ],
+    "selectivity": 0.7289999999999999
+   },
+   "rule": "any",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "any3",
+   "placement": "mediator",
+   "r": 0.2,
+   "state": "0000",
+   "system_phi": 1.0415184462530138,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+   "cause": {
+    "phi": 1.0415184462530138,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     0.5119999999999998
+    ],
+    "partitioned_repertoire": [
+     0.12499999999999978
+    ],
+    "selectivity": 0.5120000000000007
+   },
+   "effect": {
+    "phi": 1.041518446253012,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     0.5119999999999998
+    ],
+    "partitioned_repertoire": [
+     0.12499999999999978
+    ],
+    "selectivity": 0.5119999999999998
+   },
+   "rule": "any",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "any3",
+   "placement": "mediator",
+   "r": 0.3,
+   "state": "0000",
+   "system_phi": 0.49950420515817795,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+   "cause": {
+    "phi": 0.49950420515817795,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     0.3430000000000001
+    ],
+    "partitioned_repertoire": [
+     0.1250000000000001
+    ],
+    "selectivity": 0.34299999999999964
+   },
+   "effect": {
+    "phi": 0.4995042051581786,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     0.3430000000000001
+    ],
+    "partitioned_repertoire": [
+     0.1250000000000001
+    ],
+    "selectivity": 0.3430000000000001
+   },
+   "rule": "any",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "any3",
+   "placement": "mediator",
+   "r": 0.4,
+   "state": "0000",
+   "system_phi": -0.1242086202819146,
+   "mip": "2 parts: {S,P1P2P3}\n[[0 0 0 0]\n [1 0 0 0]\n [1 0 0 0]\n [1 0 0 0]]",
+   "cause": {
+    "phi": 0.17044629498029837,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "2 parts: {S,P1P2P3}\n[[0 0 0 0]\n [1 0 0 0]\n [1 0 0 0]\n [1 0 0 0]]",
+    "repertoire": [
+     0.21599999999999997
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.216
+   },
+   "effect": {
+    "phi": -0.1242086202819146,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "2 parts: {S,P1P2P3}\n[[0 0 0 0]\n [1 0 0 0]\n [1 0 0 0]\n [1 0 0 0]]",
+    "repertoire": [
+     0.784
+    ],
+    "partitioned_repertoire": [
+     0.875
+    ],
+    "selectivity": 0.784
+   },
+   "rule": "any",
+   "n": 3,
+   "parts": 2
+  },
+  {
+   "form": "any3",
+   "placement": "mediator",
+   "r": 0.45,
+   "state": "0000",
+   "system_phi": -0.05825744378090442,
+   "mip": "2 parts: {S,P1P2P3}\n[[0 0 0 0]\n [1 0 0 0]\n [1 0 0 0]\n [1 0 0 0]]",
+   "cause": {
+    "phi": 0.06863144629168669,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "2 parts: {S,P1P2P3}\n[[0 0 0 0]\n [1 0 0 0]\n [1 0 0 0]\n [1 0 0 0]]",
+    "repertoire": [
+     0.16637499999999994
+    ],
+    "partitioned_repertoire": [
+     0.12499999999999978
+    ],
+    "selectivity": 0.1663750000000002
+   },
+   "effect": {
+    "phi": -0.05825744378090442,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "2 parts: {S,P1P2P3}\n[[0 0 0 0]\n [1 0 0 0]\n [1 0 0 0]\n [1 0 0 0]]",
+    "repertoire": [
+     0.8336250000000001
+    ],
+    "partitioned_repertoire": [
+     0.8750000000000002
+    ],
+    "selectivity": 0.8336250000000001
+   },
+   "rule": "any",
+   "n": 3,
+   "parts": 2
+  },
+  {
+   "form": "any4",
+   "placement": "party",
+   "r": 0.0,
+   "state": "00000",
+   "system_phi": 4.0,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+   "cause": {
+    "phi": 4.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 1.0
+   },
+   "effect": {
+    "phi": 4.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 1.0
+   },
+   "rule": "any",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "any4",
+   "placement": "party",
+   "r": 0.05,
+   "state": "00000",
+   "system_phi": 3.0169292556416383,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+   "cause": {
+    "phi": 3.7039692523339283,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.8145062499999999
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.9999923266984853
+   },
+   "effect": {
+    "phi": 3.0169292556416383,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.8145062499999999
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.8145062499999999
+   },
+   "rule": "any",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "any4",
+   "placement": "party",
+   "r": 0.1,
+   "state": "00000",
+   "system_phi": 2.2254830815628113,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+   "cause": {
+    "phi": 3.391470712530953,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.6561000000000001
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.9998476074367572
+   },
+   "effect": {
+    "phi": 2.2254830815628113,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.6561000000000001
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.6561000000000001
+   },
+   "rule": "any",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "any4",
+   "placement": "party",
+   "r": 0.2,
+   "state": "00000",
+   "system_phi": 1.1109530093365452,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+   "cause": {
+    "phi": 2.7017339721219504,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.4095999999999999
+    ],
+    "partitioned_repertoire": [
+     0.062499999999999944
+    ],
+    "selectivity": 0.9961089494163424
+   },
+   "effect": {
+    "phi": 1.1109530093365452,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.4095999999999999
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.4095999999999999
+   },
+   "rule": "any",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "any4",
+   "placement": "party",
+   "r": 0.3,
+   "state": "00000",
+   "system_phi": 0.46620392481430045,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+   "cause": {
+    "phi": 1.8783397454242556,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.2401000000000001
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.9673650282030619
+   },
+   "effect": {
+    "phi": 0.46620392481430045,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.2401000000000001
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.2401000000000001
+   },
+   "rule": "any",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "any4",
+   "placement": "party",
+   "r": 0.4,
+   "state": "00000",
+   "system_phi": 0.13635703598423843,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+   "cause": {
+    "phi": 0.87858914938298,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.12959999999999988
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.8350515463917523
+   },
+   "effect": {
+    "phi": 0.13635703598423843,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.12959999999999988
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.12959999999999988
+   },
+   "rule": "any",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "any4",
+   "placement": "party",
+   "r": 0.45,
+   "state": "00000",
+   "system_phi": 0.0503297272805697,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+   "cause": {
+    "phi": 0.37981116710174306,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.09150624999999989
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.6905480615036312
+   },
+   "effect": {
+    "phi": 0.0503297272805697,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.09150624999999989
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.09150624999999989
+   },
+   "rule": "any",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "any4",
+   "placement": "mediator",
+   "r": 0.0,
+   "state": "00000",
+   "system_phi": 4.0,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+   "cause": {
+    "phi": 4.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 1.0
+   },
+   "effect": {
+    "phi": 4.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 1.0
+   },
+   "rule": "any",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "any4",
+   "placement": "mediator",
+   "r": 0.05,
+   "state": "00000",
+   "system_phi": 3.016929255641619,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+   "cause": {
+    "phi": 3.016929255641619,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     0.81450625
+    ],
+    "partitioned_repertoire": [
+     0.06250000000000022
+    ],
+    "selectivity": 0.8145062499999959
+   },
+   "effect": {
+    "phi": 3.0169292556416347,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     0.81450625
+    ],
+    "partitioned_repertoire": [
+     0.06250000000000022
+    ],
+    "selectivity": 0.81450625
+   },
+   "rule": "any",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "any4",
+   "placement": "mediator",
+   "r": 0.1,
+   "state": "00000",
+   "system_phi": 2.225483081562809,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+   "cause": {
+    "phi": 2.225483081562809,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     0.6560999999999999
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.6560999999999995
+   },
+   "effect": {
+    "phi": 2.2254830815628104,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     0.6560999999999999
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.6560999999999999
+   },
+   "rule": "any",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "any4",
+   "placement": "mediator",
+   "r": 0.2,
+   "state": "00000",
+   "system_phi": 1.110953009336554,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+   "cause": {
+    "phi": 1.110953009336554,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     0.40959999999999974
+    ],
+    "partitioned_repertoire": [
+     0.06249999999999967
+    ],
+    "selectivity": 0.4096000000000021
+   },
+   "effect": {
+    "phi": 1.1109530093365476,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     0.40959999999999974
+    ],
+    "partitioned_repertoire": [
+     0.06249999999999967
+    ],
+    "selectivity": 0.40959999999999974
+   },
+   "rule": "any",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "any4",
+   "placement": "mediator",
+   "r": 0.3,
+   "state": "00000",
+   "system_phi": 0.4662039248143,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+   "cause": {
+    "phi": 0.4662039248143,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     0.24009999999999998
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.24009999999999992
+   },
+   "effect": {
+    "phi": 0.4662039248143001,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     0.24009999999999998
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.24009999999999998
+   },
+   "rule": "any",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "any4",
+   "placement": "mediator",
+   "r": 0.4,
+   "state": "00000",
+   "system_phi": -0.09325477255320004,
+   "mip": "2 parts: {S,P1P2P3P4}\n[[0 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]]",
+   "cause": {
+    "phi": 0.13635703598423907,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "2 parts: {S,P1P2P3P4}\n[[0 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]]",
+    "repertoire": [
+     0.12960000000000016
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.1296000000000001
+   },
+   "effect": {
+    "phi": -0.09325477255320004,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "2 parts: {S,P1P2P3P4}\n[[0 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]]",
+    "repertoire": [
+     0.8703999999999998
+    ],
+    "partitioned_repertoire": [
+     0.9375
+    ],
+    "selectivity": 0.8703999999999998
+   },
+   "rule": "any",
+   "n": 4,
+   "parts": 2
+  },
+  {
+   "form": "any4",
+   "placement": "mediator",
+   "r": 0.45,
+   "state": "00000",
+   "system_phi": -0.04119301541604077,
+   "mip": "2 parts: {S,P1P2P3P4}\n[[0 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]]",
+   "cause": {
+    "phi": 0.05032972728057036,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "2 parts: {S,P1P2P3P4}\n[[0 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]]",
+    "repertoire": [
+     0.0915062499999999
+    ],
+    "partitioned_repertoire": [
+     0.06249999999999978
+    ],
+    "selectivity": 0.09150625000000022
+   },
+   "effect": {
+    "phi": -0.04119301541604077,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "2 parts: {S,P1P2P3P4}\n[[0 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]]",
+    "repertoire": [
+     0.9084937500000001
+    ],
+    "partitioned_repertoire": [
+     0.9375000000000002
+    ],
+    "selectivity": 0.9084937500000001
+   },
+   "rule": "any",
+   "n": 4,
+   "parts": 2
+  },
+  {
+   "form": "any5",
+   "placement": "party",
+   "r": 0.0,
+   "state": "000000",
+   "system_phi": 5.0,
+   "mip": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 0 0 0 0 0]\n [1 0 1 1 1 1]\n [1 1 0 1 1 1]\n [1 1 1 0 1 1]\n [1 1 1 1 0 1]\n [1 1 1 1 1 0]]",
+   "cause": {
+    "phi": 5.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 0 0 0 0 0]\n [1 0 1 1 1 1]\n [1 1 0 1 1 1]\n [1 1 1 0 1 1]\n [1 1 1 1 0 1]\n [1 1 1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.03125
+    ],
+    "selectivity": 1.0
+   },
+   "effect": {
+    "phi": 5.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 0 0 0 0 0]\n [1 0 1 1 1 1]\n [1 1 0 1 1 1]\n [1 1 1 0 1 1]\n [1 1 1 1 0 1]\n [1 1 1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.03125
+    ],
+    "selectivity": 1.0
+   },
+   "rule": "any",
+   "n": 5,
+   "parts": 6
+  },
+  {
+   "form": "any5",
+   "placement": "party",
+   "r": 0.05,
+   "state": "000000",
+   "system_phi": 3.5826034910744458,
+   "mip": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 1 1 1 1 1]\n [0 0 1 1 1 1]\n [0 1 0 1 1 1]\n [0 1 1 0 1 1]\n [0 1 1 1 0 1]\n [0 1 1 1 1 0]]",
+   "cause": {
+    "phi": 4.629995222906275,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 1 1 1 1 1]\n [0 0 1 1 1 1]\n [0 1 0 1 1 1]\n [0 1 1 0 1 1]\n [0 1 1 1 0 1]\n [0 1 1 1 1 0]]",
+    "repertoire": [
+     0.7737809374999999
+    ],
+    "partitioned_repertoire": [
+     0.03125
+    ],
+    "selectivity": 0.9999995961390897
+   },
+   "effect": {
+    "phi": 3.5826034910744458,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 1 1 1 1 1]\n [0 0 1 1 1 1]\n [0 1 0 1 1 1]\n [0 1 1 0 1 1]\n [0 1 1 1 0 1]\n [0 1 1 1 1 0]]",
+    "repertoire": [
+     0.7737809374999999
+    ],
+    "partitioned_repertoire": [
+     0.03125
+    ],
+    "selectivity": 0.7737809374999999
+   },
+   "rule": "any",
+   "n": 5,
+   "parts": 6
+  },
+  {
+   "form": "any5",
+   "placement": "party",
+   "r": 0.1,
+   "state": "000000",
+   "system_phi": 2.5036684667581612,
+   "mip": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 1 1 1 1 1]\n [0 0 1 1 1 1]\n [0 1 0 1 1 1]\n [0 1 1 0 1 1]\n [0 1 1 1 0 1]\n [0 1 1 1 1 0]]",
+   "cause": {
+    "phi": 4.239912729480378,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 1 1 1 1 1]\n [0 0 1 1 1 1]\n [0 1 0 1 1 1]\n [0 1 1 0 1 1]\n [0 1 1 1 0 1]\n [0 1 1 1 1 0]]",
+    "repertoire": [
+     0.5904899999999996
+    ],
+    "partitioned_repertoire": [
+     0.031249999999999965
+    ],
+    "selectivity": 0.999983065198984
+   },
+   "effect": {
+    "phi": 2.5036684667581612,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 1 1 1 1 1]\n [0 0 1 1 1 1]\n [0 1 0 1 1 1]\n [0 1 1 0 1 1]\n [0 1 1 1 0 1]\n [0 1 1 1 1 0]]",
+    "repertoire": [
+     0.5904899999999996
+    ],
+    "partitioned_repertoire": [
+     0.031249999999999965
+    ],
+    "selectivity": 0.5904899999999996
+   },
+   "rule": "any",
+   "n": 5,
+   "parts": 6
+  },
+  {
+   "form": "any5",
+   "placement": "party",
+   "r": 0.2,
+   "state": "000000",
+   "system_phi": 1.1109530093365452,
+   "mip": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 1 1 1 1 1]\n [0 0 1 1 1 1]\n [0 1 0 1 1 1]\n [0 1 1 0 1 1]\n [0 1 1 1 0 1]\n [0 1 1 1 1 0]]",
+   "cause": {
+    "phi": 3.3870518577333693,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 1 1 1 1 1]\n [0 0 1 1 1 1]\n [0 1 0 1 1 1]\n [0 1 1 0 1 1]\n [0 1 1 1 0 1]\n [0 1 1 1 1 0]]",
+    "repertoire": [
+     0.32767999999999964
+    ],
+    "partitioned_repertoire": [
+     0.03125
+    ],
+    "selectivity": 0.9990243902439024
+   },
+   "effect": {
+    "phi": 1.1109530093365452,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 1 1 1 1 1]\n [0 0 1 1 1 1]\n [0 1 0 1 1 1]\n [0 1 1 0 1 1]\n [0 1 1 1 0 1]\n [0 1 1 1 1 0]]",
+    "repertoire": [
+     0.3276799999999999
+    ],
+    "partitioned_repertoire": [
+     0.03125
+    ],
+    "selectivity": 0.3276799999999999
+   },
+   "rule": "any",
+   "n": 5,
+   "parts": 6
+  },
+  {
+   "form": "any5",
+   "placement": "party",
+   "r": 0.3,
+   "state": "000000",
+   "system_phi": 0.4079284342125124,
+   "mip": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 1 1 1 1 1]\n [0 0 1 1 1 1]\n [0 1 0 1 1 1]\n [0 1 1 0 1 1]\n [0 1 1 1 0 1]\n [0 1 1 1 1 0]]",
+   "cause": {
+    "phi": 2.3925421361437684,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 1 1 1 1 1]\n [0 0 1 1 1 1]\n [0 1 0 1 1 1]\n [0 1 1 0 1 1]\n [0 1 1 1 0 1]\n [0 1 1 1 1 0]]",
+    "repertoire": [
+     0.16806999999999994
+    ],
+    "partitioned_repertoire": [
+     0.03125
+    ],
+    "selectivity": 0.9857478005865101
+   },
+   "effect": {
+    "phi": 0.4079284342125124,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 1 1 1 1 1]\n [0 0 1 1 1 1]\n [0 1 0 1 1 1]\n [0 1 1 0 1 1]\n [0 1 1 1 0 1]\n [0 1 1 1 1 0]]",
+    "repertoire": [
+     0.16806999999999994
+    ],
+    "partitioned_repertoire": [
+     0.03125
+    ],
+    "selectivity": 0.16806999999999994
+   },
+   "rule": "any",
+   "n": 5,
+   "parts": 6
+  },
+  {
+   "form": "any5",
+   "placement": "party",
+   "r": 0.4,
+   "state": "000000",
+   "system_phi": 0.1022677769881788,
+   "mip": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 1 1 1 1 1]\n [0 0 1 1 1 1]\n [0 1 0 1 1 1]\n [0 1 1 0 1 1]\n [0 1 1 1 0 1]\n [0 1 1 1 1 0]]",
+   "cause": {
+    "phi": 1.162133829411124,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 1 1 1 1 1]\n [0 0 1 1 1 1]\n [0 1 0 1 1 1]\n [0 1 1 0 1 1]\n [0 1 1 1 0 1]\n [0 1 1 1 1 0]]",
+    "repertoire": [
+     0.07775999999999991
+    ],
+    "partitioned_repertoire": [
+     0.03125
+    ],
+    "selectivity": 0.8836363636363637
+   },
+   "effect": {
+    "phi": 0.1022677769881788,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 1 1 1 1 1]\n [0 0 1 1 1 1]\n [0 1 0 1 1 1]\n [0 1 1 0 1 1]\n [0 1 1 1 0 1]\n [0 1 1 1 1 0]]",
+    "repertoire": [
+     0.07775999999999991
+    ],
+    "partitioned_repertoire": [
+     0.03125
+    ],
+    "selectivity": 0.07775999999999991
+   },
+   "rule": "any",
+   "n": 5,
+   "parts": 6
+  },
+  {
+   "form": "any5",
+   "placement": "party",
+   "r": 0.45,
+   "state": "000000",
+   "system_phi": 0.03460168750539207,
+   "mip": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 1 1 1 1 1]\n [0 0 1 1 1 1]\n [0 1 0 1 1 1]\n [0 1 1 0 1 1]\n [0 1 1 1 0 1]\n [0 1 1 1 1 0]]",
+   "cause": {
+    "phi": 0.5030686052578579,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 1 1 1 1 1]\n [0 0 1 1 1 1]\n [0 1 0 1 1 1]\n [0 1 1 0 1 1]\n [0 1 1 1 0 1]\n [0 1 1 1 1 0]]",
+    "repertoire": [
+     0.050328437500000114
+    ],
+    "partitioned_repertoire": [
+     0.03125
+    ],
+    "selectivity": 0.7317174011812823
+   },
+   "effect": {
+    "phi": 0.03460168750539207,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 1 1 1 1 1]\n [0 0 1 1 1 1]\n [0 1 0 1 1 1]\n [0 1 1 0 1 1]\n [0 1 1 1 0 1]\n [0 1 1 1 1 0]]",
+    "repertoire": [
+     0.050328437500000114
+    ],
+    "partitioned_repertoire": [
+     0.03125
+    ],
+    "selectivity": 0.050328437500000114
+   },
+   "rule": "any",
+   "n": 5,
+   "parts": 6
+  },
+  {
+   "form": "any5",
+   "placement": "mediator",
+   "r": 0.0,
+   "state": "000000",
+   "system_phi": 5.0,
+   "mip": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 0 0 0 0 0]\n [1 0 1 1 1 1]\n [1 1 0 1 1 1]\n [1 1 1 0 1 1]\n [1 1 1 1 0 1]\n [1 1 1 1 1 0]]",
+   "cause": {
+    "phi": 5.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 0 0 0 0 0]\n [1 0 1 1 1 1]\n [1 1 0 1 1 1]\n [1 1 1 0 1 1]\n [1 1 1 1 0 1]\n [1 1 1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.03125
+    ],
+    "selectivity": 1.0
+   },
+   "effect": {
+    "phi": 5.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 0 0 0 0 0]\n [1 0 1 1 1 1]\n [1 1 0 1 1 1]\n [1 1 1 0 1 1]\n [1 1 1 1 0 1]\n [1 1 1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.03125
+    ],
+    "selectivity": 1.0
+   },
+   "rule": "any",
+   "n": 5,
+   "parts": 6
+  },
+  {
+   "form": "any5",
+   "placement": "mediator",
+   "r": 0.05,
+   "state": "000000",
+   "system_phi": 3.5826034910743805,
+   "mip": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 0 0 0 0 0]\n [1 0 1 1 1 1]\n [1 1 0 1 1 1]\n [1 1 1 0 1 1]\n [1 1 1 1 0 1]\n [1 1 1 1 1 0]]",
+   "cause": {
+    "phi": 3.5826034910743805,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 0 0 0 0 0]\n [1 0 1 1 1 1]\n [1 1 0 1 1 1]\n [1 1 1 0 1 1]\n [1 1 1 1 0 1]\n [1 1 1 1 1 0]]",
+    "repertoire": [
+     0.7737809374999999
+    ],
+    "partitioned_repertoire": [
+     0.031250000000000444
+    ],
+    "selectivity": 0.7737809374999892
+   },
+   "effect": {
+    "phi": 3.5826034910744298,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 0 0 0 0 0]\n [1 0 1 1 1 1]\n [1 1 0 1 1 1]\n [1 1 1 0 1 1]\n [1 1 1 1 0 1]\n [1 1 1 1 1 0]]",
+    "repertoire": [
+     0.7737809374999999
+    ],
+    "partitioned_repertoire": [
+     0.031250000000000444
+    ],
+    "selectivity": 0.7737809374999999
+   },
+   "rule": "any",
+   "n": 5,
+   "parts": 6
+  },
+  {
+   "form": "any5",
+   "placement": "mediator",
+   "r": 0.1,
+   "state": "000000",
+   "system_phi": 2.503668466758173,
+   "mip": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 0 0 0 0 0]\n [1 0 1 1 1 1]\n [1 1 0 1 1 1]\n [1 1 1 0 1 1]\n [1 1 1 1 0 1]\n [1 1 1 1 1 0]]",
+   "cause": {
+    "phi": 2.503668466758173,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 0 0 0 0 0]\n [1 0 1 1 1 1]\n [1 1 0 1 1 1]\n [1 1 1 0 1 1]\n [1 1 1 1 0 1]\n [1 1 1 1 1 0]]",
+    "repertoire": [
+     0.5904900000000002
+    ],
+    "partitioned_repertoire": [
+     0.03125
+    ],
+    "selectivity": 0.5904900000000025
+   },
+   "effect": {
+    "phi": 2.503668466758163,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 0 0 0 0 0]\n [1 0 1 1 1 1]\n [1 1 0 1 1 1]\n [1 1 1 0 1 1]\n [1 1 1 1 0 1]\n [1 1 1 1 1 0]]",
+    "repertoire": [
+     0.5904900000000002
+    ],
+    "partitioned_repertoire": [
+     0.03125
+    ],
+    "selectivity": 0.5904900000000002
+   },
+   "rule": "any",
+   "n": 5,
+   "parts": 6
+  },
+  {
+   "form": "any5",
+   "placement": "mediator",
+   "r": 0.2,
+   "state": "000000",
+   "system_phi": 1.1109530093365625,
+   "mip": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 0 0 0 0 0]\n [1 0 1 1 1 1]\n [1 1 0 1 1 1]\n [1 1 1 0 1 1]\n [1 1 1 1 0 1]\n [1 1 1 1 1 0]]",
+   "cause": {
+    "phi": 1.1109530093365625,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 0 0 0 0 0]\n [1 0 1 1 1 1]\n [1 1 0 1 1 1]\n [1 1 1 0 1 1]\n [1 1 1 1 0 1]\n [1 1 1 1 1 0]]",
+    "repertoire": [
+     0.32767999999999986
+    ],
+    "partitioned_repertoire": [
+     0.031249999999999667
+    ],
+    "selectivity": 0.3276800000000036
+   },
+   "effect": {
+    "phi": 1.1109530093365498,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "6 parts: {S,P1,P2,P3,P4,P5}\n[[0 0 0 0 0 0]\n [1 0 1 1 1 1]\n [1 1 0 1 1 1]\n [1 1 1 0 1 1]\n [1 1 1 1 0 1]\n [1 1 1 1 1 0]]",
+    "repertoire": [
+     0.32767999999999986
+    ],
+    "partitioned_repertoire": [
+     0.031249999999999667
+    ],
+    "selectivity": 0.32767999999999986
+   },
+   "rule": "any",
+   "n": 5,
+   "parts": 6
+  },
+  {
+   "form": "any5",
+   "placement": "mediator",
+   "r": 0.3,
+   "state": "000000",
+   "system_phi": -0.18274362613038686,
+   "mip": "2 parts: {S,P1P2P3P4P5}\n[[0 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]]",
+   "cause": {
+    "phi": 0.4079284342125036,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "2 parts: {S,P1P2P3P4P5}\n[[0 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]]",
+    "repertoire": [
+     0.16807000000000072
+    ],
+    "partitioned_repertoire": [
+     0.031250000000000555
+    ],
+    "selectivity": 0.1680699999999976
+   },
+   "effect": {
+    "phi": -0.18274362613038686,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "2 parts: {S,P1P2P3P4P5}\n[[0 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]]",
+    "repertoire": [
+     0.8319299999999993
+    ],
+    "partitioned_repertoire": [
+     0.9687499999999994
+    ],
+    "selectivity": 0.8319299999999993
+   },
+   "rule": "any",
+   "n": 5,
+   "parts": 2
+  },
+  {
+   "form": "any5",
+   "placement": "mediator",
+   "r": 0.4,
+   "state": "000000",
+   "system_phi": -0.06546259152583765,
+   "mip": "2 parts: {S,P1P2P3P4P5}\n[[0 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]]",
+   "cause": {
+    "phi": 0.10226777698817967,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "2 parts: {S,P1P2P3P4P5}\n[[0 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]]",
+    "repertoire": [
+     0.07775999999999961
+    ],
+    "partitioned_repertoire": [
+     0.031249999999999778
+    ],
+    "selectivity": 0.0777600000000003
+   },
+   "effect": {
+    "phi": -0.06546259152583765,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "2 parts: {S,P1P2P3P4P5}\n[[0 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]]",
+    "repertoire": [
+     0.9222400000000004
+    ],
+    "partitioned_repertoire": [
+     0.9687500000000002
+    ],
+    "selectivity": 0.9222400000000004
+   },
+   "rule": "any",
+   "n": 5,
+   "parts": 2
+  },
+  {
+   "form": "any5",
+   "placement": "mediator",
+   "r": 0.45,
+   "state": "000000",
+   "system_phi": -0.02725153955749231,
+   "mip": "2 parts: {S,P1P2P3P4P5}\n[[0 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]]",
+   "cause": {
+    "phi": 0.034601687505391526,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "2 parts: {S,P1P2P3P4P5}\n[[0 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]]",
+    "repertoire": [
+     0.05032843749999949
+    ],
+    "partitioned_repertoire": [
+     0.031249999999999778
+    ],
+    "selectivity": 0.050328437499999885
+   },
+   "effect": {
+    "phi": -0.02725153955749231,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "partition": "2 parts: {S,P1P2P3P4P5}\n[[0 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]\n [1 0 0 0 0 0]]",
+    "repertoire": [
+     0.9496715625000005
+    ],
+    "partitioned_repertoire": [
+     0.9687500000000002
+    ],
+    "selectivity": 0.9496715625000005
+   },
+   "rule": "any",
+   "n": 5,
+   "parts": 2
+  },
+  {
+   "form": "all2",
+   "placement": "party",
+   "r": 0.0,
+   "state": "111",
+   "system_phi": 2.0,
+   "mip": "2 parts: {SP1,P2}\n[[0 0 1]\n [0 0 1]\n [1 1 0]]",
+   "cause": {
+    "phi": 2.0,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "2 parts: {SP1,P2}\n[[0 0 1]\n [0 0 1]\n [1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 1.0
+   },
+   "effect": {
+    "phi": 2.0,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "2 parts: {SP1,P2}\n[[0 0 1]\n [0 0 1]\n [1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 1.0
+   },
+   "rule": "all",
+   "n": 2,
+   "parts": 2
+  },
+  {
+   "form": "all2",
+   "placement": "party",
+   "r": 0.05,
+   "state": "111",
+   "system_phi": 1.6714289504939828,
+   "mip": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+   "cause": {
+    "phi": 1.8468828182253954,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.9025
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.9972375690607735
+   },
+   "effect": {
+    "phi": 1.6714289504939828,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.9025
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.9025
+   },
+   "rule": "all",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "all2",
+   "placement": "party",
+   "r": 0.1,
+   "state": "111",
+   "system_phi": 1.3737549886190192,
+   "mip": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+   "cause": {
+    "phi": 1.675310961730511,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.81
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.9878048780487805
+   },
+   "effect": {
+    "phi": 1.3737549886190192,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.81
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.81
+   },
+   "rule": "all",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "all2",
+   "placement": "party",
+   "r": 0.2,
+   "state": "111",
+   "system_phi": 0.8679320385441766,
+   "mip": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+   "cause": {
+    "phi": 1.2763706449179064,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.6400000000000001
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.9411764705882353
+   },
+   "effect": {
+    "phi": 0.8679320385441766,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.6400000000000001
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.6400000000000001
+   },
+   "rule": "all",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "all2",
+   "placement": "party",
+   "r": 0.3,
+   "state": "111",
+   "system_phi": 0.47571829062683674,
+   "mip": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+   "cause": {
+    "phi": 0.8202039493566151,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.48999999999999994
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.8448275862068965
+   },
+   "effect": {
+    "phi": 0.47571829062683674,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.48999999999999994
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.48999999999999994
+   },
+   "rule": "all",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "all2",
+   "placement": "party",
+   "r": 0.4,
+   "state": "111",
+   "system_phi": 0.1893847722003315,
+   "mip": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+   "cause": {
+    "phi": 0.36420148500063754,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.36
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.6923076923076923
+   },
+   "effect": {
+    "phi": 0.1893847722003315,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.36
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.36
+   },
+   "rule": "all",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "all2",
+   "placement": "party",
+   "r": 0.45,
+   "state": "111",
+   "system_phi": 0.0831896318687107,
+   "mip": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+   "cause": {
+    "phi": 0.1647319442944766,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.30250000000000005
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.599009900990099
+   },
+   "effect": {
+    "phi": 0.0831896318687107,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 1 1]\n [0 0 1]\n [0 1 0]]",
+    "repertoire": [
+     0.30250000000000005
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.30250000000000005
+   },
+   "rule": "all",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "all2",
+   "placement": "mediator",
+   "r": 0.0,
+   "state": "111",
+   "system_phi": 2.0,
+   "mip": "2 parts: {SP1,P2}\n[[0 0 1]\n [0 0 1]\n [1 1 0]]",
+   "cause": {
+    "phi": 2.0,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "2 parts: {SP1,P2}\n[[0 0 1]\n [0 0 1]\n [1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 1.0
+   },
+   "effect": {
+    "phi": 2.0,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "2 parts: {SP1,P2}\n[[0 0 1]\n [0 0 1]\n [1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 1.0
+   },
+   "rule": "all",
+   "n": 2,
+   "parts": 2
+  },
+  {
+   "form": "all2",
+   "placement": "mediator",
+   "r": 0.05,
+   "state": "111",
+   "system_phi": 1.6714289504939828,
+   "mip": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+   "cause": {
+    "phi": 1.6714289504939828,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.9025
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.9025
+   },
+   "effect": {
+    "phi": 1.6714289504939828,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.9025
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.9025
+   },
+   "rule": "all",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "all2",
+   "placement": "mediator",
+   "r": 0.1,
+   "state": "111",
+   "system_phi": 1.3737549886190192,
+   "mip": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+   "cause": {
+    "phi": 1.3737549886190192,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.81
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.81
+   },
+   "effect": {
+    "phi": 1.3737549886190192,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.81
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.81
+   },
+   "rule": "all",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "all2",
+   "placement": "mediator",
+   "r": 0.2,
+   "state": "111",
+   "system_phi": 0.8679320385441763,
+   "mip": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+   "cause": {
+    "phi": 0.8679320385441763,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.6400000000000001
+    ],
+    "partitioned_repertoire": [
+     0.25000000000000006
+    ],
+    "selectivity": 0.64
+   },
+   "effect": {
+    "phi": 0.8679320385441764,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.6400000000000001
+    ],
+    "partitioned_repertoire": [
+     0.25000000000000006
+    ],
+    "selectivity": 0.6400000000000001
+   },
+   "rule": "all",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "all2",
+   "placement": "mediator",
+   "r": 0.3,
+   "state": "111",
+   "system_phi": 0.47571829062683674,
+   "mip": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+   "cause": {
+    "phi": 0.47571829062683674,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.48999999999999994
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.48999999999999994
+   },
+   "effect": {
+    "phi": 0.47571829062683674,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.48999999999999994
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.48999999999999994
+   },
+   "rule": "all",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "all2",
+   "placement": "mediator",
+   "r": 0.4,
+   "state": "111",
+   "system_phi": 0.1893847722003315,
+   "mip": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+   "cause": {
+    "phi": 0.1893847722003315,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.36
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.36
+   },
+   "effect": {
+    "phi": 0.1893847722003315,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "3 parts: {S,P1,P2}\n[[0 0 0]\n [1 0 1]\n [1 1 0]]",
+    "repertoire": [
+     0.36
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.36
+   },
+   "rule": "all",
+   "n": 2,
+   "parts": 3
+  },
+  {
+   "form": "all2",
+   "placement": "mediator",
+   "r": 0.45,
+   "state": "111",
+   "system_phi": -0.07302642162001853,
+   "mip": "2 parts: {S,P1P2}\n[[0 0 0]\n [1 0 0]\n [1 0 0]]",
+   "cause": {
+    "phi": 0.0831896318687107,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "2 parts: {S,P1P2}\n[[0 0 0]\n [1 0 0]\n [1 0 0]]",
+    "repertoire": [
+     0.30250000000000005
+    ],
+    "partitioned_repertoire": [
+     0.25
+    ],
+    "selectivity": 0.30250000000000005
+   },
+   "effect": {
+    "phi": -0.07302642162001853,
+    "purview": [
+     0,
+     1,
+     2
+    ],
+    "partition": "2 parts: {S,P1P2}\n[[0 0 0]\n [1 0 0]\n [1 0 0]]",
+    "repertoire": [
+     0.6975
+    ],
+    "partitioned_repertoire": [
+     0.75
+    ],
+    "selectivity": 0.6975
+   },
+   "rule": "all",
+   "n": 2,
+   "parts": 2
+  },
+  {
+   "form": "all3",
+   "placement": "party",
+   "r": 0.0,
+   "state": "1111",
+   "system_phi": 3.0,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+   "cause": {
+    "phi": 3.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 1.0
+   },
+   "effect": {
+    "phi": 3.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 1.0
+   },
+   "rule": "all",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "all3",
+   "placement": "party",
+   "r": 0.05,
+   "state": "1111",
+   "system_phi": 2.381786254453926,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+   "cause": {
+    "phi": 2.7775932996547237,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.8573750000000001
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.9998542274052478
+   },
+   "effect": {
+    "phi": 2.381786254453926,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.8573750000000001
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.8573750000000001
+   },
+   "rule": "all",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "all3",
+   "placement": "party",
+   "r": 0.1,
+   "state": "1111",
+   "system_phi": 1.854569234635677,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+   "cause": {
+    "phi": 2.5405058008707893,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.7290000000000003
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.9986301369863013
+   },
+   "effect": {
+    "phi": 1.854569234635677,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.7290000000000003
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.7290000000000003
+   },
+   "rule": "all",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "all3",
+   "placement": "party",
+   "r": 0.2,
+   "state": "1111",
+   "system_phi": 1.041518446253011,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+   "cause": {
+    "phi": 2.0029200889480983,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.5119999999999999
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.9846153846153846
+   },
+   "effect": {
+    "phi": 1.041518446253011,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.5119999999999999
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.5119999999999999
+   },
+   "rule": "all",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "all3",
+   "placement": "party",
+   "r": 0.3,
+   "state": "1111",
+   "system_phi": 0.499504205158179,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+   "cause": {
+    "phi": 1.3500113652923753,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.3430000000000001
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.927027027027027
+   },
+   "effect": {
+    "phi": 0.499504205158179,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.3430000000000001
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.3430000000000001
+   },
+   "rule": "all",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "all3",
+   "placement": "party",
+   "r": 0.4,
+   "state": "1111",
+   "system_phi": 0.1704462949802984,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+   "cause": {
+    "phi": 0.60873676778678,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.216
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.7714285714285715
+   },
+   "effect": {
+    "phi": 0.1704462949802984,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.216
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.216
+   },
+   "rule": "all",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "all3",
+   "placement": "party",
+   "r": 0.45,
+   "state": "1111",
+   "system_phi": 0.06863144629168615,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+   "cause": {
+    "phi": 0.2665298885114026,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.16637499999999994
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.6461165048543688
+   },
+   "effect": {
+    "phi": 0.06863144629168615,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 1 1 1]\n [0 0 1 1]\n [0 1 0 1]\n [0 1 1 0]]",
+    "repertoire": [
+     0.16637499999999994
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.16637499999999994
+   },
+   "rule": "all",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "all3",
+   "placement": "mediator",
+   "r": 0.0,
+   "state": "1111",
+   "system_phi": 3.0,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+   "cause": {
+    "phi": 3.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 1.0
+   },
+   "effect": {
+    "phi": 3.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 1.0
+   },
+   "rule": "all",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "all3",
+   "placement": "mediator",
+   "r": 0.05,
+   "state": "1111",
+   "system_phi": 2.3817862544539254,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+   "cause": {
+    "phi": 2.3817862544539254,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     0.8573749999999999
+    ],
+    "partitioned_repertoire": [
+     0.12499999999999999
+    ],
+    "selectivity": 0.857375
+   },
+   "effect": {
+    "phi": 2.3817862544539254,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     0.8573749999999999
+    ],
+    "partitioned_repertoire": [
+     0.12499999999999999
+    ],
+    "selectivity": 0.8573749999999999
+   },
+   "rule": "all",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "all3",
+   "placement": "mediator",
+   "r": 0.1,
+   "state": "1111",
+   "system_phi": 1.8545692346356755,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+   "cause": {
+    "phi": 1.8545692346356755,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     0.7290000000000001
+    ],
+    "partitioned_repertoire": [
+     0.12500000000000003
+    ],
+    "selectivity": 0.729
+   },
+   "effect": {
+    "phi": 1.854569234635676,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     0.7290000000000001
+    ],
+    "partitioned_repertoire": [
+     0.12500000000000003
+    ],
+    "selectivity": 0.7290000000000001
+   },
+   "rule": "all",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "all3",
+   "placement": "mediator",
+   "r": 0.2,
+   "state": "1111",
+   "system_phi": 1.0415184462530114,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+   "cause": {
+    "phi": 1.0415184462530114,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     0.5120000000000001
+    ],
+    "partitioned_repertoire": [
+     0.12500000000000003
+    ],
+    "selectivity": 0.512
+   },
+   "effect": {
+    "phi": 1.0415184462530116,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     0.5120000000000001
+    ],
+    "partitioned_repertoire": [
+     0.12500000000000003
+    ],
+    "selectivity": 0.5120000000000001
+   },
+   "rule": "all",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "all3",
+   "placement": "mediator",
+   "r": 0.3,
+   "state": "1111",
+   "system_phi": 0.49950420515817867,
+   "mip": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+   "cause": {
+    "phi": 0.49950420515817867,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     0.3429999999999999
+    ],
+    "partitioned_repertoire": [
+     0.12499999999999997
+    ],
+    "selectivity": 0.34299999999999997
+   },
+   "effect": {
+    "phi": 0.49950420515817856,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "4 parts: {S,P1,P2,P3}\n[[0 0 0 0]\n [1 0 1 1]\n [1 1 0 1]\n [1 1 1 0]]",
+    "repertoire": [
+     0.3429999999999999
+    ],
+    "partitioned_repertoire": [
+     0.12499999999999997
+    ],
+    "selectivity": 0.3429999999999999
+   },
+   "rule": "all",
+   "n": 3,
+   "parts": 4
+  },
+  {
+   "form": "all3",
+   "placement": "mediator",
+   "r": 0.4,
+   "state": "1111",
+   "system_phi": -0.1242086202819146,
+   "mip": "2 parts: {S,P1P2P3}\n[[0 0 0 0]\n [1 0 0 0]\n [1 0 0 0]\n [1 0 0 0]]",
+   "cause": {
+    "phi": 0.17044629498029834,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "2 parts: {S,P1P2P3}\n[[0 0 0 0]\n [1 0 0 0]\n [1 0 0 0]\n [1 0 0 0]]",
+    "repertoire": [
+     0.21599999999999997
+    ],
+    "partitioned_repertoire": [
+     0.125
+    ],
+    "selectivity": 0.21599999999999997
+   },
+   "effect": {
+    "phi": -0.1242086202819146,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "2 parts: {S,P1P2P3}\n[[0 0 0 0]\n [1 0 0 0]\n [1 0 0 0]\n [1 0 0 0]]",
+    "repertoire": [
+     0.784
+    ],
+    "partitioned_repertoire": [
+     0.875
+    ],
+    "selectivity": 0.784
+   },
+   "rule": "all",
+   "n": 3,
+   "parts": 2
+  },
+  {
+   "form": "all3",
+   "placement": "mediator",
+   "r": 0.45,
+   "state": "1111",
+   "system_phi": -0.058257443780904264,
+   "mip": "2 parts: {S,P1P2P3}\n[[0 0 0 0]\n [1 0 0 0]\n [1 0 0 0]\n [1 0 0 0]]",
+   "cause": {
+    "phi": 0.06863144629168631,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "2 parts: {S,P1P2P3}\n[[0 0 0 0]\n [1 0 0 0]\n [1 0 0 0]\n [1 0 0 0]]",
+    "repertoire": [
+     0.16637500000000005
+    ],
+    "partitioned_repertoire": [
+     0.12500000000000003
+    ],
+    "selectivity": 0.16637500000000002
+   },
+   "effect": {
+    "phi": -0.058257443780904264,
+    "purview": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "partition": "2 parts: {S,P1P2P3}\n[[0 0 0 0]\n [1 0 0 0]\n [1 0 0 0]\n [1 0 0 0]]",
+    "repertoire": [
+     0.833625
+    ],
+    "partitioned_repertoire": [
+     0.875
+    ],
+    "selectivity": 0.833625
+   },
+   "rule": "all",
+   "n": 3,
+   "parts": 2
+  },
+  {
+   "form": "all4",
+   "placement": "party",
+   "r": 0.0,
+   "state": "11111",
+   "system_phi": 4.0,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+   "cause": {
+    "phi": 4.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 1.0
+   },
+   "effect": {
+    "phi": 4.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 1.0
+   },
+   "rule": "all",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "all4",
+   "placement": "party",
+   "r": 0.05,
+   "state": "11111",
+   "system_phi": 3.0169292556416343,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+   "cause": {
+    "phi": 3.7039692523339265,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.8145062499999991
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.9999923266984853
+   },
+   "effect": {
+    "phi": 3.0169292556416343,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.8145062499999991
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.8145062499999991
+   },
+   "rule": "all",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "all4",
+   "placement": "party",
+   "r": 0.1,
+   "state": "11111",
+   "system_phi": 2.2254830815628144,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+   "cause": {
+    "phi": 3.3914707125309542,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.6561000000000007
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.9998476074367572
+   },
+   "effect": {
+    "phi": 2.2254830815628144,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.6561000000000007
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.6561000000000007
+   },
+   "rule": "all",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "all4",
+   "placement": "party",
+   "r": 0.2,
+   "state": "11111",
+   "system_phi": 1.1109530093365465,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+   "cause": {
+    "phi": 2.70173397212195,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.4096000000000006
+    ],
+    "partitioned_repertoire": [
+     0.06250000000000006
+    ],
+    "selectivity": 0.9961089494163424
+   },
+   "effect": {
+    "phi": 1.1109530093365465,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.40960000000000024
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.40960000000000024
+   },
+   "rule": "all",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "all4",
+   "placement": "party",
+   "r": 0.3,
+   "state": "11111",
+   "system_phi": 0.46620392481429934,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+   "cause": {
+    "phi": 1.8783397454242539,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.24009999999999976
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.967365028203062
+   },
+   "effect": {
+    "phi": 0.46620392481429934,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.24009999999999976
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.24009999999999976
+   },
+   "rule": "all",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "all4",
+   "placement": "party",
+   "r": 0.4,
+   "state": "11111",
+   "system_phi": 0.13635703598423843,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+   "cause": {
+    "phi": 0.8785891493829802,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.12959999999999988
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.8350515463917524
+   },
+   "effect": {
+    "phi": 0.13635703598423843,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.12959999999999988
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.12959999999999988
+   },
+   "rule": "all",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "all4",
+   "placement": "party",
+   "r": 0.45,
+   "state": "11111",
+   "system_phi": 0.05032972728056984,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+   "cause": {
+    "phi": 0.3798111671017439,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.09150624999999996
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.6905480615036313
+   },
+   "effect": {
+    "phi": 0.05032972728056984,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 1 1 1 1]\n [0 0 1 1 1]\n [0 1 0 1 1]\n [0 1 1 0 1]\n [0 1 1 1 0]]",
+    "repertoire": [
+     0.09150624999999996
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.09150624999999996
+   },
+   "rule": "all",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "all4",
+   "placement": "mediator",
+   "r": 0.0,
+   "state": "11111",
+   "system_phi": 4.0,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+   "cause": {
+    "phi": 4.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 1.0
+   },
+   "effect": {
+    "phi": 4.0,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     1.0
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 1.0
+   },
+   "rule": "all",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "all4",
+   "placement": "mediator",
+   "r": 0.05,
+   "state": "11111",
+   "system_phi": 3.0169292556416387,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+   "cause": {
+    "phi": 3.0169292556416387,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     0.8145062499999999
+    ],
+    "partitioned_repertoire": [
+     0.06249999999999999
+    ],
+    "selectivity": 0.81450625
+   },
+   "effect": {
+    "phi": 3.0169292556416383,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     0.8145062499999999
+    ],
+    "partitioned_repertoire": [
+     0.06249999999999999
+    ],
+    "selectivity": 0.8145062499999999
+   },
+   "rule": "all",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "all4",
+   "placement": "mediator",
+   "r": 0.1,
+   "state": "11111",
+   "system_phi": 2.2254830815628113,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+   "cause": {
+    "phi": 2.2254830815628113,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     0.6561
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.6561000000000001
+   },
+   "effect": {
+    "phi": 2.225483081562811,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     0.6561
+    ],
+    "partitioned_repertoire": [
+     0.0625
+    ],
+    "selectivity": 0.6561
+   },
+   "rule": "all",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "all4",
+   "placement": "mediator",
+   "r": 0.2,
+   "state": "11111",
+   "system_phi": 1.1109530093365452,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+   "cause": {
+    "phi": 1.1109530093365452,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     0.4096000000000001
+    ],
+    "partitioned_repertoire": [
+     0.06250000000000001
+    ],
+    "selectivity": 0.4095999999999999
+   },
+   "effect": {
+    "phi": 1.1109530093365456,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     0.4096000000000001
+    ],
+    "partitioned_repertoire": [
+     0.06250000000000001
+    ],
+    "selectivity": 0.4096000000000001
+   },
+   "rule": "all",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "all4",
+   "placement": "mediator",
+   "r": 0.3,
+   "state": "11111",
+   "system_phi": 0.46620392481430023,
+   "mip": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+   "cause": {
+    "phi": 0.46620392481430023,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     0.24009999999999995
+    ],
+    "partitioned_repertoire": [
+     0.062499999999999986
+    ],
+    "selectivity": 0.2401
+   },
+   "effect": {
+    "phi": 0.4662039248143001,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "repertoire": [
+     0.24009999999999995
+    ],
+    "partitioned_repertoire": [
+     0.062499999999999986
+    ],
+    "selectivity": 0.24009999999999995
+   },
+   "rule": "all",
+   "n": 4,
+   "parts": 5
+  },
+  {
+   "form": "all4",
+   "placement": "mediator",
+   "r": 0.4,
+   "state": "11111",
+   "system_phi": -0.09325477255319978,
+   "mip": "2 parts: {S,P1P2P3P4}\n[[0 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]]",
+   "cause": {
+    "phi": 0.13635703598423862,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "2 parts: {S,P1P2P3P4}\n[[0 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]]",
+    "repertoire": [
+     0.1296
+    ],
+    "partitioned_repertoire": [
+     0.06250000000000001
+    ],
+    "selectivity": 0.12959999999999997
+   },
+   "effect": {
+    "phi": -0.09325477255319978,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "2 parts: {S,P1P2P3P4}\n[[0 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]]",
+    "repertoire": [
+     0.8704000000000001
+    ],
+    "partitioned_repertoire": [
+     0.9375
+    ],
+    "selectivity": 0.8704000000000001
+   },
+   "rule": "all",
+   "n": 4,
+   "parts": 2
+  },
+  {
+   "form": "all4",
+   "placement": "mediator",
+   "r": 0.45,
+   "state": "11111",
+   "system_phi": -0.04119301541604061,
+   "mip": "2 parts: {S,P1P2P3P4}\n[[0 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]]",
+   "cause": {
+    "phi": 0.050329727280569954,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "2 parts: {S,P1P2P3P4}\n[[0 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]]",
+    "repertoire": [
+     0.09150625000000003
+    ],
+    "partitioned_repertoire": [
+     0.06250000000000001
+    ],
+    "selectivity": 0.09150625000000001
+   },
+   "effect": {
+    "phi": -0.04119301541604061,
+    "purview": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "partition": "2 parts: {S,P1P2P3P4}\n[[0 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]\n [1 0 0 0 0]]",
+    "repertoire": [
+     0.90849375
+    ],
+    "partitioned_repertoire": [
+     0.9375
+    ],
+    "selectivity": 0.90849375
+   },
+   "rule": "all",
+   "n": 4,
+   "parts": 2
+  }
+ ]
+}
