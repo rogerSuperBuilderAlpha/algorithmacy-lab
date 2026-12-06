@@ -49,6 +49,8 @@ lab libraries, for de-duplication; it names private paths, so it is never commit
 
 Facets F1–F10 and G are defined in `FACETS.md` and in `tools/build_index.py`.
 
+**Run 3 (`dxda-lib-2026-12`, from 2026-12-02).** Full rewrite of the paper on a wider base (rulings R9–R12 in `triage/DECISIONS.md`, "Run 3"); facets F14–F21, G3 in `FACETS_3.md`; claims p1–p7 are the propositions.
+
 **Run 2 (`dxda-lib-2026-11b`, from 2026-11-11).** The paper became a model paper (`../SOURCE.md`, Pass 3;
 rulings in `triage/DECISIONS.md`, "Run 2"). Run 2 adds facets F11–F13 and G2 and the model's claims
 m1–m7 (in `tools/build_index.py`; the model itself is `../MODEL.md`). Run-1 cards keep their c-tags.
