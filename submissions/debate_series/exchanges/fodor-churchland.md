@@ -8,7 +8,7 @@ Shape: 3 pieces over four years: target, reply, reply to reply
 | id | `fodor-churchland` |
 | cluster | B. Philosophy of science: perception, species, causation |
 | citation status | **VERIFIED** (checked 2026-11-28; page ranges reconfirmed against Crossref and JSTOR scan source lines and running heads 2026-11-30) |
-| post status | Researching (2026-11-30) |
+| post status | Posted (2026-11-30); live URL not yet recorded. Final copy: [fodor-churchland-post-FINAL.md](fodor-churchland-post-FINAL.md); verification in [fodor-churchland-verification.md](fodor-churchland-verification.md) |
 | proposed order | 7 (first listed alternate, now taken up) |
 
 ## Papers and citations (APA 7)
