@@ -47,3 +47,31 @@ wc on line ranges, as shares of body text: (a) source craft, pp. 743–749, abou
 ## Could not determine
 - Whether the jazz sources carry musicians' own accounts: not stated; Mingus is quoted through Kernfeld 1995 (p. 744).
 - The text cites Table 1 for the two elements (p. 745); Table 2 lists them.
+
+## Full read by the lead
+Read by hand on 6 Dec 2026 by Claude (Fable 5.2): the whole body, pp. 733–758, and the note; not the reference list. The text is OCR; I checked the p. 754 quotation below against the page image.
+
+- **Peer review.** The note thanks "the Editor and anonymous O.S. reviewers" (p. 758).
+- **Evidence.** No new data. The jazz side rests on Bastien and Hostager's (1988) analysis of one concert, two books on jazz (Kernfeld 1995; Berliner 1994) and other organization scholars' writing on jazz. The product-development side rests on published studies, cited item by item.
+- **How its sections carry our five steps.**
+
+| Our step | Its section | Pages |
+|---|---|---|
+| 1 Observation | Introduction: the usual models assume stability; the roadmap paragraph | 733–735 |
+| (left over) | The Concept of Improvisation in Organizations: who has written on it | 735–736 |
+| 2 Conditions | Established Approaches to New Product Development: three models, Table 1 | 736–743 |
+| 3 Craft | Jazz Improvisation (JI): what the craft is and how a tune is built | 743–744 |
+| 4 Strategies | Improvisation and Minimal Structures: two groups of six items, Table 2 | 744–749 |
+| 5 Transfer | Towards an 'Improvisational Model' of NPD: Table 3, then one paragraph an item | 749–756 |
+| Status | The last two paragraphs of that section, and Conclusions and Implications | 755–758 |
+
+- **Frames it offers.**
+  - The plan in one sentence: "We characterize the minimal structures that allow jazz improvisers to merge composition and performance, and then proceed to apply this approach to new product development." (abstract, p. 733)
+  - The transfer of one item: "Drawing from our technical structure in JI, we see the equivalent of key, chordal progression and repertoire as the specification of quality and performance standards in innovation." (p. 754)
+  - The limit: "It is therefore worth reiterating that we are not advocating jazz improvisation, but rather are seeking lessons from this complex art form." (p. 757)
+- **Prose.** The transfer section is plain: one item a paragraph, each opened by naming the item and its counterpart. The key terms (minimal structures, social structures, technical structures) keep one name throughout. The framing sections are heavier: many sentences end in a citation, and abstract nouns carry the claims.
+- **What it cannot supply.**
+  - A way to use practitioners' own words as evidence. Musicians speak once, in an epigraph (p. 744). Our step 4 rests on animators' books and interviews.
+  - Design questions. Each item becomes a practice that published studies support, not a question for a designer.
+  - A short form. The body runs to about 11,600 words, and a quarter of it sets out three earlier models that our argument has no counterpart for.
+- **Scores after the full read:** M1 2, M2 2, M3 2, M4 2, M5 2, M6 2; share 2; skeleton 2; distance 2. Prose is scored in `SHORTLIST.md`, against the other papers read in full.

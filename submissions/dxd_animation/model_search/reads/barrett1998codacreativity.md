@@ -56,3 +56,34 @@ Words on the reading-order extraction, each paragraph assigned by me: (a) jazz p
 
 ## Could not determine
 - Quotations longer than one column line pass qc only as found-partial; I checked them in full against the reading-order extraction.
+
+## Full read by the lead
+Read by hand on 6 Dec 2026 by Claude (Fable 5.2): the whole body, pp. 605–620, the acknowledgments and the endnote, from the reading-order text; not the reference list. That text runs sections 5 to 7 together where the columns cross (pp. 615–616); I read them against the layout text.
+
+- **Peer review.** The acknowledgments thank "two anonymous reviewers" (p. 620). The piece is the coda to a special issue on jazz improvisation.
+- **Evidence.** No new data. The jazz side rests on musicians' own words, taken from published interviews and biographies (Berliner 1994 most of all; Bailey, Carr, Gioia), in about twenty block quotations, fourteen of them musicians speaking (my count), and on the author's practice: "I also draw on my own experience as a jazz pianist." (p. 605) The organization side rests on learning theory and short company cases.
+- **How its sections carry our five steps.**
+
+| Our step | Its section | Pages |
+|---|---|---|
+| 1 Observation | Opening: the orchestra is the wrong model for the manager; the jazz band is nearer | 605 |
+| 2 Conditions | One sentence of the opening lists them, and the next ties both fields to them | 605 |
+| 3 Craft | The Nature of Improvisation; Learning to Improvise | 606–607 |
+| 4 Strategies | Seven Characteristics of Jazz Improvisation: seven numbered subsections, each built on musicians' testimony and closed with a first turn to organizations | 607–617 |
+| 5 Transfer | Implications for Non-jazz Contexts: seven numbered imperatives | 617–620 |
+| Status | Conclusion and Discussion | 620 |
+
+  Nothing is left over. This is the one paper in the six that does both things our outline does: it sets the strategies out in their own section and then transfers them in another.
+- **Frames it offers.**
+  - Conditions and craft in one sentence: "Jazz players do what managers find themselves doing" (p. 605)
+  - The count, announced: "I will broadly outline seven characteristics that allow jazz bands to improvise coherently and maximize social innovation in a coordinated fashion." (p. 605)
+  - The hinge into the transfer: "The jazz band as prototype offers a few suggestions." (p. 618)
+  - A strategy turned into a question: "What would be the equivalent of comping in organizations?" (p. 619)
+  - The limit: "This is where the metaphor begins to break down for managerial purposes." (p. 620)
+- **Prose.** The sentences that describe practice are plain and concrete, and each musician is named with an instrument. The frame is ornamented: three epigraphs, a closing quotation, and exhortation in the transfer (Imagine executives …; Perhaps organizations should …).
+- **What it cannot supply.**
+  - Length. About 13,350 words of body, against 10,000 at TIES and 5,000 to 6,000 for the course paper.
+  - A status section. One paragraph gives the limits (p. 620). Nothing is called untested.
+  - A role map. Managers are likened to players throughout, and no passage says who holds which seat.
+  - Authority from practice. Some claims rest on the author's own playing, which our argument has no counterpart for: R34 rests on animators' books and interviews.
+- **Scores after the full read:** M1 2, M2 2, M3 2, M4 2, M5 2, M6 1; share 2; skeleton 2; distance 2. Prose is scored in `SHORTLIST.md`.

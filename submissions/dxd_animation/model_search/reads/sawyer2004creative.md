@@ -42,3 +42,29 @@ Of about 7,150 body words: (a) improvisational theater, about 990 (14%): the New
 
 ## Could not determine
 - Why theater and not jazz: not stated.
+
+## Full read by the lead
+Read by hand on 6 Dec 2026 by Claude (Fable 5.2): the whole body, pp. 12–19, and the note, from the reading-order text; pages checked against the layout text; not the reference list.
+
+- **Peer review.** The note thanks three named colleagues and no reviewers (p. 19). The record is a journal article in *Educational Researcher*; I did not find which section of the journal it ran in.
+- **Evidence.** No new data in this paper. The theatre side is the author's own earlier study of Chicago improv groups (Sawyer 2003c), with one transcript from it. The teaching side is two classroom transcripts from other researchers' studies (Lampert and colleagues 1996; Cobb 1995) and the education literature.
+- **How its sections carry our five steps.**
+
+| Our step | Its section | Pages |
+|---|---|---|
+| 1 Observation | Untitled introduction: the performance metaphor has come to mean reading a script; teaching is improvised performance | 12–13 |
+| 3 Craft | The New Metaphor: Teaching As Improvisation: one improv transcript | 13–14 |
+| 2 Conditions; 5 Transfer | The Improvisation of Classroom Discussion; Improvisational Peer Collaboration: two classroom transcripts read as improvisation | 14–16 |
+| 4 Strategies, in part | The Structures of Disciplined Improvisation: scenarios and formats; three questions | 16–17 |
+| Status, and the rest of 4 | Conclusion: five implications; two rules taught to improv actors come here, at the end | 17–19 |
+
+- **Frames it offers.**
+  - A reframe that repairs an older metaphor: "In this article I argue that creative teaching is better conceived of as improvisational performance." (p. 12)
+  - A limit that changes the claim: "Teachers have to manage the balance between structure and improvisation differently than a theater group." (p. 17)
+  - What is not yet shown: "it remains unclear exactly how unstructured, exploratory discourse contributes to learning" (p. 17)
+- **Prose.** The plainest of the six. First person names what the author does (I argue, I begin, I close). Terms hold: disciplined improvisation, collaborative emergence, scripted instruction.
+- **What it cannot supply.**
+  - A set of strategies. It names two rules of the craft ("Yes, and"; no "playwriting") and only on its last page but one (p. 18). The body shows that classroom talk is improvised; it does not carry practitioners' principles across.
+  - Testimony. No improviser is quoted on how the work is done.
+  - A transfer by principle. The transfer is made by setting transcripts side by side.
+- **Scores after the full read:** M1 2, M2 2, M3 1, M4 1, M5 1, M6 2; share 2; skeleton 1; distance 2. Prose is scored in `SHORTLIST.md`.

@@ -45,3 +45,31 @@ Line-range word counts. (a) Source craft alone: one paragraph on improvisation a
 
 ## Could not determine
 - What Figures 1–8 show, including the Figure 3 model; the .txt has captions only.
+
+## Full read by the lead
+Read by hand on 6 Dec 2026 by Claude (Fable 5.2): the whole accepted manuscript, PDF pp. 2–23, from the reading-order text; not the reference list. Figures 1–8 are not in the copy.
+
+- **Peer review.** The repository cover calls the copy "the authors’ final, accepted and refereed manuscript" (PDF p. 1). The authors thank the editor "for recognizing the potential of our unconventional script" (PDF p. 2).
+- **Evidence.** No new data, and no practitioner speaks. The theatre side rests on books about theatre and playwriting (Frost and Yarrow 2007; McKee 1998; Sawyer 2003). The first proposition is taken from another paper of this run: it opens by quoting Vera and Crossan (2004) (PDF p. 20). The brand side rests on published cases, Dove most of all.
+- **How its sections carry our five steps.**
+
+| Our step | Its section | PDF pages |
+|---|---|---|
+| 1 Observation | Abstract and the first half of the Prologue | 3–5 |
+| 2 Conditions; 3 Craft | Second half of the Prologue: owners without full control; improv theatre, not classical theatre; one paragraph on what improv is | 5–7 |
+| 4 and 5 together | Scene 1 (three components and the role map) and Scene 2 (tension) | 7–17 |
+| (left over) | Scene 3: a dispute over terms inside branding research | 17–19 |
+| 5 Transfer; Status | Epilogue: three propositions, each with implications for research and practice | 19–23 |
+
+  Steps 3 and 4 have no section of their own.
+- **Frames it offers.**
+  - How a metaphor argument works, in one sentence: "using the learning from the concrete phenomenon to help understand the abstract one" (PDF p. 6)
+  - The role map: "For brands in social media the stage corresponds to the Internet, while the setting is the forms the company decides to engage in on the Internet" (PDF p. 11)
+  - A proposition with its owner: "We propose that the success of the improvisational process is the responsibility of brand owners." (PDF p. 20)
+- **Prose.** Sentences are short and the terms hold (story, narrative, tension, performance). The frame is staged as a play (Prologue, Scenes, Epilogue; the brand as the star), which is ornament by the scorecard's measure.
+- **What it cannot supply.**
+  - A craft section. Improv theatre gets one paragraph (PDF pp. 6–7), and the principles come from textbooks' categories, not from what improvisers say they do.
+  - A statement of where the analogy stops. I found none.
+  - The printed wording. The copy is the accepted manuscript; a rebuild that takes words from the model needs the version of record (10.1016/j.intmar.2012.04.001), which I could not reach.
+  - Room. About 5,160 words of body, the shortest of the six.
+- **Scores after the full read:** M1 2, M2 2, M3 2, M4 1, M5 2, M6 1; share 2; skeleton 1; distance 2. Prose is scored in `SHORTLIST.md`.

@@ -78,3 +78,18 @@ are out. Each row's reason is in `LEDGER.tsv`. No row matched the exclusion list
 **Correction, 6 Dec 10:30 EST.** The clock times in the two wave headings and in the OpenAlex note were
 estimates when I first wrote them, and they were wrong by up to an hour. I replaced them with the times of the
 saved query files.
+
+## Skim, full read and shortlist (S4 to S6)
+
+- **Skim.** Four readers wrote one note for each of 12 papers (`reads/`). One paper failed the length gate. I
+  scored the other 11 by hand and took six forward.
+- **Full read.** I read the six in full on 6 Dec and added a section to each note. Two scores changed
+  (`LEDGER.tsv`, score column).
+- **Sibling lookups.** Three Crossref queries on 6 Dec named papers from the ranked papers' journals. They are
+  not in `SEARCH_LOG_queries.tsv`, because they added no candidate.
+
+| Journal (ISSN) | Query | Records |
+|---|---|---|
+| *Organization Science* (1047-7039) | every item published in September or October 1998 | 14 |
+| *Organization Studies* (0170-8406) | "improvisation", 1999 to 2006 | 2 |
+| *Organization Studies* (0170-8406) | "metaphor theatre lessons organizations", 1999 to 2006 | 51; I read the first 12 |

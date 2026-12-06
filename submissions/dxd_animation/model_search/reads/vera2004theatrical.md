@@ -51,3 +51,33 @@ Of about 8,700 body words: (a) the account of theatre, about 2,450 (28%); (b) th
 ## Could not determine
 - How the four techniques were chosen from the theatre books: not stated.
 - Whether the authors practise improvisation: not stated in the body; the author note mentions a Second City video (p. 749).
+
+## Full read by the lead
+Read by hand on 6 Dec 2026 by Claude (Fable 5.2): the whole body, pp. 727–745, from the reading-order text; not the reference list or the author notes.
+
+- **Peer review.** The paper prints no acknowledgment. Its journal's review is attested in another paper of this run: Kamoche and Cunha (2001), in the same journal, thank its anonymous reviewers.
+- **Evidence.** No new data. The theatre side rests on practitioners' own books (Johnstone 1979; Spolin 1999; Frost and Yarrow 1990) and quotes them at length: four block quotations (pp. 729, 731, 735, 736) and a fifth inside Lesson 3 (p. 741). The organization side rests on published studies and four well-known cases (3M, Honda, Mann Gulch, Apollo XIII).
+- **How its sections carry our five steps.**
+
+| Our step | Its section | Pages |
+|---|---|---|
+| 1 Observation | Untitled introduction: the question, and why theatre and not jazz | 727–729 |
+| 3 Craft | Defining Improvisational Theatre | 730–732 |
+| 2 Conditions | Defining Organizational Improvisation | 732–734 |
+| 4 and 5 together | Improvisation: Lessons for Successful Performance. Each lesson, and each of the four techniques in Lesson 3, gives the theatre practice first and its counterpart in firms second | 734–743 |
+| Status | Conclusions and Implications | 744–745 |
+
+  Nothing is left over. The difference from our outline is the order inside steps 4 and 5: this paper carries each technique across as soon as it has described it, where our outline sets out all ten strategies and then transfers them.
+- **Frames it offers.**
+  - The question: "What can organizations learn from theatrical improvisation?" (p. 729)
+  - The plan: "Then, we discuss three main lessons from improvisational theatre performances that apply to the performance of improvisation in organizations." (p. 729)
+  - A transfer sentence: "Firms can learn from theatre by drawing on ready-mades while improvising." (p. 742)
+  - A limit stated inside the transfer: "Healthy and close group relationships are not necessarily easy to develop in organizations, since competition, power, and status are often important factors affecting team dynamics." (p. 743)
+  - What is untested: "A logical next step in this research agenda on the performance implications of improvisation is the operationalization and testing of the set of lessons we extracted from theatre." (p. 744)
+- **Prose.** Plain and steady. The four subheadings of Lesson 3 name both ends of each transfer (From Agreement to an Experimental Culture). The transfer verbs are few and repeat: learn from, translate into, as in theatre. Some management wording stays ("value-added", "improvisational capability").
+- **What it cannot supply.**
+  - A form for ten strategies. It carries four techniques in prose, 400 to 590 words each (my count); ten at that length would take most of a 10,000-word paper.
+  - Design questions. Each technique becomes a property a firm should have, not a question a designer asks.
+  - A worked conditions section. The conditions get one paragraph (p. 732), and the paper says theatre does not share them.
+  - A stated rule for choosing the techniques. It does not say why these four.
+- **Scores after the full read:** M1 2, M2 1, M3 2, M4 2, M5 2, M6 2; share 2; skeleton 2; distance 2. Prose is scored in `SHORTLIST.md`.
