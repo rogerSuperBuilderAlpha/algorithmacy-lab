@@ -1,0 +1,13 @@
+C1 m=2 AND-rule listeners, all-ones whole φ is 2.0: PASS
+AND copy=False n=7 partitions=61888 52s min normalized=0.166666667 at 7 partitions, raw φ values there=[1.0, 2.0, 3.0]; chosen raw φ=3.000000000 cause=3.000000000 effect=3.000000000
+   chosen parts=[['A', 'P1', 'P2', 'P3'], ['E1'], ['E2'], ['E3']] cut links=['E1>P1', 'E1>P2', 'E1>P3', 'E1>A', 'E1>E2', 'E1>E3', 'E2>P1', 'E2>P2', 'E2>P3', 'E2>A', 'E2>E1', 'E2>E3', 'E3>P1', 'E3>P2', 'E3>P3', 'E3>A', 'E3>E1', 'E3>E2']
+OR copy=False n=7 partitions=61888 54s min normalized=0.069172917 at 7 partitions, raw φ values there=[0.415037499, 0.830074999, 1.245112498]; chosen raw φ=1.245112498 cause=1.245112498 effect=1.245112498
+   chosen parts=[['A', 'P1', 'P2', 'P3'], ['E1'], ['E2'], ['E3']] cut links=['P1>E1', 'P1>E2', 'P1>E3', 'P2>E1', 'P2>E2', 'P2>E3', 'P3>E1', 'P3>E2', 'P3>E3', 'A>E1', 'A>E2', 'A>E3', 'E1>E2', 'E1>E3', 'E2>E1', 'E2>E3', 'E3>E1', 'E3>E2']
+AND copy=True n=8 partitions=510313 515s min normalized=0.142857143 at 17 partitions, raw φ values there=[1.0, 2.0, 3.0, 4.0]; chosen raw φ=4.000000000 cause=4.000000000 effect=4.000000000
+   chosen parts=[['A', 'P1', 'P2', 'P3'], ['E1'], ['E2'], ['E3'], ['E4']] cut links=['E1>P1', 'E1>P2', 'E1>P3', 'E1>A', 'E1>E2', 'E1>E3', 'E1>E4', 'E2>P1', 'E2>P2', 'E2>P3', 'E2>A', 'E2>E1', 'E2>E3', 'E2>E4', 'E3>P1', 'E3>P2', 'E3>P3', 'E3>A', 'E3>E1', 'E3>E2', 'E3>E4', 'E4>P1', 'E4>P2', 'E4>P3', 'E4>A', 'E4>E1', 'E4>E2', 'E4>E3']
+OR copy=True n=8 partitions=510313 444s min normalized=0.059291071 at 7 partitions, raw φ values there=[0.415037499, 0.830074999, 1.245112498]; chosen raw φ=1.245112498 cause=1.245112498 effect=1.245112498
+   chosen parts=[['A', 'E4', 'P1', 'P2', 'P3'], ['E1'], ['E2'], ['E3']] cut links=['P1>E1', 'P1>E2', 'P1>E3', 'P2>E1', 'P2>E2', 'P2>E3', 'P3>E1', 'P3>E2', 'P3>E3', 'A>E1', 'A>E2', 'A>E3', 'E1>E2', 'E1>E3', 'E2>E1', 'E2>E3', 'E3>E1', 'E3>E2', 'E4>E1', 'E4>E2', 'E4>E3']
+H1: SUPPORTED
+H2: REFUTED
+H3: SUPPORTED
+H4: SUPPORTED

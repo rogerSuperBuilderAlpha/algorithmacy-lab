@@ -1,0 +1,34 @@
+{
+ "2": {
+  "n_partitions": 22,
+  "both_zero": 3,
+  "equal_and_positive": 0,
+  "cause_lt_effect": 19,
+  "cause_gt_effect": 0,
+  "max_cause": 0.31127812445913283
+ },
+ "3": {
+  "n_partitions": 150,
+  "both_zero": 19,
+  "equal_and_positive": 0,
+  "cause_lt_effect": 131,
+  "cause_gt_effect": 0,
+  "max_cause": 0.0700527556154167
+ },
+ "4": {
+  "n_partitions": 1061,
+  "both_zero": 130,
+  "equal_and_positive": 0,
+  "cause_lt_effect": 931,
+  "cause_gt_effect": 0,
+  "max_cause": 0.017905654690669518
+ },
+ "5": {
+  "n_partitions": 7896,
+  "both_zero": 851,
+  "equal_and_positive": 0,
+  "cause_lt_effect": 7045,
+  "cause_gt_effect": 0,
+  "max_cause": 0.0048214410119078715
+ }
+}
