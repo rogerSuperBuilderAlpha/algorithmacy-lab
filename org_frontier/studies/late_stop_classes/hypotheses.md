@@ -1,0 +1,21 @@
+# Hypotheses (committed before the PyPhi run): which cells make the walk stop late, or never
+
+Backlog item of `early_stop_rule` (PR #1113): in 640 cells PyPhi walked its list of cuts and stopped at position 0 to 8 in most cells, at positions 22, 23, 26, 152 and 173 in a few, and never in 20. I had the stop positions but no description of which cells they are. Model: threshold hub, node 0 is the hub, nodes 1..m are people; hub next = [at least k people on] flipped with probability p; person next = hub now flipped with probability q; 0 < p < 1/2, 0 < q < 1/2, 1 <= k <= m. "Stop position" is the position (from 0) in PyPhi's list of cuts of the first cut with phi <= 0; PyPhi stops there (`early_stop_rule`).
+
+**Derived claim (never stops).** Call x *tight uniform* if the hub and every person are off and k = 1, or the hub and every person are on and k = m. The walk never stops exactly in tight uniform cells. Sufficiency, derived before any run: in a tight uniform cell the specified states have every person agreeing with the hub bit, so every severed hub-to-person link adds a positive term; every non-empty set S of severed people-to-hub links is pivotal for the threshold (k = 1 with everyone off, k = m with everyone on), so the hub term of a cut with S non-empty is positive; every cut severs at least one link, so both sides of every cut are positive. Necessity is argued, not proved: if one person disagrees with the majority, the cut that severs only that person's hub link has a negative cause side; if x is uniform but not tight, some non-empty S is not pivotal, and the cut that severs only S has hub term 0. Both go through PyPhi in the test below.
+
+**Fitted claim (late stops).** Before this commit I ran `early_stop_rule.laws.cell_rule` (the closed form, no PyPhi) over m = 2..5 at five other noise settings and looked at which cells stop after position 8. They were all in two classes: hub on with exactly one person on and k = 2, or hub on with m - 1 people on and k = m - 1. Within those classes whether a cell stops late depends on WHICH people are on (m = 4, k = 2: x = 10001 and 10010 stop at position 22, 10100 at position 23), because cuts are listed in a fixed order of person numbers. The class description is therefore a fit to laws output, not a derivation; the test is on fresh noise settings and a fresh grid.
+
+**Disclosure.** The exploration above used `laws.py` only. No PyPhi run has been made on this study's grid. The `early_stop_rule` rule that gives exact positions was fitted on its own 640-cell grid and tested on a different one in PR #1113 (H1..H4 there).
+
+**Test grid** (768 cells, every present state): m = 2 (k = 1, 2) and m = 3 (k = 1..3) at (p,q) = (.08,.12), (.35,.22), (.18,.40); m = 4 (k = 1..4) at (.08,.12), (.35,.22); m = 5 (k = 1..5) at (.18,.40). **Control grid:** the six tight uniform cells at p = 0.5 (m = 2, 3, 4), q = .12. `predictions.json` has every cell and its stop position from `cell_rule`.
+
+Test: `new_big_phi.sia` is run with PyPhi's own `system_intrinsic_information` states and a counting generator over the list of cuts; stop = number of cuts pulled minus one if PyPhi pulled fewer cuts than the list holds; if it pulled them all, the walk never stopped when the final phi is above 1e-9.
+
+- **H1 (derived, both directions).** PyPhi's walk never stops in exactly the tight uniform cells: all 18 tight uniform cells never stop, and none of the other 750 cells never stops (768 of 768 classified right).
+- **H2 (fitted).** Every cell with stop position above 8 is in the late class above: 100% (14 cells predicted late: 4 at 22, 5 at 23, 2 at 26, 2 at 152, 1 at 173).
+- **H3.** PyPhi's stop position equals the `cell_rule` position in at least 99% of the 768 cells.
+- **H4.** The observed late stops (position above 8) are exactly the 14 predicted cells, with those positions.
+- **C1 (pre-registered control, stop as written if it fails).** At p = 0.5 the hub ignores its people and the hub term is 0; the six tight uniform control cells must stop at position 0 or 1 (predicted position 1) in 6 of 6. If C1 fails the derivation's sufficiency argument is wrong at its boundary: I stop, report the control as failed and do not write the post as a confirmation.
+
+Refutation: any cell off counts against the hypothesis; the post says so and gives the count.
