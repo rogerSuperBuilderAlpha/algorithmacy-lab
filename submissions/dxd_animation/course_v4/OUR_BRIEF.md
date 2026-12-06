@@ -49,7 +49,7 @@ strategies are untested as a set.
 | designer | the people who shape what an AI system shows the user | "developer", "builder" |
 | AI exchange | one user's conversation with an AI system | "interaction", "chat" as synonyms |
 | strategy | one of the ten | "technique", "principle", "lesson" |
-| group | one of the three sets of strategies | "lesson" (except in the analogy to Vera and Crossan, which the paper does not cite) |
+| lesson | one of the three sets of strategies (changed from "group" while writing, to match the model's headings; CHANGES_v4 position 6) | "group" |
 | algorithmacy | navigating opaque, co-optive, irreducibly triadic environments (R24) | — |
 | double awareness | knowing the figure is made and responding anyway | "suspension of disbelief" except as the practitioners' phrase |
 | design question | the form a strategy takes for a designer | "implication" |
