@@ -7377,6 +7377,30 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "majority-closed-form",
+      "cmd": "python -m org_frontier.studies.majority_closed_form.run",
+      "expect": [
+        "C1 OR3 all-off at 0.15 = 1.410402078: PASS",
+        "2-of-3 eta=0.1 effect=0000 II_e=1.904175429 pred=1.904175429 phi=0.026980609 F=0.932175429",
+        "cut: 2 parts: {P1,SP2P3} / [[0 0 0 0] / [1 0 1 1] / [0 0 0 0] / [0 0 0 0]]",
+        "2-of-3 eta=0.2 effect=0000 II_e=1.650047291 pred=1.650047291 phi=0.036623716 F=0.754047291",
+        "cut: 2 parts: {P1,SP2P3} / [[0 0 0 0] / [1 0 1 1] / [0 0 0 0] / [0 0 0 0]]",
+        "2-of-4 eta=0.1 effect=00000 II_e=2.464564215 pred=2.464564215 phi=0.029590834 F=1.516864215",
+        "cut: 2 parts: {P1,SP2P3P4} / [[0 0 0 0 0] / [1 0 1 1 1] / [0 0 0 0 0] / [0 0 0 0 0] / [0 0 0 0 0]]",
+        "2-of-4 eta=0.2 effect=00000 II_e=1.958182523 pred=1.958182523 phi=0.035822025 F=1.138982523",
+        "cut: 2 parts: {P1,SP2P3P4} / [[0 0 0 0 0] / [1 0 1 1 1] / [0 0 0 0 0] / [0 0 0 0 0] / [0 0 0 0 0]]",
+        "3-of-4 eta=0.1 effect=00000 II_e=1.529540194 pred=1.529540194 phi=0.001424197 F=0.533240194",
+        "cut: 2 parts: {P1,SP2P3P4} / [[0 0 0 0 0] / [1 0 1 1 1] / [0 0 0 0 0] / [0 0 0 0 0] / [0 0 0 0 0]]",
+        "3-of-4 eta=0.2 effect=00000 II_e=1.459962204 pred=1.459962204 phi=0.003834280 F=0.487162204",
+        "cut: 2 parts: {P1,SP2P3P4} / [[0 0 0 0 0] / [1 0 1 1 1] / [0 0 0 0 0] / [0 0 0 0 0] / [0 0 0 0 0]]",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/majority_closed_form/FINDINGS.md"
     }
   ]
 }
