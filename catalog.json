@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10253,6 +10253,17 @@
    "path": "org_frontier/studies/multivalued_iit4_port",
    "reproduce": [
     "python org_frontier/studies/multivalued_iit4_port/analyze_port.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "negative_phi_early_stop",
+   "title": "negative_phi_early_stop",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`. Hypotheses committed",
+   "path": "org_frontier/studies/negative_phi_early_stop",
+   "reproduce": [
+    "python -m org_frontier.studies.negative_phi_early_stop.run --quick"
    ],
    "runtime": "fast"
   },
