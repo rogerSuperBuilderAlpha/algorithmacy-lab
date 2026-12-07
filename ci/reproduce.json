@@ -7377,6 +7377,31 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "negative-phi-anatomy",
+      "cmd": "python -m org_frontier.studies.negative_phi_anatomy.run",
+      "expect": [
+        "REPERTOIRE_DISTANCE = GENERALIZED_INTRINSIC_DIFFERENCE",
+        "eta=0.1 rho=0.00 state=000000 phi_s=0.001770 cause=0.001770 effect=0.028325 eff_rep=0.991440 eff_part=0.972000 cut=2 parts: {P1,SP2P3P4P5}",
+        "eta=0.1 rho=0.25 state=000000 phi_s=0.000505 cause=0.000505 effect=0.008074 eff_rep=0.968580 eff_part=0.963000 cut=2 parts: {P1,SP2P3P4P5}",
+        "eta=0.1 rho=0.50 state=000000 phi_s=-0.011894 cause=0.000750 effect=-0.011894 eff_rep=0.945720 eff_part=0.954000 cut=2 parts: {P1,SP2P3P4P5}",
+        "eta=0.1 rho=0.75 state=000000 phi_s=-0.031564 cause=0.002020 effect=-0.031564 eff_rep=0.922860 eff_part=0.945000 cut=2 parts: {P1,SP2P3P4P5}",
+        "eta=0.1 rho=1.00 state=000000 phi_s=-0.050925 cause=0.003308 effect=-0.050925 eff_rep=0.900000 eff_part=0.936000 cut=2 parts: {P1,SP2P3P4P5}",
+        "eta=0.2 rho=0.00 state=000000 phi_s=0.004260 cause=0.004260 effect=0.068160 eff_rep=0.942080 eff_part=0.896000 cut=2 parts: {P1,SP2P3P4P5}",
+        "eta=0.2 rho=0.25 state=000000 phi_s=0.002060 cause=0.002060 effect=0.032959 eff_rep=0.906560 eff_part=0.884000 cut=2 parts: {P1,SP2P3P4P5}",
+        "eta=0.2 rho=0.50 state=000000 phi_s=-0.001384 cause=0.000087 effect=-0.001384 eff_rep=0.871040 eff_part=0.872000 cut=2 parts: {P1,SP2P3P4P5}",
+        "eta=0.2 rho=0.75 state=000000 phi_s=-0.034810 cause=0.002238 effect=-0.034810 eff_rep=0.835520 eff_part=0.860000 cut=2 parts: {P1,SP2P3P4P5}",
+        "eta=0.2 rho=1.00 state=000000 phi_s=-0.067251 cause=0.004448 effect=-0.067251 eff_rep=0.800000 eff_part=0.848000 cut=2 parts: {P1,SP2P3P4P5}",
+        "C1 max phi_s reproduces #1367: PASS",
+        "negative state-cases: 24; contrast state-cases: 16",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED",
+        "H4: SUPPORTED"
+      ],
+      "timeout": 1500,
+      "source": "org_frontier/studies/negative_phi_anatomy/FINDINGS.md"
     }
   ]
 }
