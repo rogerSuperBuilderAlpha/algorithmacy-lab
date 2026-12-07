@@ -59,6 +59,12 @@ cheaper, and then that is reported.
 because the tie is only near-exact. Either way, the reported whole Φ of a perfectly symmetric hub
 depends on a tie-break.
 
+**Prior work on main (found after this study ran).** `cut_ties` on main had already shown
+that PyPhi breaks ties in normalized φ by reporting the largest raw φ among the tied partitions.
+For complete OR/OR systems, every partition ties there. That study was not checked before this one
+was pre-registered, because contrib is far behind main. What is new here is only the link: the
+#1364 jump is that known tie-break, switched off by the smallest asymmetry.
+
 ## Why it matters for earlier results
 
 Symmetric OR/AND hubs with independent noise are the baseline in several studies:

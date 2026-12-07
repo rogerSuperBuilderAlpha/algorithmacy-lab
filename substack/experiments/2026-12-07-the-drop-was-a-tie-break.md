@@ -24,6 +24,8 @@ independent. The software picks the four-piece cut and reports its unadjusted sc
 to be exactly three times the one-person score: 1.85 against 0.62. As soon as the setup is even
 slightly lopsided, the one-person cut wins outright and the reported score drops to a third.
 
+An earlier study in the project had already shown that the software settles such ties by reporting the larger score; we had not checked it before running this one.
+
 So nothing dramatic happens to the group itself. The software simply stops breaking a tie one way
 and starts breaking it the other.
 
