@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10617,6 +10617,17 @@
    "path": "org_frontier/studies/thompson_verdict_bridge",
    "reproduce": [
     "python org_frontier/studies/thompson_verdict_bridge/analyze_thompson.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "threshold_hub_near_ties",
+   "title": "threshold_hub_near_ties",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`. Hypotheses committed",
+   "path": "org_frontier/studies/threshold_hub_near_ties",
+   "reproduce": [
+    "python -m org_frontier.studies.threshold_hub_near_ties.run --quick"
    ],
    "runtime": "fast"
   },
