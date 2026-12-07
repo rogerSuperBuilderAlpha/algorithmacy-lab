@@ -1,0 +1,17 @@
+SYSTEM_PARTITION_TYPE = SET_UNI/BI  PRECISION = 13  TOL = 1e-09
+pair eta=0.1 rho=0: pyphi=1.854569 phi_R=0.618190 near=7 norm_gap(reported - cheapest 2-part)=5.551e-17 reported=4 parts: {S,P1,P2,P3}
+pair eta=0.1 rho=1e-06: pyphi=0.618190 phi_R=0.618190 near=1 norm_gap(reported - cheapest 2-part)=0.000e+00 reported=2 parts: {SP1P2,P3}
+pair eta=0.1 rho=0.0001: pyphi=0.618197 phi_R=0.618197 near=1 norm_gap(reported - cheapest 2-part)=0.000e+00 reported=2 parts: {SP1P2,P3}
+pair eta=0.1 rho=0.001: pyphi=0.618258 phi_R=0.618258 near=1 norm_gap(reported - cheapest 2-part)=0.000e+00 reported=2 parts: {SP1P2,P3}
+pair eta=0.1 rho=0.01: pyphi=0.618877 phi_R=0.618877 near=1 norm_gap(reported - cheapest 2-part)=0.000e+00 reported=2 parts: {SP1P2,P3}
+pair eta=0.2 rho=0: pyphi=1.041518 phi_R=0.347173 near=7 norm_gap(reported - cheapest 2-part)=4.163e-17 reported=4 parts: {S,P1,P2,P3}
+pair eta=0.2 rho=1e-06: pyphi=0.347173 phi_R=0.347173 near=1 norm_gap(reported - cheapest 2-part)=0.000e+00 reported=2 parts: {SP1P2,P3}
+pair eta=0.2 rho=0.0001: pyphi=0.347181 phi_R=0.347181 near=1 norm_gap(reported - cheapest 2-part)=0.000e+00 reported=2 parts: {SP1P2,P3}
+pair eta=0.2 rho=0.001: pyphi=0.347260 phi_R=0.347260 near=1 norm_gap(reported - cheapest 2-part)=0.000e+00 reported=2 parts: {SP1P2,P3}
+pair eta=0.2 rho=0.01: pyphi=0.348041 phi_R=0.348041 near=1 norm_gap(reported - cheapest 2-part)=0.000e+00 reported=2 parts: {SP1P2,P3}
+OR4 eta=0.1: pyphi=2.225483 phi_R=0.556371 near=15 pyphi/phi_R=4.000000 reported=5 parts: {S,P1,P2,P3,P4}
+C1 PyPhi reproduces known values: PASS
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: SUPPORTED
