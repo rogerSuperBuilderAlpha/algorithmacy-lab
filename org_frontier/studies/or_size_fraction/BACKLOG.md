@@ -4,3 +4,4 @@
 2. Five against six parties at η = 1/6, if a faster route than the full SET_UNI/BI search exists.
 3. Why OR3 drops to 0.026429 at η = 0.36 (state 0111): check the all-off state above η = 1/3.
 4. Same test for AND hubs (expected identical by symmetry).
+
