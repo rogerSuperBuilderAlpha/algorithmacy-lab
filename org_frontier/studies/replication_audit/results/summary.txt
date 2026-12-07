@@ -1,0 +1,14 @@
+variant | forms | triadic | C1 on ladder | C2 mean fraction | C3 single state
+V0 seed 11 (original) | 3000 | 1659 | 0.904 | 0.362 | 0.495
+V0 seed 12 | 1000 | 539 | 0.896 | 0.369 | 0.449
+V0 seed 13 | 1000 | 557 | 0.894 | 0.373 | 0.443
+V1 PRECISION 4 | 1000 | 541 | 0.913 | 0.371 | 0.460
+V2 DIRECTED_BI cuts | 1000 | 541 | 0.869 | 0.371 | 0.460
+V3 PARTITION_TYPE BI | 1000 | 541 | 0.913 | 0.371 | 0.460
+V5 eps 1e-6, tol 1e-2 | 1000 | 541 | 0.913 | 0.371 | 0.460
+variant | C4 AND mediator/party loss | C4 XOR mediator/party loss | C5 same-direction max Phi | C5 others max Phi
+V0 | 1.000/0.000 | 1.000/1.000 | [2.0] | [0.0, 0.5]
+V1 | 1.000/0.000 | 1.000/1.000 | [2.0] | [0.0, 0.5]
+V2 | 1.000/0.000 | 1.000/1.000 | [1.0] | [0.0, 0.5]
+V3 | 1.000/0.000 | 1.000/1.000 | [2.0] | [0.0, 0.5]
+V5 | 1.000/0.000 | 1.000/1.000 | [2.0] | [0.0, 0.5]

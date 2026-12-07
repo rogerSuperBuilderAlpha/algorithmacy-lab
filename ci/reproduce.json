@@ -7377,6 +7377,17 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "replication-audit-exact",
+      "cmd": "python org_frontier/studies/replication_audit/audit.py V2 exact",
+      "expect": [
+        "\"system_partition_type\": \"DIRECTED_BI\"",
+        "\"AND\": {\"max_phi\": 1.0, \"structure\": \"triadic\"}",
+        "\"loss_mediator\": 1.0, \"loss_party\": 0.0}"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/replication_audit/FINDINGS.md"
     }
   ]
 }
