@@ -30,7 +30,7 @@ once in the scan and stayed switched up to 0.49.
 2-of-n hubs behave like the OR hubs of #1381 and #1386, with a higher switch point: as noise rises,
 the all-off Φ follows a closed form, then jumps to a negative value at a sharp point where the hub's
 specified effect state flips to on. The switch point falls as n grows (0.452, 0.417, 0.388 for
-n = 4, 5, 6). For comparison, the OR switch points from #1386 are 0.292, 0.268, 0.248 for n = 4, 5, 6.
+n = 4, 5, 6). For comparison, the OR switch points from #1386 are 0.321, 0.292, 0.268 for n = 4, 5, 6.
 
 ## Limits
 

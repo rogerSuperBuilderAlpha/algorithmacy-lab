@@ -25,8 +25,8 @@ predicted that bigger groups would tip over sooner.
 
 ## Why it matters
 
-This is the same sharp tipping we found for "anyone says yes" votes, which tip at lower noise: 29%,
-27% and 25% for groups of four, five and six. Requiring two yeses instead of one pushes the tipping
+This is the same sharp tipping we found for "anyone says yes" votes, which tip at lower noise: 32%,
+29% and 27% for groups of four, five and six. Requiring two yeses instead of one pushes the tipping
 point up, but does not remove it. Anyone using the formula for these votes now knows where it stops
 working.
 
