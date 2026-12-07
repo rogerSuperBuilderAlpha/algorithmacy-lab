@@ -7377,6 +7377,21 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "shared-block-partial",
+      "cmd": "python -m org_frontier.studies.shared_block_partial.run --quick",
+      "expect": [
+        "C1 instrument gate: PASS",
+        "k=3 eta=0.2 rho=0.00 whole=0.004260",
+        "k=3 eta=0.2 rho=0.25 whole=0.002060",
+        "k=3 eta=0.2 rho=0.50 whole=-0.001384",
+        "k=3 eta=0.2 rho=0.75 whole=-0.034810",
+        "k=3 eta=0.2 rho=1.00 whole=-0.067251",
+        "C2 matches five_six_node_quorum_ties and #1366: PASS"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/shared_block_partial/FINDINGS.md"
     }
   ]
 }
