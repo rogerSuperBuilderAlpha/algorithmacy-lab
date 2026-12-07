@@ -7377,6 +7377,37 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "vote-ratio-test",
+      "cmd": "python -m org_frontier.studies.vote_ratio_test.run",
+      "expect": [
+        "C1 2-of-3 at 0.1 Phi = 0.026980609: PASS",
+        "2-of-3 eta=0.05 Phi=0.015760636 predicted=0.015760636 cause=0.015760636",
+        "cut: 2 parts: {P1,SP2P3} / [[0 0 0 0] / [1 0 1 1] / [0 0 0 0] / [0 0 0 0]]",
+        "2-of-3 eta=0.30 Phi=0.032045752 predicted=0.032045752 cause=0.032045752",
+        "cut: 2 parts: {P1,SP2P3} / [[0 0 0 0] / [1 0 1 1] / [0 0 0 0] / [0 0 0 0]]",
+        "2-of-4 eta=0.30 Phi=0.027344339 predicted=0.027344339 cause=0.027344339",
+        "cut: 2 parts: {P1,SP2P3P4} / [[0 0 0 0 0] / [1 0 1 1 1] / [0 0 0 0 0] / [0 0 0 0 0] / [0 0 0 0 0]]",
+        "3-of-4 eta=0.05 Phi=0.000421189 predicted=0.000421189 cause=0.000421189",
+        "cut: 2 parts: {P1,SP2P3P4} / [[0 0 0 0 0] / [1 0 1 1 1] / [0 0 0 0 0] / [0 0 0 0 0] / [0 0 0 0 0]]",
+        "3-of-4 eta=0.30 Phi=0.005062785 predicted=0.005062785 cause=0.005062785",
+        "cut: 2 parts: {P1,SP2P3P4} / [[0 0 0 0 0] / [1 0 1 1 1] / [0 0 0 0 0] / [0 0 0 0 0] / [0 0 0 0 0]]",
+        "2-of-5 eta=0.05 Phi=0.019327337 predicted=0.019327337 cause=0.019327337",
+        "cut: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]",
+        "3-of-5 eta=0.25 Phi=0.004900567 predicted=0.004900567 cause=0.004900567",
+        "cut: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]",
+        "4-of-5 eta=0.30 Phi=0.000845596 predicted=0.000845596 cause=0.000845596",
+        "cut: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]",
+        "3-of-6 eta=0.10 Phi=0.001941128 predicted=0.001941128 cause=0.001941128",
+        "cut: 2 parts: {P1,SP2P3P4P5P6} / [[0 0 0 0 0 0 0] / [1 0 1 1 1 1 1] / [0 0 0 0 0 0 0] / [0 0 0 0 0 0 0] / [0 0 0 0 0 0 0] / [0 0 0 0 0 0 0] / [0 0 0 0 0 0 0]]",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED"
+      ],
+      "timeout": 1200,
+      "slow": true,
+      "source": "org_frontier/studies/vote_ratio_test/FINDINGS.md"
     }
   ]
 }
