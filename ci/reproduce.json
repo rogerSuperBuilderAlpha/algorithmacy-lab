@@ -7377,6 +7377,25 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-richness-full-family",
+      "cmd": "python org_frontier/studies/ergodic_richness_full_family/analyze_full.py --ci",
+      "expect": [
+        "memoryless whole: triadic Φ=2.000000  PASS",
+        "sticky whole:     dyadic Φ=0.000000  PASS",
+        "ci recompute strict rows: 256/256 match",
+        "C2 strict subset: n=256 triadic=24 rho_entropy=0.1015 rho_count=0.1286  PASS",
+        "n_forms=4096 n_triadic=2288 n_dyadic=1808",
+        "rho_entropy=0.3521 p_pos_entropy=0.0005 p_neg_entropy=1.0000",
+        "rho_count=0.3750 p_pos_count=0.0005 p_neg_count=1.0000",
+        "count mean triadic=1.7955 dyadic=1.3186 diff=0.4769",
+        "back-channel forms n=3840 rho_entropy=0.3459 p_pos=0.0005",
+        "H4 (count mean tracks triadic):     REFUTED",
+        "verdict: RICHNESS_TRACKS_PHI"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/ergodic_richness_full_family/FINDINGS.md"
     }
   ]
 }
