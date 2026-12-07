@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -9790,6 +9790,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_richness_full_family",
+   "title": "Ergodic richness vs Φ on the complete three-node family (B5 widened)",
+   "finding": "the other two), whole-form Φ_MIP rank-correlates with basin entropy (ρ = **0.3521**) and with",
+   "path": "org_frontier/studies/ergodic_richness_full_family",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_richness_full_family/analyze_full.py --ci"
    ],
    "runtime": "fast"
   },
