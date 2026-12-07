@@ -7377,6 +7377,26 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "majority-state-switch",
+      "cmd": "python -m org_frontier.studies.majority_state_switch.run",
+      "expect": [
+        "eta=0.1 rho=0.00 phi=0.001770 cause=000000 II_c=0.123161 effect=000000 II_e=1.970584",
+        "eta=0.1 rho=0.50 phi=-0.011894 cause=010000 II_c=0.116949 effect=000000 II_e=1.815295",
+        "eta=0.1 rho=0.75 phi=-0.031564 cause=010000 II_c=0.117979 effect=000000 II_e=1.738838",
+        "eta=0.1 rho=1.00 phi=-0.050925 cause=010000 II_c=0.119011 effect=000000 II_e=1.663197",
+        "eta=0.2 rho=0.00 phi=0.004260 cause=000000 II_c=0.112692 effect=000000 II_e=1.803067",
+        "eta=0.2 rho=0.50 phi=-0.001384 cause=010000 II_c=0.098426 effect=000000 II_e=1.568578",
+        "eta=0.2 rho=0.75 phi=-0.034810 cause=010000 II_c=0.100770 effect=000000 II_e=1.454428",
+        "eta=0.2 rho=1.00 phi=-0.067251 cause=010000 II_c=0.103128 effect=000000 II_e=1.342458",
+        "C1 phi reproduces #1372 REF: PASS",
+        "H1: REFUTED",
+        "H2: SUPPORTED",
+        "H3: REFUTED"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/majority_state_switch/FINDINGS.md"
     }
   ]
 }
