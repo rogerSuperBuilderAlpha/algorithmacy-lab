@@ -1,0 +1,372 @@
+{
+  "n": 5,
+  "eta": 0.2,
+  "quotas": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "blocks": [
+    0,
+    2,
+    3,
+    4,
+    5
+  ],
+  "phi_eps": 1e-09,
+  "hypotheses": {
+    "H1": "SUPPORTED",
+    "H2": "REFUTED",
+    "H3": "REFUTED",
+    "H4": "REFUTED",
+    "H5": "SUPPORTED",
+    "H6": "SUPPORTED"
+  },
+  "rows": [
+    {
+      "q": 1,
+      "k": 0,
+      "output_slip": false,
+      "whole_phi": 1.110953009336565,
+      "max_core_phi": 1.110953009336565,
+      "cores": [
+        [
+          "S",
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5"
+        ]
+      ]
+    },
+    {
+      "q": 1,
+      "k": 2,
+      "output_slip": false,
+      "whole_phi": 0.833214757002414,
+      "max_core_phi": 0.833214757002414,
+      "cores": [
+        [
+          "S",
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5"
+        ]
+      ]
+    },
+    {
+      "q": 1,
+      "k": 3,
+      "output_slip": false,
+      "whole_phi": 0.6943456308353426,
+      "max_core_phi": 1.3711728154176706,
+      "cores": [
+        [
+          "S",
+          "P1",
+          "P2",
+          "P3"
+        ]
+      ]
+    },
+    {
+      "q": 1,
+      "k": 4,
+      "output_slip": false,
+      "whole_phi": 0.4339660192720884,
+      "max_core_phi": 2.353966019272087,
+      "cores": [
+        [
+          "S",
+          "P1",
+          "P2",
+          "P3",
+          "P4"
+        ]
+      ]
+    },
+    {
+      "q": 1,
+      "k": 5,
+      "output_slip": false,
+      "whole_phi": 3.74245752409011,
+      "max_core_phi": 3.74245752409011,
+      "cores": [
+        [
+          "S",
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5"
+        ]
+      ]
+    },
+    {
+      "q": 2,
+      "k": 0,
+      "output_slip": false,
+      "whole_phi": 0.03232166778885667,
+      "max_core_phi": 0.19393000673313968,
+      "cores": [
+        [
+          "S",
+          "P5"
+        ]
+      ]
+    },
+    {
+      "q": 2,
+      "k": 2,
+      "output_slip": false,
+      "whole_phi": 0.019532648550061336,
+      "max_core_phi": 0.1594108876139659,
+      "cores": [
+        [
+          "S",
+          "P1",
+          "P2"
+        ]
+      ]
+    },
+    {
+      "q": 2,
+      "k": 3,
+      "output_slip": false,
+      "whole_phi": 0.011918003762109634,
+      "max_core_phi": 0.2020104236803536,
+      "cores": [
+        [
+          "S",
+          "P2",
+          "P3"
+        ]
+      ]
+    },
+    {
+      "q": 2,
+      "k": 4,
+      "output_slip": false,
+      "whole_phi": 0.0,
+      "max_core_phi": 0.12160247475604004,
+      "cores": [
+        [
+          "S",
+          "P2",
+          "P3",
+          "P4"
+        ]
+      ]
+    },
+    {
+      "q": 2,
+      "k": 5,
+      "output_slip": false,
+      "whole_phi": 0.0,
+      "max_core_phi": 0.0,
+      "cores": []
+    },
+    {
+      "q": 3,
+      "k": 0,
+      "output_slip": false,
+      "whole_phi": 0.004260017707949416,
+      "max_core_phi": 0.0681602833271906,
+      "cores": [
+        [
+          "S",
+          "P4",
+          "P5"
+        ]
+      ]
+    },
+    {
+      "q": 3,
+      "k": 2,
+      "output_slip": false,
+      "whole_phi": 0.0,
+      "max_core_phi": 0.07117328287498682,
+      "cores": [
+        [
+          "S",
+          "P5"
+        ]
+      ]
+    },
+    {
+      "q": 3,
+      "k": 3,
+      "output_slip": false,
+      "whole_phi": -0.06725141183077958,
+      "max_core_phi": 0.0,
+      "cores": []
+    },
+    {
+      "q": 3,
+      "k": 4,
+      "output_slip": true,
+      "whole_phi": 0.0,
+      "max_core_phi": 0.0,
+      "cores": []
+    },
+    {
+      "q": 3,
+      "k": 5,
+      "output_slip": true,
+      "whole_phi": 0.0,
+      "max_core_phi": 0.0,
+      "cores": []
+    },
+    {
+      "q": 4,
+      "k": 0,
+      "output_slip": false,
+      "whole_phi": 0.03232166778885662,
+      "max_core_phi": 0.19393000673313976,
+      "cores": [
+        [
+          "S",
+          "P5"
+        ]
+      ]
+    },
+    {
+      "q": 4,
+      "k": 2,
+      "output_slip": false,
+      "whole_phi": 0.019532648550061343,
+      "max_core_phi": 0.159410887613966,
+      "cores": [
+        [
+          "S",
+          "P1",
+          "P2"
+        ]
+      ]
+    },
+    {
+      "q": 4,
+      "k": 3,
+      "output_slip": false,
+      "whole_phi": 0.011918003762109667,
+      "max_core_phi": 0.2020104236803539,
+      "cores": [
+        [
+          "S",
+          "P2",
+          "P3"
+        ]
+      ]
+    },
+    {
+      "q": 4,
+      "k": 4,
+      "output_slip": false,
+      "whole_phi": 0.0,
+      "max_core_phi": 0.12160247475603983,
+      "cores": [
+        [
+          "S",
+          "P2",
+          "P3",
+          "P4"
+        ]
+      ]
+    },
+    {
+      "q": 4,
+      "k": 5,
+      "output_slip": false,
+      "whole_phi": 0.0,
+      "max_core_phi": 0.0,
+      "cores": []
+    },
+    {
+      "q": 5,
+      "k": 0,
+      "output_slip": false,
+      "whole_phi": 1.1109530093365452,
+      "max_core_phi": 1.1109530093365452,
+      "cores": [
+        [
+          "S",
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5"
+        ]
+      ]
+    },
+    {
+      "q": 5,
+      "k": 2,
+      "output_slip": false,
+      "whole_phi": 0.8332147570024092,
+      "max_core_phi": 0.8332147570024092,
+      "cores": [
+        [
+          "S",
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5"
+        ]
+      ]
+    },
+    {
+      "q": 5,
+      "k": 3,
+      "output_slip": false,
+      "whole_phi": 0.6943456308353411,
+      "max_core_phi": 1.371172815417671,
+      "cores": [
+        [
+          "S",
+          "P1",
+          "P2",
+          "P3"
+        ]
+      ]
+    },
+    {
+      "q": 5,
+      "k": 4,
+      "output_slip": false,
+      "whole_phi": 0.43396601927208817,
+      "max_core_phi": 2.3539660192720886,
+      "cores": [
+        [
+          "S",
+          "P1",
+          "P2",
+          "P3",
+          "P4"
+        ]
+      ]
+    },
+    {
+      "q": 5,
+      "k": 5,
+      "output_slip": false,
+      "whole_phi": 3.74245752409011,
+      "max_core_phi": 3.74245752409011,
+      "cores": [
+        [
+          "S",
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5"
+        ]
+      ]
+    }
+  ]
+}
