@@ -7377,6 +7377,27 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "weighted-hub-tie-split",
+      "cmd": "python -m org_frontier.studies.weighted_hub_tie_split.run",
+      "expect": [
+        "eta=0.1 quota=1 state=0000 phi_s=1.854569 near_ties=7 ratio=3.000000 raw_min=0.618190",
+        "eta=0.1 quota=2 state=0000 phi_s=0.017672 near_ties=2 ratio=1.000000 raw_min=0.017672",
+        "eta=0.1 quota=3 state=1000 phi_s=0.017672 near_ties=2 ratio=1.000000 raw_min=0.017672",
+        "eta=0.1 quota=4 state=1111 phi_s=1.854569 near_ties=7 ratio=3.000000 raw_min=0.618190",
+        "eta=0.2 quota=1 state=0000 phi_s=1.041518 near_ties=7 ratio=3.000000 raw_min=0.347173",
+        "eta=0.2 quota=2 state=0000 phi_s=0.023836 near_ties=2 ratio=1.000000 raw_min=0.023836",
+        "eta=0.2 quota=3 state=1000 phi_s=0.023836 near_ties=2 ratio=1.000000 raw_min=0.023836",
+        "eta=0.2 quota=4 state=1111 phi_s=1.041518 near_ties=7 ratio=3.000000 raw_min=0.347173",
+        "C1 reported partition recomputes to reported phi: PASS",
+        "C2 quotas 1 and 4 reproduce symmetric OR/AND with ratio 3: PASS",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/weighted_hub_tie_split/FINDINGS.md"
     }
   ]
 }
