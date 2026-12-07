@@ -7377,6 +7377,26 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "quorum-pair-errors",
+      "cmd": "python -m org_frontier.studies.quorum_pair_errors.run",
+      "expect": [
+        "C1 instrument gate: PASS",
+        "OR        eta=0.1 rho=0.25 whole=0.635362 core_phi=1.300340 cores=['S+P1+P2']",
+        "majority  eta=0.1 rho=1.00 whole=0.000000 core_phi=0.000000 cores=[]",
+        "majority  eta=0.2 rho=1.00 whole=0.000000 core_phi=0.000000 cores=[]",
+        "AND       eta=0.1 rho=1.00 whole=0.686877 core_phi=1.620000 cores=['S+P2']",
+        "C2 rho=0 reproduces Probe 464: PASS",
+        "H1: REFUTED",
+        "H2: SUPPORTED",
+        "H3: REFUTED",
+        "H4: SUPPORTED",
+        "H5: SUPPORTED",
+        "H6: REFUTED"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/quorum_pair_errors/FINDINGS.md"
     }
   ]
 }

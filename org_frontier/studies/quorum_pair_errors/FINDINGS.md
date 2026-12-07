@@ -61,6 +61,6 @@ Three parties, unit weights, two noise levels, five sharing levels. Toy models, 
 ## Reproduce
 
 ```
-python -m org_frontier.studies.quorum_pair_errors.run        # ~4 min
+python -m org_frontier.studies.quorum_pair_errors.run        # ~1 min
 python -m org_frontier.studies.quorum_pair_errors.posthoc    # ~6 s
 ```
