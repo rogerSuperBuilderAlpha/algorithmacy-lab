@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -9912,6 +9912,17 @@
    "path": "org_frontier/studies/graded_topo_carriers",
    "reproduce": [
     "python org_frontier/studies/graded_topo_carriers/analyze_graded_topo.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "heavy_light_switch_bisect",
+   "title": "heavy_light_switch_bisect",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`105407c9`). Results:",
+   "path": "org_frontier/studies/heavy_light_switch_bisect",
+   "reproduce": [
+    "python -m org_frontier.studies.heavy_light_switch_bisect.run"
    ],
    "runtime": "fast"
   },
