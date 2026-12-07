@@ -7377,6 +7377,40 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "opacity-hidden-state-recompute",
+      "cmd": "python org_frontier/studies/opacity_hidden_state/study.py --family M --cap 8",
+      "expect": [
+        "0 0 0.000000 0.000000 - 1",
+        "1 1 2.000000 3.000000 WSCH 1",
+        "2 1 0.000000 2.000000 WS 1",
+        "3 1 0.000000 2.000000 SCH 1",
+        "4 1 0.000000 2.000000 SC 1",
+        "5 1 0.000000 2.000000 WSH 1",
+        "6 1 0.500000 0.500000 WSC 1",
+        "7 1 0.000000 2.000000 SH 1"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/opacity_hidden_state/FINDINGS.md"
+    },
+    {
+      "name": "opacity-hidden-state-score",
+      "cmd": "python org_frontier/studies/opacity_hidden_state/score.py",
+      "expect": [
+        "== family M: 256 rules, 16 transparent, 240 opaque",
+        "H1 gate: 16/16 transparent rules match the 3-node triad -> SUPPORTED",
+        "H2 median visible phi: transparent 0.000000, opaque 0.000000 -> REFUTED",
+        "H3 complex holds H and drops a party: 94/232 = 0.4052 -> SUPPORTED",
+        "H4 full phi > visible phi: 212/240 = 0.8833 -> SUPPORTED",
+        "== family R: 256 rules, 16 transparent, 240 opaque",
+        "H1 gate: 16/16 transparent rules match the 3-node triad -> SUPPORTED",
+        "H2 median visible phi: transparent 0.000000, opaque 0.000000 -> REFUTED",
+        "H3 complex holds H and drops a party: 31/238 = 0.1303 -> REFUTED",
+        "H4 full phi > visible phi: 212/240 = 0.8833 -> SUPPORTED"
+      ],
+      "timeout": 60,
+      "source": "org_frontier/studies/opacity_hidden_state/FINDINGS.md"
     }
   ]
 }
