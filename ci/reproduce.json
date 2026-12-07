@@ -7377,6 +7377,25 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "pair-error-jump",
+      "cmd": "python -m org_frontier.studies.pair_error_jump.run",
+      "expect": [
+        "C1 max phi_s reproduces #1364: PASS",
+        "best eta=0.1 rho=0 state=0000 phi_s=1.854569 side=cause ties=1 cut=4 parts: {S,P1,P2,P3}",
+        "best eta=0.1 rho=0.001 state=0000 phi_s=0.618258 side=cause ties=1 cut=2 parts: {SP1P2,P3}",
+        "best eta=0.1 rho=0.25 state=0000 phi_s=0.635362 side=cause ties=1 cut=2 parts: {SP1P2,P3}",
+        "best eta=0.2 rho=0 state=0000 phi_s=1.041518 side=cause ties=1 cut=4 parts: {S,P1,P2,P3}",
+        "best eta=0.2 rho=0.001 state=0000 phi_s=0.347260 side=cause ties=1 cut=2 parts: {SP1P2,P3}",
+        "best eta=0.2 rho=0.25 state=0000 phi_s=0.368871 side=cause ties=1 cut=2 parts: {SP1P2,P3}",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: REFUTED",
+        "H4: SUPPORTED"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/pair_error_jump/FINDINGS.md"
     }
   ]
 }
