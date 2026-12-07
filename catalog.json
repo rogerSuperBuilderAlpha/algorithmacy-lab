@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10253,6 +10253,17 @@
    "path": "org_frontier/studies/multivalued_iit4_port",
    "reproduce": [
     "python org_frontier/studies/multivalued_iit4_port/analyze_port.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "negative_phi_anatomy",
+   "title": "Where does the negative whole Φ come from?",
+   "finding": "the *effect* side of PyPhi's system analysis. The cut {P1} | rest makes the system's specified",
+   "path": "org_frontier/studies/negative_phi_anatomy",
+   "reproduce": [
+    "python -m org_frontier.studies.negative_phi_anatomy.run"
    ],
    "runtime": "fast"
   },
