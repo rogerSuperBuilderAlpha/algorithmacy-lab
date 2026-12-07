@@ -1,0 +1,22 @@
+T-H1 k=2 whole phi > 0 in 0/128 cases: SUPPORTED
+T-H2 k=1 integrated cases 48; of these zero at k=3: 16: REFUTED
+T-H3 cases zero at k=1 but integrated at k=2 or 3: 0: SUPPORTED
+T-H4 noisy integrated cases 24; k=3 not lower: 0: SUPPORTED
+  eta=0.0 (k1, k2, k3) = (2.000000, 0.000000, 2.000000): 16 forms
+  eta=0.0 (k1, k2, k3) = (0.500000, 0.000000, 0.000000): 8 forms
+  eta=0.0 (k1, k2, k3) = (0.000000, 0.000000, 0.000000): 40 forms
+  eta=0.1 (k1, k2, k3) = (1.155438, 0.000000, 0.396697): 8 forms
+  eta=0.1 (k1, k2, k3) = (1.155438, 0.000000, 0.363106): 8 forms
+  eta=0.1 (k1, k2, k3) = (0.376945, 0.000000, 0.000000): 8 forms
+  eta=0.1 (k1, k2, k3) = (0.000000, 0.000000, 0.000000): 40 forms
+M-H1 M1/M2 macro 2.0 at eta 0: SUPPORTED
+M-H2 M1/M2 macro > micro: REFUTED
+M-H3 M3 macro < micro: SUPPORTED
+  M1_twin_servers eta=0.0 map=AND: micro 4.000000 macro 2.000000
+  M1_twin_servers eta=0.1 map=AND: micro 2.079788 macro 1.112742
+  M2_split_intake eta=0.0 map=AND: micro 2.000000 macro 2.000000
+  M2_split_intake eta=0.1 map=AND: micro 1.112742 macro 1.112742
+  M3_relay eta=0.0 map=AND: micro 2.000000 macro 1.052933
+  M3_relay eta=0.0 map=OR: micro 2.000000 macro 1.052933
+  M3_relay eta=0.1 map=AND: micro 1.112742 macro 0.665233
+  M3_relay eta=0.1 map=OR: micro 1.112742 macro 0.665233
