@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10518,6 +10518,17 @@
    "path": "org_frontier/studies/scaling_laws_closed_form",
    "reproduce": [
     "python org_frontier/studies/scaling_laws_closed_form/verify_laws.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "shared_block_partial",
+   "title": "Does a five-party majority slide or drop as errors become shared?",
+   "finding": "slides steadily to zero as sharing grows (H1, H2 held). With three shared readings it does not",
+   "path": "org_frontier/studies/shared_block_partial",
+   "reproduce": [
+    "python -m org_frontier.studies.shared_block_partial.run --quick"
    ],
    "runtime": "fast"
   },
