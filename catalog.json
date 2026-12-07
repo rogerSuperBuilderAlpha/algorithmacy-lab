@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10441,6 +10441,17 @@
    "path": "org_frontier/studies/regulator_capture",
    "reproduce": [
     "python org_frontier/studies/regulator_capture/analyze_capture.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "replication_audit",
+   "title": "Replication audit (Dec 7 sprint)",
+   "finding": "Pre-registered in [HYPOTHESES.md](org_frontier/studies/replication_audit/HYPOTHESES.md) (commit 669c6526, pushed before `audit.py` existed)",
+   "path": "org_frontier/studies/replication_audit",
+   "reproduce": [
+    "python org_frontier/studies/replication_audit/audit.py V2 exact"
    ],
    "runtime": "fast"
   },
