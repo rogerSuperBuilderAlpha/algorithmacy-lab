@@ -7377,6 +7377,40 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "or-state-switch",
+      "cmd": "python -m org_frontier.studies.or_state_switch.run",
+      "expect": [
+        "OR2 eta=0.30 off=0.475718 max=0.475718 at 000",
+        "OR2 eta=0.32 off=0.410247 max=0.410247 at 000",
+        "OR2 eta=0.34 off=0.348949 max=0.348949 at 000",
+        "OR2 eta=0.36 off=0.291753 max=0.291753 at 000",
+        "OR2 eta=0.38 off=0.238589 max=0.238589 at 000",
+        "OR2 eta=0.40 off=0.189385 max=0.189385 at 000",
+        "OR2 eta=0.45 off=-0.073026 max=0.032927 at 011",
+        "OR3 eta=0.30 off=0.499504 max=0.499504 at 0000",
+        "OR3 eta=0.32 off=0.418452 max=0.418452 at 0000",
+        "OR3 eta=0.34 off=0.345459 max=0.345459 at 0000",
+        "OR3 eta=0.36 off=-0.181471 max=0.026429 at 0111",
+        "OR3 eta=0.38 off=-0.152421 max=0.025231 at 0111",
+        "OR3 eta=0.40 off=-0.124209 max=0.023283 at 0111",
+        "OR3 eta=0.45 off=-0.058257 max=0.014689 at 0111",
+        "OR4 eta=0.30 off=0.466204 max=0.466204 at 00000",
+        "OR4 eta=0.32 off=0.379397 max=0.379397 at 00000",
+        "OR4 eta=0.34 off=-0.170515 max=0.009102 at 01111",
+        "OR4 eta=0.36 off=-0.143010 max=0.009455 at 01111",
+        "OR4 eta=0.38 off=-0.117238 max=0.009532 at 01111",
+        "OR4 eta=0.40 off=-0.093255 max=0.009264 at 01111",
+        "OR4 eta=0.45 off=-0.041193 max=0.006589 at 01111",
+        "C1 OR3(0.30) = 0.499504 and OR2(0.36) = 0.291753: PASS",
+        "H1: REFUTED",
+        "H2: REFUTED",
+        "H3: REFUTED",
+        "H4: REFUTED"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/or_state_switch/FINDINGS.md"
     }
   ]
 }
