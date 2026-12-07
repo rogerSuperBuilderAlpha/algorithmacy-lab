@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10110,6 +10110,17 @@
    "path": "org_frontier/studies/ladder_gate_properties",
    "reproduce": [
     "python org_frontier/studies/ladder_gate_properties/analyze_properties.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "light_pair_why",
+   "title": "light_pair_why",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`300d6b38`). Results:",
+   "path": "org_frontier/studies/light_pair_why",
+   "reproduce": [
+    "python -m org_frontier.studies.light_pair_why.run"
    ],
    "runtime": "fast"
   },
