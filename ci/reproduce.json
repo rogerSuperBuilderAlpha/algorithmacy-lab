@@ -7377,6 +7377,32 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "or-phi-closed-form",
+      "cmd": "python -m org_frontier.studies.or_phi_closed_form.run",
+      "expect": [
+        "C1 OR5 all-off at 0.1 = 2.503668 (#1375 2.503668): PASS",
+        "OR2 eta=0.0500 below pyphi=1.671428950 formula=1.671428950",
+        "OR2 eta=0.1500 below pyphi=1.106197708 formula=1.106197708",
+        "OR3 eta=0.0500 below pyphi=2.381786254 formula=2.381786254",
+        "OR3 eta=0.1500 below pyphi=1.410402078 formula=1.410402078",
+        "OR3 eta=0.2700 below pyphi=0.637172931 formula=0.637172931",
+        "OR4 eta=0.1200 below pyphi=1.956387202 formula=1.956387202",
+        "OR4 eta=0.2700 below pyphi=0.620181653 formula=0.620181653",
+        "OR5 eta=0.1667 below pyphi=1.480849718 formula=1.480849718",
+        "OR5 eta=0.2500 below pyphi=0.694071717 formula=0.694071717",
+        "OR2 eta=0.4300 above pyphi=-0.102473008 formula=-0.102473008",
+        "OR3 eta=0.4200 above pyphi=-0.096984956 formula=-0.096984956",
+        "OR4 eta=0.3700 above pyphi=-0.129902792 formula=-0.129902792",
+        "OR5 eta=0.3500 above pyphi=-0.116795073 formula=-0.116795073",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED"
+      ],
+      "timeout": 1800,
+      "slow": true,
+      "source": "org_frontier/studies/or_phi_closed_form/FINDINGS.md"
     }
   ]
 }
