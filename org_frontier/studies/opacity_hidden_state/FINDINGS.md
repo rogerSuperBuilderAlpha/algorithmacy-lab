@@ -1,4 +1,6 @@
-# opacity_hidden_state — findings
+# Does hidden state inside the intermediary pull the main complex into it?
+
+The full system holds more Φ than the visible triad in **212/240** opaque forms in both families. With memory the main complex holds the hidden node and drops a party in **94/232** forms (H3 supported); with a hidden processing step in **31/238** (refuted). The median test for a drop in visible Φ is refuted (both medians 0).
 
 Hypotheses: `hypotheses.md` (pushed as commit 0a567444 before any script). Runs: `results/family_M.txt`
 (208 s), `results/family_R.txt` (160 s), scored by `score.py` into `results/score_output.txt`. All 256
