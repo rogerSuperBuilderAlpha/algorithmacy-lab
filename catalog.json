@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10518,6 +10518,17 @@
    "path": "org_frontier/studies/scaling_laws_closed_form",
    "reproduce": [
     "python org_frontier/studies/scaling_laws_closed_form/verify_laws.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "shared_error_core_ties",
+   "title": "Are the lopsided cores under shared errors really ties?",
+   "finding": "report at full error sharing are ties between mirror-image parties. `maximal_complex` picks one",
+   "path": "org_frontier/studies/shared_error_core_ties",
+   "reproduce": [
+    "python -m org_frontier.studies.shared_error_core_ties.run"
    ],
    "runtime": "fast"
   },
