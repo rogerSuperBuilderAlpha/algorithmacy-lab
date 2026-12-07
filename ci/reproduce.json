@@ -7377,6 +7377,29 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "zero-crossing-prediction",
+      "cmd": "python -m org_frontier.studies.zero_crossing_prediction.run",
+      "expect": [
+        "C1 instrument gate: PASS",
+        "eta=0.2 predicted rho*=0.4898",
+        "eta=0.2 rho=0.45 whole=0.000338 eff_rep=0.878144 (pred 0.878144) eff_part=0.874400 (pred 0.874400) cut=2 parts: {P1,SP2P3P4P5}",
+        "eta=0.2 rho=0.48 whole=0.000083 eff_rep=0.873882 (pred 0.873882) eff_part=0.872960 (pred 0.872960) cut=2 parts: {P1,SP2P3P4P5}",
+        "eta=0.2 rho=0.50 whole=-0.001384 eff_rep=0.871040 (pred 0.871040) eff_part=0.872000 (pred 0.872000) cut=2 parts: {P1,SP2P3P4P5}",
+        "eta=0.2 rho=0.53 whole=-0.005445 eff_rep=0.866778 (pred 0.866778) eff_part=0.870560 (pred 0.870560) cut=2 parts: {P1,SP2P3P4P5}",
+        "eta=0.1 predicted rho*=0.3506",
+        "eta=0.1 rho=0.31 whole=0.000203 eff_rep=0.963094 (pred 0.963094) eff_part=0.960840 (pred 0.960840) cut=2 parts: {P1,SP2P3P4P5}",
+        "eta=0.1 rho=0.34 whole=0.000053 eff_rep=0.960350 (pred 0.960350) eff_part=0.959760 (pred 0.959760) cut=2 parts: {P1,SP2P3P4P5}",
+        "eta=0.1 rho=0.36 whole=-0.000748 eff_rep=0.958522 (pred 0.958522) eff_part=0.959040 (pred 0.959040) cut=2 parts: {P1,SP2P3P4P5}",
+        "eta=0.1 rho=0.39 whole=-0.003144 eff_rep=0.955778 (pred 0.955778) eff_part=0.957960 (pred 0.957960) cut=2 parts: {P1,SP2P3P4P5}",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED",
+        "H4: SUPPORTED"
+      ],
+      "timeout": 1500,
+      "source": "org_frontier/studies/zero_crossing_prediction/FINDINGS.md"
     }
   ]
 }
