@@ -7377,6 +7377,19 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "symmetric-hub-near-ties",
+      "cmd": "python -m org_frontier.studies.symmetric_hub_near_ties.run --quick",
+      "expect": [
+        "C1 reported phi matches known values and its own partition: PASS",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED",
+        "H4: SUPPORTED"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/symmetric_hub_near_ties/FINDINGS.md"
     }
   ]
 }
