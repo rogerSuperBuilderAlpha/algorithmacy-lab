@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10319,6 +10319,17 @@
    "path": "org_frontier/studies/oscillatory_scaling",
    "reproduce": [
     "python org_frontier/studies/oscillatory_scaling/analyze_osc.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pair_error_jump",
+   "title": "Why does any shared error make the OR hub's Φ drop by two-thirds?",
+   "finding": "tie-break.** At ρ = 0, PyPhi reports the 4-part partition {S}{P1}{P2}{P3} as the minimum-information",
+   "path": "org_frontier/studies/pair_error_jump",
+   "reproduce": [
+    "python -m org_frontier.studies.pair_error_jump.run"
    ],
    "runtime": "fast"
   },
