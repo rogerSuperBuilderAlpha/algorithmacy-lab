@@ -7377,6 +7377,31 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "or-sign-jump",
+      "cmd": "python -m org_frontier.studies.or_sign_jump.run",
+      "expect": [
+        "C1 OR3 all-off 0.345459 at 0.34 and -0.181471 at 0.36: PASS",
+        "OR2 eta*=0.409062 (n+1)eta*=1.2272 phi(a)=0.168373 phi(b)=-0.133213",
+        "cut at a: 3 parts: {S,P1,P2} / [[0 0 0] / [1 0 1] / [1 1 0]]",
+        "cut at b: 2 parts: {S,P1P2} / [[0 0 0] / [1 0 0] / [1 0 0]]",
+        "at b reported nphi=-0.066606 full-search min nphi=-0.066606 phi=-0.133213 of 22: 2 parts: {S,P1P2} / [[0 0 0] / [1 0 0] / [1 0 0]]",
+        "OR3 eta*=0.357989 (n+1)eta*=1.4320 phi(a)=0.286324 phi(b)=-0.184431",
+        "cut at a: 4 parts: {S,P1,P2,P3} / [[0 0 0 0] / [1 0 1 1] / [1 1 0 1] / [1 1 1 0]]",
+        "cut at b: 2 parts: {S,P1P2P3} / [[0 0 0 0] / [1 0 0 0] / [1 0 0 0] / [1 0 0 0]]",
+        "at b reported nphi=-0.061477 full-search min nphi=-0.061477 phi=-0.184431 of 150: 2 parts: {S,P1P2P3} / [[0 0 0 0] / [1 0 0 0] / [1 0 0 0] / [1 0 0 0]]",
+        "OR4 eta*=0.320830 (n+1)eta*=1.6042 phi(a)=0.376047 phi(b)=-0.198410",
+        "cut at a: 5 parts: {S,P1,P2,P3,P4} / [[0 0 0 0 0] / [1 0 1 1 1] / [1 1 0 1 1] / [1 1 1 0 1] / [1 1 1 1 0]]",
+        "cut at b: 2 parts: {S,P1P2P3P4} / [[0 0 0 0 0] / [1 0 0 0 0] / [1 0 0 0 0] / [1 0 0 0 0] / [1 0 0 0 0]]",
+        "at b reported nphi=-0.049602 full-search min nphi=-0.049602 phi=-0.198410 of 1061: 2 parts: {S,P1P2P3P4} / [[0 0 0 0 0] / [1 0 0 0 0] / [1 0 0 0 0] / [1 0 0 0 0] / [1 0 0 0 0]]",
+        "H1: REFUTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED",
+        "H4: REFUTED"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/or_sign_jump/FINDINGS.md"
     }
   ]
 }
