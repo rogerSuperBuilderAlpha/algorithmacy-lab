@@ -7377,6 +7377,23 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-core-components",
+      "cmd": "python org_frontier/studies/ergodic_core_components/analyze.py --ci",
+      "expect": [
+        "memoryless: triadic Φ=2.000000 core=WSC  PASS",
+        "ci recompute: 35/35 rows match",
+        "[n3] mean attractors in=1.7891 out=1.3457 diff=0.4434 mw_p=9.563e-94",
+        "[n3] stratified D=0.4085 perm_p=0.0005",
+        "[n4] mean attractors in=2.0204 out=1.9032 diff=0.1172 mw_p=0.1123",
+        "[n4] stratified D=0.1132 perm_p=0.1034",
+        "[n3 has-complex] forms=3008 in=2210 out=798 diff=0.0623 mw_p=0.01624",
+        "[n3 post hoc] no complex n=1088 mean=1.0662; complex with S out n=798 mean=1.7268",
+        "verdict: NO_CORE_COMPONENT_LINK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/ergodic_core_components/FINDINGS.md"
     }
   ]
 }
