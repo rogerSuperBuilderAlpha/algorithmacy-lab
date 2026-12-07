@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10694,6 +10694,17 @@
    "path": "org_frontier/studies/weakest_boolean_render",
    "reproduce": [
     "python org_frontier/studies/weakest_boolean_render/analyze_weakest_render.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "weighted_hub_tie_split",
+   "title": "weighted_hub_tie_split",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`. Hypotheses committed",
+   "path": "org_frontier/studies/weighted_hub_tie_split",
+   "reproduce": [
+    "python -m org_frontier.studies.weighted_hub_tie_split.run"
    ],
    "runtime": "fast"
   },
