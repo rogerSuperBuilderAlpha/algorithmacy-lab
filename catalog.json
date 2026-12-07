@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10418,6 +10418,17 @@
    "path": "org_frontier/studies/quorum_noise_sweep",
    "reproduce": [
     "python org_frontier/studies/quorum_noise_sweep/sweep.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "quorum_shared_block",
+   "title": "Which shared errors zero a five-party quorum hub?",
+   "finding": "majority, when four or five readings share their errors the whole-system Φ is zero, as predicted",
+   "path": "org_frontier/studies/quorum_shared_block",
+   "reproduce": [
+    "python -m org_frontier.studies.quorum_shared_block.run --quick"
    ],
    "runtime": "fast"
   },
