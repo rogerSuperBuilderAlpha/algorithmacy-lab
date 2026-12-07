@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10540,6 +10540,17 @@
    "path": "org_frontier/studies/shared_mediator_ternary",
    "reproduce": [
     "python org_frontier/studies/shared_mediator_ternary/analyze_ternary.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "single_voter_cut",
+   "title": "single_voter_cut",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The formula, predictions and hypotheses were committed first",
+   "path": "org_frontier/studies/single_voter_cut",
+   "reproduce": [
+    "python -m org_frontier.studies.single_voter_cut.run"
    ],
    "runtime": "fast"
   },
