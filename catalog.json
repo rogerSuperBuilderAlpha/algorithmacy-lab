@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10586,6 +10586,17 @@
     "python org_frontier/studies/structure_aware_surrogate/analyze_surrogate.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "switch_point_formula",
+   "title": "switch_point_formula",
+   "finding": "Exact IIT 4.0, PyPhi pin `b78d0e342`. The derivation, predictions and hypotheses were committed first",
+   "path": "org_frontier/studies/switch_point_formula",
+   "reproduce": [
+    "python -m org_frontier.studies.switch_point_formula.run"
+   ],
+   "runtime": "slow"
   },
   {
    "kind": "study",
