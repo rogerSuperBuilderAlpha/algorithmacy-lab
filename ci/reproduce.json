@@ -7377,6 +7377,24 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "ratio-law-high-noise",
+      "cmd": "python -m org_frontier.studies.ratio_law_high_noise.run",
+      "expect": [
+        "C1 2-of-3 at 0.30 Phi = 0.032045752: PASS",
+        "2-of-3 eta=0.35 Phi=0.025865326 predicted=0.025865326 law=ok cause=0000 effect=0000 phi_c=0.025865326 phi_e=0.103461305",
+        "2-of-3 eta=0.49 Phi=0.001811452 predicted=0.001811452 law=ok cause=0000 effect=0000 phi_c=0.001811452 phi_e=0.007245807",
+        "2-of-4 eta=0.49 Phi=-0.021611355 predicted=0.001109708 law=MISS cause=00000 effect=10000 phi_c=0.004475042 phi_e=-0.021611355",
+        "3-of-4 eta=0.49 Phi=0.000483063 predicted=0.000483063 law=ok cause=00000 effect=00000 phi_c=0.000483063 phi_e=0.005313692",
+        "3-of-5 eta=0.49 Phi=0.000339087 predicted=0.000339087 law=ok cause=000000 effect=000000 phi_c=0.000339087 phi_e=0.005425397",
+        "H1: REFUTED",
+        "H2: REFUTED",
+        "H3: REFUTED"
+      ],
+      "timeout": 1200,
+      "slow": true,
+      "source": "org_frontier/studies/ratio_law_high_noise/FINDINGS.md"
     }
   ]
 }
