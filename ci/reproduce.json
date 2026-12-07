@@ -7377,6 +7377,16 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "negative-phi-early-stop",
+      "cmd": "python -m org_frontier.studies.negative_phi_early_stop.run --quick",
+      "expect": [
+        "eta=0.2 rho=1.00 phi_s=-0.067251 reported_pos=8 first_nonpositive_pos=8 reported_nphi=-0.013450 full_min_nphi=-0.013450 full_min_phi=-0.067251 full_min_pos=8 of 7896",
+        "C1 reported phi reproduces #1368: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/negative_phi_early_stop/FINDINGS.md"
     }
   ]
 }
