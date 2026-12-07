@@ -333,7 +333,6 @@ Multi-experiment batteries on one theme.
 - **[Continuous-time grain/schedule invariance (agenda #12)](org_frontier/studies/continuous_time_invariance/README.md)** — softens #112’s discrete wipeout but does **not** restore a
 - **[Coordination lattice (#50)](org_frontier/studies/coordination_lattice/README.md)** — (dyadic Φ = 0); ⊤ = `pool` (Φ = n(n−1); tied with `and_ring` at n=3)
 - **[Coordination-logic atlas](org_frontier/studies/coordination_logic_atlas/README.md)** — Fifty coordination forms, classified by exact IIT-4.0 Φ. Thirty-six verdicts matched the
-- **[IIT 3.0 versus IIT 4.0 on the verdict (O05)](org_frontier/studies/iit3_vs_iit4_verdict/README.md)** — 240/256 strict-mediation forms get the same verdict; all 24 IIT-4.0-triadic forms are IIT-3.0-triadic; the 16 splits are 3.0-triadic only (`VERSION_ROBUST_MOSTLY`)
 - **[The core-membership law](org_frontier/studies/core_membership_law/README.md)** — A pre-registered confirmatory run of the two-condition account of major-complex membership. The
 - **[Correlated output noise (agenda #5)](org_frontier/studies/correlated_output_noise/README.md)** — (a shared-coin SBS TPM that is not conditionally independent) does
 - **[Correlated party duty cycles (agenda V3 #16)](org_frontier/studies/correlated_party_duty/README.md)** — two parties (each δ≈0.5, never jointly observed) does **not** soften
@@ -375,6 +374,7 @@ Multi-experiment batteries on one theme.
 - **[Unconstrained n=5 holistic residual](org_frontier/studies/holistic_residual_n5_unconstrained/README.md)** — forms (seed 50), Probe-131 RF miss rate = **9.0% (45/500)**, inside the pre-registered hold band
 - **[Hub floor uniqueness (#48)](org_frontier/studies/hub_floor_uniqueness/README.md)** — form achieving Φ = n−1 at the 2(n−1) edge floor. On hub topology the
 - **[Hybrid feedforward+recurrent seam (V3 #7)](org_frontier/studies/hybrid_ff_recurrent_seam/README.md)** — AND chain keeps the major complex **inside the recurrent zone**; the FF
+- **[iit3_vs_iit4_verdict — does the verdict depend on the IIT version? (O05)](org_frontier/studies/iit3_vs_iit4_verdict/README.md)** — agree on 240 of 256 forms (93.75%). Every form that IIT 4.0 calls triadic, IIT 3.0 also calls triadic
 - **[Imputer under exact Φ (agenda V4 #4)](org_frontier/studies/imputer_exact_phi/README.md)** — MI-only, and it is not a blanket transfer: party-echo completes Φ
 - **[Joint role-target grain on indeg (0,0,0,1,2,3)](org_frontier/studies/indeg_000123_grain/README.md)** — z_targets vary. Joint subtypes are Φ-pure:
 - **[Role-target grain on indeg (0,0,1,1,1,3)](org_frontier/studies/indeg_001113_grain/README.md)** — ((2,),1) **mixes** Φ=6/12 until split by **z_targets**. t_targets is
