@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10562,6 +10562,17 @@
    "path": "org_frontier/studies/spanning_mediator_multihub",
    "reproduce": [
     "python org_frontier/studies/spanning_mediator_multihub/analyze_spanning_multihub.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "specified_state_flip",
+   "title": "specified_state_flip",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`dec397f6`). Results:",
+   "path": "org_frontier/studies/specified_state_flip",
+   "reproduce": [
+    "python -m org_frontier.studies.specified_state_flip.run"
    ],
    "runtime": "fast"
   },
