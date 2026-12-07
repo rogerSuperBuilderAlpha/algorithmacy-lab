@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10308,6 +10308,18 @@
    "path": "org_frontier/studies/omit_motif_phi5",
    "reproduce": [
     "python org_frontier/studies/omit_motif_phi5/analyze_motifs.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "opacity_hidden_state",
+   "title": "opacity_hidden_state",
+   "finding": "Hypotheses: `hypotheses.md` (pushed as commit 0a567444 before any script). Runs: `results/family_M.txt`",
+   "path": "org_frontier/studies/opacity_hidden_state",
+   "reproduce": [
+    "python org_frontier/studies/opacity_hidden_state/score.py",
+    "python org_frontier/studies/opacity_hidden_state/study.py --family M --cap 8"
    ],
    "runtime": "fast"
   },
