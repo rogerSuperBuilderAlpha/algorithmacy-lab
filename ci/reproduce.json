@@ -7377,6 +7377,37 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "heavy-light-limit",
+      "cmd": "python -m org_frontier.studies.heavy_light_limit.run",
+      "expect": [
+        "A eta=0.2 rho=0.5 state=0000 phi_s=0.011722 mip=2 parts: {SP1P2,P3}",
+        "A eta=0.2 rho=0.55 state=0000 phi_s=0.010533 mip=2 parts: {SP1P2,P3}",
+        "A eta=0.2 rho=0.6 state=0000 phi_s=0.009348 mip=2 parts: {SP1P2,P3}",
+        "A eta=0.2 rho=0.65 state=1000 phi_s=0.019516 mip=3 parts: {P1,SP2,P3}",
+        "A eta=0.2 rho=0.7 state=1000 phi_s=0.021506 mip=3 parts: {P1,SP2,P3}",
+        "A eta=0.2 rho=0.75 state=1000 phi_s=0.023508 mip=3 parts: {P1,SP2,P3}",
+        "A eta=0.2 rho=0.8 state=1000 phi_s=0.025524 mip=3 parts: {P1,SP2,P3}",
+        "A eta=0.2 rho=0.85 state=1000 phi_s=0.010435 mip=2 parts: {SP1P2,P3}",
+        "A eta=0.2 rho=0.9 state=1000 phi_s=0.006946 mip=2 parts: {SP1P2,P3}",
+        "A eta=0.2 rho=0.95 state=1000 phi_s=0.003468 mip=2 parts: {SP1P2,P3}",
+        "A eta=0.2 rho=0.99 state=1000 phi_s=0.000693 mip=2 parts: {SP1P2,P3}",
+        "A eta=0.2 rho=0.999 state=1000 phi_s=0.000069 mip=2 parts: {SP1P2,P3}",
+        "A eta=0.2 rho=1 state=0000 phi_s=0.000000 mip=none (phi = 0)",
+        "B eta=0.05 rho=1 state=0000 phi_s=0.000000 core=S+P2 core_phi=0.883130",
+        "B eta=0.1 rho=1 state=0000 phi_s=0.000000 core=S+P2 core_phi=0.776247",
+        "B eta=0.2 rho=1 state=0000 phi_s=0.000000 core=S+P2 core_phi=0.589572",
+        "B eta=0.3 rho=1 state=0000 phi_s=0.000000 core=S+P2 core_phi=0.380449",
+        "C1 reproduces #1377: PASS",
+        "switch rho* = 0.65",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: REFUTED",
+        "H4: SUPPORTED"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/heavy_light_limit/FINDINGS.md"
     }
   ]
 }
