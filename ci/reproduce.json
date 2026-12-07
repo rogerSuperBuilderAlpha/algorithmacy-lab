@@ -7377,6 +7377,28 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "negative-phi-formula",
+      "cmd": "python -m org_frontier.studies.negative_phi_formula.run",
+      "expect": [
+        "C1 2-of-4 at 0.49 Phi = -0.021611355: PASS",
+        "2-of-4 eta=0.47 Phi=-0.064486657 predicted=-0.064486657 phi_e=-0.064486657 phi_c=0.014301357 cause=00000 effect=10000",
+        "cut: 2 parts: {S,P1P2P3P4} / [[0 0 0 0 0] / [1 0 0 0 0] / [1 0 0 0 0] / [1 0 0 0 0] / [1 0 0 0 0]]",
+        "2-of-5 eta=0.45 Phi=-0.094822606 predicted=-0.094822606 phi_e=-0.094822606 phi_c=0.019236742 cause=000000 effect=100000",
+        "cut: 2 parts: {S,P1P2P3P4P5} / [[0 0 0 0 0 0] / [1 0 0 0 0 0] / [1 0 0 0 0 0] / [1 0 0 0 0 0] / [1 0 0 0 0 0] / [1 0 0 0 0 0]]",
+        "2-of-5 eta=0.48 Phi=-0.036902269 predicted=-0.036902269 phi_e=-0.036902269 phi_c=0.006666156 cause=000000 effect=100000",
+        "cut: 2 parts: {S,P1P2P3P4P5} / [[0 0 0 0 0 0] / [1 0 0 0 0 0] / [1 0 0 0 0 0] / [1 0 0 0 0 0] / [1 0 0 0 0 0] / [1 0 0 0 0 0]]",
+        "2-of-6 eta=0.42 Phi=-0.128313314 predicted=-0.128313314 phi_e=-0.128313314 phi_c=0.026030788 cause=0000000 effect=1000000",
+        "cut: 2 parts: {S,P1P2P3P4P5P6} / [[0 0 0 0 0 0 0] / [1 0 0 0 0 0 0] / [1 0 0 0 0 0 0] / [1 0 0 0 0 0 0] / [1 0 0 0 0 0 0] / [1 0 0 0 0 0 0] / [1 0 0 0 0 0 0]]",
+        "3-of-6 eta=0.48 Phi=-0.053486859 predicted=-0.053486859 phi_e=-0.053486859 phi_c=0.002639985 cause=0000000 effect=1000000",
+        "cut: 2 parts: {S,P1P2P3P4P5P6} / [[0 0 0 0 0 0 0] / [1 0 0 0 0 0 0] / [1 0 0 0 0 0 0] / [1 0 0 0 0 0 0] / [1 0 0 0 0 0 0] / [1 0 0 0 0 0 0] / [1 0 0 0 0 0 0]]",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/negative_phi_formula/FINDINGS.md"
     }
   ]
 }
