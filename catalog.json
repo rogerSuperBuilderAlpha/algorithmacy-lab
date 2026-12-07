@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10143,6 +10143,17 @@
    "path": "org_frontier/studies/m3_subset_fidelity_v4",
    "reproduce": [
     "python org_frontier/studies/m3_subset_fidelity_v4/analyze_fidelity.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "majority_closed_form",
+   "title": "majority_closed_form",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The formulas, predictions and hypotheses were committed first",
+   "path": "org_frontier/studies/majority_closed_form",
+   "reproduce": [
+    "python -m org_frontier.studies.majority_closed_form.run"
    ],
    "runtime": "fast"
   },
