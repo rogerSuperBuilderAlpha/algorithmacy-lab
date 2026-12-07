@@ -7377,6 +7377,29 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "two-of-n-flip",
+      "cmd": "python -m org_frontier.studies.two_of_n_flip.run",
+      "expect": [
+        "C1 2-of-4 at 0.45 effect=00000 Phi = 0.006051024: PASS",
+        "2-of-4 switch at eta = 0.451808 (to 10000); changes in scan: 1",
+        "below eta=0.451708 Phi=0.005825396 predicted=0.005825396 cause=00000 effect=00000",
+        "above eta=0.451908 Phi=-0.102543087 predicted=0.005799055 cause=00000 effect=10000",
+        "2-of-5 switch at eta = 0.416773 (to 100000); changes in scan: 1",
+        "below eta=0.416673 Phi=0.006943070 predicted=0.006943070 cause=000000 effect=000000",
+        "above eta=0.416873 Phi=-0.160784563 predicted=0.006921978 cause=000000 effect=100000",
+        "2-of-6 switch at eta = 0.387807 (to 1000000); changes in scan: 1",
+        "below eta=0.387707 Phi=0.006721087 predicted=0.006721087 cause=0000000 effect=0000000",
+        "above eta=0.387907 Phi=-0.188998106 predicted=0.006703233 cause=0000000 effect=1000000",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED",
+        "H4: SUPPORTED"
+      ],
+      "timeout": 1200,
+      "slow": true,
+      "source": "org_frontier/studies/two_of_n_flip/FINDINGS.md"
     }
   ]
 }
