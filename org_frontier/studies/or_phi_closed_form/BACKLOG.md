@@ -5,3 +5,4 @@
 3. Large-n behaviour: the below-η* peak and η* both shrink with n; find the limits.
 4. Upstream note: for these hubs, IIT 4.0 Φ reduces to an effect-side information term, with a
    discontinuous, negative branch from the specified-state switch.
+
