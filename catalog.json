@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10407,6 +10407,18 @@
    "path": "org_frontier/studies/phi_ascent_mediator",
    "reproduce": [
     "python org_frontier/studies/phi_ascent_mediator/analyze_ascent.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "platform_grain",
+   "title": "platform_grain",
+   "finding": "Pre-registered in `hypotheses.md` (commit 93ed54d9 on the study branch, pushed before `run.py` was",
+   "path": "org_frontier/studies/platform_grain",
+   "reproduce": [
+    "python -m org_frontier.studies.platform_grain.analyze",
+    "python -m org_frontier.studies.platform_grain.run --part M"
    ],
    "runtime": "fast"
   },
