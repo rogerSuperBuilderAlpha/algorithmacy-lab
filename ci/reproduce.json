@@ -7377,6 +7377,36 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "single-voter-cut",
+      "cmd": "python -m org_frontier.studies.single_voter_cut.run",
+      "expect": [
+        "C1 2-of-3 at 0.1 Phi = 0.026980609: PASS",
+        "2-of-3 eta=0.10 Phi=0.026980609 cause=0.026980609 effect=0.107922436 pred=0.107922436",
+        "cut: 2 parts: {P1,SP2P3} / [[0 0 0 0] / [1 0 1 1] / [0 0 0 0] / [0 0 0 0]]",
+        "2-of-3 eta=0.20 Phi=0.036623716 cause=0.036623716 effect=0.146494864 pred=0.146494864",
+        "cut: 2 parts: {P1,SP2P3} / [[0 0 0 0] / [1 0 1 1] / [0 0 0 0] / [0 0 0 0]]",
+        "2-of-4 eta=0.10 Phi=0.029590834 cause=0.029590834 effect=0.147954168 pred=0.147954168",
+        "cut: 2 parts: {P1,SP2P3P4} / [[0 0 0 0 0] / [1 0 1 1 1] / [0 0 0 0 0] / [0 0 0 0 0] / [0 0 0 0 0]]",
+        "2-of-4 eta=0.20 Phi=0.035822025 cause=0.035822025 effect=0.179110123 pred=0.179110123",
+        "cut: 2 parts: {P1,SP2P3P4} / [[0 0 0 0 0] / [1 0 1 1 1] / [0 0 0 0 0] / [0 0 0 0 0] / [0 0 0 0 0]]",
+        "3-of-4 eta=0.10 Phi=0.001424197 cause=0.001424197 effect=0.015666172 pred=0.015666172",
+        "cut: 2 parts: {P1,SP2P3P4} / [[0 0 0 0 0] / [1 0 1 1 1] / [0 0 0 0 0] / [0 0 0 0 0] / [0 0 0 0 0]]",
+        "3-of-4 eta=0.20 Phi=0.003834280 cause=0.003834280 effect=0.042177076 pred=0.042177076",
+        "cut: 2 parts: {P1,SP2P3P4} / [[0 0 0 0 0] / [1 0 1 1 1] / [0 0 0 0 0] / [0 0 0 0 0] / [0 0 0 0 0]]",
+        "2-of-5 eta=0.15 Phi=0.033683016 cause=0.033683016 effect=0.202098094 pred=0.202098094",
+        "cut: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]",
+        "3-of-5 eta=0.15 Phi=0.003133456 cause=0.003133456 effect=0.050135293 pred=0.050135293",
+        "cut: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]",
+        "4-of-5 eta=0.15 Phi=0.000223304 cause=0.000223304 effect=0.005805917 pred=0.005805917",
+        "cut: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/single_voter_cut/FINDINGS.md"
     }
   ]
 }
