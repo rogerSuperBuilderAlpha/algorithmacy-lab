@@ -7377,6 +7377,19 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "tie-robust-phi",
+      "cmd": "python -m org_frontier.studies.tie_robust_phi.run",
+      "expect": [
+        "C1 PyPhi reproduces known values: PASS",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED",
+        "H4: SUPPORTED"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/tie_robust_phi/FINDINGS.md"
     }
   ]
 }
