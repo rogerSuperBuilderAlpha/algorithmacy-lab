@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10432,6 +10432,17 @@
     "python org_frontier/studies/random_coupling_ensemble/analyze_ensemble_n5.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ratio_law_high_noise",
+   "title": "ratio_law_high_noise",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses were committed first (`ba29ce92`). Results:",
+   "path": "org_frontier/studies/ratio_law_high_noise",
+   "reproduce": [
+    "python -m org_frontier.studies.ratio_law_high_noise.run"
+   ],
+   "runtime": "slow"
   },
   {
    "kind": "study",
