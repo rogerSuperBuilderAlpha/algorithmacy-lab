@@ -7377,6 +7377,21 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "quorum-shared-block",
+      "cmd": "python -m org_frontier.studies.quorum_shared_block.run --quick",
+      "expect": [
+        "C1 instrument gate: PASS",
+        "q=3 k=0 output_slip=no whole=0.004260 core_phi=0.068160 cores=['S+P4+P5']",
+        "q=3 k=2 output_slip=no whole=0.000000 core_phi=0.071173 cores=['S+P5']",
+        "q=3 k=3 output_slip=no whole=-0.067251 core_phi=0.000000 cores=[]",
+        "q=3 k=4 output_slip=EQ whole=0.000000 core_phi=0.000000 cores=[]",
+        "q=3 k=5 output_slip=EQ whole=0.000000 core_phi=0.000000 cores=[]",
+        "C2 k=0 3of5 reproduces five_six_node_quorum_ties: PASS"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/quorum_shared_block/FINDINGS.md"
     }
   ]
 }
