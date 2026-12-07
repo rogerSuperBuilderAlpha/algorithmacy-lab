@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -9721,6 +9721,17 @@
    "path": "org_frontier/studies/ergodic_components_vs_phi",
    "reproduce": [
     "python org_frontier/studies/ergodic_components_vs_phi/analyze_components.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_core_components",
+   "title": "Mediator in the major complex vs number of attractors (B4)",
+   "finding": "major complex does not predict the number of attractors past the",
+   "path": "org_frontier/studies/ergodic_core_components",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_core_components/analyze.py --ci"
    ],
    "runtime": "fast"
   },
