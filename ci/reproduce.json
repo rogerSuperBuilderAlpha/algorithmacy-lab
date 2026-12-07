@@ -7377,6 +7377,30 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "or-size-fraction",
+      "cmd": "python -m org_frontier.studies.or_size_fraction.run",
+      "expect": [
+        "OR2 eta=0.3333 state=000 phi_s=0.368922",
+        "OR3 eta=0.3333 state=0000 phi_s=0.368922",
+        "OR2 eta=0.3000 state=000 phi_s=0.475718",
+        "OR3 eta=0.3000 state=0000 phi_s=0.499504",
+        "OR2 eta=0.3600 state=000 phi_s=0.291753",
+        "OR3 eta=0.3600 state=0111 phi_s=0.026429",
+        "OR3 eta=0.2200 state=0000 phi_s=0.913341",
+        "OR4 eta=0.2200 state=00000 phi_s=0.949874",
+        "OR3 eta=0.2800 state=0000 phi_s=0.589062",
+        "OR4 eta=0.2800 state=00000 phi_s=0.565500",
+        "OR3 eta=0.2500 state=0000 phi_s=0.740343",
+        "OR4 eta=0.2500 state=00000 phi_s=0.740343",
+        "C1 OR3 = OR4 = 0.740343 at eta = 0.25: PASS",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/or_size_fraction/FINDINGS.md"
     }
   ]
 }
