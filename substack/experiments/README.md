@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-07 | [Yes and no swap cleanly](2026-12-07-yes-and-no-swap-cleanly.md) | [`org_frontier/studies/and_mirror_flip/`](../../org_frontier/studies/and_mirror_flip/) |
 | 2026-11-23 | [A little noise makes a majority vote hang together, but never as a whole group](2026-11-23-noisy-majorities.md) | [`org_frontier/studies/quorum_noise_sweep/`](../../org_frontier/studies/quorum_noise_sweep/) |
 
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
