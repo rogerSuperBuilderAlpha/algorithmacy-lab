@@ -1,7 +1,8 @@
 """quorum_shared_block: five-party quorum hubs where the first k readings share every error.
 
-python -m org_frontier.studies.quorum_shared_block.run                # full grid, print (CI)
-python -m org_frontier.studies.quorum_shared_block.run --write        # also save results.json
+python -m org_frontier.studies.quorum_shared_block.run                # full grid, print (~25 min)
+python -m org_frontier.studies.quorum_shared_block.run --quick        # CI: 3-of-5 rows + C2 only (added after the scored run)
+python -m org_frontier.studies.quorum_shared_block.run --write        # also save results/results.json
 Hypotheses fixed in hypotheses.md (commit 29e26145) before this file existed.
 """
 
@@ -80,6 +81,7 @@ def read(tpm, labels):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--write", action="store_true")
+    ap.add_argument("--quick", action="store_true", help="CI subset: q = 3 only, no hypothesis scoring")
     a = ap.parse_args()
     if not gate_c1():
         raise SystemExit("C1 FAILED")
@@ -87,7 +89,7 @@ def main():
     labels = labels_for(N)
     full = sorted(labels)
     rows = []
-    for q in QUOTAS:
+    for q in ((3,) if a.quick else QUOTAS):
         table = table_of((1,) * N, q)
         for k in BLOCKS:
             tpm = block_tpm(table, k)
@@ -104,6 +106,8 @@ def main():
     print(f"C2 k=0 3of5 reproduces five_six_node_quorum_ties: {'PASS' if c2 else 'FAIL'}")
     if not c2:
         raise SystemExit("C2 FAILED")
+    if a.quick:
+        return
     eqs = sorted((q, k) for (q, k), r in g.items() if r["output_slip"])
     print(f"output-slip cases: {eqs}")
     pos = lambda q, k: g[(q, k)]["whole_phi"] > PHI_EPS  # noqa: E731
@@ -117,7 +121,7 @@ def main():
     for h, ok in s.items():
         print(f"{h}: {'SUPPORTED' if ok else 'REFUTED'}")
     if a.write:
-        Path(__file__).with_name("results.json").write_text(json.dumps(
+        (Path(__file__).with_name("results") / "results.json").write_text(json.dumps(
             dict(n=N, eta=ETA, quotas=QUOTAS, blocks=BLOCKS, phi_eps=PHI_EPS,
                  hypotheses={h: "SUPPORTED" if v else "REFUTED" for h, v in s.items()}, rows=rows),
             indent=2) + "\n")
