@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10308,6 +10308,17 @@
    "path": "org_frontier/studies/omit_motif_phi5",
    "reproduce": [
     "python org_frontier/studies/omit_motif_phi5/analyze_motifs.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "or_size_fraction",
+   "title": "or_size_fraction",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`4af4049a`). Results:",
+   "path": "org_frontier/studies/or_size_fraction",
+   "reproduce": [
+    "python -m org_frontier.studies.or_size_fraction.run"
    ],
    "runtime": "fast"
   },
