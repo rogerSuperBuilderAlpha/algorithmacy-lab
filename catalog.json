@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10253,6 +10253,17 @@
    "path": "org_frontier/studies/multivalued_iit4_port",
    "reproduce": [
     "python org_frontier/studies/multivalued_iit4_port/analyze_port.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "naive_law_census",
+   "title": "naive_law_census",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The census (`census.py`) and hypotheses were committed first",
+   "path": "org_frontier/studies/naive_law_census",
+   "reproduce": [
+    "python -m org_frontier.studies.naive_law_census.run"
    ],
    "runtime": "fast"
   },
