@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -9567,6 +9567,17 @@
    "path": "org_frontier/studies/correlated_party_duty",
    "reproduce": [
     "python org_frontier/studies/correlated_party_duty/analyze_duty.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "cut_crossing_trace",
+   "title": "cut_crossing_trace",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`3838ec21`). Results:",
+   "path": "org_frontier/studies/cut_crossing_trace",
+   "reproduce": [
+    "python -m org_frontier.studies.cut_crossing_trace.run"
    ],
    "runtime": "fast"
   },
