@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10407,6 +10407,17 @@
    "path": "org_frontier/studies/phi_ascent_mediator",
    "reproduce": [
     "python org_frontier/studies/phi_ascent_mediator/analyze_ascent.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "platform_competency_triad",
+   "title": "platform competency triad",
+   "finding": "Hypotheses: `hypotheses.md` (commit 5c32406b, pushed before `run.py` existed). Output: `results/results.json`",
+   "path": "org_frontier/studies/platform_competency_triad",
+   "reproduce": [
+    "python -m org_frontier.studies.platform_competency_triad.run"
    ],
    "runtime": "fast"
   },
