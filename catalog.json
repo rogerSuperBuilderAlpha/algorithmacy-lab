@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10418,6 +10418,17 @@
    "path": "org_frontier/studies/quorum_noise_sweep",
    "reproduce": [
     "python org_frontier/studies/quorum_noise_sweep/sweep.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "quorum_pair_errors",
+   "title": "What if only two of three readings share their errors?",
+   "finding": "readings share their errors, the majority hub still drops to Φ = 0 at full sharing (H1 refuted)",
+   "path": "org_frontier/studies/quorum_pair_errors",
+   "reproduce": [
+    "python -m org_frontier.studies.quorum_pair_errors.run"
    ],
    "runtime": "fast"
   },
