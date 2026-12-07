@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -9378,6 +9378,17 @@
    "path": "org_frontier/studies/algo_transparency",
    "reproduce": [
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "and_mirror_flip",
+   "title": "and_mirror_flip",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`21ef3f2f`). Results:",
+   "path": "org_frontier/studies/and_mirror_flip",
+   "reproduce": [
+    "python -m org_frontier.studies.and_mirror_flip.run"
    ],
    "runtime": "fast"
   },
