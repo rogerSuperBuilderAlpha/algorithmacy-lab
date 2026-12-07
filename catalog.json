@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10727,6 +10727,17 @@
    "path": "org_frontier/studies/worker_union_scale",
    "reproduce": [
     "python org_frontier/studies/worker_union_scale/analyze_scale.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "zero_crossing_prediction",
+   "title": "Does the predicted sign change of Φ hold on new points?",
+   "finding": "with two straight lines. Those lines predicted where Φ changes sign: ρ* ≈ 0.4898 at η = 0.2 and",
+   "path": "org_frontier/studies/zero_crossing_prediction",
+   "reproduce": [
+    "python -m org_frontier.studies.zero_crossing_prediction.run"
    ],
    "runtime": "fast"
   },
