@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -9545,6 +9545,17 @@
    "path": "org_frontier/studies/core_membership_law",
    "reproduce": [
     "python -m org_frontier.studies.core_membership_law.core_membership"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "correlated_errors_n4",
+   "title": "correlated_errors_n4",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`2d7c573e`). Results:",
+   "path": "org_frontier/studies/correlated_errors_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.correlated_errors_n4.run"
    ],
    "runtime": "fast"
   },
