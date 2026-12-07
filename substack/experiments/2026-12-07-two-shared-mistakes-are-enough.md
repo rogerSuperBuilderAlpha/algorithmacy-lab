@@ -13,10 +13,15 @@ its own. We guessed that this independent third voice would keep the group conne
 
 ## What we found
 
-**The guess was wrong.** When the first two are always misheard together, the coordinator always
-hears them saying the same thing. Two matching voices out of three settle any majority vote. The
-third voice can never change the result, so the group stops hanging together, just as when all
-three shared their mistakes. Our measure reads exactly zero in both noise settings.
+**The guess was wrong.** When the first two are always misheard together, the third voice does
+not help. Our measure reads exactly zero in both noise settings, the same as when all three shared
+their mistakes.
+
+Afterwards we checked why. If the first two agree, they are misheard together and the vote follows
+them. If they disagree, the third decides, and it is misheard at the same rate. Either way the
+coordinator gets the vote wrong at the same rate, whatever the three actually said. That is the same
+as a coordinator who counts perfectly and then sometimes slips. A perfect majority vote already reads
+zero on our measure, so this one does too.
 
 **On the way there, it fades steadily.** With a little noise, the measure goes from 0.027 with no
 shared mistakes to 0.020, 0.013 and 0.007 as more mistakes are shared, then to zero.
@@ -29,12 +34,13 @@ a sudden drop, not a slide.
 
 ## Why it matters
 
-For a group that decides by majority, it is not enough for one channel to stay independent. Two
-channels sharing a fault is already enough to let one source settle every decision.
+For a group that decides by majority, it is not enough for one channel to stay independent. When
+two channels share a fault, the mistakes stop depending on what anyone said, and the group stops
+hanging together.
 
 ## Limits
 
 Tiny computer models with three members, two noise levels and five levels of sharing. The check on
-very small shares was done after the fact and was not part of the written predictions.
+very small shares and the explanation of why were both worked out after the fact and were not part of the written predictions.
 
-*Study: [`org_frontier/studies/quorum_pair_errors/`](../../org_frontier/studies/quorum_pair_errors/). Numbers come from `results/run_output.txt` and `results/posthoc_output.txt` there.*
+*Study: [`org_frontier/studies/quorum_pair_errors/`](../../org_frontier/studies/quorum_pair_errors/). Numbers come from `results/run_output.txt`, `results/posthoc_output.txt` and `results/mechanism_output.txt` there.*

@@ -1,0 +1,2 @@
+mechanism majority eta=0.1 rho=1 max|P - (eta + (1-2eta) maj)| = 0.0e+00
+mechanism majority eta=0.2 rho=1 max|P - (eta + (1-2eta) maj)| = 1.1e-16

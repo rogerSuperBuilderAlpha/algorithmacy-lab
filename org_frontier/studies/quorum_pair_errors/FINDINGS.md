@@ -38,16 +38,22 @@ The prediction (H1–H5 hold) failed on H1 and H3.
 
 ## Reading
 
-When P1 and P2 are always read the same, a two-of-three vote over (P1, P2, P3) equals that shared
-reading: P3 can never change the outcome. So the hub loses its integration as soon as two readings
-fully share their errors, not only when all three do (compare #1361). The independent third reading
-does not rescue it.
+**Post hoc, not pre-registered** (`mechanism.py`, `results/mechanism_output.txt`): at ρ = 1 the
+majority hub's update is exactly a clean 2-of-3 majority followed by an independent slip with
+probability η: P(S′ = 1 | x) = η + (1 − 2η)·maj(x) for all 16 states (max deviation 0 at η = 0.1,
+1.1e-16 at η = 0.2). If P1 and P2 agree, both readings flip together and the vote follows them;
+if they disagree, P3 decides and flips with the same probability η. Either way the chance of a
+wrong vote is η no matter what the parties actually did. So the noise carries no information about
+the inputs. It is the same as noise on S's output. A clean 2-of-3 majority reads Φ = 0 (the C1b
+gate), and so does this one. That is why fully pair-shared errors already return the hub to zero,
+as fully shared errors do (#1361, `quorum_correlated_noise`). The independent third reading does
+not rescue it.
 
 For OR and AND the full group survives only under perfectly independent errors.
 
 **Post hoc, not pre-registered** (`posthoc.py`, `results/posthoc_output.txt`): at η = 0.1, OR at
 ρ = 0.001, 0.01 and 0.1 gives whole Φ 0.618258, 0.618877 and 0.625059, core {S,P1,P2}. The drop
-from 1.854569 is a jump at ρ = 0, not a steep slope. Even a trace of pair-shared error breaks the
+from 1.854569 is a jump at ρ = 0, not a steep slope. Probably even a trace of pair-shared error breaks the
 three-way symmetry that the full-group reading depends on. In the all-shared case (#1361), where the
 symmetry is kept, OR's Φ rises instead.
 
@@ -63,4 +69,5 @@ Three parties, unit weights, two noise levels, five sharing levels. Toy models, 
 ```
 python -m org_frontier.studies.quorum_pair_errors.run        # ~1 min
 python -m org_frontier.studies.quorum_pair_errors.posthoc    # ~6 s
+python -m org_frontier.studies.quorum_pair_errors.mechanism  # ~2 s
 ```
