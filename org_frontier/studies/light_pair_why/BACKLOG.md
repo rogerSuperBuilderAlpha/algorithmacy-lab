@@ -4,3 +4,4 @@
    the majority hub, compared at a fixed state.
 2. Explain why pair-only sharing in the majority hub gives the same Φ as all-party sharing (#1361).
 3. η = 0.1.
+
