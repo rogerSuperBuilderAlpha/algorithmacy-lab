@@ -333,6 +333,7 @@ Multi-experiment batteries on one theme.
 - **[Continuous-time grain/schedule invariance (agenda #12)](org_frontier/studies/continuous_time_invariance/README.md)** — softens #112’s discrete wipeout but does **not** restore a
 - **[Coordination lattice (#50)](org_frontier/studies/coordination_lattice/README.md)** — (dyadic Φ = 0); ⊤ = `pool` (Φ = n(n−1); tied with `and_ring` at n=3)
 - **[Coordination-logic atlas](org_frontier/studies/coordination_logic_atlas/README.md)** — Fifty coordination forms, classified by exact IIT-4.0 Φ. Thirty-six verdicts matched the
+- **[IIT 3.0 versus IIT 4.0 on the verdict (O05)](org_frontier/studies/iit3_vs_iit4_verdict/README.md)** — 240/256 strict-mediation forms get the same verdict; all 24 IIT-4.0-triadic forms are IIT-3.0-triadic; the 16 splits are 3.0-triadic only (`VERSION_ROBUST_MOSTLY`)
 - **[The core-membership law](org_frontier/studies/core_membership_law/README.md)** — A pre-registered confirmatory run of the two-condition account of major-complex membership. The
 - **[Correlated output noise (agenda #5)](org_frontier/studies/correlated_output_noise/README.md)** — (a shared-coin SBS TPM that is not conditionally independent) does
 - **[Correlated party duty cycles (agenda V3 #16)](org_frontier/studies/correlated_party_duty/README.md)** — two parties (each δ≈0.5, never jointly observed) does **not** soften

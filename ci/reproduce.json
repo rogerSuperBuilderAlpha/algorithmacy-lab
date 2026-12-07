@@ -7377,6 +7377,19 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "iit3-vs-iit4-verdict",
+      "cmd": "python org_frontier/studies/iit3_vs_iit4_verdict/analyze.py",
+      "expect": [
+        "H0 4.0 recompute matches committed population.csv: True  (4.0 triadic 24/256)",
+        "IIT 3.0 triadic: 40/256",
+        "agreement 240/256 = 0.9375   H1 (>= 0.90): SUPPORTED",
+        "4.0-only triadic forms: 0   H2 (all disagreements are 3.0-only): SUPPORTED",
+        "verdict: VERSION_ROBUST_MOSTLY"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/iit3_vs_iit4_verdict/FINDINGS.md"
     }
   ]
 }
