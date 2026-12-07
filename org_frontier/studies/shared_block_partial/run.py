@@ -1,6 +1,7 @@
 """shared_block_partial: 3-of-5 hub, a block of k readings shares errors with mixture weight rho.
 
-python -m org_frontier.studies.shared_block_partial.run            # print (CI)
+python -m org_frontier.studies.shared_block_partial.run            # full grid (~16 min)
+python -m org_frontier.studies.shared_block_partial.run --quick    # CI: k = 3, eta = 0.2 only (added after the scored run)
 python -m org_frontier.studies.shared_block_partial.run --write    # also save results/results.json
 Hypotheses fixed in hypotheses.md (commit d6a1f9dd) before this file existed.
 """
@@ -54,6 +55,7 @@ def block_tpm(table, k, eta, rho):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--write", action="store_true")
+    ap.add_argument("--quick", action="store_true", help="CI subset: k = 3, eta = 0.2, no scoring")
     a = ap.parse_args()
     if not gate_c1():
         raise SystemExit("C1 FAILED")
@@ -61,8 +63,8 @@ def main():
     labels = labels_for(N)
     table = table_of((1,) * N, Q)
     rows = []
-    for k in BLOCKS:
-        for eta in ETAS:
+    for k in ((3,) if a.quick else BLOCKS):
+        for eta in ((0.2,) if a.quick else ETAS):
             for rho in RHOS:
                 tpm = block_tpm(table, k, eta, rho)
                 if rho == 0.0:
@@ -71,10 +73,12 @@ def main():
                 rows.append(dict(k=k, eta=eta, rho=rho, whole_phi=phi))
                 print(f"k={k} eta={eta:.1f} rho={rho:.2f} whole={phi:.6f}", flush=True)
     g = {(r["k"], r["eta"], r["rho"]): r["whole_phi"] for r in rows}
-    c2 = all(abs(g[(k, 0.2, rho)] - v) < 5e-7 for (rho, k), v in REF.items())
+    c2 = all(abs(g[(k, 0.2, rho)] - v) < 5e-7 for (rho, k), v in REF.items() if (k, 0.2, rho) in g)
     print(f"C2 matches five_six_node_quorum_ties and #1366: {'PASS' if c2 else 'FAIL'}")
     if not c2:
         raise SystemExit("C2 FAILED")
+    if a.quick:
+        return
     inner = RHOS[:-1]
     s = {
         "H1": all(g[(2, e, r)] > PHI_EPS for e in ETAS for r in inner),
