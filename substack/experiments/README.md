@@ -5,7 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
-| 2026-12-07 | [The flip is a change of cut](2026-12-07-the-flip-is-a-change-of-cut.md) | [`org_frontier/studies/or_sign_jump/`](../../org_frontier/studies/or_sign_jump/) |
+| 2026-12-07 | [Where the score flips sign](2026-12-07-the-flip-is-a-change-of-cut.md) | [`org_frontier/studies/or_sign_jump/`](../../org_frontier/studies/or_sign_jump/) |
 | 2026-11-23 | [A little noise makes a majority vote hang together, but never as a whole group](2026-11-23-noisy-majorities.md) | [`org_frontier/studies/quorum_noise_sweep/`](../../org_frontier/studies/quorum_noise_sweep/) |
 
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.

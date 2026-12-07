@@ -23,15 +23,16 @@ All-off state, after 20 bisection steps (bracket width below 5e-8):
   value is the real minimum of PyPhi's own key, not a missed cut.
 - **H4 REFUTED.** (n + 1)·η* is 1.2272, 1.4320 and 1.6042. It is not constant.
 
-## What this means
+## What this means (corrected after #1383)
 
-The jump comes from PyPhi picking a different cut, not from any single cut's value jumping. The
-"hub alone" cut's normalized φ crosses zero at η*. Because the ranking uses normalized φ, that cut
-then beats the every-node-apart cut, and the reported Φ becomes its negative raw φ. The whole Φ is
-therefore discontinuous at η*, and the sign flip is a property of the score as implemented (min over
-cuts with negative values allowed). It is not a separate effect of the group.
+The first version of this section said the jump came from PyPhi choosing a different cut, while
+each cut's own value stayed smooth. **That was wrong.** `cut_crossing_trace` (#1383) traced both
+cuts. They have the same raw φ at every η tested, and that shared value itself jumps: for OR3, from
+0.295737 at η = 0.355 to −0.181471 at η = 0.360. The change of reported cut is a side effect of the
+sign. When the raw φ values are equal, PyPhi's key (lowest normalized φ) picks the cut with the
+largest normalizer while φ is positive, and the one with the smallest normalizer once φ is negative.
+What makes the shared value jump has not been tested yet.
 
 ## Limits
 
-All-off state only; n ≤ 4. We did not check that each cut's own φ is continuous across η* (inferred
-from the size of the drop, not shown). A closed form for η* was not found.
+All-off state only; n ≤ 4. A closed form for η* was not found.
