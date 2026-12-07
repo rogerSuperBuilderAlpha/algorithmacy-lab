@@ -7377,6 +7377,17 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "dec7-platform-competency-triad",
+      "cmd": "python -m org_frontier.studies.platform_competency_triad.run",
+      "expect": [
+        "   S+I AND: phi=1.155438 state=[1, 1, 1] p_alone=False cut=3 parts: {A,P,C} / [[0 0 0] / [1 0 1] / [1 1 0]]",
+        " S+I+K XOR: phi=0.618190 state=[0, 1, 1] p_alone=False cut=3 parts: {A,P,C} / [[0 0 0] / [1 0 1] / [1 1 0]]",
+        "H4: REFUTED"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/platform_competency_triad/FINDINGS.md"
     }
   ]
 }
