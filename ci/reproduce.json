@@ -7377,6 +7377,27 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "shared-error-core-ties",
+      "cmd": "python -m org_frontier.studies.shared_error_core_ties.run",
+      "expect": [
+        "C1 instrument gate: PASS",
+        "weighted-2  eta=0.1 top=1.800000 C2=PASS ties=['S+P3', 'S+P4'] S+P3+P4=1.747732",
+        "weighted-2  eta=0.2 top=1.600000 C2=PASS ties=['S+P3', 'S+P4'] S+P3+P4=1.455386",
+        "weighted-5  eta=0.1 top=1.800000 C2=PASS ties=['S+P3', 'S+P4'] S+P3+P4=1.747732",
+        "weighted-5  eta=0.2 top=1.600000 C2=PASS ties=['S+P3', 'S+P4'] S+P3+P4=1.455386",
+        "OR          eta=0.1 top=1.620000 C2=PASS ties=['S+P1', 'S+P2']",
+        "OR          eta=0.2 top=1.280000 C2=PASS ties=['S+P1', 'S+P2']",
+        "AND         eta=0.1 top=1.620000 C2=PASS ties=['S+P1', 'S+P2']",
+        "AND         eta=0.2 top=1.280000 C2=PASS ties=['S+P1', 'S+P2']",
+        "C2 top phi matches #1361/#1364: PASS",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/shared_error_core_ties/FINDINGS.md"
     }
   ]
 }
