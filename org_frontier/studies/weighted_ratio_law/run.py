@@ -45,8 +45,10 @@ def main():
     for w, q, e in CASES:
         phi, pc, pe, cut = run_one(w, q, e)
         p = predicted(w, q, e)
-        m = re.match(r"2 parts: \{P(\d+),S", cut)
+        # Single-voter cuts print either as "{P2,SP1P3}" or as "{SP1P2,P3}" (correction, see FINDINGS).
+        m = re.match(r"2 parts: \{P(\d+),S", cut) or re.match(r"2 parts: \{S[P\d]*,P(\d+)\}", cut)
         light = bool(m) and w[int(m.group(1)) - 1] == 1
+        print(f"   single light-voter cut: {'yes' if light else 'no'}", flush=True)
         ok1, ok3 = abs(phi - p) <= 1e-9, abs(phi - pc) <= 1e-12
         h1 &= ok1
         h2 &= light

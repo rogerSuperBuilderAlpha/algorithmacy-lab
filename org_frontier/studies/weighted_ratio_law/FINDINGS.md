@@ -24,10 +24,12 @@ P1 is the heavy voter; P2–P4 have weight 1.
 - **H1 REFUTED.** 8 of 10 match within 1e-9. Both (2,1,1) quota-3 cases miss: the true Φ is about
   1.6 times the prediction.
 - **H2 REFUTED.** In the two (2,1,1) quota-3 cases the weakest cut is a three-part cut, not a single
-  voter. In the other eight it is a single light voter. (Scoring note: the scorer's pattern only
-  recognised cuts printed as `{P2,S…}`; it did not recognise the same kind of cut printed as
-  `{SP1P2,P3}`. On reading the output, those four cases are single light-voter cuts too. The verdict
-  does not depend on this, because the quota-3 cases fail on substance.)
+  voter. In the other eight it is a single light voter. (Scoring correction: the first scored run's H2 check only recognised single-voter cuts printed as
+  `{P2,S…}`, not the same kind of cut printed as `{SP1P2,P3}`. A later correction commit widened the
+  pattern and made the script print a per-case "single light-voter cut" line. The re-run gives the
+  same numbers and the same scores; it marks 8 cases yes and the two quota-3 cases no. The first
+  run's output is otherwise identical. The verdict never depended on this, because the quota-3
+  cases fail on substance.)
 - **H3 SUPPORTED.** In all ten, Φ is the cause-side φ.
 
 ## What this means
