@@ -1,0 +1,103 @@
+{
+  "phi_eps": 1e-09,
+  "rho_star": {
+    "0.2": 0.489795918367347,
+    "0.1": 0.3506493506493506
+  },
+  "hypotheses": {
+    "H1": "SUPPORTED",
+    "H2": "SUPPORTED",
+    "H3": "SUPPORTED",
+    "H4": "SUPPORTED"
+  },
+  "rows": [
+    {
+      "eta": 0.2,
+      "rho": 0.45,
+      "below": true,
+      "whole_phi": 0.00033831235687765857,
+      "effect_rep": 0.8781439999999999,
+      "effect_part_rep": 0.8744,
+      "pred_rep": 0.878144,
+      "pred_part": 0.8744000000000001,
+      "partition": "2 parts: {P1,SP2P3P4P5}"
+    },
+    {
+      "eta": 0.2,
+      "rho": 0.48,
+      "below": true,
+      "whole_phi": 8.314308362558824e-05,
+      "effect_rep": 0.8738816,
+      "effect_part_rep": 0.87296,
+      "pred_rep": 0.8738816,
+      "pred_part": 0.8729600000000001,
+      "partition": "2 parts: {P1,SP2P3P4P5}"
+    },
+    {
+      "eta": 0.2,
+      "rho": 0.5,
+      "below": false,
+      "whole_phi": -0.001384224581030486,
+      "effect_rep": 0.87104,
+      "effect_part_rep": 0.872,
+      "pred_rep": 0.87104,
+      "pred_part": 0.872,
+      "partition": "2 parts: {P1,SP2P3P4P5}"
+    },
+    {
+      "eta": 0.2,
+      "rho": 0.53,
+      "below": false,
+      "whole_phi": -0.0054449780850725545,
+      "effect_rep": 0.8667775999999999,
+      "effect_part_rep": 0.87056,
+      "pred_rep": 0.8667776,
+      "pred_part": 0.87056,
+      "partition": "2 parts: {P1,SP2P3P4P5}"
+    },
+    {
+      "eta": 0.1,
+      "rho": 0.31,
+      "below": true,
+      "whole_phi": 0.0002034417121267335,
+      "effect_rep": 0.9630936,
+      "effect_part_rep": 0.96084,
+      "pred_rep": 0.9630936,
+      "pred_part": 0.96084,
+      "partition": "2 parts: {P1,SP2P3P4P5}"
+    },
+    {
+      "eta": 0.1,
+      "rho": 0.34,
+      "below": true,
+      "whole_phi": 5.325181764578135e-05,
+      "effect_rep": 0.9603504,
+      "effect_part_rep": 0.95976,
+      "pred_rep": 0.9603503999999999,
+      "pred_part": 0.95976,
+      "partition": "2 parts: {P1,SP2P3P4P5}"
+    },
+    {
+      "eta": 0.1,
+      "rho": 0.36,
+      "below": false,
+      "whole_phi": -0.000747690939493819,
+      "effect_rep": 0.9585216,
+      "effect_part_rep": 0.95904,
+      "pred_rep": 0.9585216,
+      "pred_part": 0.95904,
+      "partition": "2 parts: {P1,SP2P3P4P5}"
+    },
+    {
+      "eta": 0.1,
+      "rho": 0.39,
+      "below": false,
+      "whole_phi": -0.00314379694742647,
+      "effect_rep": 0.9557784,
+      "effect_part_rep": 0.95796,
+      "pred_rep": 0.9557784,
+      "pred_part": 0.9579599999999999,
+      "partition": "2 parts: {P1,SP2P3P4P5}"
+    }
+  ]
+}
