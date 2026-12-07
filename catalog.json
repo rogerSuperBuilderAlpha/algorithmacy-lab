@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10663,6 +10663,17 @@
     "python org_frontier/studies/two_triad_shared_member/analyze_shared_member.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "vote_ratio_test",
+   "title": "vote_ratio_test",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The conjecture, predictions and hypotheses were committed first",
+   "path": "org_frontier/studies/vote_ratio_test",
+   "reproduce": [
+    "python -m org_frontier.studies.vote_ratio_test.run"
+   ],
+   "runtime": "slow"
   },
   {
    "kind": "study",
