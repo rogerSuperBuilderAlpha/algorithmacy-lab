@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -10652,6 +10652,17 @@
     "python org_frontier/studies/topology_aware_imputer/analyze_imputer.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "two_of_n_flip",
+   "title": "two_of_n_flip",
+   "finding": "Exact IIT 4.0, PyPhi pin `b78d0e342`. Hypotheses were committed first (`6bce6c10`). Results:",
+   "path": "org_frontier/studies/two_of_n_flip",
+   "reproduce": [
+    "python -m org_frontier.studies.two_of_n_flip.run"
+   ],
+   "runtime": "slow"
   },
   {
    "kind": "study",
