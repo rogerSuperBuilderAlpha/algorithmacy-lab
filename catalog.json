@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 128,
+  "study": 129,
   "foundations": 9,
   "open": 15
  },
@@ -9790,6 +9790,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_phi_ladder",
+   "title": "Is the Φ–richness link a ladder, or only the triadic/dyadic split?",
+   "finding": "triadic/dyadic split and nothing more. Among triadic forms, a higher Φ does not go with more",
+   "path": "org_frontier/studies/ergodic_phi_ladder",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_phi_ladder/study.py --ci"
    ],
    "runtime": "fast"
   },
