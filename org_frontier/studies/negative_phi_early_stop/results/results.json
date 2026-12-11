@@ -1,0 +1,121 @@
+{
+  "hypotheses": {
+    "H1": "SUPPORTED",
+    "H2": "REFUTED",
+    "H3": "SUPPORTED"
+  },
+  "rows": [
+    {
+      "eta": 0.1,
+      "rho": 0.0,
+      "phi_s": 0.0017702875158729107,
+      "reported": "2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]",
+      "reported_pos": 8,
+      "reported_nphi": 0.00035405750317458215,
+      "first_nonpositive_pos": null,
+      "n_partitions": 7896,
+      "full_min_nphi": 0.00035405750317458215,
+      "full_min_phi": 0.0017702875158729107,
+      "full_min_pos": 8,
+      "full_min": "2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]"
+    },
+    {
+      "eta": 0.1,
+      "rho": 0.5,
+      "phi_s": -0.011893525282682935,
+      "reported": "2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]",
+      "reported_pos": 8,
+      "reported_nphi": -0.002378705056536587,
+      "first_nonpositive_pos": 8,
+      "n_partitions": 7896,
+      "full_min_nphi": -0.002378705056536587,
+      "full_min_phi": -0.011893525282682935,
+      "full_min_pos": 8,
+      "full_min": "2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]"
+    },
+    {
+      "eta": 0.1,
+      "rho": 0.75,
+      "phi_s": -0.03156414226169211,
+      "reported": "2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]",
+      "reported_pos": 8,
+      "reported_nphi": -0.006312828452338422,
+      "first_nonpositive_pos": 8,
+      "n_partitions": 7896,
+      "full_min_nphi": -0.006312828452338422,
+      "full_min_phi": -0.03156414226169211,
+      "full_min_pos": 8,
+      "full_min": "2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]"
+    },
+    {
+      "eta": 0.1,
+      "rho": 1.0,
+      "phi_s": -0.05092517552973053,
+      "reported": "2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]",
+      "reported_pos": 8,
+      "reported_nphi": -0.010185035105946108,
+      "first_nonpositive_pos": 8,
+      "n_partitions": 7896,
+      "full_min_nphi": -0.010185035105946108,
+      "full_min_phi": -0.05092517552973053,
+      "full_min_pos": 8,
+      "full_min": "2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]"
+    },
+    {
+      "eta": 0.2,
+      "rho": 0.0,
+      "phi_s": 0.004260017707949416,
+      "reported": "2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]",
+      "reported_pos": 8,
+      "reported_nphi": 0.0008520035415898832,
+      "first_nonpositive_pos": null,
+      "n_partitions": 7896,
+      "full_min_nphi": 0.0008520035415898832,
+      "full_min_phi": 0.004260017707949416,
+      "full_min_pos": 8,
+      "full_min": "2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]"
+    },
+    {
+      "eta": 0.2,
+      "rho": 0.5,
+      "phi_s": -0.001384224581030486,
+      "reported": "2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]",
+      "reported_pos": 8,
+      "reported_nphi": -0.0002768449162060972,
+      "first_nonpositive_pos": 8,
+      "n_partitions": 7896,
+      "full_min_nphi": -0.0002768449162060972,
+      "full_min_phi": -0.001384224581030486,
+      "full_min_pos": 8,
+      "full_min": "2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]"
+    },
+    {
+      "eta": 0.2,
+      "rho": 0.75,
+      "phi_s": -0.03480968243233806,
+      "reported": "2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]",
+      "reported_pos": 8,
+      "reported_nphi": -0.006961936486467613,
+      "first_nonpositive_pos": 8,
+      "n_partitions": 7896,
+      "full_min_nphi": -0.006961936486467613,
+      "full_min_phi": -0.03480968243233806,
+      "full_min_pos": 8,
+      "full_min": "2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]"
+    },
+    {
+      "eta": 0.2,
+      "rho": 1.0,
+      "phi_s": -0.0672514118307797,
+      "reported": "2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]",
+      "reported_pos": 8,
+      "reported_nphi": -0.013450282366155942,
+      "first_nonpositive_pos": 8,
+      "n_partitions": 7896,
+      "full_min_nphi": -0.013450282366155942,
+      "full_min_phi": -0.0672514118307797,
+      "full_min_pos": 8,
+      "full_min": "2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]"
+    }
+  ]
+}
