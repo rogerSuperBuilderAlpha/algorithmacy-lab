@@ -2,7 +2,7 @@
 
 This directory is a machine-checked model of the logical framework of Wittgenstein's *Tractatus Logico-Philosophicus*. Objects, atomic facts, worlds, pictures, names, truth-functions, the N-operator, probability, and the number series are Lean definitions. The claims about them are theorems. The project has no `sorry`, no `admit`, and no `axiom` declarations.
 
-The numbering follows the Ogden/Ramsey translation (1922). The development does not transcribe that text. It builds the notions the numbering groups together, and it proves the structural claims those groups make: independence of atomic facts, bipolar sense, functional completeness of joint negation, probability as a ratio of truth-grounds, numbers as exponents of an operation, and the boundary between what has bipolar sense and what does not.
+The numbering follows the Ogden/Ramsey translation (1922). The development does not transcribe that text. It builds the notions the numbering groups together, and it proves the structural claims those groups make: independence of atomic facts, bipolar sense, functional completeness of joint negation, probability as a ratio of truth-grounds, numbers as exponents of an operation, and the three-way boundary among significant, senseless, and nonsensical signs.
 
 `lake build` from this directory is the check. The toolchain is Lean 4.36.0.
 
@@ -15,7 +15,7 @@ The numbering follows the Ogden/Ramsey translation (1922). The development does 
 | `Tractatus/Truth.lean` | Valuations, truth-functions, N-expressions, entailment, truth-ground counts |
 | `Tractatus/Language.lean` | Names, propositional signs, thoughts |
 | `Tractatus/Number.lean` | Iteration of an operation and the exponent laws |
-| `Tractatus/Limits.lean` | Sayability, natural law, questions, the ladder, silence |
+| `Tractatus/Limits.lean` | Sayability, candidate signs, the trichotomy, the ladder, silence |
 | `Tractatus/Model.lean` | A three-object, two-fact model, plus `#guard` checks |
 | `Tractatus/AxiomAudit.lean` | `#print axioms` on the theorems named below |
 
@@ -35,11 +35,15 @@ Wittgenstein's `N` is joint negation of a finite list of propositions, represent
 
 `iterate Ω k x` applies `Ω` exactly `k` times. The successor, the sum of exponents, and the product of exponents are theorems about iteration. Iterating `Nat.succ` from `0` returns the exponent, which is how the ordinary numerals sit inside the series.
 
-Sayability is bipolarity. The object language can say a proposition when the proposition divides the valuations into a non-empty set where it is true and a non-empty set where it is false. A tautology, including excluded middle built from `N`, does not divide them. The proof that excluded middle is a tautology, and that no elementary proposition is that tautology, is a metalanguage fact. The ladder is that separation.
+Sayability, for a proposition, is bipolarity. The object language says a proposition when that proposition is true at some valuation and false at another (4.464). A tautology and a contradiction do not divide the valuations. They are senseless. Wittgenstein's word for that status is *sinnlos* (4.461). They remain inside the symbolism, because each is the value of an N-expression. Proposition 4.4611 says that this membership keeps them from being nonsensical.
+
+A candidate sign is either an N-expression or a sign that denotes no proposition. `CandidateSign.expr e` denotes `some (eval e)`. `CandidateSign.elucidation` tries to say, inside the object language, what only shows itself: logical form, or that a sign is a tautology. `CandidateSign.illFormed` is a sign that is not a truth-function. Both denote `none`. The predicates `sinnvoll`, `sinnlos`, and `unsinnig` classify every candidate sign. `tractarian_trichotomy` proves that the three are exhaustive and pairwise disjoint.
+
+`tautology_is_sinnlos_not_unsinnig` and `contradiction_is_sinnlos_not_unsinnig` are the 4.461 and 4.4611 results: excluded middle and its negation are senseless, they denote propositions, and each is `¬ unsinnig`. `excluded_middle_not_sayable` is the 4.461 result that this tautology is not sayable. `throw_away_the_ladder` is the 6.54 result. The elucidation is `unsinnig`, and it is both `¬ sinnlos` and `¬ sinnvoll`.
 
 ## The model
 
-`Tractatus/Model.lean` instantiates the ontology with objects `a`, `b`, `c` and atomic facts `ab` and `bc`. There are four worlds. A picture of `ab` is true in the world where `ab` obtains and `bc` does not, and false in the world where nothing obtains. The same two names, under two projections, express different senses. One elementary proposition has 2 truth-grounds out of 4. Their conjunction has 1. `Model.model_nonvacuous` records that this instance exists.
+`Tractatus/Model.lean` instantiates the ontology with objects `a`, `b`, `c` and atomic facts `ab` and `bc`. There are four worlds. A picture of `ab` is true in the world where `ab` obtains and `bc` does not, and false in the world where nothing obtains. The same two names, under two projections, express different senses. One elementary proposition has 2 truth-grounds out of 4. Their conjunction has 1. In that language the elementary proposition is `sinnvoll`, excluded middle and its negation are `sinnlos`, and the elucidation and the ill-formed sign are `unsinnig`. `Model.model_three_classes` records the three classes. `Model.model_nonvacuous` records that this instance exists.
 
 ## Proposition cross-reference
 
@@ -57,7 +61,10 @@ Sayability is bipolarity. The object language can say a proposition when the pro
 | 3.25, 3.318 | `canonical_analysis`, `proposition_is_a_function` |
 | 4.2–4.28, 4.26 | `elem`, `number_of_truth_possibilities` |
 | 4.4–4.46 | `Proposition`, `tautology`, `contradiction`, `limiting_cases`, `senseless` |
-| 4.121–4.125, 4.461 | `entailment_is_internal`, `shown_not_said`, `senseless_not_significant` |
+| 4.121–4.125 | `entailment_is_internal`, `shown_not_said`, `elucidation_transcends` |
+| 4.461 | `senseless`, `excluded_middle_not_sayable`, `tautology_not_sayable` |
+| 4.4611 | `CandidateSign.expr`, `denote`, `tautology_is_sinnlos_not_unsinnig`, `contradiction_is_sinnlos_not_unsinnig` |
+| 4.464 | `significant`, `sinnvoll`, `atom_is_sinnvoll` |
 | 5, 5.1–5.12 | `entails`, `same_truth_conditions`, `entails_bounds_truth_grounds` |
 | 5.15–5.152 | `groundCount`, `conditional_certainty`, `elem_half`, `elementary_independence_two` |
 | 5.5–5.51, 6 | `NExpr`, `jointNeg`, `connectives_from_N`, `n_operator_complete`, `general_form` |
@@ -67,7 +74,7 @@ Sayability is bipolarity. The object language can say a proposition when the pro
 | 6.3 | `NaturalLaw`, `natural_law_is_not_logic`, `facts_are_contingent` |
 | 6.4–6.45 | `sayable_supervenes_on_facts`, `ethics_outside_the_facts`, `how_the_world_is` |
 | 6.5 | `Question`, `riddle_not_a_question` |
-| 6.54 | `elucidation_transcends`, `throw_away_the_ladder` |
+| 6.54 | `CandidateSign.elucidation`, `throw_away_the_ladder`, `tractarian_trichotomy`, `ill_formed_is_unsinnig` |
 | 7 | `Sayable`, `limits_of_speech`, `whereof_one_must_be_silent`, `speech_and_silence_partition` |
 
 ## Axioms
