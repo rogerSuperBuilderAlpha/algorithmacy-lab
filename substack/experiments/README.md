@@ -5,6 +5,57 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-07 | [Being in the core does not give a system more ways to settle down](2026-12-07-being-in-the-core-does-not-mean-more-ways-to-settle.md) | [`org_frontier/studies/ergodic_core_components/`](../../org_frontier/studies/ergodic_core_components/) |
+| 2026-12-07 | [When everyone is misread the same way, the majority vote falls apart again](2026-12-07-shared-mistakes-cancel-out.md) | [`org_frontier/studies/quorum_correlated_errors/`](../../org_frontier/studies/quorum_correlated_errors/) |
+| 2026-12-07 | [Widen the sample and the link appears: more bound-together setups have more ways to settle](2026-12-07-the-null-was-the-narrow-sample.md) | [`org_frontier/studies/ergodic_richness_full_family/`](../../org_frontier/studies/ergodic_richness_full_family/) |
+| 2026-12-07 | [We wrote our hunch down and tested it on new setups. Most of it failed.](2026-12-07-the-follow-up-test-mostly-failed.md) | [`org_frontier/studies/ergodic_complex_presence/`](../../org_frontier/studies/ergodic_complex_presence/) |
+| 2026-12-07 | [Two people making the same mistake is enough to break a majority vote](2026-12-07-two-shared-mistakes-are-enough.md) | [`org_frontier/studies/quorum_pair_errors/`](../../org_frontier/studies/quorum_pair_errors/) |
+| 2026-12-07 | [When the computer picked one partner, either would have done](2026-12-07-either-partner-will-do.md) | [`org_frontier/studies/shared_error_core_ties/`](../../org_frontier/studies/shared_error_core_ties/) |
+| 2026-12-07 | [With five voters, two shared mistakes are already too many](2026-12-07-five-voters-break-sooner.md) | [`org_frontier/studies/quorum_shared_block/`](../../org_frontier/studies/quorum_shared_block/) |
+| 2026-12-07 | [Shared mistakes wear a group down gradually, until they push the score below zero](2026-12-07-sharing-mistakes-slowly.md) | [`org_frontier/studies/shared_block_partial/`](../../org_frontier/studies/shared_block_partial/) |
+| 2026-12-07 | [Where the below-zero score came from](2026-12-07-where-the-negative-score-comes-from.md) | [`org_frontier/studies/negative_phi_anatomy/`](../../org_frontier/studies/negative_phi_anatomy/) |
+| 2026-12-07 | [We predicted where the score would flip sign, and it did](2026-12-07-we-predicted-where-it-flips.md) | [`org_frontier/studies/zero_crossing_prediction/`](../../org_frontier/studies/zero_crossing_prediction/) |
+| 2026-12-07 | [The sudden drop was the software breaking a tie](2026-12-07-the-drop-was-a-tie-break.md) | [`org_frontier/studies/pair_error_jump/`](../../org_frontier/studies/pair_error_jump/) |
+| 2026-12-07 | [When several answers tie, the score reports the biggest one](2026-12-07-the-score-picks-the-biggest-tie.md) | [`org_frontier/studies/symmetric_hub_near_ties/`](../../org_frontier/studies/symmetric_hub_near_ties/) |
+| 2026-12-07 | [The shortcut found the right answer](2026-12-07-the-shortcut-found-the-right-answer.md) | [`org_frontier/studies/negative_phi_early_stop/`](../../org_frontier/studies/negative_phi_early_stop/) |
+| 2026-12-07 | [Majority votes have no hidden tie](2026-12-07-majority-votes-have-no-hidden-tie.md) | [`org_frontier/studies/threshold_hub_near_ties/`](../../org_frontier/studies/threshold_hub_near_ties/) |
+| 2026-12-07 | [A heavier voice removes the inflated score](2026-12-07-a-heavier-voice-breaks-the-tie.md) | [`org_frontier/studies/weighted_hub_tie_split/`](../../org_frontier/studies/weighted_hub_tie_split/) |
+| 2026-12-07 | [The tie pattern is a rule](2026-12-07-the-tie-pattern-is-a-rule.md) | [`org_frontier/studies/or_and_tie_law/`](../../org_frontier/studies/or_and_tie_law/) |
+| 2026-12-07 | [Shared mistakes can raise the score](2026-12-07-shared-mistakes-can-help.md) | [`org_frontier/studies/light_pair_errors/`](../../org_frontier/studies/light_pair_errors/) |
+| 2026-12-07 | [Who shares the mistakes matters](2026-12-07-who-shares-the-mistakes-matters.md) | [`org_frontier/studies/heavy_light_pair_errors/`](../../org_frontier/studies/heavy_light_pair_errors/) |
+| 2026-12-07 | [The heavy voice swallows the light one](2026-12-07-the-heavy-voice-swallows-the-light-one.md) | [`org_frontier/studies/heavy_light_limit/`](../../org_frontier/studies/heavy_light_limit/) |
+| 2026-12-07 | [Bigger groups score higher, until the noise rises](2026-12-07-bigger-groups-win-until-noise-rises.md) | [`org_frontier/studies/or_size_crossing/`](../../org_frontier/studies/or_size_crossing/) |
+| 2026-12-07 | [The tie points follow a simple rule](2026-12-07-the-tie-points-follow-a-simple-rule.md) | [`org_frontier/studies/or_size_fraction/`](../../org_frontier/studies/or_size_fraction/) |
+| 2026-12-07 | [The score flips sign all at once](2026-12-07-the-score-flips-sign-all-at-once.md) | [`org_frontier/studies/or_state_switch/`](../../org_frontier/studies/or_state_switch/) |
+| 2026-12-07 | [Where the score flips sign](2026-12-07-the-flip-is-a-change-of-cut.md) | [`org_frontier/studies/or_sign_jump/`](../../org_frontier/studies/or_sign_jump/) |
+| 2026-12-07 | [We blamed the wrong thing](2026-12-07-we-blamed-the-wrong-thing.md) | [`org_frontier/studies/cut_crossing_trace/`](../../org_frontier/studies/cut_crossing_trace/) |
+| 2026-12-07 | [The score changed what it predicts](2026-12-07-the-score-changed-what-it-predicts.md) | [`org_frontier/studies/specified_state_flip/`](../../org_frontier/studies/specified_state_flip/) |
+| 2026-12-07 | [Two roads to a negative score](2026-12-07-two-roads-to-a-negative-score.md) | [`org_frontier/studies/majority_state_switch/`](../../org_frontier/studies/majority_state_switch/) |
+| 2026-12-07 | [A one-line rule for the flip](2026-12-07-a-one-line-rule-for-the-flip.md) | [`org_frontier/studies/flip_point_formula/`](../../org_frontier/studies/flip_point_formula/) |
+| 2026-12-07 | [Yes and no swap cleanly](2026-12-07-yes-and-no-swap-cleanly.md) | [`org_frontier/studies/and_mirror_flip/`](../../org_frontier/studies/and_mirror_flip/) |
+| 2026-12-07 | [The whole score in one line](2026-12-07-the-whole-score-in-one-line.md) | [`org_frontier/studies/or_phi_closed_form/`](../../org_frontier/studies/or_phi_closed_form/) |
+| 2026-12-07 | [In a vote, the weak link is one voter](2026-12-07-in-a-vote-the-weak-link-is-one-voter.md) | [`org_frontier/studies/majority_closed_form/`](../../org_frontier/studies/majority_closed_form/) |
+| 2026-12-07 | [The vote score has a formula too](2026-12-07-the-vote-score-has-a-formula-too.md) | [`org_frontier/studies/single_voter_cut/`](../../org_frontier/studies/single_voter_cut/) |
+| 2026-12-07 | [The vote formula holds up](2026-12-07-the-vote-formula-holds-up.md) | [`org_frontier/studies/vote_ratio_test/`](../../org_frontier/studies/vote_ratio_test/) |
+| 2026-12-07 | [The vote formula breaks at high noise](2026-12-07-the-vote-formula-breaks-at-high-noise.md) | [`org_frontier/studies/ratio_law_high_noise/`](../../org_frontier/studies/ratio_law_high_noise/) |
+| 2026-12-07 | [Where "two of n" votes tip over](2026-12-07-where-two-of-n-votes-tip-over.md) | [`org_frontier/studies/two_of_n_flip/`](../../org_frontier/studies/two_of_n_flip/) |
+| 2026-12-07 | [One equation for the tipping point](2026-12-07-one-equation-for-the-tipping-point.md) | [`org_frontier/studies/switch_point_formula/`](../../org_frontier/studies/switch_point_formula/) |
+| 2026-12-07 | [The score below zero has a formula too](2026-12-07-the-score-below-zero-has-a-formula-too.md) | [`org_frontier/studies/negative_phi_formula/`](../../org_frontier/studies/negative_phi_formula/) |
+| 2026-12-07 | [Weighted votes tip the same way](2026-12-07-weighted-votes-tip-the-same-way.md) | [`org_frontier/studies/weighted_switch_test/`](../../org_frontier/studies/weighted_switch_test/) |
+| 2026-12-07 | [The vote formula mostly survives weighting](2026-12-07-the-vote-formula-mostly-survives-weighting.md) | [`org_frontier/studies/naive_weighted_ratio_law/`](../../org_frontier/studies/naive_weighted_ratio_law/) |
+| 2026-12-07 | [When any helper will do](2026-12-07-when-any-helper-will-do.md) | [`org_frontier/studies/heavy_and_any_cut/`](../../org_frontier/studies/heavy_and_any_cut/) |
+| 2026-12-07 | [The busy moment mirrors the quiet one](2026-12-07-the-busy-moment-mirrors-the-quiet-one.md) | [`org_frontier/studies/all_on_mirror/`](../../org_frontier/studies/all_on_mirror/) |
+| 2026-12-07 | [Five votes break the formula](2026-12-07-five-votes-break-the-formula.md) | [`org_frontier/studies/naive_law_census/`](../../org_frontier/studies/naive_law_census/) |
+| 2026-12-07 | [A tie-safe score does not jump](2026-12-07-a-tie-safe-score-does-not-jump.md) | [`org_frontier/studies/tie_robust_phi/`](../../org_frontier/studies/tie_robust_phi/) |
+| 2026-12-07 | [Only the yes-or-no matters](2026-12-07-only-the-yes-or-no-matters.md) | [`org_frontier/studies/ergodic_phi_ladder/`](../../org_frontier/studies/ergodic_phi_ladder/) |
+| 2026-12-07 | [Two versions of the theory mostly agree on which setups bind three parties together](2026-12-07-two-versions-of-the-theory-mostly-agree.md) | [`org_frontier/studies/iit3_vs_iit4_verdict/`](../../org_frontier/studies/iit3_vs_iit4_verdict/) |
+| 2026-12-07 | [Two cliffs, not one](2026-12-07-two-cliffs-not-one.md) | [`org_frontier/studies/heavy_light_switch_bisect/`](../../org_frontier/studies/heavy_light_switch_bisect/) |
+| 2026-12-07 | [Shared mistakes erase integration in bigger groups too](2026-12-07-shared-mistakes-zero-bigger-groups-too.md) | [`org_frontier/studies/correlated_errors_n4/`](../../org_frontier/studies/correlated_errors_n4/) |
+| 2026-12-07 | [Not because the hub gets more predictable](2026-12-07-not-because-the-hub-is-more-predictable.md) | [`org_frontier/studies/light_pair_why/`](../../org_frontier/studies/light_pair_why/) |
+| 2026-12-07 | [Reading the verdict and stating your intent tie the worker in; keeping track only helps sometimes](2026-12-07-platform-competency-triad.md) | [`org_frontier/studies/platform_competency_triad/`](../../org_frontier/studies/platform_competency_triad/) |
+| 2026-12-07 | [Looking slower or zooming out never made the three hang together better](2026-12-07-slower-and-bigger-never-helps.md) | [`org_frontier/studies/platform_grain/`](../../org_frontier/studies/platform_grain/) |
+| 2026-12-07 | [What the middleman keeps to itself](2026-12-07-what-the-middleman-keeps-to-itself.md) | [`org_frontier/studies/opacity_hidden_state/`](../../org_frontier/studies/opacity_hidden_state/) |
+| 2026-12-07 | [We re-ran five of our main results with the settings changed. Four held; one number moved.](2026-12-07-the-headlines-mostly-hold.md) | [`org_frontier/studies/replication_audit/`](../../org_frontier/studies/replication_audit/) |
 | 2026-11-30 | [The two equal min-trio scores are exact matches](2026-11-30-the-two-equal-min-trio-scores-are-exact-matches.md) | [`org_frontier/studies/min_triad_exact_matches/`](../../org_frontier/studies/min_triad_exact_matches/) |
 | 2026-11-30 | [The core-to-whole ratio at five answers is thirteen](2026-11-30-the-core-ratio-at-five-answers-is-thirteen.md) | [`org_frontier/studies/median_ratio_k5/`](../../org_frontier/studies/median_ratio_k5/) |
 | 2026-11-30 | [Why two tight-network zeros score 0, and the other two do not](2026-11-30-why-two-tight-zeros-differ.md) | [`org_frontier/studies/why_two_tight_relay_zeros/`](../../org_frontier/studies/why_two_tight_relay_zeros/) |
