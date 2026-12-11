@@ -124,7 +124,10 @@ ergodic components, holding party count fixed?
 - *Why it matters.* Ties the lab's core-membership law to ergodic
   decomposability.
 - *Method.* Computational: corpus forms stratified by whether S is in the major
-  complex; compare attractor counts. **Computable now.**
+  complex; compare attractor counts. **Computable now. Status: run** —
+  `studies/ergodic_core_components/` → `NO_CORE_COMPONENT_LINK`
+  (n=3 gap 0.4434, n=4 gap 0.1172, both under δ_c = 0.5; within forms
+  that have a complex the n=3 gap is 0.0623).
 - *Support / falsify.* Support: S-in-core forms have more components. Falsify:
   no association after controlling for n and indegree.
 
