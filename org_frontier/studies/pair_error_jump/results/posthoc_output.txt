@@ -1,0 +1,6 @@
+posthoc eta=0.1 rho=0 phi_s=1.854569 normalized=0.206063 cut=4 parts: {S,P1,P2,P3}
+posthoc eta=0.1 rho=0.001 phi_s=0.618258 normalized=0.206086 cut=2 parts: {SP1P2,P3}
+posthoc eta=0.1 ratio phi_s(0)/phi_s(0.001) = 2.999667
+posthoc eta=0.2 rho=0 phi_s=1.041518 normalized=0.115724 cut=4 parts: {S,P1,P2,P3}
+posthoc eta=0.2 rho=0.001 phi_s=0.347260 normalized=0.115753 cut=2 parts: {SP1P2,P3}
+posthoc eta=0.2 ratio phi_s(0)/phi_s(0.001) = 2.999250

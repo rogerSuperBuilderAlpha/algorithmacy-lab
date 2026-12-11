@@ -1,0 +1,274 @@
+{
+  "hypotheses": {
+    "H1": "SUPPORTED",
+    "H2": "SUPPORTED",
+    "H3": "REFUTED",
+    "H4": "SUPPORTED"
+  },
+  "rows": [
+    {
+      "eta": 0.1,
+      "rho": 0.0,
+      "state": "0000",
+      "phi_s": 1.8545692346356781,
+      "cause_phi": 1.8545692346356781,
+      "effect_phi": 1.8545692346356761,
+      "side": "cause",
+      "partition": "4 parts: {S,P1,P2,P3}",
+      "ties": 1
+    },
+    {
+      "eta": 0.1,
+      "rho": 0.0,
+      "state": "1000",
+      "phi_s": 0.0008260520298636977,
+      "cause_phi": 0.0008260520298636977,
+      "effect_phi": 0.6181897448785585,
+      "side": "cause",
+      "partition": "2 parts: {P1,SP2P3}",
+      "ties": 3
+    },
+    {
+      "eta": 0.1,
+      "rho": 0.0,
+      "state": "0111",
+      "phi_s": 0.0057823642090458855,
+      "cause_phi": 0.6181897448785592,
+      "effect_phi": 0.0057823642090458855,
+      "side": "effect",
+      "partition": "2 parts: {P1,SP2P3}",
+      "ties": 3
+    },
+    {
+      "eta": 0.1,
+      "rho": 0.0,
+      "state": "1111",
+      "phi_s": 0.0008260520298636977,
+      "cause_phi": 0.0008260520298636977,
+      "effect_phi": 0.0057823642090458855,
+      "side": "cause",
+      "partition": "2 parts: {P1,SP2P3}",
+      "ties": 3
+    },
+    {
+      "eta": 0.1,
+      "rho": 0.001,
+      "state": "0000",
+      "phi_s": 0.6182584326279903,
+      "cause_phi": 0.6182584326279903,
+      "effect_phi": 0.6182584326279897,
+      "side": "cause",
+      "partition": "2 parts: {SP1P2,P3}",
+      "ties": 1
+    },
+    {
+      "eta": 0.1,
+      "rho": 0.001,
+      "state": "1000",
+      "phi_s": 0.0008241897026848973,
+      "cause_phi": 0.0008241897026848973,
+      "effect_phi": 0.6183752974181889,
+      "side": "cause",
+      "partition": "2 parts: {P1,SP2P3}",
+      "ties": 2
+    },
+    {
+      "eta": 0.1,
+      "rho": 0.001,
+      "state": "0111",
+      "phi_s": 0.005769327918794282,
+      "cause_phi": 0.6183752974181894,
+      "effect_phi": 0.005769327918794282,
+      "side": "effect",
+      "partition": "2 parts: {P1,SP2P3}",
+      "ties": 2
+    },
+    {
+      "eta": 0.1,
+      "rho": 0.001,
+      "state": "1111",
+      "phi_s": 0.0008241897026848973,
+      "cause_phi": 0.0008241897026848973,
+      "effect_phi": 0.005769327918794282,
+      "side": "cause",
+      "partition": "2 parts: {P1,SP2P3}",
+      "ties": 2
+    },
+    {
+      "eta": 0.1,
+      "rho": 0.25,
+      "state": "0000",
+      "phi_s": 0.635361682236297,
+      "cause_phi": 0.635361682236297,
+      "effect_phi": 0.6353616822362964,
+      "side": "cause",
+      "partition": "2 parts: {SP1P2,P3}",
+      "ties": 1
+    },
+    {
+      "eta": 0.1,
+      "rho": 0.25,
+      "state": "1000",
+      "phi_s": 0.000360990749854156,
+      "cause_phi": 0.000360990749854156,
+      "effect_phi": 0.6649783091031346,
+      "side": "cause",
+      "partition": "2 parts: {P1,SP2P3}",
+      "ties": 2
+    },
+    {
+      "eta": 0.1,
+      "rho": 0.25,
+      "state": "0111",
+      "phi_s": 0.002526935248979092,
+      "cause_phi": 0.6649783091031352,
+      "effect_phi": 0.002526935248979092,
+      "side": "effect",
+      "partition": "2 parts: {P1,SP2P3}",
+      "ties": 2
+    },
+    {
+      "eta": 0.1,
+      "rho": 0.25,
+      "state": "1111",
+      "phi_s": 0.000360990749854156,
+      "cause_phi": 0.000360990749854156,
+      "effect_phi": 0.002526935248979092,
+      "side": "cause",
+      "partition": "2 parts: {P1,SP2P3}",
+      "ties": 2
+    },
+    {
+      "eta": 0.2,
+      "rho": 0.0,
+      "state": "0000",
+      "phi_s": 1.041518446253014,
+      "cause_phi": 1.041518446253014,
+      "effect_phi": 1.0415184462530125,
+      "side": "cause",
+      "partition": "4 parts: {S,P1,P2,P3}",
+      "ties": 1
+    },
+    {
+      "eta": 0.2,
+      "rho": 0.0,
+      "state": "1000",
+      "phi_s": 0.0024882720590328716,
+      "cause_phi": 0.0024882720590328716,
+      "effect_phi": 0.34717281541767064,
+      "side": "cause",
+      "partition": "2 parts: {P1,SP2P3}",
+      "ties": 3
+    },
+    {
+      "eta": 0.2,
+      "rho": 0.0,
+      "state": "0111",
+      "phi_s": 0.017417904413230108,
+      "cause_phi": 0.3471728154176712,
+      "effect_phi": 0.017417904413230108,
+      "side": "effect",
+      "partition": "2 parts: {P1,SP2P3}",
+      "ties": 3
+    },
+    {
+      "eta": 0.2,
+      "rho": 0.0,
+      "state": "1111",
+      "phi_s": 0.0024882720590328716,
+      "cause_phi": 0.0024882720590328716,
+      "effect_phi": 0.017417904413230108,
+      "side": "cause",
+      "partition": "2 parts: {P1,SP2P3}",
+      "ties": 3
+    },
+    {
+      "eta": 0.2,
+      "rho": 0.001,
+      "state": "0000",
+      "phi_s": 0.3472596086215254,
+      "cause_phi": 0.3472596086215254,
+      "effect_phi": 0.3472596086215249,
+      "side": "cause",
+      "partition": "2 parts: {SP1P2,P3}",
+      "ties": 1
+    },
+    {
+      "eta": 0.2,
+      "rho": 0.001,
+      "state": "1000",
+      "phi_s": 0.0024815967212374565,
+      "cause_phi": 0.0024815967212374565,
+      "effect_phi": 0.3474442966679562,
+      "side": "cause",
+      "partition": "2 parts: {P1,SP2P3}",
+      "ties": 2
+    },
+    {
+      "eta": 0.2,
+      "rho": 0.001,
+      "state": "0111",
+      "phi_s": 0.0173711770486622,
+      "cause_phi": 0.34744429666795673,
+      "effect_phi": 0.0173711770486622,
+      "side": "effect",
+      "partition": "2 parts: {P1,SP2P3}",
+      "ties": 2
+    },
+    {
+      "eta": 0.2,
+      "rho": 0.001,
+      "state": "1111",
+      "phi_s": 0.0024815967212374565,
+      "cause_phi": 0.0024815967212374565,
+      "effect_phi": 0.0173711770486622,
+      "side": "cause",
+      "partition": "2 parts: {P1,SP2P3}",
+      "ties": 2
+    },
+    {
+      "eta": 0.2,
+      "rho": 0.25,
+      "state": "0000",
+      "phi_s": 0.36887111638127557,
+      "cause_phi": 0.36887111638127557,
+      "effect_phi": 0.3688711163812748,
+      "side": "cause",
+      "partition": "2 parts: {SP1P2,P3}",
+      "ties": 1
+    },
+    {
+      "eta": 0.2,
+      "rho": 0.25,
+      "state": "1000",
+      "phi_s": 0.0008260773250403817,
+      "cause_phi": 0.0008260773250403817,
+      "effect_phi": 0.41645090202145946,
+      "side": "cause",
+      "partition": "2 parts: {P1,SP2P3}",
+      "ties": 2
+    },
+    {
+      "eta": 0.2,
+      "rho": 0.25,
+      "state": "0111",
+      "phi_s": 0.005782541275282674,
+      "cause_phi": 0.41645090202146035,
+      "effect_phi": 0.005782541275282674,
+      "side": "effect",
+      "partition": "2 parts: {P1,SP2P3}",
+      "ties": 2
+    },
+    {
+      "eta": 0.2,
+      "rho": 0.25,
+      "state": "1111",
+      "phi_s": 0.0008260773250403817,
+      "cause_phi": 0.0008260773250403817,
+      "effect_phi": 0.005782541275282674,
+      "side": "cause",
+      "partition": "2 parts: {P1,SP2P3}",
+      "ties": 2
+    }
+  ]
+}
