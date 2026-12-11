@@ -1,0 +1,12 @@
+gate: memoryless triadic Φ=2.000000 core=WSC; sticky dyadic Φ=0.000000  PASS
+ci recompute: 30/30 rows match
+forms=3000 distinct_specs=2999 has_complex=2987 no_complex=13 s_in=1718 s_out_with_complex=1269 triadic=1701
+H1 attractors has=1.8393 none=1.1538 diff=0.6855 mw_p=nan
+H2 attractors S_in=1.8906 S_out=1.7699 diff=0.1207
+H3 rho_entropy=0.1259 p=0.0005
+H4 rho_count=0.1955 p=0.0005
+H1: REFUTED
+H2: SUPPORTED
+H3: REFUTED
+H4: REFUTED
+verdict: NO_PRESENCE_LINK
