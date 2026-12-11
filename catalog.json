@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 524,
-  "foundations": 10,
+  "foundations": 11,
   "open": 15
  },
  "rows": [
@@ -15143,6 +15143,17 @@
    "path": "foundations/learned_surrogate",
    "reproduce": [],
    "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "mind_and_world",
+   "title": "Mind and World, in Lean 4",
+   "finding": "A finite McDowellian framework compiles in Lean 4 with no stubs. Under bare nature, minimal empiricism is impossible, and passive actualization of conceptual capacities restores external rational constraint",
+   "path": "foundations/mind_and_world",
+   "reproduce": [
+    "python foundations/mind_and_world/check_surface.py"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "foundations",

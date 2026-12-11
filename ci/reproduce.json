@@ -12160,6 +12160,17 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "mind-and-world-lean-surface",
+      "cmd": "python foundations/mind_and_world/check_surface.py",
+      "expect": [
+        "Mind and World surface ok",
+        "no sorry",
+        "theorems present"
+      ],
+      "timeout": 60,
+      "source": "foundations/mind_and_world/FINDINGS.md"
     }
   ]
 }
