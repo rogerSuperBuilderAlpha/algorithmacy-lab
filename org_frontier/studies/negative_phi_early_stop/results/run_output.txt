@@ -1,0 +1,30 @@
+SYSTEM_PARTITION_TYPE = SET_UNI/BI
+eta=0.1 rho=0.00 phi_s=0.001770 reported_pos=8 first_nonpositive_pos=None reported_nphi=0.000354 full_min_nphi=0.000354 full_min_phi=0.001770 full_min_pos=8 of 7896
+   reported: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+   full-search min: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+eta=0.1 rho=0.50 phi_s=-0.011894 reported_pos=8 first_nonpositive_pos=8 reported_nphi=-0.002379 full_min_nphi=-0.002379 full_min_phi=-0.011894 full_min_pos=8 of 7896
+   reported: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+   full-search min: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+eta=0.1 rho=0.75 phi_s=-0.031564 reported_pos=8 first_nonpositive_pos=8 reported_nphi=-0.006313 full_min_nphi=-0.006313 full_min_phi=-0.031564 full_min_pos=8 of 7896
+   reported: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+   full-search min: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+eta=0.1 rho=1.00 phi_s=-0.050925 reported_pos=8 first_nonpositive_pos=8 reported_nphi=-0.010185 full_min_nphi=-0.010185 full_min_phi=-0.050925 full_min_pos=8 of 7896
+   reported: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+   full-search min: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+eta=0.2 rho=0.00 phi_s=0.004260 reported_pos=8 first_nonpositive_pos=None reported_nphi=0.000852 full_min_nphi=0.000852 full_min_phi=0.004260 full_min_pos=8 of 7896
+   reported: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+   full-search min: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+eta=0.2 rho=0.50 phi_s=-0.001384 reported_pos=8 first_nonpositive_pos=8 reported_nphi=-0.000277 full_min_nphi=-0.000277 full_min_phi=-0.001384 full_min_pos=8 of 7896
+   reported: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+   full-search min: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+eta=0.2 rho=0.75 phi_s=-0.034810 reported_pos=8 first_nonpositive_pos=8 reported_nphi=-0.006962 full_min_nphi=-0.006962 full_min_phi=-0.034810 full_min_pos=8 of 7896
+   reported: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+   full-search min: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+eta=0.2 rho=1.00 phi_s=-0.067251 reported_pos=8 first_nonpositive_pos=8 reported_nphi=-0.013450 full_min_nphi=-0.013450 full_min_phi=-0.067251 full_min_pos=8 of 7896
+   reported: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+   full-search min: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+C1 reported phi reproduces #1368: PASS
+C2 at rho = 0 the reported cut is the full-search minimum: PASS
+H1: SUPPORTED
+H2: REFUTED
+H3: SUPPORTED

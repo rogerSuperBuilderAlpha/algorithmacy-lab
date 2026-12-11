@@ -1,0 +1,49 @@
+eta=0.1 quota=1 state=0000 phi_s=1.854569 near_ties=7 ratio=3.000000 raw_min=0.618190 sia_ties=1
+   near-tie raw=0.618190 cut=2 parts: {P2,SP1P3} / [[0 0 0 0] / [0 0 0 0] / [1 1 0 1] / [0 0 0 0]]
+   near-tie raw=0.618190 cut=2 parts: {SP1P2,P3} / [[0 0 0 0] / [0 0 0 0] / [0 0 0 0] / [1 1 1 0]]
+   near-tie raw=0.618190 cut=2 parts: {P1,SP2P3} / [[0 0 0 0] / [1 0 1 1] / [0 0 0 0] / [0 0 0 0]]
+   near-tie raw=1.236379 cut=3 parts: {P1,P2,SP3} / [[0 0 0 0] / [1 0 1 1] / [1 1 0 1] / [0 0 0 0]]
+   near-tie raw=1.236379 cut=3 parts: {P1,SP2,P3} / [[0 0 0 0] / [1 0 1 1] / [0 0 0 0] / [1 1 1 0]]
+   near-tie raw=1.236379 cut=3 parts: {SP1,P2,P3} / [[0 0 0 0] / [0 0 0 0] / [1 1 0 1] / [1 1 1 0]]
+   near-tie raw=1.854569 cut=4 parts: {S,P1,P2,P3} / [[0 0 0 0] / [1 0 1 1] / [1 1 0 1] / [1 1 1 0]]
+eta=0.1 quota=2 state=0000 phi_s=0.017672 near_ties=2 ratio=1.000000 raw_min=0.017672 sia_ties=2
+   near-tie raw=0.017672 cut=2 parts: {P2,SP1P3} / [[0 0 0 0] / [0 0 0 0] / [1 1 0 1] / [0 0 0 0]]
+   near-tie raw=0.017672 cut=2 parts: {SP1P2,P3} / [[0 0 0 0] / [0 0 0 0] / [0 0 0 0] / [1 1 1 0]]
+eta=0.1 quota=3 state=1000 phi_s=0.017672 near_ties=2 ratio=1.000000 raw_min=0.017672 sia_ties=2
+   near-tie raw=0.017672 cut=2 parts: {P2,SP1P3} / [[0 0 0 0] / [0 0 0 0] / [1 1 0 1] / [0 0 0 0]]
+   near-tie raw=0.017672 cut=2 parts: {SP1P2,P3} / [[0 0 0 0] / [0 0 0 0] / [0 0 0 0] / [1 1 1 0]]
+eta=0.1 quota=4 state=1111 phi_s=1.854569 near_ties=7 ratio=3.000000 raw_min=0.618190 sia_ties=1
+   near-tie raw=1.236379 cut=3 parts: {P1,P2,SP3} / [[0 0 0 0] / [1 0 1 1] / [1 1 0 1] / [0 0 0 0]]
+   near-tie raw=1.236379 cut=3 parts: {P1,SP2,P3} / [[0 0 0 0] / [1 0 1 1] / [0 0 0 0] / [1 1 1 0]]
+   near-tie raw=1.236379 cut=3 parts: {SP1,P2,P3} / [[0 0 0 0] / [0 0 0 0] / [1 1 0 1] / [1 1 1 0]]
+   near-tie raw=1.854569 cut=4 parts: {S,P1,P2,P3} / [[0 0 0 0] / [1 0 1 1] / [1 1 0 1] / [1 1 1 0]]
+   near-tie raw=0.618190 cut=2 parts: {P1,SP2P3} / [[0 0 0 0] / [1 0 1 1] / [0 0 0 0] / [0 0 0 0]]
+   near-tie raw=0.618190 cut=2 parts: {P2,SP1P3} / [[0 0 0 0] / [0 0 0 0] / [1 1 0 1] / [0 0 0 0]]
+   near-tie raw=0.618190 cut=2 parts: {SP1P2,P3} / [[0 0 0 0] / [0 0 0 0] / [0 0 0 0] / [1 1 1 0]]
+eta=0.2 quota=1 state=0000 phi_s=1.041518 near_ties=7 ratio=3.000000 raw_min=0.347173 sia_ties=1
+   near-tie raw=0.347173 cut=2 parts: {P2,SP1P3} / [[0 0 0 0] / [0 0 0 0] / [1 1 0 1] / [0 0 0 0]]
+   near-tie raw=0.347173 cut=2 parts: {SP1P2,P3} / [[0 0 0 0] / [0 0 0 0] / [0 0 0 0] / [1 1 1 0]]
+   near-tie raw=0.694346 cut=3 parts: {P1,P2,SP3} / [[0 0 0 0] / [1 0 1 1] / [1 1 0 1] / [0 0 0 0]]
+   near-tie raw=0.694346 cut=3 parts: {P1,SP2,P3} / [[0 0 0 0] / [1 0 1 1] / [0 0 0 0] / [1 1 1 0]]
+   near-tie raw=0.694346 cut=3 parts: {SP1,P2,P3} / [[0 0 0 0] / [0 0 0 0] / [1 1 0 1] / [1 1 1 0]]
+   near-tie raw=1.041518 cut=4 parts: {S,P1,P2,P3} / [[0 0 0 0] / [1 0 1 1] / [1 1 0 1] / [1 1 1 0]]
+   near-tie raw=0.347173 cut=2 parts: {P1,SP2P3} / [[0 0 0 0] / [1 0 1 1] / [0 0 0 0] / [0 0 0 0]]
+eta=0.2 quota=2 state=0000 phi_s=0.023836 near_ties=2 ratio=1.000000 raw_min=0.023836 sia_ties=2
+   near-tie raw=0.023836 cut=2 parts: {P2,SP1P3} / [[0 0 0 0] / [0 0 0 0] / [1 1 0 1] / [0 0 0 0]]
+   near-tie raw=0.023836 cut=2 parts: {SP1P2,P3} / [[0 0 0 0] / [0 0 0 0] / [0 0 0 0] / [1 1 1 0]]
+eta=0.2 quota=3 state=1000 phi_s=0.023836 near_ties=2 ratio=1.000000 raw_min=0.023836 sia_ties=2
+   near-tie raw=0.023836 cut=2 parts: {P2,SP1P3} / [[0 0 0 0] / [0 0 0 0] / [1 1 0 1] / [0 0 0 0]]
+   near-tie raw=0.023836 cut=2 parts: {SP1P2,P3} / [[0 0 0 0] / [0 0 0 0] / [0 0 0 0] / [1 1 1 0]]
+eta=0.2 quota=4 state=1111 phi_s=1.041518 near_ties=7 ratio=3.000000 raw_min=0.347173 sia_ties=1
+   near-tie raw=1.041518 cut=4 parts: {S,P1,P2,P3} / [[0 0 0 0] / [1 0 1 1] / [1 1 0 1] / [1 1 1 0]]
+   near-tie raw=0.347173 cut=2 parts: {P1,SP2P3} / [[0 0 0 0] / [1 0 1 1] / [0 0 0 0] / [0 0 0 0]]
+   near-tie raw=0.347173 cut=2 parts: {P2,SP1P3} / [[0 0 0 0] / [0 0 0 0] / [1 1 0 1] / [0 0 0 0]]
+   near-tie raw=0.347173 cut=2 parts: {SP1P2,P3} / [[0 0 0 0] / [0 0 0 0] / [0 0 0 0] / [1 1 1 0]]
+   near-tie raw=0.694346 cut=3 parts: {P1,P2,SP3} / [[0 0 0 0] / [1 0 1 1] / [1 1 0 1] / [0 0 0 0]]
+   near-tie raw=0.694346 cut=3 parts: {P1,SP2,P3} / [[0 0 0 0] / [1 0 1 1] / [0 0 0 0] / [1 1 1 0]]
+   near-tie raw=0.694346 cut=3 parts: {SP1,P2,P3} / [[0 0 0 0] / [0 0 0 0] / [1 1 0 1] / [1 1 1 0]]
+C1 reported partition recomputes to reported phi: PASS
+C2 quotas 1 and 4 reproduce symmetric OR/AND with ratio 3: PASS
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED

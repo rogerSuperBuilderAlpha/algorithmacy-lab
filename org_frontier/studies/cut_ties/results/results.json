@@ -1,0 +1,241 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "phi_eps": 1e-09,
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED"
+ },
+ "systems": [
+  {
+   "wiring": "complete",
+   "op": "OR",
+   "shared": "OR",
+   "k": 3,
+   "n": 4,
+   "state": 0,
+   "n_partitions": 150,
+   "min_norm_phi": 1.0,
+   "n_at_min_norm": 150,
+   "n_distinct_norm": 1,
+   "max_raw_at_min_norm": 12.0,
+   "lowest_raw_phi": 3.0,
+   "lowest_raw_parts": [
+    "P1",
+    "AP2P3"
+   ],
+   "sia_phi": 12.0,
+   "sia_norm_phi": 1.0,
+   "sia_parts": [
+    "A",
+    "P1",
+    "P2",
+    "P3"
+   ]
+  },
+  {
+   "wiring": "complete",
+   "op": "OR",
+   "shared": "OR",
+   "k": 4,
+   "n": 5,
+   "state": 0,
+   "n_partitions": 1061,
+   "min_norm_phi": 1.0,
+   "n_at_min_norm": 1061,
+   "n_distinct_norm": 1,
+   "max_raw_at_min_norm": 20.0,
+   "lowest_raw_phi": 4.0,
+   "lowest_raw_parts": [
+    "P1",
+    "AP2P3P4"
+   ],
+   "sia_phi": 20.0,
+   "sia_norm_phi": 1.0,
+   "sia_parts": [
+    "A",
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+   ]
+  },
+  {
+   "wiring": "complete",
+   "op": "OR",
+   "shared": "OR",
+   "k": 5,
+   "n": 6,
+   "state": 0,
+   "n_partitions": 7896,
+   "min_norm_phi": 1.0,
+   "n_at_min_norm": 7896,
+   "n_distinct_norm": 1,
+   "max_raw_at_min_norm": 30.0,
+   "lowest_raw_phi": 5.0,
+   "lowest_raw_parts": [
+    "P1",
+    "AP2P3P4P5"
+   ],
+   "sia_phi": 30.0,
+   "sia_norm_phi": 1.0,
+   "sia_parts": [
+    "A",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5"
+   ]
+  },
+  {
+   "wiring": "complete",
+   "op": "AND",
+   "shared": "OR",
+   "k": 3,
+   "n": 4,
+   "state": 1,
+   "n_partitions": 150,
+   "min_norm_phi": 0.0642150259807986,
+   "n_at_min_norm": 1,
+   "n_distinct_norm": 20,
+   "max_raw_at_min_norm": 0.19264507794239583,
+   "lowest_raw_phi": 0.19264507794239583,
+   "lowest_raw_parts": [
+    "A",
+    "P1P2P3"
+   ],
+   "sia_phi": 0.19264507794239583,
+   "sia_norm_phi": 0.0642150259807986,
+   "sia_parts": [
+    "A",
+    "P1P2P3"
+   ]
+  },
+  {
+   "wiring": "complete",
+   "op": "AND",
+   "shared": "OR",
+   "k": 4,
+   "n": 5,
+   "state": 1,
+   "n_partitions": 1061,
+   "min_norm_phi": 0.023277351097870363,
+   "n_at_min_norm": 1,
+   "n_distinct_norm": 37,
+   "max_raw_at_min_norm": 0.09310940439148145,
+   "lowest_raw_phi": 0.09310940439148145,
+   "lowest_raw_parts": [
+    "A",
+    "P1P2P3P4"
+   ],
+   "sia_phi": 0.09310940439148145,
+   "sia_norm_phi": 0.023277351097870363,
+   "sia_parts": [
+    "A",
+    "P1P2P3P4"
+   ]
+  },
+  {
+   "wiring": "complete",
+   "op": "AND",
+   "shared": "OR",
+   "k": 5,
+   "n": 6,
+   "state": 1,
+   "n_partitions": 7896,
+   "min_norm_phi": 0.00916073792262495,
+   "n_at_min_norm": 1,
+   "n_distinct_norm": 72,
+   "max_raw_at_min_norm": 0.045803689613124754,
+   "lowest_raw_phi": 0.045803689613124754,
+   "lowest_raw_parts": [
+    "A",
+    "P1P2P3P4P5"
+   ],
+   "sia_phi": 0.045803689613124754,
+   "sia_norm_phi": 0.00916073792262495,
+   "sia_parts": [
+    "A",
+    "P1P2P3P4P5"
+   ]
+  },
+  {
+   "wiring": "ring",
+   "op": "AND",
+   "shared": "AND",
+   "k": 3,
+   "n": 4,
+   "state": 1,
+   "n_partitions": 150,
+   "min_norm_phi": 0.625,
+   "n_at_min_norm": 6,
+   "n_distinct_norm": 13,
+   "max_raw_at_min_norm": 5.0,
+   "lowest_raw_phi": 2.0,
+   "lowest_raw_parts": [
+    "P1",
+    "AP2P3"
+   ],
+   "sia_phi": 5.0,
+   "sia_norm_phi": 0.625,
+   "sia_parts": [
+    "AP3",
+    "P1",
+    "P2"
+   ]
+  },
+  {
+   "wiring": "ring",
+   "op": "AND",
+   "shared": "AND",
+   "k": 4,
+   "n": 5,
+   "state": 1,
+   "n_partitions": 1061,
+   "min_norm_phi": 0.4545454545454546,
+   "n_at_min_norm": 8,
+   "n_distinct_norm": 33,
+   "max_raw_at_min_norm": 5.0,
+   "lowest_raw_phi": 2.0,
+   "lowest_raw_parts": [
+    "P1",
+    "AP2P3P4"
+   ],
+   "sia_phi": 5.0,
+   "sia_norm_phi": 0.4545454545454546,
+   "sia_parts": [
+    "AP3P4",
+    "P1",
+    "P2"
+   ]
+  },
+  {
+   "wiring": "ring",
+   "op": "AND",
+   "shared": "AND",
+   "k": 5,
+   "n": 6,
+   "state": 1,
+   "n_partitions": 7896,
+   "min_norm_phi": 0.3529411764705882,
+   "n_at_min_norm": 5,
+   "n_distinct_norm": 74,
+   "max_raw_at_min_norm": 6.0,
+   "lowest_raw_phi": 2.0,
+   "lowest_raw_parts": [
+    "P1",
+    "AP2P3P4P5"
+   ],
+   "sia_phi": 6.0,
+   "sia_norm_phi": 0.3529411764705882,
+   "sia_parts": [
+    "AP3P4P5",
+    "P1",
+    "P2"
+   ]
+  }
+ ]
+}

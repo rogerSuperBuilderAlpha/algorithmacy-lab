@@ -1,0 +1,1655 @@
+{
+  "study": "allon_pairs_are_zero",
+  "hypotheses_commit": "a9eaecddf57a9ab11b8c967a9d469e7dbbedfa7e",
+  "pyphi": "1.2.1.dev1470+gb78d0e342",
+  "ident": 1e-12,
+  "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "control": {
+    "phi": -0.16212407515427057,
+    "mip": "0000100001000010000111110",
+    "incoming_on": 0.0
+  },
+  "cases": [
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "buildable": true,
+      "whole_phi": 0.0,
+      "singles": [
+        {
+          "nodes": [
+            0
+          ],
+          "name": "S",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1
+          ],
+          "name": "P1",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2
+          ],
+          "name": "P2",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3
+          ],
+          "name": "P3",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            4
+          ],
+          "name": "B1",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            5
+          ],
+          "name": "B2",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            6
+          ],
+          "name": "L",
+          "k": 1,
+          "phi": 0.0
+        }
+      ],
+      "pairs": [
+        {
+          "nodes": [
+            0,
+            1
+          ],
+          "name": "S+P1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            2
+          ],
+          "name": "S+P2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            3
+          ],
+          "name": "S+P3",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            4
+          ],
+          "name": "S+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            5
+          ],
+          "name": "S+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            6
+          ],
+          "name": "S+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            2
+          ],
+          "name": "P1+P2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            3
+          ],
+          "name": "P1+P3",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            4
+          ],
+          "name": "P1+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            5
+          ],
+          "name": "P1+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            6
+          ],
+          "name": "P1+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            3
+          ],
+          "name": "P2+P3",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            4
+          ],
+          "name": "P2+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            5
+          ],
+          "name": "P2+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            6
+          ],
+          "name": "P2+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3,
+            4
+          ],
+          "name": "P3+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3,
+            5
+          ],
+          "name": "P3+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3,
+            6
+          ],
+          "name": "P3+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            4,
+            5
+          ],
+          "name": "B1+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            4,
+            6
+          ],
+          "name": "B1+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            5,
+            6
+          ],
+          "name": "B2+L",
+          "k": 2,
+          "phi": 0.0
+        }
+      ],
+      "all_pairs_zero": true,
+      "all_singles_zero": true,
+      "whole_zero": true
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "buildable": true,
+      "whole_phi": 0.0,
+      "singles": [
+        {
+          "nodes": [
+            0
+          ],
+          "name": "S",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1
+          ],
+          "name": "P1",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2
+          ],
+          "name": "P2",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3
+          ],
+          "name": "P3",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            4
+          ],
+          "name": "B1",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            5
+          ],
+          "name": "B2",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            6
+          ],
+          "name": "L",
+          "k": 1,
+          "phi": 0.0
+        }
+      ],
+      "pairs": [
+        {
+          "nodes": [
+            0,
+            1
+          ],
+          "name": "S+P1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            2
+          ],
+          "name": "S+P2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            3
+          ],
+          "name": "S+P3",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            4
+          ],
+          "name": "S+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            5
+          ],
+          "name": "S+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            6
+          ],
+          "name": "S+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            2
+          ],
+          "name": "P1+P2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            3
+          ],
+          "name": "P1+P3",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            4
+          ],
+          "name": "P1+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            5
+          ],
+          "name": "P1+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            6
+          ],
+          "name": "P1+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            3
+          ],
+          "name": "P2+P3",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            4
+          ],
+          "name": "P2+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            5
+          ],
+          "name": "P2+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            6
+          ],
+          "name": "P2+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3,
+            4
+          ],
+          "name": "P3+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3,
+            5
+          ],
+          "name": "P3+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3,
+            6
+          ],
+          "name": "P3+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            4,
+            5
+          ],
+          "name": "B1+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            4,
+            6
+          ],
+          "name": "B1+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            5,
+            6
+          ],
+          "name": "B2+L",
+          "k": 2,
+          "phi": 0.0
+        }
+      ],
+      "all_pairs_zero": true,
+      "all_singles_zero": true,
+      "whole_zero": true
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "and",
+      "e": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "buildable": true,
+      "whole_phi": 0.0,
+      "singles": [
+        {
+          "nodes": [
+            0
+          ],
+          "name": "S",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1
+          ],
+          "name": "P1",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2
+          ],
+          "name": "P2",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3
+          ],
+          "name": "P3",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            4
+          ],
+          "name": "B1",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            5
+          ],
+          "name": "B2",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            6
+          ],
+          "name": "L",
+          "k": 1,
+          "phi": 0.0
+        }
+      ],
+      "pairs": [
+        {
+          "nodes": [
+            0,
+            1
+          ],
+          "name": "S+P1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            2
+          ],
+          "name": "S+P2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            3
+          ],
+          "name": "S+P3",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            4
+          ],
+          "name": "S+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            5
+          ],
+          "name": "S+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            6
+          ],
+          "name": "S+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            2
+          ],
+          "name": "P1+P2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            3
+          ],
+          "name": "P1+P3",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            4
+          ],
+          "name": "P1+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            5
+          ],
+          "name": "P1+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            6
+          ],
+          "name": "P1+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            3
+          ],
+          "name": "P2+P3",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            4
+          ],
+          "name": "P2+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            5
+          ],
+          "name": "P2+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            6
+          ],
+          "name": "P2+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3,
+            4
+          ],
+          "name": "P3+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3,
+            5
+          ],
+          "name": "P3+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3,
+            6
+          ],
+          "name": "P3+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            4,
+            5
+          ],
+          "name": "B1+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            4,
+            6
+          ],
+          "name": "B1+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            5,
+            6
+          ],
+          "name": "B2+L",
+          "k": 2,
+          "phi": 0.0
+        }
+      ],
+      "all_pairs_zero": true,
+      "all_singles_zero": true,
+      "whole_zero": true
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "variant": "or",
+      "e": 0.5,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "buildable": true,
+      "whole_phi": 0.0,
+      "singles": [
+        {
+          "nodes": [
+            0
+          ],
+          "name": "S",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1
+          ],
+          "name": "P1",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2
+          ],
+          "name": "P2",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3
+          ],
+          "name": "P3",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            4
+          ],
+          "name": "B1",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            5
+          ],
+          "name": "B2",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            6
+          ],
+          "name": "L",
+          "k": 1,
+          "phi": 0.0
+        }
+      ],
+      "pairs": [
+        {
+          "nodes": [
+            0,
+            1
+          ],
+          "name": "S+P1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            2
+          ],
+          "name": "S+P2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            3
+          ],
+          "name": "S+P3",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            4
+          ],
+          "name": "S+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            5
+          ],
+          "name": "S+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            6
+          ],
+          "name": "S+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            2
+          ],
+          "name": "P1+P2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            3
+          ],
+          "name": "P1+P3",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            4
+          ],
+          "name": "P1+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            5
+          ],
+          "name": "P1+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            6
+          ],
+          "name": "P1+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            3
+          ],
+          "name": "P2+P3",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            4
+          ],
+          "name": "P2+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            5
+          ],
+          "name": "P2+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            6
+          ],
+          "name": "P2+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3,
+            4
+          ],
+          "name": "P3+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3,
+            5
+          ],
+          "name": "P3+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3,
+            6
+          ],
+          "name": "P3+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            4,
+            5
+          ],
+          "name": "B1+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            4,
+            6
+          ],
+          "name": "B1+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            5,
+            6
+          ],
+          "name": "B2+L",
+          "k": 2,
+          "phi": 0.0
+        }
+      ],
+      "all_pairs_zero": true,
+      "all_singles_zero": true,
+      "whole_zero": true
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "variant": "or",
+      "e": 0.5,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "buildable": true,
+      "whole_phi": 0.0,
+      "singles": [
+        {
+          "nodes": [
+            0
+          ],
+          "name": "S",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1
+          ],
+          "name": "P1",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2
+          ],
+          "name": "P2",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3
+          ],
+          "name": "P3",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            4
+          ],
+          "name": "B1",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            5
+          ],
+          "name": "B2",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            6
+          ],
+          "name": "L",
+          "k": 1,
+          "phi": 0.0
+        }
+      ],
+      "pairs": [
+        {
+          "nodes": [
+            0,
+            1
+          ],
+          "name": "S+P1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            2
+          ],
+          "name": "S+P2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            3
+          ],
+          "name": "S+P3",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            4
+          ],
+          "name": "S+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            5
+          ],
+          "name": "S+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            6
+          ],
+          "name": "S+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            2
+          ],
+          "name": "P1+P2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            3
+          ],
+          "name": "P1+P3",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            4
+          ],
+          "name": "P1+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            5
+          ],
+          "name": "P1+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            6
+          ],
+          "name": "P1+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            3
+          ],
+          "name": "P2+P3",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            4
+          ],
+          "name": "P2+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            5
+          ],
+          "name": "P2+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            6
+          ],
+          "name": "P2+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3,
+            4
+          ],
+          "name": "P3+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3,
+            5
+          ],
+          "name": "P3+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3,
+            6
+          ],
+          "name": "P3+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            4,
+            5
+          ],
+          "name": "B1+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            4,
+            6
+          ],
+          "name": "B1+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            5,
+            6
+          ],
+          "name": "B2+L",
+          "k": 2,
+          "phi": 0.0
+        }
+      ],
+      "all_pairs_zero": true,
+      "all_singles_zero": true,
+      "whole_zero": true
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "variant": "or",
+      "e": 0.5,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "buildable": true,
+      "whole_phi": 0.0,
+      "singles": [
+        {
+          "nodes": [
+            0
+          ],
+          "name": "S",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1
+          ],
+          "name": "P1",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2
+          ],
+          "name": "P2",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3
+          ],
+          "name": "P3",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            4
+          ],
+          "name": "B1",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            5
+          ],
+          "name": "B2",
+          "k": 1,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            6
+          ],
+          "name": "L",
+          "k": 1,
+          "phi": 0.0
+        }
+      ],
+      "pairs": [
+        {
+          "nodes": [
+            0,
+            1
+          ],
+          "name": "S+P1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            2
+          ],
+          "name": "S+P2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            3
+          ],
+          "name": "S+P3",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            4
+          ],
+          "name": "S+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            5
+          ],
+          "name": "S+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            0,
+            6
+          ],
+          "name": "S+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            2
+          ],
+          "name": "P1+P2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            3
+          ],
+          "name": "P1+P3",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            4
+          ],
+          "name": "P1+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            5
+          ],
+          "name": "P1+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            1,
+            6
+          ],
+          "name": "P1+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            3
+          ],
+          "name": "P2+P3",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            4
+          ],
+          "name": "P2+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            5
+          ],
+          "name": "P2+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            2,
+            6
+          ],
+          "name": "P2+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3,
+            4
+          ],
+          "name": "P3+B1",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3,
+            5
+          ],
+          "name": "P3+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            3,
+            6
+          ],
+          "name": "P3+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            4,
+            5
+          ],
+          "name": "B1+B2",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            4,
+            6
+          ],
+          "name": "B1+L",
+          "k": 2,
+          "phi": 0.0
+        },
+        {
+          "nodes": [
+            5,
+            6
+          ],
+          "name": "B2+L",
+          "k": 2,
+          "phi": 0.0
+        }
+      ],
+      "all_pairs_zero": true,
+      "all_singles_zero": true,
+      "whole_zero": true
+    }
+  ],
+  "verdicts": {
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": true,
+    "H5": true
+  }
+}

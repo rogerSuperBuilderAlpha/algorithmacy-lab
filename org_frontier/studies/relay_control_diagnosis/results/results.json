@@ -1,0 +1,85 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "control": {
+  "d0": 3.0,
+  "d1": 1.0,
+  "d1_r": 0.7290000000000006
+ },
+ "delay_quorum_d_rows": [
+  0,
+  1,
+  2
+ ],
+ "tpm_equal": {
+  "1": true,
+  "2": true,
+  "3": true
+ },
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "REFUTED"
+ },
+ "verdict": "wrong control expectation",
+ "H2": {
+  "OR3 r=0.0 k=1": {
+   "three_relays": 1.0,
+   "delay_quorum": 1.0,
+   "ok": true
+  },
+  "OR3 r=0.0 k=2": {
+   "three_relays": 1.0,
+   "delay_quorum": 1.0,
+   "ok": true
+  },
+  "OR3 r=0.1 k=1": {
+   "three_relays": 0.7290000000000006,
+   "delay_quorum": 0.7290000000000006,
+   "ok": true
+  },
+  "OR3 r=0.1 k=2": {
+   "three_relays": 0.7290000000000006,
+   "delay_quorum": 0.7290000000000006,
+   "ok": true
+  },
+  "MAJ3 r=0.1 k=1": {
+   "three_relays": 0.026980608910464783,
+   "delay_quorum": 0.026980608910464783,
+   "ok": true
+  },
+  "MAJ3 r=0.1 k=2": {
+   "three_relays": 0.026980608910464783,
+   "delay_quorum": 0.026980608910464783,
+   "ok": true
+  }
+ },
+ "all_zero_state": {
+  "1": {
+   "phi_delay_tpm": 1.0,
+   "full_search_phi": 1.0,
+   "pyphi_cut": "0011100111000000000000000",
+   "links_cut": 6,
+   "n_cuts": 1061,
+   "stop_index": null
+  },
+  "2": {
+   "phi_delay_tpm": 1.0,
+   "full_search_phi": 1.0,
+   "pyphi_cut": "000111000111000111000000000000000000",
+   "links_cut": 9,
+   "n_cuts": 7896,
+   "stop_index": null
+  },
+  "3": {
+   "phi_delay_tpm": 2.0,
+   "full_search_phi": 2.0,
+   "pyphi_cut": "0011111001111100001100000110111100111110010000110",
+   "links_cut": 26,
+   "n_cuts": 61888,
+   "stop_index": null
+  }
+ },
+ "wrapper_phi_k3": 2.0
+}

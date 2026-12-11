@@ -36,7 +36,11 @@ LIBRARIES = (
     ("slacker", J(ROOT, "submissions", "slacker_thirds", "library", "cards"), "yaml"),
     ("spaces", J(ROOT, "spaces", "research", "notes"), "spaces"),
     ("dxdanimator", J(ROOT, "submissions", "dxd_animator", "literature", "library", "cards"), "h1"),
-    ("dxda", J(ROOT, "submissions", "dxd_animation", "library", "cards"), "yaml"),
+    # run 3 (dxda-lib-2026-12), 2026-12-02: read this worktree's cards, which can be ahead of main.
+    ("dxda", os.path.expanduser("~/iit-playground/wt-dxd-model/submissions/dxd_animation/library/cards"), "yaml"),
+    # 2026-12-06: the P&T library is on main and its worktree (wt-pt-animation) was removed, so read it
+    # from the main checkout, which is now kept on main.
+    ("ptanim", J(ROOT, "submissions", "pt_ai_as_animation", "library", "cards"), "yaml"),
 )
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT_PATH = os.path.expanduser("~/iit-playground/dxd_animation_local/registry.tsv")

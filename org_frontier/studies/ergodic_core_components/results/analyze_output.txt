@@ -1,0 +1,26 @@
+memoryless: triadic Φ=2.000000 core=WSC  PASS
+sticky:     dyadic Φ=0.000000  PASS
+ci recompute: 35/35 rows match
+[n3] forms=4096 s_in_core=2210 s_out=1886 no_complex=1088
+[n3]   indegree=0: in n=0 mean=NA  out n=512 mean=1.2500
+[n3]   indegree=1: in n=668 mean=1.8263  out n=356 mean=1.3371
+[n3]   indegree=2: in n=1542 mean=1.7730  out n=1018 mean=1.3969
+[n3] mean attractors in=1.7891 out=1.3457 diff=0.4434 mw_p=9.563e-94
+[n3] basin entropy in=0.5302 out=0.2345
+[n3] stratified D=0.4085 perm_p=0.0005
+[n4] forms=400 s_in_core=245 s_out=155 no_complex=4
+[n4]   indegree=0: in n=0 mean=NA  out n=4 mean=1.7500
+[n4]   indegree=1: in n=5 mean=2.0000  out n=3 mean=1.6667
+[n4]   indegree=2: in n=27 mean=2.0000  out n=16 mean=1.9375
+[n4]   indegree=3: in n=213 mean=2.0235  out n=132 mean=1.9091
+[n4] mean attractors in=2.0204 out=1.9032 diff=0.1172 mw_p=0.1123
+[n4] basin entropy in=0.6026 out=0.5485
+[n4] stratified D=0.1132 perm_p=0.1034
+[n3 has-complex] forms=3008 in=2210 out=798 diff=0.0623 mw_p=0.01624
+[n3 post hoc] no complex n=1088 mean=1.0662; complex with S out n=798 mean=1.7268
+H1 (n=3 S-in-core more attractors): REFUTED
+H2 (n=3 survives indegree control): REFUTED
+H3 (n=4 S-in-core more attractors): REFUTED
+H4 (n=4 survives indegree control): REFUTED
+H5 (n=3 forms with a complex): REFUTED
+verdict: NO_CORE_COMPONENT_LINK

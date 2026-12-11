@@ -1,0 +1,28 @@
+O05 — IIT 3.0 (PyPhi 1.2.0) vs IIT 4.0 (repo pin) on the 256 strict-mediation forms
+==============================================================================
+  H0 4.0 recompute matches committed population.csv: True  (4.0 triadic 24/256)
+  IIT 3.0 triadic: 40/256
+  crosstab            3.0 triadic   3.0 dyadic
+    4.0 triadic             24             0
+    4.0 dyadic              16           216
+  agreement 240/256 = 0.9375   H1 (>= 0.90): SUPPORTED
+  4.0-only triadic forms: 0   H2 (all disagreements are 3.0-only): SUPPORTED
+  Spearman rho (max Φ, both triadic, n=24): 1.000   H3 (>= 0.5): SUPPORTED
+    3.0-only triadic: W1_S2_C1  Φ3=0.437500 Φ4=0.000000 (3.0 state 010)
+    3.0-only triadic: W1_S4_C1  Φ3=0.437500 Φ4=0.000000 (3.0 state 010)
+    3.0-only triadic: W1_S11_C1  Φ3=0.437500 Φ4=0.000000 (3.0 state 000)
+    3.0-only triadic: W1_S13_C1  Φ3=0.437500 Φ4=0.000000 (3.0 state 000)
+    3.0-only triadic: W1_S1_C2  Φ3=0.437500 Φ4=0.000000 (3.0 state 110)
+    3.0-only triadic: W1_S7_C2  Φ3=0.437500 Φ4=0.000000 (3.0 state 100)
+    3.0-only triadic: W1_S8_C2  Φ3=0.437500 Φ4=0.000000 (3.0 state 110)
+    3.0-only triadic: W1_S14_C2  Φ3=0.437500 Φ4=0.000000 (3.0 state 100)
+    3.0-only triadic: W2_S1_C1  Φ3=0.437500 Φ4=0.000000 (3.0 state 110)
+    3.0-only triadic: W2_S7_C1  Φ3=0.437500 Φ4=0.000000 (3.0 state 100)
+    3.0-only triadic: W2_S8_C1  Φ3=0.437500 Φ4=0.000000 (3.0 state 110)
+    3.0-only triadic: W2_S14_C1  Φ3=0.437500 Φ4=0.000000 (3.0 state 100)
+    3.0-only triadic: W2_S2_C2  Φ3=0.437500 Φ4=0.000000 (3.0 state 010)
+    3.0-only triadic: W2_S4_C2  Φ3=0.437500 Φ4=0.000000 (3.0 state 010)
+    3.0-only triadic: W2_S11_C2  Φ3=0.437500 Φ4=0.000000 (3.0 state 000)
+    3.0-only triadic: W2_S13_C2  Φ3=0.437500 Φ4=0.000000 (3.0 state 000)
+verdict: VERSION_ROBUST_MOSTLY
+==============================================================================

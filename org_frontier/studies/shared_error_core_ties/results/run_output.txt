@@ -1,0 +1,19 @@
+Control gate
+  C1a factoring control (C decoupled): dyadic Φ=0.000000  PASS
+  C1a irreducible control (full coupling): triadic Φ=0.830075  PASS
+  C1b AND (3-of-3): triadic Φ=3.000000 core={S,P1,P2,P3}  PASS
+  C1b OR (1-of-3): triadic Φ=3.000000 core={S,P1,P2,P3}  PASS
+  C1b 2-of-3: dyadic Φ=0.000000 core=none  PASS
+C1 instrument gate: PASS
+weighted-2  eta=0.1 top=1.800000 C2=PASS ties=['S+P3', 'S+P4'] S+P3+P4=1.747732
+weighted-2  eta=0.2 top=1.600000 C2=PASS ties=['S+P3', 'S+P4'] S+P3+P4=1.455386
+weighted-5  eta=0.1 top=1.800000 C2=PASS ties=['S+P3', 'S+P4'] S+P3+P4=1.747732
+weighted-5  eta=0.2 top=1.600000 C2=PASS ties=['S+P3', 'S+P4'] S+P3+P4=1.455386
+OR          eta=0.1 top=1.620000 C2=PASS ties=['S+P1', 'S+P2']
+OR          eta=0.2 top=1.280000 C2=PASS ties=['S+P1', 'S+P2']
+AND         eta=0.1 top=1.620000 C2=PASS ties=['S+P1', 'S+P2']
+AND         eta=0.2 top=1.280000 C2=PASS ties=['S+P1', 'S+P2']
+C2 top phi matches #1361/#1364: PASS
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED

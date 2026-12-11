@@ -1,0 +1,272 @@
+channel	date	qid	source	query	total	returned
+A	2026-12-06	a1	OpenAlex	title_and_abstract.search:("lessons from" OR "can learn from" OR "learning from") AND (craft OR artists OR performers OR musicians OR artisans) AND (design OR designers OR managers OR organizations),primary_topic.domain.id:domains/2|domains/3,cited_by_count:>149	23	23
+A	2026-12-06	a2	OpenAlex	title_and_abstract.search:(metaphor OR analogy) AND ("the craft of" OR "the art of" OR "artistic practice" OR "performing arts") AND (principles OR lessons OR implications),primary_topic.domain.id:domains/2|domains/3,cited_by_count:>149	4	4
+A	2026-12-06	a3	OpenAlex	title_and_abstract.search:(principles OR techniques) AND ("applied to" OR "translated to" OR "transferred to") AND (craft OR artistry OR "performing arts" OR theatre OR music),primary_topic.domain.id:domains/2|domains/3,cited_by_count:>149	58	40
+A	2026-12-06	a4	OpenAlex	title_and_abstract.search:("drawing on" OR "borrowing from" OR "borrow from") AND (practitioners OR profession OR craft) AND ("design principles" OR "design implications" OR "lessons for"),primary_topic.domain.id:domains/2|domains/3,cited_by_count:>149	8	8
+A	2026-12-06	a5	OpenAlex	title_and_abstract.search:(metaphor OR analogy) AND (musicians OR performers OR theatre OR theater OR jazz OR orchestra OR craftsmen OR artisans) AND ("lessons for" OR "implications for" OR "can learn from" OR "learn from" OR "insights for") AND (organizations OR organizational OR management OR design OR teaching OR engineering),primary_topic.domain.id:domains/2|domains/3,cited_by_count:>149	2	2
+A	2026-12-06	a6	OpenAlex	title_and_abstract.search:(principles OR techniques OR practices OR lessons) AND ("translate them" OR "translated into" OR "can be applied to" OR "borrowed from" OR "adapted from" OR "transferred to") AND (performers OR musicians OR filmmakers OR animators OR magicians OR choreographers OR theatre OR theater OR jazz) AND (design OR designers OR organizations OR management OR teaching),primary_topic.domain.id:domains/2|domains/3,cited_by_count:>149	11	11
+A	2026-12-06	a7	OpenAlex	title_and_abstract.search:("can teach" OR "teach us" OR "what can we learn" OR "insights from" OR "inspired by" OR "translate" OR "borrowed from") AND ("the art of" OR "the craft of" OR craftsmanship OR artistry OR artists OR performers OR musicians) AND (designers OR "design principles" OR "design guidelines" OR managers OR "lessons for" OR "implications for"),primary_topic.domain.id:domains/2|domains/3,cited_by_count:>149,type:article|review	13	13
+A	2026-12-06	a8	OpenAlex	title_and_abstract.search:(metaphor OR analogy OR "lessons from" OR "lessons for" OR "learn from") AND (jazz OR orchestra OR theatre OR theater OR chefs OR firefighters OR magicians OR architects OR filmmakers OR craftsmen OR artisans OR musicians) AND (managers OR organizing OR "organization theory" OR designers OR "design principles" OR leadership OR teaching),primary_topic.domain.id:domains/2|domains/3,cited_by_count:>149,type:article|review	23	23
+B1	2026-12-06	jazz	OpenAlex	title.search:jazz,abstract.search:lessons OR principles OR implications OR metaphor OR analogy,cited_by_count:>149	11	11
+B1	2026-12-06	theatre	OpenAlex	title.search:theatre OR theater OR drama,abstract.search:lessons OR principles OR implications OR metaphor OR analogy,cited_by_count:>149	45	20
+B1	2026-12-06	improv	OpenAlex	title.search:improvisation OR improv,abstract.search:lessons OR principles OR implications OR metaphor OR analogy,cited_by_count:>149	26	20
+B1	2026-12-06	magic	OpenAlex	title.search:"stage magic" OR magicians OR conjuring,abstract.search:lessons OR principles OR implications OR metaphor OR analogy,cited_by_count:>149	1	1
+B1	2026-12-06	theatre2	OpenAlex	title.search:(theatre OR theater OR theatrical OR dramaturgy OR drama OR actors) AND (lessons OR design OR metaphor OR principles OR organization OR management OR service OR interface),cited_by_count:>149	91	30
+B1	2026-12-06	magic2	OpenAlex	title.search:(magic OR magician OR magicians OR conjuring OR misdirection) AND (design OR science OR lessons OR principles OR neuroscience OR psychology OR attention),cited_by_count:>149	32	20
+B1	2026-12-06	dance	OpenAlex	title.search:dance OR choreography,abstract.search:lessons OR principles OR implications OR metaphor OR analogy,cited_by_count:>149	48	20
+B1	2026-12-06	orchestra	OpenAlex	title.search:orchestra OR conductor OR conducting OR symphony,abstract.search:lessons OR principles OR implications OR metaphor OR analogy,cited_by_count:>149	362	20
+B1	2026-12-06	dance2	OpenAlex	title.search:(dance OR dancers OR choreography OR choreographers OR ballet) AND (design OR lessons OR organization OR organizations OR interaction OR metaphor OR leadership OR management),cited_by_count:>149	26	20
+B1	2026-12-06	orchestra2	OpenAlex	title.search:(orchestra OR orchestras OR symphony OR "string quartet" OR "string quartets" OR maestro) AND (leadership OR management OR lessons OR organization OR organizations OR metaphor OR teams),cited_by_count:>149	11	11
+B1	2026-12-06	film	OpenAlex	title.search:"film editing" OR filmmaking OR cinema OR cinematography OR filmmakers,abstract.search:lessons OR principles OR implications OR metaphor OR analogy,cited_by_count:>149	11	11
+B1	2026-12-06	film2	OpenAlex	title.search:(film OR cinema OR cinematic OR cinematography OR filmmaking OR filmmakers OR "film editing" OR Hollywood) AND (lessons OR principles OR interface OR visualization OR metaphor OR organizations OR management),cited_by_count:>149	246	30
+B1	2026-12-06	story	OpenAlex	title.search:storytelling OR "narrative craft" OR screenwriting OR storytellers,abstract.search:lessons OR principles OR implications OR metaphor OR analogy,cited_by_count:>149	64	20
+B1	2026-12-06	comics	OpenAlex	title.search:comics OR cartooning OR cartoonists OR "comic strip",abstract.search:lessons OR principles OR implications OR metaphor OR analogy,cited_by_count:>149	14	14
+B1	2026-12-06	arch	OpenAlex	title.search:architecture OR architects,abstract.search:lessons OR principles OR implications OR metaphor OR analogy,cited_by_count:>149	605	20
+B1	2026-12-06	cooking	OpenAlex	title.search:cooking OR chefs OR cuisine OR kitchen OR restaurant,abstract.search:lessons OR principles OR implications OR metaphor OR analogy,cited_by_count:>149	196	20
+B2	2026-12-06	aviation	OpenAlex	title.search:(aviation OR cockpit OR pilots OR airline) AND (lessons OR learn OR learning OR metaphor OR analogy OR model OR principles),cited_by_count:>149	185	20
+B2	2026-12-06	atc	OpenAlex	title.search:("air traffic control") AND (lessons OR learn OR learning OR metaphor OR analogy OR model OR principles),cited_by_count:>149	3	3
+B2	2026-12-06	aviation_r	OpenAlex	title.search:aviation OR cockpit OR pilots OR airline,abstract.search:"lessons from" OR "learn from" OR analogy OR metaphor OR "applied to",cited_by_count:>149	98	30
+B2	2026-12-06	atc_r	OpenAlex	title.search:"air traffic control",abstract.search:"lessons from" OR "learn from" OR analogy OR metaphor OR "applied to",cited_by_count:>149	3	3
+B2	2026-12-06	fire	OpenAlex	title.search:(firefighting OR firefighters OR "wildland fire") AND (lessons OR learn OR learning OR metaphor OR analogy OR model OR principles),cited_by_count:>149	15	15
+B2	2026-12-06	surgery	OpenAlex	title.search:(surgery OR surgeons OR "operating room") AND (lessons OR learn OR learning OR metaphor OR analogy OR model OR principles),cited_by_count:>149	254	20
+B2	2026-12-06	nursing	OpenAlex	title.search:(nursing) AND (lessons OR learn OR learning OR metaphor OR analogy OR model OR principles),cited_by_count:>149	241	20
+B2	2026-12-06	fire_r	OpenAlex	title.search:firefighting OR firefighters OR "wildland fire",abstract.search:"lessons from" OR "learn from" OR analogy OR metaphor OR "applied to",cited_by_count:>149	0	0
+B2	2026-12-06	surgery_r	OpenAlex	title.search:surgery OR surgeons OR "operating room",abstract.search:"lessons from" OR "learn from" OR analogy OR metaphor OR "applied to",cited_by_count:>149	207	30
+B2	2026-12-06	nursing_r	OpenAlex	title.search:nursing,abstract.search:"lessons from" OR "learn from" OR analogy OR metaphor OR "applied to",cited_by_count:>149	61	30
+B2	2026-12-06	ebm	OpenAlex	title.search:("evidence-based medicine" OR "clinical medicine") AND (lessons OR learn OR learning OR metaphor OR analogy OR model OR principles),cited_by_count:>149	20	20
+B2	2026-12-06	law	OpenAlex	title.search:(law OR legal OR lawyers OR courts) AND (lessons OR learn OR learning OR metaphor OR analogy OR model OR principles),cited_by_count:>149	393	20
+B2	2026-12-06	military	OpenAlex	title.search:(military OR army OR "mission command" OR warfare) AND (lessons OR learn OR learning OR metaphor OR analogy OR model OR principles),cited_by_count:>149	30	20
+B2	2026-12-06	sea	OpenAlex	title.search:(seafaring OR navigation OR ship OR naval OR sailing) AND (lessons OR learn OR learning OR metaphor OR analogy OR model OR principles),cited_by_count:>149	293	20
+B2	2026-12-06	ebm_r	OpenAlex	title.search:"evidence-based medicine" OR "clinical medicine",abstract.search:"lessons from" OR "learn from" OR analogy OR metaphor OR "applied to",cited_by_count:>149	8	8
+B2	2026-12-06	law_r	OpenAlex	title.search:law OR legal OR lawyers OR courts,abstract.search:"lessons from" OR "learn from" OR analogy OR metaphor OR "applied to",cited_by_count:>149	236	40
+B2	2026-12-06	military_r	OpenAlex	title.search:military OR army OR "mission command" OR warfare,abstract.search:"lessons from" OR "learn from" OR analogy OR metaphor OR "applied to",cited_by_count:>149	33	30
+B2	2026-12-06	sea_r	OpenAlex	title.search:seafaring OR navigation OR ship OR naval OR sailing,abstract.search:"lessons from" OR "learn from" OR analogy OR metaphor OR "applied to",cited_by_count:>149	109	30
+B2	2026-12-06	mountain	OpenAlex	title.search:(mountaineering OR expedition OR climbing) AND (lessons OR learn OR learning OR metaphor OR analogy OR model OR principles),cited_by_count:>149	15	15
+B2	2026-12-06	racing	OpenAlex	title.search:("Formula 1" OR "pit stop" OR "motor racing" OR racing) AND (lessons OR learn OR learning OR metaphor OR analogy OR model OR principles),cited_by_count:>149	15	15
+C	2026-12-06	s1	OpenAlex	title.search:(metaphor OR metaphors OR analogy OR analogical) AND (theory OR theorizing OR "theory building" OR organization OR management),cited_by_count:>199	80	30
+C	2026-12-06	s2	OpenAlex	title.search:"design by analogy" OR "analogical design" OR "analogical reasoning in design" OR "cross-domain analogy",cited_by_count:>99	27	27
+C	2026-12-06	s3	OpenAlex	title_and_abstract.search:"learning from other industries" OR "cross-industry learning" OR "cross-industry innovation" OR "lessons from other industries",cited_by_count:>99	14	14
+C	2026-12-06	s4	OpenAlex	title.search:(aviation OR "other industries" OR "high-risk industries") AND (healthcare OR "health care" OR medicine OR "patient safety") AND (lessons OR learn OR learning OR transfer),cited_by_count:>99	5	5
+C	2026-12-06	s5	OpenAlex	title.search:(improvisation OR "arts-based" OR "aesthetic") AND (metaphor OR review OR literature) AND (organization OR organizational OR management),cited_by_count:>99	3	3
+C	2026-12-06	refs1	OpenAlex	cited_by:W2016828291,cited_by_count:>149	48	48
+C	2026-12-06	refs2	OpenAlex	cited_by:W1997220238,cited_by_count:>149	48	48
+C	2026-12-06	refs3	OpenAlex	cited_by:W1605470066,cited_by_count:>149	89	89
+C	2026-12-06	refs4	OpenAlex	cited_by:W2104846050,cited_by_count:>149	7	7
+C	2026-12-06	refs5	OpenAlex	cited_by:W1481944044,cited_by_count:>149	45	45
+C	2026-12-06	refs6	OpenAlex	cited_by:W2146592582,cited_by_count:>149	31	31
+D	2026-12-06	D01	OpenAlex	cited_by:W2001702128,cited_by_count:>149	27	27
+D	2026-12-06	D02	OpenAlex	cited_by:W2052817658,cited_by_count:>149	36	36
+D	2026-12-06	D03	OpenAlex	cites:W2001702128,cited_by_count:>149	52	52
+D	2026-12-06	D04	OpenAlex	cites:W2052817658,cited_by_count:>149	28	28
+D	2026-12-06	D05	OpenAlex	cites:W2001702128,title.search:lessons OR metaphor OR analogy OR "learn from" OR learning OR improvisation OR art OR craft,cited_by_count:>149	18	18
+D	2026-12-06	D06	OpenAlex	cites:W2052817658,title.search:lessons OR metaphor OR analogy OR "learn from" OR learning OR improvisation OR art OR craft,cited_by_count:>149	9	9
+D	2026-12-06	D07	OpenAlex	cites:W1997220238,cited_by_count:>149	16	16
+D	2026-12-06	D08	OpenAlex	cites:W2052672720,cited_by_count:>149	31	31
+E	2026-12-06	orgsci	OpenAlex	primary_location.source.id:S206124708,title_and_abstract.search:(lessons OR metaphor OR analogy OR "learn from" OR "drawing on" OR borrowed) AND (craft OR art OR artists OR arts OR profession OR practitioners OR theatre OR theater OR music OR aviation OR architecture),cited_by_count:>149	5	5
+E	2026-12-06	amr	OpenAlex	primary_location.source.id:S46763546,title_and_abstract.search:(lessons OR metaphor OR analogy OR "learn from" OR "drawing on" OR borrowed) AND (craft OR art OR artists OR arts OR profession OR practitioners OR theatre OR theater OR music OR aviation OR architecture),cited_by_count:>149	3	3
+E	2026-12-06	os	OpenAlex	primary_location.source.id:S28882882,title_and_abstract.search:(lessons OR metaphor OR analogy OR "learn from" OR "drawing on" OR borrowed) AND (craft OR art OR artists OR arts OR profession OR practitioners OR theatre OR theater OR music OR aviation OR architecture),cited_by_count:>149	11	11
+E	2026-12-06	asq	OpenAlex	primary_location.source.id:S143668711,title_and_abstract.search:(lessons OR metaphor OR analogy OR "learn from" OR "drawing on" OR borrowed) AND (craft OR art OR artists OR arts OR profession OR practitioners OR theatre OR theater OR music OR aviation OR architecture),cited_by_count:>149	5	5
+E	2026-12-06	jms	OpenAlex	primary_location.source.id:S151705444,title_and_abstract.search:(lessons OR metaphor OR analogy OR "learn from" OR "drawing on" OR borrowed) AND (craft OR art OR artists OR arts OR profession OR practitioners OR theatre OR theater OR music OR aviation OR architecture),cited_by_count:>149	9	9
+E	2026-12-06	hf	OpenAlex	primary_location.source.id:S83386566,title_and_abstract.search:(lessons OR metaphor OR analogy OR "learn from" OR "drawing on" OR borrowed) AND (craft OR art OR artists OR arts OR profession OR practitioners OR theatre OR theater OR music OR aviation OR architecture),cited_by_count:>149	3	3
+E	2026-12-06	amr2	OpenAlex	primary_location.source.id:S46763546,title_and_abstract.search:(lessons OR metaphor OR analogy OR "learn from" OR "drawing on" OR borrowed),cited_by_count:>149	72	30
+F	2026-12-06	check1	OpenAlex	doi:10.1177/0170840604042412|10.3102/0013189x033002012|10.1007/bf01206115|10.1080/2331186x.2016.1204142|10.1177/016146811912100607|10.1016/j.sheji.2015.07.003|10.1111/j.1553-2712.2008.00227.x|10.1016/j.ijhcs.2019.06.005|10.1145/3196709.3196750|10.1145/2858036.2858459|10.1515/ctra-2018-0001|10.1177/105256202236727|10.1177/1742715010368759|10.1080/0142159x.2018.1461205|10.1080/10401334.2018.1537880|10.1177/0022487120972633|10.1080/1356978970020203|10.1080/14623940220129861|10.1145/3610041|10.1177/0022487109347321	20	20
+F	2026-12-06	check2	OpenAlex	doi:10.63561/fnas-jsi.v7i2.1151|10.51846/jucmd.v5i2.5380|10.1016/s0140-6736(16)32568-5|10.5465/annals.2019.0145|10.1177/016146810911100905	5	5
+B3	2026-12-06	craft1	Crossref	crossref title: craftsmanship lessons craft artisans what can learn	959080	100
+B3	2026-12-06	garden1	Crossref	crossref title: gardening metaphor gardener lessons design principles	1895336	100
+B3	2026-12-06	craft2	Crossref	crossref title: craftsmanship craft artisan	14765	100
+B3	2026-12-06	garden2	Crossref	crossref title: gardening gardener metaphor	21714	100
+B3	2026-12-06	carto1	Crossref	crossref title: cartography mapmaking lessons	150805	100
+B3	2026-12-06	typo1	Crossref	crossref title: typography graphic design lessons for	1709797	100
+B3	2026-12-06	studio1	Crossref	crossref title: studio art painting sculpture lessons from	6722000	100
+B3	2026-12-06	photo1	Crossref	crossref title: photography lessons from photographers	6453137	100
+B3	2026-12-06	music1	Crossref	crossref title: orchestra conductor string quartet lessons leadership	363920	100
+B3	2026-12-06	clown1	Crossref	crossref title: clown circus lessons from	6432085	100
+B3	2026-12-06	poet1	Crossref	crossref title: poetry novelists fiction writing lessons for	394585	100
+B3	2026-12-06	arch1	Crossref	crossref title: learning from architects architecture lessons for	8395177	100
+B3	2026-12-06	chef1	Crossref	crossref title: chefs kitchen restaurant lessons from haute cuisine	6459268	100
+B3	2026-12-06	film1	Crossref	crossref title: film directors film crews cinematography lessons for	500551	100
+B3	2026-12-06	music2	Crossref	crossref title: lessons from the orchestra conductor musicians	6455106	100
+B3	2026-12-06	tailor1	Crossref	crossref title: tailoring tailors craft bespoke lessons	184996	100
+B3	2026-12-06	stage1	Crossref	crossref title: stagecraft scenography theatre lessons for design	1724293	100
+B3	2026-12-06	rpg1	Crossref	crossref title: role-playing games game master dungeon lessons	1913589	100
+B3	2026-12-06	sport1	Crossref	crossref title: what can learn from sport coaching lessons for management	8831689	100
+B3	2026-12-06	chess1	Crossref	crossref title: chess lessons analogy	159145	100
+B3	2026-12-06	hro1	Crossref	crossref title: high reliability organizations lessons for	2972251	100
+B3	2026-12-06	nuke1	Crossref	crossref title: lessons from aircraft carriers nuclear power for	7809442	100
+B3	2026-12-06	crm1	Crossref	crossref title: crew resource management lessons for medicine	2353485	100
+B3	2026-12-06	check1	Crossref	crossref title: checklists lessons from aviation checklist	6475030	100
+B3	2026-12-06	incid1	Crossref	crossref title: incident reporting lessons from other industries	6882072	100
+B3	2026-12-06	aar1	Crossref	crossref title: after-action review debriefing military lessons	4666966	100
+B3	2026-12-06	emerg1	Crossref	crossref title: trauma teams emergency medicine paramedics lessons for teamwork other	1210648	100
+B3	2026-12-06	police1	Crossref	crossref title: detectives police investigation lessons for analogy	926975	100
+B3	2026-12-06	lib1	Crossref	crossref title: librarians librarianship lessons for	157545	100
+B3	2026-12-06	safety1	Crossref	crossref title: safety case engineering safety lessons for	3244215	100
+B3	2026-12-06	mount1	Crossref	crossref title: mountaineering expeditions lessons leadership	313432	100
+B3	2026-12-06	pit1	Crossref	crossref title: motor racing pit crews Formula 1 handover lessons	500325	100
+B3	2026-12-06	sail1	Crossref	crossref title: sailing seafaring navigation lessons for	232096	100
+B3	2026-12-06	fire1	Crossref	crossref title: wildland firefighting firefighters lessons for	153146	100
+B3	2026-12-06	pupp1	Crossref	crossref title: puppeteers puppetry ventriloquists lessons	145313	100
+B3	2026-12-06	midw1	Crossref	crossref title: midwives midwifery lessons for model	2786782	100
+B3	2026-12-06	teach1	Crossref	crossref title: what can learn from teachers teaching as a model for	10283596	100
+B3	2026-12-06	diplo1	Crossref	crossref title: diplomacy negotiation lessons from diplomats for	6467669	100
+B3	2026-12-06	farm1	Crossref	crossref title: shepherds farming husbandry metaphor lessons	220761	100
+B3	2026-12-06	mart1	Crossref	crossref title: martial arts aikido judo lessons for	216800	100
+B3	2026-12-06	appr1	Crossref	crossref title: apprenticeship master apprentice model for	2662674	100
+B3	2026-12-06	hosp1	Crossref	crossref title: lessons from hospitality hotels for	6456409	100
+B3	2026-12-06	journ1	Crossref	crossref title: lessons from journalism journalists for	6452572	100
+B3	2026-12-06	game1	Crossref	crossref title: lessons from video games game design for	8350003	100
+B3	2026-12-06	carto2	Crossref	crossref title: cartographers map-making metaphor lessons from	6878057	100
+B3	2026-12-06	typo2	Crossref	crossref title: typographers typography principles applied	390454	100
+B3	2026-12-06	studio2	Crossref	crossref title: what can learn from artists painters sculptors potters	7124114	100
+B3	2026-12-06	photo2	Crossref	crossref title: photographers photographic practice lessons for	704230	100
+B3	2026-12-06	clown2	Crossref	crossref title: clowning clowns circus performers	5011	100
+B3	2026-12-06	poet2	Crossref	crossref title: poets novelists storytelling craft lessons from	6465637	100
+B3	2026-12-06	arch2	Crossref	crossref title: lessons from architects architectural practice for	6983571	100
+B3	2026-12-06	film2	Crossref	crossref title: filmmaking cinema film editing lessons for	539156	100
+B3	2026-12-06	tailor2	Crossref	crossref title: tailors dressmaking tailoring metaphor	44365	100
+B3	2026-12-06	stage2	Crossref	crossref title: theatre directors stage lessons for	546434	100
+B3	2026-12-06	rpg2	Crossref	crossref title: tabletop role-playing game masters storytelling	1685666	100
+B3	2026-12-06	sport2	Crossref	crossref title: sports teams coaches lessons for organizations	359633	100
+B3	2026-12-06	chess2	Crossref	crossref title: chess grandmasters metaphor strategy lessons from chess	6893149	100
+B3	2026-12-06	police2	Crossref	crossref title: detective work as a model for	3079486	100
+B3	2026-12-06	lib2	Crossref	crossref title: reference librarians librarianship what can learn from	7315171	100
+B3	2026-12-06	mount2	Crossref	crossref title: Everest mountain climbing lessons for	214748	100
+B3	2026-12-06	sail2	Crossref	crossref title: sailors ship captain navigation metaphor	156216	100
+B3	2026-12-06	fire2	Crossref	crossref title: firefighters fire service lessons from firefighting for	6997916	100
+B3	2026-12-06	pupp2	Crossref	crossref title: puppeteers puppet theatre ventriloquism	32851	100
+B3	2026-12-06	midw2	Crossref	crossref title: midwife metaphor midwifery as model	2654399	100
+B3	2026-12-06	teach2	Crossref	crossref title: lessons from teaching pedagogy for clinicians managers designers	6973826	100
+B3	2026-12-06	diplo2	Crossref	crossref title: diplomats negotiators negotiation theory lessons from	7156586	100
+B3	2026-12-06	farm2	Crossref	crossref title: shepherd farmer metaphor leadership stewardship	214754	100
+B3	2026-12-06	mart2	Crossref	crossref title: judo aikido karate metaphor strategy	483343	100
+B3	2026-12-06	appr2	Crossref	crossref title: craft apprenticeship lessons cognitive apprenticeship	555407	100
+B3	2026-12-06	journ2	Crossref	crossref title: what can learn from journalists journalism	7134035	100
+B3	2026-12-06	emerg2	Crossref	crossref title: lessons from emergency medicine trauma resuscitation teams for	7160485	100
+B3	2026-12-06	incid2	Crossref	crossref title: accident investigation incident investigation lessons from aviation for	7223509	100
+B3	2026-12-06	pit2	Crossref	crossref title: pit stop racing team lessons	289128	100
+B3	2026-12-06	music3	Crossref	crossref title: string quartet musicians ensemble metaphor for teams	168093	100
+B3	2026-12-06	chef2	Crossref	crossref title: what can learn from chefs cooking kitchen metaphor	7155500	100
+B3	2026-12-06	hosp2	Crossref	crossref title: hospitals learn from hotels hospitality patient	7188727	100
+B3	2026-12-06	sport3	Crossref	crossref title: elite athletes sports coaching lessons for surgeons business	664498	100
+B3	2026-12-06	game2	Crossref	crossref title: game design principles lessons from games for learning engagement	10106867	100
+B3	2026-12-06	nuke2	Crossref	crossref title: nuclear power industry safety culture lessons for healthcare	2925533	100
+B3	2026-12-06	aar2	Crossref	crossref title: debriefing lessons learned from military and aviation for medical	7228290	100
+B3	2026-12-06	theat1	Crossref	crossref title: theatre drama dramaturgy metaphor lessons for services organizations	636288	100
+B3	2026-12-06	film3	Crossref	crossref title: cinematic techniques film theory lessons for interface visualization design	3475904	100
+B3	2026-12-06	studio3	Crossref	crossref title: design studio critique studio-based learning model for	10481538	100
+B3	2026-12-06	arch3	Crossref	crossref title: architecture metaphor software lessons from building architecture patterns	7570394	100
+B3	2026-12-06	music4	Crossref	crossref title: what leaders can learn from musicians conductors	7168315	100
+B3	2026-12-06	music5	Crossref	crossref title: musicians practice lessons for surgical training expertise	1586189	100
+B3	2026-12-06	hosp3	Crossref	crossref title: service excellence health care lessons from hotel industry	9439727	100
+B3	2026-12-06	rest1	Crossref	crossref title: restaurant service lessons for operations what can learn from restaurants	7733672	100
+B3	2026-12-06	story1	Crossref	crossref title: storytelling techniques from film journalism for visualization	7221586	100
+B3	2026-12-06	carto3	Crossref	crossref title: cartographic principles applied to visualization design	2021064	100
+B3	2026-12-06	near1	Crossref	crossref title: near miss reporting systems lessons	2167303	100
+B3	2026-12-06	craft3	Crossref	crossref title: as a craft craftsmanship model for research teaching	4473168	100
+B3	2026-12-06	art3	Crossref	crossref title: leadership as art lessons from artists arts-based	12264578	100
+B3	2026-12-06	game3	Crossref	crossref title: what games can teach lessons from game designers	7389006	100
+B3	2026-12-06	film4	Crossref	crossref title: principles of cinematography film editing applied to insights from filmmakers	7291953	100
+B3	2026-12-06	arch4	Crossref	crossref title: insights from architecture borrowing architectural design thinking for other disciplines	8748207	100
+B3	2026-12-06	music6	Crossref	crossref title: insights from music performance ensemble rehearsal applied to teams	8816003	100
+B3	2026-12-06	chess3	Crossref	crossref title: insights from chess expertise implications for	7069530	100
+B3	2026-12-06	garden3	Crossref	crossref title: gardener cultivating cultivation metaphor management design	3279175	100
+B3	2026-12-06	journ3	Crossref	crossref title: journalistic practices insights from journalism applied to research	8429625	100
+B3	2026-12-06	negot2	Crossref	crossref title: insights from negotiation practice hostage negotiators crisis lessons	7310654	100
+B3	2026-12-06	teach3	Crossref	crossref title: insights from classroom teaching teachers expertise implications for medical	8460931	100
+B3	2026-12-06	mart3	Crossref	crossref title: martial arts principles applied to insights	824213	100
+B3	2026-12-06	sail3	Crossref	crossref title: insights from navigation seamanship maritime pilots lessons for	6750071	100
+E2	2026-12-06	ERGa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 0014-0139	303	100
+E2	2026-12-06	ERGb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 0014-0139	98	98
+E2	2026-12-06	TIESa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 1463-922X	52	52
+E2	2026-12-06	TIESb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 1463-922X	20	20
+E2	2026-12-06	HFa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 0018-7208	155	100
+E2	2026-12-06	HFb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 0018-7208	44	44
+E2	2026-12-06	AEa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 0003-6870	300	100
+E2	2026-12-06	AEb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 0003-6870	98	98
+E2	2026-12-06	SSa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 0925-7535	521	100
+E2	2026-12-06	SSb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 0925-7535	119	100
+E2	2026-12-06	CTWa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 1435-5558	75	75
+E2	2026-12-06	CTWb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 1435-5558	22	22
+E2	2026-12-06	IJHCSa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 1071-5819	229	100
+E2	2026-12-06	IJHCSb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 1071-5819	92	92
+E2	2026-12-06	IWCa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 0953-5438	119	100
+E2	2026-12-06	IWCb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 0953-5438	51	51
+E2	2026-12-06	TOCHIa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 1073-0516	60	60
+E2	2026-12-06	TOCHIb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 1073-0516	21	21
+E2	2026-12-06	ISa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 1541-1672	223	100
+E2	2026-12-06	ISb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 1541-1672	29	29
+E2	2026-12-06	ISAa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 1094-7167	14	14
+E2	2026-12-06	ISAb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 1094-7167	4	4
+E2	2026-12-06	AIMa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 0738-4602	181	100
+E2	2026-12-06	AIMb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 0738-4602	21	21
+E2	2026-12-06	CACMa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 0001-0782	559	100
+E2	2026-12-06	CACMb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 0001-0782	134	100
+E2	2026-12-06	CHIa	Crossref	crossref title: lessons from metaphor analogy learn learning | container Conference on Human Factors in Computing Systems	721383	100
+E2	2026-12-06	CHIb	Crossref	crossref title: art craft theatre music aviation architecture sport game | container Conference on Human Factors in Computing Systems	138663	100
+E2	2026-12-06	SMCa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 0018-9472	183	100
+E2	2026-12-06	SMCb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 0018-9472	44	44
+E2	2026-12-06	SMCSa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 2168-2216	710	100
+E2	2026-12-06	SMCSb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 2168-2216	112	100
+E2	2026-12-06	SMCBa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 1083-4419	312	100
+E2	2026-12-06	SMCBb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 1083-4419	31	31
+E2	2026-12-06	SMCAa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 1083-4427	99	99
+E2	2026-12-06	SMCAb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 1083-4427	28	28
+E2	2026-12-06	SMCCa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 1094-6977	93	93
+E2	2026-12-06	SMCCb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 1094-6977	27	27
+E2	2026-12-06	DSa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 0142-694X	105	100
+E2	2026-12-06	DSb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 0142-694X	60	60
+E2	2026-12-06	DIa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 0747-9360	59	59
+E2	2026-12-06	DIb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 0747-9360	84	84
+E2	2026-12-06	BMJQSa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 2044-5415	244	100
+E2	2026-12-06	BMJQSb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 2044-5415	14	14
+E2	2026-12-06	QSHCa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 1475-3898	124	100
+E2	2026-12-06	QSHCb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 1475-3898	13	13
+E2	2026-12-06	QHCa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 0963-8172	25	25
+E2	2026-12-06	QHCb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 0963-8172	1	1
+E2	2026-12-06	AMa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 1040-2446	1480	100
+E2	2026-12-06	AMb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 1040-2446	75	75
+E2	2026-12-06	MEa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 0308-0110	1466	100
+E2	2026-12-06	MEb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 0308-0110	83	83
+E2	2026-12-06	RPa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 0048-7333	629	100
+E2	2026-12-06	RPb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 0048-7333	26	26
+E2	2026-12-06	ERa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 0013-189X	420	100
+E2	2026-12-06	ERb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 0013-189X	32	32
+E2	2026-12-06	HERa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 0017-8055	161	100
+E2	2026-12-06	HERb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 0017-8055	27	27
+E2	2026-12-06	PARa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 0033-3352	484	100
+E2	2026-12-06	PARb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 0033-3352	35	35
+E2	2026-12-06	TICSa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 1364-6613	350	100
+E2	2026-12-06	TICSb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 1364-6613	46	46
+E2	2026-12-06	JPIMa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 0737-6782	370	100
+E2	2026-12-06	JPIMb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 0737-6782	21	21
+E2	2026-12-06	SSSa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 0306-3127	73	73
+E2	2026-12-06	SSSb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 0306-3127	22	22
+E2	2026-12-06	JLSa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 1050-8406	289	100
+E2	2026-12-06	JLSb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 1050-8406	16	16
+E2	2026-12-06	MLa	Crossref	crossref title: lessons from metaphor analogy learn learning | issn 1350-5076	486	100
+E2	2026-12-06	MLb	Crossref	crossref title: art craft theatre music aviation architecture sport game | issn 1350-5076	22	22
+G	2026-12-06	g1	Crossref	crossref title: metaphor automation design human	3333855	100
+G	2026-12-06	g2	Crossref	crossref title: human teamwork lessons automation team player	2039143	100
+G	2026-12-06	g3	Crossref	crossref title: human-automation interaction etiquette	2278500	100
+G	2026-12-06	g4	Crossref	crossref title: delegation metaphor supervisory control automation	1839085	100
+G	2026-12-06	g5	Crossref	crossref title: stage magic magicians interface design principles	2316695	100
+G	2026-12-06	g6	Crossref	crossref title: theatre drama human-computer interaction	2555537	100
+G	2026-12-06	g7	Crossref	crossref title: film cinematography principles interface design	2276521	100
+G	2026-12-06	g8	Crossref	crossref title: storytelling narrative information visualization design	2683803	100
+G	2026-12-06	g9	Crossref	crossref title: architecture patterns software design lessons	2550115	100
+G	2026-12-06	g10	Crossref	crossref title: improvisation interaction design	2067866	100
+G	2026-12-06	g11	Crossref	crossref title: dance choreography interaction design	2099392	100
+G	2026-12-06	g12	Crossref	crossref title: comics visual language interface design	2597978	100
+G	2026-12-06	g13	Crossref	crossref title: conversation as a model human-computer dialogue principles	4831769	100
+G	2026-12-06	g14	Crossref	crossref title: coaching metaphor intelligent agents	445679	100
+G	2026-12-06	g15	Crossref	crossref title: what interaction designers can learn from	7616507	100
+G	2026-12-06	g16	Crossref	crossref title: craft craftsmanship software design lessons	1923740	100
+G	2026-12-06	g17	Crossref	crossref title: sports team playbook human-robot teaming	2086293	100
+G	2026-12-06	g18	Crossref	crossref title: puppetry theatre robots design principles	1825759	100
+G	2026-12-06	g19	Crossref	crossref title: music performance instrument interface design lessons	3949676	100
+G	2026-12-06	g20	Crossref	crossref title: cooking recipe metaphor programming design	1721106	100
+G	2026-12-06	g21	Crossref	crossref title: animation principles user interface cartoons	575221	100
+G	2026-12-06	g22	Crossref	crossref title: narrative visualization telling stories data journalism	1880790	100
+G	2026-12-06	g23	Crossref	crossref title: acting theater performance human-robot interaction lessons	4452414	100
+G	2026-12-06	g24	Crossref	crossref title: etiquette politeness computers agents	251580	100
+G	2026-12-06	g25	Crossref	crossref title: games learning from game design user interface	10100543	100

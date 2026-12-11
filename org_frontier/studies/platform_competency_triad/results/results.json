@@ -1,0 +1,203 @@
+{
+  "hypotheses": {
+    "H1": "SUPPORTED",
+    "H2": "SUPPORTED",
+    "H3": "SUPPORTED",
+    "H4": "REFUTED",
+    "H5": "SUPPORTED"
+  },
+  "rows": [
+    {
+      "set": "bare",
+      "gate": "AND",
+      "phi": 0.0,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "cut": null,
+      "p_alone": true
+    },
+    {
+      "set": "bare",
+      "gate": "XOR",
+      "phi": 0.0,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "cut": null,
+      "p_alone": true
+    },
+    {
+      "set": "K",
+      "gate": "AND",
+      "phi": 0.0,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "cut": null,
+      "p_alone": true
+    },
+    {
+      "set": "K",
+      "gate": "XOR",
+      "phi": 0.0,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "cut": null,
+      "p_alone": true
+    },
+    {
+      "set": "I",
+      "gate": "AND",
+      "phi": 0.0,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "cut": null,
+      "p_alone": true
+    },
+    {
+      "set": "I",
+      "gate": "XOR",
+      "phi": 0.0,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "cut": null,
+      "p_alone": true
+    },
+    {
+      "set": "I+K",
+      "gate": "AND",
+      "phi": 0.0,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "cut": null,
+      "p_alone": true
+    },
+    {
+      "set": "I+K",
+      "gate": "XOR",
+      "phi": 0.0,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "cut": null,
+      "p_alone": true
+    },
+    {
+      "set": "S",
+      "gate": "AND",
+      "phi": 0.0,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "cut": null,
+      "p_alone": true
+    },
+    {
+      "set": "S",
+      "gate": "XOR",
+      "phi": 0.0,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "cut": null,
+      "p_alone": true
+    },
+    {
+      "set": "S+K",
+      "gate": "AND",
+      "phi": 0.0,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "cut": null,
+      "p_alone": true
+    },
+    {
+      "set": "S+K",
+      "gate": "XOR",
+      "phi": 0.0,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "cut": null,
+      "p_alone": true
+    },
+    {
+      "set": "S+I",
+      "gate": "AND",
+      "phi": 1.155437663,
+      "state": [
+        1,
+        1,
+        1
+      ],
+      "cut": "3 parts: {A,P,C} / [[0 0 0] / [1 0 1] / [1 1 0]]",
+      "p_alone": false
+    },
+    {
+      "set": "S+I",
+      "gate": "XOR",
+      "phi": 0.376944966,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "cut": "3 parts: {A,P,C} / [[0 0 0] / [1 0 1] / [1 1 0]]",
+      "p_alone": false
+    },
+    {
+      "set": "S+I+K",
+      "gate": "AND",
+      "phi": 1.155437663,
+      "state": [
+        1,
+        1,
+        1
+      ],
+      "cut": "3 parts: {A,P,C} / [[0 0 0] / [1 0 1] / [1 1 0]]",
+      "p_alone": false
+    },
+    {
+      "set": "S+I+K",
+      "gate": "XOR",
+      "phi": 0.618189745,
+      "state": [
+        0,
+        1,
+        1
+      ],
+      "cut": "3 parts: {A,P,C} / [[0 0 0] / [1 0 1] / [1 1 0]]",
+      "p_alone": false
+    }
+  ]
+}

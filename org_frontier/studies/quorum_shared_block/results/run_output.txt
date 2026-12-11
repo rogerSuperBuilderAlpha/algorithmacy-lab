@@ -1,0 +1,40 @@
+Control gate
+  C1a factoring control (C decoupled): dyadic Φ=0.000000  PASS
+  C1a irreducible control (full coupling): triadic Φ=0.830075  PASS
+  C1b AND (3-of-3): triadic Φ=3.000000 core={S,P1,P2,P3}  PASS
+  C1b OR (1-of-3): triadic Φ=3.000000 core={S,P1,P2,P3}  PASS
+  C1b 2-of-3: dyadic Φ=0.000000 core=none  PASS
+C1 instrument gate: PASS
+q=1 k=0 output_slip=no whole=1.110953 core_phi=1.110953 cores=['S+P1+P2+P3+P4+P5']
+q=1 k=2 output_slip=no whole=0.833215 core_phi=0.833215 cores=['S+P1+P2+P3+P4+P5']
+q=1 k=3 output_slip=no whole=0.694346 core_phi=1.371173 cores=['S+P1+P2+P3']
+q=1 k=4 output_slip=no whole=0.433966 core_phi=2.353966 cores=['S+P1+P2+P3+P4']
+q=1 k=5 output_slip=no whole=3.742458 core_phi=3.742458 cores=['S+P1+P2+P3+P4+P5']
+q=2 k=0 output_slip=no whole=0.032322 core_phi=0.193930 cores=['S+P5']
+q=2 k=2 output_slip=no whole=0.019533 core_phi=0.159411 cores=['S+P1+P2']
+q=2 k=3 output_slip=no whole=0.011918 core_phi=0.202010 cores=['S+P2+P3']
+q=2 k=4 output_slip=no whole=0.000000 core_phi=0.121602 cores=['S+P2+P3+P4']
+q=2 k=5 output_slip=no whole=0.000000 core_phi=0.000000 cores=[]
+q=3 k=0 output_slip=no whole=0.004260 core_phi=0.068160 cores=['S+P4+P5']
+q=3 k=2 output_slip=no whole=0.000000 core_phi=0.071173 cores=['S+P5']
+q=3 k=3 output_slip=no whole=-0.067251 core_phi=0.000000 cores=[]
+q=3 k=4 output_slip=EQ whole=0.000000 core_phi=0.000000 cores=[]
+q=3 k=5 output_slip=EQ whole=0.000000 core_phi=0.000000 cores=[]
+q=4 k=0 output_slip=no whole=0.032322 core_phi=0.193930 cores=['S+P5']
+q=4 k=2 output_slip=no whole=0.019533 core_phi=0.159411 cores=['S+P1+P2']
+q=4 k=3 output_slip=no whole=0.011918 core_phi=0.202010 cores=['S+P2+P3']
+q=4 k=4 output_slip=no whole=0.000000 core_phi=0.121602 cores=['S+P2+P3+P4']
+q=4 k=5 output_slip=no whole=0.000000 core_phi=0.000000 cores=[]
+q=5 k=0 output_slip=no whole=1.110953 core_phi=1.110953 cores=['S+P1+P2+P3+P4+P5']
+q=5 k=2 output_slip=no whole=0.833215 core_phi=0.833215 cores=['S+P1+P2+P3+P4+P5']
+q=5 k=3 output_slip=no whole=0.694346 core_phi=1.371173 cores=['S+P1+P2+P3']
+q=5 k=4 output_slip=no whole=0.433966 core_phi=2.353966 cores=['S+P1+P2+P3+P4']
+q=5 k=5 output_slip=no whole=3.742458 core_phi=3.742458 cores=['S+P1+P2+P3+P4+P5']
+C2 k=0 3of5 reproduces five_six_node_quorum_ties: PASS
+output-slip cases: [(3, 4), (3, 5)]
+H1: SUPPORTED
+H2: REFUTED
+H3: REFUTED
+H4: REFUTED
+H5: SUPPORTED
+H6: SUPPORTED

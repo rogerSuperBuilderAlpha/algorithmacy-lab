@@ -1,0 +1,17 @@
+C1 OR5 all-off at 0.1 = 2.503668 (#1375 2.503668): PASS
+OR2 eta=0.0500 below pyphi=1.671428950 formula=1.671428950 diff=-8.9e-16 whole=1.671428950
+OR2 eta=0.1500 below pyphi=1.106197708 formula=1.106197708 diff=-8.9e-16 whole=1.106197708
+OR3 eta=0.0500 below pyphi=2.381786254 formula=2.381786254 diff=-4.0e-15 whole=2.381786254
+OR3 eta=0.1500 below pyphi=1.410402078 formula=1.410402078 diff=-3.1e-15 whole=1.410402078
+OR3 eta=0.2700 below pyphi=0.637172931 formula=0.637172931 diff=-7.8e-16 whole=0.637172931
+OR4 eta=0.1200 below pyphi=1.956387202 formula=1.956387202 diff=-7.5e-15 whole=1.956387202
+OR4 eta=0.2700 below pyphi=0.620181653 formula=0.620181653 diff=1.1e-16 whole=0.620181653
+OR5 eta=0.1667 below pyphi=1.480849718 formula=1.480849718 diff=-2.1e-14 whole=1.480849718
+OR5 eta=0.2500 below pyphi=0.694071717 formula=0.694071717 diff=0.0e+00 whole=0.694071717
+OR2 eta=0.4300 above pyphi=-0.102473008 formula=-0.102473008 diff=-1.4e-17
+OR3 eta=0.4200 above pyphi=-0.096984956 formula=-0.096984956 diff=1.2e-16
+OR4 eta=0.3700 above pyphi=-0.129902792 formula=-0.129902792 diff=-8.3e-17
+OR5 eta=0.3500 above pyphi=-0.116795073 formula=-0.116795073 diff=-1.5e-16
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED

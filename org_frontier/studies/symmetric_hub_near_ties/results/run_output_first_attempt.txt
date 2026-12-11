@@ -1,0 +1,9 @@
+SYSTEM_PARTITION_TYPE = SET_UNI/BI
+OR3 eta=0.1 state=0000 partitions=150 phi_s=1.854569 reported=4 parts: {S,P1,P2,P3} sia_ties=1 near_ties=7 raw_min=0.618190 raw_max=1.854569 ratio=3.000000 norm_spread=5.55e-17
+OR3 eta=0.2 state=0000 partitions=150 phi_s=1.041518 reported=4 parts: {S,P1,P2,P3} sia_ties=1 near_ties=7 raw_min=0.347173 raw_max=1.041518 ratio=3.000000 norm_spread=1.11e-16
+AND3 eta=0.1 state=1111 partitions=150 phi_s=1.854569 reported=4 parts: {S,P1,P2,P3} sia_ties=1 near_ties=7 raw_min=0.618190 raw_max=1.854569 ratio=3.000000 norm_spread=2.78e-17
+AND3 eta=0.2 state=1111 partitions=150 phi_s=1.041518 reported=4 parts: {S,P1,P2,P3} sia_ties=1 near_ties=7 raw_min=0.347173 raw_max=1.041518 ratio=3.000000 norm_spread=2.78e-17
+OR5 eta=0.2 state=000000 partitions=7896 phi_s=1.110953 reported=6 parts: {S,P1,P2,P3,P4,P5} sia_ties=1 near_ties=31 raw_min=0.222191 raw_max=1.110953 ratio=5.000000 norm_spread=1.25e-16
+AND5 eta=0.2 state=111111 partitions=7896 phi_s=1.110953 reported=6 parts: {S,P1,P2,P3,P4,P5} sia_ties=1 near_ties=31 raw_min=0.222191 raw_max=1.110953 ratio=5.000000 norm_spread=6.94e-18
+C1 FAILED
+C1 reported phi matches known values and its own partition: FAIL

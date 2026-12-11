@@ -1,0 +1,18 @@
+CONTROL C1 AND triad whole 2.000000; C2 identity-grouped 2.000000: PASS
+  gate 1/16 done
+  gate 2/16 done
+  gate 3/16 done
+  gate 4/16 done
+  gate 5/16 done
+  gate 6/16 done
+  gate 7/16 done
+  gate 8/16 done
+  gate 9/16 done
+  gate 10/16 done
+  gate 11/16 done
+  gate 12/16 done
+  gate 13/16 done
+  gate 14/16 done
+  gate 15/16 done
+  gate 16/16 done
+WROTE results_T.json

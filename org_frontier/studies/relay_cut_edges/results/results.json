@@ -1,0 +1,98 @@
+{
+ "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "REFUTED"
+ },
+ "minimizer": {
+  "0": {
+   "k": 0,
+   "phi": 3,
+   "links": 9,
+   "ratio": "1/3",
+   "L": {
+    "1": 3,
+    "2": 6,
+    "3": 9,
+    "4": 10
+   }
+  },
+  "1": {
+   "k": 1,
+   "phi": 1,
+   "links": 6,
+   "ratio": "1/6",
+   "L": {
+    "1": 6,
+    "2": 10,
+    "3": 14,
+    "4": 17
+   }
+  },
+  "2": {
+   "k": 2,
+   "phi": 1,
+   "links": 9,
+   "ratio": "1/9",
+   "L": {
+    "1": 9,
+    "2": 16,
+    "3": 20,
+    "4": 25
+   }
+  },
+  "3": {
+   "k": 3,
+   "phi": 2,
+   "links": 26,
+   "ratio": "1/13",
+   "L": {
+    "1": 12,
+    "2": 26,
+    "3": 30,
+    "4": 34
+   }
+  },
+  "4": {
+   "k": 4,
+   "phi": 2,
+   "links": 36,
+   "ratio": "1/18",
+   "L": {
+    "1": 16,
+    "2": 36,
+    "3": 40,
+    "4": 44
+   }
+  }
+ },
+ "compare": {
+  "1": {
+   "k": 1,
+   "partitions": 1061,
+   "mismatches": 0,
+   "worst": 0.0
+  },
+  "2": {
+   "k": 2,
+   "partitions": 7896,
+   "mismatches": 0,
+   "worst": 0.0
+  },
+  "3": {
+   "k": 3,
+   "partitions": 61888,
+   "mismatches": 0,
+   "worst": 0.0
+  }
+ },
+ "pyphi_k4": {
+  "k": 4,
+  "phi": 2.0,
+  "links": 36,
+  "cut_real_edges": 2
+ }
+}

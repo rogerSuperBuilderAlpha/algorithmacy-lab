@@ -1,0 +1,14 @@
+n=3 q=2 rho=0 phi_s=0.036624 state=0000 mip=2 parts: {P1,SP2P3}
+n=3 q=2 rho=1 phi_s=0.000000 state=0000 mip=none (phi = 0)
+C1 reproduces #1361: PASS
+n=4 q=2 rho=0 phi_s=0.035822 state=00000 mip=2 parts: {P1,SP2P3P4}
+n=4 q=2 rho=0.5 phi_s=0.023882 state=01111 mip=3 parts: {P1,P2,SP3P4}
+n=4 q=2 rho=1 phi_s=0.000000 state=01111 mip=none (phi = 0)
+n=4 q=3 rho=0 phi_s=0.035822 state=10000 mip=2 parts: {P1,SP2P3P4}
+n=4 q=3 rho=0.5 phi_s=0.023882 state=10000 mip=3 parts: {P1,P2,SP3P4}
+n=4 q=3 rho=1 phi_s=0.000000 state=00000 mip=none (phi = 0)
+n=5 q=3 rho=1 phi_s=0.000000 state=000000 mip=none (phi = 0)
+H1: SUPPORTED
+H2: REFUTED
+H3: SUPPORTED
+H4: SUPPORTED

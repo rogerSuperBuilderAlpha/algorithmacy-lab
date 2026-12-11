@@ -1,0 +1,10 @@
+CONTROL C1 AND triad whole 2.000000; C2 identity-grouped 2.000000: PASS
+  M1_twin_servers eta=0.0 map=AND: micro 4.000000 macro 2.000000
+  M1_twin_servers eta=0.1 map=AND: micro 2.079788 macro 1.112742
+  M2_split_intake eta=0.0 map=AND: micro 2.000000 macro 2.000000
+  M2_split_intake eta=0.1 map=AND: micro 1.112742 macro 1.112742
+  M3_relay eta=0.0 map=AND: micro 2.000000 macro 1.052933
+  M3_relay eta=0.0 map=OR: micro 2.000000 macro 1.052933
+  M3_relay eta=0.1 map=AND: micro 1.112742 macro 0.665233
+  M3_relay eta=0.1 map=OR: micro 1.112742 macro 0.665233
+WROTE results_M.json
