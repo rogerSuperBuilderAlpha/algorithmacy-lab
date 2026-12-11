@@ -7377,6 +7377,17 @@
       "timeout": 1200,
       "slow": true,
       "source": "org_frontier/questions/q221_temporal_null_crqa_calibration/FINDINGS.md"
+    },
+    {
+      "name": "tractatus-lean-surface",
+      "cmd": "python foundations/tractatus/check_surface.py",
+      "expect": [
+        "Tractatus surface ok",
+        "no sorry",
+        "theorems present"
+      ],
+      "timeout": 60,
+      "source": "foundations/tractatus/FINDINGS.md"
     }
   ]
 }

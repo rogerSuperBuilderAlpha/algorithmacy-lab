@@ -1,0 +1,37 @@
+name: tractatus-lean
+
+# Machine-check the Tractatus formalization. The Python reproduce gate only
+# scans the sources for stubs; this job compiles them.
+
+on:
+  pull_request:
+    paths:
+      - "foundations/tractatus/**"
+      - ".github/workflows/tractatus-lean.yml"
+  push:
+    branches: [contrib, main]
+    paths:
+      - "foundations/tractatus/**"
+      - ".github/workflows/tractatus-lean.yml"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: foundations/tractatus
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install elan
+        run: |
+          curl -fsSL https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Reject stubs
+        run: |
+          if grep -R -n -E '\bsorry\b|\badmit\b|^axiom ' --include='*.lean' . ; then
+            echo "stubs are not allowed"
+            exit 1
+          fi
+      - name: Build
+        run: lake build
