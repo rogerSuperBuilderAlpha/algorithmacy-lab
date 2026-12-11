@@ -790,6 +790,7 @@ Multi-experiment batteries on one theme.
 - **[Why do the two-way cut and the outgoing-only cut have the same score?](org_frontier/studies/why_the_cuts_tie/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published-negative cases from `second_negative_cut` (pairs (2,1), (3,1), (3,2) at state 00001 in "and" e =…
 - **[Why two tight-network zeros with the mediator on and the parties off score 0, and the other two do not](org_frontier/studies/why_two_tight_relay_zeros/README.md)** — Hypotheses were fixed in `hypotheses.md` at commit `2c6a4b07c69dcebbc052ba5233cfd166c51e7a97` before any run. The run used PyPhi `1.2.1.dev1470+gb78d0e342`
 - **[Worker union scale (#31)](org_frontier/studies/worker_union_scale/README.md)** — coalition cell-for-cell (Φ, n_core, core==peer group) under weak peer,
+- **[Does the predicted sign change of Φ hold on new points?](org_frontier/studies/zero_crossing_prediction/README.md)** — with two straight lines. Those lines predicted where Φ changes sign: ρ* ≈ 0.4898 at η = 0.2 and
 - **[Zero-duty vs retain under exact Φ (agenda V4 #3)](org_frontier/studies/zero_duty_retain_exact_phi/README.md)** — party cliffs** (multifamily 1.000→0.592; family_n3 1.000→0.750), and the
 
 ### Thinkers on the triad
