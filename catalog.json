@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 128,
-  "foundations": 9,
+  "foundations": 10,
   "open": 15
  },
  "rows": [
@@ -10821,6 +10821,17 @@
    "path": "foundations/structure_suite",
    "reproduce": [],
    "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "tractatus",
+   "title": "Tractatus, in Lean 4",
+   "finding": "A finite Tractarian ontology compiles in Lean 4 with no stubs. Joint negation is functionally complete, each elementary proposition in the model has probability 1/2, and the sayable propositions are exactly the bipolar ones",
+   "path": "foundations/tractatus",
+   "reproduce": [
+    "python foundations/tractatus/check_surface.py"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "open",
