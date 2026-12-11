@@ -1,0 +1,18 @@
+== family M: 256 rules, 16 transparent, 240 opaque
+H1 gate: 16/16 transparent rules match the 3-node triad -> SUPPORTED
+H2 median visible phi: transparent 0.000000, opaque 0.000000 -> REFUTED
+   mean visible phi: transparent 0.562500, opaque 0.154193
+   opaque with visible phi > 0: 92/240; transparent: 6/16
+H3 complex holds H and drops a party: 94/232 = 0.4052 -> SUPPORTED
+   complex sets (opaque, nonzero): WS:48, SC:46, SH:42, SCH:26, WSH:26, WSCH:24, WSC:20
+H4 full phi > visible phi: 212/240 = 0.8833 -> SUPPORTED
+   full < visible: 0/240
+== family R: 256 rules, 16 transparent, 240 opaque
+H1 gate: 16/16 transparent rules match the 3-node triad -> SUPPORTED
+H2 median visible phi: transparent 0.000000, opaque 0.000000 -> REFUTED
+   mean visible phi: transparent 0.562500, opaque 0.341746
+   opaque with visible phi > 0: 116/240; transparent: 6/16
+H3 complex holds H and drops a party: 31/238 = 0.1303 -> REFUTED
+   complex sets (opaque, nonzero): WS:110, SC:80, WSH:27, WSC:15, SCH:4, WSCH:2
+H4 full phi > visible phi: 212/240 = 0.8833 -> SUPPORTED
+   full < visible: 0/240
