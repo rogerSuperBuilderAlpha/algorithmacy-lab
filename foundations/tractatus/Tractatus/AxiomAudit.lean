@@ -22,4 +22,11 @@ open Tractatus
 #print axioms limits_of_speech
 #print axioms sayable_iff_not_senseless
 #print axioms throw_away_the_ladder
+#print axioms tractarian_trichotomy
+#print axioms tautology_is_sinnlos_not_unsinnig
+#print axioms contradiction_is_sinnlos_not_unsinnig
+#print axioms excluded_middle_not_sayable
+#print axioms tautology_not_sayable
+#print axioms ill_formed_is_unsinnig
+#print axioms Model.model_three_classes
 #print axioms Model.model_nonvacuous

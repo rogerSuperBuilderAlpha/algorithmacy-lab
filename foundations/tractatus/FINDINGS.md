@@ -12,7 +12,7 @@ This is a formal model of the framework in Wittgenstein's *Tractatus Logico-Phil
 - **The N-operator.** `N` of a list is joint negation. From `N` the development defines negation, conjunction, disjunction, implication, and the biconditional, and `encode` builds an N-expression for an arbitrary truth-function (`n_operator_complete`, `general_form`).
 - **Probability.** Wittgenstein's probability is the number of truth-grounds over `2^n`. A tautology has all `2^n` grounds. An elementary proposition has half of them. In the two-atom language, the joint count of the two elementary propositions is 1, so `P(p ∧ q) = P(p) P(q)`.
 - **Numbers.** `iterate Ω k x` is the operation Ω applied k times. Addition and multiplication of exponents are proved, and iterating the successor from zero returns the exponent.
-- **Limits.** A sayable proposition is a bipolar truth-function. A senseless proposition is not sayable. An expressible question has a bipolar answer. Excluded middle is a tautology and is not an elementary proposition.
+- **Limits.** A sayable proposition is a bipolar truth-function. A senseless proposition is not sayable. Tautologies and contradictions are senseless and still part of the symbolism, so they are not nonsensical (4.461, 4.4611). An elucidation that tries to say what shows itself denotes no proposition, and that sign is nonsensical (6.54). An expressible question has a bipolar answer. Excluded middle is a tautology and is not an elementary proposition.
 
 ## The finite model
 
@@ -26,7 +26,7 @@ Three objects, `a`, `b`, and `c`. Two atomic facts, the chain `(a, b)` and the c
 | successor iterated 6 times from 0 | 6 |
 | `N`-encoding of negation, at `false` and at `true` | `true`, `false` |
 
-`Model.model_nonvacuous` packages the instance: a world in which one atomic fact obtains and the other does not, a picture true in one world and false in another, a contingent law, and a tautology that is not sayable. The rows above are `#guard` checks in `Tractatus/Model.lean`. `lake build` fails if any of them fails.
+`Model.model_nonvacuous` packages the instance: a world in which one atomic fact obtains and the other does not, a picture true in one world and false in another, a contingent law, and a tautology that is not sayable. `Model.model_three_classes` names a significant sign, a senseless tautology, a senseless contradiction, and a nonsensical elucidation. The rows above are `#guard` checks in `Tractatus/Model.lean`. `lake build` fails if any of them fails.
 
 ## Reproduce
 
