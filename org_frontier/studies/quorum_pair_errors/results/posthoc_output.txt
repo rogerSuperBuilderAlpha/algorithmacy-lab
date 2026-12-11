@@ -1,0 +1,3 @@
+posthoc OR eta=0.1 rho=0.001 whole=0.618258 core_phi=1.236634 cores=['S+P1+P2']
+posthoc OR eta=0.1 rho=0.01 whole=0.618877 core_phi=1.238922 cores=['S+P1+P2']
+posthoc OR eta=0.1 rho=0.1 whole=0.625059 core_phi=1.261868 cores=['S+P1+P2']
