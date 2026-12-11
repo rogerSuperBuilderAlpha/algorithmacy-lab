@@ -412,6 +412,7 @@ Multi-experiment batteries on one theme.
 - **[ergodic_eoa_instrument (Strand G / T8 stress)](org_frontier/studies/ergodic_eoa_instrument/README.md)** — panel the EoA instrument agrees with whole-form Φ on **17/42** forms
 - **[ergodic_eoa_vs_phi (Strand G2)](org_frontier/studies/ergodic_eoa_vs_phi/README.md)** — logs agrees with whole-form Φ on **7/9** forms (agree rate **0.778**;
 - **[ergodic_gap_decomposition (Strand G / T8 residual)](org_frontier/studies/ergodic_gap_decomposition/README.md)** — basin-mode EoA gap's continuous association with whole-form triadic status
+- **[Ergodic richness vs Φ on the complete three-node family (B5 widened)](org_frontier/studies/ergodic_richness_full_family/README.md)** — the other two), whole-form Φ_MIP rank-correlates with basin entropy (ρ = **0.3521**) and with
 - **[ergodic_settling_time (Strand G / T8 residual)](org_frontier/studies/ergodic_settling_time/README.md)** — length does not separate whole-form triadic from dyadic (median **0.875**
 - **[ergodic_sticky_returns (Strand F4)](org_frontier/studies/ergodic_sticky_returns/README.md)** — sticky−memoryless = **0.0661** (≥ 0.05) remains (**H2 SUPPORTED**)
 - **[Why is the number of binding renamings always even?](org_frontier/studies/even_renamings/README.md)** — Analysis of the real PyPhi results stored by `numbering_anatomy` (pin `b78d0e342`), threshold 1e-9. Hypotheses

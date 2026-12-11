@@ -142,7 +142,9 @@ entropy (or with the number of attractors)?
   **Computable now. Status: run** —
   `studies/ergodic_ensemble_richness/` → `NO_ENSEMBLE_LINK`
   (ρ_entropy 0.1015, p 0.0510; ρ_count 0.1286, p 0.0185; both under
-  |ρ| ≥ 0.20).
+  |ρ| ≥ 0.20). Widened to the complete 4,096-form n=3 family in
+  `studies/ergodic_richness_full_family/` → `RICHNESS_TRACKS_PHI`
+  (ρ_entropy 0.3521, ρ_count 0.3750, p 0.0005).
 - *Support / falsify.* Support: positive rank correlation past null. Falsify:
   near-zero or negative correlation.
 
