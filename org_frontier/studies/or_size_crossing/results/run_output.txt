@@ -1,0 +1,13 @@
+OR3 eta=0.15 state=0000 phi_s=1.410402
+OR3 eta=0.20 state=0000 phi_s=1.041518
+OR3 eta=0.25 state=0000 phi_s=0.740343
+OR4 eta=0.15 state=00000 phi_s=1.598456
+OR4 eta=0.20 state=00000 phi_s=1.110953
+OR4 eta=0.25 state=00000 phi_s=0.740343
+OR5 eta=0.15 state=000000 phi_s=1.698359
+OR5 eta=0.20 state=000000 phi_s=1.110953
+OR5 eta=0.25 state=000000 phi_s=0.694072
+C1 eta=0.2 reproduces #1371/#1375: PASS
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
