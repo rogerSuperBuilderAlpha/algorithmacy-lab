@@ -1,0 +1,22 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+computed 4096 forms in 355.15s with 3 jobs
+forms=4096 triadic=2288 dyadic=1808
+whole family rho(phi,entropy)=0.3521 p=0.0005  rho(phi,count)=0.3750 p=0.0005
+H1 triadic-only rho(phi,entropy)=0.0477 p=0.0120
+H2 triadic-only rho(phi,count)=0.0908 p=0.0005
+level  n  mean_entropy  mean_attractors
+0.000000 1808 0.2281 1.3186
+0.415037 856 0.5579 1.8037
+0.500000 24 0.0000 1.0000
+0.830075 824 0.3922 1.6117
+1.000000 72 0.5436 2.0000
+1.500000 8 1.2500 2.5000
+2.000000 496 0.7002 2.0806
+6.000000 8 0.5436 2.0000
+H3 levels>=30: 0.000000:0.2281, 0.415037:0.5579, 0.830075:0.3922, 1.000000:0.5436, 2.000000:0.7002
+H4 rho(triadic indicator, entropy)=0.3610 vs 0.80*rho(phi,entropy)=0.2817
+H1: REFUTED
+H2: REFUTED
+H3: REFUTED
+H4: SUPPORTED
+verdict: SPLIT_ONLY
