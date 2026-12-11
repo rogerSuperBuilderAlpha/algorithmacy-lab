@@ -1,0 +1,84 @@
+{
+  "hypotheses": {
+    "H1": "SUPPORTED",
+    "H2": "REFUTED",
+    "H3": "SUPPORTED",
+    "H4": "SUPPORTED"
+  },
+  "controls": [
+    {
+      "n": 3,
+      "quota": 2,
+      "rho": 0.0,
+      "phi_s": 0.03662371603136496,
+      "state": "0000",
+      "mip": "2 parts: {P1,SP2P3}"
+    },
+    {
+      "n": 3,
+      "quota": 2,
+      "rho": 1.0,
+      "phi_s": 0.0,
+      "state": "0000",
+      "mip": "none (phi = 0)"
+    }
+  ],
+  "n4": [
+    {
+      "n": 4,
+      "quota": 2,
+      "rho": 0.0,
+      "phi_s": 0.03582202453611982,
+      "state": "00000",
+      "mip": "2 parts: {P1,SP2P3P4}"
+    },
+    {
+      "n": 4,
+      "quota": 2,
+      "rho": 0.5,
+      "phi_s": 0.023881814649371867,
+      "state": "01111",
+      "mip": "3 parts: {P1,P2,SP3P4}"
+    },
+    {
+      "n": 4,
+      "quota": 2,
+      "rho": 1.0,
+      "phi_s": 2.562741203051934e-16,
+      "state": "01111",
+      "mip": "none (phi = 0)"
+    },
+    {
+      "n": 4,
+      "quota": 3,
+      "rho": 0.0,
+      "phi_s": 0.0358220245361198,
+      "state": "10000",
+      "mip": "2 parts: {P1,SP2P3P4}"
+    },
+    {
+      "n": 4,
+      "quota": 3,
+      "rho": 0.5,
+      "phi_s": 0.023881814649371863,
+      "state": "10000",
+      "mip": "3 parts: {P1,P2,SP3P4}"
+    },
+    {
+      "n": 4,
+      "quota": 3,
+      "rho": 1.0,
+      "phi_s": 0.0,
+      "state": "00000",
+      "mip": "none (phi = 0)"
+    }
+  ],
+  "n5": {
+    "n": 5,
+    "quota": 3,
+    "rho": 1.0,
+    "phi_s": 0.0,
+    "state": "000000",
+    "mip": "none (phi = 0)"
+  }
+}

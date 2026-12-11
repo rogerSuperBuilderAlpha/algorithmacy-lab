@@ -124,7 +124,10 @@ ergodic components, holding party count fixed?
 - *Why it matters.* Ties the lab's core-membership law to ergodic
   decomposability.
 - *Method.* Computational: corpus forms stratified by whether S is in the major
-  complex; compare attractor counts. **Computable now.**
+  complex; compare attractor counts. **Computable now. Status: run** —
+  `studies/ergodic_core_components/` → `NO_CORE_COMPONENT_LINK`
+  (n=3 gap 0.4434, n=4 gap 0.1172, both under δ_c = 0.5; within forms
+  that have a complex the n=3 gap is 0.0623).
 - *Support / falsify.* Support: S-in-core forms have more components. Falsify:
   no association after controlling for n and indegree.
 
@@ -139,7 +142,9 @@ entropy (or with the number of attractors)?
   **Computable now. Status: run** —
   `studies/ergodic_ensemble_richness/` → `NO_ENSEMBLE_LINK`
   (ρ_entropy 0.1015, p 0.0510; ρ_count 0.1286, p 0.0185; both under
-  |ρ| ≥ 0.20).
+  |ρ| ≥ 0.20). Widened to the complete 4,096-form n=3 family in
+  `studies/ergodic_richness_full_family/` → `RICHNESS_TRACKS_PHI`
+  (ρ_entropy 0.3521, ρ_count 0.3750, p 0.0005).
 - *Support / falsify.* Support: positive rank correlation past null. Falsify:
   near-zero or negative correlation.
 

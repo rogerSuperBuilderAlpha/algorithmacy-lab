@@ -3,8 +3,8 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 473,
-  "foundations": 9,
+  "study": 524,
+  "foundations": 10,
   "open": 15
  },
  "rows": [
@@ -9482,6 +9482,17 @@
   },
   {
    "kind": "study",
+   "id": "all_on_mirror",
+   "title": "all_on_mirror",
+   "finding": "Exact IIT 4.0, PyPhi pin `b78d0e342`. Hypotheses were committed first (`2160196d`). Results:",
+   "path": "org_frontier/studies/all_on_mirror",
+   "reproduce": [
+    "python -m org_frontier.studies.all_on_mirror.run"
+   ],
+   "runtime": "slow"
+  },
+  {
+   "kind": "study",
    "id": "alloff_tt_and_other_states",
    "title": "alloff_tt_and_other_states",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all-off of (3,2,1,1,1), quota 5, and of one-light-off of (2,2,1,1) and of (2,2,2,1,1). Hypotheses committed first (`76a4d621f5890981a1dc2d6cfc24a37dc50a4538`), before any Phi for these states",
@@ -9510,6 +9521,17 @@
    "path": "org_frontier/studies/alphabet_ladder_hub",
    "reproduce": [
     "python org_frontier/studies/alphabet_ladder_hub/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "and_mirror_flip",
+   "title": "and_mirror_flip",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`21ef3f2f`). Results:",
+   "path": "org_frontier/studies/and_mirror_flip",
+   "reproduce": [
+    "python -m org_frontier.studies.and_mirror_flip.run"
    ],
    "runtime": "fast"
   },
@@ -9902,6 +9924,17 @@
   },
   {
    "kind": "study",
+   "id": "correlated_errors_n4",
+   "title": "correlated_errors_n4",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`2d7c573e`). Results:",
+   "path": "org_frontier/studies/correlated_errors_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.correlated_errors_n4.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "correlated_output_noise",
    "title": "Correlated output noise (agenda #5)",
    "finding": "(a shared-coin SBS TPM that is not conditionally independent) does",
@@ -9941,6 +9974,17 @@
    "path": "org_frontier/studies/cut_count_derivation",
    "reproduce": [
     "python org_frontier/studies/cut_count_derivation/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "cut_crossing_trace",
+   "title": "cut_crossing_trace",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`3838ec21`). Results:",
+   "path": "org_frontier/studies/cut_crossing_trace",
+   "reproduce": [
+    "python -m org_frontier.studies.cut_crossing_trace.run"
    ],
    "runtime": "fast"
   },
@@ -10320,12 +10364,34 @@
   },
   {
    "kind": "study",
+   "id": "ergodic_complex_presence",
+   "title": "Does having a complex, not the mediator's place in it, track attractor count?",
+   "finding": "taken from this morning's two studies did not survive as a whole. One part held: the mediator's",
+   "path": "org_frontier/studies/ergodic_complex_presence",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_complex_presence/study.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "ergodic_components_vs_phi",
    "title": "Ergodic components vs Φ (track first cell)",
    "finding": "`CROSS_BASIN_SPLIT` | `BASIN_DETERMINATION_SPLIT`). Whole-form triadic",
    "path": "org_frontier/studies/ergodic_components_vs_phi",
    "reproduce": [
     "python org_frontier/studies/ergodic_components_vs_phi/analyze_components.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_core_components",
+   "title": "Mediator in the major complex vs number of attractors (B4)",
+   "finding": "major complex does not predict the number of attractors past the",
+   "path": "org_frontier/studies/ergodic_core_components",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_core_components/analyze.py --ci"
    ],
    "runtime": "fast"
   },
@@ -10395,6 +10461,28 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_phi_ladder",
+   "title": "Is the Φ–richness link a ladder, or only the triadic/dyadic split?",
+   "finding": "triadic/dyadic split and nothing more. Among triadic forms, a higher Φ does not go with more",
+   "path": "org_frontier/studies/ergodic_phi_ladder",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_phi_ladder/study.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_richness_full_family",
+   "title": "Ergodic richness vs Φ on the complete three-node family (B5 widened)",
+   "finding": "the other two), whole-form Φ_MIP rank-correlates with basin entropy (ρ = **0.3521**) and with",
+   "path": "org_frontier/studies/ergodic_richness_full_family",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_richness_full_family/analyze_full.py --ci"
    ],
    "runtime": "fast"
   },
@@ -10676,6 +10764,17 @@
   },
   {
    "kind": "study",
+   "id": "flip_point_formula",
+   "title": "flip_point_formula",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses and predicted values committed first (`fd0b0892`)",
+   "path": "org_frontier/studies/flip_point_formula",
+   "reproduce": [
+    "python -m org_frontier.studies.flip_point_formula.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "flip_recovery",
    "title": "Flip recovery: settling after a one-party nudge, joined to committed Φ",
    "finding": "Hypotheses pushed in `ac0bf6f3` before computation. Φ values are the committed ones from",
@@ -10896,6 +10995,50 @@
   },
   {
    "kind": "study",
+   "id": "heavy_and_any_cut",
+   "title": "heavy_and_any_cut",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses were committed first (`44437138`). Results:",
+   "path": "org_frontier/studies/heavy_and_any_cut",
+   "reproduce": [
+    "python -m org_frontier.studies.heavy_and_any_cut.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "heavy_light_limit",
+   "title": "heavy_light_limit",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`. Hypotheses committed",
+   "path": "org_frontier/studies/heavy_light_limit",
+   "reproduce": [
+    "python -m org_frontier.studies.heavy_light_limit.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "heavy_light_pair_errors",
+   "title": "heavy_light_pair_errors",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`. Hypotheses committed",
+   "path": "org_frontier/studies/heavy_light_pair_errors",
+   "reproduce": [
+    "python -m org_frontier.studies.heavy_light_pair_errors.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "heavy_light_switch_bisect",
+   "title": "heavy_light_switch_bisect",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`105407c9`). Results:",
+   "path": "org_frontier/studies/heavy_light_switch_bisect",
+   "reproduce": [
+    "python -m org_frontier.studies.heavy_light_switch_bisect.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "high_noise_tie_onset",
    "title": "High-noise tie onset: where OR3 and ANY4 switch from one top group to a tie",
    "finding": "Hypotheses were committed (c68fdb4a) before computing. Values seen beforehand: the η = 0.3 and 0.4 results",
@@ -11056,6 +11199,17 @@
    "path": "org_frontier/studies/hybrid_ff_recurrent_seam",
    "reproduce": [
     "python org_frontier/studies/hybrid_ff_recurrent_seam/analyze_hybrid_seam.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "iit3_vs_iit4_verdict",
+   "title": "iit3_vs_iit4_verdict — does the verdict depend on the IIT version? (O05)",
+   "finding": "agree on 240 of 256 forms (93.75%). Every form that IIT 4.0 calls triadic, IIT 3.0 also calls triadic",
+   "path": "org_frontier/studies/iit3_vs_iit4_verdict",
+   "reproduce": [
+    "python org_frontier/studies/iit3_vs_iit4_verdict/analyze.py"
    ],
    "runtime": "fast"
   },
@@ -11402,6 +11556,28 @@
   },
   {
    "kind": "study",
+   "id": "light_pair_errors",
+   "title": "light_pair_errors",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`. Hypotheses committed",
+   "path": "org_frontier/studies/light_pair_errors",
+   "reproduce": [
+    "python -m org_frontier.studies.light_pair_errors.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "light_pair_why",
+   "title": "light_pair_why",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`300d6b38`). Results:",
+   "path": "org_frontier/studies/light_pair_why",
+   "reproduce": [
+    "python -m org_frontier.studies.light_pair_why.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "line_position_one",
    "title": "Why line networks stop at position 0 or 1",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342). 1,700 cells (grids in `hypotheses.md`). Derivation, hypotheses and the control: commit fcfc9ed5, before any PyPhi run on this grid (a two-cell `--quick` check of line cells at n = 3 and 4 ran after it and before the full run; both matched; earlier I also looked at PyPhi's states and position-0…",
@@ -11710,6 +11886,17 @@
   },
   {
    "kind": "study",
+   "id": "majority_closed_form",
+   "title": "majority_closed_form",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The formulas, predictions and hypotheses were committed first",
+   "path": "org_frontier/studies/majority_closed_form",
+   "reproduce": [
+    "python -m org_frontier.studies.majority_closed_form.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "majority_eta_curve",
    "title": "How does whole Φ of a majority vote depend on reading noise?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`f4868afa4bbecc236a46b3f7ef191d3c5283f4b9`). Whole Φ = largest Φ over reachable states; model and noise as in `swap_state_switch`",
@@ -11727,6 +11914,17 @@
    "path": "org_frontier/studies/majority_factor_split",
    "reproduce": [
     "python org_frontier/studies/majority_factor_split/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "majority_state_switch",
+   "title": "majority_state_switch",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`f9bf357c`). Results:",
+   "path": "org_frontier/studies/majority_state_switch",
+   "reproduce": [
+    "python -m org_frontier.studies.majority_state_switch.run"
    ],
    "runtime": "fast"
   },
@@ -12007,6 +12205,61 @@
   },
   {
    "kind": "study",
+   "id": "naive_law_census",
+   "title": "naive_law_census",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The census (`census.py`) and hypotheses were committed first",
+   "path": "org_frontier/studies/naive_law_census",
+   "reproduce": [
+    "python -m org_frontier.studies.naive_law_census.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "naive_weighted_ratio_law",
+   "title": "weighted_ratio_law",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The conjecture, predictions (`formulas.py`) and hypotheses",
+   "path": "org_frontier/studies/naive_weighted_ratio_law",
+   "reproduce": [
+    "python -m org_frontier.studies.naive_weighted_ratio_law.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "negative_phi_anatomy",
+   "title": "Where does the negative whole Φ come from?",
+   "finding": "the *effect* side of PyPhi's system analysis. The cut {P1} | rest makes the system's specified",
+   "path": "org_frontier/studies/negative_phi_anatomy",
+   "reproduce": [
+    "python -m org_frontier.studies.negative_phi_anatomy.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "negative_phi_early_stop",
+   "title": "negative_phi_early_stop",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`. Hypotheses committed",
+   "path": "org_frontier/studies/negative_phi_early_stop",
+   "reproduce": [
+    "python -m org_frontier.studies.negative_phi_early_stop.run --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "negative_phi_formula",
+   "title": "negative_phi_formula",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The derivation, predictions and hypotheses were committed",
+   "path": "org_frontier/studies/negative_phi_formula",
+   "reproduce": [
+    "python -m org_frontier.studies.negative_phi_formula.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "negative_phi_source",
    "title": "Trace of one published negative φ to PyPhi's signed GID formula",
    "finding": "The published negative φ of −0.13178321094580336 is the effect-side value of PyPhi's signed GID formula, selectivity × log2(forward / partitioned) = 0.6569999999999999 × log2(0.6569999999999999 / 0.7549999999999999) = −0.13178321094580336, with no floor. Cause-side φ is 0.33979877901916944. The minus is not from a later combination of distinctions or relations",
@@ -12282,6 +12535,18 @@
   },
   {
    "kind": "study",
+   "id": "opacity_hidden_state",
+   "title": "opacity_hidden_state",
+   "finding": "The full system holds more Φ than the visible triad in **212/240** opaque forms in both families. With memory the main complex holds the hidden node and drops a party in **94/232** forms (H3 supported); with a hidden processing step in **31/238** (refuted). The median test for a drop in visible Φ is refuted (both medians 0)",
+   "path": "org_frontier/studies/opacity_hidden_state",
+   "reproduce": [
+    "python org_frontier/studies/opacity_hidden_state/score.py",
+    "python org_frontier/studies/opacity_hidden_state/study.py --family M --cap 8"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "or2_switch_test",
    "title": "or2_switch_test: does the straight line in 1/x predict the two-voter switch?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR_n groups (S plus n parties, any one yes is enough), reading noise x, no flip noise. Hypotheses committed first (`e7894acdf9cc4c8ba3c0fba57d8891e5377c189b`)",
@@ -12304,12 +12569,78 @@
   },
   {
    "kind": "study",
+   "id": "or_and_tie_law",
+   "title": "or_and_tie_law",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`. Hypotheses committed",
+   "path": "org_frontier/studies/or_and_tie_law",
+   "reproduce": [
+    "python -m org_frontier.studies.or_and_tie_law.run --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "or_gate_source",
    "title": "OR-gate source: does the switch's driver matter for an OR-gated relayer?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
    "path": "org_frontier/studies/or_gate_source",
    "reproduce": [
     "python org_frontier/studies/or_gate_source/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "or_phi_closed_form",
+   "title": "or_phi_closed_form",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The formula, the predictions and the hypotheses were committed",
+   "path": "org_frontier/studies/or_phi_closed_form",
+   "reproduce": [
+    "python -m org_frontier.studies.or_phi_closed_form.run"
+   ],
+   "runtime": "slow"
+  },
+  {
+   "kind": "study",
+   "id": "or_sign_jump",
+   "title": "or_sign_jump",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`131517a8`). Results:",
+   "path": "org_frontier/studies/or_sign_jump",
+   "reproduce": [
+    "python -m org_frontier.studies.or_sign_jump.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "or_size_crossing",
+   "title": "or_size_crossing",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`909a88dc`). Results:",
+   "path": "org_frontier/studies/or_size_crossing",
+   "reproduce": [
+    "python -m org_frontier.studies.or_size_crossing.run --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "or_size_fraction",
+   "title": "or_size_fraction",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`4af4049a`). Results:",
+   "path": "org_frontier/studies/or_size_fraction",
+   "reproduce": [
+    "python -m org_frontier.studies.or_size_fraction.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "or_state_switch",
+   "title": "or_state_switch",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`14455f8d`). Results:",
+   "path": "org_frontier/studies/or_state_switch",
+   "reproduce": [
+    "python -m org_frontier.studies.or_state_switch.run"
    ],
    "runtime": "fast"
   },
@@ -12409,6 +12740,17 @@
    "path": "org_frontier/studies/outgoing_effect_is_one",
    "reproduce": [
     "python org_frontier/studies/outgoing_effect_is_one/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pair_error_jump",
+   "title": "Why does any shared error make the OR hub's Φ drop by two-thirds?",
+   "finding": "tie-break.** At ρ = 0, PyPhi reports the 4-part partition {S}{P1}{P2}{P3} as the minimum-information",
+   "path": "org_frontier/studies/pair_error_jump",
+   "reproduce": [
+    "python -m org_frontier.studies.pair_error_jump.run"
    ],
    "runtime": "fast"
   },
@@ -12700,6 +13042,29 @@
   },
   {
    "kind": "study",
+   "id": "platform_competency_triad",
+   "title": "platform competency triad",
+   "finding": "Hypotheses: `hypotheses.md` (commit 5c32406b, pushed before `run.py` existed). Output: `results/results.json`",
+   "path": "org_frontier/studies/platform_competency_triad",
+   "reproduce": [
+    "python -m org_frontier.studies.platform_competency_triad.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "platform_grain",
+   "title": "platform_grain",
+   "finding": "Pre-registered in `hypotheses.md` (commit 93ed54d9 on the study branch, pushed before `run.py` was",
+   "path": "org_frontier/studies/platform_grain",
+   "reproduce": [
+    "python -m org_frontier.studies.platform_grain.analyze",
+    "python -m org_frontier.studies.platform_grain.run --part M"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "platform_tree",
    "title": "Platform tree",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/platform_tree/hypotheses.md) before computing. All numbers from `run.py --write`",
@@ -12755,6 +13120,17 @@
   },
   {
    "kind": "study",
+   "id": "quorum_correlated_errors",
+   "title": "Correlated reading errors on quorum hubs (O01)",
+   "finding": "rules lose their two-party core only when every error is shared.** Six of seven hypotheses held;",
+   "path": "org_frontier/studies/quorum_correlated_errors",
+   "reproduce": [
+    "python -m org_frontier.studies.quorum_correlated_errors.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "quorum_correlated_noise",
    "title": "Correlated input noise on quorum hubs",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`) on three-party quorum hubs under three input-noise models with",
@@ -12777,12 +13153,34 @@
   },
   {
    "kind": "study",
+   "id": "quorum_pair_errors",
+   "title": "What if only two of three readings share their errors?",
+   "finding": "readings share their errors, the majority hub still drops to Φ = 0 at full sharing (H1 refuted)",
+   "path": "org_frontier/studies/quorum_pair_errors",
+   "reproduce": [
+    "python -m org_frontier.studies.quorum_pair_errors.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "quorum_ratio_law",
    "title": "Quorum ratio law: strongest subset vs whole on noisy counting quorums",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, probe 464",
    "path": "org_frontier/studies/quorum_ratio_law",
    "reproduce": [
     "python org_frontier/studies/quorum_ratio_law/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "quorum_shared_block",
+   "title": "Which shared errors zero a five-party quorum hub?",
+   "finding": "majority, when four or five readings share their errors the whole-system Φ is zero, as predicted",
+   "path": "org_frontier/studies/quorum_shared_block",
+   "reproduce": [
+    "python -m org_frontier.studies.quorum_shared_block.run --quick"
    ],
    "runtime": "fast"
   },
@@ -12863,6 +13261,17 @@
     "python org_frontier/studies/ratio_cut_family/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ratio_law_high_noise",
+   "title": "ratio_law_high_noise",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses were committed first (`ba29ce92`). Results:",
+   "path": "org_frontier/studies/ratio_law_high_noise",
+   "reproduce": [
+    "python -m org_frontier.studies.ratio_law_high_noise.run"
+   ],
+   "runtime": "slow"
   },
   {
    "kind": "study",
@@ -12960,6 +13369,17 @@
    "path": "org_frontier/studies/relays_and_last_hop",
    "reproduce": [
     "python org_frontier/studies/relays_and_last_hop/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "replication_audit",
+   "title": "Replication audit (Dec 7 sprint)",
+   "finding": "Pre-registered in [HYPOTHESES.md](org_frontier/studies/replication_audit/HYPOTHESES.md) (commit 669c6526, pushed before `audit.py` existed)",
+   "path": "org_frontier/studies/replication_audit",
+   "reproduce": [
+    "python org_frontier/studies/replication_audit/audit.py V2 exact"
    ],
    "runtime": "fast"
   },
@@ -13185,6 +13605,28 @@
   },
   {
    "kind": "study",
+   "id": "shared_block_partial",
+   "title": "Does a five-party majority slide or drop as errors become shared?",
+   "finding": "slides steadily to zero as sharing grows (H1, H2 held). With three shared readings it does not",
+   "path": "org_frontier/studies/shared_block_partial",
+   "reproduce": [
+    "python -m org_frontier.studies.shared_block_partial.run --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "shared_error_core_ties",
+   "title": "Are the lopsided cores under shared errors really ties?",
+   "finding": "report at full error sharing are ties between mirror-image parties. `maximal_complex` picks one",
+   "path": "org_frontier/studies/shared_error_core_ties",
+   "reproduce": [
+    "python -m org_frontier.studies.shared_error_core_ties.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "shared_flip",
    "title": "A shared flip across the readers of the learner",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, (2,1), r = 0.1. Hypotheses pushed in",
@@ -13257,6 +13699,17 @@
    "path": "org_frontier/studies/silent_unit",
    "reproduce": [
     "python org_frontier/studies/silent_unit/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "single_voter_cut",
+   "title": "single_voter_cut",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The formula, predictions and hypotheses were committed first",
+   "path": "org_frontier/studies/single_voter_cut",
+   "reproduce": [
+    "python -m org_frontier.studies.single_voter_cut.run"
    ],
    "runtime": "fast"
   },
@@ -13356,6 +13809,17 @@
    "path": "org_frontier/studies/specified_cause_mode",
    "reproduce": [
     "python org_frontier/studies/specified_cause_mode/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "specified_state_flip",
+   "title": "specified_state_flip",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`dec397f6`). Results:",
+   "path": "org_frontier/studies/specified_state_flip",
+   "reproduce": [
+    "python -m org_frontier.studies.specified_state_flip.run"
    ],
    "runtime": "fast"
   },
@@ -13537,12 +14001,34 @@
   },
   {
    "kind": "study",
+   "id": "switch_point_formula",
+   "title": "switch_point_formula",
+   "finding": "Exact IIT 4.0, PyPhi pin `b78d0e342`. The derivation, predictions and hypotheses were committed first",
+   "path": "org_frontier/studies/switch_point_formula",
+   "reproduce": [
+    "python -m org_frontier.studies.switch_point_formula.run"
+   ],
+   "runtime": "slow"
+  },
+  {
+   "kind": "study",
    "id": "switch_reachability",
    "title": "Switch reachability",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/switch_reachability/hypotheses.md) before computing (the first draft was amended before any",
    "path": "org_frontier/studies/switch_reachability",
    "reproduce": [
     "python org_frontier/studies/switch_reachability/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "symmetric_hub_near_ties",
+   "title": "symmetric_hub_near_ties",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`, `PRECISION = 13`",
+   "path": "org_frontier/studies/symmetric_hub_near_ties",
+   "reproduce": [
+    "python -m org_frontier.studies.symmetric_hub_near_ties.run --quick"
    ],
    "runtime": "fast"
   },
@@ -13757,6 +14243,17 @@
   },
   {
    "kind": "study",
+   "id": "threshold_hub_near_ties",
+   "title": "threshold_hub_near_ties",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`. Hypotheses committed",
+   "path": "org_frontier/studies/threshold_hub_near_ties",
+   "reproduce": [
+    "python -m org_frontier.studies.threshold_hub_near_ties.run --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "threshold_majority_template",
    "title": "Threshold / majority template (V3 #2)",
    "finding": "n≥4 is **not** a new template. Intermediate k always **factors** once",
@@ -13796,6 +14293,17 @@
    "path": "org_frontier/studies/tie_family_mixed",
    "reproduce": [
     "python org_frontier/studies/tie_family_mixed/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "tie_robust_phi",
+   "title": "tie_robust_phi",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`, `PRECISION = 13`",
+   "path": "org_frontier/studies/tie_robust_phi",
+   "reproduce": [
+    "python -m org_frontier.studies.tie_robust_phi.run"
    ],
    "runtime": "fast"
   },
@@ -14010,6 +14518,17 @@
   },
   {
    "kind": "study",
+   "id": "two_of_n_flip",
+   "title": "two_of_n_flip",
+   "finding": "Exact IIT 4.0, PyPhi pin `b78d0e342`. Hypotheses were committed first (`6bce6c10`). Results:",
+   "path": "org_frontier/studies/two_of_n_flip",
+   "reproduce": [
+    "python -m org_frontier.studies.two_of_n_flip.run"
+   ],
+   "runtime": "slow"
+  },
+  {
+   "kind": "study",
    "id": "two_relays",
    "title": "Two noisy relays",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses",
@@ -14120,6 +14639,17 @@
   },
   {
    "kind": "study",
+   "id": "vote_ratio_test",
+   "title": "vote_ratio_test",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The conjecture, predictions and hypotheses were committed first",
+   "path": "org_frontier/studies/vote_ratio_test",
+   "reproduce": [
+    "python -m org_frontier.studies.vote_ratio_test.run"
+   ],
+   "runtime": "slow"
+  },
+  {
+   "kind": "study",
    "id": "w2111_early_stop_error",
    "title": "w2111_early_stop_error",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all 32 states of (2,1,1,1) quota 3 at η = 0.25, ε = 0.470. Hypotheses committed first (`c49099a0df372c9cbe42253c4030e773c7d0cb3b`), before any Phi at this (η, ε) of this rule. Results: `results/results.json`. Control passed: MAJ4 at η = 0.25 gives 0.0190329 at ε = 0.4165 and 0.0758625 at ε = 0.4168",
@@ -14219,6 +14749,17 @@
   },
   {
    "kind": "study",
+   "id": "weighted_hub_tie_split",
+   "title": "weighted_hub_tie_split",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`. Hypotheses committed",
+   "path": "org_frontier/studies/weighted_hub_tie_split",
+   "reproduce": [
+    "python -m org_frontier.studies.weighted_hub_tie_split.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "weighted_ratio_law",
    "title": "Weighted ratio law: does the counting law survive one heavy voter?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, probe 464",
@@ -14258,6 +14799,17 @@
    "path": "org_frontier/studies/weighted_swap_symmetry",
    "reproduce": [
     "python org_frontier/studies/weighted_swap_symmetry/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "weighted_switch_test",
+   "title": "weighted_switch_test",
+   "finding": "Exact IIT 4.0, PyPhi pin `b78d0e342`. Predictions (`formulas.py`) and hypotheses were committed first",
+   "path": "org_frontier/studies/weighted_switch_test",
+   "reproduce": [
+    "python -m org_frontier.studies.weighted_switch_test.run"
    ],
    "runtime": "fast"
   },
@@ -14527,6 +15079,17 @@
   },
   {
    "kind": "study",
+   "id": "zero_crossing_prediction",
+   "title": "Does the predicted sign change of Φ hold on new points?",
+   "finding": "with two straight lines. Those lines predicted where Φ changes sign: ρ* ≈ 0.4898 at η = 0.2 and",
+   "path": "org_frontier/studies/zero_crossing_prediction",
+   "reproduce": [
+    "python -m org_frontier.studies.zero_crossing_prediction.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "zero_duty_retain_exact_phi",
    "title": "Zero-duty vs retain under exact Φ (agenda V4 #3)",
    "finding": "party cliffs** (multifamily 1.000→0.592; family_n3 1.000→0.750), and the",
@@ -14618,12 +15181,23 @@
    "runtime": "unregistered"
   },
   {
+   "kind": "foundations",
+   "id": "tractatus",
+   "title": "Tractatus, in Lean 4",
+   "finding": "A finite Tractarian ontology compiles in Lean 4 with no stubs. Joint negation is functionally complete, each elementary proposition in the model has probability 1/2, and the sayable propositions are exactly the bipolar ones",
+   "path": "foundations/tractatus",
+   "reproduce": [
+    "python foundations/tractatus/check_surface.py"
+   ],
+   "runtime": "fast"
+  },
+  {
    "kind": "open",
    "id": "O01",
    "question": "Does the extremes-only quorum law survive weighted or noisy quorums?",
    "status": "open",
    "needs": "compute",
-   "where": "org_frontier/probes/weighted_quorum/input_noise/FINDINGS.md: input noise refutes interior-zero Φ; org_frontier/studies/quorum_noise_sweep/FINDINGS.md: no noise threshold, and counting-quorum interiors never bind the full group at η 0.01–0.45; org_frontier/studies/quorum_correlated_noise/FINDINGS.md: fully shared errors keep majority Φ at 0, half-shared errors make it positive, membership half holds; weighted rules remain open",
+   "where": "org_frontier/probes/weighted_quorum/input_noise/FINDINGS.md: input noise refutes interior-zero Φ; org_frontier/studies/quorum_noise_sweep/FINDINGS.md: no noise threshold, and counting-quorum interiors never bind the full group at η 0.01–0.45; org_frontier/studies/quorum_correlated_noise/FINDINGS.md: fully shared errors keep majority Φ at 0, half-shared errors make it positive, membership half holds; org_frontier/studies/quorum_correlated_errors/FINDINGS.md: shared reading errors lower majority Φ in step with the shared share, to zero when fully shared; weighted rules past four parties remain open",
    "first_command": "python -m org_frontier.probes.probe_quorum_input_noise",
    "path": "OPEN_QUESTIONS.md"
   },
@@ -14661,10 +15235,10 @@
    "kind": "open",
    "id": "O05",
    "question": "Does the dyadic/triadic verdict depend on the IIT version (3.0 big-Φ vs the 4.0 SIA)?",
-   "status": "open",
+   "status": "answered",
    "needs": "tooling",
-   "where": "org_frontier/designs/WAVE10_PARKED_DESIGNS.md #8",
-   "first_command": "read the design; an IIT-3.0 configuration is the missing piece",
+   "where": "org_frontier/studies/iit3_vs_iit4_verdict/FINDINGS.md: VERSION_ROBUST_MOSTLY on the 256 strict-mediation forms. 240/256 agree; all 24 IIT-4.0-triadic forms are also IIT-3.0-triadic; the 16 splits are 3.0-triadic, 4.0-dyadic. The 4,096-wiring family and major-complex comparison remain in its BACKLOG",
+   "first_command": "PYPHI_WELCOME_OFF=true PYTHONPATH=. python org_frontier/studies/iit3_vs_iit4_verdict/analyze.py",
    "path": "OPEN_QUESTIONS.md"
   },
   {

@@ -1,0 +1,18 @@
+SYSTEM_PARTITION_TYPE = SET_UNI/BI
+   C1 OR3 eta=0.1: known=True matches=1 own_raw=1.8545692346356781
+OR3 eta=0.1 state=0000 partitions=150 phi_s=1.854569 reported=4 parts: {S,P1,P2,P3} / [[0 0 0 0] / [1 0 1 1] / [1 1 0 1] / [1 1 1 0]] sia_ties=1 near_ties=7 raw_min=0.618190 raw_max=1.854569 ratio=3.000000 norm_spread=5.55e-17
+   C1 OR3 eta=0.2: known=True matches=1 own_raw=1.0415184462530138
+OR3 eta=0.2 state=0000 partitions=150 phi_s=1.041518 reported=4 parts: {S,P1,P2,P3} / [[0 0 0 0] / [1 0 1 1] / [1 1 0 1] / [1 1 1 0]] sia_ties=1 near_ties=7 raw_min=0.347173 raw_max=1.041518 ratio=3.000000 norm_spread=1.11e-16
+   C1 AND3 eta=0.1: known=True matches=1 own_raw=1.8545692346356755
+AND3 eta=0.1 state=1111 partitions=150 phi_s=1.854569 reported=4 parts: {S,P1,P2,P3} / [[0 0 0 0] / [1 0 1 1] / [1 1 0 1] / [1 1 1 0]] sia_ties=1 near_ties=7 raw_min=0.618190 raw_max=1.854569 ratio=3.000000 norm_spread=2.78e-17
+   C1 AND3 eta=0.2: known=True matches=1 own_raw=1.0415184462530114
+AND3 eta=0.2 state=1111 partitions=150 phi_s=1.041518 reported=4 parts: {S,P1,P2,P3} / [[0 0 0 0] / [1 0 1 1] / [1 1 0 1] / [1 1 1 0]] sia_ties=1 near_ties=7 raw_min=0.347173 raw_max=1.041518 ratio=3.000000 norm_spread=2.78e-17
+   C1 OR5 eta=0.2: known=True matches=1 own_raw=1.1109530093365625
+OR5 eta=0.2 state=000000 partitions=7896 phi_s=1.110953 reported=6 parts: {S,P1,P2,P3,P4,P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [1 1 0 1 1 1] / [1 1 1 0 1 1] / [1 1 1 1 0 1] / [1 1 1 1 1 0]] sia_ties=1 near_ties=31 raw_min=0.222191 raw_max=1.110953 ratio=5.000000 norm_spread=1.25e-16
+   C1 AND5 eta=0.2: known=True matches=1 own_raw=1.1109530093365452
+AND5 eta=0.2 state=111111 partitions=7896 phi_s=1.110953 reported=6 parts: {S,P1,P2,P3,P4,P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [1 1 0 1 1 1] / [1 1 1 0 1 1] / [1 1 1 1 0 1] / [1 1 1 1 1 0]] sia_ties=1 near_ties=31 raw_min=0.222191 raw_max=1.110953 ratio=5.000000 norm_spread=6.94e-18
+C1 reported phi matches known values and its own partition: PASS
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: SUPPORTED

@@ -1,0 +1,8 @@
+posthoc q=3 k=2 state=000000 whole=0.000000 partition=2 parts: {P1,SP2P3P4P5}
+posthoc q=3 k=2 state=100000 whole=0.000000 partition=2 parts: {P1,SP2P3P4P5}
+posthoc q=3 k=2 state=011111 whole=0.000000 partition=2 parts: {P1,SP2P3P4P5}
+posthoc q=3 k=2 state=111111 whole=0.000000 partition=2 parts: {P1,SP2P3P4P5}
+posthoc q=3 k=3 state=000000 whole=-0.067251 partition=2 parts: {P1,SP2P3P4P5}
+posthoc q=3 k=3 state=100000 whole=-0.067251 partition=2 parts: {P1,SP2P3P4P5}
+posthoc q=3 k=3 state=011111 whole=-0.067251 partition=2 parts: {P1,SP2P3P4P5}
+posthoc q=3 k=3 state=111111 whole=-0.067251 partition=2 parts: {P1,SP2P3P4P5}

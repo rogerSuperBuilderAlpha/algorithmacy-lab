@@ -1,0 +1,81 @@
+{
+ "controls": {
+  "c1": 2.0,
+  "c2": 2.0,
+  "ok": true
+ },
+ "M": [
+  {
+   "form": "M1_twin_servers",
+   "eta": 0.0,
+   "map": "AND",
+   "micro_phi": 4.0,
+   "micro_state": "1111",
+   "macro_phi": 2.0,
+   "macro_state": "111"
+  },
+  {
+   "form": "M1_twin_servers",
+   "eta": 0.1,
+   "map": "AND",
+   "micro_phi": 2.079787793,
+   "micro_state": "1111",
+   "macro_phi": 1.112741541,
+   "macro_state": "111"
+  },
+  {
+   "form": "M2_split_intake",
+   "eta": 0.0,
+   "map": "AND",
+   "micro_phi": 2.0,
+   "micro_state": "1111",
+   "macro_phi": 2.0,
+   "macro_state": "111"
+  },
+  {
+   "form": "M2_split_intake",
+   "eta": 0.1,
+   "map": "AND",
+   "micro_phi": 1.112741541,
+   "micro_state": "1111",
+   "macro_phi": 1.112741541,
+   "macro_state": "111"
+  },
+  {
+   "form": "M3_relay",
+   "eta": 0.0,
+   "map": "AND",
+   "micro_phi": 2.0,
+   "micro_state": "0000",
+   "macro_phi": 1.052932501,
+   "macro_state": "111"
+  },
+  {
+   "form": "M3_relay",
+   "eta": 0.0,
+   "map": "OR",
+   "micro_phi": 2.0,
+   "micro_state": "0000",
+   "macro_phi": 1.052932501,
+   "macro_state": "000"
+  },
+  {
+   "form": "M3_relay",
+   "eta": 0.1,
+   "map": "AND",
+   "micro_phi": 1.112741541,
+   "micro_state": "0000",
+   "macro_phi": 0.665232897,
+   "macro_state": "111"
+  },
+  {
+   "form": "M3_relay",
+   "eta": 0.1,
+   "map": "OR",
+   "micro_phi": 1.112741541,
+   "micro_state": "0000",
+   "macro_phi": 0.665232897,
+   "macro_state": "000"
+  }
+ ]
+}

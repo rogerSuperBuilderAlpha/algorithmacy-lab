@@ -1,0 +1,14 @@
+weighted (1,1,2) q2 rho=0 entropy=0.732318 phi_s=0.023836 state=0000 ii_c=0.520759 ii_e=1.562278 mip=2 parts: {P1,SP2P3}
+weighted (1,1,2) q2 rho=0.25 entropy=0.722554 phi_s=0.026029 state=1000 ii_c=0.296273 ii_e=1.451992 mip=3 parts: {P1,P2,SP3}
+weighted (1,1,2) q2 rho=0.5 entropy=0.708663 phi_s=0.028570 state=1111 ii_c=0.301123 ii_e=1.505615 mip=3 parts: {P1,P2,SP3}
+weighted (1,1,2) q2 rho=0.75 entropy=0.690461 phi_s=0.031130 state=1111 ii_c=0.305993 ii_e=1.529964 mip=3 parts: {P1,P2,SP3}
+weighted (1,1,2) q2 rho=1 entropy=0.667663 phi_s=0.040534 state=0111 ii_c=0.558163 ii_e=1.554411 mip=2 parts: {P1,SP2P3}
+majority (1,1,1) q2 rho=0 entropy=0.777647 phi_s=0.036624 state=0000 ii_c=0.412512 ii_e=1.650047 mip=2 parts: {P1,SP2P3}
+majority (1,1,1) q2 rho=0.25 entropy=0.771222 phi_s=0.027104 state=0000 ii_c=0.392923 ii_e=1.571693 mip=2 parts: {P1,SP2P3}
+majority (1,1,1) q2 rho=0.5 entropy=0.759775 phi_s=0.017822 state=0000 ii_c=0.373573 ii_e=1.494291 mip=2 parts: {SP1P2,P3}
+majority (1,1,1) q2 rho=0.75 entropy=0.743365 phi_s=0.008785 state=0000 ii_c=0.354468 ii_e=1.417870 mip=2 parts: {SP1P2,P3}
+majority (1,1,1) q2 rho=1 entropy=0.721928 phi_s=0.000000 state=0000 ii_c=0.335614 ii_e=1.342458 mip=2 parts: {P1,SP2P3}
+C1 reproduces #1376/#1361: PASS
+H1: SUPPORTED
+H2: REFUTED
+H3: REFUTED

@@ -1,0 +1,25 @@
+C1 OR3 all-off at 0.34 = 0.345459: PASS
+n=2 eta=0.30 OR all-off=0.475718 AND all-on=0.475718
+n=2 eta=0.34 OR all-off=0.348949 AND all-on=0.348949
+n=2 eta=0.36 OR all-off=0.291753 AND all-on=0.291753
+n=2 eta=0.40 OR all-off=0.189385 AND all-on=0.189385
+n=3 eta=0.30 OR all-off=0.499504 AND all-on=0.499504
+n=3 eta=0.34 OR all-off=0.345459 AND all-on=0.345459
+n=3 eta=0.36 OR all-off=-0.181471 AND all-on=-0.181471
+n=3 eta=0.40 OR all-off=-0.124209 AND all-on=-0.124209
+n=4 eta=0.30 OR all-off=0.466204 AND all-on=0.466204
+n=4 eta=0.34 OR all-off=-0.170515 AND all-on=-0.170515
+n=4 eta=0.36 OR all-off=-0.143010 AND all-on=-0.143010
+n=4 eta=0.40 OR all-off=-0.093255 AND all-on=-0.093255
+AND3 effect state from all-on: below eta*=1111 above=0111
+AND4 effect state from all-on: below eta*=11111 above=01111
+AND3 whole eta=0.30 phi=0.499504 (OR3 #1381 0.499504)
+AND3 whole eta=0.32 phi=0.418452 (OR3 #1381 0.418452)
+AND3 whole eta=0.34 phi=0.345459 (OR3 #1381 0.345459)
+AND3 whole eta=0.36 phi=0.026429 (OR3 #1381 0.026429)
+AND3 whole eta=0.38 phi=0.025231 (OR3 #1381 0.025231)
+AND3 whole eta=0.40 phi=0.023283 (OR3 #1381 0.023283)
+AND3 whole eta=0.45 phi=0.014689 (OR3 #1381 0.014689)
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED

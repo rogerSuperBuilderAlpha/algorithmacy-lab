@@ -1,0 +1,13 @@
+C1 2-of-4 all-off at 0.30 Phi = 0.027344339: PASS
+3-of-4 all-on eta=0.30 Phi=0.027344339 predicted=0.027344339 ok
+4-of-6 all-on eta=0.10 Phi=0.001941128 predicted=0.001941128 ok
+3-of-4 all-on eta=0.47 Phi=-0.064486657 predicted=-0.064486657 ok
+4-of-5 all-on eta=0.45 Phi=-0.094822606 predicted=-0.094822606 ok
+3-of-4 all-on switch 0.451808: below=11111 above=01111 ok
+4-of-5 all-on switch 0.416773: below=111111 above=011111 ok
+4-of-6 all-on switch 0.467229: below=1111111 above=0111111 ok
+2-of-4 all-on scan 0.30-0.499: all-on throughout
+2-of-5 all-on scan 0.30-0.499: all-on throughout
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED

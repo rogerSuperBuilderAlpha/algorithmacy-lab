@@ -1,0 +1,34 @@
+C1 (2,2,1) q3 at 0.1 Phi = 0.026980609: PASS
+   single light-voter cut: yes
+(2,1,1) q2 eta=0.1 Phi=0.017671800 predicted=0.017671800 ok phi_c=0.017671800 phi_e=0.053015401
+   cut: 2 parts: {SP1P2,P3} / [[0 0 0 0] / [0 0 0 0] / [0 0 0 0] / [1 1 1 0]]
+   single light-voter cut: yes
+(2,1,1) q2 eta=0.2 Phi=0.023836008 predicted=0.023836008 ok phi_c=0.023836008 phi_e=0.071508023
+   cut: 2 parts: {SP1P2,P3} / [[0 0 0 0] / [0 0 0 0] / [0 0 0 0] / [1 1 1 0]]
+   single light-voter cut: no
+(2,1,1) q3 eta=0.1 Phi=0.016637715 predicted=0.010582794 MISS phi_c=0.016637715 phi_e=0.083188575
+   cut: 3 parts: {SP1,P2,P3} / [[0 0 0 0] / [0 0 0 0] / [1 1 0 1] / [1 1 1 0]]
+   single light-voter cut: no
+(2,1,1) q3 eta=0.2 Phi=0.023508461 predicted=0.014220910 MISS phi_c=0.023508461 phi_e=0.117542303
+   cut: 3 parts: {SP1,P2,P3} / [[0 0 0 0] / [0 0 0 0] / [1 1 0 1] / [1 1 1 0]]
+   single light-voter cut: yes
+(2,1,1,1) q2 eta=0.1 Phi=0.024282548 predicted=0.024282548 ok phi_c=0.024282548 phi_e=0.097130192
+   cut: 2 parts: {P2,SP1P3P4} / [[0 0 0 0 0] / [0 0 0 0 0] / [1 1 0 1 1] / [0 0 0 0 0] / [0 0 0 0 0]]
+   single light-voter cut: yes
+(2,1,1,1) q2 eta=0.2 Phi=0.029298973 predicted=0.029298973 ok phi_c=0.029298973 phi_e=0.117195891
+   cut: 2 parts: {P2,SP1P3P4} / [[0 0 0 0 0] / [0 0 0 0 0] / [1 1 0 1 1] / [0 0 0 0 0] / [0 0 0 0 0]]
+   single light-voter cut: yes
+(2,1,1,1) q3 eta=0.1 Phi=0.006615406 predicted=0.006615406 ok phi_c=0.006615406 phi_e=0.052923246
+   cut: 2 parts: {P2,SP1P3P4} / [[0 0 0 0 0] / [0 0 0 0 0] / [1 1 0 1 1] / [0 0 0 0 0] / [0 0 0 0 0]]
+   single light-voter cut: yes
+(2,1,1,1) q3 eta=0.2 Phi=0.008896660 predicted=0.008896660 ok phi_c=0.008896660 phi_e=0.071173283
+   cut: 2 parts: {P2,SP1P3P4} / [[0 0 0 0 0] / [0 0 0 0 0] / [1 1 0 1 1] / [0 0 0 0 0] / [0 0 0 0 0]]
+   single light-voter cut: yes
+(3,1,1,1) q3 eta=0.1 Phi=0.000743447 predicted=0.000743447 ok phi_c=0.000743447 phi_e=0.005204128
+   cut: 2 parts: {P2,SP1P3P4} / [[0 0 0 0 0] / [0 0 0 0 0] / [1 1 0 1 1] / [0 0 0 0 0] / [0 0 0 0 0]]
+   single light-voter cut: yes
+(3,1,1,1) q3 eta=0.2 Phi=0.001990618 predicted=0.001990618 ok phi_c=0.001990618 phi_e=0.013934324
+   cut: 2 parts: {SP1P2P3,P4} / [[0 0 0 0 0] / [0 0 0 0 0] / [0 0 0 0 0] / [0 0 0 0 0] / [1 1 1 1 0]]
+H1: REFUTED
+H2: REFUTED
+H3: SUPPORTED

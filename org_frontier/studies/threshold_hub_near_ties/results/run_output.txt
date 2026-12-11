@@ -1,0 +1,19 @@
+n=3 q=2 eta=0.1 state=0000 whole_phi=0.026981 partitions=150 near_ties=3 ratio=1.000000 sia_ties=3 | core=S+P3 core_phi=0.107922 core_partitions=3 core_near_ties=1 core_ratio=1.000000 core_raw_min=0.107922
+   whole reported: 2 parts: {P1,SP2P3} / [[0 0 0 0] / [1 0 1 1] / [0 0 0 0] / [0 0 0 0]]
+   core reported: 2 parts: {S,P3} / [[0 0] / [1 0]]
+n=3 q=2 eta=0.2 state=0000 whole_phi=0.036624 partitions=150 near_ties=3 ratio=1.000000 sia_ties=3 | core=S+P3 core_phi=0.146495 core_partitions=3 core_near_ties=1 core_ratio=1.000000 core_raw_min=0.146495
+   whole reported: 2 parts: {P1,SP2P3} / [[0 0 0 0] / [1 0 1 1] / [0 0 0 0] / [0 0 0 0]]
+   core reported: 2 parts: {S,P3} / [[0 0] / [1 0]]
+n=5 q=2 eta=0.2 state=000000 whole_phi=0.032322 partitions=7896 near_ties=5 ratio=1.000000 sia_ties=1 | core=S+P5 core_phi=0.193930 core_partitions=3 core_near_ties=1 core_ratio=1.000000 core_raw_min=0.193930
+   whole reported: 2 parts: {P3,SP1P2P4P5} / [[0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [1 1 1 0 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+   core reported: 2 parts: {S,P5} / [[0 0] / [1 0]]
+n=5 q=3 eta=0.2 state=000000 whole_phi=0.004260 partitions=7896 near_ties=5 ratio=1.000000 sia_ties=5 | core=S+P4+P5 core_phi=0.068160 core_partitions=22 core_near_ties=2 core_ratio=1.000000 core_raw_min=0.068160
+   whole reported: 2 parts: {P1,SP2P3P4P5} / [[0 0 0 0 0 0] / [1 0 1 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+   core reported: 2 parts: {SP4,P5} / [[0 0 0] / [0 0 0] / [1 1 0]]
+n=5 q=4 eta=0.2 state=111111 whole_phi=0.032322 partitions=7896 near_ties=5 ratio=1.000000 sia_ties=4 | core=S+P5 core_phi=0.193930 core_partitions=3 core_near_ties=1 core_ratio=1.000000 core_raw_min=0.193930
+   whole reported: 2 parts: {P2,SP1P3P4P5} / [[0 0 0 0 0 0] / [0 0 0 0 0 0] / [1 1 0 1 1 1] / [0 0 0 0 0 0] / [0 0 0 0 0 0] / [0 0 0 0 0 0]]
+   core reported: 2 parts: {S,P5} / [[0 0] / [1 0]]
+C1 whole phi matches #1364/#1366 and its own partition: PASS
+H1: SUPPORTED
+H2: REFUTED
+H3: SUPPORTED

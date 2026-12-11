@@ -1,0 +1,33 @@
+Control gate
+  C1a factoring control (C decoupled): dyadic Φ=0.000000  PASS
+  C1a irreducible control (full coupling): triadic Φ=0.830075  PASS
+  C1b AND (3-of-3): triadic Φ=3.000000 core={S,P1,P2,P3}  PASS
+  C1b OR (1-of-3): triadic Φ=3.000000 core={S,P1,P2,P3}  PASS
+  C1b 2-of-3: dyadic Φ=0.000000 core=none  PASS
+C1 instrument gate: PASS
+k=2 eta=0.1 rho=0.00 whole=0.001770
+k=2 eta=0.1 rho=0.25 whole=0.001324
+k=2 eta=0.1 rho=0.50 whole=0.000881
+k=2 eta=0.1 rho=0.75 whole=0.000439
+k=2 eta=0.1 rho=1.00 whole=0.000000
+k=2 eta=0.2 rho=0.00 whole=0.004260
+k=2 eta=0.2 rho=0.25 whole=0.003176
+k=2 eta=0.2 rho=0.50 whole=0.002104
+k=2 eta=0.2 rho=0.75 whole=0.001045
+k=2 eta=0.2 rho=1.00 whole=0.000000
+k=3 eta=0.1 rho=0.00 whole=0.001770
+k=3 eta=0.1 rho=0.25 whole=0.000505
+k=3 eta=0.1 rho=0.50 whole=-0.011894
+k=3 eta=0.1 rho=0.75 whole=-0.031564
+k=3 eta=0.1 rho=1.00 whole=-0.050925
+k=3 eta=0.2 rho=0.00 whole=0.004260
+k=3 eta=0.2 rho=0.25 whole=0.002060
+k=3 eta=0.2 rho=0.50 whole=-0.001384
+k=3 eta=0.2 rho=0.75 whole=-0.034810
+k=3 eta=0.2 rho=1.00 whole=-0.067251
+C2 matches five_six_node_quorum_ties and #1366: PASS
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: REFUTED
+H5: REFUTED

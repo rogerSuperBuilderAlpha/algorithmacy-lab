@@ -1,0 +1,45 @@
+Control gate
+  C1a factoring control (C decoupled): dyadic Φ=0.000000  PASS
+  C1a irreducible control (full coupling): triadic Φ=0.830075  PASS
+  C1b AND (3-of-3): triadic Φ=3.000000 core={S,P1,P2,P3}  PASS
+  C1b OR (1-of-3): triadic Φ=3.000000 core={S,P1,P2,P3}  PASS
+  C1b 2-of-3: dyadic Φ=0.000000 core=none  PASS
+C1 instrument gate: PASS
+OR        eta=0.1 rho=0.00 whole=1.854569 core_phi=1.854569 cores=['S+P1+P2+P3']
+OR        eta=0.1 rho=0.25 whole=0.635362 core_phi=1.300340 cores=['S+P1+P2']
+OR        eta=0.1 rho=0.50 whole=0.652534 core_phi=1.365090 cores=['S+P1+P2']
+OR        eta=0.1 rho=0.75 whole=0.669706 core_phi=1.430609 cores=['S+P1+P2']
+OR        eta=0.1 rho=1.00 whole=0.686877 core_phi=1.620000 cores=['S+P2']
+OR        eta=0.2 rho=0.00 whole=1.041518 core_phi=1.041518 cores=['S+P1+P2+P3']
+OR        eta=0.2 rho=0.25 whole=0.368871 core_phi=0.785322 cores=['S+P1+P2']
+OR        eta=0.2 rho=0.50 whole=0.390569 core_phi=0.879016 cores=['S+P1+P2']
+OR        eta=0.2 rho=0.75 whole=0.412268 core_phi=0.975275 cores=['S+P1+P2']
+OR        eta=0.2 rho=1.00 whole=0.433966 core_phi=1.280000 cores=['S+P2']
+majority  eta=0.1 rho=0.00 whole=0.026981 core_phi=0.107922 cores=['S+P3']
+majority  eta=0.1 rho=0.25 whole=0.020049 core_phi=0.080197 cores=['S+P2+P3']
+majority  eta=0.1 rho=0.50 whole=0.013241 core_phi=0.052962 cores=['S+P2+P3']
+majority  eta=0.1 rho=0.75 whole=0.006557 core_phi=0.026226 cores=['S+P2+P3']
+majority  eta=0.1 rho=1.00 whole=0.000000 core_phi=0.000000 cores=[]
+majority  eta=0.2 rho=0.00 whole=0.036624 core_phi=0.146495 cores=['S+P3']
+majority  eta=0.2 rho=0.25 whole=0.027104 core_phi=0.108414 cores=['S+P3']
+majority  eta=0.2 rho=0.50 whole=0.017822 core_phi=0.071286 cores=['S+P2+P3']
+majority  eta=0.2 rho=0.75 whole=0.008785 core_phi=0.035139 cores=['S+P2+P3']
+majority  eta=0.2 rho=1.00 whole=0.000000 core_phi=0.000000 cores=[]
+AND       eta=0.1 rho=0.00 whole=1.854569 core_phi=1.854569 cores=['S+P1+P2+P3']
+AND       eta=0.1 rho=0.25 whole=0.635362 core_phi=1.300340 cores=['S+P1+P2']
+AND       eta=0.1 rho=0.50 whole=0.652534 core_phi=1.365090 cores=['S+P1+P2']
+AND       eta=0.1 rho=0.75 whole=0.669706 core_phi=1.430609 cores=['S+P1+P2']
+AND       eta=0.1 rho=1.00 whole=0.686877 core_phi=1.620000 cores=['S+P2']
+AND       eta=0.2 rho=0.00 whole=1.041518 core_phi=1.041518 cores=['S+P1+P2+P3']
+AND       eta=0.2 rho=0.25 whole=0.368871 core_phi=0.785322 cores=['S+P1+P2']
+AND       eta=0.2 rho=0.50 whole=0.390569 core_phi=0.879016 cores=['S+P1+P2']
+AND       eta=0.2 rho=0.75 whole=0.412268 core_phi=0.975275 cores=['S+P1+P2']
+AND       eta=0.2 rho=1.00 whole=0.433966 core_phi=1.280000 cores=['S+P2']
+C2 rho=0 reproduces Probe 464: PASS
+H1: REFUTED
+H2: SUPPORTED
+H3: REFUTED
+H4: SUPPORTED
+H5: SUPPORTED
+H6: REFUTED
+Mon Dec  7 12:09:58 EST 2026
