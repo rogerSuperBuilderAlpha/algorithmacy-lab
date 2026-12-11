@@ -1,0 +1,16 @@
+C1 (2,1,1) q3 at 0.1 Phi = 0.016637715, cut 3 parts: {SP1,P2,P3}: PASS
+(3,1,1,1) q4 eta=0.1 Phi=0.009995679 naive=0.005282153 ratio=1.892349 all-lights-split=yes single-light=no
+   cut: 4 parts: {SP1,P2,P3,P4} / [[0 0 0 0 0] / [0 0 0 0 0] / [1 1 0 1 1] / [1 1 1 0 1] / [1 1 1 1 0]]
+(3,1,1,1) q4 eta=0.2 Phi=0.012971794 naive=0.006290305 ratio=2.062188 all-lights-split=yes single-light=no
+   cut: 4 parts: {SP1,P2,P3,P4} / [[0 0 0 0 0] / [0 0 0 0 0] / [1 1 0 1 1] / [1 1 1 0 1] / [1 1 1 1 0]]
+(4,1,1,1,1) q5 eta=0.1 Phi=0.005199045 naive=0.002512781 ratio=2.069040 all-lights-split=yes single-light=no
+   cut: 5 parts: {SP1,P2,P3,P4,P5} / [[0 0 0 0 0 0] / [0 0 0 0 0 0] / [1 1 0 1 1 1] / [1 1 1 0 1 1] / [1 1 1 1 0 1] / [1 1 1 1 1 0]]
+(4,1,1,1,1) q5 eta=0.2 Phi=0.006136087 naive=0.002653523 ratio=2.312430 all-lights-split=yes single-light=no
+   cut: 5 parts: {SP1,P2,P3,P4,P5} / [[0 0 0 0 0 0] / [0 0 0 0 0 0] / [1 1 0 1 1 1] / [1 1 1 0 1 1] / [1 1 1 1 0 1] / [1 1 1 1 1 0]]
+(2,1,1,1) q4 eta=0.1 Phi=0.000868757 naive=0.000868757 ratio=1.000000 all-lights-split=no single-light=yes
+   cut: 2 parts: {P2,SP1P3P4} / [[0 0 0 0 0] / [0 0 0 0 0] / [1 1 0 1 1] / [0 0 0 0 0] / [0 0 0 0 0]]
+(2,1,1,1) q4 eta=0.2 Phi=0.002331243 naive=0.002331243 ratio=1.000000 all-lights-split=no single-light=yes
+   cut: 2 parts: {P2,SP1P3P4} / [[0 0 0 0 0] / [0 0 0 0 0] / [1 1 0 1 1] / [0 0 0 0 0] / [0 0 0 0 0]]
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
