@@ -1,0 +1,17 @@
+C1 2-of-4 switch 0.451808: below=00000 above=10000: PASS
+2-of-7 predicted switch 0.362718: below=00000000 above=10000000 ok; ii_e PyPhi=0.588885989626 formula=0.588885989626 ok
+3-of-6 predicted switch 0.467229: below=0000000 above=1000000 ok; ii_e PyPhi=0.506292373248 formula=0.506292373248 ok
+3-of-7 predicted switch 0.440962: below=00000000 above=10000000 ok; ii_e PyPhi=0.521816000450 formula=0.521816000450 ok
+2-of-3 scan 0.30-0.499: all-off throughout
+3-of-4 scan 0.30-0.499: all-off throughout
+3-of-5 scan 0.30-0.499: all-off throughout
+4-of-6 scan 0.30-0.499: all-off throughout
+4-of-7 scan 0.30-0.499: all-off throughout
+3-of-6 eta=0.467129 Phi=0.000721364
+   cut: 2 parts: {P1,SP2P3P4P5P6} / [[0 0 0 0 0 0 0] / [1 0 1 1 1 1 1] / [0 0 0 0 0 0 0] / [0 0 0 0 0 0 0] / [0 0 0 0 0 0 0] / [0 0 0 0 0 0 0] / [0 0 0 0 0 0 0]]
+3-of-6 eta=0.467329 Phi=-0.086479509
+   cut: 2 parts: {S,P1P2P3P4P5P6} / [[0 0 0 0 0 0 0] / [1 0 0 0 0 0 0] / [1 0 0 0 0 0 0] / [1 0 0 0 0 0 0] / [1 0 0 0 0 0 0] / [1 0 0 0 0 0 0] / [1 0 0 0 0 0 0]]
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: SUPPORTED
