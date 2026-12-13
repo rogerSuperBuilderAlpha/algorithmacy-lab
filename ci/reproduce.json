@@ -12160,6 +12160,18 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "weighted-cut-predicate-six-party",
+      "cmd": "python -m org_frontier.studies.weighted_cut_predicate_six_party.study --quick",
+      "expect": [
+        "C1 (2, 1, 1) q3 eta=0.1: Phi=0.016637715",
+        "C4 closed form vs 48 committed #1455 rows: 0 mismatches PASS",
+        "committed rows 36, rule set matches census: True",
+        "verdicts recomputed: {\"H1\": \"SUPPORTED\", \"H2\": \"SUPPORTED\", \"H3\": \"SUPPORTED\", \"H4\": \"SUPPORTED\", \"H5\": \"SUPPORTED\", \"H6\": \"SUPPORTED\"}"
+      ],
+      "timeout": 240,
+      "source": "org_frontier/studies/weighted_cut_predicate_six_party/FINDINGS.md"
     }
   ]
 }
