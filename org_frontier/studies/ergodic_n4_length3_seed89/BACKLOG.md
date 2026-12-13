@@ -5,3 +5,4 @@
 2. **Why length ≥ 3 carries the link.** Test whether the within-F4 Φ link to length ≥ 3 cycles is explained by the number of attractors (K) or by
    basin entropy, with pre-registered partial correlations.
 3. **Pooled (e) with a seed term** is covered by another running study; not repeated here.
+
