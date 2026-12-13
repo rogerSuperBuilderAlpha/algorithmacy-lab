@@ -1,0 +1,46 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+quick recompute: 2/2 rows match (first triadic row of seed 71 and seed 89)
+counts: seed71 877, seed89 2110, pooled triadic 2987; attractor count and basin entropy recomputed from spec equal the CSV for all 2987: PASS; attractor count - cycles = fixed points for all: PASS
+control unstratified (all forms): rho(phi,K)=0.1486 rho(phi,C1)=0.1556 rho(phi,F6)=0.0282: PASS
+cells: 73 occupied; with >= 30 forms: 27 covering 2629 forms
+control #1467 reproduced: 27 cells, 2629 forms, pooled within-cell rho(phi,K)=+0.1070 rho(phi,C1)=+0.0389: PASS
+F6: pooled within-cell rho=+0.0853 [+0.0421, +0.1294]; unstratified on same forms=+0.0406; ratio=2.1034; cells defined=27 positive=21 negative=6 share positive=0.7778; Cochran Q=26.4639 df=26 p=0.4378  -> SURVIVES
+C1: pooled within-cell rho=+0.0389 [-0.0080, +0.0847]; unstratified on same forms=+0.1262; ratio=0.3079; cells defined=27 positive=18 negative=9 share positive=0.6667; Cochran Q=17.5673 df=26 p=0.8909  -> ABSORBED
+K: pooled within-cell rho=+0.1070 [+0.0616, +0.1543]; unstratified on same forms=+0.1359; ratio=0.7874; cells defined=27 positive=19 negative=8 share positive=0.7037; Cochran Q=32.0221 df=26 p=0.1924  -> SURVIVES
+paired: rho_cell(phi,F6) - rho_unstratified(phi,F6) = +0.0448 [+0.0126, +0.0762]
+paired: rho_cell(phi,F6) - rho_cell(phi,C1) = +0.0465 [-0.0264, +0.1169]
+partial within cells: rho(phi,K|C1)=+0.1000 [+0.0569, +0.1441]; rho(phi,K|F6)=+0.0656 [+0.0182, +0.1136] (descriptive)
+cell F4=4.750,F9=1 n=31: F6=-0.018 C1=+0.291 K=+0.293
+cell F4=5.000,F9=1 n=59: F6=+0.117 C1=-0.015 K=+0.069
+cell F4=5.000,F9=2 n=49: F6=+0.069 C1=+0.174 K=+0.225
+cell F4=5.250,F9=0 n=54: F6=-0.123 C1=+0.061 K=-0.064
+cell F4=5.250,F9=1 n=96: F6=-0.115 C1=+0.061 K=-0.048
+cell F4=5.250,F9=2 n=54: F6=-0.128 C1=+0.083 K=-0.041
+cell F4=5.500,F9=0 n=78: F6=+0.234 C1=-0.051 K=+0.161
+cell F4=5.500,F9=1 n=108: F6=+0.149 C1=+0.011 K=+0.136
+cell F4=5.500,F9=2 n=74: F6=+0.252 C1=+0.067 K=+0.277
+cell F4=5.750,F9=0 n=135: F6=+0.082 C1=-0.081 K=+0.033
+cell F4=5.750,F9=1 n=146: F6=+0.020 C1=+0.006 K=+0.031
+cell F4=5.750,F9=2 n=63: F6=+0.218 C1=+0.070 K=+0.292
+cell F4=6.000,F9=0 n=163: F6=+0.135 C1=+0.013 K=+0.143
+cell F4=6.000,F9=1 n=154: F6=+0.187 C1=+0.078 K=+0.228
+cell F4=6.000,F9=2 n=47: F6=+0.205 C1=+0.246 K=+0.366
+cell F4=6.250,F9=0 n=170: F6=+0.179 C1=+0.008 K=+0.176
+cell F4=6.250,F9=1 n=138: F6=+0.141 C1=+0.073 K=+0.190
+cell F4=6.250,F9=2 n=39: F6=+0.251 C1=-0.089 K=+0.153
+cell F4=6.500,F9=0 n=195: F6=+0.000 C1=-0.002 K=-0.001
+cell F4=6.500,F9=1 n=118: F6=+0.003 C1=-0.002 K=-0.019
+cell F4=6.750,F9=0 n=181: F6=+0.103 C1=+0.182 K=+0.230
+cell F4=6.750,F9=1 n=85: F6=+0.172 C1=+0.047 K=+0.168
+cell F4=7.000,F9=0 n=147: F6=-0.023 C1=+0.063 K=-0.010
+cell F4=7.000,F9=1 n=44: F6=+0.222 C1=-0.071 K=+0.118
+cell F4=7.250,F9=0 n=82: F6=+0.039 C1=-0.192 K=-0.068
+cell F4=7.500,F9=0 n=73: F6=-0.076 C1=+0.085 K=-0.011
+cell F4=7.750,F9=0 n=46: F6=+0.004 C1=-0.023 K=+0.011
+H1: TRUE
+H2: TRUE
+H3: TRUE
+H4: TRUE
+H5: TRUE
+H6: FALSE
+H7: TRUE
