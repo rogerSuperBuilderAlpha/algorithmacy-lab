@@ -12160,6 +12160,42 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-n4-f4-level-heterogeneity",
+      "cmd": "python org_frontier/studies/ergodic_n4_f4_level_heterogeneity/study.py --quick",
+      "expect": [
+        "gate: memoryless triadic \u03a6=2.000000; sticky dyadic \u03a6=0.000000  PASS",
+        "quick recompute: 3/3 rows match (first triadic row of seed 71, seed 89, seed 107)",
+        "counts: seed71 877, seed89 2110, seed107 1800 triadic forms; attractor count and basin entropy recomputed from spec equal the CSV for all 4787; count - cycles = fixed points; sorted node sensitivities sum to 8*F4: PASS",
+        "control #1469 (OLD): common set 2629 forms, 13 F4 units with the #1469 sizes and rho_u (3 dp): PASS; none +0.0406 F4-alone +0.0877 Cochran Q 13.5235 df 12 p 0.3322: PASS",
+        "control #1471 (FRESH): common set 1566 forms, 12 F4 units; none +0.0701 F4-alone +0.0722: PASS",
+        "units: 25 (OLD 13, FRESH 12), 4195 forms; units dropped for constant \u03a6 or F6: 0",
+        "heterogeneity all: Cochran Q 25.2819 df 24 p 0.3906; I2 0.051; tau2 0.00035",
+        "permutation check: across-unit SD of rho_u 0.0844 vs shuffled mean 0.0997; p 0.8056",
+        "M1 SD of phi (predicted +; across-unit SD 0.0777): pooled slope +0.0242 [-0.0218, +0.0657]; OLD +0.0028 [-0.0509, +0.0621]; FRESH +0.0685 [-0.0246, +0.1367]; weighted R2 0.046; residual Q 24.1233 df 23 p 0.3970 -> NOT_SUPPORTED",
+        "M2 cycle share (predicted -; across-unit SD 0.0830): pooled slope -0.0009 [-0.0411, +0.0423]; OLD -0.0085 [-0.0600, +0.0447]; FRESH +0.0103 [-0.0677, +0.0811]; weighted R2 0.000; residual Q 25.2803 df 23 p 0.3360 -> NOT_SUPPORTED",
+        "M3 F9 share (predicted +; across-unit SD 0.3272): pooled slope +0.0128 [-0.0313, +0.0578]; OLD +0.0341 [-0.0225, +0.0917]; FRESH -0.0232 [-0.0945, +0.0494]; weighted R2 0.012; residual Q 24.9757 df 23 p 0.3515 -> NOT_SUPPORTED",
+        "M4 mean third-largest node sensitivity (predicted +; across-unit SD 0.2327): pooled slope -0.0026 [-0.0448, +0.0396]; OLD -0.0231 [-0.0751, +0.0313]; FRESH +0.0330 [-0.0367, +0.1037]; weighted R2 0.001; residual Q 25.2681 df 23 p 0.3366 -> NOT_SUPPORTED",
+        "M5 SD of F6 (predicted +; across-unit SD 0.0859): pooled slope +0.0059 [-0.0364, +0.0469]; OLD -0.0073 [-0.0539, +0.0521]; FRESH +0.0265 [-0.0695, +0.0866]; weighted R2 0.003; residual Q 25.2091 df 23 p 0.3396 -> NOT_SUPPORTED",
+        "M6 F4 level (predicted -; across-unit SD 0.9222): pooled slope -0.0048 [-0.0465, +0.0387]; OLD -0.0240 [-0.0775, +0.0310]; FRESH +0.0269 [-0.0400, +0.0955]; weighted R2 0.002; residual Q 25.2351 df 23 p 0.3383 -> NOT_SUPPORTED",
+        "sample difference: weighted mean z, FRESH - OLD = +0.0140 [-0.0489, +0.0779]",
+        "secondary seed-level units: 38 units (seed 71: 11, seed 89: 14, seed 107: 13), 4593 forms, 0 dropped; Cochran Q 37.6833 df 37 p 0.4378",
+        "H1: TRUE (Q over all pooled units p >= 0.05)",
+        "H2: TRUE (permutation check p >= 0.05)",
+        "H3: FALSE (M1 SD of phi SUPPORTED)",
+        "H4: FALSE (M2 cycle share SUPPORTED)",
+        "H5: FALSE (M3 F9 share SUPPORTED)",
+        "H6: FALSE (M4 mean third-largest node sensitivity SUPPORTED)",
+        "H7: FALSE (M5 SD of F6 SUPPORTED)",
+        "H8: FALSE (M6 F4 level SUPPORTED)",
+        "H9: TRUE (fresh - old interval includes 0)",
+        "H10: TRUE (seed-level: no moderator excludes 0 in its predicted direction)",
+        "H11: TRUE (fewer than two of M1-M5 SUPPORTED)",
+        "summary: M1 NOT_SUPPORTED, M2 NOT_SUPPORTED, M3 NOT_SUPPORTED, M4 NOT_SUPPORTED, M5 NOT_SUPPORTED, M6 NOT_SUPPORTED; 5/11 hypotheses true; prediction matched on 11/11"
+      ],
+      "timeout": 400,
+      "source": "org_frontier/studies/ergodic_n4_f4_level_heterogeneity/FINDINGS.md"
     }
   ]
 }
