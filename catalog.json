@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -13037,6 +13037,17 @@
    "path": "org_frontier/studies/placement_equality",
    "reproduce": [
     "python org_frontier/studies/placement_equality/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "platform_competency_four_node",
+   "title": "platform_competency_four_node",
+   "finding": "Hypotheses: `hypotheses.md` (commit ad27b192, pushed before `run.py` existed; `run.py` pushed in 871cf33d before",
+   "path": "org_frontier/studies/platform_competency_four_node",
+   "reproduce": [
+    "python -m org_frontier.studies.platform_competency_four_node.run --jobs 2"
    ],
    "runtime": "fast"
   },
