@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -12883,6 +12883,17 @@
    "path": "org_frontier/studies/partial_sync_quorum",
    "reproduce": [
     "python org_frontier/studies/partial_sync_quorum/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "partition_order_pick",
+   "title": "partition_order_pick",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`, `PRECISION = 13`,",
+   "path": "org_frontier/studies/partition_order_pick",
+   "reproduce": [
+    "python -m org_frontier.studies.partition_order_pick.run --quick"
    ],
    "runtime": "fast"
   },
