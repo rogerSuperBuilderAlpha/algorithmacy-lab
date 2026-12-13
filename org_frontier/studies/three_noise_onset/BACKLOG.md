@@ -5,3 +5,4 @@
 3. **Five-voter rules** with all three noises (c(q, 5) is closer to 1 so q shifts are smaller; ~2 s per call on a busy box).
 4. **Other states than 0…0.** Test whether the combined equation, with the same P1, F and c, predicts the onset from state 1…1 or a mixed state.
 5. **Unaligned windows for #1476 and #1481.** Re-check their brackets with windows that vary by cell.
+
