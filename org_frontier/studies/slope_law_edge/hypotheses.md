@@ -18,8 +18,8 @@ g := ½ − η* and R := g/(½ − q).
 Near ½ the quantities that matter are small differences: P1 − F = (p1 − f)(1 − 2p) is about 1e-8 at p = 0.4999, and g is about 6e-5 at q = 0.4999. Float64 resolves about 1e-16.
 
 - **Reference values** are computed with 60-digit decimal arithmetic (root by scan then 190 bisection steps), printed to 12 decimals below. The study also computes the float64 root exactly as #1498 did; **precision check (HA2): float root and decimal root agree to 1e-12 in all 54 cells.**
-- **Smallest signals.** The formula Φ just above the onset is between −2.7e-9 (p = q = 0.4999, the worst cell) and −1.4e-4; the sign threshold for PyPhi's Φ is **TOL = 1e-12** (about 2700× below the smallest signal, 1e4× above float noise of about 1e-16), instead of #1498's 1e-9.
-  A cell would be "below the floor" if its formula |Φ| at η* + g/1000 were under 1e-9; none is (the (0.4999, 0.4999) cells are the closest, 2.7e-9 to 3.6e-9).
+- **Smallest signals.** The formula Φ just above the onset has magnitude between 2.7e-9 (p = q = 0.4999, the worst cell) and 0.2 (all 54 values are in the table, column "formula Φ"); the sign threshold for PyPhi's Φ is **TOL = 1e-12** (about 2700× below the smallest signal, 1e4× above float noise of about 1e-16), instead of #1498's 1e-9.
+  A cell would be "below the floor" if its formula |Φ| at η* + g/1000 were under 1e-9; none is (the (0.4999, 0.4999) cells are the closest, 2.7e-9 to 8.1e-9).
 - **Window and width scale with g.** With u = (7·r + 5·k) mod 11 and A = 0.0103 + 0.00137·u, B = 0.0069 + 0.00113·u: λ = min(1, 0.9·g/0.01820), window [η* − λA, η* + λB] (the upper end stays below ½; for g ≥ 0.0202 this is #1498's window). Bisect until width ≤ min(1e-5, 1e-3·g); widen by 0.01·λ per side at most 5 times (upper end capped at ½ − 1e-9) otherwise.
   The bracket's midpoint therefore fixes R to a relative error of at most 5e-4.
 - **Alignment.** The prediction is at least 2% of a grid step away from every bisection grid point of its window at depths 12, 13, 14 and 15 (formula check before this commit: smallest 4.3%).
