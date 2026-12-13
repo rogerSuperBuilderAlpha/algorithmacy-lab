@@ -8,3 +8,4 @@
 3. **Why Φ is so tied to rule features.** ρ(Φ, F3) is −0.57 and ρ(Φ, F4) is +0.51, yet Φ adds little beyond
    them for fixed points. Regress Φ's rank on rule features and look at what is left.
 4. **Self-input family.** Repeat in the family where nodes also read themselves.
+
