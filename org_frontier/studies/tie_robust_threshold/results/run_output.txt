@@ -1,0 +1,8 @@
+SYSTEM_PARTITION_TYPE = SET_UNI/BI  PRECISION = 13  TOL = 1e-09
+2-of-3 eta=0.1 state=0000: known=True pyphi=0.026980609 phi_R=0.026980609 diff=0.00e+00 near=3 single_party_cuts=True near_cuts=['2 parts: {P1,SP2P3}', '2 parts: {SP1P2,P3}', '2 parts: {P2,SP1P3}']
+2-of-5 eta=0.2 state=000000: known=True pyphi=0.032321668 phi_R=0.032321668 diff=2.78e-17 near=5 single_party_cuts=True near_cuts=['2 parts: {P1,SP2P3P4P5}', '2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {SP1P2P3P4,P5}', '2 parts: {P4,SP1P2P3P5}']
+3-of-5 eta=0.2 state=000000: known=True pyphi=0.004260018 phi_R=0.004260018 diff=0.00e+00 near=5 single_party_cuts=True near_cuts=['2 parts: {P1,SP2P3P4P5}', '2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {SP1P2P3P4,P5}', '2 parts: {P4,SP1P2P3P5}']
+4-of-5 eta=0.2 state=111111: known=True pyphi=0.032321668 phi_R=0.032321668 diff=3.47e-17 near=5 single_party_cuts=True near_cuts=['2 parts: {P1,SP2P3P4P5}', '2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {SP1P2P3P4,P5}', '2 parts: {P4,SP1P2P3P5}']
+C1 PyPhi reproduces known values: PASS
+H1: SUPPORTED
+H2: SUPPORTED
