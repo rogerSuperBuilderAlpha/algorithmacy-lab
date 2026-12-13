@@ -5,3 +5,4 @@
 3. **Rules with f < ½ and f = ½.** The no-interior-boundary argument needs f > ½; test a rule with f ≤ ½ (for example a 3-of-4 table) for an onset in the square.
 4. **Five-voter rules** in the high-noise corner (about 2 s per call on a busy box).
 5. **Unaligned windows for #1476 and #1481.** Re-check their brackets with windows that vary by cell.
+
