@@ -12160,6 +12160,28 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "fixed-point-states-quick",
+      "cmd": "python -m org_frontier.studies.fixed_point_states.run --quick",
+      "expect": [
+        "C1 AND straight eta=0.1 max phi=1.155438 (#1407 1.155438): PASS",
+        "A f=XOR pW=0 pC=0 eta=0.1 fixed=['000'] positive=['000', '010', '101', '111']",
+        "A f=AND pW=0 pC=0 eta=0.1 fixed=['000', '111'] positive=['111']"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/fixed_point_states/FINDINGS.md"
+    },
+    {
+      "name": "fixed-point-states-posthoc",
+      "cmd": "python -m org_frontier.studies.fixed_point_states.posthoc",
+      "expect": [
+        "unreachable cells (no preimage)=544 of which positive=0",
+        "unreachable cells (no preimage)=924 of which positive=0",
+        "specified effect = noiseless next state in 1024/1024 cells"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/fixed_point_states/FINDINGS.md"
     }
   ]
 }
