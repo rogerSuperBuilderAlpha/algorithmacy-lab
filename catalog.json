@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_f4_masking_decomposition",
+   "title": "Do three correlations reproduce the F4 masking, seed by seed?",
+   "finding": "Pre-registered in [`hypotheses.md`](org_frontier/studies/ergodic_n4_f4_masking_decomposition/hypotheses.md) (commit `69ccbe79`, before any code). No new scoring: streams copied unchanged from #1469 and #1471",
+   "path": "org_frontier/studies/ergodic_n4_f4_masking_decomposition",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_f4_masking_decomposition/study.py --quick"
    ],
    "runtime": "fast"
   },
