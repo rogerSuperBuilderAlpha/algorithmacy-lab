@@ -12160,6 +12160,36 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "noisy_voter_states",
+      "cmd": "python -m org_frontier.studies.noisy_voter_states.study --quick",
+      "expect": [
+        "C1 the TPM builder equals input_tpm at eps = 0 and the derived hub and voter columns at eps = 0.1 (2 rules): PASS",
+        "C2 at eps = 0 PyPhi raises StateUnreachableError at 16 of 16 disagreeing states and accepts O, A, B, C: PASS",
+        "C3 derived ordered partition list equals PyPhi's as a sequence (N = 3, 4, 5): PASS",
+        "f > 1/2 for all 8 rules: True",
+        "H3 the derived scan of the effect hub value over eta changes sign exactly for the 2 patterns with t(x) = 0 of 8, at 6 values of eps: True",
+        "H5 eta*(x; eps) non-decreasing in eps, strictly increasing from 0.01 on, at 2 patterns: True; |eta*(1e-6) - eta*(0)| < 1e-9: True",
+        "states tested: 16 disagreeing states of 2 rules, 280 points",
+        "H1 every previous state has p(s | c) > 0 and Subsystem accepts the state, with no patch, at 280 of 280 points: True",
+        "H2 PyPhi's effect state and ii_e equal (a*, s0^n) and V0 P_a [log2(P_a/f_a) + lambda] at 280 of 280 points: True",
+        "H4 effect state (0, s0^n) below and (1, s0^n) above at 40 onset probes: True; (1, s0^n) at 180 points of patterns without an onset: True",
+        "H6 PyPhi's cause state is (c0*, y*) and ii_c = pi* log2(2^N pi*) at 280 of 280 points (60 with a tie 2k = n): True",
+        "H7 at eps = 1e-6 (48 points): ii_c within 1e-5 of its eps -> 0 limit and positive: True; max_c p(s | c) = P_s0(y*) eps^mu (1 - eps)^(n - mu): True; ii_e within 2 n eps (relative) of #1502's effect-side formula where the two hub values agree (48 points): True",
+        "H10a derived list (no PyPhi): minimum equals the closed form, Phi and tie set, at 300 of 300 (state, eps, eta, c0) combinations: True; Phi negative at 300 of 300",
+        "cut checks: 10 disagreeing-state points and 3 agreeing-state points; every partition evaluated by PyPhi",
+        "H8 the true minimum over all cuts is negative at 10 of 10 disagreeing-state points: True",
+        "H9 PyPhi's cause phi and effect phi equal the derived phi_c and phi_e for every partition, at 13 of 13 points (542 partitions): True",
+        "H10b PyPhi's true minimum equals the closed form (Phi and tie set) at 10 of 10 points: True",
+        "H11 agreeing states: every phi_c >= 0 and the sign of Phi true follows 'some M has g_e(M) > P_a' at 3 of 3 points: True",
+        "H12 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 13 of 13 points; sia equals the true minimum at 3 of 13 points",
+        "H13 at eps = 1e-6 Phi true is below -0.1713 at 4 of 4 points: True; Phi true rises strictly with eps in 6 groups: True",
+        "tally: H1 S, H2 S, H3 S, H4 S, H5 S, H6 S, H7 S, H8 S, H9 S, H10 S, H11 S, H12 S, H13 S",
+        "QUICK PASS"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/noisy_voter_states/FINDINGS.md"
     }
   ]
 }
