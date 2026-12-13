@@ -12160,6 +12160,18 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "cut-normalization-derivation",
+      "cmd": "python -m org_frontier.studies.cut_normalization_derivation.study --quick",
+      "expect": [
+        "C2 float derived Phi equals exact-polynomial Hub.big_phi: PASS",
+        "N=5: derived 1061 cuts, PyPhi 1061, same set of cut matrices: True",
+        "H2 normalization = 1/#severed for every cut: True",
+        "QUICK PASS"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/cut_normalization_derivation/FINDINGS.md"
     }
   ]
 }
