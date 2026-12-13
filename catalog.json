@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -9598,6 +9598,17 @@
    "path": "org_frontier/studies/asymmetric_large_hub",
    "reproduce": [
     "python org_frontier/studies/asymmetric_large_hub/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "asymmetric_noise_gates",
+   "title": "asymmetric_noise_gates",
+   "finding": "Hypotheses: [`hypotheses.md`](org_frontier/studies/asymmetric_noise_gates/hypotheses.md), pushed in commit 2256b56b before `run.py` existed. Every",
+   "path": "org_frontier/studies/asymmetric_noise_gates",
+   "reproduce": [
+    "python -m org_frontier.studies.asymmetric_noise_gates.run"
    ],
    "runtime": "fast"
   },
