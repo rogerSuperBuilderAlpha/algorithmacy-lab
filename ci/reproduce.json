@@ -12160,6 +12160,40 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-n4-length3-partials",
+      "cmd": "python org_frontier/studies/ergodic_n4_length3_partials/study.py --quick",
+      "expect": [
+        "gate: memoryless triadic \u03a6=2.000000; sticky dyadic \u03a6=0.000000  PASS",
+        "csv counts: triadic seed 71 877, seed 89 2110, seed 107 1800, seed 131 993; pooled 5780: PASS",
+        "recompute from spec: attractor count and basin entropy equal the CSV, count - cycles = fixed points, P2 + L3 = cycles for all 5780 triadic forms: PASS",
+        "specs across the four seeds: 6320 rows, duplicates 0: PASS",
+        "control #1483 per-seed within-F4 rho(phi,L3) as M0: 71 +0.1070, 89 +0.0559, 107 +0.0833, 131 +0.0617 (expected +0.1070, +0.0559, +0.0833, +0.0617): PASS",
+        "design: 13 F4 levels with >= 100 forms in the pool of 5780; (seed, F4) cells with >= 30: seed 71 11 cells / 799 forms, seed 89 13 cells / 2029 forms, seed 107 13 cells / 1730 forms, seed 131 11 cells / 917 forms",
+        "seed 71 partial rho(phi,L3) within F4: M0 +0.1070 [+0.0263, +0.1816]; M1 +0.1047 [+0.0239, +0.1804]; M2 +0.1063 [+0.0261, +0.1810]; M3 +0.1099 [+0.0296, +0.1882]; M4 +0.0869 [+0.0043, +0.1670]; M5 +0.1010 [+0.0195, +0.1807]",
+        "seed 89 partial rho(phi,L3) within F4: M0 +0.0559 [+0.0059, +0.1038]; M1 +0.0489 [-0.0008, +0.0978]; M2 +0.0513 [+0.0010, +0.0985]; M3 +0.0592 [+0.0082, +0.1088]; M4 +0.0253 [-0.0259, +0.0733]; M5 +0.0414 [-0.0100, +0.0925]",
+        "seed 107 partial rho(phi,L3) within F4: M0 +0.0833 [+0.0296, +0.1343]; M1 +0.0774 [+0.0228, +0.1294]; M2 +0.0792 [+0.0257, +0.1320]; M3 +0.0842 [+0.0284, +0.1351]; M4 +0.0566 [+0.0009, +0.1074]; M5 +0.0846 [+0.0278, +0.1370]",
+        "seed 131 partial rho(phi,L3) within F4: M0 +0.0617 [-0.0104, +0.1316]; M1 +0.0567 [-0.0185, +0.1250]; M2 +0.0606 [-0.0139, +0.1310]; M3 +0.0558 [-0.0220, +0.1275]; M4 +0.0388 [-0.0386, +0.1105]; M5 +0.0884 [+0.0043, +0.1630]",
+        "M0 meta rho(phi,L3) +0.0732 [+0.0431, +0.1033]; Cochran Q 1.415 (df 3), p = 0.7019",
+        "M1 (controls K): meta partial +0.0677 [+0.0374, +0.0979]; retention ratio 0.924; Cochran Q 1.612, p = 0.6568; drop vs M0 +0.0058 [+0.0002, +0.0113] -> RETAINED, SHRINKS",
+        "M2 (controls H): meta partial +0.0700 [+0.0398, +0.1002]; retention ratio 0.956; Cochran Q 1.542, p = 0.6726; drop vs M0 +0.0033 [-0.0017, +0.0082] -> RETAINED, NO_SHRINK",
+        "M3 (controls K + H): meta partial +0.0742 [+0.0438, +0.1046]; retention ratio 1.014; Cochran Q 1.485, p = 0.6858; drop vs M0 -0.0012 [-0.0092, +0.0069] -> RETAINED, NO_SHRINK",
+        "M4 (controls K + H + F9): meta partial +0.0464 [+0.0159, +0.0769]; retention ratio 0.634; Cochran Q 1.822, p = 0.6102; drop vs M0 +0.0267 [+0.0148, +0.0386] -> RETAINED, SHRINKS",
+        "M5 (controls K + H + P2): meta partial +0.0715 [+0.0403, +0.1026]; retention ratio 0.977; Cochran Q 2.261, p = 0.5201; drop vs M0 +0.0017 [-0.0164, +0.0198] -> RETAINED, NO_SHRINK",
+        "PRES meta rho(phi, has a cycle of length >= 3) +0.0653 [+0.0350, +0.0956]; ratio to rho(phi,L3) 0.892 -> MIXED",
+        "H1: FALSE",
+        "H2: TRUE",
+        "H3: FALSE",
+        "H4: TRUE",
+        "H5: FALSE",
+        "H6: TRUE",
+        "H7: FALSE",
+        "H8: TRUE",
+        "summary: M1 RETAINED, M2 RETAINED, M3 RETAINED, M4 RETAINED, M5 RETAINED; PRES MIXED; M3 Q p >= 0.05; 4 of 8 hypotheses true"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/ergodic_n4_length3_partials/FINDINGS.md"
     }
   ]
 }
