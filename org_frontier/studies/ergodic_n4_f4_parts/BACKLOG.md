@@ -8,3 +8,4 @@
 3. **Why the link varies across F4 levels.** ρ_s for fixed points ranges from −0.076 to +0.181 across F4 levels in #1469;
    look for what separates the high and low levels.
 4. **Between- vs within-F9-level split** (from #1469), **thin cells and state-dependent signed loops / self-input family.**
+
