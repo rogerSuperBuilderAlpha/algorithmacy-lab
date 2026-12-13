@@ -1,0 +1,13 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+  1of2     formula eta*(q), q = 0, 0.01, 0.05, 0.10, 0.20, 0.30: 0.409062235, 0.409069510, 0.409259831, 0.409944031, 0.413558424, 0.422535285  matches pre-registered table: yes
+  1of3     formula eta*(q), q = 0, 0.01, 0.05, 0.10, 0.20, 0.30: 0.357989281, 0.357989380, 0.358003289, 0.358121110, 0.359495038, 0.365673603  matches pre-registered table: yes
+  1of4     formula eta*(q), q = 0, 0.01, 0.05, 0.10, 0.20, 0.30: 0.320830270, 0.320830271, 0.320831063, 0.320846019, 0.321234248, 0.324343810  matches pre-registered table: yes
+  2of4     formula eta*(q), q = 0, 0.01, 0.05, 0.10, 0.20, 0.30: 0.451808471, 0.451808471, 0.451808774, 0.451814480, 0.451962535, 0.453143571  matches pre-registered table: yes
+  w211q2   formula eta*(q), q = 0, 0.01, 0.05, 0.10, 0.20, 0.30: 0.459929629, 0.459929664, 0.459934537, 0.459975815, 0.460456452, 0.462601447  matches pre-registered table: yes
+  w2111q2  formula eta*(q), q = 0, 0.01, 0.05, 0.10, 0.20, 0.30: 0.426717458, 0.426717458, 0.426717903, 0.426726313, 0.426944507, 0.428685806  matches pre-registered table: yes
+formula table equals hypotheses.md for all 36 cells: PASS; q = 0 tpm equals input_tpm for all 6 rules: PASS; prediction at least 1e-7 from every depth-12 bisection grid point of its window: PASS; resolvable cells 16 (pre-registered 16), resolvable consecutive pairs 16 (pre-registered 16)
+  quick 1of2     q=0.2   predicted 0.413558424  bracket (0.413556442, 0.413566061]  INSIDE  widen 0  Phi(lo) +0.101277132  Phi(hi) -0.081034733  formula Phi(hi) -0.081034733  effect -0.081034733 cause +0.148916754 state 000->100
+  quick 1of3     q=0.05  predicted 0.358003289  bracket (0.357998201, 0.358003621]  INSIDE  widen 0  Phi(lo) +0.245462884  Phi(hi) -0.158108616  formula Phi(hi) -0.158108616  effect -0.158108616 cause +0.286237175 state 0000->1000
+  quick w211q2   q=0.3   predicted 0.462601447  bracket (0.462596515, 0.462601667]  INSIDE  widen 0  Phi(lo) +0.004191652  Phi(hi) -0.022540497  formula Phi(hi) -0.022540497  effect -0.022540497 cause +0.022411193 state 0000->1000
+  quick 1of2     q=0.0   predicted 0.409062235  bracket (0.409058719, 0.409067118]  INSIDE  widen 0  Phi(lo) +0.168380535  Phi(hi) -0.133205434  formula Phi(hi) -0.133205434  effect -0.133205434 cause +0.168361429 state 000->100
+QUICK OK
