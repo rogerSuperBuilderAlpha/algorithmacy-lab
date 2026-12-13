@@ -86,3 +86,19 @@ all n ≤ 5); for the full PyPhi `sia` checks (H4–H8) the 8 rules with n ≤ 4
 
 Each hypothesis is SUPPORTED or REFUTED by its exact criterion; a failed control stops the run. A refuted hypothesis is reported as refuted with the numbers. Any
 change to a criterion after this file is committed is written below as an Amendment with its reason, committed before the full run is scored.
+
+## Amendment 1 (written after a first `--quick` run, which stopped at control C2 before any hypothesis was scored; committed before the full run)
+
+The first quick run showed two things, both mine.
+1. **Code bug (not a hypothesis change).** `eta_star` in `closed.py` bisected in the wrong direction (the same slip as #1486's H5), so its η*(O) was off by about 6e-5, the O-state control C2 failed, and the
+   probes at "η* ± 5e-6" were not at η* ± 5e-6. Fixed; the full run uses the corrected root.
+2. **The family of cuts in the cut formula was wrong.** The cut "s(M)" (only the voter → S connections of a proper subset M, |M| severed) is not a system partition in PyPhi's SET_UNI/BI list: a part M cut outward also
+   severs M → the other voters. Only M = all voters gives n severed connections with no voter → voter ones. The right lower-count cut for a set M is **group(M)** (the voters of M as one part, cut outward: |M|·(N − |M|) severed,
+   normalized value φ(M)/(|M|(N − |M|))). In the quick run this made the formula's prediction wrong, and PyPhi's cut absent from the predicted set, for state B above the onset on (2,1,1) q2 and (2,1,1,1) q2
+   (PyPhi's Φ there was −0.070149 and −0.133072, the formula's −0.044296 and −0.062212).
+   **Scoring:** H6 and H7 are scored as pre-registered (family out(M) and s(M)) and reported as such. The corrected family out(M) and group(M) is scored as **H6a** and **H7a**, with the same criteria; they are
+   post-hoc corrections, not pre-registered predictions, and are reported as that. H1–H5 and H8 are unchanged. Nothing about the other predictions was seen in the quick run beyond what is stated here
+   (the quick run printed the predicted and PyPhi values for 1of2, (2,1,1) q2 and (2,1,1,1) q2 at three probe pairs; states and Φ matched the formula everywhere except B above the onset for the last two).
+
+A second quick run after both fixes (same 3 rules, 27 full-PyPhi points) was also seen before the full run: controls C1 and C2 passed, H1–H5 and H8 held, H6 and H7 as pre-registered failed at the 3 points of state B above the
+onset (24 of 27), and H6a and H7a held at 27 of 27. The full run adds the other 5 rules with n ≤ 4, the n = 5 rules for the specified-state checks, and the 0.15 and 0.45 probes; the verdicts on those have not been seen.
