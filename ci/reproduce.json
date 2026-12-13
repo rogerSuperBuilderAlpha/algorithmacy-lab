@@ -12160,6 +12160,23 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "four-party-tie-census",
+      "cmd": "python -m org_frontier.studies.four_party_tie_census.run --quick",
+      "expect": [
+        "C2 all-off (2,1,1,1) q2,q3 eta=0.1: 0.024282548 0.006615406 PASS",
+        "classes=25 strict=17",
+        "w=(1,1,1,1) q1 eta=0.10 state=00000 phi_s=2.225483082 near_ties=15 ratio=4.000000 raw_min=0.556370770",
+        "w=(2,1,1,1) q3 eta=0.10 state=10000 phi_s=0.006615406 near_ties=3 ratio=1.000000 raw_min=0.006615406",
+        "w=(2,2,1,1) q3 eta=0.10 state=00000 phi_s=0.025612947 near_ties=1 ratio=1.000000 raw_min=0.025612947",
+        "w=(3,1,1,1) q4 eta=0.10 state=00000 phi_s=0.009995679 near_ties=1 ratio=1.000000 raw_min=0.009995679",
+        "w=(3,2,2,1) q4 eta=0.10 state=00000 phi_s=0.006792426 near_ties=1 ratio=1.000000 raw_min=0.006792426",
+        "w=(4,2,2,1) q6 eta=0.10 state=00000 phi_s=0.000000000 near_ties=1 ratio=nan raw_min=0.000000000",
+        "C1 reported partition recomputes to reported phi: PASS"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/four_party_tie_census/FINDINGS.md"
     }
   ]
 }
