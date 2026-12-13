@@ -12160,6 +12160,36 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-n4-balanced",
+      "cmd": "python org_frontier/studies/ergodic_n4_balanced/study.py --quick",
+      "expect": [
+        "gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS",
+        "quick recompute: 5/5 rows match (seeds 23, 37, 53; first seed-71 dyadic and triadic)",
+        "control #1450 pooled1200 (1099, 101, 0.1593, 0.2163, 0.1235, 0.1155): PASS",
+        "seed71 stream: 977 scored forms (last idx 976), 877 triadic, 100 dyadic; integrity PASS",
+        "sampling check: fresh 100+100, pooled 201+201, no duplicates: PASS",
+        "fresh200: forms=200 triadic=100 dyadic=100",
+        "fresh200 entropy: rho(phi)=0.2190 p=0.0020; rho(indicator)=0.1996; D=0.1996-0.80*0.2190=+0.0244; 95% stratified bootstrap [-0.0316, +0.0782]; triadic-only rho(phi)=0.1304 p=0.0965",
+        "fresh200 count: rho(phi)=0.3138 p=0.0005; rho(indicator)=0.3007; D=0.3007-0.80*0.3138=+0.0497; 95% stratified bootstrap [-0.0068, +0.1022]; triadic-only rho(phi)=0.1334 p=0.0815",
+        "pooled402: forms=402 triadic=201 dyadic=201",
+        "pooled402 entropy: rho(phi)=0.2042 p=0.0005; rho(indicator)=0.2093; D=0.2093-0.80*0.2042=+0.0459; 95% stratified bootstrap [+0.0081, +0.0832]; triadic-only rho(phi)=0.0397 p=0.2984",
+        "pooled402 count: rho(phi)=0.2844 p=0.0005; rho(indicator)=0.2853; D=0.2853-0.80*0.2844=+0.0578; 95% stratified bootstrap [+0.0214, +0.0945]; triadic-only rho(phi)=0.0849 p=0.1159",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED",
+        "H4: SUPPORTED",
+        "H5: REFUTED",
+        "H6: REFUTED",
+        "H7: REFUTED",
+        "H8: REFUTED",
+        "H9: SUPPORTED",
+        "verdict: N4_LINK_CONFIRMED; entropy SPLIT_ONLY_N4 (MARGIN_UNRESOLVED); count SPLIT_ONLY_N4 (MARGIN_UNRESOLVED)",
+        "pooled402 calls: entropy SPLIT_ONLY_N4 (DECISIVE); count SPLIT_ONLY_N4 (DECISIVE)"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/ergodic_n4_balanced/FINDINGS.md"
     }
   ]
 }
