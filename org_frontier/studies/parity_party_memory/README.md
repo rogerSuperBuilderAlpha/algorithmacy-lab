@@ -14,3 +14,5 @@ such form a two-node pair is the tighter unit (Φ 2.0)**; 44 of 144 break to 0. 
 
 Files: [`hypotheses.md`](hypotheses.md), [`run.py`](run.py), [`summarize.py`](summarize.py), [`_core.py`](_core.py),
 [`FINDINGS.md`](FINDINGS.md), [`results/`](results/).
+
+<!-- nudge CI after directory bot commit -->
