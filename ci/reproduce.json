@@ -12160,6 +12160,25 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "mixed-noise-onset",
+      "cmd": "python -m org_frontier.studies.mixed_noise_onset.study --quick",
+      "expect": [
+        "  1of2     formula eta*(p) for p = 0, 0.01, 0.05, 0.10: 0.409062235, 0.408939049, 0.408487207, 0.408004795  shifts -1.232e-04, -5.750e-04, -1.057e-03  matches pre-registered table: yes",
+        "  1of3     formula eta*(p) for p = 0, 0.01, 0.05, 0.10: 0.357989281, 0.357295475, 0.354957954, 0.352756530  shifts -6.938e-04, -3.031e-03, -5.233e-03  matches pre-registered table: yes",
+        "  1of4     formula eta*(p) for p = 0, 0.01, 0.05, 0.10: 0.320830270, 0.318883315, 0.313170004, 0.308627374  shifts -1.947e-03, -7.660e-03, -1.220e-02  matches pre-registered table: yes",
+        "  2of4     formula eta*(p) for p = 0, 0.01, 0.05, 0.10: 0.451808471, 0.451775997, 0.451654807, 0.451521757  shifts -3.247e-05, -1.537e-04, -2.867e-04  matches pre-registered table: yes",
+        "  w211q2   formula eta*(p) for p = 0, 0.01, 0.05, 0.10: 0.459929629, 0.459918562, 0.459876832, 0.459830235  shifts -1.107e-05, -5.280e-05, -9.939e-05  matches pre-registered table: yes",
+        "  w2111q2  formula eta*(p) for p = 0, 0.01, 0.05, 0.10: 0.426717458, 0.426617089, 0.426248906, 0.425855753  shifts -1.004e-04, -4.686e-04, -8.617e-04  matches pre-registered table: yes",
+        "formula table equals hypotheses.md for all 24 cells: PASS; p = 0 tpm equals input_tpm for all 6 rules: PASS",
+        "  quick 1of2     p=0.1   predicted 0.408004795  bracket (0.407999717, 0.408009483]  INSIDE  widen 0  Phi(lo) +0.108547408  Phi(hi) -0.109012756  formula Phi(hi) -0.109012756  effect -0.109012756 cause +0.108533648 state 100",
+        "  quick 1of3     p=0.05  predicted 0.354957954  bracket (0.354952875, 0.354962641]  INSIDE  widen 0  Phi(lo) +0.189136634  Phi(hi) -0.171029601  formula Phi(hi) -0.171029601  effect -0.171029601 cause +0.189117342 state 1000",
+        "  quick 1of2     p=0.0   predicted 0.409062235  bracket (0.409057157, 0.409066922]  INSIDE  widen 0  Phi(lo) +0.168384090  Phi(hi) -0.133205720  formula Phi(hi) -0.133205720  effect -0.133205720 cause +0.168361873 state 100",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/mixed_noise_onset/FINDINGS.md"
     }
   ]
 }
