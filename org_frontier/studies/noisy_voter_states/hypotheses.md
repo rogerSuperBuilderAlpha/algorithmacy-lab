@@ -77,3 +77,7 @@ So: **negative φ_e needs J = ∅ and g_e(M) > P_a (the #1502 condition, unchang
 ## What would change my mind
 
 If H9 fails the derived cut formulas are wrong and H8/H10 fail for the same reason; if H6 fails on ties only, my tie handling is wrong. H10(b) may fail at ε = 0.4 if an effect-side cut with M ≠ ∅ competes; I expect not, but I have not computed it.
+
+## Amendment 1 (written after reading PyPhi's `utils.is_positive` and before the first run of any code)
+
+H12's stop test. `sia` stops on `utils.is_falsy(sia_result)`, and a result is truthy iff `is_positive(phi)`, i.e. phi is **positive beyond PyPhi's numerical precision** (|phi| below its PRECISION counts as 0). So "φ ≤ 0" in H12 means "not is_positive(φ)", and the predicted `sia` partition is the first one in the scan, in PyPhi's list order, with the smallest (normalized φ, −φ) among the partitions scanned up to and including the first non-positive one. The scoring tolerates ties: `sia`'s partition must be one of the scanned partitions whose key equals the minimum within 1e-12 (normalized) and 1e-9 (φ). Nothing else changes.
