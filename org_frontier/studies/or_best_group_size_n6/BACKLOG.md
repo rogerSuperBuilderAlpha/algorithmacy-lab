@@ -9,3 +9,4 @@
    flipped; check it, then test k = n − 1.
 5. Re-run Part 1 with real Graphillion once a compiler is back on the box, to retire the stub
    disclosure.
+
