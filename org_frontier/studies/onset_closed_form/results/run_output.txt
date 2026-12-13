@@ -1,0 +1,48 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+  1of2      n=2 f=0.750000  eta*=0.374618470  bracket (0.409053, 0.409062]  OUTSIDE  Phi(hi) formula -0.133212191 published -0.133212191
+  1of3      n=3 f=0.875000  eta*=0.288499673  bracket (0.357988, 0.357998]  OUTSIDE  Phi(hi) formula -0.184418323 published -0.184418323
+  1of4      n=4 f=0.937500  eta*=0.231411045  bracket (0.320830, 0.320840]  OUTSIDE  Phi(hi) formula -0.198395727 published -0.198395727
+  2of4      n=4 f=0.687500  eta*=0.415408663  bracket (0.451807, 0.451816]  OUTSIDE  Phi(hi) formula -0.102733691 published -0.102733691
+  w211q2    n=3 f=0.625000  eta*=0.434342284  bracket (0.459922, 0.459932]  OUTSIDE  Phi(hi) formula -0.070257802 published -0.070257802
+  w2111q2   n=4 f=0.750000  eta*=0.373359199  bracket (0.426709, 0.426719]  OUTSIDE  Phi(hi) formula -0.133210258 published -0.133210258
+  w3211q2   n=4 f=0.812500  eta*=0.324210159  bracket (0.395244, 0.395254]  OUTSIDE  Phi(hi) formula -0.160970245 published None
+  w3211q3   n=4 f=0.687500  eta*=0.398337180  bracket (0.442090, 0.442100]  OUTSIDE  Phi(hi) formula -0.102738905 published None
+  1of5      n=5 f=0.968750  eta*=0.192166328  bracket (0.291641, 0.291650]  OUTSIDE  Phi(hi) formula -0.195207160 published -0.19520716
+  2of5      n=5 f=0.812500  eta*=0.353264356  bracket (0.416768, 0.416777]  OUTSIDE  Phi(hi) formula -0.160975473 published -0.160975473
+  w21111q2  n=5 f=0.843750  eta*=0.323999668  bracket (0.398633, 0.398643]  OUTSIDE  Phi(hi) formula -0.173408949 published -0.173408949
+  w21111q3  n=5 f=0.625000  eta*=0.442235510  bracket (0.469248, 0.469258]  OUTSIDE  Phi(hi) formula -0.070242468 published -0.070242468
+  self-dual: {'2of3': {'f': 0.5, 'root': None}, 'w2111q3': {'f': 0.5, 'root': None}, '3of5': {'f': 0.5, 'root': None}, 'w31111q4': {'f': 0.5, 'root': None}, 'w22111q4': {'f': 0.5, 'root': None}}
+  new-rule predictions: {'w31111q2': {'f': 0.84375, 'eta_star': 0.32399966767600175}, 'w22111q2': {'f': 0.875, 'eta_star': 0.29076992795693124}}
+H1 (formula root inside all 12 brackets): REFUTED
+H4 (no root for the 5 self-dual tables): SUPPORTED
+  A1 1of2      eta*=0.409062235  bracket (0.409052734, 0.409062500]  INSIDE  p1*=0.650793
+  A1 1of3      eta*=0.357989281  bracket (0.357988281, 0.357998047]  INSIDE  p1*=0.735377
+  A1 1of4      eta*=0.320830270  bracket (0.320830078, 0.320839844]  INSIDE  p1*=0.787229
+  A1 2of4      eta*=0.451808471  bracket (0.451806641, 0.451816406]  INSIDE  p1*=0.611969
+  A1 w211q2    eta*=0.459929629  bracket (0.459921875, 0.459931641]  INSIDE  p1*=0.574174
+  A1 w2111q2   eta*=0.426717458  bracket (0.426708984, 0.426718750]  INSIDE  p1*=0.650793
+  A1 w3211q2   eta*=0.395245001  bracket (0.395244000, 0.395254000]  INSIDE  p1*=0.691405
+  A1 w3211q3   eta*=0.442093477  bracket (0.442090000, 0.442100000]  INSIDE  p1*=0.611969
+  A1 1of5      eta*=0.291647825  bracket (0.291640625, 0.291650391]  INSIDE  p1*=0.821661
+  A1 2of5      eta*=0.416772830  bracket (0.416767578, 0.416777344]  INSIDE  p1*=0.691405
+  A1 w21111q2  eta*=0.398633733  bracket (0.398632813, 0.398642578]  INSIDE  p1*=0.712810
+  A1 w21111q3  eta*=0.469249350  bracket (0.469248047, 0.469257812]  INSIDE  p1*=0.574174
+A1 (corrected roots inside all 12 brackets): PASS; A3 predictions {'w31111q2': 0.3986337328657731, 'w22111q2': 0.37671862015614654}
+quick PyPhi term check 1of2 eta=0.45: {'form': '1of2', 'eta': 0.45, 'pyphi_state': '100', 'pred_state': '100', 'phi': -0.07302642162001877, 'negative': True, 'p_uncut': 0.6975, 'p1': 0.6975, 'p_cut': 0.7500000000000001, 'f': 0.75, 'ii1': 1.3219735783799815, 'ii0': 0.6881896318687106, 'ok': True, 'pred_state_amended': '100', 'ii1_amended': 0.6244735783799814, 'ii0_amended': 0.3856896318687106, 'ok_amended': True}
+  term {'form': '1of4', 'eta': 0.25, 'pyphi_state': '00000', 'pred_state': '10000', 'phi': 0.7403431649752134, 'negative': False, 'p_uncut': 0.31640625, 'p1': 0.68359375, 'p_cut': 0.0625, 'f': 0.9375, 'ii1': 2.4228753528873703, 'ii0': 2.0059681649752132, 'ok': False, 'pred_state_amended': '00000', 'ii1_amended': 0.3720941028873703, 'ii0_amended': 1.0567494149752132, 'ok_amended': True}
+  term {'form': '1of4', 'eta': 0.35, 'pyphi_state': '10000', 'pred_state': '10000', 'phi': -0.15655131755730092, 'negative': True, 'p_uncut': 0.8214937499999999, 'p1': 0.8214937499999999, 'p_cut': 0.9375, 'f': 0.9375, 'ii1': 3.129423682442699, 'ii0': 0.984291761793745, 'ok': True, 'pred_state_amended': '10000', 'ii1_amended': 0.6649424324426989, 'ii0_amended': 0.4487730117937448, 'ok_amended': True}
+  term {'form': '1of4', 'eta': 0.45, 'pyphi_state': '10000', 'pred_state': '10000', 'phi': -0.04119301541604077, 'negative': True, 'p_uncut': 0.9084937500000001, 'p1': 0.9084937500000002, 'p_cut': 0.9375000000000002, 'f': 0.9375, 'ii1': 3.59278198458396, 'ii0': 0.41635472728056866, 'ok': True, 'pred_state_amended': '10000', 'ii1_amended': 0.86730073458396, 'ii0_amended': 0.1418359772805693, 'ok_amended': True}
+  term {'form': 'w2111q2', 'eta': 0.25, 'pyphi_state': '00000', 'pred_state': '00000', 'phi': 0.026882666243803324, 'negative': False, 'p_uncut': 0.6328125, 'p1': 0.3671875, 'p_cut': 0.5625, 'f': 0.75, 'ii1': 1.090409675741833, 'ii0': 3.3791238299504265, 'ok': True, 'pred_state_amended': '00000', 'ii1_amended': -0.011152824258167101, 'ii0_amended': 1.4806863299504267, 'ok_amended': True}
+  term {'form': 'w2111q2', 'eta': 0.35, 'pyphi_state': '00000', 'pred_state': '00000', 'phi': 0.016812462058794952, 'negative': False, 'p_uncut': 0.46686250000000007, 'p1': 0.5331374999999999, 'p_cut': 0.4225000000000001, 'f': 0.75, 'ii1': 1.8700421939533813, 'ii0': 2.288125613657769, 'ok': True, 'pred_state_amended': '00000', 'ii1_amended': 0.2706296939533814, 'ii0_amended': 0.8875381136577689, 'ok_amended': True}
+  term {'form': 'w2111q2', 'eta': 0.45, 'pyphi_state': '10000', 'pred_state': '10000', 'phi': -0.0910470202588197, 'negative': True, 'p_uncut': 0.6838875000000001, 'p1': 0.6838875000000001, 'p_cut': 0.7500000000000002, 'f': 0.75, 'ii1': 2.644502979741181, 'ii0': 1.3714572391525575, 'ok': True, 'pred_state_amended': '10000', 'ii1_amended': 0.5928404797411808, 'ii0_amended': 0.42311973915255774, 'ok_amended': True}
+  term {'form': '2of5', 'eta': 0.25, 'pyphi_state': '000000', 'pred_state': '000000', 'phi': 0.027741909990282938, 'negative': False, 'p_uncut': 0.6328125, 'p1': 0.3671875, 'p_cut': 0.52734375, 'f': 0.8125, 'ii1': 1.4151953849704502, 'ii0': 4.27457724746282, 'ok': True, 'pred_state_amended': '000000', 'ii1_amended': -0.05355461502954981, 'ii0_amended': 1.7433272474628196, 'ok_amended': True}
+  term {'form': '2of5', 'eta': 0.35, 'pyphi_state': '000000', 'pred_state': '000000', 'phi': 0.014893606263889744, 'negative': False, 'p_uncut': 0.428415, 'p1': 0.571585, 'p_cut': 0.3707437499999999, 'f': 0.8125, 'ii1': 2.5679029101932387, 'ii0': 2.652796403533817, 'ok': True, 'pred_state_amended': '000000', 'ii1_amended': 0.2815629101932386, 'ii0_amended': 0.9391364035338171, 'ok_amended': True}
+  term {'form': '2of5', 'eta': 0.45, 'pyphi_state': '100000', 'pred_state': '100000', 'phi': -0.09482260624299695, 'negative': True, 'p_uncut': 0.7437825000000005, 'p1': 0.7437825000000002, 'p_cut': 0.8125000000000002, 'f': 0.8125, 'ii1': 3.624089893757004, 'ii0': 1.3965079549475627, 'ok': True, 'pred_state_amended': '100000', 'ii1_amended': 0.6489598937570034, 'ii0_amended': 0.3716379549475637, 'ok_amended': True}
+  H3 fresh w3211q2 eta=0.395254: PyPhi -0.160970245 formula -0.160970245
+  H3 fresh w3211q3 eta=0.4421: PyPhi -0.102738905 formula -0.102738905
+  A3 {'form': 'w31111q2', 'lo': 0.39863281250000004, 'hi': 0.39864257812500004, 'bracket_ok': True, 'lo_phi': 0.007979152216235113, 'hi_phi': -0.17340894864108589, 'hi_partition': '2 parts: {n0,n1n2n3n4n5} [[0 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]]', 'hi_effect_phi': -0.17340894864108589, 'hi_cause_phi': 0.050432827819260125, 'eta_star': 0.3986337328657731, 'inside': True}
+  A3 {'form': 'w22111q2', 'lo': 0.376708984375, 'hi': 0.37671875, 'bracket_ok': True, 'lo_phi': 0.0084781275932166, 'hi_phi': -0.18443102654198026, 'hi_partition': '2 parts: {n0,n1n2n3n4n5} [[0 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]]', 'hi_effect_phi': -0.18443102654198026, 'hi_cause_phi': 0.0715808038186257, 'eta_star': 0.37671862015614654, 'inside': True}
+AMENDED A1 PASS, A2 PASS, A3 SUPPORTED
+  H5 {'form': 'w31111q2', 'lo': 0.32, 'hi': 0.33, 'bracket_ok': False, 'lo_phi': 0.01679111875328751, 'hi_phi': 0.015612936949044458, 'eta_star': 0.32399966767600175, 'inside': False}
+  H5 {'form': 'w22111q2', 'lo': 0.29, 'hi': 0.3, 'bracket_ok': False, 'lo_phi': 0.016643918642648914, 'hi_phi': 0.01570241824844767, 'eta_star': 0.29076992795693124, 'inside': False}
+SCORES H1 REFUTED, H2 REFUTED, H3 SUPPORTED, H4 SUPPORTED, H5 REFUTED
