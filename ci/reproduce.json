@@ -12160,6 +12160,44 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "pair-profile-followups-noise-recompute",
+      "cmd": "python org_frontier/studies/pair_profile_followups/study.py --part N --e 0.10 --nets 138,106",
+      "expect": [
+        "138 2 2 8 111 1.155438 0.655332 0.655332 0.000000",
+        "106 2 2 6 000 0.376945 0.000000 0.000000 0.000000",
+        "106 2 2 6 100 -0.331635 0.000000 0.000000 0.000000"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/pair_profile_followups/FINDINGS.md"
+    },
+    {
+      "name": "pair-profile-followups-random-background-recompute",
+      "cmd": "python org_frontier/studies/pair_profile_followups/study.py --part R --nets 138,106",
+      "expect": [
+        "138 2 2 8 111 2.000000 2.000000 2.000000 0.000000 1.000000 1.000000 0.000000 0",
+        "106 2 2 6 010 0.500000 0.000000 0.000000 unreachable 0.000000 0.000000 0.000000 0"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/pair_profile_followups/FINDINGS.md"
+    },
+    {
+      "name": "pair-profile-followups-score",
+      "cmd": "python org_frontier/studies/pair_profile_followups/score.py",
+      "expect": [
+        "PART R: triad-reachable cells 840; cells with triad and all three held pairs accepted (the #1430 set) 320; triad-reachable but a held pair rejected 520",
+        "RC fM ignores B: 64 cells, random-B pair AM differs from held-B pair AM in 0 -> PASS",
+        "R1 XOR/XNOR cells 16; with a random-background pair > 0: 0 -> SUPPORTED",
+        "R2 tie cells 8; best random-background pair < 2.0 in 8/8 -> SUPPORTED",
+        "NC copy/AND/copy (138) at 111: e=0.05 1.533412, e=0.10 1.155438, e=0.20 0.610634 -> PASS",
+        "N1 e=0.10 XOR/XNOR cells 64; triad > best pair in 32 -> REFUTED",
+        "N2 e=0.10 tie cells 8; triad > best pair in 8 -> SUPPORTED",
+        "N6 gap at e=0.05 and e=0.20 -> REFUTED",
+        "D6 triad-reachable cells 840; with triad phi > 0: 48 (0.5: 32, 2.0: 16); with triad phi > 0 and every accepted pair 0: 32"
+      ],
+      "timeout": 60,
+      "source": "org_frontier/studies/pair_profile_followups/FINDINGS.md"
     }
   ]
 }
