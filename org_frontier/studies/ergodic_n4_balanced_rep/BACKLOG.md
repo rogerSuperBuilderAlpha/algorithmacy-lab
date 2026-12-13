@@ -7,3 +7,4 @@
    interval instead of a pass/fail bar (currently ~0.85–0.86).
 3. **Why count beats entropy.** Inspect forms with many attractors but one dominant basin.
 4. **Self-input family.** Repeat the balanced test when nodes also read themselves.
+
