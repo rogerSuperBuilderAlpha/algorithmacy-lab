@@ -633,6 +633,7 @@ Multi-experiment batteries on one theme.
 - **[Anatomy of the parity forms that do not bind](org_frontier/studies/parity_nonbinder_anatomy/README.md)** — Scores come from `holdout_connectivity_parity/results/results.json` (Φ by exact IIT 4.0, PyPhi pin
 - **[Parity radix blind spot (agenda #4)](org_frontier/studies/parity_radix_blindspot/README.md)** — flat full-system Φ band (≈0.5) at k=2,3,4, while min-commit is high
 - **[Parity vs conjunctive under noise (agenda #8)](org_frontier/studies/parity_vs_conjunctive_noise/README.md)** — conjunctive hubs lose the triadic verdict at the **same** p*=0.5 under
+- **[three_input_mediator: all 256 mediator rules with the mediator's own state](org_frontier/studies/three_input_mediator/README.md)** — Hypotheses committed first (745bd7ba). 32 non-threshold rules bind at Φ 2.0 like AND; no AND-type slice caps Φ at 0.5
 - **[Partial observation / estimability (agenda #24)](org_frontier/studies/partial_observation_screen/README.md)** — strict-mediation n=3 family, mean pairwise MI under full observation
 - **[Only some parties read the learner](org_frontier/studies/partial_readers/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `dc681ed0`
 - **[Partial synchrony with mediator noise](org_frontier/studies/partial_sync_noise/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses

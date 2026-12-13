@@ -12160,6 +12160,26 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "three-input-mediator",
+      "cmd": "python -m org_frontier.studies.three_input_mediator.run",
+      "expect": [
+        "classes: threshold 104 (monotone 20), non-threshold 152",
+        "C1 anchors (W AND C 2.0 W+S+C, W XOR C 0.5): PASS",
+        "det reads W,C and S non-threshold n=146 values {0.0: 60, 0.5: 38, 1.0: 16, 2.0: 32}",
+        "  no AND-type slice: n=36, max whole 0.500000",
+        "  some parity slice: n=60, min whole 0.500000, max whole 2.000000",
+        "  non-threshold rules at 2.0: 32; at eta=0.1 {1.155438: 32}",
+        "  W XOR C XOR S core: S core_phi 1.000000",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: REFUTED",
+        "H4: REFUTED",
+        "H5: SUPPORTED"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/three_input_mediator/FINDINGS.md"
     }
   ]
 }
