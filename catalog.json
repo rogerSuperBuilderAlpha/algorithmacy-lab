@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -9609,6 +9609,17 @@
    "path": "org_frontier/studies/asymmetric_noise_law",
    "reproduce": [
     "python org_frontier/studies/asymmetric_noise_law/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "asymmetric_party_memory",
+   "title": "asymmetric_party_memory",
+   "finding": "Hypotheses: [`hypotheses.md`](org_frontier/studies/asymmetric_party_memory/hypotheses.md), commit f6663a8c, fixed before `run.py` existed",
+   "path": "org_frontier/studies/asymmetric_party_memory",
+   "reproduce": [
+    "python -m org_frontier.studies.asymmetric_party_memory.run"
    ],
    "runtime": "fast"
   },
