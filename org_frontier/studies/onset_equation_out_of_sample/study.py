@@ -151,6 +151,12 @@ def phi_at(name, n, t, e):
         return json.loads(f.read_text())
     tpm = input_tpm(t, n, e)
     r = new_big_phi.sia(pyphi.Subsystem(pyphi.Network(tpm, cm=cm_numeric(tpm)), (0,) * (n + 1), nodes=tuple(range(n + 1))))
+    if r.effect is None or r.cause is None:  # reducible system (e.g. a dummy voter): Phi = 0, nothing specified
+        d = dict(phi=float(r.phi), effect_phi=0.0, cause_phi=0.0, eff_state=[], p_uncut=float("nan"), p_cut=float("nan"),
+                 selectivity=float("nan"), partition=str(r.partition).replace("\n", " "), reducible=True)
+        CACHE.mkdir(parents=True, exist_ok=True)
+        f.write_text(json.dumps(d))
+        return d
     pu, pc, st = spec_prob(r.effect)
     d = dict(phi=float(r.phi), effect_phi=float(r.effect.phi), cause_phi=float(r.cause.phi), eff_state=st,
              p_uncut=pu, p_cut=pc, selectivity=float(r.effect.selectivity), partition=str(r.partition).replace("\n", " "))
@@ -179,6 +185,7 @@ def run_table(task):
         return out
     lo, hi, low = es - HALF, es + HALF, es - LOWER_GAP
     xhi = phi_at(nm, n, t, hi)  # cheap side first (negative)
+    out["reducible_hi"] = bool(xhi.get("reducible", False))
     xlo = phi_at(nm, n, t, lo)
     xlow = phi_at(nm, n, t, low)
     straddle = xlo["phi"] >= -TOL and xhi["phi"] < -TOL
