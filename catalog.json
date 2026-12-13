@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_f4_parts",
+   "title": "Which part of F4 (net sensitivity) masks Φ's link to fixed points?",
+   "finding": "+0.0877, unstratified +0.0406): the third-largest node sensitivity (A5) gives +0.0779 [+0.0335, +0.1218] (gain 78% of",
+   "path": "org_frontier/studies/ergodic_n4_f4_parts",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_f4_parts/study.py --quick"
    ],
    "runtime": "fast"
   },
