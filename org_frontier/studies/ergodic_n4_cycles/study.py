@@ -255,7 +255,7 @@ def main():
     specs = [tuple(map(int, r["spec"].split("-"))) for r in pool]
     dyn = [dynamics(s) for s in specs]
     ok = (len(t71), len(t89), len(pool), len({r["spec"] for r in pool})) == (877, 2110, 2987, 2987)
-    ok = ok and all(d[0] == int(r["n_attractors"]) and f"{d[1]:.6f}" == r["basin_entropy"] for d, r in zip(dyn, pool))
+    ok = ok and all(d[0] == int(r["n_attractors"]) and abs(d[1] - float(r["basin_entropy"])) < 5e-7 for d, r in zip(dyn, pool))
     ok2 = all(d[2] + d[3] == d[0] for d in dyn)
     print(f"counts: seed71 {len(t71)}, seed89 {len(t89)}, pooled triadic {len(pool)}; attractor count and basin "
           f"entropy recomputed from spec equal the CSV for all {len(pool)}: {'PASS' if ok else 'FAIL'}; "
