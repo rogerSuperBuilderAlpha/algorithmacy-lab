@@ -11,6 +11,7 @@ import math
 import os
 import sys
 import time
+from importlib.metadata import version
 from collections import Counter
 from itertools import product
 from multiprocessing import Pool
@@ -454,10 +455,14 @@ def main():
         out_dir = Path(__file__).with_name("results")
         out_dir.mkdir(exist_ok=True)
         (out_dir / "results.json").write_text(json.dumps(dict(
-            pyphi=pyphi.__version__, noise=NOISE, hypotheses={k: "SUPPORTED" if v else "REFUTED" for k, v in h.items()},
+            pyphi=version("pyphi"), noise=NOISE, hypotheses={k: "SUPPORTED" if v else "REFUTED" for k, v in h.items()},
             duality=dict(pairs=pairs, max_diff=worst), dual_filled=[f[0] + " <- " + f[3] for f in fills],
             aliases=[v for v in uniq.values() if len(v) > 1], clamp={"1a": c1a, "2": c2},
-            rows=rows + [r for r in p1a if "dual_of" in r]), indent=1, default=str) + "\n")
+            negatives=[r for r in n1a + n2],
+            all_states_columns=["part", "form", "e", "state", "phi", "cause_phi", "effect_phi", "preds", "flips"],
+            all_states=[[r["part"], r["form"], r["e"], "".join(map(str, r["state"])), round(r["phi"], 9),
+                         round(r["cause_phi"], 9), round(r["effect_phi"], 9), r["preds"], r["flips"]]
+                        for r in p1a + p1b + p2]), default=str) + "\n")
 
 
 if __name__ == "__main__":
