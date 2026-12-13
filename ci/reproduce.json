@@ -12160,6 +12160,19 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "ternary-two-condition",
+      "cmd": "python org_frontier/studies/ternary_two_condition/analyze.py",
+      "expect": [
+        "rank-AUC primary=0.603  secondary(pairs)=0.642",
+        "rank-AUC primary=0.588  secondary(pairs)=0.647",
+        "influence 1.0 in core: 254/404",
+        "forms with both W and C in core: 49/600",
+        "verdict: COUPLING_ONLY"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/ternary_two_condition/FINDINGS.md"
     }
   ]
 }
