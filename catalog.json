@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10495,6 +10495,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_settling_time/analyze_settling.py",
     "python org_frontier/studies/ergodic_settling_time/analyze_settling.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_sparse_presence",
+   "title": "Does having a complex track attractor count when no-complex forms are common?",
+   "finding": "forms without any major complex are common (449 of 1,500), forms that have a complex settle into",
+   "path": "org_frontier/studies/ergodic_sparse_presence",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_sparse_presence/study.py --ci"
    ],
    "runtime": "fast"
   },
