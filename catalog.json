@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -9752,6 +9752,17 @@
    "path": "org_frontier/studies/commit_response_delay",
    "reproduce": [
     "python org_frontier/studies/commit_response_delay/analyze_delay.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "competency_ces_noise",
+   "title": "competency_ces_noise",
+   "finding": "AND arbiter, Keeping Track never changes Φ (it is identical to six decimals at every level) but always adds",
+   "path": "org_frontier/studies/competency_ces_noise",
+   "reproduce": [
+    "python -m org_frontier.studies.competency_ces_noise.run --quick"
    ],
    "runtime": "fast"
   },
