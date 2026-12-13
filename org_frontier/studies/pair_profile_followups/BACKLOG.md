@@ -6,3 +6,4 @@
 4. Four parties: is there a rule family whose Φ is invisible to every triad inside it?
 5. Derive 0.5 (deterministic XOR/XNOR) and 0.376945 (e = 0.10) from the cause and effect tables.
 6. Re-run pair_profile_reduction's descriptive counts on all 840 triad-reachable cells with pair rejections recorded separately.
+
