@@ -4,3 +4,4 @@
 2. **Finish seed 131 to its 1,500-form target (needs new scoring, when the box is quiet)** and rerun the heterogeneity test with four seeds.
 3. **Pooled masking test for cycles (C1) with a sample term**, since #1471 (g) and #1466 disagreed (a separate round is running on cycles).
 4. **Power of the three-seed heterogeneity test.** Simulate differences of 0.05 / 0.10 in ρ(F4, F6) over these unit sizes.
+
