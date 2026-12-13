@@ -12160,6 +12160,33 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "disagreeing_voter_states",
+      "cmd": "python -m org_frontier.studies.disagreeing_voter_states.study --quick",
+      "expect": [
+        "C1 derived TPM equals input_tpm (2 rules): PASS",
+        "C3 derived ordered cut list equals PyPhi's as a sequence (N = 3, 4, 5): PASS",
+        "C2 control states O, A, B, C: Subsystem accepted, PyPhi states and ii equal #1495's closed forms (2 rules): PASS",
+        "states tested: 16 disagreeing states of 2 rules, 56 points, 24 with the cut check",
+        "H1 p(s|c) is exactly 0 for all previous states at 56 points; the reachable states are the 4 uniform-voter states (2 rules): True",
+        "H2 Subsystem raises StateUnreachableError at 56 of 56 points: True",
+        "H2b the derivation's claim that a Subsystem is built with validation off holds at 0 of 56 points (PyPhi raises StateUnreachableError at 56): False",
+        "H3p effect state and ii_e equal the derived ones at 56 of 56 points: True",
+        "H4a the scan of G(P(x)) changes sign iff t(x) = 0 (all voter patterns): True",
+        "H4bp effect state 0 below and 1 above eta*(x) at 8 onset probes: True",
+        "H4cp effect state 1 at 36 points of states without an onset: True",
+        "H5p cause repertoire all zero and cause ii = 0 at 56 of 56 points: True",
+        "H6p default sia is a null analysis, Phi 0, no partition, reasons [NO_CAUSE] at 56 of 56 points: True",
+        "H7ap Phi <= 0 and negative exactly where predicted (0 of 24 points; 24 predicted negative): False",
+        "H7bp predicted tie set equals the derived list's tied set and Phi (24 of 24 negative points): True",
+        "H7cp PyPhi's cut and Phi match the prediction (0 of 24 points): False",
+        "H7d (Amendment 2) PyPhi's phi of every partition equals min(0, phi_e) of the derived list (24 of 24 points, n <= 3): True",
+        "H7e (Amendment 2) PyPhi's sia equals the first-zero-stop rule on the derived ordered list (24 of 24 points): True",
+        "QUICK PASS"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/disagreeing_voter_states/FINDINGS.md"
     }
   ]
 }
