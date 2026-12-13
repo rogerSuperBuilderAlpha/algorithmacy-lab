@@ -10,3 +10,4 @@ the effect side has an onset exactly when the rule gives 0 for the voter pattern
 - `results/` — `run_output.txt`, `results.json`; `FINDINGS.md`, `BACKLOG.md`
 
 Run from the repo root: `python -m org_frontier.studies.disagreeing_voter_states.study --quick` (CI) or `--jobs 2 --write` (full).
+
