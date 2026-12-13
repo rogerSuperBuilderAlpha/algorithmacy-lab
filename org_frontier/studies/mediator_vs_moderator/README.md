@@ -14,3 +14,5 @@ never reads the parties is never part of the whole.** H2–H4 supported; H1, H5,
 
 Files: [`hypotheses.md`](hypotheses.md), [`run.py`](run.py), [`_core.py`](_core.py),
 [`FINDINGS.md`](FINDINGS.md), [`results/`](results/).
+
+<!-- nudge CI after directory bot commit -->
