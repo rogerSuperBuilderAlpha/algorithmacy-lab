@@ -69,3 +69,27 @@ Test points: the 8 rules, **all** disagreeing states (s0, x) (168 states), each 
 
 Each hypothesis is SUPPORTED or REFUTED by its exact criterion; a failed control stops the run. Refuted hypotheses are reported with the numbers. Any change to a criterion after this file is committed is written below as an
 Amendment with its reason and committed before the full run is scored.
+
+## Amendment 1 (written after a first `--quick` run that stopped with an exception before any hypothesis was scored; committed before the full run)
+
+The first quick run stopped at `pyphi.Subsystem(net, s)` with validation switched off: it raised `StateUnreachableError` anyway. I had read `validate.state_reachable` but not the second guard: `Subsystem.__init__` also calls
+`tpm.backward_tpm`, which raises the same error whenever the state's total probability is 0 (`normalization == 0.0`), whatever `VALIDATE_SUBSYSTEM_STATES` is. So the derivation's claim that, with validation off, the
+Subsystem is built and returns a zero cause repertoire was wrong about PyPhi.
+**Scoring.**
+- **H2b (new, scored):** with `VALIDATE_SUBSYSTEM_STATES = False` the construction still raises `StateUnreachableError` at every test point. The pre-registered derivation predicted it would not raise, so this is **REFUTED if it raises (it does)**.
+- **H3, H4b/H4c (PyPhi side), H5, H6, H7 as pre-registered** each need a Subsystem for a disagreeing state; PyPhi cannot build one. They are reported as **REFUTED (PyPhi returns nothing: it raises)**, not as evaluated. H1, H2 and H4a are unchanged.
+- **H3p, H4bp, H4cp, H5p, H6p, H7ap, H7bp, H7cp (counterfactual, same criteria):** the same checks under one labelled patch: `pyphi.subsystem._backward_tpm` is replaced by a wrapper that returns an all-zero backward
+  TPM of the same shape instead of raising when the state is unreachable (nothing else changes; `VALIDATE_SUBSYSTEM_STATES = False`). That is what the derivation assumed PyPhi's downstream code would see. These test the downstream
+  code (cause repertoire, ii, the short-circuit, the cut evaluation) and the effect side; they are **not** PyPhi's behaviour, and are reported as counterfactual. The predictions themselves are those written above, before any patched run.
+
+## Amendment 2 (written after the second `--quick` run, before the full run)
+
+Under the Amendment 1 patch with `SHORTCIRCUIT_SIA = False`, PyPhi's `sia` returned Φ = 0 at all 24 quick-run cut-check points (1of2 and (2,1,1) q2) where the formula predicted Φ < 0 (the formula's tie set equalled the derived list's at 24 of 24).
+A one-state debug run (1of2, hub 0, voters 0 1, η = 0.25; not part of the study output) printed PyPhi's φ for every partition: the cause φ is 0 for all of them, and one partition has φ = −0.0868686, which equals the formula's prediction;
+`sia` nevertheless returned the first partition, with φ = 0. Reading `sia`: the map over partitions uses `shortcircuit_func=utils.is_falsy`, so it **stops at the first partition (in PyPhi's list order) whose Φ is 0**.
+I had read `sia` before writing the hypotheses and did not see that this changes the answer; it is the second place where my pre-registration misjudged PyPhi's code.
+**Scoring.** H7ap and H7cp are scored exactly as pre-registered and are expected to be refuted; H7bp is unchanged. Added, post hoc (fitted after seeing the failure, then tested on all points of the full run):
+- **H7d:** for the n ≤ 3 rules, PyPhi's φ (`evaluate_partition`, patched run) of **every** partition equals min(0, φ_e) of the derived list within 1e-12 (so the derivation of φ per cut is right; the failure is only in which cut `sia` reports).
+- **H7e:** PyPhi's `sia` result (Φ and cut matrix) equals this rule applied to the derived list in PyPhi's list order: scan the partitions in order, keep the one with the smallest (normalized φ, −φ) key, and stop after the first partition with φ = 0.
+- **C3 (control, added):** the derived ordered partition list equals PyPhi's `SET_UNI/BI` list as a sequence for N = 3, 4, 5.
+The two quick runs showed: 56 points of two rules; H1, H2, H2b, H3p, H4a, H4bp, H4cp, H5p, H6p and H7bp true, H7ap and H7cp false, H7d and H7e true at 24 of 24.
