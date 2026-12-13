@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_cycles",
+   "title": "Does Φ's link to attractor count come from cycles?",
+   "finding": "number of cycles cuts ρ(Φ, count) from +0.1486 to +0.0913 [+0.0561, +0.1265] (38.6% removed [27.5%, 53.4%]),",
+   "path": "org_frontier/studies/ergodic_n4_cycles",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_cycles/study.py --quick"
    ],
    "runtime": "fast"
   },
