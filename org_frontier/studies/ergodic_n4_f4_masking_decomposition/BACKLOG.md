@@ -4,3 +4,4 @@
 2. **A second fresh seed (needs new scoring, when the box is quiet).** Settles whether seed 107's weak F4–fixed-point tie is typical of fresh forms.
 3. **Pooled masking test for cycles (C1) with a sample term**, since #1471 (g) and #1466 disagreed.
 4. **Power of the contrasts.** Simulate OLD − FRESH differences in T1 and R of 0.02 / 0.05 to say how often this design would call them EXPLAINS.
+
