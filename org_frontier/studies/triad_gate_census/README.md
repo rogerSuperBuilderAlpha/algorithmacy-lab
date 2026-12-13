@@ -14,3 +14,5 @@ noise does not rescue a mismatch. H1, H2, H4, H5 supported; H3 refuted (the drop
 
 Files: [`hypotheses.md`](hypotheses.md), [`run.py`](run.py), [`_core.py`](_core.py),
 [`FINDINGS.md`](FINDINGS.md), [`results/`](results/).
+
+<!-- nudge CI after directory bot commit -->
