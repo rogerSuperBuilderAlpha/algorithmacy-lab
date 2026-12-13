@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_phi_fixed_cells",
+   "title": "Does Φ's surviving link to attractor count sit with fixed points?",
+   "finding": "least 30 forms (2,629 of 2,987 forms; the same cells as #1467), the pooled within-cell ρ(Φ, fixed points) is",
+   "path": "org_frontier/studies/ergodic_n4_phi_fixed_cells",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_phi_fixed_cells/study.py --quick"
    ],
    "runtime": "fast"
   },
