@@ -5,3 +5,4 @@
 3. Unequal noise: give the client or the worker a different η from the arbiter. Do the 39 relations and the Φ tie under AND survive?
 4. A finer grid above 0.3 (0.32, 0.34, …, 0.48). H8 failed at 0.4 by 0.0018; is the structural-gain ratio's peak near 0.2 real, and where does the XOR Φ gain from K reach zero?
 5. Add a fourth party (n = 4) to see whether the {A, P, C} distinction needs exactly three parties or any all-party mechanism.
+
