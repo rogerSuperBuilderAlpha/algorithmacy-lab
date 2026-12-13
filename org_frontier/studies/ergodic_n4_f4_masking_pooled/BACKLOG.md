@@ -5,3 +5,4 @@
 2. **A second fresh seed (needs new scoring, when the box is quiet).** Settles whether seed 107 is an outlier or the old seeds were lucky.
 3. **The same pooled masking test for cycles (C1) with a sample term**, since #1471 (g) and #1466 disagreed.
 4. **Power of the difference test**: simulate Δ differences of 0.02 / 0.045 / 0.07 over samples of these sizes to say how often D would be detected.
+
