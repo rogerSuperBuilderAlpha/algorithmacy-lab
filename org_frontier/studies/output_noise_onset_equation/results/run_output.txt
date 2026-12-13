@@ -1,0 +1,33 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+  1of2     n=2 f=0.750000  max g(p) on 1e-3 grid = -0.006328  (root: none)
+  1of3     n=3 f=0.875000  max g(p) on 1e-3 grid = -0.007049  (root: none)
+  1of4     n=4 f=0.937500  max g(p) on 1e-3 grid = -0.007410  (root: none)
+  2of4     n=4 f=0.687500  max g(p) on 1e-3 grid = -0.005967  (root: none)
+  w211q2   n=3 f=0.625000  max g(p) on 1e-3 grid = -0.005607  (root: none)
+  w2111q2  n=4 f=0.750000  max g(p) on 1e-3 grid = -0.006328  (root: none)
+  w3211q2  n=4 f=0.812500  max g(p) on 1e-3 grid = -0.006689  (root: none)
+  w3211q3  n=4 f=0.687500  max g(p) on 1e-3 grid = -0.005967  (root: none)
+formula: no root of g in (0, 0.5) for all 8 rules: PASS; bound ii(1) < p < 1-p < ii(0) at all 3992 points: PASS
+control #1476 1of2 input-noise bracket: Phi 0.168394151 at 0.4090527343749999, -0.133212191 at 0.40906249999999994: PASS
+control Model H at p=0 and Model V at q=0 equal the noiseless input_tpm for all 8 rules: PASS
+  quick H 1of4     x=0.49  Phi=+0.003506402 cause=+0.003506402 effect=+0.027560318 effect_state=00000 cut=5 parts: {n0,n1,n2,n3,n4} [[0 0 0 0 0]  [1 0 1 1 1]  [1 1 0 1 1]  [1 1 1 0 1]  [1 1 1 1 0]]
+  quick H 2of4     x=0.25  Phi=+0.000000000 cause=+0.000000000 effect=+0.000000000 effect_state=00000 cut=2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]
+  quick V 1of2     x=0.49  Phi=+0.014861673 cause=+0.029711461 effect=+0.014861673 effect_state=000 cut=3 parts: {n0,n1,n2} [[0 1 1]  [0 0 1]  [0 1 0]]
+  quick V w211q2   x=0.25  Phi=+0.000000000 cause=+0.000000000 effect=+0.000000000 effect_state=0000 cut=2 parts: {n0n1n2,n3} [[0 0 0 0]  [0 0 0 0]  [0 0 0 0]  [1 1 1 0]]
+H 1of2    : Phi(0...0) min +0.011093459 at x=0.49, max +1.899374476; effect states ['000']; negative points 0/25
+H 1of3    : Phi(0...0) min +0.006520431 at x=0.49, max +2.709831890; effect states ['0000']; negative points 0/25
+H 1of4    : Phi(0...0) min +0.003506402 at x=0.49, max +3.296931526; effect states ['00000']; negative points 0/25
+H 2of4    : Phi(0...0) min +0.000000000 at x=0.01, max +0.000000000; effect states ['00000']; negative points 0/25
+H w211q2  : Phi(0...0) min +0.000000000 at x=0.01, max +0.000000000; effect states ['0000']; negative points 0/25
+H w2111q2 : Phi(0...0) min +0.000000000 at x=0.01, max +0.000000000; effect states ['00000']; negative points 0/25
+H w3211q2 : Phi(0...0) min +0.000000000 at x=0.01, max +0.000000000; effect states ['00000']; negative points 0/25
+H w3211q3 : Phi(0...0) min +0.000000000 at x=0.01, max +0.000000000; effect states ['00000']; negative points 0/25
+V 1of2    : Phi(0...0) min +0.014861673 at x=0.49, max +1.931777943; effect states ['000']; negative points 0/25
+V 1of3    : Phi(0...0) min +0.011369180 at x=0.49, max +2.868690246; effect states ['0000']; negative points 0/25
+V 1of4    : Phi(0...0) min +0.007731042 at x=0.49, max +3.786671125; effect states ['00000']; negative points 0/25
+V 2of4    : Phi(0...0) min +0.000000000 at x=0.01, max +0.000000000; effect states ['00000']; negative points 0/25
+V w211q2  : Phi(0...0) min +0.000000000 at x=0.01, max +0.000000000; effect states ['0000']; negative points 0/25
+V w2111q2 : Phi(0...0) min +0.000000000 at x=0.01, max +0.000000000; effect states ['00000']; negative points 0/25
+V w3211q2 : Phi(0...0) min +0.000000000 at x=0.01, max +0.000000000; effect states ['00000']; negative points 0/25
+V w3211q3 : Phi(0...0) min +0.000000000 at x=0.01, max +0.000000000; effect states ['00000']; negative points 0/25
+SCORES H1 SUPPORTED, H2 SUPPORTED, H3 SUPPORTED, H4 SUPPORTED, H5 NOT SCORED
