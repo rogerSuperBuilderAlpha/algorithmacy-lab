@@ -631,9 +631,9 @@ Multi-experiment batteries on one theme.
 - **[Parity law under n>6 hub embeddings (V3 #10)](org_frontier/studies/parity_law_n_gt6/README.md)** — the MIP at all-1s and matches exact Φ — **no topology residual** when
 - **[Parity-hub law for n>8 (agenda V4 #9)](org_frontier/studies/parity_law_n_gt8/README.md)** — n>8 under the named H-cut formula and a feasible exact SIA check: H-cut
 - **[Anatomy of the parity forms that do not bind](org_frontier/studies/parity_nonbinder_anatomy/README.md)** — Scores come from `holdout_connectivity_parity/results/results.json` (Φ by exact IIT 4.0, PyPhi pin
+- **[parity_party_memory](org_frontier/studies/parity_party_memory/README.md)** — Hypotheses: [`hypotheses.md`](org_frontier/studies/parity_party_memory/hypotheses.md), commit fc758c20, pushed before `run.py` existed
 - **[Parity radix blind spot (agenda #4)](org_frontier/studies/parity_radix_blindspot/README.md)** — flat full-system Φ band (≈0.5) at k=2,3,4, while min-commit is high
 - **[Parity vs conjunctive under noise (agenda #8)](org_frontier/studies/parity_vs_conjunctive_noise/README.md)** — conjunctive hubs lose the triadic verdict at the **same** p*=0.5 under
-- **[parity_party_memory: parity mediators with parties that remember](org_frontier/studies/parity_party_memory/README.md)** — Hypotheses committed first (fc758c20). Party memory lifts a parity triad from Φ 0.5 to 1.0 in 64 of 144 pairs, but a two-node pair (Φ 2.0) is then the tighter unit; 44 of 144 break to 0
 - **[Partial observation / estimability (agenda #24)](org_frontier/studies/partial_observation_screen/README.md)** — strict-mediation n=3 family, mean pairwise MI under full observation
 - **[Only some parties read the learner](org_frontier/studies/partial_readers/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `dc681ed0`
 - **[Partial synchrony with mediator noise](org_frontier/studies/partial_sync_noise/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses

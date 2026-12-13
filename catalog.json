@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -12817,6 +12817,17 @@
    "path": "org_frontier/studies/parity_nonbinder_anatomy",
    "reproduce": [
     "python org_frontier/studies/parity_nonbinder_anatomy/run.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "parity_party_memory",
+   "title": "parity_party_memory",
+   "finding": "Hypotheses: [`hypotheses.md`](org_frontier/studies/parity_party_memory/hypotheses.md), commit fc758c20, pushed before `run.py` existed",
+   "path": "org_frontier/studies/parity_party_memory",
+   "reproduce": [
+    "python -m org_frontier.studies.parity_party_memory.run --quick"
    ],
    "runtime": "fast"
   },
