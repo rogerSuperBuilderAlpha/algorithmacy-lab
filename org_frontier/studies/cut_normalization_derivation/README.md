@@ -13,3 +13,4 @@ the input-noise onset for all 13 rules of #1480 (up to five voters) without PyPh
 
 Run from the repo root: `python -m org_frontier.studies.cut_normalization_derivation.study --quick` (CI, under 20 s) or
 `--jobs 2 --write` (full, 53 s).
+
