@@ -4,3 +4,4 @@
 2. **Reverse counterfactuals:** re-weight the others toward seed 71 and check that the same conclusions hold in the other direction.
 3. **Finish seed 131 to its 1,500-form target (needs new scoring, when the box is quiet)** and see whether its F6 = 0 share rises with F4 like seed 71's.
 4. **Seed 71's F6 > 0 forms sit at lower F4 (−0.1173):** check whether that is a consequence of the F6 = 0 pattern or separate.
+
