@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_seed71_no_fixed_points",
+   "title": "The no-fixed-point forms in seed 71",
+   "finding": "Pre-registered in [`hypotheses.md`](org_frontier/studies/ergodic_n4_seed71_no_fixed_points/hypotheses.md) (commit `4aff2c38`, before any code). No new scoring: streams copied unchanged from #1469 (seeds 71, 89) and #1471 (seed 107)",
+   "path": "org_frontier/studies/ergodic_n4_seed71_no_fixed_points",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_seed71_no_fixed_points/study.py --quick"
    ],
    "runtime": "fast"
   },
