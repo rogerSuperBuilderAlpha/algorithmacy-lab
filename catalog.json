@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -14733,6 +14733,17 @@
    "path": "org_frontier/studies/weakest_boolean_render",
    "reproduce": [
     "python org_frontier/studies/weakest_boolean_render/analyze_weakest_render.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "weighted_cut_predicate_six_party",
+   "title": "weighted_cut_predicate_six_party (FS-35)",
+   "finding": "Exact IIT 4.0 Φ of the all-off state on six-node networks (hub S + 5 voters), PyPhi 1.2.1.dev1470+gb78d0e342",
+   "path": "org_frontier/studies/weighted_cut_predicate_six_party",
+   "reproduce": [
+    "python -m org_frontier.studies.weighted_cut_predicate_six_party.study --quick"
    ],
    "runtime": "fast"
   },
