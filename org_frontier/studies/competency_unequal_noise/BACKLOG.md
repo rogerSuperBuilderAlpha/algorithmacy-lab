@@ -6,3 +6,4 @@
 - Two coins: put two parties at 0.5. Does anything survive beyond a single self-loop?
 - Run all eight form-gate cells of #1454 and the four-node forms of #1448 with one coin party: is the arbiter always the one the structure cannot lose?
 - Read the other seven states: does the surviving pair keep its distinctions at every state?
+
