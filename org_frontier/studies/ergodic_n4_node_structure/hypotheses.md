@@ -64,3 +64,10 @@ M0, M3, M4 and B5 reproduced per seed. Interpretation caveat as before: partial 
 ## Not done
 
 No new stream, no catalog.json, MAP.md or root README change; no wall-clock timing in the CI-checked output. A parallel study decomposes seed 71's F4 × fixed-point structure, so fixed-point shares and basins are not tested here.
+
+## Amendment 1 (written after the first run crashed, before any result was seen)
+
+The first run stopped with a division by zero before printing any model result. A diagnostic count of the node features over the 5,780 forms (no correlations computed) showed that **NOUT0 is 0 for every form**:
+every triadic form has all four nodes read by some other node, so the scalar S3 and its descriptive correlations D5 and D6 are **not testable and are dropped**. H10 is therefore evaluated on S1 and S2 only
+("neither S1 nor S2 is CARRIES"). The same count showed that NMP equals 4 in 5,745 of 5,780 forms and the largest in-degree equals 3 in 5,779, so NMP and IN carry almost no variation; their calls are still reported as
+registered. If a variable that is used as x or y of a descriptive model (D-models) is constant in one seed, that seed is left out of that model's meta and the exclusion is printed. Nothing else changes.
