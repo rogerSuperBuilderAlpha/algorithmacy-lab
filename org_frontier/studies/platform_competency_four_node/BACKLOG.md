@@ -6,3 +6,4 @@
 - Memory rules at four nodes: K_OR and K_XOR with W2 and C2.
 - Second client with K under XOR: the core falls to {A,P} (0.503140). Check across noise 0.01–0.4 as in #1420.
 - Three-input gates other than AND and parity (majority, at-least-one).
+
