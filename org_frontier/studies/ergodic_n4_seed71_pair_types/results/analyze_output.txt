@@ -1,0 +1,34 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+quick recompute: 3/3 rows match (first triadic row of seed 71, seed 89, seed 107)
+counts: seed71 877, seed89 2110, seed107 1800 triadic forms; attractor count and basin entropy recomputed from spec equal the CSV for all 4787; count - cycles = fixed points; pair-feature F9 equals the F9 of #1461-#1499 and signed edge counts sum to 12: PASS
+control #1494/#1497/#1499: seed units [671, 1840, 1566], rho(F4,F6) [-0.1436, -0.0457, -0.0112], F6=0 counts 214 / 997: PASS
+target set F4 >= 6.25: seed 71 320 forms, others 1746 forms; share F6=0: seed 71 0.3969, others 0.3127; Gap_hi = seed 71 - others = +0.0842 [+0.0252, +0.1431]
+(1) mean F9 on the target set: seed 71 0.4469, others 0.3213; seed 71 - others = +0.1256 [+0.0617, +0.1946]
+(1) mean PP on the target set: seed 71 0.2125, others 0.1976; seed 71 - others = +0.0149 [-0.0358, +0.0679]
+(1) mean MM on the target set: seed 71 0.2437, others 0.2108; seed 71 - others = +0.0330 [-0.0221, +0.0898]
+(1) mean SAME on the target set: seed 71 0.4562, others 0.4084; seed 71 - others = +0.0479 [-0.0266, +0.1183]
+(1) mean EPOS on the target set: seed 71 2.4562, others 2.2938; seed 71 - others = +0.1624 [+0.0073, +0.3206]
+(1) mean ENEG on the target set: seed 71 2.5750, others 2.3150; seed 71 - others = +0.2600 [+0.0893, +0.4266]
+(1) mean EZERO on the target set: seed 71 6.5750, others 6.9834; seed 71 - others = -0.4084 [-0.5764, -0.2321]
+    share F6=0 by F9 value, seed 71 vs others: F9=0: 0.340 (n 191) vs 0.287 (n 1210); F9=1: 0.470 (n 115) vs 0.364 (n 511)
+    share F6=0 by SAME value, seed 71 vs others: SAME=0: 0.453 (n 190) vs 0.343 (n 1135); SAME=1: 0.322 (n 115) vs 0.279 (n 516)
+    share F6=0 by ENEG value, seed 71 vs others: ENEG=0: 0.286 (n 21) vs 0.311 (n 122); ENEG=1: 0.471 (n 51) vs 0.335 (n 370); ENEG=2: 0.481 (n 81) vs 0.327 (n 520); ENEG=3: 0.278 (n 90) vs 0.295 (n 413); ENEG=4: 0.442 (n 52) vs 0.326 (n 227)
+(2/3) feature F9: forward explained share +0.1833 [+0.0284, +0.6437] -> NO; reverse explained share +0.1428 [+0.0411, +0.4640] -> NO
+(2/3) feature PP: forward explained share -0.0586 [-0.3000, +0.0522] -> NO; reverse explained share -0.0039 [-0.0858, +0.0618] -> NO
+(2/3) feature MM: forward explained share -0.0493 [-0.2494, +0.0483] -> NO; reverse explained share -0.0298 [-0.1730, +0.0321] -> NO
+(2/3) feature SAME: forward explained share -0.0813 [-0.4053, +0.0380] -> NO; reverse explained share -0.0293 [-0.1938, +0.0606] -> NO
+(2/3) feature EPOS: forward explained share +0.0802 [-0.1139, +0.4169] -> NO; reverse explained share -0.0019 [-0.1187, +0.1025] -> NO
+(2/3) feature ENEG: forward explained share -0.1580 [-0.7112, +0.0452] -> NO; reverse explained share -0.0980 [-0.4289, -0.0015] -> NO
+(2/3) feature EZERO: forward explained share +0.0847 [-0.3257, +0.4324] -> NO; reverse explained share -0.1255 [-0.5152, -0.0087] -> NO
+(2/3) feature JOINT: forward explained share +0.1078 [-0.2206, +0.5356] -> NO; reverse explained share +0.1070 [-0.0790, +0.4528] -> NO
+    feature values present in one target set but not the other (weight 0), observed + bootstrap: 8286
+(4) held-fixed check on feature F9 (largest forward explained share): pooled F6=0 share difference seed 71 - others within feature values = +0.0696 [+0.0099, +0.1275]
+H1: TRUE (Gap_hi positive with lower bound > 0)
+H2: TRUE (no single feature EXPLAINS forward)
+H3: TRUE (joint (F9, SAME) not EXPLAINS forward)
+H4: TRUE (F9 forward explained share > 0)
+H5: FALSE (ENEG forward explained share > 0)
+H6: FALSE (forward and reverse explained shares have the same sign for every feature)
+H7: TRUE (mean F9 difference excludes 0)
+H8: TRUE (held-fixed difference positive with lower bound > 0)
+summary: F9 fwd NO rev NO; PP fwd NO rev NO; MM fwd NO rev NO; SAME fwd NO rev NO; EPOS fwd NO rev NO; ENEG fwd NO rev NO; EZERO fwd NO rev NO; JOINT fwd NO rev NO; 6/8 hypotheses true
