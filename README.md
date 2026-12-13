@@ -673,6 +673,7 @@ Multi-experiment batteries on one theme.
 - **[ratio_cut_family](org_frontier/studies/ratio_cut_family/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, `evaluate_partition` on the named family cuts, with `sia` reported only as context
 - **[ratio_law_high_noise](org_frontier/studies/ratio_law_high_noise/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses were committed first (`ba29ce92`). Results:
 - **[ratio_other_rules](org_frontier/studies/ratio_other_rules/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of state 11101 on (3,1,1,1), quota 4, and of state 11110 on (2,1,1,1), quota 3
+- **[reachability_holdout: does "a triad is integrated only at a state some state leads to" hold on new forms? (yes; the two guesses about crowding do not)](org_frontier/studies/reachability_holdout/README.md)** — to. That rule was found after the fact. Does it hold on forms #1436 never ran?
 - **[Mixed readers of the learner](org_frontier/studies/reader_mixes/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses pushed in `6f979c63`
 - **[Regulator capture (#33)](org_frontier/studies/regulator_capture/README.md)** — coupling cut**, not a smooth membership glide. Under mutual gate
 - **[Why did three_relays fail its control? A diagnosis](org_frontier/studies/relay_control_diagnosis/README.md)** — PyPhi pin `b78d0e342`; hypotheses and decision rule committed in `f790f096` before the run. The control (stored `delay_quorum` values) passed

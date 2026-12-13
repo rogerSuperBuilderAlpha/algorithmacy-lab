@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -13281,6 +13281,18 @@
    "path": "org_frontier/studies/ratio_other_rules",
    "reproduce": [
     "python org_frontier/studies/ratio_other_rules/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "reachability_holdout",
+   "title": "reachability_holdout: does \"a triad is integrated only at a state some state leads to\" hold on new forms? (yes; the two guesses about crowding do not)",
+   "finding": "to. That rule was found after the fact. Does it hold on forms #1436 never ran?",
+   "path": "org_frontier/studies/reachability_holdout",
+   "reproduce": [
+    "python -m org_frontier.studies.reachability_holdout.run --quick",
+    "python -m org_frontier.studies.reachability_holdout.score"
    ],
    "runtime": "fast"
   },
