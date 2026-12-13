@@ -12160,6 +12160,20 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "competency-unequal-noise",
+      "cmd": "python -m org_frontier.studies.competency_unequal_noise.study --quick",
+      "expect": [
+        "C1 equal eta=0.4 reproduces #1454: S+I+K AND phi=0.089648 6d/39r sum_d=0.646282 sum_r=1.638687; S+I AND 4d/8r; S+I+K XOR phi=0.056815 2d/1r PASS",
+        "C2 all nodes at 0.5 empty in 3 forms: PASS",
+        "quick coin=C S+I+K AND etas(A,P,C)=(0.1, 0.1, 0.5): maxPhi=0.000000 ref: n_d=3 sum_d=2.154207 n_r=7 sum_r=2.522690 dists=['A', 'P', 'AP'] complex=AP 1.373755",
+        "quick coin=P S+I+K AND etas(A,P,C)=(0.1, 0.5, 0.1): maxPhi=0.000000 ref: n_d=2 sum_d=1.131680 n_r=2 sum_r=0.750081 dists=['A', 'C'] complex=AC 0.655332",
+        "quick coin=A S+I+K AND etas(A,P,C)=(0.5, 0.1, 0.1): maxPhi=0.000000 ref: n_d=1 sum_d=0.368483 n_r=1 sum_r=0.184241 dists=['P'] complex=none 0.000000",
+        "C3 relation lists consistent: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/competency_unequal_noise/FINDINGS.md"
     }
   ]
 }
