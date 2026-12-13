@@ -7,3 +7,4 @@
    difference is not established. Test length 3 against 4+ and add forms at the thin cells (needs new scoring).
 3. **Why F4's effect weakens at high Φ** (from #1466): the cycles ρ falls across the three highest Φ levels.
 4. **State-dependent signed loops and the self-input family**, as in #1464's backlog.
+
