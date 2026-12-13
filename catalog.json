@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -14304,6 +14304,17 @@
    "path": "org_frontier/studies/tie_robust_phi",
    "reproduce": [
     "python -m org_frontier.studies.tie_robust_phi.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "tie_robust_threshold",
+   "title": "tie_robust_threshold",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`, `PRECISION = 13`",
+   "path": "org_frontier/studies/tie_robust_threshold",
+   "reproduce": [
+    "python -m org_frontier.studies.tie_robust_threshold.run --quick"
    ],
    "runtime": "fast"
   },
