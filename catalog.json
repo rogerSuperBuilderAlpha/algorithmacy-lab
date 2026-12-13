@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -12575,6 +12575,17 @@
    "path": "org_frontier/studies/or_and_tie_law",
    "reproduce": [
     "python -m org_frontier.studies.or_and_tie_law.run --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "or_best_group_size_n6",
+   "title": "or_best_group_size_n6",
+   "finding": "Hypotheses: `hypotheses.md` (commit `3148fbda`, pushed before any code). Script: `run.py`",
+   "path": "org_frontier/studies/or_best_group_size_n6",
+   "reproduce": [
+    "python -m org_frontier.studies.or_best_group_size_n6.run --quick"
    ],
    "runtime": "fast"
   },
