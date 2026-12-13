@@ -7,3 +7,4 @@
 3. Run the remaining 2,816 Part A forms (h1 ≠ h2) and 1,536 Part B forms not in the random panels, to make both exhaustive.
 4. Repeat at η = 0.2 and with party memory in the four-node family.
 5. Check whether the rule holds with PyPhi's full cut search instead of the early stop.
+
