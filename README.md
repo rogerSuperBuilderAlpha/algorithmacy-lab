@@ -578,6 +578,7 @@ Multi-experiment batteries on one theme.
 - **[naive_law_census](org_frontier/studies/naive_law_census/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The census (`census.py`) and hypotheses were committed first
 - **[weighted_ratio_law](org_frontier/studies/naive_weighted_ratio_law/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The conjecture, predictions (`formulas.py`) and hypotheses
 - **[Where does the negative whole Φ come from?](org_frontier/studies/negative_phi_anatomy/README.md)** — the *effect* side of PyPhi's system analysis. The cut {P1} | rest makes the system's specified
+- **[negative_phi_cause_vs_effect (FS-32)](org_frontier/studies/negative_phi_cause_vs_effect/README.md)** — Exact IIT 4.0 whole-system Φ (`new_big_phi.sia` on all nodes), PyPhi `1.2.1.dev1470+gb78d0e342` (pin `b78d0e342`),
 - **[negative_phi_early_stop](org_frontier/studies/negative_phi_early_stop/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`. Hypotheses committed
 - **[negative_phi_formula](org_frontier/studies/negative_phi_formula/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The derivation, predictions and hypotheses were committed
 - **[Trace of one published negative φ to PyPhi's signed GID formula](org_frontier/studies/negative_phi_source/README.md)** — The published negative φ of −0.13178321094580336 is the effect-side value of PyPhi's signed GID formula, selectivity × log2(forward / partitioned) =…

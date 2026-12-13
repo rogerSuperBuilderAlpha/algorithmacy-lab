@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -12233,6 +12233,17 @@
    "path": "org_frontier/studies/negative_phi_anatomy",
    "reproduce": [
     "python -m org_frontier.studies.negative_phi_anatomy.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "negative_phi_cause_vs_effect",
+   "title": "negative_phi_cause_vs_effect (FS-32)",
+   "finding": "Exact IIT 4.0 whole-system Φ (`new_big_phi.sia` on all nodes), PyPhi `1.2.1.dev1470+gb78d0e342` (pin `b78d0e342`),",
+   "path": "org_frontier/studies/negative_phi_cause_vs_effect",
+   "reproduce": [
+    "python org_frontier/studies/negative_phi_cause_vs_effect/study.py --quick"
    ],
    "runtime": "fast"
   },
