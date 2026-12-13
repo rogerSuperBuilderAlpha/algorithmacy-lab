@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_phi_cells",
+   "title": "What does Φ carry about attractor count and cycle length beyond F4 and F9?",
+   "finding": "least 30 forms (2,629 of 2,987 forms), the pooled within-cell ρ(Φ, attractor count) is +0.1070 [+0.0616, +0.1543],",
+   "path": "org_frontier/studies/ergodic_n4_phi_cells",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_phi_cells/study.py --quick"
    ],
    "runtime": "fast"
   },
