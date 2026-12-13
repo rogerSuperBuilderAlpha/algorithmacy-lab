@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_f4_level_heterogeneity",
+   "title": "Why does Φ's link to fixed points differ between F4 levels?",
+   "finding": "sensitivities)? Pre-registered in [`hypotheses.md`](org_frontier/studies/ergodic_n4_f4_level_heterogeneity/hypotheses.md) (commit `2baef2b7`, before any code). No new scoring: the",
+   "path": "org_frontier/studies/ergodic_n4_f4_level_heterogeneity",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_f4_level_heterogeneity/study.py --quick"
    ],
    "runtime": "fast"
   },
