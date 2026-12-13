@@ -51,3 +51,26 @@ the bit-flipped states.) Self-dual: 2of3, (2,1,1,1) q3, 3of5, (3,1,1,1,1) q4, (2
   before any PyPhi run on them) lies inside a fresh exact PyPhi bisection bracket (width ≤ 1e-5, state 0…0). *Predicted: SUPPORTED.*
 
 PyPhi `1.2.1.dev1470+gb78d0e342`, pinned venv with stub graphillion (disclosed), at most 2 workers, every PyPhi evaluation cached to disk.
+
+
+## Amendment 1 (committed after the first full run, before any PyPhi run of the corrected prediction below)
+
+**The pre-registered equation failed.** The first full run (`--compute`, output kept as `results/run_output_attempt1.txt`) scored
+H1 REFUTED (all 12 roots fell 0.03–0.10 below their brackets), H2 REFUTED (1of4 at η = 0.25: PyPhi specified 00000, the equation said 10000;
+the other 8 term checks matched), H3 SUPPORTED (all 12: Φ at the bracket's upper end = p1 · log2(p1 / f)), H4 SUPPORTED, H5 REFUTED (the 0.01-grid
+points around the wrong predictions, w31111q2 at 0.32/0.33 and w22111q2 at 0.29/0.30, were all positive, so no bisection ran). Those verdicts stand.
+
+**Diagnosis (exploratory, after seeing the data).** Solving each bracket end for the constant c in p1 · [log2(p1/f) + c] = (1 − p1) · [log2((1−p1)/(1−f)) + c]
+gives c between 0.99953 and 1.00033 in all 24 bracket ends, for n = 2…5. So the constant is 1, not n. Reason: the unconstrained effect repertoire is
+the *joint* next-state distribution averaged over a uniform current state, and all voters copy S, so their next states are perfectly correlated:
+the probability that every voter is 0 next is 1/2, not 2⁻ⁿ. That contributes log2(1/(1/2)) = 1 bit whatever n is.
+
+**Corrected onset equation:**  **p1 · [log2(p1 / f) + 1] = (1 − p1) · [log2((1 − p1) / (1 − f)) + 1]**, p1 = p1(η*).
+
+Because it was found from the 12 brackets, its fit there (A1) is a consistency check, not a test. The test is new:
+
+- **A1 (check).** Corrected roots fall inside all 12 brackets.
+- **A2 (check).** The corrected argmax matches PyPhi's specified effect state in all 10 term checks (9 + the quick check).
+- **A3 (test, pre-registered here).** New rules: predicted η* = **0.398633733** for (3,1,1,1,1) q2 and **0.376718620**
+  for (2,2,1,1,1) q2. A fresh exact PyPhi bisection (width ≤ 1e-5, state 0…0, started from the 0.01-grid points either side of the prediction) must
+  contain each. Already known before this commit: both rules have Φ > 0 at the four grid points of the first run (0.29, 0.30, 0.32, 0.33).
