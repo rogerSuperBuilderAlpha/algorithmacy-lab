@@ -11,3 +11,4 @@ term by term against PyPhi; root η* = 0.227993543278700, confirmed by exact PyP
 
 Run from the repo root: `python -m org_frontier.studies.weight_tie_swap_closed_form.study --quick` (CI, under 2 min)
 or `--jobs 2 --write` (full, 83 s).
+
