@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -12762,6 +12762,19 @@
    "path": "org_frontier/studies/pair_in_context",
    "reproduce": [
     "python org_frontier/studies/pair_in_context/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pair_profile_followups",
+   "title": "pair_profile_followups",
+   "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/pair_profile_followups/hypotheses.md) and committed (`d9466da7`, branch `study/dec13-pair-profile-followups`) before",
+   "path": "org_frontier/studies/pair_profile_followups",
+   "reproduce": [
+    "python org_frontier/studies/pair_profile_followups/score.py",
+    "python org_frontier/studies/pair_profile_followups/study.py --part N --e 0.10 --nets 138,106",
+    "python org_frontier/studies/pair_profile_followups/study.py --part R --nets 138,106"
    ],
    "runtime": "fast"
   },
