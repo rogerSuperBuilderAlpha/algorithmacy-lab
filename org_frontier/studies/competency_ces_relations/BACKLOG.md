@@ -6,3 +6,4 @@
 4. Faces. A relation here is one set of distinctions; PyPhi splits each into faces (1, 79, 151, 114 and 9 faces at degrees 1 to 5, η = 0.4). Do faces, not relations, carry the {A, P, C} share that halves from η = 0.01 to the limit?
 5. Four parties. In the four-node forms of PR #1448, does the all-party distinction still survive to η → 0.5, and is the loss of φ per distinction again proportional to 1 − 2η?
 6. Other states. This study reads each form at its Φ-maximizing state. Do the 39 relations and the triad persist in the other seven states of S+I+K AND at high noise?
+
