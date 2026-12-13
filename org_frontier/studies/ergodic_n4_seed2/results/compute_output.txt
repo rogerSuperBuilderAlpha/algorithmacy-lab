@@ -1,0 +1,20 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+computed 400 forms in 2663.01s with 2 jobs
+seed37 forms=400 triadic=364 dyadic=36
+seed37 rho(phi,entropy)=0.1442 p=0.0035
+seed37 rho(phi,count)=0.2113 p=0.0005
+seed37 triadic-only rho(phi,entropy)=0.0665 p=0.1044
+seed37 rho(triadic indicator,entropy)=0.1782 vs 0.80*rho(phi,entropy)=0.1154
+pooled forms=800 triadic=730 dyadic=70
+pooled rho(phi,entropy)=0.1717 p=0.0005
+pooled rho(phi,count)=0.2175 p=0.0005
+pooled triadic-only rho(phi,entropy)=0.1237 p=0.0010
+pooled rho(triadic indicator,entropy)=0.1400 vs 0.80*rho(phi,entropy)=0.1373
+H1: REFUTED
+H2: SUPPORTED
+H3: REFUTED
+H4: REFUTED
+H5: SUPPORTED
+H6: REFUTED
+H7: SUPPORTED
+verdict: N4_LINK_PARTIAL / SPLIT_ONLY_N4
