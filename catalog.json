@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10370,6 +10370,17 @@
    "path": "org_frontier/studies/ergodic_complex_presence",
    "reproduce": [
     "python org_frontier/studies/ergodic_complex_presence/study.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_complex_size",
+   "title": "Does a bigger complex mean more ways to settle, or only having one?",
+   "finding": "forms, seed 41), forms whose major complex is a pair of nodes settle into 0.8581 more attractors than",
+   "path": "org_frontier/studies/ergodic_complex_size",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_complex_size/study.py --ci"
    ],
    "runtime": "fast"
   },
