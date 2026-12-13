@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_f4_f6_seed_heterogeneity",
+   "title": "Does ρ(F4, F6) really differ across seeds?",
+   "finding": "(commit `120a2bad`, before any code). No new scoring: streams copied unchanged from #1469 (seeds 71, 89), #1471 (seed 107) and #1477 (seed 131, partial)",
+   "path": "org_frontier/studies/ergodic_n4_f4_f6_seed_heterogeneity",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_f4_f6_seed_heterogeneity/study.py --quick"
    ],
    "runtime": "fast"
   },
