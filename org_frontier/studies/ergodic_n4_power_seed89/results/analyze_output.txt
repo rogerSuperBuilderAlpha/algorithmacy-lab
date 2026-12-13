@@ -1,0 +1,31 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+csv counts: scored seed 71 977, seed 89 2310, seed 107 1953, seed 131 1080; triadic 71 877, 89 2110, 107 1800, 131 993; pooled triadic 5780: PASS
+recompute from spec: attractor count and basin entropy equal the CSV, count - cycles = fixed points, P2 + L3 = cycles for all 5780 triadic forms: PASS
+specs across the four seeds: 6320 rows, duplicates 0: PASS
+(1) four-seed pool 5780 triadic forms; common set 5471 forms in 37 (F4,F9) cells with >= 30; F4 strata 15, analysis forms 5471: none +0.0377; F4-alone +0.0782; (e) delta = +0.0405 [+0.0208, +0.0600]; bootstrap SE 0.0099
+(1) normal approximation, delta = pooled point (+0.0405): analysis forms needed for 80% power 2,565 (0.47x current 5471); total triadic forms needed 2,710 (0.47x current pool 5780) -> POWER_OK
+(1) normal approximation, delta = 0.0471 (+0.0471): analysis forms needed for 80% power 1,896 (0.35x current 5471); total triadic forms needed 2,003 (0.35x current pool 5780) -> POWER_OK
+(1) subsampling check, delta = pooled point: power by fraction 0.2:0.57, 0.3:0.75, 0.4:0.90, 0.5:0.99, 0.6:1.00, 0.7:1.00, 0.8:1.00, 0.9:1.00, 1.0:0.98; smallest fraction with power >= 0.80: 0.4 (about 2,188 analysis forms); subsample SD at f=1.0 0.0099
+(1) subsampling check, delta = 0.0471: power by fraction 0.2:0.70, 0.3:0.87, 0.4:0.97, 0.5:1.00, 0.6:1.00, 0.7:1.00, 0.8:1.00, 0.9:1.00, 1.0:1.00; smallest fraction with power >= 0.80: 0.3 (about 1,641 analysis forms); subsample SD at f=1.0 0.0099
+control #1477 per-seed within-F4 rho(phi,cycles): 71 +0.0865, 89 +0.0229, 107 +0.0615 (expected +0.0865, +0.0229, +0.0615): PASS
+(2) gap G = mean(71, 107) - 89 = +0.0511
+(2 E1) F4 levels common to all three seeds: 11 of 12; own-weighted 71 +0.0710, 89 +0.0273, 107 +0.0712; common-weighted 71 +0.0717, 89 +0.0269, 107 +0.0735; gap own +0.0438, common +0.0457, share explained -0.042 -> NOT
+(2 E1) cell sizes (71/89/107) by F4 level: F4 4.75: 33/54/50; F4 5: 36/110/97; F4 5.25: 62/169/114; F4 5.5: 91/197/168; F4 5.75: 93/259/206; F4 6: 122/254/229; F4 6.25: 104/245/220; F4 6.5: 88/246/190; F4 6.75: 74/200/175; F4 7: 61/132/119; F4 7.25: 35/68/71
+(2 E2) SD phi: 71 0.5459, 89 0.5373, 107 0.5245 (ratio 1.0039); SD cycles: 71 0.6146, 89 0.6281, 107 0.6380 (ratio 1.0029); IQR phi 0.6781/0.9411/0.9411; IQR cycles 0.0000/0.0000/0.0000 -> NOT_RESTRICTED
+(2 E3) within-F4 rho(phi,P2): 71 -0.0182, 89 -0.0370, 107 -0.0176 (gap +0.0191); rho(phi,L3): 71 +0.1070, 89 +0.0559, 107 +0.0831 (gap +0.0392); share of cycles of length >= 3: 0.6551/0.6420/0.6201 -> UNCLEAR
+(2 E4) triadic share of scored forms: seed 71 0.8976, seed 89 0.9134, seed 107 0.9217, seed 131 0.9194; spread across 71/89/107 0.0240 -> SIMILAR
+(2 E5) permutation of seed labels, 2000 permutations: T_obs +0.0511; permutations with T >= T_obs: 133; p = 0.0670 -> NOISE_CONSISTENT
+(3) seed 71: 11 cells, 799 forms, within-F4 rho(phi,cycles) +0.0865 [+0.0089, +0.1697]; bootstrap SE 0.0411
+(3) seed 89: 13 cells, 2029 forms, within-F4 rho(phi,cycles) +0.0229 [-0.0264, +0.0702]; bootstrap SE 0.0248
+(3) seed 107: 13 cells, 1730 forms, within-F4 rho(phi,cycles) +0.0616 [+0.0090, +0.1134]; bootstrap SE 0.0275
+(3) seed 131: 11 cells, 917 forms, within-F4 rho(phi,cycles) +0.1148 [+0.0396, +0.1940]; bootstrap SE 0.0385
+(3) fixed-effects meta-estimate +0.0587 [+0.0285, +0.0889]; SE 0.0154; Cochran Q 4.681 (df 3), p = 0.1967; pooled within-(seed, F4) estimate +0.0438 -> POSITIVE
+H1: FALSE
+H2: TRUE
+H3: TRUE
+H4: TRUE
+H5: FALSE
+H6: TRUE
+H7: TRUE
+H8: TRUE
+summary: power pooled POWER_OK, power 0.0471 POWER_OK, E1 NOT, E2 NOT_RESTRICTED, E3 UNCLEAR, E4 SIMILAR, E5 NOISE_CONSISTENT, meta POSITIVE; 6 of 8 hypotheses true; 44s
