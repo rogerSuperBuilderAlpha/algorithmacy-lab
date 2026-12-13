@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -11573,6 +11573,17 @@
    "path": "org_frontier/studies/light_pair_why",
    "reproduce": [
     "python -m org_frontier.studies.light_pair_why.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "light_voter_predicate",
+   "title": "light_voter_predicate",
+   "finding": "Exact IIT 4.0 Φ of the all-off state, PyPhi pin `b78d0e342`. Hypotheses, census and predicate were",
+   "path": "org_frontier/studies/light_voter_predicate",
+   "reproduce": [
+    "python -m org_frontier.studies.light_voter_predicate.run --quick"
    ],
    "runtime": "fast"
   },
