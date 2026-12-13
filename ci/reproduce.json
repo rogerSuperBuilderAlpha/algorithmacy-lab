@@ -12160,6 +12160,17 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "dummy-min-cut",
+      "cmd": "python -m org_frontier.studies.dummy_min_cut.study --quick",
+      "expect": [
+        "sets: E 12, F 8, R 11",
+        "stored predictions reproduce from the equation (max difference 0.0e+00); 18 predicted-negative cells",
+        "QUICK OK"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/dummy_min_cut/FINDINGS.md"
     }
   ]
 }
