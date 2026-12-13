@@ -44,3 +44,14 @@ removes that dependence and extends the check to n = 5 (six-node networks).
 Each hypothesis is SUPPORTED or REFUTED by its exact criterion. A failed control stops the run. Differences are
 reported plainly with numbers. PyPhi cost for n = 5 was measured once before writing this file (0.14 s per
 `sia` call at η = 0.291648825, 1of5); no other result was seen.
+
+## Amendment 1 (after the first `--quick` run, before the full run and before anything was scored)
+
+The first `--quick` run (4 rules) showed H3 holding and H4 failing as written: below the onset many cuts tie in
+normalized φ (cuts related by relabelling equivalent voters; for 1of5, 31 cuts), PyPhi returns one of them, and the first
+version of the derived code broke ties by the order of its list instead of by PyPhi's rule (smallest normalized φ, then
+largest φ). H4 as written (identical cut matrix) is **kept and will be scored as written**; it is expected to be
+REFUTED for rules with symmetric voters. Added:
+
+- **A4.** At η* − 1e-6, for all 13 rules: derived Φ equals PyPhi's within 1e-12, is > 0, and PyPhi's cut matrix is among
+  the derived cuts tied at the minimum normalized φ (within 1e-12), with the derived tie-break "largest φ among ties".
