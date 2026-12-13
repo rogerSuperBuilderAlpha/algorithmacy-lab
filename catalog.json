@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -9752,6 +9752,17 @@
    "path": "org_frontier/studies/commit_response_delay",
    "reproduce": [
     "python org_frontier/studies/commit_response_delay/analyze_delay.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "competency_ces_relations",
+   "title": "competency_ces_relations (FS-33)",
+   "finding": "6 distinctions, all 39 relations and the full-triad distinction {A, P, C} are present at every one of the 17 noise",
+   "path": "org_frontier/studies/competency_ces_relations",
+   "reproduce": [
+    "python -m org_frontier.studies.competency_ces_relations.study --quick"
    ],
    "runtime": "fast"
   },
