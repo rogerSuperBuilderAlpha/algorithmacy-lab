@@ -13,3 +13,5 @@ H4 refuted.
 
 Files: [`hypotheses.md`](hypotheses.md), [`run.py`](run.py), [`_core.py`](_core.py),
 [`FINDINGS.md`](FINDINGS.md), [`results/`](results/).
+
+<!-- nudge CI after directory bot commit -->
