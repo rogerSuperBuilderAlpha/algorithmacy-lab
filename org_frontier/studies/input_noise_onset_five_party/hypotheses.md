@@ -54,3 +54,22 @@ hubs are cheap (0.15 s per Φ), also tests the #1460 backlog question about self
 
 All #1460 onsets and values; #1465's values at η = 0.25–0.40 for (2,1,1,1,1) q2/q3 (including that q2 000000 and 100000 are negative
 at 0.40, positive at 0.35; q3 positive at all four rates through 0.40). No five-voter Φ at any other rate has been computed.
+
+## Amendment 1 (committed after the first full run was interrupted, before any rerun; no result of this study had been produced)
+
+The first run (design above, no checkpointing) was still in its grid after 37 minutes: positive-Φ states of five-voter hubs cost about 15 s each
+(w21111q2 and 3of5 at η = 0.30: 31 s for two states), negative or zero states 0.3 s, and the run printed nothing until the grid finished. It was stopped
+by me at 15:20 ET with **no scored output** (only the two quick controls had printed: C2 and the 1of3 check, both PASS). The rerun trims the design as follows
+and caches every Φ evaluation to disk so an interruption cannot lose finished cells.
+
+- States: for the five-voter tables only 000000 and 100000 are evaluated directly (S free, parties all 0). States 011111 / 111111 follow by bit-flip duality
+  from the dual table and are not evaluated, except in C3.
+- Direct five-voter tables: 1of5, 2of5, 3of5, w21111q2, w21111q3, w31111q4, w22111q4. 5of5 and 4of5 (duals of 1of5 and 2of5) are not evaluated except in C3.
+- Rates: 1of5, 2of5, w21111q2, w21111q3 on η = 0.22 to 0.48 in steps of 0.02 plus 0.49 and 0.50 (1of5 needs the low end; the others 0.26 to 0.50 only — the
+  grid for each table begins at 0.26 except 1of5, which begins at 0.22); the three self-dual tables only at η = 0.30, 0.40, 0.45, 0.49. Onsets are bisected to width ≤ 1e-5 from the coarse bracket.
+- Controls from #1460: not re-gridded. C1 bisects 1of2 (0.40, 0.41), 1of3 (0.35, 0.36), 1of4 (0.32, 0.33), 2of4 (0.45, 0.46), w211q2 (0.45, 0.46),
+  w2111q2 (0.42, 0.43), state 0…0, from #1460's grid neighbours (same procedure, so the intervals must equal the published ones).
+- C3 duality: 1of5 vs 5of5 and 3of5 against its own bit flip, all four states at η = 0.30, 0.40, 0.45. C4: Φ = 0 at η = 0.50 for every evaluated state.
+- Hypothesis changes: H1, H2, H4, H7, H8 unchanged. H3 uses the 1-of-n onsets for n = 2…5 as bisected here (1of5 may fall below 0.30; the grid covers it).
+  H5 is scored on the 2 evaluated states of the three self-dual tables (the other two follow by duality, checked in C3 for 3of5). H6 concerns 2of5 only
+  (4of5 follows by duality). Predictions are unchanged.
