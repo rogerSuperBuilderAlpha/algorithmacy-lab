@@ -12160,6 +12160,39 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-n4-f4-f6-seed-heterogeneity",
+      "cmd": "python org_frontier/studies/ergodic_n4_f4_f6_seed_heterogeneity/study.py --quick",
+      "expect": [
+        "gate: memoryless triadic \u03a6=2.000000; sticky dyadic \u03a6=0.000000  PASS",
+        "quick recompute: 4/4 rows match (first triadic row of seed 71, seed 89, seed 107, seed 131)",
+        "counts: seed71 877, seed89 2110, seed107 1800, seed131 993 triadic forms; attractor count and basin entropy recomputed from spec equal the CSV for all 5780; count - cycles = fixed points: PASS",
+        "control #1485 seed units: forms [671, 1840, 1566], rho(F4,F6) [-0.1436, -0.0457, -0.0112]: PASS",
+        "(1) heterogeneity of rho(F4,F6) across seeds 71, 89, 107: Cochran Q 7.8903 df 2 p 0.0193; I2 0.747; weighted mean rho -0.0487 -> HETEROGENEOUS",
+        "    seed 71: rho(F4,F6) = -0.1436 [-0.2151, -0.0739] (n 671)",
+        "    seed 89: rho(F4,F6) = -0.0457 [-0.0926, +0.0023] (n 1840)",
+        "    seed 107: rho(F4,F6) = -0.0112 [-0.0629, +0.0387] (n 1566)",
+        "    seed 71 - seed 89: -0.0979 [-0.1843, -0.0135]",
+        "    seed 71 - seed 107: -0.1325 [-0.2186, -0.0456]",
+        "    seed 89 - seed 107: -0.0346 [-0.1063, +0.0339]",
+        "(2) permutation of the seed label within F4 level (2000 shuffles): observed Q 7.8903; p = 0.0155 -> DIFFER",
+        "    seed 71: F4 levels 8 of 12 pooled levels; total variation distance of its level mix from the pooled mix 0.1075; rho(F4,F6) raw -0.1436, standardised to the pooled mix -0.1422",
+        "    seed 89: F4 levels 12 of 12 pooled levels; total variation distance of its level mix from the pooled mix 0.0264; rho(F4,F6) raw -0.0457, standardised to the pooled mix -0.0439",
+        "    seed 107: F4 levels 12 of 12 pooled levels; total variation distance of its level mix from the pooled mix 0.0305; rho(F4,F6) raw -0.0112, standardised to the pooled mix -0.0107",
+        "(3) F4-level mix: range of raw rho 0.1325; range of standardised rho 0.1315; V_mix = +0.0010 [-0.0079, +0.0096] -> MIX_CONTRIBUTES",
+        "(4) seed 131 (descriptive, partial sample): 993 triadic forms; common set 612 forms, 8 F4 levels kept, 612 forms used; rho(F4,F6) = -0.0638 [-0.1386, +0.0161]; on all its triadic forms -0.0897",
+        "H1: FALSE (heterogeneity NOT_HETEROGENEOUS)",
+        "H2: FALSE (permutation NOT_DIFFERENT)",
+        "H3: TRUE (mix not MIX_EXPLAINS)",
+        "H4: TRUE (b_71 most negative and interval excludes 0)",
+        "H5: TRUE (b_107 interval includes 0)",
+        "H6: TRUE (b_71 - b_107 interval excludes 0)",
+        "H7: FALSE (b_71 - b_89 interval includes 0)",
+        "summary: heterogeneity HETEROGENEOUS; permutation DIFFER; mix MIX_CONTRIBUTES; 4/7 hypotheses true; prediction matched on 3/7"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/ergodic_n4_f4_f6_seed_heterogeneity/FINDINGS.md"
     }
   ]
 }
