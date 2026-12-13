@@ -353,6 +353,7 @@ Multi-experiment batteries on one theme.
 - **[Cause subset cuts](org_frontier/studies/cause_subset_cuts/README.md)** — Hypotheses and predictions were committed first (commit `54233e08`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[Commit-noise phase transition (agenda #6)](org_frontier/studies/commit_noise_phase/README.md)** — down as a monotone glide on both the conjunctive hub (Φ 2.0→0) and the
 - **[Commit→response delay (agenda #10)](org_frontier/studies/commit_response_delay/README.md)** — pipeline) keeps the conjunctive triad **triadic** at every d=0…3 —
+- **[competency_ces](org_frontier/studies/competency_ces/README.md)** — Keeping Track leaves Φ unchanged under the AND arbiter but grows the structure (Σφ_d 3.352154 → 4.350888,
 - **[Composed-topology landmarks at n≥6 (agenda V4 #10)](org_frontier/studies/composed_topo_landmarks_n6/README.md)** — families remain **discrete** at n≥6 under a denser random-AND draw: all
 - **[The cause side of the "all yes" hub with two kinds of noise](org_frontier/studies/conjunctive_cause_law/README.md)** — All six pre-registered hypotheses were supported. With commit noise p and people noise q, m = n − 1, a = (1 − q)^m, h0 = 2^(−m)(1 − 2p) + p, V_P = (1 − p) a log2((1…
 - **[Conjunctive law on real Boolean renders (agenda #45)](org_frontier/studies/conjunctive_law_real_render/README.md)** — (#116) is **not** visible as a scaling law in institutional or fitted
@@ -652,7 +653,6 @@ Multi-experiment batteries on one theme.
 - **[Φ-ascent adaptive mediator (agenda #14)](org_frontier/studies/phi_ascent_mediator/README.md)** — Φ does **not** converge to the conjunctive hub. Under fixed party
 - **[Placement equality: party-side vs mediator-side noise on seven quorum rules](org_frontier/studies/placement_equality/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), full group, every reachable state. Hypotheses pushed in
 - **[platform competency triad](org_frontier/studies/platform_competency_triad)** — Hypotheses: `hypotheses.md` (commit 5c32406b, pushed before `run.py` existed). Output: `results/results.json`
-- **[Competency cause-effect structure: keeping track changes the shape, not the score](org_frontier/studies/competency_ces/README.md)** — Hypotheses: `hypotheses.md` (commit 11c1b5d1, pushed before `run.py` existed). Exact IIT 4.0, PyPhi pin `b78d0e342`. H1, H4, H5 supported; H2, H3 refuted. Output: `results/results.json`
 - **[platform_grain](org_frontier/studies/platform_grain/README.md)** — Pre-registered in `hypotheses.md` (commit 93ed54d9 on the study branch, pushed before `run.py` was
 - **[Platform tree](org_frontier/studies/platform_tree/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/platform_tree/hypotheses.md) before computing. All numbers from `run.py --write`
 - **[Platform triangle: three or four platforms that all read each other](org_frontier/studies/platform_triangle/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/platform_triangle/hypotheses.md) and committed before any φ of these systems was computed. A

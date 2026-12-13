@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -9752,6 +9752,17 @@
    "path": "org_frontier/studies/commit_response_delay",
    "reproduce": [
     "python org_frontier/studies/commit_response_delay/analyze_delay.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "competency_ces",
+   "title": "competency_ces",
+   "finding": "Keeping Track leaves Φ unchanged under the AND arbiter but grows the structure (Σφ_d 3.352154 → 4.350888,",
+   "path": "org_frontier/studies/competency_ces",
+   "reproduce": [
+    "python -m org_frontier.studies.competency_ces.run"
    ],
    "runtime": "fast"
   },
