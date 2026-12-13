@@ -1,0 +1,81 @@
+eta=0.0 AND W=copy   C=copy   whole=2.000000 core=W+S+C core_phi=2.000000 irr_states=1
+eta=0.0 AND W=copy   C=and    whole=2.000000 core=W+S core_phi=2.000000 irr_states=1
+eta=0.0 AND W=copy   C=or     whole=0.000000 core=W+S core_phi=2.000000 irr_states=0
+eta=0.0 AND W=copy   C=toggle whole=0.000000 core=S+C core_phi=2.000000 irr_states=0
+eta=0.0 AND W=and    C=copy   whole=2.000000 core=S+C core_phi=2.000000 irr_states=1
+eta=0.0 AND W=and    C=and    whole=2.000000 core=W+S+C core_phi=2.000000 irr_states=1
+eta=0.0 AND W=and    C=or     whole=0.000000 core=W+S core_phi=2.000000 irr_states=0
+eta=0.0 AND W=and    C=toggle whole=0.000000 core=S+C core_phi=2.000000 irr_states=0
+eta=0.0 AND W=or     C=copy   whole=0.000000 core=S+C core_phi=2.000000 irr_states=0
+eta=0.0 AND W=or     C=and    whole=0.000000 core=S+C core_phi=2.000000 irr_states=0
+eta=0.0 AND W=or     C=or     whole=0.000000 core=S+C core_phi=2.000000 irr_states=0
+eta=0.0 AND W=or     C=toggle whole=0.000000 core=S+C core_phi=2.000000 irr_states=0
+eta=0.0 AND W=toggle C=copy   whole=0.000000 core=S+C core_phi=2.000000 irr_states=0
+eta=0.0 AND W=toggle C=and    whole=0.000000 core=W+S core_phi=2.000000 irr_states=0
+eta=0.0 AND W=toggle C=or     whole=0.000000 core=S+C core_phi=2.000000 irr_states=0
+eta=0.0 AND W=toggle C=toggle whole=2.000000 core=W+S+C core_phi=2.000000 irr_states=1
+eta=0.0 OR W=copy   C=copy   whole=2.000000 core=W+S+C core_phi=2.000000 irr_states=1
+eta=0.0 OR W=copy   C=and    whole=0.000000 core=W+S core_phi=2.000000 irr_states=0
+eta=0.0 OR W=copy   C=or     whole=2.000000 core=W+S+C core_phi=2.000000 irr_states=1
+eta=0.0 OR W=copy   C=toggle whole=2.000000 core=W+S+C core_phi=2.000000 irr_states=1
+eta=0.0 OR W=and    C=copy   whole=0.000000 core=S+C core_phi=2.000000 irr_states=0
+eta=0.0 OR W=and    C=and    whole=0.000000 core=W+S core_phi=2.000000 irr_states=0
+eta=0.0 OR W=and    C=or     whole=0.000000 core=S+C core_phi=2.000000 irr_states=0
+eta=0.0 OR W=and    C=toggle whole=0.000000 core=S+C core_phi=2.000000 irr_states=0
+eta=0.0 OR W=or     C=copy   whole=2.000000 core=W+S+C core_phi=2.000000 irr_states=1
+eta=0.0 OR W=or     C=and    whole=0.000000 core=W+S core_phi=2.000000 irr_states=0
+eta=0.0 OR W=or     C=or     whole=2.000000 core=W+S+C core_phi=2.000000 irr_states=1
+eta=0.0 OR W=or     C=toggle whole=2.000000 core=W+S+C core_phi=2.000000 irr_states=1
+eta=0.0 OR W=toggle C=copy   whole=2.000000 core=W+S+C core_phi=2.000000 irr_states=1
+eta=0.0 OR W=toggle C=and    whole=0.000000 core=W+S core_phi=2.000000 irr_states=0
+eta=0.0 OR W=toggle C=or     whole=2.000000 core=W+S+C core_phi=2.000000 irr_states=1
+eta=0.0 OR W=toggle C=toggle whole=2.000000 core=W+S+C core_phi=2.000000 irr_states=1
+eta=0.1 AND W=copy   C=copy   whole=1.155438 core=W+S+C core_phi=1.155438 irr_states=1
+eta=0.1 AND W=copy   C=and    whole=1.155438 core=S+C core_phi=1.373755 irr_states=1
+eta=0.1 AND W=copy   C=or     whole=0.000000 core=C core_phi=0.759896 irr_states=0
+eta=0.1 AND W=copy   C=toggle whole=0.000000 core=C core_phi=0.703808 irr_states=0
+eta=0.1 AND W=and    C=copy   whole=1.155438 core=W+S core_phi=1.373755 irr_states=1
+eta=0.1 AND W=and    C=and    whole=1.155438 core=S+C core_phi=1.373755 irr_states=1
+eta=0.1 AND W=and    C=or     whole=0.000000 core=W+S core_phi=1.373755 irr_states=0
+eta=0.1 AND W=and    C=toggle whole=0.000000 core=W core_phi=0.756395 irr_states=0
+eta=0.1 AND W=or     C=copy   whole=0.000000 core=W core_phi=0.759896 irr_states=0
+eta=0.1 AND W=or     C=and    whole=0.000000 core=S+C core_phi=1.373755 irr_states=0
+eta=0.1 AND W=or     C=or     whole=0.000000 core=C core_phi=0.757486 irr_states=0
+eta=0.1 AND W=or     C=toggle whole=0.000000 core=W core_phi=0.741606 irr_states=0
+eta=0.1 AND W=toggle C=copy   whole=0.000000 core=W core_phi=0.703808 irr_states=0
+eta=0.1 AND W=toggle C=and    whole=0.000000 core=C core_phi=0.756395 irr_states=0
+eta=0.1 AND W=toggle C=or     whole=0.000000 core=C core_phi=0.741606 irr_states=0
+eta=0.1 AND W=toggle C=toggle whole=1.155438 core=W+S+C core_phi=1.155438 irr_states=1
+eta=0.1 OR W=copy   C=copy   whole=1.155438 core=W+S+C core_phi=1.155438 irr_states=1
+eta=0.1 OR W=copy   C=and    whole=0.000000 core=C core_phi=0.759896 irr_states=0
+eta=0.1 OR W=copy   C=or     whole=1.155438 core=S+C core_phi=1.373755 irr_states=1
+eta=0.1 OR W=copy   C=toggle whole=1.155438 core=W+S+C core_phi=1.155438 irr_states=1
+eta=0.1 OR W=and    C=copy   whole=0.000000 core=W core_phi=0.759896 irr_states=0
+eta=0.1 OR W=and    C=and    whole=0.000000 core=C core_phi=0.757486 irr_states=0
+eta=0.1 OR W=and    C=or     whole=0.000000 core=S+C core_phi=1.373755 irr_states=0
+eta=0.1 OR W=and    C=toggle whole=0.000000 core=W core_phi=0.741606 irr_states=0
+eta=0.1 OR W=or     C=copy   whole=1.155438 core=W+S core_phi=1.373755 irr_states=1
+eta=0.1 OR W=or     C=and    whole=0.000000 core=W+S core_phi=1.373755 irr_states=0
+eta=0.1 OR W=or     C=or     whole=1.155438 core=S+C core_phi=1.373755 irr_states=1
+eta=0.1 OR W=or     C=toggle whole=1.155438 core=W+S core_phi=1.373755 irr_states=1
+eta=0.1 OR W=toggle C=copy   whole=1.155438 core=W+S+C core_phi=1.155438 irr_states=1
+eta=0.1 OR W=toggle C=and    whole=0.000000 core=C core_phi=0.741606 irr_states=0
+eta=0.1 OR W=toggle C=or     whole=1.155438 core=S+C core_phi=1.373755 irr_states=1
+eta=0.1 OR W=toggle C=toggle whole=1.155438 core=W+S+C core_phi=1.155438 irr_states=1
+C1 copy/copy anchors (AND 2.0 core W+S+C, OR 2.0): PASS
+AND deterministic whole phi:
+   W=copy   C=copy: 2.000000  C=and: 2.000000  C=or: 0.000000  C=toggle: 0.000000
+   W=and    C=copy: 2.000000  C=and: 2.000000  C=or: 0.000000  C=toggle: 0.000000
+   W=or     C=copy: 0.000000  C=and: 0.000000  C=or: 0.000000  C=toggle: 0.000000
+   W=toggle C=copy: 0.000000  C=and: 0.000000  C=or: 0.000000  C=toggle: 2.000000
+OR deterministic whole phi:
+   W=copy   C=copy: 2.000000  C=and: 0.000000  C=or: 2.000000  C=toggle: 2.000000
+   W=and    C=copy: 0.000000  C=and: 0.000000  C=or: 0.000000  C=toggle: 0.000000
+   W=or     C=copy: 2.000000  C=and: 0.000000  C=or: 2.000000  C=toggle: 2.000000
+   W=toggle C=copy: 2.000000  C=and: 0.000000  C=or: 2.000000  C=toggle: 2.000000
+forms with whole phi 0 deterministic: 18; still 0 at eta=0.1: 18
+H1: SUPPORTED
+H2: SUPPORTED
+H3: REFUTED
+H4: REFUTED
+H5: SUPPORTED
