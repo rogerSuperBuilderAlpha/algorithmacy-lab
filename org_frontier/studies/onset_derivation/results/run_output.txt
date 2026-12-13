@@ -1,0 +1,111 @@
+C1 derived TPM equals input_tpm (13 rules): PASS
+C2 1of2 Phi at 0.40906249999999994 from derived terms = -0.133212191: PASS
+  1of2      n=2 f=  3/4 p1=2*e + -1*e^2
+            p_unc(10..0)=3/8 p_unc(0..0)=1/8 independent p_unc(10..0)=3/16 p_cut(10..0)=3/4
+            derived eta*=0.409062234927 #1476 published 0.409062235 (|d|=7.3e-11) #1476 re-run 0.409062234927 (|d|=0.0e+00) p1*=0.650793
+  1of3      n=3 f=  7/8 p1=3*e + -3*e^2 + 1*e^3
+            p_unc(10..0)=7/16 p_unc(0..0)=1/16 independent p_unc(10..0)=7/64 p_cut(10..0)=7/8
+            derived eta*=0.357989281023 #1476 published 0.357989281 (|d|=2.3e-11) #1476 re-run 0.357989281023 (|d|=0.0e+00) p1*=0.735377
+  1of4      n=4 f=15/16 p1=4*e + -6*e^2 + 4*e^3 + -1*e^4
+            p_unc(10..0)=15/32 p_unc(0..0)=1/32 independent p_unc(10..0)=15/256 p_cut(10..0)=15/16
+            derived eta*=0.320830269773 #1476 published 0.320830270 (|d|=2.3e-10) #1476 re-run 0.320830269773 (|d|=0.0e+00) p1*=0.787229
+  2of4      n=4 f=11/16 p1=6*e^2 + -8*e^3 + 3*e^4
+            p_unc(10..0)=11/32 p_unc(0..0)=5/32 independent p_unc(10..0)=11/256 p_cut(10..0)=11/16
+            derived eta*=0.451808471053 #1476 published 0.451808471 (|d|=5.3e-11) #1476 re-run 0.451808471053 (|d|=0.0e+00) p1*=0.611969
+  w211q2    n=3 f=  5/8 p1=1*e + 1*e^2 + -1*e^3
+            p_unc(10..0)=5/16 p_unc(0..0)=3/16 independent p_unc(10..0)=5/64 p_cut(10..0)=5/8
+            derived eta*=0.459929629202 #1476 published 0.459929629 (|d|=2.0e-10) #1476 re-run 0.459929629202 (|d|=0.0e+00) p1*=0.574174
+  w2111q2   n=4 f=  3/4 p1=1*e + 3*e^2 + -5*e^3 + 2*e^4
+            p_unc(10..0)=3/8 p_unc(0..0)=1/8 independent p_unc(10..0)=3/64 p_cut(10..0)=3/4
+            derived eta*=0.426717457545 #1476 published 0.426717458 (|d|=4.5e-10) #1476 re-run 0.426717457545 (|d|=0.0e+00) p1*=0.650793
+  w3211q2   n=4 f=13/16 p1=2*e + -2*e^3 + 1*e^4
+            p_unc(10..0)=13/32 p_unc(0..0)=3/32 independent p_unc(10..0)=13/256 p_cut(10..0)=13/16
+            derived eta*=0.395245000639 #1476 published 0.395245001 (|d|=3.6e-10) #1476 re-run 0.395245000639 (|d|=0.0e+00) p1*=0.691405
+  w3211q3   n=4 f=11/16 p1=1*e + 2*e^2 + -3*e^3 + 1*e^4
+            p_unc(10..0)=11/32 p_unc(0..0)=5/32 independent p_unc(10..0)=11/256 p_cut(10..0)=11/16
+            derived eta*=0.442093476927 #1476 published 0.442093477 (|d|=7.3e-11) #1476 re-run 0.442093476927 (|d|=0.0e+00) p1*=0.611969
+  1of5      n=5 f=31/32 p1=5*e + -10*e^2 + 10*e^3 + -5*e^4 + 1*e^5
+            p_unc(10..0)=31/64 p_unc(0..0)=1/64 independent p_unc(10..0)=31/1024 p_cut(10..0)=31/32
+            derived eta*=0.291647825070 #1476 published 0.291647825 (|d|=7.0e-11) #1476 re-run 0.291647825070 (|d|=0.0e+00) p1*=0.821661
+  2of5      n=5 f=13/16 p1=10*e^2 + -20*e^3 + 15*e^4 + -4*e^5
+            p_unc(10..0)=13/32 p_unc(0..0)=3/32 independent p_unc(10..0)=13/512 p_cut(10..0)=13/16
+            derived eta*=0.416772829919 #1476 published 0.416772830 (|d|=8.1e-11) #1476 re-run 0.416772829919 (|d|=0.0e+00) p1*=0.691405
+  w21111q2  n=5 f=27/32 p1=1*e + 6*e^2 + -14*e^3 + 11*e^4 + -3*e^5
+            p_unc(10..0)=27/64 p_unc(0..0)=5/64 independent p_unc(10..0)=27/1024 p_cut(10..0)=27/32
+            derived eta*=0.398633732866 #1476 published 0.398633733 (|d|=1.3e-10) #1476 re-run 0.398633732866 (|d|=0.0e+00) p1*=0.712810
+  w21111q3  n=5 f=  5/8 p1=4*e^2 + -2*e^3 + -3*e^4 + 2*e^5
+            p_unc(10..0)=5/16 p_unc(0..0)=3/16 independent p_unc(10..0)=5/256 p_cut(10..0)=5/8
+            derived eta*=0.469249349575 #1476 published 0.469249350 (|d|=4.3e-10) #1476 re-run 0.469249349575 (|d|=0.0e+00) p1*=0.574174
+  w22111q2  n=5 f=  7/8 p1=2*e + 2*e^2 + -8*e^3 + 7*e^4 + -2*e^5
+            p_unc(10..0)=7/16 p_unc(0..0)=1/16 independent p_unc(10..0)=7/256 p_cut(10..0)=7/8
+            derived eta*=0.376718620156 #1476 published 0.376718620 (|d|=1.6e-10) #1476 re-run 0.376718620156 (|d|=0.0e+00) p1*=0.735377
+p_unc = f/2, (1-f)/2 exactly (one bit for the voters); independent = f/2^n: True
+p_cut at {S}/{voters} = f, 1-f exactly: True
+derived eta* = #1476 eta* (1e-9 published, 1e-12 re-run): True
+  PyPhi 1of2      eta=0.409061235 state 000 (derived 000) ii 0.517583436054 vs 0.517583436054
+  PyPhi 1of2      eta=0.409063235 state 100 (derived 100) ii 0.517582624278 vs 0.517582624278 cut phi_e PyPhi -0.133211115407 derived -0.133211115407
+  PyPhi 1of2      eta=0.250000000 state 000 (derived 000) ii 1.220582813311 vs 1.220582813311
+  PyPhi 1of2      eta=0.450000000 state 100 (derived 100) ii 0.624473578380 vs 0.624473578380
+  PyPhi 1of3      eta=0.357988281 state 0000 (derived 0000) ii 0.550950573620 vs 0.550950573620
+  PyPhi 1of3      eta=0.357990281 state 1000 (derived 1000) ii 0.550948925547 vs 0.550948925547 cut phi_e PyPhi -0.184429768833 derived -0.184429768833
+  PyPhi 1of3      eta=0.250000000 state 0000 (derived 0000) ii 1.162218164975 vs 1.162218164975
+  PyPhi 1of3      eta=0.450000000 state 1000 (derived 1000) ii 0.775367556219 vs 0.775367556219
+  PyPhi 1of4      eta=0.320829270 state 00000 (derived 00000) ii 0.588823846244 vs 0.588823846244
+  PyPhi 1of4      eta=0.320831270 state 10000 (derived 10000) ii 0.588821315644 vs 0.588821315644 cut phi_e PyPhi -0.198408520051 derived -0.198408520051
+  PyPhi 1of4      eta=0.250000000 state 00000 (derived 00000) ii 1.056749414975 vs 1.056749414975
+  PyPhi 1of4      eta=0.450000000 state 10000 (derived 10000) ii 0.867300734584 vs 0.867300734584
+  PyPhi 2of4      eta=0.451807471 state 00000 (derived 00000) ii 0.509223411128 vs 0.509223411128
+  PyPhi 2of4      eta=0.451809471 state 10000 (derived 10000) ii 0.509222628706 vs 0.509222628706 cut phi_e PyPhi -0.102748095203 derived -0.102748095203
+  PyPhi 2of4      eta=0.250000000 state 00000 (derived 00000) ii 1.653982063453 vs 1.653982063453
+  PyPhi 2of4      eta=0.450000000 state 00000 (derived 00000) ii 0.517363293352 vs 0.517363293352
+  PyPhi w211q2    eta=0.459928629 state 0000 (derived 0000) ii 0.503915717469 vs 0.503915717469
+  PyPhi w211q2    eta=0.459930629 state 1000 (derived 1000) ii 0.503915324508 vs 0.503915324508 cut phi_e PyPhi -0.070259518315 derived -0.070259518315
+  PyPhi w211q2    eta=0.250000000 state 0000 (derived 0000) ii 1.340782450037 vs 1.340782450037
+  PyPhi w211q2    eta=0.450000000 state 0000 (derived 0000) ii 0.537796992699 vs 0.537796992699
+  PyPhi w2111q2   eta=0.426716458 state 00000 (derived 00000) ii 0.517584222001 vs 0.517584222001
+  PyPhi w2111q2   eta=0.426718458 state 10000 (derived 10000) ii 0.517583225658 vs 0.517583225658 cut phi_e PyPhi -0.133210782740 derived -0.133210782740
+  PyPhi w2111q2   eta=0.250000000 state 00000 (derived 00000) ii 1.480686329950 vs 1.480686329950
+  PyPhi w2111q2   eta=0.450000000 state 10000 (derived 10000) ii 0.592840479741 vs 0.592840479741
+  PyPhi w3211q2   eta=0.395244001 state 00000 (derived 00000) ii 0.530424642286 vs 0.530424642286
+  PyPhi w3211q2   eta=0.395246001 state 10000 (derived 10000) ii 0.530423395918 vs 0.530423395918 cut phi_e PyPhi -0.160982919664 derived -0.160982919664
+  PyPhi w3211q2   eta=0.250000000 state 00000 (derived 00000) ii 1.314063156268 vs 1.314063156268
+  PyPhi w3211q2   eta=0.450000000 state 10000 (derived 10000) ii 0.683843245477 vs 0.683843245477
+  PyPhi w3211q3   eta=0.442092477 state 00000 (derived 00000) ii 0.509222655371 vs 0.509222655371
+  PyPhi w3211q3   eta=0.442094477 state 10000 (derived 10000) ii 0.509222004684 vs 0.509222004684 cut phi_e PyPhi -0.102748444905 derived -0.102748444905
+  PyPhi w3211q3   eta=0.250000000 state 00000 (derived 00000) ii 1.400012014921 vs 1.400012014921
+  PyPhi w3211q3   eta=0.450000000 state 10000 (derived 10000) ii 0.533606359389 vs 0.533606359389
+  PyPhi 1of5      eta=0.291646825 state 000000 (derived 000000) ii 0.626456254821 vs 0.626456254821
+  PyPhi 1of5      eta=0.291648825 state 100000 (derived 100000) ii 0.626452792664 vs 0.626452792664 cut phi_e PyPhi -0.195209535387 derived -0.195209535387
+  PyPhi 1of5      eta=0.250000000 state 000000 (derived 000000) ii 0.931376404664 vs 0.931376404664
+  PyPhi 1of5      eta=0.450000000 state 100000 (derived 100000) ii 0.922420022943 vs 0.922420022943
+  PyPhi 2of5      eta=0.416771830 state 000000 (derived 000000) ii 0.530425729789 vs 0.530425729789
+  PyPhi 2of5      eta=0.416773830 state 100000 (derived 100000) ii 0.530424156063 vs 0.530424156063 cut phi_e PyPhi -0.160982503497 derived -0.160982503497
+  PyPhi 2of5      eta=0.250000000 state 000000 (derived 000000) ii 1.743327247463 vs 1.743327247463
+  PyPhi 2of5      eta=0.450000000 state 100000 (derived 100000) ii 0.648959893757 vs 0.648959893757
+  PyPhi w21111q2  eta=0.398632733 state 000000 (derived 000000) ii 0.539390163890 vs 0.539390163890
+  PyPhi w21111q2  eta=0.398634733 state 100000 (derived 100000) ii 0.539388461637 vs 0.539388461637 cut phi_e PyPhi -0.173423231386 derived -0.173423231386
+  PyPhi w21111q2  eta=0.250000000 state 000000 (derived 000000) ii 1.564386682267 vs 1.564386682267
+  PyPhi w21111q2  eta=0.450000000 state 100000 (derived 100000) ii 0.703170679076 vs 0.703170679076
+  PyPhi w21111q3  eta=0.469248350 state 000000 (derived 000000) ii 0.503916748240 vs 0.503916748240
+  PyPhi w21111q3  eta=0.469250350 state 100000 (derived 100000) ii 0.503916235268 vs 0.503916235268 cut phi_e PyPhi -0.070259000068 derived -0.070259000068
+  PyPhi w21111q3  eta=0.250000000 state 000000 (derived 000000) ii 1.642793587511 vs 1.642793587511
+  PyPhi w21111q3  eta=0.450000000 state 000000 (derived 000000) ii 0.591105264452 vs 0.591105264452
+  PyPhi w22111q2  eta=0.376717620 state 000000 (derived 000000) ii 0.550951137179 vs 0.550951137179
+  PyPhi w22111q2  eta=0.376719620 state 100000 (derived 100000) ii 0.550949276005 vs 0.550949276005 cut phi_e PyPhi -0.184429578263 derived -0.184429578263
+  PyPhi w22111q2  eta=0.250000000 state 000000 (derived 000000) ii 1.388143434329 vs 1.388143434329
+  PyPhi w22111q2  eta=0.450000000 state 100000 (derived 100000) ii 0.757651269672 vs 0.757651269672
+  derived onset 1of2      Phi(eta*-1e-6)=0.084187406 [2 parts: {SP1,P2} / [[0 ] Phi(eta*+1e-6)=-0.133211115 [2 parts: {S,P1P2} / [[0 ]
+  derived onset 1of3      Phi(eta*-1e-6)=0.095442265 [2 parts: {P1,SP2P3} / [[] Phi(eta*+1e-6)=-0.184429769 [2 parts: {S,P1P2P3} / [[]
+  derived onset 1of4      Phi(eta*-1e-6)=0.094012794 [2 parts: {P1,SP2P3P4} / ] Phi(eta*+1e-6)=-0.198408520 [2 parts: {S,P1P2P3P4} / ]
+  derived onset 2of4      Phi(eta*-1e-6)=0.005812315 [2 parts: {P1,SP2P3P4} / ] Phi(eta*+1e-6)=-0.102748095 [2 parts: {S,P1P2P3P4} / ]
+  derived onset w211q2    Phi(eta*-1e-6)=0.004843451 [2 parts: {SP1P2,P3} / [[] Phi(eta*+1e-6)=-0.070259518 [2 parts: {S,P1P2P3} / [[]
+  derived onset w2111q2   Phi(eta*-1e-6)=0.007640749 [2 parts: {P2,SP1P3P4} / ] Phi(eta*+1e-6)=-0.133210783 [2 parts: {S,P1P2P3P4} / ]
+  derived onset w3211q2   Phi(eta*-1e-6)=0.007466855 [2 parts: {SP1P2P3,P4} / ] Phi(eta*+1e-6)=-0.160982920 [2 parts: {S,P1P2P3P4} / ]
+  derived onset w3211q3   Phi(eta*-1e-6)=0.004446913 [3 parts: {SP1P2,P3,P4} /] Phi(eta*+1e-6)=-0.102748445 [2 parts: {S,P1P2P3P4} / ]
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: SUPPORTED
+H5: SUPPORTED
+H6: SUPPORTED
+total 6 s
