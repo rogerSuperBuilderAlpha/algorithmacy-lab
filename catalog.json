@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_pooled_fresh2",
+   "title": "Does Φ's link to cycles survive within F4 when the data are pooled? And a second fresh seed.",
+   "finding": "guard**: 1,080 forms scored, **993 triadic instead of the 1,500 target**, because the box was heavily loaded by other jobs",
+   "path": "org_frontier/studies/ergodic_n4_pooled_fresh2",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_pooled_fresh2/study.py --quick"
    ],
    "runtime": "fast"
   },
