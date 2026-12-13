@@ -798,6 +798,7 @@ Multi-experiment batteries on one theme.
 - **[Veto-plus-quorum votes at five parties](org_frontier/studies/veto_hybrids/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), six-node cases, probe 464 input noise η = 0.05 and 0.2. Hypotheses were
 - **[The mirror of the five-party veto votes](org_frontier/studies/veto_mirror/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses were committed first (`58841992`, `hypotheses.md`). The six
 - **[vote_ratio_test](org_frontier/studies/vote_ratio_test/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The conjecture, predictions and hypotheses were committed first
+- **[voter_copy_noise_onset](org_frontier/studies/voter_copy_noise_onset/README.md)** — Exact IIT 4.0 whole-system Φ (`new_big_phi.sia`, state 0…0), PyPhi `1.2.1.dev1470+gb78d0e342` (pin `b78d0e342`), 2 workers, every PyPhi value cached on disk (cache…
 - **[w2111_early_stop_error](org_frontier/studies/w2111_early_stop_error/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of all 32 states of (2,1,1,1) quota 3 at η = 0.25, ε = 0.470
 - **[w2111_stop_at_zero](org_frontier/studies/w2111_stop_at_zero/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 3 at η = 0.20, ε = 0.465
 - **[w2111_zero_quota2](org_frontier/studies/w2111_zero_quota2/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 2 at η = 0.20, ε = 0.465

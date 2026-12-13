@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -14647,6 +14647,17 @@
     "python -m org_frontier.studies.vote_ratio_test.run"
    ],
    "runtime": "slow"
+  },
+  {
+   "kind": "study",
+   "id": "voter_copy_noise_onset",
+   "title": "voter_copy_noise_onset",
+   "finding": "Exact IIT 4.0 whole-system Φ (`new_big_phi.sia`, state 0…0), PyPhi `1.2.1.dev1470+gb78d0e342` (pin `b78d0e342`), 2 workers, every PyPhi value cached on disk (cache not committed)",
+   "path": "org_frontier/studies/voter_copy_noise_onset",
+   "reproduce": [
+    "python -m org_frontier.studies.voter_copy_noise_onset.study --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
