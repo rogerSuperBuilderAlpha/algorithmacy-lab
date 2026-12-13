@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_balanced_rep",
+   "title": "Does #1453's balanced result hold on fully independent data?",
+   "finding": "`SPLIT_ONLY_N4 (MARGIN_UNRESOLVED)`; attractor count `SPLIT_ONLY_N4 (MARGIN_UNRESOLVED)`",
+   "path": "org_frontier/studies/ergodic_n4_balanced_rep",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_balanced_rep/study.py --quick"
    ],
    "runtime": "fast"
   },
