@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_phi_fixed_points",
+   "title": "Does Φ predict a form's number of fixed points, and do fixed points mediate Φ's link?",
+   "finding": "(ρ +0.0282 [−0.0080, +0.0627]), and a richer rule feature, the number of negative two-way feedback pairs",
+   "path": "org_frontier/studies/ergodic_n4_phi_fixed_points",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_phi_fixed_points/study.py --quick"
    ],
    "runtime": "fast"
   },
