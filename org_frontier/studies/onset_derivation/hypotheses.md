@@ -52,3 +52,10 @@ FINDINGS): 1of2 0.409062235, 1of3 0.357989281, 1of4 0.320830270, 2of4 0.45180847
 
 Each hypothesis is SUPPORTED or REFUTED by its exact criterion. A failed control stops the run. If the derived
 equation does not reproduce #1476's η*, the discrepancy is reported plainly with the numbers.
+
+## Amendment 1 (before any hypothesis was scored)
+
+The first `--quick` run stopped at C2: the derived value at η = 0.409062 is −0.133212922, not −0.133212191.
+The published −0.133212191 belongs to the unrounded upper end of the 1of2 bracket, η = 0.40906249999999994
+(#1472/#1476 `EXACT` table); C2 above quoted the rounded η by mistake. C2 now uses η = 0.40906249999999994.
+Nothing else changes. No hypothesis had been evaluated when this was written.
