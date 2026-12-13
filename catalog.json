@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_f4_masking_pooled",
+   "title": "Do the F4 masking estimates of #1469 and #1471 differ by more than chance?",
+   "finding": "Pre-registered in [`hypotheses.md`](org_frontier/studies/ergodic_n4_f4_masking_pooled/hypotheses.md) (commit `7806ee7d`, before any code). No new scoring: the three streams are",
+   "path": "org_frontier/studies/ergodic_n4_f4_masking_pooled",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_f4_masking_pooled/study.py --quick"
    ],
    "runtime": "fast"
   },
