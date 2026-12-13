@@ -12160,6 +12160,23 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "triad-gate-census",
+      "cmd": "python -m org_frontier.studies.triad_gate_census.run",
+      "expect": [
+        "C1 atlas anchors (AND 2.0 W+S+C, veto 0 with core W+S 2.0, XNOR 0.5): PASS",
+        "parity rule u = v <=> whole triad (32 AND-type forms, deterministic): True (matched 16, mismatched 16)",
+        "mismatched forms where both W+S and S+C are 2.0 complexes at some state: 16/16",
+        "eta=0.1: matched whole phi range 1.155438..1.155438",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: REFUTED",
+        "H4: SUPPORTED",
+        "H5: SUPPORTED"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/triad_gate_census/FINDINGS.md"
     }
   ]
 }
