@@ -56,3 +56,4 @@ The AND, OR and MAJ grids are the η_S = 0 table in
 Three-node triads, two-input gates plus one three-input majority, flip noise on the parties only
 (η_S = 0). H6 rested on a wrong argument: noisy-free XOR does settle with the two parties agreeing,
 but that settled state still carries Φ 0.5.
+
