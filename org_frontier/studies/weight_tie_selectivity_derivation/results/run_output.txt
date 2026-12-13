@@ -1,0 +1,55 @@
+C2 derived TPM equals input_tpm: PASS
+(2,1,1): 52 cases x 150 partitions; max |derived - PyPhi| per-cut phi_c/phi_e = 8.882e-16; Phi = 9.714e-17
+specified cause/effect states match PyPhi: True; weakest cut matches: True
+C1 PyPhi values at eta 0.10: PASS
+  q2 0000: side=cause cut=2 parts: {SP1P2,P3} c*=[0, 0, 0, 0] sel = p/(3), p = 1 + -1*e + -1*e^2 + 1*e^3, p_cut = 1 + -3/2*e + 1/2*e^2
+  q2 1000: side=cause cut=3 parts: {SP1,P2,P3} c*=[0, 1, 1, 1] sel = p/(5), p = 1 + -2*e^2 + 1*e^3, p_cut = 1 + -3/4*e
+  q3 0000: side=cause cut=3 parts: {SP1,P2,P3} c*=[0, 0, 0, 0] sel = p/(5), p = 1 + -2*e^2 + 1*e^3, p_cut = 1 + -3/4*e
+  q3 1000: side=cause cut=2 parts: {SP1P2,P3} c*=[0, 1, 1, 1] sel = p/(3), p = 1 + -1*e + -1*e^2 + 1*e^3, p_cut = 1 + -3/2*e + 1/2*e^2
+selectivity denominators = commit counts (3 for S=0, 5 for S=1 at q2): True
+derived p, p_cut identical to #1473 polynomials: False
+(2,1,1,1) q2 eta=0.05 00000: PyPhi 0.014972605 derived 0.014972605 side=cause cut=2 parts: {P2,SP1P3P4} Z=4 c*=[0, 0, 0, 0, 0] e*=[0, 0, 0, 0, 0]
+     cause p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2 | effect p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2
+(2,1,1,1) q2 eta=0.05 10000: PyPhi 0.000257255 derived 0.000257255 side=cause cut=2 parts: {P2,SP1P3P4} Z=12 c*=[0, 1, 1, 1, 1] e*=[0, 1, 1, 1, 1]
+     cause p=1 + -3*e^3 + 2*e^4 p_cut=1 + -1*e^2 | effect p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2
+(2,1,1,1) q2 eta=0.10 00000: PyPhi 0.024282548 derived 0.024282548 side=cause cut=2 parts: {P2,SP1P3P4} Z=4 c*=[0, 0, 0, 0, 0] e*=[0, 0, 0, 0, 0]
+     cause p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2 | effect p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2
+(2,1,1,1) q2 eta=0.10 10000: PyPhi 0.000868757 derived 0.000868757 side=cause cut=2 parts: {P2,SP1P3P4} Z=12 c*=[0, 1, 1, 1, 1] e*=[0, 1, 1, 1, 1]
+     cause p=1 + -3*e^3 + 2*e^4 p_cut=1 + -1*e^2 | effect p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2
+(2,1,1,1) q2 eta=0.15 00000: PyPhi 0.028750305 derived 0.028750305 side=cause cut=2 parts: {P2,SP1P3P4} Z=4 c*=[0, 0, 0, 0, 0] e*=[0, 0, 0, 0, 0]
+     cause p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2 | effect p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2
+(2,1,1,1) q2 eta=0.15 10000: PyPhi 0.001620478 derived 0.001620478 side=cause cut=2 parts: {P2,SP1P3P4} Z=12 c*=[0, 1, 1, 1, 1] e*=[0, 1, 1, 1, 1]
+     cause p=1 + -3*e^3 + 2*e^4 p_cut=1 + -1*e^2 | effect p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2
+(2,1,1,1) q2 eta=0.20 00000: PyPhi 0.029298973 derived 0.029298973 side=cause cut=2 parts: {P2,SP1P3P4} Z=4 c*=[0, 0, 0, 0, 0] e*=[0, 0, 0, 0, 0]
+     cause p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2 | effect p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2
+(2,1,1,1) q2 eta=0.20 10000: PyPhi 0.002331243 derived 0.002331243 side=cause cut=2 parts: {P2,SP1P3P4} Z=12 c*=[0, 1, 1, 1, 1] e*=[0, 1, 1, 1, 1]
+     cause p=1 + -3*e^3 + 2*e^4 p_cut=1 + -1*e^2 | effect p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2
+(2,1,1,1) q2 eta=0.25 00000: PyPhi 0.026882666 derived 0.026882666 side=cause cut=2 parts: {P2,SP1P3P4} Z=4 c*=[0, 0, 0, 0, 0] e*=[0, 0, 0, 0, 0]
+     cause p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2 | effect p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2
+(2,1,1,1) q2 eta=0.25 10000: PyPhi 0.002852696 derived 0.002852696 side=cause cut=2 parts: {P2,SP1P3P4} Z=12 c*=[0, 1, 1, 1, 1] e*=[0, 1, 1, 1, 1]
+     cause p=1 + -3*e^3 + 2*e^4 p_cut=1 + -1*e^2 | effect p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2
+(2,1,1,1) q2 eta=0.30 00000: PyPhi 0.022432026 derived 0.022432026 side=cause cut=2 parts: {P2,SP1P3P4} Z=4 c*=[0, 0, 0, 0, 0] e*=[0, 0, 0, 0, 0]
+     cause p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2 | effect p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2
+(2,1,1,1) q2 eta=0.30 10000: PyPhi 0.003071227 derived 0.003071227 side=cause cut=2 parts: {P2,SP1P3P4} Z=12 c*=[0, 1, 1, 1, 1] e*=[0, 1, 1, 1, 1]
+     cause p=1 + -3*e^3 + 2*e^4 p_cut=1 + -1*e^2 | effect p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2
+(2,1,1,1) q2 eta=0.35 00000: PyPhi 0.016812462 derived 0.016812462 side=cause cut=2 parts: {P2,SP1P3P4} Z=4 c*=[0, 0, 0, 0, 0] e*=[0, 0, 0, 0, 0]
+     cause p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2 | effect p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2
+(2,1,1,1) q2 eta=0.35 10000: PyPhi 0.002910604 derived 0.002910604 side=cause cut=2 parts: {P2,SP1P3P4} Z=12 c*=[0, 1, 1, 1, 1] e*=[0, 1, 1, 1, 1]
+     cause p=1 + -3*e^3 + 2*e^4 p_cut=1 + -1*e^2 | effect p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2
+(2,1,1,1) q2 eta=0.40 00000: PyPhi 0.010792244 derived 0.010792244 side=cause cut=2 parts: {P2,SP1P3P4} Z=4 c*=[0, 0, 0, 0, 0] e*=[0, 0, 0, 0, 0]
+     cause p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2 | effect p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2
+(2,1,1,1) q2 eta=0.40 10000: PyPhi 0.002334494 derived 0.002334494 side=cause cut=2 parts: {P2,SP1P3P4} Z=12 c*=[0, 1, 1, 1, 1] e*=[0, 1, 1, 1, 1]
+     cause p=1 + -3*e^3 + 2*e^4 p_cut=1 + -1*e^2 | effect p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1 + -2*e + 1*e^2
+(2,1,1,1) q2 eta=0.45 00000: PyPhi -0.091047020 derived -0.091047020 side=effect cut=2 parts: {S,P1P2P3P4} Z=4 c*=[0, 0, 0, 0, 0] e*=[1, 0, 0, 0, 0]
+     cause p=1 + -1*e + -3*e^2 + 5*e^3 + -2*e^4 p_cut=1/4 | effect p=1*e + 3*e^2 + -5*e^3 + 2*e^4 p_cut=3/4
+(2,1,1,1) q2 eta=0.45 10000: PyPhi -0.091047020 derived -0.091047020 side=effect cut=2 parts: {S,P1P2P3P4} Z=12 c*=[0, 1, 1, 1, 1] e*=[1, 1, 1, 1, 1]
+     cause p=1 + -3*e^3 + 2*e^4 p_cut=3/4 | effect p=1*e + 3*e^2 + -5*e^3 + 2*e^4 p_cut=3/4
+dense grid 0.05..0.40 step 0.001: 351 points, min Phi(00000)-Phi(10000) = 0.008457750 at eta 0.4
+cuts used on dense grid: 00000 ['2 parts: {P2,SP1P3P4}']; 10000 ['2 parts: {P2,SP1P3P4}']
+H1: SUPPORTED
+H2: REFUTED
+H3: SUPPORTED
+H4: SUPPORTED
+H5: SUPPORTED
+H6: SUPPORTED
+total 32 s
