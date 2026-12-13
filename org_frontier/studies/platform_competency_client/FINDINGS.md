@@ -31,3 +31,4 @@ Not tested: partial client skills in a larger network, other noise levels, and o
 Disclosure: this box's PyPhi was installed without `graphillion` (no Python headers to build it); a stub
 module stands in for it. PyPhi imports it only for relation computations, which this study does not use. The
 full-client control reproduces #1407's numbers to 1e-6.
+
