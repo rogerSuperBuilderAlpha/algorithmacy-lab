@@ -4,3 +4,4 @@
    and test the class profile against the remaining +0.043, with pre-registered predicted drops and the same noise calibration.
 2. **More data for small drops.** This design cannot see a drop below about +0.02. Complete seed 131 and add a fresh seed when the box is quiet, then re-run the node-level groups pre-registered here.
 3. **Fixed-point shares and basins** (the item deferred while a parallel study decomposes seed 71's F4 × fixed-point structure).
+
