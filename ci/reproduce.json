@@ -12160,6 +12160,20 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "five-party-weight-tie",
+      "cmd": "python -m org_frontier.studies.five_party_weight_tie.run --quick",
+      "expect": [
+        "P2 w=(2,1,1) q2 eta=0.10 state=0000 phi_s=0.017671800 near_ties=2 ratio=1.000000 raw_min=0.017671800 singles=[2, 3] cut=single",
+        "   fixed 1000: phi_s=0.016637715 cut=joint near_ties=1",
+        "P2 w=(2,1,1) q3 eta=0.10 state=1000 phi_s=0.017671800 near_ties=2 ratio=1.000000 raw_min=0.017671800 singles=[2, 3] cut=single",
+        "   fixed 0000: phi_s=0.016637715 cut=joint near_ties=1",
+        "C3 #1422 (2,1,1) values: PASS",
+        "C1 reported partition recomputes to reported phi: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/five_party_weight_tie/FINDINGS.md"
     }
   ]
 }

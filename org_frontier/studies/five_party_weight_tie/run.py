@@ -20,9 +20,22 @@ C3 = {0.05: 0.010397, 0.1: 0.017672, 0.2: 0.023836, 0.3: 0.021711, 0.4: 0.013087
 C3_STATE = {2: ("0000", "1000"), 3: ("1000", "0000")}  # (eta <= 0.2, eta >= 0.3)
 
 
+CACHE = Path(__file__).with_name("results") / "cache"
+
+
+def cached(name, fn):
+    f = CACHE / f"{name}.json"
+    if f.exists():
+        return json.loads(f.read_text())
+    r = fn()
+    CACHE.mkdir(parents=True, exist_ok=True)
+    f.write_text(json.dumps(r, default=str))
+    return r
+
+
 def p1(args):
     q, eta = args
-    return census_at(W5, q, eta, symmetric=True)
+    return cached(f"p1_q{q}_{eta!r}", lambda: census_at(W5, q, eta, symmetric=True))
 
 
 def p2(args):
@@ -89,10 +102,12 @@ def main():
         brackets = pool.map(bis_job, bjobs)
         for q, which, (lo, hi) in brackets:
             print(f"P2 switch q{q} {which}: ({lo:.6f}, {hi:.6f}]", flush=True)
-        t1 = [(q, e) for e in ETAS1 for q in range(1, 7)]
-        rows1 = pool.map(p1, t1)
-    for r in rows1:
-        print(f"P1 {line(r)} cut={r['cut_type']} best={r['near'][0]['cut'].split(' / [')[0]}", flush=True)
+        t1 = [(1, 0.2), (6, 0.2), (2, 0.1), (5, 0.1), (3, 0.1), (4, 0.1),
+              (2, 0.2), (5, 0.2), (3, 0.2), (4, 0.2), (1, 0.1), (6, 0.1)]
+        rows1 = []
+        for r in pool.imap(p1, t1):
+            rows1.append(r)
+            print(f"P1 {line(r)} cut={r['cut_type']} best={r['near'][0]['cut'].split(' / [')[0]}", flush=True)
     c1 &= all(r["c1"] for r in rows1)
     R = {(r["q"], r["eta"]): r for r in rows1}
     o = R[(1, 0.2)]
