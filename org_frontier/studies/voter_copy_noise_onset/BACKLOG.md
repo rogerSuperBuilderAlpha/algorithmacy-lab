@@ -5,3 +5,4 @@
 3. **Large p.** Test #1484's equation at p = 0.2, 0.3, 0.4 (1of2 formula gives η* = 0.407268 at p = 0.2).
 4. **Five-voter rules** with q > 0 (c(q, 5) is closer to 1, so shifts are smaller; needs q ≥ 0.3).
 5. **Unaligned windows everywhere.** Re-check #1476's and #1481's brackets with windows that vary by cell.
+
