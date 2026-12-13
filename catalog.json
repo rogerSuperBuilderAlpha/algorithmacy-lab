@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_seed2",
+   "title": "Does the four-node link between Φ and ways to settle hold on a second sample?",
+   "finding": "(seed 37), pooled with #1432's 400 (seed 23), settles the three borderline numbers from #1432",
+   "path": "org_frontier/studies/ergodic_n4_seed2",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_seed2/study.py --ci"
    ],
    "runtime": "fast"
   },
