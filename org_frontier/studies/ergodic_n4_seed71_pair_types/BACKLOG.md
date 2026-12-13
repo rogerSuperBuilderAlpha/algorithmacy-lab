@@ -4,3 +4,4 @@
 2. **Where in the F6 = 0 forms the seed-71 excess sits:** compare the attractor structure (basin sizes) of seed 71's high-F4 F6 = 0 forms with the others'.
 3. **Finish seed 131 to its 1,500-form target (needs new scoring, when the box is quiet).**
 4. **Low-F4 counterpart:** seed 71 has fewer F6 = 0 forms at F4 ≤ 5.75 (#1499); repeat this comparison there.
+
