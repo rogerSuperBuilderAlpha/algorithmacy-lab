@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -14205,6 +14205,17 @@
    "path": "org_frontier/studies/three_node_state_patterns",
    "reproduce": [
     "python org_frontier/studies/three_node_state_patterns/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "three_party_weight_sweep",
+   "title": "three_party_weight_sweep",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`. Hypotheses committed",
+   "path": "org_frontier/studies/three_party_weight_sweep",
+   "reproduce": [
+    "python -m org_frontier.studies.three_party_weight_sweep.run"
    ],
    "runtime": "fast"
   },
