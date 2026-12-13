@@ -4,3 +4,4 @@
    also carries Φ's link to all cycles, with pre-registered partial correlations.
 2. **The remaining +0.046.** After K, H and F9 a link of +0.0464 remains; test other already-scored features (F2 canalizing, F3 mean bias, F7 unate).
 3. **Seed 131 completion** is still deferred until the box is quiet.
+
