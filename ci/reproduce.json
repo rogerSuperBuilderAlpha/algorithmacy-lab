@@ -12160,6 +12160,33 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-n4-phi-fixed-cells",
+      "cmd": "python org_frontier/studies/ergodic_n4_phi_fixed_cells/study.py --quick",
+      "expect": [
+        "gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS",
+        "quick recompute: 2/2 rows match (first triadic row of seed 71 and seed 89)",
+        "counts: seed71 877, seed89 2110, pooled triadic 2987; attractor count and basin entropy recomputed from spec equal the CSV for all 2987: PASS; attractor count - cycles = fixed points for all: PASS",
+        "control unstratified (all forms): rho(phi,K)=0.1486 rho(phi,C1)=0.1556 rho(phi,F6)=0.0282: PASS",
+        "cells: 73 occupied; with >= 30 forms: 27 covering 2629 forms",
+        "control #1467 reproduced: 27 cells, 2629 forms, pooled within-cell rho(phi,K)=+0.1070 rho(phi,C1)=+0.0389: PASS",
+        "F6: pooled within-cell rho=+0.0853 [+0.0421, +0.1294]; unstratified on same forms=+0.0406; ratio=2.1034; cells defined=27 positive=21 negative=6 share positive=0.7778; Cochran Q=26.4639 df=26 p=0.4378  -> SURVIVES",
+        "C1: pooled within-cell rho=+0.0389 [-0.0080, +0.0847]; unstratified on same forms=+0.1262; ratio=0.3079; cells defined=27 positive=18 negative=9 share positive=0.6667; Cochran Q=17.5673 df=26 p=0.8909  -> ABSORBED",
+        "K: pooled within-cell rho=+0.1070 [+0.0616, +0.1543]; unstratified on same forms=+0.1359; ratio=0.7874; cells defined=27 positive=19 negative=8 share positive=0.7037; Cochran Q=32.0221 df=26 p=0.1924  -> SURVIVES",
+        "paired: rho_cell(phi,F6) - rho_unstratified(phi,F6) = +0.0448 [+0.0126, +0.0762]",
+        "paired: rho_cell(phi,F6) - rho_cell(phi,C1) = +0.0465 [-0.0264, +0.1169]",
+        "partial within cells: rho(phi,K|C1)=+0.1000 [+0.0569, +0.1441]; rho(phi,K|F6)=+0.0656 [+0.0182, +0.1136] (descriptive)",
+        "H1: TRUE",
+        "H2: TRUE",
+        "H3: TRUE",
+        "H4: TRUE",
+        "H5: TRUE",
+        "H6: FALSE",
+        "H7: TRUE"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/ergodic_n4_phi_fixed_cells/FINDINGS.md"
     }
   ]
 }
