@@ -8,3 +8,4 @@
 3. **Signed loops with the right unit.** The static edge-sign approximation ignores state dependence; compute
    loops through each fixed state (the Jacobian-style signed loop of the form at that state).
 4. **Self-input family.** Repeat in the family where nodes also read themselves.
+
