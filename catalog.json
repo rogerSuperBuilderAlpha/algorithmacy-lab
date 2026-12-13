@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -14370,6 +14370,17 @@
    "path": "org_frontier/studies/topology_aware_imputer",
    "reproduce": [
     "python org_frontier/studies/topology_aware_imputer/analyze_imputer.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "triad_gate_census",
+   "title": "triad_gate_census",
+   "finding": "Hypotheses: [`hypotheses.md`](org_frontier/studies/triad_gate_census/hypotheses.md), fixed on 7 Dec 2026 in commit 6de980c0 before `run.py`",
+   "path": "org_frontier/studies/triad_gate_census",
+   "reproduce": [
+    "python -m org_frontier.studies.triad_gate_census.run"
    ],
    "runtime": "fast"
   },
