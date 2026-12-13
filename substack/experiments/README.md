@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-13 | [Seed 71 is not short of systems with no resting point; it has them in the wrong places](2026-12-13-ergo-n4-seed71-no-fixed-points.md) | [`org_frontier/studies/ergodic_n4_seed71_no_fixed_points/`](../../org_frontier/studies/ergodic_n4_seed71_no_fixed_points/) |
 | 2026-12-07 | [Being in the core does not give a system more ways to settle down](2026-12-07-being-in-the-core-does-not-mean-more-ways-to-settle.md) | [`org_frontier/studies/ergodic_core_components/`](../../org_frontier/studies/ergodic_core_components/) |
 | 2026-12-07 | [When everyone is misread the same way, the majority vote falls apart again](2026-12-07-shared-mistakes-cancel-out.md) | [`org_frontier/studies/quorum_correlated_errors/`](../../org_frontier/studies/quorum_correlated_errors/) |
 | 2026-12-07 | [Widen the sample and the link appears: more bound-together setups have more ways to settle](2026-12-07-the-null-was-the-narrow-sample.md) | [`org_frontier/studies/ergodic_richness_full_family/`](../../org_frontier/studies/ergodic_richness_full_family/) |
