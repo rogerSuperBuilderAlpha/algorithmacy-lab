@@ -9,3 +9,4 @@ Predicted and then measured with exact IIT 4.0 (8 rules, n ≤ 4, 168 disagreein
 - `results/` — `run_output.txt`, `results.json`; `FINDINGS.md`, `BACKLOG.md`
 
 Run from the repo root: `python -m org_frontier.studies.noisy_voter_states.study --quick` (CI) or `--jobs 2 --write` (full).
+
