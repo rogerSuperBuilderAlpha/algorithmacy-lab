@@ -11,3 +11,4 @@
 - **Other partition schemes.** The failure comes from PyPhi ranking cuts by loss per severed link and
   reporting the raw loss. Rerun a few failing rules under a scheme without that normalization to
   confirm the law then holds.
+
