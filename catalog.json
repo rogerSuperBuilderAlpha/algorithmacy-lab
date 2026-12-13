@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_triadic_pool",
+   "title": "How much does Φ add inside the triadic group, and what share does the split carry?",
+   "finding": "`WEAK_LADDER_N4_PINNED` on basin entropy and on attractor count. The split's share of Φ's link is about",
+   "path": "org_frontier/studies/ergodic_n4_triadic_pool",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_triadic_pool/study.py --quick"
    ],
    "runtime": "fast"
   },
