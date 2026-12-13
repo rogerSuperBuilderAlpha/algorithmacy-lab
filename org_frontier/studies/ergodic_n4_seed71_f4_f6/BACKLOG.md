@@ -4,3 +4,4 @@
 2. **A better level decomposition.** Replace leave-one-level-out shares by the level contributions to the rank covariance, which add up exactly, and test concentration with that.
 3. **Finish seed 131 to its 1,500-form target (needs new scoring, when the box is quiet)** and see where it falls.
 4. **Power of the leave-one-out share statistic**: simulate concentrated and spread differences to see when the share statistic can tell them apart.
+
