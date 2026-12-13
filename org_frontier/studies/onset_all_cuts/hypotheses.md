@@ -50,3 +50,7 @@ PyPhi `1.2.1.dev1470+gb78d0e342` (pin `b78d0e342`), `/workspace/obgs-venv`, stub
 4. Five-voter tables may not all finish in 45 minutes.
 
 Venv `/workspace/obgs-venv/bin/python`, `--jobs 2`, every PyPhi value cached.
+
+## Note added before the full run (same commit as study.py)
+
+While testing `--quick`, the script evaluated one system of the scored set once: 1of2 at η\*+5e-6 (a 2-voter table): reported Φ = all-cuts minimum = formula = −0.133205263, cut voters → S in both. This is the quick check in `study.py`; it is re-computed and scored in the full run like every other cell. No other Φ of this study was read.
