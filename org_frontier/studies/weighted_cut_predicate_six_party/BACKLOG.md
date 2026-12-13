@@ -7,3 +7,4 @@
   η, or add the next term, so ties and mixed-weight groups are decided structurally.
 - **Other states and normalizations.** As in #1455's backlog: all-on state (duality), and a cut scheme
   without the per-link normalization.
+
