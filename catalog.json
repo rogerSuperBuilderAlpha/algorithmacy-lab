@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_phi_strata",
+   "title": "Does net sensitivity's link to cycles survive holding Φ fixed?",
+   "finding": "almost all of its link to cycles when F4 is held fixed. Inside the 8 Φ levels that have at least 100 forms,",
+   "path": "org_frontier/studies/ergodic_n4_phi_strata",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_phi_strata/study.py --quick"
    ],
    "runtime": "fast"
   },
