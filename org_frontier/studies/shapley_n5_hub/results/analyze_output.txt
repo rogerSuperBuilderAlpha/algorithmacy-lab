@@ -1,0 +1,26 @@
+SHAPLEY PIVOTALITY AT FIVE NODES (O02) — hub family, exact IIT-4.0 Φ
+==============================================================================
+  forms=150 node-obs=750 in core=248
+  rank-AUC shapley         0.968
+  rank-AUC best_marginal   0.966
+  rank-AUC grand_marginal  0.515
+  rank-AUC influence       0.814
+  parties only: Shapley AUC 0.950, influence AUC 0.714
+  mediator in core: 109/150
+  Shapley < 0        n= 278  in core 8
+  Shapley = 0        n= 205  in core 0
+  0 < Shapley < 0.5  n= 267  in core 240
+  Shapley >= 0.5     n=   0  in core 0
+    exception: negative Shapley in core  form 34 P4 Shapley -0.0046
+    exception: negative Shapley in core  form 43 P2 Shapley -0.0071
+    exception: negative Shapley in core  form 46 P1 Shapley -0.0022
+    exception: negative Shapley in core  form 51 P4 Shapley -0.0330
+    exception: negative Shapley in core  form 55 P4 Shapley -0.0065
+    exception: negative Shapley in core  form 80 P2 Shapley -0.0045
+    exception: negative Shapley in core  form 83 P3 Shapley -0.0086
+    exception: negative Shapley in core  form 145 P4 Shapley -0.0582
+  H1 Shapley AUC >= 0.80: SUPPORTED
+  H2 Shapley beats influence: SUPPORTED
+  H3 categorical extremes: REFUTED (8 negative-in, 0 high-out)
+verdict: SHAPLEY_HOLDS_N5
+==============================================================================
