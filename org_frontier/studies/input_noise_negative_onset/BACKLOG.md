@@ -6,3 +6,4 @@
 - Mixed noise: input and output noise together. Which signature (cause-side unreachable vs effect-side reachable) wins?
 - Hubs with 5 parties, and four-node forms with input noise, to test whether the effect-side rule holds outside hubs.
 - Sub-system negatives (`negative_phi_survey`) appear at η = 0.30, before the whole system: map which sub-systems lead.
+
