@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -12530,6 +12530,17 @@
    "path": "org_frontier/studies/omit_motif_phi5",
    "reproduce": [
     "python org_frontier/studies/omit_motif_phi5/analyze_motifs.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "onset_equation_out_of_sample",
+   "title": "onset_equation_out_of_sample (FS-45)",
+   "finding": "Out-of-sample test of the \"+1\" input-noise onset equation from #1476. Exact IIT 4.0 whole-system Φ (`new_big_phi.sia`, state 0…0), PyPhi `1.2.1.dev1470+gb78d0e342`",
+   "path": "org_frontier/studies/onset_equation_out_of_sample",
+   "reproduce": [
+    "python -m org_frontier.studies.onset_equation_out_of_sample.study --quick"
    ],
    "runtime": "fast"
   },
