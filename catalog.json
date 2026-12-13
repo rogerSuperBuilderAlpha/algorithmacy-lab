@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_sorted_sensitivity",
+   "title": "ergodic_n4_sorted_sensitivity — sorted-sensitivity stratifiers, old and fresh samples",
+   "finding": "Round 15 of the ergodicity track. Follows #1469 (F4 masks the link), #1470 (no single part of F4 reproduces it) and #1471",
+   "path": "org_frontier/studies/ergodic_n4_sorted_sensitivity",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_sorted_sensitivity/study.py --quick"
    ],
    "runtime": "fast"
   },
