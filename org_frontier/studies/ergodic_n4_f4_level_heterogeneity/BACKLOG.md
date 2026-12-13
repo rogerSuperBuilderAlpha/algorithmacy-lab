@@ -7,3 +7,4 @@
 3. **Power of the level-level design.** Simulate a true moderator effect of ±0.05 / ±0.10 per SD over these 25 units to say what the
    null result rules out.
 4. **Pooled test of the cycles link inside F4 levels** (#1471 (g) vs #1466), already queued by #1471, using levels as units.
+
