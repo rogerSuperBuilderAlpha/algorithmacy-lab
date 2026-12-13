@@ -8,3 +8,4 @@
 3. **Why F4's effect is weaker at high Φ.** The cycles ρ falls from about +0.2 to +0.02 across the three
    highest Φ levels (n 133 to 183 each); test with more forms at those levels (new scoring needed).
 4. **State-dependent signed loops and the self-input family**, as in #1464's backlog.
+
