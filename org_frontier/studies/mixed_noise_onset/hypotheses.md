@@ -74,3 +74,11 @@ H2 true by construction of the control. H1, H3, H4, H5, H7 predicted true. H6 an
 cheapest cut or the cause side, in which case the onset equation (a statement about the effect state alone) can still hold while H6 fails.
 The null reading "output noise barely matters" would put every shift near 0. The table says the shifts are small in absolute terms (≤ 1.2e-2) but, apart from
 (2,1,1) q2 at p = 0.01 (−1.1e-5, about the bracket width), all exceed 3e-5, so a 1e-5 bracket resolves them; H3's midpoint comparison for that one cell can go either way.
+
+## Amendment 1 (committed before the full run; after a 3-cell `--quick` run that used the original window)
+
+The protocol window ±0.01 centred on the predicted η\* is aligned with the bisection grid: the first midpoint is exactly the predicted η\*, so the bracket's
+upper end *is* the prediction whenever Φ is negative there, and "inside (lo, hi]" would be close to automatic. The quick run showed exactly this (brackets
+(0.407995030, 0.408004795], (0.354948188, 0.354957954], (0.409052469, 0.409062235] for 1of2 p = 0.1, 1of3 p = 0.05, 1of2 p = 0, each ending at the prediction, with Φ
+negative at the prediction and non-negative about 1e-5 below it; these three values are therefore not used as evidence). **Change:** the window is
+[η\* − 0.0123, η\* + 0.0077] (no bisection midpoint coincides with the prediction); widening rule, tolerances, hypotheses and call rules are unchanged.
