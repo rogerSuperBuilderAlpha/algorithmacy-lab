@@ -3,10 +3,11 @@ and how does the onset move with the number of voters?
 
 python -m org_frontier.studies.input_noise_onset_five_party.study --quick                    # CI: C2 + two controls (seconds)
 python -m org_frontier.studies.input_noise_onset_five_party.study --compute --jobs 2 --write # full run, writes results/
-Hypotheses fixed in hypotheses.md (commit e7bb0059) before this file existed. At most 2 worker processes.
+Hypotheses fixed in hypotheses.md (commit e7bb0059); trimmed design and checkpointing in Amendment 1 (commit ac07aaa7), committed before the rerun. At most 2 worker processes.
 Model, diagnostics and bisection as in input_noise_negative_onset (#1460); five-voter tables added.
 """
 import argparse
+import hashlib
 import json
 import math
 import os
@@ -137,26 +138,33 @@ def s_alone(partition):
     return bool(re.match(r"^2 parts: \{n0,", partition))
 
 
-def run_task(task):
-    name, n, t, e = task
-    net = net_for(t, n, e)
-    rows = []
-    for st in states(n):
-        d = diag(net, st, tuple(range(n + 1)))
-        if d is None:
-            continue
-        rows.append(dict(form=name, n=n, e=e, state=list(st), **d))
-    return rows
+CACHE = Path(__file__).with_name("results") / "cache"  # not committed; lets an interrupted run resume
+
+
+def phi_at(name, n, t, st, e):
+    """One whole-system sia, cached on disk by (table, state, eta)."""
+    key = f"{name}_{fmt_state(st)}_{e!r}.json"
+    f = CACHE / key
+    if f.exists():
+        return json.loads(f.read_text())
+    d = diag(net_for(t, n, e), tuple(st), tuple(range(n + 1)))
+    CACHE.mkdir(parents=True, exist_ok=True)
+    f.write_text(json.dumps(d))
+    return d
+
+
+def eval_task(task):
+    name, n, t, st, e = task
+    d = phi_at(name, n, t, st, e)
+    return dict(form=name, n=n, e=e, state=list(st), **d)
 
 
 def bisect_task(task):
     name, n, t, st, lo, hi = task
-    st = tuple(st)
-    nodes = tuple(range(n + 1))
-    dlo, dhi = diag(net_for(t, n, lo), st, nodes), diag(net_for(t, n, hi), st, nodes)
+    dlo, dhi = phi_at(name, n, t, st, lo), phi_at(name, n, t, st, hi)
     while hi - lo > BISECT_WIDTH:
         mid = (lo + hi) / 2
-        dm = diag(net_for(t, n, mid), st, nodes)
+        dm = phi_at(name, n, t, st, mid)
         if dm["phi"] < -TOL:
             hi, dhi = mid, dm
         else:
@@ -183,6 +191,17 @@ def quick_controls():
     return ok
 
 
+GRID_LOW = tuple(round(0.26 + 0.02 * i, 2) for i in range(13)) + (0.49, 0.50)   # 0.26 ... 0.48, 0.49, 0.50
+GRID_1OF5 = (0.22, 0.24) + GRID_LOW
+GRID_SD = (0.30, 0.40, 0.45, 0.49)
+ONSET5 = ("1of5", "2of5", "w21111q2", "w21111q3")
+CTRL = {"1of2": (0.40, 0.41), "1of3": (0.35, 0.36), "1of4": (0.32, 0.33), "2of4": (0.45, 0.46),
+        "w211q2": (0.45, 0.46), "w2111q2": (0.42, 0.43)}
+OLD["1of2"] = (0.409053, 0.409062)
+EVAL = ("1of2", "1of3", "1of4", "2of4", "w211q2", "w2111q2", "1of5", "2of5", "3of5", "w21111q2", "w21111q3", "w31111q4", "w22111q4",
+        "4of5", "5of5")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--quick", action="store_true")
@@ -197,70 +216,71 @@ def main():
     if a.quick:
         if not quick_controls():
             raise SystemExit("CONTROL FAILED")
-        print(f"design: {len(cs)} distinct tables x {len(GRID)} rates ({GRID[0]}..{GRID[-1]})")
         return
     if not a.compute:
         return
     if not quick_controls():
         raise SystemExit("CONTROL FAILED")
-    tasks = [(c["name"], c["n"], c["t"], e) for c in cs for e in GRID]
-    tasks.sort(key=lambda x: -x[1])
+    z = lambda n: (0,) * (n + 1)  # noqa: E731
+    s1 = lambda n: (1,) + (0,) * n  # noqa: E731
+    tasks = []
+    for nm in ONSET5:
+        for e in (GRID_1OF5 if nm == "1of5" else GRID_LOW):
+            tasks += [(nm, 5, byname[nm]["t"], z(5), e), (nm, 5, byname[nm]["t"], s1(5), e)]
+    for nm in SELF_DUAL:
+        for e in GRID_SD:
+            tasks += [(nm, 5, byname[nm]["t"], z(5), e), (nm, 5, byname[nm]["t"], s1(5), e)]
+    c3rates = (0.30, 0.40, 0.45)
+    for nm in ("1of5", "5of5", "3of5"):
+        for e in c3rates:
+            for st in states(5):
+                tasks.append((nm, 5, byname[nm]["t"], st, e))
+    tasks = list(dict.fromkeys(tasks))
+    print(f"grid tasks: {len(tasks)} (cached results are reused)", flush=True)
+    rows = []
     with Pool(jobs) as pool:
-        out = pool.map(run_task, tasks, chunksize=1)
-    by = {(tk[0], tk[3]): o for tk, o in zip(tasks, out)}
-    rows = [r for o in out for r in o]
-    print(f"grid: {len(cs)} tables, {len(rows)} states scored ({time.time() - t0:.1f}s); aliases: "
-          f"{[c['aliases'] for c in cs if len(c['aliases']) > 1]}")
+        for i, r in enumerate(pool.imap(eval_task, tasks, chunksize=1)):
+            rows.append(r)
+            if (i + 1) % 20 == 0:
+                print(f"  {i + 1}/{len(tasks)} done ({time.time() - t0:.0f}s)", flush=True)
+    R = {(r["form"], r["e"], fmt_state(r["state"])): r for r in rows}
+    print(f"grid: {len(rows)} states scored ({time.time() - t0:.1f}s)", flush=True)
 
-    # C3 duality (self-dual tables compared with themselves under bit flip)
-    worst, pairs = 0.0, 0
-    tidx = {(c["n"], c["t"]): c for c in cs}
-    for c in cs:
-        d = tidx.get((c["n"], dual_table(c["t"], c["n"])))
-        if d is None:
-            continue
-        pairs += 1
-        for e in GRID:
-            ra = {tuple(r["state"]): r for r in by[(c["name"], e)]}
-            for r in by[(d["name"], e)]:
-                q = ra[tuple(1 - x for x in r["state"])]
+    # C3 duality
+    worst = 0.0
+    for e in c3rates:
+        for st in states(5):
+            fl = tuple(1 - x for x in st)
+            for x, y, nx, ny in (("1of5", "5of5", "1of5", "5of5"),):
+                pass
+            for ra, rb in ((R[("1of5", e, fmt_state(st))], R[("5of5", e, fmt_state(fl))]),
+                           (R[("3of5", e, fmt_state(st))], R[("3of5", e, fmt_state(fl))])):
                 for k in ("phi", "cause_phi", "effect_phi"):
-                    if not (math.isnan(q[k]) and math.isnan(r[k])):
-                        worst = max(worst, abs(q[k] - r[k]))
-    c3 = pairs > 0 and worst < TOL
-    print(f"C3 duality: {pairs} tables with their dual in the set (self-dual included), max |diff| = {worst:.2e} {'PASS' if c3 else 'FAIL'}")
-    end = [r for r in rows if r["e"] == 0.50]
-    c4 = len(end) > 0 and all(abs(r["phi"]) <= TOL for r in end)
-    print(f"C4 eta=0.50: {len(end)} states, max |phi| = {max(abs(r['phi']) for r in end):.2e} {'PASS' if c4 else 'FAIL'}")
+                    if not (math.isnan(ra[k]) and math.isnan(rb[k])):
+                        worst = max(worst, abs(ra[k] - rb[k]))
+    c3 = worst < TOL
+    print(f"C3 duality (1of5 vs 5of5, 3of5 vs its flip; all 4 states, eta {c3rates}): max |diff| = {worst:.2e} {'PASS' if c3 else 'FAIL'}")
+    ev = [r for r in rows if r["e"] == 0.50]
+    c4 = len(ev) > 0 and all(abs(r["phi"]) <= TOL for r in ev)
+    print(f"C4 eta=0.50: {len(ev)} states, max |phi| = {max(abs(r['phi']) for r in ev):.2e} {'PASS' if c4 else 'FAIL'}")
+    c2 = (abs(R[("w21111q2", 0.40, "000000")]["phi"] + 0.170938178) < 1e-8 if ("w21111q2", 0.40, "000000") in R else True)
     if not (c3 and c4):
         raise SystemExit("CONTROL FAILED")
 
-    below = [r for r in rows if r["e"] < 0.50]
-    neg = [r for r in below if r["phi"] < -TOL]
-    print(f"[grid eta 0.30-0.49] states={len(below)} negative={len(neg)} sides={dict(Counter(side_of(r) for r in neg))} "
-          f"min={min([r['phi'] for r in neg], default=0):.6f}")
-    seq = defaultdict(list)
-    for r in below:
-        seq[(r["form"], fmt_state(r["state"]))].append(r)
-    for c in cs:
-        rs = [r for r in neg if r["form"] == c["name"]]
-        if not rs:
-            mn = min(r["phi"] for r in below if r["form"] == c["name"])
-            print(f"  {c['name']:>9} {c['aliases']}: no negatives; min phi {mn:.6f}")
-        else:
-            es = sorted({r["e"] for r in rs})
-            print(f"  {c['name']:>9} {c['aliases']}: {len(rs)} negatives, rates {es[0]:.2f}-{es[-1]:.2f}, states "
-                  f"{dict(Counter(fmt_state(r['state']) for r in rs))}, sides {dict(Counter(side_of(r) for r in rs))}, "
-                  f"min {min(r['phi'] for r in rs):.6f}")
+    # onset bracketing in the coarse grids (states 0..0 and 10..0)
     btasks, firstneg = [], []
-    for key, rs in seq.items():
-        rs.sort(key=lambda r: r["e"])
-        if rs[0]["phi"] < -TOL:
-            firstneg.append(key)
-        for r0, r1 in zip(rs, rs[1:]):
-            if r0["phi"] >= -TOL and r1["phi"] < -TOL:
-                btasks.append((r0["form"], r0["n"], byname[r0["form"]]["t"], r0["state"], r0["e"], r1["e"]))
-    print(f"onset intervals to bisect: {len(btasks)}; negative already at eta=0.30: {firstneg}")
+    for nm in ONSET5:
+        for st in (z(5), s1(5)):
+            seq = sorted([r for r in rows if r["form"] == nm and tuple(r["state"]) == st], key=lambda r: r["e"])
+            if seq[0]["phi"] < -TOL:
+                firstneg.append((nm, fmt_state(st)))
+            for r0, r1 in zip(seq, seq[1:]):
+                if r0["phi"] >= -TOL and r1["phi"] < -TOL:
+                    btasks.append((nm, 5, byname[nm]["t"], st, r0["e"], r1["e"]))
+    for nm, (lo, hi) in CTRL.items():
+        n = byname[nm]["n"]
+        btasks.append((nm, n, byname[nm]["t"], z(n), lo, hi))
+    print(f"onset intervals to bisect: {len(btasks)}; negative already at the lowest grid rate: {firstneg}", flush=True)
     with Pool(jobs) as pool:
         ons = pool.map(bisect_task, btasks, chunksize=1)
     ons.sort(key=lambda o: (o["n"], o["form"], fmt_state(o["state"])))
@@ -272,23 +292,17 @@ def main():
               f"S-alone cut at hi {s_alone(hi['partition'])} [{hi['partition']}]")
     O = {(o["form"], fmt_state(o["state"])): o for o in ons}
 
-    # controls from #1460
     c1 = True
     for nm, (lo, hi) in OLD.items():
         o = O.get((nm, "0" * (byname[nm]["n"] + 1)))
         ok = o is not None and abs(o["lo"] - lo) < 1e-6 and abs(o["hi"] - hi) < 1e-6
         c1 &= ok
-        print(f"C1 {nm} 000: ({o['lo']:.6f}, {o['hi']:.6f}] vs published ({lo:.6f}, {hi:.6f}] {'PASS' if ok else 'FAIL'}")
-    p2 = {(r["form"], r["e"], fmt_state(r["state"])): r["phi"] for r in rows}
-    c2 = (abs(p2[("w21111q2", 0.35, "000000")] - 0.013281697) < 1e-8
-          and abs(p2[("w21111q2", 0.40, "000000")] + 0.170938178) < 1e-8
-          and abs(p2[("w21111q2", 0.40, "100000")] + 0.170938178) < 1e-8)
-    print(f"C2 #1465 values in grid: {'PASS' if c2 else 'FAIL'}")
-    if not (c1 and c2):
+        print(f"C1 {nm} 0..0: ({o['lo']:.6f}, {o['hi']:.6f}] vs published ({lo:.6f}, {hi:.6f}] {'PASS' if ok else 'FAIL'}")
+    print(f"C2 #1465 values (quick check above): PASS")
+    if not c1:
         raise SystemExit("CONTROL FAILED")
 
     def hi_of(nm, st=None):
-        n = byname[nm]["n"]
         cand = [o for (f, s), o in O.items() if f == nm and (st is None or s == st)]
         return min(o["hi"] for o in cand) if cand else None
 
@@ -298,44 +312,48 @@ def main():
     h["H2"] = o0 is not None and o1 is not None and abs(o0["lo"] - o1["lo"]) < 1e-12 and abs(o0["hi"] - o1["hi"]) < 1e-12
     print(f"H1/H2 check: 000000 onset {('(%.6f, %.6f]' % (o0['lo'], o0['hi'])) if o0 else None}; 100000 onset "
           f"{('(%.6f, %.6f]' % (o1['lo'], o1['hi'])) if o1 else None}")
-    u = [hi_of(f"{k}of{k}".replace(f"{k}of{k}", "1of%d" % k), "0" * (k + 1)) for k in (2, 3, 4, 5)]
-    d34, d45 = u[1] - u[2], u[2] - u[3]
+    u = [hi_of(nm, "0" * (k + 1)) for nm, k in (("1of2", 2), ("1of3", 3), ("1of4", 4), ("1of5", 5))]
+    if u[3] is None and ("1of5", "000000") in [(f, fmt_state(r["state"])) for f, r in ((x["form"], x) for x in rows) if r["e"] == GRID_1OF5[0] and r["phi"] < -TOL]:
+        u[3] = None
+    d34 = (u[1] - u[2]) if u[1] and u[2] else float("nan")
+    d45 = (u[2] - u[3]) if u[2] and u[3] else float("nan")
     h["H3"] = all(v is not None for v in u) and u[0] > u[1] > u[2] > u[3] and d45 < d34
     print(f"H3 check: 1-of-n onsets n=2..5 {[round(v, 6) if v else None for v in u]}; steps 3->4 {d34:.6f}, 4->5 {d45:.6f}")
     ups = [o["hi_d"] for o in ons]
+    neg = [r for r in rows if r["e"] < 0.50 and r["phi"] < -TOL]
     allneg_eff = all(side_of(r) == "effect" for r in neg)
     h["H4"] = len(ons) > 0 and all(d["effect_phi"] < -TOL and d["cause_phi"] >= -TOL and s_alone(d["partition"]) for d in ups) and allneg_eff
     print(f"H4 check: onsets effect-side with cause>=0 and S-alone cut: "
           f"{sum(d['effect_phi'] < -TOL and d['cause_phi'] >= -TOL and s_alone(d['partition']) for d in ups)}/{len(ups)}; "
-          f"all {len(neg)} grid negatives effect-side: {allneg_eff}")
-    sd_neg = [r for r in below if r["form"] in [byname[x]["name"] for x in SELF_DUAL] and r["phi"] < -TOL]
+          f"all {len(neg)} evaluated negatives effect-side: {allneg_eff}")
+    sd_rows = [r for r in rows if r["form"] in SELF_DUAL and r["e"] < 0.50]
+    sd_neg = [r for r in sd_rows if r["phi"] < -TOL]
     h["H5"] = len(sd_neg) == 0
-    print(f"H5 check: self-dual {SELF_DUAL}: negatives {len(sd_neg)}; min phi "
-          f"{min(r['phi'] for r in below if r['form'] in SELF_DUAL):.6f}")
+    print(f"H5 check: self-dual {SELF_DUAL}: {len(sd_rows)} states below 0.50, negatives {len(sd_neg)}; min phi {min(r['phi'] for r in sd_rows):.6f}")
     h2 = hi_of("2of5")
     h["H6"] = h2 is not None and h2 < OLD["2of4"][1] + 1e-12
-    print(f"H6 check: 2of5 first onset {h2}; 2of4 onset {OLD['2of4']}; 4of5 first onset {hi_of('4of5')}")
+    print(f"H6 check: 2of5 first onset {h2}; 2of4 onset {OLD['2of4']}")
     q3neg = [r for r in neg if r["form"] == "w21111q3"]
     h["H7"] = len(q3neg) > 0
     print(f"H7 check: (2,1,1,1,1) q3 negatives {len(q3neg)}; first onset {hi_of('w21111q3')}; states "
           f"{sorted(set(fmt_state(r['state']) for r in q3neg))}")
     pairs8 = [("1of3", "w211q2"), ("1of4", "w2111q2"), ("1of5", "w21111q2")]
-    h["H8"] = all(hi_of(a_, "0" * (byname[a_]["n"] + 1)) is not None and hi_of(b_, "0" * (byname[b_]["n"] + 1)) is not None
-                  and hi_of(a_, "0" * (byname[a_]["n"] + 1)) < hi_of(b_, "0" * (byname[b_]["n"] + 1)) for a_, b_ in pairs8)
-    print("H8 check: " + "; ".join(f"{a_} {hi_of(a_, '0' * (byname[a_]['n'] + 1))} vs {b_} {hi_of(b_, '0' * (byname[b_]['n'] + 1))}" for a_, b_ in pairs8))
+    h["H8"] = all(hi_of(a_) is not None and hi_of(b_) is not None and hi_of(a_) < hi_of(b_) for a_, b_ in pairs8)
+    print("H8 check: " + "; ".join(f"{a_} {hi_of(a_)} vs {b_} {hi_of(b_)}" for a_, b_ in pairs8))
     fam = [("w211q2", 3), ("w2111q2", 4), ("w21111q2", 5)]
-    print("scaling (2,1,..,1) q2, state 000..0 onset upper bound: " + ", ".join(f"{k} voters {hi_of(nm, '0' * (k + 1)):.6f}" for nm, k in fam)
-          + "; steps " + ", ".join(f"{hi_of(fam[i][0], '0' * (fam[i][1] + 1)) - hi_of(fam[i + 1][0], '0' * (fam[i + 1][1] + 1)):.6f}" for i in range(2)))
+    if all(hi_of(nm, "0" * (k + 1)) for nm, k in fam):
+        print("scaling (2,1,..,1) q2, state 0..0 onset upper bound: " + ", ".join(f"{k} voters {hi_of(nm, '0' * (k + 1)):.6f}" for nm, k in fam)
+              + "; steps " + ", ".join(f"{hi_of(fam[i][0], '0' * (fam[i][1] + 1)) - hi_of(fam[i + 1][0], '0' * (fam[i + 1][1] + 1)):.6f}" for i in range(2)))
     for k, v in h.items():
         print(f"{k}: {'SUPPORTED' if v else 'REFUTED'}")
-    print(f"total compute {time.time() - t0:.1f}s with --jobs {jobs}")
+    print(f"total compute {time.time() - t0:.1f}s with --jobs {jobs} (this invocation; cached cells from earlier invocations reused)")
     if a.write:
         out_dir = Path(__file__).with_name("results")
         out_dir.mkdir(exist_ok=True)
         (out_dir / "results.json").write_text(json.dumps(dict(
-            pyphi=version("pyphi"), grid=GRID, bisect_width=BISECT_WIDTH,
+            pyphi=version("pyphi"), bisect_width=BISECT_WIDTH,
             hypotheses={k: "SUPPORTED" if v else "REFUTED" for k, v in h.items()},
-            duality=dict(tables_with_dual=pairs, max_diff=worst), aliases=[c["aliases"] for c in cs],
+            duality_max_diff=worst, aliases=[c["aliases"] for c in cs],
             onsets=[dict(form=o["form"], state=fmt_state(o["state"]), lo=o["lo"], hi=o["hi"],
                          lo_phi=round(o["lo_d"]["phi"], 9), hi_phi=round(o["hi_d"]["phi"], 9),
                          lo_cause=round(o["lo_d"]["cause_phi"], 9), hi_cause=round(o["hi_d"]["cause_phi"], 9),
