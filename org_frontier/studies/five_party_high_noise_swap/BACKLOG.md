@@ -5,3 +5,4 @@
 - Explain the exact ties Φ(000000) = Φ(011111) (all q3 cells, q2 at 0.35) and Φ(100000) = Φ(111111): which symmetry of the TPM forces them?
 - (2,1,1,1): does the four-party rule swap state at high noise, or does it also only go negative?
 - Does a joint light-party cut appear for any weight vector with more than two light parties, e.g. (3,1,1,1) or (2,2,1,1)?
+
