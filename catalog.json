@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -14172,6 +14172,17 @@
    "path": "org_frontier/studies/three_group_fresh_overlaps",
    "reproduce": [
     "python org_frontier/studies/three_group_fresh_overlaps/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "three_input_mediator",
+   "title": "three_input_mediator",
+   "finding": "Hypotheses: [`hypotheses.md`](org_frontier/studies/three_input_mediator/hypotheses.md), commit 745bd7ba, pushed before `run.py` existed",
+   "path": "org_frontier/studies/three_input_mediator",
+   "reproduce": [
+    "python -m org_frontier.studies.three_input_mediator.run"
    ],
    "runtime": "fast"
   },
