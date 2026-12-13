@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_seed3",
+   "title": "Does a third sample settle what carries the four-node link between Φ and ways to settle?",
+   "finding": "400 four-node forms (seed 53), pooled with seeds 23 (#1432) and 37 (#1442) for 1,200 forms, keeps the",
+   "path": "org_frontier/studies/ergodic_n4_seed3",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_seed3/study.py --quick"
    ],
    "runtime": "fast"
   },
