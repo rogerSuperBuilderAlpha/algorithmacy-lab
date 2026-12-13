@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_power_seed89",
+   "title": "How many forms does the F4 masking test need, and why is seed 89 lower?",
+   "finding": "(5,780 triadic forms). Hypotheses: [`hypotheses.md`](org_frontier/studies/ergodic_n4_power_seed89/hypotheses.md), committed before any code. All numbers below are from",
+   "path": "org_frontier/studies/ergodic_n4_power_seed89",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_power_seed89/study.py --quick"
    ],
    "runtime": "fast"
   },
