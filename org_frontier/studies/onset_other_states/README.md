@@ -11,3 +11,4 @@ and tests them against exact PyPhi for the 13 rules of #1480 (full cut checks fo
 - `results/` — `run_output.txt`, `results.json`; `FINDINGS.md`, `BACKLOG.md`
 
 Run from the repo root: `python -m org_frontier.studies.onset_other_states.study --quick` (CI) or `--jobs 2 --write` (full).
+
