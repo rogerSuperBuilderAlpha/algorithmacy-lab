@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -12277,6 +12277,17 @@
    "path": "org_frontier/studies/negative_phi_survey",
    "reproduce": [
     "python org_frontier/studies/negative_phi_survey/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "negative_phi_triads",
+   "title": "negative_phi_triads (FS-31)",
+   "finding": "Exact IIT 4.0 system Φ (`new_big_phi.sia`), PyPhi `1.2.1.dev1470+gb78d0e342` (pin `b78d0e342`),",
+   "path": "org_frontier/studies/negative_phi_triads",
+   "reproduce": [
+    "python org_frontier/studies/negative_phi_triads/run.py --quick"
    ],
    "runtime": "fast"
   },
