@@ -32,4 +32,6 @@ The short version: in this setup, a three-way exchange reduces to its pairs exce
 about the relation between the two people (same or different). That relation lives only in the three-way
 whole, and no two-way view can see it.
 
+*Correction, 13 December 2026:* the "320 reachable cases" above are the cases where the software accepted the whole group and all three of its pairs. It accepts the whole group in 840 cases and rejected at least one pair in the other 520. Counting all 840, there are 48 integrated cases rather than 24, and the conclusions are the same. Details are in the follow-up study, `org_frontier/studies/pair_profile_followups/`.
+
 *Limits:* no noise, one network shape, three parties. Every number here comes from the study's committed run.

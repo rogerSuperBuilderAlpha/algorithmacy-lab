@@ -38,6 +38,10 @@ For the either-or rules (XOR, XNOR), every pair scores 0 yet the triad scores 0.
 systems are indistinguishable from 192 cells with no integration at all. That is the one place where the triad
 does not reduce to its dyads here.
 
+## Correction: what "320 reachable" means (added 13 December 2026)
+
+PyPhi can reject a pair as unreachable even when the triad's state is reachable. `study.py` computed the triad and all three pairs inside one `try`, so any cell where a pair was rejected was dropped and counted as unreachable. The "320 reachable cells" therefore means **cells where the triad and all three pairs were accepted by PyPhi**, not cells where the triad state is reachable. PyPhi accepts the triad state in 840 of the 2,048 cells; in the other 520 of those, at least one pair was rejected. Counting all 840 (from [pair_profile_followups](../pair_profile_followups/FINDINGS.md), PR #1444), triad Φ > 0 in 48 cells rather than 24 (32 at 0.5, 16 at 2.0); the accepted pairs are all 0 in the 32 either-or cells and AM = MB = 2.0 in the 16 one-pattern cells. The conclusions above do not change; the counts "16", "8" and "24" apply to the 320 cells only. The numbers in this file, `results/cells.csv` and `results/score_output.txt` are unchanged.
+
 ## Not tested
 
 Noise; other topologies (people hearing each other, self-loops); four parties; pairs with the third node
