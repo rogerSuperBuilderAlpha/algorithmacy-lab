@@ -336,8 +336,17 @@ def anatomy(R):
     out["distinction_retention_0499_over_001"] = {d["m"]: d["phi"] / next(x["phi"] for x in base["dists"] if x["m"] == d["m"])
                                                  for d in top["dists"]}
     b = {relkey(r): r["phi"] for r in base["rels"]}
-    out["relation_retention_0499_over_001"] = {"|".join(k[0]) + "@" + k[1]: r["phi"] / b[relkey(r)] for r in top["rels"]
-                                               for k in [relkey(r)]}
+    t = {relkey(r): r["phi"] for r in top["rels"]}
+    lab = lambda k: "|".join(k[0]) + "@" + k[1]  # noqa: E731
+    out["relation_retention_0499_over_001"] = {lab(k): t[k] / b[k] for k in sorted(t) if k in b}
+    out["relations_only_at_001"] = [lab(k) for k in sorted(b) if k not in t]
+    out["relations_only_at_0499"] = [lab(k) for k in sorted(t) if k not in b]
+    ref = set(t)
+    out["relation_set_vs_0499"] = {str(e): [len(set(map(relkey, R[(e, *SIK)]["rels"])) - ref),
+                                            len(ref - set(map(relkey, R[(e, *SIK)]["rels"])))]
+                                   for e in sorted({e for e, _, _ in R})}
+    out["relata_only_same_as_0499"] = {str(e): {tuple(r["m"]) for r in R[(e, *SIK)]["rels"]} == {tuple(r["m"]) for r in top["rels"]}
+                                       for e in sorted({e for e, _, _ in R})}
     si = {relkey(r) for r in R[(0.4, *SI)]["rels"]}
     sik = {relkey(r) for r in R[(0.4, *SIK)]["rels"]}
     out["si_relations_in_sik"] = len(si & sik)
@@ -347,16 +356,71 @@ def anatomy(R):
     return out
 
 
+def extras(R):
+    """Anatomy tables that FINDINGS.md quotes: ranking, participation counts, tied minima, shares, per-delta constants."""
+    etas = [e for e in sorted({e for e, _, _ in R}) if e < 0.5]
+    print("\n== S+I+K AND: distinction ranking by phi, relation participation, tied smallest relation ==")
+    for e in etas:
+        r = R[(e, *SIK)]
+        rk = " > ".join(x["m"] for x in sorted(r["dists"], key=lambda x: (-round(x["phi"], 12), x["m"])))
+        lo = min(x["phi"] for x in r["rels"])
+        ca = sum(1 for x in r["rels"] if "APC" in x["m"])
+        cb = sum(1 for x in r["rels"] if "AP" in x["m"])
+        cc = sum(1 for x in r["rels"] if "AP" in x["m"] or "APC" in x["m"])
+        ties = [x for x in r["rels"] if x["phi"] <= lo + 1e-12]
+        allapc = all("APC" in x["m"] for x in ties)
+        print(f"  eta={e:<8} {rk} | with APC {ca}, with AP {cb}, with AP or APC {cc} | smallest relation phi {lo:.6g} tied by {len(ties)} (all join APC: {allapc})")
+    print("\n== S+I+K AND: share of sum phi_r by which of AP / APC a relation joins ==")
+    for e in etas:
+        rs = R[(e, *SIK)]["rels"]
+        tot = sum(x["phi"] for x in rs)
+        f = lambda c: sum(x["phi"] for x in rs if c(x)) / tot  # noqa: E731
+        print(f"  eta={e:<8} both={f(lambda x: 'APC' in x['m'] and 'AP' in x['m']):.4f} APC only={f(lambda x: 'APC' in x['m'] and 'AP' not in x['m']):.4f} "
+              f"AP only={f(lambda x: 'AP' in x['m'] and 'APC' not in x['m']):.4f} neither={f(lambda x: 'AP' not in x['m'] and 'APC' not in x['m']):.4f} "
+              f"self-relations={f(lambda x: x['deg'] == 1):.4f}")
+    print("\n== S+I+K AND: quantity / delta, delta = 1 - 2 eta (flat means linear decay) ==")
+    for e in etas:
+        r = R[(e, *SIK)]
+        d = 1 - 2 * e
+        print(f"  eta={e:<8} Phi/d={r['phi'] / d:.6f} sum_d/d={r['sum_d'] / d:.6f} sum_r/d={r['sum_r'] / d:.6f} "
+              f"Phi_struct/d={r['phi_struct'] / d:.6f} sum_r/sum_d={r['sum_r'] / r['sum_d']:.4f} Phi_struct/Phi={r['phi_struct'] / r['phi']:.4f}")
+    print("\n== relations of the smaller forms (eta 0.01 and 0.4): degree | relata | purview overlap | phi ==")
+    for f in (SI, ("S+I+K", "XOR"), ("S+I", "XOR")):
+        for e in (0.01, 0.4):
+            print(f"  {f[0]} {f[1]} eta={e}: " + "; ".join(f"{x['deg']}|{'+'.join(x['m'])}|{x['purview']}|{x['phi']:.6f}" for x in R[(e, *f)]["rels"]))
+    print("\n== I+K relations (gate-irrelevant) and distinction purviews at 0.3 and 0.35 ==")
+    for e in (0.3, 0.35):
+        r = R[(e, "I+K", "AND")]
+        print(f"  eta={e}: dists " + "; ".join(f"{x['m']} cause={x['cause']} effect={x['effect']} phi={x['phi']:.6f}" for x in r["dists"]))
+        print(f"  eta={e}: rels  " + "; ".join(f"{x['deg']}|{'+'.join(x['m'])}|{x['purview']}|{x['phi']:.6f}" for x in r["rels"]))
+
+
+def extreme(jobs_n):
+    """Not pre-registered: how close to 0.5 does the structure survive? S+I+K AND, S+I AND, S+I+K XOR."""
+    etas = (0.499999, 0.4999999, 0.49999999, 0.499999999)
+    jobs = [(n, g, e) for e in etas for n, g in (SIK, SI, ("S+I+K", "XOR"))]
+    rows = run_jobs(jobs, jobs_n)
+    for r in rows:
+        print(f"eta={r['eta']:.9f} {r['set']:>6} {r['gate']}: state={''.join(map(str, r['state']))} phi={r['phi']:.3e} "
+              f"n_d={r['n_d']} sum_d={r['sum_d']:.3e} n_r={r['n_r']} sum_r={r['sum_r']:.3e} triad={r['triadic']}")
+    out = Path(__file__).with_name("results") / "extreme.json"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(json.dumps(rows, separators=(",", ":")) + "\n")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--quick", action="store_true", help="CI check: controls C1-C4 plus S+I+K AND at 0.45 and 0.499")
     ap.add_argument("--compute", action="store_true", help="full sweep (18 levels x 8 cells), writes results/results.json")
     ap.add_argument("--report", action="store_true", help="re-read results/results.json and print tables and verdicts")
+    ap.add_argument("--extreme", action="store_true", help="exploratory: eta from 0.499999 to 0.499999999 (not pre-registered)")
     ap.add_argument("--jobs", type=int, default=2, help="worker processes (capped at 2)")
     a = ap.parse_args()
     out_path = Path(__file__).with_name("results") / "results.json"
     if a.quick:
         return quick()
+    if a.extreme:
+        return extreme(a.jobs)
     if a.compute:
         jobs = [(n, g, e) for e in ETAS for n, g in FORMS]
         rows = run_jobs(jobs, a.jobs)
@@ -369,14 +433,15 @@ def main():
     tables(R)
     an = anatomy(R)
     print("\n== anatomy ==")
-    print(json.dumps({k: (v if not isinstance(v, dict) else {kk: round(vv, 6) for kk, vv in v.items()}) for k, v in an.items()}, indent=1))
+    print(json.dumps(an, indent=1, default=lambda x: round(x, 6) if isinstance(x, float) else str(x)))
     print("\n== detail ==")
     print(json.dumps(res["detail"], indent=1))
+    extras(R)
     if a.compute:
         out_path.parent.mkdir(exist_ok=True)
         out_path.write_text(json.dumps(dict(etas=list(ETAS), graphillion_stub=GRAPHILLION_STUB, controls=res["controls"],
                                             hypotheses=res["hypotheses"], detail=res["detail"], anatomy=an, rows=rows),
-                                       separators=(",", ":")) + "\n")
+                                       separators=(",", ":"), default=str) + "\n")
 
 
 if __name__ == "__main__":
