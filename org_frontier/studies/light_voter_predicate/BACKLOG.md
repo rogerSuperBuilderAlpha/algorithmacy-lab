@@ -4,3 +4,4 @@
 2. Find a closed form for the value of the many-part cut (open since #1400).
 3. Check the failing rules at a state other than all-off.
 4. Check whether the weakest cut ever isolates a heavy voter.
+
