@@ -1,0 +1,21 @@
+TERNARY COUPLING WITH PLANTED FAILURES (O04) — exact multivalued IIT-4.0 Φ
+==============================================================================
+PANEL P: forms=400 node-obs=1200 non-bidirectional=437
+  non-bidirectional in core: 0/437
+  planted deaf: in core 0/200; non-bidirectional 200/200
+  planted unread: in core 0/200; non-bidirectional 200/200
+  non-planted nodes that are non-bidirectional anyway: 37 (in core 0)
+  core size over forms: 0 nodes=80, 2 nodes=320
+  bidirectional nodes in core: 640/763
+
+PANEL Q: forms=400 node-obs=800 zero-influence=400
+  zero-influence observations in core: 0/400
+  other party in core: 339/400 = 84.8%
+  other party also zero-influence: 0
+
+  H1 coupling necessary (P): SUPPORTED
+  H2 zero influence excludes (Q): SUPPORTED
+  H3 no three-node core (P): SUPPORTED
+  H4 other party in core >= 50% (Q): SUPPORTED
+verdict: COUPLING_NECESSARY_TERNARY
+==============================================================================
