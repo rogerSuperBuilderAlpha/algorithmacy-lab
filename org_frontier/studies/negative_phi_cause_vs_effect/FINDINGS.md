@@ -7,7 +7,7 @@ reproduce published values exactly. Hypotheses committed first (`d3d0f171`); `st
 (`02a963a5`). **Second disclosure:** the first full run stopped at C5 because the script required "≥ 6" dual pairs, a number
 written without counting; the design fixed in `hypotheses.md` yields exactly 4 directly computed dual pairs, and duality held
 (max difference 4.4e-15). The check was changed to count the expected pairs (`28d3df3a`) before any hypothesis was scored.
-Later reruns only fixed the PyPhi version lookup and made `results.json` compact (column lists); every printed number was identical across all three full runs. Output: `results/run_output.txt`; data: `results/results.json`.
+Later reruns only fixed the PyPhi version lookup and made `results.json` compact (column lists); every printed number was identical across the completed full runs. Output: `results/run_output.txt`; data: `results/results.json`.
 
 **Scores: H1 SUPPORTED, H2 SUPPORTED, H3 SUPPORTED, H4 REFUTED, H5 SUPPORTED, H6 REFUTED, H7 SUPPORTED.** C1–C5 PASS.
 
