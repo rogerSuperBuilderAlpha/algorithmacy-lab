@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10638,6 +10638,17 @@
    "path": "org_frontier/studies/five_count_profiles",
    "reproduce": [
     "python org_frontier/studies/five_count_profiles/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "five_party_high_noise_swap",
+   "title": "five_party_high_noise_swap (FS-38)",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342` (`1.2.1.dev1470+gb78d0e342`), `--jobs 2`, one full run of 37 full partition censuses",
+   "path": "org_frontier/studies/five_party_high_noise_swap",
+   "reproduce": [
+    "python -m org_frontier.studies.five_party_high_noise_swap.study --quick"
    ],
    "runtime": "fast"
   },
