@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -9996,6 +9996,17 @@
    "path": "org_frontier/studies/cut_level_cause_law",
    "reproduce": [
     "python org_frontier/studies/cut_level_cause_law/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "cut_normalization_derivation",
+   "title": "cut_normalization_derivation",
+   "finding": "Exact IIT 4.0, PyPhi pin `b78d0e342` (`1.2.1.dev1470+gb78d0e342`, built with a **stub `graphillion`** module),",
+   "path": "org_frontier/studies/cut_normalization_derivation",
+   "reproduce": [
+    "python -m org_frontier.studies.cut_normalization_derivation.study --quick"
    ],
    "runtime": "fast"
   },
