@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_phi_fixed_masks",
+   "title": "Which of F4 and F9 masks Φ's link to fixed points?",
+   "finding": "pooled within-stratum ρ(Φ, fixed points) is +0.0877 [+0.0462, +0.1292] with F4 levels as strata, against +0.0406",
+   "path": "org_frontier/studies/ergodic_n4_phi_fixed_masks",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_phi_fixed_masks/study.py --quick"
    ],
    "runtime": "fast"
   },

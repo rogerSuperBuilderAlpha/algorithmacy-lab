@@ -417,6 +417,7 @@ Multi-experiment batteries on one theme.
 - **[ergodic_eoa_instrument (Strand G / T8 stress)](org_frontier/studies/ergodic_eoa_instrument/README.md)** — panel the EoA instrument agrees with whole-form Φ on **17/42** forms
 - **[ergodic_eoa_vs_phi (Strand G2)](org_frontier/studies/ergodic_eoa_vs_phi/README.md)** — logs agrees with whole-form Φ on **7/9** forms (agree rate **0.778**;
 - **[ergodic_gap_decomposition (Strand G / T8 residual)](org_frontier/studies/ergodic_gap_decomposition/README.md)** — basin-mode EoA gap's continuous association with whole-form triadic status
+- **[Which of F4 and F9 masks Φ's link to fixed points?](org_frontier/studies/ergodic_n4_phi_fixed_masks/README.md)** — pooled within-stratum ρ(Φ, fixed points) is +0.0877 [+0.0462, +0.1292] with F4 levels as strata, against +0.0406
 - **[Is the Φ–richness link a ladder, or only the triadic/dyadic split?](org_frontier/studies/ergodic_phi_ladder/README.md)** — triadic/dyadic split and nothing more. Among triadic forms, a higher Φ does not go with more
 - **[Ergodic richness vs Φ on the complete three-node family (B5 widened)](org_frontier/studies/ergodic_richness_full_family/README.md)** — the other two), whole-form Φ_MIP rank-correlates with basin entropy (ρ = **0.3521**) and with
 - **[ergodic_settling_time (Strand G / T8 residual)](org_frontier/studies/ergodic_settling_time/README.md)** — length does not separate whole-form triadic from dyadic (median **0.875**
