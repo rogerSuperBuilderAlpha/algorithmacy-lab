@@ -5,3 +5,4 @@
 2. **The length ≥ 3 part of the seed-89 gap.** Seed 89's within-F4 link is lower mostly for cycles of length ≥ 3; test whether that holds
    with a pre-registered rule.
 3. **Finish seed 131 to 1,500 triadic forms** on a quiet box (carried from #1477).
+
