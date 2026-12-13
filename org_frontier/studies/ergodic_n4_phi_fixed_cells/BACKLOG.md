@@ -6,3 +6,4 @@
    within-cell link with F2, F3 and F7 added to the cell definition (cells will be thin, so pre-register a rule).
 3. **Long cycles and thin cells.** Cycle length 3 against 4+, with more forms scored in the thin cells (needs new scoring).
 4. **State-dependent signed loops and the self-input family**, as in #1464's backlog.
+
