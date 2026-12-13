@@ -480,7 +480,7 @@ def analyze():
         print(f"{k}: {'TRUE' if t else 'FALSE'}")
     print(f"summary: power pooled {'POWER_SHORT' if nreq['pooled point'] > n_obs else 'POWER_OK'}, power 0.0471 "
           f"{'POWER_SHORT' if nreq['0.0471'] > n_obs else 'POWER_OK'}, E1 {e1}, E2 {e2}, E3 {e3}, E4 {e4}, E5 {e5}, meta {mcall}; "
-          f"{sum(t for _, t in hs)} of 8 hypotheses true; {time.time() - t0:.0f}s")
+          f"{sum(t for _, t in hs)} of 8 hypotheses true")
 
 
 def seed_stat_boot(d, groups_s, rng, y="C1"):
