@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_ladder",
+   "title": "Does the Φ–richness link hold at four nodes, and is it still only the triadic/dyadic split?",
+   "finding": "whole-form Φ_MIP rank-correlates with basin entropy (ρ = 0.2032) and attractor count (ρ = 0.2258),",
+   "path": "org_frontier/studies/ergodic_n4_ladder",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_ladder/study.py --ci"
    ],
    "runtime": "fast"
   },
