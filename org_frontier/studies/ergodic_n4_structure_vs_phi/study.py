@@ -101,8 +101,9 @@ def pct(xs):
 
 def corr_of(X):
     """Spearman correlation matrix of the rows of X (ties averaged)."""
-    C = np.corrcoef(rankdata(X, axis=1))
-    return np.nan_to_num(C)
+    with np.errstate(invalid="ignore", divide="ignore"):
+        C = np.corrcoef(rankdata(X, axis=1))
+    return np.nan_to_num(C)  # a constant row (sd 0) gets correlation 0 with everything
 
 
 def partial(C, a, b, z):
@@ -191,6 +192,8 @@ def main():
     print("feature summary (pooled): " + "; ".join(
         f"{FEATS[j]} mean {X[F0 + j].mean():.4f} sd {X[F0 + j].std():.4f}" for j in range(5))
         + f"; {BENCH} mean {X[FB].mean():.4f} sd {X[FB].std():.4f}")
+    degen = [FEATS[j] for j in range(5) if X[F0 + j].std() == 0]
+    print(f"degenerate features (constant in the triadic pool; rho set to 0): {', '.join(degen) or 'none'}")
     obs, ci = boot(X, "pooled")
     for m in ("entropy", "count"):
         o, b = obs[m], ci[m]
