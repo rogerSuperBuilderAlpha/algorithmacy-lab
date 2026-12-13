@@ -12160,6 +12160,22 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "parity-party-memory",
+      "cmd": "python -m org_frontier.studies.parity_party_memory.run --quick",
+      "expect": [
+        "C1 anchors (AND copy 2.0 W+S+C, XOR/XNOR copy 0.5, AND toggle/toggle 2.0, AND copy/toggle 0): PASS",
+        "det XOR: both parties read S (144 pairs): max 1.000000, zero 44, values {0.0: 44, 0.333333: 4, 0.5: 32, 1.0: 64}",
+        "det AND: both parties read S (144 pairs): max 2.000000, zero 112, values {0.0: 112, 2.0: 32}",
+        "det toggle/toggle: XOR 0.500000, XNOR 0.500000, AND 2.000000",
+        "H1: SUPPORTED",
+        "H2: REFUTED",
+        "H3: SUPPORTED",
+        "H4: REFUTED"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/parity_party_memory/FINDINGS.md"
     }
   ]
 }
