@@ -10,3 +10,4 @@
 4. **Cycles instead of fixed points.** #1471 found Φ's link to cycles survives within F4 levels; repeat the sorted-vector
    stratifiers for cycles and attractor count (pre-registered).
 5. **Thin cells and the state-dependent signed loops / self-input family.**
+
