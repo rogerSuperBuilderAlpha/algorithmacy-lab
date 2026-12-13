@@ -55,3 +55,9 @@ REFUTED for rules with symmetric voters. Added:
 
 - **A4.** At η* − 1e-6, for all 13 rules: derived Φ equals PyPhi's within 1e-12, is > 0, and PyPhi's cut matrix is among
   the derived cuts tied at the minimum normalized φ (within 1e-12), with the derived tie-break "largest φ among ties".
+
+## Amendment 2 (control C2 only; still before anything was scored)
+
+The full run stopped at C2 after Amendment 1's tie rule was added: #1480's `Hub.big_phi` returns the first cut in list order
+among ties, so its φ can differ from the "largest φ among ties" φ. C2 now compares the **minimum normalized φ** of the two
+(`Hub.big_phi(...)["norm"]` against the derived float minimum), within 1e-12, for 1of2 and (2,1,1) q2 at η = 0.2 and 0.45.
