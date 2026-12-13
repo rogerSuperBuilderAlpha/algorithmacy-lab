@@ -609,6 +609,7 @@ Multi-experiment batteries on one theme.
 - **[or2_switch_test: does the straight line in 1/x predict the two-voter switch?](org_frontier/studies/or2_switch_test/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR_n groups (S plus n parties, any one yes is enough), reading noise x, no flip noise
 - **[or6_bisect: the OR6 switch to better than 10⁻⁶](org_frontier/studies/or6_bisect/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR6 = S plus six parties, any one yes is enough, reading noise x (`noisy_tpm((1,)*6, 1, x, 0)`)
 - **[or_and_tie_law](org_frontier/studies/or_and_tie_law/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`. Hypotheses committed
+- **[or_best_group_size](org_frontier/studies/or_best_group_size/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`a286b71c`). Results:
 - **[OR-gate source: does the switch's driver matter for an OR-gated relayer?](org_frontier/studies/or_gate_source/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[or_phi_closed_form](org_frontier/studies/or_phi_closed_form/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The formula, the predictions and the hypotheses were committed
 - **[or_sign_jump](org_frontier/studies/or_sign_jump/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`131517a8`). Results:

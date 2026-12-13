@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -12575,6 +12575,17 @@
    "path": "org_frontier/studies/or_and_tie_law",
    "reproduce": [
     "python -m org_frontier.studies.or_and_tie_law.run --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "or_best_group_size",
+   "title": "or_best_group_size",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`a286b71c`). Results:",
+   "path": "org_frontier/studies/or_best_group_size",
+   "reproduce": [
+    "python -m org_frontier.studies.or_best_group_size.run"
    ],
    "runtime": "fast"
   },
