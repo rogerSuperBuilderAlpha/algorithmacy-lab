@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -13605,6 +13605,17 @@
   },
   {
    "kind": "study",
+   "id": "shapley_n5_hub",
+   "title": "shapley_n5_hub — does Shapley pivotality still predict membership at five nodes? (O02)",
+   "finding": "value predicts major-complex membership at rank-AUC 0.968, above single-node influence at 0.814. The",
+   "path": "org_frontier/studies/shapley_n5_hub",
+   "reproduce": [
+    "python org_frontier/studies/shapley_n5_hub/analyze.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "shared_block_partial",
    "title": "Does a five-party majority slide or drop as errors become shared?",
    "finding": "slides steadily to zero as sharing grows (H1, H2 held). With three shared readings it does not",
@@ -15207,7 +15218,7 @@
    "question": "Does exact Shapley pivotality sharpen the membership law past the null-player corner at larger forms, with a coalition-formation account?",
    "status": "open",
    "needs": "compute",
-   "where": "org_frontier/threads/shapley_membership/THREAD.md",
+   "where": "org_frontier/threads/shapley_membership/THREAD.md; org_frontier/studies/shapley_n5_hub/FINDINGS.md (SHAPLEY_HOLDS_N5 on 150 five-node hub forms: Shapley AUC 0.968 vs influence 0.814; Shapley = 0 never in core, 0/205; 8/278 negative-Shapley nodes still in core; coalition-formation account untested)",
    "first_command": "python -m org_frontier.threads.shapley_membership.shapley_membership",
    "path": "OPEN_QUESTIONS.md"
   },

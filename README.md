@@ -314,7 +314,6 @@ Deep single-question dives, each driven by its own results.
 
 Multi-experiment batteries on one theme.
 
-- **[Shapley pivotality at five nodes (O02)](org_frontier/studies/shapley_n5_hub/README.md)** — 150 five-node hub forms: Shapley AUC 0.968 vs single-node influence 0.814; zero Shapley never in core (0/205), 8/278 negative-Shapley nodes in core (`SHAPLEY_HOLDS_N5`)
 - **[Which cut decides the whole φ when the A-copying listener is added?](org_frontier/studies/a_copy_listener_cuts/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/a_copy_listener_cuts/hypotheses.md) and committed (5de3b644, branch `study/nov28-topo-batch17`) before any…
 - **[Where the |W − C| triad loses its full core](org_frontier/studies/absdiff_core_loss/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`
 - **[A finer grid for where the |W − C| triad loses its full core](org_frontier/studies/absdiff_fine_grid/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`
@@ -703,6 +702,7 @@ Multi-experiment batteries on one theme.
 - **[What is the other negative cut when the learner is on?](org_frontier/studies/second_negative_cut/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), r = 0.1, the six published-negative cases from `learner_on_negative_phi` (pairs (2,1), (3,1), (3,2) at state 00001 in "and"…
 - **[Holdout: does a second parity node rescue a strongly connected form?](org_frontier/studies/second_parity_holdout/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9, scored by
 - **[Does the longer chain with a learner hang together?](org_frontier/studies/seven_chain_vs_parts/README.md)** — Hypotheses were committed first at `ad23dc8984b9c845888a2dc611efde1be7e1f3b0` (`study/nov30-seven-chain-vs-parts-hyp`). The run used that text as written
+- **[shapley_n5_hub — does Shapley pivotality still predict membership at five nodes? (O02)](org_frontier/studies/shapley_n5_hub/README.md)** — value predicts major-complex membership at rank-AUC 0.968, above single-node influence at 0.814. The
 - **[Does a five-party majority slide or drop as errors become shared?](org_frontier/studies/shared_block_partial/README.md)** — slides steadily to zero as sharing grows (H1, H2 held). With three shared readings it does not
 - **[Are the lopsided cores under shared errors really ties?](org_frontier/studies/shared_error_core_ties/README.md)** — report at full error sharing are ties between mirror-image parties. `maximal_complex` picks one
 - **[A shared flip across the readers of the learner](org_frontier/studies/shared_flip/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, (2,1), r = 0.1. Hypotheses pushed in
