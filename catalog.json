@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -13115,6 +13115,17 @@
    "path": "org_frontier/studies/predictor_permutation_control",
    "reproduce": [
     "python org_frontier/studies/predictor_permutation_control/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "proxy_replication",
+   "title": "Proxy-audit replication (Dec 13)",
+   "finding": "Pre-registered in [HYPOTHESES.md](org_frontier/studies/proxy_replication/HYPOTHESES.md) (commit 0ef5c9b8, pushed before `audit.py` or `analyze.py` existed)",
+   "path": "org_frontier/studies/proxy_replication",
+   "reproduce": [
+    "python org_frontier/studies/proxy_replication/analyze.py"
    ],
    "runtime": "fast"
   },
