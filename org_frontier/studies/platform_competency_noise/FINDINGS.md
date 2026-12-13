@@ -27,3 +27,4 @@ Interpreting (only P' = A AND P), more than three nodes, and η above 0.4.
 Disclosure: this box's PyPhi was installed without `graphillion` (no Python headers to build it); a stub
 module stands in for it. PyPhi imports it only for relation computations, which this study does not use. The
 η = 0.1 control reproduces the numbers from the earlier run that had the real package, to 1e-6.
+
