@@ -183,7 +183,7 @@ def fmt(st):
 
 def sia_record(net, st, n):
     r = new_big_phi.sia(pyphi.Subsystem(net, st, nodes=tuple(range(n + 1))))
-    return dict(phi=float(r.phi), kind=type(r).__name__, reasons=[str(x) for x in getattr(r, "reasons", None) or []],
+    return dict(phi=float(r.phi), sia_class=type(r).__name__, reasons=[str(x) for x in getattr(r, "reasons", None) or []],
                 partition=str(getattr(r, "partition", "")).replace("\n", " "))
 
 
@@ -286,8 +286,8 @@ def quick():
     r1 = sia_record(net_for(tuple(dd["table"]), dd["n"], 0.45), (0,) * (dd["n"] + 1), dd["n"])
     t2 = table_of((1, 1), 1)
     r2 = sia_record(net_for(t2, 2, 0.45), (0, 0, 0), 2)
-    print(f"dummy table {dd['name']} at eta 0.45: Phi = {r1['phi']:.9f}, {r1['kind']}, reasons {r1['reasons']}", flush=True)
-    print(f"no-dummy 1of2 at eta 0.45: Phi = {r2['phi']:.9f}, {r2['kind']}", flush=True)
+    print(f"dummy table {dd['name']} at eta 0.45: Phi = {r1['phi']:.9f}, {r1["sia_class"]}, reasons {r1['reasons']}", flush=True)
+    print(f"no-dummy 1of2 at eta 0.45: Phi = {r2['phi']:.9f}, {r2["sia_class"]}", flush=True)
     if not (ok1 and ok2 and abs(r1["phi"]) < TOL and abs(r2["phi"] + 0.073026422) < 1e-8 and (len(A), len(B), len(C), len(D)) == (10, 18, 22, 8)):
         raise SystemExit("QUICK CHECK FAILED")
     print("QUICK OK")
@@ -317,7 +317,7 @@ def main():
     print(f"H1 {'SUPPORTED' if h1 else 'REFUTED'}, H2 {'SUPPORTED' if h2 else 'REFUTED'}", flush=True)
     with Pool(min(a.jobs, 2)) as pool:
         r3 = pool.map(t_dummy, [(d, e, st) for d in AB for e in ETAS for st in states(d["n"])], chunksize=4)
-        h3 = all(abs(r["phi"]) < TOL and r["kind"] == "NullSystemIrreducibilityAnalysis" and any("NO_STRONG_CONNECTIVITY" in x for x in r["reasons"]) for r in r3)
+        h3 = all(abs(r["phi"]) < TOL and r["sia_class"] == "NullSystemIrreducibilityAnalysis" and any("NO_STRONG_CONNECTIVITY" in x for x in r["reasons"]) for r in r3)
         print(f"H3: {len(r3)} evaluations, max |Phi| {max(abs(r['phi']) for r in r3):.3g}: {'SUPPORTED' if h3 else 'REFUTED'}", flush=True)
         r7 = pool.map(t_nodummy, [(d, 0.5) for d in C], chunksize=2)
         h7 = all(abs(r["phi"]) < TOL and any("NO_STRONG_CONNECTIVITY" in x for x in r["reasons"]) for r in r7)
