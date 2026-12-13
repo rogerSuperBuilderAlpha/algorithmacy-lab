@@ -64,3 +64,4 @@ Grids A and C have the same off-diagonal values; their diagonal is 2.000, 1.671,
 
 One gate (AND), flip noise only, no mediator output noise. The f(max)(1 − min) fit is post hoc and
 was checked only on these 192 cells.
+
