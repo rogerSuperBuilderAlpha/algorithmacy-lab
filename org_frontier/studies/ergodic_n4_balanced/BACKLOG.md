@@ -8,3 +8,4 @@
    check whether settling differs by split type.
 4. **Self-input family.** Repeat the balanced test when nodes also read themselves (memory), where
    #1448 found the triad behaves differently.
+
