@@ -4,3 +4,4 @@
 2. **Finish seed 131 to its 1,500-form target (needs new scoring, when the box is quiet),** to add a fourth independent seed to the calibration.
 3. **Rebuild the unit rule inside each null partition** as a robustness check of the max-deviation p.
 4. **Low-F4 counterpart:** seed 71 has fewer F6 = 0 forms at F4 ≤ 5.75 (#1499); check it with the same max-deviation calibration.
+
