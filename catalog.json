@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -12740,6 +12740,17 @@
    "path": "org_frontier/studies/outgoing_effect_is_one",
    "reproduce": [
     "python org_frontier/studies/outgoing_effect_is_one/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "output_noise_onset_equation",
+   "title": "output_noise_onset_equation",
+   "finding": "Exact IIT 4.0 whole-system Φ (`new_big_phi.sia`, state 0…0), PyPhi `1.2.1.dev1470+gb78d0e342` (pin `b78d0e342`), 2 workers, every PyPhi",
+   "path": "org_frontier/studies/output_noise_onset_equation",
+   "reproduce": [
+    "python -m org_frontier.studies.output_noise_onset_equation.study --quick"
    ],
    "runtime": "fast"
   },
