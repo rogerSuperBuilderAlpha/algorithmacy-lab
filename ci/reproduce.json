@@ -12160,6 +12160,18 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "ternary-planted-coupling",
+      "cmd": "python org_frontier/studies/ternary_planted_coupling/analyze.py",
+      "expect": [
+        "non-bidirectional in core: 0/437",
+        "zero-influence observations in core: 0/400",
+        "other party in core: 339/400 = 84.8%",
+        "verdict: COUPLING_NECESSARY_TERNARY"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/ternary_planted_coupling/FINDINGS.md"
     }
   ]
 }

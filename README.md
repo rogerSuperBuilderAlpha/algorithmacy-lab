@@ -314,6 +314,7 @@ Deep single-question dives, each driven by its own results.
 
 Multi-experiment batteries on one theme.
 
+- **[Ternary coupling with planted failures (O04)](org_frontier/studies/ternary_planted_coupling/README.md)** — deaf, unread and ignored three-state parties are never in the major complex (0/437 non-bidirectional, 0/400 zero-influence; `COUPLING_NECESSARY_TERNARY`)
 - **[Which cut decides the whole φ when the A-copying listener is added?](org_frontier/studies/a_copy_listener_cuts/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/a_copy_listener_cuts/hypotheses.md) and committed (5de3b644, branch `study/nov28-topo-batch17`) before any…
 - **[Where the |W − C| triad loses its full core](org_frontier/studies/absdiff_core_loss/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`
 - **[A finer grid for where the |W − C| triad loses its full core](org_frontier/studies/absdiff_fine_grid/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`
