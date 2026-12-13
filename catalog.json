@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_node_structure",
+   "title": "Does node-level structure carry the remaining Φ–long-cycle link?",
+   "finding": "[`hypotheses.md`](org_frontier/studies/ergodic_n4_node_structure/hypotheses.md), committed before any code (plus one amendment, below). Numbers come from `results/analyze_output.txt` (`--quick`, a few minutes on a quiet box; no timing printed)",
+   "path": "org_frontier/studies/ergodic_n4_node_structure",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_node_structure/study.py --quick"
    ],
    "runtime": "fast"
   },
