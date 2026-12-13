@@ -1,0 +1,11 @@
+cells 2048, reachable 320, unreachable 1728
+C1 copy/AND/copy max triad phi 2.000000 -> PASS
+H1 profiles 7, profiles with >1 triad phi value 1 -> SUPPORTED
+   profile AM=0.000000 MB=0.000000 AB=0.000000: 208 cells, triad values [0.0, 0.5]
+H2 cells with triad phi > 0 and all pairs 0: 16 -> SUPPORTED
+H3 cells with phi_AB != 0: 0 -> SUPPORTED
+H4 triad phi > 0 cells 24, outside the predicted rules 0 -> SUPPORTED
+H5 triad beats best pair 16/24 = 0.6667 -> SUPPORTED
+D1 triad-positive cells sharing a profile with a triad-zero cell: 16/24
+D2 distinct triad phi values: [0.0, 0.5, 2.0]
+D3 triad-positive cells where a pair beats the triad: 0

@@ -12160,6 +12160,32 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "pair-profile-reduction-recompute",
+      "cmd": "python org_frontier/studies/pair_profile_reduction/study.py --nets 138,106",
+      "expect": [
+        "138 2 2 8 111 2.000000 2.000000 2.000000 0.000000",
+        "106 2 2 6 000 0.500000 0.000000 0.000000 0.000000",
+        "106 2 2 6 111 0.500000 0.000000 0.000000 0.000000"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/pair_profile_reduction/FINDINGS.md"
+    },
+    {
+      "name": "pair-profile-reduction-score",
+      "cmd": "python org_frontier/studies/pair_profile_reduction/score.py",
+      "expect": [
+        "cells 2048, reachable 320, unreachable 1728",
+        "C1 copy/AND/copy max triad phi 2.000000 -> PASS",
+        "H1 profiles 7, profiles with >1 triad phi value 1 -> SUPPORTED",
+        "H2 cells with triad phi > 0 and all pairs 0: 16 -> SUPPORTED",
+        "H3 cells with phi_AB != 0: 0 -> SUPPORTED",
+        "H4 triad phi > 0 cells 24, outside the predicted rules 0 -> SUPPORTED",
+        "H5 triad beats best pair 16/24 = 0.6667 -> SUPPORTED"
+      ],
+      "timeout": 60,
+      "source": "org_frontier/studies/pair_profile_reduction/FINDINGS.md"
     }
   ]
 }
