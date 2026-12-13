@@ -15,3 +15,5 @@ the path W → S → C.** H1, H2, H4 supported; H3, H6 refuted; H5 refuted as pr
 
 Files: [`hypotheses.md`](hypotheses.md), [`run.py`](run.py), [`_core.py`](_core.py),
 [`FINDINGS.md`](FINDINGS.md), [`results/`](results/).
+
+<!-- nudge CI after directory bot commit -->
