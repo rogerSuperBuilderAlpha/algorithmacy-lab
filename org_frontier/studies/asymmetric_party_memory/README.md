@@ -12,3 +12,5 @@ party gives Φ 0); under OR, toggling never breaks the triad.** H1, H2, H5 suppo
 
 Files: [`hypotheses.md`](hypotheses.md), [`run.py`](run.py), [`_core.py`](_core.py),
 [`FINDINGS.md`](FINDINGS.md), [`results/`](results/).
+
+<!-- nudge CI after directory bot commit -->
