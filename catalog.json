@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -13037,6 +13037,17 @@
    "path": "org_frontier/studies/placement_equality",
    "reproduce": [
     "python org_frontier/studies/placement_equality/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "platform_competency_client",
+   "title": "platform competency client",
+   "finding": "Hypotheses: `hypotheses.md` (commit 3852af5c, pushed before `run.py` existed). Output: `results/results.json`",
+   "path": "org_frontier/studies/platform_competency_client",
+   "reproduce": [
+    "python -m org_frontier.studies.platform_competency_client.run"
    ],
    "runtime": "fast"
   },

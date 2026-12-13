@@ -651,6 +651,7 @@ Multi-experiment batteries on one theme.
 - **[Phase-lock under exact Φ (agenda V4 #2)](org_frontier/studies/phase_lock_exact_phi/README.md)** — multifamily panel (AUC **1.000**) where **alternation** cliffs
 - **[Φ-ascent adaptive mediator (agenda #14)](org_frontier/studies/phi_ascent_mediator/README.md)** — Φ does **not** converge to the conjunctive hub. Under fixed party
 - **[Placement equality: party-side vs mediator-side noise on seven quorum rules](org_frontier/studies/placement_equality/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), full group, every reachable state. Hypotheses pushed in
+- **[platform competency client](org_frontier/studies/platform_competency_client)** — Hypotheses: `hypotheses.md` (commit 3852af5c, pushed before `run.py` existed). Output: `results/results.json`
 - **[platform competency triad](org_frontier/studies/platform_competency_triad)** — Hypotheses: `hypotheses.md` (commit 5c32406b, pushed before `run.py` existed). Output: `results/results.json`
 - **[platform_grain](org_frontier/studies/platform_grain/README.md)** — Pre-registered in `hypotheses.md` (commit 93ed54d9 on the study branch, pushed before `run.py` was
 - **[Platform tree](org_frontier/studies/platform_tree/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/platform_tree/hypotheses.md) before computing. All numbers from `run.py --write`
