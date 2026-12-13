@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10847,6 +10847,17 @@
    "path": "org_frontier/studies/formal_informal_cut",
    "reproduce": [
     "python org_frontier/studies/formal_informal_cut/analyze_cut.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "four_party_tie_census",
+   "title": "four_party_tie_census",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`. Hypotheses committed",
+   "path": "org_frontier/studies/four_party_tie_census",
+   "reproduce": [
+    "python -m org_frontier.studies.four_party_tie_census.run --quick"
    ],
    "runtime": "fast"
   },
