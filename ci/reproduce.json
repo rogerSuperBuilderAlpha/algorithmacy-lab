@@ -12160,6 +12160,34 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "slope-law-edge",
+      "cmd": "python -m org_frontier.studies.slope_law_edge.study --quick",
+      "expect": [
+        "  1of2     K = 1; predicted eta* (p, q) at k = 3, 4, 7, 8: 0.499007326210, 0.499900073754, 0.499006952995, 0.499900069953",
+        "  1of3     K = 3; predicted eta* (p, q) at k = 3, 4, 7, 8: 0.497049137242, 0.499700499682, 0.497044288673, 0.499700449277",
+        "  1of4     K = 7; predicted eta* (p, q) at k = 3, 4, 7, 8: 0.493246826135, 0.499302567437, 0.493222170931, 0.499302300807",
+        "  2of4     K = 1; predicted eta* (p, q) at k = 3, 4, 7, 8: 0.499013226199, 0.499900133785, 0.499012845239, 0.499900129844",
+        "  w211q2   K = 0.6; predicted eta* (p, q) at k = 3, 4, 7, 8: 0.499405570581, 0.499940056141, 0.499405497562, 0.499940055393",
+        "  w2111q2  K = 1.6; predicted eta* (p, q) at k = 3, 4, 7, 8: 0.498423150708, 0.499840234565, 0.498421980300, 0.499840222425",
+        "decimal roots equal hypotheses.md for all 54 cells: PASS; float64 root within 1e-12 of decimal root in all cells (largest difference 6.5e-13): PASS; windows below 1/2 and prediction at least 2% of a grid step from every grid point at depths 12-15 (smallest fraction 0.043): PASS; formula |Phi| at eta* + g/1000 at least 1e-9 in all cells (smallest 2.70e-09): PASS",
+        "  quick 1of2     p=0.1     q=0.4999 predicted 0.499900073754  bracket (0.499900034329, 0.499900130117]  INSIDE  widen 0  R measured 0.999178 predicted 0.999262  Phi(lo) +2.886e-05  Phi(hi) -2.883e-05  formula Phi(hi) -2.883e-05  state 000->100",
+        "  quick 1of4     p=0.4999  q=0.499  predicted 0.493222170931  bracket (0.493219257855, 0.493224118437]  INSIDE  widen 0  R measured 6.778312 predicted 6.777829  Phi(lo) +6.290e-08  Phi(hi) -6.285e-08  formula Phi(hi) -6.285e-08  state 00000->10000",
+        "  quick 1of2     p=0.4999  q=0.4999 predicted 0.499900069953  bracket (0.499899993657, 0.499900077384]  INSIDE  widen 0  R measured 0.999645 predicted 0.999300  Phi(lo) +7.218e-09  Phi(hi) -7.211e-09  formula Phi(hi) -7.211e-09  state 000->100",
+        "  quick w211q2   p=0.1     q=0.499  predicted 0.499405570581  bracket (0.499405425616, 0.499405728464]  INSIDE  widen 0  R measured 0.594423 predicted 0.594429  Phi(lo) +2.158e-05  Phi(hi) -1.078e-04  formula Phi(hi) -1.078e-04  state 0000->1000",
+        "  quick edge 1of2     p-edge (p=0.5, q=0.2): cuts 22, in Z 4, connections in cm 2; census at eta=0.3: max |phi| over Z 0.0e+00 (cause 0.0e+00, effect 0.0e+00), 18 cuts outside Z with smallest phi 1.595e-01",
+        "    eta=0.1   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]], in Z True",
+        "    eta=0.3   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]], in Z True",
+        "    eta=0.45  short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]], in Z True",
+        "  quick edge 1of2     q-edge (p=0.1, q=0.5): cuts 22, in Z 4, connections in cm 2; census at eta=0.3: max |phi| over Z 0.0e+00 (cause 0.0e+00, effect 0.0e+00), 18 cuts outside Z with smallest phi 4.584e-02",
+        "    eta=0.1   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]], in Z True",
+        "    eta=0.3   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]], in Z True",
+        "    eta=0.45  short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]], in Z True",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/slope_law_edge/FINDINGS.md"
     }
   ]
 }
