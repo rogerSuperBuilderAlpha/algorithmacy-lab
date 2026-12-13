@@ -416,8 +416,9 @@ def main():
             by[(nm, e)] = fr
             p1a += fr
     pairs, worst = check_duality({k: v for k, v in by.items() if not k[0].startswith("1b:")}, uniq)
-    c5 = pairs >= 6 and worst < TOL
-    print(f"C5 duality: {pairs} directly computed dual pairs, max |diff| = {worst:.2e} {'PASS' if c5 else 'FAIL'}")
+    want = sum(1 for nm, n, t in direct if any(d[0] != nm and d[2] == dual_table(t, n) and d[1] == n for d in direct)) // 2
+    c5 = pairs == want and pairs > 0 and worst < TOL
+    print(f"C5 duality: {pairs}/{want} directly computed dual pairs, max |diff| = {worst:.2e} {'PASS' if c5 else 'FAIL'}")
     if not c5:
         raise SystemExit("CONTROL FAILED")
     p1b = [r for r in rows if r["part"] == "1b"]
