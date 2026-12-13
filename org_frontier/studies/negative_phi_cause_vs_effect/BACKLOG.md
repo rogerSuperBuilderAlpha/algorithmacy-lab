@@ -6,3 +6,4 @@
 - Why do one-flip unreachable states split into negative and exactly zero? Check whether the split follows the hub's table.
 - Six-node hubs and five-node triadic forms, to push the law past 5 nodes.
 - Explain why only unanimous hubs (1-of-n, n-of-n) integrate under output noise while every split-quorum hub stays at 0.
+
