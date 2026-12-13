@@ -5,3 +5,4 @@
    replacement and test it on the same rules.
 3. **Unaligned windows everywhere.** Re-check #1476's brackets with a window that is not centred on the prediction.
 4. **Five-voter rules** with p > 0 (about 2 s per call on a busy box).
+
