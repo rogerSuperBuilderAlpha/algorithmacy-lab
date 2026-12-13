@@ -605,6 +605,7 @@ Multi-experiment batteries on one theme.
 - **[Omit cycle-type morph at n=7 (V3 #8)](org_frontier/studies/omit_cycle_morph_n7/README.md)** — does **not** morph again. The n=5→n=6 singleton→band shift (V2 #42
 - **[Omit/derangement lift at n=6](org_frontier/studies/omit_lift_n6/README.md)** — fixed_k=4, **derangements split** into Φ=12 (cycle types 6, 4+2, 2+2+2) and
 - **[Omit-motif census: Φ=5 vs Φ=6 at n=5](org_frontier/studies/omit_motif_phi5/README.md)** — recip=0. Same-indeg siblings with other cycle structures all give **Φ=6**. Motif
+- **[onset_derivation](org_frontier/studies/onset_derivation/README.md)** — Exact IIT 4.0, PyPhi pin `b78d0e342` (`1.2.1.dev1470+gb78d0e342`, built with a **stub `graphillion`** module),
 - **[opacity_hidden_state](org_frontier/studies/opacity_hidden_state/README.md)** — The full system holds more Φ than the visible triad in **212/240** opaque forms in both families
 - **[or2_switch_test: does the straight line in 1/x predict the two-voter switch?](org_frontier/studies/or2_switch_test/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR_n groups (S plus n parties, any one yes is enough), reading noise x, no flip noise
 - **[or6_bisect: the OR6 switch to better than 10⁻⁶](org_frontier/studies/or6_bisect/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), OR6 = S plus six parties, any one yes is enough, reading noise x (`noisy_tpm((1,)*6, 1, x, 0)`)
