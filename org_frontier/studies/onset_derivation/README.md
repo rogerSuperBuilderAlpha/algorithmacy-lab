@@ -12,3 +12,4 @@ unconstrained repertoire. Reproduces #1476's η* for all 13 rules.
 
 Run from the repo root: `python -m org_frontier.studies.onset_derivation.study --quick` (CI, about 2 s) or
 `--jobs 2 --write` (full, 6 s).
+
