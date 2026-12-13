@@ -7,3 +7,4 @@
    forms to narrow to ±0.05; at ~12 draws per dyadic form this is ~1.2 hours of scoring at --jobs 2.
 3. **Why count beats entropy.** Inspect forms with many attractors but one dominant basin.
 4. **Self-input family.** Repeat the balanced and pooled tests when nodes also read themselves.
+
