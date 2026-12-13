@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -11727,6 +11727,17 @@
    "path": "org_frontier/studies/listeners_own_rule",
    "reproduce": [
     "python org_frontier/studies/listeners_own_rule/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "listening_vs_speaking_noise",
+   "title": "listening_vs_speaking_noise",
+   "finding": "Hypotheses: [`hypotheses.md`](org_frontier/studies/listening_vs_speaking_noise/hypotheses.md), pushed in commit d5a379b3 before `run.py` existed. Every",
+   "path": "org_frontier/studies/listening_vs_speaking_noise",
+   "reproduce": [
+    "python -m org_frontier.studies.listening_vs_speaking_noise.run"
    ],
    "runtime": "fast"
   },
