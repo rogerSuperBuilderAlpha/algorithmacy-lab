@@ -6,3 +6,4 @@
    P1 = p1(η)(1 − p) + (1 − p1(η))p?
 3. **Why the other five tables sit at exactly 0** under output noise (a free cut, as in `threshold_below_m`?), and whether that holds for 5 voters.
 4. Other states than 0…0, and cause-side negatives there.
+
