@@ -12160,6 +12160,38 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-n4-seed3",
+      "cmd": "python org_frontier/studies/ergodic_n4_seed3/study.py --quick",
+      "expect": [
+        "gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS",
+        "quick recompute: 3/3 rows match (seeds 23, 37, 53)",
+        "controls (seed 23, seed 37, pooled 800 match #1432/#1442): PASS",
+        "pooled1200 duplicates dropped=0",
+        "seed53 forms=400 triadic=369 dyadic=31",
+        "seed53 rho(phi,entropy)=0.1367 p=0.0030",
+        "seed53 rho(phi,count)=0.2167 p=0.0005",
+        "seed53 triadic-only rho(phi,entropy)=0.1259 p=0.0105",
+        "pooled1200 forms=1200 triadic=1099 dyadic=101",
+        "pooled1200 rho(phi,entropy)=0.1593 p=0.0005",
+        "pooled1200 rho(phi,count)=0.2163 p=0.0005",
+        "pooled1200 triadic-only rho(phi,entropy)=0.1235 p=0.0005",
+        "pooled1200 rho(triadic indicator,entropy)=0.1155 vs 0.80*rho(phi,entropy)=0.1274 margin=-0.0119",
+        "pooled1200 bootstrap margin 95% interval=[-0.0687, +0.0384] (2000 resamples)",
+        "H1: REFUTED",
+        "H2: SUPPORTED",
+        "H3: REFUTED",
+        "H4: REFUTED",
+        "H5: SUPPORTED",
+        "H6: REFUTED",
+        "H7: REFUTED",
+        "H8: REFUTED",
+        "H9: REFUTED",
+        "verdict: N4_LINK_PARTIAL / WEAK_LADDER_N4 (MARGIN_UNRESOLVED)"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/ergodic_n4_seed3/FINDINGS.md"
     }
   ]
 }
