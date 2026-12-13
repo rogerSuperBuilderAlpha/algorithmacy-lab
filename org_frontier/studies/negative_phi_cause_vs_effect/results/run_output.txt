@@ -39,8 +39,8 @@ H4: REFUTED
 H5: SUPPORTED
 H6: REFUTED
 H7: SUPPORTED
-total compute 215.7s with --jobs 2
+total compute 475.4s with --jobs 2
 
-real	3m37.224s
-user	7m10.397s
-sys	0m0.895s
+real	7m56.809s
+user	7m11.178s
+sys	0m55.607s

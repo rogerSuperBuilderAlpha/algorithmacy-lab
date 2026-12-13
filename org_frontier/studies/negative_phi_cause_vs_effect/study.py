@@ -458,7 +458,11 @@ def main():
             pyphi=version("pyphi"), noise=NOISE, hypotheses={k: "SUPPORTED" if v else "REFUTED" for k, v in h.items()},
             duality=dict(pairs=pairs, max_diff=worst), dual_filled=[f[0] + " <- " + f[3] for f in fills],
             aliases=[v for v in uniq.values() if len(v) > 1], clamp={"1a": c1a, "2": c2},
-            negatives=[r for r in n1a + n2],
+            negatives_columns=["part", "form", "e", "state", "phi", "cause_phi", "effect_phi", "cause_p_uncut", "cause_p_cut",
+                               "cause_sel", "preds", "flips"],
+            negatives=[[r["part"], r["form"], r["e"], "".join(map(str, r["state"]))]
+                       + [round(r[k], 9) for k in ("phi", "cause_phi", "effect_phi", "cause_p_uncut", "cause_p_cut", "cause_sel")]
+                       + [r["preds"], r["flips"]] for r in n1a + n2],
             all_states_columns=["part", "form", "e", "state", "phi", "cause_phi", "effect_phi", "preds", "flips"],
             all_states=[[r["part"], r["form"], r["e"], "".join(map(str, r["state"])), round(r["phi"], 9),
                          round(r["cause_phi"], 9), round(r["effect_phi"], 9), r["preds"], r["flips"]]
