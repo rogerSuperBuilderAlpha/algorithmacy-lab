@@ -1,0 +1,150 @@
+eta_S=0.00 eta_W=0.00 eta_C=0.00 whole=2.000000 (state 111) core=W+S+C core_phi=2.000000 irr_states=1
+eta_S=0.00 eta_W=0.00 eta_C=0.05 whole=0.879699 (state 111) core=W+S core_phi=2.000000 irr_states=1
+eta_S=0.00 eta_W=0.00 eta_C=0.10 whole=0.763197 (state 111) core=W+S core_phi=2.000000 irr_states=1
+eta_S=0.00 eta_W=0.00 eta_C=0.15 whole=0.650705 (state 111) core=W+S core_phi=2.000000 irr_states=1
+eta_S=0.00 eta_W=0.00 eta_C=0.20 whole=0.542458 (state 111) core=W+S core_phi=2.000000 irr_states=1
+eta_S=0.00 eta_W=0.00 eta_C=0.30 whole=0.339799 (state 111) core=W+S core_phi=2.000000 irr_states=1
+eta_S=0.00 eta_W=0.00 eta_C=0.40 whole=0.157821 (state 111) core=W+S core_phi=2.000000 irr_states=1
+eta_S=0.00 eta_W=0.00 eta_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=2.000000 irr_states=0
+eta_S=0.00 eta_W=0.05 eta_C=0.00 whole=0.879699 (state 111) core=S+C core_phi=2.000000 irr_states=1
+eta_S=0.00 eta_W=0.05 eta_C=0.05 whole=1.671429 (state 111) core=W+S+C core_phi=1.671429 irr_states=1
+eta_S=0.00 eta_W=0.05 eta_C=0.10 whole=0.725037 (state 111) core=W+S core_phi=0.879699 irr_states=1
+eta_S=0.00 eta_W=0.05 eta_C=0.15 whole=0.618169 (state 111) core=W+S core_phi=0.879699 irr_states=1
+eta_S=0.00 eta_W=0.05 eta_C=0.20 whole=0.515335 (state 111) core=W+S core_phi=0.879699 irr_states=1
+eta_S=0.00 eta_W=0.05 eta_C=0.30 whole=0.322809 (state 111) core=W+S core_phi=0.879699 irr_states=1
+eta_S=0.00 eta_W=0.05 eta_C=0.40 whole=0.149930 (state 111) core=W+S core_phi=0.879699 irr_states=1
+eta_S=0.00 eta_W=0.05 eta_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.879699 irr_states=0
+eta_S=0.00 eta_W=0.10 eta_C=0.00 whole=0.763197 (state 111) core=S+C core_phi=2.000000 irr_states=1
+eta_S=0.00 eta_W=0.10 eta_C=0.05 whole=0.725037 (state 111) core=S+C core_phi=0.879699 irr_states=1
+eta_S=0.00 eta_W=0.10 eta_C=0.10 whole=1.373755 (state 111) core=W+S+C core_phi=1.373755 irr_states=1
+eta_S=0.00 eta_W=0.10 eta_C=0.15 whole=0.585634 (state 111) core=W+S core_phi=0.763197 irr_states=1
+eta_S=0.00 eta_W=0.10 eta_C=0.20 whole=0.488212 (state 111) core=W+S core_phi=0.763197 irr_states=1
+eta_S=0.00 eta_W=0.10 eta_C=0.30 whole=0.305819 (state 111) core=W+S core_phi=0.763197 irr_states=1
+eta_S=0.00 eta_W=0.10 eta_C=0.40 whole=0.142039 (state 111) core=W+S core_phi=0.763197 irr_states=1
+eta_S=0.00 eta_W=0.10 eta_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.763197 irr_states=0
+eta_S=0.00 eta_W=0.15 eta_C=0.00 whole=0.650705 (state 111) core=S+C core_phi=2.000000 irr_states=1
+eta_S=0.00 eta_W=0.15 eta_C=0.05 whole=0.618169 (state 111) core=S+C core_phi=0.879699 irr_states=1
+eta_S=0.00 eta_W=0.15 eta_C=0.10 whole=0.585634 (state 111) core=S+C core_phi=0.763197 irr_states=1
+eta_S=0.00 eta_W=0.15 eta_C=0.15 whole=1.106198 (state 111) core=W+S+C core_phi=1.106198 irr_states=1
+eta_S=0.00 eta_W=0.15 eta_C=0.20 whole=0.461089 (state 111) core=W+S core_phi=0.650705 irr_states=1
+eta_S=0.00 eta_W=0.15 eta_C=0.30 whole=0.288829 (state 111) core=W+S core_phi=0.650705 irr_states=1
+eta_S=0.00 eta_W=0.15 eta_C=0.40 whole=0.134148 (state 111) core=W+S core_phi=0.650705 irr_states=1
+eta_S=0.00 eta_W=0.15 eta_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.650705 irr_states=0
+eta_S=0.00 eta_W=0.20 eta_C=0.00 whole=0.542458 (state 111) core=S+C core_phi=2.000000 irr_states=1
+eta_S=0.00 eta_W=0.20 eta_C=0.05 whole=0.515335 (state 111) core=S+C core_phi=0.879699 irr_states=1
+eta_S=0.00 eta_W=0.20 eta_C=0.10 whole=0.488212 (state 111) core=S+C core_phi=0.763197 irr_states=1
+eta_S=0.00 eta_W=0.20 eta_C=0.15 whole=0.461089 (state 111) core=S+C core_phi=0.650705 irr_states=1
+eta_S=0.00 eta_W=0.20 eta_C=0.20 whole=0.867932 (state 111) core=W+S+C core_phi=0.867932 irr_states=1
+eta_S=0.00 eta_W=0.20 eta_C=0.30 whole=0.271839 (state 111) core=W+S core_phi=0.542458 irr_states=1
+eta_S=0.00 eta_W=0.20 eta_C=0.40 whole=0.126257 (state 111) core=W+S core_phi=0.542458 irr_states=1
+eta_S=0.00 eta_W=0.20 eta_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.542458 irr_states=0
+eta_S=0.00 eta_W=0.30 eta_C=0.00 whole=0.339799 (state 111) core=S+C core_phi=2.000000 irr_states=1
+eta_S=0.00 eta_W=0.30 eta_C=0.05 whole=0.322809 (state 111) core=S+C core_phi=0.879699 irr_states=1
+eta_S=0.00 eta_W=0.30 eta_C=0.10 whole=0.305819 (state 111) core=S+C core_phi=0.763197 irr_states=1
+eta_S=0.00 eta_W=0.30 eta_C=0.15 whole=0.288829 (state 111) core=S+C core_phi=0.650705 irr_states=1
+eta_S=0.00 eta_W=0.30 eta_C=0.20 whole=0.271839 (state 111) core=S+C core_phi=0.542458 irr_states=1
+eta_S=0.00 eta_W=0.30 eta_C=0.30 whole=0.475718 (state 111) core=W+S+C core_phi=0.475718 irr_states=1
+eta_S=0.00 eta_W=0.30 eta_C=0.40 whole=0.110474 (state 111) core=W+S core_phi=0.339799 irr_states=1
+eta_S=0.00 eta_W=0.30 eta_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.339799 irr_states=0
+eta_S=0.00 eta_W=0.40 eta_C=0.00 whole=0.157821 (state 111) core=S+C core_phi=2.000000 irr_states=1
+eta_S=0.00 eta_W=0.40 eta_C=0.05 whole=0.149930 (state 111) core=S+C core_phi=0.879699 irr_states=1
+eta_S=0.00 eta_W=0.40 eta_C=0.10 whole=0.142039 (state 111) core=S+C core_phi=0.763197 irr_states=1
+eta_S=0.00 eta_W=0.40 eta_C=0.15 whole=0.134148 (state 111) core=S+C core_phi=0.650705 irr_states=1
+eta_S=0.00 eta_W=0.40 eta_C=0.20 whole=0.126257 (state 111) core=S+C core_phi=0.542458 irr_states=1
+eta_S=0.00 eta_W=0.40 eta_C=0.30 whole=0.110474 (state 111) core=S+C core_phi=0.339799 irr_states=1
+eta_S=0.00 eta_W=0.40 eta_C=0.40 whole=0.189385 (state 111) core=S+C core_phi=0.189385 irr_states=1
+eta_S=0.00 eta_W=0.40 eta_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.189385 irr_states=0
+eta_S=0.00 eta_W=0.50 eta_C=0.00 whole=0.000000 (state 000) core=S+C core_phi=2.000000 irr_states=0
+eta_S=0.00 eta_W=0.50 eta_C=0.05 whole=0.000000 (state 000) core=S+C core_phi=0.879699 irr_states=0
+eta_S=0.00 eta_W=0.50 eta_C=0.10 whole=0.000000 (state 000) core=S+C core_phi=0.763197 irr_states=0
+eta_S=0.00 eta_W=0.50 eta_C=0.15 whole=0.000000 (state 000) core=S+C core_phi=0.650705 irr_states=0
+eta_S=0.00 eta_W=0.50 eta_C=0.20 whole=0.000000 (state 000) core=S+C core_phi=0.542458 irr_states=0
+eta_S=0.00 eta_W=0.50 eta_C=0.30 whole=0.000000 (state 000) core=S+C core_phi=0.339799 irr_states=0
+eta_S=0.00 eta_W=0.50 eta_C=0.40 whole=0.000000 (state 000) core=S+C core_phi=0.189385 irr_states=0
+eta_S=0.00 eta_W=0.50 eta_C=0.50 whole=0.000000 (state 000) core=- core_phi=0.000000 irr_states=0
+eta_S=0.10 eta_W=0.00 eta_C=0.00 whole=1.188722 (state 111) core=W+S+C core_phi=1.188722 irr_states=1
+eta_S=0.10 eta_W=0.00 eta_C=0.05 whole=1.188722 (state 111) core=W+S+C core_phi=1.188722 irr_states=1
+eta_S=0.10 eta_W=0.00 eta_C=0.10 whole=1.188722 (state 111) core=W+S+C core_phi=1.188722 irr_states=1
+eta_S=0.10 eta_W=0.00 eta_C=0.15 whole=0.574151 (state 111) core=W+S core_phi=0.728147 irr_states=1
+eta_S=0.10 eta_W=0.00 eta_C=0.20 whole=0.488212 (state 111) core=W+S core_phi=0.728147 irr_states=1
+eta_S=0.10 eta_W=0.00 eta_C=0.30 whole=0.305819 (state 111) core=W+S core_phi=0.728147 irr_states=1
+eta_S=0.10 eta_W=0.00 eta_C=0.40 whole=0.142039 (state 111) core=W+S core_phi=0.728147 irr_states=1
+eta_S=0.10 eta_W=0.00 eta_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.728147 irr_states=0
+eta_S=0.10 eta_W=0.05 eta_C=0.00 whole=1.188722 (state 111) core=W+S+C core_phi=1.188722 irr_states=1
+eta_S=0.10 eta_W=0.05 eta_C=0.05 whole=1.185438 (state 111) core=W+S+C core_phi=1.185438 irr_states=1
+eta_S=0.10 eta_W=0.05 eta_C=0.10 whole=1.181811 (state 111) core=W+S+C core_phi=1.181811 irr_states=1
+eta_S=0.10 eta_W=0.05 eta_C=0.15 whole=0.556352 (state 111) core=W+S core_phi=0.691739 irr_states=1
+eta_S=0.10 eta_W=0.05 eta_C=0.20 whole=0.463801 (state 111) core=W+S core_phi=0.691739 irr_states=1
+eta_S=0.10 eta_W=0.05 eta_C=0.30 whole=0.290528 (state 111) core=W+S core_phi=0.691739 irr_states=1
+eta_S=0.10 eta_W=0.05 eta_C=0.40 whole=0.134937 (state 111) core=W+S core_phi=0.691739 irr_states=1
+eta_S=0.10 eta_W=0.05 eta_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.691739 irr_states=0
+eta_S=0.10 eta_W=0.10 eta_C=0.00 whole=1.188722 (state 111) core=W+S+C core_phi=1.188722 irr_states=1
+eta_S=0.10 eta_W=0.10 eta_C=0.05 whole=1.181811 (state 111) core=W+S+C core_phi=1.181811 irr_states=1
+eta_S=0.10 eta_W=0.10 eta_C=0.10 whole=1.155438 (state 111) core=W+S+C core_phi=1.155438 irr_states=1
+eta_S=0.10 eta_W=0.10 eta_C=0.15 whole=0.527071 (state 111) core=W+S core_phi=0.655332 irr_states=1
+eta_S=0.10 eta_W=0.10 eta_C=0.20 whole=0.439391 (state 111) core=W+S core_phi=0.655332 irr_states=1
+eta_S=0.10 eta_W=0.10 eta_C=0.30 whole=0.275237 (state 111) core=W+S core_phi=0.655332 irr_states=1
+eta_S=0.10 eta_W=0.10 eta_C=0.40 whole=0.127835 (state 111) core=W+S core_phi=0.655332 irr_states=1
+eta_S=0.10 eta_W=0.10 eta_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.655332 irr_states=0
+eta_S=0.10 eta_W=0.15 eta_C=0.00 whole=0.574151 (state 111) core=S+C core_phi=0.728147 irr_states=1
+eta_S=0.10 eta_W=0.15 eta_C=0.05 whole=0.556352 (state 111) core=S+C core_phi=0.691739 irr_states=1
+eta_S=0.10 eta_W=0.15 eta_C=0.10 whole=0.527071 (state 111) core=S+C core_phi=0.655332 irr_states=1
+eta_S=0.10 eta_W=0.15 eta_C=0.15 whole=0.995578 (state 111) core=W+S+C core_phi=0.995578 irr_states=1
+eta_S=0.10 eta_W=0.15 eta_C=0.20 whole=0.414980 (state 111) core=W+S core_phi=0.575623 irr_states=1
+eta_S=0.10 eta_W=0.15 eta_C=0.30 whole=0.259946 (state 111) core=W+S core_phi=0.575623 irr_states=1
+eta_S=0.10 eta_W=0.15 eta_C=0.40 whole=0.120733 (state 111) core=W+S core_phi=0.575623 irr_states=1
+eta_S=0.10 eta_W=0.15 eta_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.575623 irr_states=0
+eta_S=0.10 eta_W=0.20 eta_C=0.00 whole=0.488212 (state 111) core=S+C core_phi=0.728147 irr_states=1
+eta_S=0.10 eta_W=0.20 eta_C=0.05 whole=0.463801 (state 111) core=S+C core_phi=0.691739 irr_states=1
+eta_S=0.10 eta_W=0.20 eta_C=0.10 whole=0.439391 (state 111) core=S+C core_phi=0.655332 irr_states=1
+eta_S=0.10 eta_W=0.20 eta_C=0.15 whole=0.414980 (state 111) core=S+C core_phi=0.575623 irr_states=1
+eta_S=0.10 eta_W=0.20 eta_C=0.20 whole=0.781139 (state 111) core=W+S+C core_phi=0.781139 irr_states=1
+eta_S=0.10 eta_W=0.20 eta_C=0.30 whole=0.244655 (state 111) core=W+S core_phi=0.479866 irr_states=1
+eta_S=0.10 eta_W=0.20 eta_C=0.40 whole=0.113631 (state 111) core=W+S core_phi=0.479866 irr_states=1
+eta_S=0.10 eta_W=0.20 eta_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.479866 irr_states=0
+eta_S=0.10 eta_W=0.30 eta_C=0.00 whole=0.305819 (state 111) core=S+C core_phi=0.728147 irr_states=1
+eta_S=0.10 eta_W=0.30 eta_C=0.05 whole=0.290528 (state 111) core=S+C core_phi=0.691739 irr_states=1
+eta_S=0.10 eta_W=0.30 eta_C=0.10 whole=0.275237 (state 111) core=S+C core_phi=0.655332 irr_states=1
+eta_S=0.10 eta_W=0.30 eta_C=0.15 whole=0.259946 (state 111) core=S+C core_phi=0.575623 irr_states=1
+eta_S=0.10 eta_W=0.30 eta_C=0.20 whole=0.244655 (state 111) core=S+C core_phi=0.479866 irr_states=1
+eta_S=0.10 eta_W=0.30 eta_C=0.30 whole=0.428146 (state 111) core=W+S+C core_phi=0.428146 irr_states=1
+eta_S=0.10 eta_W=0.30 eta_C=0.40 whole=0.099427 (state 111) core=W+S core_phi=0.300591 irr_states=1
+eta_S=0.10 eta_W=0.30 eta_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.300591 irr_states=0
+eta_S=0.10 eta_W=0.40 eta_C=0.00 whole=0.142039 (state 111) core=S+C core_phi=0.728147 irr_states=1
+eta_S=0.10 eta_W=0.40 eta_C=0.05 whole=0.134937 (state 111) core=S+C core_phi=0.691739 irr_states=1
+eta_S=0.10 eta_W=0.40 eta_C=0.10 whole=0.127835 (state 111) core=S+C core_phi=0.655332 irr_states=1
+eta_S=0.10 eta_W=0.40 eta_C=0.15 whole=0.120733 (state 111) core=S+C core_phi=0.575623 irr_states=1
+eta_S=0.10 eta_W=0.40 eta_C=0.20 whole=0.113631 (state 111) core=S+C core_phi=0.479866 irr_states=1
+eta_S=0.10 eta_W=0.40 eta_C=0.30 whole=0.099427 (state 111) core=S+C core_phi=0.300591 irr_states=1
+eta_S=0.10 eta_W=0.40 eta_C=0.40 whole=0.170446 (state 111) core=W+S+C core_phi=0.170446 irr_states=1
+eta_S=0.10 eta_W=0.40 eta_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.139611 irr_states=0
+eta_S=0.10 eta_W=0.50 eta_C=0.00 whole=0.000000 (state 000) core=S+C core_phi=0.728147 irr_states=0
+eta_S=0.10 eta_W=0.50 eta_C=0.05 whole=0.000000 (state 000) core=S+C core_phi=0.691739 irr_states=0
+eta_S=0.10 eta_W=0.50 eta_C=0.10 whole=0.000000 (state 000) core=S+C core_phi=0.655332 irr_states=0
+eta_S=0.10 eta_W=0.50 eta_C=0.15 whole=0.000000 (state 000) core=S+C core_phi=0.575623 irr_states=0
+eta_S=0.10 eta_W=0.50 eta_C=0.20 whole=0.000000 (state 000) core=S+C core_phi=0.479866 irr_states=0
+eta_S=0.10 eta_W=0.50 eta_C=0.30 whole=0.000000 (state 000) core=S+C core_phi=0.300591 irr_states=0
+eta_S=0.10 eta_W=0.50 eta_C=0.40 whole=0.000000 (state 000) core=S+C core_phi=0.139611 irr_states=0
+eta_S=0.10 eta_W=0.50 eta_C=0.50 whole=0.000000 (state 000) core=- core_phi=0.000000 irr_states=0
+C1 noiseless anchor (whole 2.0, core W+S+C): PASS
+line eta_W+eta_C=0.2: (0.0,0.2)=0.542458, (0.05,0.15)=0.618169, (0.1,0.1)=1.373755, (0.15,0.05)=0.618169, (0.2,0.0)=0.542458
+line eta_W+eta_C=0.4: (0.0,0.4)=0.157821, (0.1,0.3)=0.305819, (0.2,0.2)=0.867932, (0.3,0.1)=0.305819, (0.4,0.0)=0.157821
+H4 rises (fixed, from, to, phi_from, phi_to): 12
+    (0.05, 0.0, 0.05, 0.8796994476284121, 1.6714289504939832)
+    (0.1, 0.05, 0.1, 0.7250373551044824, 1.3737549886190192)
+    (0.15, 0.1, 0.15, 0.5856340809676774, 1.1061977084945016)
+    (0.2, 0.15, 0.2, 0.46108889547659365, 0.8679320385441766)
+    (0.3, 0.2, 0.3, 0.27183902321533515, 0.47571829062683674)
+    (0.4, 0.3, 0.4, 0.11047445045019338, 0.1893847722003315)
+    (0.05, 0.0, 0.05, 0.8796994476284121, 1.6714289504939832)
+    (0.1, 0.05, 0.1, 0.7250373551044824, 1.3737549886190192)
+    (0.15, 0.1, 0.15, 0.5856340809676774, 1.1061977084945016)
+    (0.2, 0.15, 0.2, 0.46108889547659365, 0.8679320385441766)
+    (0.3, 0.2, 0.3, 0.27183902321533515, 0.47571829062683674)
+    (0.4, 0.3, 0.4, 0.11047445045019338, 0.1893847722003315)
+every rise ends on eta_W = eta_C: True
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: REFUTED
+H5: SUPPORTED
