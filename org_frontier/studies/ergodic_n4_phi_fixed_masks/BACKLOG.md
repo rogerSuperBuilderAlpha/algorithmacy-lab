@@ -7,3 +7,4 @@
 3. **Do the same for the other targets.** F4-alone against joint cells for attractor count, cycles and mean cycle
    length (#1467's results used joint cells).
 4. **Thin cells and state-dependent signed loops / self-input family** (new scoring or new features), as before.
+
