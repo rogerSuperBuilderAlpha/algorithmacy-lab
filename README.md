@@ -314,7 +314,6 @@ Deep single-question dives, each driven by its own results.
 
 Multi-experiment batteries on one theme.
 
-- **[Ternary coupling with planted failures (O04)](org_frontier/studies/ternary_planted_coupling/README.md)** — deaf, unread and ignored three-state parties are never in the major complex (0/437 non-bidirectional, 0/400 zero-influence; `COUPLING_NECESSARY_TERNARY`)
 - **[Which cut decides the whole φ when the A-copying listener is added?](org_frontier/studies/a_copy_listener_cuts/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/a_copy_listener_cuts/hypotheses.md) and committed (5de3b644, branch `study/nov28-topo-batch17`) before any…
 - **[Where the |W − C| triad loses its full core](org_frontier/studies/absdiff_core_loss/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`
 - **[A finer grid for where the |W − C| triad loses its full core](org_frontier/studies/absdiff_fine_grid/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`
@@ -751,6 +750,7 @@ Multi-experiment batteries on one theme.
 - **[Ternary majority under noise: a three-valued majority vote vs the yes/no one](org_frontier/studies/ternary_majority_noise/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`
 - **[Ordinal noise: three-valued readings that slip only to the neighbouring value](org_frontier/studies/ternary_ordinal_noise/README.md)** — Exact IIT 4.0 Φ on the multivalued overlay `third_party/pyphi_iit4_mv` (stock pin `b78d0e342`
 - **[Ternary pivotality (#1)](org_frontier/studies/ternary_pivotality/README.md)** — control holds. Stock pin still rejects ternary SBS. Vendored overlay
+- **[ternary_planted_coupling — does the coupling condition hold for three-state parties? (O04)](org_frontier/studies/ternary_planted_coupling/README.md)** — read is never in the major complex. This fills the gap left by PR #1433, whose random panels had 0 such
 - **[Thompson verdict bridge (agenda #43)](org_frontier/studies/thompson_verdict_bridge/README.md)** — dyadic/triadic verdict loosely, not as a clean map. Canonical
 - **[Three-group rule, and the containment reading, on one-sided four-party rules](org_frontier/studies/three_group_four_party/README.md)** — New PyPhi runs: 128 one-sided four-party rules, drawn with seed 0 by the same procedure as `four_party_ties.sample`
 - **[Three-group rule on a fresh sample of one-sided four-party overlaps](org_frontier/studies/three_group_four_party_seed1/README.md)** — New PyPhi runs: 128 one-sided four-party rules, drawn with seed 1 by the same procedure as `four_party_ties.sample` and `three_group_four_party`
