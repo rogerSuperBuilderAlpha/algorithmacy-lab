@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -14733,6 +14733,17 @@
    "path": "org_frontier/studies/weakest_boolean_render",
    "reproduce": [
     "python org_frontier/studies/weakest_boolean_render/analyze_weakest_render.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "weight_tie_swap_closed_form",
+   "title": "weight_tie_swap_closed_form",
+   "finding": "Exact IIT 4.0 Φ, PyPhi pin `b78d0e342` (`1.2.1.dev1470+gb78d0e342`, built with a **stub `graphillion`**",
+   "path": "org_frontier/studies/weight_tie_swap_closed_form",
+   "reproduce": [
+    "python -m org_frontier.studies.weight_tie_swap_closed_form.study --quick"
    ],
    "runtime": "fast"
   },
