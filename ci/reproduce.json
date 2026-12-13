@@ -12160,6 +12160,18 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "input-noise-negative-onset",
+      "cmd": "python org_frontier/studies/input_noise_negative_onset/study.py --quick",
+      "expect": [
+        "C1 OR3 0000 e=0.35 0.311846 e=0.36 -0.181471; ANY4 00000 e=0.33 -0.184887 PASS",
+        "C2 OR3 e=0.30 {S,P1} 0000 phi=-0.131783 cause=0.339799 effect=-0.131783 side=effect PASS",
+        "design: 18 unique hub tables x 21 rates (0.3..0.5)",
+        "[quick 2-party hubs e=0.30/0.40/0.50] states=24 negative=0 sides={} max|phi| at 0.50=0.00e+00"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/input_noise_negative_onset/FINDINGS.md"
     }
   ]
 }
