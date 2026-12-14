@@ -12160,6 +12160,33 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "branch_b_condition",
+      "cmd": "python -m org_frontier.studies.branch_b_condition.study --quick",
+      "expect": [
+        "C1 the TPM builder equals input_tpm at eps = 0 and the voter columns are eps_j or 1 - eps_j by the hub bit, the hub column the derived P(x; eta) (2 rules): PASS",
+        "C2 derived ordered partition list equals PyPhi's as a sequence (N = 3, 4, 5): PASS",
+        "C3 (replay, not in the tally) roots of A - K equal #1518's crossing e* at 16 families",
+        "H1a effect state and ii_e, cause state (reliability-weighted majority) and ii_c equal the formulas, p(s | c) > 0 and Subsystem accepted with no patch, at 184 of 184 cheap points: True",
+        "H2a (derived) kappa = beta*/pi_y is the same for all fresh vectors within each of 80 (rule, hub value, voters, eta, a) groups: True (0 mismatches)",
+        "H3a derived list (no PyPhi): the sign of A - K gives the winner, Phi and tie set of the minimum at 460 of 460 (state, vector, eta, c0) combinations: True; A wins 460, B wins 0, tie 0",
+        "H4 bounds: eps_D above the sufficient bound at 0 combinations, B wins at 0 of them; B wins with eps_D above the necessary bound at 0 of 0; combinations between the bounds: 0: True",
+        "family roots found (formulas only): 8 (8 e-families, 0 s-families)",
+        "cut points: 132 (92 on fresh vectors, 40 family points), every partition evaluated by PyPhi: 13144 partitions",
+        "H1b PyPhi's cause phi and effect phi equal the derived phi_c and phi_e for every partition, at 132 of 132 cut points",
+        "H2b PyPhi's phi of out(M*) divided by V0 pi_y is the same across the vectors of 16 groups",
+        "H3b PyPhi's true weakest-cut set and Phi follow the sign of A - K at 132 of 132 cut points: True; sign gives A 108, B 16, tie 8",
+        "H3 (main): derived 460 of 460, PyPhi 132 of 132: True",
+        "H5 the boundary: PyPhi's weakest cut switches branch at the roots of A - K, with both branches at the root and the predicted jump",
+        "H7 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 132 of 132 points; sia equals the true minimum at 13 of 132 points;",
+        "at 132 of 132 cut points (max abs error",
+        "at 8 roots: True",
+        "tally: H1 S, H2 S, H3 S, H4 S, H5 S, H6 R, H7 S",
+        "QUICK PASS"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/branch_b_condition/FINDINGS.md"
     }
   ]
 }
