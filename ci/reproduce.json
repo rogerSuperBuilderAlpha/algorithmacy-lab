@@ -12160,6 +12160,31 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "five_voter_branches",
+      "cmd": "python -m org_frontier.studies.five_voter_branches.study --quick",
+      "expect": [
+        "C1 the TPM builder equals input_tpm at eps = 0 and the voter and hub columns are the derived ones (1 rules): PASS",
+        "C2 derived ordered partition list equals PyPhi's as a sequence (N = 3, 4, 5, 6; 7896 partitions at N = 6): PASS",
+        "H1a effect state and ii_e, cause state and ii_c equal the formulas, p(s | c) > 0 and Subsystem accepted with no patch, at 60 of 60 cheap points: True",
+        "H2a (derived, N = 6) exactly one cut per non-empty M with no hub-to-voter link and minimum nsev m(6 - m), equal to out(M), at 31 sets M: True",
+        "H2b (derived) kappa = beta*/pi_y is the same for all vectors within each of 40 (rule, hub value, voters, eta, a) groups: True (0 mismatches)",
+        "H3a derived list (no PyPhi): the minimum (Phi and tie set) equals the two-branch rule and the sign of A - K at 560 of 560 (state, vector, eta, c0) combinations: True; A wins 503, B wins 57, tie 0",
+        "H4 bounds: eps_D above the sufficient bound at 10 combinations, B wins at 10 of them; B wins with eps_D above the necessary bound at 57 of 57; between the bounds: 47: True",
+        "cut points on fresh vectors: 2; roots of A - K (formulas only): 1",
+        "cut points: 5 (2 on fresh vectors, 3 root points), every partition evaluated by PyPhi: 39480 partitions",
+        "H1b PyPhi's cause phi and effect phi equal the derived phi_c and phi_e for every partition, at 5 of 5 cut points",
+        "H3b PyPhi's true weakest-cut set and Phi equal the two-branch rule (no mixed cut) at 5 of 5 cut points: True; rule gives A 2, B 2, tie 1",
+        "H3 (main): derived 560 of 560, PyPhi 5 of 5, both branches win at cut points: True",
+        "H5 PyPhi's weakest cut switches branch at the roots of A - K with both branches at the root and the predicted jump",
+        "at 1 roots: True",
+        "H6 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 5 of 5 points; sia equals the true minimum at 2 of 5 points;",
+        "tally: H1 S, H2 S, H3 S, H4 S, H5 S, H6 S",
+        "QUICK PASS"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/five_voter_branches/FINDINGS.md"
     }
   ]
 }
