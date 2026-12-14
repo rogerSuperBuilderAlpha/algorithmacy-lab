@@ -7,3 +7,4 @@ The three-cutoff tie check (PyPhi 1e-13, 1e-12, 1e-9) on #1510's five-voter syst
 - `src/1510_tables.json`: tables and η grid of #1510.
 - `FINDINGS.md`: results. `results/`: output.
 
+
