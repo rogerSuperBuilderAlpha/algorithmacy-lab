@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10858,6 +10858,17 @@
    "path": "org_frontier/studies/four_party_ties",
    "reproduce": [
     "python org_frontier/studies/four_party_ties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "four_voter_zeros",
+   "title": "four_voter_zeros",
+   "finding": "Exact IIT 4.0 whole-system Φ (`new_big_phi.sia`, state 0…0) and, for every point, every partition of `system_partitions(…, \"SET_UNI/BI\")` through `evaluate_partition`, PyPhi `1.2.1.dev1470+gb78d0e342` (pin `b78d0e342`), 2 workers, cached on disk (cache not committed). The scan of all 65,536 labellings (H5) uses exact integer arithmetic and no PyPhi",
+   "path": "org_frontier/studies/four_voter_zeros",
+   "reproduce": [
+    "python -m org_frontier.studies.four_voter_zeros.study --quick"
    ],
    "runtime": "fast"
   },
