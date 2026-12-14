@@ -12160,6 +12160,22 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "f-half-rules",
+      "cmd": "python -m org_frontier.studies.f_half_rules.study --quick",
+      "expect": [
+        "decimal state crossings equal hypotheses.md (25 crossings, class-a rules have none): PASS; grid predictions equal hypotheses.md for all 162 points (smallest |predicted Phi| 9.60e-08): PASS; 25 brackets, prediction at least 1e-7 from every depth-12 grid point (smallest 3.32e-07): PASS",
+        "  quick 3of4                 p=0.1   q=0.2   eta=0.25  predicted +1.418025e-01 (0..0)  sia +3.951355e-03  all-cuts min +3.951355e-03  state 00000  cuts 1061",
+        "  quick NOR2                 p=0.1   q=0.2   eta=0.15  predicted +5.104300e-01 (10..0)  sia +2.086837e-02  all-cuts min +2.086837e-02  state 100  cuts 22",
+        "  quick exactly1of3          p=0.1   q=0.2   eta=0.25  predicted -2.681551e-02 (0..0)  sia -2.681551e-02  all-cuts min -2.681551e-02  state 0000  cuts 150",
+        "  quick parity3              p=0.45  q=0.45  eta=0.49  predicted +9.601139e-08 (0..0)  sia +9.321495e-08  all-cuts min +9.321495e-08  state 0000  cuts 150",
+        "  quick NOR2                 p=0.1   q=0.2    crossing 0 (down) predicted 0.412555465834  bracket (0.412553483, 0.412563103]  INSIDE  state 1->0  sia +1.4267e-02/-6.6271e-02  all-cuts min +1.4267e-02/-6.6271e-02  R 0.29147 (pred 0.29148)",
+        "  quick exactly1of3_or_111   p=0.1   q=0.2    crossing 0 (up) predicted 0.292893218813  bracket (0.292889703, 0.292898102]  INSIDE  state 0->1  sia +1.2170e-06/-5.6619e-02  all-cuts min +1.2170e-06/-5.6619e-02  R 0.69035 (pred 0.69036)",
+        "QUICK OK"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/f_half_rules/FINDINGS.md"
     }
   ]
 }
