@@ -422,6 +422,7 @@ Multi-experiment batteries on one theme.
 - **[ergodic_settling_time (Strand G / T8 residual)](org_frontier/studies/ergodic_settling_time/README.md)** — length does not separate whole-form triadic from dyadic (median **0.875**
 - **[ergodic_sticky_returns (Strand F4)](org_frontier/studies/ergodic_sticky_returns/README.md)** — sticky−memoryless = **0.0661** (≥ 0.05) remains (**H2 SUPPORTED**)
 - **[Why is the number of binding renamings always even?](org_frontier/studies/even_renamings/README.md)** — Analysis of the real PyPhi results stored by `numbering_anatomy` (pin `b78d0e342`), threshold 1e-9. Hypotheses
+- **[exact_zeros](org_frontier/studies/exact_zeros/README.md)** — Exact IIT 4.0 whole-system Φ (`new_big_phi.sia`, state 0…0) and, for every point, every partition of `system_partitions(…, "SET_UNI/BI")` through…
 - **[exclusive_set_five_party: the leftover-set clause had no overlapping cases to test](org_frontier/studies/exclusive_set_five_party/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per profile. Hypotheses (`hypotheses.md`,
 - **[Exclusive-set clause on one-sided five-party rules](org_frontier/studies/exclusive_set_one_sided/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9; one tie table per rule. Hypotheses (`hypotheses.md`,
 - **[The extra factor g(ε) on the extreme votes](org_frontier/studies/extreme_g/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), party-side flips ε on 1-of-n (OR_n) and n-of-n (AND_n) rules. Hypotheses
