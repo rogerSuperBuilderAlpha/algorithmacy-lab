@@ -1,4 +1,4 @@
-# Backlog
+# Backlog 
 
 1. The cancelled-root rule leaves 156 misses, 107 of them with no pole and 146 of 216 plain misses below η_c 0.25: the order-9 series is the limit. Pre-register Padé [5/5] (order 11) with the same cancel rule and test it on the 156 misses and on fresh pairs.
 2. 180 (pair, hub) rows have G_B = G_A to rounding error for two different rules. What do those rules share (the same f and the same counts of patterns in which the dissenter is pivotal?), and does a closed-form test predict the identical rows?
