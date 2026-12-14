@@ -12160,6 +12160,36 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "voter_reliability",
+      "cmd": "python -m org_frontier.studies.voter_reliability.study --quick",
+      "expect": [
+        "C1 the TPM builder equals input_tpm at eps = 0 and the voter columns are eps_j or 1 - eps_j by the hub bit, the hub column the derived P(x; eta) (2 rules): PASS",
+        "C2 derived ordered partition list equals PyPhi's as a sequence (N = 3, 4, 5): PASS",
+        "f > 1/2 for all 8 rules: True",
+        "H3 the derived scan of the effect hub value over eta changes sign exactly for the patterns with t(x) = 0, at 2104 of 2104 (rule, pattern, vector) combinations: True",
+        "H4a eta*(x; eps) equals the onset of the homogeneous vector with the same product of theta_j (|diff| < 1e-11) at 14 of 14 (pattern, vector) pairs; and the full-definition effect argmax (no shortcut, all 2^N next states) is (0, s0^n) at eta* - 1e-7 and (1, s0^n) at eta* + 1e-7 at 28 of 28 (pattern, vector, hub value) triples: True",
+        "states: 16 (rule, hub value, voters) disagreeing states of 2 rules; 476 cheap points",
+        "H1 every previous state has p(s | c) > 0 and Subsystem accepts the state, with no patch, at 476 of 476 points: True",
+        "H2 PyPhi's effect state and ii_e equal (a*, s0^n) and V0 P_a [log2(P_a/f_a) + 1 - log2(1 + prod theta_j)] at 476 of 476 points: True",
+        "H4b effect state (0, s0^n) at eta* - 5e-6 and (1, s0^n) at eta* + 5e-6 at 56 onset probes: True; H4c (1, s0^n) at 336 points of patterns without an onset: True",
+        "H5 PyPhi's cause state is (c0*, y*) with c0* the reliability-weighted majority and ii_c = pi* log2(2^N pi*) at 476 of 476 points (24 with an exact tie); points where the weighted and plain majority differ: 72, PyPhi follows the weighted one at 72: True",
+        "H10 weighted-majority switch: c0* is voter 1's value for eps_1 below b and the opposite above, at 24 of 24 points (n = 3 and 4, both hub values, three eta, both rules, deltas -1e-4, -1e-6, +1e-6, +1e-4): True",
+        "H8a derived list (no PyPhi): minimum equals the closed form, Phi and tie set, at 296 of 296 (state, vector, eta, c0) combinations: True; Phi negative at 296 of 296",
+        "H13 for the homogeneous vectors the closed form equals #1506's (Phi and tie count) at 56 of 56 combinations: True",
+        "cut points: 100, every partition evaluated by PyPhi: 7832 partitions",
+        "H6 PyPhi's cause phi and effect phi equal the derived phi_c and phi_e for every partition, at 100 of 100 points (max abs error 3.1e-15): True",
+        "H7 the true minimum over all cuts is negative at 100 of 100 points: True",
+        "H8b PyPhi's true minimum equals the closed form (Phi and tie set) at 98 of 100 points: False",
+        "H9 targeting: (T1), (T2), (T3) hold and no cut with M non-empty is weakest at 98 of 100 points; J is a proper subset of the disagreeing voters at 14 points (non-trivial targeting), all of them satisfying (T1)-(T3): False: False",
+        "H11 k* switch: J = {1} below, the larger J above, a 2-cut tie at the switch value and the predicted fall of Phi, at 12 points; points with a tie set larger than 1 elsewhere: 0: True",
+        "H12 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 100 of 100 points; sia equals the true minimum at 3 of 100 points",
+        "tally: H1 S, H2 S, H3 S, H4 S, H5 S, H6 S, H7 S, H8 R, H9 R, H10 S, H11 S, H12 S, H13 S",
+        "QUICK PASS"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/voter_reliability/FINDINGS.md"
     }
   ]
 }
