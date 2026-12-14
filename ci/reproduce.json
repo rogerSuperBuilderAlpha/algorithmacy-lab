@@ -12160,6 +12160,35 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "weakest_cut_branches",
+      "cmd": "python -m org_frontier.studies.weakest_cut_branches.study --quick",
+      "expect": [
+        "C1 the TPM builder equals input_tpm at eps = 0 and the voter columns are eps_j or 1 - eps_j by the hub bit, the hub column the derived P(x; eta) (2 rules): PASS",
+        "C2 derived ordered partition list equals PyPhi's as a sequence (N = 3, 4, 5): PASS",
+        "H1 effect state and ii_e, cause state (reliability-weighted majority) and ii_c equal the formulas, p(s | c) > 0 and Subsystem accepted with no patch, at 256 of 256 cheap points: True",
+        "H3 (derived, no PyPhi) (a) exactly one cut per non-empty M with no hub-to-voter link and minimum nsev m(N - m), equal to out(M), at 25 (N, M) pairs: True; (b) phi_c(M, no hub-to-voter link) >= 0 for every M at 640 of 640 (state, vector, eta, c0) combinations;",
+        "(d) branch B has a negative value at 640 of 640: True",
+        "H4a (derived) the minimizing M* and b_val/V0 are the same for all vectors within each of 80 (rule, hub value, voters, eta, a) groups: True (0 mismatches)",
+        "H5a derived list (no PyPhi): minimum equals the two-branch rule, Phi and tie set, at 640 of 640 (state, vector, eta, c0) combinations: True; branch A wins 604, branch B wins 36, tie 0; raw phi would pick the other branch at 0",
+        "H6 branch B wins at 36 derived combinations",
+        "(threshold 0.25): True",
+        "cut points: 218 (128 on new vectors, 80 crossing, 10 replay), every partition evaluated by PyPhi: 23228 partitions",
+        "H2 PyPhi's cause phi and effect phi equal the derived phi_c and phi_e for every partition, at 218 of 218 points (max abs error",
+        "H4 PyPhi's phi of the cut out(M*) divided by V0 is the same across the vectors of 16 groups (max spread",
+        "derived-grid mismatches 0: True",
+        "H5b PyPhi's true minimum equals the two-branch rule (Phi and tie set, no mixed cut in the tie set) at 208 of 208 cut points: True; predicted winner: branch A 152, branch B 40, tie 16; raw phi would pick the other branch at 8; smallest margin",
+        "H5 (main): derived minimum matches at 640 of 640, PyPhi at 208 of 208, both branches win somewhere: True",
+        "H7 the crossing: PyPhi's weakest cut switches branch at e* as the formulas say, with a tie of both at e* and the predicted jump (largest difference between measured and predicted jump",
+        "at 16 crossings: True",
+        "H8 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 218 of 218 points; sia equals the true minimum at 31 of 218 points; sia - true minimum ranges over",
+        "C3 (replay of the #1511 miss points, not in the tally) the two-branch rule equals PyPhi's true minimum at 10 of 10 points; branch chosen: A 0, B 10",
+        "tally: H1 S, H2 S, H3 S, H4 S, H5 S, H6 S, H7 S, H8 S",
+        "QUICK PASS"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/weakest_cut_branches/FINDINGS.md"
     }
   ]
 }
