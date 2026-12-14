@@ -12160,6 +12160,37 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "crossover-resum-quick",
+      "cmd": "python -m org_frontier.studies.crossover_resum.study --quick",
+      "expect": [
+        "C1 f > 1/2 and no dummy voter for all 57 rules used: PASS",
+        "C2 derived ordered partition list equals PyPhi's as a sequence (N = 4, 5, 6): PASS",
+        "C3 the exact polynomial form equals the closed-form G within 1e-9 at all 1268 rows of (b): PASS",
+        "C4 the order-9 series equals G within 1e-9 at eta 0.4975 at all 318 rows: PASS",
+        "H1 err(L1) <= 80 delta^2 at 1268 of 1268 rows (272 rows of the 9 new rules, 996 of the 48 prior rules; eta 0.455, 0.475, 0.4875, 0.4975",
+        "H2 err(L2) <= 260 delta^3 at 1268 of 1268 rows",
+        "H3 err(L2) < err(L1) at 1268 of 1268 rows with err(L1) > 1e-9",
+        "H4 err(L2) <= 0.5% at 636 of 636 rows (eta 0.4875, 0.4975",
+        "H5 the L1 error equals -c_2 delta^2 within 10% at eta 0.4975 and 25% at 0.4875 at 636 of 636 rows",
+        "fresh pairs: 26 with 4 -> 5 voters (B among the 9 new rules), 12 with 3 -> 4 voters; exact crossovers in [0.20, 0.495]: 10 (9 below 0.40, 0 at tied P_d)",
+        "H6 Pade [4/4] of the series difference: eta_c within 0.002 of the exact eta_c at 10 of 10 fresh crossovers (9 of 9 below 0.40",
+        "H7 Pade [2/2] logarithm form: eta_c within 0.002 of the exact eta_c at 10 of 10 fresh crossovers (9 of 9 below 0.40",
+        "H8 Pade [1/1] logarithm form: eta_c within 0.002 of the exact eta_c at 10 of 10 fresh crossovers (9 of 9 below 0.40",
+        "H9 Pade [3/3] misses 0.005 at 6 of 10 fresh crossovers",
+        "H10 on the sign grid (eta 0.275 ... 0.455) both the Pade [4/4] sign and the [2/2] logarithm-form sign equal sign(G_B - G_A) at 362 of 362 (pair, hub, eta) rows (18 skipped for a != 1 or a difference below 1e-6; Pade alone 362, [2/2] alone 362)",
+        "H11 (as registered: the first 3 fresh 4 -> 5 crossovers with eta_c in [0.30, 0.40]) the set is empty (0 crossovers)",
+        "PyPhi roots (dissenter = voter 1, others 1e-06): 4; cut points 12",
+        "every partition evaluated by PyPhi: 7266 partitions",
+        "H11' PyPhi's weakest cut switches from branch A to out({voter 1}) at 4 roots with both at e*",
+        "H12 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 12 of 12 points; sia equals the true minimum at 0 of 12 points",
+        "tally: H1 S, H2 S, H3 S, H4 S, H5 S, H6 S, H7 S, H8 S, H9 S, H10 S, H11 N, H11' S, H12 S",
+        "QUICK PASS",
+        ", e* equals eps_inf(G) within 1e-4, sign(e*_B - e*_A) = -sign(G_B - G_A) and it flips across the predicted crossover at 1 of 1 pairs: True"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/crossover_resum/FINDINGS.md"
     }
   ]
 }
