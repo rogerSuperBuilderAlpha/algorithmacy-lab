@@ -5,3 +5,4 @@
 3. **The cause-state tie-break.** PyPhi did not take the lowest-numbered of two exactly tied lowest-T states at 2 of 119 tied points. Find what decides it and whether any Φ can depend on it.
 4. **Why sia misses.** `sia` differs from the true minimum at 19 of 67 negative points here (16 on random tables); say which partition it picks instead and why.
 5. **Non-unate three-voter tables.** The η windows in closed form for the 16 non-unate classes (#1547), combined with the σ rule.
+
