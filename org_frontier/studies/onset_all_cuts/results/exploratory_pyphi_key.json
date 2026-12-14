@@ -1,0 +1,11894 @@
+[
+ {
+  "name": "1of2",
+  "label": "below_0.8",
+  "tier": "below",
+  "n": 2,
+  "reported": 0.3875487796502978,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.3875487796502978,
+  "pyphi_all_cuts_index": 12,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ]
+  ],
+  "n_tied_normalized": 3,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.1937743898251487,
+  "replay_pyphi_key": 0.3875487796502978,
+  "plain_true": 0.1937743898251487
+ },
+ {
+  "name": "1of2",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 2,
+  "reported": 0.16838391184243715,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.16838391184243715,
+  "pyphi_all_cuts_index": 12,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ]
+  ],
+  "n_tied_normalized": 3,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.08419195592121848,
+  "replay_pyphi_key": 0.16838391184243715,
+  "plain_true": 0.08419195592121848
+ },
+ {
+  "name": "1of2",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 2,
+  "reported": -0.13320526274193592,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.13320526274193592,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.13320526274193592,
+  "replay_pyphi_key": -0.13320526274193592,
+  "plain_true": -0.13320526274193592
+ },
+ {
+  "name": "1of2",
+  "label": "above_q0.25",
+  "tier": "above",
+  "n": 2,
+  "reported": -0.09982866435895886,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.09982866435895886,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.09982866435895886,
+  "replay_pyphi_key": -0.09982866435895886,
+  "plain_true": -0.09982866435895886
+ },
+ {
+  "name": "1of2",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 2,
+  "reported": -0.06635958459963279,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.06635958459963279,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.06635958459963279,
+  "replay_pyphi_key": -0.06635958459963279,
+  "plain_true": -0.06635958459963279
+ },
+ {
+  "name": "1of2",
+  "label": "above_q0.75",
+  "tier": "above",
+  "n": 2,
+  "reported": -0.03301910218010247,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.03301910218010247,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.03301910218010247,
+  "replay_pyphi_key": -0.03301910218010247,
+  "plain_true": -0.03301910218010247
+ },
+ {
+  "name": "1of3",
+  "label": "below_0.8",
+  "tier": "below",
+  "n": 3,
+  "reported": 0.5594898252695824,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.5594898252695824,
+  "pyphi_all_cuts_index": 109,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  "n_tied_normalized": 7,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.18649660842319388,
+  "replay_pyphi_key": 0.5594898252695824,
+  "plain_true": 0.37299321684638775
+ },
+ {
+  "name": "1of3",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 3,
+  "reported": 0.2863392826670569,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.2863392826670569,
+  "pyphi_all_cuts_index": 109,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  "n_tied_normalized": 7,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.09544642755568558,
+  "replay_pyphi_key": 0.2863392826670569,
+  "plain_true": 0.09544642755568558
+ },
+ {
+  "name": "1of3",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 3,
+  "reported": -0.18442387357133017,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.18442387357133017,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.18442387357133017,
+  "replay_pyphi_key": -0.18442387357133017,
+  "plain_true": -0.18442387357133017
+ },
+ {
+  "name": "1of3",
+  "label": "above_q0.25",
+  "tier": "above",
+  "n": 3,
+  "reported": -0.13328698954903748,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.13328698954903748,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.13328698954903748,
+  "replay_pyphi_key": -0.13328698954903748,
+  "plain_true": -0.13328698954903748
+ },
+ {
+  "name": "1of3",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 3,
+  "reported": -0.08509667313357638,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.08509667313357638,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.08509667313357638,
+  "replay_pyphi_key": -0.08509667313357638,
+  "plain_true": -0.08509667313357638
+ },
+ {
+  "name": "1of3",
+  "label": "above_q0.75",
+  "tier": "above",
+  "n": 3,
+  "reported": -0.04052686780687986,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.04052686780687986,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.04052686780687986,
+  "replay_pyphi_key": -0.04052686780687986,
+  "plain_true": -0.04052686780687986
+ },
+ {
+  "name": "1of4",
+  "label": "below_0.8",
+  "tier": "below",
+  "n": 4,
+  "reported": 0.6986528684795129,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.6986528684795129,
+  "pyphi_all_cuts_index": 913,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ]
+  ],
+  "n_tied_normalized": 15,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.17466321711987814,
+  "replay_pyphi_key": 0.6986528684795129,
+  "plain_true": 0.17466321711987814
+ },
+ {
+  "name": "1of4",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 4,
+  "reported": 0.3760672665303053,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.3760672665303053,
+  "pyphi_all_cuts_index": 913,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ]
+  ],
+  "n_tied_normalized": 15,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.09401681663257626,
+  "replay_pyphi_key": 0.3760672665303053,
+  "plain_true": 0.18803363326515232
+ },
+ {
+  "name": "1of4",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 4,
+  "reported": -0.1984025519101327,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.1984025519101327,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.1984025519101327,
+  "replay_pyphi_key": -0.1984025519101327,
+  "plain_true": -0.1984025519101327
+ },
+ {
+  "name": "1of4",
+  "label": "above_q0.25",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.13558628977141357,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.13558628977141357,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.13558628977141357,
+  "replay_pyphi_key": -0.13558628977141357,
+  "plain_true": -0.13558628977141357
+ },
+ {
+  "name": "1of4",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.08148238246174727,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.08148238246174727,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.08148238246174727,
+  "replay_pyphi_key": -0.08148238246174727,
+  "plain_true": -0.08148238246174727
+ },
+ {
+  "name": "1of4",
+  "label": "above_q0.75",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.03640938632331039,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.03640938632331039,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.03640938632331039,
+  "replay_pyphi_key": -0.03640938632331039,
+  "plain_true": -0.03640938632331039
+ },
+ {
+  "name": "2of4",
+  "label": "below_0.8",
+  "tier": "below",
+  "n": 4,
+  "reported": 0.018755566936275298,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.018755566936275298,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "n_tied_normalized": 4,
+  "n_tied_winners": 4,
+  "min_phi_among_normalized_ties": 0.018755566936275298,
+  "replay_pyphi_key": 0.018755566936275298,
+  "plain_true": 0.018755566936275298
+ },
+ {
+  "name": "2of4",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 4,
+  "reported": 0.005812841889471565,
+  "reported_cut": [
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.005812841889471541,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "n_tied_normalized": 4,
+  "n_tied_winners": 4,
+  "min_phi_among_normalized_ties": 0.005812841889471541,
+  "replay_pyphi_key": 0.005812841889471541,
+  "plain_true": 0.005812841889471541
+ },
+ {
+  "name": "2of4",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 4,
+  "reported": -0.10273978709046468,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.10273978709046468,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.10273978709046468,
+  "replay_pyphi_key": -0.10273978709046468,
+  "plain_true": -0.10273978709046468
+ },
+ {
+  "name": "2of4",
+  "label": "above_q0.25",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.07750697434068547,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.07750697434068547,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.07750697434068547,
+  "replay_pyphi_key": -0.07750697434068547,
+  "plain_true": -0.07750697434068547
+ },
+ {
+  "name": "2of4",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.051897157160080885,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.051897157160080885,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.051897157160080885,
+  "replay_pyphi_key": -0.051897157160080885,
+  "plain_true": -0.051897157160080885
+ },
+ {
+  "name": "2of4",
+  "label": "above_q0.75",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.02602711451335653,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.02602711451335653,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.02602711451335653,
+  "replay_pyphi_key": -0.02602711451335653,
+  "plain_true": -0.02602711451335653
+ },
+ {
+  "name": "w211q2",
+  "label": "below_0.8",
+  "tier": "below",
+  "n": 3,
+  "reported": 0.015200169334664764,
+  "reported_cut": [
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.015200169334664764,
+  "pyphi_all_cuts_index": 23,
+  "pyphi_all_cuts_cut": [
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  "n_tied_normalized": 2,
+  "n_tied_winners": 2,
+  "min_phi_among_normalized_ties": 0.015200169334664764,
+  "replay_pyphi_key": 0.015200169334664764,
+  "plain_true": 0.015200169334664764
+ },
+ {
+  "name": "w211q2",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 3,
+  "reported": 0.004843933387083165,
+  "reported_cut": [
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.004843933387083165,
+  "pyphi_all_cuts_index": 23,
+  "pyphi_all_cuts_cut": [
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  "n_tied_normalized": 2,
+  "n_tied_winners": 2,
+  "min_phi_among_normalized_ties": 0.004843933387083165,
+  "replay_pyphi_key": 0.004843933387083165,
+  "plain_true": 0.004843933387083165
+ },
+ {
+  "name": "w211q2",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 3,
+  "reported": -0.07025273046423079,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.07025273046423079,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.07025273046423079,
+  "replay_pyphi_key": -0.07025273046423079,
+  "plain_true": -0.07025273046423079
+ },
+ {
+  "name": "w211q2",
+  "label": "above_q0.25",
+  "tier": "above",
+  "n": 3,
+  "reported": -0.053108006464459394,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.053108006464459394,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.053108006464459394,
+  "replay_pyphi_key": -0.053108006464459394,
+  "plain_true": -0.053108006464459394
+ },
+ {
+  "name": "w211q2",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 3,
+  "reported": -0.03566361407802913,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.03566361407802913,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.03566361407802913,
+  "replay_pyphi_key": -0.03566361407802913,
+  "plain_true": -0.03566361407802913
+ },
+ {
+  "name": "w211q2",
+  "label": "above_q0.75",
+  "tier": "above",
+  "n": 3,
+  "reported": -0.017952721236537107,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.017952721236537107,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.017952721236537107,
+  "replay_pyphi_key": -0.017952721236537107,
+  "plain_true": -0.017952721236537107
+ },
+ {
+  "name": "w2111q2",
+  "label": "below_0.8",
+  "tier": "below",
+  "n": 4,
+  "reported": 0.017830554598834772,
+  "reported_cut": [
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.017830554598834772,
+  "pyphi_all_cuts_index": 46,
+  "pyphi_all_cuts_cut": [
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ]
+  ],
+  "n_tied_normalized": 3,
+  "n_tied_winners": 3,
+  "min_phi_among_normalized_ties": 0.017830554598834772,
+  "replay_pyphi_key": 0.017830554598834772,
+  "plain_true": 0.017830554598834772
+ },
+ {
+  "name": "w2111q2",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 4,
+  "reported": 0.007641210867947893,
+  "reported_cut": [
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.007641210867947893,
+  "pyphi_all_cuts_index": 46,
+  "pyphi_all_cuts_cut": [
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ]
+  ],
+  "n_tied_normalized": 3,
+  "n_tied_winners": 3,
+  "min_phi_among_normalized_ties": 0.007641210867947893,
+  "replay_pyphi_key": 0.007641210867947893,
+  "plain_true": 0.007641210867947893
+ },
+ {
+  "name": "w2111q2",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 4,
+  "reported": -0.13320359939445275,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.13320359939445275,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.13320359939445275,
+  "replay_pyphi_key": -0.13320359939445275,
+  "plain_true": -0.13320359939445275
+ },
+ {
+  "name": "w2111q2",
+  "label": "above_q0.25",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.1000802988678938,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.1000802988678938,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.1000802988678938,
+  "replay_pyphi_key": -0.1000802988678938,
+  "plain_true": -0.1000802988678938
+ },
+ {
+  "name": "w2111q2",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.06666472007319953,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.06666472007319953,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.06666472007319953,
+  "replay_pyphi_key": -0.06666472007319953,
+  "plain_true": -0.06666472007319953
+ },
+ {
+  "name": "w2111q2",
+  "label": "above_q0.75",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.03322390870466235,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.03322390870466235,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.03322390870466235,
+  "replay_pyphi_key": -0.03322390870466235,
+  "plain_true": -0.03322390870466235
+ },
+ {
+  "name": "w3211q2",
+  "label": "below_0.8",
+  "tier": "below",
+  "n": 4,
+  "reported": 0.013509602995356283,
+  "reported_cut": [
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.013509602995356283,
+  "pyphi_all_cuts_index": 151,
+  "pyphi_all_cuts_cut": [
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ]
+  ],
+  "n_tied_normalized": 2,
+  "n_tied_winners": 2,
+  "min_phi_among_normalized_ties": 0.013509602995356283,
+  "replay_pyphi_key": 0.013509602995356283,
+  "plain_true": 0.013509602995356283
+ },
+ {
+  "name": "w3211q2",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 4,
+  "reported": 0.007467167752867565,
+  "reported_cut": [
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.007467167752867565,
+  "pyphi_all_cuts_index": 151,
+  "pyphi_all_cuts_cut": [
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ]
+  ],
+  "n_tied_normalized": 2,
+  "n_tied_winners": 2,
+  "min_phi_among_normalized_ties": 0.007467167752867565,
+  "replay_pyphi_key": 0.007467167752867565,
+  "plain_true": 0.007467167752867565
+ },
+ {
+  "name": "w3211q2",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 4,
+  "reported": -0.16097658161757478,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.16097658161757478,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.16097658161757478,
+  "replay_pyphi_key": -0.16097658161757478,
+  "plain_true": -0.16097658161757478
+ },
+ {
+  "name": "w3211q2",
+  "label": "above_q0.25",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.11954740309903907,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.11954740309903907,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.11954740309903907,
+  "replay_pyphi_key": -0.11954740309903907,
+  "plain_true": -0.11954740309903907
+ },
+ {
+  "name": "w3211q2",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.07859009575194052,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.07859009575194052,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.07859009575194052,
+  "replay_pyphi_key": -0.07859009575194052,
+  "plain_true": -0.07859009575194052
+ },
+ {
+  "name": "w3211q2",
+  "label": "above_q0.75",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.038600778790634734,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.038600778790634734,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.038600778790634734,
+  "replay_pyphi_key": -0.038600778790634734,
+  "plain_true": -0.038600778790634734
+ },
+ {
+  "name": "w3211q3",
+  "label": "below_0.8",
+  "tier": "below",
+  "n": 4,
+  "reported": 0.011498429190527655,
+  "reported_cut": [
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.011498429190527655,
+  "pyphi_all_cuts_index": 409,
+  "pyphi_all_cuts_cut": [
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.011498429190527655,
+  "replay_pyphi_key": 0.011498429190527655,
+  "plain_true": 0.011498429190527655
+ },
+ {
+  "name": "w3211q3",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 4,
+  "reported": 0.004447233997272556,
+  "reported_cut": [
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.004447233997272556,
+  "pyphi_all_cuts_index": 409,
+  "pyphi_all_cuts_cut": [
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.004447233997272556,
+  "replay_pyphi_key": 0.004447233997272556,
+  "plain_true": 0.004447233997272556
+ },
+ {
+  "name": "w3211q3",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 4,
+  "reported": -0.10274153561143383,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.10274153561143383,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.10274153561143383,
+  "replay_pyphi_key": -0.10274153561143383,
+  "plain_true": -0.10274153561143383
+ },
+ {
+  "name": "w3211q3",
+  "label": "above_q0.25",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.07752358721208812,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.07752358721208812,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.07752358721208812,
+  "replay_pyphi_key": -0.07752358721208812,
+  "plain_true": -0.07752358721208812
+ },
+ {
+  "name": "w3211q3",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.05192350240793949,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.05192350240793949,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.05192350240793949,
+  "replay_pyphi_key": -0.05192350240793949,
+  "plain_true": -0.05192350240793949
+ },
+ {
+  "name": "w3211q3",
+  "label": "above_q0.75",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.026049987311316115,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.026049987311316115,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.026049987311316115,
+  "replay_pyphi_key": -0.026049987311316115,
+  "plain_true": -0.026049987311316115
+ },
+ {
+  "name": "n4_w1122q3",
+  "label": "below_0.8",
+  "tier": "below",
+  "n": 4,
+  "reported": 0.017050317668476957,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.017050317668476957,
+  "pyphi_all_cuts_index": 95,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.017050317668476957,
+  "replay_pyphi_key": 0.017050317668476957,
+  "plain_true": 0.017050317668476957
+ },
+ {
+  "name": "n4_w1122q3",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 4,
+  "reported": 0.0041910221338220645,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0041910221338220645,
+  "pyphi_all_cuts_index": 95,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.0041910221338220645,
+  "replay_pyphi_key": 0.0041910221338220645,
+  "plain_true": 0.0041910221338220645
+ },
+ {
+  "name": "n4_w1122q3",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 4,
+  "reported": -0.07025092002159995,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.07025092002159995,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.07025092002159995,
+  "replay_pyphi_key": -0.07025092002159995,
+  "plain_true": -0.07025092002159995
+ },
+ {
+  "name": "n4_w1122q3",
+  "label": "above_q0.25",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.053037440083689456,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.053037440083689456,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.053037440083689456,
+  "replay_pyphi_key": -0.053037440083689456,
+  "plain_true": -0.053037440083689456
+ },
+ {
+  "name": "n4_w1122q3",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.035566128803873276,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.035566128803873276,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.035566128803873276,
+  "replay_pyphi_key": -0.035566128803873276,
+  "plain_true": -0.035566128803873276
+ },
+ {
+  "name": "n4_w1122q3",
+  "label": "above_q0.75",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.017877146879863713,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.017877146879863713,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.017877146879863713,
+  "replay_pyphi_key": -0.017877146879863713,
+  "plain_true": -0.017877146879863713
+ },
+ {
+  "name": "n4_w1113q3",
+  "label": "below_0.8",
+  "tier": "below",
+  "n": 4,
+  "reported": 0.002195433496441832,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.002195433496441832,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "n_tied_normalized": 3,
+  "n_tied_winners": 3,
+  "min_phi_among_normalized_ties": 0.002195433496441832,
+  "replay_pyphi_key": 0.002195433496441832,
+  "plain_true": 0.002195433496441832
+ },
+ {
+  "name": "n4_w1113q3",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 4,
+  "reported": 0.0005057197672491064,
+  "reported_cut": [
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0005057197672490854,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "n_tied_normalized": 3,
+  "n_tied_winners": 3,
+  "min_phi_among_normalized_ties": 0.0005057197672490854,
+  "replay_pyphi_key": 0.0005057197672490854,
+  "plain_true": 0.0005057197672490854
+ },
+ {
+  "name": "n4_w1113q3",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 4,
+  "reported": -0.03599440700745663,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.03599440700745663,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.03599440700745663,
+  "replay_pyphi_key": -0.03599440700745663,
+  "plain_true": -0.03599440700745663
+ },
+ {
+  "name": "n4_w1113q3",
+  "label": "above_q0.25",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.027167227441099395,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.027167227441099395,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.027167227441099395,
+  "replay_pyphi_key": -0.027167227441099395,
+  "plain_true": -0.027167227441099395
+ },
+ {
+  "name": "n4_w1113q3",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.018219981173992685,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.018219981173992685,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.018219981173992685,
+  "replay_pyphi_key": -0.018219981173992685,
+  "plain_true": -0.018219981173992685
+ },
+ {
+  "name": "n4_w1113q3",
+  "label": "above_q0.75",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.009163481562424334,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.009163481562424334,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.009163481562424334,
+  "replay_pyphi_key": -0.009163481562424334,
+  "plain_true": -0.009163481562424334
+ },
+ {
+  "name": "n4_w1223q4",
+  "label": "below_0.8",
+  "tier": "below",
+  "n": 4,
+  "reported": 0.003451460822281392,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.003451460822281392,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.003451460822281392,
+  "replay_pyphi_key": 0.003451460822281392,
+  "plain_true": 0.003451460822281392
+ },
+ {
+  "name": "n4_w1223q4",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 4,
+  "reported": 0.0004519009980957754,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0004519009980957754,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.0004519009980957754,
+  "replay_pyphi_key": 0.0004519009980957754,
+  "plain_true": 0.0004519009980957754
+ },
+ {
+  "name": "n4_w1223q4",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 4,
+  "reported": -0.035992574511359565,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.035992574511359565,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.035992574511359565,
+  "replay_pyphi_key": -0.035992574511359565,
+  "plain_true": -0.035992574511359565
+ },
+ {
+  "name": "n4_w1223q4",
+  "label": "above_q0.25",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.027130451769230693,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.027130451769230693,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.027130451769230693,
+  "replay_pyphi_key": -0.027130451769230693,
+  "plain_true": -0.027130451769230693
+ },
+ {
+  "name": "n4_w1223q4",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.01817019811236196,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.01817019811236196,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.01817019811236196,
+  "replay_pyphi_key": -0.01817019811236196,
+  "plain_true": -0.01817019811236196
+ },
+ {
+  "name": "n4_w1223q4",
+  "label": "above_q0.75",
+  "tier": "above",
+  "n": 4,
+  "reported": -0.00912559413121031,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.00912559413121031,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.00912559413121031,
+  "replay_pyphi_key": -0.00912559413121031,
+  "plain_true": -0.00912559413121031
+ },
+ {
+  "name": "1of5",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.44813598234447044,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    5,
+    4
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.44813598234447044,
+  "pyphi_all_cuts_index": 7399,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    5,
+    4
+   ]
+  ],
+  "n_tied_normalized": 31,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.0896271964688941,
+  "replay_pyphi_key": 0.44813598234447044,
+  "plain_true": 0.35850878587557616
+ },
+ {
+  "name": "1of5",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.1952034673239439,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.1952034673239439,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.1952034673239439,
+  "replay_pyphi_key": -0.1952034673239439,
+  "plain_true": -0.1952034673239439
+ },
+ {
+  "name": "1of5",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.06922072777721003,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.06922072777721003,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.06922072777721003,
+  "replay_pyphi_key": -0.06922072777721003,
+  "plain_true": -0.06922072777721003
+ },
+ {
+  "name": "2of5",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.006933042266855785,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.006933042266855785,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 5,
+  "n_tied_winners": 5,
+  "min_phi_among_normalized_ties": 0.006933042266855755,
+  "replay_pyphi_key": 0.006933042266855785,
+  "plain_true": 0.006933042266855755
+ },
+ {
+  "name": "2of5",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.1609745007839539,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.1609745007839539,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.1609745007839539,
+  "replay_pyphi_key": -0.1609745007839539,
+  "plain_true": -0.1609745007839539
+ },
+ {
+  "name": "2of5",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.07838342133597014,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.07838342133597014,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.07838342133597014,
+  "replay_pyphi_key": -0.07838342133597014,
+  "plain_true": -0.07838342133597014
+ },
+ {
+  "name": "w21111q2",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.007979565508225223,
+  "reported_cut": [
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.007979565508225223,
+  "pyphi_all_cuts_index": 46,
+  "pyphi_all_cuts_cut": [
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "n_tied_normalized": 4,
+  "n_tied_winners": 4,
+  "min_phi_among_normalized_ties": 0.007979565508225223,
+  "replay_pyphi_key": 0.007979565508225223,
+  "plain_true": 0.007979565508225223
+ },
+ {
+  "name": "w21111q2",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.1734159491522869,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.1734159491522869,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.1734159491522869,
+  "replay_pyphi_key": -0.1734159491522869,
+  "plain_true": -0.1734159491522869
+ },
+ {
+  "name": "w21111q2",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.08296933464520445,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.08296933464520445,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.08296933464520445,
+  "replay_pyphi_key": -0.08296933464520445,
+  "plain_true": -0.08296933464520445
+ },
+ {
+  "name": "w21111q3",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0009563566065646963,
+  "reported_cut": [
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0009563566065646851,
+  "pyphi_all_cuts_index": 46,
+  "pyphi_all_cuts_cut": [
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "n_tied_normalized": 4,
+  "n_tied_winners": 4,
+  "min_phi_among_normalized_ties": 0.0009563566065646851,
+  "replay_pyphi_key": 0.0009563566065646851,
+  "plain_true": 0.0009563566065646851
+ },
+ {
+  "name": "w21111q3",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.07025013920888357,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.07025013920888357,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.07025013920888357,
+  "replay_pyphi_key": -0.07025013920888357,
+  "plain_true": -0.07025013920888357
+ },
+ {
+  "name": "w21111q3",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.03562715961745485,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.03562715961745485,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.03562715961745485,
+  "replay_pyphi_key": -0.03562715961745485,
+  "plain_true": -0.03562715961745485
+ },
+ {
+  "name": "w22111q2",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.008477714998304322,
+  "reported_cut": [
+   [
+    5,
+    0
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    5,
+    4
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.008477714998304284,
+  "pyphi_all_cuts_index": 302,
+  "pyphi_all_cuts_cut": [
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    5
+   ]
+  ],
+  "n_tied_normalized": 3,
+  "n_tied_winners": 3,
+  "min_phi_among_normalized_ties": 0.008477714998304284,
+  "replay_pyphi_key": 0.008477714998304284,
+  "plain_true": 0.008477714998304284
+ },
+ {
+  "name": "w22111q2",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.18442292071804955,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.18442292071804955,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.18442292071804955,
+  "replay_pyphi_key": -0.18442292071804955,
+  "plain_true": -0.18442292071804955
+ },
+ {
+  "name": "w22111q2",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.08585063553901555,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.08585063553901555,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.08585063553901555,
+  "replay_pyphi_key": -0.08585063553901555,
+  "plain_true": -0.08585063553901555
+ },
+ {
+  "name": "n5_w12345q7",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0001674710784355369,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0001674710784355369,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.0001674710784355369,
+  "replay_pyphi_key": 0.0001674710784355369,
+  "plain_true": 0.0001674710784355369
+ },
+ {
+  "name": "n5_w12345q7",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.05333648240125125,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.05333648240125125,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.05333648240125125,
+  "replay_pyphi_key": -0.05333648240125125,
+  "plain_true": -0.05333648240125125
+ },
+ {
+  "name": "n5_w12345q7",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.026997983069063803,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.026997983069063803,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.026997983069063803,
+  "replay_pyphi_key": -0.026997983069063803,
+  "plain_true": -0.026997983069063803
+ },
+ {
+  "name": "n5_w11133q4",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.003176861506761923,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.003176861506761923,
+  "pyphi_all_cuts_index": 861,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.003176861506761923,
+  "replay_pyphi_key": 0.003176861506761923,
+  "plain_true": 0.003176861506761923
+ },
+ {
+  "name": "n5_w11133q4",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.10274047507628718,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.10274047507628718,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.10274047507628718,
+  "replay_pyphi_key": -0.10274047507628718,
+  "plain_true": -0.10274047507628718
+ },
+ {
+  "name": "n5_w11133q4",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.05165911807791808,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.05165911807791808,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.05165911807791808,
+  "replay_pyphi_key": -0.05165911807791808,
+  "plain_true": -0.05165911807791808
+ },
+ {
+  "name": "n5_w11224q4",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0009441734404654034,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0009441734404654034,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 2,
+  "n_tied_winners": 2,
+  "min_phi_among_normalized_ties": 0.0009441734404653912,
+  "replay_pyphi_key": 0.0009441734404654034,
+  "plain_true": 0.0009441734404653912
+ },
+ {
+  "name": "n5_w11224q4",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.102740842167595,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.102740842167595,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.102740842167595,
+  "replay_pyphi_key": -0.102740842167595,
+  "plain_true": -0.102740842167595
+ },
+ {
+  "name": "n5_w11224q4",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.052156461924119095,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.052156461924119095,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.052156461924119095,
+  "replay_pyphi_key": -0.052156461924119095,
+  "plain_true": -0.052156461924119095
+ },
+ {
+  "name": "n5_w11222q4",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0004677355949976111,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0004677355949976111,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 2,
+  "n_tied_winners": 2,
+  "min_phi_among_normalized_ties": 0.0004677355949976111,
+  "replay_pyphi_key": 0.0004677355949976111,
+  "plain_true": 0.0004677355949976111
+ },
+ {
+  "name": "n5_w11222q4",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.053335664367306454,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.053335664367306454,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.053335664367306454,
+  "replay_pyphi_key": -0.053335664367306454,
+  "plain_true": -0.053335664367306454
+ },
+ {
+  "name": "n5_w11222q4",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.027021502636680874,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.027021502636680874,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.027021502636680874,
+  "replay_pyphi_key": -0.027021502636680874,
+  "plain_true": -0.027021502636680874
+ },
+ {
+  "name": "n5_w22233q6",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.00021243233226963466,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.00021243233226963466,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 3,
+  "n_tied_winners": 3,
+  "min_phi_among_normalized_ties": 0.00021243233226963466,
+  "replay_pyphi_key": 0.00021243233226963466,
+  "plain_true": 0.00021243233226963466
+ },
+ {
+  "name": "n5_w22233q6",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.018212579461566375,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.018212579461566375,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.018212579461566375,
+  "replay_pyphi_key": -0.018212579461566375,
+  "plain_true": -0.018212579461566375
+ },
+ {
+  "name": "n5_w22233q6",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.009165284669586675,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.009165284669586675,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.009165284669586675,
+  "replay_pyphi_key": -0.009165284669586675,
+  "plain_true": -0.009165284669586675
+ },
+ {
+  "name": "n5_w12234q4",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0014319591374726843,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0014319591374726843,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.0014319591374726843,
+  "replay_pyphi_key": 0.0014319591374726843,
+  "plain_true": 0.0014319591374726843
+ },
+ {
+  "name": "n5_w12234q4",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.1474933531301421,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.1474933531301421,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.1474933531301421,
+  "replay_pyphi_key": -0.1474933531301421,
+  "plain_true": -0.1474933531301421
+ },
+ {
+  "name": "n5_w12234q4",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.07294732766473938,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.07294732766473938,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.07294732766473938,
+  "replay_pyphi_key": -0.07294732766473938,
+  "plain_true": -0.07294732766473938
+ },
+ {
+  "name": "n5_w11113q3",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.00105670128028254,
+  "reported_cut": [
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0010567012802825283,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 4,
+  "n_tied_winners": 4,
+  "min_phi_among_normalized_ties": 0.0010567012802825283,
+  "replay_pyphi_key": 0.0010567012802825283,
+  "plain_true": 0.0010567012802825283
+ },
+ {
+  "name": "n5_w11113q3",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.08672668335295095,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.08672668335295095,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.08672668335295095,
+  "replay_pyphi_key": -0.08672668335295095,
+  "plain_true": -0.08672668335295095
+ },
+ {
+  "name": "n5_w11113q3",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.04414925236086715,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.04414925236086715,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.04414925236086715,
+  "replay_pyphi_key": -0.04414925236086715,
+  "plain_true": -0.04414925236086715
+ },
+ {
+  "name": "n5_w11222q3",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.007372612575774709,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.007372612575774709,
+  "pyphi_all_cuts_index": 95,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.007372612575774709,
+  "replay_pyphi_key": 0.007372612575774709,
+  "plain_true": 0.007372612575774709
+ },
+ {
+  "name": "n5_w11222q3",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.14749231008969405,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.14749231008969405,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.14749231008969405,
+  "replay_pyphi_key": -0.14749231008969405,
+  "plain_true": -0.14749231008969405
+ },
+ {
+  "name": "n5_w11222q3",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.07275664591190122,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.07275664591190122,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.07275664591190122,
+  "replay_pyphi_key": -0.07275664591190122,
+  "plain_true": -0.07275664591190122
+ },
+ {
+  "name": "n5_w22334q7",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.00037564241768957274,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.00037564241768957274,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 2,
+  "n_tied_winners": 2,
+  "min_phi_among_normalized_ties": 0.0003756424176895622,
+  "replay_pyphi_key": 0.00037564241768957274,
+  "plain_true": 0.0003756424176895622
+ },
+ {
+  "name": "n5_w22334q7",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.03599087697223342,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.03599087697223342,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.03599087697223342,
+  "replay_pyphi_key": -0.03599087697223342,
+  "plain_true": -0.03599087697223342
+ },
+ {
+  "name": "n5_w22334q7",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.018184835484689833,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.018184835484689833,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.018184835484689833,
+  "replay_pyphi_key": -0.018184835484689833,
+  "plain_true": -0.018184835484689833
+ },
+ {
+  "name": "n5_w11233q5",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0002017031489714755,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0002017031489714755,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 2,
+  "n_tied_winners": 2,
+  "min_phi_among_normalized_ties": 0.0002017031489714755,
+  "replay_pyphi_key": 0.0002017031489714755,
+  "plain_true": 0.0002017031489714755
+ },
+ {
+  "name": "n5_w11233q5",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.03599172687429978,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.03599172687429978,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.03599172687429978,
+  "replay_pyphi_key": -0.03599172687429978,
+  "plain_true": -0.03599172687429978
+ },
+ {
+  "name": "n5_w11233q5",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.018178526585019002,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.018178526585019002,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.018178526585019002,
+  "replay_pyphi_key": -0.018178526585019002,
+  "plain_true": -0.018178526585019002
+ },
+ {
+  "name": "n5_w11223q3",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.007310236772843457,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.007310236772843457,
+  "pyphi_all_cuts_index": 95,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.007310236772843457,
+  "replay_pyphi_key": 0.007310236772843457,
+  "plain_true": 0.007310236772843457
+ },
+ {
+  "name": "n5_w11223q3",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.16097552008027866,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.16097552008027866,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.16097552008027866,
+  "replay_pyphi_key": -0.16097552008027866,
+  "plain_true": -0.16097552008027866
+ },
+ {
+  "name": "n5_w11223q3",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.07842628564163455,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.07842628564163455,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.07842628564163455,
+  "replay_pyphi_key": -0.07842628564163455,
+  "plain_true": -0.07842628564163455
+ },
+ {
+  "name": "n5_w12234q6",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0002017031489714755,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0002017031489714755,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.0002017031489714755,
+  "replay_pyphi_key": 0.0002017031489714755,
+  "plain_true": 0.0002017031489714755
+ },
+ {
+  "name": "n5_w12234q6",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.03599172687429978,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.03599172687429978,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.03599172687429978,
+  "replay_pyphi_key": -0.03599172687429978,
+  "plain_true": -0.03599172687429978
+ },
+ {
+  "name": "n5_w12234q6",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.018178526585019002,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.018178526585019002,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.018178526585019002,
+  "replay_pyphi_key": -0.018178526585019002,
+  "plain_true": -0.018178526585019002
+ },
+ {
+  "name": "n5_w11225q5",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.00039023302316132884,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.00039023302316132884,
+  "pyphi_all_cuts_index": 95,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.00039023302316132884,
+  "replay_pyphi_key": 0.00039023302316132884,
+  "plain_true": 0.00039023302316132884
+ },
+ {
+  "name": "n5_w11225q5",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.053338307617646394,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.053338307617646394,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.053338307617646394,
+  "replay_pyphi_key": -0.053338307617646394,
+  "plain_true": -0.053338307617646394
+ },
+ {
+  "name": "n5_w11225q5",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.02707807371617487,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.02707807371617487,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.02707807371617487,
+  "replay_pyphi_key": -0.02707807371617487,
+  "plain_true": -0.02707807371617487
+ },
+ {
+  "name": "n5_w11222q2",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.007116058285132105,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.007116058285132105,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 2,
+  "n_tied_winners": 2,
+  "min_phi_among_normalized_ties": 0.007116058285132105,
+  "replay_pyphi_key": 0.007116058285132105,
+  "plain_true": 0.007116058285132105
+ },
+ {
+  "name": "n5_w11222q2",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.19327208243959204,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.19327208243959204,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.19327208243959204,
+  "replay_pyphi_key": -0.19327208243959204,
+  "plain_true": -0.19327208243959204
+ },
+ {
+  "name": "n5_w11222q2",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.08598051399803963,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.08598051399803963,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.08598051399803963,
+  "replay_pyphi_key": -0.08598051399803963,
+  "plain_true": -0.08598051399803963
+ },
+ {
+  "name": "n5_w11233q3",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.005549290800542267,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.005549290800542267,
+  "pyphi_all_cuts_index": 95,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.005549290800542267,
+  "replay_pyphi_key": 0.005549290800542267,
+  "plain_true": 0.005549290800542267
+ },
+ {
+  "name": "n5_w11233q3",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.1734169648542034,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.1734169648542034,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.1734169648542034,
+  "replay_pyphi_key": -0.1734169648542034,
+  "plain_true": -0.1734169648542034
+ },
+ {
+  "name": "n5_w11233q3",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.08282141316772176,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.08282141316772176,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.08282141316772176,
+  "replay_pyphi_key": -0.08282141316772176,
+  "plain_true": -0.08282141316772176
+ },
+ {
+  "name": "n5_w12233q4",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.001904265019360368,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.001904265019360368,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.001904265019360368,
+  "replay_pyphi_key": 0.001904265019360368,
+  "plain_true": 0.001904265019360368
+ },
+ {
+  "name": "n5_w12233q4",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.13320254222491845,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.13320254222491845,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.13320254222491845,
+  "replay_pyphi_key": -0.13320254222491845,
+  "plain_true": -0.13320254222491845
+ },
+ {
+  "name": "n5_w12233q4",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.06639673638673652,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.06639673638673652,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.06639673638673652,
+  "replay_pyphi_key": -0.06639673638673652,
+  "plain_true": -0.06639673638673652
+ },
+ {
+  "name": "n5_w11123q4",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.00155647940534273,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.00155647940534273,
+  "pyphi_all_cuts_index": 861,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.00155647940534273,
+  "replay_pyphi_key": 0.00155647940534273,
+  "plain_true": 0.00155647940534273
+ },
+ {
+  "name": "n5_w11123q4",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.05333648240125115,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.05333648240125115,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.05333648240125115,
+  "replay_pyphi_key": -0.05333648240125115,
+  "plain_true": -0.05333648240125115
+ },
+ {
+  "name": "n5_w11123q4",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.026997983069063803,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.026997983069063803,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.026997983069063803,
+  "replay_pyphi_key": -0.026997983069063803,
+  "plain_true": -0.026997983069063803
+ },
+ {
+  "name": "n5_w12335q7",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 4.916871729756865e-05,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 4.916871729756865e-05,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 4.916871729756865e-05,
+  "replay_pyphi_key": 4.916871729756865e-05,
+  "plain_true": 4.916871729756865e-05
+ },
+ {
+  "name": "n5_w12335q7",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.018214333769579517,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.018214333769579517,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.018214333769579517,
+  "replay_pyphi_key": -0.018214333769579517,
+  "plain_true": -0.018214333769579517
+ },
+ {
+  "name": "n5_w12335q7",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.009163646954598032,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.009163646954598032,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.009163646954598032,
+  "replay_pyphi_key": -0.009163646954598032,
+  "plain_true": -0.009163646954598032
+ },
+ {
+  "name": "n5_w11235q5",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0003803764739072566,
+  "reported_cut": [
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0003803764739072448,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 2,
+  "n_tied_winners": 2,
+  "min_phi_among_normalized_ties": 0.0003803764739072448,
+  "replay_pyphi_key": 0.0003803764739072448,
+  "plain_true": 0.0003803764739072448
+ },
+ {
+  "name": "n5_w11235q5",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.08672743034414165,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.08672743034414165,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.08672743034414165,
+  "replay_pyphi_key": -0.08672743034414165,
+  "plain_true": -0.08672743034414165
+ },
+ {
+  "name": "n5_w11235q5",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.04403661089705741,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.04403661089705741,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.04403661089705741,
+  "replay_pyphi_key": -0.04403661089705741,
+  "plain_true": -0.04403661089705741
+ },
+ {
+  "name": "n5_w22345q8",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.00013675308885526433,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.00013675308885526433,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 2,
+  "n_tied_winners": 2,
+  "min_phi_among_normalized_ties": 0.00013675308885525408,
+  "replay_pyphi_key": 0.00013675308885526433,
+  "plain_true": 0.00013675308885525408
+ },
+ {
+  "name": "n5_w22345q8",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.01821345687283106,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.01821345687283106,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.01821345687283106,
+  "replay_pyphi_key": -0.01821345687283106,
+  "plain_true": -0.01821345687283106
+ },
+ {
+  "name": "n5_w22345q8",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.009164575476385182,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.009164575476385182,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.009164575476385182,
+  "replay_pyphi_key": -0.009164575476385182,
+  "plain_true": -0.009164575476385182
+ },
+ {
+  "name": "n5_w12235q5",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0006163179171930068,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0006163179171930068,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.0006163179171930068,
+  "replay_pyphi_key": 0.0006163179171930068,
+  "plain_true": 0.0006163179171930068
+ },
+ {
+  "name": "n5_w12235q5",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.1182540553473603,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.1182540553473603,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.1182540553473603,
+  "replay_pyphi_key": -0.1182540553473603,
+  "plain_true": -0.1182540553473603
+ },
+ {
+  "name": "n5_w12235q5",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.05969696049647635,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.05969696049647635,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.05969696049647635,
+  "replay_pyphi_key": -0.05969696049647635,
+  "plain_true": -0.05969696049647635
+ },
+ {
+  "name": "n5_w11133q3",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0011360298457289515,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0011360298457289515,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 3,
+  "n_tied_winners": 3,
+  "min_phi_among_normalized_ties": 0.0011360298457289515,
+  "replay_pyphi_key": 0.0011360298457289515,
+  "plain_true": 0.0011360298457289515
+ },
+ {
+  "name": "n5_w11133q3",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.14749444920053012,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.14749444920053012,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.14749444920053012,
+  "replay_pyphi_key": -0.14749444920053012,
+  "plain_true": -0.14749444920053012
+ },
+ {
+  "name": "n5_w11133q3",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.07331365929294391,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.07331365929294391,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.07331365929294391,
+  "replay_pyphi_key": -0.07331365929294391,
+  "plain_true": -0.07331365929294391
+ },
+ {
+  "name": "n5_w11123q3",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0018813339014614177,
+  "reported_cut": [
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0018813339014613906,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 3,
+  "n_tied_winners": 3,
+  "min_phi_among_normalized_ties": 0.0018813339014613906,
+  "replay_pyphi_key": 0.0018813339014613906,
+  "plain_true": 0.0018813339014613906
+ },
+ {
+  "name": "n5_w11123q3",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.13320359939445287,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.13320359939445287,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.13320359939445287,
+  "replay_pyphi_key": -0.13320359939445287,
+  "plain_true": -0.13320359939445287
+ },
+ {
+  "name": "n5_w11123q3",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.06666472007319962,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.06666472007319962,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.06666472007319962,
+  "replay_pyphi_key": -0.06666472007319962,
+  "plain_true": -0.06666472007319962
+ },
+ {
+  "name": "n5_w11234q5",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0005325577498834356,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0005325577498834356,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 2,
+  "n_tied_winners": 2,
+  "min_phi_among_normalized_ties": 0.0005325577498834356,
+  "replay_pyphi_key": 0.0005325577498834356,
+  "plain_true": 0.0005325577498834356
+ },
+ {
+  "name": "n5_w11234q5",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.07025092002159994,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.07025092002159994,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.07025092002159994,
+  "replay_pyphi_key": -0.07025092002159994,
+  "plain_true": -0.07025092002159994
+ },
+ {
+  "name": "n5_w11234q5",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.03556612880387328,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.03556612880387328,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.03556612880387328,
+  "replay_pyphi_key": -0.03556612880387328,
+  "plain_true": -0.03556612880387328
+ },
+ {
+  "name": "n5_w11223q4",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0010201736256821479,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0010201736256821479,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 2,
+  "n_tied_winners": 2,
+  "min_phi_among_normalized_ties": 0.0010201736256821479,
+  "replay_pyphi_key": 0.0010201736256821479,
+  "plain_true": 0.0010201736256821479
+ },
+ {
+  "name": "n5_w11223q4",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.08672564299151268,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.08672564299151268,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.08672564299151268,
+  "replay_pyphi_key": -0.08672564299151268,
+  "plain_true": -0.08672564299151268
+ },
+ {
+  "name": "n5_w11223q4",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.04394244040252116,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.04394244040252116,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.04394244040252116,
+  "replay_pyphi_key": -0.04394244040252116,
+  "plain_true": -0.04394244040252116
+ },
+ {
+  "name": "n5_w12234q5",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0009521391191005293,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0009521391191005293,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.0009521391191005293,
+  "replay_pyphi_key": 0.0009521391191005293,
+  "plain_true": 0.0009521391191005293
+ },
+ {
+  "name": "n5_w12234q5",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.10273978709046445,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.10273978709046445,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.10273978709046445,
+  "replay_pyphi_key": -0.10273978709046445,
+  "plain_true": -0.10273978709046445
+ },
+ {
+  "name": "n5_w12234q5",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.05189715716008098,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.05189715716008098,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.05189715716008098,
+  "replay_pyphi_key": -0.05189715716008098,
+  "plain_true": -0.05189715716008098
+ },
+ {
+  "name": "n5_w12223q4",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0007057751820598901,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0007057751820598901,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.0007057751820598901,
+  "replay_pyphi_key": 0.0007057751820598901,
+  "plain_true": 0.0007057751820598901
+ },
+ {
+  "name": "n5_w12223q4",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.11825299427573978,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.11825299427573978,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.11825299427573978,
+  "replay_pyphi_key": -0.11825299427573978,
+  "plain_true": -0.11825299427573978
+ },
+ {
+  "name": "n5_w12223q4",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.059411384658942974,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.059411384658942974,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.059411384658942974,
+  "replay_pyphi_key": -0.059411384658942974,
+  "plain_true": -0.059411384658942974
+ },
+ {
+  "name": "n5_w12233q5",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0003196297153460509,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0003196297153460509,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.0003196297153460509,
+  "replay_pyphi_key": 0.0003196297153460509,
+  "plain_true": 0.0003196297153460509
+ },
+ {
+  "name": "n5_w12233q5",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.08672564299151268,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.08672564299151268,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.08672564299151268,
+  "replay_pyphi_key": -0.08672564299151268,
+  "plain_true": -0.08672564299151268
+ },
+ {
+  "name": "n5_w12233q5",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.04394244040252116,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.04394244040252116,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.04394244040252116,
+  "replay_pyphi_key": -0.04394244040252116,
+  "plain_true": -0.04394244040252116
+ },
+ {
+  "name": "n5_w11224q5",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0004455169692151652,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0004455169692151652,
+  "pyphi_all_cuts_index": 95,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.0004455169692151652,
+  "replay_pyphi_key": 0.0004455169692151652,
+  "plain_true": 0.0004455169692151652
+ },
+ {
+  "name": "n5_w11224q5",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.03599257451135957,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.03599257451135957,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.03599257451135957,
+  "replay_pyphi_key": -0.03599257451135957,
+  "plain_true": -0.03599257451135957
+ },
+ {
+  "name": "n5_w11224q5",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.01817019811236169,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.01817019811236169,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.01817019811236169,
+  "replay_pyphi_key": -0.01817019811236169,
+  "plain_true": -0.01817019811236169
+ },
+ {
+  "name": "n5_w11114q4",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 6.215360252675958e-05,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 6.215360252675958e-05,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 4,
+  "n_tied_winners": 4,
+  "min_phi_among_normalized_ties": 6.215360252675958e-05,
+  "replay_pyphi_key": 6.215360252675958e-05,
+  "plain_true": 6.215360252675958e-05
+ },
+ {
+  "name": "n5_w11114q4",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.01821703732200211,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.01821703732200211,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.01821703732200211,
+  "replay_pyphi_key": -0.01821703732200211,
+  "plain_true": -0.01821703732200211
+ },
+ {
+  "name": "n5_w11114q4",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.00917956962628467,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.00917956962628467,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.00917956962628467,
+  "replay_pyphi_key": -0.00917956962628467,
+  "plain_true": -0.00917956962628467
+ },
+ {
+  "name": "n5_w11122q3",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.003980743538744507,
+  "reported_cut": [
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.003980743538744482,
+  "pyphi_all_cuts_index": 95,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "n_tied_normalized": 3,
+  "n_tied_winners": 3,
+  "min_phi_among_normalized_ties": 0.003980743538744482,
+  "replay_pyphi_key": 0.003980743538744482,
+  "plain_true": 0.003980743538744482
+ },
+ {
+  "name": "n5_w11122q3",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.1182529942757399,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.1182529942757399,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.1182529942757399,
+  "replay_pyphi_key": -0.1182529942757399,
+  "plain_true": -0.1182529942757399
+ },
+ {
+  "name": "n5_w11122q3",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.059411384658943085,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.059411384658943085,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.059411384658943085,
+  "replay_pyphi_key": -0.059411384658943085,
+  "plain_true": -0.059411384658943085
+ },
+ {
+  "name": "n5_w11334q6",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 4.916871729756865e-05,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 4.916871729756865e-05,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 2,
+  "n_tied_winners": 2,
+  "min_phi_among_normalized_ties": 4.916871729755839e-05,
+  "replay_pyphi_key": 4.916871729756865e-05,
+  "plain_true": 4.916871729755839e-05
+ },
+ {
+  "name": "n5_w11334q6",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.018214333769579517,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.018214333769579517,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.018214333769579517,
+  "replay_pyphi_key": -0.018214333769579517,
+  "plain_true": -0.018214333769579517
+ },
+ {
+  "name": "n5_w11334q6",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.009163646954598032,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.009163646954598032,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.009163646954598032,
+  "replay_pyphi_key": -0.009163646954598032,
+  "plain_true": -0.009163646954598032
+ },
+ {
+  "name": "n5_w12334q6",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0004607745374460402,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0004607745374460402,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.0004607745374460402,
+  "replay_pyphi_key": 0.0004607745374460402,
+  "plain_true": 0.0004607745374460402
+ },
+ {
+  "name": "n5_w12334q6",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.07025013920888357,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.07025013920888357,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.07025013920888357,
+  "replay_pyphi_key": -0.07025013920888357,
+  "plain_true": -0.07025013920888357
+ },
+ {
+  "name": "n5_w12334q6",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.03562715961745485,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.03562715961745485,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.03562715961745485,
+  "replay_pyphi_key": -0.03562715961745485,
+  "plain_true": -0.03562715961745485
+ },
+ {
+  "name": "n5_w11124q4",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0005463972675526285,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0005463972675526285,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 3,
+  "n_tied_winners": 3,
+  "min_phi_among_normalized_ties": 0.0005463972675526173,
+  "replay_pyphi_key": 0.0005463972675526285,
+  "plain_true": 0.0005463972675526173
+ },
+ {
+  "name": "n5_w11124q4",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.07025194948592439,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.07025194948592439,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.07025194948592439,
+  "replay_pyphi_key": -0.07025194948592439,
+  "plain_true": -0.07025194948592439
+ },
+ {
+  "name": "n5_w11124q4",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.03572744758282682,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.03572744758282682,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.03572744758282682,
+  "replay_pyphi_key": -0.03572744758282682,
+  "plain_true": -0.03572744758282682
+ },
+ {
+  "name": "n5_w12225q6",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 5.5359885080791904e-05,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 5.5359885080791904e-05,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 5.5359885080791904e-05,
+  "replay_pyphi_key": 5.5359885080791904e-05,
+  "plain_true": 5.5359885080791904e-05
+ },
+ {
+  "name": "n5_w12225q6",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.018215209978747118,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.018215209978747118,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.018215209978747118,
+  "replay_pyphi_key": -0.018215209978747118,
+  "plain_true": -0.018215209978747118
+ },
+ {
+  "name": "n5_w12225q6",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.009162403104942788,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.009162403104942788,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.009162403104942788,
+  "replay_pyphi_key": -0.009162403104942788,
+  "plain_true": -0.009162403104942788
+ },
+ {
+  "name": "n5_w11335q6",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.00039402200508409347,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.00039402200508409347,
+  "pyphi_all_cuts_index": 95,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.00039402200508409347,
+  "replay_pyphi_key": 0.00039402200508409347,
+  "plain_true": 0.00039402200508409347
+ },
+ {
+  "name": "n5_w11335q6",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.053337294887837304,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.053337294887837304,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.053337294887837304,
+  "replay_pyphi_key": -0.053337294887837304,
+  "plain_true": -0.053337294887837304
+ },
+ {
+  "name": "n5_w11335q6",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.026966734688969495,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.026966734688969495,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.026966734688969495,
+  "replay_pyphi_key": -0.026966734688969495,
+  "plain_true": -0.026966734688969495
+ },
+ {
+  "name": "n5_w11134q4",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0023709267290295704,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0023709267290295704,
+  "pyphi_all_cuts_index": 861,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.0023709267290295704,
+  "replay_pyphi_key": 0.0023709267290295704,
+  "plain_true": 0.0023709267290295704
+ },
+ {
+  "name": "n5_w11134q4",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.11825468654358637,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.11825468654358637,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.11825468654358637,
+  "replay_pyphi_key": -0.11825468654358637,
+  "plain_true": -0.11825468654358637
+ },
+ {
+  "name": "n5_w11134q4",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.05927694814500757,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.05927694814500757,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.05927694814500757,
+  "replay_pyphi_key": -0.05927694814500757,
+  "plain_true": -0.05927694814500757
+ },
+ {
+  "name": "n5_w12245q6",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0004091052954714738,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0004091052954714738,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.0004091052954714738,
+  "replay_pyphi_key": 0.0004091052954714738,
+  "plain_true": 0.0004091052954714738
+ },
+ {
+  "name": "n5_w12245q6",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.08672638053256018,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.08672638053256018,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.08672638053256018,
+  "replay_pyphi_key": -0.08672638053256018,
+  "plain_true": -0.08672638053256018
+ },
+ {
+  "name": "n5_w12245q6",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.04381342198896172,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.04381342198896172,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.04381342198896172,
+  "replay_pyphi_key": -0.04381342198896172,
+  "plain_true": -0.04381342198896172
+ },
+ {
+  "name": "n5_w12223q5",
+  "label": "below_5e-6",
+  "tier": "below",
+  "n": 5,
+  "reported": 0.0004677355949976111,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pyphi_all_cuts_phi": 0.0004677355949976111,
+  "pyphi_all_cuts_index": 8,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": 0.0004677355949976111,
+  "replay_pyphi_key": 0.0004677355949976111,
+  "plain_true": 0.0004677355949976111
+ },
+ {
+  "name": "n5_w12223q5",
+  "label": "above_5e-6",
+  "tier": "just_above",
+  "n": 5,
+  "reported": -0.053335664367306454,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.053335664367306454,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.053335664367306454,
+  "replay_pyphi_key": -0.053335664367306454,
+  "plain_true": -0.053335664367306454
+ },
+ {
+  "name": "n5_w12223q5",
+  "label": "above_q0.5",
+  "tier": "above",
+  "n": 5,
+  "reported": -0.027021502636680874,
+  "reported_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "pyphi_all_cuts_phi": -0.027021502636680874,
+  "pyphi_all_cuts_index": 1,
+  "pyphi_all_cuts_cut": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "n_tied_normalized": 1,
+  "n_tied_winners": 1,
+  "min_phi_among_normalized_ties": -0.027021502636680874,
+  "replay_pyphi_key": -0.027021502636680874,
+  "plain_true": -0.027021502636680874
+ }
+]
