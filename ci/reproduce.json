@@ -12160,6 +12160,19 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "sign-aware-edges",
+      "cmd": "python -m org_frontier.studies.sign_aware_edges.study --quick",
+      "expect": [
+        "decimal formulas equal the hypotheses.md table (351 points): PASS",
+        "quick NS2A  p=0.1   q=0.1   eta=0.14 Phi_A -4.597345e-02  Phi_sa -4.597345e-02  Phi_max -4.597345e-02  all-cuts min -4.597345e-02  sia -4.597345e-02  class [1, 0]",
+        "quick NS3D  p=0.2   q=0.4   eta=0.34 Phi_A -3.419281e-03  Phi_sa -3.419281e-03  Phi_max -3.419281e-03  all-cuts min -3.419281e-03  sia -3.419281e-03  class [1, 0]",
+        "quick NS4B  p=0.1   q=0.1   eta=0.44 Phi_A -2.011842e-02  Phi_sa -3.743892e-02  Phi_max -2.011842e-02  all-cuts min -3.743892e-02  sia -6.760687e-03  class [2, 0]",
+        "QUICK OK"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/sign_aware_edges/FINDINGS.md"
     }
   ]
 }
