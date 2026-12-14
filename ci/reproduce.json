@@ -12160,6 +12160,26 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "four-voter-sigma-reach",
+      "cmd": "python -m org_frontier.studies.four_voter_sigma_reach.study --quick",
+      "expect": [
+        "predictions equal the hypotheses.md tables (677 class rows and point rows): PASS",
+        "the 770 points: 770 (sign +1: 385, -1: 385), 260 distinct tables, 73 symmetry classes of (table, eta), 770 of the 770 have their complement point (complement table, opposite sign, same eta) in the set",
+        "two-number test: cond/True -> 324; half/False -> 36; rho-high/False -> 128; sigma1-need/False -> 282; reachable 324 of 770, unreachable 446",
+        "two-number test against a brute-force search for the needed sigma over 150 (p, q) cells for each of the 403 distinct (table, sign, eta) after complementing to f <= 1/2: 770 of 770 points agree",
+        "reachable classes: largest rho 0.398400 (rho_sup = ln2/(1+ln2) = 0.409384); smallest rho among the unreachable classes with rho above 0 0.418611; largest c*(p = 0.0001) 0.958011; q* on the p grid from 0.293060 to 0.499018; c* decreasing in p on the 101-point grid: True",
+        "region lattice: sigma = 0 iff q <= q*(p), and the closed form equals the direct sigma, at 640 of 640 lattice points",
+        "formula checks H2 PASS, H3 PASS, H4 PASS, H5 PASS",
+        "quick p017 R-in p=0.05 q=0.4045 eta=0.11: needs sigma 0, sigma 0, negative classes: 0123  quad-only yes  all-cuts min -9.450854e-03  sia -9.450854e-03",
+        "quick p018 R-out p=0.05 q=0.4747 eta=0.11: needs sigma 0, sigma 1, negative classes: 0 1 2 3 01 02 03 12 13 23 012 013 023 123  quad-only no  all-cuts min -1.400450e-02  sia -3.512760e-03",
+        "quick p137 U p=0.05 q=0.001 eta=0.17: needs sigma 0, sigma 1, negative classes: 0 1 2 3 01 02 03 12 13 23 012 013 023 123  quad-only no  all-cuts min -1.844111e-01  sia -3.626073e-02",
+        "quick p141 U-corner p=0.495 q=0.0005 eta=0.17: needs sigma 0, sigma 1, negative classes: 0 1 2 3 01 02 03 12 13 23 012 013 023 123  quad-only no  all-cuts min -2.383489e-03  sia -4.155020e-04",
+        "QUICK OK"
+      ],
+      "timeout": 1800,
+      "source": "org_frontier/studies/four_voter_sigma_reach/FINDINGS.md"
     }
   ]
 }
