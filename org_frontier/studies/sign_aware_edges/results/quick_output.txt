@@ -1,0 +1,6 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+decimal formulas equal the hypotheses.md table (351 points): PASS
+  quick NS2A  p=0.1   q=0.1   eta=0.14 Phi_A -4.597345e-02  Phi_sa -4.597345e-02  Phi_max -4.597345e-02  all-cuts min -4.597345e-02  sia -4.597345e-02  class [1, 0]
+  quick NS3D  p=0.2   q=0.4   eta=0.34 Phi_A -3.419281e-03  Phi_sa -3.419281e-03  Phi_max -3.419281e-03  all-cuts min -3.419281e-03  sia -3.419281e-03  class [1, 0]
+  quick NS4B  p=0.1   q=0.1   eta=0.44 Phi_A -2.011842e-02  Phi_sa -3.743892e-02  Phi_max -2.011842e-02  all-cuts min -3.743892e-02  sia -6.760687e-03  class [2, 0]
+QUICK OK
