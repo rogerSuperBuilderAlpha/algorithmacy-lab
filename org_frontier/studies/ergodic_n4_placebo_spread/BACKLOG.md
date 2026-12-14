@@ -4,3 +4,4 @@
 2. **Pairwise comparison of the distinct-length features.** NDL and NDLC are both beyond the mechanical spread; compare them pairwise (each beyond the other) with pre-registered drops, using matched placebos for the pair.
 3. **Sampling uncertainty together with draw spread.** Combine the spread over placebo draws with the bootstrap over forms (a draw per resample) to get one interval that includes both sources.
 4. **An outcome that does not count cycles** (needs the fixed-point, basin or transient measures, so it is blocked until those studies are in).
+
