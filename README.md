@@ -805,6 +805,7 @@ Multi-experiment batteries on one theme.
 - **[w2111_zero_quota5](org_frontier/studies/w2111_zero_quota5/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of nine states of (2,1,1,1) quota 5 at η = 0.20, ε = 0.465
 - **[Wageman W × Φ landmark (V3 #14)](org_frontier/studies/wageman_phi_landmark/README.md)** — with form size n predicts the Φ landmarks ring-4 / hub-(n−1) / pool
 - **[Wageman TI → verdict (agenda #44)](org_frontier/studies/wageman_ti_verdict/README.md)** — interdependence index separates dyadic from triadic on the designed
+- **[weak_interactions](org_frontier/studies/weak_interactions/README.md)** — Exact IIT 4.0 whole-system Φ (`new_big_phi.sia`, state 0…0) and, for every point, every partition of `system_partitions(…, "SET_UNI/BI")` through…
 - **[Weakest Boolean render (V3 #13)](org_frontier/studies/weakest_boolean_render/README.md)** — committed public OSS coordination logs that still recovers the conjunctive
 - **[Weighted equivalence: when does a weighted quorum act like a counting quorum under noise?](org_frontier/studies/weighted_equivalence/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, probe 464
 - **[weighted_hub_tie_split](org_frontier/studies/weighted_hub_tie_split/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`. Hypotheses committed
