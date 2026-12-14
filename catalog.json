@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_npn_classes",
+   "title": "Does the full NPN class of each node's rule carry the remaining Φ–long-cycle link?",
+   "finding": "[`hypotheses.md`](org_frontier/studies/ergodic_n4_npn_classes/hypotheses.md), committed before any code. Numbers come from `results/analyze_output.txt` (`--quick`; no timing printed)",
+   "path": "org_frontier/studies/ergodic_n4_npn_classes",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_npn_classes/study.py --quick"
    ],
    "runtime": "fast"
   },
