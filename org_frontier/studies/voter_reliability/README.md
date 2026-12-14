@@ -9,3 +9,4 @@ Result: 11 of 13 pre-registered hypotheses supported, H8 and H9 refuted. The eff
 - `results/` — `run_output.txt`, `results.json`; `FINDINGS.md`, `BACKLOG.md`
 
 Run from the repo root: `python -m org_frontier.studies.voter_reliability.study --quick` (CI) or `--jobs 2 --write` (full).
+
