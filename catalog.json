@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -14304,6 +14304,17 @@
    "path": "org_frontier/studies/tie_robust_phi",
    "reproduce": [
     "python -m org_frontier.studies.tie_robust_phi.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "tie_rule_rescore",
+   "title": "tie_rule_rescore",
+   "finding": "Exact IIT 4.0, PyPhi `1.2.1.dev1470+gb78d0e342` (pin `b78d0e342`), `/workspace/obgs-venv`, **`graphillion` is a one-file stub** (system Φ does not use it), `--jobs 2`, every scan cached",
+   "path": "org_frontier/studies/tie_rule_rescore",
+   "reproduce": [
+    "python -m org_frontier.studies.tie_rule_rescore.study --quick"
    ],
    "runtime": "fast"
   },
