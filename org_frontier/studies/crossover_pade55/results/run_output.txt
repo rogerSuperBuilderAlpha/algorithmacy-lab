@@ -1,0 +1,54 @@
+C1 f > 1/2, no dummy voter and monotone for all 87 rules of the sets: PASS
+C2 derived ordered partition list equals PyPhi's as a sequence (N = 4, 5, 6): PASS
+C4 the universe on 5 voters holds 84 classes; the S55 list holds 39802 pairs; M holds 156 rows; seen_1546 holds 1094 values: PASS
+C5 none of the 9951 pairs of F is a pair of #1546's sample (index = 0 mod 4): PASS
+C3 the exact polynomial form equals the closed-form G within 1e-9 at all 2321 exact crossovers (A and B): PASS
+C5 every one of the 156 rows of M has an exact crossover equal to #1546's within 1e-7: PASS
+sets: M 156 rows, 156 crossovers; F 9951 pairs, 2165 crossovers (417 below 0.25, 1719 below 0.40); 160 (pair, hub) rows with G_B = G_A to rounding error (no crossover scored); 1 (pair, hub) with more than one sign change
+H1 T55c within 0.002 at 140 of 156 rows of M (89.7%; the bar is 75%): True
+H2 on M the error of T55c is smaller than the error of T44c at 137 of 153 rows where both exist (89.5%; the bar is 90%): False
+H3 every crossover of F that T44c hits is hit by T55c: 2022 of 2024 of 2165 crossovers: False
+  H3 harm: n5[15+25+34+123+124] -> n5[15+25+34+35+45+123+124] d=5,5 hub 0: eta_c 0.2410, T44c 0.24043723984140547, T55c 0.2888279814633966
+  H3 harm: n5[25+34+45+123+124+135] -> n5[15+25+34+35+45+123+124] d=4,5 hub 0: eta_c 0.2410, T44c 0.24043723984140547, T55c 0.2888279814633966
+H4 on F below eta_c 0.25 (417 crossovers) T55c misses 12 against 126 for T44c; overall T55c is within 0.002 at 2153 and T44c at 2024 of 2165: True
+H5 T55c within 0.002 at 2153 of 2165 crossovers of F (99.45%; the bar is 98%): True
+H6 plain T55 is within 0.002 at 2119 of 2165 crossovers of F, T55c at 2153: True
+H7 log-[2/2] eta_c within 0.002 of the exact eta_c at 2321 of 2321 crossovers of F and M (largest error 0.000438): True
+C1 (PyPhi rules) TPM builder equals input_tpm at eps = 0 for the 4 PyPhi rules: PASS
+PyPhi roots (dissenter = voter 1, others 1e-06): 8; cut points 24
+every partition evaluated by PyPhi: 189504 partitions
+  root n5[14+15+23+24+25+34+35]@1 eta 0.29 hub 1 e*=0.393769131: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.393769: True
+  root n5[12+13+14+15+23+24+25+34+35+45]@1 eta 0.29 hub 1 e*=0.396086333: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.396086: True
+  root n5[14+15+23+24+25+34+35]@1 eta 0.31 hub 1 e*=0.389913812: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.389913: True
+  root n5[12+13+14+15+23+24+25+34+35+45]@1 eta 0.31 hub 1 e*=0.387171271: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.387171: True
+  root n5[14+15+23+25+34+45]@1 eta 0.26 hub 1 e*=0.348920713: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.348920: True
+  root n5[13+14+15+23+24+25+34+35+45]@3 eta 0.26 hub 1 e*=0.351539498: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.351539: True
+  root n5[14+15+23+25+34+45]@1 eta 0.28 hub 1 e*=0.341489900: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.341489: True
+  root n5[13+14+15+23+24+25+34+35+45]@3 eta 0.28 hub 1 e*=0.339850812: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.339850: True
+  pair n5[14+15+23+24+25+34+35] -> n5[12+13+14+15+23+24+25+34+35+45] d=1,1 hub 1 eta 0.29: e* 0.393769 (A) -> 0.396086 (B), G 0.56840 -> 0.55656: True
+  pair n5[14+15+23+24+25+34+35] -> n5[12+13+14+15+23+24+25+34+35+45] d=1,1 hub 1 eta 0.31: e* 0.389914 (A) -> 0.387171 (B), G 0.58807 -> 0.60206: True
+  pair n5[14+15+23+25+34+45] -> n5[13+14+15+23+24+25+34+35+45] d=1,3 hub 1 eta 0.26: e* 0.348921 (A) -> 0.351539 (B), G 0.79719 -> 0.78377: True
+  pair n5[14+15+23+25+34+45] -> n5[13+14+15+23+24+25+34+35+45] d=1,3 hub 1 eta 0.28: e* 0.341490 (A) -> 0.339851 (B), G 0.83535 -> 0.84379: True
+H8 PyPhi's weakest cut switches from branch A to out({voter 1}) at 8 roots with both at e* (per-partition phi as derived, max abs error 7.1e-15), e* equals eps_inf(G) within 1e-4, sign(e*_B - e*_A) = -sign(G_B - G_A) and it flips across the predicted crossover at 2 of 2 pairs: True
+H9 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 24 of 24 points; sia equals the true minimum at 0 of 24 points; sia - true minimum ranges over [+0.000813, +0.001651]: True
+tally: H1 S, H2 R, H3 R, H4 S, H5 S, H6 S, H7 S, H8 S, H9 S
+D1 (descriptive) M: within 0.002 at T44 0, T44c 0, T55 140, T55c 140, T53 94 of 156; no [5/5] root at 0; singular [5/5] systems 0
+D2 (descriptive) M: T55c misses 16; by kind: doublet 0, near-pole 16, no pole 0, other 0; below eta_c 0.25: 16; doublet rows of [5/5] (a zero and a pole within 1e-4): 0
+D1 (descriptive) F: within 0.002 at T44 1972, T44c 2024, T55 2119, T55c 2153, T53 2011 of 2165; no [5/5] root at 0; singular [5/5] systems 0
+D2 (descriptive) F: T55c misses 12; by kind: doublet 0, near-pole 8, no pole 0, other 4; below eta_c 0.25: 12; doublet rows of [5/5] (a zero and a pole within 1e-4): 63
+D3 (descriptive) F: error of T55c median 7.27e-08, 99th percentile 7.76e-04; largest finite 0.0998; log-[2/2] largest 4.38e-04
+D4 (descriptive) 1696 of the 2165 crossovers of F have a (hub, eta_c) value that is already in #1546's crossovers; 994 distinct (hub, eta_c) values in F
+D4b (descriptive) the 469 crossovers of F whose (hub, eta_c) is not in #1546: within 0.002 at T44 431, T44c 446, T55 459, T55c 467, T53 441; 323 distinct (hub, eta_c) values; below 0.25: 83
+D5 (descriptive) condition number of the [5/5] Hankel system: median 2.2e+03, largest 6.9e+05
+  D3 T55c miss: n5[14+15+24+25+34+35] -> n5[25+35+45+123+124+134+234] d=4,5 hub 0: eta_c 0.2124, T55c 0.3122, T44c 0.2147, kind other
+  D3 T55c miss: n5[15+24+25+34+35+45] -> n5[25+35+45+123+124+134+234] d=4,5 hub 0: eta_c 0.2124, T55c 0.3122, T44c 0.2147, kind other
+  D3 T55c miss: n5[15+25+34+123+124] -> n5[15+25+34+35+45+123+124] d=5,5 hub 0: eta_c 0.2410, T55c 0.2888, T44c 0.2404, kind other
+  D3 T55c miss: n5[25+34+45+123+124+135] -> n5[15+25+34+35+45+123+124] d=4,5 hub 0: eta_c 0.2410, T55c 0.2888, T44c 0.2404, kind other
+  D3 T55c miss: n5[25+34+123+124+135+145] -> n5[15+23+24+34+45] d=1,4 hub 0: eta_c 0.2012, T55c 0.2175, T44c 0.199, kind near-pole
+  D3 T55c miss: n5[35+45+123+124+125+134+234] -> n5[15+23+24+34+45] d=1,4 hub 0: eta_c 0.2012, T55c 0.2175, T44c 0.199, kind near-pole
+  D3 T55c miss: n5[24+25+34+35+123+145] -> n5[15+25+34+123+124] d=2,3 hub 0: eta_c 0.2007, T55c 0.2076, T44c 0.1985, kind near-pole
+  D3 T55c miss: n5[25+34+45+123+124+135] -> n5[15+24+34+35+123] d=3,3 hub 0: eta_c 0.2007, T55c 0.2076, T44c 0.1985, kind near-pole
+  D3 T55c miss: n5[25+35+45+123+124+134+234] -> n5[24+25+34+35+123+145] d=2,2 hub 0: eta_c 0.2007, T55c 0.2076, T44c 0.1985, kind near-pole
+  D3 T55c miss: n5[15+25+34+123+124] -> n5[15+24+34+35+123] d=1,3 hub 0: eta_c 0.2007, T55c 0.2076, T44c 0.1985, kind near-pole
+  D3 T55c miss: n5[25+34+45+123+124+135] -> n5[15+24+34+35+123] d=2,4 hub 0: eta_c 0.2007, T55c 0.2076, T44c 0.1985, kind near-pole
+  D3 T55c miss: n5[25+35+45+123+124+134+234] -> n5[15+25+34+45+123+124] d=2,4 hub 0: eta_c 0.2007, T55c 0.2076, T44c 0.1985, kind near-pole
