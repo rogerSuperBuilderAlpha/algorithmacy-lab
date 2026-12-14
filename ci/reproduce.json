@@ -12160,6 +12160,16 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "tie-tolerance",
+      "cmd": "python -m org_frontier.studies.tie_tolerance.study --quick",
+      "expect": [
+        "systems planned: 154 (n=2: 6, n=3: 12, n=4: 48, n=5: 88)",
+        "QUICK OK"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/tie_tolerance/FINDINGS.md"
     }
   ]
 }
