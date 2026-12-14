@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10583,6 +10583,17 @@
    "path": "org_frontier/studies/f1_joint_cut",
    "reproduce": [
     "python org_frontier/studies/f1_joint_cut/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "f_half_rules",
+   "title": "f_half_rules",
+   "finding": "Exact IIT 4.0 whole-system Φ (`new_big_phi.sia`, state 0…0) and the minimum over all system partitions (`evaluate_partition`), PyPhi `1.2.1.dev1470+gb78d0e342` (pin `b78d0e342`), 2 workers, every PyPhi value cached on disk (cache not committed)",
+   "path": "org_frontier/studies/f_half_rules",
+   "reproduce": [
+    "python -m org_frontier.studies.f_half_rules.study --quick"
    ],
    "runtime": "fast"
   },
