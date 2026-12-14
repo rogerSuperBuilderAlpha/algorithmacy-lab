@@ -55,3 +55,13 @@ State: voter d at 0 against the other n − 1 voters at 1; a = 1 (rows with a �
 - If H7 and H8 both fail on the fresh pairs but held on the 42 of #1534, the forms were tuned to those pairs.
 - If H1 or H2 fail at η = 0.4975, the constants 80 and 260 were set from rules that are not representative of the new ones.
 - If H9 fails (T33 is within 0.005 everywhere), the failures of Padé [3/3] seen on #1534's pairs do not generalise, and "order 9 is needed" is not claimed.
+
+## Amendment 1 (after the first quick run, before the full run and before any PyPhi result of this study)
+
+The first quick run showed that the fresh 4 → 5 crossovers lie at η_c = 0.2048, 0.2334, 0.2394, 0.2432, 0.2802, 0.2075 (none in [0.30, 0.40]); the 4 fresh 3 → 4 crossovers have η_c = 0.2177, 0.3139, 0.3148, 0.4071. The PyPhi family of H11 (the first 3 fresh 4 → 5 crossovers with η_c ∈ [0.30, 0.40]) is therefore **empty**. I do not change it: **H11 as registered is reported as not scored (N)**. A replacement is registered here, as a new hypothesis, before any PyPhi root of this study was computed:
+
+- **H11′ (PyPhi at the crossovers, amended set).** Roots at the first 3 fresh 4 → 5 crossovers with η_c ∈ [0.20, 0.30) in the sorted list (pair name, d, hub), and at every fresh 3 → 4 crossover with η_c ∈ [0.30, 0.40) (2 of them), the same η = round(η_c^{pred}, 2) ∓ 0.01 for both members, same checks as H11 (branch A below / B above, φ as derived ≤ 1e-9, |e* − ε_∞(G)| ≤ 1e-4, sign(e*_B − e*_A) = −sign(G_B − G_A) at both η and a flip between them). At least 4 roots must be found. 3 → 4 pairs have 4 and 5 nodes; control C2 is extended to N = 4.
+- **Quick (CI) subset** for H11′: the first 3 → 4 crossover only.
+- The quick verdict ignores H11 (N) and requires every other hypothesis to hold.
+
+The formula-level results of the first quick run (H1–H10) were seen before this amendment; they are not changed by it, and the code was not changed for them.
