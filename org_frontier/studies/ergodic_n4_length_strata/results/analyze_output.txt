@@ -1,0 +1,100 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+csv counts: triadic seed 71 877, seed 89 2110, seed 107 1800, seed 131 993; pooled 5780: PASS
+recompute from spec: attractor count and basin entropy equal the CSV, count - cycles = fixed points, P2 + L3 = cycles for all 5780 triadic forms: PASS
+sum of node sensitivities = 8*F4, sum of in-degrees = sum of out-degrees, F13 = F9 + F11 + F12 and F9 equals f4_f9 for all forms: PASS
+attractor count from the length list equals K, L3 from the length list equals L3, and n_3 + n_4 + n_5plus = L3 for all forms: PASS; forms by longest attractor length: 1 1134, 2 1308, 3 1156, 4 944, 5 537, 6 366, 7 192, 8 96, 9 31, 10 11, 11 4, 12 1
+specs across the four seeds: 6320 rows, duplicates 0: PASS
+matched placebos: 48 (seed, F4) cells; W = L3 + sigma * z (numpy default_rng(2030)); bisection on log sigma in [0.01, 20], 60 steps
+   placebo W0 for MAXLEN: within-cell Spearman with L3 target +0.8283, achieved +0.8283, sigma 0.3677: PASS
+   placebo W1 for MLEN: within-cell Spearman with L3 target +0.8249, achieved +0.8249, sigma 0.3821: PASS
+   placebo W2 for NDLC: within-cell Spearman with L3 target +0.6014, achieved +0.6014, sigma 0.7797: PASS
+   placebo W3 for NDL: within-cell Spearman with L3 target +0.2682, achieved +0.2682, sigma 1.9655: PASS
+MAXLEN bins 1..7+ (forms): 1 1134, 2 1308, 3 1156, 4 944, 5 537, 6 366, 7 335; placebo bins equal in size: PASS
+control #1491/#1496 per-seed (71, 89, 107, 131): M0 +0.1070, +0.0559, +0.0833, +0.0617; M3 +0.1099, +0.0592, +0.0842, +0.0558; M4 +0.0869, +0.0253, +0.0566, +0.0388; B5 +0.0942, +0.0448, +0.0490, +0.0490: PASS
+design: 13 F4 levels with >= 100 forms in the pool of 5780; (seed, F4) cells with >= 30: seed 71 11 cells / 799 forms, seed 89 13 cells / 2029 forms, seed 107 13 cells / 1730 forms, seed 131 11 cells / 917 forms
+M0 rho(phi,L3): 71 +0.1070 [+0.0263, +0.1816]; 89 +0.0559 [+0.0059, +0.1038]; 107 +0.0833 [+0.0296, +0.1343]; 131 +0.0617 [-0.0104, +0.1316]
+   meta +0.0732 [+0.0431, +0.1033]; Cochran Q 1.415, p = 0.7019
+M3 rho(phi,L3 | K+H): 71 +0.1099 [+0.0296, +0.1882]; 89 +0.0592 [+0.0082, +0.1088]; 107 +0.0842 [+0.0284, +0.1351]; 131 +0.0558 [-0.0220, +0.1275]
+   meta +0.0742 [+0.0438, +0.1046]; Cochran Q 1.485, p = 0.6858
+M4 rho(phi,L3 | K+H+F9): 71 +0.0869 [+0.0043, +0.1670]; 89 +0.0253 [-0.0259, +0.0733]; 107 +0.0566 [+0.0009, +0.1074]; 131 +0.0388 [-0.0386, +0.1105]
+   meta +0.0464 [+0.0159, +0.0769]; Cochran Q 1.822, p = 0.6102
+B5 rho(phi,L3 | B5): 71 +0.0942 [+0.0100, +0.1795]; 89 +0.0448 [-0.0055, +0.0972]; 107 +0.0490 [-0.0085, +0.1074]; 131 +0.0490 [-0.0322, +0.1292]
+   meta +0.0536 [+0.0219, +0.0852]; Cochran Q 1.019, p = 0.7966
+P1 rho(phi,L3 | P1): 71 +0.0138 [-0.1002, +0.1417]; 89 +0.0498 [-0.0078, +0.0988]; 107 +0.0445 [-0.0194, +0.1103]; 131 +0.0587 [-0.0437, +0.1585]
+   meta +0.0458 [+0.0087, +0.0828]; Cochran Q 0.364, p = 0.9477
+X1 rho(phi,L3 | P1 + MAXLEN): 71 -0.0442 [-0.1514, +0.1057]; 89 +0.0248 [-0.0311, +0.0817]; 107 +0.0102 [-0.0512, +0.0794]; 131 +0.0004 [-0.1001, +0.1064]
+   meta +0.0104 [-0.0275, +0.0483]; Cochran Q 0.999, p = 0.8015
+X2 rho(phi,L3 | P1 + MLEN): 71 -0.0460 [-0.1481, +0.0976]; 89 +0.0223 [-0.0335, +0.0822]; 107 +0.0228 [-0.0405, +0.0909]; 131 +0.0186 [-0.0838, +0.1267]
+   meta +0.0154 [-0.0229, +0.0537]; Cochran Q 1.050, p = 0.7891
+X3 rho(phi,L3 | P1 + NDLC): 71 +0.0103 [-0.0989, +0.1487]; 89 +0.0420 [-0.0224, +0.0943]; 107 -0.0046 [-0.0648, +0.0624]; 131 -0.0204 [-0.1229, +0.0804]
+   meta +0.0143 [-0.0235, +0.0520]; Cochran Q 1.653, p = 0.6474
+X4 rho(phi,L3 | P1 + NDL): 71 -0.0214 [-0.1304, +0.1132]; 89 +0.0316 [-0.0291, +0.0800]; 107 +0.0294 [-0.0343, +0.0954]; 131 +0.0408 [-0.0698, +0.1405]
+   meta +0.0270 [-0.0103, +0.0643]; Cochran Q 0.713, p = 0.8701
+Y1 rho(phi,L3 | P1 + W0): 71 -0.0147 [-0.1326, +0.0964]; 89 +0.0361 [-0.0224, +0.0892]; 107 +0.0154 [-0.0490, +0.0884]; 131 +0.0106 [-0.0935, +0.1126]
+   meta +0.0209 [-0.0169, +0.0586]; Cochran Q 0.713, p = 0.8700
+Y2 rho(phi,L3 | P1 + W1): 71 +0.0844 [-0.0492, +0.1971]; 89 +0.0383 [-0.0200, +0.0887]; 107 +0.0330 [-0.0285, +0.1008]; 131 +0.1196 [+0.0184, +0.2183]
+   meta +0.0517 [+0.0148, +0.0886]; Cochran Q 2.582, p = 0.4607
+Y3 rho(phi,L3 | P1 + W2): 71 +0.0368 [-0.0710, +0.1824]; 89 +0.0328 [-0.0285, +0.0827]; 107 +0.0190 [-0.0451, +0.0807]; 131 +0.0729 [-0.0346, +0.1629]
+   meta +0.0341 [-0.0031, +0.0714]; Cochran Q 0.787, p = 0.8525
+Y4 rho(phi,L3 | P1 + W3): 71 +0.0080 [-0.1072, +0.1429]; 89 +0.0552 [-0.0035, +0.1042]; 107 +0.0389 [-0.0267, +0.1054]; 131 +0.0439 [-0.0630, +0.1413]
+   meta +0.0441 [+0.0069, +0.0814]; Cochran Q 0.505, p = 0.9177
+K1 rho(phi,L3 | B5 + mb2+mb3+mb4+mb5+mb6+mb7): 71 +0.0895 [-0.0095, +0.1728]; 89 +0.0472 [-0.0011, +0.0929]; 107 +0.0236 [-0.0366, +0.0810]; 131 +0.1023 [+0.0206, +0.1873]
+   meta +0.0535 [+0.0220, +0.0849]; Cochran Q 2.970, p = 0.3962
+K2 rho(phi,L3 | P1 + mb2+mb3+mb4+mb5+mb6+mb7): 71 +0.0233 [-0.1199, +0.1838]; 89 +0.0307 [-0.0250, +0.0889]; 107 +0.0454 [-0.0253, +0.1136]; 131 +0.0864 [-0.0145, +0.2103]
+   meta +0.0421 [+0.0023, +0.0820]; Cochran Q 0.828, p = 0.8427
+K2p rho(phi,L3 | P1 + pb2+pb3+pb4+pb5+pb6+pb7): 71 -0.0167 [-0.1420, +0.1091]; 89 +0.0407 [-0.0196, +0.0966]; 107 +0.0206 [-0.0562, +0.0933]; 131 -0.0184 [-0.1265, +0.0971]
+   meta +0.0212 [-0.0192, +0.0615]; Cochran Q 1.269, p = 0.7364
+Q1 rho(phi,MAXLEN | P1 + L3): 71 +0.0653 [-0.0792, +0.1739]; 89 +0.0051 [-0.0538, +0.0587]; 107 +0.0196 [-0.0477, +0.0830]; 131 +0.0365 [-0.0743, +0.1388]
+   meta +0.0194 [-0.0189, +0.0576]; Cochran Q 0.826, p = 0.8432
+Q2 rho(phi,MLEN | P1 + L3): 71 +0.0675 [-0.0778, +0.1744]; 89 +0.0081 [-0.0534, +0.0613]; 107 +0.0042 [-0.0618, +0.0708]; 131 +0.0152 [-0.0948, +0.1156]
+   meta +0.0132 [-0.0252, +0.0517]; Cochran Q 0.827, p = 0.8429
+Q3 rho(phi,NDLC | P1 + L3): 71 +0.0021 [-0.1382, +0.1210]; 89 -0.0017 [-0.0576, +0.0573]; 107 +0.0671 [-0.0053, +0.1288]; 131 +0.1240 [+0.0248, +0.2261]
+   meta +0.0392 [+0.0008, +0.0776]; Cochran Q 5.552, p = 0.1356
+Q4 rho(phi,NDL | P1 + L3): 71 +0.0906 [-0.0469, +0.1987]; 89 +0.0494 [+0.0001, +0.1108]; 107 +0.0350 [-0.0336, +0.1018]; 131 +0.0412 [-0.0532, +0.1341]
+   meta +0.0476 [+0.0099, +0.0852]; Cochran Q 0.622, p = 0.8913
+Qp1 rho(phi,W0 | P1 + L3): 71 +0.0274 [-0.0835, +0.1507]; 89 -0.0023 [-0.0590, +0.0574]; 107 +0.0173 [-0.0523, +0.0848]; 131 +0.0274 [-0.0762, +0.1292]
+   meta +0.0108 [-0.0273, +0.0490]; Cochran Q 0.415, p = 0.9371
+Qp2 rho(phi,W1 | P1 + L3): 71 -0.0869 [-0.1925, +0.0504]; 89 -0.0085 [-0.0631, +0.0521]; 107 -0.0107 [-0.0777, +0.0510]; 131 -0.1187 [-0.2209, -0.0167]
+   meta -0.0314 [-0.0685, +0.0057]; Cochran Q 4.716, p = 0.1938
+Qp3 rho(phi,W2 | P1 + L3): 71 -0.0398 [-0.1929, +0.0625]; 89 +0.0193 [-0.0317, +0.0812]; 107 +0.0220 [-0.0388, +0.0850]; 131 -0.0386 [-0.1439, +0.0729]
+   meta +0.0083 [-0.0288, +0.0455]; Cochran Q 1.609, p = 0.6573
+Qp4 rho(phi,W3 | P1 + L3): 71 -0.0092 [-0.1480, +0.1042]; 89 -0.0178 [-0.0698, +0.0404]; 107 +0.0186 [-0.0470, +0.0794]; 131 +0.0697 [-0.0185, +0.1866]
+   meta +0.0061 [-0.0307, +0.0429]; Cochran Q 2.351, p = 0.5029
+control meta P1: +0.0458 [+0.0087, +0.0828] (expected +0.0458 [+0.0087, +0.0828]): PASS
+-- real features versus matched placebos (drop vs P1 = rho_P1 - rho_model; excess = rho_Y - rho_X)
+X1 real MAXLEN drop vs P1: +0.0355 [+0.0004, +0.0705]; Cochran Q p = 0.9191 (#1521 +0.0355: PASS)
+Y1 placebo for MAXLEN drop vs P1: +0.0247 [-0.0101, +0.0595]; Cochran Q p = 0.9328
+   excess of real over placebo (MAXLEN): +0.0109 [-0.0326, +0.0543]; Cochran Q p = 0.9932 -> MECHANICAL_ONLY
+X2 real MLEN drop vs P1: +0.0300 [-0.0050, +0.0651]; Cochran Q p = 0.9454 (#1521 +0.0300: PASS)
+Y2 placebo for MLEN drop vs P1: -0.0066 [-0.0404, +0.0272]; Cochran Q p = 0.3104
+   excess of real over placebo (MLEN): +0.0370 [-0.0068, +0.0808]; Cochran Q p = 0.2923 -> MECHANICAL_ONLY
+X3 real NDLC drop vs P1: +0.0308 [+0.0057, +0.0558]; Cochran Q p = 0.2208 (#1521 +0.0308: PASS)
+Y3 placebo for NDLC drop vs P1: +0.0121 [-0.0109, +0.0352]; Cochran Q p = 0.5934
+   excess of real over placebo (NDLC): +0.0184 [-0.0141, +0.0509]; Cochran Q p = 0.2441 -> MECHANICAL_ONLY
+X4 real NDL drop vs P1: +0.0192 [+0.0048, +0.0335]; Cochran Q p = 0.9017 (#1521 +0.0192: PASS)
+Y4 placebo for NDL drop vs P1: +0.0021 [-0.0077, +0.0119]; Cochran Q p = 0.5978
+   excess of real over placebo (NDL): +0.0175 [+0.0002, +0.0348]; Cochran Q p = 0.8045 -> BEYOND_MECHANICAL
+-- stratified by the longest attractor (MAXLEN bins 1..7+, dummies within every (seed, F4) cell)
+K1 (B5 + MB) drop vs B5: +0.0007 [-0.0387, +0.0402]; Cochran Q p = 0.6752
+K2 (P1 + MB) drop vs P1: +0.0046 [-0.0429, +0.0520]; Cochran Q p = 0.9362
+K2p (P1 + placebo bins) drop vs P1: +0.0249 [-0.0134, +0.0632]; Cochran Q p = 0.7332
+   excess of real bins over placebo bins (rho_K2p - rho_K2): -0.0190 [-0.0725, +0.0345]; Cochran Q p = 0.6148 -> MECHANICAL_ONLY
+final K1 partial +0.0535 [+0.0220, +0.0849] -> REMAINS
+final K2 partial +0.0421 [+0.0023, +0.0820] -> REMAINS
+-- information about Phi beyond the outcome: rho(phi, feature | P1 + L3)
+Q1 MAXLEN: +0.0194 [-0.0189, +0.0576] -> NOT_INFORMATIVE; Qp1 placebo: +0.0108 [-0.0273, +0.0490] -> NOT_INFORMATIVE
+Q2 MLEN: +0.0132 [-0.0252, +0.0517] -> NOT_INFORMATIVE; Qp2 placebo: -0.0314 [-0.0685, +0.0057] -> NOT_INFORMATIVE
+Q3 NDLC: +0.0392 [+0.0008, +0.0776] -> INFORMATIVE; Qp3 placebo: +0.0083 [-0.0288, +0.0455] -> NOT_INFORMATIVE
+Q4 NDL: +0.0476 [+0.0099, +0.0852] -> INFORMATIVE; Qp4 placebo: +0.0061 [-0.0307, +0.0429] -> NOT_INFORMATIVE
+H1: TRUE
+H2: TRUE
+H3: FALSE
+H4: TRUE
+H5: TRUE
+H6: TRUE
+H7: FALSE
+H8: FALSE
+H9: TRUE
+H10: TRUE
+H11: TRUE
+summary: excess MAXLEN MECHANICAL_ONLY, MLEN MECHANICAL_ONLY, NDLC MECHANICAL_ONLY, NDL BEYOND_MECHANICAL; strata MECHANICAL_ONLY; K1 REMAINS; K2 REMAINS; 8 of 11 hypotheses true
