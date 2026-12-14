@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-14 | [One adjustment is enough: the number of adjustments does not explain why length groups leave more of the link](2026-12-14-ergo-n4-dummy-ladder.md) | [`org_frontier/studies/ergodic_n4_dummy_ladder/`](../../org_frontier/studies/ergodic_n4_dummy_ladder/) |
 | 2026-12-07 | [Being in the core does not give a system more ways to settle down](2026-12-07-being-in-the-core-does-not-mean-more-ways-to-settle.md) | [`org_frontier/studies/ergodic_core_components/`](../../org_frontier/studies/ergodic_core_components/) |
 | 2026-12-07 | [When everyone is misread the same way, the majority vote falls apart again](2026-12-07-shared-mistakes-cancel-out.md) | [`org_frontier/studies/quorum_correlated_errors/`](../../org_frontier/studies/quorum_correlated_errors/) |
 | 2026-12-07 | [Widen the sample and the link appears: more bound-together setups have more ways to settle](2026-12-07-the-null-was-the-narrow-sample.md) | [`org_frontier/studies/ergodic_richness_full_family/`](../../org_frontier/studies/ergodic_richness_full_family/) |
