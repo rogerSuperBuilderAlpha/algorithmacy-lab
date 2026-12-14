@@ -5,3 +5,4 @@
 3. **Prove the p-dependence (from #1543; another study owns it).** That the hub's threshold position rises with p for every q would turn 0.409384 and "σ = 0 iff ρ < 0.409384" from grid-checked into proved.
 4. **Two voters (from #1543; another study owns it).** The 16 two-voter tables with the same closed form.
 5. **sia (reported, not studied here).** Class c49 (f = ½, η = 0.25) gives sia Φ = 0 against a negative minimum, and classes c65 and c68 give sia below the Φ/E minimum; a study of the sia early stop would start there.
+
