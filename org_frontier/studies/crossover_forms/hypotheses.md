@@ -61,3 +61,12 @@ H7–H9 are reported as **not scored (N)** if the sets contain no [4/4] miss.
 - If H3 fails but H1 and H2 hold, ties (equal leading terms) are the weak spot of the form.
 - If H7 fails (a [4/4] miss with no pole near), the pole is not the explanation; H8 and H9 say nothing then.
 - If H6 fails, the [2/2] form creates or removes a sign change: it is then unsafe as a predictor of the sign.
+
+## Amendment 1 (after the first quick run, before the full run and before any full-run result)
+
+The first quick run (the code of this study before this amendment; it printed QUICK FAIL) gave, on the quick subset (set N: 79 crossovers; U-tied: 28; U-untied: 11): H1, H2, H3, H4, H6, H9, H10 and H11 hold; **H5 is refuted** (log-[1/1] within 0.005 at 116 of 118, largest error 0.0069), **H7 is refuted** (the [4/4] misses 6 of 118 crossovers and all 6 have no pole within 0.03 of the exact δ_c) and **H8 is refuted** (3 of the 6 misses have a pole within 0.03 of the predicted root). **No hypothesis, tolerance or set is changed**; the verdicts of the full run stand as printed. Three of the 6 misses are at tied pairs with exact η_c = 0.4482 where [4/4] returns η = 0.485 (numerator and denominator both have a root at δ = 0.03); the other 3 have no real pole in (0, 0.8] and errors of 0.0023 to 0.0081.
+
+Two changes, both to reporting and neither to a hypothesis:
+
+1. **The quick verdict.** "QUICK PASS requires every hypothesis to hold" is replaced: the quick run prints the verdicts of H1–H11 in the tally line, and prints `QUICK RUN COMPLETE` when the controls pass, every set is non-empty and at least 4 PyPhi roots are found. The CI check pins the printed verdicts (refutations included), so it fails if a verdict changes.
+2. **A descriptive line D4 is added**, written after seeing the misses: each [4/4] miss is classified as *doublet* (a numerator root and a denominator root within 1e-4 and the prediction is that root), *near-pole* (a pole within 0.03 of the exact δ_c), *no pole* (no real denominator root in (0, 0.8]) or *other*; with the [5/3] error. Not scored.
