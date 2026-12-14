@@ -12160,6 +12160,35 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "crossover-tol-high-quick",
+      "cmd": "python -m org_frontier.studies.crossover_tol_high.study --quick",
+      "expect": [
+        "C1 f > 1/2, no dummy voter and monotone for all 93 rules of the sets: PASS",
+        "C2 derived ordered partition list equals PyPhi's as a sequence (N = 4, 5, 6): PASS",
+        "C4 the unnested pair lists (4 vs 5, 3 vs 5, 4 vs 4 voters) hold 4579, 765, 324 pairs (5668 in all); seen_prior holds 1734 values: PASS",
+        "C3 the exact polynomial form equals the closed-form G within 1e-9 at all 49 exact crossovers (A and B): PASS",
+        "C5 for every tau and both Pades the tau-prediction equals the plain prediction at every crossover with no zero-pole pair within tau: PASS",
+        "sets: 227 pairs, 49 crossovers (13 below 0.25); 0 (pair, hub) rows with G_B = G_A to rounding error (no crossover scored); new (hub, eta_c) values: 26 crossovers, 26 distinct, 9 below 0.25; seen values: 23 crossovers",
+        "H1 harm at tau 1e-3 on N: [4/4] 0, [5/5] 0 (2 and 1 new crossovers have a zero-pole pair within 1e-3): True",
+        "H2 harm on N at tau 1e-3, 3e-3, 1e-2, 3e-2, 1e-1: [4/4] [0, 0, 0, 0, 0], [5/5] [0, 0, 0, 0, 0]: False",
+        "H3 [5/5] harm at tau 1e-2 is 0: False",
+        "H4 harm non-decreasing in tau: [4/4] True, [5/5] True: True",
+        "H5 [5/5] harm at tau 1e-1 is 0 of 26 (0.00%); the bar is 2%: False",
+        "H6 [5/5] hits at tau 1e-3, 3e-3, 1e-2, 3e-2, 1e-1: [26, 26, 26, 26, 26] (plain 26); the hits at 3e-2 and 1e-1 are both below the best of the first three (26): False",
+        "H7 log-[2/2] eta_c within 0.002 of the exact eta_c at 26 of 26 new crossovers",
+        "C1 (PyPhi rules) TPM builder equals input_tpm at eps = 0 for the 2 PyPhi rules: PASS",
+        "PyPhi roots (dissenter = voter 1, others 1e-06): 4; cut points 12",
+        "every partition evaluated by PyPhi: 53742 partitions",
+        "H8 PyPhi's weakest cut switches from branch A to out({voter 1}) at 4 roots with both at e*",
+        "H9 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 12 of 12 points; sia equals the true minimum at 0 of 12 points",
+        "tally: H1 S, H2 R, H3 R, H4 S, H5 R, H6 R, H7 S, H8 S, H9 S",
+        "QUICK RUN COMPLETE: controls pass, N non-empty, PyPhi roots found; the verdicts are the tally line",
+        ", e* equals eps_inf(G) within 1e-4, sign(e*_B - e*_A) = -sign(G_B - G_A) and it flips across the predicted crossover at 1 of 1 pairs: True"
+      ],
+      "timeout": 1500,
+      "source": "org_frontier/studies/crossover_tol_high/FINDINGS.md"
     }
   ]
 }
