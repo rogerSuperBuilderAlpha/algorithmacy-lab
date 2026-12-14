@@ -1,0 +1,42 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+quick recompute: 5/5 rows match (first triadic row of seed 71, seed 89, seed 107, seed 131, seed 137)
+counts: seed71 877, seed89 2110, seed107 1800, seed131 1500, seed137 1500 triadic forms (1644 seed-137 rows scored); attractor count and basin entropy recomputed from spec equal the CSV for all 7787; count - cycles = fixed points: PASS
+specs across seeds 23, 37, 53, 71, 89, 107, 131 and 137: 9709 rows, duplicates 0: PASS
+seed-137 rows replay from the generator random.Random(137) in order (idx and spec): PASS
+seed 137 reached its target of 1500 triadic forms: PASS
+control #1494-#1514: seed units [671, 1840, 1566, 1173], rho(F4,F6) [-0.1436, -0.0457, -0.0112, -0.0736]: PASS
+control: unit rule rebuilt on the real triadic forms gives the real seed units [671, 1840, 1566, 1173, 1142]: PASS
+seed 137 unit: own common set 1142 forms, 10 F4 levels kept, unit 1142 forms, rho(F4,F6) +0.0015
+control #1501: high-F4 sets seed 71 320, others 1746; Gap_hi +0.0842: PASS
+control four seeds (71, 89, 107, 131): outcome A p 0.0029 / 0.0025 (#1514: 0.0029 / 0.0025); outcome B p 0.0134 / 0.0153 (#1514: 0.0134 / 0.0153): PASS
+(A) seed 71: unit 671 forms, high-F4 set 320; share F6=0 +0.3969 [+0.3471, +0.4520]; rest 0.3070; delta = seed - rest +0.0899 [+0.0382, +0.1455]
+(A) seed 89: unit 1840 forms, high-F4 set 938; share F6=0 +0.3166 [+0.2862, +0.3466]; rest 0.3155; delta = seed - rest +0.0011 [-0.0344, +0.0371]
+(A) seed 107: unit 1566 forms, high-F4 set 808; share F6=0 +0.3082 [+0.2785, +0.3383]; rest 0.3184; delta = seed - rest -0.0102 [-0.0467, +0.0259]
+(A) seed 131: unit 1173 forms, high-F4 set 593; share F6=0 +0.3153 [+0.2803, +0.3542]; rest 0.3160; delta = seed - rest -0.0006 [-0.0410, +0.0407]
+(A) seed 137: unit 1142 forms, high-F4 set 583; share F6=0 +0.2813 [+0.2452, +0.3180]; rest 0.3234; delta = seed - rest -0.0421 [-0.0827, +0.0001]
+(B) seed 71: rho(F4,F6) -0.1436 [-0.2140, -0.0754]; delta = rest - seed +0.1112 [+0.0382, +0.1849]
+(B) seed 89: rho(F4,F6) -0.0457 [-0.0888, +0.0012]; delta = rest - seed +0.0042 [-0.0485, +0.0557]
+(B) seed 107: rho(F4,F6) -0.0112 [-0.0631, +0.0356]; delta = rest - seed -0.0425 [-0.0969, +0.0126]
+(B) seed 131: rho(F4,F6) -0.0736 [-0.1303, -0.0169]; delta = rest - seed +0.0379 [-0.0237, +0.1002]
+(B) seed 137: rho(F4,F6) +0.0015 [-0.0560, +0.0600]; delta = rest - seed -0.0536 [-0.1178, +0.0091]
+T_A = 0.0899 (largest |delta| seed 71); T_B = 0.1112 (largest |delta| seed 71)
+(A) seed 137 high-F4 share: +0.2813; seed 71 +0.3969; seeds 89 + 107 + 131 +0.3134; 137 - others -0.0321 [-0.0725, +0.0102]; 137 - 71 -0.1156 [-0.1794, -0.0519] -> LIKE_OTHERS
+(B) seed 137 rho(F4,F6): +0.0015; seed 71 -0.1436; seeds 89 + 107 + 131 -0.0406; 137 - others +0.0421 [-0.0209, +0.1079]; 137 - 71 +0.1451 [+0.0550, +0.2334] -> LIKE_OTHERS
+(fixed primary) five seeds, 10000 partitions: A p = 0.0013 (12 with T >= T_A; null T median 0.0311, 95th percentile 0.0571; uncorrected p for seed 71's size 0.0012); B p = 0.0090 (89 with T >= T_B; null T median 0.0478, 95th percentile 0.0875)
+(fixed stratified) five seeds, 10000 partitions: A p = 0.0011 (10 with T >= T_A; null T median 0.0315, 95th percentile 0.0572; uncorrected p for seed 71's size 0.0011); B p = 0.0068 (67 with T >= T_B; null T median 0.0479, 95th percentile 0.0869)
+(rebuilt) five seeds, 10000 splits of 7787 triadic forms into [877, 2110, 1800, 1500, 1500]; skipped 0; completed 10000
+(rebuilt) unit sizes: pseudo-seed 1 (real 671) median 706, min 630, max 779; pseudo-seed 2 (real 1840) median 1838, min 1744, max 1922; pseudo-seed 3 (real 1566) median 1482, min 1348, max 1585; pseudo-seed 4 (real 1173) median 1152, min 1028, max 1277; pseudo-seed 5 (real 1142) median 1152, min 1025, max 1282
+(rebuilt) A p = 0.0020 (19 of 10000 with T >= T_A; null T median 0.0330, 95th percentile 0.0586); B p = 0.0089 (88 of 10000 with T >= T_B; null T median 0.0499, 95th percentile 0.0897)
+calls, outcome A (high-F4 share): fixed primary OUTLIER; stratified OUTLIER; rebuilt OUTLIER
+calls, outcome B (rho(F4,F6)): fixed primary OUTLIER; stratified OUTLIER; rebuilt OUTLIER
+H1: TRUE (seed 137 high-F4 share LIKE_OTHERS)
+H2: TRUE (seed 137 rho(F4,F6) not LIKE_71)
+H3: TRUE (five-seed A fixed primary p < 0.05)
+H4: TRUE (five-seed A: seed 71 largest |delta|)
+H5: TRUE (five-seed A stratified p < 0.05)
+H6: TRUE (five-seed A rebuilt p < 0.05)
+H7: TRUE (five-seed B fixed primary p < 0.05)
+H8: TRUE (five-seed B: seed 71 largest |delta|)
+H9: TRUE (five-seed B stratified and rebuilt p < 0.05)
+H10: TRUE (five-seed A fixed primary p <= 0.01)
+summary: A fixed primary OUTLIER, stratified OUTLIER, rebuilt OUTLIER; B fixed primary OUTLIER, stratified OUTLIER, rebuilt OUTLIER; seed 137 A LIKE_OTHERS, B LIKE_OTHERS; 10/10 hypotheses true
