@@ -5,3 +5,4 @@
 3. Only 4-vs-5 pairs gave new crossovers; the 3-vs-5 and 4-vs-4 sets gave none. Why (all seen, or no crossover in [0.20, 0.495])?
 4. Group pairs by function pair before the next sweep so that power is counted in distinct crossovers (737 rows, 257 distinct values).
 5. Six voters stay deferred.
+
