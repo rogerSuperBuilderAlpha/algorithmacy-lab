@@ -12160,6 +12160,32 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "fifth-voter-sign-quick",
+      "cmd": "python -m org_frontier.studies.fifth_voter_sign.study --quick",
+      "expect": [
+        "C1 TPM builder equals input_tpm at eps = 0, f > 1/2 and no dummy voter, for all 19 rules: PASS",
+        "C2 derived ordered partition list equals PyPhi's as a sequence (N = 3, 4, 5, 6): PASS",
+        "H1 the binomial form with the flipped state from the dissenter's value equals the closed form and #1518's beta*/pi_y, and depends only on (n, k, eta, s0, x_d, a), at 300 of 300 (rule, fresh eta, state, a) combinations, 40 of them 1of2",
+        "H2 the root of A - K of the reliable-others family (scan to 1/2 - 1e-7) is unique and equals eps_inf (within 1e-4) at 43 of 43 families; 4 of them have eps_inf > 0.499",
+        "families with eps_inf > 1/2 - 1e-5 excluded",
+        "H3 eps_inf(n = 5) < eps_inf(n = 4) exactly when G_5 > G_4 at 16 of 16 pair rows (4 rows skipped: x_d = a or a differs between the members): True",
+        "H4 small eta (0.02, 0.04): for a dissenting 0 among 1s the next voter divides G by more than 2 and raises eps_inf; for 1 among 0s G_5/G_4 is within 25% of the leading-order ratio, at 16 of 16 rows: True",
+        "H5 near eta = 1/2: ln2 G_n/(1 - 2 eta) is within 15% of P_d(n) at 6 of 8 rule rows (eta 0.48), and the sign of G_5 - G_4 follows sign(P_d(5) - P_d(4)) at 4 of 4 pair rows",
+        "H5 miss:",
+        "H6 sign(G_5 - G_4) changes at most once over eta, raises -> lowers for a dissenting 0 among 1s and always lowers for 1 among 0s, at 4 (pair, kind, hub) sequences, 2 changes in all",
+        "crossover of G_5 = G_4, 2of4 -> 2of5, dissenter 0 among 1s, hub 1",
+        "PyPhi roots (dissenter = voter 1, others 1e-06): 4; cut points 12",
+        "every partition evaluated by PyPhi: 53742 partitions",
+        "H7 PyPhi's weakest cut switches from branch A to out({voter 1}) at 4 roots with both at e*",
+        "at 2 pair comparisons: True",
+        "H8 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 12 of 12 points; sia equals the true minimum at 0 of 12 points;",
+        "tally: H1 S, H2 S, H3 S, H4 S, H5 R, H6 S, H7 S, H8 S",
+        "QUICK FAIL"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/fifth_voter_sign/FINDINGS.md"
     }
   ]
 }
