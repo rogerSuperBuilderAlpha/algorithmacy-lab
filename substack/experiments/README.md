@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-14 | [Dropping the cancelled roots fixed 60 of 81 series misses and harmed none, but the fix was weaker than we had fitted](2026-12-14-cancelled-roots.md) | [`org_frontier/studies/crossover_cancel/`](../../org_frontier/studies/crossover_cancel/) |
 | 2026-12-07 | [Being in the core does not give a system more ways to settle down](2026-12-07-being-in-the-core-does-not-mean-more-ways-to-settle.md) | [`org_frontier/studies/ergodic_core_components/`](../../org_frontier/studies/ergodic_core_components/) |
 | 2026-12-07 | [When everyone is misread the same way, the majority vote falls apart again](2026-12-07-shared-mistakes-cancel-out.md) | [`org_frontier/studies/quorum_correlated_errors/`](../../org_frontier/studies/quorum_correlated_errors/) |
 | 2026-12-07 | [Widen the sample and the link appears: more bound-together setups have more ways to settle](2026-12-07-the-null-was-the-narrow-sample.md) | [`org_frontier/studies/ergodic_richness_full_family/`](../../org_frontier/studies/ergodic_richness_full_family/) |
