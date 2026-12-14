@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_dummy_ladder",
+   "title": "Why do exact-length dummies leave more of the Φ–long-cycle link than the continuous MAXLEN control?",
+   "finding": "Design and statistic as #1548 (within-F4 partial ρ, 13 F4 levels, 2,000 within-cell resamples, numpy seed 11, fixed-effects meta over the four seeds). All intervals are 95%",
+   "path": "org_frontier/studies/ergodic_n4_dummy_ladder",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_dummy_ladder/study.py --quick"
    ],
    "runtime": "fast"
   },
