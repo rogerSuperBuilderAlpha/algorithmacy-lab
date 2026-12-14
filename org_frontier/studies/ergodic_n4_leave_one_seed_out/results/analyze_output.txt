@@ -1,0 +1,32 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+quick recompute: 5/5 rows match (first triadic row of seed 71, seed 89, seed 107, seed 131, seed 137)
+counts: seed71 877, seed89 2110, seed107 1800, seed131 1500, seed137 1500 triadic forms; attractor count and basin entropy recomputed from spec equal the CSV for all 7787; count - cycles = fixed points: PASS; counts as #1519: PASS
+specs across seeds 23, 37, 53, 71, 89, 107, 131 and 137: 9709 rows, duplicates 0: PASS
+control #1519: seed units [671, 1840, 1566, 1173, 1142] (expected [671, 1840, 1566, 1173, 1142]): PASS
+control #1519: high-F4 sets [320, 938, 808, 593, 583], A shares [0.3969, 0.3166, 0.3082, 0.3153, 0.2813], B rho [-0.1436, -0.0457, -0.0112, -0.0736, 0.0015]: PASS
+control #1522: pooled A share without seed 71 = 0.3070 (expected 0.3070): PASS
+control #1519 five seeds: fixed primary A p 0.0013, B p 0.0090; stratified A p 0.0011, B p 0.0068 (expected 0.0013 / 0.0090 and 0.0011 / 0.0068): PASS
+leave out seed 71: set [89, 107, 131, 137]; A values [0.3166, 0.3082, 0.3153, 0.2813], T_A = 0.0321 (largest |delta| seed 137); B values [-0.0457, -0.0112, -0.0736, 0.0015], T_B = 0.0516 (largest |delta| seed 131)
+leave out seed 71 (fixed primary): A p = 0.3347 (3346 with T >= T_A) -> NO_OUTLIER; B p = 0.3006 (3005 with T >= T_B) -> NO_OUTLIER
+leave out seed 71 (fixed stratified): A p = 0.3331 (3330 with T >= T_A) -> NO_OUTLIER; B p = 0.3089 (3088 with T >= T_B) -> NO_OUTLIER
+leave out seed 89: set [71, 107, 131, 137]; A values [0.3969, 0.3082, 0.3153, 0.2813], T_A = 0.0945 (largest |delta| seed 71); B values [-0.1436, -0.0112, -0.0736, 0.0015], T_B = 0.1174 (largest |delta| seed 71)
+leave out seed 89 (fixed primary): A p = 0.0013 (12 with T >= T_A) -> OUTLIER; B p = 0.0069 (68 with T >= T_B) -> OUTLIER
+leave out seed 89 (fixed stratified): A p = 0.0007 (6 with T >= T_A) -> OUTLIER; B p = 0.0039 (38 with T >= T_B) -> OUTLIER
+leave out seed 107: set [71, 89, 131, 137]; A values [0.3969, 0.3166, 0.3153, 0.2813], T_A = 0.0903 (largest |delta| seed 71); B values [-0.1436, -0.0457, -0.0736, 0.0015], T_B = 0.1027 (largest |delta| seed 71)
+leave out seed 107 (fixed primary): A p = 0.0009 (8 with T >= T_A) -> OUTLIER; B p = 0.0168 (167 with T >= T_B) -> OUTLIER
+leave out seed 107 (fixed stratified): A p = 0.0018 (17 with T >= T_A) -> OUTLIER; B p = 0.0154 (153 with T >= T_B) -> OUTLIER
+leave out seed 131: set [71, 89, 107, 137]; A values [0.3969, 0.3166, 0.3082, 0.2813], T_A = 0.0920 (largest |delta| seed 71); B values [-0.1436, -0.0457, -0.0112, 0.0015], T_B = 0.1216 (largest |delta| seed 71)
+leave out seed 131 (fixed primary): A p = 0.0006 (5 with T >= T_A) -> OUTLIER; B p = 0.0028 (27 with T >= T_B) -> OUTLIER
+leave out seed 131 (fixed stratified): A p = 0.0009 (8 with T >= T_A) -> OUTLIER; B p = 0.0026 (25 with T >= T_B) -> OUTLIER
+leave out seed 137: set [71, 89, 107, 131]; A values [0.3969, 0.3166, 0.3082, 0.3153], T_A = 0.0835 (largest |delta| seed 71); B values [-0.1436, -0.0457, -0.0112, -0.0736], T_B = 0.1030 (largest |delta| seed 71)
+leave out seed 137 (fixed primary): A p = 0.0029 (28 with T >= T_A) -> OUTLIER; B p = 0.0134 (133 with T >= T_B) -> OUTLIER
+leave out seed 137 (fixed stratified): A p = 0.0025 (24 with T >= T_A) -> OUTLIER; B p = 0.0153 (152 with T >= T_B) -> OUTLIER
+H1: TRUE (A, leave out 71: primary p >= 0.05)
+H2: TRUE (A, leave out 89/107/131/137: primary p < 0.05 in all four)
+H3: TRUE (A: seed 71 largest |delta| in each set that keeps it)
+H4: TRUE (B, leave out 71: primary p >= 0.05)
+H5: TRUE (B, leave out 89/107/131/137: primary p < 0.05 in all four)
+H6: TRUE (B: seed 71 largest |delta| in each set that keeps it)
+H7: TRUE (A, leave out 71: stratified p >= 0.05)
+H8: TRUE (A, leave out 89/107/131/137: stratified p < 0.05 in all four)
+summary: leave out 71: A p 0.3347 NO_OUTLIER, B p 0.3006 NO_OUTLIER; leave out 89: A p 0.0013 OUTLIER, B p 0.0069 OUTLIER; leave out 107: A p 0.0009 OUTLIER, B p 0.0168 OUTLIER; leave out 131: A p 0.0006 OUTLIER, B p 0.0028 OUTLIER; leave out 137: A p 0.0029 OUTLIER, B p 0.0134 OUTLIER; 8/8 hypotheses true
