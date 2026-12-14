@@ -5,3 +5,4 @@
 3. The crossover η_c as a closed form for k-of-n (so far only located numerically: 0.4239 and 0.3369 for 2of4 → 2of5).
 4. Exact ties in the specified cause state (W_1 = W_0): a principled tie rule.
 5. Six voters stay deferred.
+
