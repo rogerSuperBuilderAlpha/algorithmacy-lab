@@ -12160,6 +12160,34 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "crossover-cancel-quick",
+      "cmd": "python -m org_frontier.studies.crossover_cancel.study --quick",
+      "expect": [
+        "C1 f > 1/2, no dummy voter and monotone for all 95 rules of the sets: PASS",
+        "C2 derived ordered partition list equals PyPhi's as a sequence (N = 4, 5, 6): PASS",
+        "C4 the universes hold 2, 9, 84 classes (n = 3, 4, 5); the full lists hold S55 39802, S35 852, S44 142, S33 2 pairs: PASS",
+        "C5 no scored pair has A and B on n and n + 1 voters (the pairs of #1534, #1537, #1541); all 643 scored pairs have the same size or are 3 vs 5: PASS",
+        "C3 the exact polynomial form equals the closed-form G within 1e-9 at all 151 exact crossovers (A and B): PASS",
+        "sets: S55 498 pairs, 107 crossovers; S35 107 pairs, 37 crossovers; S44 36 pairs, 7 crossovers; S33 2 pairs, 0 crossovers; 8 (pair, hub) rows with G_B = G_A to rounding error (max |G_B - G_A| <= 1e-10 on the grid; no crossover scored); 0 (pair, hub) with more than one sign change; 120 of 151 crossovers below 0.40",
+        "H1 every crossover that [4/4] hits (within 0.002) is hit by T44c: 143 of 143 of 151 crossovers: True",
+        "H2 T44c within 0.004 of eta_c at 5 of 5 doublet misses",
+        "H3 T44c within 0.002 of eta_c at 4 of 5 doublet misses (at least 80%): True",
+        "H4 numerator and denominator root differ by less than 1e-5 at 2 of 5 doublet misses",
+        "H5 log-[2/2] eta_c within 0.002 of the exact eta_c at 151 of 151 crossovers",
+        "H6 sign(G_B[2/2] - G_A[2/2]) equals sign(G_B - G_A) at 76194 of 76194 grid points (eta 0.200 ... 0.495, a = 1 at both, difference above 1e-6) of 1286 (pair, hub) rows: True",
+        "C1 (PyPhi rules) TPM builder equals input_tpm at eps = 0 for the 2 PyPhi rules: PASS",
+        "PyPhi roots (dissenter = voter 1, others 1e-06): 4; cut points 12",
+        "every partition evaluated by PyPhi: 94752 partitions",
+        "H7 PyPhi's weakest cut switches from branch A to out({voter 1}) at 4 roots with both at e*",
+        "H8 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 12 of 12 points; sia equals the true minimum at 0 of 12 points",
+        "tally: H1 S, H2 S, H3 S, H4 R, H5 S, H6 S, H7 S, H8 S",
+        "QUICK RUN COMPLETE: controls pass, every set non-empty, PyPhi roots found; the verdicts are the tally line",
+        ", e* equals eps_inf(G) within 1e-4, sign(e*_B - e*_A) = -sign(G_B - G_A) and it flips across the predicted crossover at 1 of 1 pairs: True"
+      ],
+      "timeout": 1500,
+      "source": "org_frontier/studies/crossover_cancel/FINDINGS.md"
     }
   ]
 }
