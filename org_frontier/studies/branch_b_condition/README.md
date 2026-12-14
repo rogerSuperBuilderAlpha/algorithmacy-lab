@@ -9,3 +9,4 @@ Result: 7 of 7 pre-registered hypotheses supported. The sign of A − K matched 
 - `results/` — `run_output.txt`, `results.json`; `FINDINGS.md`, `BACKLOG.md`
 
 Run from the repo root: `python -m org_frontier.studies.branch_b_condition.study --quick` (CI) or `--jobs 2 --write` (full).
+
