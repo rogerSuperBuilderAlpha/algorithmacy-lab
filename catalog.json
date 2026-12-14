@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -14326,6 +14326,17 @@
    "path": "org_frontier/studies/tie_symmetry_orbits",
    "reproduce": [
     "python org_frontier/studies/tie_symmetry_orbits/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "tie_tolerance_above",
+   "title": "tie_tolerance_above",
+   "finding": "Does the cutoff used to call normalized φ values tied (PyPhi 1e-13; 1e-12 and 1e-9 in earlier studies) change the tie set or the chosen Φ in #1510's five-voter systems above the onset? Follow-up to #1557, which did not scan these systems",
+   "path": "org_frontier/studies/tie_tolerance_above",
+   "reproduce": [
+    "python -m org_frontier.studies.tie_tolerance_above.study --quick"
    ],
    "runtime": "fast"
   },
