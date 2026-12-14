@@ -4,3 +4,4 @@
 2. **The (p, q) region near a ρ_sup end.** For the 7 windows that end at ρ_sup, how large p must be as η approaches the end (c*(p, η) = 1), and the shape of q ≤ q*(p, η) in between; only p = 0.495 was used here.
 3. **Positive Φ without all-away (from #1540).** "At least 4 of 5" and x0 x3 x4 (x1 or x2) have Φ > 0 although some voter or group pushes toward σ; give the inequality that says when those pushes stay too weak.
 4. **sia (reported, not studied here).** sia is above the minimum at 236 of 452 points here, mostly in windows σ cannot match; a study of the sia early stop would start there.
+
