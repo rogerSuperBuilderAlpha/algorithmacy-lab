@@ -12160,6 +12160,19 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "one-voter-cut",
+      "cmd": "python -m org_frontier.studies.one_voter_cut.study --quick",
+      "expect": [
+        "decimal formulas equal the hypotheses.md table (180 points): PASS",
+        "  quick NOR2      p=0.05  q=0.15  eta=0.22 Phi_A +2.760031e-02  Phi_fam +2.760031e-02  all-cuts min +2.760031e-02  sia +2.760031e-02  class [1, 0]",
+        "  quick EXACT2OF3 p=0     q=0.3   eta=0.22 Phi_A +2.317538e-02  Phi_fam +2.317538e-02  all-cuts min +2.317538e-02  sia +2.317538e-02  class [1, 0]",
+        "  quick W02OF3    p=0.05  q=0.499 eta=0.3  Phi_A +5.372531e-03  Phi_fam +5.750310e-04  all-cuts min +5.750310e-04  sia +5.750310e-04  class [0, 3]",
+        "QUICK OK"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/one_voter_cut/FINDINGS.md"
     }
   ]
 }
