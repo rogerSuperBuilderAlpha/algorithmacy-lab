@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_leave_one_seed_out_rebuilt",
+   "title": "Leave one seed out with rebuilt units",
+   "finding": "Pre-registered in [`hypotheses.md`](org_frontier/studies/ergodic_n4_leave_one_seed_out_rebuilt/hypotheses.md) (pushed as commit `7346eb29`, before any analysis code existed). Reanalysis of the committed scores of #1527 only; no new scoring",
+   "path": "org_frontier/studies/ergodic_n4_leave_one_seed_out_rebuilt",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_leave_one_seed_out_rebuilt/study.py --quick"
    ],
    "runtime": "fast"
   },
