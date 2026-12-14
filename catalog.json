@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -15063,6 +15063,17 @@
    "path": "org_frontier/studies/why_two_tight_relay_zeros",
    "reproduce": [
     "python org_frontier/studies/why_two_tight_relay_zeros/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "winning_cut",
+   "title": "winning_cut",
+   "finding": "Exact IIT 4.0 whole-system Φ (`new_big_phi.sia`, state 0…0) and, for every point, every partition of `system_partitions(…, \"SET_UNI/BI\")` through `evaluate_partition`, PyPhi `1.2.1.dev1470+gb78d0e342` (pin `b78d0e342`), 2 workers, cached on disk (cache not committed)",
+   "path": "org_frontier/studies/winning_cut",
+   "reproduce": [
+    "python -m org_frontier.studies.winning_cut.study --quick"
    ],
    "runtime": "fast"
   },
