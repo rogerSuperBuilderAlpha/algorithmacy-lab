@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -11364,6 +11364,17 @@
    "path": "org_frontier/studies/joint_obs_cliff_exact_phi",
    "reproduce": [
     "python org_frontier/studies/joint_obs_cliff_exact_phi/analyze_transfer.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "kappa_closed_form",
+   "title": "kappa_closed_form",
+   "finding": "Exact IIT 4.0, PyPhi pin `b78d0e342` (`1.2.1.dev1470+gb78d0e342`, built with a **stub `graphillion` module**; the `SET_UNI/BI` partitions and every quantity used here do not call it)",
+   "path": "org_frontier/studies/kappa_closed_form",
+   "reproduce": [
+    "python -m org_frontier.studies.kappa_closed_form.study --quick"
    ],
    "runtime": "fast"
   },
