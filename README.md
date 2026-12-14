@@ -577,6 +577,7 @@ Multi-experiment batteries on one theme.
 - **[The mutual-read core](org_frontier/studies/mutual_core/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/mutual_core/hypotheses.md) before computing. All numbers from `run.py --write`
 - **[naive_law_census](org_frontier/studies/naive_law_census/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The census (`census.py`) and hypotheses were committed first
 - **[weighted_ratio_law](org_frontier/studies/naive_weighted_ratio_law/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The conjecture, predictions (`formulas.py`) and hypotheses
+- **[near_half_limit](org_frontier/studies/near_half_limit/README.md)** — Exact IIT 4.0, PyPhi pin `b78d0e342` (`1.2.1.dev1470+gb78d0e342`, built with a **stub `graphillion` module**; the `SET_UNI/BI` partitions and every quantity used…
 - **[Where does the negative whole Φ come from?](org_frontier/studies/negative_phi_anatomy/README.md)** — the *effect* side of PyPhi's system analysis. The cut {P1} | rest makes the system's specified
 - **[negative_phi_early_stop](org_frontier/studies/negative_phi_early_stop/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`. Hypotheses committed
 - **[negative_phi_formula](org_frontier/studies/negative_phi_formula/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. The derivation, predictions and hypotheses were committed
