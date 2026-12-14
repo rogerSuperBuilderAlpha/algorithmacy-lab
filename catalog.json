@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_seed_outlier_highf4",
+   "title": "Is any seed an outlier in the high-F4 F6 = 0 share?",
+   "finding": "Pre-registered in [`hypotheses.md`](org_frontier/studies/ergodic_n4_seed_outlier_highf4/hypotheses.md) (commit `8faa527a`, before any code). No new scoring: streams copied unchanged from #1469 (seeds 71, 89), #1471 (seed 107) and #1477 (seed 131)",
+   "path": "org_frontier/studies/ergodic_n4_seed_outlier_highf4",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_seed_outlier_highf4/study.py --quick"
    ],
    "runtime": "fast"
   },
