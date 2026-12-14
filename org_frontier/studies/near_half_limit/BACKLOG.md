@@ -5,3 +5,4 @@
 3. Which rule features make the exact crossover disappear: 114 untied pair-hub combinations have none in [0.30, 0.495].
 4. Exact ties in the specified cause state (W_1 = W_0): a principled tie rule.
 5. Six voters stay deferred.
+
