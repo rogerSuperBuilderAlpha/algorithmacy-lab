@@ -6,4 +6,3 @@ Does the tolerance for calling normalized φ values tied (PyPhi 1e-13; 1e-12 and
 - `study.py`: the scan and scoring (`--quick`, `--compute`, or no flag to score).
 - `src/1510_tables.json`: tables and η grid of #1510.
 - `FINDINGS.md`: results. `results/`: output.
-
