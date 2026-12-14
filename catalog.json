@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -14326,6 +14326,17 @@
    "path": "org_frontier/studies/tie_symmetry_orbits",
    "reproduce": [
     "python org_frontier/studies/tie_symmetry_orbits/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "tie_tolerance",
+   "title": "tie_tolerance",
+   "finding": "Does the tolerance used to call normalized φ values tied (PyPhi 1e-13, other studies 1e-12 or 1e-9) change the tie set, the chosen Φ or a near-tie count? Follow-up to #1553",
+   "path": "org_frontier/studies/tie_tolerance",
+   "reproduce": [
+    "python -m org_frontier.studies.tie_tolerance.study --quick"
    ],
    "runtime": "fast"
   },
