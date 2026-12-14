@@ -9,3 +9,4 @@ Result: 7 of 8 pre-registered hypotheses supported, H6 refuted. Φ is the smalle
 - `results/` — `run_output.txt`, `results.json`; `FINDINGS.md`, `BACKLOG.md`
 
 Run from the repo root: `python -m org_frontier.studies.weakest_cut_branches.study --quick` (CI) or `--jobs 2 --write` (full).
+
