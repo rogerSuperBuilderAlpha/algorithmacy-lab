@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10007,6 +10007,17 @@
    "path": "org_frontier/studies/cut_shapes",
    "reproduce": [
     "python org_frontier/studies/cut_shapes/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "cut_tie_audit",
+   "title": "cut_tie_audit",
+   "finding": "Audit of earlier studies whose scoring picked the minimum over cuts by plain float comparison, (normalized φ, −φ) as ordinary floats, instead of PyPhi's own comparison (normalized φ within 1e-13 = tie, then the larger φ). Follow-up to #1516",
+   "path": "org_frontier/studies/cut_tie_audit",
+   "reproduce": [
+    "python -m org_frontier.studies.cut_tie_audit.study --quick"
    ],
    "runtime": "fast"
   },
