@@ -8,3 +8,4 @@ Result: 4 of 7 supported, 3 refuted. κ_a = −(2^n f_{s0}/q0) P_a(x) log2((1 + 
 - `results/` — `run_output.txt`, `results.json`; `FINDINGS.md`, `BACKLOG.md`
 
 Run from the repo root: `python -m org_frontier.studies.kappa_closed_form.study --quick` (CI) or `--jobs 2 --write` (full).
+
