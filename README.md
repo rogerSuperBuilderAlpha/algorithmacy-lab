@@ -371,6 +371,7 @@ Multi-experiment batteries on one theme.
 - **[correlated_errors_n4](org_frontier/studies/correlated_errors_n4/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`2d7c573e`). Results:
 - **[Correlated output noise (agenda #5)](org_frontier/studies/correlated_output_noise/README.md)** — (a shared-coin SBS TPM that is not conditionally independent) does
 - **[Correlated party duty cycles (agenda V3 #16)](org_frontier/studies/correlated_party_duty/README.md)** — two parties (each δ≈0.5, never jointly observed) does **not** soften
+- **[crossover_resum](org_frontier/studies/crossover_resum/README.md)** — Exact IIT 4.0, PyPhi pin `b78d0e342` (`1.2.1.dev1470+gb78d0e342`, built with a **stub `graphillion` module**; the `SET_UNI/BI` partitions and every quantity used…
 - **[Every cut of the complete platform triangle](org_frontier/studies/cut_catalogue/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_catalogue/hypotheses.md) and committed (ec261a80) before any per-cut φ was computed. All numbers from
 - **[Why is raw φ exactly the cut count in AND/AND and OR/OR?](org_frontier/studies/cut_count_derivation/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_count_derivation/hypotheses.md) and committed (448270ac, branch `study/nov28-topo-batch10`) before any…
 - **[cut_crossing_trace](org_frontier/studies/cut_crossing_trace/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`3838ec21`). Results:
