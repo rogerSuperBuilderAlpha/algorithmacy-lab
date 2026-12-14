@@ -12160,6 +12160,26 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "four-voter-ties",
+      "cmd": "python -m org_frontier.studies.four_voter_ties.study --quick",
+      "expect": [
+        "predictions equal the hypotheses.md table (175 points): PASS",
+        "rational roots: 3186 distinct integer polynomials in eta (every voter-set gain and every neighbouring-state difference of T, over the 25,988 tables with f < 1/2 and no dummy voter), 1 of them identically 0; the rational roots in (0, 1/2) of the others are exactly 1/6, 1/5, 1/4, 1/3, 3/8, 2/5, 5/12",
+        "exact scan at all 244 rationals a/b < 1/2 with b <= 40: isolated zero candidates (a tie with no structural tie) occur only at 1/3, 1/4, 1/6, 2/5: tables, classes 1/6: 24, 2; 1/4: 155, 15; 1/3: 774, 53; 2/5: 48, 5",
+        "the 20 accidental classes of #1554 (203 tables at eta = 1/4 and 2/5 together) are the 15 + 5 classes at 1/4 (15) and 2/5 (5): all covered: True; with 1/6 (2) and 1/3 (53) the isolated ties reach 75 classes, 55 of them not among the 62",
+        "roots at 1/5, 3/8, 5/12: tables with a zero gain or a flat voter there but no zero candidate: 1/5: 48, 3/8: 24, 5/12: 36",
+        "scan check H5 PASS",
+        "quick 0100011001100000 p=0.05 q=0.3 eta=0.16666666666666666666666666666666666666666666666667 sigma 0  predicted zero  sets with zero effect gain 1  flat cause sets 0  all-cuts min +0.000000e+00  sia +0.000000e+00",
+        "quick 0100011001100000 p=0.05 q=0.3 eta=0.17 sigma 0  predicted neg  sets with zero effect gain 0  flat cause sets 0  all-cuts min -1.451226e-04  sia -1.451226e-04",
+        "quick 0110100010000000 p=0.05 q=0.3 eta=0.25 sigma 1  predicted zero  sets with zero effect gain 4  flat cause sets 0  all-cuts min +0.000000e+00  sia +0.000000e+00",
+        "quick 1110100010000010 p=0.05 q=0.3 eta=0.25 sigma 1  predicted zero  sets with zero effect gain 0  flat cause sets 1  all-cuts min +0.000000e+00  sia +0.000000e+00",
+        "quick 0011000101000000 p=0.05 q=0.3 eta=0.2 sigma 0  predicted neg  sets with zero effect gain 1  flat cause sets 0  all-cuts min -1.457685e-02  sia -1.810517e-02",
+        "QUICK OK"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/four_voter_ties/FINDINGS.md"
     }
   ]
 }
