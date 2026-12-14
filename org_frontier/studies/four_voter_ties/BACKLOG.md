@@ -5,3 +5,4 @@
 3. **The 55 new classes.** Describe them with the balanced-voter and profile ideas of #1554, and check the rest of the η windows of the 117 classes (the four-voter η-window study is owned elsewhere).
 4. **The cause-state tie-break.** PyPhi chose a state other than the lowest tied one at 3 of 178 tied points over #1554 and here. Find what decides it, and whether any Φ can depend on it.
 5. **Why sia misses.** `sia` differs from the true minimum at 8 of 81 negative points here; say which partition it picks instead.
+
