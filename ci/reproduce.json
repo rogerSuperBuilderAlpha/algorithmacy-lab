@@ -12160,6 +12160,48 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-n4-seed-outlier-highf4",
+      "cmd": "python org_frontier/studies/ergodic_n4_seed_outlier_highf4/study.py --quick",
+      "expect": [
+        "gate: memoryless triadic \u03a6=2.000000; sticky dyadic \u03a6=0.000000  PASS",
+        "quick recompute: 4/4 rows match (first triadic row of seed 71, seed 89, seed 107, seed 131)",
+        "counts: seed71 877, seed89 2110, seed107 1800, seed131 993 triadic forms; attractor count and basin entropy recomputed from spec equal the CSV for all 5780; count - cycles = fixed points: PASS",
+        "specs across the four seeds: 6320 rows, duplicates 0: PASS",
+        "control #1494-#1505: seed units [671, 1840, 1566], rho(F4,F6) [-0.1436, -0.0457, -0.0112], others -0.0296, G +0.1141, F6=0 counts 214 / 997: PASS",
+        "control: unit rule rebuilt on the real triadic forms gives the real seed units [671, 1840, 1566]: PASS",
+        "observed deviations delta_s = rho(rest) - rho(s): seed 71 +0.1141, seed 89 -0.0005, seed 107 -0.0579; T_obs = 0.1141",
+        "control #1505: primary p_max 0.0074, stratified 0.0056 (expected 0.0074, 0.0056): PASS",
+        "control #1507: low-F4 primary p_low 0.0986 (expected 0.0986): PASS",
+        "control #1501: high-F4 sets seed 71 320, others 1746; Gap_hi = seed 71 - others = +0.0842 (expected 320, 1746, +0.0842): PASS",
+        "(1) seed 71: high-F4 set 320 forms; share F6=0 +0.3969 [+0.3418, +0.4495]; rest 0.3127; delta = seed - rest +0.0842 [+0.0252, +0.1431]",
+        "(1) seed 89: high-F4 set 938 forms; share F6=0 +0.3166 [+0.2857, +0.3468]; rest 0.3333; delta = seed - rest -0.0167 [-0.0554, +0.0252]",
+        "(1) seed 107: high-F4 set 808 forms; share F6=0 +0.3082 [+0.2758, +0.3402]; rest 0.3370; delta = seed - rest -0.0289 [-0.0703, +0.0125]",
+        "(1) T_high = 0.0842; largest |delta| seed 71",
+        "(fixed primary) high-F4 share calibration, 10000 partitions: p_high = 0.0020 (19 of 10000 with T >= T_high); null T median 0.0261, 95th percentile 0.0572; uncorrected p for the size-671 pseudo-seed = 0.0019",
+        "(fixed stratified) high-F4 share calibration, 10000 partitions: p_high = 0.0035 (34 of 10000 with T >= T_high); null T median 0.0268, 95th percentile 0.0577; uncorrected p for the size-671 pseudo-seed = 0.0035",
+        "(fixed) calls: primary OUTLIER; stratified OUTLIER; |p_primary - p_stratified| = 0.0015",
+        "(secondary) rho(F4,F6) within high-F4 sets: seed 71 -0.0701, seed 89 -0.0283, seed 107 -0.0073; deviations (rest - seed) +0.0525, +0.0159, -0.0250; T = 0.0525",
+        "(secondary fixed primary) max-deviation p for rho(F4,F6) within high-F4 sets = 0.5649",
+        "(secondary fixed stratified) max-deviation p for rho(F4,F6) within high-F4 sets = 0.5596",
+        "(1) seed 131 (descriptive): common set 612 forms, high-F4 set 357 forms, share F6=0 0.3081",
+        "(rebuilt) null, 10000 splits of 4787 triadic forms into [877, 2110, 1800]; skipped 0; completed 10000",
+        "(rebuilt) unit sizes: pseudo-seed 1 (real 671) median 705, min 646, max 786; pseudo-seed 2 (real 1840) median 1842, min 1774, max 1902; pseudo-seed 3 (real 1566) median 1487, min 1347, max 1589",
+        "(rebuilt) high-F4 share max-deviation: T_high 0.0842; p_rebuilt = 0.0020 (19 of 10000 with T >= T_high); null T median 0.0273, 95th percentile 0.0577; most extreme pseudo-seed is the first (size 877) in 0.480 -> OUTLIER",
+        "(rebuilt) |p_rebuilt - fixed primary p| = 0.0000",
+        "H1: TRUE (fixed-unit primary p < 0.05)",
+        "H2: TRUE (seed 71 largest |delta|)",
+        "H3: TRUE (seed 71 deviation positive)",
+        "H4: TRUE (stratified p < 0.05)",
+        "H5: TRUE (rebuilt-unit p < 0.05)",
+        "H6: TRUE (rebuilt p differs from fixed primary by < 0.01)",
+        "H7: TRUE (stratified p differs from primary by < 0.02)",
+        "H8: FALSE (secondary rho within high-F4 sets p < 0.05)",
+        "summary: fixed primary OUTLIER; stratified OUTLIER; rebuilt OUTLIER; 7/8 hypotheses true"
+      ],
+      "timeout": 1800,
+      "source": "org_frontier/studies/ergodic_n4_seed_outlier_highf4/FINDINGS.md"
     }
   ]
 }
