@@ -5,3 +5,4 @@
 3. Can the [2/2] form be solved in closed form? The crossover is the root of a polynomial of degree about 2n in δ; give its degree and test a direct root finder against the scan.
 4. Exact ties in the specified cause state (W_1 = W_0): a principled tie rule.
 5. Six voters stay deferred.
+
