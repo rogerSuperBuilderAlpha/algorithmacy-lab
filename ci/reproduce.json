@@ -12160,6 +12160,34 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "crossover-r22-worst-quick",
+      "cmd": "python -m org_frontier.studies.crossover_r22_worst.study --quick",
+      "expect": [
+        "C1 f > 1/2, no dummy voter and monotone for all 93 rules of the sets: PASS",
+        "C2 derived ordered partition list equals PyPhi's as a sequence (N = 4, 5, 6): PASS",
+        "C4 the S55 list holds 39802 pairs and the unnested 4-vs-5 list 4579: PASS; scanning 612 pairs (stride 1), both hubs",
+        "C3 the exact polynomial form equals the closed-form G within 1e-9 at all 194 exact crossovers (A and B): PASS",
+        "C5 0 of 194 crossovers have no R22 root within delta_c +- 0.06 (counted as error 0.06)",
+        "sets: 612 pairs, 6 (pair, hub) rows with G_B = G_A to rounding error (no crossover scored); 194 crossovers: 137 in [0.20, 0.495], 57 in [0.10, 0.20); 0 are not the first of their row",
+        "H1 mean error: eta_c in [0.20, 0.25) 0.000002 (28), [0.25, 0.495] 0.000002 (109), [0.10, 0.20) 0.000001 (57): False",
+        "H2 Spearman correlation of the error with max |z| over 194 crossovers: 0.756; the 20 largest errors all have max |z| above the median 0.0433: False: False",
+        "H3 largest error in [0.10, 0.20) is 0.000003 over 57 crossovers; above 0.002: False",
+        "H4 largest error in [0.20, 0.495] is 0.000034 over 137 crossovers; at most 0.002: True",
+        "H5 the first root of the R22 form difference is the root nearest eta_c at 194 of 194 first crossovers (100.00%); the bar is 99%: True",
+        "H6 largest error at the 0 later crossovers of [0.20, 0.495] is 0.000000: not scored",
+        "C1 (PyPhi rules) TPM builder equals input_tpm at eps = 0 for the 2 PyPhi rules: PASS",
+        "PyPhi roots (dissenter = voter 1, others 1e-06): 4; cut points 12",
+        "every partition evaluated by PyPhi: 53742 partitions",
+        "H7 PyPhi's weakest cut switches from branch A to out({voter 1}) at 4 roots with both at e*",
+        "H8 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 12 of 12 points; sia equals the true minimum at 0 of 12 points",
+        "tally: H1 R, H2 R, H3 R, H4 S, H5 S, H6 N, H7 S, H8 S",
+        "QUICK RUN COMPLETE: controls pass, crossovers found, PyPhi roots found; the verdicts are the tally line",
+        ", e* equals eps_inf(G) within 1e-4, sign(e*_B - e*_A) = -sign(G_B - G_A) and it flips across the predicted crossover at 1 of 1 pairs: True"
+      ],
+      "timeout": 1500,
+      "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
     }
   ]
 }
