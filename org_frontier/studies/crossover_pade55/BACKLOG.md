@@ -1,4 +1,4 @@
-# Backlog
+# Backlog 
 
 1. The one harm (H3) and the 63 [5/5] doublet rows (gaps up to 9.8e-5) say the cancel tolerance is on the edge: a zero–pole pair 2.7e-4 apart is also spurious. Pre-register a tolerance sweep (1e-5, 1e-4, 3e-4, 1e-3) for [4/4] and [5/5] and score harm and repair on fresh pairs.
 2. The 28 remaining T55c misses (M and F) are all at η_c 0.2007–0.2410, next to a pole or a spurious root. Does the Padé [6/6] (order 13) with the same rule fix them, or is η = 0.20 the radius of the series? Extend the scan below 0.20.
