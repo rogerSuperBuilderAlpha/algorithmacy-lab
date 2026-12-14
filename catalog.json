@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_seed131_complete",
+   "title": "Is seed 71 still an outlier once seed 131 is complete?",
+   "finding": "Pre-registered in [`hypotheses.md`](org_frontier/studies/ergodic_n4_seed131_complete/hypotheses.md) (pushed as commit `7db0d8ec`, before any new form was scored and before `study.py` was run). Seed 131 was resumed from the 1,080 rows committed in #1477 (not rescored); 545 new forms were scored with exact IIT 4.0 PyPhi, `--jobs 2`",
+   "path": "org_frontier/studies/ergodic_n4_seed131_complete",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_seed131_complete/study.py --quick"
    ],
    "runtime": "fast"
   },
