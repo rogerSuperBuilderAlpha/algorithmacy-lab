@@ -1,0 +1,47 @@
+C1 f > 1/2, no dummy voter and monotone for all 93 rules of the sets: PASS
+C2 derived ordered partition list equals PyPhi's as a sequence (N = 4, 5, 6): PASS
+C4 the S55 list holds 39802 pairs and the unnested 4-vs-5 list 4579: PASS; scanning 12241 pairs (stride 2), both hubs
+C3 the exact polynomial form equals the closed-form G within 1e-9 at all 3681 exact crossovers (A and B): PASS
+C5 0 of 3681 crossovers have no R22 root within delta_c +- 0.06 (counted as error 0.06)
+sets: 12241 pairs, 176 (pair, hub) rows with G_B = G_A to rounding error (no crossover scored); 3681 crossovers: 2797 in [0.20, 0.495], 884 in [0.10, 0.20); 4 are not the first of their row
+H1 mean error: eta_c in [0.20, 0.25) 0.000009 (594), [0.25, 0.495] 0.000003 (2203), [0.10, 0.20) 0.000004 (884): False
+H2 Spearman correlation of the error with max |z| over 3681 crossovers: 0.796; the 20 largest errors all have max |z| above the median 0.0432: True: True
+H3 largest error in [0.10, 0.20) is 0.000180 over 884 crossovers; above 0.002: False
+H4 largest error in [0.20, 0.495] is 0.000826 over 2797 crossovers; at most 0.002: True
+H5 the first root of the R22 form difference is the root nearest eta_c at 3677 of 3677 first crossovers (100.00%); the bar is 99%: True
+H6 largest error at the 1 later crossovers of [0.20, 0.495] is 0.000013: True
+  worst n4[4+123] -> n5[14+15+24+25+34+35] d=4,4 hub 1 crossover 1: eta_c 0.2599, error 0.000826, max |z| 0.2550
+  worst n4[4+123] -> n5[25+34+124+135+145] d=4,5 hub 1 crossover 1: eta_c 0.2721, error 0.000622, max |z| 0.2532
+  worst n4[4+123] -> n5[34+35+124+125+145+245] d=4,4 hub 1 crossover 1: eta_c 0.2721, error 0.000622, max |z| 0.2532
+  worst n4[4+123] -> n5[24+25+34+35+145] d=4,4 hub 1 crossover 1: eta_c 0.2479, error 0.000594, max |z| 0.2551
+  worst n4[4+123] -> n5[15+24+34+35] d=4,5 hub 1 crossover 1: eta_c 0.2479, error 0.000594, max |z| 0.2551
+  worst n4[4+123] -> n5[25+34+124+135+145] d=4,5 hub 0 crossover 1: eta_c 0.2382, error 0.000506, max |z| 0.2540
+  worst n4[4+123] -> n5[34+35+124+125+145+245] d=4,4 hub 0 crossover 1: eta_c 0.2382, error 0.000506, max |z| 0.2540
+  worst n4[4+123] -> n5[15+25+34+124] d=4,5 hub 0 crossover 1: eta_c 0.2431, error 0.000305, max |z| 0.2547
+  worst n4[4+123] -> n5[25+34+35+124+145] d=4,5 hub 0 crossover 1: eta_c 0.2431, error 0.000305, max |z| 0.2547
+  worst n4[4+123] -> n5[25+34+45+124+135] d=4,5 hub 0 crossover 1: eta_c 0.2431, error 0.000305, max |z| 0.2547
+  worst n4[4+123] -> n5[34+35+45+124+125] d=4,4 hub 0 crossover 1: eta_c 0.2431, error 0.000305, max |z| 0.2547
+  worst n5[25+34+45+124+135] -> n5[14+15+24+25+34+35+45] d=4,4 hub 1 crossover 1: eta_c 0.3042, error 0.000222, max |z| 0.1026
+  worst n4[4+123] -> n5[15+25+34+35+124] d=4,5 hub 0 crossover 1: eta_c 0.2491, error 0.000218, max |z| 0.2551
+  worst n4[4+123] -> n5[15+25+34+45+124] d=4,5 hub 0 crossover 1: eta_c 0.2491, error 0.000218, max |z| 0.2551
+  worst n4[4+123] -> n5[25+34+35+45+124] d=4,5 hub 0 crossover 1: eta_c 0.2491, error 0.000218, max |z| 0.2551
+  worst n4[4+123] -> n5[14+15+24+25+34+35+45] d=4,4 hub 1 crossover 1: eta_c 0.1579, error 0.000180, max |z| 0.2086
+  worst n4[4+123] -> n5[15+25+34+124] d=4,5 hub 1 crossover 1: eta_c 0.1802, error 0.000176, max |z| 0.2273
+  worst n4[4+123] -> n5[34+35+45+124+125] d=4,4 hub 1 crossover 1: eta_c 0.1802, error 0.000176, max |z| 0.2273
+  worst n4[4+123] -> n5[25+34+35+124+145] d=4,5 hub 1 crossover 1: eta_c 0.1802, error 0.000176, max |z| 0.2273
+  worst n4[4+123] -> n5[25+34+45+124+135] d=4,5 hub 1 crossover 1: eta_c 0.1802, error 0.000176, max |z| 0.2273
+C1 (PyPhi rules) TPM builder equals input_tpm at eps = 0 for the 2 PyPhi rules: PASS
+PyPhi roots (dissenter = voter 1, others 1e-06): 4; cut points 12
+every partition evaluated by PyPhi: 53742 partitions
+  root n4[4+123]@4 eta 0.25 hub 1 e*=0.160373872: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.160373: True
+  root n5[14+15+24+25+34+35]@4 eta 0.25 hub 1 e*=0.161328319: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.161327: True
+  root n4[4+123]@4 eta 0.27 hub 1 e*=0.161143654: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.161143: True
+  root n5[14+15+24+25+34+35]@4 eta 0.27 hub 1 e*=0.160270894: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.160270: True
+  pair n4[4+123] -> n5[14+15+24+25+34+35] d=4,4 hub 1 eta 0.25: e* 0.160374 (A) -> 0.161328 (B), G 1.95384 -> 1.94586: True
+  pair n4[4+123] -> n5[14+15+24+25+34+35] d=4,4 hub 1 eta 0.27: e* 0.161144 (A) -> 0.160271 (B), G 1.94740 -> 1.95470: True
+H7 PyPhi's weakest cut switches from branch A to out({voter 1}) at 4 roots with both at e* (per-partition phi as derived, max abs error 9.3e-15), e* equals eps_inf(G) within 1e-4, sign(e*_B - e*_A) = -sign(G_B - G_A) and it flips across the predicted crossover at 1 of 1 pairs: True
+H8 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 12 of 12 points; sia equals the true minimum at 0 of 12 points; sia - true minimum ranges over [+0.004329, +0.141337]: True
+tally: H1 R, H2 S, H3 R, H4 S, H5 S, H6 S, H7 S, H8 S
+D1 (descriptive) crossovers per 0.05 bin of eta_c from 0.10: [343, 541, 594, 551, 525, 547, 456, 124]; largest error per bin: [7.9e-05, 0.00018, 0.000594, 0.000826, 0.000222, 8e-05, 1.3e-05, 1.1e-05]
+D2 (descriptive) crossovers per bin of max |z| (0, 0.1, 0.3, 1, 3, inf): [3562, 119, 0, 0, 0]; largest error per bin: [0.000126, 0.000826, 0.0, 0.0, 0.0]
+D3 (descriptive) largest error overall 0.000826; at most 0.002 at 3681 of 3681
