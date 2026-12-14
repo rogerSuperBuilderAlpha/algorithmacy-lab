@@ -12160,6 +12160,19 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "theta-bracket",
+      "cmd": "python -m org_frontier.studies.theta_bracket.study --quick",
+      "expect": [
+        "predictions equal the hypotheses.md table (300 points): PASS",
+        "quick R3_10100100 p=0.18 q=0.38 eta=0.15 grid status 1 (L1)  sigma measured 1  all-voter-set sign pos  all-cuts min +1.278171e-03  sia +1.278171e-03",
+        "quick R4_1001000100010000 p=0.06 q=0.22 eta=0.271938182 -1e-05 status gap  sigma measured 0  all-voter-set sign neg  all-cuts min -6.845385e-02  sia -4.377603e-02",
+        "quick R4_1001000100010000 p=0.06 q=0.22 eta=0.271717446 +0.0002 status 1 (L2)  sigma measured 1  all-voter-set sign neg  all-cuts min -6.672337e-03  sia -6.672337e-03",
+        "QUICK OK"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/theta_bracket/FINDINGS.md"
     }
   ]
 }
