@@ -12160,6 +12160,24 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "four-voter-zeros",
+      "cmd": "python -m org_frontier.studies.four_voter_zeros.study --quick",
+      "expect": [
+        "predictions equal the hypotheses.md table (292 points): PASS",
+        "exact scan, all 65536 labelled four-voter tables: 25988 have f < 1/2 and no dummy voter (25988 expected: True); eta = k/100, k = 1..49; integer arithmetic",
+        "a flat cause-side voter set exists for 1848 tables (at every eta for 1688); the largest signed gain is exactly 0 for 435 tables with sigma = 1 and 418 with sigma = 0",
+        "Phi = 0 is possible (no positive gain, and a zero gain or a flat set) for 993 labelled tables (575 with sigma = 1, 418 with sigma = 0), in 62 classes under voter relabelling: 28 with both kinds of tie, 22 effect side only, 12 cause side only; same at every labelling of a class: True; the class list equals the tested list: True",
+        "scan check H5 PASS",
+        "quick 1101100000000000 p=0.05 q=0.3 eta=0.01 sigma 1  predicted zero  sets with zero effect gain 1  flat cause sets 1  all-cuts min +0.000000e+00  sia +0.000000e+00",
+        "quick 0000010100011000 p=0.2 q=0.12 eta=0.01 sigma 0  predicted zero  sets with zero effect gain 1  flat cause sets 1  all-cuts min +0.000000e+00  sia +0.000000e+00",
+        "quick 0110000100010111 p=0.2 q=0.12 eta=0.4 sigma 0  predicted zero  sets with zero effect gain 2  flat cause sets 2  all-cuts min +0.000000e+00  sia +0.000000e+00",
+        "quick 1101100000000000 p=0.05 q=0.3 eta=0.49 sigma 0  predicted neg  sets with zero effect gain 1  flat cause sets 1  all-cuts min -3.128873e-03  sia -3.128873e-03",
+        "QUICK OK"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/four_voter_zeros/FINDINGS.md"
     }
   ]
 }
