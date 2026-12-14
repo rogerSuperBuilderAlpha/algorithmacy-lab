@@ -5,3 +5,4 @@
 3. **Census of tables with f ≤ ½.** Classify all tables with n ≤ 3 (and n = 4 if cheap) by number of state crossings and sign changes, and compare with the four classes.
 4. **Slope tolerance for NOR3.** NOR3 approaches K = 3 slowly (R/K − 1 = −0.14 at q = 0.49); measure the convergence rate against 1of3.
 5. **Other states.** Repeat for states other than 0…0, staying off disagreeing-voter states.
+
