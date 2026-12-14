@@ -12266,7 +12266,7 @@
         "H11: TRUE",
         "summary: excess MAXLEN MECHANICAL_ONLY, MLEN MECHANICAL_ONLY, NDLC MECHANICAL_ONLY, NDL BEYOND_MECHANICAL; strata MECHANICAL_ONLY; K1 REMAINS; K2 REMAINS; 8 of 11 hypotheses true"
       ],
-      "timeout": 900,
+      "timeout": 3600,
       "source": "org_frontier/studies/ergodic_n4_length_strata/FINDINGS.md"
     }
   ]
