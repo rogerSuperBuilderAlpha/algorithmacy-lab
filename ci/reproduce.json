@@ -12160,6 +12160,29 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "kappa_closed_form",
+      "cmd": "python -m org_frontier.studies.kappa_closed_form.study --quick",
+      "expect": [
+        "C1 TPM builder equals input_tpm at eps = 0, f > 1/2 and no dummy voter, for all 13 rules: PASS",
+        "C2 derived ordered partition list equals PyPhi's as a sequence (N = 3, 4, 5, 6): PASS",
+        "H1 branch B's minimizing set is exactly the lone dissenter at 88 of 88 (rule, eta, state, a) combinations with x_d != a (3 rules, eta 0.2, 0.4): True",
+        "H2 closed-form kappa equals #1518's beta*/pi_y at 88 of 88",
+        "at 88 of 88",
+        "H3 the k-of-n binomial form gives the same kappa and depends only on (n, k, eta, s0, u, a) at 56 of 56 symmetric-rule combinations",
+        "H4 the root of A - K for the reliable-others families (others 1e-06) equals eps_inf from log2(2e) = n kappa (1 - e) at 64 of 64 families",
+        "from log2(2e) = n kappa (1 - e) at 64 of 64 families",
+        "H5 n kappa more negative and eps_inf lower at n = 5 than at n = 4 (same quota 2, same a) at 4 of 10 (pair, pattern, hub, eta) rows: False",
+        "PyPhi roots (eta 0.2, dissenter = voter 1, others 1e-06): 2; cut points 6",
+        "every partition evaluated by PyPhi: 6366 partitions",
+        "H6 PyPhi's weakest cut switches between branch A and the cut out(dissenter) at the roots, both at e*, per-partition phi as derived",
+        "at 2 roots: True",
+        "H7 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 6 of 6 points; sia equals the true minimum at 2 of 6 points;",
+        "tally: H1 S, H2 S, H3 S, H4 S, H5 R, H6 S, H7 S"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/kappa_closed_form/FINDINGS.md"
     }
   ]
 }
