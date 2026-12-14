@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -10461,6 +10461,17 @@
    "reproduce": [
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py",
     "python org_frontier/studies/ergodic_gap_decomposition/analyze_decomposition.py --ci"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_n4_pooled_highf4_no71",
+   "title": "The ordinary high-F4 no-fixed-point share, without seed 71",
+   "finding": "Pre-registered in [`hypotheses.md`](org_frontier/studies/ergodic_n4_pooled_highf4_no71/hypotheses.md) (pushed as commit `33ea0cf0`, before any analysis code existed). Reanalysis of the committed scores of #1519 only; no new scoring",
+   "path": "org_frontier/studies/ergodic_n4_pooled_highf4_no71",
+   "reproduce": [
+    "python org_frontier/studies/ergodic_n4_pooled_highf4_no71/study.py --quick"
    ],
    "runtime": "fast"
   },
