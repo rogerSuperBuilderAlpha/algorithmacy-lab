@@ -1,0 +1,6 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+predictions equal the hypotheses.md table (440 points): PASS
+  quick R3_01100100 p=0.05 q=0.2 eta=0.12 Phi_sa -2.607115e-02  all-cuts min -2.607115e-02  sia -2.607115e-02  predicted K{2}M{}  measured K{2}M{}
+  quick R3_00101101 p=0.3 q=0.1 eta=0.4 Phi_sa -3.355222e-03  all-cuts min -3.355222e-03  sia -3.355222e-03  predicted K{0}M{}  measured K{0}M{}
+  quick R4_1100000000011100 p=0.15 q=0.35 eta=0.2 Phi_sa -1.719829e-03  all-cuts min -1.719829e-03  sia -1.719829e-03  predicted K{0}M{}  measured K{0}M{}
+QUICK OK
