@@ -14009,6 +14009,18 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/three_noise_onset/FINDINGS.md"
+    },
+    {
+      "name": "dummy-voter-reducible",
+      "cmd": "python -m org_frontier.studies.dummy_voter_reducible.study --quick",
+      "expect": [
+        "sets: A 10, B 18, C 22, D 8",
+        "H1 cm structure over 250 (table, eta) pairs: PASS",
+        "H2 strong connectivity iff no dummy voter and eta < 0.5: PASS",
+        "QUICK OK"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/dummy_voter_reducible/FINDINGS.md"
     }
   ]
 }
