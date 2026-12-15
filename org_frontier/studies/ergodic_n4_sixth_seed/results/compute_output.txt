@@ -1,0 +1,17 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+resume: 0 existing seed-139 rows replayed from the generator (0 triadic); not rescored
+  scored 120 triadic 109  78s load 7.5
+  scored 240 triadic 212  150s load 7.2
+  scored 360 triadic 321  225s load 6.3
+  scored 480 triadic 432  303s load 6.3
+  scored 600 triadic 536  374s load 5.7
+  scored 720 triadic 647  446s load 5.8
+  scored 840 triadic 755  517s load 5.2
+  scored 960 triadic 862  586s load 5.7
+  scored 1080 triadic 972  661s load 5.6
+  scored 1200 triadic 1078  735s load 6.6
+  scored 1320 triadic 1180  805s load 7.1
+  scored 1440 triadic 1291  883s load 6.4
+  scored 1560 triadic 1403  961s load 7.3
+  scored 1669 triadic 1500  1041s load 8.1
+computed 1669 new seed-139 forms (1500 triadic in all; 0 excluded/duplicate draws skipped) in 1040.94s with 2 jobs; target reached
