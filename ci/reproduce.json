@@ -14958,6 +14958,16 @@
       ],
       "timeout": 900,
       "source": "org_frontier/studies/ergodic_n4_npn_classes/FINDINGS.md"
+    },
+    {
+      "name": "tie-followup",
+      "cmd": "python -m org_frontier.studies.tie_followup.study --quick",
+      "expect": [
+        "systems to scan: R 66, F 16, O5 75",
+        "QUICK OK"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/tie_followup/FINDINGS.md"
     }
   ]
 }
