@@ -15768,6 +15768,37 @@
       ],
       "timeout": 900,
       "source": "org_frontier/studies/all_away/FINDINGS.md"
+    },
+    {
+      "name": "crossover-forms-quick",
+      "cmd": "python -m org_frontier.studies.crossover_forms.study --quick",
+      "expect": [
+        "C1 f > 1/2, no dummy voter and monotone for all 101 rules of the sets: PASS",
+        "C2 derived ordered partition list equals PyPhi's as a sequence (N = 4, 5, 6): PASS",
+        "C4 the universes hold 44, 8, 2 threshold classes (LP) for n = 5, 4, 3 and all of them are functions of rules of #1531, #1534 and #1537: PASS",
+        "C5 none of the 244 scored pairs is a pair of #1531, #1534 or #1537 (49 pairs there up to renaming voters): PASS",
+        "C3 the exact polynomial form equals the closed-form G within 1e-9 at all 118 exact crossovers (A and B): PASS",
+        "sets: N 83 pairs, 79 crossovers; U-tied 93 pairs, 28 crossovers; U-untied 68 pairs, 11 crossovers; 0 crossovers at 3 -> 4 voters; 0 (pair, hub) with more than one sign change; 98 of 118 crossovers below 0.40",
+        "H1 log-[2/2] eta_c within 0.002 of the exact eta_c at 79 of 79 crossovers of nested fresh pairs (71 below 0.40",
+        "H2 log-[2/2] eta_c within 0.002 of the exact eta_c at 11 of 11 crossovers of unnested untied pairs (9 below 0.40",
+        "H3 log-[2/2] eta_c within 0.002 of the exact eta_c at 28 of 28 crossovers of tied pairs (18 below 0.40",
+        "H4 the largest log-[2/2] error over all 118 crossovers is at most 0.001",
+        "H5 log-[1/1] eta_c within 0.005 at 116 of 118 crossovers",
+        "H6 sign(G_B[2/2] - G_A[2/2]) equals sign(G_B - G_A) at 28859 of 28859 grid points (eta 0.200 ... 0.495, a = 1 at both, difference above 1e-6) of 488 (pair, hub) rows: True",
+        "H7 at every crossover with no [4/4] pole within 0.03 (in delta) of the exact delta_c the [4/4] eta_c is within 0.002: 112 of 118 crossovers; [4/4] misses 6 of 118 (6 of them with no such pole): False",
+        "H8 every [4/4] miss that has a predicted root has a pole within 0.03 (in delta) of it: 3 of 6 (0 misses without a root, not scored): False",
+        "H9 Pade [5/3] of the same coefficients is within 0.002 at 6 of 6 [4/4] misses: True",
+        "C1 (PyPhi rules) TPM builder equals input_tpm at eps = 0 for the 2 PyPhi rules: PASS",
+        "PyPhi roots (dissenter = voter 1, others 1e-06): 4; cut points 12",
+        "every partition evaluated by PyPhi: 53742 partitions",
+        "H10 PyPhi's weakest cut switches from branch A to out({voter 1}) at 4 roots with both at e*",
+        "H11 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 12 of 12 points; sia equals the true minimum at 0 of 12 points",
+        "tally: H1 S, H2 S, H3 S, H4 S, H5 R, H6 S, H7 R, H8 R, H9 S, H10 S, H11 S",
+        "QUICK RUN COMPLETE: controls pass, every set non-empty, PyPhi roots found; the verdicts are the tally line",
+        ", e* equals eps_inf(G) within 1e-4, sign(e*_B - e*_A) = -sign(G_B - G_A) and it flips across the predicted crossover at 1 of 1 pairs: True"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/crossover_forms/FINDINGS.md"
     }
   ]
 }
