@@ -12286,6 +12286,21 @@
       ],
       "timeout": 600,
       "source": "org_frontier/studies/triad_gate_census/FINDINGS.md"
+    },
+    {
+      "name": "asymmetric-party-memory",
+      "cmd": "python -m org_frontier.studies.asymmetric_party_memory.run",
+      "expect": [
+        "C1 copy/copy anchors (AND 2.0 core W+S+C, OR 2.0): PASS",
+        "forms with whole phi 0 deterministic: 18; still 0 at eta=0.1: 18",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: REFUTED",
+        "H4: REFUTED",
+        "H5: SUPPORTED"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/asymmetric_party_memory/FINDINGS.md"
     }
   ]
 }
