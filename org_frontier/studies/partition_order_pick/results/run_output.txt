@@ -1,0 +1,94 @@
+SYSTEM_PARTITION_TYPE = SET_UNI/BI  PRECISION = 13
+A: known=True default phi=1.854569 partitions=150 nonpositive=0 {} full_min=0.618190 | 20 orders: phi counts {'1.854569': 20} distinct partitions=1
+   A default phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A   seed0 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A   seed1 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A   seed2 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A   seed3 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A   seed4 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A   seed5 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A   seed6 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A   seed7 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A   seed8 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A   seed9 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A  seed10 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A  seed11 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A  seed12 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A  seed13 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A  seed14 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A  seed15 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A  seed16 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A  seed17 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A  seed18 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+   A  seed19 phi=1.854569235 first_nonpos=- 4 parts: {S,P1,P2,P3}
+B: known=True default phi=0.026981 partitions=150 nonpositive=0 {} full_min=0.026981 | 20 orders: phi counts {'0.026981': 20} distinct partitions=3
+   B default phi=0.026980609 first_nonpos=- 2 parts: {P1,SP2P3}
+   B   seed0 phi=0.026980609 first_nonpos=- 2 parts: {SP1P2,P3}
+   B   seed1 phi=0.026980609 first_nonpos=- 2 parts: {P1,SP2P3}
+   B   seed2 phi=0.026980609 first_nonpos=- 2 parts: {P1,SP2P3}
+   B   seed3 phi=0.026980609 first_nonpos=- 2 parts: {SP1P2,P3}
+   B   seed4 phi=0.026980609 first_nonpos=- 2 parts: {P2,SP1P3}
+   B   seed5 phi=0.026980609 first_nonpos=- 2 parts: {P1,SP2P3}
+   B   seed6 phi=0.026980609 first_nonpos=- 2 parts: {P1,SP2P3}
+   B   seed7 phi=0.026980609 first_nonpos=- 2 parts: {P2,SP1P3}
+   B   seed8 phi=0.026980609 first_nonpos=- 2 parts: {SP1P2,P3}
+   B   seed9 phi=0.026980609 first_nonpos=- 2 parts: {P2,SP1P3}
+   B  seed10 phi=0.026980609 first_nonpos=- 2 parts: {SP1P2,P3}
+   B  seed11 phi=0.026980609 first_nonpos=- 2 parts: {P2,SP1P3}
+   B  seed12 phi=0.026980609 first_nonpos=- 2 parts: {P1,SP2P3}
+   B  seed13 phi=0.026980609 first_nonpos=- 2 parts: {P1,SP2P3}
+   B  seed14 phi=0.026980609 first_nonpos=- 2 parts: {SP1P2,P3}
+   B  seed15 phi=0.026980609 first_nonpos=- 2 parts: {SP1P2,P3}
+   B  seed16 phi=0.026980609 first_nonpos=- 2 parts: {SP1P2,P3}
+   B  seed17 phi=0.026980609 first_nonpos=- 2 parts: {SP1P2,P3}
+   B  seed18 phi=0.026980609 first_nonpos=- 2 parts: {SP1P2,P3}
+   B  seed19 phi=0.026980609 first_nonpos=- 2 parts: {P2,SP1P3}
+C: known=True default phi=-0.067251 partitions=7896 nonpositive=25 {'-0.067251': 3, '-0.034115': 6, '0.000000': 16} full_min=-0.067251 | 20 orders: phi counts {'0.000000': 15, '-0.067251': 3, '-0.034115': 2} distinct partitions=15
+   C default phi=-0.067251412 first_nonpos=- 2 parts: {P1,SP2P3P4P5}
+   C   seed0 phi=0.000000000 first_nonpos=0.000000000 2 parts: {P2P4,SP1P3P5}
+   C   seed1 phi=0.000000000 first_nonpos=0.000000000 3 parts: {P1,SP2P3P4,P5}
+   C   seed2 phi=0.000000000 first_nonpos=0.000000000 2 parts: {P4,SP1P2P3P5}
+   C   seed3 phi=-0.067251412 first_nonpos=-0.067251412 2 parts: {P2,SP1P3P4P5}
+   C   seed4 phi=0.000000000 first_nonpos=0.000000000 2 parts: {SP2P3P4,P1P5}
+   C   seed5 phi=0.000000000 first_nonpos=0.000000000 3 parts: {P3,P4,SP1P2P5}
+   C   seed6 phi=0.000000000 first_nonpos=0.000000000 3 parts: {P3,P4,SP1P2P5}
+   C   seed7 phi=0.000000000 first_nonpos=0.000000000 2 parts: {SP1P2P4,P3P5}
+   C   seed8 phi=0.000000000 first_nonpos=0.000000000 2 parts: {SP1P2P4,P3P5}
+   C   seed9 phi=0.000000000 first_nonpos=0.000000000 3 parts: {P2,SP1P3P4,P5}
+   C  seed10 phi=-0.034115470 first_nonpos=-0.034115470 3 parts: {P1,P2,SP3P4P5}
+   C  seed11 phi=0.000000000 first_nonpos=0.000000000 3 parts: {P1,P4,SP2P3P5}
+   C  seed12 phi=0.000000000 first_nonpos=0.000000000 2 parts: {SP2P3P4,P1P5}
+   C  seed13 phi=0.000000000 first_nonpos=0.000000000 3 parts: {SP1P2P3,P4,P5}
+   C  seed14 phi=-0.067251412 first_nonpos=-0.067251412 2 parts: {P2,SP1P3P4P5}
+   C  seed15 phi=0.000000000 first_nonpos=0.000000000 2 parts: {SP1P2P3P4,P5}
+   C  seed16 phi=0.000000000 first_nonpos=0.000000000 2 parts: {SP2P3P4,P1P5}
+   C  seed17 phi=0.000000000 first_nonpos=0.000000000 2 parts: {P1P4,SP2P3P5}
+   C  seed18 phi=-0.067251412 first_nonpos=-0.067251412 2 parts: {P3,SP1P2P4P5}
+   C  seed19 phi=-0.034115470 first_nonpos=-0.034115470 3 parts: {P2,P3,SP1P4P5}
+D: known=True default phi=-0.001384 partitions=7896 nonpositive=3 {'-0.001384': 3} full_min=-0.001384 | 20 orders: phi counts {'-0.001384': 20} distinct partitions=3
+   D default phi=-0.001384225 first_nonpos=- 2 parts: {P1,SP2P3P4P5}
+   D   seed0 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P3,SP1P2P4P5}
+   D   seed1 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P1,SP2P3P4P5}
+   D   seed2 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P1,SP2P3P4P5}
+   D   seed3 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P2,SP1P3P4P5}
+   D   seed4 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P1,SP2P3P4P5}
+   D   seed5 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P3,SP1P2P4P5}
+   D   seed6 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P2,SP1P3P4P5}
+   D   seed7 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P2,SP1P3P4P5}
+   D   seed8 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P3,SP1P2P4P5}
+   D   seed9 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P2,SP1P3P4P5}
+   D  seed10 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P1,SP2P3P4P5}
+   D  seed11 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P3,SP1P2P4P5}
+   D  seed12 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P3,SP1P2P4P5}
+   D  seed13 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P3,SP1P2P4P5}
+   D  seed14 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P2,SP1P3P4P5}
+   D  seed15 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P3,SP1P2P4P5}
+   D  seed16 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P2,SP1P3P4P5}
+   D  seed17 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P1,SP2P3P4P5}
+   D  seed18 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P3,SP1P2P4P5}
+   D  seed19 phi=-0.001384225 first_nonpos=-0.001384225 2 parts: {P1,SP2P3P4P5}
+C1 default order reproduces known values: PASS
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: SUPPORTED

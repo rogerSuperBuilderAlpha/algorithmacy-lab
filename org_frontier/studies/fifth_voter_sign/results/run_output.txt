@@ -1,0 +1,85 @@
+C1 TPM builder equals input_tpm at eps = 0, f > 1/2 and no dummy voter, for all 19 rules: PASS
+C2 derived ordered partition list equals PyPhi's as a sequence (N = 3, 4, 5, 6): PASS
+H1 the binomial form with the flipped state from the dissenter's value equals the closed form and #1518's beta*/pi_y, and depends only on (n, k, eta, s0, x_d, a), at 1840 of 1840 (rule, fresh eta, state, a) combinations, 160 of them 1of2 (max relative difference 3.5e-14): True
+H2 the root of A - K of the reliable-others family (scan to 1/2 - 1e-7) is unique and equals eps_inf (within 1e-4) at 344 of 344 families; 27 of them have eps_inf > 0.499; 4 families with eps_inf > 1/2 - 1e-5 excluded (max difference 9.5e-07): True
+H3 eps_inf(n = 5) < eps_inf(n = 4) exactly when G_5 > G_4 at 366 of 366 pair rows (274 rows skipped: x_d = a or a differs between the members): True
+H4 small eta (0.02, 0.04): for a dissenting 0 among 1s the next voter divides G by more than 2 and raises eps_inf; for 1 among 0s G_5/G_4 is within 25% of the leading-order ratio, at 20 of 20 rows: True
+  1of2 -> 1of3 dissenter 0 among 1s hub 0 eta 0.02: G ratio 0.0205: True
+  1of2 -> 1of3 dissenter 0 among 1s hub 0 eta 0.04: G ratio 0.0420: True
+  1of2 -> 1of3 dissenter 0 among 1s hub 1 eta 0.02: G ratio 0.0469: True
+  1of2 -> 1of3 dissenter 0 among 1s hub 1 eta 0.04: G ratio 0.0940: True
+  1of3 -> 1of4 dissenter 0 among 1s hub 0 eta 0.02: G ratio 0.0204: True
+  1of3 -> 1of4 dissenter 0 among 1s hub 0 eta 0.04: G ratio 0.0417: True
+  1of3 -> 1of4 dissenter 0 among 1s hub 1 eta 0.02: G ratio 0.0429: True
+  1of3 -> 1of4 dissenter 0 among 1s hub 1 eta 0.04: G ratio 0.0857: True
+  1of4 -> 1of5 dissenter 0 among 1s hub 0 eta 0.02: G ratio 0.0204: True
+  1of4 -> 1of5 dissenter 0 among 1s hub 0 eta 0.04: G ratio 0.0417: True
+  1of4 -> 1of5 dissenter 0 among 1s hub 1 eta 0.02: G ratio 0.0413: True
+  1of4 -> 1of5 dissenter 0 among 1s hub 1 eta 0.04: G ratio 0.0827: True
+  2of4 -> 2of5 dissenter 0 among 1s hub 0 eta 0.02: G ratio 0.0321: True
+  2of4 -> 2of5 dissenter 0 among 1s hub 0 eta 0.04: G ratio 0.0644: True
+  2of4 -> 2of5 dissenter 0 among 1s hub 1 eta 0.02: G ratio 0.0630: True
+  2of4 -> 2of5 dissenter 0 among 1s hub 1 eta 0.04: G ratio 0.1262: True
+  2of4 -> 2of5 dissenter 1 among 0s hub 0 eta 0.02: G ratio 1.5629 leading-order 1.6000: True
+  2of4 -> 2of5 dissenter 1 among 0s hub 0 eta 0.04: G ratio 1.5310 leading-order 1.6000: True
+  2of4 -> 2of5 dissenter 1 among 0s hub 1 eta 0.02: G ratio 3.0738 leading-order 3.1515: True
+  2of4 -> 2of5 dissenter 1 among 0s hub 1 eta 0.04: G ratio 2.9977 leading-order 3.1515: True
+H5 near eta = 1/2: ln2 G_n/(1 - 2 eta) is within 15% of P_d(n) at 26 of 38 rule rows (eta 0.48), and the sign of G_5 - G_4 follows sign(P_d(5) - P_d(4)) at 28 of 28 pair rows: False
+  H5 miss: ('ratio', '1of3', 0, 0, 0.48, 0.8171618939287467, 1, False)
+  H5 miss: ('ratio', '1of4', 0, 0, 0.48, 0.7553900126391052, 1, False)
+  H5 miss: ('ratio', 'w2111q2', 0, 0, 0.48, 3.3899157601094365, 4, False)
+  H5 miss: ('ratio', 'w3211q2', 0, 0, 0.48, 2.5135793422576636, 3, False)
+  H5 miss: ('ratio', 'w2211q2', 0, 0, 0.48, 2.5135793422576636, 3, False)
+  H5 miss: ('ratio', '1of5', 0, 0, 0.48, 0.6977201370173749, 1, False)
+  H5 miss: ('ratio', '1of5', 0, 1, 0.48, 0.8438574515429103, 1, False)
+  H5 miss: ('ratio', '2of5', 0, 0, 0.48, 3.2233488124775227, 4, False)
+  H5 miss: ('ratio', 'w21111q2', 0, 0, 0.48, 3.9542364803801964, 5, False)
+  H5 miss: ('ratio', 'w32111q2', 0, 0, 0.48, 3.1405575845650566, 4, False)
+  H5 miss: ('ratio', 'w32111q3', 0, 0, 0.48, 6.7798315202186314, 8, False)
+  H5 miss: ('ratio', 'w22111q2', 0, 0, 0.48, 3.1405575845650566, 4, False)
+  1of4 dissenter 0 among 1s hub 0: raises(-)/lowers(+) over eta: -------------------- (20 etas, 0 changes): True
+  1of4 dissenter 0 among 1s hub 1: raises(-)/lowers(+) over eta: -------------------- (20 etas, 0 changes): True
+  2of4 dissenter 0 among 1s hub 0: raises(-)/lowers(+) over eta: -----------------+++ (20 etas, 1 changes): True
+  2of4 dissenter 0 among 1s hub 1: raises(-)/lowers(+) over eta: -------------+++++++ (20 etas, 1 changes): True
+  2of4 dissenter 1 among 0s hub 0: raises(-)/lowers(+) over eta: ++++++++++++++ (14 etas, 0 changes): True
+  2of4 dissenter 1 among 0s hub 1: raises(-)/lowers(+) over eta: ++++++++++++++ (14 etas, 0 changes): True
+  w2111q2 dissenter 0 among 1s hub 0: raises(-)/lowers(+) over eta: -----------------+++ (20 etas, 1 changes): True
+  w2111q2 dissenter 0 among 1s hub 1: raises(-)/lowers(+) over eta: ---------------+++++ (20 etas, 1 changes): True
+  w2211q2 dissenter 0 among 1s hub 0: raises(-)/lowers(+) over eta: ----------------++++ (20 etas, 1 changes): True
+  w2211q2 dissenter 0 among 1s hub 1: raises(-)/lowers(+) over eta: --------------++++++ (20 etas, 1 changes): True
+  w2211q3 dissenter 0 among 1s hub 0: raises(-)/lowers(+) over eta: ------------++++++++ (20 etas, 1 changes): True
+  w2211q3 dissenter 0 among 1s hub 1: raises(-)/lowers(+) over eta: --------++++++++++++ (20 etas, 1 changes): True
+  w2211q3 dissenter 1 among 0s hub 0: raises(-)/lowers(+) over eta: ++++++++++++++ (14 etas, 0 changes): True
+  w2211q3 dissenter 1 among 0s hub 1: raises(-)/lowers(+) over eta: ++++++++++++++ (14 etas, 0 changes): True
+  w3111q3 dissenter 0 among 1s hub 0: raises(-)/lowers(+) over eta: ------------+++ (15 etas, 1 changes): True
+  w3111q3 dissenter 0 among 1s hub 1: raises(-)/lowers(+) over eta: ---------++++++ (15 etas, 1 changes): True
+  w3211q2 dissenter 0 among 1s hub 0: raises(-)/lowers(+) over eta: ----------------++++ (20 etas, 1 changes): True
+  w3211q2 dissenter 0 among 1s hub 1: raises(-)/lowers(+) over eta: --------------++++++ (20 etas, 1 changes): True
+  w3211q3 dissenter 0 among 1s hub 0: raises(-)/lowers(+) over eta: ------------++++++++ (20 etas, 1 changes): True
+  w3211q3 dissenter 0 among 1s hub 1: raises(-)/lowers(+) over eta: --------++++++++++++ (20 etas, 1 changes): True
+H6 sign(G_5 - G_4) changes at most once over eta, raises -> lowers for a dissenting 0 among 1s and always lowers for 1 among 0s, at 20 (pair, kind, hub) sequences, 14 changes in all: True
+  crossover of G_5 = G_4, 2of4 -> 2of5, dissenter 0 among 1s, hub 0: eta_c = 0.4239; PyPhi at eta 0.42 and 0.44
+  crossover of G_5 = G_4, 2of4 -> 2of5, dissenter 0 among 1s, hub 1: eta_c = 0.3369; PyPhi at eta 0.32 and 0.34
+PyPhi roots (dissenter = voter 1, others 1e-06): 12; cut points 36
+every partition evaluated by PyPhi: 161226 partitions
+  root 2of4 eta 0.42 hub 0 x=0111 e*=0.427410035: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]: True
+  root 2of5 eta 0.42 hub 0 x=01111 e*=0.428531474: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]: True
+  root 2of4 eta 0.44 hub 0 x=0111 e*=0.437784371: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]: True
+  root 2of5 eta 0.44 hub 0 x=01111 e*=0.433646545: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]: True
+  root 2of4 eta 0.32 hub 1 x=0111 e*=0.378137770: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]: True
+  root 2of5 eta 0.32 hub 1 x=01111 e*=0.383481336: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]: True
+  root 2of4 eta 0.34 hub 1 x=0111 e*=0.378973005: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]: True
+  root 2of5 eta 0.34 hub 1 x=01111 e*=0.378009464: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]: True
+  root 2of4 eta 0.14 hub 0 x=1000 e*=0.343149132: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]: True
+  root 2of5 eta 0.14 hub 0 x=10000 e*=0.277036396: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]: True
+  root 2of4 eta 0.14 hub 1 x=1000 e*=0.199024048: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]: True
+  root 2of5 eta 0.14 hub 1 x=10000 e*=0.026282671: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]: True
+  pair 2of4 -> 2of5 eta 0.42 hub 0 dissenter 0 among 1s: e* 0.427410 -> 0.428531, G 0.39524 -> 0.38940: True
+  pair 2of4 -> 2of5 eta 0.44 hub 0 dissenter 0 among 1s: e* 0.437784 -> 0.433647, G 0.34099 -> 0.36269: True
+  pair 2of4 -> 2of5 eta 0.32 hub 1 dissenter 0 among 1s: e* 0.378138 -> 0.383481, G 0.64808 -> 0.62086: True
+  pair 2of4 -> 2of5 eta 0.34 hub 1 dissenter 0 among 1s: e* 0.378973 -> 0.378009, G 0.64383 -> 0.64874: True
+  pair 2of4 -> 2of5 eta 0.14 hub 0 dissenter 1 among 0s: e* 0.343149 -> 0.277036, G 0.82681 -> 1.17828: True
+  pair 2of4 -> 2of5 eta 0.14 hub 1 dissenter 1 among 0s: e* 0.199024 -> 0.026283, G 1.65921 -> 4.36447: True
+H7 PyPhi's weakest cut switches from branch A to out({voter 1}) at 12 roots with both at e* (per-partition phi as derived, max abs error 8.9e-15), and the order of the 2of4 and 2of5 roots follows sign(G_5 - G_4) at 6 pair comparisons: True
+H8 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 36 of 36 points; sia equals the true minimum at 0 of 36 points; sia - true minimum ranges over [+0.000898, +0.153585]: True
+tally: H1 S, H2 S, H3 S, H4 S, H5 R, H6 S, H7 S, H8 S

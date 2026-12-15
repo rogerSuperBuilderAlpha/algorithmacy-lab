@@ -1,0 +1,373 @@
+{
+  "hypotheses": {
+    "H1": "SUPPORTED",
+    "H2": "REFUTED",
+    "H3": "REFUTED",
+    "H4": "SUPPORTED",
+    "H5": "SUPPORTED"
+  },
+  "rows": [
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.526394,
+      "n_r": 2,
+      "sum_r": 1.526394,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "bare",
+      "gate": "AND",
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.526394,
+      "n_r": 2,
+      "sum_r": 1.526394,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "bare",
+      "gate": "XOR",
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 2.289592,
+      "n_r": 3,
+      "sum_r": 2.289592,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "K",
+      "gate": "AND",
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 2.289592,
+      "n_r": 3,
+      "sum_r": 2.289592,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "K",
+      "gate": "XOR",
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.526394,
+      "n_r": 2,
+      "sum_r": 1.144796,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "I",
+      "gate": "AND",
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.526394,
+      "n_r": 2,
+      "sum_r": 1.144796,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "I",
+      "gate": "XOR",
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 1.759475,
+      "n_r": 4,
+      "sum_r": 1.377877,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "I+K",
+      "gate": "AND",
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 1.759475,
+      "n_r": 4,
+      "sum_r": 1.377877,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "I+K",
+      "gate": "XOR",
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 0.559394,
+      "n_r": 1,
+      "sum_r": 0.326313,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "S",
+      "gate": "AND",
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 1,
+      "sum_d": 0.381599,
+      "n_r": 1,
+      "sum_r": 0.190799,
+      "triadic": false,
+      "mechs": [
+        "A"
+      ],
+      "set": "S",
+      "gate": "XOR",
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 1.322591,
+      "n_r": 4,
+      "sum_r": 1.150765,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "S+K",
+      "gate": "AND",
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.144796,
+      "n_r": 3,
+      "sum_r": 1.144796,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P"
+      ],
+      "set": "S+K",
+      "gate": "XOR",
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 1.155438,
+      "n_d": 4,
+      "sum_d": 3.352154,
+      "n_r": 8,
+      "sum_r": 4.826085,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C",
+        "PC"
+      ],
+      "set": "S+I",
+      "gate": "AND",
+      "state": [
+        1,
+        1,
+        1
+      ],
+      "pair": {
+        "phi": 0.655332,
+        "n_d": 2,
+        "sum_d": 1.491344,
+        "n_r": 2,
+        "sum_r": 1.491344,
+        "triadic": false,
+        "mechs": [
+          "A",
+          "P"
+        ]
+      }
+    },
+    {
+      "phi": 0.376945,
+      "n_d": 2,
+      "sum_d": 1.144796,
+      "n_r": 2,
+      "sum_r": 1.144796,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "PC"
+      ],
+      "set": "S+I",
+      "gate": "XOR",
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "pair": {
+        "phi": 0.0,
+        "n_d": 1,
+        "sum_d": 0.763197,
+        "n_r": 1,
+        "sum_r": 0.763197,
+        "triadic": false,
+        "mechs": [
+          "P"
+        ]
+      }
+    },
+    {
+      "phi": 1.155438,
+      "n_d": 6,
+      "sum_d": 4.350888,
+      "n_r": 39,
+      "sum_r": 12.769433,
+      "triadic": true,
+      "mechs": [
+        "A",
+        "P",
+        "C",
+        "AP",
+        "PC",
+        "APC"
+      ],
+      "set": "S+I+K",
+      "gate": "AND",
+      "state": [
+        1,
+        1,
+        1
+      ],
+      "pair": {
+        "phi": 1.373755,
+        "n_d": 3,
+        "sum_d": 1.862945,
+        "n_r": 7,
+        "sum_r": 2.946727,
+        "triadic": false,
+        "mechs": [
+          "A",
+          "P",
+          "AP"
+        ]
+      }
+    },
+    {
+      "phi": 0.61819,
+      "n_d": 2,
+      "sum_d": 1.128205,
+      "n_r": 1,
+      "sum_r": 0.0954,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "PC"
+      ],
+      "set": "S+I+K",
+      "gate": "XOR",
+      "state": [
+        0,
+        1,
+        1
+      ],
+      "pair": {
+        "phi": 0.494339,
+        "n_d": 2,
+        "sum_d": 1.08951,
+        "n_r": 1,
+        "sum_r": 0.163157,
+        "triadic": false,
+        "mechs": [
+          "A",
+          "P"
+        ]
+      }
+    }
+  ]
+}

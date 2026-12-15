@@ -1,0 +1,12202 @@
+{
+ "pyphi": "1.2.1.dev1470+gb78d0e342",
+ "hypotheses": {
+  "H1": false,
+  "H2": true,
+  "H3": true,
+  "H4": false,
+  "H5": true
+ },
+ "results": [
+  {
+   "kind": "R",
+   "id": "R_n4_w1224q4_T_0.35",
+   "name": "n4_w1224q4",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1224q4_Rd_0.35",
+   "name": "n4_w1224q4",
+   "side": "R",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0169220767769189,
+   "plain": 0.0169220767769189,
+   "key": 0.0169220767769189,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 2,
+   "tie_shapes": {
+    "single_voter": 2
+   },
+   "tie_phi_min": 0.0169220767769189,
+   "tie_phi_max": 0.0169220767769189,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1224q4_T_0.4",
+   "name": "n4_w1224q4",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1224q4_Rd_0.4",
+   "name": "n4_w1224q4",
+   "side": "R",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.011825407085754865,
+   "plain": 0.011825407085754865,
+   "key": 0.011825407085754865,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 2,
+   "tie_shapes": {
+    "single_voter": 2
+   },
+   "tie_phi_min": 0.011825407085754865,
+   "tie_phi_max": 0.011825407085754865,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1224q4_T_0.49",
+   "name": "n4_w1224q4",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": -0.017921397774762246,
+   "plain": -0.017921397774762246,
+   "key": -0.017921397774762246,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.017921397774762246,
+   "tie_phi_max": -0.017921397774762246,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1224q4_Rd_0.49",
+   "name": "n4_w1224q4",
+   "side": "R",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": -0.017921397774762444,
+   "plain": -0.017921397774762444,
+   "key": -0.017921397774762444,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.017921397774762444,
+   "tie_phi_max": -0.017921397774762444,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1133q3_T_0.35",
+   "name": "n4_w1133q3",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 2,
+    "other": 2
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    27,
+    46,
+    95
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1133q3_Rd_0.35",
+   "name": "n4_w1133q3",
+   "side": "R",
+   "n": 2,
+   "table": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.31984232164940185,
+   "plain": 0.15992116082470084,
+   "key": 0.31984232164940185,
+   "key_index": 12,
+   "key_shape": "other",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "n_cuts": 22,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 2,
+    "other": 1
+   },
+   "tie_phi_min": 0.15992116082470084,
+   "tie_phi_max": 0.31984232164940185,
+   "tie_same_phi": false,
+   "tie_indices": [
+    4,
+    8,
+    12
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1133q3_T_0.4",
+   "name": "n4_w1133q3",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 2,
+    "other": 2
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    27,
+    46,
+    95
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1133q3_Rd_0.4",
+   "name": "n4_w1133q3",
+   "side": "R",
+   "n": 2,
+   "table": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.1893847722003315,
+   "plain": 0.09469238610016566,
+   "key": 0.1893847722003315,
+   "key_index": 12,
+   "key_shape": "other",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "n_cuts": 22,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 2,
+    "other": 1
+   },
+   "tie_phi_min": 0.09469238610016566,
+   "tie_phi_max": 0.1893847722003315,
+   "tie_same_phi": false,
+   "tie_indices": [
+    4,
+    8,
+    12
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1133q3_T_0.49",
+   "name": "n4_w1133q3",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": -0.01447266362475246,
+   "plain": -0.01447266362475246,
+   "key": -0.01447266362475246,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.01447266362475246,
+   "tie_phi_max": -0.01447266362475246,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1133q3_Rd_0.49",
+   "name": "n4_w1133q3",
+   "side": "R",
+   "n": 2,
+   "table": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": -0.014472663624752578,
+   "plain": -0.014472663624752578,
+   "key": -0.014472663624752578,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "n_cuts": 22,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.014472663624752578,
+   "tie_phi_max": -0.014472663624752578,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1222q2_T_0.35",
+   "name": "n4_w1222q2",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1222q2_Rd_0.35",
+   "name": "n4_w1222q2",
+   "side": "R",
+   "n": 3,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.3118462636081668,
+   "plain": 0.10394875453605544,
+   "key": 0.3118462636081668,
+   "key_index": 109,
+   "key_shape": "other",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 7,
+   "tie_shapes": {
+    "single_voter": 3,
+    "other": 4
+   },
+   "tie_phi_min": 0.10394875453605544,
+   "tie_phi_max": 0.3118462636081668,
+   "tie_same_phi": false,
+   "tie_indices": [
+    8,
+    23,
+    46,
+    63,
+    80,
+    95,
+    109
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1222q2_T_0.4",
+   "name": "n4_w1222q2",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": -0.12420862028191458,
+   "plain": -0.12420862028191458,
+   "key": -0.12420862028191458,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.12420862028191458,
+   "tie_phi_max": -0.12420862028191458,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1222q2_Rd_0.4",
+   "name": "n4_w1222q2",
+   "side": "R",
+   "n": 3,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": -0.1242086202819146,
+   "plain": -0.1242086202819146,
+   "key": -0.1242086202819146,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.1242086202819146,
+   "tie_phi_max": -0.1242086202819146,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1222q2_T_0.49",
+   "name": "n4_w1222q2",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": -0.01098966008524002,
+   "plain": -0.01098966008524002,
+   "key": -0.01098966008524002,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.01098966008524002,
+   "tie_phi_max": -0.01098966008524002,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1222q2_Rd_0.49",
+   "name": "n4_w1222q2",
+   "side": "R",
+   "n": 3,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": -0.010989660085240159,
+   "plain": -0.010989660085240159,
+   "key": -0.010989660085240159,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.010989660085240159,
+   "tie_phi_max": -0.010989660085240159,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n3_w113q3_T_0.35",
+   "name": "n3_w113q3",
+   "side": "T",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 2,
+    "other": 2
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    27,
+    46,
+    95
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n3_w113q3_Rd_0.35",
+   "name": "n3_w113q3",
+   "side": "R",
+   "n": 1,
+   "table": [
+    0,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.2460325551149244,
+   "plain": 0.2460325551149244,
+   "key": 0.2460325551149244,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ]
+   ],
+   "n_cuts": 3,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": 0.2460325551149244,
+   "tie_phi_max": 0.2460325551149244,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n3_w113q3_T_0.4",
+   "name": "n3_w113q3",
+   "side": "T",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 2,
+    "other": 2
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    27,
+    46,
+    95
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n3_w113q3_Rd_0.4",
+   "name": "n3_w113q3",
+   "side": "R",
+   "n": 1,
+   "table": [
+    0,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.15782064350027628,
+   "plain": 0.15782064350027628,
+   "key": 0.15782064350027628,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ]
+   ],
+   "n_cuts": 3,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": 0.15782064350027628,
+   "tie_phi_max": 0.15782064350027628,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n3_w113q3_T_0.49",
+   "name": "n3_w113q3",
+   "side": "T",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 2,
+    "other": 2
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    27,
+    46,
+    95
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n3_w113q3_Rd_0.49",
+   "name": "n3_w113q3",
+   "side": "R",
+   "n": 1,
+   "table": [
+    0,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.01457026762035317,
+   "plain": 0.01457026762035317,
+   "key": 0.01457026762035317,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ]
+   ],
+   "n_cuts": 3,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": 0.01457026762035317,
+   "tie_phi_max": 0.01457026762035317,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n3_w122q2_T_0.35",
+   "name": "n3_w122q2",
+   "side": "T",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n3_w122q2_Rd_0.35",
+   "name": "n3_w122q2",
+   "side": "R",
+   "n": 2,
+   "table": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.31984232164940185,
+   "plain": 0.15992116082470084,
+   "key": 0.31984232164940185,
+   "key_index": 12,
+   "key_shape": "other",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "n_cuts": 22,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 2,
+    "other": 1
+   },
+   "tie_phi_min": 0.15992116082470084,
+   "tie_phi_max": 0.31984232164940185,
+   "tie_same_phi": false,
+   "tie_indices": [
+    4,
+    8,
+    12
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n3_w122q2_T_0.4",
+   "name": "n3_w122q2",
+   "side": "T",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n3_w122q2_Rd_0.4",
+   "name": "n3_w122q2",
+   "side": "R",
+   "n": 2,
+   "table": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.1893847722003315,
+   "plain": 0.09469238610016566,
+   "key": 0.1893847722003315,
+   "key_index": 12,
+   "key_shape": "other",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "n_cuts": 22,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 2,
+    "other": 1
+   },
+   "tie_phi_min": 0.09469238610016566,
+   "tie_phi_max": 0.1893847722003315,
+   "tie_same_phi": false,
+   "tie_indices": [
+    4,
+    8,
+    12
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n3_w122q2_T_0.49",
+   "name": "n3_w122q2",
+   "side": "T",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": -0.014472663624752578,
+   "plain": -0.014472663624752578,
+   "key": -0.014472663624752578,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.014472663624752578,
+   "tie_phi_max": -0.014472663624752578,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n3_w122q2_Rd_0.49",
+   "name": "n3_w122q2",
+   "side": "R",
+   "n": 2,
+   "table": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": -0.014472663624752578,
+   "plain": -0.014472663624752578,
+   "key": -0.014472663624752578,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "n_cuts": 22,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.014472663624752578,
+   "tie_phi_max": -0.014472663624752578,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n3_w122q4_T_0.35",
+   "name": "n3_w122q4",
+   "side": "T",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n3_w122q4_Rd_0.35",
+   "name": "n3_w122q4",
+   "side": "R",
+   "n": 2,
+   "table": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.026033964272182922,
+   "plain": 0.026033964272182922,
+   "key": 0.026033964272182922,
+   "key_index": 4,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "n_cuts": 22,
+   "n_tied": 2,
+   "tie_shapes": {
+    "single_voter": 2
+   },
+   "tie_phi_min": 0.026033964272182922,
+   "tie_phi_max": 0.026033964272182922,
+   "tie_same_phi": true,
+   "tie_indices": [
+    4,
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n3_w122q4_T_0.4",
+   "name": "n3_w122q4",
+   "side": "T",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n3_w122q4_Rd_0.4",
+   "name": "n3_w122q4",
+   "side": "R",
+   "n": 2,
+   "table": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.01970901180959135,
+   "plain": 0.01970901180959135,
+   "key": 0.01970901180959135,
+   "key_index": 4,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "n_cuts": 22,
+   "n_tied": 2,
+   "tie_shapes": {
+    "single_voter": 2
+   },
+   "tie_phi_min": 0.01970901180959135,
+   "tie_phi_max": 0.01970901180959135,
+   "tie_same_phi": true,
+   "tie_indices": [
+    4,
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n3_w122q4_T_0.49",
+   "name": "n3_w122q4",
+   "side": "T",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n3_w122q4_Rd_0.49",
+   "name": "n3_w122q4",
+   "side": "R",
+   "n": 2,
+   "table": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0023640320134651494,
+   "plain": 0.0023640320134651494,
+   "key": 0.0023640320134651494,
+   "key_index": 4,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "n_cuts": 22,
+   "n_tied": 2,
+   "tie_shapes": {
+    "single_voter": 2
+   },
+   "tie_phi_min": 0.0023640320134651494,
+   "tie_phi_max": 0.0023640320134651494,
+   "tie_same_phi": true,
+   "tie_indices": [
+    4,
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1114q4_T_0.35",
+   "name": "n4_w1114q4",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 14,
+   "tie_shapes": {
+    "single_voter": 3,
+    "other": 11
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    27,
+    46,
+    95,
+    155,
+    174,
+    223,
+    283,
+    302,
+    351,
+    441,
+    531,
+    621,
+    861
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1114q4_Rd_0.35",
+   "name": "n4_w1114q4",
+   "side": "R",
+   "n": 1,
+   "table": [
+    0,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.2460325551149244,
+   "plain": 0.2460325551149244,
+   "key": 0.2460325551149244,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ]
+   ],
+   "n_cuts": 3,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": 0.2460325551149244,
+   "tie_phi_max": 0.2460325551149244,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1114q4_T_0.4",
+   "name": "n4_w1114q4",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 14,
+   "tie_shapes": {
+    "single_voter": 3,
+    "other": 11
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    27,
+    46,
+    95,
+    155,
+    174,
+    223,
+    283,
+    302,
+    351,
+    441,
+    531,
+    621,
+    861
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1114q4_Rd_0.4",
+   "name": "n4_w1114q4",
+   "side": "R",
+   "n": 1,
+   "table": [
+    0,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.15782064350027628,
+   "plain": 0.15782064350027628,
+   "key": 0.15782064350027628,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ]
+   ],
+   "n_cuts": 3,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": 0.15782064350027628,
+   "tie_phi_max": 0.15782064350027628,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1114q4_T_0.49",
+   "name": "n4_w1114q4",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 14,
+   "tie_shapes": {
+    "single_voter": 3,
+    "other": 11
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    27,
+    46,
+    95,
+    155,
+    174,
+    223,
+    283,
+    302,
+    351,
+    441,
+    531,
+    621,
+    861
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1114q4_Rd_0.49",
+   "name": "n4_w1114q4",
+   "side": "R",
+   "n": 1,
+   "table": [
+    0,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.01457026762035317,
+   "plain": 0.01457026762035317,
+   "key": 0.01457026762035317,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ]
+   ],
+   "n_cuts": 3,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": 0.01457026762035317,
+   "tie_phi_max": 0.01457026762035317,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1133q6_T_0.35",
+   "name": "n4_w1133q6",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 2,
+    "other": 2
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    27,
+    46,
+    95
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1133q6_Rd_0.35",
+   "name": "n4_w1133q6",
+   "side": "R",
+   "n": 2,
+   "table": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.026033964272182922,
+   "plain": 0.026033964272182922,
+   "key": 0.026033964272182922,
+   "key_index": 4,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "n_cuts": 22,
+   "n_tied": 2,
+   "tie_shapes": {
+    "single_voter": 2
+   },
+   "tie_phi_min": 0.026033964272182922,
+   "tie_phi_max": 0.026033964272182922,
+   "tie_same_phi": true,
+   "tie_indices": [
+    4,
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1133q6_T_0.4",
+   "name": "n4_w1133q6",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 2,
+    "other": 2
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    27,
+    46,
+    95
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1133q6_Rd_0.4",
+   "name": "n4_w1133q6",
+   "side": "R",
+   "n": 2,
+   "table": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.01970901180959135,
+   "plain": 0.01970901180959135,
+   "key": 0.01970901180959135,
+   "key_index": 4,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "n_cuts": 22,
+   "n_tied": 2,
+   "tie_shapes": {
+    "single_voter": 2
+   },
+   "tie_phi_min": 0.01970901180959135,
+   "tie_phi_max": 0.01970901180959135,
+   "tie_same_phi": true,
+   "tie_indices": [
+    4,
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1133q6_T_0.49",
+   "name": "n4_w1133q6",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 2,
+    "other": 2
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    27,
+    46,
+    95
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1133q6_Rd_0.49",
+   "name": "n4_w1133q6",
+   "side": "R",
+   "n": 2,
+   "table": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0023640320134651494,
+   "plain": 0.0023640320134651494,
+   "key": 0.0023640320134651494,
+   "key_index": 4,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "n_cuts": 22,
+   "n_tied": 2,
+   "tie_shapes": {
+    "single_voter": 2
+   },
+   "tie_phi_min": 0.0023640320134651494,
+   "tie_phi_max": 0.0023640320134651494,
+   "tie_same_phi": true,
+   "tie_indices": [
+    4,
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1222q4_T_0.35",
+   "name": "n4_w1222q4",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1222q4_Rd_0.35",
+   "name": "n4_w1222q4",
+   "side": "R",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.02586532624429993,
+   "plain": 0.02586532624429993,
+   "key": 0.02586532624429993,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.02586532624429993,
+   "tie_phi_max": 0.02586532624429993,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    23,
+    46
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1222q4_T_0.4",
+   "name": "n4_w1222q4",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1222q4_Rd_0.4",
+   "name": "n4_w1222q4",
+   "side": "R",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.01798707260697647,
+   "plain": 0.01798707260697647,
+   "key": 0.01798707260697647,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.01798707260697647,
+   "tie_phi_max": 0.01798707260697647,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    23,
+    46
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1222q4_T_0.49",
+   "name": "n4_w1222q4",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1222q4_Rd_0.49",
+   "name": "n4_w1222q4",
+   "side": "R",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0018114517122969416,
+   "plain": 0.0018114517122969416,
+   "key": 0.0018114517122969416,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.0018114517122969416,
+   "tie_phi_max": 0.0018114517122969416,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    23,
+    46
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1222q6_T_0.35",
+   "name": "n4_w1222q6",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1222q6_Rd_0.35",
+   "name": "n4_w1222q6",
+   "side": "R",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0038238989045869466,
+   "plain": 0.0038238989045869466,
+   "key": 0.0038238989045869466,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.0038238989045869466,
+   "tie_phi_max": 0.0038238989045869466,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    23,
+    46
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1222q6_T_0.4",
+   "name": "n4_w1222q6",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1222q6_Rd_0.4",
+   "name": "n4_w1222q6",
+   "side": "R",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0033260985494473695,
+   "plain": 0.0033260985494473695,
+   "key": 0.0033260985494473695,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.0033260985494473695,
+   "tie_phi_max": 0.0033260985494473695,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    23,
+    46
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1222q6_T_0.49",
+   "name": "n4_w1222q6",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1222q6_Rd_0.49",
+   "name": "n4_w1222q6",
+   "side": "R",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.000495518893173507,
+   "plain": 0.000495518893173507,
+   "key": 0.000495518893173507,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.000495518893173507,
+   "tie_phi_max": 0.000495518893173507,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    23,
+    46
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1224q6_T_0.35",
+   "name": "n4_w1224q6",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1224q6_Rd_0.35",
+   "name": "n4_w1224q6",
+   "side": "R",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.35,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.018114905061414412,
+   "plain": 0.018114905061414412,
+   "key": 0.018114905061414412,
+   "key_index": 95,
+   "key_shape": "other",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 1,
+   "tie_shapes": {
+    "other": 1
+   },
+   "tie_phi_min": 0.018114905061414412,
+   "tie_phi_max": 0.018114905061414412,
+   "tie_same_phi": true,
+   "tie_indices": [
+    95
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1224q6_T_0.4",
+   "name": "n4_w1224q6",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1224q6_Rd_0.4",
+   "name": "n4_w1224q6",
+   "side": "R",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.01308661765222456,
+   "plain": 0.01308661765222456,
+   "key": 0.01308661765222456,
+   "key_index": 95,
+   "key_shape": "other",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 1,
+   "tie_shapes": {
+    "other": 1
+   },
+   "tie_phi_min": 0.01308661765222456,
+   "tie_phi_max": 0.01308661765222456,
+   "tie_same_phi": true,
+   "tie_indices": [
+    95
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1224q6_T_0.49",
+   "name": "n4_w1224q6",
+   "side": "T",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "R",
+   "id": "R_n4_w1224q6_Rd_0.49",
+   "name": "n4_w1224q6",
+   "side": "R",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.49,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0014335516546039736,
+   "plain": 0.0014335516546039736,
+   "key": 0.0014335516546039736,
+   "key_index": 95,
+   "key_shape": "other",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 1,
+   "tie_shapes": {
+    "other": 1
+   },
+   "tie_phi_min": 0.0014335516546039736,
+   "tie_phi_max": 0.0014335516546039736,
+   "tie_same_phi": true,
+   "tie_indices": [
+    95
+   ]
+  },
+  {
+   "kind": "F",
+   "id": "F_n5_w11336q6_T_0.45",
+   "name": "n5_w11336q6",
+   "side": "T",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 2,
+    "other": 2
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    27,
+    46,
+    95
+   ]
+  },
+  {
+   "kind": "F",
+   "id": "F_n5_w11336q6_Rd_0.45",
+   "name": "n5_w11336q6",
+   "side": "R",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.006036680149734467,
+   "plain": 0.006036680149734467,
+   "key": 0.006036680149734467,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 2,
+   "tie_shapes": {
+    "single_voter": 2
+   },
+   "tie_phi_min": 0.006036680149734467,
+   "tie_phi_max": 0.006036680149734467,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46
+   ]
+  },
+  {
+   "kind": "F",
+   "id": "F_n5_w11336q9_T_0.45",
+   "name": "n5_w11336q9",
+   "side": "T",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 2,
+    "other": 2
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    27,
+    46,
+    95
+   ]
+  },
+  {
+   "kind": "F",
+   "id": "F_n5_w11336q9_Rd_0.45",
+   "name": "n5_w11336q9",
+   "side": "R",
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.006936858180637074,
+   "plain": 0.006936858180637074,
+   "key": 0.006936858180637074,
+   "key_index": 95,
+   "key_shape": "other",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "n_cuts": 150,
+   "n_tied": 1,
+   "tie_shapes": {
+    "other": 1
+   },
+   "tie_phi_min": 0.006936858180637074,
+   "tie_phi_max": 0.006936858180637074,
+   "tie_same_phi": true,
+   "tie_indices": [
+    95
+   ]
+  },
+  {
+   "kind": "F",
+   "id": "F_n5_w12226q6_T_0.45",
+   "name": "n5_w12226q6",
+   "side": "T",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "F",
+   "id": "F_n5_w12226q6_Rd_0.45",
+   "name": "n5_w12226q6",
+   "side": "R",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0011541561669596108,
+   "plain": 0.0011541561669596108,
+   "key": 0.0011541561669596108,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.0011541561669596108,
+   "tie_phi_max": 0.0011541561669596108,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302
+   ]
+  },
+  {
+   "kind": "F",
+   "id": "F_n5_w12226q8_T_0.45",
+   "name": "n5_w12226q8",
+   "side": "T",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "F",
+   "id": "F_n5_w12226q8_Rd_0.45",
+   "name": "n5_w12226q8",
+   "side": "R",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0030299434263659276,
+   "plain": 0.0030299434263659276,
+   "key": 0.0030299434263659276,
+   "key_index": 861,
+   "key_shape": "other",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "other": 1
+   },
+   "tie_phi_min": 0.0030299434263659276,
+   "tie_phi_max": 0.0030299434263659276,
+   "tie_same_phi": true,
+   "tie_indices": [
+    861
+   ]
+  },
+  {
+   "kind": "F",
+   "id": "F_n5_w12246q10_T_0.45",
+   "name": "n5_w12246q10",
+   "side": "T",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "F",
+   "id": "F_n5_w12246q10_Rd_0.45",
+   "name": "n5_w12246q10",
+   "side": "R",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0007330989349238364,
+   "plain": 0.0007330989349238364,
+   "key": 0.0007330989349238364,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 2,
+   "tie_shapes": {
+    "single_voter": 2
+   },
+   "tie_phi_min": 0.0007330989349238364,
+   "tie_phi_max": 0.0007330989349238364,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46
+   ]
+  },
+  {
+   "kind": "F",
+   "id": "F_n5_w12246q6_T_0.45",
+   "name": "n5_w12246q6",
+   "side": "T",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": -0.08902489061067027,
+   "plain": -0.08902489061067027,
+   "key": -0.08902489061067027,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.08902489061067027,
+   "tie_phi_max": -0.08902489061067027,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "F",
+   "id": "F_n5_w12246q6_Rd_0.45",
+   "name": "n5_w12246q6",
+   "side": "R",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": -0.0890248906106707,
+   "plain": -0.0890248906106707,
+   "key": -0.0890248906106707,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.0890248906106707,
+   "tie_phi_max": -0.0890248906106707,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "F",
+   "id": "F_n5_w12446q10_T_0.45",
+   "name": "n5_w12446q10",
+   "side": "T",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "F",
+   "id": "F_n5_w12446q10_Rd_0.45",
+   "name": "n5_w12446q10",
+   "side": "R",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0008965985331350696,
+   "plain": 0.0008965985331350696,
+   "key": 0.0008965985331350696,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0008965985331350696,
+   "tie_phi_max": 0.0008965985331350696,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "F",
+   "id": "F_n5_w12446q8_T_0.45",
+   "name": "n5_w12446q8",
+   "side": "T",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": true,
+   "sia": 0.0,
+   "plain": 0.0,
+   "key": 0.0,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0,
+   "tie_phi_max": 0.0,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "F",
+   "id": "F_n5_w12446q8_Rd_0.45",
+   "name": "n5_w12446q8",
+   "side": "R",
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0014121429427785368,
+   "plain": 0.0014121429427785368,
+   "key": 0.0014121429427785368,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "n_cuts": 1061,
+   "n_tied": 1,
+   "tie_shapes": {
+    "single_voter": 1
+   },
+   "tie_phi_min": 0.0014121429427785368,
+   "tie_phi_max": 0.0014121429427785368,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_1of5_A_onset-5e-6",
+   "name": "1of5",
+   "st": "A",
+   "tag": "onset-5e-6",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.29164282507049294,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 7.020284405226722e-05,
+   "plain": 7.020284405226722e-05,
+   "key": 7.020284405226722e-05,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 7.020284405226722e-05,
+   "tie_phi_max": 7.020284405226722e-05,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_1of5_A_onset+5e-6",
+   "name": "1of5",
+   "st": "A",
+   "tag": "onset+5e-6",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.2916528250704929,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 7.020910809318096e-05,
+   "plain": 7.020910809317068e-05,
+   "key": 7.020910809318096e-05,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 7.020910809317068e-05,
+   "tie_phi_max": 7.020910809318096e-05,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_1of5_A_0.15",
+   "name": "1of5",
+   "st": "A",
+   "tag": "0.15",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.15,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 8.246779966285387e-06,
+   "plain": 8.246779966275057e-06,
+   "key": 8.246779966285387e-06,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 8.246779966275057e-06,
+   "tie_phi_max": 8.246779966285387e-06,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_1of5_A_0.25",
+   "name": "1of5",
+   "st": "A",
+   "tag": "0.25",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.25,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 4.547002993587879e-05,
+   "plain": 4.547002993587879e-05,
+   "key": 4.547002993587879e-05,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 4.547002993587879e-05,
+   "tie_phi_max": 4.547002993587879e-05,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_1of5_A_0.45",
+   "name": "1of5",
+   "st": "A",
+   "tag": "0.45",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 9.551836710523941e-05,
+   "plain": 9.551836710522929e-05,
+   "key": 9.551836710523941e-05,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 9.551836710522929e-05,
+   "tie_phi_max": 9.551836710523941e-05,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_1of5_B_onset-5e-6",
+   "name": "1of5",
+   "st": "B",
+   "tag": "onset-5e-6",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.29164282507049294,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 7.020284405226722e-05,
+   "plain": 7.020284405226722e-05,
+   "key": 7.020284405226722e-05,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 7.020284405226722e-05,
+   "tie_phi_max": 7.020284405226722e-05,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_1of5_B_onset+5e-6",
+   "name": "1of5",
+   "st": "B",
+   "tag": "onset+5e-6",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.2916528250704929,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": -0.1952034673239439,
+   "plain": -0.1952034673239439,
+   "key": -0.1952034673239439,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.1952034673239439,
+   "tie_phi_max": -0.1952034673239439,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_1of5_B_0.15",
+   "name": "1of5",
+   "st": "B",
+   "tag": "0.15",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.15,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 8.246779966285387e-06,
+   "plain": 8.246779966275057e-06,
+   "key": 8.246779966285387e-06,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 8.246779966275057e-06,
+   "tie_phi_max": 8.246779966285387e-06,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_1of5_B_0.25",
+   "name": "1of5",
+   "st": "B",
+   "tag": "0.25",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.25,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 4.547002993587879e-05,
+   "plain": 4.547002993587879e-05,
+   "key": 4.547002993587879e-05,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 4.547002993587879e-05,
+   "tie_phi_max": 4.547002993587879e-05,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_1of5_B_0.45",
+   "name": "1of5",
+   "st": "B",
+   "tag": "0.45",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": -0.02725153955749231,
+   "plain": -0.02725153955749231,
+   "key": -0.02725153955749231,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.02725153955749231,
+   "tie_phi_max": -0.02725153955749231,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_1of5_C_onset-5e-6",
+   "name": "1of5",
+   "st": "C",
+   "tag": "onset-5e-6",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.29164282507049294,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0021762881656202837,
+   "plain": 0.0021762881656202837,
+   "key": 0.0021762881656202837,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 0.0021762881656202837,
+   "tie_phi_max": 0.0021762881656202837,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_1of5_C_onset+5e-6",
+   "name": "1of5",
+   "st": "C",
+   "tag": "onset+5e-6",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.2916528250704929,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0021764823508882915,
+   "plain": 0.0021764823508882915,
+   "key": 0.0021764823508882915,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 0.0021764823508882915,
+   "tie_phi_max": 0.0021764823508882915,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_1of5_C_0.15",
+   "name": "1of5",
+   "st": "C",
+   "tag": "0.15",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.15,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.000255650178954847,
+   "plain": 0.00025565017895452677,
+   "key": 0.000255650178954847,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 0.00025565017895452677,
+   "tie_phi_max": 0.000255650178954847,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_1of5_C_0.25",
+   "name": "1of5",
+   "st": "C",
+   "tag": "0.25",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.25,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0014095709280122425,
+   "plain": 0.0014095709280122425,
+   "key": 0.0014095709280122425,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 0.0014095709280122425,
+   "tie_phi_max": 0.0014095709280122425,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_1of5_C_0.45",
+   "name": "1of5",
+   "st": "C",
+   "tag": "0.45",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0029610693802624224,
+   "plain": 0.0029610693802621085,
+   "key": 0.0029610693802624224,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 0.0029610693802621085,
+   "tie_phi_max": 0.0029610693802624224,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_2of5_A_onset-5e-6",
+   "name": "2of5",
+   "st": "A",
+   "tag": "onset-5e-6",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4167678299194239,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.000786126250897617,
+   "plain": 0.000786126250897617,
+   "key": 0.000786126250897617,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 0.000786126250897617,
+   "tie_phi_max": 0.000786126250897617,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_2of5_A_onset+5e-6",
+   "name": "2of5",
+   "st": "A",
+   "tag": "onset+5e-6",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.41677782991942386,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0007860745567980532,
+   "plain": 0.0007860745567980532,
+   "key": 0.0007860745567980532,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 0.0007860745567980532,
+   "tie_phi_max": 0.0007860745567980532,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_2of5_A_0.15",
+   "name": "2of5",
+   "st": "A",
+   "tag": "0.15",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.15,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.00022330449415794882,
+   "plain": 0.00022330449415793656,
+   "key": 0.00022330449415793656,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 0.00022330449415793656,
+   "tie_phi_max": 0.00022330449415794882,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_2of5_A_0.25",
+   "name": "2of5",
+   "st": "A",
+   "tag": "0.25",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.25,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0006541547236812692,
+   "plain": 0.0006541547236812692,
+   "key": 0.0006541547236812692,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 0.0006541547236812692,
+   "tie_phi_max": 0.0006541547236812692,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_2of5_A_0.45",
+   "name": "2of5",
+   "st": "A",
+   "tag": "0.45",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0005594340965633753,
+   "plain": 0.0005594340965633648,
+   "key": 0.0005594340965633753,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 0.0005594340965633648,
+   "tie_phi_max": 0.0005594340965633753,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_2of5_B_onset-5e-6",
+   "name": "2of5",
+   "st": "B",
+   "tag": "onset-5e-6",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4167678299194239,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.000786126250897617,
+   "plain": 0.000786126250897617,
+   "key": 0.000786126250897617,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 0.000786126250897617,
+   "tie_phi_max": 0.000786126250897617,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_2of5_B_onset+5e-6",
+   "name": "2of5",
+   "st": "B",
+   "tag": "onset+5e-6",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.41677782991942386,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": -0.1609745007839539,
+   "plain": -0.1609745007839539,
+   "key": -0.1609745007839539,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.1609745007839539,
+   "tie_phi_max": -0.1609745007839539,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_2of5_B_0.15",
+   "name": "2of5",
+   "st": "B",
+   "tag": "0.15",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.15,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.00022330449415794882,
+   "plain": 0.00022330449415793656,
+   "key": 0.00022330449415793656,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 0.00022330449415793656,
+   "tie_phi_max": 0.00022330449415794882,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_2of5_B_0.25",
+   "name": "2of5",
+   "st": "B",
+   "tag": "0.25",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.25,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0006541547236812692,
+   "plain": 0.0006541547236812692,
+   "key": 0.0006541547236812692,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 0.0006541547236812692,
+   "tie_phi_max": 0.0006541547236812692,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_2of5_B_0.45",
+   "name": "2of5",
+   "st": "B",
+   "tag": "0.45",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": -0.09482260624299695,
+   "plain": -0.09482260624299695,
+   "key": -0.09482260624299695,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.09482260624299695,
+   "tie_phi_max": -0.09482260624299695,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_2of5_C_onset-5e-6",
+   "name": "2of5",
+   "st": "C",
+   "tag": "onset-5e-6",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4167678299194239,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.006933042266855785,
+   "plain": 0.006933042266855755,
+   "key": 0.006933042266855785,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 0.006933042266855755,
+   "tie_phi_max": 0.006933042266855785,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_2of5_C_onset+5e-6",
+   "name": "2of5",
+   "st": "C",
+   "tag": "onset+5e-6",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.41677782991942386,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.006931987631837562,
+   "plain": 0.006931987631837562,
+   "key": 0.006931987631837562,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 0.006931987631837562,
+   "tie_phi_max": 0.006931987631837562,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_2of5_C_0.15",
+   "name": "2of5",
+   "st": "C",
+   "tag": "0.15",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.15,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.005805916848106349,
+   "plain": 0.005805916848106349,
+   "key": 0.005805916848106349,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 0.005805916848106349,
+   "tie_phi_max": 0.005805916848106349,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_2of5_C_0.25",
+   "name": "2of5",
+   "st": "C",
+   "tag": "0.25",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.25,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.017008022815712998,
+   "plain": 0.017008022815712998,
+   "key": 0.017008022815712998,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 0.017008022815712998,
+   "tie_phi_max": 0.017008022815712998,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_2of5_C_0.45",
+   "name": "2of5",
+   "st": "C",
+   "tag": "0.45",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.003709920536599074,
+   "plain": 0.0037099205365990484,
+   "key": 0.003709920536599074,
+   "key_index": 8,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 5,
+   "tie_shapes": {
+    "single_voter": 5
+   },
+   "tie_phi_min": 0.0037099205365990484,
+   "tie_phi_max": 0.003709920536599074,
+   "tie_same_phi": true,
+   "tie_indices": [
+    8,
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q2_A_onset-5e-6",
+   "name": "w21111q2",
+   "st": "A",
+   "tag": "onset-5e-6",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.3986287328657731,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0006228978357466231,
+   "plain": 0.0006228978357466231,
+   "key": 0.0006228978357466231,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0006228978357466231,
+   "tie_phi_max": 0.0006228978357466231,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q2_A_onset+5e-6",
+   "name": "w21111q2",
+   "st": "A",
+   "tag": "onset+5e-6",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.39863873286577306,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0006228727752144337,
+   "plain": 0.0006228727752144337,
+   "key": 0.0006228727752144337,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0006228727752144337,
+   "tie_phi_max": 0.0006228727752144337,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q2_A_0.15",
+   "name": "w21111q2",
+   "st": "A",
+   "tag": "0.15",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.15,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0001611939983712333,
+   "plain": 0.0001611939983712333,
+   "key": 0.0001611939983712333,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0001611939983712333,
+   "tie_phi_max": 0.0001611939983712333,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q2_A_0.25",
+   "name": "w21111q2",
+   "st": "A",
+   "tag": "0.25",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.25,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0004717301100836216,
+   "plain": 0.0004717301100836216,
+   "key": 0.0004717301100836216,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0004717301100836216,
+   "tie_phi_max": 0.0004717301100836216,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q2_A_0.45",
+   "name": "w21111q2",
+   "st": "A",
+   "tag": "0.45",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.00040340402612716765,
+   "plain": 0.0004034040261271572,
+   "key": 0.00040340402612716765,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0004034040261271572,
+   "tie_phi_max": 0.00040340402612716765,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q2_B_onset-5e-6",
+   "name": "w21111q2",
+   "st": "B",
+   "tag": "onset-5e-6",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.3986287328657731,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0006228978357466231,
+   "plain": 0.0006228978357466231,
+   "key": 0.0006228978357466231,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0006228978357466231,
+   "tie_phi_max": 0.0006228978357466231,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q2_B_onset+5e-6",
+   "name": "w21111q2",
+   "st": "B",
+   "tag": "onset+5e-6",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.39863873286577306,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": -0.1734159491522869,
+   "plain": -0.1734159491522869,
+   "key": -0.1734159491522869,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.1734159491522869,
+   "tie_phi_max": -0.1734159491522869,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q2_B_0.15",
+   "name": "w21111q2",
+   "st": "B",
+   "tag": "0.15",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.15,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0001611939983712333,
+   "plain": 0.0001611939983712333,
+   "key": 0.0001611939983712333,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0001611939983712333,
+   "tie_phi_max": 0.0001611939983712333,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q2_B_0.25",
+   "name": "w21111q2",
+   "st": "B",
+   "tag": "0.25",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.25,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0004717301100836216,
+   "plain": 0.0004717301100836216,
+   "key": 0.0004717301100836216,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0004717301100836216,
+   "tie_phi_max": 0.0004717301100836216,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q2_B_0.45",
+   "name": "w21111q2",
+   "st": "B",
+   "tag": "0.45",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": -0.08178963342428346,
+   "plain": -0.08178963342428346,
+   "key": -0.08178963342428346,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.08178963342428346,
+   "tie_phi_max": -0.08178963342428346,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q2_C_onset-5e-6",
+   "name": "w21111q2",
+   "st": "C",
+   "tag": "onset-5e-6",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.3986287328657731,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.007979565508225223,
+   "plain": 0.007979565508225223,
+   "key": 0.007979565508225223,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.007979565508225223,
+   "tie_phi_max": 0.007979565508225223,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q2_C_onset+5e-6",
+   "name": "w21111q2",
+   "st": "C",
+   "tag": "onset+5e-6",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.39863873286577306,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.007978552457953278,
+   "plain": 0.007978552457953212,
+   "key": 0.007978552457953212,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.007978552457953212,
+   "tie_phi_max": 0.007978552457953278,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q2_C_0.15",
+   "name": "w21111q2",
+   "st": "C",
+   "tag": "0.15",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.15,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.004352237956023618,
+   "plain": 0.004352237956023299,
+   "key": 0.004352237956023299,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.004352237956023299,
+   "tie_phi_max": 0.004352237956023618,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q2_C_0.25",
+   "name": "w21111q2",
+   "st": "C",
+   "tag": "0.25",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.25,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.012736712972257784,
+   "plain": 0.012736712972257784,
+   "key": 0.012736712972257784,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.012736712972257784,
+   "tie_phi_max": 0.012736712972257784,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q2_C_0.45",
+   "name": "w21111q2",
+   "st": "C",
+   "tag": "0.45",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.003328063070273969,
+   "plain": 0.003328063070273904,
+   "key": 0.003328063070273969,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.003328063070273904,
+   "tie_phi_max": 0.003328063070273969,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q3_A_onset-5e-6",
+   "name": "w21111q3",
+   "st": "A",
+   "tag": "onset-5e-6",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4692443495748601,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0005374602592377104,
+   "plain": 0.0005374602592376891,
+   "key": 0.0005374602592376998,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0005374602592376891,
+   "tie_phi_max": 0.0005374602592377104,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q3_A_onset+5e-6",
+   "name": "w21111q3",
+   "st": "A",
+   "tag": "onset+5e-6",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.46925434957486006,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0005372922131542311,
+   "plain": 0.0005372922131542311,
+   "key": 0.0005372922131542311,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0005372922131542311,
+   "tie_phi_max": 0.0005372922131542311,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q3_A_0.15",
+   "name": "w21111q3",
+   "st": "A",
+   "tag": "0.15",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.15,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0013158322818170882,
+   "plain": 0.0013158322818170726,
+   "key": 0.0013158322818170726,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0013158322818170726,
+   "tie_phi_max": 0.0013158322818170882,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q3_A_0.25",
+   "name": "w21111q3",
+   "st": "A",
+   "tag": "0.25",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.25,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0021472646249189064,
+   "plain": 0.0021472646249189064,
+   "key": 0.0021472646249189064,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0021472646249189064,
+   "tie_phi_max": 0.0021472646249189064,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q3_A_0.45",
+   "name": "w21111q3",
+   "st": "A",
+   "tag": "0.45",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0008506620597084223,
+   "plain": 0.0008506620597084223,
+   "key": 0.0008506620597084223,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0008506620597084223,
+   "tie_phi_max": 0.0008506620597084223,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q3_B_onset-5e-6",
+   "name": "w21111q3",
+   "st": "B",
+   "tag": "onset-5e-6",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4692443495748601,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0005374602592377104,
+   "plain": 0.0005374602592376891,
+   "key": 0.0005374602592376998,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0005374602592376891,
+   "tie_phi_max": 0.0005374602592377104,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q3_B_onset+5e-6",
+   "name": "w21111q3",
+   "st": "B",
+   "tag": "onset+5e-6",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.46925434957486006,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": -0.07025013920888357,
+   "plain": -0.07025013920888357,
+   "key": -0.07025013920888357,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.07025013920888357,
+   "tie_phi_max": -0.07025013920888357,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q3_B_0.15",
+   "name": "w21111q3",
+   "st": "B",
+   "tag": "0.15",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.15,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0013158322818170882,
+   "plain": 0.0013158322818170726,
+   "key": 0.0013158322818170726,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0013158322818170726,
+   "tie_phi_max": 0.0013158322818170882,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q3_B_0.25",
+   "name": "w21111q3",
+   "st": "B",
+   "tag": "0.25",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.25,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0021472646249189064,
+   "plain": 0.0021472646249189064,
+   "key": 0.0021472646249189064,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0021472646249189064,
+   "tie_phi_max": 0.0021472646249189064,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q3_B_0.45",
+   "name": "w21111q3",
+   "st": "B",
+   "tag": "0.45",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0008506620597084223,
+   "plain": 0.0008506620597084223,
+   "key": 0.0008506620597084223,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0008506620597084223,
+   "tie_phi_max": 0.0008506620597084223,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q3_C_onset-5e-6",
+   "name": "w21111q3",
+   "st": "C",
+   "tag": "onset-5e-6",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.4692443495748601,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0009563566065646963,
+   "plain": 0.0009563566065646851,
+   "key": 0.0009563566065646851,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0009563566065646851,
+   "tie_phi_max": 0.0009563566065646963,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q3_C_onset+5e-6",
+   "name": "w21111q3",
+   "st": "C",
+   "tag": "onset+5e-6",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.46925434957486006,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0009560372429654191,
+   "plain": 0.0009560372429654191,
+   "key": 0.0009560372429654191,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0009560372429654191,
+   "tie_phi_max": 0.0009560372429654191,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q3_C_0.15",
+   "name": "w21111q3",
+   "st": "C",
+   "tag": "0.15",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.15,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.006093490957430178,
+   "plain": 0.006093490957430178,
+   "key": 0.006093490957430178,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.006093490957430178,
+   "tie_phi_max": 0.006093490957430178,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q3_C_0.25",
+   "name": "w21111q3",
+   "st": "C",
+   "tag": "0.25",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.25,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.006561189418639375,
+   "plain": 0.006561189418639375,
+   "key": 0.006561189418639375,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.006561189418639375,
+   "tie_phi_max": 0.006561189418639375,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w21111q3_C_0.45",
+   "name": "w21111q3",
+   "st": "C",
+   "tag": "0.45",
+   "n": 5,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0015770826891181413,
+   "plain": 0.0015770826891181294,
+   "key": 0.0015770826891181294,
+   "key_index": 46,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 4,
+   "tie_shapes": {
+    "single_voter": 4
+   },
+   "tie_phi_min": 0.0015770826891181294,
+   "tie_phi_max": 0.0015770826891181413,
+   "tie_same_phi": true,
+   "tie_indices": [
+    46,
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w22111q2_A_onset-5e-6",
+   "name": "w22111q2",
+   "st": "A",
+   "tag": "onset-5e-6",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.37671362015614657,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.00042516606786349736,
+   "plain": 0.00042516606786349736,
+   "key": 0.00042516606786349736,
+   "key_index": 302,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.00042516606786349736,
+   "tie_phi_max": 0.00042516606786349736,
+   "tie_same_phi": true,
+   "tie_indices": [
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w22111q2_A_onset+5e-6",
+   "name": "w22111q2",
+   "st": "A",
+   "tag": "onset+5e-6",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.3767236201561465,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0004251585933810521,
+   "plain": 0.0004251585933810521,
+   "key": 0.0004251585933810521,
+   "key_index": 302,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.0004251585933810521,
+   "tie_phi_max": 0.0004251585933810521,
+   "tie_same_phi": true,
+   "tie_indices": [
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w22111q2_A_0.15",
+   "name": "w22111q2",
+   "st": "A",
+   "tag": "0.15",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.15,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.00010357245545832568,
+   "plain": 0.00010357245545831427,
+   "key": 0.00010357245545832568,
+   "key_index": 302,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.00010357245545831427,
+   "tie_phi_max": 0.00010357245545832568,
+   "tie_same_phi": true,
+   "tie_indices": [
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w22111q2_A_0.25",
+   "name": "w22111q2",
+   "st": "A",
+   "tag": "0.25",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.25,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0003028000032251653,
+   "plain": 0.0003028000032251653,
+   "key": 0.0003028000032251653,
+   "key_index": 302,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.0003028000032251653,
+   "tie_phi_max": 0.0003028000032251653,
+   "tie_same_phi": true,
+   "tie_indices": [
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w22111q2_A_0.45",
+   "name": "w22111q2",
+   "st": "A",
+   "tag": "0.45",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.00025894667118701945,
+   "plain": 0.00025894667118700904,
+   "key": 0.00025894667118701945,
+   "key_index": 302,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.00025894667118700904,
+   "tie_phi_max": 0.00025894667118701945,
+   "tie_same_phi": true,
+   "tie_indices": [
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w22111q2_B_onset-5e-6",
+   "name": "w22111q2",
+   "st": "B",
+   "tag": "onset-5e-6",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.37671362015614657,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.00042516606786349736,
+   "plain": 0.00042516606786349736,
+   "key": 0.00042516606786349736,
+   "key_index": 302,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.00042516606786349736,
+   "tie_phi_max": 0.00042516606786349736,
+   "tie_same_phi": true,
+   "tie_indices": [
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w22111q2_B_onset+5e-6",
+   "name": "w22111q2",
+   "st": "B",
+   "tag": "onset+5e-6",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.3767236201561465,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": -0.18442292071804955,
+   "plain": -0.18442292071804955,
+   "key": -0.18442292071804955,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.18442292071804955,
+   "tie_phi_max": -0.18442292071804955,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w22111q2_B_0.15",
+   "name": "w22111q2",
+   "st": "B",
+   "tag": "0.15",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.15,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.00010357245545832568,
+   "plain": 0.00010357245545831427,
+   "key": 0.00010357245545832568,
+   "key_index": 302,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.00010357245545831427,
+   "tie_phi_max": 0.00010357245545832568,
+   "tie_same_phi": true,
+   "tie_indices": [
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w22111q2_B_0.25",
+   "name": "w22111q2",
+   "st": "B",
+   "tag": "0.25",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.25,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": 0.0003028000032251653,
+   "plain": 0.0003028000032251653,
+   "key": 0.0003028000032251653,
+   "key_index": 302,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.0003028000032251653,
+   "tie_phi_max": 0.0003028000032251653,
+   "tie_same_phi": true,
+   "tie_indices": [
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w22111q2_B_0.45",
+   "name": "w22111q2",
+   "st": "B",
+   "tag": "0.45",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off": false,
+   "sia": -0.06848685532822688,
+   "plain": -0.06848685532822688,
+   "key": -0.06848685532822688,
+   "key_index": 1,
+   "key_shape": "voters_to_S",
+   "key_cut": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 1,
+   "tie_shapes": {
+    "voters_to_S": 1
+   },
+   "tie_phi_min": -0.06848685532822688,
+   "tie_phi_max": -0.06848685532822688,
+   "tie_same_phi": true,
+   "tie_indices": [
+    1
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w22111q2_C_onset-5e-6",
+   "name": "w22111q2",
+   "st": "C",
+   "tag": "onset-5e-6",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.37671362015614657,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.008477714998304322,
+   "plain": 0.008477714998304284,
+   "key": 0.008477714998304284,
+   "key_index": 302,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.008477714998304284,
+   "tie_phi_max": 0.008477714998304322,
+   "tie_same_phi": true,
+   "tie_indices": [
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w22111q2_C_onset+5e-6",
+   "name": "w22111q2",
+   "st": "C",
+   "tag": "onset+5e-6",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.3767236201561465,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.00847682499309326,
+   "plain": 0.00847682499309326,
+   "key": 0.00847682499309326,
+   "key_index": 302,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.00847682499309326,
+   "tie_phi_max": 0.00847682499309326,
+   "tie_same_phi": true,
+   "tie_indices": [
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w22111q2_C_0.15",
+   "name": "w22111q2",
+   "st": "C",
+   "tag": "0.15",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.15,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.0029000287528331186,
+   "plain": 0.002900028752832799,
+   "key": 0.0029000287528331186,
+   "key_index": 302,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.002900028752832799,
+   "tie_phi_max": 0.0029000287528331186,
+   "tie_same_phi": true,
+   "tie_indices": [
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w22111q2_C_0.25",
+   "name": "w22111q2",
+   "st": "C",
+   "tag": "0.25",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.25,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.008478400090304627,
+   "plain": 0.008478400090304627,
+   "key": 0.008478400090304627,
+   "key_index": 302,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.008478400090304627,
+   "tie_phi_max": 0.008478400090304627,
+   "tie_same_phi": true,
+   "tie_indices": [
+    302,
+    1062,
+    2124
+   ]
+  },
+  {
+   "kind": "O5",
+   "id": "O5_w22111q2_C_0.45",
+   "name": "w22111q2",
+   "st": "C",
+   "tag": "0.45",
+   "n": 5,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "eta": 0.45,
+   "state": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "off": false,
+   "sia": 0.002760185154341332,
+   "plain": 0.002760185154341292,
+   "key": 0.002760185154341332,
+   "key_index": 302,
+   "key_shape": "single_voter",
+   "key_cut": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "n_cuts": 7896,
+   "n_tied": 3,
+   "tie_shapes": {
+    "single_voter": 3
+   },
+   "tie_phi_min": 0.002760185154341292,
+   "tie_phi_max": 0.002760185154341332,
+   "tie_same_phi": true,
+   "tie_indices": [
+    302,
+    1062,
+    2124
+   ]
+  }
+ ]
+}

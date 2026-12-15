@@ -1,0 +1,10 @@
+partA: cells=1024 positive=96 binder cells=384
+  unreachable cells (no preimage)=544 of which positive=0
+  positive cells with a preimage=96/96; specified cause is a preimage=96/96
+  specified effect = noiseless next state in 1024/1024 cells
+  binder cells by number of preimages (positive/total): 0: 0/192, 1: 32/64, 2: 64/64, 3: 0/64
+partB: cells=2048 positive=84 binder cells=480
+  unreachable cells (no preimage)=924 of which positive=0
+  positive cells with a preimage=84/84; specified cause is a preimage=84/84
+  specified effect = noiseless next state in 2024/2048 cells
+  binder cells by number of preimages (positive/total): 0: 0/180, 1: 48/180, 2: 32/76, 3: 4/28, 4: 0/16

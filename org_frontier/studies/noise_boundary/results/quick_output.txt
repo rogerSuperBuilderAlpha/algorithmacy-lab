@@ -1,0 +1,15 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+  1of2     base 0.409062235; K = 1.0000, (1/2 - eta*(0.45, 0.4999))/(1/2 - 0.4999) = 0.9993; scan sign changes at q = 0.2: 0; cell 14 nocancel p = 0.45
+  1of3     base 0.357989281; K = 3.0000, (1/2 - eta*(0.45, 0.4999))/(1/2 - 0.4999) = 2.9955; scan sign changes at q = 0.2: 1; cell 14 cancel p = 0.022889
+  1of4     base 0.320830270; K = 7.0000, (1/2 - eta*(0.45, 0.4999))/(1/2 - 0.4999) = 6.9770; scan sign changes at q = 0.2: 1; cell 14 cancel p = 0.001959
+  2of4     base 0.451808471; K = 1.0000, (1/2 - eta*(0.45, 0.4999))/(1/2 - 0.4999) = 0.9987; scan sign changes at q = 0.2: 1; cell 14 cancel p = 0.050326
+  w211q2   base 0.459929629; K = 0.6000, (1/2 - eta*(0.45, 0.4999))/(1/2 - 0.4999) = 0.5994; scan sign changes at q = 0.2: 0; cell 14 nocancel p = 0.45
+  w2111q2  base 0.426717458; K = 1.6000, (1/2 - eta*(0.45, 0.4999))/(1/2 - 0.4999) = 1.5978; scan sign changes at q = 0.2: 1; cell 14 cancel p = 0.023217
+formula table equals hypotheses.md for all 90 cells: PASS; gap < 0 at eta = 1e-6 in all cells: PASS; p = q = 0 tpm equals input_tpm: PASS; constant 1/2 columns at p = 0.5 and q = 0.5: PASS; prediction at least 1e-7 from every depth-12 grid point of its clipped window: PASS; cancellation scans as pre-registered: PASS; slope law K within 1% at q = 0.4999: PASS
+  quick 1of2     p=0.45     q=0.4  predicted 0.441996583  bracket (0.441991652, 0.441996803]  INSIDE  widen 0  Phi(lo) +0.003208052  Phi(hi) -0.003168548  formula Phi(hi) -0.003168548  effect -0.003168548 cause +0.003246710 state 000->100
+  quick 1of4     p=0.001959 q=0.2  predicted 0.320830246  bracket (0.320823278, 0.320831750]  INSIDE  widen 0  Phi(lo) +0.152101814  Phi(hi) -0.080966071  formula Phi(hi) -0.080966071  effect -0.080966071 cause +0.359990816 state 00000->10000
+  quick w211q2   p=0.499    q=0.49 predicted 0.494511245  bracket (0.494507427, 0.494512929]  INSIDE  widen 0  Phi(lo) +0.000000525  Phi(hi) -0.000002631  formula Phi(hi) -0.000002631  effect -0.000002631 cause +0.000002629 state 0000->1000
+  quick 1of2     p=0        q=0    predicted 0.409062235  bracket (0.409058719, 0.409067118]  INSIDE  widen 0  Phi(lo) +0.168380535  Phi(hi) -0.133205434  formula Phi(hi) -0.133205434  effect -0.133205434 cause +0.168361429 state 000->100
+  quick edge 1of2 p=0.5 q=0.2 eta=0.3 Phi +0.000e+00 reducible True
+  quick edge 1of2 p=0.1 q=0.5 eta=0.3 Phi +0.000e+00 reducible True
+QUICK OK

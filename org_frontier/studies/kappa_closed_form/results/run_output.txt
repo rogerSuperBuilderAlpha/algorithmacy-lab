@@ -1,0 +1,80 @@
+C1 TPM builder equals input_tpm at eps = 0, f > 1/2 and no dummy voter, for all 13 rules: PASS
+C2 derived ordered partition list equals PyPhi's as a sequence (N = 3, 4, 5, 6): PASS
+H1 branch B's minimizing set is exactly the lone dissenter at 848 of 848 (rule, eta, state, a) combinations with x_d != a (13 rules, eta 0.1, 0.2, 0.3, 0.4): True
+H2 closed-form kappa equals #1518's beta*/pi_y at 848 of 848 (max relative difference 5.1e-15): True
+H3 the k-of-n binomial form gives the same kappa and depends only on (n, k, eta, s0, u, a) at 352 of 368 symmetric-rule combinations (max relative difference 1.1e+00): False
+H4 the root of A - K for the reliable-others families (others 1e-06) equals eps_inf from log2(2e) = n kappa (1 - e) at 632 of 654 families (max difference 9.5e-07): False
+  miss: ('H4', '1of4', 0.1, 0, '0111', 1, 1, [], 0.4998475914956467)
+  miss: ('H4', '1of4', 0.1, 0, '1011', 2, 1, [], 0.4998475914956467)
+  miss: ('H4', '1of4', 0.1, 0, '1101', 3, 1, [], 0.4998475914956466)
+  miss: ('H4', '1of4', 0.1, 0, '1110', 4, 1, [], 0.4998475914956466)
+  miss: ('H4', '1of5', 0.1, 0, '01111', 1, 1, [], 0.4999830649641356)
+  miss: ('H4', '1of5', 0.1, 1, '01111', 1, 1, [], 0.4996899070421321)
+  miss: ('H4', '1of5', 0.1, 0, '10111', 2, 1, [], 0.4999830649641356)
+  miss: ('H4', '1of5', 0.1, 1, '10111', 2, 1, [], 0.4996899070421321)
+  miss: ('H4', '1of5', 0.1, 0, '11011', 3, 1, [], 0.4999830649641356)
+  miss: ('H4', '1of5', 0.1, 1, '11011', 3, 1, [], 0.4996899070421321)
+  miss: ('H4', '1of5', 0.2, 0, '01111', 1, 1, [], 0.4996337430571208)
+  miss: ('H4', '1of5', 0.2, 0, '10111', 2, 1, [], 0.49963374305712105)
+  miss: ('H4', '1of5', 0.2, 0, '11011', 3, 1, [], 0.49963374305712105)
+  miss: ('H4', '1of5', 0.2, 0, '11101', 4, 1, [], 0.49963374305712105)
+  miss: ('H4', '1of5', 0.2, 0, '11110', 5, 1, [], 0.49963374305712105)
+  miss: ('H4', 'w22111q2', 0.1, 0, '11011', 3, 1, [], 0.4990850002108561)
+  miss: ('H4', 'w22111q2', 0.1, 0, '11101', 4, 1, [], 0.4990850002108558)
+  miss: ('H4', 'w22111q2', 0.1, 0, '11110', 5, 1, [], 0.4990850002108561)
+H5 n kappa more negative and eps_inf lower at n = 5 than at n = 4 (same quota 2, same a) at 8 of 22 (pair, pattern, hub, eta) rows: False
+  2of4 vs 2of5 dissenter 1 among 0s hub 0 eta 0.1 a 0: n kappa -0.695857 vs -1.015070, eps_inf 0.368758 vs 0.307067
+  2of4 vs 2of5 dissenter 1 among 0s hub 0 eta 0.2 a 0: n kappa -0.926461 vs -1.287712, eps_inf 0.323900 vs 0.257785
+  2of4 vs 2of5 dissenter 1 among 0s hub 0 eta 0.3 a 0: n kappa -0.895526 vs -1.216029, eps_inf 0.329845 vs 0.270307
+  2of4 vs 2of5 dissenter 1 among 0s hub 1 eta 0.1 a 0: n kappa -1.456209 vs -4.042181, eps_inf 0.229795 vs 0.033319
+  2of4 vs 2of5 dissenter 1 among 0s hub 1 eta 0.2 a 0: n kappa -1.716390 vs -4.141920, eps_inf 0.190965 vs 0.030954
+  2of4 vs 2of5 dissenter 1 among 0s hub 1 eta 0.3 a 0: n kappa -1.401235 vs -2.871829, eps_inf 0.238693 vs 0.080117
+  2of4 vs 2of5 dissenter 0 among 1s hub 0 eta 0.1 a 1: n kappa -0.081753 vs -0.013561, eps_inf 0.485637 vs 0.497645
+  2of4 vs 2of5 dissenter 0 among 1s hub 0 eta 0.2 a 1: n kappa -0.249690 vs -0.089816, eps_inf 0.454993 vs 0.484199
+  2of4 vs 2of5 dissenter 0 among 1s hub 0 eta 0.3 a 1: n kappa -0.409264 vs -0.245804, eps_inf 0.424712 vs 0.455718
+  2of4 vs 2of5 dissenter 0 among 1s hub 0 eta 0.4 a 1: n kappa -0.429133 vs -0.391188, eps_inf 0.420880 vs 0.428187
+  2of4 vs 2of5 dissenter 0 among 1s hub 1 eta 0.1 a 1: n kappa -0.171083 vs -0.054000, eps_inf 0.469515 vs 0.490556
+  2of4 vs 2of5 dissenter 0 among 1s hub 1 eta 0.2 a 1: n kappa -0.462584 vs -0.288893, eps_inf 0.414405 vs 0.447645
+  2of4 vs 2of5 dissenter 0 among 1s hub 1 eta 0.3 a 1: n kappa -0.640377 vs -0.580502, eps_inf 0.379650 vs 0.391397
+  2of4 vs 2of5 dissenter 0 among 1s hub 1 eta 0.4 a 1: n kappa -0.546580 vs -0.625654, eps_inf 0.398038 vs 0.382540
+  w2211q2 vs w22111q2 dissenter 0 among 1s hub 0 eta 0.1 a 1: n kappa -0.040862 vs -0.008205, eps_inf 0.492870 vs 0.498576
+  w2211q2 vs w22111q2 dissenter 0 among 1s hub 0 eta 0.2 a 1: n kappa -0.150442 vs -0.062597, eps_inf 0.473278 vs 0.489037
+  w2211q2 vs w22111q2 dissenter 0 among 1s hub 0 eta 0.3 a 1: n kappa -0.292040 vs -0.193373, eps_inf 0.447053 vs 0.465427
+  w2211q2 vs w22111q2 dissenter 0 among 1s hub 0 eta 0.4 a 1: n kappa -0.360967 vs -0.345654, eps_inf 0.433975 vs 0.436896
+  w2211q2 vs w22111q2 dissenter 0 among 1s hub 1 eta 0.1 a 1: n kappa -0.142260 vs -0.045230, eps_inf 0.474763 vs 0.492101
+  w2211q2 vs w22111q2 dissenter 0 among 1s hub 1 eta 0.2 a 1: n kappa -0.406388 vs -0.252321, eps_inf 0.425265 vs 0.454502
+  w2211q2 vs w22111q2 dissenter 0 among 1s hub 1 eta 0.3 a 1: n kappa -0.591436 vs -0.530313, eps_inf 0.389254 vs 0.401218
+  w2211q2 vs w22111q2 dissenter 0 among 1s hub 1 eta 0.4 a 1: n kappa -0.526973 vs -0.598125, eps_inf 0.401870 vs 0.387942
+PyPhi roots (eta 0.2, dissenter = voter 1, others 1e-06): 28; cut points 84
+every partition evaluated by PyPhi: 235998 partitions
+  root 1of2 hub 0 x=01 e*=0.476866566: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.043741061 -> -0.043739041: True
+  root 1of2 hub 1 x=01 e*=0.452827717: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.045750030 -> -0.045748927: True
+  root 1of3 hub 0 x=011 e*=0.494143018: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.008705208 -> -0.008703696: True
+  root 1of3 hub 1 x=011 e*=0.478531997: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.008972741 -> -0.008972297: True
+  root w211q2 hub 0 x=011 e*=0.394106924: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.087896233 -> -0.087895150: True
+  root w211q2 hub 1 x=011 e*=0.351960076: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.094010187 -> -0.094009282: True
+  root 1of4 hub 0 x=0111 e*=0.498534791: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.001735394 -> -0.001734205: True
+  root 1of4 hub 1 x=0111 e*=0.490916429: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.001760751 -> -0.001760551: True
+  root 2of4 hub 0 x=0111 e*=0.454993402: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.022296271 -> -0.022295711: True
+  root 2of4 hub 1 x=0111 e*=0.414405168: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.023956489 -> -0.023956141: True
+  root 2of4 hub 0 x=1000 e*=0.323900406: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.102626471 -> -0.102625590: True
+  root 2of4 hub 1 x=1000 e*=0.190965713: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.122804682 -> -0.122803862: True
+  root w2211q2 hub 0 x=0111 e*=0.473277838: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.016229125 -> -0.016228470: True
+  root w2211q2 hub 1 x=0111 e*=0.425265441: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.017708038 -> -0.017707750: True
+  root w2211q3 hub 0 x=0111 e*=0.375488794: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.058173221 -> -0.058172587: True
+  root w2211q3 hub 1 x=0111 e*=0.313043810: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.063989813 -> -0.063989284: True
+  root w2211q3 hub 0 x=1000 e*=0.280163684: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.117661390 -> -0.117660502: True
+  root w2211q3 hub 1 x=1000 e*=0.189683691: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.132450770 -> -0.132449886: True
+  root w3111q3 hub 0 x=0111 e*=0.197527343: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.151904452 -> -0.151903435: True
+  root w3111q3 hub 1 x=0111 e*=0.168407471: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.157416714 -> -0.157415665: True
+  root w22111q2 hub 0 x=01111 e*=0.489036863: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.004585775 -> -0.004585343: True
+  root w22111q2 hub 1 x=01111 e*=0.454502491: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.004895374 -> -0.004895252: True
+  root w22111q3 hub 0 x=01111 e*=0.408843583: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.025770490 -> -0.025770133: True
+  root w22111q3 hub 1 x=01111 e*=0.305149619: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.030290691 -> -0.030290446: True
+  root w22111q3 hub 0 x=10000 e*=0.145441986: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.158101673 -> -0.158100607: True
+  root w22111q3 hub 1 x=10000 e*=0.026537822: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.180101426 -> -0.180098930: True
+  root w31111q3 hub 0 x=01111 e*=0.296360361: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.053385882 -> -0.053385462: True
+  root w31111q3 hub 1 x=01111 e*=0.199907044: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; Phi true -0.060703837 -> -0.060703430: True
+H6 PyPhi's weakest cut switches between branch A and the cut out(dissenter) at the roots, both at e*, per-partition phi as derived (max abs error 1.5e-14), at 28 roots: True
+H7 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 84 of 84 points; sia equals the true minimum at 12 of 84 points; sia - true minimum ranges over [-0.000000, +0.170075]: True
+tally: H1 S, H2 S, H3 R, H4 R, H5 R, H6 S, H7 S

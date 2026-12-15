@@ -1,0 +1,40 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+computed 400 forms in 262.15s with 2 jobs
+seed23 forms=400 triadic=366 dyadic=34
+seed23 rho(phi,entropy)=0.2032 p=0.0005
+seed23 rho(phi,count)=0.2258 p=0.0005
+seed23 triadic-only rho(phi,entropy)=0.1854 p=0.0005
+seed23 rho(triadic indicator,entropy)=0.1016 vs 0.80*rho(phi,entropy)=0.1626 margin=-0.0610
+seed37 forms=400 triadic=364 dyadic=36
+seed37 rho(phi,entropy)=0.1442 p=0.0035
+seed37 rho(phi,count)=0.2113 p=0.0005
+seed37 triadic-only rho(phi,entropy)=0.0665 p=0.1044
+seed37 rho(triadic indicator,entropy)=0.1782 vs 0.80*rho(phi,entropy)=0.1154 margin=+0.0628
+pooled800 forms=800 triadic=730 dyadic=70
+pooled800 rho(phi,entropy)=0.1717 p=0.0005
+pooled800 rho(phi,count)=0.2175 p=0.0005
+pooled800 triadic-only rho(phi,entropy)=0.1237 p=0.0010
+pooled800 rho(triadic indicator,entropy)=0.1400 vs 0.80*rho(phi,entropy)=0.1373 margin=+0.0027
+controls (seed 23, seed 37, pooled 800 match #1432/#1442): PASS
+pooled1200 duplicates dropped=0
+seed53 forms=400 triadic=369 dyadic=31
+seed53 rho(phi,entropy)=0.1367 p=0.0030
+seed53 rho(phi,count)=0.2167 p=0.0005
+seed53 triadic-only rho(phi,entropy)=0.1259 p=0.0105
+seed53 rho(triadic indicator,entropy)=0.0633 vs 0.80*rho(phi,entropy)=0.1094 margin=-0.0461
+pooled1200 forms=1200 triadic=1099 dyadic=101
+pooled1200 rho(phi,entropy)=0.1593 p=0.0005
+pooled1200 rho(phi,count)=0.2163 p=0.0005
+pooled1200 triadic-only rho(phi,entropy)=0.1235 p=0.0005
+pooled1200 rho(triadic indicator,entropy)=0.1155 vs 0.80*rho(phi,entropy)=0.1274 margin=-0.0119
+pooled1200 bootstrap margin 95% interval=[-0.0687, +0.0384] (2000 resamples)
+H1: REFUTED
+H2: SUPPORTED
+H3: REFUTED
+H4: REFUTED
+H5: SUPPORTED
+H6: REFUTED
+H7: REFUTED
+H8: REFUTED
+H9: REFUTED
+verdict: N4_LINK_PARTIAL / WEAK_LADDER_N4 (MARGIN_UNRESOLVED)

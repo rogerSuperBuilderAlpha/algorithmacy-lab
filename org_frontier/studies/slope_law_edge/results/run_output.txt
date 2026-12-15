@@ -1,0 +1,156 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+  1of2     K = 1; predicted eta* (p, q) at k = 3, 4, 7, 8: 0.499007326210, 0.499900073754, 0.499006952995, 0.499900069953
+  1of3     K = 3; predicted eta* (p, q) at k = 3, 4, 7, 8: 0.497049137242, 0.499700499682, 0.497044288673, 0.499700449277
+  1of4     K = 7; predicted eta* (p, q) at k = 3, 4, 7, 8: 0.493246826135, 0.499302567437, 0.493222170931, 0.499302300807
+  2of4     K = 1; predicted eta* (p, q) at k = 3, 4, 7, 8: 0.499013226199, 0.499900133785, 0.499012845239, 0.499900129844
+  w211q2   K = 0.6; predicted eta* (p, q) at k = 3, 4, 7, 8: 0.499405570581, 0.499940056141, 0.499405497562, 0.499940055393
+  w2111q2  K = 1.6; predicted eta* (p, q) at k = 3, 4, 7, 8: 0.498423150708, 0.499840234565, 0.498421980300, 0.499840222425
+decimal roots equal hypotheses.md for all 54 cells: PASS; float64 root within 1e-12 of decimal root in all cells (largest difference 6.5e-13): PASS; windows below 1/2 and prediction at least 2% of a grid step from every grid point at depths 12-15 (smallest fraction 0.043): PASS; formula |Phi| at eta* + g/1000 at least 1e-9 in all cells (smallest 2.70e-09): PASS
+  [k=0] 1of2     p=0       q=0      predicted 0.409062234927  bracket (0.409058719302, 0.409067117740]  INSIDE  widen 0  Phi(lo) +1.684e-01  Phi(hi) -1.332e-01  formula Phi(hi) -1.332e-01  state 000->100
+  [k=1] 1of2     p=0.1     q=0.4    predicted 0.442827542660  bracket (0.442826102230, 0.442833353207]  INSIDE  widen 0  R measured 0.571703 predicted 0.571725  Phi(lo) +2.704e-02  Phi(hi) -2.422e-02  formula Phi(hi) -2.422e-02  state 000->100
+  [k=2] 1of2     p=0.1     q=0.49   predicted 0.490687000030  bracket (0.490684728847, 0.490689473596]  INSIDE  widen 0  R measured 0.931290 predicted 0.931300  Phi(lo) +2.858e-03  Phi(hi) -2.806e-03  formula Phi(hi) -2.806e-03  state 000->100
+  [k=3] 1of2     p=0.1     q=0.499  predicted 0.499007326210  bracket (0.499007234169, 0.499007886123]  INSIDE  widen 0  R measured 0.992440 predicted 0.992674  Phi(lo) +2.883e-04  Phi(hi) -2.875e-04  formula Phi(hi) -2.875e-04  state 000->100
+  [k=4] 1of2     p=0.1     q=0.4999 predicted 0.499900073754  bracket (0.499900034329, 0.499900130117]  INSIDE  widen 0  R measured 0.999178 predicted 0.999262  Phi(lo) +2.886e-05  Phi(hi) -2.883e-05  formula Phi(hi) -2.883e-05  state 000->100
+  [k=5] 1of2     p=0.4999  q=0.4    predicted 0.441984870208  bracket (0.441981193450, 0.441987223723]  INSIDE  widen 0  R measured 0.580158 predicted 0.580151  Phi(lo) +6.132e-06  Phi(hi) -6.376e-06  formula Phi(hi) -6.376e-06  state 000->100
+  [k=6] 1of2     p=0.4999  q=0.49   predicted 0.490655749083  bracket (0.490652030796, 0.490660424016]  INSIDE  widen 0  R measured 0.934377 predicted 0.934425  Phi(lo) +7.079e-07  Phi(hi) -7.075e-07  formula Phi(hi) -7.075e-07  state 000->100
+  [k=7] 1of2     p=0.4999  q=0.499  predicted 0.499006952995  bracket (0.499006436990, 0.499006969300]  INSIDE  widen 0  R measured 0.993297 predicted 0.993047  Phi(lo) +7.203e-08  Phi(hi) -7.199e-08  formula Phi(hi) -7.199e-08  state 000->100
+  [k=8] 1of2     p=0.4999  q=0.4999 predicted 0.499900069953  bracket (0.499899993657, 0.499900077384]  INSIDE  widen 0  R measured 0.999645 predicted 0.999300  Phi(lo) +7.218e-09  Phi(hi) -7.211e-09  formula Phi(hi) -7.211e-09  state 000->100
+  [k=0] 1of3     p=0       q=0      predicted 0.357989281023  bracket (0.357982313249, 0.357990784929]  INSIDE  widen 0  Phi(lo) +2.863e-01  Phi(hi) -1.844e-01  formula Phi(hi) -1.844e-01  state 0000->1000
+  [k=1] 1of3     p=0.1     q=0.4    predicted 0.384353145516  bracket (0.384351163094, 0.384360782235]  INSIDE  widen 0  R measured 1.156440 predicted 1.156469  Phi(lo) +3.216e-02  Phi(hi) -2.549e-02  formula Phi(hi) -2.549e-02  state 0000->1000
+  [k=2] 1of3     p=0.1     q=0.49   predicted 0.474224841466  bracket (0.474218269201, 0.474226130529]  INSIDE  widen 0  R measured 2.577780 predicted 2.577516  Phi(lo) +2.459e-03  Phi(hi) -3.083e-03  formula Phi(hi) -3.083e-03  state 0000->1000
+  [k=3] 1of3     p=0.1     q=0.499  predicted 0.497049137242  bracket (0.497048624236, 0.497051075266]  INSIDE  widen 0  R measured 2.950150 predicted 2.950863  Phi(lo) +2.194e-04  Phi(hi) -3.225e-04  formula Phi(hi) -3.225e-04  state 0000->1000
+  [k=4] 1of3     p=0.1     q=0.4999 predicted 0.499700499682  bracket (0.499700370958, 0.499700585739]  INSIDE  widen 0  R measured 2.995217 predicted 2.995003  Phi(lo) +2.167e-05  Phi(hi) -3.243e-05  formula Phi(hi) -3.243e-05  state 0000->1000
+  [k=5] 1of3     p=0.4999  q=0.4    predicted 0.379913882519  bracket (0.379908950879, 0.379914102246]  INSIDE  widen 0  R measured 1.200885 predicted 1.200861  Phi(lo) +6.313e-06  Phi(hi) -7.069e-06  formula Phi(hi) -7.069e-06  state 0000->1000
+  [k=6] 1of3     p=0.4999  q=0.49   predicted 0.473884426837  bracket (0.473882551837, 0.473889192462]  INSIDE  widen 0  R measured 2.611413 predicted 2.611557  Phi(lo) +7.888e-07  Phi(hi) -7.894e-07  formula Phi(hi) -7.894e-07  state 0000->1000
+  [k=7] 1of3     p=0.4999  q=0.499  predicted 0.497044288673  bracket (0.497043122521, 0.497045955829]  INSIDE  widen 0  R measured 2.955461 predicted 2.955711  Phi(lo) +8.094e-08  Phi(hi) -8.086e-08  formula Phi(hi) -8.086e-08  state 0000->1000
+  [k=8] 1of3     p=0.4999  q=0.4999 predicted 0.499700449277  bracket (0.499700305488, 0.499700484140]  INSIDE  widen 0  R measured 2.996052 predicted 2.995507  Phi(lo) +8.117e-09  Phi(hi) -8.112e-09  formula Phi(hi) -8.112e-09  state 0000->1000
+  [k=0] 1of4     p=0       q=0      predicted 0.320830269773  bracket (0.320826593016, 0.320832623289]  INSIDE  widen 0  Phi(lo) +3.761e-01  Phi(hi) -1.984e-01  formula Phi(hi) -1.984e-01  state 00000->10000
+  [k=1] 1of4     p=0.1     q=0.4    predicted 0.331071563299  bracket (0.331063516424, 0.331072598455]  INSIDE  widen 0  R measured 1.689319 predicted 1.689284  Phi(lo) +2.679e-02  Phi(hi) -1.920e-02  formula Phi(hi) -1.920e-02  state 00000->10000
+  [k=2] 1of4     p=0.1     q=0.49   predicted 0.448022523170  bracket (0.448017435279, 0.448022855201]  INSIDE  widen 0  R measured 5.197985 predicted 5.197748  Phi(lo) +1.347e-03  Phi(hi) -2.334e-03  formula Phi(hi) -2.334e-03  state 00000->10000
+  [k=3] 1of4     p=0.1     q=0.499  predicted 0.493246826135  bracket (0.493241670158, 0.493247328362]  INSIDE  widen 0  R measured 6.755501 predicted 6.753174  Phi(lo) +1.110e-04  Phi(hi) -2.501e-04  formula Phi(hi) -2.501e-04  state 00000->10000
+  [k=4] 1of4     p=0.1     q=0.4999 predicted 0.499302567437  bracket (0.499302167317, 0.499302830815]  INSIDE  widen 0  R measured 6.975009 predicted 6.974326  Phi(lo) +1.085e-05  Phi(hi) -2.521e-05  formula Phi(hi) -2.521e-05  state 00000->10000
+  [k=5] 1of4     p=0.4999  q=0.4    predicted 0.322394918546  bracket (0.322388346280, 0.322396207608]  INSIDE  widen 0  R measured 1.776077 predicted 1.776051  Phi(lo) +4.468e-06  Phi(hi) -5.546e-06  formula Phi(hi) -5.546e-06  state 00000->10000
+  [k=6] 1of4     p=0.4999  q=0.49   predicted 0.446720203979  bracket (0.446716688354, 0.446725086792]  INSIDE  widen 0  R measured 5.327911 predicted 5.327980  Phi(lo) +6.079e-07  Phi(hi) -6.091e-07  formula Phi(hi) -6.091e-07  state 00000->10000
+  [k=7] 1of4     p=0.4999  q=0.499  predicted 0.493222170931  bracket (0.493219257855, 0.493224118437]  INSIDE  widen 0  R measured 6.778312 predicted 6.777829  Phi(lo) +6.290e-08  Phi(hi) -6.285e-08  formula Phi(hi) -6.285e-08  state 00000->10000
+  [k=8] 1of4     p=0.4999  q=0.4999 predicted 0.499302300807  bracket (0.499302130658, 0.499302486119]  INSIDE  widen 0  R measured 6.976916 predicted 6.976992  Phi(lo) +6.311e-09  Phi(hi) -6.308e-09  formula Phi(hi) -6.308e-09  state 00000->10000
+  [k=0] 2of4     p=0       q=0      predicted 0.451808471053  bracket (0.451803539412, 0.451808690779]  INSIDE  widen 0  Phi(lo) +5.813e-03  Phi(hi) -1.027e-01  formula Phi(hi) -1.027e-01  state 00000->10000
+  [k=1] 2of4     p=0.1     q=0.4    predicted 0.459566516670  bracket (0.459564641670, 0.459571282295]  INSIDE  widen 0  R measured 0.404320 predicted 0.404335  Phi(lo) +2.476e-03  Phi(hi) -9.042e-03  formula Phi(hi) -9.042e-03  state 00000->10000
+  [k=2] 2of4     p=0.1     q=0.49   predicted 0.491188202575  bracket (0.491184725951, 0.491193172828]  INSIDE  widen 0  R measured 0.881105 predicted 0.881180  Phi(lo) +2.636e-04  Phi(hi) -1.032e-03  formula Phi(hi) -1.032e-03  state 00000->10000
+  [k=3] 2of4     p=0.1     q=0.499  predicted 0.499013226199  bracket (0.499012752530, 0.499013341042]  INSIDE  widen 0  R measured 0.986953 predicted 0.986774  Phi(lo) +2.698e-05  Phi(hi) -1.076e-04  formula Phi(hi) -1.076e-04  state 00000->10000
+  [k=4] 2of4     p=0.1     q=0.4999 predicted 0.499900133785  bracket (0.499900094046, 0.499900183748]  INSIDE  widen 0  R measured 0.998611 predicted 0.998662  Phi(lo) +2.705e-06  Phi(hi) -1.081e-05  formula Phi(hi) -1.081e-05  state 00000->10000
+  [k=5] 2of4     p=0.4999  q=0.4    predicted 0.459192664502  bracket (0.459187576612, 0.459192996533]  INSIDE  widen 0  R measured 0.408097 predicted 0.408073  Phi(lo) +1.915e-06  Phi(hi) -2.377e-06  formula Phi(hi) -2.377e-06  state 00000->10000
+  [k=6] 2of4     p=0.4999  q=0.49   predicted 0.491160473777  bracket (0.491153724892, 0.491161131163]  INSIDE  widen 0  R measured 0.884257 predicted 0.883953  Phi(lo) +2.607e-07  Phi(hi) -2.611e-07  formula Phi(hi) -2.611e-07  state 00000->10000
+  [k=7] 2of4     p=0.4999  q=0.499  predicted 0.499012845239  bracket (0.499012278905, 0.499013218028]  INSIDE  widen 0  R measured 0.987252 predicted 0.987155  Phi(lo) +2.696e-08  Phi(hi) -2.693e-08  formula Phi(hi) -2.693e-08  state 00000->10000
+  [k=8] 2of4     p=0.4999  q=0.4999 predicted 0.499900129844  bracket (0.499900058561, 0.499900136210]  INSIDE  widen 0  R measured 0.999026 predicted 0.998702  Phi(lo) +2.706e-09  Phi(hi) -2.704e-09  formula Phi(hi) -2.704e-09  state 00000->10000
+  [k=0] w211q2   p=0       q=0      predicted 0.459929629202  bracket (0.459923056937, 0.459930918265]  INSIDE  widen 0  Phi(lo) +4.844e-03  Phi(hi) -7.026e-02  formula Phi(hi) -7.026e-02  state 0000->1000
+  [k=1] w211q2   p=0.1     q=0.4    predicted 0.470204470220  bracket (0.470200954595, 0.470209353033]  INSIDE  widen 0  R measured 0.297948 predicted 0.297955  Phi(lo) +1.864e-03  Phi(hi) -9.148e-03  formula Phi(hi) -9.148e-03  state 0000->1000
+  [k=2] w211q2   p=0.1     q=0.49   predicted 0.494517046344  bracket (0.494514689799, 0.494518621787]  INSIDE  widen 0  R measured 0.548334 predicted 0.548295  Phi(lo) +2.102e-04  Phi(hi) -1.046e-03  formula Phi(hi) -1.046e-03  state 0000->1000
+  [k=3] w211q2   p=0.1     q=0.499  predicted 0.499405570581  bracket (0.499405425616, 0.499405728464]  INSIDE  widen 0  R measured 0.594423 predicted 0.594429  Phi(lo) +2.158e-05  Phi(hi) -1.078e-04  formula Phi(hi) -1.078e-04  state 0000->1000
+  [k=4] w211q2   p=0.1     q=0.4999 predicted 0.499940056141  bracket (0.499940050583, 0.499940089952]  INSIDE  widen 0  R measured 0.599297 predicted 0.599439  Phi(lo) +2.164e-06  Phi(hi) -1.081e-05  formula Phi(hi) -1.081e-05  state 0000->1000
+  [k=5] w211q2   p=0.4999  q=0.4    predicted 0.470089168583  bracket (0.470081190067, 0.470090882450]  INSIDE  widen 0  R measured 0.299140 predicted 0.299108  Phi(lo) +4.148e-07  Phi(hi) -2.356e-06  formula Phi(hi) -2.356e-06  state 0000->1000
+  [k=6] w211q2   p=0.4999  q=0.49   predicted 0.494511244675  bracket (0.494508609974, 0.494511883471]  INSIDE  widen 0  R measured 0.548975 predicted 0.548876  Phi(lo) +5.248e-08  Phi(hi) -2.631e-07  formula Phi(hi) -2.631e-07  state 0000->1000
+  [k=7] w211q2   p=0.4999  q=0.499  predicted 0.499405497562  bracket (0.499405260996, 0.499405794992]  INSIDE  widen 0  R measured 0.594472 predicted 0.594502  Phi(lo) +5.395e-09  Phi(hi) -2.696e-08  formula Phi(hi) -2.696e-08  state 0000->1000
+  [k=8] w211q2   p=0.4999  q=0.4999 predicted 0.499940055393  bracket (0.499940024245, 0.499940056377]  INSIDE  widen 0  R measured 0.599597 predicted 0.599446  Phi(lo) +1.082e-09  Phi(hi) -2.704e-09  formula Phi(hi) -2.704e-09  state 0000->1000
+  [k=0] w2111q2  p=0       q=0      predicted 0.426717457545  bracket (0.426712369655, 0.426717789576]  INSIDE  widen 0  Phi(lo) +7.641e-03  Phi(hi) -1.332e-01  formula Phi(hi) -1.332e-01  state 00000->10000
+  [k=1] w2111q2  p=0.1     q=0.4    predicted 0.437819481204  bracket (0.437812513430, 0.437820985110]  INSIDE  widen 0  R measured 0.621833 predicted 0.621805  Phi(lo) +2.624e-03  Phi(hi) -1.184e-02  formula Phi(hi) -1.184e-02  state 00000->10000
+  [k=2] w2111q2  p=0.1     q=0.49   predicted 0.486050579657  bracket (0.486049212170, 0.486055847515]  INSIDE  widen 0  R measured 1.394747 predicted 1.394942  Phi(lo) +2.810e-04  Phi(hi) -1.369e-03  formula Phi(hi) -1.369e-03  state 00000->10000
+  [k=3] w2111q2  p=0.1     q=0.499  predicted 0.498423150708  bracket (0.498422025234, 0.498423251224]  INSIDE  widen 0  R measured 1.577362 predicted 1.576849  Phi(lo) +2.879e-05  Phi(hi) -1.434e-04  formula Phi(hi) -1.434e-04  state 00000->10000
+  [k=4] w2111q2  p=0.1     q=0.4999 predicted 0.499840234565  bracket (0.499840206790, 0.499840339494]  INSIDE  widen 0  R measured 1.597269 predicted 1.597654  Phi(lo) +2.885e-06  Phi(hi) -1.441e-05  formula Phi(hi) -1.441e-05  state 00000->10000
+  [k=5] w2111q2  p=0.4999  q=0.4    predicted 0.436767853364  bracket (0.436766412934, 0.436773663911]  INSIDE  widen 0  R measured 0.632300 predicted 0.632321  Phi(lo) +5.278e-07  Phi(hi) -3.169e-06  formula Phi(hi) -3.169e-06  state 00000->10000
+  [k=6] w2111q2  p=0.4999  q=0.49   predicted 0.485967260174  bracket (0.485963837977, 0.485970987319]  INSIDE  widen 0  R measured 1.403259 predicted 1.403274  Phi(lo) +7.020e-08  Phi(hi) -3.480e-07  formula Phi(hi) -3.480e-07  state 00000->10000
+  [k=7] w2111q2  p=0.4999  q=0.499  predicted 0.498421980300  bracket (0.498421833987, 0.498422870375]  INSIDE  widen 0  R measured 1.577648 predicted 1.578020  Phi(lo) +2.158e-08  Phi(hi) -3.590e-08  formula Phi(hi) -3.590e-08  state 00000->10000
+  [k=8] w2111q2  p=0.4999  q=0.4999 predicted 0.499840222425  bracket (0.499840159386, 0.499840312546]  INSIDE  widen 0  R measured 1.597640 predicted 1.597776  Phi(lo) +2.164e-09  Phi(hi) -3.603e-09  formula Phi(hi) -3.603e-09  state 00000->10000
+  edge 1of2     p-edge (p=0.5, q=0.2): cuts 22, in Z 4, connections in cm 2; census at eta=0.3: max |phi| over Z 0.0e+00 (cause 0.0e+00, effect 0.0e+00), 18 cuts outside Z with smallest phi 1.595e-01
+    eta=0.1   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]], in Z True
+    eta=0.3   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]], in Z True
+    eta=0.45  short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]], in Z True
+  edge 1of2     q-edge (p=0.1, q=0.5): cuts 22, in Z 4, connections in cm 2; census at eta=0.3: max |phi| over Z 0.0e+00 (cause 0.0e+00, effect 0.0e+00), 18 cuts outside Z with smallest phi 4.584e-02
+    eta=0.1   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]], in Z True
+    eta=0.3   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]], in Z True
+    eta=0.45  short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]], in Z True
+  edge 1of3     p-edge (p=0.5, q=0.2): cuts 150, in Z 14, connections in cm 3; census at eta=0.3: max |phi| over Z 0.0e+00 (cause 0.0e+00, effect 0.0e+00), 136 cuts outside Z with smallest phi 8.346e-02
+    eta=0.1   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]], in Z True
+    eta=0.3   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]], in Z True
+    eta=0.45  short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]], in Z True
+  edge 1of3     q-edge (p=0.1, q=0.5): cuts 150, in Z 14, connections in cm 3; census at eta=0.3: max |phi| over Z 0.0e+00 (cause 0.0e+00, effect 0.0e+00), 136 cuts outside Z with smallest phi 1.586e-02
+    eta=0.1   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3} [[0 1 1 1]  [0 0 0 0]  [0 0 0 0]  [0 0 0 0]], in Z True
+    eta=0.3   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3} [[0 1 1 1]  [0 0 0 0]  [0 0 0 0]  [0 0 0 0]], in Z True
+    eta=0.45  short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3} [[0 1 1 1]  [0 0 0 0]  [0 0 0 0]  [0 0 0 0]], in Z True
+  edge 1of4     p-edge (p=0.5, q=0.2): cuts 1061, in Z 51, connections in cm 4; census at eta=0.3: max |phi| over Z 0.0e+00 (cause 0.0e+00, effect 0.0e+00), 1010 cuts outside Z with smallest phi 4.221e-02
+    eta=0.1   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]], in Z True
+    eta=0.3   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]], in Z True
+    eta=0.45  short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]], in Z True
+  edge 1of4     q-edge (p=0.1, q=0.5): cuts 1061, in Z 51, connections in cm 4; census at eta=0.3: max |phi| over Z 0.0e+00 (cause 0.0e+00, effect 0.0e+00), 1010 cuts outside Z with smallest phi 5.481e-03
+    eta=0.1   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3n4} [[0 1 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]], in Z True
+    eta=0.3   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3n4} [[0 1 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]], in Z True
+    eta=0.45  short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3n4} [[0 1 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]], in Z True
+  edge 2of4     p-edge (p=0.5, q=0.2): cuts 1061, in Z 51, connections in cm 4; census at eta=0.3: max |phi| over Z 0.0e+00 (cause 0.0e+00, effect 0.0e+00), 1010 cuts outside Z with smallest phi 4.221e-02
+    eta=0.1   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]], in Z True
+    eta=0.3   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]], in Z True
+    eta=0.45  short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]], in Z True
+  edge 2of4     q-edge (p=0.1, q=0.5): cuts 1061, in Z 51, connections in cm 4; census at eta=0.3: max |phi| over Z 0.0e+00 (cause 0.0e+00, effect 0.0e+00), 1010 cuts outside Z with smallest phi 6.753e-03
+    eta=0.1   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3n4} [[0 1 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]], in Z True
+    eta=0.3   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3n4} [[0 1 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]], in Z True
+    eta=0.45  short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3n4} [[0 1 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]], in Z True
+  edge w211q2   p-edge (p=0.5, q=0.2): cuts 150, in Z 14, connections in cm 3; census at eta=0.3: max |phi| over Z 0.0e+00 (cause 0.0e+00, effect 0.0e+00), 136 cuts outside Z with smallest phi 8.346e-02
+    eta=0.1   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]], in Z True
+    eta=0.3   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]], in Z True
+    eta=0.45  short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]], in Z True
+  edge w211q2   q-edge (p=0.1, q=0.5): cuts 150, in Z 14, connections in cm 3; census at eta=0.3: max |phi| over Z 0.0e+00 (cause 0.0e+00, effect 0.0e+00), 136 cuts outside Z with smallest phi 6.233e-03
+    eta=0.1   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3} [[0 1 1 1]  [0 0 0 0]  [0 0 0 0]  [0 0 0 0]], in Z True
+    eta=0.3   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3} [[0 1 1 1]  [0 0 0 0]  [0 0 0 0]  [0 0 0 0]], in Z True
+    eta=0.45  short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3} [[0 1 1 1]  [0 0 0 0]  [0 0 0 0]  [0 0 0 0]], in Z True
+  edge w2111q2  p-edge (p=0.5, q=0.2): cuts 1061, in Z 51, connections in cm 4; census at eta=0.3: max |phi| over Z 0.0e+00 (cause 0.0e+00, effect 0.0e+00), 1010 cuts outside Z with smallest phi 4.221e-02
+    eta=0.1   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]], in Z True
+    eta=0.3   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]], in Z True
+    eta=0.45  short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]], in Z True
+  edge w2111q2  q-edge (p=0.1, q=0.5): cuts 1061, in Z 51, connections in cm 4; census at eta=0.3: max |phi| over Z 0.0e+00 (cause 0.0e+00, effect 0.0e+00), 1010 cuts outside Z with smallest phi 4.438e-03
+    eta=0.1   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3n4} [[0 1 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]], in Z True
+    eta=0.3   short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3n4} [[0 1 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]], in Z True
+    eta=0.45  short circuit on: null True [<ShortCircuitConditions.NO_STRONG_CONNECTIVITY: 5>]; bypassed: phi +0.000e+00, cut 2 parts: {n0,n1n2n3n4} [[0 1 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]], in Z True
+slope cells: R measured (bracket midpoint), R predicted, K, R/K - 1:
+  1of2     p=0.1     q=0.499  R measured 0.992440 predicted 0.992674 (relative -2.36e-04)  K 1  R/K-1 -0.00756
+  1of2     p=0.1     q=0.4999 R measured 0.999178 predicted 0.999262 (relative -8.48e-05)  K 1  R/K-1 -0.00082
+  1of2     p=0.4999  q=0.499  R measured 0.993297 predicted 0.993047 (relative +2.52e-04)  K 1  R/K-1 -0.00670
+  1of2     p=0.4999  q=0.4999 R measured 0.999645 predicted 0.999300 (relative +3.45e-04)  K 1  R/K-1 -0.00036
+  1of3     p=0.1     q=0.499  R measured 2.950150 predicted 2.950863 (relative -2.41e-04)  K 3  R/K-1 -0.01662
+  1of3     p=0.1     q=0.4999 R measured 2.995217 predicted 2.995003 (relative +7.12e-05)  K 3  R/K-1 -0.00159
+  1of3     p=0.4999  q=0.499  R measured 2.955461 predicted 2.955711 (relative -8.48e-05)  K 3  R/K-1 -0.01485
+  1of3     p=0.4999  q=0.4999 R measured 2.996052 predicted 2.995507 (relative +1.82e-04)  K 3  R/K-1 -0.00132
+  1of4     p=0.1     q=0.499  R measured 6.755501 predicted 6.753174 (relative +3.45e-04)  K 7  R/K-1 -0.03493
+  1of4     p=0.1     q=0.4999 R measured 6.975009 predicted 6.974326 (relative +9.80e-05)  K 7  R/K-1 -0.00357
+  1of4     p=0.4999  q=0.499  R measured 6.778312 predicted 6.777829 (relative +7.12e-05)  K 7  R/K-1 -0.03167
+  1of4     p=0.4999  q=0.4999 R measured 6.976916 predicted 6.976992 (relative -1.09e-05)  K 7  R/K-1 -0.00330
+  2of4     p=0.1     q=0.499  R measured 0.986953 predicted 0.986774 (relative +1.82e-04)  K 1  R/K-1 -0.01305
+  2of4     p=0.1     q=0.4999 R measured 0.998611 predicted 0.998662 (relative -5.12e-05)  K 1  R/K-1 -0.00139
+  2of4     p=0.4999  q=0.499  R measured 0.987252 predicted 0.987155 (relative +9.80e-05)  K 1  R/K-1 -0.01275
+  2of4     p=0.4999  q=0.4999 R measured 0.999026 predicted 0.998702 (relative +3.25e-04)  K 1  R/K-1 -0.00097
+  w211q2   p=0.1     q=0.499  R measured 0.594423 predicted 0.594429 (relative -1.09e-05)  K 0.6  R/K-1 -0.00930
+  w211q2   p=0.1     q=0.4999 R measured 0.599297 predicted 0.599439 (relative -2.36e-04)  K 0.6  R/K-1 -0.00117
+  w211q2   p=0.4999  q=0.499  R measured 0.594472 predicted 0.594502 (relative -5.12e-05)  K 0.6  R/K-1 -0.00921
+  w211q2   p=0.4999  q=0.4999 R measured 0.599597 predicted 0.599446 (relative +2.52e-04)  K 0.6  R/K-1 -0.00067
+  w2111q2  p=0.1     q=0.499  R measured 1.577362 predicted 1.576849 (relative +3.25e-04)  K 1.6  R/K-1 -0.01415
+  w2111q2  p=0.1     q=0.4999 R measured 1.597269 predicted 1.597654 (relative -2.41e-04)  K 1.6  R/K-1 -0.00171
+  w2111q2  p=0.4999  q=0.499  R measured 1.577648 predicted 1.578020 (relative -2.36e-04)  K 1.6  R/K-1 -0.01397
+  w2111q2  p=0.4999  q=0.4999 R measured 1.597640 predicted 1.597776 (relative -8.48e-05)  K 1.6  R/K-1 -0.00147
+p-dependence: R(p = 0.4999) / R(p = 0.10) at the same q, measured and predicted:
+  1of2     q=0.499  measured 1.000864 predicted 1.000376 (difference +4.9e-04)
+  1of2     q=0.4999 measured 1.000467 predicted 1.000038 (difference +4.3e-04)
+  1of3     q=0.499  measured 1.001800 predicted 1.001643 (difference +1.6e-04)
+  1of3     q=0.4999 measured 1.000279 predicted 1.000168 (difference +1.1e-04)
+  1of4     q=0.499  measured 1.003377 predicted 1.003651 (difference -2.7e-04)
+  1of4     q=0.4999 measured 1.000273 predicted 1.000382 (difference -1.1e-04)
+  2of4     q=0.499  measured 1.000302 predicted 1.000386 (difference -8.4e-05)
+  2of4     q=0.4999 measured 1.000416 predicted 1.000039 (difference +3.8e-04)
+  w211q2   q=0.499  measured 1.000083 predicted 1.000123 (difference -4.0e-05)
+  w211q2   q=0.4999 measured 1.000500 predicted 1.000012 (difference +4.9e-04)
+  w2111q2  q=0.499  measured 1.000181 predicted 1.000742 (difference -5.6e-04)
+  w2111q2  q=0.4999 measured 1.000233 predicted 1.000076 (difference +1.6e-04)
+  1of2     cut at (0, 0): 2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]]
+  1of3     cut at (0, 0): 2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]
+  1of4     cut at (0, 0): 2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]
+  2of4     cut at (0, 0): 2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]
+  w211q2   cut at (0, 0): 2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]
+  w2111q2  cut at (0, 0): 2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]
+cells whose cut differs from (0, 0): 0 []
+SCORES HA1 SUPPORTED, HA2 SUPPORTED, HA3 SUPPORTED, HA4 SUPPORTED, HA5 SUPPORTED, HA6 SUPPORTED, HA7 SUPPORTED, HA8 SUPPORTED, HA9 SUPPORTED, HB1 SUPPORTED, HB2 SUPPORTED, HB3 SUPPORTED, HB4 SUPPORTED

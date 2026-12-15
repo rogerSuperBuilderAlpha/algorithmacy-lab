@@ -1,0 +1,16 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+evaluations run: 198 of 198 (0 5-voter evaluations not reached)
+H1: 66 evaluations below the onset, Phi_rep > 0 with no cut phi <= 0 and Phi_true = Phi_rep in 59: REFUTED
+H2: 55 evaluations at eta*+5e-6, reported = true = formula, cut voters -> S in both, at most 3 cuts with phi <= 0 in 0: REFUTED
+H3: 77 evaluations further above; (a) true key <= reported key in 77; (b) agreement in 77; (c) reported = formula in 77: SUPPORTED
+H4: (a) early-stop replay reproduces the reported Phi in 191 of 198; (b) first cut with phi <= 0 at position 0 or 1 in 132 of 132 negative evaluations: REFUTED
+H5: sign of true minimum = sign of reported in 198 of 198; sign change across eta*-5e-6 / eta*+5e-6 in both in 55 of 55 tables: SUPPORTED
+H6: 7 divergent evaluations (0 further above, 7 at or below eta*+5e-6); 0 have the stated form; share of further-above 0.000: REFUTED
+  DIVERGES 1of2 n=2 below_0.8 eta 0.327249788: reported 0.387548780, true 0.193774390, true cut index 8
+  DIVERGES 1of2 n=2 below_5e-6 eta 0.409057235: reported 0.168383912, true 0.084191956, true cut index 8
+  DIVERGES 1of3 n=3 below_0.8 eta 0.286391425: reported 0.559489825, true 0.372993217, true cut index 95
+  DIVERGES 1of3 n=3 below_5e-6 eta 0.357984281: reported 0.286339283, true 0.095446428, true cut index 23
+  DIVERGES 1of4 n=4 below_0.8 eta 0.256664216: reported 0.698652868, true 0.174663217, true cut index 151
+  DIVERGES 1of4 n=4 below_5e-6 eta 0.320825270: reported 0.376067267, true 0.188033633, true cut index 208
+  DIVERGES 1of5 n=5 below_5e-6 eta 0.291642825: reported 0.448135982, true 0.358508786, true cut index 7034
+SCORES H1 REFUTED, H2 REFUTED, H3 SUPPORTED, H4 REFUTED, H5 SUPPORTED, H6 REFUTED

@@ -1,0 +1,14 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+systems scanned: 176 of 176 planned (0 not reached)
+by point: {'above_5e-6': 44, 'above_q0.25': 44, 'above_q0.5': 44, 'above_q0.75': 44}
+H1 window empty and tie sets at 1e-13, 1e-12, 1e-9 identical: 176 of 176: SUPPORTED
+H2 spread inside PyPhi's tie set below 1e-14: 176 of 176 (largest spread 0.000e+00): SUPPORTED
+H3 no system with more than one cut in PyPhi's tie set: 176 of 176 have exactly one; 0 have more: SUPPORTED
+H4 first gap above 1e-6: 176 of 176 (smallest first gap 1.920e-04): SUPPORTED
+  above_5e-6: 44 systems, smallest first gap 7.371e-04, median 6.985e-03
+  above_q0.25: 44 systems, smallest first gap 5.607e-04, median 5.288e-03
+  above_q0.5: 44 systems, smallest first gap 3.789e-04, median 3.556e-03
+  above_q0.75: 44 systems, smallest first gap 1.920e-04, median 1.791e-03
+H5 Phi at tolerance 1e-12 and 1e-9 equals the PyPhi-key Phi: 176 of 176; sia equals the PyPhi-key minimum: 176 of 176: SUPPORTED
+sia next to the true minimum: equal 176, different 0; systems with negative PyPhi-key minimum: 176 of 176
+SCORES H1 SUPPORTED, H2 SUPPORTED, H3 SUPPORTED, H4 SUPPORTED, H5 SUPPORTED

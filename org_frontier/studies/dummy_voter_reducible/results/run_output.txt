@@ -1,0 +1,9 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+H1 SUPPORTED, H2 SUPPORTED
+H3: 448 evaluations, max |Phi| 0: SUPPORTED
+H7: 22 tables at eta 0.5: SUPPORTED
+H5: 22 evaluations without the short circuit, max |Phi| 0.073: REFUTED
+H6: 22 systems: D->rest max diff 0, rest->D min effect diff 0.255: SUPPORTED
+H8: 8/8 reduced tables straddle: SUPPORTED
+H4: 44 evaluations, min |Phi| 0.000439: SUPPORTED
+SCORES H1 SUPPORTED, H2 SUPPORTED, H3 SUPPORTED, H4 SUPPORTED, H5 REFUTED, H6 SUPPORTED, H7 SUPPORTED, H8 SUPPORTED

@@ -1,0 +1,6 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+predictions equal the hypotheses.md table (278 points): PASS
+  quick R4_0101011001100000 p=0.05 q=0.3 eta=0.110862638 23:+0.0002 sigma 0  voter sets moving the reading: 1  set-only yes  all-cuts min -6.926992e-05  sia -6.926992e-05
+  quick R4_1000011100010000 p=0.05 q=0.3 eta=0.26 grid sigma 1  voter sets moving the reading: 1  set-only yes  all-cuts min -8.039850e-04  sia -8.039850e-04
+  quick R4_1111000000000001 p=0.2 q=0.12 eta=0.18 grid sigma 1  voter sets moving the reading: 3  set-only no  all-cuts min -3.647071e-03  sia -9.678806e-04
+QUICK OK

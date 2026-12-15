@@ -1,0 +1,12 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+predictions equal the hypotheses.md table (82 points): PASS
+  closed form against the root-based sigma at 225 + 75 lattice points: 300 agree
+  X: rho_sup = ln2/(1+ln2) = 0.409384; eta_sup = 0.2580725; largest eta on the 1386-point (p, q) grid = 0.2580724 at p = 0.495, q = 0.0005
+  X: rho_theta below rho_sup at every grid point True, increasing in p True, decreasing in q True; smallest region end on the grid 0.19170
+  Y: q* over 20000 (p, eta) points: all in (0, 1/2) True; largest 0.4898567; at the window ends (p = 0.0001): 0.3200587 and 0.4898376; increasing in p True and in eta True
+  grid checks H5 PASS, H6 PASS
+  quick 01101000 p=0.2 q=0.2821 eta=0.25 sigma 0  in region yes  negative classes: 012  set-only yes  all-cuts min -1.463941e-02  sia -1.463941e-02
+  quick 01101000 p=0.2 q=0.3448 eta=0.25 sigma 1  in region no  negative classes: 0 01 02 1 12 2  set-only no  all-cuts min -1.107253e-02  sia -3.765417e-03
+  quick 10010001 p=0.1 q=0.4832 eta=0.37 sigma 1  in region yes  negative classes: 01  set-only yes  all-cuts min -3.210199e-03  sia -3.210199e-03
+  quick 01101000 p=0.2 q=0.01 eta=0.28 sigma 1  in region no  negative classes: 0 1 2  set-only no  all-cuts min -2.094327e-02  sia -2.094327e-02
+QUICK OK

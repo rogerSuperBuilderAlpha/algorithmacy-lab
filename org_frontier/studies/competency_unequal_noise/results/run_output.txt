@@ -1,0 +1,125 @@
+graphillion stub replaced by pure-Python enumeration: True
+C1 equal eta=0.4 reproduces #1454: S+I+K AND phi=0.089648 6d/39r sum_d=0.646282 sum_r=1.638687; S+I AND 4d/8r; S+I+K XOR phi=0.056815 2d/1r PASS
+C2 all nodes at 0.5 empty in 3 forms: PASS
+C3 relation lists consistent: PASS
+
+== Part 1: one node at eta = 0.5, others at base eta ==
+  coin=C base=0.01  S+I+K AND etas(A,P,C)=(0.01, 0.01, 0.5): maxPhi=0.000000 ref: n_d=3 sum_d=2.908793 n_r=7 sum_r=3.394508 dists=['A', 'P', 'AP'] complex=AP 1.931778 Phi_struct=6.303301
+  coin=C base=0.1   S+I+K AND etas(A,P,C)=(0.1, 0.1, 0.5): maxPhi=0.000000 ref: n_d=3 sum_d=2.154207 n_r=7 sum_r=2.522690 dists=['A', 'P', 'AP'] complex=AP 1.373755 Phi_struct=4.676897
+  coin=C base=0.2   S+I+K AND etas(A,P,C)=(0.2, 0.2, 0.5): maxPhi=0.000000 ref: n_d=3 sum_d=1.401768 n_r=7 sum_r=1.659055 dists=['A', 'P', 'AP'] complex=AP 0.867932 Phi_struct=3.060823
+  coin=C base=0.3   S+I+K AND etas(A,P,C)=(0.3, 0.3, 0.5): maxPhi=0.000000 ref: n_d=3 sum_d=0.795352 n_r=7 sum_r=0.956316 dists=['A', 'P', 'AP'] complex=AP 0.201211 Phi_struct=1.751668
+  coin=C base=0.4   S+I+K AND etas(A,P,C)=(0.4, 0.4, 0.5): maxPhi=0.000000 ref: n_d=3 sum_d=0.337373 n_r=7 sum_r=0.413374 dists=['A', 'P', 'AP'] complex=AP 0.061800 Phi_struct=0.750747
+  coin=C base=0.45  S+I+K AND etas(A,P,C)=(0.45, 0.45, 0.5): maxPhi=0.000000 ref: n_d=3 sum_d=0.155769 n_r=7 sum_r=0.192769 dists=['A', 'P', 'AP'] complex=AP 0.023687 Phi_struct=0.348539
+  coin=C base=0.49  S+I+K AND etas(A,P,C)=(0.49, 0.49, 0.5): maxPhi=0.000000 ref: n_d=3 sum_d=0.029292 n_r=7 sum_r=0.036542 dists=['A', 'P', 'AP'] complex=AP 0.003810 Phi_struct=0.065834
+  coin=P base=0.01  S+I+K AND etas(A,P,C)=(0.01, 0.5, 0.01): maxPhi=0.000000 ref: n_d=2 sum_d=1.461361 n_r=2 sum_r=0.973538 dists=['A', 'C'] complex=AC 0.965418 Phi_struct=2.434899
+  coin=P base=0.1   S+I+K AND etas(A,P,C)=(0.1, 0.5, 0.1): maxPhi=0.000000 ref: n_d=2 sum_d=1.131680 n_r=2 sum_r=0.750081 dists=['A', 'C'] complex=AC 0.655332 Phi_struct=1.881761
+  coin=P base=0.2   S+I+K AND etas(A,P,C)=(0.2, 0.5, 0.2): maxPhi=0.000000 ref: n_d=2 sum_d=0.799744 n_r=2 sum_r=0.528515 dists=['A', 'C'] complex=AC 0.365018 Phi_struct=1.328259
+  coin=P base=0.3   S+I+K AND etas(A,P,C)=(0.3, 0.5, 0.3): maxPhi=0.000000 ref: n_d=2 sum_d=0.500763 n_r=2 sum_r=0.330863 dists=['A', 'C'] complex=AC 0.168480 Phi_struct=0.831626
+  coin=P base=0.4   S+I+K AND etas(A,P,C)=(0.4, 0.5, 0.4): maxPhi=0.000000 ref: n_d=2 sum_d=0.214347 n_r=2 sum_r=0.145174 dists=['A', 'C'] complex=AC 0.055877 Phi_struct=0.359522
+  coin=P base=0.45  S+I+K AND etas(A,P,C)=(0.45, 0.5, 0.45): maxPhi=0.000000 ref: n_d=2 sum_d=0.098225 n_r=2 sum_r=0.067613 dists=['A', 'C'] complex=AC 0.022514 Phi_struct=0.165838
+  coin=P base=0.49  S+I+K AND etas(A,P,C)=(0.49, 0.5, 0.49): maxPhi=0.000000 ref: n_d=2 sum_d=0.018343 n_r=2 sum_r=0.012797 dists=['A', 'C'] complex=AC 0.003772 Phi_struct=0.031140
+  coin=A base=0.01  S+I+K AND etas(A,P,C)=(0.5, 0.01, 0.01): maxPhi=0.000000 ref: n_d=1 sum_d=0.485715 n_r=1 sum_r=0.242858 dists=['P'] complex=none 0.000000 Phi_struct=0.728573
+  coin=A base=0.1   S+I+K AND etas(A,P,C)=(0.5, 0.1, 0.1): maxPhi=0.000000 ref: n_d=1 sum_d=0.368483 n_r=1 sum_r=0.184241 dists=['P'] complex=none 0.000000 Phi_struct=0.552724
+  coin=A base=0.2   S+I+K AND etas(A,P,C)=(0.5, 0.2, 0.2): maxPhi=0.000000 ref: n_d=1 sum_d=0.257287 n_r=1 sum_r=0.128643 dists=['P'] complex=none 0.000000 Phi_struct=0.385930
+  coin=A base=0.3   S+I+K AND etas(A,P,C)=(0.5, 0.3, 0.3): maxPhi=0.000000 ref: n_d=1 sum_d=0.160964 n_r=1 sum_r=0.080482 dists=['P'] complex=none 0.000000 Phi_struct=0.241446
+  coin=A base=0.4   S+I+K AND etas(A,P,C)=(0.5, 0.4, 0.4): maxPhi=0.000000 ref: n_d=1 sum_d=0.076002 n_r=1 sum_r=0.038001 dists=['P'] complex=none 0.000000 Phi_struct=0.114002
+  coin=A base=0.45  S+I+K AND etas(A,P,C)=(0.5, 0.45, 0.45): maxPhi=0.000000 ref: n_d=1 sum_d=0.037000 n_r=1 sum_r=0.018500 dists=['P'] complex=none 0.000000 Phi_struct=0.055500
+  coin=A base=0.49  S+I+K AND etas(A,P,C)=(0.5, 0.49, 0.49): maxPhi=0.000000 ref: n_d=1 sum_d=0.007250 n_r=1 sum_r=0.003625 dists=['P'] complex=none 0.000000 Phi_struct=0.010875
+  coin=C base=0.01  S+I AND etas(A,P,C)=(0.01, 0.01, 0.5): maxPhi=0.000000 ref: n_d=2 sum_d=1.461361 n_r=2 sum_r=0.973538 dists=['A', 'P'] complex=AP 0.965418 Phi_struct=2.434899
+  coin=C base=0.1   S+I AND etas(A,P,C)=(0.1, 0.1, 0.5): maxPhi=0.000000 ref: n_d=2 sum_d=1.131680 n_r=2 sum_r=0.750081 dists=['A', 'P'] complex=AP 0.655332 Phi_struct=1.881761
+  coin=C base=0.2   S+I AND etas(A,P,C)=(0.2, 0.2, 0.5): maxPhi=0.000000 ref: n_d=2 sum_d=0.799744 n_r=2 sum_r=0.528515 dists=['A', 'P'] complex=AP 0.365018 Phi_struct=1.328259
+  coin=C base=0.3   S+I AND etas(A,P,C)=(0.3, 0.3, 0.5): maxPhi=0.000000 ref: n_d=2 sum_d=0.500763 n_r=2 sum_r=0.330863 dists=['A', 'P'] complex=AP 0.168480 Phi_struct=0.831626
+  coin=C base=0.4   S+I AND etas(A,P,C)=(0.4, 0.4, 0.5): maxPhi=0.000000 ref: n_d=2 sum_d=0.214347 n_r=2 sum_r=0.145174 dists=['A', 'P'] complex=AP 0.055877 Phi_struct=0.359522
+  coin=C base=0.45  S+I AND etas(A,P,C)=(0.45, 0.45, 0.5): maxPhi=0.000000 ref: n_d=2 sum_d=0.098225 n_r=2 sum_r=0.067613 dists=['A', 'P'] complex=AP 0.022514 Phi_struct=0.165838
+  coin=C base=0.49  S+I AND etas(A,P,C)=(0.49, 0.49, 0.5): maxPhi=0.000000 ref: n_d=2 sum_d=0.018343 n_r=2 sum_r=0.012797 dists=['A', 'P'] complex=AP 0.003772 Phi_struct=0.031140
+  coin=P base=0.01  S+I AND etas(A,P,C)=(0.01, 0.5, 0.01): maxPhi=0.000000 ref: n_d=2 sum_d=1.461361 n_r=2 sum_r=0.973538 dists=['A', 'C'] complex=AC 0.965418 Phi_struct=2.434899
+  coin=P base=0.1   S+I AND etas(A,P,C)=(0.1, 0.5, 0.1): maxPhi=0.000000 ref: n_d=2 sum_d=1.131680 n_r=2 sum_r=0.750081 dists=['A', 'C'] complex=AC 0.655332 Phi_struct=1.881761
+  coin=P base=0.2   S+I AND etas(A,P,C)=(0.2, 0.5, 0.2): maxPhi=0.000000 ref: n_d=2 sum_d=0.799744 n_r=2 sum_r=0.528515 dists=['A', 'C'] complex=AC 0.365018 Phi_struct=1.328259
+  coin=P base=0.3   S+I AND etas(A,P,C)=(0.3, 0.5, 0.3): maxPhi=0.000000 ref: n_d=2 sum_d=0.500763 n_r=2 sum_r=0.330863 dists=['A', 'C'] complex=AC 0.168480 Phi_struct=0.831626
+  coin=P base=0.4   S+I AND etas(A,P,C)=(0.4, 0.5, 0.4): maxPhi=0.000000 ref: n_d=2 sum_d=0.214347 n_r=2 sum_r=0.145174 dists=['A', 'C'] complex=AC 0.055877 Phi_struct=0.359522
+  coin=P base=0.45  S+I AND etas(A,P,C)=(0.45, 0.5, 0.45): maxPhi=0.000000 ref: n_d=2 sum_d=0.098225 n_r=2 sum_r=0.067613 dists=['A', 'C'] complex=AC 0.022514 Phi_struct=0.165838
+  coin=P base=0.49  S+I AND etas(A,P,C)=(0.49, 0.5, 0.49): maxPhi=0.000000 ref: n_d=2 sum_d=0.018343 n_r=2 sum_r=0.012797 dists=['A', 'C'] complex=AC 0.003772 Phi_struct=0.031140
+  coin=A base=0.01  S+I AND etas(A,P,C)=(0.5, 0.01, 0.01): maxPhi=0.000000 ref: n_d=0 sum_d=0.000000 n_r=0 sum_r=0.000000 dists=[] complex=none 0.000000 Phi_struct=0.000000
+  coin=A base=0.1   S+I AND etas(A,P,C)=(0.5, 0.1, 0.1): maxPhi=0.000000 ref: n_d=0 sum_d=0.000000 n_r=0 sum_r=0.000000 dists=[] complex=none 0.000000 Phi_struct=0.000000
+  coin=A base=0.2   S+I AND etas(A,P,C)=(0.5, 0.2, 0.2): maxPhi=0.000000 ref: n_d=0 sum_d=0.000000 n_r=0 sum_r=0.000000 dists=[] complex=none 0.000000 Phi_struct=0.000000
+  coin=A base=0.3   S+I AND etas(A,P,C)=(0.5, 0.3, 0.3): maxPhi=0.000000 ref: n_d=0 sum_d=0.000000 n_r=0 sum_r=0.000000 dists=[] complex=none 0.000000 Phi_struct=0.000000
+  coin=A base=0.4   S+I AND etas(A,P,C)=(0.5, 0.4, 0.4): maxPhi=0.000000 ref: n_d=0 sum_d=0.000000 n_r=0 sum_r=0.000000 dists=[] complex=none 0.000000 Phi_struct=0.000000
+  coin=A base=0.45  S+I AND etas(A,P,C)=(0.5, 0.45, 0.45): maxPhi=0.000000 ref: n_d=0 sum_d=0.000000 n_r=0 sum_r=0.000000 dists=[] complex=none 0.000000 Phi_struct=0.000000
+  coin=A base=0.49  S+I AND etas(A,P,C)=(0.5, 0.49, 0.49): maxPhi=0.000000 ref: n_d=0 sum_d=0.000000 n_r=0 sum_r=0.000000 dists=[] complex=none 0.000000 Phi_struct=0.000000
+  coin=C base=0.01  S+I+K XOR etas(A,P,C)=(0.01, 0.01, 0.5): maxPhi=0.000000 ref: n_d=1 sum_d=0.406086 n_r=0 sum_r=0.000000 dists=['A'] complex=AP 0.932980 Phi_struct=0.406086
+  coin=C base=0.1   S+I+K XOR etas(A,P,C)=(0.1, 0.1, 0.5): maxPhi=0.000000 ref: n_d=1 sum_d=0.326313 n_r=0 sum_r=0.000000 dists=['A'] complex=AP 0.427059 Phi_struct=0.326313
+  coin=C base=0.2   S+I+K XOR etas(A,P,C)=(0.2, 0.2, 0.5): maxPhi=0.000000 ref: n_d=1 sum_d=0.239648 n_r=0 sum_r=0.000000 dists=['A'] complex=AP 0.128068 Phi_struct=0.239648
+  coin=C base=0.3   S+I+K XOR etas(A,P,C)=(0.3, 0.3, 0.5): maxPhi=0.000000 ref: n_d=1 sum_d=0.155675 n_r=0 sum_r=0.000000 dists=['A'] complex=AP 0.025491 Phi_struct=0.155675
+  coin=C base=0.4   S+I+K XOR etas(A,P,C)=(0.4, 0.4, 0.5): maxPhi=0.000000 ref: n_d=1 sum_d=0.075319 n_r=0 sum_r=0.000000 dists=['A'] complex=AP 0.002141 Phi_struct=0.075319
+  coin=C base=0.45  S+I+K XOR etas(A,P,C)=(0.45, 0.45, 0.5): maxPhi=0.000000 ref: n_d=1 sum_d=0.036913 n_r=0 sum_r=0.000000 dists=['A'] complex=AP 0.000220 Phi_struct=0.036913
+  coin=C base=0.49  S+I+K XOR etas(A,P,C)=(0.49, 0.49, 0.5): maxPhi=0.000000 ref: n_d=1 sum_d=0.007249 n_r=0 sum_r=0.000000 dists=['A'] complex=AP 0.000002 Phi_struct=0.007249
+  coin=P base=0.01  S+I+K XOR etas(A,P,C)=(0.01, 0.5, 0.01): maxPhi=0.000000 ref: n_d=1 sum_d=0.487823 n_r=1 sum_r=0.243911 dists=['A'] complex=none 0.000000 Phi_struct=0.731734
+  coin=P base=0.1   S+I+K XOR etas(A,P,C)=(0.1, 0.5, 0.1): maxPhi=0.000000 ref: n_d=1 sum_d=0.381599 n_r=1 sum_r=0.190799 dists=['A'] complex=none 0.000000 Phi_struct=0.572398
+  coin=P base=0.2   S+I+K XOR etas(A,P,C)=(0.2, 0.5, 0.2): maxPhi=0.000000 ref: n_d=1 sum_d=0.271229 n_r=1 sum_r=0.135614 dists=['A'] complex=none 0.000000 Phi_struct=0.406843
+  coin=P base=0.3   S+I+K XOR etas(A,P,C)=(0.3, 0.5, 0.3): maxPhi=0.000000 ref: n_d=1 sum_d=0.169899 n_r=1 sum_r=0.084950 dists=['A'] complex=none 0.000000 Phi_struct=0.254849
+  coin=P base=0.4   S+I+K XOR etas(A,P,C)=(0.4, 0.5, 0.4): maxPhi=0.000000 ref: n_d=1 sum_d=0.078910 n_r=1 sum_r=0.039455 dists=['A'] complex=none 0.000000 Phi_struct=0.118365
+  coin=P base=0.45  S+I+K XOR etas(A,P,C)=(0.45, 0.5, 0.45): maxPhi=0.000000 ref: n_d=1 sum_d=0.037813 n_r=1 sum_r=0.018907 dists=['A'] complex=none 0.000000 Phi_struct=0.056720
+  coin=P base=0.49  S+I+K XOR etas(A,P,C)=(0.49, 0.5, 0.49): maxPhi=0.000000 ref: n_d=1 sum_d=0.007285 n_r=1 sum_r=0.003643 dists=['A'] complex=none 0.000000 Phi_struct=0.010928
+  coin=A base=0.01  S+I+K XOR etas(A,P,C)=(0.5, 0.01, 0.01): maxPhi=0.000000 ref: n_d=0 sum_d=0.000000 n_r=0 sum_r=0.000000 dists=[] complex=none 0.000000 Phi_struct=0.000000
+  coin=A base=0.1   S+I+K XOR etas(A,P,C)=(0.5, 0.1, 0.1): maxPhi=0.000000 ref: n_d=0 sum_d=0.000000 n_r=0 sum_r=0.000000 dists=[] complex=none 0.000000 Phi_struct=0.000000
+  coin=A base=0.2   S+I+K XOR etas(A,P,C)=(0.5, 0.2, 0.2): maxPhi=0.000000 ref: n_d=0 sum_d=0.000000 n_r=0 sum_r=0.000000 dists=[] complex=none 0.000000 Phi_struct=0.000000
+  coin=A base=0.3   S+I+K XOR etas(A,P,C)=(0.5, 0.3, 0.3): maxPhi=0.000000 ref: n_d=0 sum_d=0.000000 n_r=0 sum_r=0.000000 dists=[] complex=none 0.000000 Phi_struct=0.000000
+  coin=A base=0.4   S+I+K XOR etas(A,P,C)=(0.5, 0.4, 0.4): maxPhi=0.000000 ref: n_d=0 sum_d=0.000000 n_r=0 sum_r=0.000000 dists=[] complex=none 0.000000 Phi_struct=0.000000
+  coin=A base=0.45  S+I+K XOR etas(A,P,C)=(0.5, 0.45, 0.45): maxPhi=0.000000 ref: n_d=0 sum_d=0.000000 n_r=0 sum_r=0.000000 dists=[] complex=none 0.000000 Phi_struct=0.000000
+  coin=A base=0.49  S+I+K XOR etas(A,P,C)=(0.5, 0.49, 0.49): maxPhi=0.000000 ref: n_d=0 sum_d=0.000000 n_r=0 sum_r=0.000000 dists=[] complex=none 0.000000 Phi_struct=0.000000
+
+== Part 1 distinction phi at the reference state (S+I+K AND) ==
+  coin=C base=0.01  A:0.485715[c=PC,e=P] P:0.485715[c=AP,e=A] AP:1.937362[c=P,e=P] | rels A:0.242858; AP:1.937362; P:0.242858; A+AP:0.242858; A+P:0.242858; P+AP:0.242858; A+P+AP:0.242858
+  coin=C base=0.1   A:0.368483[c=PC,e=P] P:0.368483[c=AP,e=A] AP:1.417242[c=P,e=P] | rels A:0.184241; AP:1.417242; P:0.184241; A+AP:0.184241; A+P:0.184241; P+AP:0.184241; A+P+AP:0.184241
+  coin=C base=0.2   A:0.257287[c=PC,e=P] P:0.257287[c=AP,e=A] AP:0.887195[c=P,e=P] | rels A:0.128643; AP:0.887195; P:0.128643; A+AP:0.128643; A+P:0.128643; P+AP:0.128643; A+P+AP:0.128643
+  coin=C base=0.3   A:0.160964[c=PC,e=P] P:0.160964[c=AP,e=A] AP:0.473424[c=P,e=P] | rels A:0.080482; AP:0.473424; P:0.080482; A+AP:0.080482; A+P:0.080482; P+AP:0.080482; A+P+AP:0.080482
+  coin=C base=0.4   A:0.076002[c=PC,e=P] P:0.076002[c=AP,e=A] AP:0.185370[c=P,e=P] | rels A:0.038001; AP:0.185370; P:0.038001; A+AP:0.038001; A+P:0.038001; P+AP:0.038001; A+P+AP:0.038001
+  coin=C base=0.45  A:0.037000[c=PC,e=P] P:0.037000[c=AP,e=A] AP:0.081769[c=P,e=P] | rels A:0.018500; AP:0.081769; P:0.018500; A+AP:0.018500; A+P:0.018500; P+AP:0.018500; A+P+AP:0.018500
+  coin=C base=0.49  A:0.007250[c=PC,e=P] P:0.007250[c=AP,e=A] AP:0.014792[c=P,e=P] | rels A:0.003625; AP:0.014792; P:0.003625; A+AP:0.003625; A+P:0.003625; P+AP:0.003625; A+P+AP:0.003625
+  coin=P base=0.01  A:0.975645[c=PC,e=C] C:0.485715[c=A,e=A] | rels A:0.487823; C:0.485715
+  coin=P base=0.1   A:0.763197[c=PC,e=C] C:0.368483[c=A,e=A] | rels A:0.381599; C:0.368483
+  coin=P base=0.2   A:0.542458[c=PC,e=C] C:0.257287[c=A,e=A] | rels A:0.271229; C:0.257287
+  coin=P base=0.3   A:0.339799[c=PC,e=C] C:0.160964[c=A,e=A] | rels A:0.169899; C:0.160964
+  coin=P base=0.4   A:0.138346[c=PC,e=C] C:0.076002[c=A,e=A] | rels A:0.069173; C:0.076002
+  coin=P base=0.45  A:0.061225[c=PC,e=C] C:0.037000[c=A,e=A] | rels A:0.030612; C:0.037000
+  coin=P base=0.49  A:0.011093[c=PC,e=C] C:0.007250[c=A,e=A] | rels A:0.005547; C:0.007250
+  coin=A base=0.01  P:0.485715[c=AP,e=P] | rels P:0.242858
+  coin=A base=0.1   P:0.368483[c=AP,e=P] | rels P:0.184241
+  coin=A base=0.2   P:0.257287[c=AP,e=P] | rels P:0.128643
+  coin=A base=0.3   P:0.160964[c=AP,e=P] | rels P:0.080482
+  coin=A base=0.4   P:0.076002[c=AP,e=P] | rels P:0.038001
+  coin=A base=0.45  P:0.037000[c=AP,e=P] | rels P:0.018500
+  coin=A base=0.49  P:0.007250[c=AP,e=P] | rels P:0.003625
+
+== Part 2: S+I+K AND, others at 0.1, one node approaches 0.5 ==
+  coin=C eta_X=0.4     Phi(ref)=0.127834721 maxPhi=0.127834721 Phi/delta=0.639174 n_d=6 n_r=27 triad=True Phi_struct=8.244998706 complex=AP 1.373754989
+  coin=C eta_X=0.45    Phi(ref)=0.061257820 maxPhi=0.061257820 Phi/delta=0.612578 n_d=6 n_r=27 triad=True Phi_struct=6.503422642 complex=AP 1.373754989
+  coin=C eta_X=0.49    Phi(ref)=0.011801917 maxPhi=0.011801917 Phi/delta=0.590096 n_d=6 n_r=27 triad=True Phi_struct=5.045162297 complex=AP 1.373754989
+  coin=C eta_X=0.499   Phi(ref)=0.001169751 maxPhi=0.001169751 Phi/delta=0.584875 n_d=6 n_r=27 triad=True Phi_struct=4.713789446 complex=AP 1.373754989
+  coin=C eta_X=0.4999  Phi(ref)=0.000116870 maxPhi=0.000116870 Phi/delta=0.584350 n_d=6 n_r=27 triad=True Phi_struct=4.680586937 complex=AP 1.373754989
+  coin=C eta_X=0.5     Phi(ref)=0.000000000 maxPhi=0.000000000 Phi/delta=nan n_d=3 n_r=7 triad=False Phi_struct=4.676897040 complex=AP 1.373754989
+  coin=P eta_X=0.4     Phi(ref)=0.127834721 maxPhi=0.127834721 Phi/delta=0.639174 n_d=6 n_r=47 triad=True Phi_struct=6.375099811 complex=AC 0.664822775
+  coin=P eta_X=0.45    Phi(ref)=0.061257820 maxPhi=0.061257820 Phi/delta=0.612578 n_d=6 n_r=47 triad=True Phi_struct=3.948942758 complex=AC 0.660396588
+  coin=P eta_X=0.49    Phi(ref)=0.011801917 maxPhi=0.011801917 Phi/delta=0.590096 n_d=6 n_r=47 triad=True Phi_struct=2.266769723 complex=AC 0.656402478
+  coin=P eta_X=0.499   Phi(ref)=0.001169751 maxPhi=0.001169751 Phi/delta=0.584875 n_d=6 n_r=47 triad=True Phi_struct=1.919640734 complex=AC 0.655440378
+  coin=P eta_X=0.4999  Phi(ref)=0.000116870 maxPhi=0.000116870 Phi/delta=0.584350 n_d=6 n_r=47 triad=True Phi_struct=1.885543168 complex=AC 0.655342794
+  coin=P eta_X=0.5     Phi(ref)=0.000000000 maxPhi=0.000000000 Phi/delta=nan n_d=2 n_r=2 triad=False Phi_struct=1.881761418 complex=AC 0.655331936
+  coin=A eta_X=0.4     Phi(ref)=0.201708225 maxPhi=0.201708225 Phi/delta=1.008541 n_d=6 n_r=39 triad=True Phi_struct=4.138999003 complex=APC 0.201708225
+  coin=A eta_X=0.45    Phi(ref)=0.094225079 maxPhi=0.094225079 Phi/delta=0.942251 n_d=6 n_r=39 triad=True Phi_struct=2.230715325 complex=APC 0.094225079
+  coin=A eta_X=0.49    Phi(ref)=0.017791689 maxPhi=0.017791689 Phi/delta=0.889584 n_d=6 n_r=39 triad=True Phi_struct=0.870008442 complex=APC 0.017791689
+  coin=A eta_X=0.499   Phi(ref)=0.001755504 maxPhi=0.001755504 Phi/delta=0.877752 n_d=6 n_r=39 triad=True Phi_struct=0.584045962 complex=APC 0.001755504
+  coin=A eta_X=0.4999  Phi(ref)=0.000175314 maxPhi=0.000175314 Phi/delta=0.876569 n_d=6 n_r=39 triad=True Phi_struct=0.555852315 complex=APC 0.000175314
+  coin=A eta_X=0.5     Phi(ref)=0.000000000 maxPhi=0.000000000 Phi/delta=nan n_d=1 n_r=1 triad=False Phi_struct=0.552724196 complex=none 0.000000000
+
+H1 check: cells with whole Phi > 1e-9 at some state: []
+H2 check: cells with a distinction containing the coin node: 0 []
+H4 check: surviving complex (coin, base, complex, Phi): [('C', 0.01, 'AP', 1.931778), ('C', 0.1, 'AP', 1.373755), ('C', 0.2, 'AP', 0.867932), ('C', 0.3, 'AP', 0.201211), ('C', 0.4, 'AP', 0.0618), ('C', 0.45, 'AP', 0.023687), ('C', 0.49, 'AP', 0.00381), ('P', 0.01, 'AC', 0.965418), ('P', 0.1, 'AC', 0.655332), ('P', 0.2, 'AC', 0.365018), ('P', 0.3, 'AC', 0.16848), ('P', 0.4, 'AC', 0.055877), ('P', 0.45, 'AC', 0.022514), ('P', 0.49, 'AC', 0.003772), ('A', 0.01, 'none', 0.0), ('A', 0.1, 'none', 0.0), ('A', 0.2, 'none', 0.0), ('A', 0.3, 'none', 0.0), ('A', 0.4, 'none', 0.0), ('A', 0.45, 'none', 0.0), ('A', 0.49, 'none', 0.0)]
+H5 check: Phi_structure at ref state by coin (C/P/A): 0.01: 6.303301/2.434899/0.728573; 0.1: 4.676897/1.881761/0.552724; 0.2: 3.060823/1.328259/0.385930; 0.3: 1.751668/0.831626/0.241446; 0.4: 0.750747/0.359522/0.114002; 0.45: 0.348539/0.165838/0.055500; 0.49: 0.065834/0.031140/0.010875
+H7 check: log-log slope of Phi vs delta_X between 0.499 and 0.4999: C=1.0004, P=1.0004, A=1.0006
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: SUPPORTED
+H5: SUPPORTED
+H6: SUPPORTED
+H7: SUPPORTED
