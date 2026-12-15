@@ -13162,6 +13162,16 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/ergodic_n4_cycles/FINDINGS.md"
+    },
+    {
+      "name": "five-party-high-noise-swap",
+      "cmd": "python -m org_frontier.studies.five_party_high_noise_swap.study --quick",
+      "expect": [
+        "C3 #1452 q2 eta=0.10 000000: phi=0.026631750 near_ties=4 singles=[2, 3, 4, 5] PASS",
+        "C1 reported partition recomputes to reported phi: PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/five_party_high_noise_swap/FINDINGS.md"
     }
   ]
 }
