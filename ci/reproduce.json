@@ -13551,6 +13551,40 @@
       ],
       "timeout": 600,
       "source": "org_frontier/studies/onset_closed_form/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-n4-pooled-fresh2",
+      "cmd": "python org_frontier/studies/ergodic_n4_pooled_fresh2/study.py --quick",
+      "expect": [
+        "gate: memoryless triadic \u03a6=2.000000; sticky dyadic \u03a6=0.000000  PASS",
+        "quick recompute: 3/3 rows match (first seed-131 triadic, first seed-131 dyadic, first seed-107 triadic)",
+        "generator identity: random.Random(89) reproduces the first 5 seed-89 specs: PASS",
+        "seed-131 stream: 1080 scored forms (last idx 1079), 993 triadic, 87 dyadic; overlap with seeds 23/37/53/71/89/107 = 0; duplicates = 0",
+        "seed-131: attractor count and basin entropy recomputed from spec equal the CSV and count - cycles = fixed points for all 993 triadic forms: PASS",
+        "control #1471 reproduced: seeds 71+89 (2987 forms) rho(phi,F6) +0.0282; common 2629 none +0.0406 F4-alone +0.0877; (g) pooled +0.0380 unstratified +0.1106; seed 107 (1800 forms) (a) +0.1533 (b) +0.0509 (e) none +0.0701 F4-alone +0.0722; (g) 8 levels, 1421 forms, pooled +0.0599 ratio 0.5557: PASS",
+        "(A) pooled 4787 forms (71: 877, 89: 2110, 107: 1800); F4 levels with >= 100 forms: 12 (4.75, 5, 5.25, 5.5, 5.75, 6, 6.25, 6.5, 6.75, 7, 7.25, 7.5); (seed, F4) cells with >= 30: 35, 4484 forms",
+        "(A) pooled within-(seed, F4) rho(phi,C1) = +0.0394 [+0.0054, +0.0759]; unstratified on same forms +0.1313; ratio 0.3002  -> PARTIAL",
+        "(A) old (71+89) +0.0270 [-0.0191, +0.0738]; fresh (107) +0.0615 [+0.0080, +0.1147]; fresh - old = +0.0345 [-0.0344, +0.1029]  -> NO_DIFFERENCE_DETECTED",
+        "(A) seed 71: 11 cells, 799 forms, +0.0865 [+0.0062, +0.1626] (unstratified +0.1566)",
+        "(A) seed 89: 12 cells, 1994 forms, +0.0229 [-0.0257, +0.0719] (unstratified +0.1093)",
+        "(A) seed 107: 12 cells, 1691 forms, +0.0615 [+0.0080, +0.1147] (unstratified +0.1454)",
+        "(A secondary) F4 levels only, ignoring seed: 12 levels, 4509 forms, +0.0483 [+0.0155, +0.0816]; unstratified +0.1314; ratio 0.3674",
+        "(A secondary) four seeds 71+89+107+131 (5780 forms), (seed, F4) cells >= 30 within 13 F4 levels: 5475 forms, +0.0438 [+0.0106, +0.0771]; unstratified +0.1419; ratio 0.3088",
+        "(b1) seed 131 (993 triadic) rho(phi,F6) = -0.0026 [-0.0691, +0.0569]  [earlier +0.0282 (71+89), +0.0509 (107)]  -> REPLICATES",
+        "(e1) seed 131: common set 612 forms in 13 (F4,F9) cells with >= 30; F4 strata 8, forms 612: none +0.0551 [-0.0259, +0.1336]; F4-alone +0.0808 [-0.0224, +0.1829]; F4-alone - none = +0.0257 [-0.0333, +0.0844]  [earlier +0.0471, +0.0021]  -> UNRESOLVED",
+        "(b2) fresh seeds 107+131 (2793 triadic) rho(phi,F6) = +0.0316 [-0.0058, +0.0704]  -> REPLICATES",
+        "(e2) fresh seeds 107+131: common set 2440 forms in 26 cells; F4 strata 12, forms 2440: none +0.0497 [+0.0115, +0.0876]; F4-alone +0.0724 [+0.0252, +0.1197]; F4-alone - none = +0.0227 [-0.0064, +0.0512]  -> UNRESOLVED",
+        "H1: TRUE (PARTIAL)",
+        "H2: FALSE (PARTIAL)",
+        "H3: TRUE (NO_DIFFERENCE_DETECTED)",
+        "H4: FALSE (REPLICATES)",
+        "H5: TRUE (UNRESOLVED)",
+        "H6: FALSE (REPLICATES)",
+        "H7: TRUE (UNRESOLVED)",
+        "summary: (A) PARTIAL, heterogeneity NO_DIFFERENCE_DETECTED, (b1) REPLICATES, (e1) UNRESOLVED, (b2) REPLICATES, (e2) UNRESOLVED"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/ergodic_n4_pooled_fresh2/FINDINGS.md"
     }
   ]
 }
