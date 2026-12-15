@@ -12538,6 +12538,28 @@
       ],
       "timeout": 900,
       "source": "org_frontier/studies/or_best_group_size/FINDINGS.md"
+    },
+    {
+      "name": "asymmetric-noise-gates",
+      "cmd": "python -m org_frontier.studies.asymmetric_noise_gates.run",
+      "expect": [
+        "C1 AND anchors from #1419: PASS",
+        "H1 largest |OR - AND| (whole or core): 4.441e-16",
+        "XOR eta_W=0.00 eta_C=0.20 whole=0.500000",
+        "XOR eta_W=0.05 eta_C=0.05 whole=0.498619",
+        "MAJ eta_W=0.05 eta_C=0.05 whole=1.671429",
+        "ridge XOR: OFF diagonal in some row",
+        "ridge MAJ: on diagonal in every row",
+        "XOR noiseless whole=0.500000; XOR cells with whole > 0: 49 of 64",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED",
+        "H4: REFUTED",
+        "H5: SUPPORTED",
+        "H6: REFUTED"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/asymmetric_noise_gates/FINDINGS.md"
     }
   ]
 }
