@@ -12388,6 +12388,30 @@
       ],
       "timeout": 600,
       "source": "org_frontier/studies/ergodic_sparse_presence/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-n4-ladder",
+      "cmd": "python org_frontier/studies/ergodic_n4_ladder/study.py --ci",
+      "expect": [
+        "gate: memoryless triadic \u03a6=2.000000; sticky dyadic \u03a6=0.000000  PASS",
+        "ci recompute: 4/4 rows match",
+        "forms=400 distinct_specs=400 triadic=366 dyadic=34 phi_levels=27",
+        "H1 rho(phi,entropy)=0.2032 p=0.0005",
+        "H2 rho(phi,count)=0.2258 p=0.0005",
+        "H3 mean entropy triadic=0.5533 dyadic=0.4033 gap=0.1500",
+        "H4 mean attractors triadic=1.9454 dyadic=1.6176 gap=0.3277",
+        "H5 triadic-only rho(phi,entropy)=0.1854 p=0.0005",
+        "H6 rho(triadic indicator, entropy)=0.1016 vs 0.80*rho(phi,entropy)=0.1626",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED",
+        "H4: REFUTED",
+        "H5: REFUTED",
+        "H6: REFUTED",
+        "verdict: RICHNESS_TRACKS_PHI_N4 / UNRESOLVED"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/ergodic_n4_ladder/FINDINGS.md"
     }
   ]
 }
