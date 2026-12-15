@@ -1,0 +1,83 @@
+{
+  "tol": 1e-09,
+  "hypotheses": {
+    "H1": "SUPPORTED",
+    "H2": "SUPPORTED"
+  },
+  "rows": [
+    {
+      "n": 3,
+      "quota": 2,
+      "eta": 0.1,
+      "state": "0000",
+      "phi": 0.026980608910464783,
+      "phi_R": 0.026980608910464783,
+      "diff": 0.0,
+      "near": 3,
+      "near_cuts": [
+        "2 parts: {P1,SP2P3}",
+        "2 parts: {SP1P2,P3}",
+        "2 parts: {P2,SP1P3}"
+      ],
+      "single_party": true,
+      "n_partitions": 150
+    },
+    {
+      "n": 5,
+      "quota": 2,
+      "eta": 0.2,
+      "state": "000000",
+      "phi": 0.03232166778885665,
+      "phi_R": 0.032321667788856624,
+      "diff": 2.7755575615628914e-17,
+      "near": 5,
+      "near_cuts": [
+        "2 parts: {P1,SP2P3P4P5}",
+        "2 parts: {P2,SP1P3P4P5}",
+        "2 parts: {P3,SP1P2P4P5}",
+        "2 parts: {SP1P2P3P4,P5}",
+        "2 parts: {P4,SP1P2P3P5}"
+      ],
+      "single_party": true,
+      "n_partitions": 7896
+    },
+    {
+      "n": 5,
+      "quota": 3,
+      "eta": 0.2,
+      "state": "000000",
+      "phi": 0.004260017707949414,
+      "phi_R": 0.004260017707949414,
+      "diff": 0.0,
+      "near": 5,
+      "near_cuts": [
+        "2 parts: {P1,SP2P3P4P5}",
+        "2 parts: {P2,SP1P3P4P5}",
+        "2 parts: {P3,SP1P2P4P5}",
+        "2 parts: {SP1P2P3P4,P5}",
+        "2 parts: {P4,SP1P2P3P5}"
+      ],
+      "single_party": true,
+      "n_partitions": 7896
+    },
+    {
+      "n": 5,
+      "quota": 4,
+      "eta": 0.2,
+      "state": "111111",
+      "phi": 0.032321667788856576,
+      "phi_R": 0.03232166778885654,
+      "diff": 3.469446951953614e-17,
+      "near": 5,
+      "near_cuts": [
+        "2 parts: {P1,SP2P3P4P5}",
+        "2 parts: {P2,SP1P3P4P5}",
+        "2 parts: {P3,SP1P2P4P5}",
+        "2 parts: {SP1P2P3P4,P5}",
+        "2 parts: {P4,SP1P2P3P5}"
+      ],
+      "single_party": true,
+      "n_partitions": 7896
+    }
+  ]
+}
