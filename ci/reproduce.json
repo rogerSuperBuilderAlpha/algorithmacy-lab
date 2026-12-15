@@ -14054,6 +14054,29 @@
       ],
       "timeout": 900,
       "source": "org_frontier/studies/ergodic_n4_f4_f6_seed_heterogeneity/FINDINGS.md"
+    },
+    {
+      "name": "onset_other_states",
+      "cmd": "python -m org_frontier.studies.onset_other_states.study --quick",
+      "expect": [
+        "C1 derived TPM equals input_tpm (3 rules): PASS",
+        "C2a derived eta*(O) equals #1480's published value within 1e-9 (3 rules): True",
+        "C2 state O (#1480) re-run: derived eta*, effect and cause states and ii equal PyPhi at 6 points: PASS",
+        "H1 PyPhi's specified cause and effect states equal the derived ones at 27 points: True",
+        "H2 PyPhi's cause ii and effect ii equal the derived ii within 1e-12 at 27 points: True",
+        "H3a G(P(1..1)) > 0 on the 499-point grid and no switch of the A and C effect state (3 rules): True",
+        "H3b B switches from effect 0 1..1 to 1 1..1 across eta*(O) and eta*(B) = eta*(O) = published (3 rules): True",
+        "H4 sign of Phi: A and C positive, B positive below and negative above eta*(O) (27 points): True",
+        "H5 B above the onset: PyPhi's cut is voter->S only and Phi = p1 log2(p1/f) (3 points): True",
+        "H6 predicted tie set equals the derived list's tied set and Phi (24 of 27 points): False",
+        "H7 PyPhi's cut is in the predicted set and its Phi equals the predicted Phi (24 of 27 points): False",
+        "H6a (Amendment 1: out(M) and group(M)) predicted tie set equals the derived list's tied set and Phi (27 of 27 points): True",
+        "H7a (Amendment 1) PyPhi's cut is in the predicted set and its Phi equals the predicted Phi (27 of 27 points): True",
+        "H8 state A is cause-bound (9 of 9 points): True",
+        "QUICK PASS"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/onset_other_states/FINDINGS.md"
     }
   ]
 }
