@@ -16160,6 +16160,24 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_tol_high/FINDINGS.md"
+    },
+    {
+      "name": "four-voter-phi-crossing",
+      "cmd": "python -m org_frontier.studies.four_voter_phi_crossing.study --quick",
+      "expect": [
+        "predictions equal the hypotheses.md tables (180 cell and scan rows): PASS",
+        "reachable windows of #1549 re-derived exactly: 12 (w01 w02 w03 w04 w05 w06 w07 w08 w09 w10 w11 w21); left edges (roots of tau0 = f) 0.0803566 0.1062839 0.1106272 0.1112247 0.1339746 0.1625701 0.1625701 0.1736847 0.1736847 0.1765050 0.1887945 0.3190795; every left edge is a tau0 = f root: True",
+        "bisection cells 36 (12 windows x [orientation a at p = 0.05 and 0.3, orientation b at p = 0.05]), 16 bisection steps each; scan points 144 (eta = 0.04 ... 0.48, orientation a, p = 0.05)",
+        "window checks H1 PASS",
+        "quick c01 w01 a p=0.05 q=0.4446: low eta 0.075388 min Phi +1.447945e-03 sia +1.447945e-03 negative classes -; high eta 0.085326 min Phi -1.371686e-03 sia -1.371686e-03 negative classes 0123",
+        "quick c05 w02 a p=0.3 q=0.4468: low eta 0.103708 min Phi +2.799041e-04 sia +2.799041e-04 negative classes -; high eta 0.108860 min Phi -2.731875e-04 sia -2.731875e-04 negative classes 0123",
+        "quick s003 w01 eta=0.12: sigma 1, negative classes 0 1 2 3 01 02 03 12 13 23 012 013 023 123, min Phi -1.590379e-02 sia -2.160593e-03",
+        "quick s050 w05 eta=0.08: sigma 0, negative classes -, min Phi +6.217558e-03 sia +6.217558e-03",
+        "quick s100 w09 eta=0.16: sigma 0, negative classes -, min Phi +2.332520e-03 sia +2.332520e-03",
+        "QUICK OK"
+      ],
+      "timeout": 1800,
+      "source": "org_frontier/studies/four_voter_phi_crossing/FINDINGS.md"
     }
   ]
 }
