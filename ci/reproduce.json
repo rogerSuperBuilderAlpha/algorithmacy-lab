@@ -14790,6 +14790,17 @@
       ],
       "timeout": 900,
       "source": "org_frontier/studies/f_half_rules/FINDINGS.md"
+    },
+    {
+      "name": "tie-rule-rescore",
+      "cmd": "python -m org_frontier.studies.tie_rule_rescore.study --quick",
+      "expect": [
+        "systems to scan: D 96, O 120, N 302",
+        "plain differs from PyPhi-key in 7, all below onset and 1-of-n: True",
+        "QUICK OK"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/tie_rule_rescore/FINDINGS.md"
     }
   ]
 }
