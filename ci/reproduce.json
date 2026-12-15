@@ -15264,6 +15264,19 @@
       ],
       "timeout": 900,
       "source": "org_frontier/studies/five_voter_branches/FINDINGS.md"
+    },
+    {
+      "name": "predict-sigma",
+      "cmd": "python -m org_frontier.studies.predict_sigma.study --quick",
+      "expect": [
+        "predictions equal the hypotheses.md table (360 points): PASS",
+        "quick R3_10010001 p=0.12 q=0.48 eta=0.27 predicted sigma 1  measured sigma 1  predicted sign pos  all-cuts min +2.181347e-03  sia +2.181347e-03",
+        "quick R4_1100100010000000 p=0.08 q=0.28 eta=0.44 predicted sigma 0  measured sigma 0  predicted sign neg  all-cuts min -2.482649e-02  sia -2.482649e-02",
+        "quick R4_0000000100010101 p=0.22 q=0.18 eta=0.08 predicted sigma 0  measured sigma 0  predicted sign pos  all-cuts min +3.900098e-04  sia +3.900098e-04",
+        "QUICK OK"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/predict_sigma/FINDINGS.md"
     }
   ]
 }
