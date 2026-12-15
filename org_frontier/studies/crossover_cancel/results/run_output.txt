@@ -1,0 +1,109 @@
+C1 f > 1/2, no dummy voter and monotone for all 95 rules of the sets: PASS
+C2 derived ordered partition list equals PyPhi's as a sequence (N = 4, 5, 6): PASS
+C4 the universes hold 2, 9, 84 classes (n = 3, 4, 5); the full lists hold S55 39802, S35 852, S44 142, S33 2 pairs: PASS
+C5 no scored pair has A and B on n and n + 1 voters (the pairs of #1534, #1537, #1541); all 10947 scored pairs have the same size or are 3 vs 5: PASS
+C3 the exact polynomial form equals the closed-form G within 1e-9 at all 2515 exact crossovers (A and B): PASS
+sets: S55 9951 pairs, 2270 crossovers; S35 852 pairs, 224 crossovers; S44 142 pairs, 21 crossovers; S33 2 pairs, 0 crossovers; 180 (pair, hub) rows with G_B = G_A to rounding error (max |G_B - G_A| <= 1e-10 on the grid; no crossover scored); 1 (pair, hub) with more than one sign change; 1985 of 2515 crossovers below 0.40
+H1 every crossover that [4/4] hits (within 0.002) is hit by T44c: 2299 of 2299 of 2515 crossovers: True
+H2 T44c within 0.004 of eta_c at 70 of 81 doublet misses (largest error 0.0125): False
+H3 T44c within 0.002 of eta_c at 60 of 81 doublet misses (at least 80%): False
+H4 numerator and denominator root differ by less than 1e-5 at 64 of 81 doublet misses (largest gap 5.09e-05): False
+  doublet miss: S55 n5[14+15+24+25+34+35] -> n5[5+13+14+23+24+34] d=1,5 hub 0: eta_c 0.2387, T44 0.3783, T44c 0.23601593035302526, gap 4.85e-06
+  doublet miss: S55 n5[15+24+34+35] -> n5[14+15+23+24+25+34+35+45] d=2,4 hub 0: eta_c 0.2410, T44 0.3492, T44c 0.23828236824267135, gap 3.14e-05
+  doublet miss: S55 n5[15+24+34+35] -> n5[5+13+14+23+24] d=2,5 hub 0: eta_c 0.2349, T44 0.4892, T44c 0.232708149456552, gap 1.45e-15
+  doublet miss: S55 n5[15+24+34+35] -> n5[5+14+23+24+34] d=3,4 hub 1: eta_c 0.2185, T44 0.4862, T44c 0.20924411060690262, gap 1.78e-13
+  doublet miss: S55 n5[15+25+34+35+124] -> n5[14+15+23+25+34+35+45] d=3,5 hub 0: eta_c 0.3082, T44 0.3686, T44c 0.30788369240934443, gap 1.83e-05
+  doublet miss: S55 n5[15+25+34+35+124] -> n5[15+23+24+25+34+35+45] d=3,5 hub 0: eta_c 0.3082, T44 0.3686, T44c 0.30788369240934443, gap 1.83e-05
+  doublet miss: S55 n5[15+25+34+45+123+124] -> n5[13+14+15+23+24+25+35+45] d=3,5 hub 0: eta_c 0.3524, T44 0.3784, T44c 0.35238076049503264, gap 2.32e-05
+  doublet miss: S55 n5[15+25+34+45+123+124] -> n5[14+15+23+24+25+34+35+45] d=3,4 hub 0: eta_c 0.3524, T44 0.3784, T44c 0.35238076049503264, gap 2.32e-05
+  doublet miss: S55 n5[15+25+34+45+124] -> n5[13+14+15+23+24+25+35+45] d=3,5 hub 0: eta_c 0.2410, T44 0.3492, T44c 0.23828236824267135, gap 3.14e-05
+  doublet miss: S55 n5[15+25+34+45+124] -> n5[14+15+23+24+25+34+35+45] d=3,4 hub 0: eta_c 0.2410, T44 0.3492, T44c 0.23828236824267135, gap 3.14e-05
+  doublet miss: S55 n5[15+25+34+45+124] -> n5[5+13+14+23+24] d=3,5 hub 0: eta_c 0.2349, T44 0.4892, T44c 0.232708149456552, gap 1.45e-15
+  doublet miss: S55 n5[15+25+35+45+124+134+234] -> n5[14+15+23+24+25+34+35+45] d=1,4 hub 0: eta_c 0.2410, T44 0.3492, T44c 0.23828236824267135, gap 3.14e-05
+  doublet miss: S55 n5[15+25+35+45+124+134+234] -> n5[5+13+14+23+24] d=1,5 hub 0: eta_c 0.2349, T44 0.4892, T44c 0.232708149456552, gap 1.45e-15
+  doublet miss: S55 n5[25+34+35+124+145] -> n5[13+14+15+23+24+25+35+45] d=1,5 hub 0: eta_c 0.2091, T44 0.4795, T44c 0.204551242230617, gap 2.74e-13
+  doublet miss: S55 n5[25+34+35+124+145] -> n5[5+14+23+24+34] d=1,4 hub 0: eta_c 0.2445, T44 0.3557, T44c 0.2425960762011884, gap 1.58e-05
+  doublet miss: S55 n5[25+34+35+45+124] -> n5[14+15+23+25+34+35+45] d=3,5 hub 0: eta_c 0.3082, T44 0.3686, T44c 0.30788369240934443, gap 1.83e-05
+  doublet miss: S55 n5[25+34+35+45+124] -> n5[15+23+24+25+34+35+45] d=3,5 hub 0: eta_c 0.3082, T44 0.3686, T44c 0.30788369240934443, gap 1.83e-05
+  doublet miss: S55 n5[25+34+45+123+124+135] -> n5[5+34+123+124] d=1,3 hub 0: eta_c 0.2325, T44 0.3339, T44c 0.2293202317856542, gap 5.09e-05
+  doublet miss: S55 n5[25+34+45+124+135] -> n5[13+14+15+23+24+25+35+45] d=1,5 hub 0: eta_c 0.2091, T44 0.4795, T44c 0.204551242230617, gap 2.74e-13
+  doublet miss: S55 n5[25+35+45+124+134+234] -> n5[13+14+15+23+24+25+35+45] d=1,5 hub 0: eta_c 0.2091, T44 0.4795, T44c 0.204551242230617, gap 2.74e-13
+  doublet miss: S55 n5[25+35+45+124+134+234] -> n5[14+15+23+24+25+34+35+45] d=1,4 hub 0: eta_c 0.2091, T44 0.4795, T44c 0.204551242230617, gap 2.74e-13
+  doublet miss: S55 n5[25+35+45+124+134+234] -> n5[14+15+23+24+25+34+35] d=1,4 hub 0: eta_c 0.2089, T44 0.4033, T44c 0.2031625266284824, gap 3.50e-07
+  doublet miss: S55 n5[25+35+45+124+134+234] -> n5[14+15+23+25+34+35+45] d=1,3 hub 0: eta_c 0.2089, T44 0.4033, T44c 0.2031625266284824, gap 3.50e-07
+  doublet miss: S55 n5[25+35+45+124+134+234] -> n5[5+13+14+23+24+34] d=1,5 hub 0: eta_c 0.3073, T44 0.3652, T44c 0.3068317356229909, gap 3.62e-05
+  doublet miss: S55 n5[25+35+45+124+134+234] -> n5[5+14+23+24+34] d=1,4 hub 0: eta_c 0.2445, T44 0.3557, T44c 0.2425960762011884, gap 1.58e-05
+  doublet miss: S55 n5[34+35+124+125+145+245] -> n5[14+15+24+25+34+35+45] d=3,4 hub 0: eta_c 0.3398, T44 0.4152, T44c 0.3522905572552692, gap 7.41e-06
+  doublet miss: S55 n5[34+35+45+123+124+125] -> n5[5+34+123+124] d=1,3 hub 0: eta_c 0.2325, T44 0.3339, T44c 0.2293202317856542, gap 5.09e-05
+  doublet miss: S55 n5[34+35+45+124+125] -> n5[14+15+23+24+25+34+35+45] d=1,4 hub 0: eta_c 0.2091, T44 0.4795, T44c 0.204551242230617, gap 2.74e-13
+  doublet miss: S55 n5[34+35+45+124+125] -> n5[14+15+23+24+25+34+35] d=1,2 hub 0: eta_c 0.2089, T44 0.4033, T44c 0.2031625266284824, gap 3.50e-07
+  doublet miss: S55 n5[34+35+45+124+125] -> n5[5+14+23+24+34] d=1,4 hub 0: eta_c 0.2445, T44 0.3557, T44c 0.2425960762011884, gap 1.58e-05
+  doublet miss: S55 n5[5+24+34+123] -> n5[5+13+14+23+24] d=4,5 hub 0: eta_c 0.3599, T44 0.3933, T44c 0.3598795231698419, gap 1.06e-05
+  doublet miss: S55 n5[5+34+123+124] -> n5[5+24+34+123] d=3,4 hub 0: eta_c 0.2077, T44 0.4460, T44c 0.20188573104935648, gap 1.30e-09
+H5 log-[2/2] eta_c within 0.002 of the exact eta_c at 2515 of 2515 crossovers (largest error 0.000222): True
+H6 sign(G_B[2/2] - G_A[2/2]) equals sign(G_B - G_A) at 1292436 of 1292438 grid points (eta 0.200 ... 0.495, a = 1 at both, difference above 1e-6) of 21894 (pair, hub) rows: False
+  H6 miss: S55 n5[15+24+34+35] -> n5[15+25+34+45+123+124] d=4,5 hub 1: eta, exact G_B - G_A, [2/2] form difference at the grid point(s): 0.375, +2.16e-06, -5.18e-08
+  H6 miss: S55 n5[15+24+34+35] -> n5[15+25+34+45+123+124] d=5,5 hub 1: eta, exact G_B - G_A, [2/2] form difference at the grid point(s): 0.375, +2.16e-06, -5.18e-08
+C1 (PyPhi rules) TPM builder equals input_tpm at eps = 0 for the 8 PyPhi rules: PASS
+PyPhi roots (dissenter = voter 1, others 1e-06): 16; cut points 48
+every partition evaluated by PyPhi: 250512 partitions
+  root n5[13+14+15+23+24+25+34+35+45]@1 eta 0.32 hub 0 e*=0.458230241: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.458230: True
+  root n5[4+5+12+13+23]@4 eta 0.32 hub 0 e*=0.459138279: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.459138: True
+  root n5[13+14+15+23+24+25+34+35+45]@1 eta 0.34 hub 0 e*=0.453136390: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.453136: True
+  root n5[4+5+12+13+23]@4 eta 0.34 hub 0 e*=0.452677214: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.452677: True
+  root n5[13+14+15+23+24+25+35+45]@3 eta 0.32 hub 0 e*=0.421682402: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.421682: True
+  root n5[4+5+13+23]@4 eta 0.32 hub 0 e*=0.423076261: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.423076: True
+  root n5[13+14+15+23+24+25+35+45]@3 eta 0.34 hub 0 e*=0.415884638: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.415884: True
+  root n5[4+5+13+23]@4 eta 0.34 hub 0 e*=0.415221372: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.415221: True
+  root n3[1+2+3]@1 eta 0.31 hub 0 e*=0.486053149: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.486053: True
+  root n5[5+14+23+24+34]@1 eta 0.31 hub 0 e*=0.486193659: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.486194: True
+  root n3[1+2+3]@1 eta 0.33 hub 0 e*=0.484536249: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.484536: True
+  root n5[5+14+23+24+34]@1 eta 0.33 hub 0 e*=0.484449809: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.484450: True
+  root n4[13+14+23+24+34]@1 eta 0.32 hub 0 e*=0.441396671: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.441396: True
+  root n4[3+4+12]@3 eta 0.32 hub 0 e*=0.442267425: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.442267: True
+  root n4[13+14+23+24+34]@1 eta 0.34 hub 0 e*=0.439917811: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.439918: True
+  root n4[3+4+12]@3 eta 0.34 hub 0 e*=0.438159306: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.438159: True
+  pair n5[13+14+15+23+24+25+34+35+45] -> n5[4+5+12+13+23] d=1,4 hub 0 eta 0.32: e* 0.458230 (A) -> 0.459138 (B), G 0.23231 -> 0.22741: True
+  pair n5[13+14+15+23+24+25+34+35+45] -> n5[4+5+12+13+23] d=1,4 hub 0 eta 0.34: e* 0.453136 (A) -> 0.452677 (B), G 0.25963 -> 0.26209: True
+  pair n5[13+14+15+23+24+25+35+45] -> n5[4+5+13+23] d=3,4 hub 0 eta 0.32: e* 0.421682 (A) -> 0.423076 (B), G 0.42498 -> 0.41775: True
+  pair n5[13+14+15+23+24+25+35+45] -> n5[4+5+13+23] d=3,4 hub 0 eta 0.34: e* 0.415885 (A) -> 0.415221 (B), G 0.45495 -> 0.45838: True
+  pair n3[1+2+3] -> n5[5+14+23+24+34] d=1,1 hub 0 eta 0.31: e* 0.486053 (A) -> 0.486194 (B), G 0.07941 -> 0.07862: True
+  pair n3[1+2+3] -> n5[5+14+23+24+34] d=1,1 hub 0 eta 0.33: e* 0.484536 (A) -> 0.484450 (B), G 0.08793 -> 0.08841: True
+  pair n4[13+14+23+24+34] -> n4[3+4+12] d=1,3 hub 0 eta 0.32: e* 0.441397 (A) -> 0.442267 (B), G 0.32197 -> 0.31737: True
+  pair n4[13+14+23+24+34] -> n4[3+4+12] d=1,3 hub 0 eta 0.34: e* 0.439918 (A) -> 0.438159 (B), G 0.32976 -> 0.33902: True
+H7 PyPhi's weakest cut switches from branch A to out({voter 1}) at 16 roots with both at e* (per-partition phi as derived, max abs error 3.1e-15), e* equals eps_inf(G) within 1e-4, sign(e*_B - e*_A) = -sign(G_B - G_A) and it flips across the predicted crossover at 4 of 4 pairs: True
+H8 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 48 of 48 points; sia equals the true minimum at 24 of 48 points; sia - true minimum ranges over [-0.000000, +0.013352]: True
+tally: H1 S, H2 R, H3 R, H4 R, H5 S, H6 R, H7 S, H8 S
+D1 (descriptive) plain [4/4] within 0.002 at 2299 of 2515 crossovers, T44c at 2359; doublet rows (a numerator and a denominator root within 1e-4, miss or not): 91, largest gap 7.79e-05; doublet misses 81; singular [4/4] systems (T44 and T44c None): 0
+D2 (descriptive) [4/4] misses: 216; by kind (kind as for plain [4/4]): doublet 81, near-pole 2, no pole 107, other 26; [5/3] within 0.002 at 154 of them
+D2 (descriptive) T44c misses: 156; by kind (kind as for plain [4/4]): doublet 21, near-pole 2, no pole 107, other 26; [5/3] within 0.002 at 94 of them
+  D2 T44c miss no pole (hub 0, 1 rows, e.g. n5[15+25+45+134+234] -> n5[35+45+123+124+125+134+234] d=3,5): eta_c 0.2004, T44 0.2029, T44c 0.2029, T53 error 0.00110
+  D2 T44c miss no pole (hub 0, 12 rows, e.g. n5[15+25+34+123+124] -> n5[15+23+24+34] d=3,2): eta_c 0.2007, T44 0.1985, T44c 0.1985, T53 error 0.00601
+  D2 T44c miss no pole (hub 0, 1 rows, e.g. n5[25+34+35+45+123+124] -> n5[5+14+23+34] d=1,4): eta_c 0.2009, T44 0.1974, T44c 0.1974, T53 error 0.00496
+  D2 T44c miss no pole (hub 1, 1 rows, e.g. n5[15+25+34+45] -> n5[15+25+35+45+123+124+134+234] d=4,5): eta_c 0.2009, T44 0.1945, T44c 0.1945, T53 error 0.00122
+  D2 T44c miss no pole (hub 0, 4 rows, e.g. n5[25+34+123+124+135+145] -> n5[15+24+25+34+35+123] d=1,5): eta_c 0.2012, T44 0.199, T44c 0.199, T53 error 0.00591
+  D2 T44c miss no pole (hub 0, 4 rows, e.g. n5[15+24+34+35+123] -> n5[5+14+23+34] d=2,5): eta_c 0.2016, T44 0.1984, T44c 0.1984, T53 error 0.00021
+  D2 T44c miss no pole (hub 1, 1 rows, e.g. n5[15+24+34+35+45] -> n5[12+13+14+15+23+24+25+34+35+45] d=2,1): eta_c 0.2016, T44 0.1995, T44c 0.1995, T53 error 0.00159
+  D2 T44c miss no pole (hub 0, 1 rows, e.g. n5[15+25+35+45+134+234] -> n5[5+123+124+134+234] d=3,5): eta_c 0.202, T44 0.2046, T44c 0.2046, T53 error 0.00101
+  D2 T44c miss no pole (hub 1, 1 rows, e.g. n5[15+24+34+35] -> n5[5+34+123+124] d=1,1): eta_c 0.2022, T44 0.1993, T44c 0.1993, T53 error 0.00240
+  D2 T44c miss no pole (hub 0, 1 rows, e.g. n5[15+25+34+45] -> n5[25+35+45+123+124+134+234] d=3,5): eta_c 0.2024, T44 0.2048, T44c 0.2048, T53 error 0.00098
+  D2 T44c miss no pole (hub 0, 1 rows, e.g. n5[15+25+45+134+234] -> n5[25+35+45+123+124+134+234] d=3,5): eta_c 0.2033, T44 0.2056, T44c 0.2056, T53 error 0.00079
+  D2 T44c miss no pole (hub 0, 1 rows, e.g. n5[5+134+234] -> n5[15+25+35+45+123+124+134+234] d=3,5): eta_c 0.2034, T44 0.2055, T44c 0.2055, T53 error 0.00125
+  D2 T44c miss no pole (hub 0, 3 rows, e.g. n5[5+124+134+234] -> n5[14+15+23+25+35+45] d=1,2): eta_c 0.2037, T44 None, T44c None, T53 error 0.00119
+  D2 T44c miss no pole (hub 0, 1 rows, e.g. n5[15+25+34+35+45] -> n5[15+25+35+45+123+124+134+234] d=3,5): eta_c 0.2047, T44 0.207, T44c 0.207, T53 error 0.00138
+  D2 T44c miss no pole (hub 0, 20 rows, e.g. n5[14+15+23+25+34] -> n5[14+15+23+25+34+45] d=3,5): eta_c 0.2048, T44 0.2012, T44c 0.2012, T53 error 0.00663
+  D2 T44c miss no pole (hub 1, 1 rows, e.g. n5[15+25+34+35+45] -> n5[15+25+34+35+45+123+124] d=3,5): eta_c 0.205, T44 0.1988, T44c 0.1988, T53 error 0.00068
+  D2 T44c miss no pole (hub 0, 5 rows, e.g. n5[15+23+24+34] -> n5[14+15+24+25+34+35+45+123] d=1,4): eta_c 0.2054, T44 0.2021, T44c 0.2021, T53 error 0.00613
+  D2 T44c miss no pole (hub 1, 1 rows, e.g. n5[5+123+124+134+234] -> n5[15+23+24+25+34+35+45] d=1,2): eta_c 0.2061, T44 0.2041, T44c 0.2041, T53 error 0.00194
+  D2 T44c miss no pole (hub 1, 2 rows, e.g. n5[15+24+34+35] -> n5[14+15+24+25+34+35] d=4,4): eta_c 0.207, T44 0.211, T44c 0.211, T53 error 0.00251
+  D2 T44c miss no pole (hub 0, 6 rows, e.g. n5[14+15+23+24+25+34+35] -> n5[5+13+14+23+24] d=4,5): eta_c 0.2072, T44 0.2042, T44c 0.2042, T53 error 0.00041
+  D2 T44c miss doublet (hub 0, 1 rows, e.g. n5[5+34+123+124] -> n5[5+24+34+123] d=3,4): eta_c 0.2077, T44 0.446, T44c 0.2019, T53 error 0.10964
+  D2 T44c miss no pole (hub 0, 1 rows, e.g. n5[25+35+45+124+134+234] -> n5[5+13+14+23+24] d=1,5): eta_c 0.2084, T44 0.2045, T44c 0.2045, T53 error 0.00063
+  D2 T44c miss no pole (hub 0, 1 rows, e.g. n5[5+123+124+134+234] -> n5[5+14+24+34+123] d=1,4): eta_c 0.2084, T44 0.2039, T44c 0.2039, T53 error 0.11738
+  D2 T44c miss doublet (hub 0, 3 rows, e.g. n5[25+35+45+124+134+234] -> n5[14+15+23+24+25+34+35] d=1,4): eta_c 0.2089, T44 0.4033, T44c 0.2032, T53 error 0.00013
+  D2 T44c miss doublet (hub 0, 5 rows, e.g. n5[25+34+35+124+145] -> n5[13+14+15+23+24+25+35+45] d=1,5): eta_c 0.2091, T44 0.4795, T44c 0.2046, T53 error 0.00005
+D3 (descriptive) log-[2/2] error over the 2515 crossovers: median 2.26e-07, 99th percentile 4.23e-05, largest 2.22e-04; log-[1/1] largest 5.19e-03; within 0.005 at 2514
+D4 (descriptive) S55: 2270 crossovers, 863 below 0.30, [4/4] within 0.002 at 2062, T44c at 2122, log-[2/2] largest error 2.22e-04, [4/4] poles in (0, 0.8] at 297
+D4 (descriptive) S35: 224 crossovers, 138 below 0.30, [4/4] within 0.002 at 217, T44c at 217, log-[2/2] largest error 8.85e-05, [4/4] poles in (0, 0.8] at 7
+D4 (descriptive) S44: 21 crossovers, 6 below 0.30, [4/4] within 0.002 at 20, T44c at 20, log-[2/2] largest error 3.03e-06, [4/4] poles in (0, 0.8] at 1
+D4 (descriptive) S33: 0 crossovers, 0 below 0.30, [4/4] within 0.002 at 0, T44c at 0, log-[2/2] largest error 0.00e+00, [4/4] poles in (0, 0.8] at 0
