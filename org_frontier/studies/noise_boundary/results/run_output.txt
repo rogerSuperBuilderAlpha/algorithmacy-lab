@@ -1,0 +1,166 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+  1of2     base 0.409062235; K = 1.0000, (1/2 - eta*(0.45, 0.4999))/(1/2 - 0.4999) = 0.9993; scan sign changes at q = 0.2: 0; cell 14 nocancel p = 0.45
+  1of3     base 0.357989281; K = 3.0000, (1/2 - eta*(0.45, 0.4999))/(1/2 - 0.4999) = 2.9955; scan sign changes at q = 0.2: 1; cell 14 cancel p = 0.022889
+  1of4     base 0.320830270; K = 7.0000, (1/2 - eta*(0.45, 0.4999))/(1/2 - 0.4999) = 6.9770; scan sign changes at q = 0.2: 1; cell 14 cancel p = 0.001959
+  2of4     base 0.451808471; K = 1.0000, (1/2 - eta*(0.45, 0.4999))/(1/2 - 0.4999) = 0.9987; scan sign changes at q = 0.2: 1; cell 14 cancel p = 0.050326
+  w211q2   base 0.459929629; K = 0.6000, (1/2 - eta*(0.45, 0.4999))/(1/2 - 0.4999) = 0.5994; scan sign changes at q = 0.2: 0; cell 14 nocancel p = 0.45
+  w2111q2  base 0.426717458; K = 1.6000, (1/2 - eta*(0.45, 0.4999))/(1/2 - 0.4999) = 1.5978; scan sign changes at q = 0.2: 1; cell 14 cancel p = 0.023217
+formula table equals hypotheses.md for all 90 cells: PASS; gap < 0 at eta = 1e-6 in all cells: PASS; p = q = 0 tpm equals input_tpm: PASS; constant 1/2 columns at p = 0.5 and q = 0.5: PASS; prediction at least 1e-7 from every depth-12 grid point of its clipped window: PASS; cancellation scans as pre-registered: PASS; slope law K within 1% at q = 0.4999: PASS
+  [control] 1of2     p=0        q=0    predicted 0.409062235  bracket (0.409058719, 0.409067118]  INSIDE  widen 0  Phi(lo) +0.168380535  Phi(hi) -0.133205434  formula Phi(hi) -0.133205434  effect -0.133205434 cause +0.168361429 state 000->100
+  [q only] 1of2     p=0        q=0.2  predicted 0.413558424  bracket (0.413556984, 0.413564235]  INSIDE  widen 0  Phi(lo) +0.101276358  Phi(hi) -0.081036446  formula Phi(hi) -0.081036446  effect -0.081036446 cause +0.148920590 state 000->100
+  [grid] 1of2     p=0.45     q=0.4  predicted 0.441996583  bracket (0.441991652, 0.441996803]  INSIDE  widen 0  Phi(lo) +0.003208052  Phi(hi) -0.003168548  formula Phi(hi) -0.003168548  effect -0.003168548 cause +0.003246710 state 000->100
+  [grid] 1of2     p=0.45     q=0.45 predicted 0.463110875  bracket (0.463109000, 0.463115640]  INSIDE  widen 0  Phi(lo) +0.001676077  Phi(hi) -0.001662968  formula Phi(hi) -0.001662968  effect -0.001662968 cause +0.001746496 state 000->100
+  [grid] 1of2     p=0.45     q=0.49 predicted 0.490656165  bracket (0.490655343, 0.490663124]  INSIDE  widen 0  Phi(lo) +0.000354281  Phi(hi) -0.000353315  formula Phi(hi) -0.000353315  effect -0.000353315 cause +0.000372465 state 000->100
+  [grid] 1of2     p=0.47     q=0.4  predicted 0.441989082  bracket (0.441985405, 0.441991436]  INSIDE  widen 0  Phi(lo) +0.001903241  Phi(hi) -0.001905682  formula Phi(hi) -0.001905682  effect -0.001905682 cause +0.001903031 state 000->100
+  [grid] 1of2     p=0.47     q=0.45 predicted 0.463107360  bracket (0.463099313, 0.463108395]  INSIDE  widen 0  Phi(lo) +0.001004264  Phi(hi) -0.000999406  formula Phi(hi) -0.000999406  effect -0.000999406 cause +0.001024811 state 000->100
+  [grid] 1of2     p=0.47     q=0.49 predicted 0.490655899  bracket (0.490650811, 0.490656231]  INSIDE  widen 0  Phi(lo) +0.000212586  Phi(hi) -0.000212221  formula Phi(hi) -0.000212221  effect -0.000212221 cause +0.000218945 state 000->100
+  [grid] 1of2     p=0.49     q=0.4  predicted 0.441985338  bracket (0.441978370, 0.441986842]  INSIDE  widen 0  Phi(lo) +0.000620099  Phi(hi) -0.000636790  formula Phi(hi) -0.000636790  effect -0.000636790 cause +0.000620003 state 000->100
+  [grid] 1of2     p=0.49     q=0.45 predicted 0.463105606  bracket (0.463103623, 0.463113242]  INSIDE  widen 0  Phi(lo) +0.000334183  Phi(hi) -0.000333582  formula Phi(hi) -0.000333582  effect -0.000333582 cause +0.000334126 state 000->100
+  [grid] 1of2     p=0.49     q=0.49 predicted 0.490655766  bracket (0.490654293, 0.490661071]  INSIDE  widen 0  Phi(lo) +0.000070808  Phi(hi) -0.000070729  formula Phi(hi) -0.000070729  effect -0.000070729 cause +0.000071442 state 000->100
+  [grid] 1of2     p=0.499    q=0.4  predicted 0.441984875  bracket (0.441981359, 0.441989758]  INSIDE  widen 0  Phi(lo) +0.000061379  Phi(hi) -0.000063745  formula Phi(hi) -0.000063745  effect -0.000063745 cause +0.000061370 state 000->100
+  [grid] 1of2     p=0.499    q=0.45 predicted 0.463105389  bracket (0.463103948, 0.463111199]  INSIDE  widen 0  Phi(lo) +0.000033097  Phi(hi) -0.000033383  formula Phi(hi) -0.000033383  effect -0.000033383 cause +0.000033090 state 000->100
+  [grid] 1of2     p=0.499    q=0.49 predicted 0.490655749  bracket (0.490655566, 0.490663682]  INSIDE  widen 0  Phi(lo) +0.000007079  Phi(hi) -0.000007072  formula Phi(hi) -0.000007072  effect -0.000007072 cause +0.000007077 state 000->100
+  [nocancel] 1of2     p=0.45     q=0.2  predicted 0.411070719  bracket (0.411068844, 0.411075485]  INSIDE  widen 0  Phi(lo) +0.006990714  Phi(hi) -0.008857783  formula Phi(hi) -0.008857783  effect -0.008857783 cause +0.006990144 state 000->100
+  [control] 1of3     p=0        q=0    predicted 0.357989281  bracket (0.357982313, 0.357990785]  INSIDE  widen 0  Phi(lo) +0.286345426  Phi(hi) -0.184429026  formula Phi(hi) -0.184429026  effect -0.184429026 cause +0.286318978 state 0000->1000
+  [q only] 1of3     p=0        q=0.2  predicted 0.359495038  bracket (0.359493056, 0.359502675]  INSIDE  widen 0  Phi(lo) +0.144204523  Phi(hi) -0.093287736  formula Phi(hi) -0.093287736  effect -0.093287736 cause +0.277287081 state 0000->1000
+  [grid] 1of3     p=0.45     q=0.4  predicted 0.379966544  bracket (0.379959971, 0.379967833]  INSIDE  widen 0  Phi(lo) +0.003451682  Phi(hi) -0.003495188  formula Phi(hi) -0.003495188  effect -0.003495188 cause +0.003451403 state 0000->1000
+  [grid] 1of3     p=0.45     q=0.45 predicted 0.413748994  bracket (0.413745479, 0.413753877]  INSIDE  widen 0  Phi(lo) +0.001851134  Phi(hi) -0.001822702  formula Phi(hi) -0.001822702  effect -0.001822702 cause +0.001942716 state 0000->1000
+  [grid] 1of3     p=0.45     q=0.49 predicted 0.473888010  bracket (0.473886570, 0.473893821]  INSIDE  widen 0  Phi(lo) +0.000395604  Phi(hi) -0.000393852  formula Phi(hi) -0.000393852  effect -0.000393852 cause +0.000427042 state 0000->1000
+  [grid] 1of3     p=0.47     q=0.4  predicted 0.379932795  bracket (0.379927864, 0.379933015]  INSIDE  widen 0  Phi(lo) +0.001996563  Phi(hi) -0.002106508  formula Phi(hi) -0.002106508  effect -0.002106508 cause +0.001996458 state 0000->1000
+  [grid] 1of3     p=0.47     q=0.45 predicted 0.413728660  bracket (0.413726785, 0.413733426]  INSIDE  widen 0  Phi(lo) +0.001107178  Phi(hi) -0.001096945  formula Phi(hi) -0.001096945  effect -0.001096945 cause +0.001125480 state 0000->1000
+  [grid] 1of3     p=0.47     q=0.49 predicted 0.473885713  bracket (0.473877734, 0.473887426]  INSIDE  widen 0  Phi(lo) +0.000237226  Phi(hi) -0.000236546  formula Phi(hi) -0.000236546  effect -0.000236546 cause +0.000248010 state 0000->1000
+  [grid] 1of3     p=0.49     q=0.4  predicted 0.379915981  bracket (0.379912304, 0.379918335]  INSIDE  widen 0  Phi(lo) +0.000642283  Phi(hi) -0.000705315  formula Phi(hi) -0.000705315  effect -0.000705315 cause +0.000642243 state 0000->1000
+  [grid] 1of3     p=0.49     q=0.45 predicted 0.413718534  bracket (0.413710487, 0.413719569]  INSIDE  widen 0  Phi(lo) +0.000362673  Phi(hi) -0.000366781  formula Phi(hi) -0.000366781  effect -0.000366781 cause +0.000362629 state 0000->1000
+  [grid] 1of3     p=0.49     q=0.49 predicted 0.473884569  bracket (0.473879482, 0.473884901]  INSIDE  widen 0  Phi(lo) +0.000079001  Phi(hi) -0.000078918  formula Phi(hi) -0.000078918  effect -0.000078918 cause +0.000080090 state 0000->1000
+  [grid] 1of3     p=0.499    q=0.4  predicted 0.379913903  bracket (0.379906936, 0.379915407]  INSIDE  widen 0  Phi(lo) +0.000063232  Phi(hi) -0.000070676  formula Phi(hi) -0.000070676  effect -0.000070676 cause +0.000063227 state 0000->1000
+  [grid] 1of3     p=0.499    q=0.45 predicted 0.413717283  bracket (0.413715300, 0.413724920]  INSIDE  widen 0  Phi(lo) +0.000035725  Phi(hi) -0.000036725  formula Phi(hi) -0.000036725  effect -0.000036725 cause +0.000035720 state 0000->1000
+  [grid] 1of3     p=0.499    q=0.49 predicted 0.473884428  bracket (0.473877856, 0.473885717]  INSIDE  widen 0  Phi(lo) +0.000007898  Phi(hi) -0.000007894  formula Phi(hi) -0.000007894  effect -0.000007894 cause +0.000007897 state 0000->1000
+  [cancel] 1of3     p=0.022889 q=0.2  predicted 0.357989281  bracket (0.357985765, 0.357994164]  INSIDE  widen 0  Phi(lo) +0.134512958  Phi(hi) -0.090336964  formula Phi(hi) -0.090336964  effect -0.090336964 cause +0.227422535 state 0000->1000
+  [control] 1of4     p=0        q=0    predicted 0.320830270  bracket (0.320826593, 0.320832623]  INSIDE  widen 0  Phi(lo) +0.376061943  Phi(hi) -0.198406501  formula Phi(hi) -0.198406501  effect -0.198406501 cause +0.376037686 state 00000->10000
+  [q only] 1of4     p=0        q=0.2  predicted 0.321234248  bracket (0.321226201, 0.321235283]  INSIDE  widen 0  Phi(lo) +0.153377463  Phi(hi) -0.081021345  formula Phi(hi) -0.081021345  effect -0.081021345 cause +0.372963379 state 00000->10000
+  [grid] 1of4     p=0.45     q=0.4  predicted 0.322486050  bracket (0.322480963, 0.322486382]  INSIDE  widen 0  Phi(lo) +0.002485232  Phi(hi) -0.002732902  formula Phi(hi) -0.002732902  effect -0.002732902 cause +0.002485117 state 00000->10000
+  [grid] 1of4     p=0.45     q=0.45 predicted 0.358631364  bracket (0.358624396, 0.358632868]  INSIDE  widen 0  Phi(lo) +0.001425211  Phi(hi) -0.001394828  formula Phi(hi) -0.001394828  effect -0.001394828 cause +0.001473203 state 00000->10000
+  [grid] 1of4     p=0.45     q=0.49 predicted 0.446731687  bracket (0.446729704, 0.446739324]  INSIDE  widen 0  Phi(lo) +0.000305575  Phi(hi) -0.000303598  formula Phi(hi) -0.000303598  effect -0.000303598 cause +0.000334005 state 00000->10000
+  [grid] 1of4     p=0.47     q=0.4  predicted 0.322427622  bracket (0.322421049, 0.322428911]  INSIDE  widen 0  Phi(lo) +0.001427253  Phi(hi) -0.001649269  formula Phi(hi) -0.001649269  effect -0.001649269 cause +0.001427158 state 00000->10000
+  [grid] 1of4     p=0.47     q=0.45 predicted 0.358589047  bracket (0.358585531, 0.358593929]  INSIDE  widen 0  Phi(lo) +0.000847565  Phi(hi) -0.000840404  formula Phi(hi) -0.000840404  effect -0.000840404 cause +0.000847495 state 00000->10000
+  [grid] 1of4     p=0.47     q=0.49 predicted 0.446724320  bracket (0.446722879, 0.446730130]  INSIDE  widen 0  Phi(lo) +0.000183110  Phi(hi) -0.000182395  formula Phi(hi) -0.000182395  effect -0.000182395 cause +0.000192762 state 00000->10000
+  [grid] 1of4     p=0.49     q=0.4  predicted 0.322398546  bracket (0.322393615, 0.322398766]  INSIDE  widen 0  Phi(lo) +0.000456036  Phi(hi) -0.000552990  formula Phi(hi) -0.000552990  effect -0.000552990 cause +0.000456016 state 00000->10000
+  [grid] 1of4     p=0.49     q=0.45 predicted 0.358567999  bracket (0.358566124, 0.358572764]  INSIDE  widen 0  Phi(lo) +0.000271275  Phi(hi) -0.000281324  formula Phi(hi) -0.000281324  effect -0.000281324 cause +0.000271258 state 00000->10000
+  [grid] 1of4     p=0.49     q=0.49 predicted 0.446720660  bracket (0.446712682, 0.446722374]  INSIDE  widen 0  Phi(lo) +0.000060969  Phi(hi) -0.000060880  formula Phi(hi) -0.000060880  effect -0.000060880 cause +0.000061893 state 00000->10000
+  [grid] 1of4     p=0.499    q=0.4  predicted 0.322394954  bracket (0.322391278, 0.322397308]  INSIDE  widen 0  Phi(lo) +0.000044763  Phi(hi) -0.000055445  formula Phi(hi) -0.000055445  effect -0.000055445 cause +0.000044761 state 00000->10000
+  [grid] 1of4     p=0.499    q=0.45 predicted 0.358565399  bracket (0.358557352, 0.358566434]  INSIDE  widen 0  Phi(lo) +0.000026650  Phi(hi) -0.000028187  formula Phi(hi) -0.000028187  effect -0.000028187 cause +0.000026647 state 00000->10000
+  [grid] 1of4     p=0.499    q=0.49 predicted 0.446720208  bracket (0.446715121, 0.446720541]  INSIDE  widen 0  Phi(lo) +0.000006089  Phi(hi) -0.000006092  formula Phi(hi) -0.000006092  effect -0.000006092 cause +0.000006088 state 00000->10000
+  [cancel] 1of4     p=0.001959 q=0.2  predicted 0.320830246  bracket (0.320823278, 0.320831750]  INSIDE  widen 0  Phi(lo) +0.152101814  Phi(hi) -0.080966071  formula Phi(hi) -0.080966071  effect -0.080966071 cause +0.359990816 state 00000->10000
+  [control] 2of4     p=0        q=0    predicted 0.451808471  bracket (0.451803539, 0.451808691]  INSIDE  widen 0  Phi(lo) +0.005812833  Phi(hi) -0.102749716  formula Phi(hi) -0.102749716  effect -0.102749716 cause +0.024237478 state 00000->10000
+  [q only] 2of4     p=0        q=0.2  predicted 0.451962535  bracket (0.451960660, 0.451967300]  INSIDE  widen 0  Phi(lo) +0.005769606  Phi(hi) -0.041951330  formula Phi(hi) -0.041951330  effect -0.041951330 cause +0.024052850 state 00000->10000
+  [grid] 2of4     p=0.45     q=0.4  predicted 0.459198181  bracket (0.459190203, 0.459199895]  INSIDE  widen 0  Phi(lo) +0.001001120  Phi(hi) -0.001180962  formula Phi(hi) -0.001180962  effect -0.001180962 cause +0.001000872 state 00000->10000
+  [grid] 2of4     p=0.45     q=0.45 predicted 0.470338111  bracket (0.470334434, 0.470340464]  INSIDE  widen 0  Phi(lo) +0.000594914  Phi(hi) -0.000601357  formula Phi(hi) -0.000601357  effect -0.000601357 cause +0.000594789 state 00000->10000
+  [grid] 2of4     p=0.45     q=0.49 predicted 0.491160873  bracket (0.491155137, 0.491162461]  INSIDE  widen 0  Phi(lo) +0.000130804  Phi(hi) -0.000130345  formula Phi(hi) -0.000130345  effect -0.000130345 cause +0.000135461 state 00000->10000
+  [grid] 2of4     p=0.47     q=0.4  predicted 0.459194649  bracket (0.459189562, 0.459194981]  INSIDE  widen 0  Phi(lo) +0.000589887  Phi(hi) -0.000710385  formula Phi(hi) -0.000710385  effect -0.000710385 cause +0.000589806 state 00000->10000
+  [grid] 2of4     p=0.47     q=0.45 predicted 0.470335903  bracket (0.470328936, 0.470337407]  INSIDE  widen 0  Phi(lo) +0.000350861  Phi(hi) -0.000361481  formula Phi(hi) -0.000361481  effect -0.000361481 cause +0.000350757 state 00000->10000
+  [grid] 2of4     p=0.47     q=0.49 predicted 0.491160617  bracket (0.491158635, 0.491168254]  INSIDE  widen 0  Phi(lo) +0.000078406  Phi(hi) -0.000078195  formula Phi(hi) -0.000078195  effect -0.000078195 cause +0.000079931 state 00000->10000
+  [grid] 2of4     p=0.49     q=0.4  predicted 0.459192885  bracket (0.459186313, 0.459194174]  INSIDE  widen 0  Phi(lo) +0.000193169  Phi(hi) -0.000237388  formula Phi(hi) -0.000237388  effect -0.000237388 cause +0.000193131 state 00000->10000
+  [grid] 2of4     p=0.49     q=0.45 predicted 0.470334801  bracket (0.470331285, 0.470339684]  INSIDE  widen 0  Phi(lo) +0.000114960  Phi(hi) -0.000120699  formula Phi(hi) -0.000120699  effect -0.000120699 cause +0.000114927 state 00000->10000
+  [grid] 2of4     p=0.49     q=0.49 predicted 0.491160490  bracket (0.491158498, 0.491164819]  INSIDE  widen 0  Phi(lo) +0.000026121  Phi(hi) -0.000026089  formula Phi(hi) -0.000026089  effect -0.000026089 cause +0.000026237 state 00000->10000
+  [grid] 2of4     p=0.499    q=0.4  predicted 0.459192667  bracket (0.459187735, 0.459192886]  INSIDE  widen 0  Phi(lo) +0.000019164  Phi(hi) -0.000023767  formula Phi(hi) -0.000023767  effect -0.000023767 cause +0.000019161 state 00000->10000
+  [grid] 2of4     p=0.499    q=0.45 predicted 0.470334664  bracket (0.470332789, 0.470339430]  INSIDE  widen 0  Phi(lo) +0.000011408  Phi(hi) -0.000012080  formula Phi(hi) -0.000012080  effect -0.000012080 cause +0.000011406 state 00000->10000
+  [grid] 2of4     p=0.499    q=0.49 predicted 0.491160474  bracket (0.491153907, 0.491161565]  INSIDE  widen 0  Phi(lo) +0.000002609  Phi(hi) -0.000002610  formula Phi(hi) -0.000002610  effect -0.000002610 cause +0.000002606 state 00000->10000
+  [cancel] 2of4     p=0.050326 q=0.2  predicted 0.451808471  bracket (0.451804794, 0.451810824]  INSIDE  widen 0  Phi(lo) +0.004894432  Phi(hi) -0.038027241  formula Phi(hi) -0.038027241  effect -0.038027241 cause +0.020180729 state 00000->10000
+  [control] w211q2   p=0        q=0    predicted 0.459929629  bracket (0.459923057, 0.459930918]  INSIDE  widen 0  Phi(lo) +0.004844123  Phi(hi) -0.070259028  formula Phi(hi) -0.070259028  effect -0.070259028 cause +0.026027735 state 0000->1000
+  [q only] w211q2   p=0        q=0.2  predicted 0.460456452  bracket (0.460452937, 0.460461335]  INSIDE  widen 0  Phi(lo) +0.004706692  Phi(hi) -0.035511547  formula Phi(hi) -0.035511547  effect -0.035511547 cause +0.025263802 state 0000->1000
+  [grid] w211q2   p=0.45     q=0.4  predicted 0.470090924  bracket (0.470089484, 0.470096735]  INSIDE  widen 0  Phi(lo) +0.000212786  Phi(hi) -0.001173560  formula Phi(hi) -0.001173560  effect -0.001173560 cause +0.001082847 state 0000->1000
+  [grid] w211q2   p=0.45     q=0.45 predicted 0.479752585  bracket (0.479747654, 0.479752805]  INSIDE  widen 0  Phi(lo) +0.000120878  Phi(hi) -0.000610683  formula Phi(hi) -0.000610683  effect -0.000610683 cause +0.000611210 state 0000->1000
+  [grid] w211q2   p=0.45     q=0.49 predicted 0.494511332  bracket (0.494509639, 0.494514807]  INSIDE  widen 0  Phi(lo) +0.000026268  Phi(hi) -0.000131413  formula Phi(hi) -0.000131413  effect -0.000131413 cause +0.000134806 state 0000->1000
+  [grid] w211q2   p=0.47     q=0.4  predicted 0.470089800  bracket (0.470081822, 0.470091514]  INSIDE  widen 0  Phi(lo) +0.000126369  Phi(hi) -0.000705291  formula Phi(hi) -0.000705291  effect -0.000705291 cause +0.000642221 state 0000->1000
+  [grid] w211q2   p=0.47     q=0.45 predicted 0.479751976  bracket (0.479748300, 0.479754330]  INSIDE  widen 0  Phi(lo) +0.000071773  Phi(hi) -0.000366743  formula Phi(hi) -0.000366743  effect -0.000366743 cause +0.000362592 state 0000->1000
+  [grid] w211q2   p=0.47     q=0.49 predicted 0.494511276  bracket (0.494506496, 0.494513002]  INSIDE  widen 0  Phi(lo) +0.000015769  Phi(hi) -0.000078894  formula Phi(hi) -0.000078894  effect -0.000078894 cause +0.000080066 state 0000->1000
+  [grid] w211q2   p=0.49     q=0.4  predicted 0.470089239  bracket (0.470084151, 0.470089571]  INSIDE  widen 0  Phi(lo) +0.000041684  Phi(hi) -0.000235463  formula Phi(hi) -0.000235463  effect -0.000235463 cause +0.000211611 state 0000->1000
+  [grid] w211q2   p=0.49     q=0.45 predicted 0.479751672  bracket (0.479744704, 0.479753176]  INSIDE  widen 0  Phi(lo) +0.000023683  Phi(hi) -0.000122377  formula Phi(hi) -0.000122377  effect -0.000122377 cause +0.000119532 state 0000->1000
+  [grid] w211q2   p=0.49     q=0.49 predicted 0.494511248  bracket (0.494510834, 0.494519163]  INSIDE  widen 0  Phi(lo) +0.000005252  Phi(hi) -0.000026276  formula Phi(hi) -0.000026276  effect -0.000026276 cause +0.000026383 state 0000->1000
+  [grid] w211q2   p=0.499    q=0.4  predicted 0.470089169  bracket (0.470082597, 0.470090458]  INSIDE  widen 0  Phi(lo) +0.000004149  Phi(hi) -0.000023562  formula Phi(hi) -0.000023562  effect -0.000023562 cause +0.000021051 state 0000->1000
+  [grid] w211q2   p=0.499    q=0.45 predicted 0.479751634  bracket (0.479748119, 0.479756517]  INSIDE  widen 0  Phi(lo) +0.000002357  Phi(hi) -0.000012241  formula Phi(hi) -0.000012241  effect -0.000012241 cause +0.000011892 state 0000->1000
+  [grid] w211q2   p=0.499    q=0.49 predicted 0.494511245  bracket (0.494507427, 0.494512929]  INSIDE  widen 0  Phi(lo) +0.000000525  Phi(hi) -0.000002631  formula Phi(hi) -0.000002631  effect -0.000002631 cause +0.000002629 state 0000->1000
+  [nocancel] w211q2   p=0.45     q=0.2  predicted 0.460193433  bracket (0.460188501, 0.460193653]  INSIDE  widen 0  Phi(lo) +0.000360578  Phi(hi) -0.003710852  formula Phi(hi) -0.003710852  effect -0.003710852 cause +0.001848386 state 0000->1000
+  [control] w2111q2  p=0        q=0    predicted 0.426717458  bracket (0.426712370, 0.426717790]  INSIDE  widen 0  Phi(lo) +0.007641221  Phi(hi) -0.133211982  formula Phi(hi) -0.133211982  effect -0.133211982 cause +0.042092902 state 00000->10000
+  [q only] w2111q2  p=0        q=0.2  predicted 0.426944507  bracket (0.426937539, 0.426946011]  INSIDE  widen 0  Phi(lo) +0.007585582  Phi(hi) -0.054395737  formula Phi(hi) -0.054395737  effect -0.054395737 cause +0.041770516 state 00000->10000
+  [grid] w2111q2  p=0.45     q=0.4  predicted 0.436782646  bracket (0.436780664, 0.436790283]  INSIDE  widen 0  Phi(lo) +0.000278202  Phi(hi) -0.001571203  formula Phi(hi) -0.001571203  effect -0.001571203 cause +0.001354871 state 00000->10000
+  [grid] w2111q2  p=0.45     q=0.45 predicted 0.453683367  bracket (0.453676794, 0.453684656]  INSIDE  widen 0  Phi(lo) +0.000164663  Phi(hi) -0.000800642  formula Phi(hi) -0.000800642  effect -0.000800642 cause +0.000804778 state 00000->10000
+  [grid] w2111q2  p=0.45     q=0.49 predicted 0.485968379  bracket (0.485964863, 0.485973262]  INSIDE  widen 0  Phi(lo) +0.000035193  Phi(hi) -0.000173685  formula Phi(hi) -0.000173685  effect -0.000173685 cause +0.000183042 state 00000->10000
+  [grid] w2111q2  p=0.47     q=0.4  predicted 0.436773173  bracket (0.436771733, 0.436778984]  INSIDE  widen 0  Phi(lo) +0.000163384  Phi(hi) -0.000945905  formula Phi(hi) -0.000945905  effect -0.000945905 cause +0.000793438 state 00000->10000
+  [grid] w2111q2  p=0.47     q=0.45 predicted 0.453677365  bracket (0.453672433, 0.453677584]  INSIDE  widen 0  Phi(lo) +0.000096719  Phi(hi) -0.000481559  formula Phi(hi) -0.000481559  effect -0.000481559 cause +0.000471751 state 00000->10000
+  [grid] w2111q2  p=0.47     q=0.49 predicted 0.485967662  bracket (0.485965787, 0.485972428]  INSIDE  widen 0  Phi(lo) +0.000021111  Phi(hi) -0.000104286  formula Phi(hi) -0.000104286  effect -0.000104286 cause +0.000107484 state 00000->10000
+  [grid] w2111q2  p=0.49     q=0.4  predicted 0.436768444  bracket (0.436760466, 0.436770158]  INSIDE  widen 0  Phi(lo) +0.000053333  Phi(hi) -0.000316386  formula Phi(hi) -0.000316386  effect -0.000316386 cause +0.000258269 state 00000->10000
+  [grid] w2111q2  p=0.49     q=0.45 predicted 0.453674369  bracket (0.453670692, 0.453676722]  INSIDE  widen 0  Phi(lo) +0.000031573  Phi(hi) -0.000160902  formula Phi(hi) -0.000160902  effect -0.000160902 cause +0.000153688 state 00000->10000
+  [grid] w2111q2  p=0.49     q=0.49 predicted 0.485967305  bracket (0.485963830, 0.485972422]  INSIDE  widen 0  Phi(lo) +0.000007037  Phi(hi) -0.000034786  formula Phi(hi) -0.000034786  effect -0.000034786 cause +0.000035078 state 00000->10000
+  [grid] w2111q2  p=0.499    q=0.4  predicted 0.436767859  bracket (0.436762771, 0.436768191]  INSIDE  widen 0  Phi(lo) +0.000005283  Phi(hi) -0.000031687  formula Phi(hi) -0.000031687  effect -0.000031687 cause +0.000025556 state 00000->10000
+  [grid] w2111q2  p=0.499    q=0.45 predicted 0.453673998  bracket (0.453667030, 0.453675502]  INSIDE  widen 0  Phi(lo) +0.000003128  Phi(hi) -0.000016108  formula Phi(hi) -0.000016108  effect -0.000016108 cause +0.000015214 state 00000->10000
+  [grid] w2111q2  p=0.499    q=0.49 predicted 0.485967261  bracket (0.485965278, 0.485974897]  INSIDE  widen 0  Phi(lo) +0.000000703  Phi(hi) -0.000003479  formula Phi(hi) -0.000003479  effect -0.000003479 cause +0.000003474 state 00000->10000
+  [cancel] w2111q2  p=0.023217 q=0.2  predicted 0.426717462  bracket (0.426710890, 0.426718751]  INSIDE  widen 0  Phi(lo) +0.006922189  Phi(hi) -0.052156785  formula Phi(hi) -0.052156785  effect -0.052156785 cause +0.037748467 state 00000->10000
+  edge 1of2     p=0.5  q=0.2  eta=0.1   Phi +0.000e+00 reducible True
+  edge 1of2     p=0.5  q=0.2  eta=0.3   Phi +0.000e+00 reducible True
+  edge 1of2     p=0.5  q=0.2  eta=0.45  Phi +0.000e+00 reducible True
+  edge 1of2     p=0.1  q=0.5  eta=0.1   Phi +0.000e+00 reducible True
+  edge 1of2     p=0.1  q=0.5  eta=0.3   Phi +0.000e+00 reducible True
+  edge 1of2     p=0.1  q=0.5  eta=0.45  Phi +0.000e+00 reducible True
+  edge 1of3     p=0.5  q=0.2  eta=0.1   Phi +0.000e+00 reducible True
+  edge 1of3     p=0.5  q=0.2  eta=0.3   Phi +0.000e+00 reducible True
+  edge 1of3     p=0.5  q=0.2  eta=0.45  Phi +0.000e+00 reducible True
+  edge 1of3     p=0.1  q=0.5  eta=0.1   Phi +0.000e+00 reducible True
+  edge 1of3     p=0.1  q=0.5  eta=0.3   Phi +0.000e+00 reducible True
+  edge 1of3     p=0.1  q=0.5  eta=0.45  Phi +0.000e+00 reducible True
+  edge 1of4     p=0.5  q=0.2  eta=0.1   Phi +0.000e+00 reducible True
+  edge 1of4     p=0.5  q=0.2  eta=0.3   Phi +0.000e+00 reducible True
+  edge 1of4     p=0.5  q=0.2  eta=0.45  Phi +0.000e+00 reducible True
+  edge 1of4     p=0.1  q=0.5  eta=0.1   Phi +0.000e+00 reducible True
+  edge 1of4     p=0.1  q=0.5  eta=0.3   Phi +0.000e+00 reducible True
+  edge 1of4     p=0.1  q=0.5  eta=0.45  Phi +0.000e+00 reducible True
+  edge 2of4     p=0.5  q=0.2  eta=0.1   Phi +0.000e+00 reducible True
+  edge 2of4     p=0.5  q=0.2  eta=0.3   Phi +0.000e+00 reducible True
+  edge 2of4     p=0.5  q=0.2  eta=0.45  Phi +0.000e+00 reducible True
+  edge 2of4     p=0.1  q=0.5  eta=0.1   Phi +0.000e+00 reducible True
+  edge 2of4     p=0.1  q=0.5  eta=0.3   Phi +0.000e+00 reducible True
+  edge 2of4     p=0.1  q=0.5  eta=0.45  Phi +0.000e+00 reducible True
+  edge w211q2   p=0.5  q=0.2  eta=0.1   Phi +0.000e+00 reducible True
+  edge w211q2   p=0.5  q=0.2  eta=0.3   Phi +0.000e+00 reducible True
+  edge w211q2   p=0.5  q=0.2  eta=0.45  Phi +0.000e+00 reducible True
+  edge w211q2   p=0.1  q=0.5  eta=0.1   Phi +0.000e+00 reducible True
+  edge w211q2   p=0.1  q=0.5  eta=0.3   Phi +0.000e+00 reducible True
+  edge w211q2   p=0.1  q=0.5  eta=0.45  Phi +0.000e+00 reducible True
+  edge w2111q2  p=0.5  q=0.2  eta=0.1   Phi +0.000e+00 reducible True
+  edge w2111q2  p=0.5  q=0.2  eta=0.3   Phi +0.000e+00 reducible True
+  edge w2111q2  p=0.5  q=0.2  eta=0.45  Phi +0.000e+00 reducible True
+  edge w2111q2  p=0.1  q=0.5  eta=0.1   Phi +0.000e+00 reducible True
+  edge w2111q2  p=0.1  q=0.5  eta=0.3   Phi +0.000e+00 reducible True
+  edge w2111q2  p=0.1  q=0.5  eta=0.45  Phi +0.000e+00 reducible True
+grid: predicted eta*, measured bracket midpoint (0.5 - midpoint), p-spread of midpoints vs predicted:
+  1of2     q=0.4  midpoints 0.441994, 0.441988, 0.441983, 0.441986  measured spread 1.16e-05 predicted 1.17e-05
+  1of2     q=0.45 midpoints 0.463112, 0.463104, 0.463108, 0.463108  measured spread 8.47e-06 predicted 5.49e-06
+  1of2     q=0.49 midpoints 0.490659, 0.490654, 0.490658, 0.490660  measured spread 6.10e-06 predicted 4.16e-07
+  1of3     q=0.4  midpoints 0.379964, 0.379930, 0.379915, 0.379911  measured spread 5.27e-05 predicted 5.26e-05
+  1of3     q=0.45 midpoints 0.413750, 0.413730, 0.413715, 0.413720  measured spread 3.46e-05 predicted 3.17e-05
+  1of3     q=0.49 midpoints 0.473890, 0.473883, 0.473882, 0.473882  measured spread 8.41e-06 predicted 3.58e-06
+  1of4     q=0.4  midpoints 0.322484, 0.322425, 0.322396, 0.322394  measured spread 8.94e-05 predicted 9.11e-05
+  1of4     q=0.45 midpoints 0.358629, 0.358590, 0.358569, 0.358562  measured spread 6.67e-05 predicted 6.60e-05
+  1of4     q=0.49 midpoints 0.446735, 0.446727, 0.446718, 0.446718  measured spread 1.70e-05 predicted 1.15e-05
+  2of4     q=0.4  midpoints 0.459195, 0.459192, 0.459190, 0.459190  measured spread 4.81e-06 predicted 5.51e-06
+  2of4     q=0.45 midpoints 0.470337, 0.470333, 0.470335, 0.470336  measured spread 4.28e-06 predicted 3.45e-06
+  2of4     q=0.49 midpoints 0.491159, 0.491163, 0.491162, 0.491158  measured spread 5.71e-06 predicted 3.99e-07
+  w211q2   q=0.4  midpoints 0.470093, 0.470087, 0.470087, 0.470087  measured spread 6.58e-06 predicted 1.76e-06
+  w211q2   q=0.45 midpoints 0.479750, 0.479751, 0.479749, 0.479752  measured spread 3.38e-06 predicted 9.51e-07
+  w211q2   q=0.49 midpoints 0.494512, 0.494510, 0.494515, 0.494510  measured spread 5.25e-06 predicted 8.70e-08
+  w2111q2  q=0.4  midpoints 0.436785, 0.436775, 0.436765, 0.436765  measured spread 2.02e-05 predicted 1.48e-05
+  w2111q2  q=0.45 midpoints 0.453681, 0.453675, 0.453674, 0.453671  measured spread 9.46e-06 predicted 9.37e-06
+  w2111q2  q=0.49 midpoints 0.485969, 0.485969, 0.485968, 0.485970  measured spread 1.96e-06 predicted 1.12e-06
+cancel cells (q = 0.2): bracket and the (0, 0) prediction:
+  1of3     p*=0.022889  bracket (0.357985765, 0.357994164] contains eta*(0,0) = 0.357989281: yes
+  1of4     p*=0.001959  bracket (0.320823278, 0.320831750] contains eta*(0,0) = 0.320830270: yes
+  2of4     p*=0.050326  bracket (0.451804794, 0.451810824] contains eta*(0,0) = 0.451808471: yes
+  w2111q2  p*=0.023217  bracket (0.426710890, 0.426718751] contains eta*(0,0) = 0.426717458: yes
+  1of2     cut at (0, 0): 2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]]
+  1of3     cut at (0, 0): 2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]
+  1of4     cut at (0, 0): 2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]
+  2of4     cut at (0, 0): 2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]
+  w211q2   cut at (0, 0): 2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]
+  w2111q2  cut at (0, 0): 2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]
+cells whose cut differs from (0, 0): 0 []
+SCORES H1 SUPPORTED, H2 SUPPORTED, H3 SUPPORTED, H4 SUPPORTED, H5 SUPPORTED, H6 SUPPORTED, H7 SUPPORTED, H8 SUPPORTED, H9 SUPPORTED, H10 SUPPORTED, H11 SUPPORTED, H12 SUPPORTED
