@@ -1,0 +1,55 @@
+C1 f > 1/2 and no dummy voter for all 57 rules used: PASS
+C2 derived ordered partition list equals PyPhi's as a sequence (N = 4, 5, 6): PASS
+C3 the exact polynomial form equals the closed-form G within 1e-9 at all 1268 rows of (b): PASS
+C4 the order-9 series equals G within 1e-9 at eta 0.4975 at all 318 rows: PASS
+H1 err(L1) <= 80 delta^2 at 1268 of 1268 rows (272 rows of the 9 new rules, 996 of the 48 prior rules; eta 0.455, 0.475, 0.4875, 0.4975; max err/delta^2 71.18, new rules 10.17): True
+H2 err(L2) <= 260 delta^3 at 1268 of 1268 rows (max err/delta^3 237.6, new rules 17.8): True
+H3 err(L2) < err(L1) at 1268 of 1268 rows with err(L1) > 1e-9: True
+H4 err(L2) <= 0.5% at 636 of 636 rows (eta 0.4875, 0.4975; max 0.00240): True
+H5 the L1 error equals -c_2 delta^2 within 10% at eta 0.4975 and 25% at 0.4875 at 636 of 636 rows (largest deviation 0.030 at 0.4975, 0.159 at 0.4875): True
+fresh pairs: 26 with 4 -> 5 voters (B among the 9 new rules), 12 with 3 -> 4 voters; exact crossovers in [0.20, 0.495]: 10 (9 below 0.40, 0 at tied P_d)
+H6 Pade [4/4] of the series difference: eta_c within 0.002 of the exact eta_c at 10 of 10 fresh crossovers (9 of 9 below 0.40; largest error 0.000650): True
+H7 Pade [2/2] logarithm form: eta_c within 0.002 of the exact eta_c at 10 of 10 fresh crossovers (9 of 9 below 0.40; largest error 0.000146): True
+H8 Pade [1/1] logarithm form: eta_c within 0.002 of the exact eta_c at 10 of 10 fresh crossovers (9 of 9 below 0.40; largest error 0.001634): True
+H9 Pade [3/3] misses 0.005 at 6 of 10 fresh crossovers (largest error 9.0000): True
+H10 on the sign grid (eta 0.275 ... 0.455) both the Pade [4/4] sign and the [2/2] logarithm-form sign equal sign(G_B - G_A) at 362 of 362 (pair, hub, eta) rows (18 skipped for a != 1 or a difference below 1e-6; Pade alone 362, [2/2] alone 362): True
+H11 (as registered: the first 3 fresh 4 -> 5 crossovers with eta_c in [0.30, 0.40]) the set is empty (0 crossovers): not scored
+PyPhi roots (dissenter = voter 1, others 1e-06): 20; cut points 60
+every partition evaluated by PyPhi: 175758 partitions
+  root A_2521q5 eta 0.27 hub 0 x=0111 e*=0.415442904: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.415443: True
+  root B_25321q5 eta 0.27 hub 0 x=01111 e*=0.420111840: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.420112: True
+  root A_2521q5 eta 0.29 hub 0 x=0111 e*=0.419033064: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.419033: True
+  root B_25321q5 eta 0.29 hub 0 x=01111 e*=0.414542053: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.414542: True
+  root A_5311q5 eta 0.23 hub 0 x=0111 e*=0.188094076: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.188093: True
+  root B_53211q5 eta 0.23 hub 0 x=01111 e*=0.192733149: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.192732: True
+  root A_5311q5 eta 0.25 hub 0 x=0111 e*=0.184884213: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.184883: True
+  root B_53211q5 eta 0.25 hub 0 x=01111 e*=0.179734290: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.179733: True
+  root A_3522q5 eta 0.23 hub 0 x=0111 e*=0.390104590: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.390104: True
+  root B_35221q5 eta 0.23 hub 0 x=01111 e*=0.394781382: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.394781: True
+  root A_3522q5 eta 0.25 hub 0 x=0111 e*=0.385439083: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.385439: True
+  root B_35221q5 eta 0.25 hub 0 x=01111 e*=0.382956823: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.382956: True
+  root A_211q2 eta 0.3 hub 1 x=011 e*=0.347143226: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.347143: True
+  root B_2111q2 eta 0.3 hub 1 x=0111 e*=0.352269960: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.352270: True
+  root A_211q2 eta 0.32 hub 1 x=011 e*=0.351368348: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.351368: True
+  root B_2111q2 eta 0.32 hub 1 x=0111 e*=0.349217451: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.349217: True
+  root A_121q2 eta 0.3 hub 0 x=011 e*=0.449733165: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.449733: True
+  root B_1211q2 eta 0.3 hub 0 x=0111 e*=0.452827818: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.452828: True
+  root A_121q2 eta 0.32 hub 0 x=011 e*=0.451058976: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.451059: True
+  root B_1211q2 eta 0.32 hub 0 x=0111 e*=0.449961858: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.449962: True
+  pair w5221->w53221q5 d=2 hub 0 eta 0.27: e* 0.415443 (A) -> 0.420112 (B), G 0.45723 -> 0.43311: True
+  pair w5221->w53221q5 d=2 hub 0 eta 0.29: e* 0.419033 (A) -> 0.414542 (B), G 0.43869 -> 0.46188: True
+  pair w5311->w53211q5 d=0 hub 0 eta 0.23: e* 0.188094 (A) -> 0.192733 (B), G 1.73724 -> 1.70369: True
+  pair w5311->w53211q5 d=0 hub 0 eta 0.25: e* 0.184884 (A) -> 0.179734 (B), G 1.76087 -> 1.79950: True
+  pair w5322->w53221q5 d=1 hub 0 eta 0.23: e* 0.390105 (A) -> 0.394781 (B), G 0.58710 -> 0.56323: True
+  pair w5322->w53221q5 d=1 hub 0 eta 0.25: e* 0.385439 (A) -> 0.382957 (B), G 0.61089 -> 0.62353: True
+  pair w211->w2111q2 d=0 hub 1 eta 0.3: e* 0.347143 (A) -> 0.352270 (B), G 0.80630 -> 0.78003: True
+  pair w211->w2111q2 d=0 hub 1 eta 0.32: e* 0.351368 (A) -> 0.349217 (B), G 0.78464 -> 0.79566: True
+  pair w211->w2111q2 d=2 hub 0 eta 0.3: e* 0.449733 (A) -> 0.452828 (B), G 0.27779 -> 0.26128: True
+  pair w211->w2111q2 d=2 hub 0 eta 0.32: e* 0.451059 (A) -> 0.449962 (B), G 0.27073 -> 0.27657: True
+H11' PyPhi's weakest cut switches from branch A to out({voter 1}) at 20 roots with both at e* (per-partition phi as derived, max abs error 3.6e-15), e* equals eps_inf(G) within 1e-4, sign(e*_B - e*_A) = -sign(G_B - G_A) and it flips across the predicted crossover at 5 of 5 pairs: True
+H12 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 60 of 60 points; sia equals the true minimum at 4 of 60 points; sia - true minimum ranges over [+0.000000, +0.067689]: True
+tally: H1 S, H2 S, H3 S, H4 S, H5 S, H6 S, H7 S, H8 S, H9 S, H10 S, H11 N, H11' S, H12 S
+D1 (descriptive, the feasibility set of #1534: 76 crossovers) Pade [4/4] within 0.002 at 75, within 0.005 at 75
+D1 (descriptive, the feasibility set of #1534: 76 crossovers) Pade [3/3] within 0.002 at 41, within 0.005 at 52
+D1 (descriptive, the feasibility set of #1534: 76 crossovers) [2/2] log form within 0.002 at 76, within 0.005 at 76
+D1 (descriptive, the feasibility set of #1534: 76 crossovers) [1/1] log form within 0.002 at 76, within 0.005 at 76
