@@ -15,6 +15,7 @@ every number in it.
 | 2026-12-14 | [Why some tight systems score exactly zero](2026-12-14-why-some-tight-systems-score-exactly-zero.md) | [`org_frontier/studies/exact_zeros/`](../../org_frontier/studies/exact_zeros/) |
 | 2026-12-14 | [A longer series fixed almost every remaining miss, and showed the cancel rule's cutoff is too tight](2026-12-14-longer-series-cancelled-roots.md) | [`org_frontier/studies/crossover_pade55/`](../../org_frontier/studies/crossover_pade55/) |
 | 2026-12-14 | [Sixty-two four-voter rules can score exactly zero](2026-12-14-sixty-two-four-voter-rules-can-score-exactly-zero.md) | [`org_frontier/studies/four_voter_zeros/`](../../org_frontier/studies/four_voter_zeros/) |
+| 2026-12-14 | [Which four-voter rules score zero, and why](2026-12-14-which-four-voter-rules-score-zero-and-why.md) | [`org_frontier/studies/four_voter_rule/`](../../org_frontier/studies/four_voter_rule/) |
 | 2026-12-13 | [Go-between or gatekeeper?](2026-12-13-go-between-or-gatekeeper.md) | [`org_frontier/studies/mediator_vs_moderator/`](../../org_frontier/studies/mediator_vs_moderator/) |
 | 2026-12-13 | [Equally unreliable is better than unevenly reliable](2026-12-13-equally-unreliable.md) | [`org_frontier/studies/asymmetric_party_noise/`](../../org_frontier/studies/asymmetric_party_noise/) |
 | 2026-12-13 | [The worker joins the system at every noise level, and keeping track never helps an AND arbiter](2026-12-13-platform-competency-noise.md) | [`org_frontier/studies/platform_competency_noise/`](../../org_frontier/studies/platform_competency_noise/) |

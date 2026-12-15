@@ -16111,6 +16111,26 @@
       ],
       "timeout": 600,
       "source": "org_frontier/studies/cut_tie_audit/FINDINGS.md"
+    },
+    {
+      "name": "four-voter-rule",
+      "cmd": "python -m org_frontier.studies.four_voter_rule.study --quick",
+      "expect": [
+        "predictions equal the hypotheses.md table (216 points): PASS",
+        "balanced-voter rule: 1440 tables have a voter whose table ones are equal for y_j = 1 and y_j = 0 at every count of ones among the others; the largest signed gain is exactly 0 at every eta for exactly (balanced voter and no positive gain at any eta): 288 tables for sigma = 1 and 288 for sigma = 0, equal as sets: True",
+        "profile rule: a flat cause-side voter set at every eta for 1688 tables, equal as a set to {the lowest state with the smallest distance profile has a neighbour with the same profile}: True",
+        "structural zero candidates at every eta: 346 tables for sigma = 1 and 288 for sigma = 0, equal to (no positive gain at any eta and a balanced voter or a flat profile): True",
+        "of the 62 classes with a possible zero: 33 structural (every labelling agrees: True; both ties 20, effect only 7, cause only 6; sigma = 1 in 19, sigma = 0 in 14), 9 with a structural tie but a positive gain at some eta, 20 accidental",
+        "zero candidates per (table, eta, sign): 35422 explained by (no positive gain and a structural tie), 0 predicted but missing, 203 accidental at 203 tables, all at eta = 0.25, 0.40: True",
+        "scan check H5 PASS",
+        "quick 1101100000000000 p=0.05 q=0.3 eta=0.137 sigma 1  predicted zero  sets with zero effect gain 1  flat cause sets 1  all-cuts min +0.000000e+00  sia +0.000000e+00",
+        "quick 0001010110000000 p=0.05 q=0.3 eta=0.13 sigma 0  predicted zero  sets with zero effect gain 3  flat cause sets 0  all-cuts min +0.000000e+00  sia +0.000000e+00",
+        "quick 0110100010000000 p=0.05 q=0.3 eta=0.25 sigma 1  predicted zero  sets with zero effect gain 4  flat cause sets 0  all-cuts min +0.000000e+00  sia +0.000000e+00",
+        "quick 1010110100100010 p=0.05 q=0.3 eta=0.19 sigma 1  predicted neg  sets with zero effect gain 0  flat cause sets 0  all-cuts min -2.808920e-03  sia -2.808920e-03",
+        "QUICK OK"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/four_voter_rule/FINDINGS.md"
     }
   ]
 }
