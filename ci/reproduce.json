@@ -16014,6 +16014,28 @@
       ],
       "timeout": 3600,
       "source": "org_frontier/studies/ergodic_n4_maxlen_trend/FINDINGS.md"
+    },
+    {
+      "name": "four-voter-eta-windows",
+      "cmd": "python -m org_frontier.studies.four_voter_eta_windows.study --quick",
+      "expect": [
+        "predictions equal the hypotheses.md tables (496 window, edge and point rows): PASS",
+        "all 65536 tables: the sum over the 16 reads of tau_x(eta) is the constant (ones in the table), so the full set's gain is s (1 - 2p) (f - tau0), f = ones/16: 65536 of 65536",
+        "(table, sign) pairs 131072 in 3984 symmetry classes; classes with a quad-only window: 22, each with one window: True",
+        "the 22 windows: left edge is the root of tau0 = f at 22 of 22; widths from 0.0103411 to 0.0590170; every window holds a grid eta: True (1 to 6 grid values each)",
+        "exact evaluation at eta = k/100, k = 1..49: 770 points (sign +1: 385, -1: 385), 260 distinct tables, 73 (window, k) classes",
+        "reachable windows: 12 of 22 (oriented sign -1 and f < 1/2: True), 324 of the 770 grid points; 7 end at rho_sup (ends 0.1680572, 0.1805653, 0.1959105, 0.2007430, 0.2191681), 5 end where a smaller voter set's gain turns positive",
+        "reachable eta from 0.0803566 to 0.3333333 (the upper end is 1/3 to 40 digits: True); rho at the end of the 5 windows that end at a smaller set: at most 0.369954 (rho_sup = 0.409384)",
+        "unreachable grid points: 282 + 36 + 128 = 446 (oriented sign +1 in 9 windows, f = 1/2 in 1 window, rho above rho_sup in the 7 windows that end at rho_sup)",
+        "formula checks H2 PASS, H3 PASS, H4 PASS",
+        "quick p109 w06 mid M p=0.05 q=0.414 eta=0.171568: needs sigma 0, sigma 0, negative classes: 0123  quad-only yes  all-cuts min -2.012299e-03  sia -2.012299e-03",
+        "quick p187 w11 out R p=0.495 q=0.3229 eta=0.222205: needs sigma 0, sigma 1, negative classes: 0 1 2 3 01 02 03 12 13 23 012 013 023 123  quad-only no  all-cuts min -3.019221e-04  sia -2.141603e-05",
+        "quick p421 w21 out R p=0.05 q=0.4366 eta=0.334758: needs sigma 0, sigma 0, negative classes: 0 1 01 0123  quad-only no  all-cuts min -9.844401e-04  sia -9.844401e-04",
+        "quick p217 w13 mid M p=0.05 q=0.001 eta=0.223319: needs sigma 1, sigma 0, negative classes: 0 1 2 3 01 02 03 12 13 23 012 013 023 123  quad-only no  all-cuts min -1.290430e-01  sia -3.560452e-02",
+        "QUICK OK"
+      ],
+      "timeout": 1800,
+      "source": "org_frontier/studies/four_voter_eta_windows/FINDINGS.md"
     }
   ]
 }
