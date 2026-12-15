@@ -1,0 +1,13 @@
+C1 AND straight eta=0.1 max phi=1.155438 (#1407 1.155438): PASS
+Part A done: 128 (form, eta), 1024 cells
+Part B done: 256 forms, 2048 cells
+Part A: cells=1024 positive=96 zero=702 negative=226 binding (form, eta)=48 fixed points in binders=48
+Part B: cells=2048 positive=84 zero=1792 negative=172 binding (form, eta)=60 fixed points in binders=98
+H1: REFUTED (violations 64) [('A f=NOR pW=0 pC=0', 0.1, '010'), ('A f=NOT_X_AND_Y pW=0 pC=1', 0.1, '011'), ('A f=X_AND_NOT_Y pW=1 pC=0', 0.1, '110'), ('A f=XOR pW=0 pC=0', 0.1, '010'), ('A f=XOR pW=0 pC=0', 0.1, '101'), ('A f=XOR pW=0 pC=0', 0.1, '111')]
+H2: REFUTED (violations 72) [('A f=NOR pW=0 pC=0', 0.1, '010'), ('A f=NOT_X_AND_Y pW=0 pC=1', 0.1, '011'), ('A f=X_AND_NOT_Y pW=1 pC=0', 0.1, '110'), ('A f=XOR pW=0 pC=0', 0.1, '010'), ('A f=XOR pW=0 pC=0', 0.1, '101'), ('A f=XOR pW=0 pC=0', 0.1, '111')]
+H3: REFUTED (violations 16) [('A f=NOR pW=1 pC=1', 0.1, '101'), ('A f=NOT_X_AND_Y pW=1 pC=0', 0.1, '100'), ('A f=X_AND_NOT_Y pW=0 pC=1', 0.1, '001'), ('A f=NAND pW=1 pC=1', 0.1, '010'), ('A f=AND pW=0 pC=0', 0.1, '000'), ('A f=NOT_X_OR_Y pW=1 pC=0', 0.1, '011')]
+H4: SUPPORTED (violations 0) []
+H5: REFUTED (violations 16) [('A f=XOR pW=0 pC=0', 0.1), ('A f=XOR pW=0 pC=1', 0.1), ('A f=XOR pW=1 pC=0', 0.1), ('A f=XOR pW=1 pC=1', 0.1), ('A f=XNOR pW=0 pC=0', 0.1), ('A f=XNOR pW=0 pC=1', 0.1)]
+H6: REFUTED (violations 46) [('B f=NOR h=X_AND_NOT_Y', 0.1, '010'), ('B f=NOR h=XOR', 0.1, '010'), ('B f=NOR h=X', 0.1, '010'), ('B f=NOR h=OR', 0.1, '010'), ('B f=NOT_X_AND_Y h=XOR', 0.1, '011'), ('B f=X_AND_NOT_Y h=XOR', 0.1, '110')]
+H7: REFUTED (violations 52) [('B f=NOR h=X_AND_NOT_Y', 0.1, '010'), ('B f=NOR h=XOR', 0.1, '010'), ('B f=NOR h=X', 0.1, '010'), ('B f=NOR h=OR', 0.1, '010'), ('B f=NOT_X_AND_Y h=XOR', 0.1, '011'), ('B f=X_AND_NOT_Y h=XOR', 0.1, '110')]
+H8: REFUTED (violations 60) [('B f=NOR h=NOT_X', 0.1, '101'), ('B f=NOR h=XOR', 0.1, '100'), ('B f=NOR h=XOR', 0.1, '001'), ('B f=NOR h=XOR', 0.1, '101'), ('B f=NOR h=NOT_X_OR_Y', 0.1, '101'), ('B f=NOR h=OR', 0.1, '100')]

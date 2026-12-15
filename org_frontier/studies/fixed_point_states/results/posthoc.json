@@ -1,0 +1,62 @@
+{
+ "partA": {
+  "cells": 1024,
+  "positive": 96,
+  "binder_cells": 384,
+  "unreachable_cells": 544,
+  "unreachable_positive": 0,
+  "positive_with_preimage": 96,
+  "positive_cause_is_preimage": 96,
+  "effect_is_next_state": 1024,
+  "binders_by_preimages": {
+   "0": {
+    "positive": 0,
+    "total": 192
+   },
+   "1": {
+    "positive": 32,
+    "total": 64
+   },
+   "2": {
+    "positive": 64,
+    "total": 64
+   },
+   "3": {
+    "positive": 0,
+    "total": 64
+   }
+  }
+ },
+ "partB": {
+  "cells": 2048,
+  "positive": 84,
+  "binder_cells": 480,
+  "unreachable_cells": 924,
+  "unreachable_positive": 0,
+  "positive_with_preimage": 84,
+  "positive_cause_is_preimage": 84,
+  "effect_is_next_state": 2024,
+  "binders_by_preimages": {
+   "0": {
+    "positive": 0,
+    "total": 180
+   },
+   "1": {
+    "positive": 48,
+    "total": 180
+   },
+   "2": {
+    "positive": 32,
+    "total": 76
+   },
+   "3": {
+    "positive": 4,
+    "total": 28
+   },
+   "4": {
+    "positive": 0,
+    "total": 16
+   }
+  }
+ }
+}
