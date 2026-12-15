@@ -12519,6 +12519,25 @@
       ],
       "timeout": 600,
       "source": "org_frontier/studies/ergodic_complex_size/FINDINGS.md"
+    },
+    {
+      "name": "or-best-group-size",
+      "cmd": "python -m org_frontier.studies.or_best_group_size.run",
+      "expect": [
+        "C1 OR3 = OR4 = 0.740343 at eta = 0.25: PASS",
+        "OR5 eta=0.18 state=000000 phi_s=1.322977",
+        "OR4 eta=0.23 state=00000 phi_s=0.875916",
+        "OR3 eta=0.29 state=0000 phi_s=0.543192",
+        "OR2 eta=0.40 state=000 phi_s=0.189385",
+        "OR3 eta=0.40 state=0111 phi_s=0.023283",
+        "eta=0.18 best_n=5 predicted=5 margin=0.032268",
+        "eta=0.40 best_n=2 predicted=2 margin=0.166102",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/or_best_group_size/FINDINGS.md"
     }
   ]
 }
