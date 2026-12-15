@@ -13759,6 +13759,42 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/mixed_noise_onset/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-n4-f4-masking-decomposition",
+      "cmd": "python org_frontier/studies/ergodic_n4_f4_masking_decomposition/study.py --quick",
+      "expect": [
+        "gate: memoryless triadic \u03a6=2.000000; sticky dyadic \u03a6=0.000000  PASS",
+        "quick recompute: 3/3 rows match (first triadic row of seed 71, seed 89, seed 107)",
+        "counts: seed71 877, seed89 2110, seed107 1800 triadic forms; attractor count and basin entropy recomputed from spec equal the CSV for all 4787; count - cycles = fixed points: PASS",
+        "control #1469/#1471/#1482 (points): OLD 2629 forms none +0.0406 F4-alone +0.0877 \u0394 +0.0471 rho(F4,\u03a6) +0.4615 rho(F4,F6) -0.0558; FRESH 1566 forms none +0.0701 F4-alone +0.0722 \u0394 +0.0021 rho(F4,\u03a6) +0.4486 rho(F4,F6) -0.0112: PASS",
+        "control bootstrap: \u0394_OLD [+0.0209, +0.0745], \u0394_FRESH [-0.0340, +0.0405], D = +0.0450 [-0.0015, +0.0907] vs #1469 [+0.0209, +0.0745], #1471 [-0.0340, +0.0405], #1482 [-0.0015, +0.0907]: PASS",
+        "identities: \u0394_obs = \u0394_partial + R and \u0394_partial = T1 + T2 to 1e-12 in every unit and resample: PASS",
+        "OLD  (seeds 71+89): none +0.0406, rho(F4,\u03a6) +0.4615, rho(F4,F6) -0.0558, F4-alone +0.0877, partial +0.0749; \u0394_obs +0.0471 [+0.0209, +0.0745]; \u0394_partial +0.0343 [+0.0165, +0.0534]; R +0.0128 [-0.0071, +0.0316]; T1 +0.0291 [+0.0093, +0.0494]; T2 +0.0052 [+0.0002, +0.0101]",
+        "FRESH (seed 107): none +0.0701, rho(F4,\u03a6) +0.4486, rho(F4,F6) -0.0112, F4-alone +0.0722, partial +0.0840; \u0394_obs +0.0021 [-0.0340, +0.0405]; \u0394_partial +0.0139 [-0.0087, +0.0391]; R -0.0118 [-0.0425, +0.0200]; T1 +0.0056 [-0.0198, +0.0313]; T2 +0.0083 [+0.0026, +0.0149]",
+        "contrast OLD - FRESH \u0394_partial = +0.0204 [-0.0095, +0.0508]; share of D +0.45 -> CONTRIBUTES",
+        "contrast OLD - FRESH T1 = +0.0235 [-0.0091, +0.0564]; share of D +0.52 -> CONTRIBUTES",
+        "contrast OLD - FRESH R = +0.0246 [-0.0125, +0.0603]; share of D +0.55 -> CONTRIBUTES",
+        "contrast OLD - FRESH T2 = -0.0031 [-0.0111, +0.0047]; share of D -0.07 -> NO",
+        "D = \u0394_obs OLD - FRESH = +0.0450 [-0.0015, +0.0907]",
+        "R OLD REPRODUCED; R FRESH REPRODUCED",
+        "control #1482 per seed: forms [671, 1840, 1566], \u0394 [0.0646, 0.047, 0.0021] with the #1482 intervals: PASS",
+        "seed 71 (671 forms): none -0.0218, rho(F4,\u03a6) +0.3679, rho(F4,F6) -0.1436, F4-alone +0.0427, partial +0.0337; \u0394_obs +0.0646 [+0.0168, +0.1152]; \u0394_partial +0.0555 [+0.0264, +0.0846]; R +0.0091 [-0.0292, +0.0475]; T1 +0.0574 [+0.0263, +0.0886]; T2 -0.0019 [-0.0094, +0.0043]; R REPRODUCED",
+        "seed 89 (1840 forms): none +0.0572, rho(F4,\u03a6) +0.4459, rho(F4,F6) -0.0457, F4-alone +0.1042, partial +0.0868; \u0394_obs +0.0470 [+0.0145, +0.0796]; \u0394_partial +0.0296 [+0.0077, +0.0509]; R +0.0174 [-0.0070, +0.0430]; T1 +0.0228 [-0.0011, +0.0459]; T2 +0.0068 [+0.0015, +0.0123]; R REPRODUCED",
+        "seed 107 (1566 forms): none +0.0701, rho(F4,\u03a6) +0.4486, rho(F4,F6) -0.0112, F4-alone +0.0722, partial +0.0840; \u0394_obs +0.0021 [-0.0346, +0.0379]; \u0394_partial +0.0139 [-0.0093, +0.0366]; R -0.0118 [-0.0434, +0.0173]; T1 +0.0056 [-0.0201, +0.0297]; T2 +0.0083 [+0.0027, +0.0146]; R REPRODUCED",
+        "H1: TRUE (R_OLD REPRODUCED)",
+        "H2: TRUE (R_FRESH REPRODUCED)",
+        "H3: TRUE (E4 \u0394_partial contrast CONTRIBUTES)",
+        "H4: TRUE (E2 R contrast CONTRIBUTES)",
+        "H5: TRUE (E1 T1 contrast CONTRIBUTES)",
+        "H6: TRUE (E3 T2 contrast NO)",
+        "H7: TRUE (\u0394_partial smallest in seed 107)",
+        "H8: TRUE (R REPRODUCED in all three seeds)",
+        "H9: TRUE (overall NOT_EXPLAINED_BEYOND_NOISE)",
+        "summary: overall NOT_EXPLAINED_BEYOND_NOISE; 9/9 hypotheses true; prediction matched on 8/9"
+      ],
+      "timeout": 400,
+      "source": "org_frontier/studies/ergodic_n4_f4_masking_decomposition/FINDINGS.md"
     }
   ]
 }
