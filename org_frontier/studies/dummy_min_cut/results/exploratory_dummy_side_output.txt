@@ -1,0 +1,1 @@
+negative systems 34: T's attaining cut = R's attaining cut with the dummy added on the side with fewer ones (tie allows either) in 34; ties 10

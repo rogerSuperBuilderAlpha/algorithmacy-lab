@@ -1,0 +1,5657 @@
+{
+ "pyphi": "1.2.1.dev1470+gb78d0e342",
+ "hypotheses": {
+  "H1": "REFUTED",
+  "H2": "SUPPORTED",
+  "H3": "REFUTED",
+  "H4": "REFUTED",
+  "H5": "REFUTED"
+ },
+ "full": [
+  {
+   "name": "rt3_bc_d2",
+   "eta": 0.3,
+   "state": "00000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n3,n0n1n2n4} [[0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [1 1 1 0 1]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_bc_d2",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n3,n0n1n2n4} [[0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [1 1 1 0 1]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_bc_d2",
+   "eta": 0.45,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.0543032010525551,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.009816046513657209,
+   "effect_phi": -0.0543032010525551,
+   "normalized_phi": -0.013575800263138775,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_bc_d2",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.010827716414174064,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0018337900156762247,
+   "effect_phi": -0.010827716414174064,
+   "normalized_phi": -0.002706929103543516,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_ea_d1",
+   "eta": 0.3,
+   "state": "00000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n2,n0n1n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [1 1 0 1 1]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_ea_d1",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n2,n0n1n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [1 1 0 1 1]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_ea_d1",
+   "eta": 0.45,
+   "state": "00000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n2,n0n1n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [1 1 0 1 1]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_ea_d1",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.017921397774762444,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0030673298305024877,
+   "effect_phi": -0.017921397774762444,
+   "normalized_phi": -0.004480349443690611,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_be_d0",
+   "eta": 0.3,
+   "state": "00000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_be_d0",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.08564363710862806,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.024930198867612604,
+   "effect_phi": -0.08564363710862806,
+   "normalized_phi": -0.021410909277157015,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_be_d0",
+   "eta": 0.45,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.039284836377253926,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.010544696586481425,
+   "effect_phi": -0.039284836377253926,
+   "normalized_phi": -0.009821209094313482,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_be_d0",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.007335537177797558,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0018588080462317213,
+   "effect_phi": -0.007335537177797558,
+   "normalized_phi": -0.0018338842944493896,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_ae_d3",
+   "eta": 0.3,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.058402433942211236,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.010447193247808882,
+   "effect_phi": -0.058402433942211236,
+   "normalized_phi": -0.00973373899036854,
+   "cut_ones": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n0n1n2,n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [1 1 1 0 0]  [1 1 1 0 0]]"
+  },
+  {
+   "name": "rt3_ae_d3",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.033744265138362275,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.005912703542877379,
+   "effect_phi": -0.033744265138362275,
+   "normalized_phi": -0.005624044189727046,
+   "cut_ones": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n0n1n2,n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [1 1 1 0 0]  [1 1 1 0 0]]"
+  },
+  {
+   "name": "rt3_ae_d3",
+   "eta": 0.45,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.05430320105255491,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.016528665449779236,
+   "effect_phi": -0.05430320105255491,
+   "normalized_phi": -0.013575800263138727,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_ae_d3",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.010827716414174265,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0030673298305025085,
+   "effect_phi": -0.010827716414174265,
+   "normalized_phi": -0.0027069291035435664,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_fe_d3",
+   "eta": 0.3,
+   "state": "00000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n0n1n2n3,n4} [[0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [1 1 1 1 0]]"
+  },
+  {
+   "name": "rt3_fe_d3",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.12420862028191458,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.08522314749014914,
+   "effect_phi": -0.12420862028191458,
+   "normalized_phi": -0.031052155070478645,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_fe_d3",
+   "eta": 0.45,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.058257443780904285,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.03431572314584325,
+   "effect_phi": -0.058257443780904285,
+   "normalized_phi": -0.014564360945226071,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_fe_d3",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.010989660085240018,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.005684589912080759,
+   "effect_phi": -0.010989660085240018,
+   "normalized_phi": -0.0027474150213100046,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_3e_d3",
+   "eta": 0.3,
+   "state": "00000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n0n1n2n3,n4} [[0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [1 1 1 1 0]]"
+  },
+  {
+   "name": "rt3_3e_d3",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.0014415402688134963,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.021442885387393876,
+   "effect_phi": -0.0014415402688134963,
+   "normalized_phi": -0.00036038506720337406,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_3e_d3",
+   "eta": 0.45,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.021563397413795784,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.00246482192699632,
+   "effect_phi": -0.021563397413795784,
+   "normalized_phi": -0.005390849353448946,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_3e_d3",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.0037446911407756985,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0005791377902164875,
+   "effect_phi": -0.0037446911407756985,
+   "normalized_phi": -0.0009361727851939246,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_18_d1",
+   "eta": 0.3,
+   "state": "00000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_18_d1",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_18_d1",
+   "eta": 0.45,
+   "state": "00000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_18_d1",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1a_d1",
+   "eta": 0.3,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.045054215644388176,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.01348950083859052,
+   "effect_phi": -0.045054215644388176,
+   "normalized_phi": -0.0075090359407313624,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]]"
+  },
+  {
+   "name": "rt3_1a_d1",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.012890316734401558,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.010804085694429803,
+   "effect_phi": -0.012890316734401558,
+   "normalized_phi": -0.0032225791836003894,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1a_d1",
+   "eta": 0.45,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.012356988642539661,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.005397635003013669,
+   "effect_phi": -0.012356988642539661,
+   "normalized_phi": -0.0030892471606349154,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1a_d1",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.003382514254374319,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0010813343371506056,
+   "effect_phi": -0.003382514254374319,
+   "normalized_phi": -0.0008456285635935798,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1e_d0",
+   "eta": 0.3,
+   "state": "00000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1e_d0",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1e_d0",
+   "eta": 0.45,
+   "state": "00000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1e_d0",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_02_d3",
+   "eta": 0.3,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.031336895917395004,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.010644396770268703,
+   "effect_phi": -0.031336895917395004,
+   "normalized_phi": -0.007834223979348751,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_02_d3",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.027111420592673803,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.006500220002888256,
+   "effect_phi": -0.027111420592673803,
+   "normalized_phi": -0.006777855148168451,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_02_d3",
+   "eta": 0.45,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.01594751510778631,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0035575232917441075,
+   "effect_phi": -0.01594751510778631,
+   "normalized_phi": -0.0039868787769465775,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_02_d3",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.0035282111305076844,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0007606910807612622,
+   "effect_phi": -0.0035282111305076844,
+   "normalized_phi": -0.0008820527826269211,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_86_d3",
+   "eta": 0.3,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.09086978990015394,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.009931626747174446,
+   "effect_phi": -0.09086978990015394,
+   "normalized_phi": -0.01514496498335899,
+   "cut_ones": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n0n1n2,n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [1 1 1 0 0]  [1 1 1 0 0]]"
+  },
+  {
+   "name": "rt3_86_d3",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.002880946460212615,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.009358351641201341,
+   "effect_phi": -0.002880946460212615,
+   "normalized_phi": -0.00048015774336876915,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]]"
+  },
+  {
+   "name": "rt3_86_d3",
+   "eta": 0.45,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.001261491439920211,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.004183428526651617,
+   "effect_phi": -0.001261491439920211,
+   "normalized_phi": -0.00021024857332003515,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]]"
+  },
+  {
+   "name": "rt3_86_d3",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "E",
+   "phi": -6.780412748502452e-05,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0007455922086863563,
+   "effect_phi": -6.780412748502452e-05,
+   "normalized_phi": -1.1300687914170753e-05,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]]"
+  },
+  {
+   "name": "rt3_8a_d1",
+   "eta": 0.3,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.017177612288554002,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.010855631331749696,
+   "effect_phi": -0.017177612288554002,
+   "normalized_phi": -0.0028629353814256667,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]]"
+  },
+  {
+   "name": "rt3_8a_d1",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.005754260724585906,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.00654330882611226,
+   "effect_phi": -0.005754260724585906,
+   "normalized_phi": -0.0009590434540976509,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]]"
+  },
+  {
+   "name": "rt3_8a_d1",
+   "eta": 0.45,
+   "state": "00000",
+   "set": "E",
+   "phi": -0.0016216530943404719,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0034684290903185372,
+   "effect_phi": -0.0016216530943404719,
+   "normalized_phi": -0.00027027551572341194,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]]"
+  },
+  {
+   "name": "rt3_8a_d1",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "E",
+   "phi": -7.068931866336093e-05,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0007167758273019868,
+   "effect_phi": -7.068931866336093e-05,
+   "normalized_phi": -1.1781553110560155e-05,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]]"
+  },
+  {
+   "name": "n4_w1224q4",
+   "eta": 0.35,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1224q4",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1224q4",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "R",
+   "phi": -0.017921397774762246,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0030673298305024478,
+   "effect_phi": -0.017921397774762246,
+   "normalized_phi": -0.0044803494436905615,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1133q3",
+   "eta": 0.35,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1133q3",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1133q3",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "R",
+   "phi": -0.01447266362475246,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0037154182431900122,
+   "effect_phi": -0.01447266362475246,
+   "normalized_phi": -0.003618165906188115,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1222q2",
+   "eta": 0.35,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1222q2",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "R",
+   "phi": -0.12420862028191458,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.08522314749014916,
+   "effect_phi": -0.12420862028191458,
+   "normalized_phi": -0.031052155070478645,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1222q2",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "R",
+   "phi": -0.01098966008524002,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.005684589912080753,
+   "effect_phi": -0.01098966008524002,
+   "normalized_phi": -0.002747415021310005,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "n3_w113q3",
+   "eta": 0.35,
+   "state": "0000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "n3_w113q3",
+   "eta": 0.4,
+   "state": "0000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "n3_w113q3",
+   "eta": 0.49,
+   "state": "0000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "n3_w122q2",
+   "eta": 0.35,
+   "state": "0000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "n3_w122q2",
+   "eta": 0.4,
+   "state": "0000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "n3_w122q2",
+   "eta": 0.49,
+   "state": "0000",
+   "set": "R",
+   "phi": -0.014472663624752578,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.007430836486380108,
+   "effect_phi": -0.014472663624752578,
+   "normalized_phi": -0.004824221208250859,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "name": "n3_w122q4",
+   "eta": 0.35,
+   "state": "0000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "n3_w122q4",
+   "eta": 0.4,
+   "state": "0000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "n3_w122q4",
+   "eta": 0.49,
+   "state": "0000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1114q4",
+   "eta": 0.35,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1114q4",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1114q4",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1133q6",
+   "eta": 0.35,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1133q6",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1133q6",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1222q4",
+   "eta": 0.35,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1222q4",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1222q4",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1222q6",
+   "eta": 0.35,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1222q6",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1222q6",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1224q6",
+   "eta": 0.35,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1224q6",
+   "eta": 0.4,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n4_w1224q6",
+   "eta": 0.49,
+   "state": "00000",
+   "set": "R",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "n5_w11336q6",
+   "eta": 0.45,
+   "state": "000000",
+   "set": "F",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4n5} [[0 0 0 0 0 0]  [1 0 1 1 1 1]  [0 0 0 0 0 0]  [0 0 0 0 0 0]  [0 0 0 0 0 0]  [0 0 0 0 0 0]]"
+  },
+  {
+   "name": "n5_w11336q9",
+   "eta": 0.45,
+   "state": "000000",
+   "set": "F",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4n5} [[0 0 0 0 0 0]  [1 0 1 1 1 1]  [0 0 0 0 0 0]  [0 0 0 0 0 0]  [0 0 0 0 0 0]  [0 0 0 0 0 0]]"
+  },
+  {
+   "name": "n5_w12226q6",
+   "eta": 0.45,
+   "state": "000000",
+   "set": "F",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4n5} [[0 0 0 0 0 0]  [1 0 1 1 1 1]  [0 0 0 0 0 0]  [0 0 0 0 0 0]  [0 0 0 0 0 0]  [0 0 0 0 0 0]]"
+  },
+  {
+   "name": "n5_w12226q8",
+   "eta": 0.45,
+   "state": "000000",
+   "set": "F",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4n5} [[0 0 0 0 0 0]  [1 0 1 1 1 1]  [0 0 0 0 0 0]  [0 0 0 0 0 0]  [0 0 0 0 0 0]  [0 0 0 0 0 0]]"
+  },
+  {
+   "name": "n5_w12246q10",
+   "eta": 0.45,
+   "state": "000000",
+   "set": "F",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4n5} [[0 0 0 0 0 0]  [1 0 1 1 1 1]  [0 0 0 0 0 0]  [0 0 0 0 0 0]  [0 0 0 0 0 0]  [0 0 0 0 0 0]]"
+  },
+  {
+   "name": "n5_w12246q6",
+   "eta": 0.45,
+   "state": "000000",
+   "set": "F",
+   "phi": -0.08902489061067027,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.01026891193977556,
+   "effect_phi": -0.08902489061067027,
+   "normalized_phi": -0.017804978122134055,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "severed_existing": 4,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4n5} [[0 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]]"
+  },
+  {
+   "name": "n5_w12446q10",
+   "eta": 0.45,
+   "state": "000000",
+   "set": "F",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4n5} [[0 0 0 0 0 0]  [1 0 1 1 1 1]  [0 0 0 0 0 0]  [0 0 0 0 0 0]  [0 0 0 0 0 0]  [0 0 0 0 0 0]]"
+  },
+  {
+   "name": "n5_w12446q8",
+   "eta": 0.45,
+   "state": "000000",
+   "set": "F",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4n5} [[0 0 0 0 0 0]  [1 0 1 1 1 1]  [0 0 0 0 0 0]  [0 0 0 0 0 0]  [0 0 0 0 0 0]  [0 0 0 0 0 0]]"
+  }
+ ],
+ "full_other_states": [
+  {
+   "name": "rt3_bc_d2",
+   "eta": 0.45,
+   "state": "10000",
+   "set": "E",
+   "phi": -0.0543032010525551,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.005397635003013689,
+   "effect_phi": -0.0543032010525551,
+   "normalized_phi": -0.013575800263138775,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_bc_d2",
+   "eta": 0.45,
+   "state": "01111",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n3,n0n1n2n4} [[0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [1 1 1 0 1]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_bc_d2",
+   "eta": 0.45,
+   "state": "11111",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n3,n0n1n2n4} [[0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [1 1 1 0 1]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_ea_d1",
+   "eta": 0.45,
+   "state": "10000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n2,n0n1n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [1 1 0 1 1]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_ea_d1",
+   "eta": 0.45,
+   "state": "01111",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n2,n0n1n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [1 1 0 1 1]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_ea_d1",
+   "eta": 0.45,
+   "state": "11111",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n2,n0n1n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [1 1 0 1 1]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_be_d0",
+   "eta": 0.45,
+   "state": "10000",
+   "set": "E",
+   "phi": -0.039284836377253926,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0033349281773513567,
+   "effect_phi": -0.039284836377253926,
+   "normalized_phi": -0.009821209094313482,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_be_d0",
+   "eta": 0.45,
+   "state": "01111",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_be_d0",
+   "eta": 0.45,
+   "state": "11111",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_ae_d3",
+   "eta": 0.45,
+   "state": "10000",
+   "set": "E",
+   "phi": -0.05430320105255491,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.00923628845811776,
+   "effect_phi": -0.05430320105255491,
+   "normalized_phi": -0.013575800263138727,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_ae_d3",
+   "eta": 0.45,
+   "state": "01111",
+   "set": "E",
+   "phi": -0.0016216530943404725,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.006476584932310028,
+   "effect_phi": -0.0016216530943404725,
+   "normalized_phi": -0.00027027551572341205,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]]"
+  },
+  {
+   "name": "rt3_ae_d3",
+   "eta": 0.45,
+   "state": "11111",
+   "set": "E",
+   "phi": -0.0016216530943404725,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.003468429090318536,
+   "effect_phi": -0.0016216530943404725,
+   "normalized_phi": -0.00027027551572341205,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]]"
+  },
+  {
+   "name": "rt3_fe_d3",
+   "eta": 0.45,
+   "state": "10000",
+   "set": "E",
+   "phi": -0.058257443780904285,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0035575232917441284,
+   "effect_phi": -0.058257443780904285,
+   "normalized_phi": -0.014564360945226071,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_fe_d3",
+   "eta": 0.45,
+   "state": "01111",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n0n1n2n3,n4} [[0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [1 1 1 1 0]]"
+  },
+  {
+   "name": "rt3_fe_d3",
+   "eta": 0.45,
+   "state": "11111",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n0n1n2n3,n4} [[0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [1 1 1 1 0]]"
+  },
+  {
+   "name": "rt3_3e_d3",
+   "eta": 0.45,
+   "state": "10000",
+   "set": "E",
+   "phi": -0.021563397413795784,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0022074142743984775,
+   "effect_phi": -0.021563397413795784,
+   "normalized_phi": -0.005390849353448946,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_3e_d3",
+   "eta": 0.45,
+   "state": "01111",
+   "set": "E",
+   "phi": -0.02646579192316476,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.009816046513657209,
+   "effect_phi": -0.02646579192316476,
+   "normalized_phi": -0.00661644798079119,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_3e_d3",
+   "eta": 0.45,
+   "state": "11111",
+   "set": "E",
+   "phi": -0.02646579192316476,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.005397635003013689,
+   "effect_phi": -0.02646579192316476,
+   "normalized_phi": -0.00661644798079119,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_18_d1",
+   "eta": 0.45,
+   "state": "10000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0018211072352728988,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_18_d1",
+   "eta": 0.45,
+   "state": "01111",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_18_d1",
+   "eta": 0.45,
+   "state": "11111",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0018211072352728988,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1a_d1",
+   "eta": 0.45,
+   "state": "10000",
+   "set": "E",
+   "phi": -0.012356988642539661,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.009816046513657209,
+   "effect_phi": -0.012356988642539661,
+   "normalized_phi": -0.0030892471606349154,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1a_d1",
+   "eta": 0.45,
+   "state": "01111",
+   "set": "E",
+   "phi": -0.01449314428701099,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0014720253296576485,
+   "effect_phi": -0.01449314428701099,
+   "normalized_phi": -0.0036232860717527477,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1a_d1",
+   "eta": 0.45,
+   "state": "11111",
+   "set": "E",
+   "phi": -0.01449314428701099,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0037049115148317774,
+   "effect_phi": -0.01449314428701099,
+   "normalized_phi": -0.0036232860717527477,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1e_d0",
+   "eta": 0.45,
+   "state": "10000",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1e_d0",
+   "eta": 0.45,
+   "state": "01111",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1e_d0",
+   "eta": 0.45,
+   "state": "11111",
+   "set": "E",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 0,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_02_d3",
+   "eta": 0.45,
+   "state": "10000",
+   "set": "E",
+   "phi": -0.01594751510778631,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.034315723145843156,
+   "effect_phi": -0.01594751510778631,
+   "normalized_phi": -0.0039868787769465775,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_02_d3",
+   "eta": 0.45,
+   "state": "01111",
+   "set": "E",
+   "phi": -0.014524696287416154,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0010492328790541914,
+   "effect_phi": -0.014524696287416154,
+   "normalized_phi": -0.0036311740718540384,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_02_d3",
+   "eta": 0.45,
+   "state": "11111",
+   "set": "E",
+   "phi": -0.014524696287416154,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.011438574381947697,
+   "effect_phi": -0.014524696287416154,
+   "normalized_phi": -0.0036311740718540384,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_86_d3",
+   "eta": 0.45,
+   "state": "10000",
+   "set": "E",
+   "phi": -0.001261491439920211,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.005152211410754302,
+   "effect_phi": -0.001261491439920211,
+   "normalized_phi": -0.00021024857332003515,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]]"
+  },
+  {
+   "name": "rt3_86_d3",
+   "eta": 0.45,
+   "state": "01111",
+   "set": "E",
+   "phi": -0.020146040701208033,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.006085776948554076,
+   "effect_phi": -0.020146040701208033,
+   "normalized_phi": -0.005036510175302008,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_86_d3",
+   "eta": 0.45,
+   "state": "11111",
+   "set": "E",
+   "phi": -0.020146040701208033,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.008371956622856194,
+   "effect_phi": -0.020146040701208033,
+   "normalized_phi": -0.005036510175302008,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_8a_d1",
+   "eta": 0.45,
+   "state": "10000",
+   "set": "E",
+   "phi": -0.0016216530943404719,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.006476584932310004,
+   "effect_phi": -0.0016216530943404719,
+   "normalized_phi": -0.00027027551572341194,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3n4} [[0 0 0 0 0]  [0 0 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]  [1 1 0 0 0]]"
+  },
+  {
+   "name": "rt3_8a_d1",
+   "eta": 0.45,
+   "state": "01111",
+   "set": "E",
+   "phi": -0.05430320105255518,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.009236288458117763,
+   "effect_phi": -0.05430320105255518,
+   "normalized_phi": -0.013575800263138794,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "name": "rt3_8a_d1",
+   "eta": 0.45,
+   "state": "11111",
+   "set": "E",
+   "phi": -0.05430320105255518,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.01652866544977923,
+   "effect_phi": -0.05430320105255518,
+   "normalized_phi": -0.013575800263138794,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  }
+ ],
+ "reduced_states": [
+  {
+   "name": "rt3_bc_d2",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": -0.0543032010525551,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.019632093027314418,
+   "effect_phi": -0.0543032010525551,
+   "normalized_phi": -0.018101067017518367,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "name": "rt3_bc_d2",
+   "eta": 0.45,
+   "state": "1000",
+   "phi": -0.0543032010525551,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.01079527000602738,
+   "effect_phi": -0.0543032010525551,
+   "normalized_phi": -0.018101067017518367,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "name": "rt3_bc_d2",
+   "eta": 0.45,
+   "state": "0111",
+   "phi": 0.00492964385399264,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.00492964385399264,
+   "effect_phi": 0.022074142743984785,
+   "normalized_phi": 0.0016432146179975464,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "rt3_bc_d2",
+   "eta": 0.45,
+   "state": "1111",
+   "phi": 0.0029440506593152557,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0029440506593152557,
+   "effect_phi": 0.014720253296576282,
+   "normalized_phi": 0.0009813502197717518,
+   "cut_ones": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 2,
+   "partition": "2 parts: {n0n1n2,n3} [[0 0 0 0]  [0 0 0 0]  [0 0 0 0]  [1 1 1 0]]"
+  },
+  {
+   "name": "rt3_ea_d1",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": 0.006036680149734467,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.006036680149734467,
+   "effect_phi": 0.01811004044920339,
+   "normalized_phi": 0.0020122267165781555,
+   "cut_ones": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 2,
+   "partition": "2 parts: {n0n1n2,n3} [[0 0 0 0]  [0 0 0 0]  [0 0 0 0]  [1 1 1 0]]"
+  },
+  {
+   "name": "rt3_ea_d1",
+   "eta": 0.45,
+   "state": "1000",
+   "phi": 0.006936858180637115,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.006936858180637115,
+   "effect_phi": 0.03885950959386015,
+   "normalized_phi": 0.0011561430301061859,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "3 parts: {n0n1,n2,n3} [[0 0 0 0]  [0 0 0 0]  [1 1 0 1]  [1 1 1 0]]"
+  },
+  {
+   "name": "rt3_ea_d1",
+   "eta": 0.45,
+   "state": "0111",
+   "phi": 0.006036680149734467,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.006036680149734467,
+   "effect_phi": 0.018016315763889162,
+   "normalized_phi": 0.0020122267165781555,
+   "cut_ones": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 2,
+   "partition": "2 parts: {n0n1n2,n3} [[0 0 0 0]  [0 0 0 0]  [0 0 0 0]  [1 1 1 0]]"
+  },
+  {
+   "name": "rt3_ea_d1",
+   "eta": 0.45,
+   "state": "1111",
+   "phi": 0.006936858180637115,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.006936858180637115,
+   "effect_phi": 0.03468429090318558,
+   "normalized_phi": 0.0011561430301061859,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "3 parts: {n0n1,n2,n3} [[0 0 0 0]  [0 0 0 0]  [1 1 0 1]  [1 1 1 0]]"
+  },
+  {
+   "name": "rt3_be_d0",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": -0.03928483637725392,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.021089393172962857,
+   "effect_phi": -0.03928483637725392,
+   "normalized_phi": -0.013094945459084639,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "name": "rt3_be_d0",
+   "eta": 0.45,
+   "state": "1000",
+   "phi": -0.03928483637725392,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.006669856354702753,
+   "effect_phi": -0.03928483637725392,
+   "normalized_phi": -0.013094945459084639,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "name": "rt3_be_d0",
+   "eta": 0.45,
+   "state": "0111",
+   "phi": -0.0032413472471841324,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.001993591312190693,
+   "effect_phi": -0.0032413472471841324,
+   "normalized_phi": -0.0008103368117960331,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3} [[0 0 0 0]  [0 0 0 0]  [1 1 0 0]  [1 1 0 0]]"
+  },
+  {
+   "name": "rt3_be_d0",
+   "eta": 0.45,
+   "state": "1111",
+   "phi": -0.0032413472471841324,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.000541795219456429,
+   "effect_phi": -0.0032413472471841324,
+   "normalized_phi": -0.0008103368117960331,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3} [[0 0 0 0]  [0 0 0 0]  [1 1 0 0]  [1 1 0 0]]"
+  },
+  {
+   "name": "rt3_ae_d3",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": -0.054303201052555185,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.03305733089955839,
+   "effect_phi": -0.054303201052555185,
+   "normalized_phi": -0.018101067017518395,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "name": "rt3_ae_d3",
+   "eta": 0.45,
+   "state": "1000",
+   "phi": -0.054303201052555185,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.018472576916235526,
+   "effect_phi": -0.054303201052555185,
+   "normalized_phi": -0.018101067017518395,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "name": "rt3_ae_d3",
+   "eta": 0.45,
+   "state": "0111",
+   "phi": -0.0016216530943404725,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.012953169864620011,
+   "effect_phi": -0.0016216530943404725,
+   "normalized_phi": -0.00040541327358511813,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3} [[0 0 0 0]  [0 0 0 0]  [1 1 0 0]  [1 1 0 0]]"
+  },
+  {
+   "name": "rt3_ae_d3",
+   "eta": 0.45,
+   "state": "1111",
+   "phi": -0.0016216530943404725,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0069368581806370745,
+   "effect_phi": -0.0016216530943404725,
+   "normalized_phi": -0.00040541327358511813,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3} [[0 0 0 0]  [0 0 0 0]  [1 1 0 0]  [1 1 0 0]]"
+  },
+  {
+   "name": "rt3_fe_d3",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": -0.05825744378090442,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.06863144629168669,
+   "effect_phi": -0.05825744378090442,
+   "normalized_phi": -0.01941914792696814,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "name": "rt3_fe_d3",
+   "eta": 0.45,
+   "state": "1000",
+   "phi": -0.05825744378090442,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.007115046583488215,
+   "effect_phi": -0.05825744378090442,
+   "normalized_phi": -0.01941914792696814,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "name": "rt3_fe_d3",
+   "eta": 0.45,
+   "state": "0111",
+   "phi": 0.014689260306758684,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.02287714876389556,
+   "effect_phi": 0.014689260306758684,
+   "normalized_phi": 0.004896420102252894,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 3,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "rt3_fe_d3",
+   "eta": 0.45,
+   "state": "1111",
+   "phi": 0.002098465758108383,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.002098465758108383,
+   "effect_phi": 0.014689260306758684,
+   "normalized_phi": 0.0006994885860361276,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 3,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "rt3_3e_d3",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": -0.02156339741379599,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.004929643853992639,
+   "effect_phi": -0.02156339741379599,
+   "normalized_phi": -0.007187799137931996,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "rt3_3e_d3",
+   "eta": 0.45,
+   "state": "1000",
+   "phi": -0.02156339741379599,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.004414828548796956,
+   "effect_phi": -0.02156339741379599,
+   "normalized_phi": -0.007187799137931996,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "rt3_3e_d3",
+   "eta": 0.45,
+   "state": "0111",
+   "phi": -0.026465791923164558,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.019632093027314373,
+   "effect_phi": -0.026465791923164558,
+   "normalized_phi": -0.008821930641054852,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "name": "rt3_3e_d3",
+   "eta": 0.45,
+   "state": "1111",
+   "phi": -0.026465791923164558,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.010795270006027419,
+   "effect_phi": -0.026465791923164558,
+   "normalized_phi": -0.008821930641054852,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "name": "rt3_18_d1",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "rt3_18_d1",
+   "eta": 0.45,
+   "state": "1000",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0036422144705457976,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "rt3_18_d1",
+   "eta": 0.45,
+   "state": "0111",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "rt3_18_d1",
+   "eta": 0.45,
+   "state": "1111",
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0036422144705457976,
+   "effect_phi": 0.0,
+   "normalized_phi": 0.0,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1a_d1",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": -0.012356988642539762,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.010795270006027338,
+   "effect_phi": -0.012356988642539762,
+   "normalized_phi": -0.00411899621417992,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "name": "rt3_1a_d1",
+   "eta": 0.45,
+   "state": "1000",
+   "phi": -0.012356988642539762,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.019632093027314456,
+   "effect_phi": -0.012356988642539762,
+   "normalized_phi": -0.00411899621417992,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "name": "rt3_1a_d1",
+   "eta": 0.45,
+   "state": "0111",
+   "phi": -0.01449314428701099,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.002944050659315297,
+   "effect_phi": -0.01449314428701099,
+   "normalized_phi": -0.00483104809567033,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1a_d1",
+   "eta": 0.45,
+   "state": "1111",
+   "phi": -0.01449314428701099,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0074098230296635965,
+   "effect_phi": -0.01449314428701099,
+   "normalized_phi": -0.00483104809567033,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1e_d0",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": -0.003956952441107642,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0008132442262363633,
+   "effect_phi": -0.003956952441107642,
+   "normalized_phi": -0.0013189841470358807,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1e_d0",
+   "eta": 0.45,
+   "state": "1000",
+   "phi": -0.003956952441107642,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0008132442262363635,
+   "effect_phi": -0.003956952441107642,
+   "normalized_phi": -0.0013189841470358807,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1e_d0",
+   "eta": 0.45,
+   "state": "0111",
+   "phi": 0.0008132442262363633,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0008132442262363633,
+   "effect_phi": 0.003252976904945452,
+   "normalized_phi": 0.0002710814087454544,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 2,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "rt3_1e_d0",
+   "eta": 0.45,
+   "state": "1111",
+   "phi": 0.0008132442262363635,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.0008132442262363635,
+   "effect_phi": 0.003252976904945452,
+   "normalized_phi": 0.0002710814087454545,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 2,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "rt3_02_d3",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": -0.01594751510778631,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.007115046583488215,
+   "effect_phi": -0.01594751510778631,
+   "normalized_phi": -0.005315838369262103,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "name": "rt3_02_d3",
+   "eta": 0.45,
+   "state": "1000",
+   "phi": -0.01594751510778631,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.06863144629168631,
+   "effect_phi": -0.01594751510778631,
+   "normalized_phi": -0.005315838369262103,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "name": "rt3_02_d3",
+   "eta": 0.45,
+   "state": "0111",
+   "phi": -0.014524696287416154,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.002098465758108383,
+   "effect_phi": -0.014524696287416154,
+   "normalized_phi": -0.0048415654291387175,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "rt3_02_d3",
+   "eta": 0.45,
+   "state": "1111",
+   "phi": -0.014524696287416154,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.022877148763895395,
+   "effect_phi": -0.014524696287416154,
+   "normalized_phi": -0.0048415654291387175,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "severed_existing": 1,
+   "ties": 1,
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "name": "rt3_86_d3",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": -0.001261491439920109,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.008366857053303232,
+   "effect_phi": -0.001261491439920109,
+   "normalized_phi": -0.00031537285998002726,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3} [[0 0 0 0]  [0 0 0 0]  [1 1 0 0]  [1 1 0 0]]"
+  },
+  {
+   "name": "rt3_86_d3",
+   "eta": 0.45,
+   "state": "1000",
+   "phi": -0.001261491439920109,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.010304422821508518,
+   "effect_phi": -0.001261491439920109,
+   "normalized_phi": -0.00031537285998002726,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3} [[0 0 0 0]  [0 0 0 0]  [1 1 0 0]  [1 1 0 0]]"
+  },
+  {
+   "name": "rt3_86_d3",
+   "eta": 0.45,
+   "state": "0111",
+   "phi": -0.020146040701208033,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.01217155389710815,
+   "effect_phi": -0.020146040701208033,
+   "normalized_phi": -0.006715346900402677,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "name": "rt3_86_d3",
+   "eta": 0.45,
+   "state": "1111",
+   "phi": -0.020146040701208033,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.016743913245712342,
+   "effect_phi": -0.020146040701208033,
+   "normalized_phi": -0.006715346900402677,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "name": "rt3_8a_d1",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": -0.0016216530943404719,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.006936858180637074,
+   "effect_phi": -0.0016216530943404719,
+   "normalized_phi": -0.00040541327358511797,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3} [[0 0 0 0]  [0 0 0 0]  [1 1 0 0]  [1 1 0 0]]"
+  },
+  {
+   "name": "rt3_8a_d1",
+   "eta": 0.45,
+   "state": "1000",
+   "phi": -0.0016216530943404719,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.012953169864620011,
+   "effect_phi": -0.0016216530943404719,
+   "normalized_phi": -0.00040541327358511797,
+   "cut_ones": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "severed_existing": 2,
+   "ties": 1,
+   "partition": "2 parts: {n0n1,n2n3} [[0 0 0 0]  [0 0 0 0]  [1 1 0 0]  [1 1 0 0]]"
+  },
+  {
+   "name": "rt3_8a_d1",
+   "eta": 0.45,
+   "state": "0111",
+   "phi": -0.05430320105255518,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.01847257691623548,
+   "effect_phi": -0.05430320105255518,
+   "normalized_phi": -0.01810106701751839,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "name": "rt3_8a_d1",
+   "eta": 0.45,
+   "state": "1111",
+   "phi": -0.05430320105255518,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "cause_phi": 0.033057330899558465,
+   "effect_phi": -0.05430320105255518,
+   "normalized_phi": -0.01810106701751839,
+   "cut_ones": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "severed_existing": 3,
+   "ties": 1,
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  }
+ ]
+}
