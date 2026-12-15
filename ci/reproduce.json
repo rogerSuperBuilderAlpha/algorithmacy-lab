@@ -13209,6 +13209,38 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/ergodic_n4_phi_strata/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-n4-phi-cells",
+      "cmd": "python org_frontier/studies/ergodic_n4_phi_cells/study.py --quick",
+      "expect": [
+        "gate: memoryless triadic \u03a6=2.000000; sticky dyadic \u03a6=0.000000  PASS",
+        "quick recompute: 2/2 rows match (first triadic row of seed 71 and seed 89)",
+        "counts: seed71 877, seed89 2110, pooled triadic 2987; attractor count and basin entropy recomputed from spec equal the CSV for all 2987: PASS; fixed points + cycles = attractor count and P2 + L3 = cycles for all: PASS",
+        "control unstratified: rho(phi,K)=0.1486 rho(phi,C1)=0.1556 rho(phi,C3)=0.0775 (C3 on 2382 cycle-bearing forms): PASS",
+        "control #1466 within-F4 pooled: rho(phi,K)=+0.1003 rho(phi,C1)=+0.0380 rho(phi,C3)=+0.0658: PASS",
+        "cells: 73 occupied (F9 values [0, 1, 2, 3, 4, 5]); with >= 30 forms: 27 covering 2629 forms",
+        "(all forms) K: pooled within-cell rho=+0.1070 [+0.0616, +0.1543]; unstratified on same forms=+0.1359; ratio=0.7874; cells defined=27 positive=19 negative=8 share positive=0.7037; Cochran Q=32.0221 df=26 p=0.1924  -> SURVIVES",
+        "(all forms) P2: pooled within-cell rho=-0.0119 [-0.0588, +0.0358]; unstratified on same forms=+0.0110; ratio=-1.0796; cells defined=27 positive=8 negative=19 share positive=0.2963; Cochran Q=28.9282 df=26 p=0.3144  -> ABSORBED",
+        "(all forms) L3: pooled within-cell rho=+0.0577 [+0.0112, +0.1027]; unstratified on same forms=+0.1240; ratio=0.4650; cells defined=27 positive=20 negative=7 share positive=0.7407; Cochran Q=19.2854 df=26 p=0.8242  -> SHRINKS",
+        "(all forms) C1: pooled within-cell rho=+0.0389 [-0.0080, +0.0847]; unstratified on same forms=+0.1262; ratio=0.3079; cells defined=27 positive=18 negative=9 share positive=0.6667; Cochran Q=17.5673 df=26 p=0.8909  -> ABSORBED",
+        "(cycle-bearing) C3: pooled within-cell rho=+0.0500 [-0.0015, +0.1027]; unstratified on same forms=+0.0663; ratio=0.7545; cells defined=26 positive=17 negative=9 share positive=0.6538; Cochran Q=19.6332 df=25 p=0.7658  -> ABSORBED",
+        "paired difference rho(phi,L3)-rho(phi,P2) within cells = +0.0695 [-0.0074, +0.1469]",
+        "H1: TRUE",
+        "H2: TRUE",
+        "H3: FALSE",
+        "H4: TRUE",
+        "H5: TRUE",
+        "H6: TRUE",
+        "H7: TRUE",
+        "H8: TRUE",
+        "H9: TRUE",
+        "H10: TRUE",
+        "H11: FALSE",
+        "verdict: K SURVIVES; C3 ABSORBED; L3 SHRINKS; P2 ABSORBED; C1 (tertiary) ABSORBED"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/ergodic_n4_phi_cells/FINDINGS.md"
     }
   ]
 }
