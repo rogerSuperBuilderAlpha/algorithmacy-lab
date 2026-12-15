@@ -1,0 +1,339 @@
+C1 the TPM builder equals input_tpm at eps = 0 and the derived hub and voter columns at eps = 0.1 (8 rules): PASS
+C2 at eps = 0 PyPhi raises StateUnreachableError at 168 of 168 disagreeing states and accepts O, A, B, C: PASS
+C3 derived ordered partition list equals PyPhi's as a sequence (N = 3, 4, 5): PASS
+f > 1/2 for all 8 rules: True
+H3 the derived scan of the effect hub value over eta changes sign exactly for the 15 patterns with t(x) = 0 of 84, at 6 values of eps: True
+onset eta*(x; eps) for eps = 0, 1e-06, 0.01, 0.05, 0.1, 0.25, 0.4:
+  2of4     x=0001 0.400971649 0.400971649 0.400971650 0.400972272 0.400984024 0.401975703 0.417480612
+  2of4     x=0010 0.400971649 0.400971649 0.400971650 0.400972272 0.400984024 0.401975703 0.417480612
+  2of4     x=0100 0.400971649 0.400971649 0.400971650 0.400972272 0.400984024 0.401975703 0.417480612
+  2of4     x=1000 0.400971649 0.400971649 0.400971650 0.400972272 0.400984024 0.401975703 0.417480612
+  w211q2   x=001 0.435375486 0.435375486 0.435375540 0.435383113 0.435447254 0.437322539 0.451611354
+  w211q2   x=010 0.435375486 0.435375486 0.435375540 0.435383113 0.435447254 0.437322539 0.451611354
+  w2111q2  x=0001 0.380145951 0.380145951 0.380145952 0.380146649 0.380159811 0.381271097 0.398816614
+  w2111q2  x=0010 0.380145951 0.380145951 0.380145952 0.380146649 0.380159811 0.381271097 0.398816614
+  w2111q2  x=0100 0.380145951 0.380145951 0.380145952 0.380146649 0.380159811 0.381271097 0.398816614
+  w3211q2  x=0001 0.366082791 0.366082791 0.366082792 0.366083521 0.366097285 0.367259628 0.385699198
+  w3211q2  x=0010 0.366082791 0.366082791 0.366082792 0.366083521 0.366097285 0.367259628 0.385699198
+  w3211q3  x=0001 0.427150765 0.427150765 0.427150765 0.427151223 0.427159877 0.427889874 0.439267278
+  w3211q3  x=0010 0.427150765 0.427150765 0.427150765 0.427151223 0.427159877 0.427889874 0.439267278
+  w3211q3  x=0011 0.410770677 0.410770677 0.410770678 0.410771196 0.410780988 0.411607599 0.424644692
+  w3211q3  x=0100 0.373534030 0.373534030 0.373534031 0.373534704 0.373547432 0.374622857 0.391849115
+H5 eta*(x; eps) non-decreasing in eps, strictly increasing from 0.01 on, at 15 patterns: True; |eta*(1e-6) - eta*(0)| < 1e-9: True
+states tested: 168 disagreeing states of 8 rules, 2820 points
+H1 every previous state has p(s | c) > 0 and Subsystem accepts the state, with no patch, at 2820 of 2820 points: True
+H2 PyPhi's effect state and ii_e equal (a*, s0^n) and V0 P_a [log2(P_a/f_a) + lambda] at 2820 of 2820 points: True
+H4 effect state (0, s0^n) below and (1, s0^n) above at 300 onset probes: True; (1, s0^n) at 2070 points of patterns without an onset: True
+H6 PyPhi's cause state is (c0*, y*) and ii_c = pi* log2(2^N pi*) at 2820 of 2820 points (980 with a tie 2k = n): True
+H7 at eps = 1e-6 (504 points): ii_c within 1e-5 of its eps -> 0 limit and positive: True; max_c p(s | c) = P_s0(y*) eps^mu (1 - eps)^(n - mu): True; ii_e within 2 n eps (relative) of #1502's effect-side formula where the two hub values agree (504 points): True
+H10a derived list (no PyPhi): minimum equals the closed form, Phi and tie set, at 3480 of 3480 (state, eps, eta, c0) combinations: True; Phi negative at 3480 of 3480
+cut checks: 248 disagreeing-state points and 54 agreeing-state points; every partition evaluated by PyPhi
+  dis 1of2    hub 0 voters 01   eps=1e-06 eta=0.15 c0=1 cuts 22 Phi true -6.839029146 derived -6.839029146 closed form -6.839029146 ties PyPhi 1 closed 1 r* [1] sia -5.924680813 gap +0.914348333
+  dis 1of2    hub 0 voters 01   eps=1e-06 eta=0.45 c0=1 cuts 22 Phi true -2.863399746 derived -2.863399746 closed form -2.863399746 ties PyPhi 1 closed 1 r* [1] sia -2.670555149 gap +0.192844598
+  dis 1of2    hub 0 voters 01   eps=0.05 eta=0.15 c0=1 cuts 22 Phi true -1.200046524 derived -1.200046524 closed form -1.200046524 ties PyPhi 1 closed 1 r* [1] sia -0.312430380 gap +0.887616144
+  dis 1of2    hub 0 voters 01   eps=0.05 eta=0.45 c0=1 cuts 22 Phi true -0.502441624 derived -0.502441624 closed form -0.502441624 ties PyPhi 1 closed 1 r* [1] sia -0.320789396 gap +0.181652228
+  dis 1of2    hub 0 voters 01   eps=0.25 eta=0.15 c0=0 cuts 22 Phi true -0.361250000 derived -0.361250000 closed form -0.361250000 ties PyPhi 1 closed 1 r* [1] sia -0.149932297 gap +0.211317703
+  dis 1of2    hub 0 voters 01   eps=0.25 eta=0.45 c0=0 cuts 22 Phi true -0.151250000 derived -0.151250000 closed form -0.151250000 ties PyPhi 1 closed 1 r* [1] sia -0.021179606 gap +0.130070394
+  dis 1of2    hub 0 voters 01   eps=0.4 eta=0.15 c0=0 cuts 22 Phi true -0.116296524 derived -0.116296524 closed form -0.116296524 ties PyPhi 1 closed 1 r* [1] sia -0.021275345 gap +0.095021179
+  dis 1of2    hub 0 voters 01   eps=0.4 eta=0.45 c0=0 cuts 22 Phi true -0.048691624 derived -0.048691624 closed form -0.048691624 ties PyPhi 1 closed 1 r* [1] sia -0.008907670 gap +0.039783954
+  dis 1of2    hub 1 voters 01   eps=1e-06 eta=0.15 c0=1 cuts 22 Phi true -3.084268046 derived -3.084268046 closed form -3.084268046 ties PyPhi 1 closed 1 r* [1] sia -2.859083870 gap +0.225184177
+  dis 1of2    hub 1 voters 01   eps=1e-06 eta=0.45 c0=1 cuts 22 Phi true -2.516320989 derived -2.516320989 closed form -2.516320989 ties PyPhi 1 closed 1 r* [1] sia -2.371628905 gap +0.144692084
+  dis 1of2    hub 1 voters 01   eps=0.05 eta=0.15 c0=1 cuts 22 Phi true -0.541197452 derived -0.541197452 closed form -0.541197452 ties PyPhi 1 closed 1 r* [1] sia -0.328068969 gap +0.213128484
+  dis 1of2    hub 1 voters 01   eps=0.05 eta=0.45 c0=1 cuts 22 Phi true -0.441539609 derived -0.441539609 closed form -0.441539609 ties PyPhi 1 closed 1 r* [1] sia -0.306683244 gap +0.134856365
+  dis 1of2    hub 1 voters 01   eps=0.25 eta=0.15 c0=0 cuts 22 Phi true -0.162916667 derived -0.162916667 closed form -0.162916667 ties PyPhi 1 closed 1 r* [1] sia -0.005348781 gap +0.157567886
+  dis 1of2    hub 1 voters 01   eps=0.25 eta=0.45 c0=0 cuts 22 Phi true -0.132916667 derived -0.132916667 closed form -0.132916667 ties PyPhi 1 closed 1 r* [1] sia -0.043389792 gap +0.089526875
+  dis 1of2    hub 1 voters 01   eps=0.4 eta=0.15 c0=0 cuts 22 Phi true -0.052447452 derived -0.052447452 closed form -0.052447452 ties PyPhi 1 closed 1 r* [1] sia -0.009594764 gap +0.042852689
+  dis 1of2    hub 1 voters 01   eps=0.4 eta=0.45 c0=1 cuts 22 Phi true -0.042789609 derived -0.042789609 closed form -0.042789609 ties PyPhi 1 closed 1 r* [1] sia -0.007827953 gap +0.034961656
+  dis 1of2    hub 0 voters 10   eps=1e-06 eta=0.15 c0=1 cuts 22 Phi true -6.839029146 derived -6.839029146 closed form -6.839029146 ties PyPhi 1 closed 1 r* [1] sia -5.924680813 gap +0.914348333
+  dis 1of2    hub 0 voters 10   eps=1e-06 eta=0.45 c0=1 cuts 22 Phi true -2.863399746 derived -2.863399746 closed form -2.863399746 ties PyPhi 1 closed 1 r* [1] sia -2.670555149 gap +0.192844598
+  dis 1of2    hub 0 voters 10   eps=0.05 eta=0.15 c0=1 cuts 22 Phi true -1.200046524 derived -1.200046524 closed form -1.200046524 ties PyPhi 1 closed 1 r* [1] sia -0.312430380 gap +0.887616144
+  dis 1of2    hub 0 voters 10   eps=0.05 eta=0.45 c0=1 cuts 22 Phi true -0.502441624 derived -0.502441624 closed form -0.502441624 ties PyPhi 1 closed 1 r* [1] sia -0.320789396 gap +0.181652228
+  dis 1of2    hub 0 voters 10   eps=0.25 eta=0.15 c0=0 cuts 22 Phi true -0.361250000 derived -0.361250000 closed form -0.361250000 ties PyPhi 1 closed 1 r* [1] sia -0.149932297 gap +0.211317703
+  dis 1of2    hub 0 voters 10   eps=0.25 eta=0.45 c0=0 cuts 22 Phi true -0.151250000 derived -0.151250000 closed form -0.151250000 ties PyPhi 1 closed 1 r* [1] sia -0.021179606 gap +0.130070394
+  dis 1of2    hub 0 voters 10   eps=0.4 eta=0.15 c0=1 cuts 22 Phi true -0.116296524 derived -0.116296524 closed form -0.116296524 ties PyPhi 1 closed 1 r* [1] sia -0.021275345 gap +0.095021179
+  dis 1of2    hub 0 voters 10   eps=0.4 eta=0.45 c0=0 cuts 22 Phi true -0.048691624 derived -0.048691624 closed form -0.048691624 ties PyPhi 1 closed 1 r* [1] sia -0.008907670 gap +0.039783954
+  dis 1of2    hub 1 voters 10   eps=1e-06 eta=0.15 c0=1 cuts 22 Phi true -3.084268046 derived -3.084268046 closed form -3.084268046 ties PyPhi 1 closed 1 r* [1] sia -2.859083870 gap +0.225184177
+  dis 1of2    hub 1 voters 10   eps=1e-06 eta=0.45 c0=1 cuts 22 Phi true -2.516320989 derived -2.516320989 closed form -2.516320989 ties PyPhi 1 closed 1 r* [1] sia -2.371628905 gap +0.144692084
+  dis 1of2    hub 1 voters 10   eps=0.05 eta=0.15 c0=1 cuts 22 Phi true -0.541197452 derived -0.541197452 closed form -0.541197452 ties PyPhi 1 closed 1 r* [1] sia -0.328068969 gap +0.213128484
+  dis 1of2    hub 1 voters 10   eps=0.05 eta=0.45 c0=1 cuts 22 Phi true -0.441539609 derived -0.441539609 closed form -0.441539609 ties PyPhi 1 closed 1 r* [1] sia -0.306683244 gap +0.134856365
+  dis 1of2    hub 1 voters 10   eps=0.25 eta=0.15 c0=0 cuts 22 Phi true -0.162916667 derived -0.162916667 closed form -0.162916667 ties PyPhi 1 closed 1 r* [1] sia -0.005348781 gap +0.157567886
+  dis 1of2    hub 1 voters 10   eps=0.25 eta=0.45 c0=0 cuts 22 Phi true -0.132916667 derived -0.132916667 closed form -0.132916667 ties PyPhi 1 closed 1 r* [1] sia -0.043389792 gap +0.089526875
+  dis 1of2    hub 1 voters 10   eps=0.4 eta=0.15 c0=0 cuts 22 Phi true -0.052447452 derived -0.052447452 closed form -0.052447452 ties PyPhi 1 closed 1 r* [1] sia -0.009594764 gap +0.042852689
+  dis 1of2    hub 1 voters 10   eps=0.4 eta=0.45 c0=0 cuts 22 Phi true -0.042789609 derived -0.042789609 closed form -0.042789609 ties PyPhi 1 closed 1 r* [1] sia -0.007827953 gap +0.034961656
+  dis 1of3    hub 0 voters 001  eps=1e-06 eta=0.15 c0=0 cuts 150 Phi true -11.626337921 derived -11.626337921 closed form -11.626337921 ties PyPhi 1 closed 1 r* [2] sia -8.987690254 gap +2.638647668
+  dis 1of3    hub 0 voters 001  eps=1e-06 eta=0.45 c0=0 cuts 150 Phi true -3.149736571 derived -3.149736571 closed form -3.149736571 ties PyPhi 1 closed 1 r* [2] sia -2.748356006 gap +0.401380565
+  dis 1of3    hub 0 voters 001  eps=0.05 eta=0.15 c0=0 cuts 150 Phi true -1.938075137 derived -1.938075137 closed form -1.938075137 ties PyPhi 1 closed 1 r* [2] sia -0.857584290 gap +1.080490847
+  dis 1of3    hub 0 voters 001  eps=0.05 eta=0.45 c0=0 cuts 150 Phi true -0.525051497 derived -0.525051497 closed form -0.525051497 ties PyPhi 1 closed 1 r* [2] sia -0.167131632 gap +0.357919865
+  dis 1of3    hub 0 voters 001  eps=0.25 eta=0.15 c0=0 cuts 150 Phi true -0.460593750 derived -0.460593750 closed form -0.460593750 ties PyPhi 1 closed 1 r* [2] sia -0.191163678 gap +0.269430072
+  dis 1of3    hub 0 voters 001  eps=0.25 eta=0.45 c0=0 cuts 150 Phi true -0.124781250 derived -0.124781250 closed form -0.124781250 ties PyPhi 1 closed 1 r* [2] sia -0.006727858 gap +0.118053392
+  dis 1of3    hub 0 voters 001  eps=0.4 eta=0.15 c0=0 cuts 150 Phi true -0.118622455 derived -0.118622455 closed form -0.118622455 ties PyPhi 1 closed 1 r* [2] sia -0.021700852 gap +0.096921603
+  dis 1of3    hub 0 voters 001  eps=0.4 eta=0.45 c0=0 cuts 150 Phi true -0.032136472 derived -0.032136472 closed form -0.032136472 ties PyPhi 1 closed 1 r* [2] sia -0.003444663 gap +0.028691809
+  dis 1of3    hub 1 voters 001  eps=1e-06 eta=0.15 c0=0 cuts 150 Phi true -2.695379380 derived -2.695379380 closed form -2.695379380 ties PyPhi 1 closed 1 r* [2] sia -2.383896669 gap +0.311482711
+  dis 1of3    hub 1 voters 001  eps=1e-06 eta=0.45 c0=0 cuts 150 Phi true -2.458058882 derived -2.458058882 closed form -2.458058882 ties PyPhi 1 closed 1 r* [2] sia -2.191265906 gap +0.266792977
+  dis 1of3    hub 1 voters 001  eps=0.05 eta=0.15 c0=0 cuts 150 Phi true -0.449311537 derived -0.449311537 closed form -0.449311537 ties PyPhi 1 closed 1 r* [2] sia -0.173420358 gap +0.275891179
+  dis 1of3    hub 1 voters 001  eps=0.05 eta=0.45 c0=0 cuts 150 Phi true -0.409750932 derived -0.409750932 closed form -0.409750932 ties PyPhi 1 closed 1 r* [2] sia -0.174552542 gap +0.235198390
+  dis 1of3    hub 1 voters 001  eps=0.25 eta=0.15 c0=0 cuts 150 Phi true -0.106781250 derived -0.106781250 closed form -0.106781250 ties PyPhi 1 closed 1 r* [2] sia -0.038950946 gap +0.067830304
+  dis 1of3    hub 1 voters 001  eps=0.25 eta=0.45 c0=0 cuts 150 Phi true -0.097379464 derived -0.097379464 closed form -0.097379464 ties PyPhi 1 closed 1 r* [2] sia -0.006727858 gap +0.090651606
+  dis 1of3    hub 1 voters 001  eps=0.4 eta=0.15 c0=0 cuts 150 Phi true -0.027500708 derived -0.027500708 closed form -0.027500708 ties PyPhi 1 closed 1 r* [2] sia -0.000737172 gap +0.026763535
+  dis 1of3    hub 1 voters 001  eps=0.4 eta=0.45 c0=0 cuts 150 Phi true -0.025079348 derived -0.025079348 closed form -0.025079348 ties PyPhi 1 closed 1 r* [2] sia -0.003444663 gap +0.021634685
+  dis 1of3    hub 0 voters 010  eps=1e-06 eta=0.15 c0=0 cuts 150 Phi true -11.626337921 derived -11.626337921 closed form -11.626337921 ties PyPhi 1 closed 1 r* [2] sia -8.987690254 gap +2.638647668
+  dis 1of3    hub 0 voters 010  eps=1e-06 eta=0.45 c0=0 cuts 150 Phi true -3.149736571 derived -3.149736571 closed form -3.149736571 ties PyPhi 1 closed 1 r* [2] sia -2.748356006 gap +0.401380565
+  dis 1of3    hub 0 voters 010  eps=0.05 eta=0.15 c0=0 cuts 150 Phi true -1.938075137 derived -1.938075137 closed form -1.938075137 ties PyPhi 1 closed 1 r* [2] sia -0.857584290 gap +1.080490847
+  dis 1of3    hub 0 voters 010  eps=0.05 eta=0.45 c0=0 cuts 150 Phi true -0.525051497 derived -0.525051497 closed form -0.525051497 ties PyPhi 1 closed 1 r* [2] sia -0.167131632 gap +0.357919865
+  dis 1of3    hub 0 voters 010  eps=0.25 eta=0.15 c0=0 cuts 150 Phi true -0.460593750 derived -0.460593750 closed form -0.460593750 ties PyPhi 1 closed 1 r* [2] sia -0.191163678 gap +0.269430072
+  dis 1of3    hub 0 voters 010  eps=0.25 eta=0.45 c0=0 cuts 150 Phi true -0.124781250 derived -0.124781250 closed form -0.124781250 ties PyPhi 1 closed 1 r* [2] sia -0.006727858 gap +0.118053392
+  dis 1of3    hub 0 voters 010  eps=0.4 eta=0.15 c0=0 cuts 150 Phi true -0.118622455 derived -0.118622455 closed form -0.118622455 ties PyPhi 1 closed 1 r* [2] sia -0.021700852 gap +0.096921603
+  dis 1of3    hub 0 voters 010  eps=0.4 eta=0.45 c0=0 cuts 150 Phi true -0.032136472 derived -0.032136472 closed form -0.032136472 ties PyPhi 1 closed 1 r* [2] sia -0.003444663 gap +0.028691809
+  dis 1of3    hub 1 voters 010  eps=1e-06 eta=0.15 c0=0 cuts 150 Phi true -2.695379380 derived -2.695379380 closed form -2.695379380 ties PyPhi 1 closed 1 r* [2] sia -2.383896669 gap +0.311482711
+  dis 1of3    hub 1 voters 010  eps=1e-06 eta=0.45 c0=0 cuts 150 Phi true -2.458058882 derived -2.458058882 closed form -2.458058882 ties PyPhi 1 closed 1 r* [2] sia -2.191265906 gap +0.266792977
+  dis 1of3    hub 1 voters 010  eps=0.05 eta=0.15 c0=0 cuts 150 Phi true -0.449311537 derived -0.449311537 closed form -0.449311537 ties PyPhi 1 closed 1 r* [2] sia -0.173420358 gap +0.275891179
+  dis 1of3    hub 1 voters 010  eps=0.05 eta=0.45 c0=0 cuts 150 Phi true -0.409750932 derived -0.409750932 closed form -0.409750932 ties PyPhi 1 closed 1 r* [2] sia -0.174552542 gap +0.235198390
+  dis 1of3    hub 1 voters 010  eps=0.25 eta=0.15 c0=0 cuts 150 Phi true -0.106781250 derived -0.106781250 closed form -0.106781250 ties PyPhi 1 closed 1 r* [2] sia -0.038950946 gap +0.067830304
+  dis 1of3    hub 1 voters 010  eps=0.25 eta=0.45 c0=0 cuts 150 Phi true -0.097379464 derived -0.097379464 closed form -0.097379464 ties PyPhi 1 closed 1 r* [2] sia -0.006727858 gap +0.090651606
+  dis 1of3    hub 1 voters 010  eps=0.4 eta=0.15 c0=0 cuts 150 Phi true -0.027500708 derived -0.027500708 closed form -0.027500708 ties PyPhi 1 closed 1 r* [2] sia -0.000737172 gap +0.026763535
+  dis 1of3    hub 1 voters 010  eps=0.4 eta=0.45 c0=0 cuts 150 Phi true -0.025079348 derived -0.025079348 closed form -0.025079348 ties PyPhi 1 closed 1 r* [2] sia -0.003444663 gap +0.021634685
+  dis 1of3    hub 0 voters 011  eps=1e-06 eta=0.15 c0=1 cuts 150 Phi true -11.626337921 derived -11.626337921 closed form -11.626337921 ties PyPhi 1 closed 1 r* [2] sia -8.987690254 gap +2.638647668
+  dis 1of3    hub 0 voters 011  eps=1e-06 eta=0.45 c0=1 cuts 150 Phi true -3.149736571 derived -3.149736571 closed form -3.149736571 ties PyPhi 1 closed 1 r* [2] sia -2.748356006 gap +0.401380565
+  dis 1of3    hub 0 voters 011  eps=0.05 eta=0.15 c0=1 cuts 150 Phi true -1.938075137 derived -1.938075137 closed form -1.938075137 ties PyPhi 1 closed 1 r* [2] sia -0.857584290 gap +1.080490847
+  dis 1of3    hub 0 voters 011  eps=0.05 eta=0.45 c0=1 cuts 150 Phi true -0.525051497 derived -0.525051497 closed form -0.525051497 ties PyPhi 1 closed 1 r* [2] sia -0.167131632 gap +0.357919865
+  dis 1of3    hub 0 voters 011  eps=0.25 eta=0.15 c0=1 cuts 150 Phi true -0.460593750 derived -0.460593750 closed form -0.460593750 ties PyPhi 1 closed 1 r* [2] sia -0.107993230 gap +0.352600520
+  dis 1of3    hub 0 voters 011  eps=0.25 eta=0.45 c0=1 cuts 150 Phi true -0.124781250 derived -0.124781250 closed form -0.124781250 ties PyPhi 1 closed 1 r* [2] sia -0.107623388 gap +0.017157862
+  dis 1of3    hub 0 voters 011  eps=0.4 eta=0.15 c0=1 cuts 150 Phi true -0.118622455 derived -0.118622455 closed form -0.118622455 ties PyPhi 1 closed 1 r* [2] sia -0.118622455 gap +0.000000000
+  dis 1of3    hub 0 voters 011  eps=0.4 eta=0.45 c0=1 cuts 150 Phi true -0.032136472 derived -0.032136472 closed form -0.032136472 ties PyPhi 1 closed 1 r* [2] sia -0.018410183 gap +0.013726289
+  dis 1of3    hub 1 voters 011  eps=1e-06 eta=0.15 c0=1 cuts 150 Phi true -2.695379380 derived -2.695379380 closed form -2.695379380 ties PyPhi 1 closed 1 r* [2] sia -2.383896669 gap +0.311482711
+  dis 1of3    hub 1 voters 011  eps=1e-06 eta=0.45 c0=1 cuts 150 Phi true -2.458058882 derived -2.458058882 closed form -2.458058882 ties PyPhi 1 closed 1 r* [2] sia -2.191265906 gap +0.266792977
+  dis 1of3    hub 1 voters 011  eps=0.05 eta=0.15 c0=1 cuts 150 Phi true -0.449311537 derived -0.449311537 closed form -0.449311537 ties PyPhi 1 closed 1 r* [2] sia -0.173420358 gap +0.275891179
+  dis 1of3    hub 1 voters 011  eps=0.05 eta=0.45 c0=1 cuts 150 Phi true -0.409750932 derived -0.409750932 closed form -0.409750932 ties PyPhi 1 closed 1 r* [2] sia -0.174552542 gap +0.235198390
+  dis 1of3    hub 1 voters 011  eps=0.25 eta=0.15 c0=1 cuts 150 Phi true -0.106781250 derived -0.106781250 closed form -0.106781250 ties PyPhi 1 closed 1 r* [2] sia -0.105559141 gap +0.001222109
+  dis 1of3    hub 1 voters 011  eps=0.25 eta=0.45 c0=1 cuts 150 Phi true -0.097379464 derived -0.097379464 closed form -0.097379464 ties PyPhi 1 closed 1 r* [2] sia -0.095805615 gap +0.001573849
+  dis 1of3    hub 1 voters 011  eps=0.4 eta=0.15 c0=1 cuts 150 Phi true -0.027500708 derived -0.027500708 closed form -0.027500708 ties PyPhi 1 closed 1 r* [2] sia -0.026523021 gap +0.000977687
+  dis 1of3    hub 1 voters 011  eps=0.4 eta=0.45 c0=1 cuts 150 Phi true -0.025079348 derived -0.025079348 closed form -0.025079348 ties PyPhi 1 closed 1 r* [2] sia -0.023820269 gap +0.001259079
+  dis 1of3    hub 0 voters 100  eps=1e-06 eta=0.15 c0=0 cuts 150 Phi true -11.626337921 derived -11.626337921 closed form -11.626337921 ties PyPhi 1 closed 1 r* [2] sia -8.987690254 gap +2.638647668
+  dis 1of3    hub 0 voters 100  eps=1e-06 eta=0.45 c0=0 cuts 150 Phi true -3.149736571 derived -3.149736571 closed form -3.149736571 ties PyPhi 1 closed 1 r* [2] sia -2.748356006 gap +0.401380565
+  dis 1of3    hub 0 voters 100  eps=0.05 eta=0.15 c0=0 cuts 150 Phi true -1.938075137 derived -1.938075137 closed form -1.938075137 ties PyPhi 1 closed 1 r* [2] sia -0.857584290 gap +1.080490847
+  dis 1of3    hub 0 voters 100  eps=0.05 eta=0.45 c0=0 cuts 150 Phi true -0.525051497 derived -0.525051497 closed form -0.525051497 ties PyPhi 1 closed 1 r* [2] sia -0.167131632 gap +0.357919865
+  dis 1of3    hub 0 voters 100  eps=0.25 eta=0.15 c0=0 cuts 150 Phi true -0.460593750 derived -0.460593750 closed form -0.460593750 ties PyPhi 1 closed 1 r* [2] sia -0.041508428 gap +0.419085322
+  dis 1of3    hub 0 voters 100  eps=0.25 eta=0.45 c0=0 cuts 150 Phi true -0.124781250 derived -0.124781250 closed form -0.124781250 ties PyPhi 1 closed 1 r* [2] sia -0.006727858 gap +0.118053392
+  dis 1of3    hub 0 voters 100  eps=0.4 eta=0.15 c0=0 cuts 150 Phi true -0.118622455 derived -0.118622455 closed form -0.118622455 ties PyPhi 1 closed 1 r* [2] sia -0.021252315 gap +0.097370140
+  dis 1of3    hub 0 voters 100  eps=0.4 eta=0.45 c0=0 cuts 150 Phi true -0.032136472 derived -0.032136472 closed form -0.032136472 ties PyPhi 1 closed 1 r* [2] sia -0.003444663 gap +0.028691809
+  dis 1of3    hub 1 voters 100  eps=1e-06 eta=0.15 c0=0 cuts 150 Phi true -2.695379380 derived -2.695379380 closed form -2.695379380 ties PyPhi 1 closed 1 r* [2] sia -2.383896669 gap +0.311482711
+  dis 1of3    hub 1 voters 100  eps=1e-06 eta=0.45 c0=0 cuts 150 Phi true -2.458058882 derived -2.458058882 closed form -2.458058882 ties PyPhi 1 closed 1 r* [2] sia -2.191265906 gap +0.266792977
+  dis 1of3    hub 1 voters 100  eps=0.05 eta=0.15 c0=0 cuts 150 Phi true -0.449311537 derived -0.449311537 closed form -0.449311537 ties PyPhi 1 closed 1 r* [2] sia -0.173420358 gap +0.275891179
+  dis 1of3    hub 1 voters 100  eps=0.05 eta=0.45 c0=0 cuts 150 Phi true -0.409750932 derived -0.409750932 closed form -0.409750932 ties PyPhi 1 closed 1 r* [2] sia -0.174552542 gap +0.235198390
+  dis 1of3    hub 1 voters 100  eps=0.25 eta=0.15 c0=0 cuts 150 Phi true -0.106781250 derived -0.106781250 closed form -0.106781250 ties PyPhi 1 closed 1 r* [2] sia -0.041508428 gap +0.065272822
+  dis 1of3    hub 1 voters 100  eps=0.25 eta=0.45 c0=0 cuts 150 Phi true -0.097379464 derived -0.097379464 closed form -0.097379464 ties PyPhi 1 closed 1 r* [2] sia -0.006727858 gap +0.090651606
+  dis 1of3    hub 1 voters 100  eps=0.4 eta=0.15 c0=0 cuts 150 Phi true -0.027500708 derived -0.027500708 closed form -0.027500708 ties PyPhi 1 closed 1 r* [2] sia -0.021252315 gap +0.006248392
+  dis 1of3    hub 1 voters 100  eps=0.4 eta=0.45 c0=0 cuts 150 Phi true -0.025079348 derived -0.025079348 closed form -0.025079348 ties PyPhi 1 closed 1 r* [2] sia -0.003444663 gap +0.021634685
+  dis 1of3    hub 0 voters 101  eps=1e-06 eta=0.15 c0=1 cuts 150 Phi true -11.626337921 derived -11.626337921 closed form -11.626337921 ties PyPhi 1 closed 1 r* [2] sia -8.987690254 gap +2.638647668
+  dis 1of3    hub 0 voters 101  eps=1e-06 eta=0.45 c0=1 cuts 150 Phi true -3.149736571 derived -3.149736571 closed form -3.149736571 ties PyPhi 1 closed 1 r* [2] sia -2.748356006 gap +0.401380565
+  dis 1of3    hub 0 voters 101  eps=0.05 eta=0.15 c0=1 cuts 150 Phi true -1.938075137 derived -1.938075137 closed form -1.938075137 ties PyPhi 1 closed 1 r* [2] sia -0.857584290 gap +1.080490847
+  dis 1of3    hub 0 voters 101  eps=0.05 eta=0.45 c0=1 cuts 150 Phi true -0.525051497 derived -0.525051497 closed form -0.525051497 ties PyPhi 1 closed 1 r* [2] sia -0.167131632 gap +0.357919865
+  dis 1of3    hub 0 voters 101  eps=0.25 eta=0.15 c0=1 cuts 150 Phi true -0.460593750 derived -0.460593750 closed form -0.460593750 ties PyPhi 1 closed 1 r* [2] sia -0.191163678 gap +0.269430072
+  dis 1of3    hub 0 voters 101  eps=0.25 eta=0.45 c0=1 cuts 150 Phi true -0.124781250 derived -0.124781250 closed form -0.124781250 ties PyPhi 1 closed 1 r* [2] sia -0.017473175 gap +0.107308075
+  dis 1of3    hub 0 voters 101  eps=0.4 eta=0.15 c0=1 cuts 150 Phi true -0.118622455 derived -0.118622455 closed form -0.118622455 ties PyPhi 1 closed 1 r* [2] sia -0.021700852 gap +0.096921603
+  dis 1of3    hub 0 voters 101  eps=0.4 eta=0.45 c0=1 cuts 150 Phi true -0.032136472 derived -0.032136472 closed form -0.032136472 ties PyPhi 1 closed 1 r* [2] sia -0.005879063 gap +0.026257410
+  dis 1of3    hub 1 voters 101  eps=1e-06 eta=0.15 c0=1 cuts 150 Phi true -2.695379380 derived -2.695379380 closed form -2.695379380 ties PyPhi 1 closed 1 r* [2] sia -2.383896669 gap +0.311482711
+  dis 1of3    hub 1 voters 101  eps=1e-06 eta=0.45 c0=1 cuts 150 Phi true -2.458058882 derived -2.458058882 closed form -2.458058882 ties PyPhi 1 closed 1 r* [2] sia -2.191265906 gap +0.266792977
+  dis 1of3    hub 1 voters 101  eps=0.05 eta=0.15 c0=1 cuts 150 Phi true -0.449311537 derived -0.449311537 closed form -0.449311537 ties PyPhi 1 closed 1 r* [2] sia -0.173420358 gap +0.275891179
+  dis 1of3    hub 1 voters 101  eps=0.05 eta=0.45 c0=1 cuts 150 Phi true -0.409750932 derived -0.409750932 closed form -0.409750932 ties PyPhi 1 closed 1 r* [2] sia -0.174552542 gap +0.235198390
+  dis 1of3    hub 1 voters 101  eps=0.25 eta=0.15 c0=1 cuts 150 Phi true -0.106781250 derived -0.106781250 closed form -0.106781250 ties PyPhi 1 closed 1 r* [2] sia -0.038950946 gap +0.067830304
+  dis 1of3    hub 1 voters 101  eps=0.25 eta=0.45 c0=1 cuts 150 Phi true -0.097379464 derived -0.097379464 closed form -0.097379464 ties PyPhi 1 closed 1 r* [2] sia -0.037072628 gap +0.060306837
+  dis 1of3    hub 1 voters 101  eps=0.4 eta=0.15 c0=1 cuts 150 Phi true -0.027500708 derived -0.027500708 closed form -0.027500708 ties PyPhi 1 closed 1 r* [2] sia -0.000737172 gap +0.026763535
+  dis 1of3    hub 1 voters 101  eps=0.4 eta=0.45 c0=1 cuts 150 Phi true -0.025079348 derived -0.025079348 closed form -0.025079348 ties PyPhi 1 closed 1 r* [2] sia -0.001913227 gap +0.023166121
+  dis 1of3    hub 0 voters 110  eps=1e-06 eta=0.15 c0=1 cuts 150 Phi true -11.626337921 derived -11.626337921 closed form -11.626337921 ties PyPhi 1 closed 1 r* [2] sia -8.987690254 gap +2.638647668
+  dis 1of3    hub 0 voters 110  eps=1e-06 eta=0.45 c0=1 cuts 150 Phi true -3.149736571 derived -3.149736571 closed form -3.149736571 ties PyPhi 1 closed 1 r* [2] sia -2.748356006 gap +0.401380565
+  dis 1of3    hub 0 voters 110  eps=0.05 eta=0.15 c0=1 cuts 150 Phi true -1.938075137 derived -1.938075137 closed form -1.938075137 ties PyPhi 1 closed 1 r* [2] sia -0.857584290 gap +1.080490847
+  dis 1of3    hub 0 voters 110  eps=0.05 eta=0.45 c0=1 cuts 150 Phi true -0.525051497 derived -0.525051497 closed form -0.525051497 ties PyPhi 1 closed 1 r* [2] sia -0.167131632 gap +0.357919865
+  dis 1of3    hub 0 voters 110  eps=0.25 eta=0.15 c0=1 cuts 150 Phi true -0.460593750 derived -0.460593750 closed form -0.460593750 ties PyPhi 1 closed 1 r* [2] sia -0.191163678 gap +0.269430072
+  dis 1of3    hub 0 voters 110  eps=0.25 eta=0.45 c0=1 cuts 150 Phi true -0.124781250 derived -0.124781250 closed form -0.124781250 ties PyPhi 1 closed 1 r* [2] sia -0.017473175 gap +0.107308075
+  dis 1of3    hub 0 voters 110  eps=0.4 eta=0.15 c0=1 cuts 150 Phi true -0.118622455 derived -0.118622455 closed form -0.118622455 ties PyPhi 1 closed 1 r* [2] sia -0.021700852 gap +0.096921603
+  dis 1of3    hub 0 voters 110  eps=0.4 eta=0.45 c0=1 cuts 150 Phi true -0.032136472 derived -0.032136472 closed form -0.032136472 ties PyPhi 1 closed 1 r* [2] sia -0.005879063 gap +0.026257410
+  dis 1of3    hub 1 voters 110  eps=1e-06 eta=0.15 c0=1 cuts 150 Phi true -2.695379380 derived -2.695379380 closed form -2.695379380 ties PyPhi 1 closed 1 r* [2] sia -2.383896669 gap +0.311482711
+  dis 1of3    hub 1 voters 110  eps=1e-06 eta=0.45 c0=1 cuts 150 Phi true -2.458058882 derived -2.458058882 closed form -2.458058882 ties PyPhi 1 closed 1 r* [2] sia -2.191265906 gap +0.266792977
+  dis 1of3    hub 1 voters 110  eps=0.05 eta=0.15 c0=1 cuts 150 Phi true -0.449311537 derived -0.449311537 closed form -0.449311537 ties PyPhi 1 closed 1 r* [2] sia -0.173420358 gap +0.275891179
+  dis 1of3    hub 1 voters 110  eps=0.05 eta=0.45 c0=1 cuts 150 Phi true -0.409750932 derived -0.409750932 closed form -0.409750932 ties PyPhi 1 closed 1 r* [2] sia -0.174552542 gap +0.235198390
+  dis 1of3    hub 1 voters 110  eps=0.25 eta=0.15 c0=1 cuts 150 Phi true -0.106781250 derived -0.106781250 closed form -0.106781250 ties PyPhi 1 closed 1 r* [2] sia -0.038950946 gap +0.067830304
+  dis 1of3    hub 1 voters 110  eps=0.25 eta=0.45 c0=1 cuts 150 Phi true -0.097379464 derived -0.097379464 closed form -0.097379464 ties PyPhi 1 closed 1 r* [2] sia -0.037072628 gap +0.060306837
+  dis 1of3    hub 1 voters 110  eps=0.4 eta=0.15 c0=1 cuts 150 Phi true -0.027500708 derived -0.027500708 closed form -0.027500708 ties PyPhi 1 closed 1 r* [2] sia -0.000737172 gap +0.026763535
+  dis 1of3    hub 1 voters 110  eps=0.4 eta=0.45 c0=1 cuts 150 Phi true -0.025079348 derived -0.025079348 closed form -0.025079348 ties PyPhi 1 closed 1 r* [2] sia -0.001913227 gap +0.023166121
+  dis w211q2  hub 0 voters 001  eps=1e-06 eta=0.15 c0=0 cuts 150 Phi true -5.243250435 derived -5.243250435 closed form -5.243250435 ties PyPhi 1 closed 1 r* [2] sia -4.371459046 gap +0.871791390
+  dis w211q2  hub 0 voters 001  eps=1e-06 eta=0.45 c0=0 cuts 150 Phi true -2.767950320 derived -2.767950320 closed form -2.767950320 ties PyPhi 1 closed 1 r* [2] sia -2.442477070 gap +0.325473250
+  dis w211q2  hub 0 voters 001  eps=0.05 eta=0.15 c0=0 cuts 150 Phi true -0.874033885 derived -0.874033885 closed form -0.874033885 ties PyPhi 1 closed 1 r* [2] sia -0.084771125 gap +0.789262760
+  dis w211q2  hub 0 voters 001  eps=0.05 eta=0.45 c0=0 cuts 150 Phi true -0.461408892 derived -0.461408892 closed form -0.461408892 ties PyPhi 1 closed 1 r* [2] sia -0.172765647 gap +0.288643244
+  dis w211q2  hub 0 voters 001  eps=0.25 eta=0.15 c0=0 cuts 150 Phi true -0.207718750 derived -0.207718750 closed form -0.207718750 ties PyPhi 1 closed 1 r* [2] sia -0.006819696 gap +0.200899054
+  dis w211q2  hub 0 voters 001  eps=0.25 eta=0.45 c0=0 cuts 150 Phi true -0.109656250 derived -0.109656250 closed form -0.109656250 ties PyPhi 1 closed 1 r* [2] sia -0.022909163 gap +0.086747087
+  dis w211q2  hub 0 voters 001  eps=0.4 eta=0.15 c0=0 cuts 150 Phi true -0.053496401 derived -0.053496401 closed form -0.053496401 ties PyPhi 1 closed 1 r* [2] sia -0.009786659 gap +0.043709742
+  dis w211q2  hub 0 voters 001  eps=0.4 eta=0.45 c0=0 cuts 150 Phi true -0.028241142 derived -0.028241142 closed form -0.028241142 ties PyPhi 1 closed 1 r* [2] sia -0.005166449 gap +0.023074693
+  dis w211q2  hub 1 voters 001  eps=1e-06 eta=0.15 c0=0 cuts 150 Phi true -3.628704777 derived -3.628704777 closed form -3.628704777 ties PyPhi 1 closed 1 r* [2] sia -3.127143326 gap +0.501561451
+  dis w211q2  hub 1 voters 001  eps=1e-06 eta=0.45 c0=0 cuts 150 Phi true -2.597881899 derived -2.597881899 closed form -2.597881899 ties PyPhi 1 closed 1 r* [2] sia -2.304960011 gap +0.292921888
+  dis w211q2  hub 1 voters 001  eps=0.05 eta=0.15 c0=0 cuts 150 Phi true -0.604894039 derived -0.604894039 closed form -0.604894039 ties PyPhi 1 closed 1 r* [2] sia -0.155359376 gap +0.449534664
+  dis w211q2  hub 1 voters 001  eps=0.05 eta=0.45 c0=0 cuts 150 Phi true -0.433059004 derived -0.433059004 closed form -0.433059004 ties PyPhi 1 closed 1 r* [2] sia -0.174076542 gap +0.258982461
+  dis w211q2  hub 1 voters 001  eps=0.25 eta=0.15 c0=0 cuts 150 Phi true -0.143756250 derived -0.143756250 closed form -0.143756250 ties PyPhi 1 closed 1 r* [2] sia -0.043729838 gap +0.100026412
+  dis w211q2  hub 1 voters 001  eps=0.25 eta=0.45 c0=0 cuts 150 Phi true -0.102918750 derived -0.102918750 closed form -0.102918750 ties PyPhi 1 closed 1 r* [2] sia -0.022909163 gap +0.080009587
+  dis w211q2  hub 1 voters 001  eps=0.4 eta=0.15 c0=0 cuts 150 Phi true -0.037023341 derived -0.037023341 closed form -0.037023341 ties PyPhi 1 closed 1 r* [2] sia -0.006773069 gap +0.030250272
+  dis w211q2  hub 1 voters 001  eps=0.4 eta=0.45 c0=0 cuts 150 Phi true -0.026505950 derived -0.026505950 closed form -0.026505950 ties PyPhi 1 closed 1 r* [2] sia -0.000686897 gap +0.025819053
+  dis w211q2  hub 0 voters 010  eps=1e-06 eta=0.15 c0=0 cuts 150 Phi true -5.243250435 derived -5.243250435 closed form -5.243250435 ties PyPhi 1 closed 1 r* [2] sia -4.371459046 gap +0.871791390
+  dis w211q2  hub 0 voters 010  eps=1e-06 eta=0.45 c0=0 cuts 150 Phi true -2.767950320 derived -2.767950320 closed form -2.767950320 ties PyPhi 1 closed 1 r* [2] sia -2.442477070 gap +0.325473250
+  dis w211q2  hub 0 voters 010  eps=0.05 eta=0.15 c0=0 cuts 150 Phi true -0.874033885 derived -0.874033885 closed form -0.874033885 ties PyPhi 1 closed 1 r* [2] sia -0.084771125 gap +0.789262760
+  dis w211q2  hub 0 voters 010  eps=0.05 eta=0.45 c0=0 cuts 150 Phi true -0.461408892 derived -0.461408892 closed form -0.461408892 ties PyPhi 1 closed 1 r* [2] sia -0.172765647 gap +0.288643244
+  dis w211q2  hub 0 voters 010  eps=0.25 eta=0.15 c0=0 cuts 150 Phi true -0.207718750 derived -0.207718750 closed form -0.207718750 ties PyPhi 1 closed 1 r* [2] sia -0.006819696 gap +0.200899054
+  dis w211q2  hub 0 voters 010  eps=0.25 eta=0.45 c0=0 cuts 150 Phi true -0.109656250 derived -0.109656250 closed form -0.109656250 ties PyPhi 1 closed 1 r* [2] sia -0.022909163 gap +0.086747087
+  dis w211q2  hub 0 voters 010  eps=0.4 eta=0.15 c0=0 cuts 150 Phi true -0.053496401 derived -0.053496401 closed form -0.053496401 ties PyPhi 1 closed 1 r* [2] sia -0.009786659 gap +0.043709742
+  dis w211q2  hub 0 voters 010  eps=0.4 eta=0.45 c0=0 cuts 150 Phi true -0.028241142 derived -0.028241142 closed form -0.028241142 ties PyPhi 1 closed 1 r* [2] sia -0.005166449 gap +0.023074693
+  dis w211q2  hub 1 voters 010  eps=1e-06 eta=0.15 c0=0 cuts 150 Phi true -3.628704777 derived -3.628704777 closed form -3.628704777 ties PyPhi 1 closed 1 r* [2] sia -3.127143326 gap +0.501561451
+  dis w211q2  hub 1 voters 010  eps=1e-06 eta=0.45 c0=0 cuts 150 Phi true -2.597881899 derived -2.597881899 closed form -2.597881899 ties PyPhi 1 closed 1 r* [2] sia -2.304960011 gap +0.292921888
+  dis w211q2  hub 1 voters 010  eps=0.05 eta=0.15 c0=0 cuts 150 Phi true -0.604894039 derived -0.604894039 closed form -0.604894039 ties PyPhi 1 closed 1 r* [2] sia -0.155359376 gap +0.449534664
+  dis w211q2  hub 1 voters 010  eps=0.05 eta=0.45 c0=0 cuts 150 Phi true -0.433059004 derived -0.433059004 closed form -0.433059004 ties PyPhi 1 closed 1 r* [2] sia -0.174076542 gap +0.258982461
+  dis w211q2  hub 1 voters 010  eps=0.25 eta=0.15 c0=0 cuts 150 Phi true -0.143756250 derived -0.143756250 closed form -0.143756250 ties PyPhi 1 closed 1 r* [2] sia -0.043729838 gap +0.100026412
+  dis w211q2  hub 1 voters 010  eps=0.25 eta=0.45 c0=0 cuts 150 Phi true -0.102918750 derived -0.102918750 closed form -0.102918750 ties PyPhi 1 closed 1 r* [2] sia -0.022909163 gap +0.080009587
+  dis w211q2  hub 1 voters 010  eps=0.4 eta=0.15 c0=0 cuts 150 Phi true -0.037023341 derived -0.037023341 closed form -0.037023341 ties PyPhi 1 closed 1 r* [2] sia -0.006773069 gap +0.030250272
+  dis w211q2  hub 1 voters 010  eps=0.4 eta=0.45 c0=0 cuts 150 Phi true -0.026505950 derived -0.026505950 closed form -0.026505950 ties PyPhi 1 closed 1 r* [2] sia -0.000686897 gap +0.025819053
+  dis w211q2  hub 0 voters 011  eps=1e-06 eta=0.15 c0=1 cuts 150 Phi true -5.243250435 derived -5.243250435 closed form -5.243250435 ties PyPhi 1 closed 1 r* [2] sia -4.371459046 gap +0.871791390
+  dis w211q2  hub 0 voters 011  eps=1e-06 eta=0.45 c0=1 cuts 150 Phi true -2.767950320 derived -2.767950320 closed form -2.767950320 ties PyPhi 1 closed 1 r* [2] sia -2.442477070 gap +0.325473250
+  dis w211q2  hub 0 voters 011  eps=0.05 eta=0.15 c0=1 cuts 150 Phi true -0.874033885 derived -0.874033885 closed form -0.874033885 ties PyPhi 1 closed 1 r* [2] sia -0.084771125 gap +0.789262760
+  dis w211q2  hub 0 voters 011  eps=0.05 eta=0.45 c0=1 cuts 150 Phi true -0.461408892 derived -0.461408892 closed form -0.461408892 ties PyPhi 1 closed 1 r* [2] sia -0.172765647 gap +0.288643244
+  dis w211q2  hub 0 voters 011  eps=0.25 eta=0.15 c0=1 cuts 150 Phi true -0.207718750 derived -0.207718750 closed form -0.207718750 ties PyPhi 1 closed 1 r* [2] sia -0.048702829 gap +0.159015921
+  dis w211q2  hub 0 voters 011  eps=0.25 eta=0.45 c0=1 cuts 150 Phi true -0.109656250 derived -0.109656250 closed form -0.109656250 ties PyPhi 1 closed 1 r* [2] sia -0.005213105 gap +0.104443145
+  dis w211q2  hub 0 voters 011  eps=0.4 eta=0.15 c0=1 cuts 150 Phi true -0.053496401 derived -0.053496401 closed form -0.053496401 ties PyPhi 1 closed 1 r* [2] sia -0.053496401 gap +0.000000000
+  dis w211q2  hub 0 voters 011  eps=0.4 eta=0.45 c0=1 cuts 150 Phi true -0.028241142 derived -0.028241142 closed form -0.028241142 ties PyPhi 1 closed 1 r* [2] sia -0.002669110 gap +0.025572033
+  dis w211q2  hub 1 voters 011  eps=1e-06 eta=0.15 c0=1 cuts 150 Phi true -3.628704777 derived -3.628704777 closed form -3.628704777 ties PyPhi 1 closed 1 r* [2] sia -3.127143326 gap +0.501561451
+  dis w211q2  hub 1 voters 011  eps=1e-06 eta=0.45 c0=1 cuts 150 Phi true -2.597881899 derived -2.597881899 closed form -2.597881899 ties PyPhi 1 closed 1 r* [2] sia -2.304960011 gap +0.292921888
+  dis w211q2  hub 1 voters 011  eps=0.05 eta=0.15 c0=1 cuts 150 Phi true -0.604894039 derived -0.604894039 closed form -0.604894039 ties PyPhi 1 closed 1 r* [2] sia -0.155359376 gap +0.449534664
+  dis w211q2  hub 1 voters 011  eps=0.05 eta=0.45 c0=1 cuts 150 Phi true -0.433059004 derived -0.433059004 closed form -0.433059004 ties PyPhi 1 closed 1 r* [2] sia -0.174076542 gap +0.258982461
+  dis w211q2  hub 1 voters 011  eps=0.25 eta=0.15 c0=1 cuts 150 Phi true -0.143756250 derived -0.143756250 closed form -0.143756250 ties PyPhi 1 closed 1 r* [2] sia -0.121595046 gap +0.022161204
+  dis w211q2  hub 1 voters 011  eps=0.25 eta=0.45 c0=1 cuts 150 Phi true -0.102918750 derived -0.102918750 closed form -0.102918750 ties PyPhi 1 closed 1 r* [2] sia -0.005213105 gap +0.097705645
+  dis w211q2  hub 1 voters 011  eps=0.4 eta=0.15 c0=1 cuts 150 Phi true -0.037023341 derived -0.037023341 closed form -0.037023341 ties PyPhi 1 closed 1 r* [2] sia -0.019294377 gap +0.017728963
+  dis w211q2  hub 1 voters 011  eps=0.4 eta=0.45 c0=1 cuts 150 Phi true -0.026505950 derived -0.026505950 closed form -0.026505950 ties PyPhi 1 closed 1 r* [2] sia -0.002669110 gap +0.023836840
+  dis w211q2  hub 0 voters 100  eps=1e-06 eta=0.15 c0=0 cuts 150 Phi true -5.243250435 derived -5.243250435 closed form -5.243250435 ties PyPhi 1 closed 1 r* [2] sia -4.371459046 gap +0.871791390
+  dis w211q2  hub 0 voters 100  eps=1e-06 eta=0.45 c0=0 cuts 150 Phi true -2.767950320 derived -2.767950320 closed form -2.767950320 ties PyPhi 1 closed 1 r* [2] sia -2.442477070 gap +0.325473250
+  dis w211q2  hub 0 voters 100  eps=0.05 eta=0.15 c0=0 cuts 150 Phi true -0.874033885 derived -0.874033885 closed form -0.874033885 ties PyPhi 1 closed 1 r* [2] sia -0.084771125 gap +0.789262760
+  dis w211q2  hub 0 voters 100  eps=0.05 eta=0.45 c0=0 cuts 150 Phi true -0.461408892 derived -0.461408892 closed form -0.461408892 ties PyPhi 1 closed 1 r* [2] sia -0.172765647 gap +0.288643244
+  dis w211q2  hub 0 voters 100  eps=0.25 eta=0.15 c0=0 cuts 150 Phi true -0.207718750 derived -0.207718750 closed form -0.207718750 ties PyPhi 1 closed 1 r* [2] sia -0.020365213 gap +0.187353537
+  dis w211q2  hub 0 voters 100  eps=0.25 eta=0.45 c0=0 cuts 150 Phi true -0.109656250 derived -0.109656250 closed form -0.109656250 ties PyPhi 1 closed 1 r* [2] sia -0.012797449 gap +0.096858801
+  dis w211q2  hub 0 voters 100  eps=0.4 eta=0.15 c0=0 cuts 150 Phi true -0.053496401 derived -0.053496401 closed form -0.053496401 ties PyPhi 1 closed 1 r* [2] sia -0.010426989 gap +0.043069412
+  dis w211q2  hub 0 voters 100  eps=0.4 eta=0.45 c0=0 cuts 150 Phi true -0.028241142 derived -0.028241142 closed form -0.028241142 ties PyPhi 1 closed 1 r* [2] sia -0.006552294 gap +0.021688848
+  dis w211q2  hub 1 voters 100  eps=1e-06 eta=0.15 c0=0 cuts 150 Phi true -3.628704777 derived -3.628704777 closed form -3.628704777 ties PyPhi 1 closed 1 r* [2] sia -3.127143326 gap +0.501561451
+  dis w211q2  hub 1 voters 100  eps=1e-06 eta=0.45 c0=0 cuts 150 Phi true -2.597881899 derived -2.597881899 closed form -2.597881899 ties PyPhi 1 closed 1 r* [2] sia -2.304960011 gap +0.292921888
+  dis w211q2  hub 1 voters 100  eps=0.05 eta=0.15 c0=0 cuts 150 Phi true -0.604894039 derived -0.604894039 closed form -0.604894039 ties PyPhi 1 closed 1 r* [2] sia -0.155359376 gap +0.449534664
+  dis w211q2  hub 1 voters 100  eps=0.05 eta=0.45 c0=0 cuts 150 Phi true -0.433059004 derived -0.433059004 closed form -0.433059004 ties PyPhi 1 closed 1 r* [2] sia -0.174076542 gap +0.258982461
+  dis w211q2  hub 1 voters 100  eps=0.25 eta=0.15 c0=0 cuts 150 Phi true -0.143756250 derived -0.143756250 closed form -0.143756250 ties PyPhi 1 closed 1 r* [2] sia -0.020365213 gap +0.123391037
+  dis w211q2  hub 1 voters 100  eps=0.25 eta=0.45 c0=0 cuts 150 Phi true -0.102918750 derived -0.102918750 closed form -0.102918750 ties PyPhi 1 closed 1 r* [2] sia -0.012797449 gap +0.090121301
+  dis w211q2  hub 1 voters 100  eps=0.4 eta=0.15 c0=0 cuts 150 Phi true -0.037023341 derived -0.037023341 closed form -0.037023341 ties PyPhi 1 closed 1 r* [2] sia -0.010426989 gap +0.026596352
+  dis w211q2  hub 1 voters 100  eps=0.4 eta=0.45 c0=0 cuts 150 Phi true -0.026505950 derived -0.026505950 closed form -0.026505950 ties PyPhi 1 closed 1 r* [2] sia -0.006552294 gap +0.019953656
+  dis w211q2  hub 0 voters 101  eps=1e-06 eta=0.15 c0=1 cuts 150 Phi true -5.243250435 derived -5.243250435 closed form -5.243250435 ties PyPhi 1 closed 1 r* [2] sia -4.371459046 gap +0.871791390
+  dis w211q2  hub 0 voters 101  eps=1e-06 eta=0.45 c0=1 cuts 150 Phi true -2.767950320 derived -2.767950320 closed form -2.767950320 ties PyPhi 1 closed 1 r* [2] sia -2.442477070 gap +0.325473250
+  dis w211q2  hub 0 voters 101  eps=0.05 eta=0.15 c0=1 cuts 150 Phi true -0.874033885 derived -0.874033885 closed form -0.874033885 ties PyPhi 1 closed 1 r* [2] sia -0.084771125 gap +0.789262760
+  dis w211q2  hub 0 voters 101  eps=0.05 eta=0.45 c0=1 cuts 150 Phi true -0.461408892 derived -0.461408892 closed form -0.461408892 ties PyPhi 1 closed 1 r* [2] sia -0.172765647 gap +0.288643244
+  dis w211q2  hub 0 voters 101  eps=0.25 eta=0.15 c0=1 cuts 150 Phi true -0.207718750 derived -0.207718750 closed form -0.207718750 ties PyPhi 1 closed 1 r* [2] sia -0.006819696 gap +0.200899054
+  dis w211q2  hub 0 voters 101  eps=0.25 eta=0.45 c0=1 cuts 150 Phi true -0.109656250 derived -0.109656250 closed form -0.109656250 ties PyPhi 1 closed 1 r* [2] sia -0.035796578 gap +0.073859672
+  dis w211q2  hub 0 voters 101  eps=0.4 eta=0.15 c0=1 cuts 150 Phi true -0.053496401 derived -0.053496401 closed form -0.053496401 ties PyPhi 1 closed 1 r* [2] sia -0.005666366 gap +0.047830035
+  dis w211q2  hub 0 voters 101  eps=0.4 eta=0.45 c0=1 cuts 150 Phi true -0.028241142 derived -0.028241142 closed form -0.028241142 ties PyPhi 1 closed 1 r* [2] sia -0.000350277 gap +0.027890865
+  dis w211q2  hub 1 voters 101  eps=1e-06 eta=0.15 c0=1 cuts 150 Phi true -3.628704777 derived -3.628704777 closed form -3.628704777 ties PyPhi 1 closed 1 r* [2] sia -3.127143326 gap +0.501561451
+  dis w211q2  hub 1 voters 101  eps=1e-06 eta=0.45 c0=1 cuts 150 Phi true -2.597881899 derived -2.597881899 closed form -2.597881899 ties PyPhi 1 closed 1 r* [2] sia -2.304960011 gap +0.292921888
+  dis w211q2  hub 1 voters 101  eps=0.05 eta=0.15 c0=1 cuts 150 Phi true -0.604894039 derived -0.604894039 closed form -0.604894039 ties PyPhi 1 closed 1 r* [2] sia -0.155359376 gap +0.449534664
+  dis w211q2  hub 1 voters 101  eps=0.05 eta=0.45 c0=1 cuts 150 Phi true -0.433059004 derived -0.433059004 closed form -0.433059004 ties PyPhi 1 closed 1 r* [2] sia -0.174076542 gap +0.258982461
+  dis w211q2  hub 1 voters 101  eps=0.25 eta=0.15 c0=1 cuts 150 Phi true -0.143756250 derived -0.143756250 closed form -0.143756250 ties PyPhi 1 closed 1 r* [2] sia -0.043729838 gap +0.100026412
+  dis w211q2  hub 1 voters 101  eps=0.25 eta=0.45 c0=1 cuts 150 Phi true -0.102918750 derived -0.102918750 closed form -0.102918750 ties PyPhi 1 closed 1 r* [2] sia -0.037512497 gap +0.065406253
+  dis w211q2  hub 1 voters 101  eps=0.4 eta=0.15 c0=1 cuts 150 Phi true -0.037023341 derived -0.037023341 closed form -0.037023341 ties PyPhi 1 closed 1 r* [2] sia -0.005666366 gap +0.031356974
+  dis w211q2  hub 1 voters 101  eps=0.4 eta=0.45 c0=1 cuts 150 Phi true -0.026505950 derived -0.026505950 closed form -0.026505950 ties PyPhi 1 closed 1 r* [2] sia -0.000686897 gap +0.025819053
+  dis w211q2  hub 0 voters 110  eps=1e-06 eta=0.15 c0=1 cuts 150 Phi true -5.243250435 derived -5.243250435 closed form -5.243250435 ties PyPhi 1 closed 1 r* [2] sia -4.371459046 gap +0.871791390
+  dis w211q2  hub 0 voters 110  eps=1e-06 eta=0.45 c0=1 cuts 150 Phi true -2.767950320 derived -2.767950320 closed form -2.767950320 ties PyPhi 1 closed 1 r* [2] sia -2.442477070 gap +0.325473250
+  dis w211q2  hub 0 voters 110  eps=0.05 eta=0.15 c0=1 cuts 150 Phi true -0.874033885 derived -0.874033885 closed form -0.874033885 ties PyPhi 1 closed 1 r* [2] sia -0.084771125 gap +0.789262760
+  dis w211q2  hub 0 voters 110  eps=0.05 eta=0.45 c0=1 cuts 150 Phi true -0.461408892 derived -0.461408892 closed form -0.461408892 ties PyPhi 1 closed 1 r* [2] sia -0.172765647 gap +0.288643244
+  dis w211q2  hub 0 voters 110  eps=0.25 eta=0.15 c0=1 cuts 150 Phi true -0.207718750 derived -0.207718750 closed form -0.207718750 ties PyPhi 1 closed 1 r* [2] sia -0.006819696 gap +0.200899054
+  dis w211q2  hub 0 voters 110  eps=0.25 eta=0.45 c0=1 cuts 150 Phi true -0.109656250 derived -0.109656250 closed form -0.109656250 ties PyPhi 1 closed 1 r* [2] sia -0.035796578 gap +0.073859672
+  dis w211q2  hub 0 voters 110  eps=0.4 eta=0.15 c0=1 cuts 150 Phi true -0.053496401 derived -0.053496401 closed form -0.053496401 ties PyPhi 1 closed 1 r* [2] sia -0.005666366 gap +0.047830035
+  dis w211q2  hub 0 voters 110  eps=0.4 eta=0.45 c0=1 cuts 150 Phi true -0.028241142 derived -0.028241142 closed form -0.028241142 ties PyPhi 1 closed 1 r* [2] sia -0.000350277 gap +0.027890865
+  dis w211q2  hub 1 voters 110  eps=1e-06 eta=0.15 c0=1 cuts 150 Phi true -3.628704777 derived -3.628704777 closed form -3.628704777 ties PyPhi 1 closed 1 r* [2] sia -3.127143326 gap +0.501561451
+  dis w211q2  hub 1 voters 110  eps=1e-06 eta=0.45 c0=1 cuts 150 Phi true -2.597881899 derived -2.597881899 closed form -2.597881899 ties PyPhi 1 closed 1 r* [2] sia -2.304960011 gap +0.292921888
+  dis w211q2  hub 1 voters 110  eps=0.05 eta=0.15 c0=1 cuts 150 Phi true -0.604894039 derived -0.604894039 closed form -0.604894039 ties PyPhi 1 closed 1 r* [2] sia -0.155359376 gap +0.449534664
+  dis w211q2  hub 1 voters 110  eps=0.05 eta=0.45 c0=1 cuts 150 Phi true -0.433059004 derived -0.433059004 closed form -0.433059004 ties PyPhi 1 closed 1 r* [2] sia -0.174076542 gap +0.258982461
+  dis w211q2  hub 1 voters 110  eps=0.25 eta=0.15 c0=1 cuts 150 Phi true -0.143756250 derived -0.143756250 closed form -0.143756250 ties PyPhi 1 closed 1 r* [2] sia -0.043729838 gap +0.100026412
+  dis w211q2  hub 1 voters 110  eps=0.25 eta=0.45 c0=1 cuts 150 Phi true -0.102918750 derived -0.102918750 closed form -0.102918750 ties PyPhi 1 closed 1 r* [2] sia -0.037512497 gap +0.065406253
+  dis w211q2  hub 1 voters 110  eps=0.4 eta=0.15 c0=1 cuts 150 Phi true -0.037023341 derived -0.037023341 closed form -0.037023341 ties PyPhi 1 closed 1 r* [2] sia -0.005666366 gap +0.031356974
+  dis w211q2  hub 1 voters 110  eps=0.4 eta=0.45 c0=1 cuts 150 Phi true -0.026505950 derived -0.026505950 closed form -0.026505950 ties PyPhi 1 closed 1 r* [2] sia -0.000686897 gap +0.025819053
+  dis 1of4    hub 0 voters 1000 eps=0.05 eta=0.25 c0=0 cuts 1061 Phi true -1.048175279 derived -1.048175279 closed form -1.048175279 ties PyPhi 1 closed 1 r* [3] sia -0.049316696 gap +0.998858583
+  dis 1of4    hub 0 voters 1000 eps=0.25 eta=0.25 c0=0 cuts 1061 Phi true -0.284765625 derived -0.284765625 closed form -0.284765625 ties PyPhi 1 closed 1 r* [3] sia -0.019157754 gap +0.265607871
+  dis 1of4    hub 1 voters 1000 eps=0.05 eta=0.25 c0=0 cuts 1061 Phi true -0.219987404 derived -0.219987404 closed form -0.219987404 ties PyPhi 1 closed 1 r* [3] sia -0.030228526 gap +0.189758878
+  dis 1of4    hub 1 voters 1000 eps=0.25 eta=0.25 c0=0 cuts 1061 Phi true -0.059765625 derived -0.059765625 closed form -0.059765625 ties PyPhi 1 closed 1 r* [3] sia -0.019157754 gap +0.040607871
+  dis 1of4    hub 0 voters 1100 eps=0.05 eta=0.25 c0=1 cuts 1061 Phi true -0.758086808 derived -0.758086808 closed form -0.758086808 ties PyPhi 1 closed 1 r* [0] sia -0.387915225 gap +0.370171582
+  dis 1of4    hub 0 voters 1100 eps=0.25 eta=0.25 c0=0 cuts 1061 Phi true -0.316406250 derived -0.316406250 closed form -0.316406250 ties PyPhi 1 closed 1 r* [2] sia -0.131320459 gap +0.185085791
+  dis 1of4    hub 1 voters 1100 eps=0.05 eta=0.25 c0=1 cuts 1061 Phi true -0.159104639 derived -0.159104639 closed form -0.159104639 ties PyPhi 1 closed 1 r* [0] sia -0.156200599 gap +0.002904040
+  dis 1of4    hub 1 voters 1100 eps=0.25 eta=0.25 c0=0 cuts 1061 Phi true -0.066406250 derived -0.066406250 closed form -0.066406250 ties PyPhi 1 closed 1 r* [2] sia -0.024657044 gap +0.041749206
+  dis 1of4    hub 0 voters 0111 eps=0.05 eta=0.25 c0=1 cuts 1061 Phi true -1.048175279 derived -1.048175279 closed form -1.048175279 ties PyPhi 1 closed 1 r* [3] sia -0.171627379 gap +0.876547900
+  dis 1of4    hub 0 voters 0111 eps=0.25 eta=0.25 c0=1 cuts 1061 Phi true -0.284765625 derived -0.284765625 closed form -0.284765625 ties PyPhi 1 closed 1 r* [3] sia -0.118188413 gap +0.166577212
+  dis 1of4    hub 1 voters 0111 eps=0.05 eta=0.25 c0=1 cuts 1061 Phi true -0.219987404 derived -0.219987404 closed form -0.219987404 ties PyPhi 1 closed 1 r* [3] sia -0.030228526 gap +0.189758878
+  dis 1of4    hub 1 voters 0111 eps=0.25 eta=0.25 c0=1 cuts 1061 Phi true -0.059765625 derived -0.059765625 closed form -0.059765625 ties PyPhi 1 closed 1 r* [3] sia -0.059426829 gap +0.000338796
+  dis w3211q3 hub 0 voters 1000 eps=0.05 eta=0.25 c0=0 cuts 1061 Phi true -0.442562895 derived -0.442562895 closed form -0.442562895 ties PyPhi 1 closed 1 r* [3] sia -0.072464893 gap +0.370098002
+  dis w3211q3 hub 0 voters 1000 eps=0.25 eta=0.25 c0=0 cuts 1061 Phi true -0.120234375 derived -0.120234375 closed form -0.120234375 ties PyPhi 1 closed 1 r* [3] sia -0.029087515 gap +0.091146860
+  dis w3211q3 hub 1 voters 1000 eps=0.05 eta=0.25 c0=0 cuts 1061 Phi true -0.278807566 derived -0.278807566 closed form -0.278807566 ties PyPhi 1 closed 1 r* [3] sia -0.009619842 gap +0.269187724
+  dis w3211q3 hub 1 voters 1000 eps=0.25 eta=0.25 c0=0 cuts 1061 Phi true -0.075745739 derived -0.075745739 closed form -0.075745739 ties PyPhi 1 closed 1 r* [3] sia -0.029087515 gap +0.046658224
+  dis w3211q3 hub 0 voters 1100 eps=0.05 eta=0.25 c0=1 cuts 1061 Phi true -0.320081097 derived -0.320081097 closed form -0.320081097 ties PyPhi 1 closed 1 r* [0] sia -0.246876770 gap +0.073204326
+  dis w3211q3 hub 0 voters 1100 eps=0.25 eta=0.25 c0=0 cuts 1061 Phi true -0.133593750 derived -0.133593750 closed form -0.133593750 ties PyPhi 1 closed 1 r* [2] sia -0.055446416 gap +0.078147334
+  dis w3211q3 hub 1 voters 1100 eps=0.05 eta=0.25 c0=1 cuts 1061 Phi true -0.201645986 derived -0.201645986 closed form -0.201645986 ties PyPhi 1 closed 1 r* [0] sia -0.183580138 gap +0.018065848
+  dis w3211q3 hub 1 voters 1100 eps=0.25 eta=0.25 c0=0 cuts 1061 Phi true -0.084161932 derived -0.084161932 closed form -0.084161932 ties PyPhi 1 closed 1 r* [2] sia -0.016864510 gap +0.067297422
+  dis w3211q3 hub 0 voters 0111 eps=0.05 eta=0.25 c0=1 cuts 1061 Phi true -0.442562895 derived -0.442562895 closed form -0.442562895 ties PyPhi 1 closed 1 r* [3] sia -0.072464893 gap +0.370098002
+  dis w3211q3 hub 0 voters 0111 eps=0.25 eta=0.25 c0=1 cuts 1061 Phi true -0.120234375 derived -0.120234375 closed form -0.120234375 ties PyPhi 1 closed 1 r* [3] sia -0.049901774 gap +0.070332601
+  dis w3211q3 hub 1 voters 0111 eps=0.05 eta=0.25 c0=1 cuts 1061 Phi true -0.278807566 derived -0.278807566 closed form -0.278807566 ties PyPhi 1 closed 1 r* [3] sia -0.009619842 gap +0.269187724
+  dis w3211q3 hub 1 voters 0111 eps=0.25 eta=0.25 c0=1 cuts 1061 Phi true -0.075745739 derived -0.075745739 closed form -0.075745739 ties PyPhi 1 closed 1 r* [3] sia -0.066613914 gap +0.009131825
+  agr 1of2    hub 1 voters 11   eps=0.05 eta=0.15 c0=1 cuts 22 Phi true +0.025878768 derived +0.025878768 min phi_c +2.588e-02 negative predicted False sia +0.025878768 gap +0.000000000
+  agr 1of2    hub 1 voters 11   eps=0.05 eta=0.25 c0=1 cuts 22 Phi true +0.031018973 derived +0.031018973 min phi_c +3.102e-02 negative predicted False sia +0.031018973 gap +0.000000000
+  agr 1of2    hub 1 voters 11   eps=0.05 eta=0.45 c0=1 cuts 22 Phi true +0.010945462 derived +0.010945462 min phi_c +1.095e-02 negative predicted False sia +0.010945462 gap +0.000000000
+  agr 1of2    hub 1 voters 11   eps=0.25 eta=0.15 c0=1 cuts 22 Phi true +0.023355409 derived +0.023355409 min phi_c +2.336e-02 negative predicted False sia +0.023355409 gap +0.000000000
+  agr 1of2    hub 1 voters 11   eps=0.25 eta=0.25 c0=1 cuts 22 Phi true +0.027994408 derived +0.027994408 min phi_c +2.799e-02 negative predicted False sia +0.027994408 gap +0.000000000
+  agr 1of2    hub 1 voters 11   eps=0.25 eta=0.45 c0=1 cuts 22 Phi true +0.009878204 derived +0.009878204 min phi_c +9.878e-03 negative predicted False sia +0.009878204 gap +0.000000000
+  agr 1of2    hub 1 voters 00   eps=0.05 eta=0.15 c0=0 cuts 22 Phi true +0.025878768 derived +0.025878768 min phi_c +2.588e-02 negative predicted False sia +0.025878768 gap +0.000000000
+  agr 1of2    hub 1 voters 00   eps=0.05 eta=0.25 c0=0 cuts 22 Phi true +0.031018973 derived +0.031018973 min phi_c +3.102e-02 negative predicted False sia +0.031018973 gap +0.000000000
+  agr 1of2    hub 1 voters 00   eps=0.05 eta=0.45 c0=0 cuts 22 Phi true -0.065906346 derived -0.065906346 min phi_c +1.095e-02 negative predicted True sia -0.065906346 gap +0.000000000
+  agr 1of2    hub 1 voters 00   eps=0.25 eta=0.15 c0=0 cuts 22 Phi true +0.023355409 derived +0.023355409 min phi_c +2.336e-02 negative predicted False sia +0.023355409 gap +0.000000000
+  agr 1of2    hub 1 voters 00   eps=0.25 eta=0.25 c0=0 cuts 22 Phi true +0.027994408 derived +0.027994408 min phi_c +2.799e-02 negative predicted False sia +0.027994408 gap +0.000000000
+  agr 1of2    hub 1 voters 00   eps=0.25 eta=0.45 c0=0 cuts 22 Phi true -0.041077362 derived -0.041077362 min phi_c +9.878e-03 negative predicted True sia -0.041077362 gap +0.000000000
+  agr 1of2    hub 0 voters 11   eps=0.05 eta=0.15 c0=1 cuts 22 Phi true +0.070260854 derived +0.070260854 min phi_c +5.516e-01 negative predicted False sia +0.070260854 gap +0.000000000
+  agr 1of2    hub 0 voters 11   eps=0.05 eta=0.25 c0=1 cuts 22 Phi true +0.084216511 derived +0.084216511 min phi_c +3.281e-01 negative predicted False sia +0.084216511 gap +0.000000000
+  agr 1of2    hub 0 voters 11   eps=0.05 eta=0.45 c0=1 cuts 22 Phi true +0.029716930 derived +0.029716930 min phi_c +4.148e-02 negative predicted False sia +0.029716930 gap +0.000000000
+  agr 1of2    hub 0 voters 11   eps=0.25 eta=0.15 c0=1 cuts 22 Phi true +0.043791391 derived +0.043791391 min phi_c +3.804e-01 negative predicted False sia +0.043791391 gap +0.000000000
+  agr 1of2    hub 0 voters 11   eps=0.25 eta=0.25 c0=1 cuts 22 Phi true +0.052489515 derived +0.052489515 min phi_c +2.961e-01 negative predicted False sia +0.052489515 gap +0.000000000
+  agr 1of2    hub 0 voters 11   eps=0.25 eta=0.45 c0=1 cuts 22 Phi true +0.018521632 derived +0.018521632 min phi_c +3.744e-02 negative predicted False sia +0.018521632 gap +0.000000000
+  agr 1of3    hub 1 voters 111  eps=0.05 eta=0.15 c0=1 cuts 150 Phi true +0.001629241 derived +0.001629241 min phi_c +1.629e-03 negative predicted False sia +0.001629241 gap +0.000000000
+  agr 1of3    hub 1 voters 111  eps=0.05 eta=0.25 c0=1 cuts 150 Phi true +0.003245660 derived +0.003245660 min phi_c +3.246e-03 negative predicted False sia +0.003245660 gap +0.000000000
+  agr 1of3    hub 1 voters 111  eps=0.05 eta=0.45 c0=1 cuts 150 Phi true +0.002098160 derived +0.002098160 min phi_c +2.098e-03 negative predicted False sia +0.002098160 gap +0.000000000
+  agr 1of3    hub 1 voters 111  eps=0.25 eta=0.15 c0=1 cuts 150 Phi true +0.001571283 derived +0.001571283 min phi_c +1.571e-03 negative predicted False sia +0.001571283 gap +0.000000000
+  agr 1of3    hub 1 voters 111  eps=0.25 eta=0.25 c0=1 cuts 150 Phi true +0.003130200 derived +0.003130200 min phi_c +3.130e-03 negative predicted False sia +0.003130200 gap +0.000000000
+  agr 1of3    hub 1 voters 111  eps=0.25 eta=0.45 c0=1 cuts 150 Phi true +0.002023521 derived +0.002023521 min phi_c +2.024e-03 negative predicted False sia +0.002023521 gap +0.000000000
+  agr 1of3    hub 1 voters 000  eps=0.05 eta=0.15 c0=0 cuts 150 Phi true +0.001629241 derived +0.001629241 min phi_c +1.629e-03 negative predicted False sia +0.001629241 gap +0.000000000
+  agr 1of3    hub 1 voters 000  eps=0.05 eta=0.25 c0=0 cuts 150 Phi true +0.003245660 derived +0.003245660 min phi_c +3.246e-03 negative predicted False sia +0.003245660 gap +0.000000000
+  agr 1of3    hub 1 voters 000  eps=0.05 eta=0.45 c0=0 cuts 150 Phi true -0.049948476 derived -0.049948476 min phi_c +2.098e-03 negative predicted True sia -0.049948476 gap +0.000000000
+  agr 1of3    hub 1 voters 000  eps=0.25 eta=0.15 c0=0 cuts 150 Phi true +0.001571283 derived +0.001571283 min phi_c +1.571e-03 negative predicted False sia +0.001571283 gap +0.000000000
+  agr 1of3    hub 1 voters 000  eps=0.25 eta=0.25 c0=0 cuts 150 Phi true +0.003130200 derived +0.003130200 min phi_c +3.130e-03 negative predicted False sia +0.003130200 gap +0.000000000
+  agr 1of3    hub 1 voters 000  eps=0.25 eta=0.45 c0=0 cuts 150 Phi true -0.024577359 derived -0.024577359 min phi_c +2.024e-03 negative predicted True sia -0.024577359 gap +0.000000000
+  agr 1of3    hub 0 voters 111  eps=0.05 eta=0.15 c0=1 cuts 150 Phi true +0.009779517 derived +0.009779517 min phi_c +4.701e-01 negative predicted False sia +0.009779517 gap +0.000000000
+  agr 1of3    hub 0 voters 111  eps=0.05 eta=0.25 c0=1 cuts 150 Phi true +0.019482074 derived +0.019482074 min phi_c +2.467e-01 negative predicted False sia +0.019482074 gap +0.000000000
+  agr 1of3    hub 0 voters 111  eps=0.05 eta=0.45 c0=1 cuts 150 Phi true +0.012594205 derived +0.012594205 min phi_c +2.287e-02 negative predicted False sia +0.012594205 gap +0.000000000
+  agr 1of3    hub 0 voters 111  eps=0.25 eta=0.15 c0=1 cuts 150 Phi true +0.004812053 derived +0.004812053 min phi_c +3.464e-01 negative predicted False sia +0.004812053 gap +0.000000000
+  agr 1of3    hub 0 voters 111  eps=0.25 eta=0.25 c0=1 cuts 150 Phi true +0.009586237 derived +0.009586237 min phi_c +2.380e-01 negative predicted False sia +0.009586237 gap +0.000000000
+  agr 1of3    hub 0 voters 111  eps=0.25 eta=0.45 c0=1 cuts 150 Phi true +0.006197032 derived +0.006197032 min phi_c +2.206e-02 negative predicted False sia +0.006197032 gap +0.000000000
+  agr w211q2  hub 1 voters 111  eps=0.05 eta=0.15 c0=1 cuts 150 Phi true +0.021242765 derived +0.021242765 min phi_c +1.318e-02 negative predicted False sia +0.021242765 gap +0.000000000
+  agr w211q2  hub 1 voters 111  eps=0.05 eta=0.25 c0=1 cuts 150 Phi true +0.023589270 derived +0.023589270 min phi_c +1.389e-02 negative predicted False sia +0.023589270 gap +0.000000000
+  agr w211q2  hub 1 voters 111  eps=0.05 eta=0.45 c0=1 cuts 150 Phi true +0.006935847 derived +0.006935847 min phi_c +3.603e-03 negative predicted False sia +0.006935847 gap +0.000000000
+  agr w211q2  hub 1 voters 111  eps=0.25 eta=0.15 c0=1 cuts 150 Phi true +0.020487081 derived +0.020487081 min phi_c +1.271e-02 negative predicted False sia +0.020487081 gap +0.000000000
+  agr w211q2  hub 1 voters 111  eps=0.25 eta=0.25 c0=1 cuts 150 Phi true +0.022750112 derived +0.022750112 min phi_c +1.340e-02 negative predicted False sia +0.022750112 gap +0.000000000
+  agr w211q2  hub 1 voters 111  eps=0.25 eta=0.45 c0=1 cuts 150 Phi true +0.006689113 derived +0.006689113 min phi_c +3.475e-03 negative predicted False sia +0.006689113 gap +0.000000000
+  agr w211q2  hub 1 voters 000  eps=0.05 eta=0.15 c0=0 cuts 150 Phi true +0.021242765 derived +0.021242765 min phi_c +1.318e-02 negative predicted False sia +0.021242765 gap +0.000000000
+  agr w211q2  hub 1 voters 000  eps=0.05 eta=0.25 c0=0 cuts 150 Phi true +0.023589270 derived +0.023589270 min phi_c +1.389e-02 negative predicted False sia +0.023589270 gap +0.000000000
+  agr w211q2  hub 1 voters 000  eps=0.05 eta=0.45 c0=0 cuts 150 Phi true +0.006935847 derived +0.006935847 min phi_c +3.603e-03 negative predicted False sia +0.006935847 gap +0.000000000
+  agr w211q2  hub 1 voters 000  eps=0.25 eta=0.15 c0=0 cuts 150 Phi true +0.020487081 derived +0.020487081 min phi_c +1.271e-02 negative predicted False sia +0.020487081 gap +0.000000000
+  agr w211q2  hub 1 voters 000  eps=0.25 eta=0.25 c0=0 cuts 150 Phi true +0.022750112 derived +0.022750112 min phi_c +1.340e-02 negative predicted False sia +0.022750112 gap +0.000000000
+  agr w211q2  hub 1 voters 000  eps=0.25 eta=0.45 c0=0 cuts 150 Phi true +0.006689113 derived +0.006689113 min phi_c +3.475e-03 negative predicted False sia +0.006689113 gap +0.000000000
+  agr w211q2  hub 0 voters 111  eps=0.05 eta=0.15 c0=1 cuts 150 Phi true +0.022054670 derived +0.022054670 min phi_c +2.205e-02 negative predicted False sia +0.022054670 gap +0.000000000
+  agr w211q2  hub 0 voters 111  eps=0.05 eta=0.25 c0=1 cuts 150 Phi true +0.023325273 derived +0.023325273 min phi_c +2.333e-02 negative predicted False sia +0.023325273 gap +0.000000000
+  agr w211q2  hub 0 voters 111  eps=0.05 eta=0.45 c0=1 cuts 150 Phi true +0.006035800 derived +0.006035800 min phi_c +6.036e-03 negative predicted False sia +0.006035800 gap +0.000000000
+  agr w211q2  hub 0 voters 111  eps=0.25 eta=0.15 c0=1 cuts 150 Phi true +0.021270104 derived +0.021270104 min phi_c +2.127e-02 negative predicted False sia +0.021270104 gap +0.000000000
+  agr w211q2  hub 0 voters 111  eps=0.25 eta=0.25 c0=1 cuts 150 Phi true +0.022495507 derived +0.022495507 min phi_c +2.250e-02 negative predicted False sia +0.022495507 gap +0.000000000
+  agr w211q2  hub 0 voters 111  eps=0.25 eta=0.45 c0=1 cuts 150 Phi true +0.005821084 derived +0.005821084 min phi_c +5.821e-03 negative predicted False sia +0.005821084 gap +0.000000000
+H8 the true minimum over all cuts is negative at 248 of 248 disagreeing-state points: True
+H9 PyPhi's cause phi and effect phi equal the derived phi_c and phi_e for every partition, at 302 of 302 points (60764 partitions): True
+H10b PyPhi's true minimum equals the closed form (Phi and tie set) at 248 of 248 points: True
+H11 agreeing states: every phi_c >= 0 and the sign of Phi true follows 'some M has g_e(M) > P_a' at 54 of 54 points: True
+H12 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 302 of 302 points; sia equals the true minimum at 56 of 302 points; sia - true minimum ranges over [+0.000000, +2.638648]: True
+H13 at eps = 1e-6 Phi true is below -0.1713 at 56 of 56 points: True; Phi true rises strictly with eps in 68 groups: True
+tally: H1 S, H2 S, H3 S, H4 S, H5 S, H6 S, H7 S, H8 S, H9 S, H10 S, H11 S, H12 S, H13 S
