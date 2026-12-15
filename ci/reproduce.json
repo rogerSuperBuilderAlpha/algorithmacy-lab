@@ -12851,6 +12851,19 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/weighted_cut_predicate_v2/FINDINGS.md"
+    },
+    {
+      "name": "negative-phi-cause-vs-effect",
+      "cmd": "python org_frontier/studies/negative_phi_cause_vs_effect/study.py --quick",
+      "expect": [
+        "C1 e=0.10 negative=32/64 values=[-0.331635] sides={'cause+formula': 32} unreachable=32 PASS",
+        "C2 S+I AND (1,1,0) phi=-0.552724 side=cause preds=0 max=1.155438 PASS",
+        "C3 W2 AND max S+I=1.218911 S+I+K=1.423688 PASS",
+        "C4 input-noise OR3 e=0.30 {S,P1} 0000 phi=-0.131783 cause=0.339799 effect=-0.131783 side=effect PASS",
+        "[quick 1a n=2 e=0.10] states=16 negative=8 sides={'cause': 8} cause-formula=8/8 noiseless-reachable=0 unreachable=8 min=-0.552724"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/negative_phi_cause_vs_effect/FINDINGS.md"
     }
   ]
 }
