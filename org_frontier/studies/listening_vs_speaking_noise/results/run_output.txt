@@ -1,0 +1,241 @@
+grid B u_W=0.00 d_C=0.00 whole=2.000000 (state 111) core=W+S+C core_phi=2.000000 irr_states=1
+grid B u_W=0.00 d_C=0.05 whole=0.879699 (state 111) core=W+S core_phi=2.000000 irr_states=1
+grid B u_W=0.00 d_C=0.10 whole=0.763197 (state 111) core=W+S core_phi=2.000000 irr_states=1
+C1 noiseless anchor (whole 2.0, core W+S+C): PASS
+C2 output-noise row matches #1419: PASS
+grid A u_W=0.00 u_C=0.00 whole=2.000000 (state 111) core=W+S+C core_phi=2.000000 irr_states=1
+grid A u_W=0.00 u_C=0.05 whole=0.879699 (state 111) core=W+S core_phi=1.900000 irr_states=1
+grid A u_W=0.00 u_C=0.10 whole=0.763197 (state 111) core=W+S core_phi=1.800000 irr_states=1
+grid A u_W=0.00 u_C=0.15 whole=0.650705 (state 111) core=W+S core_phi=1.700000 irr_states=1
+grid A u_W=0.00 u_C=0.20 whole=0.542458 (state 111) core=W+S core_phi=1.600000 irr_states=1
+grid A u_W=0.00 u_C=0.30 whole=0.339799 (state 111) core=W+S core_phi=1.400000 irr_states=1
+grid A u_W=0.00 u_C=0.40 whole=0.157821 (state 111) core=W+S core_phi=1.200000 irr_states=1
+grid A u_W=0.00 u_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=1.000000 irr_states=0
+grid A u_W=0.05 u_C=0.00 whole=0.879699 (state 111) core=S+C core_phi=1.900000 irr_states=1
+grid A u_W=0.05 u_C=0.05 whole=1.671429 (state 111) core=W+S+C core_phi=1.671429 irr_states=4
+grid A u_W=0.05 u_C=0.10 whole=0.725037 (state 111) core=W+S core_phi=0.791730 irr_states=4
+grid A u_W=0.05 u_C=0.15 whole=0.618169 (state 111) core=W+S core_phi=0.747745 irr_states=4
+grid A u_W=0.05 u_C=0.20 whole=0.515335 (state 111) core=W+S core_phi=0.703760 irr_states=4
+grid A u_W=0.05 u_C=0.30 whole=0.322809 (state 111) core=W+S core_phi=0.615790 irr_states=4
+grid A u_W=0.05 u_C=0.40 whole=0.149930 (state 111) core=W+S core_phi=0.527820 irr_states=4
+grid A u_W=0.05 u_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.439850 irr_states=0
+grid A u_W=0.10 u_C=0.00 whole=0.763197 (state 111) core=S+C core_phi=1.800000 irr_states=1
+grid A u_W=0.10 u_C=0.05 whole=0.725037 (state 111) core=S+C core_phi=0.791730 irr_states=4
+grid A u_W=0.10 u_C=0.10 whole=1.373755 (state 111) core=W+S+C core_phi=1.373755 irr_states=4
+grid A u_W=0.10 u_C=0.15 whole=0.585634 (state 111) core=W+S core_phi=0.648718 irr_states=4
+grid A u_W=0.10 u_C=0.20 whole=0.488212 (state 111) core=W+S core_phi=0.610558 irr_states=4
+grid A u_W=0.10 u_C=0.30 whole=0.305819 (state 111) core=W+S core_phi=0.534238 irr_states=4
+grid A u_W=0.10 u_C=0.40 whole=0.142039 (state 111) core=W+S core_phi=0.457918 irr_states=4
+grid A u_W=0.10 u_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.381599 irr_states=0
+grid A u_W=0.15 u_C=0.00 whole=0.650705 (state 111) core=S+C core_phi=1.700000 irr_states=1
+grid A u_W=0.15 u_C=0.05 whole=0.618169 (state 111) core=S+C core_phi=0.747745 irr_states=4
+grid A u_W=0.15 u_C=0.10 whole=0.585634 (state 111) core=S+C core_phi=0.648718 irr_states=4
+grid A u_W=0.15 u_C=0.15 whole=1.106198 (state 111) core=W+S+C core_phi=1.106198 irr_states=4
+grid A u_W=0.15 u_C=0.20 whole=0.461089 (state 111) core=W+S core_phi=0.520564 irr_states=4
+grid A u_W=0.15 u_C=0.30 whole=0.288829 (state 111) core=W+S core_phi=0.455493 irr_states=4
+grid A u_W=0.15 u_C=0.40 whole=0.134148 (state 111) core=W+S core_phi=0.390423 irr_states=4
+grid A u_W=0.15 u_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.325352 irr_states=0
+grid A u_W=0.20 u_C=0.00 whole=0.542458 (state 111) core=S+C core_phi=1.600000 irr_states=1
+grid A u_W=0.20 u_C=0.05 whole=0.515335 (state 111) core=S+C core_phi=0.703760 irr_states=4
+grid A u_W=0.20 u_C=0.10 whole=0.488212 (state 111) core=S+C core_phi=0.610558 irr_states=4
+grid A u_W=0.20 u_C=0.15 whole=0.461089 (state 111) core=S+C core_phi=0.520564 irr_states=4
+grid A u_W=0.20 u_C=0.20 whole=0.867932 (state 111) core=W+S+C core_phi=0.867932 irr_states=4
+grid A u_W=0.20 u_C=0.30 whole=0.271839 (state 111) core=W+S core_phi=0.379720 irr_states=4
+grid A u_W=0.20 u_C=0.40 whole=0.126257 (state 111) core=W+S core_phi=0.325475 irr_states=4
+grid A u_W=0.20 u_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.271229 irr_states=0
+grid A u_W=0.30 u_C=0.00 whole=0.339799 (state 111) core=S+C core_phi=1.400000 irr_states=1
+grid A u_W=0.30 u_C=0.05 whole=0.322809 (state 111) core=S+C core_phi=0.615790 irr_states=4
+grid A u_W=0.30 u_C=0.10 whole=0.305819 (state 111) core=S+C core_phi=0.534238 irr_states=4
+grid A u_W=0.30 u_C=0.15 whole=0.288829 (state 111) core=S+C core_phi=0.455493 irr_states=4
+grid A u_W=0.30 u_C=0.20 whole=0.271839 (state 111) core=S+C core_phi=0.379720 irr_states=4
+grid A u_W=0.30 u_C=0.30 whole=0.475718 (state 111) core=W+S+C core_phi=0.475718 irr_states=4
+grid A u_W=0.30 u_C=0.40 whole=0.110474 (state 111) core=W+S core_phi=0.203879 irr_states=4
+grid A u_W=0.30 u_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.169899 irr_states=0
+grid A u_W=0.40 u_C=0.00 whole=0.157821 (state 111) core=S+C core_phi=1.200000 irr_states=1
+grid A u_W=0.40 u_C=0.05 whole=0.149930 (state 111) core=S+C core_phi=0.527820 irr_states=4
+grid A u_W=0.40 u_C=0.10 whole=0.142039 (state 111) core=S+C core_phi=0.457918 irr_states=4
+grid A u_W=0.40 u_C=0.15 whole=0.134148 (state 111) core=S+C core_phi=0.390423 irr_states=4
+grid A u_W=0.40 u_C=0.20 whole=0.126257 (state 111) core=S+C core_phi=0.325475 irr_states=4
+grid A u_W=0.40 u_C=0.30 whole=0.110474 (state 111) core=S+C core_phi=0.203879 irr_states=4
+grid A u_W=0.40 u_C=0.40 whole=0.189385 (state 111) core=W+S+C core_phi=0.189385 irr_states=4
+grid A u_W=0.40 u_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.074488 irr_states=0
+grid A u_W=0.50 u_C=0.00 whole=0.000000 (state 000) core=S+C core_phi=1.000000 irr_states=0
+grid A u_W=0.50 u_C=0.05 whole=0.000000 (state 000) core=S+C core_phi=0.439850 irr_states=0
+grid A u_W=0.50 u_C=0.10 whole=0.000000 (state 000) core=S+C core_phi=0.381599 irr_states=0
+grid A u_W=0.50 u_C=0.15 whole=0.000000 (state 000) core=S+C core_phi=0.325352 irr_states=0
+grid A u_W=0.50 u_C=0.20 whole=0.000000 (state 000) core=S+C core_phi=0.271229 irr_states=0
+grid A u_W=0.50 u_C=0.30 whole=0.000000 (state 000) core=S+C core_phi=0.169899 irr_states=0
+grid A u_W=0.50 u_C=0.40 whole=0.000000 (state 000) core=S+C core_phi=0.074488 irr_states=0
+grid A u_W=0.50 u_C=0.50 whole=0.000000 (state 000) core=- core_phi=0.000000 irr_states=0
+grid B u_W=0.00 d_C=0.15 whole=0.650705 (state 111) core=W+S core_phi=2.000000 irr_states=1
+grid B u_W=0.00 d_C=0.20 whole=0.542458 (state 111) core=W+S core_phi=2.000000 irr_states=1
+grid B u_W=0.00 d_C=0.30 whole=0.339799 (state 111) core=W+S core_phi=2.000000 irr_states=1
+grid B u_W=0.00 d_C=0.40 whole=0.157821 (state 111) core=W+S core_phi=2.000000 irr_states=1
+grid B u_W=0.00 d_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=2.000000 irr_states=0
+grid B u_W=0.05 d_C=0.00 whole=0.879699 (state 111) core=S+C core_phi=1.900000 irr_states=1
+grid B u_W=0.05 d_C=0.05 whole=0.835714 (state 111) core=S+C core_phi=0.879699 irr_states=1
+grid B u_W=0.05 d_C=0.10 whole=0.725037 (state 111) core=W+S core_phi=0.879699 irr_states=1
+grid B u_W=0.05 d_C=0.15 whole=0.618169 (state 111) core=W+S core_phi=0.879699 irr_states=1
+grid B u_W=0.05 d_C=0.20 whole=0.515335 (state 111) core=W+S core_phi=0.879699 irr_states=1
+grid B u_W=0.05 d_C=0.30 whole=0.322809 (state 111) core=W+S core_phi=0.879699 irr_states=1
+grid B u_W=0.05 d_C=0.40 whole=0.149930 (state 111) core=W+S core_phi=0.879699 irr_states=1
+grid B u_W=0.05 d_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.879699 irr_states=0
+grid B u_W=0.10 d_C=0.00 whole=0.763197 (state 111) core=S+C core_phi=1.800000 irr_states=1
+grid B u_W=0.10 d_C=0.05 whole=0.725037 (state 111) core=S+C core_phi=0.819372 irr_states=1
+grid B u_W=0.10 d_C=0.10 whole=0.686877 (state 111) core=S+C core_phi=0.763197 irr_states=1
+grid B u_W=0.10 d_C=0.15 whole=0.585634 (state 111) core=W+S core_phi=0.763197 irr_states=1
+grid B u_W=0.10 d_C=0.20 whole=0.488212 (state 111) core=W+S core_phi=0.763197 irr_states=1
+grid B u_W=0.10 d_C=0.30 whole=0.305819 (state 111) core=W+S core_phi=0.763197 irr_states=1
+grid B u_W=0.10 d_C=0.40 whole=0.142039 (state 111) core=W+S core_phi=0.763197 irr_states=1
+grid B u_W=0.10 d_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.763197 irr_states=0
+grid B u_W=0.15 d_C=0.00 whole=0.650705 (state 111) core=S+C core_phi=1.700000 irr_states=1
+grid B u_W=0.15 d_C=0.05 whole=0.618169 (state 111) core=S+C core_phi=0.758448 irr_states=1
+grid B u_W=0.15 d_C=0.10 whole=0.585634 (state 111) core=S+C core_phi=0.718530 irr_states=1
+grid B u_W=0.15 d_C=0.15 whole=0.553099 (state 111) core=S+C core_phi=0.650705 irr_states=1
+grid B u_W=0.15 d_C=0.20 whole=0.461089 (state 111) core=W+S core_phi=0.650705 irr_states=1
+grid B u_W=0.15 d_C=0.30 whole=0.288829 (state 111) core=W+S core_phi=0.650705 irr_states=1
+grid B u_W=0.15 d_C=0.40 whole=0.134148 (state 111) core=W+S core_phi=0.650705 irr_states=1
+grid B u_W=0.15 d_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.650705 irr_states=0
+grid B u_W=0.20 d_C=0.00 whole=0.542458 (state 111) core=S+C core_phi=1.600000 irr_states=1
+grid B u_W=0.20 d_C=0.05 whole=0.515335 (state 111) core=S+C core_phi=0.703760 irr_states=1
+grid B u_W=0.20 d_C=0.10 whole=0.488212 (state 111) core=S+C core_phi=0.663269 irr_states=1
+grid B u_W=0.20 d_C=0.15 whole=0.461089 (state 111) core=S+C core_phi=0.626421 irr_states=1
+grid B u_W=0.20 d_C=0.20 whole=0.433966 (state 111) core=S+C core_phi=0.542458 irr_states=1
+grid B u_W=0.20 d_C=0.30 whole=0.271839 (state 111) core=W+S core_phi=0.542458 irr_states=1
+grid B u_W=0.20 d_C=0.40 whole=0.126257 (state 111) core=W+S core_phi=0.542458 irr_states=1
+grid B u_W=0.20 d_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.542458 irr_states=0
+grid B u_W=0.30 d_C=0.00 whole=0.339799 (state 111) core=S+C core_phi=1.400000 irr_states=1
+grid B u_W=0.30 d_C=0.05 whole=0.322809 (state 111) core=S+C core_phi=0.615790 irr_states=1
+grid B u_W=0.30 d_C=0.10 whole=0.305819 (state 111) core=S+C core_phi=0.559340 irr_states=1
+grid B u_W=0.30 d_C=0.15 whole=0.288829 (state 111) core=S+C core_phi=0.528265 irr_states=1
+grid B u_W=0.30 d_C=0.20 whole=0.271839 (state 111) core=S+C core_phi=0.497191 irr_states=1
+grid B u_W=0.30 d_C=0.30 whole=0.237859 (state 111) core=S+C core_phi=0.339799 irr_states=1
+grid B u_W=0.30 d_C=0.40 whole=0.110474 (state 111) core=W+S core_phi=0.339799 irr_states=1
+grid B u_W=0.30 d_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.339799 irr_states=0
+grid B u_W=0.40 d_C=0.00 whole=0.157821 (state 111) core=S+C core_phi=1.200000 irr_states=1
+grid B u_W=0.40 d_C=0.05 whole=0.149930 (state 111) core=S+C core_phi=0.527820 irr_states=1
+grid B u_W=0.40 d_C=0.10 whole=0.142039 (state 111) core=S+C core_phi=0.463116 irr_states=1
+grid B u_W=0.40 d_C=0.15 whole=0.134148 (state 111) core=S+C core_phi=0.437387 irr_states=1
+grid B u_W=0.40 d_C=0.20 whole=0.126257 (state 111) core=S+C core_phi=0.411659 irr_states=1
+grid B u_W=0.40 d_C=0.30 whole=0.110474 (state 111) core=S+C core_phi=0.339799 irr_states=1
+grid B u_W=0.40 d_C=0.40 whole=0.094692 (state 111) core=S+C core_phi=0.157821 irr_states=1
+grid B u_W=0.40 d_C=0.50 whole=0.000000 (state 000) core=W+S core_phi=0.157821 irr_states=0
+grid B u_W=0.50 d_C=0.00 whole=0.000000 (state 000) core=S+C core_phi=1.000000 irr_states=0
+grid B u_W=0.50 d_C=0.05 whole=0.000000 (state 000) core=S+C core_phi=0.439850 irr_states=0
+grid B u_W=0.50 d_C=0.10 whole=0.000000 (state 000) core=S+C core_phi=0.381599 irr_states=0
+grid B u_W=0.50 d_C=0.15 whole=0.000000 (state 000) core=S+C core_phi=0.352782 irr_states=0
+grid B u_W=0.50 d_C=0.20 whole=0.000000 (state 000) core=S+C core_phi=0.332030 irr_states=0
+grid B u_W=0.50 d_C=0.30 whole=0.000000 (state 000) core=S+C core_phi=0.290526 irr_states=0
+grid B u_W=0.50 d_C=0.40 whole=0.000000 (state 000) core=S+C core_phi=0.157821 irr_states=0
+grid B u_W=0.50 d_C=0.50 whole=0.000000 (state 000) core=- core_phi=0.000000 irr_states=0
+grid C u_W=0.00 d_W=0.00 whole=2.000000 (state 111) core=W+S+C core_phi=2.000000 irr_states=1
+grid C u_W=0.00 d_W=0.05 whole=0.879699 (state 111) core=S+C core_phi=2.000000 irr_states=1
+grid C u_W=0.00 d_W=0.10 whole=0.763197 (state 111) core=S+C core_phi=2.000000 irr_states=1
+grid C u_W=0.00 d_W=0.15 whole=0.650705 (state 111) core=S+C core_phi=2.000000 irr_states=1
+grid C u_W=0.00 d_W=0.20 whole=0.542458 (state 111) core=S+C core_phi=2.000000 irr_states=1
+grid C u_W=0.00 d_W=0.30 whole=0.339799 (state 111) core=S+C core_phi=2.000000 irr_states=1
+grid C u_W=0.00 d_W=0.40 whole=0.157821 (state 111) core=S+C core_phi=2.000000 irr_states=1
+grid C u_W=0.00 d_W=0.50 whole=0.000000 (state 000) core=S+C core_phi=2.000000 irr_states=0
+grid C u_W=0.05 d_W=0.00 whole=0.879699 (state 111) core=S+C core_phi=1.900000 irr_states=1
+grid C u_W=0.05 d_W=0.05 whole=1.671429 (state 111) core=S+C core_phi=1.900000 irr_states=1
+grid C u_W=0.05 d_W=0.10 whole=0.725037 (state 111) core=S+C core_phi=1.900000 irr_states=1
+grid C u_W=0.05 d_W=0.15 whole=0.618169 (state 111) core=S+C core_phi=1.900000 irr_states=1
+grid C u_W=0.05 d_W=0.20 whole=0.515335 (state 111) core=S+C core_phi=1.900000 irr_states=1
+grid C u_W=0.05 d_W=0.30 whole=0.322809 (state 111) core=S+C core_phi=1.900000 irr_states=1
+grid C u_W=0.05 d_W=0.40 whole=0.149930 (state 111) core=S+C core_phi=1.900000 irr_states=1
+grid C u_W=0.05 d_W=0.50 whole=0.000000 (state 000) core=S+C core_phi=1.900000 irr_states=0
+grid C u_W=0.10 d_W=0.00 whole=0.763197 (state 111) core=S+C core_phi=1.800000 irr_states=1
+grid C u_W=0.10 d_W=0.05 whole=0.725037 (state 111) core=S+C core_phi=1.800000 irr_states=1
+grid C u_W=0.10 d_W=0.10 whole=1.373755 (state 111) core=S+C core_phi=1.800000 irr_states=1
+grid C u_W=0.10 d_W=0.15 whole=0.585634 (state 111) core=S+C core_phi=1.800000 irr_states=1
+grid C u_W=0.10 d_W=0.20 whole=0.488212 (state 111) core=S+C core_phi=1.800000 irr_states=1
+grid C u_W=0.10 d_W=0.30 whole=0.305819 (state 111) core=S+C core_phi=1.800000 irr_states=1
+grid C u_W=0.10 d_W=0.40 whole=0.142039 (state 111) core=S+C core_phi=1.800000 irr_states=1
+grid C u_W=0.10 d_W=0.50 whole=0.000000 (state 000) core=S+C core_phi=1.800000 irr_states=0
+grid C u_W=0.15 d_W=0.00 whole=0.650705 (state 111) core=S+C core_phi=1.700000 irr_states=1
+grid C u_W=0.15 d_W=0.05 whole=0.618169 (state 111) core=S+C core_phi=1.700000 irr_states=1
+grid C u_W=0.15 d_W=0.10 whole=0.585634 (state 111) core=S+C core_phi=1.700000 irr_states=1
+grid C u_W=0.15 d_W=0.15 whole=1.106198 (state 111) core=S+C core_phi=1.700000 irr_states=1
+grid C u_W=0.15 d_W=0.20 whole=0.461089 (state 111) core=S+C core_phi=1.700000 irr_states=1
+grid C u_W=0.15 d_W=0.30 whole=0.288829 (state 111) core=S+C core_phi=1.700000 irr_states=1
+grid C u_W=0.15 d_W=0.40 whole=0.134148 (state 111) core=S+C core_phi=1.700000 irr_states=1
+grid C u_W=0.15 d_W=0.50 whole=0.000000 (state 000) core=S+C core_phi=1.700000 irr_states=0
+grid C u_W=0.20 d_W=0.00 whole=0.542458 (state 111) core=S+C core_phi=1.600000 irr_states=1
+grid C u_W=0.20 d_W=0.05 whole=0.515335 (state 111) core=S+C core_phi=1.600000 irr_states=1
+grid C u_W=0.20 d_W=0.10 whole=0.488212 (state 111) core=S+C core_phi=1.600000 irr_states=1
+grid C u_W=0.20 d_W=0.15 whole=0.461089 (state 111) core=S+C core_phi=1.600000 irr_states=1
+grid C u_W=0.20 d_W=0.20 whole=0.867932 (state 111) core=S+C core_phi=1.600000 irr_states=1
+grid C u_W=0.20 d_W=0.30 whole=0.271839 (state 111) core=S+C core_phi=1.600000 irr_states=1
+grid C u_W=0.20 d_W=0.40 whole=0.126257 (state 111) core=S+C core_phi=1.600000 irr_states=1
+grid C u_W=0.20 d_W=0.50 whole=0.000000 (state 000) core=S+C core_phi=1.600000 irr_states=0
+grid C u_W=0.30 d_W=0.00 whole=0.339799 (state 111) core=S+C core_phi=1.400000 irr_states=1
+grid C u_W=0.30 d_W=0.05 whole=0.322809 (state 111) core=S+C core_phi=1.400000 irr_states=1
+grid C u_W=0.30 d_W=0.10 whole=0.305819 (state 111) core=S+C core_phi=1.400000 irr_states=1
+grid C u_W=0.30 d_W=0.15 whole=0.288829 (state 111) core=S+C core_phi=1.400000 irr_states=1
+grid C u_W=0.30 d_W=0.20 whole=0.271839 (state 111) core=S+C core_phi=1.400000 irr_states=1
+grid C u_W=0.30 d_W=0.30 whole=0.475718 (state 111) core=S+C core_phi=1.400000 irr_states=1
+grid C u_W=0.30 d_W=0.40 whole=0.110474 (state 111) core=S+C core_phi=1.400000 irr_states=1
+grid C u_W=0.30 d_W=0.50 whole=0.000000 (state 000) core=S+C core_phi=1.400000 irr_states=0
+grid C u_W=0.40 d_W=0.00 whole=0.157821 (state 111) core=S+C core_phi=1.200000 irr_states=1
+grid C u_W=0.40 d_W=0.05 whole=0.149930 (state 111) core=S+C core_phi=1.200000 irr_states=1
+grid C u_W=0.40 d_W=0.10 whole=0.142039 (state 111) core=S+C core_phi=1.200000 irr_states=1
+grid C u_W=0.40 d_W=0.15 whole=0.134148 (state 111) core=S+C core_phi=1.200000 irr_states=1
+grid C u_W=0.40 d_W=0.20 whole=0.126257 (state 111) core=S+C core_phi=1.200000 irr_states=1
+grid C u_W=0.40 d_W=0.30 whole=0.110474 (state 111) core=S+C core_phi=1.200000 irr_states=1
+grid C u_W=0.40 d_W=0.40 whole=0.189385 (state 111) core=S+C core_phi=1.200000 irr_states=1
+grid C u_W=0.40 d_W=0.50 whole=0.000000 (state 000) core=S+C core_phi=1.200000 irr_states=0
+grid C u_W=0.50 d_W=0.00 whole=0.000000 (state 000) core=S+C core_phi=1.000000 irr_states=0
+grid C u_W=0.50 d_W=0.05 whole=0.000000 (state 000) core=S+C core_phi=1.000000 irr_states=0
+grid C u_W=0.50 d_W=0.10 whole=0.000000 (state 000) core=S+C core_phi=1.000000 irr_states=0
+grid C u_W=0.50 d_W=0.15 whole=0.000000 (state 000) core=S+C core_phi=1.000000 irr_states=0
+grid C u_W=0.50 d_W=0.20 whole=0.000000 (state 000) core=S+C core_phi=1.000000 irr_states=0
+grid C u_W=0.50 d_W=0.30 whole=0.000000 (state 000) core=S+C core_phi=1.000000 irr_states=0
+grid C u_W=0.50 d_W=0.40 whole=0.000000 (state 000) core=S+C core_phi=1.000000 irr_states=0
+grid C u_W=0.50 d_W=0.50 whole=0.000000 (state 000) core=S+C core_phi=1.000000 irr_states=0
+H1 largest mirror gap (grid A): 2.220e-16
+one-sided at 0.05: mishear u_W 0.879699 (core S+C) vs mis-copy d_W 0.879699 (core S+C)
+one-sided at 0.1: mishear u_W 0.763197 (core S+C) vs mis-copy d_W 0.763197 (core S+C)
+one-sided at 0.15: mishear u_W 0.650705 (core S+C) vs mis-copy d_W 0.650705 (core S+C)
+one-sided at 0.2: mishear u_W 0.542458 (core S+C) vs mis-copy d_W 0.542458 (core S+C)
+one-sided at 0.3: mishear u_W 0.339799 (core S+C) vs mis-copy d_W 0.339799 (core S+C)
+one-sided at 0.4: mishear u_W 0.157821 (core S+C) vs mis-copy d_W 0.157821 (core S+C)
+ridge grid A: on diagonal in every row
+    row 0.05: diag 1.671429 max 1.671429 at [0.05]
+    row 0.1: diag 1.373755 max 1.373755 at [0.1]
+    row 0.15: diag 1.106198 max 1.106198 at [0.15]
+    row 0.2: diag 0.867932 max 0.867932 at [0.2]
+    row 0.3: diag 0.475718 max 0.475718 at [0.3]
+    row 0.4: diag 0.189385 max 0.189385 at [0.4]
+ridge grid B: OFF diagonal in some row
+    row 0.05: diag 0.835714 max 0.879699 at [0.0]
+    row 0.1: diag 0.686877 max 0.763197 at [0.0]
+    row 0.15: diag 0.553099 max 0.650705 at [0.0]
+    row 0.2: diag 0.433966 max 0.542458 at [0.0]
+    row 0.3: diag 0.237859 max 0.339799 at [0.0]
+    row 0.4: diag 0.094692 max 0.157821 at [0.0]
+H6 rises in grid C: 12
+    (0.05, 0.0, 0.05)
+    (0.1, 0.05, 0.1)
+    (0.15, 0.1, 0.15)
+    (0.2, 0.15, 0.2)
+    (0.3, 0.2, 0.3)
+    (0.4, 0.3, 0.4)
+    (0.05, 0.0, 0.05)
+    (0.1, 0.05, 0.1)
+    (0.15, 0.1, 0.15)
+    (0.2, 0.15, 0.2)
+    (0.3, 0.2, 0.3)
+    (0.4, 0.3, 0.4)
+post hoc grid A: largest |phi - f(max)(1-min)| off-diagonal 3.331e-16, on diagonal 8.357e-01
+post hoc grid B: largest |phi - f(max)(1-min)| off-diagonal 3.331e-16, on diagonal 1.665e-16
+post hoc grid C: largest |phi - f(max)(1-min)| off-diagonal 3.331e-16, on diagonal 8.357e-01
+post hoc largest |grid A - grid C| whole: 4.441e-16
+post hoc grid A: cells with core W+S+C 7 of 64
+post hoc grid B: cells with core W+S+C 1 of 64
+post hoc grid C: cells with core W+S+C 1 of 64
+H1: SUPPORTED
+H2: SUPPORTED
+H3: REFUTED
+H4: SUPPORTED
+H5: REFUTED
+H6: REFUTED

@@ -12560,6 +12560,29 @@
       ],
       "timeout": 900,
       "source": "org_frontier/studies/asymmetric_noise_gates/FINDINGS.md"
+    },
+    {
+      "name": "listening-vs-speaking-noise",
+      "cmd": "python -m org_frontier.studies.listening_vs_speaking_noise.run",
+      "expect": [
+        "C1 noiseless anchor (whole 2.0, core W+S+C): PASS",
+        "C2 output-noise row matches #1419: PASS",
+        "grid C u_W=0.05 d_W=0.00 whole=0.879699",
+        "grid C u_W=0.00 d_W=0.05 whole=0.879699",
+        "grid A u_W=0.05 u_C=0.05 whole=1.671429",
+        "grid B u_W=0.05 d_C=0.05 whole=0.835714",
+        "grid C u_W=0.05 d_W=0.05 whole=1.671429",
+        "H6 rises in grid C: 12",
+        "post hoc grid B: largest |phi - f(max)(1-min)| off-diagonal 3.331e-16, on diagonal 1.665e-16",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: REFUTED",
+        "H4: SUPPORTED",
+        "H5: REFUTED",
+        "H6: REFUTED"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/listening_vs_speaking_noise/FINDINGS.md"
     }
   ]
 }
