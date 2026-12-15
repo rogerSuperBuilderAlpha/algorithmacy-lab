@@ -12495,6 +12495,30 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/ternary_planted_coupling/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-complex-size",
+      "cmd": "python org_frontier/studies/ergodic_complex_size/study.py --ci",
+      "expect": [
+        "gate: memoryless triadic \u03a6=2.000000 core=WSC; sticky dyadic \u03a6=0.000000  PASS",
+        "ci recompute: 15/15 rows match",
+        "forms=1500 distinct_specs=1232 size0=426 size1=713 size2=307 size3=54",
+        "size0 mean_attractors=1.0540",
+        "size1 mean_attractors=1.6900",
+        "size2 mean_attractors=1.9121",
+        "size3 mean_attractors=1.8333",
+        "H1 has-complex minus none diff=0.7067 mw_p=5.042e-73",
+        "H2 size2 minus none diff=0.8581 mw_p=8.412e-62",
+        "H3 size3 minus size2 diff=-0.0787 mw_p=0.5244",
+        "H4 |size3-size2|=0.0787 vs 0.5*(size2-none)=0.4290",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: REFUTED",
+        "H4: SUPPORTED",
+        "verdict: ANY_COMPLEX_NOT_SIZE"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/ergodic_complex_size/FINDINGS.md"
     }
   ]
 }
