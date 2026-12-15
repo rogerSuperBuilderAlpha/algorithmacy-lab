@@ -13861,6 +13861,17 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/voter_copy_noise_onset/FINDINGS.md"
+    },
+    {
+      "name": "onset-equation-out-of-sample",
+      "cmd": "python -m org_frontier.studies.onset_equation_out_of_sample.study --quick",
+      "expect": [
+        "candidate tables: 52 (42 without dummy voters)",
+        "control 1of2: eta*=0.409062235 inside published (0.409053, 0.409062]: True",
+        "QUICK OK"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/onset_equation_out_of_sample/FINDINGS.md"
     }
   ]
 }
