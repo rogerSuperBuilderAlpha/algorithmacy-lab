@@ -12218,6 +12218,29 @@
       ],
       "timeout": 600,
       "source": "org_frontier/studies/platform_competency_client/FINDINGS.md"
+    },
+    {
+      "name": "three-party-weight-sweep",
+      "cmd": "python -m org_frontier.studies.three_party_weight_sweep.run",
+      "expect": [
+        "pairs=60 rules=8",
+        "majority w=(1,1,1) q2 eta=0.40 state=0000 phi_s=0.017987073 near_ties=3 ratio=1.000000 raw_min=0.017987073 singles=[1, 2, 3]",
+        "P1|P2P3 w=(2,1,1) q2 eta=0.20 state=0000 phi_s=0.023836008 near_ties=2 ratio=1.000000 raw_min=0.023836008 singles=[2, 3]",
+        "P1|P2P3 w=(2,1,1) q2 eta=0.30 state=1000 phi_s=0.021711263 near_ties=1 ratio=1.000000 raw_min=0.021711263 singles=[None]",
+        "P1&(P2|P3) w=(2,1,1) q3 eta=0.40 state=0000 phi_s=0.013086618 near_ties=1 ratio=1.000000 raw_min=0.013086618 singles=[None]",
+        "P1 alone w=(3,1,1) q3 eta=0.40 state=0000 phi_s=0.000000000 near_ties=4 ratio=nan raw_min=0.000000000 singles=[2, None, 3, None]",
+        "OR w=(1,1,1) q1 eta=0.40 state=0111 phi_s=0.023282690 near_ties=3 ratio=1.000000 raw_min=0.023282690",
+        "AND w=(1,1,1) q3 eta=0.30 state=1111 phi_s=0.499504205 near_ties=7 ratio=3.000000 raw_min=0.166501402",
+        "C1 reported partition recomputes to reported phi: PASS",
+        "C2 earlier values at eta 0.1 and 0.2: PASS",
+        "H1: REFUTED",
+        "H2: SUPPORTED",
+        "H3: REFUTED",
+        "H4: SUPPORTED",
+        "H5: SUPPORTED"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/three_party_weight_sweep/FINDINGS.md"
     }
   ]
 }
