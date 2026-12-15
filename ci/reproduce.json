@@ -12610,6 +12610,19 @@
       ],
       "timeout": 900,
       "source": "org_frontier/studies/ergodic_n4_seed2/FINDINGS.md"
+    },
+    {
+      "name": "shapley-n5-hub",
+      "cmd": "python org_frontier/studies/shapley_n5_hub/analyze.py",
+      "expect": [
+        "rank-AUC shapley         0.968",
+        "rank-AUC influence       0.814",
+        "Shapley = 0        n= 205  in core 0",
+        "H3 categorical extremes: REFUTED (8 negative-in, 0 high-out)",
+        "verdict: SHAPLEY_HOLDS_N5"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/shapley_n5_hub/FINDINGS.md"
     }
   ]
 }
