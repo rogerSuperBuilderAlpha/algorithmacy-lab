@@ -13389,6 +13389,16 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/ergodic_n4_fresh_replication/FINDINGS.md"
+    },
+    {
+      "name": "input-noise-onset-five-party",
+      "cmd": "python -m org_frontier.studies.input_noise_onset_five_party.study --quick",
+      "expect": [
+        "C2 (2,1,1,1,1) q2: Phi(000000) eta 0.35 = 0.013281697, eta 0.40 = -0.170938178, Phi(100000) eta 0.40 = -0.170938178 PASS",
+        "C1a 1of3 000 0: Phi 0.35 = 0.311846, 0.36 = -0.181471 PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/input_noise_onset_five_party/FINDINGS.md"
     }
   ]
 }
