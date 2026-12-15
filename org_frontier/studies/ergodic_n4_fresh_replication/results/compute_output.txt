@@ -1,0 +1,18 @@
+  scored 120 triadic 104  67s
+  scored 240 triadic 216  150s
+  scored 360 triadic 328  229s
+  scored 480 triadic 437  306s
+  scored 600 triadic 551  389s
+  scored 720 triadic 663  463s
+  scored 840 triadic 777  533s
+  scored 960 triadic 887  616s
+  scored 1080 triadic 992  693s
+  scored 1200 triadic 1104  765s
+  scored 1320 triadic 1214  840s
+  scored 1440 triadic 1327  919s
+  scored 1560 triadic 1436  995s
+  scored 1680 triadic 1544  1067s
+  scored 1800 triadic 1657  1143s
+  scored 1920 triadic 1769  1220s
+  scored 1953 triadic 1800  1403s
+computed 1953 seed-107 forms (1800 triadic; skipped 0 excluded/duplicate draws) in 1402.82s with 2 jobs; guard not hit

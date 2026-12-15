@@ -13360,6 +13360,35 @@
       ],
       "timeout": 500,
       "source": "org_frontier/studies/ergodic_n4_f4_parts/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-n4-fresh-replication",
+      "cmd": "python org_frontier/studies/ergodic_n4_fresh_replication/study.py --quick",
+      "expect": [
+        "gate: memoryless triadic \u03a6=2.000000; sticky dyadic \u03a6=0.000000  PASS",
+        "quick recompute: 3/3 rows match (first fresh triadic, first fresh dyadic, first seed-89 row)",
+        "generator identity: random.Random(89) reproduces the first 5 seed-89 specs: PASS",
+        "fresh stream: 1953 scored forms (last idx 1952), 1800 triadic, 153 dyadic; overlap with seeds 23/37/53/71/89 = 0; duplicates = 0",
+        "control old 2987 forms: (a) +0.1556 (b) +0.0282 (c) raw +0.1486 partial +0.0913 (d) |rho(F4,C1)| 0.2197 (e) common 2629 none +0.0406 F4-alone +0.0877 (f) F9-alone +0.0037 (g) pooled +0.0380 unstratified +0.1106: PASS",
+        "fresh: attractor count and basin entropy recomputed from spec equal the CSV and count - cycles = fixed points for all 1800 triadic forms: PASS",
+        "(a) rho(phi,C1) = +0.1533 [+0.1061, +0.1978]  [orig +0.1556]  -> REPLICATES",
+        "(b) rho(phi,F6) = +0.0509 [+0.0042, +0.0972]  [orig +0.0282]  -> UNRESOLVED",
+        "(c) rho(phi,K) = +0.1636 [+0.1170, +0.2081]; partial rho(phi,K|C1) = +0.1075 [+0.0593, +0.1544]; raw - partial = +0.0560 [+0.0339, +0.0771]  [orig +0.1486 -> +0.0913]  -> REPLICATES",
+        "(d) |rho(F4,C1)| = +0.1996 [+0.1537, +0.2432]; D = |rho(F4,C1)| - rho(phi,C1) = +0.0463 [+0.0018, +0.0924]  [orig 0.2197 vs 0.1556]  -> REPLICATES",
+        "(e) common set 1566 forms in 25 (F4,F9) cells with >= 30; F4 strata 12, forms 1566: none +0.0701 [+0.0214, +0.1191]; F4-alone +0.0722 [+0.0112, +0.1310]; F4-alone - none = +0.0021 [-0.0340, +0.0405]  [orig +0.0471]  -> UNRESOLVED",
+        "(f) F9 strata 3, forms 1566: none +0.0701 [+0.0214, +0.1191]; F9-alone +0.0627 [+0.0073, +0.1157]; F9-alone - none = -0.0073 [-0.0344, +0.0184]  [orig -0.0368]  -> REPLICATES",
+        "(g) F4 levels with >= 100 forms: 8 covering 1421 forms; pooled within-F4 rho(phi,C1) = +0.0599 [+0.0032, +0.1153]; unstratified on same forms +0.1078; ratio 0.5557  [orig +0.0380]  -> FAILS",
+        "H1: TRUE (REPLICATES)",
+        "H2: FALSE (UNRESOLVED)",
+        "H3: TRUE (REPLICATES)",
+        "H4: TRUE (REPLICATES)",
+        "H5: FALSE (UNRESOLVED)",
+        "H6: TRUE (REPLICATES)",
+        "H7: FALSE (FAILS)",
+        "summary: (a) REPLICATES, (b) UNRESOLVED, (c) REPLICATES, (d) REPLICATES, (e) UNRESOLVED, (f) REPLICATES, (g) FAILS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/ergodic_n4_fresh_replication/FINDINGS.md"
     }
   ]
 }
