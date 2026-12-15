@@ -12827,6 +12827,18 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/ergodic_n4_balanced/FINDINGS.md"
+    },
+    {
+      "name": "competency-ces-relations-quick",
+      "cmd": "python -m org_frontier.studies.competency_ces_relations.study --quick",
+      "expect": [
+        "C1 reproduces #1447 (eta 0.4 and 0.01, S+I / S+I+K): PASS",
+        "C2 eta = 0.5 gives phi = 0, 0 distinctions, 0 relations in all 8 cells: PASS",
+        "eta=0.4  S+I+K AND: state=111 phi=0.089648 n_d=6 sum_d=0.646282 n_r=39 sum_r=1.638687 triad=True",
+        "quick eta=0.499 S+I+K AND: 6 distinctions, 39 relations, triad=True, phi_struct/phi=31.474"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/competency_ces_relations/FINDINGS.md"
     }
   ]
 }
