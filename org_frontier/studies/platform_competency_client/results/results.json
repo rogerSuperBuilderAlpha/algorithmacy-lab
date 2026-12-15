@@ -1,0 +1,71 @@
+{
+  "hypotheses": {
+    "H1": "SUPPORTED",
+    "H2": "SUPPORTED",
+    "H3": "SUPPORTED",
+    "H4": "SUPPORTED",
+    "H5": "SUPPORTED"
+  },
+  "rows": [
+    {
+      "variant": "full client",
+      "gate": "AND",
+      "phi": 1.155437663,
+      "phi_pair_AP": 1.373754989
+    },
+    {
+      "variant": "full client",
+      "gate": "XOR",
+      "phi": 0.618189745,
+      "phi_pair_AP": 0.494339173
+    },
+    {
+      "variant": "client cannot read verdict",
+      "gate": "AND",
+      "phi": 0.0,
+      "phi_pair_AP": 1.373754989
+    },
+    {
+      "variant": "client cannot read verdict",
+      "gate": "XOR",
+      "phi": 0.0,
+      "phi_pair_AP": 0.427059091
+    },
+    {
+      "variant": "client cannot state intent",
+      "gate": "AND",
+      "phi": 0.0,
+      "phi_pair_AP": 1.373754989
+    },
+    {
+      "variant": "client cannot state intent",
+      "gate": "XOR",
+      "phi": 0.0,
+      "phi_pair_AP": 1.373754989
+    },
+    {
+      "variant": "client has neither",
+      "gate": "AND",
+      "phi": 0.0,
+      "phi_pair_AP": 1.373754989
+    },
+    {
+      "variant": "client has neither",
+      "gate": "XOR",
+      "phi": 0.0,
+      "phi_pair_AP": 1.373754989
+    },
+    {
+      "variant": "client keeps track",
+      "gate": "AND",
+      "phi": 1.155437663,
+      "phi_pair_AP": 1.373754989
+    },
+    {
+      "variant": "client keeps track",
+      "gate": "XOR",
+      "phi": 0.618189745,
+      "phi_pair_AP": 1.373754989
+    }
+  ]
+}

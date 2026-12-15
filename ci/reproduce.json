@@ -12207,6 +12207,17 @@
       ],
       "timeout": 600,
       "source": "org_frontier/studies/platform_competency_noise/FINDINGS.md"
+    },
+    {
+      "name": "dec13-platform-competency-client",
+      "cmd": "python -m org_frontier.studies.platform_competency_client.run",
+      "expect": [
+        " client cannot read verdict AND: whole-system phi=0.000000  pair {A,P} phi=1.373755",
+        "                full client AND: whole-system phi=1.155438  pair {A,P} phi=1.373755",
+        "H5: SUPPORTED"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/platform_competency_client/FINDINGS.md"
     }
   ]
 }
