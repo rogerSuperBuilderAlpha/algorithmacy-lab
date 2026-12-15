@@ -13172,6 +13172,43 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/five_party_high_noise_swap/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-n4-phi-strata",
+      "cmd": "python org_frontier/studies/ergodic_n4_phi_strata/study.py --quick",
+      "expect": [
+        "gate: memoryless triadic \u03a6=2.000000; sticky dyadic \u03a6=0.000000  PASS",
+        "quick recompute: 2/2 rows match (first triadic row of seed 71 and seed 89)",
+        "counts: seed71 877, seed89 2110, pooled triadic 2987; attractor count and basin entropy recomputed from spec equal the CSV for all 2987: PASS; fixed points + cycles = attractor count for all: PASS",
+        "control #1464/#1463 unstratified: rho(F4,C1)=0.2197 rho(phi,C1)=0.1556 rho(F4,K)=0.1356 rho(phi,K)=0.1486 rho(F4,C3)=0.0091 rho(phi,C3)=0.0775 rho(phi,F4)=0.5130 (C3 on 2382 cycle-bearing forms): PASS",
+        "phi levels: 43 distinct, 8 with >= 100 forms covering 2543; F4 levels: 22 distinct, 10 with >= 100",
+        "(A) F4 within Phi strata, C1 n_cycles pooled within-stratum rho=+0.1652 [+0.1202, +0.2100]; survival ratio=0.8160",
+        "(B) Phi within F4 strata, C1 n_cycles pooled within-stratum rho=+0.0380 [-0.0022, +0.0810]; survival ratio=0.3440",
+        "(A) F4 within Phi strata, K attractor count pooled within-stratum rho=+0.0706 [+0.0246, +0.1172]; survival ratio=0.5874",
+        "(B) Phi within F4 strata, K attractor count pooled within-stratum rho=+0.1003 [+0.0607, +0.1404]; survival ratio=0.8062",
+        "(A) F4 within Phi strata, C3 mean cycle length pooled within-stratum rho=-0.0083 [-0.0596, +0.0441]; survival ratio=-0.8182",
+        "(B) Phi within F4 strata, C3 mean cycle length pooled within-stratum rho=+0.0658 [+0.0210, +0.1114]; survival ratio=0.8919",
+        "supplement (A) F9 within Phi strata, C3 mean cycle length pooled within-stratum rho=+0.2033 [+0.1555, +0.2516]; survival ratio=1.1148",
+        "(A) F4 within Phi strata, C1 n_cycles strata with the pooled sign=8/8; strata with own interval excluding 0=5/8; Cochran Q=10.3534 df=7 p=0.1694",
+        "(B) Phi within F4 strata, C1 n_cycles strata with the pooled sign=8/10; strata with own interval excluding 0=1/10; Cochran Q=9.7465 df=9 p=0.3714",
+        "(A) F4 within Phi strata, K attractor count strata with the pooled sign=7/8; strata with own interval excluding 0=1/8; Cochran Q=3.1829 df=7 p=0.8676",
+        "(B) Phi within F4 strata, K attractor count strata with the pooled sign=8/10; strata with own interval excluding 0=4/10; Cochran Q=17.4785 df=9 p=0.0417",
+        "(A) F4 within Phi strata, C3 mean cycle length strata with the pooled sign=5/8; strata with own interval excluding 0=1/8; Cochran Q=6.8879 df=7 p=0.4406",
+        "(B) Phi within F4 strata, C3 mean cycle length strata with the pooled sign=9/10; strata with own interval excluding 0=2/10; Cochran Q=7.5409 df=9 p=0.5810",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED",
+        "H4: SUPPORTED",
+        "H5: SUPPORTED",
+        "H6: SUPPORTED",
+        "H7: REFUTED",
+        "H8: SUPPORTED",
+        "H9: SUPPORTED",
+        "H10: SUPPORTED",
+        "verdict: (A) F4 within Phi strata: C1 SURVIVES; K SURVIVES; C3 ABSORBED; (B) Phi within F4 strata: C1 ABSORBED; K SURVIVES; C3 SURVIVES"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/ergodic_n4_phi_strata/FINDINGS.md"
     }
   ]
 }
