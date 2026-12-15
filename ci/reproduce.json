@@ -13872,6 +13872,23 @@
       ],
       "timeout": 600,
       "source": "org_frontier/studies/onset_equation_out_of_sample/FINDINGS.md"
+    },
+    {
+      "name": "cut_tie_structure",
+      "cmd": "python -m org_frontier.studies.cut_tie_structure.study --quick",
+      "expect": [
+        "N=5: derived ordered list equals PyPhi's as a sequence (1061 cuts): True",
+        "C1 derived Phi equals PyPhi at all 10 points: PASS",
+        "H0 specified cause/effect states are 0..0 at all points: True",
+        "H1 predicted tie set equals the derived list's tied set at all points: True",
+        "H2 tie sizes at the onset: [3, 4, 2, 3]: True",
+        "H3 tie sets are invariant under permutations of equal-weight voters: True",
+        "H5 ordered list equals PyPhi's: True",
+        "H7b same, restricted to points where PyPhi's tie count equals the prediction (8 of 8): True",
+        "QUICK PASS"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/cut_tie_structure/FINDINGS.md"
     }
   ]
 }
