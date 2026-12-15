@@ -7590,6 +7590,21 @@
       "source": "third_party/pyphi_iit4_mv/README.md"
     },
     {
+      "name": "pyphi2-controls",
+      "cmd": "python -m org_frontier.pyphi2.controls",
+      "expect": [
+        "pyphi2 reference: 799c4e67a3a2b468611e5aa2d47e1ed5b6fb694f version 2.0.0rc5.dev78",
+        "iit4_2023 binary conjunctive (1,1,1) p=0.00 phi_s=2.000000 phi_c=2.000000 phi_e=2.000000 structure_phi=12.000000 distinctions=4 sum_phi_d=5.000000 relations=8 sum_phi_r=7.000000",
+        "iit4_2023 ternary (2,2,2) eps=0.00 phi_s=3.169925 structure_phi=16.906267",
+        "majority (1,1,1) iit4_2023 phi_s=0.000000 nties=4",
+        "majority A purview_ties: (0, 1)=0.500000 (0, 2)=0.500000 (1, 2)=0.500000",
+        "iit4_2023 ternary (1,1,1) eps=0.00 phi_s=0.194988 phi_c=0.194988 phi_e=0.584963 nties=3 structure_phi=7.258146",
+        "controls: match"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/pyphi2_controls/FINDINGS.md"
+    },
+    {
       "name": "graded-commit-verdict",
       "cmd": "python org_frontier/studies/graded_commit_verdict/analyze_graded.py",
       "expect": [

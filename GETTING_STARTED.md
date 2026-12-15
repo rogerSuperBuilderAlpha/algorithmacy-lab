@@ -51,16 +51,25 @@ access and takes a few minutes. The PyPhi line resolves to `wmayner/pyphi` `feat
 is what the benchmark runs, through `pyphi.Network`, `pyphi.Subsystem`, and `pyphi.new_big_phi`.
 Ternary and mixed-radix forms use the overlay in `third_party/pyphi_iit4_mv`, packaged on
 `rogerSuperBuilderAlpha/pyphi@feat/multivalued-iit4-radix-k` (`3d96339a`, pull request #1). Upstream
-PyPhi 2.0 is `wmayner/pyphi` `main` at `134a8f31` (16 October 2026; tag `v2.0.0rc4`, version line
-`2.0.0rc5.dev0`): `Substrate`, `System`, and `analyze()`, with `pyphi.iit4_2023()` reproducing the
-pinned controls and `pyphi.iit4_2026()` the Mayner, Marshall, and Tononi (2026) default. Every
-command below assumes this venv is active and that you run **from the repo root**, so that
-`org_frontier.*` and `foundations.*` resolve.
+PyPhi 2.0 is `wmayner/pyphi` `main` at `799c4e67a3a2b468611e5aa2d47e1ed5b6fb694f` (version
+`2.0.0rc5.dev78`): `Substrate`, `System`, and `analyze()`, with `pyphi.iit4_2023()` reproducing the
+pinned controls and `pyphi.iit4_2026()` the Mayner, Marshall, and Tononi (2026) default. The control
+table is unchanged from `134a8f31` (16 October 2026; tag `v2.0.0rc4`). Install it from
+`requirements-pyphi2.txt` in a Python ≥ 3.13 environment, separate from this venv. Run the commands
+below from the repo root with this venv active. The PyPhi 2.0 block in the next section uses the
+other environment. `org_frontier.*` and `foundations.*` resolve from the repo root.
 
 ## 2. Confirm the instrument before you trust anything
 
 ```bash
 python -m org_frontier.classifier.validate
+```
+
+On PyPhi 2.0 (`requirements-pyphi2.txt`, Python ≥ 3.13) the same gate is:
+
+```bash
+python -m org_frontier.pyphi2.run_instrument
+python -m org_frontier.pyphi2.controls
 ```
 
 This must print `Instrument validated`. It checks two controls — a decoupled form that must read

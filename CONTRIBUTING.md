@@ -29,9 +29,11 @@ install fails with `requires a different Python` on an older default interpreter
 `pyphi.Subsystem`, and `pyphi.new_big_phi` on it, so the pin URL stays on
 `feature/iit-4.0`. Ternary and mixed-radix work uses `third_party/pyphi_iit4_mv`, packaged on
 `rogerSuperBuilderAlpha/pyphi@feat/multivalued-iit4-radix-k` (`3d96339a`). Upstream PyPhi 2.0 is
-`wmayner/pyphi` `main` at `134a8f31` (tag `v2.0.0rc4`, version line `2.0.0rc5.dev0`): `Substrate` /
-`System` / `analyze`, with `pyphi.iit4_2023()` matching the pinned controls and `pyphi.iit4_2026()`
-the Mayner, Marshall, and Tononi (2026) default. Run probes and experiments from the repo root so
+`wmayner/pyphi` `main` at `799c4e67a3a2b468611e5aa2d47e1ed5b6fb694f` (version `2.0.0rc5.dev78`):
+`Substrate` / `System` / `analyze`, with `pyphi.iit4_2023()` matching the pinned controls and
+`pyphi.iit4_2026()` the Mayner, Marshall, and Tononi (2026) default. The control table is unchanged
+from `134a8f31` (tag `v2.0.0rc4`). Install that line from `requirements-pyphi2.txt` on Python ≥ 3.13.
+Run probes and experiments from the repo root so
 `org_frontier.*` and `foundations.*` resolve.
 
 ## The research protocol

@@ -1,0 +1,14 @@
+# PyPhi 2.0 path. Requires Python >= 3.13. Do not install this into the
+# same environment as requirements.txt: the two APIs cannot share a process.
+#
+# Upstream wmayner/pyphi main at
+# 799c4e67a3a2b468611e5aa2d47e1ed5b6fb694f (2.0.0rc5.dev78+g799c4e67).
+# pyphi.iit4_2023() reproduces the legacy-pin controls. pyphi.iit4_2026()
+# is the Mayner, Marshall, and Tononi (2026) default.
+#
+# The benchmark in requirements.txt stays on feature/iit-4.0 at b78d0e342.
+# That pin is what ci/reproduce.py and third_party/pyphi_iit4_mv import.
+# On this pin, run:
+#   python -m org_frontier.pyphi2.controls
+#   python -m org_frontier.pyphi2.run_instrument
+pyphi @ git+https://github.com/wmayner/pyphi@799c4e67a3a2b468611e5aa2d47e1ed5b6fb694f

@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -13117,6 +13117,15 @@
     "python org_frontier/studies/predictor_permutation_control/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi2_controls",
+   "title": "PyPhi 2.0 controls",
+   "finding": "I re-ran the lab's published PyPhi 2.0 controls on `wmayner/pyphi` `main` at `799c4e67a3a2b468611e5aa2d47e1ed5b6fb694f` (version `2.0.0rc5.dev78`, Python 3.13). Under `pyphi.iit4_2023` the binary conjunctive triad at (1, 1, 1) is φ_s = 2.000000 with structure Φ = 12.000000, and the ternary conjunctive triad at (2, 2, 2) is φ_s = 3.169925 with structure Φ = 16.906267",
+   "path": "org_frontier/studies/pyphi2_controls",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",

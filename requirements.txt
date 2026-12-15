@@ -10,9 +10,12 @@ phyid @ git+https://github.com/Imperial-MIND-lab/integrated-info-decomp
 # ci/reproduce.py calls pyphi.Network, pyphi.Subsystem, and pyphi.new_big_phi.
 # Multivalued overlay: third_party/pyphi_iit4_mv, also packaged on
 # rogerSuperBuilderAlpha/pyphi@feat/multivalued-iit4-radix-k (3d96339a; PR #1).
-# Upstream wmayner/pyphi main at 134a8f31 (16 Oct 2026; v2.0.0rc4 tag,
-# 2.0.0rc5.dev0) is the PyPhi 2.0 release candidate: Substrate / System / analyze,
+# Upstream wmayner/pyphi main at 799c4e67a3a2b468611e5aa2d47e1ed5b6fb694f
+# (2.0.0rc5.dev78) is the PyPhi 2.0 line: Substrate / System / analyze,
 # native multivalued FactoredTPM, and pyphi.iit4_2023 versus pyphi.iit4_2026.
+# A re-run of the published controls on that commit reproduced the table
+# first recorded at 134a8f31 (v2.0.0rc4 tag, 2.0.0rc5.dev0). Install it
+# from requirements-pyphi2.txt (Python >= 3.13), not beside this pin.
 # This line stays on feature/iit-4.0 so the benchmark does not move.
 #   pip install "pyphi @ git+https://github.com/wmayner/pyphi@feature/iit-4.0"
 # Exact pin of the benchmark commit; graphillion (a PyPhi dependency) builds from source and needs a C++
