@@ -13637,6 +13637,18 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/ergodic_n4_power_seed89/FINDINGS.md"
+    },
+    {
+      "name": "onset-derivation",
+      "cmd": "python -m org_frontier.studies.onset_derivation.study --quick",
+      "expect": [
+        "C2 1of2 Phi at 0.40906249999999994 from derived terms = -0.133212191: PASS",
+        "p_unc = f/2, (1-f)/2 exactly (one bit for the voters); independent = f/2^n: True",
+        "derived eta* = #1476 eta* (1e-9 published, 1e-12 re-run): True",
+        "QUICK PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/onset_derivation/FINDINGS.md"
     }
   ]
 }
