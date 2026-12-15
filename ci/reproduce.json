@@ -13649,6 +13649,30 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/onset_derivation/FINDINGS.md"
+    },
+    {
+      "name": "output-noise-onset-equation",
+      "cmd": "python -m org_frontier.studies.output_noise_onset_equation.study --quick",
+      "expect": [
+        "  1of2     n=2 f=0.750000  max g(p) on 1e-3 grid = -0.006328  (root: none)",
+        "  1of3     n=3 f=0.875000  max g(p) on 1e-3 grid = -0.007049  (root: none)",
+        "  1of4     n=4 f=0.937500  max g(p) on 1e-3 grid = -0.007410  (root: none)",
+        "  2of4     n=4 f=0.687500  max g(p) on 1e-3 grid = -0.005967  (root: none)",
+        "  w211q2   n=3 f=0.625000  max g(p) on 1e-3 grid = -0.005607  (root: none)",
+        "  w2111q2  n=4 f=0.750000  max g(p) on 1e-3 grid = -0.006328  (root: none)",
+        "  w3211q2  n=4 f=0.812500  max g(p) on 1e-3 grid = -0.006689  (root: none)",
+        "  w3211q3  n=4 f=0.687500  max g(p) on 1e-3 grid = -0.005967  (root: none)",
+        "formula: no root of g in (0, 0.5) for all 8 rules: PASS; bound ii(1) < p < 1-p < ii(0) at all 3992 points: PASS",
+        "control #1476 1of2 input-noise bracket: Phi 0.168394151 at 0.4090527343749999, -0.133212191 at 0.40906249999999994: PASS",
+        "control Model H at p=0 and Model V at q=0 equal the noiseless input_tpm for all 8 rules: PASS",
+        "  quick H 1of4     x=0.49  Phi=+0.003506402 cause=+0.003506402 effect=+0.027560318 effect_state=00000 cut=5 parts: {n0,n1,n2,n3,n4} [[0 0 0 0 0]  [1 0 1 1 1]  [1 1 0 1 1]  [1 1 1 0 1]  [1 1 1 1 0]]",
+        "  quick H 2of4     x=0.25  Phi=+0.000000000 cause=+0.000000000 effect=+0.000000000 effect_state=00000 cut=2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]",
+        "  quick V 1of2     x=0.49  Phi=+0.014861673 cause=+0.029711461 effect=+0.014861673 effect_state=000 cut=3 parts: {n0,n1,n2} [[0 1 1]  [0 0 1]  [0 1 0]]",
+        "  quick V w211q2   x=0.25  Phi=+0.000000000 cause=+0.000000000 effect=+0.000000000 effect_state=0000 cut=2 parts: {n0n1n2,n3} [[0 0 0 0]  [0 0 0 0]  [0 0 0 0]  [1 1 1 0]]",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/output_noise_onset_equation/FINDINGS.md"
     }
   ]
 }
