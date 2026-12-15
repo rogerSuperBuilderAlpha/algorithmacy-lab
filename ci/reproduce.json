@@ -12661,6 +12661,21 @@
       ],
       "timeout": 60,
       "source": "org_frontier/studies/pair_profile_followups/FINDINGS.md"
+    },
+    {
+      "name": "light-voter-predicate",
+      "cmd": "python -m org_frontier.studies.light_voter_predicate.run --quick",
+      "expect": [
+        "C1 (2,1,1) q3 at 0.1 Phi = 0.016637715: PASS",
+        "48 rules, 8 flagged",
+        "96 scored rows, naive values recomputed: 0 differ",
+        "flag assignments agree with scored rows: True",
+        "eta=0.1: flagged above naive 8/8; flagged with light-voter cut 8/8; other match 36/40",
+        "eta=0.2: flagged above naive 8/8; flagged with light-voter cut 8/8; other match 36/40",
+        "verdicts per eta: {\"H1\": [\"SUPPORTED\", \"SUPPORTED\"], \"H2\": [\"REFUTED\", \"REFUTED\"], \"H3\": [\"SUPPORTED\", \"SUPPORTED\"]}"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/light_voter_predicate/FINDINGS.md"
     }
   ]
 }
