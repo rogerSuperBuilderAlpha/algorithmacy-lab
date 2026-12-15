@@ -1,0 +1,414 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+decimal state crossings equal hypotheses.md (25 crossings, class-a rules have none): PASS; grid predictions equal hypotheses.md for all 162 points (smallest |predicted Phi| 9.60e-08): PASS; 25 brackets, prediction at least 1e-7 from every depth-12 grid point (smallest 3.32e-07): PASS
+  3of4                 p=0     q=0     eta=0.05  predicted +5.396141e-01 (0..0)  sia +4.211887e-04  all-cuts min +4.211887e-04  state 00000  cuts 1061
+  3of4                 p=0     q=0     eta=0.15  predicted +5.169104e-01 (0..0)  sia +2.660872e-03  all-cuts min +2.660872e-03  state 00000  cuts 1061
+  3of4                 p=0     q=0     eta=0.25  predicted +4.417483e-01 (0..0)  sia +4.698442e-03  all-cuts min +4.698442e-03  state 00000  cuts 1061
+  3of4                 p=0     q=0     eta=0.35  predicted +3.017823e-01 (0..0)  sia +4.798518e-03  all-cuts min +4.798518e-03  state 00000  cuts 1061
+  3of4                 p=0     q=0     eta=0.45  predicted +1.075770e-01 (0..0)  sia +2.215583e-03  all-cuts min +2.215583e-03  state 00000  cuts 1061
+  3of4                 p=0     q=0     eta=0.49  predicted +2.165085e-02 (0..0)  sia +4.830629e-04  all-cuts min +4.830629e-04  state 00000  cuts 1061
+  3of4                 p=0.1   q=0.2   eta=0.05  predicted +1.727696e-01 (0..0)  sia +3.549403e-04  all-cuts min +3.549403e-04  state 00000  cuts 1061
+  3of4                 p=0.1   q=0.2   eta=0.15  predicted +1.655941e-01 (0..0)  sia +2.240146e-03  all-cuts min +2.240146e-03  state 00000  cuts 1061
+  3of4                 p=0.1   q=0.2   eta=0.25  predicted +1.418025e-01 (0..0)  sia +3.951355e-03  all-cuts min +3.951355e-03  state 00000  cuts 1061
+  3of4                 p=0.1   q=0.2   eta=0.35  predicted +9.731478e-02 (0..0)  sia +4.033771e-03  all-cuts min +4.033771e-03  state 00000  cuts 1061
+  3of4                 p=0.1   q=0.2   eta=0.45  predicted +3.499989e-02 (0..0)  sia +1.864471e-03  all-cuts min +1.864471e-03  state 00000  cuts 1061
+  3of4                 p=0.1   q=0.2   eta=0.49  predicted +7.083042e-03 (0..0)  sia +4.069936e-04  all-cuts min +4.069936e-04  state 00000  cuts 1061
+  3of4                 p=0.45  q=0.45  eta=0.05  predicted +4.240602e-03 (0..0)  sia +3.849589e-05  all-cuts min +3.849589e-05  state 00000  cuts 1061
+  3of4                 p=0.45  q=0.45  eta=0.15  predicted +4.080076e-03 (0..0)  sia +2.414776e-04  all-cuts min +2.414776e-04  state 00000  cuts 1061
+  3of4                 p=0.45  q=0.45  eta=0.25  predicted +3.540824e-03 (0..0)  sia +4.233481e-04  all-cuts min +4.233481e-04  state 00000  cuts 1061
+  3of4                 p=0.45  q=0.45  eta=0.35  predicted +2.499251e-03 (0..0)  sia +4.315234e-04  all-cuts min +4.315234e-04  state 00000  cuts 1061
+  3of4                 p=0.45  q=0.45  eta=0.45  predicted +9.439471e-04 (0..0)  sia +2.008446e-04  all-cuts min +2.008446e-04  state 00000  cuts 1061
+  3of4                 p=0.45  q=0.45  eta=0.49  predicted +1.962974e-04 (0..0)  sia +4.410901e-05  all-cuts min +4.410901e-05  state 00000  cuts 1061
+  4of4                 p=0     q=0     eta=0.05  predicted +9.309981e-02 (0..0)  sia +5.410259e-06  all-cuts min +5.410259e-06  state 00000  cuts 1061
+  4of4                 p=0     q=0     eta=0.15  predicted +9.233209e-02 (0..0)  sia +1.136794e-04  all-cuts min +1.136794e-04  state 00000  cuts 1061
+  4of4                 p=0     q=0     eta=0.25  predicted +8.712119e-02 (0..0)  sia +3.764404e-04  all-cuts min +3.764404e-04  state 00000  cuts 1061
+  4of4                 p=0     q=0     eta=0.35  predicted +7.022600e-02 (0..0)  sia +6.205837e-04  all-cuts min +6.205837e-04  state 00000  cuts 1061
+  4of4                 p=0     q=0     eta=0.45  predicted +3.136171e-02 (0..0)  sia +4.392629e-04  all-cuts min +4.392629e-04  state 00000  cuts 1061
+  4of4                 p=0     q=0     eta=0.49  predicted +7.018025e-03 (0..0)  sia +1.132251e-04  all-cuts min +1.132251e-04  state 00000  cuts 1061
+  4of4                 p=0.1   q=0.2   eta=0.05  predicted +3.039573e-02 (0..0)  sia +4.755168e-06  all-cuts min +4.755168e-06  state 00000  cuts 1061
+  4of4                 p=0.1   q=0.2   eta=0.15  predicted +3.014590e-02 (0..0)  sia +9.990851e-05  all-cuts min +9.990851e-05  state 00000  cuts 1061
+  4of4                 p=0.1   q=0.2   eta=0.25  predicted +2.844986e-02 (0..0)  sia +3.307883e-04  all-cuts min +3.307883e-04  state 00000  cuts 1061
+  4of4                 p=0.1   q=0.2   eta=0.35  predicted +2.294680e-02 (0..0)  sia +5.452417e-04  all-cuts min +5.452417e-04  state 00000  cuts 1061
+  4of4                 p=0.1   q=0.2   eta=0.45  predicted +1.026309e-02 (0..0)  sia +3.859707e-04  all-cuts min +3.859707e-04  state 00000  cuts 1061
+  4of4                 p=0.1   q=0.2   eta=0.49  predicted +2.298970e-03 (0..0)  sia +9.950850e-05  all-cuts min +9.950850e-05  state 00000  cuts 1061
+  4of4                 p=0.45  q=0.45  eta=0.05  predicted +8.297380e-04 (0..0)  sia +6.441306e-07  all-cuts min +6.441306e-07  state 00000  cuts 1061
+  4of4                 p=0.45  q=0.45  eta=0.15  predicted +8.230621e-04 (0..0)  sia +1.352813e-05  all-cuts min +1.352813e-05  state 00000  cuts 1061
+  4of4                 p=0.45  q=0.45  eta=0.25  predicted +7.776818e-04 (0..0)  sia +4.474697e-05  all-cuts min +4.474697e-05  state 00000  cuts 1061
+  4of4                 p=0.45  q=0.45  eta=0.35  predicted +6.297219e-04 (0..0)  sia +7.368843e-05  all-cuts min +7.368843e-05  state 00000  cuts 1061
+  4of4                 p=0.45  q=0.45  eta=0.45  predicted +2.843111e-04 (0..0)  sia +5.219610e-05  all-cuts min +5.219610e-05  state 00000  cuts 1061
+  4of4                 p=0.45  q=0.45  eta=0.49  predicted +6.408241e-05 (0..0)  sia +1.347362e-05  all-cuts min +1.347362e-05  state 00000  cuts 1061
+  2of2                 p=0     q=0     eta=0.05  predicted +4.103977e-01 (0..0)  sia +1.094411e-02  all-cuts min +1.094411e-02  state 000  cuts 22
+  2of2                 p=0     q=0     eta=0.15  predicted +3.736065e-01 (0..0)  sia +2.595045e-02  all-cuts min +2.595045e-02  state 000  cuts 22
+  2of2                 p=0     q=0     eta=0.25  predicted +3.018076e-01 (0..0)  sia +3.110490e-02  all-cuts min +3.110490e-02  state 000  cuts 22
+  2of2                 p=0     q=0     eta=0.35  predicted +1.987612e-01 (0..0)  sia +2.603396e-02  all-cuts min +2.603396e-02  state 000  cuts 22
+  2of2                 p=0     q=0     eta=0.45  predicted +7.065365e-02 (0..0)  sia +1.097578e-02  all-cuts min +1.097578e-02  state 000  cuts 22
+  2of2                 p=0     q=0     eta=0.49  predicted +1.437653e-02 (0..0)  sia +2.364032e-03  all-cuts min +2.364032e-03  state 000  cuts 22
+  2of2                 p=0.1   q=0.2   eta=0.05  predicted +2.065317e-01 (0..0)  sia +8.817582e-03  all-cuts min +8.817582e-03  state 000  cuts 22
+  2of2                 p=0.1   q=0.2   eta=0.15  predicted +1.882110e-01 (0..0)  sia +2.086837e-02  all-cuts min +2.086837e-02  state 000  cuts 22
+  2of2                 p=0.1   q=0.2   eta=0.25  predicted +1.523787e-01 (0..0)  sia +2.498938e-02  all-cuts min +2.498938e-02  state 000  cuts 22
+  2of2                 p=0.1   q=0.2   eta=0.35  predicted +1.007298e-01 (0..0)  sia +2.092015e-02  all-cuts min +2.092015e-02  state 000  cuts 22
+  2of2                 p=0.1   q=0.2   eta=0.45  predicted +3.602191e-02 (0..0)  sia +8.837124e-03  all-cuts min +8.837124e-03  state 000  cuts 22
+  2of2                 p=0.1   q=0.2   eta=0.49  predicted +7.353947e-03 (0..0)  sia +1.906246e-03  all-cuts min +1.906246e-03  state 000  cuts 22
+  2of2                 p=0.45  q=0.45  eta=0.05  predicted +1.105197e-02 (0..0)  sia +9.278163e-04  all-cuts min +9.278163e-04  state 000  cuts 22
+  2of2                 p=0.45  q=0.45  eta=0.15  predicted +1.014052e-02 (0..0)  sia +2.170892e-03  all-cuts min +2.170892e-03  state 000  cuts 22
+  2of2                 p=0.45  q=0.45  eta=0.25  predicted +8.327198e-03 (0..0)  sia +2.586886e-03  all-cuts min +2.586886e-03  state 000  cuts 22
+  2of2                 p=0.45  q=0.45  eta=0.35  predicted +5.631320e-03 (0..0)  sia +2.171087e-03  all-cuts min +2.171087e-03  state 000  cuts 22
+  2of2                 p=0.45  q=0.45  eta=0.45  predicted +2.082322e-03 (0..0)  sia +9.278883e-04  all-cuts min +9.278883e-04  state 000  cuts 22
+  2of2                 p=0.45  q=0.45  eta=0.49  predicted +4.324582e-04 (0..0)  sia +2.017380e-04  all-cuts min +2.017380e-04  state 000  cuts 22
+  2of3                 p=0     q=0     eta=0.05  predicted +9.823285e-01 (0..0)  sia +1.576064e-02  all-cuts min +1.576064e-02  state 0000  cuts 150
+  2of3                 p=0     q=0     eta=0.15  predicted +8.543241e-01 (0..0)  sia +3.382389e-02  all-cuts min +3.382389e-02  state 0000  cuts 150
+  2of3                 p=0     q=0     eta=0.25  predicted +6.369363e-01 (0..0)  sia +3.584355e-02  all-cuts min +3.584355e-02  state 0000  cuts 150
+  2of3                 p=0     q=0     eta=0.35  predicted +3.753273e-01 (0..0)  sia +2.586533e-02  all-cuts min +2.586533e-02  state 0000  cuts 150
+  2of3                 p=0     q=0     eta=0.45  predicted +1.155285e-01 (0..0)  sia +9.124579e-03  all-cuts min +9.124579e-03  state 0000  cuts 150
+  2of3                 p=0     q=0     eta=0.49  predicted +2.195886e-02 (0..0)  sia +1.811452e-03  all-cuts min +1.811452e-03  state 0000  cuts 150
+  2of3                 p=0.1   q=0.2   eta=0.05  predicted +3.839684e-01 (0..0)  sia +1.238363e-02  all-cuts min +1.238363e-02  state 0000  cuts 150
+  2of3                 p=0.1   q=0.2   eta=0.15  predicted +3.347444e-01 (0..0)  sia +2.648257e-02  all-cuts min +2.648257e-02  state 0000  cuts 150
+  2of3                 p=0.1   q=0.2   eta=0.25  predicted +2.508840e-01 (0..0)  sia +2.801282e-02  all-cuts min +2.801282e-02  state 0000  cuts 150
+  2of3                 p=0.1   q=0.2   eta=0.35  predicted +1.492467e-01 (0..0)  sia +2.021958e-02  all-cuts min +2.021958e-02  state 0000  cuts 150
+  2of3                 p=0.1   q=0.2   eta=0.45  predicted +4.671391e-02 (0..0)  sia +7.158837e-03  all-cuts min +7.158837e-03  state 0000  cuts 150
+  2of3                 p=0.1   q=0.2   eta=0.49  predicted +8.968235e-03 (0..0)  sia +1.425505e-03  all-cuts min +1.425505e-03  state 0000  cuts 150
+  2of3                 p=0.45  q=0.45  eta=0.05  predicted +1.239194e-02 (0..0)  sia +1.000131e-03  all-cuts min +1.000131e-03  state 0000  cuts 150
+  2of3                 p=0.45  q=0.45  eta=0.15  predicted +1.099336e-02 (0..0)  sia +2.097110e-03  all-cuts min +2.097110e-03  state 0000  cuts 150
+  2of3                 p=0.45  q=0.45  eta=0.25  predicted +8.528318e-03 (0..0)  sia +2.204116e-03  all-cuts min +2.204116e-03  state 0000  cuts 150
+  2of3                 p=0.45  q=0.45  eta=0.35  predicted +5.351324e-03 (0..0)  sia +1.600972e-03  all-cuts min +1.600972e-03  state 0000  cuts 150
+  2of3                 p=0.45  q=0.45  eta=0.45  predicted +1.807558e-03 (0..0)  sia +5.781783e-04  all-cuts min +5.781783e-04  state 0000  cuts 150
+  2of3                 p=0.45  q=0.45  eta=0.49  predicted +3.605340e-04 (0..0)  sia +1.165301e-04  all-cuts min +1.165301e-04  state 0000  cuts 150
+  parity3              p=0     q=0     eta=0.05  predicted +6.829013e-01 (0..0)  sia +1.707253e-01  all-cuts min +1.707253e-01  state 0000  cuts 150
+  parity3              p=0     q=0     eta=0.15  predicted +2.856959e-01 (0..0)  sia +7.142398e-02  all-cuts min +7.142398e-02  state 0000  cuts 150
+  parity3              p=0     q=0     eta=0.25  predicted +9.558281e-02 (0..0)  sia +2.389570e-02  all-cuts min +2.389570e-02  state 0000  cuts 150
+  parity3              p=0     q=0     eta=0.35  predicted +1.973698e-02 (0..0)  sia +4.934245e-03  all-cuts min +4.934245e-03  state 0000  cuts 150
+  parity3              p=0     q=0     eta=0.45  predicted +7.217081e-04 (0..0)  sia +1.804270e-04  all-cuts min +1.804270e-04  state 0000  cuts 150
+  parity3              p=0     q=0     eta=0.49  predicted +5.770803e-06 (0..0)  sia +1.442701e-06  all-cuts min +1.442701e-06  state 0000  cuts 150
+  parity3              p=0.1   q=0.2   eta=0.05  predicted +2.686499e-01 (0..0)  sia +1.291586e-01  all-cuts min +1.291586e-01  state 0000  cuts 150
+  parity3              p=0.1   q=0.2   eta=0.15  predicted +1.141269e-01 (0..0)  sia +5.486871e-02  all-cuts min +5.486871e-02  state 0000  cuts 150
+  parity3              p=0.1   q=0.2   eta=0.25  predicted +3.872099e-02 (0..0)  sia +1.861586e-02  all-cuts min +1.861586e-02  state 0000  cuts 150
+  parity3              p=0.1   q=0.2   eta=0.35  predicted +8.063070e-03 (0..0)  sia +3.876476e-03  all-cuts min +3.876476e-03  state 0000  cuts 150
+  parity3              p=0.1   q=0.2   eta=0.45  predicted +2.955821e-04 (0..0)  sia +1.421068e-04  all-cuts min +1.421068e-04  state 0000  cuts 150
+  parity3              p=0.1   q=0.2   eta=0.49  predicted +2.363719e-06 (0..0)  sia +1.136403e-06  all-cuts min +1.136403e-06  state 0000  cuts 150
+  parity3              p=0.45  q=0.45  eta=0.05  predicted +9.060458e-03 (0..0)  sia +8.796562e-03  all-cuts min +8.796562e-03  state 0000  cuts 150
+  parity3              p=0.45  q=0.45  eta=0.15  predicted +4.186291e-03 (0..0)  sia +4.064360e-03  all-cuts min +4.064360e-03  state 0000  cuts 150
+  parity3              p=0.45  q=0.45  eta=0.25  predicted +1.509515e-03 (0..0)  sia +1.465548e-03  all-cuts min +1.465548e-03  state 0000  cuts 150
+  parity3              p=0.45  q=0.45  eta=0.35  predicted +3.244754e-04 (0..0)  sia +3.150246e-04  all-cuts min +3.150246e-04  state 0000  cuts 150
+  parity3              p=0.45  q=0.45  eta=0.45  predicted +1.200202e-05 (0..0)  sia +1.165245e-05  all-cuts min +1.165245e-05  state 0000  cuts 150
+  parity3              p=0.45  q=0.45  eta=0.49  predicted +9.601139e-08 (0..0)  sia +9.321495e-08  all-cuts min +9.321495e-08  state 0000  cuts 150
+  NOR2                 p=0     q=0     eta=0.05  predicted +1.671429e+00 (10..0)  sia +1.094411e-02  all-cuts min +1.094411e-02  state 100  cuts 22
+  NOR2                 p=0     q=0     eta=0.15  predicted +1.106198e+00 (10..0)  sia +2.595045e-02  all-cuts min +2.595045e-02  state 100  cuts 22
+  NOR2                 p=0     q=0     eta=0.25  predicted +6.580828e-01 (10..0)  sia +3.110490e-02  all-cuts min +3.110490e-02  state 100  cuts 22
+  NOR2                 p=0     q=0     eta=0.35  predicted +3.198423e-01 (10..0)  sia +2.603396e-02  all-cuts min +2.603396e-02  state 100  cuts 22
+  NOR2                 p=0     q=0     eta=0.45  predicted -7.302642e-02 (0..0)  sia -7.302642e-02  all-cuts min -7.302642e-02  state 000  cuts 22
+  NOR2                 p=0     q=0     eta=0.49  predicted -1.447266e-02 (0..0)  sia -1.447266e-02  all-cuts min -1.447266e-02  state 000  cuts 22
+  NOR2                 p=0.1   q=0.2   eta=0.05  predicted +7.650129e-01 (10..0)  sia +8.817582e-03  all-cuts min +8.817582e-03  state 100  cuts 22
+  NOR2                 p=0.1   q=0.2   eta=0.15  predicted +5.104300e-01 (10..0)  sia +2.086837e-02  all-cuts min +2.086837e-02  state 100  cuts 22
+  NOR2                 p=0.1   q=0.2   eta=0.25  predicted +3.078131e-01 (10..0)  sia +2.498938e-02  all-cuts min +2.498938e-02  state 100  cuts 22
+  NOR2                 p=0.1   q=0.2   eta=0.35  predicted +1.530459e-01 (10..0)  sia +2.092015e-02  all-cuts min +2.092015e-02  state 100  cuts 22
+  NOR2                 p=0.1   q=0.2   eta=0.45  predicted -3.759226e-02 (0..0)  sia -3.759226e-02  all-cuts min -3.759226e-02  state 000  cuts 22
+  NOR2                 p=0.1   q=0.2   eta=0.49  predicted -7.417240e-03 (0..0)  sia -7.417240e-03  all-cuts min -7.417240e-03  state 000  cuts 22
+  NOR2                 p=0.45  q=0.45  eta=0.05  predicted +3.034808e-02 (10..0)  sia +9.278163e-04  all-cuts min +9.278163e-04  state 100  cuts 22
+  NOR2                 p=0.45  q=0.45  eta=0.15  predicted +2.161381e-02 (10..0)  sia +2.170892e-03  all-cuts min +2.170892e-03  state 100  cuts 22
+  NOR2                 p=0.45  q=0.45  eta=0.25  predicted +1.407707e-02 (10..0)  sia +2.586886e-03  all-cuts min +2.586886e-03  state 100  cuts 22
+  NOR2                 p=0.45  q=0.45  eta=0.35  predicted +7.663233e-03 (10..0)  sia +2.171087e-03  all-cuts min +2.171087e-03  state 100  cuts 22
+  NOR2                 p=0.45  q=0.45  eta=0.45  predicted +2.303795e-03 (10..0)  sia +9.278883e-04  all-cuts min +9.278883e-04  state 100  cuts 22
+  NOR2                 p=0.45  q=0.45  eta=0.49  predicted -4.403551e-04 (0..0)  sia -4.403551e-04  all-cuts min -4.403551e-04  state 000  cuts 22
+  NOR3                 p=0     q=0     eta=0.05  predicted +2.381786e+00 (10..0)  sia +2.319922e-04  all-cuts min +2.319922e-04  state 1000  cuts 150
+  NOR3                 p=0     q=0     eta=0.15  predicted +1.410402e+00 (10..0)  sia +1.629478e-03  all-cuts min +1.629478e-03  state 1000  cuts 150
+  NOR3                 p=0     q=0     eta=0.25  predicted +7.403432e-01 (10..0)  sia +3.246133e-03  all-cuts min +3.246133e-03  state 1000  cuts 150
+  NOR3                 p=0     q=0     eta=0.35  predicted +3.118463e-01 (10..0)  sia +3.823899e-03  all-cuts min +3.823899e-03  state 1000  cuts 150
+  NOR3                 p=0     q=0     eta=0.45  predicted -5.825744e-02 (0..0)  sia -5.825744e-02  all-cuts min -5.825744e-02  state 0000  cuts 150
+  NOR3                 p=0     q=0     eta=0.49  predicted -1.098966e-02 (0..0)  sia -1.098966e-02  all-cuts min -1.098966e-02  state 0000  cuts 150
+  NOR3                 p=0.1   q=0.2   eta=0.05  predicted +7.944388e-01 (10..0)  sia +1.998577e-04  all-cuts min +1.998577e-04  state 1000  cuts 150
+  NOR3                 p=0.1   q=0.2   eta=0.15  predicted +4.734609e-01 (10..0)  sia +1.403236e-03  all-cuts min +1.403236e-03  state 1000  cuts 150
+  NOR3                 p=0.1   q=0.2   eta=0.25  predicted +2.529594e-01 (10..0)  sia +2.794137e-03  all-cuts min +2.794137e-03  state 1000  cuts 150
+  NOR3                 p=0.1   q=0.2   eta=0.35  predicted +1.107697e-01 (10..0)  sia +3.290729e-03  all-cuts min +3.290729e-03  state 1000  cuts 150
+  NOR3                 p=0.1   q=0.2   eta=0.45  predicted -2.393672e-02 (0..0)  sia -2.393672e-02  all-cuts min -2.393672e-02  state 0000  cuts 150
+  NOR3                 p=0.1   q=0.2   eta=0.49  predicted -4.503849e-03 (0..0)  sia -4.503849e-03  all-cuts min -4.503849e-03  state 0000  cuts 150
+  NOR3                 p=0.45  q=0.45  eta=0.05  predicted +1.890276e-02 (10..0)  sia +2.439012e-05  all-cuts min +2.439012e-05  state 1000  cuts 150
+  NOR3                 p=0.45  q=0.45  eta=0.15  predicted +1.234040e-02 (10..0)  sia +1.708358e-04  all-cuts min +1.708358e-04  state 1000  cuts 150
+  NOR3                 p=0.45  q=0.45  eta=0.25  predicted +7.349802e-03 (10..0)  sia +3.392004e-04  all-cuts min +3.392004e-04  state 1000  cuts 150
+  NOR3                 p=0.45  q=0.45  eta=0.35  predicted +3.648902e-03 (10..0)  sia +3.990033e-04  all-cuts min +3.990033e-04  state 1000  cuts 150
+  NOR3                 p=0.45  q=0.45  eta=0.45  predicted -9.892853e-04 (0..0)  sia -9.892853e-04  all-cuts min -9.892853e-04  state 0000  cuts 150
+  NOR3                 p=0.45  q=0.45  eta=0.49  predicted -1.835150e-04 (0..0)  sia -1.835150e-04  all-cuts min -1.835150e-04  state 0000  cuts 150
+  exactly1of3          p=0     q=0     eta=0.05  predicted +4.048333e-01 (0..0)  sia +1.226946e-02  all-cuts min +1.226946e-02  state 0000  cuts 150
+  exactly1of3          p=0     q=0     eta=0.15  predicted +7.475194e-02 (0..0)  sia +2.455573e-02  all-cuts min +2.455573e-02  state 0000  cuts 150
+  exactly1of3          p=0     q=0     eta=0.25  predicted -6.502445e-02 (0..0)  sia -6.502445e-02  all-cuts min -6.502445e-02  state 0000  cuts 150
+  exactly1of3          p=0     q=0     eta=0.35  predicted +1.075569e-01 (10..0)  sia +7.072067e-03  all-cuts min +7.072067e-03  state 1000  cuts 150
+  exactly1of3          p=0     q=0     eta=0.45  predicted -4.684083e-02 (0..0)  sia -4.684083e-02  all-cuts min -4.684083e-02  state 0000  cuts 150
+  exactly1of3          p=0     q=0     eta=0.49  predicted -1.053694e-02 (0..0)  sia -1.053694e-02  all-cuts min -1.053694e-02  state 0000  cuts 150
+  exactly1of3          p=0.1   q=0.2   eta=0.05  predicted +1.621367e-01 (0..0)  sia +1.004288e-02  all-cuts min +1.004288e-02  state 0000  cuts 150
+  exactly1of3          p=0.1   q=0.2   eta=0.15  predicted +3.043146e-02 (0..0)  sia +3.043146e-02  all-cuts min +3.043146e-02  state 0000  cuts 150
+  exactly1of3          p=0.1   q=0.2   eta=0.25  predicted -2.681551e-02 (0..0)  sia -2.681551e-02  all-cuts min -2.681551e-02  state 0000  cuts 150
+  exactly1of3          p=0.1   q=0.2   eta=0.35  predicted +4.321610e-02 (10..0)  sia +2.893193e-03  all-cuts min +2.893193e-03  state 1000  cuts 150
+  exactly1of3          p=0.1   q=0.2   eta=0.45  predicted -1.927674e-02 (0..0)  sia -1.927674e-02  all-cuts min -1.927674e-02  state 0000  cuts 150
+  exactly1of3          p=0.1   q=0.2   eta=0.49  predicted -4.320213e-03 (0..0)  sia -4.320213e-03  all-cuts min -4.320213e-03  state 0000  cuts 150
+  exactly1of3          p=0.45  q=0.45  eta=0.05  predicted +5.884095e-03 (0..0)  sia +9.499626e-04  all-cuts min +9.499626e-04  state 0000  cuts 150
+  exactly1of3          p=0.45  q=0.45  eta=0.15  predicted +1.202948e-03 (0..0)  sia +1.202948e-03  all-cuts min +1.202948e-03  state 0000  cuts 150
+  exactly1of3          p=0.45  q=0.45  eta=0.25  predicted +1.130525e-03 (10..0)  sia -3.744503e-04  all-cuts min -1.119809e-03  state 1000  cuts 150
+  exactly1of3          p=0.45  q=0.45  eta=0.35  predicted +1.658735e-03 (10..0)  sia +1.170716e-04  all-cuts min +1.170716e-04  state 1000  cuts 150
+  exactly1of3          p=0.45  q=0.45  eta=0.45  predicted +8.038307e-04 (10..0)  sia +2.312541e-04  all-cuts min +2.312541e-04  state 1000  cuts 150
+  exactly1of3          p=0.45  q=0.45  eta=0.49  predicted -1.762224e-04 (0..0)  sia -1.762224e-04  all-cuts min -1.762224e-04  state 0000  cuts 150
+  exactly1of3_or_111   p=0     q=0     eta=0.05  predicted +6.778821e-01 (0..0)  sia +7.382799e-03  all-cuts min +7.382799e-03  state 0000  cuts 150
+  exactly1of3_or_111   p=0     q=0     eta=0.15  predicted +2.565411e-01 (0..0)  sia +1.355557e-02  all-cuts min +1.355557e-02  state 0000  cuts 150
+  exactly1of3_or_111   p=0     q=0     eta=0.25  predicted +4.646463e-02 (0..0)  sia +1.152342e-02  all-cuts min +1.152342e-02  state 0000  cuts 150
+  exactly1of3_or_111   p=0     q=0     eta=0.35  predicted +3.431071e-02 (10..0)  sia -7.119421e-02  all-cuts min -7.119421e-02  state 1000  cuts 150
+  exactly1of3_or_111   p=0     q=0     eta=0.45  predicted +2.904870e-02 (10..0)  sia -7.536151e-03  all-cuts min -7.536151e-03  state 1000  cuts 150
+  exactly1of3_or_111   p=0     q=0     eta=0.49  predicted +6.955157e-03 (10..0)  sia -2.913661e-04  all-cuts min -2.913661e-04  state 1000  cuts 150
+  exactly1of3_or_111   p=0.1   q=0.2   eta=0.05  predicted +2.667110e-01 (0..0)  sia +5.808016e-03  all-cuts min +5.808016e-03  state 0000  cuts 150
+  exactly1of3_or_111   p=0.1   q=0.2   eta=0.15  predicted +1.026557e-01 (0..0)  sia +1.064593e-02  all-cuts min +1.064593e-02  state 0000  cuts 150
+  exactly1of3_or_111   p=0.1   q=0.2   eta=0.25  predicted +1.892065e-02 (0..0)  sia +1.892065e-02  all-cuts min +1.892065e-02  state 0000  cuts 150
+  exactly1of3_or_111   p=0.1   q=0.2   eta=0.35  predicted +1.399151e-02 (10..0)  sia -2.942120e-02  all-cuts min -2.942120e-02  state 1000  cuts 150
+  exactly1of3_or_111   p=0.1   q=0.2   eta=0.45  predicted +1.185331e-02 (10..0)  sia -3.089809e-03  all-cuts min -3.089809e-03  state 1000  cuts 150
+  exactly1of3_or_111   p=0.1   q=0.2   eta=0.49  predicted +2.846127e-03 (10..0)  sia -1.193483e-04  all-cuts min -1.193483e-04  state 1000  cuts 150
+  exactly1of3_or_111   p=0.45  q=0.45  eta=0.05  predicted +9.002663e-03 (0..0)  sia +4.727797e-04  all-cuts min +4.727797e-04  state 0000  cuts 150
+  exactly1of3_or_111   p=0.45  q=0.45  eta=0.15  predicted +3.796073e-03 (0..0)  sia +8.593757e-04  all-cuts min +8.593757e-04  state 0000  cuts 150
+  exactly1of3_or_111   p=0.45  q=0.45  eta=0.25  predicted +7.524279e-04 (0..0)  sia +7.524279e-04  all-cuts min +7.524279e-04  state 0000  cuts 150
+  exactly1of3_or_111   p=0.45  q=0.45  eta=0.35  predicted +5.593615e-04 (10..0)  sia -1.235792e-03  all-cuts min -1.235792e-03  state 1000  cuts 150
+  exactly1of3_or_111   p=0.45  q=0.45  eta=0.45  predicted +4.749911e-04 (10..0)  sia -1.259491e-04  all-cuts min -1.259491e-04  state 1000  cuts 150
+  exactly1of3_or_111   p=0.45  q=0.45  eta=0.49  predicted +1.152209e-04 (10..0)  sia -4.848476e-06  all-cuts min -4.848476e-06  state 1000  cuts 150
+  NOR2                 p=0     q=0      crossing 0 (down) predicted 0.409062234927  bracket (0.409057147, 0.409062567]  INSIDE  state 1->0  sia +1.8302e-02/-1.3321e-01  all-cuts min +1.8302e-02/-1.3321e-01
+  NOR2                 p=0.1   q=0.2    crossing 0 (down) predicted 0.412555465834  bracket (0.412553483, 0.412563103]  INSIDE  state 1->0  sia +1.4267e-02/-6.6271e-02  all-cuts min +1.4267e-02/-6.6271e-02  R 0.29147 (pred 0.29148)
+  NOR2                 p=0.45  q=0.45   crossing 0 (down) predicted 0.463110874770  bracket (0.463107359, 0.463115758]  INSIDE  state 1->0  sia +7.0423e-04/-1.6630e-03  all-cuts min +7.0423e-04/-1.6630e-03  R 0.73777 (pred 0.73778)
+  NOR2                 p=0.1   q=0.49   crossing 0 (down) predicted 0.490687000030  bracket (0.490680473, 0.490688582]  INSIDE  state 1->0  sia +9.8270e-04/-2.8061e-03  all-cuts min +9.8270e-04/-2.8061e-03  R 0.93155 (pred 0.93130)
+  NOR2                 p=0.1   q=0.499  crossing 0 (down) predicted 0.499007326210  bracket (0.499004117, 0.499009860]  INSIDE  state 1->0  sia +1.0286e-04/-2.8696e-04  all-cuts min +1.0286e-04/-2.8696e-04  R 0.99301 (pred 0.99267)
+  NOR3                 p=0     q=0      crossing 0 (down) predicted 0.357989281023  bracket (0.357981303, 0.357990995]  INSIDE  state 1->0  sia +3.7872e-03/-1.8443e-01  all-cuts min +3.7872e-03/-1.8443e-01
+  NOR3                 p=0.1   q=0.2    crossing 0 (down) predicted 0.354304558408  bracket (0.354296512, 0.354305594]  INSIDE  state 1->0  sia +3.2753e-03/-7.8751e-02  all-cuts min +3.2753e-03/-7.8751e-02  R 0.48566 (pred 0.48565)
+  NOR3                 p=0.45  q=0.45   crossing 0 (down) predicted 0.413748994385  bracket (0.413742027, 0.413750498]  INSIDE  state 1->0  sia +3.2053e-04/-1.8228e-03  all-cuts min +3.2053e-04/-1.8228e-03  R 1.72507 (pred 1.72502)
+  NOR3                 p=0.1   q=0.49   crossing 0 (down) predicted 0.474224841466  bracket (0.474218269, 0.474226131]  INSIDE  state 1->0  sia +5.5570e-04/-3.0828e-03  all-cuts min +5.5570e-04/-3.0828e-03  R 2.57778 (pred 2.57752)
+  NOR3                 p=0.1   q=0.499  crossing 0 (down) predicted 0.497049137242  bracket (0.497048314, 0.497058081]  INSIDE  state 1->0  sia +6.6173e-05/-3.2177e-04  all-cuts min +6.6173e-05/-3.2177e-04  R 2.94680 (pred 2.95086)
+  exactly1of3          p=0     q=0      crossing 0 (up) predicted 0.257386359303  bracket (0.257384919, 0.257392170]  INSIDE  state 0->1  sia -7.0260e-02/-1.4010e-02  all-cuts min -7.0260e-02/-5.6533e-02
+  exactly1of3          p=0     q=0      crossing 1 (down) predicted 0.415565055928  bracket (0.415560124, 0.415565276]  INSIDE  state 1->0  sia +2.1998e-02/-7.0261e-02  all-cuts min +2.1998e-02/-7.0261e-02
+  exactly1of3          p=0.1   q=0.2    crossing 0 (up) predicted 0.256308920011  bracket (0.256307045, 0.256313686]  INSIDE  state 0->1  sia -2.8690e-02/-6.2297e-03  all-cuts min -2.8690e-02/-2.3848e-02  R 0.81230 (pred 0.81230)
+  exactly1of3          p=0.1   q=0.2    crossing 1 (down) predicted 0.416831009290  bracket (0.416823031, 0.416832723]  INSIDE  state 1->0  sia +1.7590e-02/-2.8690e-02  all-cuts min +1.7590e-02/-2.8690e-02  R 0.27724 (pred 0.27723)
+  exactly1of3          p=0.45  q=0.45   crossing 0 (up) predicted 0.218703755443  bracket (0.218700079, 0.218706109]  INSIDE  state 0->1  sia -6.1062e-04/-1.0708e-03  all-cuts min -6.1062e-04/-1.8002e-03  R 5.62594 (pred 5.62592)
+  exactly1of3          p=0.45  q=0.45   crossing 1 (down) predicted 0.463061574362  bracket (0.463053527, 0.463062610]  INSIDE  state 1->0  sia +1.8545e-04/-6.1067e-04  all-cuts min +1.8545e-04/-6.1067e-04  R 0.73884 (pred 0.73877)
+  exactly1of3          p=0.1   q=0.49   crossing 0 (up) predicted 0.197800938736  bracket (0.197795851, 0.197801271]  INSIDE  state 0->1  sia -1.0460e-03/-6.7877e-03  all-cuts min -1.0460e-03/-1.3790e-02  R 30.22014 (pred 30.21991)
+  exactly1of3          p=0.1   q=0.49   crossing 1 (down) predicted 0.490664358878  bracket (0.490663133, 0.490670244]  INSIDE  state 1->0  sia +9.1301e-04/-1.0461e-03  all-cuts min +9.1301e-04/-1.0461e-03  R 0.93333 (pred 0.93356)
+  exactly1of3          p=0.1   q=0.499  crossing 0 (up) predicted 0.191702199874  bracket (0.191700217, 0.191709837]  INSIDE  state 0->1  sia -1.0752e-04/-1.0020e-02  all-cuts min -1.0752e-04/-1.3939e-02  R 308.29497 (pred 308.29780)
+  exactly1of3          p=0.1   q=0.499  crossing 1 (down) predicted 0.499007073295  bracket (0.498999498, 0.499008977]  INSIDE  state 1->0  sia +9.0982e-05/-1.0761e-04  all-cuts min +9.0982e-05/-1.0761e-04  R 0.99576 (pred 0.99293)
+  exactly1of3_or_111   p=0     q=0      crossing 0 (up) predicted 0.292893218813  bracket (0.292891236, 0.292900856]  INSIDE  state 0->1  sia +1.6754e-06/-1.3577e-01  all-cuts min +1.6754e-06/-1.3577e-01
+  exactly1of3_or_111   p=0.1   q=0.2    crossing 0 (up) predicted 0.292893218813  bracket (0.292889703, 0.292898102]  INSIDE  state 0->1  sia +1.2170e-06/-5.6619e-02  all-cuts min +1.2170e-06/-5.6619e-02  R 0.69035 (pred 0.69036)
+  exactly1of3_or_111   p=0.45  q=0.45   crossing 0 (up) predicted 0.292893218813  bracket (0.292888287, 0.292893439]  INSIDE  state 0->1  sia +6.9343e-08/-2.4602e-03  all-cuts min +6.9343e-08/-2.4602e-03  R 4.14218 (pred 4.14214)
+  exactly1of3_or_111   p=0.1   q=0.49   crossing 0 (up) predicted 0.292893218813  bracket (0.292885240, 0.292894933]  INSIDE  state 0->1  sia +7.1558e-07/-1.0880e-02  all-cuts min +7.1558e-07/-1.4670e-02  R 20.71099 (pred 20.71068)
+  exactly1of3_or_111   p=0.1   q=0.499  crossing 0 (up) predicted 0.292893218813  bracket (0.292885172, 0.292894254]  INSIDE  state 0->1  sia +6.8417e-07/-1.3544e-02  all-cuts min +6.8417e-07/-1.3907e-02  R 207.11029 (pred 207.10678)
+  probe exactly1of3 p=0 q=0 eta=0.180983005625 (below 0.190983005625) predicted +1.5709e-02 (0)  sia +1.5709e-02  all-cuts min +1.5709e-02  state 0000
+  probe exactly1of3 p=0 q=0 eta=0.200983005625 (above 0.190983005625) predicted -1.4225e-02 (0)  sia -1.4225e-02  all-cuts min -1.4225e-02  state 0000
+  probe exactly1of3 p=0.1 q=0.2 eta=0.180983005625 (below 0.190983005625) predicted +6.4253e-03 (0)  sia +6.4253e-03  all-cuts min +6.4253e-03  state 0000
+  probe exactly1of3 p=0.1 q=0.2 eta=0.200983005625 (above 0.190983005625) predicted -5.8345e-03 (0)  sia -5.8345e-03  all-cuts min -5.8345e-03  state 0000
+  probe exactly1of3 p=0.45 q=0.45 eta=0.180983005625 (below 0.190983005625) predicted +2.5940e-04 (0)  sia +2.5940e-04  all-cuts min +2.5940e-04  state 0000
+  probe exactly1of3 p=0.45 q=0.45 eta=0.200983005625 (above 0.190983005625) predicted -2.3835e-04 (0)  sia -2.3835e-04  all-cuts min -2.3835e-04  state 0000
+  probe exactly1of3 p=0.1 q=0.49 eta=0.180983005625 (below 0.190983005625) predicted +1.6647e-03 (0)  sia +1.6647e-03  all-cuts min +1.6647e-03  state 0000
+  probe exactly1of3 p=0.1 q=0.49 eta=0.200983005625 (above 0.190983005625) predicted +1.5368e-03 (1)  sia -6.2492e-03  all-cuts min -1.3320e-02  state 1000
+  probe exactly1of3 p=0.1 q=0.499 eta=0.180983005625 (below 0.190983005625) predicted +1.5781e-03 (0)  sia +6.6186e-04  all-cuts min +6.6186e-04  state 0000
+  probe exactly1of3 p=0.1 q=0.499 eta=0.200983005625 (above 0.190983005625) predicted +1.4569e-03 (1)  sia -8.5597e-03  all-cuts min -1.2627e-02  state 1000
+  edge 3of4                 p=0.5  q=0.2  eta=0.1   sia Phi +0.000e+00 null True
+  edge 3of4                 p=0.5  q=0.2  eta=0.3   sia Phi +0.000e+00 null True
+  edge 3of4                 p=0.5  q=0.2  eta=0.45  sia Phi +0.000e+00 null True
+  edge 3of4                 p=0.1  q=0.5  eta=0.1   sia Phi +0.000e+00 null True
+  edge 3of4                 p=0.1  q=0.5  eta=0.3   sia Phi +0.000e+00 null True
+  edge 3of4                 p=0.1  q=0.5  eta=0.45  sia Phi +0.000e+00 null True
+  edge 4of4                 p=0.5  q=0.2  eta=0.1   sia Phi +0.000e+00 null True
+  edge 4of4                 p=0.5  q=0.2  eta=0.3   sia Phi +0.000e+00 null True
+  edge 4of4                 p=0.5  q=0.2  eta=0.45  sia Phi +0.000e+00 null True
+  edge 4of4                 p=0.1  q=0.5  eta=0.1   sia Phi +0.000e+00 null True
+  edge 4of4                 p=0.1  q=0.5  eta=0.3   sia Phi +0.000e+00 null True
+  edge 4of4                 p=0.1  q=0.5  eta=0.45  sia Phi +0.000e+00 null True
+  edge 2of2                 p=0.5  q=0.2  eta=0.1   sia Phi +0.000e+00 null True
+  edge 2of2                 p=0.5  q=0.2  eta=0.3   sia Phi +0.000e+00 null True
+  edge 2of2                 p=0.5  q=0.2  eta=0.45  sia Phi +0.000e+00 null True
+  edge 2of2                 p=0.1  q=0.5  eta=0.1   sia Phi +0.000e+00 null True
+  edge 2of2                 p=0.1  q=0.5  eta=0.3   sia Phi +0.000e+00 null True
+  edge 2of2                 p=0.1  q=0.5  eta=0.45  sia Phi +0.000e+00 null True
+  edge 2of3                 p=0.5  q=0.2  eta=0.1   sia Phi +0.000e+00 null True
+  edge 2of3                 p=0.5  q=0.2  eta=0.3   sia Phi +0.000e+00 null True
+  edge 2of3                 p=0.5  q=0.2  eta=0.45  sia Phi +0.000e+00 null True
+  edge 2of3                 p=0.1  q=0.5  eta=0.1   sia Phi +0.000e+00 null True
+  edge 2of3                 p=0.1  q=0.5  eta=0.3   sia Phi +0.000e+00 null True
+  edge 2of3                 p=0.1  q=0.5  eta=0.45  sia Phi +0.000e+00 null True
+  edge parity3              p=0.5  q=0.2  eta=0.1   sia Phi +0.000e+00 null True
+  edge parity3              p=0.5  q=0.2  eta=0.3   sia Phi +0.000e+00 null True
+  edge parity3              p=0.5  q=0.2  eta=0.45  sia Phi +0.000e+00 null True
+  edge parity3              p=0.1  q=0.5  eta=0.1   sia Phi +0.000e+00 null True
+  edge parity3              p=0.1  q=0.5  eta=0.3   sia Phi +0.000e+00 null True
+  edge parity3              p=0.1  q=0.5  eta=0.45  sia Phi +0.000e+00 null True
+  edge NOR2                 p=0.5  q=0.2  eta=0.1   sia Phi +0.000e+00 null True
+  edge NOR2                 p=0.5  q=0.2  eta=0.3   sia Phi +0.000e+00 null True
+  edge NOR2                 p=0.5  q=0.2  eta=0.45  sia Phi +0.000e+00 null True
+  edge NOR2                 p=0.1  q=0.5  eta=0.1   sia Phi +0.000e+00 null True
+  edge NOR2                 p=0.1  q=0.5  eta=0.3   sia Phi +0.000e+00 null True
+  edge NOR2                 p=0.1  q=0.5  eta=0.45  sia Phi +0.000e+00 null True
+  edge NOR3                 p=0.5  q=0.2  eta=0.1   sia Phi +0.000e+00 null True
+  edge NOR3                 p=0.5  q=0.2  eta=0.3   sia Phi +0.000e+00 null True
+  edge NOR3                 p=0.5  q=0.2  eta=0.45  sia Phi +0.000e+00 null True
+  edge NOR3                 p=0.1  q=0.5  eta=0.1   sia Phi +0.000e+00 null True
+  edge NOR3                 p=0.1  q=0.5  eta=0.3   sia Phi +0.000e+00 null True
+  edge NOR3                 p=0.1  q=0.5  eta=0.45  sia Phi +0.000e+00 null True
+  edge exactly1of3          p=0.5  q=0.2  eta=0.1   sia Phi +0.000e+00 null True
+  edge exactly1of3          p=0.5  q=0.2  eta=0.3   sia Phi +0.000e+00 null True
+  edge exactly1of3          p=0.5  q=0.2  eta=0.45  sia Phi +0.000e+00 null True
+  edge exactly1of3          p=0.1  q=0.5  eta=0.1   sia Phi +0.000e+00 null True
+  edge exactly1of3          p=0.1  q=0.5  eta=0.3   sia Phi +0.000e+00 null True
+  edge exactly1of3          p=0.1  q=0.5  eta=0.45  sia Phi +0.000e+00 null True
+  edge exactly1of3_or_111   p=0.5  q=0.2  eta=0.1   sia Phi +0.000e+00 null True
+  edge exactly1of3_or_111   p=0.5  q=0.2  eta=0.3   sia Phi +0.000e+00 null True
+  edge exactly1of3_or_111   p=0.5  q=0.2  eta=0.45  sia Phi +0.000e+00 null True
+  edge exactly1of3_or_111   p=0.1  q=0.5  eta=0.1   sia Phi +0.000e+00 null True
+  edge exactly1of3_or_111   p=0.1  q=0.5  eta=0.3   sia Phi +0.000e+00 null True
+  edge exactly1of3_or_111   p=0.1  q=0.5  eta=0.45  sia Phi +0.000e+00 null True
+slope comparisons: rule, crossing, q, R measured, R predicted:
+  NOR2                 crossing 0 q=0.49   R measured 0.93155 predicted 0.93130 (relative +2.7e-04)  R/K-1 -0.06845
+  NOR2                 crossing 0 q=0.499  R measured 0.99301 predicted 0.99267 (relative +3.4e-04)  R/K-1 -0.00699
+  NOR3                 crossing 0 q=0.49   R measured 2.57778 predicted 2.57752 (relative +1.0e-04)  R/K-1 -0.14074
+  NOR3                 crossing 0 q=0.499  R measured 2.94680 predicted 2.95086 (relative -1.4e-03)  R/K-1 -0.01773
+  exactly1of3          crossing 1 q=0.49   R measured 0.93333 predicted 0.93356 (relative -2.5e-04)
+  exactly1of3          crossing 1 q=0.499  R measured 0.99576 predicted 0.99293 (relative +2.9e-03)
+points where all-cuts minimum differs from sia Phi by 1e-9 or more: 10 of 222
+  DIFF sia -3.744503e-04 all-cuts min -1.119809e-03
+  DIFF sia -1.401000e-02 all-cuts min -5.653297e-02
+  DIFF sia -6.229697e-03 all-cuts min -2.384819e-02
+  DIFF sia -1.070813e-03 all-cuts min -1.800192e-03
+  DIFF sia -6.787652e-03 all-cuts min -1.378970e-02
+  DIFF sia -1.001952e-02 all-cuts min -1.393949e-02
+  DIFF sia -1.087980e-02 all-cuts min -1.466953e-02
+  DIFF sia -1.354415e-02 all-cuts min -1.390663e-02
+  DIFF sia -6.249248e-03 all-cuts min -1.331984e-02
+  DIFF sia -8.559687e-03 all-cuts min -1.262704e-02
+grid points failing H3: 140
+  MISS 3of4                 p=0     q=0     eta=0.05  predicted +5.396141e-01 (0..0)  sia +4.211887e-04  all-cuts min +4.211887e-04  state 00000  cuts 1061
+  MISS 3of4                 p=0     q=0     eta=0.15  predicted +5.169104e-01 (0..0)  sia +2.660872e-03  all-cuts min +2.660872e-03  state 00000  cuts 1061
+  MISS 3of4                 p=0     q=0     eta=0.25  predicted +4.417483e-01 (0..0)  sia +4.698442e-03  all-cuts min +4.698442e-03  state 00000  cuts 1061
+  MISS 3of4                 p=0     q=0     eta=0.35  predicted +3.017823e-01 (0..0)  sia +4.798518e-03  all-cuts min +4.798518e-03  state 00000  cuts 1061
+  MISS 3of4                 p=0     q=0     eta=0.45  predicted +1.075770e-01 (0..0)  sia +2.215583e-03  all-cuts min +2.215583e-03  state 00000  cuts 1061
+  MISS 3of4                 p=0     q=0     eta=0.49  predicted +2.165085e-02 (0..0)  sia +4.830629e-04  all-cuts min +4.830629e-04  state 00000  cuts 1061
+  MISS 3of4                 p=0.1   q=0.2   eta=0.05  predicted +1.727696e-01 (0..0)  sia +3.549403e-04  all-cuts min +3.549403e-04  state 00000  cuts 1061
+  MISS 3of4                 p=0.1   q=0.2   eta=0.15  predicted +1.655941e-01 (0..0)  sia +2.240146e-03  all-cuts min +2.240146e-03  state 00000  cuts 1061
+  MISS 3of4                 p=0.1   q=0.2   eta=0.25  predicted +1.418025e-01 (0..0)  sia +3.951355e-03  all-cuts min +3.951355e-03  state 00000  cuts 1061
+  MISS 3of4                 p=0.1   q=0.2   eta=0.35  predicted +9.731478e-02 (0..0)  sia +4.033771e-03  all-cuts min +4.033771e-03  state 00000  cuts 1061
+  MISS 3of4                 p=0.1   q=0.2   eta=0.45  predicted +3.499989e-02 (0..0)  sia +1.864471e-03  all-cuts min +1.864471e-03  state 00000  cuts 1061
+  MISS 3of4                 p=0.1   q=0.2   eta=0.49  predicted +7.083042e-03 (0..0)  sia +4.069936e-04  all-cuts min +4.069936e-04  state 00000  cuts 1061
+  MISS 3of4                 p=0.45  q=0.45  eta=0.05  predicted +4.240602e-03 (0..0)  sia +3.849589e-05  all-cuts min +3.849589e-05  state 00000  cuts 1061
+  MISS 3of4                 p=0.45  q=0.45  eta=0.15  predicted +4.080076e-03 (0..0)  sia +2.414776e-04  all-cuts min +2.414776e-04  state 00000  cuts 1061
+  MISS 3of4                 p=0.45  q=0.45  eta=0.25  predicted +3.540824e-03 (0..0)  sia +4.233481e-04  all-cuts min +4.233481e-04  state 00000  cuts 1061
+  MISS 3of4                 p=0.45  q=0.45  eta=0.35  predicted +2.499251e-03 (0..0)  sia +4.315234e-04  all-cuts min +4.315234e-04  state 00000  cuts 1061
+  MISS 3of4                 p=0.45  q=0.45  eta=0.45  predicted +9.439471e-04 (0..0)  sia +2.008446e-04  all-cuts min +2.008446e-04  state 00000  cuts 1061
+  MISS 3of4                 p=0.45  q=0.45  eta=0.49  predicted +1.962974e-04 (0..0)  sia +4.410901e-05  all-cuts min +4.410901e-05  state 00000  cuts 1061
+  MISS 4of4                 p=0     q=0     eta=0.05  predicted +9.309981e-02 (0..0)  sia +5.410259e-06  all-cuts min +5.410259e-06  state 00000  cuts 1061
+  MISS 4of4                 p=0     q=0     eta=0.15  predicted +9.233209e-02 (0..0)  sia +1.136794e-04  all-cuts min +1.136794e-04  state 00000  cuts 1061
+  MISS 4of4                 p=0     q=0     eta=0.25  predicted +8.712119e-02 (0..0)  sia +3.764404e-04  all-cuts min +3.764404e-04  state 00000  cuts 1061
+  MISS 4of4                 p=0     q=0     eta=0.35  predicted +7.022600e-02 (0..0)  sia +6.205837e-04  all-cuts min +6.205837e-04  state 00000  cuts 1061
+  MISS 4of4                 p=0     q=0     eta=0.45  predicted +3.136171e-02 (0..0)  sia +4.392629e-04  all-cuts min +4.392629e-04  state 00000  cuts 1061
+  MISS 4of4                 p=0     q=0     eta=0.49  predicted +7.018025e-03 (0..0)  sia +1.132251e-04  all-cuts min +1.132251e-04  state 00000  cuts 1061
+  MISS 4of4                 p=0.1   q=0.2   eta=0.05  predicted +3.039573e-02 (0..0)  sia +4.755168e-06  all-cuts min +4.755168e-06  state 00000  cuts 1061
+  MISS 4of4                 p=0.1   q=0.2   eta=0.15  predicted +3.014590e-02 (0..0)  sia +9.990851e-05  all-cuts min +9.990851e-05  state 00000  cuts 1061
+  MISS 4of4                 p=0.1   q=0.2   eta=0.25  predicted +2.844986e-02 (0..0)  sia +3.307883e-04  all-cuts min +3.307883e-04  state 00000  cuts 1061
+  MISS 4of4                 p=0.1   q=0.2   eta=0.35  predicted +2.294680e-02 (0..0)  sia +5.452417e-04  all-cuts min +5.452417e-04  state 00000  cuts 1061
+  MISS 4of4                 p=0.1   q=0.2   eta=0.45  predicted +1.026309e-02 (0..0)  sia +3.859707e-04  all-cuts min +3.859707e-04  state 00000  cuts 1061
+  MISS 4of4                 p=0.1   q=0.2   eta=0.49  predicted +2.298970e-03 (0..0)  sia +9.950850e-05  all-cuts min +9.950850e-05  state 00000  cuts 1061
+  MISS 4of4                 p=0.45  q=0.45  eta=0.05  predicted +8.297380e-04 (0..0)  sia +6.441306e-07  all-cuts min +6.441306e-07  state 00000  cuts 1061
+  MISS 4of4                 p=0.45  q=0.45  eta=0.15  predicted +8.230621e-04 (0..0)  sia +1.352813e-05  all-cuts min +1.352813e-05  state 00000  cuts 1061
+  MISS 4of4                 p=0.45  q=0.45  eta=0.25  predicted +7.776818e-04 (0..0)  sia +4.474697e-05  all-cuts min +4.474697e-05  state 00000  cuts 1061
+  MISS 4of4                 p=0.45  q=0.45  eta=0.35  predicted +6.297219e-04 (0..0)  sia +7.368843e-05  all-cuts min +7.368843e-05  state 00000  cuts 1061
+  MISS 4of4                 p=0.45  q=0.45  eta=0.45  predicted +2.843111e-04 (0..0)  sia +5.219610e-05  all-cuts min +5.219610e-05  state 00000  cuts 1061
+  MISS 4of4                 p=0.45  q=0.45  eta=0.49  predicted +6.408241e-05 (0..0)  sia +1.347362e-05  all-cuts min +1.347362e-05  state 00000  cuts 1061
+  MISS 2of2                 p=0     q=0     eta=0.05  predicted +4.103977e-01 (0..0)  sia +1.094411e-02  all-cuts min +1.094411e-02  state 000  cuts 22
+  MISS 2of2                 p=0     q=0     eta=0.15  predicted +3.736065e-01 (0..0)  sia +2.595045e-02  all-cuts min +2.595045e-02  state 000  cuts 22
+  MISS 2of2                 p=0     q=0     eta=0.25  predicted +3.018076e-01 (0..0)  sia +3.110490e-02  all-cuts min +3.110490e-02  state 000  cuts 22
+  MISS 2of2                 p=0     q=0     eta=0.35  predicted +1.987612e-01 (0..0)  sia +2.603396e-02  all-cuts min +2.603396e-02  state 000  cuts 22
+  MISS 2of2                 p=0     q=0     eta=0.45  predicted +7.065365e-02 (0..0)  sia +1.097578e-02  all-cuts min +1.097578e-02  state 000  cuts 22
+  MISS 2of2                 p=0     q=0     eta=0.49  predicted +1.437653e-02 (0..0)  sia +2.364032e-03  all-cuts min +2.364032e-03  state 000  cuts 22
+  MISS 2of2                 p=0.1   q=0.2   eta=0.05  predicted +2.065317e-01 (0..0)  sia +8.817582e-03  all-cuts min +8.817582e-03  state 000  cuts 22
+  MISS 2of2                 p=0.1   q=0.2   eta=0.15  predicted +1.882110e-01 (0..0)  sia +2.086837e-02  all-cuts min +2.086837e-02  state 000  cuts 22
+  MISS 2of2                 p=0.1   q=0.2   eta=0.25  predicted +1.523787e-01 (0..0)  sia +2.498938e-02  all-cuts min +2.498938e-02  state 000  cuts 22
+  MISS 2of2                 p=0.1   q=0.2   eta=0.35  predicted +1.007298e-01 (0..0)  sia +2.092015e-02  all-cuts min +2.092015e-02  state 000  cuts 22
+  MISS 2of2                 p=0.1   q=0.2   eta=0.45  predicted +3.602191e-02 (0..0)  sia +8.837124e-03  all-cuts min +8.837124e-03  state 000  cuts 22
+  MISS 2of2                 p=0.1   q=0.2   eta=0.49  predicted +7.353947e-03 (0..0)  sia +1.906246e-03  all-cuts min +1.906246e-03  state 000  cuts 22
+  MISS 2of2                 p=0.45  q=0.45  eta=0.05  predicted +1.105197e-02 (0..0)  sia +9.278163e-04  all-cuts min +9.278163e-04  state 000  cuts 22
+  MISS 2of2                 p=0.45  q=0.45  eta=0.15  predicted +1.014052e-02 (0..0)  sia +2.170892e-03  all-cuts min +2.170892e-03  state 000  cuts 22
+  MISS 2of2                 p=0.45  q=0.45  eta=0.25  predicted +8.327198e-03 (0..0)  sia +2.586886e-03  all-cuts min +2.586886e-03  state 000  cuts 22
+  MISS 2of2                 p=0.45  q=0.45  eta=0.35  predicted +5.631320e-03 (0..0)  sia +2.171087e-03  all-cuts min +2.171087e-03  state 000  cuts 22
+  MISS 2of2                 p=0.45  q=0.45  eta=0.45  predicted +2.082322e-03 (0..0)  sia +9.278883e-04  all-cuts min +9.278883e-04  state 000  cuts 22
+  MISS 2of2                 p=0.45  q=0.45  eta=0.49  predicted +4.324582e-04 (0..0)  sia +2.017380e-04  all-cuts min +2.017380e-04  state 000  cuts 22
+  MISS 2of3                 p=0     q=0     eta=0.05  predicted +9.823285e-01 (0..0)  sia +1.576064e-02  all-cuts min +1.576064e-02  state 0000  cuts 150
+  MISS 2of3                 p=0     q=0     eta=0.15  predicted +8.543241e-01 (0..0)  sia +3.382389e-02  all-cuts min +3.382389e-02  state 0000  cuts 150
+  MISS 2of3                 p=0     q=0     eta=0.25  predicted +6.369363e-01 (0..0)  sia +3.584355e-02  all-cuts min +3.584355e-02  state 0000  cuts 150
+  MISS 2of3                 p=0     q=0     eta=0.35  predicted +3.753273e-01 (0..0)  sia +2.586533e-02  all-cuts min +2.586533e-02  state 0000  cuts 150
+  MISS 2of3                 p=0     q=0     eta=0.45  predicted +1.155285e-01 (0..0)  sia +9.124579e-03  all-cuts min +9.124579e-03  state 0000  cuts 150
+  MISS 2of3                 p=0     q=0     eta=0.49  predicted +2.195886e-02 (0..0)  sia +1.811452e-03  all-cuts min +1.811452e-03  state 0000  cuts 150
+  MISS 2of3                 p=0.1   q=0.2   eta=0.05  predicted +3.839684e-01 (0..0)  sia +1.238363e-02  all-cuts min +1.238363e-02  state 0000  cuts 150
+  MISS 2of3                 p=0.1   q=0.2   eta=0.15  predicted +3.347444e-01 (0..0)  sia +2.648257e-02  all-cuts min +2.648257e-02  state 0000  cuts 150
+  MISS 2of3                 p=0.1   q=0.2   eta=0.25  predicted +2.508840e-01 (0..0)  sia +2.801282e-02  all-cuts min +2.801282e-02  state 0000  cuts 150
+  MISS 2of3                 p=0.1   q=0.2   eta=0.35  predicted +1.492467e-01 (0..0)  sia +2.021958e-02  all-cuts min +2.021958e-02  state 0000  cuts 150
+  MISS 2of3                 p=0.1   q=0.2   eta=0.45  predicted +4.671391e-02 (0..0)  sia +7.158837e-03  all-cuts min +7.158837e-03  state 0000  cuts 150
+  MISS 2of3                 p=0.1   q=0.2   eta=0.49  predicted +8.968235e-03 (0..0)  sia +1.425505e-03  all-cuts min +1.425505e-03  state 0000  cuts 150
+  MISS 2of3                 p=0.45  q=0.45  eta=0.05  predicted +1.239194e-02 (0..0)  sia +1.000131e-03  all-cuts min +1.000131e-03  state 0000  cuts 150
+  MISS 2of3                 p=0.45  q=0.45  eta=0.15  predicted +1.099336e-02 (0..0)  sia +2.097110e-03  all-cuts min +2.097110e-03  state 0000  cuts 150
+  MISS 2of3                 p=0.45  q=0.45  eta=0.25  predicted +8.528318e-03 (0..0)  sia +2.204116e-03  all-cuts min +2.204116e-03  state 0000  cuts 150
+  MISS 2of3                 p=0.45  q=0.45  eta=0.35  predicted +5.351324e-03 (0..0)  sia +1.600972e-03  all-cuts min +1.600972e-03  state 0000  cuts 150
+  MISS 2of3                 p=0.45  q=0.45  eta=0.45  predicted +1.807558e-03 (0..0)  sia +5.781783e-04  all-cuts min +5.781783e-04  state 0000  cuts 150
+  MISS 2of3                 p=0.45  q=0.45  eta=0.49  predicted +3.605340e-04 (0..0)  sia +1.165301e-04  all-cuts min +1.165301e-04  state 0000  cuts 150
+  MISS parity3              p=0     q=0     eta=0.05  predicted +6.829013e-01 (0..0)  sia +1.707253e-01  all-cuts min +1.707253e-01  state 0000  cuts 150
+  MISS parity3              p=0     q=0     eta=0.15  predicted +2.856959e-01 (0..0)  sia +7.142398e-02  all-cuts min +7.142398e-02  state 0000  cuts 150
+  MISS parity3              p=0     q=0     eta=0.25  predicted +9.558281e-02 (0..0)  sia +2.389570e-02  all-cuts min +2.389570e-02  state 0000  cuts 150
+  MISS parity3              p=0     q=0     eta=0.35  predicted +1.973698e-02 (0..0)  sia +4.934245e-03  all-cuts min +4.934245e-03  state 0000  cuts 150
+  MISS parity3              p=0     q=0     eta=0.45  predicted +7.217081e-04 (0..0)  sia +1.804270e-04  all-cuts min +1.804270e-04  state 0000  cuts 150
+  MISS parity3              p=0     q=0     eta=0.49  predicted +5.770803e-06 (0..0)  sia +1.442701e-06  all-cuts min +1.442701e-06  state 0000  cuts 150
+  MISS parity3              p=0.1   q=0.2   eta=0.05  predicted +2.686499e-01 (0..0)  sia +1.291586e-01  all-cuts min +1.291586e-01  state 0000  cuts 150
+  MISS parity3              p=0.1   q=0.2   eta=0.15  predicted +1.141269e-01 (0..0)  sia +5.486871e-02  all-cuts min +5.486871e-02  state 0000  cuts 150
+  MISS parity3              p=0.1   q=0.2   eta=0.25  predicted +3.872099e-02 (0..0)  sia +1.861586e-02  all-cuts min +1.861586e-02  state 0000  cuts 150
+  MISS parity3              p=0.1   q=0.2   eta=0.35  predicted +8.063070e-03 (0..0)  sia +3.876476e-03  all-cuts min +3.876476e-03  state 0000  cuts 150
+  MISS parity3              p=0.1   q=0.2   eta=0.45  predicted +2.955821e-04 (0..0)  sia +1.421068e-04  all-cuts min +1.421068e-04  state 0000  cuts 150
+  MISS parity3              p=0.1   q=0.2   eta=0.49  predicted +2.363719e-06 (0..0)  sia +1.136403e-06  all-cuts min +1.136403e-06  state 0000  cuts 150
+  MISS parity3              p=0.45  q=0.45  eta=0.05  predicted +9.060458e-03 (0..0)  sia +8.796562e-03  all-cuts min +8.796562e-03  state 0000  cuts 150
+  MISS parity3              p=0.45  q=0.45  eta=0.15  predicted +4.186291e-03 (0..0)  sia +4.064360e-03  all-cuts min +4.064360e-03  state 0000  cuts 150
+  MISS parity3              p=0.45  q=0.45  eta=0.25  predicted +1.509515e-03 (0..0)  sia +1.465548e-03  all-cuts min +1.465548e-03  state 0000  cuts 150
+  MISS parity3              p=0.45  q=0.45  eta=0.35  predicted +3.244754e-04 (0..0)  sia +3.150246e-04  all-cuts min +3.150246e-04  state 0000  cuts 150
+  MISS parity3              p=0.45  q=0.45  eta=0.45  predicted +1.200202e-05 (0..0)  sia +1.165245e-05  all-cuts min +1.165245e-05  state 0000  cuts 150
+  MISS parity3              p=0.45  q=0.45  eta=0.49  predicted +9.601139e-08 (0..0)  sia +9.321495e-08  all-cuts min +9.321495e-08  state 0000  cuts 150
+  MISS NOR2                 p=0     q=0     eta=0.05  predicted +1.671429e+00 (10..0)  sia +1.094411e-02  all-cuts min +1.094411e-02  state 100  cuts 22
+  MISS NOR2                 p=0     q=0     eta=0.15  predicted +1.106198e+00 (10..0)  sia +2.595045e-02  all-cuts min +2.595045e-02  state 100  cuts 22
+  MISS NOR2                 p=0     q=0     eta=0.25  predicted +6.580828e-01 (10..0)  sia +3.110490e-02  all-cuts min +3.110490e-02  state 100  cuts 22
+  MISS NOR2                 p=0     q=0     eta=0.35  predicted +3.198423e-01 (10..0)  sia +2.603396e-02  all-cuts min +2.603396e-02  state 100  cuts 22
+  MISS NOR2                 p=0.1   q=0.2   eta=0.05  predicted +7.650129e-01 (10..0)  sia +8.817582e-03  all-cuts min +8.817582e-03  state 100  cuts 22
+  MISS NOR2                 p=0.1   q=0.2   eta=0.15  predicted +5.104300e-01 (10..0)  sia +2.086837e-02  all-cuts min +2.086837e-02  state 100  cuts 22
+  MISS NOR2                 p=0.1   q=0.2   eta=0.25  predicted +3.078131e-01 (10..0)  sia +2.498938e-02  all-cuts min +2.498938e-02  state 100  cuts 22
+  MISS NOR2                 p=0.1   q=0.2   eta=0.35  predicted +1.530459e-01 (10..0)  sia +2.092015e-02  all-cuts min +2.092015e-02  state 100  cuts 22
+  MISS NOR2                 p=0.45  q=0.45  eta=0.05  predicted +3.034808e-02 (10..0)  sia +9.278163e-04  all-cuts min +9.278163e-04  state 100  cuts 22
+  MISS NOR2                 p=0.45  q=0.45  eta=0.15  predicted +2.161381e-02 (10..0)  sia +2.170892e-03  all-cuts min +2.170892e-03  state 100  cuts 22
+  MISS NOR2                 p=0.45  q=0.45  eta=0.25  predicted +1.407707e-02 (10..0)  sia +2.586886e-03  all-cuts min +2.586886e-03  state 100  cuts 22
+  MISS NOR2                 p=0.45  q=0.45  eta=0.35  predicted +7.663233e-03 (10..0)  sia +2.171087e-03  all-cuts min +2.171087e-03  state 100  cuts 22
+  MISS NOR2                 p=0.45  q=0.45  eta=0.45  predicted +2.303795e-03 (10..0)  sia +9.278883e-04  all-cuts min +9.278883e-04  state 100  cuts 22
+  MISS NOR3                 p=0     q=0     eta=0.05  predicted +2.381786e+00 (10..0)  sia +2.319922e-04  all-cuts min +2.319922e-04  state 1000  cuts 150
+  MISS NOR3                 p=0     q=0     eta=0.15  predicted +1.410402e+00 (10..0)  sia +1.629478e-03  all-cuts min +1.629478e-03  state 1000  cuts 150
+  MISS NOR3                 p=0     q=0     eta=0.25  predicted +7.403432e-01 (10..0)  sia +3.246133e-03  all-cuts min +3.246133e-03  state 1000  cuts 150
+  MISS NOR3                 p=0     q=0     eta=0.35  predicted +3.118463e-01 (10..0)  sia +3.823899e-03  all-cuts min +3.823899e-03  state 1000  cuts 150
+  MISS NOR3                 p=0.1   q=0.2   eta=0.05  predicted +7.944388e-01 (10..0)  sia +1.998577e-04  all-cuts min +1.998577e-04  state 1000  cuts 150
+  MISS NOR3                 p=0.1   q=0.2   eta=0.15  predicted +4.734609e-01 (10..0)  sia +1.403236e-03  all-cuts min +1.403236e-03  state 1000  cuts 150
+  MISS NOR3                 p=0.1   q=0.2   eta=0.25  predicted +2.529594e-01 (10..0)  sia +2.794137e-03  all-cuts min +2.794137e-03  state 1000  cuts 150
+  MISS NOR3                 p=0.1   q=0.2   eta=0.35  predicted +1.107697e-01 (10..0)  sia +3.290729e-03  all-cuts min +3.290729e-03  state 1000  cuts 150
+  MISS NOR3                 p=0.45  q=0.45  eta=0.05  predicted +1.890276e-02 (10..0)  sia +2.439012e-05  all-cuts min +2.439012e-05  state 1000  cuts 150
+  MISS NOR3                 p=0.45  q=0.45  eta=0.15  predicted +1.234040e-02 (10..0)  sia +1.708358e-04  all-cuts min +1.708358e-04  state 1000  cuts 150
+  MISS NOR3                 p=0.45  q=0.45  eta=0.25  predicted +7.349802e-03 (10..0)  sia +3.392004e-04  all-cuts min +3.392004e-04  state 1000  cuts 150
+  MISS NOR3                 p=0.45  q=0.45  eta=0.35  predicted +3.648902e-03 (10..0)  sia +3.990033e-04  all-cuts min +3.990033e-04  state 1000  cuts 150
+  MISS exactly1of3          p=0     q=0     eta=0.05  predicted +4.048333e-01 (0..0)  sia +1.226946e-02  all-cuts min +1.226946e-02  state 0000  cuts 150
+  MISS exactly1of3          p=0     q=0     eta=0.15  predicted +7.475194e-02 (0..0)  sia +2.455573e-02  all-cuts min +2.455573e-02  state 0000  cuts 150
+  MISS exactly1of3          p=0     q=0     eta=0.35  predicted +1.075569e-01 (10..0)  sia +7.072067e-03  all-cuts min +7.072067e-03  state 1000  cuts 150
+  MISS exactly1of3          p=0.1   q=0.2   eta=0.05  predicted +1.621367e-01 (0..0)  sia +1.004288e-02  all-cuts min +1.004288e-02  state 0000  cuts 150
+  MISS exactly1of3          p=0.1   q=0.2   eta=0.35  predicted +4.321610e-02 (10..0)  sia +2.893193e-03  all-cuts min +2.893193e-03  state 1000  cuts 150
+  MISS exactly1of3          p=0.45  q=0.45  eta=0.05  predicted +5.884095e-03 (0..0)  sia +9.499626e-04  all-cuts min +9.499626e-04  state 0000  cuts 150
+  MISS exactly1of3          p=0.45  q=0.45  eta=0.25  predicted +1.130525e-03 (10..0)  sia -3.744503e-04  all-cuts min -1.119809e-03  state 1000  cuts 150
+  MISS exactly1of3          p=0.45  q=0.45  eta=0.35  predicted +1.658735e-03 (10..0)  sia +1.170716e-04  all-cuts min +1.170716e-04  state 1000  cuts 150
+  MISS exactly1of3          p=0.45  q=0.45  eta=0.45  predicted +8.038307e-04 (10..0)  sia +2.312541e-04  all-cuts min +2.312541e-04  state 1000  cuts 150
+  MISS exactly1of3_or_111   p=0     q=0     eta=0.05  predicted +6.778821e-01 (0..0)  sia +7.382799e-03  all-cuts min +7.382799e-03  state 0000  cuts 150
+  MISS exactly1of3_or_111   p=0     q=0     eta=0.15  predicted +2.565411e-01 (0..0)  sia +1.355557e-02  all-cuts min +1.355557e-02  state 0000  cuts 150
+  MISS exactly1of3_or_111   p=0     q=0     eta=0.25  predicted +4.646463e-02 (0..0)  sia +1.152342e-02  all-cuts min +1.152342e-02  state 0000  cuts 150
+  MISS exactly1of3_or_111   p=0     q=0     eta=0.35  predicted +3.431071e-02 (10..0)  sia -7.119421e-02  all-cuts min -7.119421e-02  state 1000  cuts 150
+  MISS exactly1of3_or_111   p=0     q=0     eta=0.45  predicted +2.904870e-02 (10..0)  sia -7.536151e-03  all-cuts min -7.536151e-03  state 1000  cuts 150
+  MISS exactly1of3_or_111   p=0     q=0     eta=0.49  predicted +6.955157e-03 (10..0)  sia -2.913661e-04  all-cuts min -2.913661e-04  state 1000  cuts 150
+  MISS exactly1of3_or_111   p=0.1   q=0.2   eta=0.05  predicted +2.667110e-01 (0..0)  sia +5.808016e-03  all-cuts min +5.808016e-03  state 0000  cuts 150
+  MISS exactly1of3_or_111   p=0.1   q=0.2   eta=0.15  predicted +1.026557e-01 (0..0)  sia +1.064593e-02  all-cuts min +1.064593e-02  state 0000  cuts 150
+  MISS exactly1of3_or_111   p=0.1   q=0.2   eta=0.35  predicted +1.399151e-02 (10..0)  sia -2.942120e-02  all-cuts min -2.942120e-02  state 1000  cuts 150
+  MISS exactly1of3_or_111   p=0.1   q=0.2   eta=0.45  predicted +1.185331e-02 (10..0)  sia -3.089809e-03  all-cuts min -3.089809e-03  state 1000  cuts 150
+  MISS exactly1of3_or_111   p=0.1   q=0.2   eta=0.49  predicted +2.846127e-03 (10..0)  sia -1.193483e-04  all-cuts min -1.193483e-04  state 1000  cuts 150
+  MISS exactly1of3_or_111   p=0.45  q=0.45  eta=0.05  predicted +9.002663e-03 (0..0)  sia +4.727797e-04  all-cuts min +4.727797e-04  state 0000  cuts 150
+  MISS exactly1of3_or_111   p=0.45  q=0.45  eta=0.15  predicted +3.796073e-03 (0..0)  sia +8.593757e-04  all-cuts min +8.593757e-04  state 0000  cuts 150
+  MISS exactly1of3_or_111   p=0.45  q=0.45  eta=0.35  predicted +5.593615e-04 (10..0)  sia -1.235792e-03  all-cuts min -1.235792e-03  state 1000  cuts 150
+  MISS exactly1of3_or_111   p=0.45  q=0.45  eta=0.45  predicted +4.749911e-04 (10..0)  sia -1.259491e-04  all-cuts min -1.259491e-04  state 1000  cuts 150
+  MISS exactly1of3_or_111   p=0.45  q=0.45  eta=0.49  predicted +1.152209e-04 (10..0)  sia -4.848476e-06  all-cuts min -4.848476e-06  state 1000  cuts 150
+grid points with negative all-cuts minimum: 28; of these, specified state 0..0: 18
+SCORES H1 SUPPORTED, H2 SUPPORTED, H3 REFUTED, H4 SUPPORTED, H5 REFUTED, H6 SUPPORTED, H7 REFUTED, H8 REFUTED, H9 SUPPORTED, H10 REFUTED
