@@ -1,0 +1,587 @@
+{
+  "hypotheses": {
+    "H1": "SUPPORTED",
+    "H2": "SUPPORTED",
+    "H3": "SUPPORTED",
+    "H4": "SUPPORTED",
+    "H5": "SUPPORTED"
+  },
+  "rows": [
+    {
+      "eta": 0.01,
+      "set": "bare",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.01,
+      "set": "bare",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.01,
+      "set": "K",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.01,
+      "set": "K",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.01,
+      "set": "I",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.01,
+      "set": "I",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.01,
+      "set": "I+K",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.01,
+      "set": "I+K",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.01,
+      "set": "S",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.01,
+      "set": "S",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.01,
+      "set": "S+K",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.01,
+      "set": "S+K",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.01,
+      "set": "S+I",
+      "gate": "AND",
+      "phi": 1.898808462
+    },
+    {
+      "eta": 0.01,
+      "set": "S+I",
+      "gate": "XOR",
+      "phi": 0.487772945
+    },
+    {
+      "eta": 0.01,
+      "set": "S+I+K",
+      "gate": "AND",
+      "phi": 1.898808462
+    },
+    {
+      "eta": 0.01,
+      "set": "S+I+K",
+      "gate": "XOR",
+      "phi": 0.956230082
+    },
+    {
+      "eta": 0.05,
+      "set": "bare",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.05,
+      "set": "bare",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.05,
+      "set": "K",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.05,
+      "set": "K",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.05,
+      "set": "I",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.05,
+      "set": "I",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.05,
+      "set": "I+K",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.05,
+      "set": "I+K",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.05,
+      "set": "S",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.05,
+      "set": "S",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.05,
+      "set": "S+K",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.05,
+      "set": "S+K",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.05,
+      "set": "S+I",
+      "gate": "AND",
+      "phi": 1.533411668
+    },
+    {
+      "eta": 0.05,
+      "set": "S+I",
+      "gate": "XOR",
+      "phi": 0.438634669
+    },
+    {
+      "eta": 0.05,
+      "set": "S+I+K",
+      "gate": "AND",
+      "phi": 1.533411668
+    },
+    {
+      "eta": 0.05,
+      "set": "S+I+K",
+      "gate": "XOR",
+      "phi": 0.793928751
+    },
+    {
+      "eta": 0.1,
+      "set": "bare",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.1,
+      "set": "bare",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.1,
+      "set": "K",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.1,
+      "set": "K",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.1,
+      "set": "I",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.1,
+      "set": "I",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.1,
+      "set": "I+K",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.1,
+      "set": "I+K",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.1,
+      "set": "S",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.1,
+      "set": "S",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.1,
+      "set": "S+K",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.1,
+      "set": "S+K",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.1,
+      "set": "S+I",
+      "gate": "AND",
+      "phi": 1.155437663
+    },
+    {
+      "eta": 0.1,
+      "set": "S+I",
+      "gate": "XOR",
+      "phi": 0.376944966
+    },
+    {
+      "eta": 0.1,
+      "set": "S+I+K",
+      "gate": "AND",
+      "phi": 1.155437663
+    },
+    {
+      "eta": 0.1,
+      "set": "S+I+K",
+      "gate": "XOR",
+      "phi": 0.618189745
+    },
+    {
+      "eta": 0.2,
+      "set": "bare",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.2,
+      "set": "bare",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.2,
+      "set": "K",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.2,
+      "set": "K",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.2,
+      "set": "I",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.2,
+      "set": "I",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.2,
+      "set": "I+K",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.2,
+      "set": "I+K",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.2,
+      "set": "S",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.2,
+      "set": "S",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.2,
+      "set": "S+K",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.2,
+      "set": "S+K",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.2,
+      "set": "S+I",
+      "gate": "AND",
+      "phi": 0.61063428
+    },
+    {
+      "eta": 0.2,
+      "set": "S+I",
+      "gate": "XOR",
+      "phi": 0.255274129
+    },
+    {
+      "eta": 0.2,
+      "set": "S+I+K",
+      "gate": "AND",
+      "phi": 0.61063428
+    },
+    {
+      "eta": 0.2,
+      "set": "S+I+K",
+      "gate": "XOR",
+      "phi": 0.347172815
+    },
+    {
+      "eta": 0.3,
+      "set": "bare",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.3,
+      "set": "bare",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.3,
+      "set": "K",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.3,
+      "set": "K",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.3,
+      "set": "I",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.3,
+      "set": "I",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.3,
+      "set": "I+K",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.3,
+      "set": "I+K",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.3,
+      "set": "S",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.3,
+      "set": "S",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.3,
+      "set": "S+K",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.3,
+      "set": "S+K",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.3,
+      "set": "S+I",
+      "gate": "AND",
+      "phi": 0.276922738
+    },
+    {
+      "eta": 0.3,
+      "set": "S+I",
+      "gate": "XOR",
+      "phi": 0.143535691
+    },
+    {
+      "eta": 0.3,
+      "set": "S+I+K",
+      "gate": "AND",
+      "phi": 0.276922738
+    },
+    {
+      "eta": 0.3,
+      "set": "S+I+K",
+      "gate": "XOR",
+      "phi": 0.166501402
+    },
+    {
+      "eta": 0.4,
+      "set": "bare",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.4,
+      "set": "bare",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.4,
+      "set": "K",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.4,
+      "set": "K",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.4,
+      "set": "I",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.4,
+      "set": "I",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.4,
+      "set": "I+K",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.4,
+      "set": "I+K",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.4,
+      "set": "S",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.4,
+      "set": "S",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.4,
+      "set": "S+K",
+      "gate": "AND",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.4,
+      "set": "S+K",
+      "gate": "XOR",
+      "phi": 0.0
+    },
+    {
+      "eta": 0.4,
+      "set": "S+I",
+      "gate": "AND",
+      "phi": 0.0896481
+    },
+    {
+      "eta": 0.4,
+      "set": "S+I",
+      "gate": "XOR",
+      "phi": 0.054630223
+    },
+    {
+      "eta": 0.4,
+      "set": "S+I+K",
+      "gate": "AND",
+      "phi": 0.0896481
+    },
+    {
+      "eta": 0.4,
+      "set": "S+I+K",
+      "gate": "XOR",
+      "phi": 0.056815432
+    }
+  ]
+}
