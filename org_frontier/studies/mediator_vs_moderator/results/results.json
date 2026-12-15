@@ -1,0 +1,172 @@
+{
+  "hypotheses": {
+    "H1": "REFUTED",
+    "H2": "SUPPORTED",
+    "H3": "SUPPORTED",
+    "H4": "SUPPORTED",
+    "H5": "REFUTED",
+    "H6": "REFUTED"
+  },
+  "rows": [
+    {
+      "whole_phi": 2.0,
+      "whole_state": "111",
+      "n_irreducible": 1,
+      "core": "W+S+C",
+      "core_size": 3,
+      "core_phi": 2.0,
+      "form": "F1 mediator",
+      "eta": 0.0
+    },
+    {
+      "whole_phi": 0.0,
+      "whole_state": "000",
+      "n_irreducible": 0,
+      "core": "W+C",
+      "core_size": 2,
+      "core_phi": 2.0,
+      "form": "F2 direct dyad",
+      "eta": 0.0
+    },
+    {
+      "whole_phi": 0.0,
+      "whole_state": "000",
+      "n_irreducible": 0,
+      "core": "W+C",
+      "core_size": 2,
+      "core_phi": 2.0,
+      "form": "F3 static moderator",
+      "eta": 0.0
+    },
+    {
+      "whole_phi": 6.0,
+      "whole_state": "111",
+      "n_irreducible": 1,
+      "core": "W+S+C",
+      "core_size": 3,
+      "core_phi": 6.0,
+      "form": "F4 responsive moderator",
+      "eta": 0.0
+    },
+    {
+      "whole_phi": 1.0,
+      "whole_state": "111",
+      "n_irreducible": 2,
+      "core": "W+C",
+      "core_size": 2,
+      "core_phi": 2.0,
+      "form": "F5 one-reader moderator",
+      "eta": 0.0
+    },
+    {
+      "whole_phi": 0.0,
+      "whole_state": "000",
+      "n_irreducible": 0,
+      "core": "W+C",
+      "core_size": 2,
+      "core_phi": 2.0,
+      "form": "F6 override moderator",
+      "eta": 0.0
+    },
+    {
+      "whole_phi": 0.0,
+      "whole_state": "000",
+      "n_irreducible": 0,
+      "core": "W+C",
+      "core_size": 2,
+      "core_phi": 2.0,
+      "form": "F7 one-sided moderator",
+      "eta": 0.0
+    },
+    {
+      "whole_phi": 6.0,
+      "whole_state": "111",
+      "n_irreducible": 1,
+      "core": "W+S+C",
+      "core_size": 3,
+      "core_phi": 6.0,
+      "form": "F8 mediator plus bypass",
+      "eta": 0.0
+    },
+    {
+      "whole_phi": 1.1554376630257228,
+      "whole_state": "111",
+      "n_irreducible": 1,
+      "core": "W+S+C",
+      "core_size": 3,
+      "core_phi": 1.1554376630257228,
+      "form": "F1 mediator",
+      "eta": 0.1
+    },
+    {
+      "whole_phi": 0.0,
+      "whole_state": "000",
+      "n_irreducible": 0,
+      "core": "W+C",
+      "core_size": 2,
+      "core_phi": 1.3737549886190192,
+      "form": "F2 direct dyad",
+      "eta": 0.1
+    },
+    {
+      "whole_phi": 0.0,
+      "whole_state": "000",
+      "n_irreducible": 0,
+      "core": "W+C",
+      "core_size": 2,
+      "core_phi": 1.3717487718944883,
+      "form": "F3 static moderator",
+      "eta": 0.1
+    },
+    {
+      "whole_phi": 3.4663129890771693,
+      "whole_state": "111",
+      "n_irreducible": 1,
+      "core": "W+S+C",
+      "core_size": 3,
+      "core_phi": 3.4663129890771693,
+      "form": "F4 responsive moderator",
+      "eta": 0.1
+    },
+    {
+      "whole_phi": 0.6181897448785587,
+      "whole_state": "111",
+      "n_irreducible": 2,
+      "core": "W+C",
+      "core_size": 2,
+      "core_phi": 1.3628075192442801,
+      "form": "F5 one-reader moderator",
+      "eta": 0.1
+    },
+    {
+      "whole_phi": 0.0,
+      "whole_state": "000",
+      "n_irreducible": 0,
+      "core": "W+C",
+      "core_size": 2,
+      "core_phi": 1.3717487718944879,
+      "form": "F6 override moderator",
+      "eta": 0.1
+    },
+    {
+      "whole_phi": 0.0,
+      "whole_state": "000",
+      "n_irreducible": 0,
+      "core": "S",
+      "core_size": 1,
+      "core_phi": 0.7631972158994554,
+      "form": "F7 one-sided moderator",
+      "eta": 0.1
+    },
+    {
+      "whole_phi": 3.4663129890771693,
+      "whole_state": "111",
+      "n_irreducible": 1,
+      "core": "W+S+C",
+      "core_size": 3,
+      "core_phi": 3.4663129890771693,
+      "form": "F8 mediator plus bypass",
+      "eta": 0.1
+    }
+  ]
+}
