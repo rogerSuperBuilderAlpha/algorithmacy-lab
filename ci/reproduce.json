@@ -13399,6 +13399,18 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/input_noise_onset_five_party/FINDINGS.md"
+    },
+    {
+      "name": "weight-tie-swap-closed-form",
+      "cmd": "python -m org_frontier.studies.weight_tie_swap_closed_form.study --quick",
+      "expect": [
+        "cut matches formula's cut in all cases: True",
+        "C2 #1452 fixed-state values: PASS",
+        "hand root eta* = 0.227993543278700",
+        "QUICK PASS"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/weight_tie_swap_closed_form/FINDINGS.md"
     }
   ]
 }

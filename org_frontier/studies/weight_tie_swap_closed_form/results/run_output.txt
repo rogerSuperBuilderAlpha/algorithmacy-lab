@@ -1,0 +1,27 @@
+hand formula vs PyPhi: 108 cases, max |error| over (Phi, p, p_cut, selectivity) = 3.331e-16
+cut matches formula's cut in all cases: True
+C2 #1452 fixed-state values: PASS
+hand root eta* = 0.227993543278700 (bracket width 5.3e-16); Phi_A = 0.023811349661969, Phi_B = 0.023811349661969
+PyPhi bisection q2 state: (0.2279934668, 0.2279935615] width 9.47e-08 ends [('0000', 'single'), ('1000', 'joint')] C1 True
+PyPhi bisection q2 cut: (0.2279934668, 0.2279935615] width 9.47e-08 ends [('0000', 'single'), ('1000', 'joint')] C1 True
+PyPhi bisection q3 state: (0.2279934668, 0.2279935615] width 9.47e-08 ends [('1000', 'single'), ('0000', 'joint')] C1 True
+PyPhi bisection q3 cut: (0.2279934668, 0.2279935615] width 9.47e-08 ends [('1000', 'single'), ('0000', 'joint')] C1 True
+(2,1,1,1) q2 eta=0.05 Phi(00000)=0.014972605 Phi(10000)=0.000257255
+(2,1,1,1) q2 eta=0.10 Phi(00000)=0.024282548 Phi(10000)=0.000868757
+(2,1,1,1) q2 eta=0.15 Phi(00000)=0.028750305 Phi(10000)=0.001620478
+(2,1,1,1) q2 eta=0.20 Phi(00000)=0.029298973 Phi(10000)=0.002331243
+(2,1,1,1) q2 eta=0.25 Phi(00000)=0.026882666 Phi(10000)=0.002852696
+(2,1,1,1) q2 eta=0.30 Phi(00000)=0.022432026 Phi(10000)=0.003071227
+(2,1,1,1) q2 eta=0.35 Phi(00000)=0.016812462 Phi(10000)=0.002910604
+(2,1,1,1) q2 eta=0.40 Phi(00000)=0.010792244 Phi(10000)=0.002334494
+(2,1,1,1) q2 eta=0.45 Phi(00000)=-0.091047020 Phi(10000)=-0.091047020
+four-party cost 30 s
+C1 reported partition recomputes (bisection censuses): PASS
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: SUPPORTED
+H5: SUPPORTED
+H6: SUPPORTED
+H7: REFUTED
+total 83 s
