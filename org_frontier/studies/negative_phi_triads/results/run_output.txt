@@ -1,0 +1,41 @@
+C1 e=0.05 negative=32/64 values=[-0.569033] PASS
+C1 e=0.10 negative=32/64 values=[-0.331635] PASS
+C1 e=0.20 negative=32/64 values=[-0.128771] PASS
+C2 K_OR/K_XOR AND min=-0.486295 max=0.000000/0.000000 S+I max=1.155438 PASS
+Part 1 sides: {'cause+formula': 104}; other-side phi min=0.264314
+Part 1: 104 negative control states; effect-side with p_cut > p_uncut and formula match in 0/104; cause_phi min=-0.569033
+  C1 e=0.05 [2, 2, 6] state=[1, 0, 0] phi=-0.569033 cause=-0.569033 effect=1.587858 cause_state=[0, 0, 0] p_uncut=0.045125 p_cut=0.237500 sel=0.237500 cut=2 parts: {n0,n1n2}
+  C2 e=0.10 S+I AND state=[1, 1, 0] phi=-0.552724 cause=-0.552724 effect=1.236379 cause_state=[0, 1, 1] p_uncut=0.081000 p_cut=0.225000 sel=0.375000 cut=2 parts: {n0,n1n2}
+H1: REFUTED
+census: 416 form-states, 140 negative
+  e=0.01: negative=35 min=-1.397191 forms=['AND', 'K_AND AND', 'K_AND XOR', 'K_OR AND', 'K_OR XOR', 'K_XOR AND', 'MAJ', 'OR', 'S+I AND', 'S+I XOR', 'XNOR', 'XOR']
+  e=0.05: negative=35 min=-0.624275 forms=['AND', 'K_AND AND', 'K_AND XOR', 'K_OR AND', 'K_OR XOR', 'K_XOR AND', 'MAJ', 'OR', 'S+I AND', 'S+I XOR', 'XNOR', 'XOR']
+  e=0.10: negative=35 min=-0.596942 forms=['AND', 'K_AND AND', 'K_AND XOR', 'K_OR AND', 'K_OR XOR', 'K_XOR AND', 'MAJ', 'OR', 'S+I AND', 'S+I XOR', 'XNOR', 'XOR']
+  e=0.20: negative=35 min=-0.218944 forms=['AND', 'K_AND AND', 'K_AND XOR', 'K_OR AND', 'K_OR XOR', 'K_XOR AND', 'MAJ', 'OR', 'S+I AND', 'S+I XOR', 'XNOR', 'XOR']
+  form        AND monotone=True: negative states 12/32
+  form         OR monotone=True: negative states 12/32
+  form        MAJ monotone=True: negative states 16/32
+  form        XOR monotone=False: negative states 16/32
+  form       XNOR monotone=False: negative states 16/32
+  form    S+I AND monotone=True: negative states 16/32
+  form    S+I XOR monotone=False: negative states 16/32
+  form  K_AND AND monotone=True: negative states 10/32
+  form  K_AND XOR monotone=False: negative states 6/32
+  form   K_OR AND monotone=True: negative states 6/32
+  form   K_OR XOR monotone=False: negative states 6/32
+  form  K_XOR AND monotone=False: negative states 8/32
+  form  K_XOR XOR monotone=False: negative states 0/32
+  sides: {'cause+formula': 140}
+  negatives reachable (noiseless predecessor)=0/140 cause_phi<0=140 effect-side=0 formula-match=0
+  clamp: max changed=[] core changed=[] max-rank same=True mean-rank same=False
+  clamp: mean changed in 48 form-noise cells, e.g. [('AND', 0.01, 0.315285, 0.712053), ('OR', 0.01, 0.338358, 0.712053), ('MAJ', 0.01, -0.490984, 0.0)]
+H1: REFUTED
+H2: REFUTED
+H3: REFUTED
+H4: REFUTED
+H5: SUPPORTED
+H6: SUPPORTED
+
+real	0m13.157s
+user	0m13.397s
+sys	0m0.248s

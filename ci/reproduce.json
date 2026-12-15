@@ -12731,6 +12731,17 @@
       ],
       "timeout": 600,
       "source": "org_frontier/studies/platform_competency_four_node/FINDINGS.md"
+    },
+    {
+      "name": "negative-phi-triads",
+      "cmd": "python org_frontier/studies/negative_phi_triads/run.py --quick",
+      "expect": [
+        "C1 e=0.10 negative=32/64 values=[-0.331635] PASS",
+        "C2 K_OR/K_XOR AND min=-0.486295 max=0.000000/0.000000 S+I max=1.155438 PASS",
+        "Part 1 sides: {'cause+formula': 40}; other-side phi min=0.264314"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/negative_phi_triads/FINDINGS.md"
     }
   ]
 }
