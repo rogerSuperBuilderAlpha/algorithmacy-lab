@@ -13705,6 +13705,41 @@
       ],
       "timeout": 400,
       "source": "org_frontier/studies/ergodic_n4_f4_masking_pooled/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-n4-length3-seed89",
+      "cmd": "python org_frontier/studies/ergodic_n4_length3_seed89/study.py --quick",
+      "expect": [
+        "gate: memoryless triadic \u03a6=2.000000; sticky dyadic \u03a6=0.000000  PASS",
+        "csv counts: triadic seed 71 877, seed 89 2110, seed 107 1800, seed 131 993; pooled 5780: PASS",
+        "recompute from spec: attractor count and basin entropy equal the CSV, count - cycles = fixed points, P2 + L3 = cycles for all 5780 triadic forms: PASS",
+        "specs across the four seeds: 6320 rows, duplicates 0: PASS",
+        "control #1479 per-seed within-F4 rho(phi,cycles): 71 +0.0865, 89 +0.0229, 107 +0.0616, 131 +0.1148 (expected +0.0865, +0.0229, +0.0616, +0.1148): PASS",
+        "design: 13 F4 levels with >= 100 forms in the pool of 5780; (seed, F4) cells with >= 30: seed 71 11 cells / 799 forms, seed 89 13 cells / 2029 forms, seed 107 13 cells / 1730 forms, seed 131 11 cells / 917 forms",
+        "seed 71: within-F4 rho(phi,C1) +0.0865 [+0.0059, +0.1676]; rho(phi,P2) -0.0182 [-0.0977, +0.0603]; rho(phi,L3) +0.1070 [+0.0263, +0.1816]; split S = L3 - P2 +0.1252 [-0.0060, +0.2563]",
+        "seed 89: within-F4 rho(phi,C1) +0.0229 [-0.0272, +0.0704]; rho(phi,P2) -0.0369 [-0.0838, +0.0100]; rho(phi,L3) +0.0559 [+0.0059, +0.1038]; split S = L3 - P2 +0.0928 [+0.0087, +0.1716]",
+        "seed 107: within-F4 rho(phi,C1) +0.0616 [+0.0053, +0.1149]; rho(phi,P2) -0.0177 [-0.0723, +0.0360]; rho(phi,L3) +0.0833 [+0.0296, +0.1343]; split S = L3 - P2 +0.1011 [+0.0113, +0.1913]",
+        "seed 131: within-F4 rho(phi,C1) +0.1148 [+0.0389, +0.1869]; rho(phi,P2) +0.0594 [-0.0103, +0.1322]; rho(phi,L3) +0.0617 [-0.0104, +0.1316]; split S = L3 - P2 +0.0023 [-0.1221, +0.1148]",
+        "others (71+107+131 cells): rho(phi,C1) +0.0709; rho(phi,P2) -0.0075; rho(phi,L3) +0.0826",
+        "(T0) gap D_C1 = others - seed 89 = +0.0480 [-0.0197, +0.1128]; permutation 2000: 151 permutations >= observed, p = 0.0760 -> NOT_DETECTED",
+        "(T2) gap D_P2 = others - seed 89 = +0.0294 [-0.0365, +0.0939]; permutation 2000: 379 permutations >= observed, p = 0.1899 -> NOT_DETECTED",
+        "(T1) gap D_L3 = others - seed 89 = +0.0268 [-0.0410, +0.0917]; permutation 2000: 418 permutations >= observed, p = 0.2094 -> NOT_DETECTED",
+        "(T3) E = D_L3 - D_P2 = -0.0026 [-0.1122, +0.1057]; permutation: 1040 permutations >= observed, p = 0.5202 -> NOT_SPECIFIC",
+        "(T4) L3: seed SEs 71 0.0398, 89 0.0256, 107 0.0273, 131 0.0366; Cochran Q 1.415 (df 3), p = 0.7019 -> HOMOGENEOUS",
+        "(T4) P2: seed SEs 71 0.0396, 89 0.0245, 107 0.0271, 131 0.0366; Cochran Q 4.916 (df 3), p = 0.1781 -> HOMOGENEOUS",
+        "(T5) split S = rho(phi,L3) - rho(phi,P2): 71 +0.1252, 89 +0.0928, 107 +0.1011, 131 +0.0023; all four positive: True; fixed-effects meta +0.0841 [+0.0341, +0.1341]; Cochran Q 2.411 (df 3), p = 0.4915 -> REPLICATES",
+        "(T6) fixed-effects meta rho(phi,L3) +0.0732 [+0.0431, +0.1033] -> POSITIVE; meta rho(phi,P2) -0.0119 [-0.0415, +0.0176]",
+        "H1: TRUE",
+        "H2: TRUE",
+        "H3: FALSE",
+        "H4: TRUE",
+        "H5: TRUE",
+        "H6: TRUE",
+        "H7: TRUE",
+        "summary: T1 NOT_DETECTED, T2 NOT_DETECTED, T3 NOT_SPECIFIC, T4 HOMOGENEOUS, T5 REPLICATES, T6 POSITIVE; 6 of 7 hypotheses true"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/ergodic_n4_length3_seed89/FINDINGS.md"
     }
   ]
 }
