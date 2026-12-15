@@ -16285,6 +16285,23 @@
       ],
       "timeout": 3600,
       "source": "org_frontier/studies/ergodic_n4_dummy_ladder/FINDINGS.md"
+    },
+    {
+      "name": "four-voter-phi-q-dependence",
+      "cmd": "python -m org_frontier.studies.four_voter_phi_q_dependence.study --quick",
+      "expect": [
+        "predictions equal the hypotheses.md tables (72 cell and inner rows): PASS",
+        "reachable windows of #1549 re-derived exactly: 12; windows used here: w01 w05 w21 with left edges (roots of tau0 = f) 0.0803566 0.1339746 0.3190795; every left edge is a tau0 = f root: True",
+        "cells 18 (3 windows x 6 q values, p = 0.05, orientation a), 14 bisection steps each, plus 54 inner points in the flip cells; predicted sign change at 18 cells, none at 0",
+        "window checks H1 PASS",
+        "quick c01 w01 q=0.05: low eta 0.075388 sigma 0 min Phi +7.311586e-04 sia +7.311586e-04 negative classes -; high eta 0.085326 sigma 0 min Phi -1.174156e-02 sia -1.174156e-02 negative classes 0123",
+        "quick c05 w01 q=0.498554: low eta 0.075388 sigma 0 min Phi +6.892609e-04 sia +6.892609e-04 negative classes -; high eta 0.085326 sigma 1 min Phi -1.412409e-02 sia -6.436369e-03 negative classes 0 1 2 3 01 02 03 12 13 23 012 013 023 123",
+        "quick i005 c05 eta=0.080357000000: sigma 0, negative classes 0123, min Phi -7.116210e-08 sia -7.116210e-08",
+        "quick i007 c05 eta=0.082344600000: sigma 1, negative classes 0 1 2 3 01 02 03 12 13 23 012 013 023 123, min Phi -1.439987e-02 sia -6.887907e-03",
+        "QUICK OK"
+      ],
+      "timeout": 1800,
+      "source": "org_frontier/studies/four_voter_phi_q_dependence/FINDINGS.md"
     }
   ]
 }
