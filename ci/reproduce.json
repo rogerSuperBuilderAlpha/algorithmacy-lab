@@ -12258,6 +12258,17 @@
       ],
       "timeout": 900,
       "source": "org_frontier/studies/four_party_tie_census/FINDINGS.md"
+    },
+    {
+      "name": "partition-order-pick",
+      "cmd": "python -m org_frontier.studies.partition_order_pick.run --quick",
+      "expect": [
+        "C1 default order reproduces known values: PASS",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/partition_order_pick/FINDINGS.md"
     }
   ]
 }
