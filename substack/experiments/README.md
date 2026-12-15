@@ -7,6 +7,7 @@ every number in it.
 |---|---|---|
 | 2026-12-14 | [Where a group of voters can move the hub when no single voter can](2026-12-14-where-only-a-group-moves-the-hub.md) | [`org_frontier/studies/set_only_reach/`](../../org_frontier/studies/set_only_reach/) |
 | 2026-12-14 | [The 0.2581 limit is exact, and two voters never need a group](2026-12-14-the-limit-is-exact-and-two-voters-never-need-a-group.md) | [`org_frontier/studies/theta_two_voters/`](../../org_frontier/studies/theta_two_voters/) |
+| 2026-12-14 | [Which four-voter cases the hub's own reading allows](2026-12-14-which-four-voter-cases-the-hub-allows.md) | [`org_frontier/studies/four_voter_sigma_reach/`](../../org_frontier/studies/four_voter_sigma_reach/) |
 | 2026-12-13 | [Go-between or gatekeeper?](2026-12-13-go-between-or-gatekeeper.md) | [`org_frontier/studies/mediator_vs_moderator/`](../../org_frontier/studies/mediator_vs_moderator/) |
 | 2026-12-13 | [Equally unreliable is better than unevenly reliable](2026-12-13-equally-unreliable.md) | [`org_frontier/studies/asymmetric_party_noise/`](../../org_frontier/studies/asymmetric_party_noise/) |
 | 2026-12-13 | [The worker joins the system at every noise level, and keeping track never helps an AND arbiter](2026-12-13-platform-competency-noise.md) | [`org_frontier/studies/platform_competency_noise/`](../../org_frontier/studies/platform_competency_noise/) |
