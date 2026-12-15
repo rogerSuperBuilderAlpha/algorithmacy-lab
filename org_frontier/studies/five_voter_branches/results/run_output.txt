@@ -1,0 +1,29 @@
+C1 the TPM builder equals input_tpm at eps = 0 and the voter and hub columns are the derived ones (4 rules): PASS
+C2 derived ordered partition list equals PyPhi's as a sequence (N = 3, 4, 5, 6; 7896 partitions at N = 6): PASS
+fresh vectors: danger (0.2,0.002,0.003,0.004,0.005); danger (0.3,0.002,0.003,0.004,0.005); danger (0.45,0.002,0.003,0.004,0.005); danger (0.002,0.003,0.2,0.004,0.005); danger (0.002,0.003,0.3,0.004,0.005); danger (0.002,0.003,0.45,0.004,0.005); graded (0.2,0.01,0.01,0.02,0.02); graded (0.3,0.01,0.01,0.02,0.02); graded (0.45,0.01,0.01,0.02,0.02); two (0.3,0.35,0.005,0.01,0.002); random (0.004423,0.00852,0.049818,0.073775,0.318431); random (0.037658,0.034023,0.069642,0.004112,0.285732); random (0.003884,0.038979,0.014445,0.485514,0.024378); random (0.306858,0.003543,0.085609,0.027002,0.027742)
+H1a effect state and ii_e, cause state and ii_c equal the formulas, p(s | c) > 0 and Subsystem accepted with no patch, at 3360 of 3360 cheap points: True
+H2a (derived, N = 6) exactly one cut per non-empty M with no hub-to-voter link and minimum nsev m(6 - m), equal to out(M), at 31 sets M: True
+H2b (derived) kappa = beta*/pi_y is the same for all vectors within each of 720 (rule, hub value, voters, eta, a) groups: True (0 mismatches)
+H3a derived list (no PyPhi): the minimum (Phi and tie set) equals the two-branch rule and the sign of A - K at 10080 of 10080 (state, vector, eta, c0) combinations: True; A wins 9809, B wins 271, tie 0
+H4 bounds: eps_D above the sufficient bound at 47 combinations, B wins at 47 of them; B wins with eps_D above the necessary bound at 271 of 271; between the bounds: 224: True
+  smallest eps_D at a derived B win: 0.08561
+cut points on fresh vectors: 48; roots of A - K (formulas only): 8
+cut points: 72 (48 on fresh vectors, 24 root points), every partition evaluated by PyPhi: 568512 partitions
+  1of5     points 12 rule: A  4 B  8 tie 0 match 12 max |Phi true - rule| 2.9e-16
+  2of5     points 12 rule: A  2 B 10 tie 0 match 12 max |Phi true - rule| 2.6e-16
+  w21111q2 points 12 rule: A  4 B  8 tie 0 match 12 max |Phi true - rule| 1.4e-16
+  w32111q3 points 12 rule: A  5 B  7 tie 0 match 12 max |Phi true - rule| 2.4e-16
+H1b PyPhi's cause phi and effect phi equal the derived phi_c and phi_e for every partition, at 72 of 72 cut points (max abs error 4.4e-15): True
+H3b PyPhi's true weakest-cut set and Phi equal the two-branch rule (no mixed cut) at 72 of 72 cut points: True; rule gives A 23, B 41, tie 8
+H3 (main): derived 10080 of 10080, PyPhi 72 of 72, both branches win at cut points: True
+  root 2of5 hub 0 x=01111 e*=0.472064452: A below, B above, PyPhi at e* ['A', 'B']; Phi true -0.008748349 -> -0.008748010, jump +0.000000 predicted +0.000000: True
+  root 2of5 hub 0 x=10000 e*=0.260885911: A below, B above, PyPhi at e* ['A', 'B']; Phi true -0.098983961 -> -0.098983244, jump +0.000001 predicted +0.000001: True
+  root 2of5 hub 1 x=01111 e*=0.419231119: A below, B above, PyPhi at e* ['A', 'B']; Phi true -0.009623618 -> -0.009623471, jump +0.000000 predicted +0.000000: True
+  root 2of5 hub 1 x=10000 e*=0.048507443: A below, B above, PyPhi at e* ['A', 'B']; Phi true -0.127426578 -> -0.127425318, jump +0.000001 predicted +0.000001: True
+  root w32111q3 hub 0 x=01111 e*=0.370413905: A below, B above, PyPhi at e* ['A', 'B']; Phi true -0.034234660 -> -0.034234298, jump +0.000000 predicted +0.000000: True
+  root w32111q3 hub 0 x=10000 e*=0.325735150: A below, B above, PyPhi at e* ['A', 'B']; Phi true -0.048903205 -> -0.078244452, jump -0.029341 predicted -0.029341: True
+  root w32111q3 hub 1 x=01111 e*=0.245840920: A below, B above, PyPhi at e* ['A', 'B']; Phi true -0.041008364 -> -0.041008074, jump +0.000000 predicted +0.000000: True
+  root w32111q3 hub 1 x=10000 e*=0.178168756: A below, B above, PyPhi at e* ['A', 'B']; Phi true -0.059605825 -> -0.095368685, jump -0.035763 predicted -0.035763: True
+H5 PyPhi's weakest cut switches branch at the roots of A - K with both branches at the root and the predicted jump (largest difference 2.6e-16), at 8 roots: True
+H6 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 72 of 72 points; sia equals the true minimum at 18 of 72 points; sia - true minimum ranges over [-0.035763, +0.260609]: True
+tally: H1 S, H2 S, H3 S, H4 S, H5 S, H6 S
