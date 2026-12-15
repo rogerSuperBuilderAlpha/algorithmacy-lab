@@ -12364,6 +12364,30 @@
       ],
       "timeout": 60,
       "source": "org_frontier/studies/pair_profile_reduction/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-sparse-presence",
+      "cmd": "python org_frontier/studies/ergodic_sparse_presence/study.py --ci",
+      "expect": [
+        "gate: memoryless triadic \u03a6=2.000000 core=WSC; sticky dyadic \u03a6=0.000000  PASS",
+        "ci recompute sparse: 15/15 rows match",
+        "ci recompute dense: 15/15 rows match",
+        "sparse forms=1500 distinct_specs=1240 has_complex=1051 no_complex=449 s_in=477 s_out_with_complex=574 triadic=102",
+        "H1 attractors has=1.7479 none=1.0267 diff=0.7211 mw_p=1.561e-83",
+        "H2 attractors S_in=1.7883 (n=477) S_out=1.7143 (n=574) diff=0.0740",
+        "H3 sparse rho(phi,count)=0.1510 p=0.0005",
+        "dense forms=1500 no_complex=9 triadic=847",
+        "H4 dense seed31 rho(phi,count)=0.1761 p=0.0005",
+        "H5 sparse triadic-only rho(phi,count)=0.0966 (n=102)",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: REFUTED",
+        "H4: REFUTED",
+        "H5: SUPPORTED",
+        "verdict: COMPLEX_PRESENCE_NOT_MEDIATOR"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/ergodic_sparse_presence/FINDINGS.md"
     }
   ]
 }
