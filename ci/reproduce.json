@@ -15610,6 +15610,41 @@
       ],
       "timeout": 1800,
       "source": "org_frontier/studies/ergodic_n4_seed71_unit_rules/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-n4-seed71-direct-gap",
+      "cmd": "python org_frontier/studies/ergodic_n4_seed71_direct_gap/study.py --quick",
+      "expect": [
+        "gate: memoryless triadic \u03a6=2.000000; sticky dyadic \u03a6=0.000000  PASS",
+        "quick recompute: 5/5 rows match (first triadic row of seed 71, seed 89, seed 107, seed 131, seed 137)",
+        "counts: seed71 877, seed89 2110, seed107 1800, seed131 1500, seed137 1500 triadic forms; attractor count and basin entropy recomputed from spec equal the CSV for all 7787; count - cycles = fixed points: PASS; counts as #1519: PASS",
+        "specs across seeds 23, 37, 53, 71, 89, 107, 131 and 137: 9709 rows, duplicates 0: PASS",
+        "control #1519: fixed seed units [671, 1840, 1566, 1173, 1142] (expected [671, 1840, 1566, 1173, 1142]): PASS",
+        "fixed units, all five: units [671, 1840, 1566, 1173, 1142] (seed order [71, 89, 107, 131, 137]); seed 71 A 0.3969, others pooled A 0.3070; G_A = seed 71 - others +0.0899 [+0.0382, +0.1455] -> GAP; seed 71 B -0.1436, others pooled B -0.0325; G_B = others - seed 71 +0.1112 [+0.0382, +0.1849] -> GAP",
+        "fixed units, leave out 89: units [671, 1566, 1173, 1142] (seed order [71, 107, 131, 137]); seed 71 A 0.3969, others pooled A 0.3024; G_A = seed 71 - others +0.0945 [+0.0375, +0.1574] -> GAP; seed 71 B -0.1436, others pooled B -0.0262; G_B = others - seed 71 +0.1174 [+0.0387, +0.1982] -> GAP",
+        "fixed units, leave out 107: units [671, 1840, 1173, 1142] (seed order [71, 89, 131, 137]); seed 71 A 0.3969, others pooled A 0.3065; G_A = seed 71 - others +0.0903 [+0.0335, +0.1461] -> GAP; seed 71 B -0.1436, others pooled B -0.0409; G_B = others - seed 71 +0.1027 [+0.0233, +0.1782] -> GAP",
+        "fixed units, leave out 131: units [671, 1840, 1566, 1142] (seed order [71, 89, 107, 137]); seed 71 A 0.3969, others pooled A 0.3049; G_A = seed 71 - others +0.0920 [+0.0358, +0.1504] -> GAP; seed 71 B -0.1436, others pooled B -0.0220; G_B = others - seed 71 +0.1216 [+0.0407, +0.2023] -> GAP",
+        "fixed units, leave out 137: units [671, 1840, 1566, 1173] (seed order [71, 89, 107, 131]); seed 71 A 0.3969, others pooled A 0.3134; G_A = seed 71 - others +0.0835 [+0.0273, +0.1447] -> GAP; seed 71 B -0.1436, others pooled B -0.0406; G_B = others - seed 71 +0.1030 [+0.0277, +0.1838] -> GAP",
+        "rebuilt units, all five: units [671, 1840, 1566, 1173, 1142] (seed order [71, 89, 107, 131, 137]); seed 71 A 0.3969, others pooled A 0.3070; G_A = seed 71 - others +0.0899 [+0.0382, +0.1455] -> GAP; seed 71 B -0.1436, others pooled B -0.0325; G_B = others - seed 71 +0.1112 [+0.0382, +0.1849] -> GAP",
+        "rebuilt units, leave out 89: units [511, 1566, 1173, 1142] (seed order [71, 107, 131, 137]); seed 71 A 0.3815, others pooled A 0.3024; G_A = seed 71 - others +0.0791 [+0.0187, +0.1439] -> GAP; seed 71 B -0.1671, others pooled B -0.0262; G_B = others - seed 71 +0.1409 [+0.0523, +0.2254] -> GAP",
+        "rebuilt units, leave out 107: units [671, 1840, 1173, 1142] (seed order [71, 89, 131, 137]); seed 71 A 0.3969, others pooled A 0.3065; G_A = seed 71 - others +0.0903 [+0.0335, +0.1461] -> GAP; seed 71 B -0.1436, others pooled B -0.0409; G_B = others - seed 71 +0.1027 [+0.0233, +0.1782] -> GAP",
+        "rebuilt units, leave out 131: units [671, 1840, 1566, 1142] (seed order [71, 89, 107, 137]); seed 71 A 0.3969, others pooled A 0.3049; G_A = seed 71 - others +0.0920 [+0.0358, +0.1504] -> GAP; seed 71 B -0.1436, others pooled B -0.0220; G_B = others - seed 71 +0.1216 [+0.0407, +0.2023] -> GAP",
+        "rebuilt units, leave out 137: units [671, 1840, 1566, 1173] (seed order [71, 89, 107, 131]); seed 71 A 0.3969, others pooled A 0.3134; G_A = seed 71 - others +0.0835 [+0.0273, +0.1447] -> GAP; seed 71 B -0.1436, others pooled B -0.0406; G_B = others - seed 71 +0.1030 [+0.0277, +0.1838] -> GAP",
+        "control #1519: seed 71 fixed A 0.3969, B -0.1436 (expected 0.3969, -0.1436): PASS",
+        "control #1532/#1535: rebuilt without seed 89, seed 71 unit 511, A 0.3815, B -0.1671 (expected 511, 0.3815, -0.1671): PASS",
+        "control #1519: fixed units, all five, G_A +0.0899 [+0.0382, +0.1455], G_B +0.1112 [+0.0382, +0.1849] (expected +0.0899 [+0.0382, +0.1455], +0.1112 [+0.0382, +0.1849]): PASS",
+        "H1: TRUE (rebuilt, leave out 89: G_A > 0 and interval excludes 0)",
+        "H2: TRUE (rebuilt, leave out 89: G_B > 0 and interval excludes 0)",
+        "H3: TRUE (G_A > 0 with interval excluding 0 in every row)",
+        "H4: TRUE (G_B > 0 with interval excluding 0 in every row)",
+        "H5: TRUE (rebuilt, leave out 89: G_A >= +0.05)",
+        "H6: TRUE (fixed, all five: G_A +0.0899 [+0.0382, +0.1455])",
+        "H7: TRUE (rebuilt G_A within 0.03 of fixed G_A in every set)",
+        "H8: FALSE (lower end of G_A interval above 0.02 in every row)",
+        "summary: rebuilt, leave out 89: G_A +0.0791 [+0.0187, +0.1439], G_B +0.1409 [+0.0523, +0.2254]; G_A range over rows +0.0791 to +0.0945; G_B range +0.1027 to +0.1409; 7/8 hypotheses true"
+      ],
+      "timeout": 1800,
+      "source": "org_frontier/studies/ergodic_n4_seed71_direct_gap/FINDINGS.md"
     }
   ]
 }
