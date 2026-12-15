@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-14 | [Where a group of voters can move the hub when no single voter can](2026-12-14-where-only-a-group-moves-the-hub.md) | [`org_frontier/studies/set_only_reach/`](../../org_frontier/studies/set_only_reach/) |
 | 2026-12-13 | [Go-between or gatekeeper?](2026-12-13-go-between-or-gatekeeper.md) | [`org_frontier/studies/mediator_vs_moderator/`](../../org_frontier/studies/mediator_vs_moderator/) |
 | 2026-12-13 | [Equally unreliable is better than unevenly reliable](2026-12-13-equally-unreliable.md) | [`org_frontier/studies/asymmetric_party_noise/`](../../org_frontier/studies/asymmetric_party_noise/) |
 | 2026-12-13 | [The worker joins the system at every noise level, and keeping track never helps an AND arbiter](2026-12-13-platform-competency-noise.md) | [`org_frontier/studies/platform_competency_noise/`](../../org_frontier/studies/platform_competency_noise/) |
