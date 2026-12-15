@@ -12718,6 +12718,19 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/competency_ces_noise/FINDINGS.md"
+    },
+    {
+      "name": "dec13-platform-competency-four-node",
+      "cmd": "python -m org_frontier.studies.platform_competency_four_node.run --jobs 2",
+      "expect": [
+        "  triad  K_OR AND: phi=0.000000 state=[0, 0, 0] K gain=-1.155438",
+        "  W2  S+I+K AND: whole-system phi=1.423688 state=[1, 1, 1, 1]  core={A,P,C,W2} core_phi=1.423688",
+        "  C2  S+I+K XOR: whole-system phi=0.342593 state=[0, 1, 1, 1]  core={A,P} core_phi=0.503140",
+        "H1: REFUTED",
+        "H9: SUPPORTED"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/platform_competency_four_node/FINDINGS.md"
     }
   ]
 }
