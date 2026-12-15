@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 525,
+  "study": 526,
   "foundations": 10,
   "open": 15
  },
@@ -9609,6 +9609,17 @@
    "path": "org_frontier/studies/asymmetric_noise_law",
    "reproduce": [
     "python org_frontier/studies/asymmetric_noise_law/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "asymmetric_party_noise",
+   "title": "asymmetric_party_noise",
+   "finding": "Hypotheses: [`hypotheses.md`](org_frontier/studies/asymmetric_party_noise/hypotheses.md), fixed on 7 Dec 2026 in commit fbfe9e6e before `run.py`",
+   "path": "org_frontier/studies/asymmetric_party_noise",
+   "reproduce": [
+    "python -m org_frontier.studies.asymmetric_party_noise.run"
    ],
    "runtime": "fast"
   },

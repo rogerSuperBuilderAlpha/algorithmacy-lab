@@ -1,0 +1,56 @@
+"""Shared exact-Φ helper for a three-node (or small) form with per-node flip noise."""
+import os
+os.environ.setdefault("PYPHI_WELCOME_OFF", "true")
+import numpy as np  # noqa: E402
+import pyphi  # noqa: E402
+from pyphi import exceptions, new_big_phi  # noqa: E402
+
+from org_frontier.classifier.classifier import tpm_from_rules  # noqa: E402
+from foundations.proxy_audit.exact_phi import reachable_states  # noqa: E402
+
+pyphi.config.PROGRESS_BARS = False
+pyphi.config.PARALLEL = False
+
+
+def noisy_tpm(rules, etas):
+    det = tpm_from_rules(rules)
+    e = np.asarray(etas, dtype=float)
+    return (1 - 2 * e) * det + e
+
+
+def numeric_cm(tpm):
+    n = tpm.shape[1]
+    cm = np.zeros((n, n), dtype=int)
+    for j in range(n):
+        for i in range(n):
+            if any(abs(tpm[s, j] - tpm[s ^ (1 << i), j]) > 1e-12 for s in range(2 ** n)):
+                cm[i, j] = 1
+    return cm
+
+
+def analyze(tpm, labels):
+    """Whole Φ (max sia over reachable states) and core (max maximal-complex Φ over reachable states)."""
+    n = tpm.shape[1]
+    net = pyphi.Network(tpm, cm=numeric_cm(tpm), node_labels=labels)
+    whole, wstate, core, cphi, nirr = 0.0, None, (), 0.0, 0
+    for idx in reachable_states(tpm, n):
+        st = tuple((idx >> i) & 1 for i in range(n))
+        try:
+            s = new_big_phi.sia(pyphi.Subsystem(net, st))
+            p = float(s.phi)
+        except (exceptions.StateUnreachableError, ValueError):
+            continue
+        if p > 1e-9:
+            nirr += 1
+        if wstate is None or p > whole + 1e-12:
+            whole, wstate = p, st
+        try:
+            mc = new_big_phi.maximal_complex(net, st)
+        except (exceptions.StateUnreachableError, ValueError):
+            continue
+        if isinstance(mc, new_big_phi.NullPhiStructure):
+            continue
+        if float(mc.phi) > cphi + 1e-12:
+            core, cphi = tuple(labels[i] for i in mc.node_indices), float(mc.phi)
+    return dict(whole_phi=max(whole, 0.0), whole_state="".join(map(str, wstate or ())),
+                n_irreducible=nirr, core="+".join(core), core_size=len(core), core_phi=max(cphi, 0.0))
