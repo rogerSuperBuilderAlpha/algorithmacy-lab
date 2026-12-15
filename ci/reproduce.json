@@ -14551,6 +14551,47 @@
       ],
       "timeout": 900,
       "source": "org_frontier/studies/noisy_voter_states/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-n4-seed-outlier-lowf4-rebuilt-units",
+      "cmd": "python org_frontier/studies/ergodic_n4_seed_outlier_lowf4_rebuilt_units/study.py --quick",
+      "expect": [
+        "gate: memoryless triadic \u03a6=2.000000; sticky dyadic \u03a6=0.000000  PASS",
+        "quick recompute: 4/4 rows match (first triadic row of seed 71, seed 89, seed 107, seed 131)",
+        "counts: seed71 877, seed89 2110, seed107 1800, seed131 993 triadic forms; attractor count and basin entropy recomputed from spec equal the CSV for all 5780; count - cycles = fixed points: PASS",
+        "specs across the four seeds: 6320 rows, duplicates 0: PASS",
+        "control #1494-#1505: seed units [671, 1840, 1566], rho(F4,F6) [-0.1436, -0.0457, -0.0112], others -0.0296, G +0.1141, F6=0 counts 214 / 997: PASS",
+        "control: unit rule rebuilt on the real triadic forms gives the real seed units [671, 1840, 1566]: PASS",
+        "observed deviations delta_s = rho(rest) - rho(s): seed 71 +0.1141, seed 89 -0.0005, seed 107 -0.0579; T_obs = 0.1141",
+        "control #1505: primary p_max 0.0074, stratified 0.0056 (expected 0.0074, 0.0056): PASS",
+        "(1) seed 71: low-F4 set 231 forms; share F6=0 +0.2165 [+0.1632, +0.2724]; rest 0.2729; delta = seed - rest -0.0564 [-0.1152, +0.0057]",
+        "(1) seed 89: low-F4 set 658 forms; share F6=0 +0.2660 [+0.2302, +0.3002]; rest 0.2618; delta = seed - rest +0.0042 [-0.0436, +0.0509]",
+        "(1) seed 107: low-F4 set 533 forms; share F6=0 +0.2814 [+0.2450, +0.3192]; rest 0.2531; delta = seed - rest +0.0283 [-0.0208, +0.0775]",
+        "(1) T_low = 0.0564; largest |delta| seed 71",
+        "(1 primary) low-F4 share calibration, 10000 partitions: p_low = 0.0986 (985 of 10000 with T >= T_low); null T median 0.0301, 95th percentile 0.0643; uncorrected p for the size-671 pseudo-seed = 0.0744",
+        "(1 stratified) low-F4 share calibration, 10000 partitions: p_low = 0.1053 (1052 of 10000 with T >= T_low); null T median 0.0306, 95th percentile 0.0637; uncorrected p for the size-671 pseudo-seed = 0.0824",
+        "(1) low-F4 call: NO_OUTLIER",
+        "(1 secondary) rho(F4,F6) within low-F4 sets: seed 71 +0.0046, seed 89 -0.0257, seed 107 -0.0004; deviations -0.0192, +0.0281, -0.0167; T = 0.0281",
+        "(1 secondary primary) max-deviation p for rho(F4,F6) within low-F4 sets = 0.8915",
+        "(1 secondary stratified) max-deviation p for rho(F4,F6) within low-F4 sets = 0.8903",
+        "(1) seed 131 (descriptive): common set 612 forms, low-F4 set 159 forms, share F6=0 0.1950",
+        "(2) rebuilt-unit null, 10000 splits of 4787 triadic forms into [877, 2110, 1800]; skipped 0; completed 10000",
+        "(2) rebuilt unit sizes: pseudo-seed 1 (real 671) median 705, min 646, max 786; pseudo-seed 2 (real 1840) median 1842, min 1774, max 1902; pseudo-seed 3 (real 1566) median 1487, min 1347, max 1589",
+        "(2) rho(F4,F6) max-deviation: T_obs 0.1141; p_rebuilt = 0.0073 (72 of 10000 with T >= T_obs); null T median 0.0408, 95th percentile 0.0864; most extreme pseudo-seed is the first (size 877) in 0.485 -> NOT_CHANCE",
+        "(2) |p_rebuilt - #1505 primary p_max 0.0074| = 0.0001",
+        "(2) low-F4 share max-deviation on rebuilt units: T_low 0.0564; p_rebuilt_low = 0.1008 (1007 of 10000) -> NO_OUTLIER; fixed-unit call NO_OUTLIER",
+        "H1: TRUE (low-F4 primary p_low >= 0.05)",
+        "H2: TRUE (seed 71 largest |delta| on low-F4 side)",
+        "H3: TRUE (seed 71 low-F4 deviation negative)",
+        "H4: TRUE (stratified low-F4 p_low >= 0.05)",
+        "H5: TRUE (rebuilt-unit p_rebuilt < 0.05)",
+        "H6: TRUE (rebuilt p differs from #1505 primary by < 0.01)",
+        "H7: TRUE (rebuilt low-F4 call equals fixed-unit low-F4 call)",
+        "H8: TRUE (low-F4 rho max-deviation p >= 0.05)",
+        "summary: low-F4 NO_OUTLIER; rebuilt NOT_CHANCE; rebuilt low-F4 NO_OUTLIER; 8/8 hypotheses true"
+      ],
+      "timeout": 1800,
+      "source": "org_frontier/studies/ergodic_n4_seed_outlier_lowf4_rebuilt_units/FINDINGS.md"
     }
   ]
 }
