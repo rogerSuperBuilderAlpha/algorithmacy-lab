@@ -1,0 +1,40 @@
+C1 OR3 = OR4 = 0.740343 at eta = 0.25: PASS (0.740343, 0.740343)
+C2 OR2..OR5 at eta = 0.18 match #1439: PASS
+k=1 n=2 eta=0.18 state=000 phi_s=0.959778
+k=1 n=3 eta=0.18 state=0000 phi_s=1.180527
+k=1 n=4 eta=0.18 state=00000 phi_s=1.290710
+k=1 n=5 eta=0.18 state=000000 phi_s=1.322977
+k=1 n=6 eta=0.18 state=0000000 phi_s=1.301810
+k=1 n=2 eta=0.15 state=000 phi_s=1.106198
+k=1 n=3 eta=0.15 state=0000 phi_s=1.410402
+k=1 n=4 eta=0.15 state=00000 phi_s=1.598456
+k=1 n=5 eta=0.15 state=000000 phi_s=1.698359
+k=1 n=6 eta=0.15 state=0000000 phi_s=1.732326
+k=2 n=2 eta=0.18 state=111 phi_s=0.959778
+k=2 n=3 eta=0.18 state=0000 phi_s=0.035962
+k=2 n=4 eta=0.18 state=00000 phi_s=0.036053
+k=2 n=5 eta=0.18 state=000000 phi_s=0.033350
+k=2 n=2 eta=0.23 state=111 phi_s=0.738671
+k=2 n=3 eta=0.23 state=0000 phi_s=0.036551
+k=2 n=4 eta=0.23 state=00000 phi_s=0.034397
+k=2 n=5 eta=0.23 state=000000 phi_s=0.029852
+k=2 n=2 eta=0.29 state=111 phi_s=0.510039
+k=2 n=3 eta=0.29 state=0000 phi_s=0.033017
+k=2 n=4 eta=0.29 state=00000 phi_s=0.028590
+k=2 n=5 eta=0.29 state=000000 phi_s=0.022829
+k=2 n=2 eta=0.40 state=111 phi_s=0.189385
+k=2 n=3 eta=0.40 state=0000 phi_s=0.017987
+k=2 n=4 eta=0.40 state=00000 phi_s=0.013068
+k=2 n=5 eta=0.40 state=000000 phi_s=0.008768
+OR eta=0.18 best_n=5 margin=0.021168; OR5-OR6=0.021168
+OR eta=0.15 best_n=6 margin=0.033967; OR6-OR5=0.033967
+k=2 eta=0.18 best_n=2 floor(1/eta)=5 OR_best=5 margin=0.923725
+k=2 eta=0.23 best_n=2 floor(1/eta)=4 OR_best=4 margin=0.702120
+k=2 eta=0.29 best_n=2 floor(1/eta)=3 OR_best=3 margin=0.477022
+k=2 eta=0.40 best_n=2 floor(1/eta)=2 OR_best=2 margin=0.171398
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: REFUTED
+H5: REFUTED
+H6: SUPPORTED
