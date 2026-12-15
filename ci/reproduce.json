@@ -15544,6 +15544,35 @@
       ],
       "timeout": 900,
       "source": "org_frontier/studies/set_flips/FINDINGS.md"
+    },
+    {
+      "name": "near-half-limit-quick",
+      "cmd": "python -m org_frontier.studies.near_half_limit.study --quick",
+      "expect": [
+        "C1 TPM builder equals input_tpm at eps = 0 for the PyPhi rules, and f > 1/2 with no dummy voter for all 48 rules: PASS",
+        "C2 derived ordered partition list equals PyPhi's as a sequence (N = 5, 6): PASS",
+        "C3 the closed-form c_1 equals g_2/g_1 of the order-6 series within 1e-9 at all 998 rows: PASS",
+        "H1 L1 = L0 (1 + c_1 delta) is within 5% of G at 534 of 534 rows (29 fresh rules, eta 0.49, 0.495, 0.499",
+        "H2 L1 = L0 (1 + c_1 delta) is within 5% of G at 216 of 216 rows (19 old rules, eta 0.49, 0.495, 0.499",
+        "H2 (cont.) L1 is closer to G than L0 at 750 of 750 rows of H1 and H2",
+        "H3 |L1/G - 1| <= (c_1 delta)^2 at 970 of 998 rows (eta 0.47, 0.49, 0.495, 0.499",
+        "H4 err(0.49)/err(0.495) lies in [3.0, 5.0] at 250 of 250 rows (0 rows with an error below 1e-7 at 0.495 skipped",
+        "H5 sign(G_B - G_A) = sign(L1(B) - L1(A)) at 452 of 452 pair rows (eta 0.49, 0.495; 113 pairs; 140 rows with P_d(A) = P_d(B), 140 of them correct; 0 rows skipped for a != 1); the leading rule sign(P_d(B) - P_d(A)) is right at 312 of 312 untied rows",
+        "H7a first-order eta_c within 0.06 of the exact eta_c at 26 of 42 crossovers in [0.30, 0.495] (114 untied pair rows without a crossover there",
+        "H7b order-6 eta_c within 0.005 of the exact eta_c at 31 of 42 crossovers",
+        "H6 eps_inf(L1) is within 0.002 of eps_inf(G) and closer than eps_inf(L0) at 750 of 750 rows",
+        "H9 without the f_s0 term the form is off by more than 5% at 22 of 267 hub-0 rows of H1 where L1 is within 5%",
+        "PyPhi roots (dissenter = voter 1, others 1e-06): 2; cut points 6",
+        "every partition evaluated by PyPhi: 6366 partitions",
+        "H8 PyPhi's weakest cut switches from branch A to out({voter 1}) at 2 roots with both at e*",
+        "H10 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 6 of 6 points; sia equals the true minimum at 0 of 6 points",
+        "tally: H1 S, H2 S, H3 R, H4 S, H5 S, H6 S, H7a R, H7b R, H8 S, H9 S, H10 S",
+        "QUICK FAIL",
+        ", e* equals eps_inf(G) within 1e-4 and eps_inf(L1) is closer to e* than eps_inf(L0): True",
+        "; sia equals the true minimum at 0 of 6 points"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/near_half_limit/FINDINGS.md"
     }
   ]
 }

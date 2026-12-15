@@ -1,0 +1,79 @@
+C1 TPM builder equals input_tpm at eps = 0 for the PyPhi rules, and f > 1/2 with no dummy voter for all 48 rules: PASS
+C2 derived ordered partition list equals PyPhi's as a sequence (N = 5, 6): PASS
+C3 the closed-form c_1 equals g_2/g_1 of the order-6 series within 1e-9 at all 998 rows: PASS
+H1 L1 = L0 (1 + c_1 delta) is within 5% of G at 534 of 534 rows (29 fresh rules, eta 0.49, 0.495, 0.499; max error 0.0091, hub 0 0.0091, hub 1 0.0016; the leading limit L0 up to 0.1359): True
+H2 L1 = L0 (1 + c_1 delta) is within 5% of G at 216 of 216 rows (19 old rules, eta 0.49, 0.495, 0.499; max error 0.0185, hub 0 0.0185, hub 1 0.0030; the leading limit L0 up to 0.1974): True
+H2 (cont.) L1 is closer to G than L0 at 750 of 750 rows of H1 and H2 (fresh rules skipped for a != 1: 2; old rules: 0): True
+H3 |L1/G - 1| <= (c_1 delta)^2 at 970 of 998 rows (eta 0.47, 0.49, 0.495, 0.499; at eta 0.47 the max error is 0.2126, 228 of 248 rows within 5%): False
+  H3 miss: w44211q4 d=2 hub 1 eta 0.47: error 0.00405 > 0.00176
+  H3 miss: w44211q4 d=2 hub 1 eta 0.49: error 0.00045 > 0.00020
+  H3 miss: w44211q4 d=2 hub 1 eta 0.495: error 0.00011 > 0.00005
+  H3 miss: w44211q4 d=2 hub 1 eta 0.499: error 0.00000 > 0.00000
+  H3 miss: w44211q4 d=3 hub 1 eta 0.47: error 0.00405 > 0.00176
+  H3 miss: w44211q4 d=3 hub 1 eta 0.49: error 0.00045 > 0.00020
+  H3 miss: w44211q4 d=3 hub 1 eta 0.495: error 0.00011 > 0.00005
+  H3 miss: w44211q4 d=3 hub 1 eta 0.499: error 0.00000 > 0.00000
+  H3 miss: w42111q4 d=1 hub 1 eta 0.47: error 0.00193 > 0.00176
+  H3 miss: w42111q4 d=1 hub 1 eta 0.49: error 0.00022 > 0.00020
+  H3 miss: w42111q4 d=1 hub 1 eta 0.495: error 0.00005 > 0.00005
+  H3 miss: w42111q4 d=1 hub 1 eta 0.499: error 0.00000 > 0.00000
+  H3 miss: w41111q4 d=1 hub 0 eta 0.47: error 0.00308 > 0.00178
+  H3 miss: w41111q4 d=1 hub 0 eta 0.49: error 0.00034 > 0.00020
+  H3 miss: w41111q4 d=1 hub 0 eta 0.495: error 0.00008 > 0.00005
+  H3 miss: w41111q4 d=1 hub 0 eta 0.499: error 0.00000 > 0.00000
+  H3 miss: w41111q4 d=1 hub 1 eta 0.47: error 0.00413 > 0.00262
+  H3 miss: w41111q4 d=1 hub 1 eta 0.49: error 0.00046 > 0.00029
+  H3 miss: w41111q4 d=1 hub 1 eta 0.495: error 0.00012 > 0.00007
+  H3 miss: w41111q4 d=1 hub 1 eta 0.499: error 0.00000 > 0.00000
+  H3 miss: w3111q3 d=1 hub 0 eta 0.47: error 0.00138 > 0.00084
+  H3 miss: w3111q3 d=1 hub 0 eta 0.49: error 0.00015 > 0.00009
+  H3 miss: w3111q3 d=1 hub 0 eta 0.495: error 0.00004 > 0.00002
+  H3 miss: w3111q3 d=1 hub 0 eta 0.499: error 0.00000 > 0.00000
+  H3 miss: w3111q3 d=1 hub 1 eta 0.47: error 0.00312 > 0.00010
+  H3 miss: w3111q3 d=1 hub 1 eta 0.49: error 0.00035 > 0.00001
+  H3 miss: w3111q3 d=1 hub 1 eta 0.495: error 0.00009 > 0.00000
+  H3 miss: w3111q3 d=1 hub 1 eta 0.499: error 0.00000 > 0.00000
+H4 err(0.49)/err(0.495) lies in [3.0, 5.0] at 250 of 250 rows (0 rows with an error below 1e-7 at 0.495 skipped; range of the ratio [3.97, 4.24]): True
+H5 sign(G_B - G_A) = sign(L1(B) - L1(A)) at 452 of 452 pair rows (eta 0.49, 0.495; 113 pairs; 140 rows with P_d(A) = P_d(B), 140 of them correct; 0 rows skipped for a != 1); the leading rule sign(P_d(B) - P_d(A)) is right at 312 of 312 untied rows: True
+H7a first-order eta_c within 0.06 of the exact eta_c at 26 of 42 crossovers in [0.30, 0.495] (114 untied pair rows without a crossover there; largest error 0.1152): False
+H7b order-6 eta_c within 0.005 of the exact eta_c at 31 of 42 crossovers (largest error 0.04468): False
+  H7a miss: (4, 3, 3, 2)->w44332q6 d=4 hub 0: eta_c 0.3325, first-order 0.4266
+  H7b miss: (4, 3, 3, 2)->w44332q6 d=4 hub 0: eta_c 0.3325, order-6 0.3543
+  H7a miss: (4, 4, 3, 2)->w44332q6 d=0 hub 0: eta_c 0.3690, first-order 0.4308
+  H7b miss: (4, 4, 3, 2)->w44332q6 d=0 hub 0: eta_c 0.3690, order-6 0.3746
+  H7a miss: (4, 4, 3, 3)->w44332q6 d=2 hub 0: eta_c 0.3272, first-order 0.4256
+  H7b miss: (4, 4, 3, 3)->w44332q6 d=2 hub 0: eta_c 0.3272, order-6 0.3526
+  H7a miss: (4, 3, 3, 2)->w43332q6 d=2 hub 0: eta_c 0.3493, first-order 0.4211
+  H7b miss: (4, 3, 3, 2)->w43332q6 d=2 hub 0: eta_c 0.3493, order-6 0.3578
+  H7a miss: (4, 3, 2, 1)->w43321q4 d=3 hub 0: eta_c 0.3291, first-order 0.4289
+  H7b miss: (4, 3, 2, 1)->w43321q4 d=3 hub 0: eta_c 0.3291, order-6 0.3562
+  H7a miss: (4, 3, 2, 1)->w43321q4 d=4 hub 0: eta_c 0.3291, first-order 0.4289
+  H7b miss: (4, 3, 2, 1)->w43321q4 d=4 hub 0: eta_c 0.3291, order-6 0.3562
+  H7b miss: (4, 3, 2, 1)->w43221q4 d=0 hub 0: eta_c 0.3783, order-6 0.3847
+  H7a miss: (4, 3, 2, 1)->w43221q4 d=1 hub 0: eta_c 0.3400, first-order 0.421
+  H7b miss: (4, 3, 2, 1)->w43221q4 d=1 hub 0: eta_c 0.3400, order-6 0.3526
+  H7a miss: (4, 3, 2, 1)->w43221q5 d=0 hub 0: eta_c 0.3374, first-order 0.4152
+  H7b miss: (4, 3, 2, 1)->w43221q5 d=0 hub 0: eta_c 0.3374, order-6 0.3479
+  H7a miss: (4, 3, 2, 1)->w43211q5 d=2 hub 1: eta_c 0.3022, first-order 0.3649
+  H7a miss: (4, 2, 1, 1)->w42211q4 d=3 hub 0: eta_c 0.3088, first-order 0.3752
+  H7a miss: (2, 1, 1, 1)->w21111q2 d=2 hub 1: eta_c 0.3071, first-order 0.3816
+  H7a miss: (3, 2, 1, 1)->w32111q2 d=0 hub 1: eta_c 0.3413, first-order 0.4018
+  H7a miss: (3, 2, 1, 1)->w32111q2 d=1 hub 1: eta_c 0.3413, first-order 0.4018
+  H7a miss: (3, 2, 1, 1)->w32111q2 d=3 hub 0: eta_c 0.3169, first-order 0.4321
+  H7b miss: (3, 2, 1, 1)->w32111q2 d=3 hub 0: eta_c 0.3169, order-6 0.3616
+  H7a miss: (2, 2, 1, 1)->w22111q2 d=0 hub 1: eta_c 0.3413, first-order 0.4018
+  H7a miss: (2, 2, 1, 1)->w22111q2 d=3 hub 0: eta_c 0.3169, first-order 0.4321
+  H7b miss: (2, 2, 1, 1)->w22111q2 d=3 hub 0: eta_c 0.3169, order-6 0.3616
+H6 eps_inf(L1) is within 0.002 of eps_inf(G) and closer than eps_inf(L0) at 750 of 750 rows (largest error of L1 0.00018, of L0 0.00397): True
+H9 without the f_s0 term the form is off by more than 5% at 22 of 267 hub-0 rows of H1 where L1 is within 5% (largest error without the term 0.0752, with it 0.0091): True
+PyPhi roots (dissenter = voter 1, others 1e-06): 6; cut points 18
+every partition evaluated by PyPhi: 60108 partitions
+  root w4332q6 eta 0.47 hub 0 x=0111 e*=0.430352017: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.430352, from L1 0.431122, from L0 0.420170: True
+  root w4332q6 eta 0.47 hub 1 x=0111 e*=0.428687367: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.428687, from L1 0.429226, from L0 0.420170: True
+  root w4332q6 eta 0.49 hub 0 x=0111 e*=0.475517142: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.475517, from L1 0.475545, from L0 0.474399: True
+  root w4332q6 eta 0.49 hub 1 x=0111 e*=0.475326555: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.475326, from L1 0.475346, from L0 0.474399: True
+  root w43111q5 eta 0.49 hub 0 x=01111 e*=0.445475027: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.445475, from L1 0.445574, from L0 0.442264: True
+  root w43111q5 eta 0.49 hub 1 x=01111 e*=0.444786637: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.444786, from L1 0.444846, from L0 0.442264: True
+H8 PyPhi's weakest cut switches from branch A to out({voter 1}) at 6 roots with both at e* (per-partition phi as derived, max abs error 3.8e-15), e* equals eps_inf(G) within 1e-4 and eps_inf(L1) is closer to e* than eps_inf(L0): True
+H10 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 18 of 18 points; sia equals the true minimum at 0 of 18 points; sia - true minimum ranges over [+0.000519, +0.003975]: True
+tally: H1 S, H2 S, H3 R, H4 S, H5 S, H6 S, H7a R, H7b R, H8 S, H9 S, H10 S
