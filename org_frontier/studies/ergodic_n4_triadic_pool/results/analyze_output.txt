@@ -1,0 +1,36 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+quick recompute: 4/4 rows match (first triadic and dyadic row of seed 71 and seed 89)
+counts: seed71 877 triadic / 100 dyadic; seed89 2110 / 200; pooled triadic 2987; no duplicate specs: PASS
+control fresh600 (#1458): forms=600 triadic=300 dyadic=300
+control fresh600 (#1458) entropy: rho(phi)=0.1987; rho(indicator)=0.1751; D=+0.0162 [-0.0151, +0.0499]; share R=0.8815 [0.7126, 1.0404]
+control fresh600 (#1458) count: rho(phi)=0.2643; rho(indicator)=0.2357; D=+0.0242 [-0.0065, +0.0545]; share R=0.8916 [0.7715, 1.0101]
+control seed89-first-200-triadic (#1458) entropy: n=200 rho(phi)=0.1395 p=0.0220 95% bootstrap [-0.0027, +0.2803] width 0.2830
+control seed89-first-200-triadic (#1458) count: n=200 rho(phi)=0.1922 p=0.0030 95% bootstrap [+0.0515, +0.3318] width 0.2803
+control seed89-first-200-triadic (#1458) paired difference count-entropy=+0.0527 95% bootstrap [+0.0047, +0.1046]
+control #1458 reproduced: PASS
+pooled2987 entropy: n=2987 rho(phi)=0.1017 p=0.0005 95% bootstrap [+0.0644, +0.1369] width 0.0724
+pooled2987 count: n=2987 rho(phi)=0.1486 p=0.0005 95% bootstrap [+0.1125, +0.1836] width 0.0711
+pooled2987 paired difference count-entropy=+0.0469 95% bootstrap [+0.0347, +0.0603]
+seed71-triadic877 entropy: n=877 rho(phi)=0.1093 p=0.0005 95% bootstrap [+0.0392, +0.1759] width 0.1367
+seed71-triadic877 count: n=877 rho(phi)=0.1420 p=0.0005 95% bootstrap [+0.0756, +0.2094] width 0.1338
+seed71-triadic877 paired difference count-entropy=+0.0327 95% bootstrap [+0.0088, +0.0579]
+seed89-triadic2110 entropy: n=2110 rho(phi)=0.0983 p=0.0005 95% bootstrap [+0.0568, +0.1424] width 0.0855
+seed89-triadic2110 count: n=2110 rho(phi)=0.1511 p=0.0005 95% bootstrap [+0.1100, +0.1948] width 0.0848
+seed89-triadic2110 paired difference count-entropy=+0.0528 95% bootstrap [+0.0378, +0.0680]
+descriptive pooled-minus-balanced-300 entropy: n=2687 rho(phi)=0.0974 p=0.0005 95% bootstrap [+0.0605, +0.1356] width 0.0751
+descriptive pooled-minus-balanced-300 count: n=2687 rho(phi)=0.1454 p=0.0005 95% bootstrap [+0.1095, +0.1816] width 0.0721
+descriptive pooled-minus-balanced-300 paired difference count-entropy=+0.0480 95% bootstrap [+0.0349, +0.0614]
+share fresh600: forms=600 triadic=300 dyadic=300
+share fresh600 entropy: rho(phi)=0.1987; rho(indicator)=0.1751; D=+0.0162 [-0.0151, +0.0499]; share R=0.8815 [0.7126, 1.0404]
+share fresh600 count: rho(phi)=0.2643; rho(indicator)=0.2357; D=+0.0242 [-0.0065, +0.0545]; share R=0.8916 [0.7715, 1.0101]
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: SUPPORTED
+H5: SUPPORTED
+H6: SUPPORTED
+H7: SUPPORTED
+H8: SUPPORTED
+H9: SUPPORTED
+H10: SUPPORTED
+verdict: within-triadic entropy WEAK_LADDER_N4_PINNED; count WEAK_LADDER_N4_PINNED; share entropy BAR_UNRESOLVED; count BAR_UNRESOLVED

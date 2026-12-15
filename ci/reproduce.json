@@ -12902,6 +12902,35 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/ergodic_n4_balanced_rep/FINDINGS.md"
+    },
+    {
+      "name": "ergodic-n4-triadic-pool",
+      "cmd": "python org_frontier/studies/ergodic_n4_triadic_pool/study.py --quick",
+      "expect": [
+        "gate: memoryless triadic \u03a6=2.000000; sticky dyadic \u03a6=0.000000  PASS",
+        "quick recompute: 4/4 rows match (first triadic and dyadic row of seed 71 and seed 89)",
+        "counts: seed71 877 triadic / 100 dyadic; seed89 2110 / 200; pooled triadic 2987; no duplicate specs: PASS",
+        "control #1458 reproduced: PASS",
+        "pooled2987 entropy: n=2987 rho(phi)=0.1017 p=0.0005 95% bootstrap [+0.0644, +0.1369] width 0.0724",
+        "pooled2987 count: n=2987 rho(phi)=0.1486 p=0.0005 95% bootstrap [+0.1125, +0.1836] width 0.0711",
+        "pooled2987 paired difference count-entropy=+0.0469 95% bootstrap [+0.0347, +0.0603]",
+        "share fresh600: forms=600 triadic=300 dyadic=300",
+        "share fresh600 entropy: rho(phi)=0.1987; rho(indicator)=0.1751; D=+0.0162 [-0.0151, +0.0499]; share R=0.8815 [0.7126, 1.0404]",
+        "share fresh600 count: rho(phi)=0.2643; rho(indicator)=0.2357; D=+0.0242 [-0.0065, +0.0545]; share R=0.8916 [0.7715, 1.0101]",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED",
+        "H4: SUPPORTED",
+        "H5: SUPPORTED",
+        "H6: SUPPORTED",
+        "H7: SUPPORTED",
+        "H8: SUPPORTED",
+        "H9: SUPPORTED",
+        "H10: SUPPORTED",
+        "verdict: within-triadic entropy WEAK_LADDER_N4_PINNED; count WEAK_LADDER_N4_PINNED; share entropy BAR_UNRESOLVED; count BAR_UNRESOLVED"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/ergodic_n4_triadic_pool/FINDINGS.md"
     }
   ]
 }
