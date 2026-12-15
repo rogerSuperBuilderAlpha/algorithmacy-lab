@@ -12301,6 +12301,21 @@
       ],
       "timeout": 600,
       "source": "org_frontier/studies/asymmetric_party_memory/FINDINGS.md"
+    },
+    {
+      "name": "competency-ces",
+      "cmd": "python -m org_frontier.studies.competency_ces.run",
+      "expect": [
+        "S+I AND state=[1, 1, 1]: phi=1.155438 n_d=4 sum_d=3.352154 n_r=8 sum_r=4.826085",
+        "S+I+K AND state=[1, 1, 1]: phi=1.155438 n_d=6 sum_d=4.350888 n_r=39 sum_r=12.769433 triadic=True",
+        "AND pair AP: phi=1.373755 n_d=3 sum_d=1.862945 n_r=7 sum_r=2.946727",
+        "S+I+K XOR state=[0, 1, 1]: phi=0.618190 n_d=2 sum_d=1.128205 n_r=1 sum_r=0.095400",
+        "C1 gate-irrelevant cases match: PASS",
+        "H2: REFUTED",
+        "H3: REFUTED"
+      ],
+      "timeout": 900,
+      "source": "org_frontier/studies/competency_ces/FINDINGS.md"
     }
   ]
 }
