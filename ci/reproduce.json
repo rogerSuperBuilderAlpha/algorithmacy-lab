@@ -12160,6 +12160,24 @@
       ],
       "timeout": 60,
       "source": "foundations/tractatus/FINDINGS.md"
+    },
+    {
+      "name": "mediator-vs-moderator",
+      "cmd": "python -m org_frontier.studies.mediator_vs_moderator.run",
+      "expect": [
+        "C1 mediator anchor (whole 2.0, core W+S+C): PASS",
+        "eta=0.0 F4 responsive moderator    whole=6.000000",
+        "eta=0.1 F4 responsive moderator    whole=3.466313",
+        "F4 and F8 have identical rules: True",
+        "H1: REFUTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED",
+        "H4: SUPPORTED",
+        "H5: REFUTED",
+        "H6: REFUTED"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/mediator_vs_moderator/FINDINGS.md"
     }
   ]
 }

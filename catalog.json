@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 524,
+  "study": 525,
   "foundations": 10,
   "open": 15
  },
@@ -12024,6 +12024,17 @@
    "path": "org_frontier/studies/mediator_hierarchy_census",
    "reproduce": [
     "python org_frontier/studies/mediator_hierarchy_census/analyze_hierarchy.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "mediator_vs_moderator",
+   "title": "mediator_vs_moderator",
+   "finding": "Hypotheses: [`hypotheses.md`](org_frontier/studies/mediator_vs_moderator/hypotheses.md), fixed on 7 Dec 2026 in commit efed023b before `run.py`",
+   "path": "org_frontier/studies/mediator_vs_moderator",
+   "reproduce": [
+    "python -m org_frontier.studies.mediator_vs_moderator.run"
    ],
    "runtime": "fast"
   },
