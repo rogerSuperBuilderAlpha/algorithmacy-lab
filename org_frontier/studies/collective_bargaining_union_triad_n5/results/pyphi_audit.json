@@ -1,0 +1,147 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "graphillion_stub_disclosed": true,
+  "quick_mode": false,
+  "total_configs": 72,
+  "total_subset_outcomes": 59904,
+  "total_sia_calls_actual": 40704,
+  "unreduced_symmetry_audit_configs": 12,
+  "total_elapsed_s": 537.25,
+  "issues": {
+    "PYPHI-CB5-01_w1_w2_symmetry": {
+      "severity": "MEDIUM",
+      "pyphi_ref": "pyphi/new_big_phi/__init__.py:297-413",
+      "unreduced_audit_configs": 12,
+      "max_tpm_sym_err": 0.0,
+      "pos_sym_breaks": 0,
+      "pos_sign_flips": 0,
+      "max_pos_sym_diff": 0.0,
+      "first_pos_sym_break": null,
+      "neg_sym_breaks": 696,
+      "max_neg_sym_diff": 1.6633274079914262,
+      "first_neg_sym_break": {
+        "config_id": "main__Atomized__AND__s0.00__r0.00__e0.05",
+        "state": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "subset": "W1W2P",
+        "phi": 0.0,
+        "swapped_state": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "swapped_subset": "W1W2P",
+        "swapped_phi": -0.4626711668262158,
+        "abs_diff": 0.4626711668262158
+      }
+    },
+    "PYPHI-CB5-02_negative_sia_phi": {
+      "severity": "MEDIUM",
+      "pyphi_ref": "pyphi/new_big_phi/__init__.py:297-413",
+      "neg_sia_count": 8552,
+      "neg_sia_rate_pct": 21.01,
+      "worst_neg_phi": -1.9510821925447699,
+      "worst_neg_info": {
+        "config_id": "main__Tripartite_With_Boycott__AND__s1.00__r0.00__e0.05",
+        "state": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "subset": "W1W2UPC",
+        "phi": -1.9510821925447699
+      }
+    },
+    "PYPHI-CB5-03_maximal_complex_tie_drop": {
+      "severity": "HIGH",
+      "total_tied_pos_states": 238,
+      "total_pos_states": 1663,
+      "tied_rate_pct": 14.31,
+      "probe": {
+        "tied_states_probed": 8,
+        "silent_tie_drops": 8,
+        "relabeling_winner_flips": 0,
+        "example": null,
+        "pyphi_ref": "pyphi/new_big_phi/__init__.py:578-583"
+      }
+    },
+    "PYPHI-CB5-04_infer_cm_spurious_edges": {
+      "severity": "HIGH",
+      "pyphi_ref": "pyphi/tpm.py:470-489",
+      "total_spurious_edges": 0,
+      "configs_affected": 0,
+      "total_configs": 72
+    },
+    "PYPHI-CB5-05_cm_none_slowdown": {
+      "severity": "MEDIUM",
+      "probe": {
+        "regime": "Atomized_XOR_n5",
+        "n_states_tested": 4,
+        "minimal_cm_edges": 7,
+        "default_cm_edges": 25,
+        "minimal_cm_ms": 6.395,
+        "cm_none_ms": 263.932,
+        "slowdown_factor": 41.27,
+        "pyphi_ref": "pyphi/network.py:93-105"
+      }
+    },
+    "PYPHI-CB5-06_bitflip_duality_break": {
+      "severity": "MEDIUM",
+      "probe": {
+        "tpm_duality_err": 1.1102230246251565e-16,
+        "pairs_tested": 16,
+        "pos_breaks": 0,
+        "neg_breaks": 5,
+        "max_pos_diff": 0.0,
+        "max_neg_diff": 0.2455123208766855,
+        "example": {
+          "state": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "flipped_state": [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "phi": -0.4373390779375127,
+          "flipped_phi": -0.1918267570608272,
+          "abs_diff": 0.2455123208766855
+        },
+        "pyphi_ref": "pyphi/new_big_phi/__init__.py:297-413"
+      }
+    },
+    "PYPHI-CB5-07_state_unreachable_pickle": {
+      "severity": "MEDIUM",
+      "probe": {
+        "corrupted": true,
+        "orig_msg_prefix": "The state (1, 0, 0, 0, 1) cannot be reached in the given TPM.",
+        "unpickled_msg_prefix": "The state The state (1, 0, 0, 0, 1) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+        "pyphi_ref": "pyphi/exceptions.py:13-19"
+      }
+    },
+    "PYPHI-CB5-08_n5_subset_size_scaling": {
+      "severity": "INFO",
+      "mean_ms_by_subset_size": {
+        "2": 2.3709,
+        "3": 6.4811,
+        "4": 31.4932,
+        "5": 330.2691
+      }
+    }
+  }
+}

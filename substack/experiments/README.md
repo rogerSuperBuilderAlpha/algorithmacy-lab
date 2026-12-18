@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [A union without a bargaining table isolates workers; only customer solidarity binds the whole five-party system](2026-12-18-collective-bargaining-algorithmic-management.md) | [`org_frontier/studies/collective_bargaining_union_triad_n5/`](../../org_frontier/studies/collective_bargaining_union_triad_n5/) |
 | 2026-12-18 | [When a platform enshittifies, exit doesn't heal it—users and businesses leave it behind](2026-12-18-platform-enshittification-phase-transition.md) | [`org_frontier/studies/platform_enshittification_phase_transition_n4/`](../../org_frontier/studies/platform_enshittification_phase_transition_n4/) |
 | 2026-12-18 | [What happens to a voting group when one member fails or lies?](2026-12-18-byzantine-faults-triadic-governance.md) | [`org_frontier/studies/consensus_voting_quorum_adversarial_byzantine_n4/`](../../org_frontier/studies/consensus_voting_quorum_adversarial_byzantine_n4/) |
 | 2026-12-18 | [Stress-Testing Six Upstream Fixes for PyPhi 4.0 Before Opening a Single PR](2026-12-18-pyphi-4-upstream-pr-validation-suite.md) | [`org_frontier/studies/pyphi_upstream_pr_suite_validation/`](../../org_frontier/studies/pyphi_upstream_pr_suite_validation/) |
