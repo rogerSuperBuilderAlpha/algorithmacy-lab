@@ -17312,6 +17312,23 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/algorithmic_emergency_911_dispatch_triage_n4/FINDINGS.md"
+    },
+    {
+      "name": "sovereign-credit-rating-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_sovereign_debt_credit_rating_n4.run --quick --jobs 2",
+      "expect": [
+        "PYPHI_INTEGRITY: before=7bf48781b0d3824a after=7bf48781b0d3824a files=77 unchanged=True",
+        "C1_DECOUPLED_NULL: PASS=True max_phi=0.000000",
+        "C2_RELABELING_ISO: PASS=True raw_asym=88 clamped_asym=8",
+        "C3_EPS050_COLLAPSE: PASS=True max_phi=0.000000",
+        "ANCHOR AND: (0,0) MN=16/16 | (1,0) AI=16/16 M=0.00 N=0.00 | (0,1) MNI=2/14 | (1,1) MNAI=1/9 phi4=0.182093 M=0.5556 N=0.5556",
+        "ANCHOR XOR: (0,0) MN=16/16 | (1,0) AI=16/16 M=0.00 N=0.00 | (0,1) MNI=0/16 | (1,1) MNAI=4/4 phi4=0.115111 M=1.0000 N=1.0000",
+        "ANCHOR MAJ: (0,0) MN=16/16 | (1,0) AI=16/16 M=0.00 N=0.00 | (0,1) MNI=0/12 | (1,1) MNAI=2/6 phi4=0.364185 M=0.6667 N=0.6667",
+        "PYPHI_AUDIT: reproduced=10/10",
+        "QUICK_COMPLETE"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_sovereign_debt_credit_rating_n4/FINDINGS.md"
     }
   ]
 }
