@@ -16360,6 +16360,22 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "smart-grid-prosumer-vpp-triad-n4-quick",
+      "cmd": "python -m org_frontier.studies.smart_grid_prosumer_vpp_triad_n4.study --quick",
+      "expect": [
+        "C1 H-decoupled control (max_whole=0.00e+00, h_incl=0.00): PASS",
+        "C2 node-relabeling invariance on positive states (max_pos_diff=0.00e+00): PASS",
+        "C3 high-noise collapse at eps=0.50 (cells=12, max_pos_states=0): PASS",
+        "RULE=AND d0o0_phi4max=0.000000 d1o0_phi4max=0.000000 d1o1_phi4max=0.000000 d1o0_H=0.000 d1o0_bga_ga=0.667 d1o1_whole=0.000 d1o1_hb=0.800 d05o05_clamp=0.000000 eps015_clamp=0.000000",
+        "RULE=XOR d0o0_phi4max=0.000000 d1o0_phi4max=0.000000 d1o1_phi4max=0.000000 d1o0_H=0.000 d1o0_bga_ga=1.000 d1o1_whole=0.000 d1o1_hb=0.667 d05o05_clamp=0.017638 eps015_clamp=0.011410",
+        "RULE=MAJ d0o0_phi4max=0.000000 d1o0_phi4max=0.000000 d1o1_phi4max=0.000000 d1o0_H=0.000 d1o0_bga_ga=0.333 d1o1_whole=0.000 d1o1_hb=0.800 d05o05_clamp=0.000000 eps015_clamp=0.000000",
+        "PYPHI_AUDIT issues=7 ids=PYPHI-VPP-01,PYPHI-VPP-02,PYPHI-VPP-03,PYPHI-VPP-04,PYPHI-VPP-06,PYPHI-VPP-08,PYPHI-VPP-07",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/smart_grid_prosumer_vpp_triad_n4/FINDINGS.md"
     }
   ]
 }
