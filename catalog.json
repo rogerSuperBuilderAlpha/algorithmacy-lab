@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9688,6 +9688,15 @@
     "python -m org_frontier.studies.branch_b_condition.study --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "carbon_market_mrv_verification_n4",
+   "title": "carbon market mrv verification n4",
+   "finding": "Study: `org_frontier/studies/carbon_market_mrv_verification_n4/`. Pre-registration: `hypotheses.md` (commit `3b60972da`, pushed first, before any run)",
+   "path": "org_frontier/studies/carbon_market_mrv_verification_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
