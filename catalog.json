@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14397,6 +14397,15 @@
     "python org_frontier/studies/proxy_replication/analyze.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi_validation_partition_audit",
+   "title": "pyphi validation partition audit",
+   "finding": "We audited four core PyPhi 4.0 modules—`validate.py`, `partition.py`, `subsystem.py` / `exceptions.py`, and `new_big_phi/__init__.py`—and verified reversible, in-memory candidate fixes via an `all_patches()` context manager with **zero on-disk edits** to PyPhi (`0/77` `.py` files modified, verified by SHA-256)",
+   "path": "org_frontier/studies/pyphi_validation_partition_audit",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
