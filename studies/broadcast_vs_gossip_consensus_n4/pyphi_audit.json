@@ -1,0 +1,66 @@
+{
+  "pyphi_dir": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+  "graphillion_stub_present": true,
+  "graphillion_stub_path": "/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py",
+  "defects": {
+    "D1_negative_raw_sia_phi": {
+      "reproduced": true,
+      "count": 4961,
+      "min_raw_phi": -1.6878105522357394,
+      "source": "pyphi/new_big_phi/__init__.py"
+    },
+    "D2_raw_relabeling_asymmetry": {
+      "reproduced": true,
+      "raw_asym_count": 127,
+      "checks": 384,
+      "raw_max_diff": 1.04365632112644,
+      "clamped_asym_count": 0,
+      "source": "pyphi/new_big_phi/__init__.py"
+    },
+    "D3_state_unreachable_pickle_doubling": {
+      "reproduced": true,
+      "unreachable_count": 961,
+      "pickle_doubled_count": 961,
+      "example_orig_len": 58,
+      "example_roundtrip_len": 104,
+      "source": "pyphi/exceptions.py:13-19"
+    },
+    "D4_cut_matrices_symmetric_flag_broken": {
+      "reproduced": true,
+      "asymmetric_count": 32,
+      "total_count": 63,
+      "source": "pyphi/partition.py:721-745"
+    },
+    "D5_validate_subsystem_states_bypass": {
+      "reproduced": true,
+      "error": "The state (1, 0, 0, 0) cannot be reached in the given TPM.",
+      "source": "pyphi/subsystem.py:110-113; pyphi/tpm.py:699"
+    },
+    "D6_null_sia_to_json_crash": {
+      "reproduced": true,
+      "error": "KeyError: '_ties'",
+      "source": "pyphi/new_big_phi/__init__.py:159-165"
+    },
+    "D7_jsonify_tie_dropping_warning": {
+      "reproduced": true,
+      "warning_count": 1626,
+      "source": "pyphi/jsonify.py:186"
+    },
+    "D8_dead_code_general_partitions": {
+      "reproduced": true,
+      "lines": [
+        352
+      ],
+      "source": "pyphi/new_big_phi/__init__.py:352"
+    },
+    "D9_deepcopy_subsystem_strips_explicit_tpm": {
+      "reproduced": true,
+      "error": "AttributeError: 'numpy.ndarray' object has no attribute 'marginalize_out'",
+      "source": "pyphi/subsystem.py; pyphi/tpm.py"
+    }
+  },
+  "pyphi_files_checked": 77,
+  "pyphi_files_modified": 0,
+  "pyphi_sha256_before": "6e3afdb93d0738ecf0fbc784fee8d62133ff70ad49e1404e52fb8d9f03b5a138",
+  "pyphi_sha256_after": "6e3afdb93d0738ecf0fbc784fee8d62133ff70ad49e1404e52fb8d9f03b5a138"
+}
