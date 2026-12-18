@@ -17417,6 +17417,22 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/algorithmic_precision_agriculture_irrigation_n4/FINDINGS.md"
+    },
+    {
+      "name": "fisheries-quota-enforcement-n5-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_fisheries_quota_enforcement_n5.study --quick",
+      "expect": [
+        "C1 decoupled null (32 states, 26 subsystems): max_phi=0.000000 PASS=True",
+        "C2 n=5 reversal isomorphism error=0.000000 raw_asym=7/156 clamped_asym=2 PASS=True",
+        "C3 eps=0.50 collapse: max_phi=0.000000 PASS=True",
+        "H1 quick (1.0,0.0) AP unique 2/2 all rules: True",
+        "Corner (1.0,1.0) quick mean_phi_5: XOR=1.187603 AND=0.000000 MAJ=0.301733",
+        "PyPhi audit quick reproduced: 6/7 (PYPHI-FISH-02,PYPHI-FISH-03,PYPHI-FISH-04,PYPHI-FISH-06,PYPHI-FISH-07,PYPHI-FISH-09)",
+        "PyPhi tree integrity (77 files): PASS=True",
+        "QUICK OK in "
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_fisheries_quota_enforcement_n5/FINDINGS.md"
     }
   ]
 }

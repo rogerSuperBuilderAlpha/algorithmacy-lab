@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When Satellites Police the Sea: What Five-Node Exact Φ Reveals About Algorithmic Fisheries Enforcement](2026-12-18-fisheries-quota-enforcement-n5.md) | [`org_frontier/studies/algorithmic_fisheries_quota_enforcement_n5/`](../../org_frontier/studies/algorithmic_fisheries_quota_enforcement_n5/) |
 | 2026-12-18 | [When autonomous irrigation pushes the farmer out of the loop](2026-12-18-precision-agriculture-irrigation-n4.md) | [`org_frontier/studies/algorithmic_precision_agriculture_irrigation_n4/`](../../org_frontier/studies/algorithmic_precision_agriculture_irrigation_n4/) |
 | 2026-12-18 | [Eleven reproducible bugs in PyPhi 4.0's macro, dynamics, labels, tie-breaking, and data-structure layers](2026-12-18-pyphi-macro-dynamics-labels-ties-audit.md) | [`studies/pyphi_macro_dynamics_labels_ties_audit/`](../../studies/pyphi_macro_dynamics_labels_ties_audit/) |
 | 2026-12-18 | [When Automated Port Scanners Lock Out Both the Customs Officer and the Shipper](2026-12-18-port-customs-inspection-n4.md) | [`org_frontier/studies/algorithmic_maritime_port_customs_inspection_n4/`](../../org_frontier/studies/algorithmic_maritime_port_customs_inspection_n4/) |
