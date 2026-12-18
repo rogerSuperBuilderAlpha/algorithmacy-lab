@@ -6,6 +6,7 @@ every number in it.
 | date | post | study |
 |---|---|---|
 | 2026-12-18 | [AI newsrooms that rewrite the wire leave the witness out, and fact-checking brings it back only sometimes as the whole newsroom](2026-12-18-ai-newsroom-wire-factcheck.md) | [`org_frontier/studies/ai_newsroom_wire_factcheck_n4/`](../../org_frontier/studies/ai_newsroom_wire_factcheck_n4/) |
+| 2026-12-17 | [Eight bugs and bottlenecks we found by running PyPhi 4.0 at scale](2026-12-17-pyphi-4-0-invariant-audit.md) | [`org_frontier/studies/pyphi_4_0_invariant_audit/`](../../org_frontier/studies/pyphi_4_0_invariant_audit/) |
 | 2026-12-17 | [Shared reading errors can collapse a weighted quorum — or, at one sweet spot, bind the whole group](2026-12-17-weighted-quorum-correlated-noise.md) | [`org_frontier/studies/weighted_quorum_correlated_noise/`](../../org_frontier/studies/weighted_quorum_correlated_noise/) |
 | 2026-12-17 | [Why the finite-horizon ergodicity gap survives even when every cycle divides the horizon](2026-12-17-ergodic-shifted-cycle-remainder.md) | [`org_frontier/studies/ergodic_shifted_cycle_remainder/`](../../org_frontier/studies/ergodic_shifted_cycle_remainder/) |
 | 2026-12-17 | [An exact zero-PyPhi screen that scales to six-party coordination forms](2026-12-17-dircut-exact-screen-n6.md) | [`org_frontier/studies/dircut_exact_screen_n6/`](../../org_frontier/studies/dircut_exact_screen_n6/) |
