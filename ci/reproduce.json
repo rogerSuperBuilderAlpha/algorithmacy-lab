@@ -16360,6 +16360,22 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-macro-dynamics-labels-ties-audit",
+      "cmd": "python studies/pyphi_macro_dynamics_labels_ties_audit/audit.py",
+      "expect": [
+        "PYPHI-MDLT AUDIT: 11 defects, 76 probes",
+        "BASELINE REPRODUCTION: 76/76 probes",
+        "INDIVIDUAL PATCHES: 76/76 probes",
+        "COMBINED ALL_PATCHES: 76/76 probes",
+        "C1 disk immutability: 0/77 files modified: PASS",
+        "C2 reversible teardown: 0/39 descriptor mismatches, post-teardown baseline=76/76: PASS",
+        "C3 IIT 4.0 sia() invariance: 49/49 reachable states across 9 networks, max |delta_phi| = 0.000000 bits: PASS",
+        "VERDICTS: H1=SUPPORTED H2=SUPPORTED H3=SUPPORTED H4=SUPPORTED H5=SUPPORTED H6=SUPPORTED"
+      ],
+      "timeout": 45,
+      "source": "studies/pyphi_macro_dynamics_labels_ties_audit/FINDINGS.md"
     }
   ]
 }
