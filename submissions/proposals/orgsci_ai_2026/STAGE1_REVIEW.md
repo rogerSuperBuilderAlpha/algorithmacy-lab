@@ -198,7 +198,7 @@ numbers in `gdoc_live.md` (my capture of the Doc at review time) where it helps.
 | `protocol/` (Step 1, A.3, App. C) | ✓ | `PROTOCOL.md`, `coding_scheme.md`, `interview_guide.md`, `ethics.md`, `predictions_fixed_in_advance.md`. | `ls protocol` |
 | `examples/03_code_review_gate/` (A.3) | ✓ path | Results wrong, see C2. | |
 | `org_frontier/field/`, `recurrence/`, `survey/`, `classifier/`, `thinkers/peirce/probe_peirce_joint_determination.py`, `third_party/pyphi_iit4_mv`, `smoke_m2.py`, `foundations/phiid_vs_phi/FINDINGS.md` | ✓ | All exist. | `ls` |
-| PyPhi pin `b78d0e342`; upstream `134a8f31`; `iit4_2026` returns φₛ = 0 at ε = 0; Python 3.10–3.12 | ✓ | | `requirements.txt`; `third_party/pyphi_iit4_mv/README.md` l. 7–9 |
+| PyPhi pin `b78d0e342`; upstream `e2085e6e` (`2.0.0rc5.dev170`; numbers unchanged from `134a8f31`); `iit4_2026` returns φₛ = 0 at ε = 0; Python 3.10–3.12 | ✓ | | `requirements.txt`; `third_party/pyphi_iit4_mv/README.md` l. 7–9 |
 | Blind runs "Claude Sonnet 5.5, October 2026" | ✓ | "26 Oct 2026, prompts as committed, case prose only, no tools". | prototype README l. 126 |
 
 ### C2. The worked examples and Tables 2, 3, 5

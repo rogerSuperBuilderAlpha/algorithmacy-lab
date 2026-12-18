@@ -3,8 +3,8 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 802,
-  "foundations": 10,
+  "study": 806,
+  "foundations": 11,
   "open": 15
  },
  "rows": [
@@ -10782,6 +10782,17 @@
   },
   {
    "kind": "study",
+   "id": "crossover_tol_sweep",
+   "title": "crossover_tol_sweep",
+   "finding": "Exact IIT 4.0, PyPhi pin `b78d0e342` (`1.2.1.dev1470+gb78d0e342`, built with a **stub `graphillion` module**; the `SET_UNI/BI` partitions and every quantity used here do not call it)",
+   "path": "org_frontier/studies/crossover_tol_sweep",
+   "reproduce": [
+    "python -m org_frontier.studies.crossover_tol_sweep.study --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "cut_catalogue",
    "title": "Every cut of the complete platform triangle",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/cut_catalogue/hypotheses.md) and committed (ec261a80) before any per-cut φ was computed. All numbers from",
@@ -12062,6 +12073,15 @@
     "python org_frontier/studies/ergodic_sticky_returns/analyze_returns.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_transient_excess",
+   "title": "ergodic_transient_excess",
+   "finding": "1. **The basin-mode EoA gap is real out of sample (not a 42-form panel quirk).** On 100 fresh random `n = 3` Boolean forms (Panel B, seed `20261217`, disjoint from Panel A, classified fresh with exact IIT-4.0 PyPhi), `gap_party` at `T = 64` separates triadic (29) from dyadic (71) forms with **AUC = 0.7710** (95% bootstrap CI **[0.6763, 0.8560]**, two-sided permutation **p = 0.0000** over 2,000…",
+   "path": "org_frontier/studies/ergodic_transient_excess",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
@@ -15431,6 +15451,15 @@
   },
   {
    "kind": "study",
+   "id": "proxy_cascade_failure_modes",
+   "title": "Proxy & Cascade Failure Modes (O06)",
+   "finding": "Adding 8 zero-PyPhi directional-cut structural features (`CUT_FEATURES`) to the Probe-131 random forest cuts the always-cheap miss rate by more than half on both unconstrained benchmarks ($n=4$: **7.5% → 3.3%**, FN|tri **10.1% → 4.7%**; $n=5$: **9.0% → 3.6%**, FN|tri **24.7% → 8.2%**) and drives post-$B=10\\%$ margin-cascade triadic false negatives to **0.0%** on both benchmarks ($n=4$: **3.2% →…",
+   "path": "org_frontier/studies/proxy_cascade_failure_modes",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "proxy_replication",
    "title": "Proxy-audit replication (Dec 13)",
    "finding": "Pre-registered in [HYPOTHESES.md](org_frontier/studies/proxy_replication/HYPOTHESES.md) (commit 0ef5c9b8, pushed before `audit.py` or `analyze.py` existed)",
@@ -15450,6 +15479,15 @@
     "python -m org_frontier.studies.psi_phiid_vs_phi_n4_boundary.study --quick --jobs 2"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi2_controls",
+   "title": "PyPhi 2.0 controls",
+   "finding": "I re-ran the lab's published PyPhi 2.0 controls on `wmayner/pyphi` `main` at `e2085e6e55164bd0f7b5b32418e44abd7961a7ea` (version `2.0.0rc5.dev170`, Python 3.13). Under `pyphi.iit4_2023` the binary conjunctive triad at (1, 1, 1) is φ_s = 2.000000 with structure Φ = 12.000000, and the ternary conjunctive triad at (2, 2, 2) is φ_s = 3.169925 with structure Φ = 16.906267",
+   "path": "org_frontier/studies/pyphi2_controls",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
@@ -18098,6 +18136,17 @@
    "path": "foundations/learned_surrogate",
    "reproduce": [],
    "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "mind_and_world",
+   "title": "Mind and World, in Lean 4",
+   "finding": "A finite McDowellian framework compiles in Lean 4 with no stubs. Under bare nature, minimal empiricism is impossible, and passive actualization of conceptual capacities restores external rational constraint",
+   "path": "foundations/mind_and_world",
+   "reproduce": [
+    "python foundations/mind_and_world/check_surface.py"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "foundations",

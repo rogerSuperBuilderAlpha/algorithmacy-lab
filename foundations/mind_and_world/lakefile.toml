@@ -1,0 +1,6 @@
+name = "MindAndWorld"
+version = "0.1.0"
+defaultTargets = ["MindAndWorld"]
+
+[[lean_lib]]
+name = "MindAndWorld"

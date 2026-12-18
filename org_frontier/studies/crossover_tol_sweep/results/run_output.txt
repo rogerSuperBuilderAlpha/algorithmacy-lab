@@ -1,0 +1,38 @@
+C1 f > 1/2, no dummy voter and monotone for all 84 rules of the sets: PASS
+C2 derived ordered partition list equals PyPhi's as a sequence (N = 4, 5, 6): PASS
+C4 the universe on 5 voters holds 84 classes; the S55 list holds 39802 pairs; seen_1546_1551 holds 1417 values: PASS
+C5 all 19900 pairs have list index = 2 or 3 (mod 4): PASS
+C3 the exact polynomial form equals the closed-form G within 1e-9 at all 4466 exact crossovers (A and B): PASS
+C5 the tau = 1e-4 prediction equals the plain prediction at every crossover without a zero-pole pair: PASS
+sets: 19900 pairs, 4466 crossovers (855 below 0.25); 360 (pair, hub) rows with G_B = G_A to rounding error (no crossover scored); new (hub, eta_c) values: 502 crossovers, 317 distinct, 100 below 0.25; seen values: 3964 crossovers
+H1 [5/5] hits of the 502 new crossovers at tau 1e-5, 1e-4, 3e-4: 495, 495, 497 (plain 481); non-decreasing: True
+H2 harm of the cancel rule for 55 on N at tau 1e-5, 1e-4, 3e-4: [0, 0, 0] (27 new crossovers have a zero-pole pair within 1e-3): True
+H3 harm of the cancel rule for 44 on N at tau 1e-5, 1e-4, 3e-4: [0, 0, 0] (20 new crossovers have a zero-pole pair within 1e-3): True
+H4 harm at tau 1e-3: [4/4] 0, [5/5] 0; at least one: False
+H5 [5/5] hits 495 of 502 at tau 1e-4 (98.61%) and 497 at tau 3e-4 (99.00%); the bar is 99%: False
+H6 [5/5] repair at tau 3e-4 is 16, at tau 1e-4 14: True
+H7 log-[2/2] eta_c within 0.002 of the exact eta_c at 502 of 502 new crossovers (largest error 0.000180): True
+C1 (PyPhi rules) TPM builder equals input_tpm at eps = 0 for the 4 PyPhi rules: PASS
+PyPhi roots (dissenter = voter 1, others 1e-06): 8; cut points 24
+every partition evaluated by PyPhi: 189504 partitions
+  root n5[14+15+24+25+34+35+45]@4 eta 0.29 hub 1 e*=0.141170403: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.141170: True
+  root n5[15+25+35+45+123+124+134+234]@5 eta 0.29 hub 1 e*=0.144927444: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.144927: True
+  root n5[14+15+24+25+34+35+45]@4 eta 0.31 hub 1 e*=0.144604937: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.144604: True
+  root n5[15+25+35+45+123+124+134+234]@5 eta 0.31 hub 1 e*=0.140935738: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.140935: True
+  root n5[14+15+24+25+34+35+45]@1 eta 0.26 hub 0 e*=0.477418359: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.477418: True
+  root n5[5+12+13+14+23+24+34]@1 eta 0.26 hub 0 e*=0.477714360: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.477714: True
+  root n5[14+15+24+25+34+35+45]@1 eta 0.28 hub 0 e*=0.473463956: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.473464: True
+  root n5[5+12+13+14+23+24+34]@1 eta 0.28 hub 0 e*=0.473111784: A below, B above, PyPhi at e* ['A', 'B'], B cut severs voters [1]; eps_inf from G 0.473112: True
+  pair n5[14+15+24+25+34+35+45] -> n5[15+25+35+45+123+124+134+234] d=4,5 hub 1 eta 0.29: e* 0.141170 (A) -> 0.144927 (B), G 2.12440 -> 2.08942: True
+  pair n5[14+15+24+25+34+35+45] -> n5[15+25+35+45+123+124+134+234] d=4,5 hub 1 eta 0.31: e* 0.144605 (A) -> 0.140936 (B), G 2.09239 -> 2.12661: True
+  pair n5[14+15+24+25+34+35+45] -> n5[5+12+13+14+23+24+34] d=1,1 hub 0 eta 0.26: e* 0.477418 (A) -> 0.477714 (B), G 0.12759 -> 0.12595: True
+  pair n5[14+15+24+25+34+35+45] -> n5[5+12+13+14+23+24+34] d=1,1 hub 0 eta 0.28: e* 0.473464 (A) -> 0.473112 (B), G 0.14942 -> 0.15136: True
+H8 PyPhi's weakest cut switches from branch A to out({voter 1}) at 8 roots with both at e* (per-partition phi as derived, max abs error 8.9e-15), e* equals eps_inf(G) within 1e-4, sign(e*_B - e*_A) = -sign(G_B - G_A) and it flips across the predicted crossover at 2 of 2 pairs: True
+H9 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 24 of 24 points; sia equals the true minimum at 8 of 24 points; sia - true minimum ranges over [+0.000000, +0.005098]: True
+tally: H1 S, H2 S, H3 S, H4 R, H5 R, H6 S, H7 S, H8 S, H9 S
+D1 (descriptive) 44 zero-pole gaps in (0, 1e-5], (1e-5, 1e-4], (1e-4, 3e-4], (3e-4, 1e-3]: all 4466 crossovers [106, 32, 45, 37], new [10, 1, 6, 3]
+D1 (descriptive) 55 zero-pole gaps in (0, 1e-5], (1e-5, 1e-4], (1e-4, 3e-4], (3e-4, 1e-3]: all 4466 crossovers [107, 18, 13, 14], new [19, 0, 4, 4]
+D2 (descriptive) all (4466 crossovers) 44: hits plain 4082; tau 1e-5 / 1e-4 / 3e-4 / 1e-3: hits 4158 / 4177 / 4180 / 4180, harm 0 / 0 / 0 / 0, repair 76 / 95 / 98 / 98
+D2 (descriptive) all (4466 crossovers) 55: hits plain 4359; tau 1e-5 / 1e-4 / 3e-4 / 1e-3: hits 4427 / 4432 / 4434 / 4435, harm 0 / 0 / 0 / 0, repair 68 / 73 / 75 / 76
+D2 (descriptive) new (502 crossovers) 44: hits plain 468; tau 1e-5 / 1e-4 / 3e-4 / 1e-3: hits 476 / 476 / 478 / 478, harm 0 / 0 / 0 / 0, repair 8 / 8 / 10 / 10
+D2 (descriptive) new (502 crossovers) 55: hits plain 481; tau 1e-5 / 1e-4 / 3e-4 / 1e-3: hits 495 / 495 / 497 / 498, harm 0 / 0 / 0 / 0, repair 14 / 14 / 16 / 17

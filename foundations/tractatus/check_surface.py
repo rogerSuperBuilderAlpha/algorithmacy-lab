@@ -34,6 +34,13 @@ needed = [
     "theorem limits_of_speech",
     "theorem sayable_iff_not_senseless",
     "theorem model_nonvacuous",
+    "theorem tractarian_trichotomy",
+    "theorem tautology_is_sinnlos_not_unsinnig",
+    "theorem contradiction_is_sinnlos_not_unsinnig",
+    "theorem excluded_middle_not_sayable",
+    "theorem tautology_not_sayable",
+    "theorem throw_away_the_ladder",
+    "theorem model_three_classes",
 ]
 for name in needed:
     if name not in text:

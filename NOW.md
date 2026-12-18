@@ -42,3 +42,4 @@ series (no deadline): [`submissions/hegel_coordination/`](submissions/hegel_coor
 | Instrument validation | [`foundations/`](foundations/) |
 | Dissertation papers | `dissertation/` (private nested repo; see [`REPO_LAYOUT.md`](REPO_LAYOUT.md)) |
 | How to operate in this tree | [`AGENTS.md`](AGENTS.md) |
+

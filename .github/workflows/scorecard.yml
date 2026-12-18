@@ -41,6 +41,7 @@ jobs:
           results_format: sarif
           publish_results: true
           fail_on_publish_error: true
+          repo_token: ${{ secrets.SCORECARD_TOKEN || github.token }}
 
       - name: Upload artifact
         if: ${{ always() }}

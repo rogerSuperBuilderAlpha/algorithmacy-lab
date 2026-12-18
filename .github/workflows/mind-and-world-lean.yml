@@ -1,0 +1,47 @@
+name: mind-and-world-lean
+
+# Machine-check the Mind and World formalization. The Python reproduce gate only
+# scans the sources for stubs; this job compiles them.
+
+on:
+  pull_request:
+    paths:
+      - "foundations/mind_and_world/**"
+      - ".github/workflows/mind-and-world-lean.yml"
+  push:
+    branches: [contrib, main]
+    paths:
+      - "foundations/mind_and_world/**"
+      - ".github/workflows/mind-and-world-lean.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: foundations/mind_and_world
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      # lean-action installs elan; the toolchain comes from foundations/mind_and_world/lean-toolchain.
+      # Build, test, and lint stay off here so the stub check below runs before `lake build`.
+      - name: Install elan
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        with:
+          lake-package-directory: foundations/mind_and_world
+          auto-config: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+          use-github-cache: "false"
+      - name: Reject stubs
+        run: |
+          if grep -R -n -E '\bsorry\b|\badmit\b|^axiom ' --include='*.lean' . ; then
+            echo "stubs are not allowed"
+            exit 1
+          fi
+      - name: Build
+        run: lake build
