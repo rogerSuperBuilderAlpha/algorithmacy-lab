@@ -347,6 +347,7 @@ Multi-experiment batteries on one theme.
 - **[One-way relay](org_frontier/studies/asymmetric_relay/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Asymmetric sides: which side does a two-sided platform bind?](org_frontier/studies/asymmetric_sides/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[branch_b_condition](org_frontier/studies/branch_b_condition/README.md)** — Exact IIT 4.0, PyPhi pin `b78d0e342` (`1.2.1.dev1470+gb78d0e342`, built with a **stub `graphillion` module**; the `SET_UNI/BI` partitions and every quantity used…
+- **[causal bottleneck hourglass n4](org_frontier/studies/causal_bottleneck_hourglass_n4)** — We tested whether funneling two human inputs (`H1, H2`) through a single algorithmic choke-point (`A`) to an institutional outcome (`O`) with feedback `O -> {H1…
 - **[Cause cut repertoire](org_frontier/studies/cause_cut_repertoire/README.md)** — Hypotheses and predictions were committed first (commit `798ace81`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[Cause and effect link cuts](org_frontier/studies/cause_effect_link_cuts/README.md)** — Hypotheses and predictions were committed first (commit `c26c18f5`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[Cause mixed cuts](org_frontier/studies/cause_mixed_cuts/README.md)** — Hypotheses and predictions were committed first (commit `865cd028`: `hypotheses.md`, `laws.py`, `predictions.json`)
