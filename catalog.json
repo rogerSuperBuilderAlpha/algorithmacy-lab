@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -12280,6 +12280,15 @@
     "python -m org_frontier.studies.input_noise_onset_five_party.study --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "institutional_memory_turnover_n4",
+   "title": "institutional_memory_turnover_n4",
+   "finding": "Hypotheses: `hypotheses.md` (commit `0c2bfab7`, pushed before `study.py` existed)",
+   "path": "org_frontier/studies/institutional_memory_turnover_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
