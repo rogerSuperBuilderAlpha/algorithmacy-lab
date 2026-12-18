@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9468,6 +9468,15 @@
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_hiring_ats_decoupling_n4",
+   "title": "algorithmic hiring ats decoupling n4",
+   "finding": "The 4-node hiring pipeline `(A, F, H, K)` **never** becomes the maximal complex: unique 4-node wins `u4 = 0` and `whole_win = 0` in all 75 main-grid cells, and `mean max(0, Phi_4)` peaks at only `0.0268` bits (`XOR`, `g = s = 0.5`). Coordination lives in 2- and 3-node complexes",
+   "path": "org_frontier/studies/algorithmic_hiring_ats_decoupling_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
