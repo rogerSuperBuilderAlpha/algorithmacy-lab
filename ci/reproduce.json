@@ -17603,6 +17603,22 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/delegated_proxy_chain_n5/FINDINGS.md"
+    },
+    {
+      "name": "causal-bottleneck-hourglass-n4-quick",
+      "cmd": "python -m org_frontier.studies.causal_bottleneck_hourglass_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 eps=0.50 null max_clamped_phi=0.000000: PASS",
+        "C2 relabeling (3 perms): max_raw_asym=0.691271 max_clamped_asym=0.000000 PASS",
+        "C3 analytic_cm=12/12 pyphi_modified=0/77: PASS",
+        "CORNER AND f=1.0 eps=0.05: b=0.0 Phi4=0.094279 -> b=1.0 Phi4=0.102561",
+        "CORNER XOR f=1.0 eps=0.05: b=0.0 Phi4=0.208351 -> b=1.0 Phi4=0.416703",
+        "CORNER MAJ f=1.0 eps=0.05: b=0.0 Phi4=0.087739 -> b=1.0 Phi4=0.000000",
+        "AUDIT defects_reproduced=8/9",
+        "QUICK OK networks=12 sia_calls=2136"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/causal_bottleneck_hourglass_n4/FINDINGS.md"
     }
   ]
 }

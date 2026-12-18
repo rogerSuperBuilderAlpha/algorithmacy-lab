@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Adding a bypass around a single algorithmic choke-point can double integration—or collapse it to zero](2026-12-18-causal-bottleneck-hourglass-n4.md) | [`org_frontier/studies/causal_bottleneck_hourglass_n4/`](../../org_frontier/studies/causal_bottleneck_hourglass_n4/) |
 | 2026-12-18 | [In a five-stage AI delegation chain, bypassing the middle expels Manager and Orchestrator and boosts the Principal–Worker–Outcome triad 3.5× under XOR](2026-12-18-delegated-proxy-chain-n5.md) | [`org_frontier/studies/delegated_proxy_chain_n5/`](../../org_frontier/studies/delegated_proxy_chain_n5/) |
 | 2026-12-18 | [Tired Humans, Reliable Algorithms: When Unequal Channel Noise Decides Who Stays in the Loop](2026-12-18-asymmetric-noise-channel-n4.md) | [`org_frontier/studies/asymmetric_noise_channel_triad_n4/`](../../org_frontier/studies/asymmetric_noise_channel_triad_n4/) |
 | 2026-12-18 | [Tightening the human coalition can hand the institution to the AIs — or expel the institution altogether](2026-12-18-human-coalition-vs-ai-ensemble-n5.md) | [`org_frontier/studies/human_coalition_vs_ai_ensemble_n5/`](../../org_frontier/studies/human_coalition_vs_ai_ensemble_n5/) |
