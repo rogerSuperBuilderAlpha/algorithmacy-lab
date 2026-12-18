@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When automated conflict resolution takes over the airspace—and what controller veto actually restores](2026-12-18-air-traffic-flow-n4.md) | [`org_frontier/studies/algorithmic_air_traffic_flow_management_n4/`](../../org_frontier/studies/algorithmic_air_traffic_flow_management_n4/) |
 | 2026-12-18 | [Holistic review rescues applicants from algorithmic screening, but only difference-sensitive review unifies the committee](2026-12-18-university-admissions-ai-n4.md) | [`org_frontier/studies/algorithmic_university_admissions_holistic_n4/`](../../org_frontier/studies/algorithmic_university_admissions_holistic_n4/) |
 | 2026-12-18 | [When a risk score takes over child welfare screening, override rights alone don't bring families back](2026-12-18-child-welfare-screening-n4.md) | [`org_frontier/studies/algorithmic_child_welfare_screening_n4/`](../../org_frontier/studies/algorithmic_child_welfare_screening_n4/) |
 | 2026-12-18 | [Eleven Bugs Hiding in PyPhi 4.0's Core Utilities—and How to Fix Them Without Touching Φ](2026-12-18-pyphi-network-validate-convert-timescale-audit.md) | [`studies/pyphi_network_validate_convert_timescale_audit/`](../../studies/pyphi_network_validate_convert_timescale_audit/) |

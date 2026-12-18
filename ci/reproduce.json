@@ -17181,6 +17181,22 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/algorithmic_university_admissions_holistic_n4/FINDINGS.md"
+    },
+    {
+      "name": "air-traffic-flow-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_air_traffic_flow_management_n4.study --quick",
+      "expect": [
+        "PYPHI_SHA256 77 7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011",
+        "C1_NULL: PASS=True positive_states=0 mean_phi4=0.000000",
+        "CORNER AND: manual_PC=4/16 capture_AD=4/16 capture_P=0.0000 capture_C=0.0000 veto_P=1.0000 veto_C=1.0000 veto_4node=1.0000 veto_phi4=0.188558 eps50_pos=0",
+        "CORNER XOR: manual_PC=8/16 capture_AD=8/16 capture_P=0.0000 capture_C=0.0000 veto_P=1.0000 veto_C=1.0000 veto_4node=1.0000 veto_phi4=2.262697 eps50_pos=0",
+        "CORNER MAJ: manual_PC=12/16 capture_AD=12/16 capture_P=0.0000 capture_C=0.0000 veto_P=0.6667 veto_C=0.6667 veto_4node=0.3333 veto_phi4=0.158807 eps50_pos=0",
+        "C2_RELABEL_XOR: PASS=True max_clamped_diff=4.44e-16",
+        "AUDIT_QUICK: sbn_rt_false_edges=2 pickle_doubled=True",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_air_traffic_flow_management_n4/FINDINGS.md"
     }
   ]
 }
