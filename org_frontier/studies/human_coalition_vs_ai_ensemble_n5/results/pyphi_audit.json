@@ -1,0 +1,91 @@
+{
+  "total_defects_checked": 10,
+  "reproduced_count": 9,
+  "defects": {
+    "PYPHI-N5-01_negative_raw_sia_phi": {
+      "reproduced": true,
+      "source": "pyphi/new_big_phi/__init__.py:369-413",
+      "total_sia_calls": 63732,
+      "negative_raw_count": 6784,
+      "min_raw_phi": -4.562211179987629
+    },
+    "PYPHI-N5-02_c2_relabeling_asymmetry": {
+      "reproduced": true,
+      "source": "pyphi/subsystem.py:977-1056; pyphi/new_big_phi/__init__.py:369-413",
+      "total_checks": 14976,
+      "raw_asym_count": 2097,
+      "max_raw_diff": 2.1216871418273926,
+      "clamped_asym_count": 0,
+      "max_clamped_diff": 0.0
+    },
+    "PYPHI-N5-03_cm_none_slowdown_and_drift": {
+      "reproduced": false,
+      "source": "pyphi/network.py:58-75",
+      "probe_network": "(p_H=0.0, p_A=0.0, AND, eps=0.05)",
+      "n_states_probed": 8,
+      "dt_explicit_cm_s": 0.2952,
+      "dt_cm_none_s": 0.2715,
+      "slowdown_x": 0.92,
+      "max_raw_phi_drift": 0.0,
+      "max_clamped_phi_drift": 0.0,
+      "explicit_cm_edges": 8,
+      "cm_none_edges": 25
+    },
+    "PYPHI-N5-04_infer_cm_ghost_edge": {
+      "reproduced": true,
+      "source": "pyphi/tpm.py:478-488",
+      "perturbation": 1e-09,
+      "true_edges": 8,
+      "inferred_edges": 12,
+      "ghost_edges_added": 4,
+      "dt_explicit_cm_s": 0.2952,
+      "dt_ghost_cm_s": 0.2697,
+      "slowdown_x": 0.91,
+      "max_raw_phi_drift": 2.2103295027608993e-09
+    },
+    "PYPHI-N5-05_cut_matrices_symmetric_bug": {
+      "reproduced": true,
+      "source": "pyphi/partition.py:721-745",
+      "n": 5,
+      "total_matrices": 1023,
+      "asymmetric_count": 992,
+      "asymmetric_pct": 96.97
+    },
+    "PYPHI-N5-06_state_unreachable_pickle_doubling": {
+      "reproduced": true,
+      "source": "pyphi/exceptions.py:13-19",
+      "live_unreachable_errors": 8652,
+      "pickle_doubled_count": 8652
+    },
+    "PYPHI-N5-07_null_phi_structure_attribute_error": {
+      "reproduced": true,
+      "source": "pyphi/new_big_phi/__init__.py:519-526",
+      "returned_type": "NullPhiStructure",
+      "attribute_error": "'NullPhiStructure' object has no attribute 'subsystem'",
+      "live_maximal_complex_null_errors": 2
+    },
+    "PYPHI-N5-08_conditionally_independent_2d_crash": {
+      "reproduced": true,
+      "source": "pyphi/tpm.py:329-347",
+      "tpm_shape": [
+        32,
+        5
+      ],
+      "value_error": "operands could not be broadcast together with shapes (32,5) (2,2,2,2,2,5) "
+    },
+    "PYPHI-N5-09_backward_tpm_ignores_validate_flag": {
+      "reproduced": true,
+      "source": "pyphi/tpm.py:675-709",
+      "validate_flag": false,
+      "raised_error": "The state (1, 0, 0, 0, 0) cannot be reached in the given TPM."
+    },
+    "PYPHI-N5-10_maximal_complex_relabeling_flips": {
+      "reproduced": true,
+      "source": "pyphi/new_big_phi/__init__.py:578-582",
+      "probe_network": "(p_H=1.0, p_A=1.0, MAJ, eps=0.05)",
+      "states_checked": 16,
+      "flips": 7,
+      "live_null_returns": 2
+    }
+  }
+}

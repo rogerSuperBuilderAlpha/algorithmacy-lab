@@ -12393,6 +12393,15 @@
   },
   {
    "kind": "study",
+   "id": "human_coalition_vs_ai_ensemble_n5",
+   "title": "human coalition vs ai ensemble n5",
+   "finding": "Full structured output is in `results/pyphi_audit.json`:",
+   "path": "org_frontier/studies/human_coalition_vs_ai_ensemble_n5",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "hybrid_ff_recurrent_seam",
    "title": "Hybrid feedforward+recurrent seam (V3 #7)",
    "finding": "AND chain keeps the major complex **inside the recurrent zone**; the FF",
