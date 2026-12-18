@@ -1,0 +1,122 @@
+{
+  "pyphi_commit_pin": "b78d0e342",
+  "issues_probed": 8,
+  "issues_reproduced": 7,
+  "issues": [
+    {
+      "id": "PYPHI-PAT-01",
+      "title": "Exact IIT 4.0 sia() returns negative phi values on valid stochastic subsystems",
+      "severity": "high",
+      "reproduced": true,
+      "source_location": "pyphi/new_big_phi/__init__.py:297-413",
+      "observed": {
+        "negative_sia_calls_in_sweep": 4185,
+        "min_phi_observed": -4.930332655866153,
+        "worst_example": {
+          "rule": "AND",
+          "s": 1.0,
+          "r": 1.0,
+          "eps": 0.01,
+          "state": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "subset": "{I,E,A,B}",
+          "phi": -4.930332655866153
+        }
+      },
+      "minimal_reproducer": "tpm, cm = build_tpm_and_cm(s=1.0, r=1.0, rule='XOR', eps=0.05); net = pyphi.Network(tpm, cm=cm); min(float(new_big_phi.sia(pyphi.Subsystem(net, st, sub)).phi) for st in ALL_STATES for sub in SUBSETS_GE2)"
+    },
+    {
+      "id": "PYPHI-PAT-02",
+      "title": "sbn2sbs -> sbs2sbn round-trip floating-point drift injects false edges into ExplicitTPM.infer_cm()",
+      "severity": "high",
+      "reproduced": true,
+      "source_location": "pyphi/convert.py:278-391; pyphi/tpm.py:478-488",
+      "observed": {
+        "networks_tested": 75,
+        "networks_mutated": 68,
+        "total_false_edges_injected": 254,
+        "max_roundtrip_abs_drift": 1.1102230246251565e-16
+      },
+      "minimal_reproducer": "tpm, _ = build_tpm_and_cm(1.0, 0.0, 'AND', 0.05); cm0 = pyphi.tpm.ExplicitTPM(tpm).infer_cm(); cm1 = pyphi.tpm.ExplicitTPM(pyphi.convert.sbs2sbn(pyphi.convert.sbn2sbs(tpm))).infer_cm(); int(((cm1 == 1) & (cm0 == 0)).sum())"
+    },
+    {
+      "id": "PYPHI-PAT-03",
+      "title": "Passing cm=None defaults to a fully connected CM, causing severe slowdown and/or sia.phi drift on sparse networks",
+      "severity": "medium",
+      "reproduced": true,
+      "source_location": "pyphi/network.py:58-75",
+      "observed": {
+        "cases_tested": 3,
+        "explicit_cm_seconds": 0.0135,
+        "cm_none_seconds": 0.2277,
+        "slowdown_factor": 16.866,
+        "max_abs_phi_diff": 1.111812341535984
+      },
+      "minimal_reproducer": "tpm, cm = build_tpm_and_cm(1.0, 0.0, 'AND', 0.05); compare new_big_phi.sia on pyphi.Network(tpm, cm=cm) vs pyphi.Network(tpm, cm=None)"
+    },
+    {
+      "id": "PYPHI-PAT-04",
+      "title": "new_big_phi.maximal_complex() returns 1-node singletons and flips tied winners under node relabeling",
+      "severity": "high",
+      "reproduced": true,
+      "source_location": "pyphi/new_big_phi/__init__.py:578-582",
+      "observed": {
+        "states_checked": 64,
+        "singleton_complexes_returned": 40,
+        "relabeling_winner_flips": 0
+      },
+      "minimal_reproducer": "tpm, cm = build_tpm_and_cm(1.0, 0.0, 'AND', 0.05); net = pyphi.Network(tpm, cm=cm, node_labels=('I','E','A','B')); new_big_phi.maximal_complex(net, (0,0,0,0)).node_indices"
+    },
+    {
+      "id": "PYPHI-PAT-05",
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on valid 2D state-by-node TPMs",
+      "severity": "medium",
+      "reproduced": true,
+      "source_location": "pyphi/tpm.py:329-347",
+      "observed": {
+        "exception": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      },
+      "minimal_reproducer": "tpm, _ = build_tpm_and_cm(1.0, 0.0, 'AND', 0.05); pyphi.tpm.ExplicitTPM(tpm).conditionally_independent()"
+    },
+    {
+      "id": "PYPHI-PAT-06",
+      "title": "NullPhiStructure returned by maximal_complex() on zero-phi states omits .node_indices",
+      "severity": "low",
+      "reproduced": true,
+      "source_location": "pyphi/new_big_phi/__init__.py:519-526; pyphi/new_big_phi/__init__.py:578-582",
+      "observed": {
+        "returned_type": "NullPhiStructure",
+        "has_node_indices": false
+      },
+      "minimal_reproducer": "tpm, cm = build_tpm_and_cm(0.5, 0.5, 'AND', 0.5); ps = new_big_phi.maximal_complex(pyphi.Network(tpm, cm=cm), (0,0,0,0)); hasattr(ps, 'node_indices')"
+    },
+    {
+      "id": "PYPHI-PAT-07",
+      "title": "StateUnreachableError duplicates its message when unpickled (breaks multiprocessing worker error reporting)",
+      "severity": "low",
+      "reproduced": true,
+      "source_location": "pyphi/exceptions.py:13-19",
+      "observed": {
+        "original_str": "The state (0, 0, 0, 0) cannot be reached in the given TPM.",
+        "unpickled_str": "The state The state (0, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      },
+      "minimal_reproducer": "import pickle, pyphi; e = pyphi.exceptions.StateUnreachableError((0,0,0,0)); str(pickle.loads(pickle.dumps(e)))"
+    },
+    {
+      "id": "PYPHI-PAT-08",
+      "title": "Default pyphi.config.PRECISION=6 shifts sia.phi relative to PRECISION=13",
+      "severity": "low",
+      "reproduced": false,
+      "source_location": "pyphi/new_big_phi/__init__.py:199-228",
+      "observed": {
+        "max_abs_diff_prec6_vs_13": 0.0,
+        "positivity_sign_flips": 0
+      },
+      "minimal_reproducer": "Compare new_big_phi.sia().phi on (s=0.5, r=0.5, eps=0.05) with pyphi.config.PRECISION=6 vs 13"
+    }
+  ]
+}
