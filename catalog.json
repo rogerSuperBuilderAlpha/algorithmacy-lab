@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9787,6 +9787,15 @@
     "python org_frontier/studies/cause_subset_cuts/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "collective_quorum_veto_threshold_n5",
+   "title": "collective quorum veto threshold n5",
+   "finding": "When three human stakeholders \\((H_1, H_2, H_3)\\) share governance over a binding institutional outcome \\(O\\) with an algorithmic proposer \\(A\\) in a 5-node star \\((H_1, H_2, H_3, A, O)\\):",
+   "path": "org_frontier/studies/collective_quorum_veto_threshold_n5",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
