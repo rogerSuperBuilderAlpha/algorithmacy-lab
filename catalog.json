@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14707,6 +14707,15 @@
     "python org_frontier/studies/reverse_complement_default/score.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "reversible_vs_irreversible_gates_n4",
+   "title": "reversible vs irreversible gates n4",
+   "finding": "We compared a genuinely **bijective reversible** 4-bit gate map `F_rev` (Toffoli → CNOT → Fredkin → Toffoli on `(H, A, O, B)`) with **dissipative irreversible** rules (`AND`, `OR`, `MAJ`), interpolating with reversibility weight `rev` and coupling `c`",
+   "path": "org_frontier/studies/reversible_vs_irreversible_gates_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
