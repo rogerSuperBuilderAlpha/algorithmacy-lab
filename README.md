@@ -372,6 +372,7 @@ Multi-experiment batteries on one theme.
 - **[CMC / AI-MC encoding ladders at n=5](org_frontier/studies/construct_ladders_n5/README.md)** — paths at n=5. Classical baselines keep their construct signatures
 - **[Construct ladders at n=6 — HMC / CMC / AI-MC](org_frontier/studies/construct_ladders_n6/README.md)** — `pre_AND → full_AND` with whole triadic n_core=6, **Φ=5 (=n−1)** for AND
 - **[HMC / CMC / AI-MC at n>3](org_frontier/studies/constructs_n_gt3/README.md)** — plus idle parties) stays a **2-core**. CMC conveyors stay non-commit (whole
+- **[content moderation appeals triad n4](org_frontier/studies/content_moderation_appeals_triad_n4)** — We mapped exact IIT-4.0 integrated information across all 16 states and all 11 non-trivial subsets (`|S| ≥ 2`) of a 4-node moderation system `(Creator C, Classifier…
 - **[Contingency transitions — the operations that move an intermediary between cells](org_frontier/studies/contingency_transitions/README.md)** — The four cells of the taxonomy form a state machine, and six named operations are its edges. Each operation is
 - **[Continuous-time grain/schedule invariance (agenda #12)](org_frontier/studies/continuous_time_invariance/README.md)** — softens #112’s discrete wipeout but does **not** restore a
 - **[Coordination lattice (#50)](org_frontier/studies/coordination_lattice/README.md)** — (dyadic Φ = 0); ⊤ = `pool` (Φ = n(n−1); tied with `and_ring` at n=3)

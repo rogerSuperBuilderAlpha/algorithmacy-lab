@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9963,6 +9963,17 @@
    "path": "org_frontier/studies/constructs_n_gt3",
    "reproduce": [
     "python org_frontier/studies/constructs_n_gt3/analyze_constructs.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "content_moderation_appeals_triad_n4",
+   "title": "content moderation appeals triad n4",
+   "finding": "We mapped exact IIT-4.0 integrated information across all 16 states and all 11 non-trivial subsets (`|S| ≥ 2`) of a 4-node moderation system `(Creator C, Classifier M, Audience A, Policy/Escalation Board R)` over classifier asymmetry `asym ∈ {-0.4, -0.2, 0.0, +0.2, +0.4}` × adversarial evasion `e ∈ {0.0, 0.25, 0.5, 0.75, 1.0}` × escalation rules `AND`, `XOR`, `MAJ`",
+   "path": "org_frontier/studies/content_moderation_appeals_triad_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.content_moderation_appeals_triad_n4.study --quick"
    ],
    "runtime": "fast"
   },
