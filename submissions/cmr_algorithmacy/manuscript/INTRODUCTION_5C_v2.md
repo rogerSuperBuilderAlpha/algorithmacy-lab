@@ -67,7 +67,7 @@ accountable but has no or little control" (MS p. 10). Gera (2026) advises manage
 authority with accountability" (abstract), and Zhou and Liu (2026) trace anxiety in high-accountability
 work to a "liability-control mismatch" (abstract). None of these accounts asks whether the people on
 either side of an AI output, the colleague who produced it and the colleague who must check or use it,
-can coordinate. The managerial reflex that follows, another sign-off, has a measured price. When León
+can coordinate. The managerial reflex that follows, another sign-off, has a measured price. When Leon
 (2026) introduced guardrails with supervisor approval gates across 20 consulting teams at a Fortune 500
 professional services firm, task completion time rose 12 percent, mostly from reviewing flagged outputs
 and completing approvals, and in 7 of 20 teams at least one consultant moved blocked work to a personal
@@ -114,6 +114,86 @@ construct stays, becomes the competency a well-organized hand-off builds, or mov
 
 ---
 
+## References
+
+APA 7th edition. Fifteen works, every one cited in the introduction above and none uncited. Each entry
+comes from its library card, whose DOI was checked against Crossref on 18 Dec 2026 (`library/DOI_CHECK.md`);
+the web sources (Gallup, HBR) and the arXiv preprint have no DOI and were checked against the page held.
+`[NEEDS: CMR's reference style. Check the Submission Guidelines (cmr.berkeley.edu/resources/submit/) and
+convert if CMR wants numbered notes.]`
+
+Afshar, M., Baumann, M. R., Resnik, F., Hintzke, J., Sullivan, A. G., Wills, G., Lemmon, K., Dambach, J.,
+Mrotek, L. A., Quinn, M., Abramson, K., Kleinschmidt, P., Brazelton, T. B., Leaf, M. A., Twedt, H.,
+Kunstman, D., Patterson, B., Liao, F., Rasmussen, S., … Gordon, J. (2025). A pragmatic randomized
+controlled trial of ambient artificial intelligence to improve health practitioner well-being. *NEJM
+AI*, *2*(12). https://doi.org/10.1056/aioa2500945
+
+Fan, G., Liu, D., Pan, L., & Zhang, R. (2026). When help hurts: Verification load and fatigue with AI
+coding assistants. In *Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems*
+(pp. 1–25). ACM. https://doi.org/10.1145/3772318.3791176
+
+Garousi, V. (2026). *Human oversight and overload: Two hidden and costly burdens of AI-assisted software
+engineering* [Preprint]. arXiv. https://arxiv.org/abs/2606.05770
+
+Gera, M. (2026). When AI value creation becomes value erosion: Work reconfiguration and the risk of
+employee fatigue. *International Journal of Organizational Analysis*, 1–15. Advance online publication.
+https://doi.org/10.1108/ijoa-06-2026-7275
+
+Gong, E. J., Bang, C. S., & Lee, J. J. (2026). Cognitive workload and mental burden in health care
+professionals interacting with AI: Systematic review and meta-analysis. *Journal of Medical Internet
+Research*, *28*, e93618. https://doi.org/10.2196/93618
+
+Grote, G., Parker, S. K., & Crowston, K. (2026). Taming artificial intelligence: A theory of
+control-accountability alignment among AI developers and users. *Academy of Management Review*,
+*51*(2), 278–299. https://doi.org/10.5465/amr.2023.0117
+
+Hall, A. T., Royle, M. T., Brymer, R. A., Perrewé, P. L., Ferris, G. R., & Hochwarter, W. A. (2006).
+Relationships between felt accountability as a stressor and strain reactions: The neutralizing role of
+autonomy across two studies. *Journal of Occupational Health Psychology*, *11*(1), 87–99.
+https://doi.org/10.1037/1076-8998.11.1.87
+
+Ho, T.-H., & Yeung, C. (2026). Principal workers: Orchestrating AI agents improves productivity.
+*California Management Review*. Advance online publication. https://doi.org/10.1177/00081256261470827
+
+Kemp, A. (2026, November 16). *How AI is changing the way employees spend time at work*. Gallup.
+https://www.gallup.com/workplace/716585/ai-changing-employees-spend-time-work.aspx
+
+Klonek, F., & Parker, S. (2026). Does AI at work increase stress? Text mining social media about
+human–AI team processes and AI control. *Journal of Organizational Behavior*, *47*(8), 1423–1437.
+https://doi.org/10.1002/job.70000
+
+Leon, M. (2026). Governing generative AI in organizations: A design theory and quasi-experimental field
+study of sociotechnical guardrails. *The Journal of Supercomputing*, *82*(12), Article 641.
+https://doi.org/10.1007/s11227-026-08760-7
+
+Okhuysen, G. A., & Bechky, B. A. (2009). Coordination in organizations: An integrative perspective.
+*Academy of Management Annals*, *3*(1), 463–502. https://doi.org/10.5465/19416520903047533
+
+Ranganathan, A., & Ye, X. M. (2026, February). AI doesn't reduce work—it intensifies it. *Harvard
+Business Review*. https://hbr.org/2026/02/ai-doesnt-reduce-work-it-intensifies-it
+
+Savolainen, I., Osma, T., Grönroos, R., Heiskari, M., & Oksanen, A. (2026). Social comparison
+contributes to work exhaustion in the context of workplace AI use: A three-wave follow-up study of
+Finnish workers. *SSM - Population Health*, *35*, Article 101945.
+https://doi.org/10.1016/j.ssmph.2026.101945
+
+Zhou, H., & Liu, S. (2026). The efficiency-accountability tension in high-accountability AI-augmented
+work: A process framework of verification, decision density, and anxiety. *International Journal of
+Human–Computer Interaction*. Advance online publication. https://doi.org/10.1080/10447318.2026.2688931
+
+**Notes on the list.**
+- *Page numbers.* Grote et al. and Ho & Yeung are quoted from the authors' accepted manuscripts ("MS
+  p."); the published page numbers must be found in the version of record before submission. Afshar et
+  al. is quoted from the PubMed Central author manuscript.
+- *Read depth.* Gera, Zhou & Liu, and Hall et al. were read in their abstracts only; the introduction
+  claims no more than those abstracts say.
+- *Corrections made while building this list.* (1) The introduction spelled the author "León"; the
+  article's byline is "Maikel Leon", so the text now reads Leon. (2) The library card for Ranganathan &
+  Ye gave the title with a comma ("…work, it intensifies it"); the held page has an em dash ("AI
+  Doesn't Reduce Work—It Intensifies It"), and the entry above follows the page.
+
+---
+
 ## Source table
 
 All checks 18 Dec 2026. "Verbatim" means the quoted string was found in the held text of that source.
@@ -134,7 +214,7 @@ All checks 18 Dec 2026. "Verbatim" means the quoted string was found in the held
 | Concern | Grote, Parker & Crowston 2026, *AMR* (`grote2026taming`) | full text (accepted MS) | misalignment definition | MS p. 10; VoR page owed | card; hand-checked |
 | Concern | Gera 2026, *IJOA* (`gera2026when`) | **abstract** | "align decision authority with accountability" | abstract, Practical implications | verbatim (Crossref abstract) |
 | Concern | Zhou & Liu 2026, *IJHCI* (`zhou2026efficiency`) | **abstract** | "liability-control mismatch" | abstract | verbatim (OpenAlex abstract) |
-| Concern | León 2026, *J. Supercomputing* (`leon2026governing`) | full text | +12% task time; 7 of 20 teams worked around | pp. 27–28; setting p. 21 | verbatim |
+| Concern | Leon 2026, *J. Supercomputing* (`leon2026governing`) | full text | +12% task time; 7 of 20 teams worked around | pp. 27–28; setting p. 21 | verbatim |
 | Course of action | Okhuysen & Bechky 2009, *AoM Annals* (`okhuysen2009`) | full text | three conditions and definitions; scope; no strain terms | pp. 464–465, 483, 486, 488 | verbatim; hand-checked |
 | Contribution | Okhuysen & Bechky 2009 | full text | familiarity → predictability; turnover; substitution | pp. 487, 493, 490 | verbatim; hand-checked |
 | Contribution | Garousi 2026, arXiv (`garousi2026human`) | full text | published team-level levers | p. 7, §8; Table 2 | card |
@@ -165,7 +245,7 @@ All checks 18 Dec 2026. "Verbatim" means the quoted string was found in the held
 - The editor's line ("AI does not exhaust workers simply because they use it too much …") is not
   quoted. Its source is a private reply; decide whether the paper should echo it.
 - Bedard et al. (HBR) is left out of Common ground: its "39%" figure is unsupported (GAP_REPORT §8).
-- Cuts to reach 700 words, if the outline's budget holds: Savolainen (Complication), the León setting
+- Cuts to reach 700 words, if the outline's budget holds: Savolainen (Complication), the Leon setting
   clause (Concern), and the Hall sentence (Contribution).
 
 ## Changes from v1

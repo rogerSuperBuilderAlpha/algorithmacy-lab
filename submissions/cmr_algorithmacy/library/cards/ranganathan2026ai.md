@@ -1,6 +1,6 @@
 ---
 key: ranganathan2026ai
-apa: "Ranganathan, A., & Ye, X. M. (2026, February). AI doesn't reduce work, it intensifies it. *Harvard Business Review*. https://hbr.org/2026/02/ai-doesnt-reduce-work-it-intensifies-it"
+apa: "Ranganathan, A., & Ye, X. M. (2026, February). AI doesn't reduce work—it intensifies it. *Harvard Business Review*. https://hbr.org/2026/02/ai-doesnt-reduce-work-it-intensifies-it"
 authors: "Ranganathan, Aruna; Ye, Xingqi Maggie"
 year: 2026
 title: "AI Doesn't Reduce Work—It Intensifies It"
@@ -113,3 +113,5 @@ levers (Intentional pauses, Sequencing, Human grounding) and the decision-pause 
 "ethnography". Bibliographic fields (authors, title, venue, URL) against the reprint header; the HBR
 page itself is unread (paywall). Not on BROWSER_LIST at the time of this check: the card's request to
 add it for an hbr.org hand-check is passed to the lead. No changes.
+
+**Lead note, 18 Dec 2026.** APA title corrected from a comma to the em dash on the held page ("AI Doesn’t Reduce Work—It Intensifies It").
