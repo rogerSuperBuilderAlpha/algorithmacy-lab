@@ -12278,6 +12278,15 @@
   },
   {
    "kind": "study",
+   "id": "hospital_triage_bed_allocation_ai_n4",
+   "title": "hospital triage bed allocation ai n4",
+   "finding": "Study: `org_frontier/studies/hospital_triage_bed_allocation_ai_n4/`. Pre-registration: `hypotheses.md` (Commit 1 `05a4e7a6d`, pushed alone before any run)",
+   "path": "org_frontier/studies/hospital_triage_bed_allocation_ai_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "hub_cause_beyond_two",
    "title": "The earlier backward-looking cost formula does not hold outside the two already-studied cases",
    "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, e = 1 and e = 2. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at 15956b743260a2c703d0e23fd718edecb58ecc7a. All bars held; no predictions refuted. Misses: none",
