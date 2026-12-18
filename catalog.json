@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9466,6 +9466,17 @@
    "path": "org_frontier/studies/algo_transparency",
    "reproduce": [
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_electric_grid_demand_response_n4",
+   "title": "algorithmic electric grid demand response n4",
+   "finding": "We tested how automated load-shedding ($a$) and prosumer/operator manual override ($o$) reshape the causal coordination boundary of a four-actor electric grid: Household Prosumer (`H`), Utility Grid Operator (`G`), Automated Load-Shedding AI (`A`), and Regional ISO/Regulator (`R`)",
+   "path": "org_frontier/studies/algorithmic_electric_grid_demand_response_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_electric_grid_demand_response_n4.study --quick"
    ],
    "runtime": "fast"
   },
