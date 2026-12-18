@@ -59,6 +59,7 @@ NON_SINGLETON_SUBSETS = tuple(
     comb for k in (2, 3, 4) for comb in itertools.combinations(range(4), k)
 )
 TIE_TOL = 1e-9
+C2_JOBS = 1
 
 STUDY_DIR = pathlib.Path(__file__).resolve().parent
 RESULTS_DIR = STUDY_DIR / "results"
@@ -246,6 +247,69 @@ def evaluate_cell(task: tuple[float, float, str, float, str]) -> dict[str, Any]:
     }
 
 
+def _c2_case(args: tuple[float, float, str]) -> dict[str, Any]:
+    """C2 relabeling check for one (a, o, rule); returns partial aggregates."""
+    a, o, rule = args
+    perm = (3, 2, 1, 0)
+    c2_max_delta_max_phi = 0.0
+    c2_max_delta_and_xor = 0.0
+    c2_winner_set_mismatches = 0
+    c2_and_xor_mismatches = 0
+    c2_total_states = 0
+    c2_neg_phi_asymmetries = 0
+    c2_max_neg_phi_delta = 0.0
+    tpm = build_tpm_sbn(a, o, rule, 0.05)
+    cm = exact_structural_cm(tpm)
+    net_orig = network.Network(tpm, cm=cm, node_labels=NODE_LABELS)
+
+    tpm_p, cm_p = permute_tpm_and_cm(tpm, cm, perm)
+    labels_p = tuple(NODE_LABELS[i] for i in perm)
+    net_perm = network.Network(tpm_p, cm=cm_p, node_labels=labels_p)
+
+    for state in STATES_4:
+        c2_total_states += 1
+        state_p = tuple(state[i] for i in perm)
+
+        orig_clamped = {}
+        perm_clamped = {}
+        for sub_nodes in NON_SINGLETON_SUBSETS:
+            phi_o = float(subsystem.Subsystem(net_orig, state, sub_nodes).sia().phi)
+            mapped = tuple(sorted(perm.index(i) for i in sub_nodes))
+            phi_p = float(subsystem.Subsystem(net_perm, state_p, mapped).sia().phi)
+
+            if phi_o < 0.0 or phi_p < 0.0:
+                d_neg = abs(phi_o - phi_p)
+                if d_neg > 1e-6:
+                    c2_neg_phi_asymmetries += 1
+                    c2_max_neg_phi_delta = max(c2_max_neg_phi_delta, d_neg)
+
+            orig_clamped[sub_nodes] = max(0.0, phi_o)
+            perm_clamped[sub_nodes] = max(0.0, phi_p)
+
+        max_o = max(orig_clamped.values())
+        max_p = max(perm_clamped.values())
+        d_max = abs(max_o - max_p)
+        c2_max_delta_max_phi = max(c2_max_delta_max_phi, d_max)
+        if rule in ("AND", "XOR"):
+            c2_max_delta_and_xor = max(c2_max_delta_and_xor, d_max)
+
+        win_o = {k for k, v in orig_clamped.items() if max_o > TIE_TOL and max_o - v <= TIE_TOL}
+        win_p = {k for k, v in perm_clamped.items() if max_p > TIE_TOL and max_p - v <= TIE_TOL}
+        if win_o != win_p:
+            c2_winner_set_mismatches += 1
+            if rule in ("AND", "XOR"):
+                c2_and_xor_mismatches += 1
+    return {
+    "max_delta": c2_max_delta_max_phi,
+    "max_delta_and_xor": c2_max_delta_and_xor,
+    "mismatches": c2_winner_set_mismatches,
+    "and_xor_mismatches": c2_and_xor_mismatches,
+    "states": c2_total_states,
+    "neg_asym": c2_neg_phi_asymmetries,
+    "max_neg_delta": c2_max_neg_phi_delta,
+    }
+
+
 def run_controls(cell_map: dict[tuple[float, float, str, float], dict[str, Any]]) -> dict[str, Any]:
     # C1: Decoupled node control at (0.0, 0.0, eps=0.05)
     c1_details = {}
@@ -276,57 +340,19 @@ def run_controls(cell_map: dict[tuple[float, float, str, float], dict[str, Any]]
         }
 
     # C2: Node relabeling invariance under reverse permutation (3, 2, 1, 0)
-    perm = (3, 2, 1, 0)
-    c2_max_delta_max_phi = 0.0
-    c2_max_delta_and_xor = 0.0
-    c2_winner_set_mismatches = 0
-    c2_and_xor_mismatches = 0
-    c2_total_states = 0
-    c2_neg_phi_asymmetries = 0
-    c2_max_neg_phi_delta = 0.0
-    for (a, o) in ((0.50, 0.50), (1.0, 1.0)):
-        for rule in RULES:
-            tpm = build_tpm_sbn(a, o, rule, 0.05)
-            cm = exact_structural_cm(tpm)
-            net_orig = network.Network(tpm, cm=cm, node_labels=NODE_LABELS)
-
-            tpm_p, cm_p = permute_tpm_and_cm(tpm, cm, perm)
-            labels_p = tuple(NODE_LABELS[i] for i in perm)
-            net_perm = network.Network(tpm_p, cm=cm_p, node_labels=labels_p)
-
-            for state in STATES_4:
-                c2_total_states += 1
-                state_p = tuple(state[i] for i in perm)
-
-                orig_clamped = {}
-                perm_clamped = {}
-                for sub_nodes in NON_SINGLETON_SUBSETS:
-                    phi_o = float(subsystem.Subsystem(net_orig, state, sub_nodes).sia().phi)
-                    mapped = tuple(sorted(perm.index(i) for i in sub_nodes))
-                    phi_p = float(subsystem.Subsystem(net_perm, state_p, mapped).sia().phi)
-
-                    if phi_o < 0.0 or phi_p < 0.0:
-                        d_neg = abs(phi_o - phi_p)
-                        if d_neg > 1e-6:
-                            c2_neg_phi_asymmetries += 1
-                            c2_max_neg_phi_delta = max(c2_max_neg_phi_delta, d_neg)
-
-                    orig_clamped[sub_nodes] = max(0.0, phi_o)
-                    perm_clamped[sub_nodes] = max(0.0, phi_p)
-
-                max_o = max(orig_clamped.values())
-                max_p = max(perm_clamped.values())
-                d_max = abs(max_o - max_p)
-                c2_max_delta_max_phi = max(c2_max_delta_max_phi, d_max)
-                if rule in ("AND", "XOR"):
-                    c2_max_delta_and_xor = max(c2_max_delta_and_xor, d_max)
-
-                win_o = {k for k, v in orig_clamped.items() if max_o > TIE_TOL and max_o - v <= TIE_TOL}
-                win_p = {k for k, v in perm_clamped.items() if max_p > TIE_TOL and max_p - v <= TIE_TOL}
-                if win_o != win_p:
-                    c2_winner_set_mismatches += 1
-                    if rule in ("AND", "XOR"):
-                        c2_and_xor_mismatches += 1
+    c2_cases = [(a, o, rule) for (a, o) in ((0.50, 0.50), (1.0, 1.0)) for rule in RULES]
+    if C2_JOBS > 1:
+        with ProcessPoolExecutor(max_workers=C2_JOBS) as ex:
+            c2_parts = list(ex.map(_c2_case, c2_cases))
+    else:
+        c2_parts = [_c2_case(c) for c in c2_cases]
+    c2_max_delta_max_phi = max(x["max_delta"] for x in c2_parts)
+    c2_max_delta_and_xor = max(x["max_delta_and_xor"] for x in c2_parts)
+    c2_winner_set_mismatches = sum(x["mismatches"] for x in c2_parts)
+    c2_and_xor_mismatches = sum(x["and_xor_mismatches"] for x in c2_parts)
+    c2_total_states = sum(x["states"] for x in c2_parts)
+    c2_neg_phi_asymmetries = sum(x["neg_asym"] for x in c2_parts)
+    c2_max_neg_phi_delta = max(x["max_neg_delta"] for x in c2_parts)
 
     c2_pass = (c2_max_delta_max_phi < 1e-6) and (c2_winner_set_mismatches == 0)
 
@@ -863,6 +889,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--quick", action="store_true", help="Fast CI verification mode (<45 s)")
     args = ap.parse_args(argv)
     jobs = max(1, min(args.jobs, 2))
+    global C2_JOBS
+    C2_JOBS = jobs
 
     t_start = time.perf_counter()
     n_files_before, sha_before = pyphi_tree_sha256()
