@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -15378,6 +15378,15 @@
     "python -m org_frontier.studies.symmetric_hub_near_ties.run --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "synergy_redundancy_logic_atlas_n4",
+   "title": "synergy redundancy logic atlas n4",
+   "finding": "1. **GF(2) affinity—not bare non-monotonicity—protects the 4-node core.** `XOR` and `XNOR` achieve **66.67%** unique 4-node core survival across multi-input topologies (**100.0%** on `Dense_Clique`, `|MC| = 4.00` whenever integrated, **0.00%** complex ties)",
+   "path": "org_frontier/studies/synergy_redundancy_logic_atlas_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
