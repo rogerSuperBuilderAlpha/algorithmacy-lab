@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -10581,6 +10581,15 @@
     "python org_frontier/studies/ergodic_absorbing_ejection/analyze_absorb.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_attractor_phi_landscape_n4",
+   "title": "ergodic attractor phi landscape n4",
+   "finding": "Uniform state averaging ($E_U[\\Phi_4]$) and long-run stationary averaging ($E_\\pi[\\Phi_4]$) disagree dramatically — and in **opposite directions** for monotone vs. non-monotone organizational rules:",
+   "path": "org_frontier/studies/ergodic_attractor_phi_landscape_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
