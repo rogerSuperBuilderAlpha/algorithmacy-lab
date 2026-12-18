@@ -17719,6 +17719,20 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/asymmetric_clock_timescale_n4/FINDINGS.md"
+    },
+    {
+      "name": "hierarchical-two-tier-org-n5-quick",
+      "cmd": "python org_frontier/studies/hierarchical_two_tier_org_n5/study.py --quick",
+      "expect": [
+        "v=0.0 h=1.0 rule=XOR eps=0.05 phi5=0.000000 win_phi=1.671429 exec_inc=0.0000 full_win=0.0000",
+        "v=1.0 h=0.0 rule=XOR eps=0.05 phi5=0.207207 win_phi=0.219254 exec_inc=0.5000 full_win=0.0000",
+        "v=1.0 h=1.0 rule=XOR eps=0.05 phi5=0.648983 win_phi=0.648983 exec_inc=0.7500 full_win=0.7500",
+        "v=1.0 h=0.0 rule=AND eps=0.05 phi5=0.345976 win_phi=0.587999 exec_inc=0.5000 full_win=0.0000",
+        "v=1.0 h=1.0 rule=AND eps=0.05 phi5=0.716521 win_phi=1.162471 exec_inc=0.2500 full_win=0.0000",
+        "v=1.0 h=1.0 rule=XOR eps=0.50 phi5=0.000000 win_phi=0.000000 exec_inc=0.0000 full_win=0.0000"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/hierarchical_two_tier_org_n5/FINDINGS.md"
     }
   ]
 }
