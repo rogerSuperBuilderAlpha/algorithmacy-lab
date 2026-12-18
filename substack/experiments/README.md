@@ -545,6 +545,8 @@ every number in it.
 | 2026-11-28 | [Flip every yes and no, and PyPhi's default can change its answer: the reason is the order of ties](2026-11-28-flip-the-tie-order.md) | [`org_frontier/studies/flip_default_pick/`](../../org_frontier/studies/flip_default_pick/) |
 | 2026-11-28 | [The tie-order explanation holds for all 62 five-voter rules, not just the 24 we tried first](2026-11-28-the-other-thirty-eight.md) | [`org_frontier/studies/flip_default_rest/`](../../org_frontier/studies/flip_default_rest/) |
 
+| 2026-12-18 | [Auditing PyPhi 4.0's Actual Causation, Cut Models, Validators, and Utilities: 12 Reproducible Defects and Reversible Fixes](2026-12-18-pyphi-actual-causation-cuts-audit.md) | [`studies/pyphi_actual_causation_big_phi_cut_audit/`](../../studies/pyphi_actual_causation_big_phi_cut_audit/) |
+
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
 The noisy-majorities post reached main in #913 (contrib copy in #911).
