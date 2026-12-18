@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9565,6 +9565,17 @@
    "path": "org_frontier/studies/asymmetric_both_families_cut",
    "reproduce": [
     "python org_frontier/studies/asymmetric_both_families_cut/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "asymmetric_clock_timescale_n4",
+   "title": "asymmetric clock timescale n4",
+   "finding": "Notice the **diagonal matching ridge**: at `u_H = 0.50`, matched clocks `(0.50, 0.50)` yield `0.045489` bits, beating both `(0.50, 0.75) = 0.032123` and `(0.50, 1.00) = 0.039702`. Speeding up AI alone while leaving human oversight slow reduces whole-system integration",
+   "path": "org_frontier/studies/asymmetric_clock_timescale_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.asymmetric_clock_timescale_n4.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
