@@ -17547,6 +17547,21 @@
       ],
       "timeout": 45,
       "source": "studies/pyphi_subsystem_partitions_repertoire_audit/FINDINGS.md"
+    },
+    {
+      "name": "hierarchical-two-tier-governance-n5-quick",
+      "cmd": "python -m org_frontier.studies.hierarchical_two_tier_governance_n5.study --quick --jobs 2",
+      "expect": [
+        "C1_QUICK eps=0.50 max_clamped_phi=0.000000: PASS",
+        "C3_QUICK cm_mismatches=0 pyphi_files=77/77 sha_match=True: PASS",
+        "CORNER (1.0,0.0,XOR) M_incl=0.00% B_incl=0.00% W1_incl=100.00%",
+        "CORNER (0.0,1.0,AND) mean_phi_5=0.022391 M_incl=80.00% B_incl=70.00%",
+        "CORNER (0.0,1.0,MAJ) mean_phi_5=0.000000 M_incl=62.50% B_incl=62.50%",
+        "PYPHI_AUDIT_QUICK cut_matrices_n5_asymmetric=992/1023",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/hierarchical_two_tier_governance_n5/FINDINGS.md"
     }
   ]
 }
