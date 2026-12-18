@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -13521,6 +13521,17 @@
    "path": "org_frontier/studies/numbering_anatomy",
    "reproduce": [
     "python org_frontier/studies/numbering_anatomy/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "o03_n4_nondirective_boundary",
+   "title": "O03 n=4 construct boundary: algorithmacy vs. directive management at n = 4",
+   "finding": "A pre-registered exact IIT-4.0 follow-up to Wave 1 (`org_frontier/studies/o03_construct_boundary/`, PR #1569),",
+   "path": "org_frontier/studies/o03_n4_nondirective_boundary",
+   "reproduce": [
+    "python -m org_frontier.studies.o03_n4_nondirective_boundary.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
