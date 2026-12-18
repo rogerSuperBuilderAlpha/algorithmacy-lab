@@ -1,0 +1,89 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "pyphi_git_rev": "b78d0e342d37175cbd55cf35a6d52ae035b4c50f",
+  "c3_files_modified": "0/77",
+  "defects_reproduced": 7,
+  "defects_checked": 7,
+  "defects": [
+    {
+      "id": "PYPHI-01",
+      "title": "Negative raw sia.phi values returned by exact new_big_phi.sia()",
+      "location": "pyphi/new_big_phi/__init__.py:251-265",
+      "reproduced": true,
+      "evidence": {
+        "negative_raw_sia_calls": 1402,
+        "min_raw_phi": -4.20567541493945
+      },
+      "note": "Unclamped intrinsic difference / minimum-partition phi can be strictly negative; downstream callers must clamp max(0.0, sia.phi)."
+    },
+    {
+      "id": "PYPHI-02",
+      "title": "StateUnreachableError on deterministic (eps=0.0) subsets/states in validate.state_reachable()",
+      "location": "pyphi/validate.py:121-132 (called from pyphi/subsystem.py:110-111)",
+      "reproduced": true,
+      "evidence": {
+        "unreachable_full_states": 70,
+        "unreachable_subset_states": 1206
+      },
+      "note": "Conditioned effect_tpm strict open-interval test (-1 < test < 1) rejects deterministic states/subsets when VALIDATE_SUBSYSTEM_STATES=True."
+    },
+    {
+      "id": "PYPHI-03",
+      "title": "StateUnreachableError pickle/unpickle doubles error message",
+      "location": "pyphi/exceptions.py:13-19",
+      "reproduced": true,
+      "evidence": {
+        "live_pickle_doublings": 1276
+      },
+      "note": "StateUnreachableError.__init__(self, state) formats msg.format(state) and passes msg to super().__init__(msg); unpickling re-invokes __init__ with args=(msg,), wrapping the message twice."
+    },
+    {
+      "id": "PYPHI-04",
+      "title": "pyphi.__version__ attribute missing despite dist-info metadata",
+      "location": "pyphi/__init__.py:1-150",
+      "reproduced": true,
+      "evidence": {
+        "getattr_dunder_version": null,
+        "importlib_metadata_version": "1.2.1.dev1470+gb78d0e342"
+      },
+      "note": "Standard PEP 396/module __version__ attribute is absent on pyphi b78d0e342."
+    },
+    {
+      "id": "PYPHI-05",
+      "title": "Import-time welcome banner prints to stdout by default",
+      "location": "pyphi/__init__.py:128",
+      "reproduced": true,
+      "evidence": {
+        "stdout_chars_on_import": 868,
+        "contains_welcome": true
+      },
+      "note": "Importing pyphi writes a 17-line banner to stdout unless PYPHI_WELCOME_OFF is set, breaking machine-readable CLI/JSON pipelines."
+    },
+    {
+      "id": "PYPHI-06",
+      "title": "Relabeling / partition tie-breaking sensitivity in sia()",
+      "location": "pyphi/new_big_phi/__init__.py:290-294",
+      "reproduced": true,
+      "evidence": {
+        "c2_total_checks": 424,
+        "raw_asym_count": 78,
+        "clamped_asym_count": 0,
+        "max_raw_diff": 2.1292830169449664,
+        "max_clamped_diff": 4.440892098500626e-16
+      },
+      "note": "sia_minimization_key breaks ties by partition enumeration order when normalized_phi and phi tie."
+    },
+    {
+      "id": "PYPHI-07",
+      "title": "Optional dependency graphillion fails to build on Python 3.13 Linux (unused stub required)",
+      "location": "site-packages/graphillion.py:1-8",
+      "reproduced": true,
+      "evidence": {
+        "stub_present": true,
+        "stub_error": "RuntimeError: graphillion stub: setset is not available",
+        "used_by_sia": false
+      },
+      "note": "Whole-system sia() never calls graphillion.setset, but PyPhi's relations/combinatorics modules import it; a minimal stub sits in site-packages."
+    }
+  ]
+}

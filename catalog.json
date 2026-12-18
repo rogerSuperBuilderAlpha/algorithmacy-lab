@@ -15723,6 +15723,17 @@
   },
   {
    "kind": "study",
+   "id": "stochastic_link_dropout_n4",
+   "title": "stochastic link dropout n4",
+   "finding": "Three headline discoveries emerge from intermittent link dropout in a strongly integrated 4-node oversight network (`H` human, `A` AI, `R` regulator, `O` outcome):",
+   "path": "org_frontier/studies/stochastic_link_dropout_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.stochastic_link_dropout_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "stop_position_matters",
    "title": "Why the stop position tells you about disagreement",
    "finding": "Pinned PyPhi b78d0e342d37175cbd55cf35a6d52ae035b4c50f (`results.json` records 1.2.1.dev1470+gb78d0e342). Fresh sets: 3,000 random 3-node networks (seed 20261208) and 800 random 4-node (seed 20261209), hashes in `predictions.json`",

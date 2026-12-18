@@ -17687,6 +17687,21 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/coarse_graining_causal_emergence_n4/FINDINGS.md"
+    },
+    {
+      "name": "stochastic-link-dropout-n4-quick",
+      "cmd": "python -m org_frontier.studies.stochastic_link_dropout_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 eps=0.50 max_phi4_clamped=0.000000: PASS",
+        "C2 relabeling quick clamped_asym=0/16 max_clamped_diff=0.000000: PASS",
+        "C3 pyphi integrity modified=0/77: PASS",
+        "AND eps=0.05: p0=0.518736 hum_p1=0.043444 ai_p1=0.043444 sym_p1=0.000000",
+        "XOR eps=0.05: p0=3.016929 hum_p1=0.000000 ai_p1=0.000000",
+        "MAJ eps=0.05: p0=0.476421 hum_p1=0.158807 ai_p1=0.158807 sym_p0.6=0.075011 sym_p1=0.090896",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/stochastic_link_dropout_n4/FINDINGS.md"
     }
   ]
 }
