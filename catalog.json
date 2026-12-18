@@ -9695,8 +9695,10 @@
    "title": "causal bottleneck hourglass n4",
    "finding": "We tested whether funneling two human inputs (`H1, H2`) through a single algorithmic choke-point (`A`) to an institutional outcome (`O`) with feedback `O -> {H1, H2}` suppresses whole-system integration, and how adding direct human-to-outcome bypass channels (`b in {0.0, 0.25, 0.5, 0.75, 1.0}`) reshapes both whole-system `Phi_4` and complex membership across `{AND, XOR, MAJ}`",
    "path": "org_frontier/studies/causal_bottleneck_hourglass_n4",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python -m org_frontier.studies.causal_bottleneck_hourglass_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
