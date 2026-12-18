@@ -9475,8 +9475,10 @@
    "title": "algorithmic university admissions holistic n4",
    "finding": "1. **Automated screening lock-in expels both Applicant and Faculty Committee:** Once automated filtering reaches `a >= 0.75` without holistic pull-up (`h = 0.0`), Admissions Officer `O` and Automated Scorer `A` form a self-reinforcing dyad `{O, A}` (`100.00%` unique wins, `mean max Phi = 1.671429` bits at `a = 1.0, eps = 0.05`), completely expelling Applicant `S` and Faculty Committee `F`…",
    "path": "org_frontier/studies/algorithmic_university_admissions_holistic_n4",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_university_admissions_holistic_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
