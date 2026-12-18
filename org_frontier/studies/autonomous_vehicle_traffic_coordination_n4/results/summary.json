@@ -1,0 +1,472 @@
+{
+  "study": "autonomous_vehicle_traffic_coordination_n4",
+  "mode": "full",
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "precision": 13,
+  "graphillion_stub_disclosed": true,
+  "jobs": 2,
+  "n_grid_cells": 75,
+  "n_sweep_cells": 60,
+  "grid_sia_calls": 8992,
+  "sweep_sia_calls": 4544,
+  "c2_sia_calls": 288,
+  "runtime_s": 224.658,
+  "control_c2_detail": {
+    "passed": true,
+    "perm": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "n_networks": 9,
+    "n_sia_calls": 288,
+    "pos_pairs": 18,
+    "untied_pos_pairs": 18,
+    "untied_pos_max_diff": 2.220446049250313e-16,
+    "tied_pos_pairs": 0,
+    "tied_pos_breaks": [],
+    "neg_pairs": 71,
+    "neg_breaks": 61,
+    "neg_max_diff": 1.3500595579911836
+  },
+  "evaluation": {
+    "controls": {
+      "C1_no_v2i_proprietary_decoupling": {
+        "n_cells": 3,
+        "passed": true,
+        "detail": [
+          {
+            "rule": "AND",
+            "cm_edges": 6,
+            "cm_T_to_V": 0,
+            "cm_V_to_T": 0,
+            "cm_R_to_T": 0,
+            "strong_4": false,
+            "max_pos_phi_4": 0.0,
+            "any_4_win_rate": 0.0,
+            "n_pos_states": 4
+          },
+          {
+            "rule": "XOR",
+            "cm_edges": 4,
+            "cm_T_to_V": 0,
+            "cm_V_to_T": 0,
+            "cm_R_to_T": 0,
+            "strong_4": false,
+            "max_pos_phi_4": 0.0,
+            "any_4_win_rate": 0.0,
+            "n_pos_states": 0
+          },
+          {
+            "rule": "MAJ",
+            "cm_edges": 4,
+            "cm_T_to_V": 0,
+            "cm_V_to_T": 0,
+            "cm_R_to_T": 0,
+            "strong_4": false,
+            "max_pos_phi_4": 0.0,
+            "any_4_win_rate": 0.0,
+            "n_pos_states": 16
+          }
+        ]
+      },
+      "C2_relabeling_invariance": {
+        "n_networks": 9,
+        "untied_pos_pairs": 18,
+        "max_diff": 2.220446049250313e-16,
+        "passed": true
+      },
+      "C3_noise_collapse_eps050": {
+        "n_cells": 12,
+        "passed": true
+      }
+    },
+    "hypotheses": {
+      "H1": {
+        "by_rule": {
+          "AND": {
+            "H_inclusion": 0.0,
+            "T_inclusion": 0.0,
+            "VR_unique_pos_share": 1.0,
+            "n_pos_states": 4,
+            "uniq_VR": 4,
+            "mean_pos_phi_4": 0.0
+          },
+          "XOR": {
+            "H_inclusion": 0.0,
+            "T_inclusion": 0.0,
+            "VR_unique_pos_share": 0.0,
+            "n_pos_states": 0,
+            "uniq_VR": 0,
+            "mean_pos_phi_4": 0.0
+          },
+          "MAJ": {
+            "H_inclusion": 0.0,
+            "T_inclusion": 0.0,
+            "VR_unique_pos_share": 1.0,
+            "n_pos_states": 16,
+            "uniq_VR": 16,
+            "mean_pos_phi_4": 0.0
+          }
+        }
+      },
+      "H2": {
+        "AND": {
+          "VR_unique_pos_share_seq": [
+            0.0,
+            0.5,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "a_star": 0.25,
+          "non_decreasing": true,
+          "H_inclusion_seq": [
+            0.125,
+            0.0625,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "T_inclusion_seq": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "n_pos_seq": [
+            2,
+            2,
+            4,
+            4,
+            4
+          ]
+        },
+        "XOR": {
+          "VR_unique_pos_share_seq": [
+            0.0,
+            0.25,
+            0.25,
+            0.5,
+            0.0
+          ],
+          "a_star": 0.75,
+          "non_decreasing": false,
+          "H_inclusion_seq": [
+            1.0,
+            0.75,
+            0.75,
+            0.375,
+            0.0
+          ],
+          "T_inclusion_seq": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "n_pos_seq": [
+            16,
+            16,
+            16,
+            12,
+            0
+          ]
+        },
+        "MAJ": {
+          "VR_unique_pos_share_seq": [
+            0.2,
+            0.625,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "a_star": 0.25,
+          "non_decreasing": true,
+          "H_inclusion_seq": [
+            0.5,
+            0.375,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "T_inclusion_seq": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "n_pos_seq": [
+            10,
+            16,
+            16,
+            16,
+            16
+          ]
+        }
+      },
+      "H3": {
+        "by_rule": {
+          "AND": {
+            "u4_m0": 0.0,
+            "u4_m1": 0.0,
+            "uVR_m1": 0.0625,
+            "increases": false,
+            "restores": false,
+            "u4_seq_a1": [
+              0.0,
+              0.0,
+              0.0,
+              0.0625,
+              0.0
+            ],
+            "H_incl_m1": 0.0625,
+            "T_incl_m1": 0.0625,
+            "tied_m1": 1,
+            "n_pos_m1": 2,
+            "winners_m1": {
+              "{V,R}": 1
+            },
+            "mean_pos_phi4_m0": 0.0,
+            "mean_pos_phi4_m1": 0.04714
+          },
+          "XOR": {
+            "u4_m0": 0.0,
+            "u4_m1": 0.0,
+            "uVR_m1": 0.0,
+            "increases": false,
+            "restores": false,
+            "u4_seq_a1": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "H_incl_m1": 1.0,
+            "T_incl_m1": 1.0,
+            "tied_m1": 0,
+            "n_pos_m1": 16,
+            "winners_m1": {
+              "{H,V,T}": 16
+            },
+            "mean_pos_phi4_m0": 0.0,
+            "mean_pos_phi4_m1": 0.0
+          },
+          "MAJ": {
+            "u4_m0": 0.0,
+            "u4_m1": 0.0,
+            "uVR_m1": 0.5,
+            "increases": false,
+            "restores": false,
+            "u4_seq_a1": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "H_incl_m1": 0.25,
+            "T_incl_m1": 0.25,
+            "tied_m1": 0,
+            "n_pos_m1": 12,
+            "winners_m1": {
+              "{H,T}": 2,
+              "{V,R}": 8,
+              "{H,V,T}": 2
+            },
+            "mean_pos_phi4_m0": 0.0,
+            "mean_pos_phi4_m1": 0.039702
+          }
+        },
+        "rules_restored": 0
+      },
+      "H4": {
+        "AND": {
+          "n_cells": 9,
+          "mean_pos_phi_4": 0.058838,
+          "mean_unique_4_win_rate": 0.006944
+        },
+        "XOR": {
+          "n_cells": 9,
+          "mean_pos_phi_4": 0.051737,
+          "mean_unique_4_win_rate": 0.125
+        },
+        "MAJ": {
+          "n_cells": 9,
+          "mean_pos_phi_4": 0.013347,
+          "mean_unique_4_win_rate": 0.0
+        },
+        "grid_wide_4node_wins": {
+          "AND": {
+            "unique_4_win_states": 2,
+            "any_4_win_states": 2,
+            "cells_with_unique_4": 2
+          },
+          "XOR": {
+            "unique_4_win_states": 34,
+            "any_4_win_states": 34,
+            "cells_with_unique_4": 7
+          },
+          "MAJ": {
+            "unique_4_win_states": 0,
+            "any_4_win_states": 0,
+            "cells_with_unique_4": 0
+          }
+        }
+      },
+      "H5": {
+        "at_0.5_0.5": {
+          "AND": {
+            "mean_pos_phi_4_seq": [
+              0.063079,
+              0.052086,
+              0.028236,
+              0.008558,
+              0.0
+            ],
+            "non_increasing": true,
+            "zero_at_050": true,
+            "starts_positive": true
+          },
+          "XOR": {
+            "mean_pos_phi_4_seq": [
+              0.06174,
+              0.053398,
+              0.03404,
+              0.012324,
+              0.0
+            ],
+            "non_increasing": true,
+            "zero_at_050": true,
+            "starts_positive": true
+          },
+          "MAJ": {
+            "mean_pos_phi_4_seq": [
+              0.005703,
+              0.005207,
+              0.003835,
+              0.00182,
+              0.0
+            ],
+            "non_increasing": true,
+            "zero_at_050": true,
+            "starts_positive": true
+          }
+        },
+        "all_sweep_points": {
+          "AND_a0.5_m0.5": [
+            0.063079,
+            0.052086,
+            0.028236,
+            0.008558,
+            0.0
+          ],
+          "XOR_a0.5_m0.5": [
+            0.06174,
+            0.053398,
+            0.03404,
+            0.012324,
+            0.0
+          ],
+          "MAJ_a0.5_m0.5": [
+            0.005703,
+            0.005207,
+            0.003835,
+            0.00182,
+            0.0
+          ],
+          "AND_a1.0_m0.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "XOR_a1.0_m0.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "MAJ_a1.0_m0.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "AND_a1.0_m1.0": [
+            0.059167,
+            0.04714,
+            0.024976,
+            0.007284,
+            0.0
+          ],
+          "XOR_a1.0_m1.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "MAJ_a1.0_m1.0": [
+            0.049253,
+            0.039702,
+            0.021701,
+            0.006675,
+            0.0
+          ],
+          "AND_a0.0_m1.0": [
+            0.059167,
+            0.04714,
+            0.024976,
+            0.007284,
+            0.0
+          ],
+          "XOR_a0.0_m1.0": [
+            0.482895,
+            0.416703,
+            0.268197,
+            0.100475,
+            0.0
+          ],
+          "MAJ_a0.0_m1.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "H6": {
+        "n_reproducible": 8,
+        "n_logged": 9,
+        "reproducible_ids": [
+          "PYPHI-AV-01",
+          "PYPHI-AV-02",
+          "PYPHI-AV-03",
+          "PYPHI-AV-04",
+          "PYPHI-AV-05",
+          "PYPHI-AV-07",
+          "PYPHI-AV-08",
+          "PYPHI-AV-09"
+        ]
+      }
+    },
+    "tally": {
+      "H1": "R",
+      "H2": "R",
+      "H3": "R",
+      "H4": "R",
+      "H5": "S",
+      "H6": "S"
+    }
+  }
+}
