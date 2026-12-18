@@ -16360,6 +16360,23 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-validation-partition-audit-quick",
+      "cmd": "python -m org_frontier.studies.pyphi_validation_partition_audit.run_audit --quick",
+      "expect": [
+        "CONTROL faithful triad [x1, x0&x2, x1]: max_phi=2.000000, max_abs_delta_phi=0.000000 -> PASS",
+        "CONTROL C2 patch reversibility -> PASS",
+        "CONTROL C3 on-disk immutability: 0/77 modified -> PASS",
+        "DEFECTS reproduced=8/9 fixed_in_memory=6/9",
+        "D1 [pyphi/validate.py:121-132] reproduced=True fixed=True | 2052/5200 spurious (39.5%)",
+        "D2 [pyphi/partition.py:721-745] reproduced=True fixed=True | n=4: 32/63, n=5: 992/1023 asymmetric",
+        "D3 [pyphi/partition.py:347-368] reproduced=True fixed=True | 15 failures unpatched -> 0 patched",
+        "D6 [pyphi/new_big_phi/__init__.py:352] reproduced=True fixed=True",
+        "D7 [pyphi/new_big_phi/__init__.py:581] reproduced=True fixed=True"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/pyphi_validation_partition_audit/FINDINGS.md"
     }
   ]
 }
