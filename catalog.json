@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14397,6 +14397,15 @@
     "python org_frontier/studies/proxy_replication/analyze.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi_ces_relations_partitions_audit",
+   "title": "pyphi ces relations partitions audit",
+   "finding": "Top `cProfile` hotspots on `n4_K4_XOR_e0.05` (`2.092 s` under profiler): `pyphi/parallel/__init__.py:431` (`MapReduce.run`, **1,718 calls**, `2.065 s`), `_map_sequential` (`6,777 calls`), and `shortcircuit` (`8,081 calls`) — confirming that `compute.ces()`'s sequential `MapReduce` dispatch overhead dominates `n = 4` `phi_structure()` while `AnalyticalRelations` takes `< 0.2%` of wall time",
+   "path": "org_frontier/studies/pyphi_ces_relations_partitions_audit",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
