@@ -1,0 +1,1002 @@
+{
+  "summary": {
+    "study": "pyphi_validation_partition_audit",
+    "mode": "full",
+    "runtime_seconds": 131.89,
+    "pyphi_version": "unknown",
+    "graphillion_stub": {
+      "stub_present": true,
+      "path": "/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py",
+      "is_stub": true,
+      "excerpt": "\"\"\"Minimal stub: graphillion could not be built on this box. setset is only used by\nrelations/combinatorics code paths, which whole-system sia does not call.\"\"\"\nclass setset:\n    def __init__(self, *a, **k):\n        raise RuntimeError(\"graphillion stub: setset is not available\")\n    @staticmethod"
+    },
+    "defects_total": 9,
+    "defects_reproduced": 8,
+    "defects_fixed_in_memory": 6,
+    "defects": [
+      {
+        "id": "D1",
+        "module": "pyphi/validate.py:121-132",
+        "name": "state_reachable_false_unreachable_on_bijective_tpms",
+        "reproduced": true,
+        "fixed_in_memory": true,
+        "metric": "2052/5200 spurious (39.5%)"
+      },
+      {
+        "id": "D2",
+        "module": "pyphi/partition.py:721-745",
+        "name": "cut_matrices_symmetric_true_asymmetry_n_ge_4",
+        "reproduced": true,
+        "fixed_in_memory": true,
+        "metric": "n=4: 32/63, n=5: 992/1023 asymmetric"
+      },
+      {
+        "id": "D3",
+        "module": "pyphi/partition.py:347-368",
+        "name": "k_partitions_missing_k_gt_n_guard",
+        "reproduced": true,
+        "fixed_in_memory": true,
+        "metric": "15 failures unpatched -> 0 patched"
+      },
+      {
+        "id": "D4",
+        "module": "pyphi/exceptions.py:13-19",
+        "name": "state_unreachable_error_pickle_deepcopy_doubling",
+        "reproduced": true,
+        "fixed_in_memory": true,
+        "metric": "pickle/deepcopy doubles message and corrupts .state tuple->str"
+      },
+      {
+        "id": "D5",
+        "module": "pyphi/new_big_phi/__init__.py:339",
+        "name": "sia_singleton_index_error_node_ge_1",
+        "reproduced": false,
+        "fixed_in_memory": false,
+        "metric": "0/6 singleton cases crash unpatched -> 0/6 patched"
+      },
+      {
+        "id": "D6",
+        "module": "pyphi/new_big_phi/__init__.py:352",
+        "name": "sia_general_partition_dead_code_filter",
+        "reproduced": true,
+        "fixed_in_memory": true,
+        "metric": "unpatched phi=0.000000 (still strong) -> patched phi=0.000000 (disconnected)"
+      },
+      {
+        "id": "D7",
+        "module": "pyphi/new_big_phi/__init__.py:581",
+        "name": "maximal_complex_returns_null_phi_structure_missing_node_indices",
+        "reproduced": true,
+        "fixed_in_memory": true,
+        "metric": "NullPhiStructure lacks .node_indices -> patched returns NullSystemIrreducibilityAnalysis"
+      },
+      {
+        "id": "D8",
+        "module": "pyphi/new_big_phi/__init__.py:251",
+        "name": "negative_raw_sia_phi_under_gid",
+        "reproduced": true,
+        "fixed_in_memory": false,
+        "metric": "10/428 negative, min=-0.372084"
+      },
+      {
+        "id": "D9",
+        "module": "pyphi/new_big_phi/__init__.py:297-413",
+        "name": "relabeling_invariance_asymmetry",
+        "reproduced": true,
+        "fixed_in_memory": false,
+        "metric": "raw=3/226 (max=0.805012), clamped=3"
+      }
+    ],
+    "controls": {
+      "C1_canonical_invariance": {
+        "pass": true,
+        "control_evals": 10,
+        "max_abs_delta_phi": 0.0,
+        "faithful_triad_max_phi": 2.0
+      },
+      "C2_patch_reversibility": {
+        "pass": true,
+        "inside_changed": true
+      },
+      "C3_on_disk_immutability": {
+        "pass": true,
+        "total_pyphi_files": 77,
+        "modified_files_count": 0,
+        "modified_files": []
+      }
+    }
+  },
+  "audit_1_validate": {
+    "bijective_maps_tested": 14,
+    "total_proper_subset_evals": 5200,
+    "total_spurious_unreachable_unpatched": 2052,
+    "overall_spurious_rate": 0.394615,
+    "total_spurious_unreachable_patched": 0,
+    "total_mc_evals": 128,
+    "total_mc_phi_distorted": 0,
+    "total_mc_subset_distorted": 0,
+    "max_mc_phi_distortion": 0.0,
+    "true_unreachable_control": {
+      "unreachable_states_count": 3,
+      "caught_unpatched": 3,
+      "caught_patched": 3,
+      "all_caught_patched": true
+    },
+    "per_map": [
+      {
+        "name": "toffoli_n3",
+        "n": 3,
+        "is_bijective": true,
+        "proper_subset_evals": 48,
+        "spurious_unreachable_unpatched": 0,
+        "spurious_rate": 0.0,
+        "spurious_unreachable_patched": 0,
+        "mc_states_tested": 8,
+        "mc_phi_distorted": 0,
+        "mc_subset_distorted": 0,
+        "mean_phi_validate_true": 1.0,
+        "mean_phi_validate_false": 1.0,
+        "max_abs_phi_distortion": 0.0
+      },
+      {
+        "name": "fredkin_n3",
+        "n": 3,
+        "is_bijective": true,
+        "proper_subset_evals": 48,
+        "spurious_unreachable_unpatched": 8,
+        "spurious_rate": 0.166667,
+        "spurious_unreachable_patched": 0,
+        "mc_states_tested": 8,
+        "mc_phi_distorted": 0,
+        "mc_subset_distorted": 0,
+        "mean_phi_validate_true": 1.5,
+        "mean_phi_validate_false": 1.5,
+        "max_abs_phi_distortion": 0.0
+      },
+      {
+        "name": "cnot_chain_n3",
+        "n": 3,
+        "is_bijective": true,
+        "proper_subset_evals": 48,
+        "spurious_unreachable_unpatched": 0,
+        "spurious_rate": 0.0,
+        "spurious_unreachable_patched": 0,
+        "mc_states_tested": 8,
+        "mc_phi_distorted": 0,
+        "mc_subset_distorted": 0,
+        "mean_phi_validate_true": 1.0,
+        "mean_phi_validate_false": 1.0,
+        "max_abs_phi_distortion": 0.0
+      },
+      {
+        "name": "cyclic_shift_n3",
+        "n": 3,
+        "is_bijective": true,
+        "proper_subset_evals": 48,
+        "spurious_unreachable_unpatched": 24,
+        "spurious_rate": 0.5,
+        "spurious_unreachable_patched": 0,
+        "mc_states_tested": 8,
+        "mc_phi_distorted": 0,
+        "mc_subset_distorted": 0,
+        "mean_phi_validate_true": 2.0,
+        "mean_phi_validate_false": 2.0,
+        "max_abs_phi_distortion": 0.0
+      },
+      {
+        "name": "xor_rot_n3",
+        "n": 3,
+        "is_bijective": true,
+        "proper_subset_evals": 48,
+        "spurious_unreachable_unpatched": 0,
+        "spurious_rate": 0.0,
+        "spurious_unreachable_patched": 0,
+        "mc_states_tested": 8,
+        "mc_phi_distorted": 0,
+        "mc_subset_distorted": 0,
+        "mean_phi_validate_true": 1.0,
+        "mean_phi_validate_false": 1.0,
+        "max_abs_phi_distortion": 0.0
+      },
+      {
+        "name": "toffoli_shift_n4",
+        "n": 4,
+        "is_bijective": true,
+        "proper_subset_evals": 224,
+        "spurious_unreachable_unpatched": 110,
+        "spurious_rate": 0.491071,
+        "spurious_unreachable_patched": 0,
+        "mc_states_tested": 16,
+        "mc_phi_distorted": 0,
+        "mc_subset_distorted": 0,
+        "mean_phi_validate_true": 2.0,
+        "mean_phi_validate_false": 2.0,
+        "max_abs_phi_distortion": 0.0
+      },
+      {
+        "name": "fredkin_shift_n4",
+        "n": 4,
+        "is_bijective": true,
+        "proper_subset_evals": 224,
+        "spurious_unreachable_unpatched": 98,
+        "spurious_rate": 0.4375,
+        "spurious_unreachable_patched": 0,
+        "mc_states_tested": 16,
+        "mc_phi_distorted": 0,
+        "mc_subset_distorted": 0,
+        "mean_phi_validate_true": 0.76532,
+        "mean_phi_validate_false": 0.76532,
+        "max_abs_phi_distortion": 0.0
+      },
+      {
+        "name": "cnot_chain_n4",
+        "n": 4,
+        "is_bijective": true,
+        "proper_subset_evals": 224,
+        "spurious_unreachable_unpatched": 0,
+        "spurious_rate": 0.0,
+        "spurious_unreachable_patched": 0,
+        "mc_states_tested": 16,
+        "mc_phi_distorted": 0,
+        "mc_subset_distorted": 0,
+        "mean_phi_validate_true": 1.0,
+        "mean_phi_validate_false": 1.0,
+        "max_abs_phi_distortion": 0.0
+      },
+      {
+        "name": "cyclic_shift_n4",
+        "n": 4,
+        "is_bijective": true,
+        "proper_subset_evals": 224,
+        "spurious_unreachable_unpatched": 120,
+        "spurious_rate": 0.535714,
+        "spurious_unreachable_patched": 0,
+        "mc_states_tested": 16,
+        "mc_phi_distorted": 0,
+        "mc_subset_distorted": 0,
+        "mean_phi_validate_true": 2.0,
+        "mean_phi_validate_false": 2.0,
+        "max_abs_phi_distortion": 0.0
+      },
+      {
+        "name": "feistel_xor_n4",
+        "n": 4,
+        "is_bijective": true,
+        "proper_subset_evals": 224,
+        "spurious_unreachable_unpatched": 100,
+        "spurious_rate": 0.446429,
+        "spurious_unreachable_patched": 0,
+        "mc_states_tested": 16,
+        "mc_phi_distorted": 0,
+        "mc_subset_distorted": 0,
+        "mean_phi_validate_true": 2.0,
+        "mean_phi_validate_false": 2.0,
+        "max_abs_phi_distortion": 0.0
+      },
+      {
+        "name": "toffoli_shift_n5",
+        "n": 5,
+        "is_bijective": true,
+        "proper_subset_evals": 960,
+        "spurious_unreachable_unpatched": 536,
+        "spurious_rate": 0.558333,
+        "spurious_unreachable_patched": 0,
+        "mc_states_tested": 2,
+        "mc_phi_distorted": 0,
+        "mc_subset_distorted": 0,
+        "mean_phi_validate_true": 2.0,
+        "mean_phi_validate_false": 2.0,
+        "max_abs_phi_distortion": 0.0
+      },
+      {
+        "name": "fredkin_shift_n5",
+        "n": 5,
+        "is_bijective": true,
+        "proper_subset_evals": 960,
+        "spurious_unreachable_unpatched": 496,
+        "spurious_rate": 0.516667,
+        "spurious_unreachable_patched": 0,
+        "mc_states_tested": 2,
+        "mc_phi_distorted": 0,
+        "mc_subset_distorted": 0,
+        "mean_phi_validate_true": 0.707519,
+        "mean_phi_validate_false": 0.707519,
+        "max_abs_phi_distortion": 0.0
+      },
+      {
+        "name": "cnot_chain_n5",
+        "n": 5,
+        "is_bijective": true,
+        "proper_subset_evals": 960,
+        "spurious_unreachable_unpatched": 0,
+        "spurious_rate": 0.0,
+        "spurious_unreachable_patched": 0,
+        "mc_states_tested": 2,
+        "mc_phi_distorted": 0,
+        "mc_subset_distorted": 0,
+        "mean_phi_validate_true": 1.0,
+        "mean_phi_validate_false": 1.0,
+        "max_abs_phi_distortion": 0.0
+      },
+      {
+        "name": "cyclic_shift_n5",
+        "n": 5,
+        "is_bijective": true,
+        "proper_subset_evals": 960,
+        "spurious_unreachable_unpatched": 560,
+        "spurious_rate": 0.583333,
+        "spurious_unreachable_patched": 0,
+        "mc_states_tested": 2,
+        "mc_phi_distorted": 0,
+        "mc_subset_distorted": 0,
+        "mean_phi_validate_true": 2.0,
+        "mean_phi_validate_false": 2.0,
+        "max_abs_phi_distortion": 0.0
+      }
+    ]
+  },
+  "audit_2_partition": {
+    "cut_matrices_symmetric": [
+      {
+        "n": 1,
+        "expected_count": 0,
+        "unpatched_count": 0,
+        "unpatched_asymmetric": 0,
+        "unpatched_asymmetric_rate": 0.0,
+        "unpatched_unique": 0,
+        "gb_unpatched_asymmetric": 0,
+        "patched_count": 0,
+        "patched_asymmetric": 0,
+        "patched_unique": 0,
+        "gb_patched_asymmetric": 0
+      },
+      {
+        "n": 2,
+        "expected_count": 1,
+        "unpatched_count": 1,
+        "unpatched_asymmetric": 0,
+        "unpatched_asymmetric_rate": 0.0,
+        "unpatched_unique": 1,
+        "gb_unpatched_asymmetric": 0,
+        "patched_count": 1,
+        "patched_asymmetric": 0,
+        "patched_unique": 1,
+        "gb_patched_asymmetric": 0
+      },
+      {
+        "n": 3,
+        "expected_count": 7,
+        "unpatched_count": 7,
+        "unpatched_asymmetric": 0,
+        "unpatched_asymmetric_rate": 0.0,
+        "unpatched_unique": 7,
+        "gb_unpatched_asymmetric": 0,
+        "patched_count": 7,
+        "patched_asymmetric": 0,
+        "patched_unique": 7,
+        "gb_patched_asymmetric": 0
+      },
+      {
+        "n": 4,
+        "expected_count": 63,
+        "unpatched_count": 63,
+        "unpatched_asymmetric": 32,
+        "unpatched_asymmetric_rate": 0.507937,
+        "unpatched_unique": 63,
+        "gb_unpatched_asymmetric": 32,
+        "patched_count": 63,
+        "patched_asymmetric": 0,
+        "patched_unique": 63,
+        "gb_patched_asymmetric": 0
+      },
+      {
+        "n": 5,
+        "expected_count": 1023,
+        "unpatched_count": 1023,
+        "unpatched_asymmetric": 992,
+        "unpatched_asymmetric_rate": 0.969697,
+        "unpatched_unique": 1023,
+        "gb_unpatched_asymmetric": 992,
+        "patched_count": 1023,
+        "patched_asymmetric": 0,
+        "patched_unique": 1023,
+        "gb_patched_asymmetric": 0
+      }
+    ],
+    "k_partitions_failures_unpatched_count": 15,
+    "k_partitions_failures_unpatched": [
+      {
+        "n": 1,
+        "k": 2,
+        "expected": 0,
+        "got_len": 1,
+        "has_empty_part": true,
+        "sample": [
+          [
+            [],
+            [
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "k": 3,
+        "expected": 0,
+        "got_len": 1,
+        "has_empty_part": true,
+        "sample": [
+          [
+            [],
+            [],
+            [
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "k": 4,
+        "expected": 0,
+        "got_len": 1,
+        "has_empty_part": true,
+        "sample": [
+          [
+            [],
+            [],
+            [],
+            [
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "n": 2,
+        "k": 3,
+        "expected": 0,
+        "got_len": 1,
+        "has_empty_part": true,
+        "sample": [
+          [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "n": 2,
+        "k": 4,
+        "expected": 0,
+        "got_len": 1,
+        "has_empty_part": true,
+        "sample": [
+          [
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "n": 2,
+        "k": 5,
+        "expected": 0,
+        "got_len": 1,
+        "has_empty_part": true,
+        "sample": [
+          [
+            [],
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "n": 3,
+        "k": 4,
+        "expected": 0,
+        "got_len": 1,
+        "has_empty_part": true,
+        "sample": [
+          [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "n": 3,
+        "k": 5,
+        "expected": 0,
+        "got_len": 1,
+        "has_empty_part": true,
+        "sample": [
+          [
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "n": 3,
+        "k": 6,
+        "expected": 0,
+        "got_len": 1,
+        "has_empty_part": true,
+        "sample": [
+          [
+            [],
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "n": 4,
+        "k": 5,
+        "expected": 0,
+        "got_len": 1,
+        "has_empty_part": true,
+        "sample": [
+          [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "n": 4,
+        "k": 6,
+        "expected": 0,
+        "got_len": 1,
+        "has_empty_part": true,
+        "sample": [
+          [
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "n": 4,
+        "k": 7,
+        "expected": 0,
+        "got_len": 1,
+        "has_empty_part": true,
+        "sample": [
+          [
+            [],
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "n": 5,
+        "k": 6,
+        "expected": 0,
+        "got_len": 1,
+        "has_empty_part": true,
+        "sample": [
+          [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ]
+        ]
+      },
+      {
+        "n": 5,
+        "k": 7,
+        "expected": 0,
+        "got_len": 1,
+        "has_empty_part": true,
+        "sample": [
+          [
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ]
+        ]
+      },
+      {
+        "n": 5,
+        "k": 8,
+        "expected": 0,
+        "got_len": 1,
+        "has_empty_part": true,
+        "sample": [
+          [
+            [],
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ]
+        ]
+      }
+    ],
+    "k_partitions_failures_patched_count": 0,
+    "bipartition_checks": [
+      {
+        "n": 0,
+        "bipartition_ok": true,
+        "bipartition_nontrivial_ok": true,
+        "directed_bipartition_ok": true,
+        "directed_bipartition_nontrivial_ok": true
+      },
+      {
+        "n": 1,
+        "bipartition_ok": true,
+        "bipartition_nontrivial_ok": true,
+        "directed_bipartition_ok": true,
+        "directed_bipartition_nontrivial_ok": true
+      },
+      {
+        "n": 2,
+        "bipartition_ok": true,
+        "bipartition_nontrivial_ok": true,
+        "directed_bipartition_ok": true,
+        "directed_bipartition_nontrivial_ok": true
+      },
+      {
+        "n": 3,
+        "bipartition_ok": true,
+        "bipartition_nontrivial_ok": true,
+        "directed_bipartition_ok": true,
+        "directed_bipartition_nontrivial_ok": true
+      },
+      {
+        "n": 4,
+        "bipartition_ok": true,
+        "bipartition_nontrivial_ok": true,
+        "directed_bipartition_ok": true,
+        "directed_bipartition_nontrivial_ok": true
+      },
+      {
+        "n": 5,
+        "bipartition_ok": true,
+        "bipartition_nontrivial_ok": true,
+        "directed_bipartition_ok": true,
+        "directed_bipartition_nontrivial_ok": true
+      }
+    ],
+    "mip_partitions_checks": {
+      "(0,)->(0,)": {
+        "count": 1,
+        "unique_count": 1
+      },
+      "(0, 1)->(0, 1)": {
+        "count": 10,
+        "unique_count": 10
+      },
+      "(0, 1, 2)->(0, 1, 2)": {
+        "count": 146,
+        "unique_count": 146
+      },
+      "()->(0,)": {
+        "count": 0,
+        "unique_count": 0
+      }
+    }
+  },
+  "audit_3_subsystem_exceptions": {
+    "state_unreachable_error_unpatched": {
+      "original_msg": "The state (0, 1, 0) cannot be reached in the given TPM.",
+      "original_state_type": "tuple",
+      "after_1_pickle_msg": "The state The state (0, 1, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "after_1_pickle_state_type": "tuple",
+      "after_2_pickles_msg": "The state The state The state (0, 1, 0) cannot be reached in the given TPM. cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "after_1_deepcopy_msg": "The state The state (0, 1, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "doubled_on_pickle": true,
+      "doubled_on_deepcopy": true
+    },
+    "state_unreachable_error_patched": {
+      "original_msg": "The state (0, 1, 0) cannot be reached in the given TPM.",
+      "after_1_pickle_msg": "The state (0, 1, 0) cannot be reached in the given TPM.",
+      "after_1_pickle_state_type": "tuple",
+      "after_2_pickles_msg": "The state (0, 1, 0) cannot be reached in the given TPM.",
+      "after_1_deepcopy_msg": "The state (0, 1, 0) cannot be reached in the given TPM.",
+      "invariant_on_pickle": true,
+      "invariant_on_deepcopy": true
+    },
+    "subsystem_edge_cases": {
+      "empty_subsystem": {
+        "len": 0,
+        "proper_state": [],
+        "sia_phi": 0.0,
+        "sia_reasons": [
+          "NO_SUBSYSTEM"
+        ]
+      },
+      "disconnected_subsystem": {
+        "sia_phi": 0.0,
+        "sia_reasons": [
+          "NO_STRONG_CONNECTIVITY"
+        ]
+      },
+      "non_binary_state": {
+        "rejected": true,
+        "error": "Invalid state: states must consist of only zeros and ones."
+      },
+      "out_of_range_tpm": {
+        "rejected": true,
+        "error": "Invalid TPM: probabilities must be in the interval [0, 1]."
+      },
+      "constant_zero_tpm": {
+        "state_000_phi": 0.0,
+        "reasons": [
+          "NO_CAUSE",
+          "NO_EFFECT"
+        ],
+        "state_100_rejected": true
+      },
+      "subsystem_pickle": {
+        "ok": true,
+        "phi_match": true
+      },
+      "subsystem_deepcopy": {
+        "ok": false,
+        "error": "AttributeError: 'numpy.ndarray' object has no attribute 'condition_tpm'"
+      }
+    }
+  },
+  "audit_4_new_big_phi": {
+    "singleton_index_error_unpatched": {
+      "no_selfloop_node_0": {
+        "ok": true,
+        "phi": 0.0
+      },
+      "no_selfloop_node_1": {
+        "ok": true,
+        "phi": 0.0
+      },
+      "no_selfloop_node_2": {
+        "ok": true,
+        "phi": 0.0
+      },
+      "with_selfloop_node_0": {
+        "ok": true,
+        "phi": 0.0
+      },
+      "with_selfloop_node_1": {
+        "ok": true,
+        "phi": 0.0
+      },
+      "with_selfloop_node_2": {
+        "ok": true,
+        "phi": 0.0
+      }
+    },
+    "singleton_index_error_patched": {
+      "no_selfloop_node_0": {
+        "ok": true,
+        "phi": 0.0,
+        "reasons": [
+          "MONAD_WITH_NO_SELFLOOP"
+        ]
+      },
+      "no_selfloop_node_1": {
+        "ok": true,
+        "phi": 0.0,
+        "reasons": [
+          "MONAD_WITH_NO_SELFLOOP"
+        ]
+      },
+      "no_selfloop_node_2": {
+        "ok": true,
+        "phi": 0.0,
+        "reasons": [
+          "MONAD_WITH_NO_SELFLOOP"
+        ]
+      },
+      "with_selfloop_node_0": {
+        "ok": true,
+        "phi": 0.0,
+        "reasons": [
+          "NO_CAUSE",
+          "NO_EFFECT"
+        ]
+      },
+      "with_selfloop_node_1": {
+        "ok": true,
+        "phi": 0.0,
+        "reasons": [
+          "NO_CAUSE",
+          "NO_EFFECT"
+        ]
+      },
+      "with_selfloop_node_2": {
+        "ok": true,
+        "phi": 0.0,
+        "reasons": [
+          "NO_CAUSE",
+          "NO_EFFECT"
+        ]
+      }
+    },
+    "general_filter_dead_code": {
+      "total_general_partitions_n3": 64,
+      "non_disconnecting_partitions_n3": 17,
+      "unpatched_evaluated_non_disconnecting": 1,
+      "patched_evaluated_non_disconnecting": 0,
+      "unpatched_phi": 0.0,
+      "unpatched_mip_is_still_strongly_connected": true,
+      "patched_phi": 0.0,
+      "patched_mip_is_still_strongly_connected": false
+    },
+    "null_phi_structure_unpatched": {
+      "type": "NullPhiStructure",
+      "attribute_error": true,
+      "error": "'NullPhiStructure' object has no attribute 'node_indices'"
+    },
+    "null_phi_structure_patched": {
+      "type": "NullSystemIrreducibilityAnalysis",
+      "attribute_error": false,
+      "node_indices": []
+    },
+    "negative_raw_phi": {
+      "total_sia_evals": 428,
+      "negative_count": 10,
+      "min_raw_phi": -0.372084,
+      "witness": {
+        "n": 4,
+        "gate": "NOISY_MAJ",
+        "state": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "phi": -0.372084
+      }
+    },
+    "relabeling_invariance": {
+      "total_pairs": 226,
+      "raw_asymmetries": 3,
+      "clamped_asymmetries": 3,
+      "max_raw_abs_diff": 0.805012,
+      "max_clamped_abs_diff": 0.805012,
+      "witness": {
+        "n": 4,
+        "gate": "XOR,MAJ,XOR,MAJ",
+        "trial": 9,
+        "state": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "perm": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "phi_base": 0.805012,
+        "phi_perm": 0.0,
+        "abs_diff": 0.805012
+      }
+    }
+  }
+}
