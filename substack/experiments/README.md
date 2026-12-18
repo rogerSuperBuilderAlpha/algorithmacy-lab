@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Asymmetric omniscience breaks organizational integration: exact IIT-4.0 results on partial observability](asymmetric-observability-mask-n4.md) | [`studies/asymmetric_observability_mask_n4/`](../../studies/asymmetric_observability_mask_n4/) |
 | 2026-12-18 | [When AI Debaters Lock Out the Human Judge](multi-agent-debate-vs-judge-n4.md) | [`studies/multi_agent_debate_vs_judge_n4/`](../../studies/multi_agent_debate_vs_judge_n4/) |
 | 2026-12-18 | [Adding a human override around an AI veto doesn't integrate the AI — it expels it](veto-cascade-chain-n4.md) | [`studies/veto_cascade_chain_n4/`](../../studies/veto_cascade_chain_n4/) |
 | 2026-12-18 | [What happens to organizational integration when workers adopt Shadow AI—and why read-only auditing backfires](shadow-ai-bypass-channel-n4.md) | [`studies/shadow_ai_bypass_channel_n4/`](../../studies/shadow_ai_bypass_channel_n4/) |
