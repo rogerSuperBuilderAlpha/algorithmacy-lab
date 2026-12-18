@@ -16360,6 +16360,21 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "pharma-prior-auth-pbm-n4",
+      "cmd": "python studies/algorithmic_pharmaceutical_formulary_pbm_n4/study.py --verify",
+      "expect": [
+        "rule=AND a=1.00 r=0.00 eps=0.05 phi4=0.000000 pos=4 am=1.0000 full4=0.0000 D_any=0.0000 P_strict=0.0000",
+        "rule=XOR a=1.00 r=0.00 eps=0.05 phi4=0.000000 pos=8 am=1.0000 full4=0.0000 D_any=0.0000 P_strict=0.0000",
+        "rule=MAJ a=1.00 r=0.00 eps=0.05 phi4=0.000000 pos=16 am=0.7500 full4=0.0000 D_any=0.2500 P_strict=0.2500",
+        "rule=AND a=1.00 r=1.00 eps=0.05 phi4=0.047140 pos=8 am=0.0000 full4=0.0000 D_any=1.0000 P_strict=0.8750",
+        "rule=XOR a=1.00 r=1.00 eps=0.05 phi4=0.196381 pos=16 am=0.0000 full4=0.0000 D_any=1.0000 P_strict=1.0000",
+        "rule=MAJ a=1.00 r=1.00 eps=0.05 phi4=0.000000 pos=16 am=0.0000 full4=0.0000 D_any=1.0000 P_strict=1.0000",
+        "C1_check max_phi=0.000000 pos=0",
+        "AUDIT_cut_matrices_n4 asym=32/63"
+      ],
+      "timeout": 45
     }
   ]
 }
