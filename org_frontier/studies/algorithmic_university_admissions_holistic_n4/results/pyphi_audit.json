@@ -1,0 +1,145 @@
+{
+  "pyphi_version": "unknown",
+  "probes_total": 9,
+  "probes_reproduced": 9,
+  "probes": [
+    {
+      "id": "PYPHI-ADM-01",
+      "title": "Negative sia.phi returned by pyphi.new_big_phi.sia() and raw relabeling asymmetry",
+      "location": "pyphi/new_big_phi/__init__.py:297-413",
+      "reproduced": true,
+      "metrics": {
+        "neg_sia_calls_in_main_grid": 3285,
+        "min_raw_phi": -0.9150541569073649,
+        "min_example": {
+          "a": 0.5,
+          "h": 1.0,
+          "rule": "AND",
+          "eps": 0.05,
+          "example": {
+            "state": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "subsystem": "SOAF",
+            "raw_phi": -0.9150541569073649
+          }
+        },
+        "c2_raw_asym_count": 40,
+        "c2_max_raw_asym": 0.8859910062565778,
+        "c2_raw_asym_example": {
+          "rule": "MAJ",
+          "state": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "subsystem": "OA",
+          "raw_orig": 0.8778223350338279,
+          "raw_perm": -0.008168671222749911,
+          "abs_diff": 0.8859910062565778
+        }
+      },
+      "minimal_reproducer": "pyphi.new_big_phi.sia(pyphi.Subsystem(net, state, nodes=sub)).phi < 0"
+    },
+    {
+      "id": "PYPHI-ADM-02",
+      "title": "sbn2sbs -> sbs2sbn round-trip float drift mutates pyphi.tpm.ExplicitTPM.infer_cm() with false edges",
+      "location": "pyphi/convert.py:218-275 ; pyphi/tpm.py:478-488",
+      "reproduced": true,
+      "metrics": {
+        "networks_checked": 75,
+        "networks_mutated": 74,
+        "false_edges_total": 380,
+        "max_roundtrip_drift": 2.220446049250313e-16
+      },
+      "minimal_reproducer": "rt = pyphi.convert.sbs2sbn(pyphi.convert.sbn2sbs(tpm)); pyphi.tpm.ExplicitTPM(rt).infer_cm() != cm"
+    },
+    {
+      "id": "PYPHI-ADM-03",
+      "title": "Network(tpm, cm=None) defaults to fully-connected CM, causing severe slowdown and raw sia.phi drift",
+      "location": "pyphi/network.py:58-75",
+      "reproduced": true,
+      "metrics": {
+        "mean_sec_explicit_cm": 0.0007061590004013851,
+        "mean_sec_cm_none": 0.021025631249358412,
+        "slowdown_factor": 29.77464174131791,
+        "max_raw_phi_drift": 0.0
+      },
+      "minimal_reproducer": "pyphi.Network(tpm, cm=None) vs pyphi.Network(tpm, cm=exact_cm) on sparse (a=1,h=0)"
+    },
+    {
+      "id": "PYPHI-ADM-04",
+      "title": "1e-9 ghost edge perturbation flips infer_cm() and inflates sia() runtime",
+      "location": "pyphi/tpm.py:478-488",
+      "reproduced": true,
+      "metrics": {
+        "exact_cm_edges": 4,
+        "ghost_cm_edges": 7,
+        "mean_sec_exact": 0.0007061590004013851,
+        "mean_sec_ghost": 0.000664951752696652,
+        "slowdown_factor": 0.9416459357151707
+      },
+      "minimal_reproducer": "tpm_ghost[1, 1] += 1e-9; pyphi.tpm.ExplicitTPM(tpm_ghost).infer_cm()"
+    },
+    {
+      "id": "PYPHI-ADM-05",
+      "title": "maximal_complex() returns 1-node singletons and flips tied winners under node reversal",
+      "location": "pyphi/new_big_phi/__init__.py:578-582",
+      "reproduced": true,
+      "metrics": {
+        "states_tested": 48,
+        "singleton_count": 10,
+        "relabel_flips": 5
+      },
+      "minimal_reproducer": "pyphi.new_big_phi.maximal_complex(net, state) on (a=1,h=1) vs reversed net"
+    },
+    {
+      "id": "PYPHI-ADM-06",
+      "title": "NullPhiStructure returned by maximal_complex() lacks .node_indices attribute",
+      "location": "pyphi/new_big_phi/__init__.py:519-526",
+      "reproduced": true,
+      "metrics": {
+        "zero_phi_states_tested": 8,
+        "missing_node_indices_count": 8,
+        "returned_type": "NullPhiStructure"
+      },
+      "minimal_reproducer": "hasattr(pyphi.new_big_phi.maximal_complex(net_eps05, (0,0,0,0)), 'node_indices') == False"
+    },
+    {
+      "id": "PYPHI-ADM-07",
+      "title": "pyphi.tpm.ExplicitTPM.conditionally_independent() raises ValueError on valid 2D state-by-node TPM",
+      "location": "pyphi/tpm.py:329-347",
+      "reproduced": true,
+      "metrics": {
+        "error": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      },
+      "minimal_reproducer": "pyphi.tpm.ExplicitTPM(tpm_16x4).conditionally_independent()"
+    },
+    {
+      "id": "PYPHI-ADM-08",
+      "title": "StateUnreachableError doubles its message string after pickle round-trip",
+      "location": "pyphi/exceptions.py:13-19",
+      "reproduced": true,
+      "metrics": {
+        "orig_msg": "The state (0, 0, 0, 0) cannot be reached in the given TPM.",
+        "unpickled_msg": "The state The state (0, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      },
+      "minimal_reproducer": "str(pickle.loads(pickle.dumps(pyphi.exceptions.StateUnreachableError((0,0,0,0)))))"
+    },
+    {
+      "id": "PYPHI-ADM-09",
+      "title": "pyphi.partition._cut_matrices(4, symmetric=True) yields asymmetric cut matrices",
+      "location": "pyphi/partition.py:721-745",
+      "reproduced": true,
+      "metrics": {
+        "total_matrices": 63,
+        "asymmetric_count": 32
+      },
+      "minimal_reproducer": "sum(not np.array_equal(m, m.T) for m in pyphi.partition._cut_matrices(4, symmetric=True))"
+    }
+  ]
+}

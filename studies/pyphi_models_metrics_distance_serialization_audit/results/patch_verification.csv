@@ -1,0 +1,12 @@
+patch_id,issue_id,attrs_checked,changed_in_context,exact_teardown_restored
+PATCH-01,PYPHI-MMS-01,4,True,True
+PATCH-02,PYPHI-MMS-02,3,True,True
+PATCH-03,PYPHI-MMS-03,2,True,True
+PATCH-04,PYPHI-MMS-04,5,True,True
+PATCH-05,PYPHI-MMS-05,3,True,True
+PATCH-06,PYPHI-MMS-06,3,True,True
+PATCH-07,PYPHI-MMS-07,3,True,True
+PATCH-08,PYPHI-MMS-08,3,True,True
+PATCH-09,PYPHI-MMS-09,3,True,True
+PATCH-10,PYPHI-MMS-10,3,True,True
+PATCH-11,PYPHI-MMS-11,2,True,True

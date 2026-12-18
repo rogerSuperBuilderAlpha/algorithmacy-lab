@@ -1,0 +1,83 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "pyphi_path": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/__init__.py",
+  "graphillion_stub": true,
+  "n_systems_evaluated": 276,
+  "n_audit_events": 0,
+  "event_counts_by_kind": {},
+  "warnings": [],
+  "probes": {
+    "general_partition_scheme_bug_n4": {
+      "pyphi_location": "pyphi/new_big_phi/__init__.py:350-360",
+      "system": "A-D3:AND3",
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "default_sia_phi": 3.0,
+      "general_scheme_sia_phi": 0.0,
+      "bug_triggered": true,
+      "note": "Inside 'if partitions is None:', line 352 checks 'if partitions == GENERAL:' instead of 'if partition_scheme == GENERAL:', leaking the all-zeros no-op cut into shortcircuit_func=is_falsy."
+    },
+    "maximal_complex_null_return_type": {
+      "pyphi_location": "pyphi/new_big_phi/__init__.py:578-582",
+      "system": "A-D3:CONST_0",
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "returned_type": "NullPhiStructure",
+      "has_node_indices": false,
+      "bug_triggered": true,
+      "note": "irreducible_complexes() yields SystemIrreducibilityAnalysis objects with .node_indices, but maximal_complex() uses default=NullPhiStructure() which lacks .node_indices."
+    },
+    "silent_tie_dropping_n4": {
+      "pyphi_location": "pyphi/new_big_phi/__init__.py:578-582",
+      "n_systems_with_any_tie": 192,
+      "n_systems_where_raw_mc_drops_full_core": 0,
+      "sample_examples": []
+    },
+    "runtime_outliers": {
+      "total_systems": 276,
+      "median_ms": 996.24,
+      "p95_ms": 7355.71,
+      "top_5_slowest": [
+        {
+          "id": "A-ND-Peer:XNOR3:g=XNOR",
+          "n_reachable": 16,
+          "max_whole_phi": 3.0,
+          "elapsed_ms": 9630.03
+        },
+        {
+          "id": "A-ND-Peer:XNOR3:g=XOR",
+          "n_reachable": 16,
+          "max_whole_phi": 3.0,
+          "elapsed_ms": 9202.95
+        },
+        {
+          "id": "A-ND-Cycle-Joint:XOR3",
+          "n_reachable": 16,
+          "max_whole_phi": 2.0,
+          "elapsed_ms": 8678.72
+        },
+        {
+          "id": "A-ND-Peer:XOR3:g=XNOR",
+          "n_reachable": 16,
+          "max_whole_phi": 3.0,
+          "elapsed_ms": 8350.43
+        },
+        {
+          "id": "A-ND-Peer:XOR3:g=XOR",
+          "n_reachable": 16,
+          "max_whole_phi": 3.0,
+          "elapsed_ms": 8328.71
+        }
+      ]
+    }
+  },
+  "sample_events": []
+}

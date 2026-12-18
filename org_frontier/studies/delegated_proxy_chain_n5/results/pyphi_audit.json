@@ -1,0 +1,150 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "total_probes": 10,
+  "reproduced_count": 8,
+  "defects": [
+    {
+      "id": "PYPHI-DPC-01",
+      "title": "Negative raw sia.phi values returned by new_big_phi.sia()",
+      "file_line": "pyphi/new_big_phi/__init__.py:297-413",
+      "reproduced": true,
+      "evidence": {
+        "total_sia_calls": 68237,
+        "negative_raw_count": 1092,
+        "negative_raw_pct": 1.6003,
+        "min_raw_phi": -2.2716959298718233,
+        "worst_case": {
+          "fb": 1.0,
+          "bp": 1.0,
+          "rule": "AND",
+          "eps": 0.01,
+          "detail": {
+            "state": [
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "subset": "{P,A2,O}",
+            "raw_phi": -2.2716959298718233
+          }
+        }
+      }
+    },
+    {
+      "id": "PYPHI-DPC-02",
+      "title": "Node-relabeling asymmetry in sia.phi under permutation",
+      "file_line": "pyphi/subsystem.py:977-1056; pyphi/new_big_phi/__init__.py:369-409",
+      "reproduced": true,
+      "evidence": {
+        "total_comparisons": 14976,
+        "raw_asymmetries": 152,
+        "max_raw_diff": 1.0180102226267729,
+        "clamped_asymmetries": 54,
+        "max_clamped_diff": 0.4312482381250326
+      }
+    },
+    {
+      "id": "PYPHI-DPC-03",
+      "title": "Network(tpm, cm=None) defaults to fully-connected CM causing severe slowdown and raw Phi drift",
+      "file_line": "pyphi/network.py:58-75",
+      "reproduced": false,
+      "evidence": {
+        "network": "(fb=1.0, bp=0.0, XOR, eps=0.05)",
+        "explicit_cm_edges": 10,
+        "none_cm_edges": 25,
+        "t_explicit_s": 6.8882,
+        "t_cm_none_s": 7.0659,
+        "slowdown_factor": 1.03,
+        "max_abs_raw_phi_drift": 2.7755575615628914e-17
+      }
+    },
+    {
+      "id": "PYPHI-DPC-04",
+      "title": "ExplicitTPM.infer_cm() uses exact equality so 1e-9 floating-point noise inflates CM to all-ones",
+      "file_line": "pyphi/tpm.py:478-488",
+      "reproduced": true,
+      "evidence": {
+        "true_edges": 10,
+        "ghost_inferred_edges": 25,
+        "t_explicit_s": 6.8882,
+        "t_ghost_s": 7.3621,
+        "slowdown_factor": 1.07,
+        "max_abs_raw_phi_drift": 2.583581071302632e-09
+      }
+    },
+    {
+      "id": "PYPHI-DPC-05",
+      "title": "partition._cut_matrices(5, symmetric=True) emits asymmetric cut matrices",
+      "file_line": "pyphi/partition.py:721-745",
+      "reproduced": true,
+      "evidence": {
+        "n": 5,
+        "total_matrices": 1023,
+        "asymmetric_count": 992,
+        "asymmetric_pct": 96.97
+      }
+    },
+    {
+      "id": "PYPHI-DPC-06",
+      "title": "ExplicitTPM.conditionally_independent() crashes with broadcast ValueError on valid 2D (32,5) TPM",
+      "file_line": "pyphi/tpm.py:329-347",
+      "reproduced": true,
+      "evidence": {
+        "error": "ValueError: operands could not be broadcast together with shapes (32,5) (2,2,2,2,2,5) "
+      }
+    },
+    {
+      "id": "PYPHI-DPC-07",
+      "title": "maximal_complex() returns NullPhiStructure instead of NullSystemIrreducibilityAnalysis on zero-Phi network (AttributeError on .phi/.subsystem)",
+      "file_line": "pyphi/new_big_phi/__init__.py:578-582; pyphi/new_big_phi/__init__.py:519",
+      "reproduced": true,
+      "evidence": {
+        "returned_type": "NullPhiStructure",
+        "missing_attributes": {
+          "subsystem": "AttributeError: 'NullPhiStructure' object has no attribute 'subsystem'"
+        }
+      }
+    },
+    {
+      "id": "PYPHI-DPC-08",
+      "title": "StateUnreachableError doubles its message string on pickle round-trip (plus live eps=0.0 occurrences)",
+      "file_line": "pyphi/exceptions.py:13-19",
+      "reproduced": true,
+      "evidence": {
+        "live_eps0_unreachable_states": 165,
+        "orig_str": "The state (0, 0, 0, 0, 0) cannot be reached in the given TPM.",
+        "unpickled_str": "The state The state (0, 0, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+        "message_doubled": true
+      }
+    },
+    {
+      "id": "PYPHI-DPC-09",
+      "title": "new_big_phi.maximal_complex() changes winning complex under reverse node relabeling",
+      "file_line": "pyphi/new_big_phi/__init__.py:578-582",
+      "reproduced": false,
+      "evidence": {
+        "states_tested": 32,
+        "relabeling_flips": 0,
+        "example": null
+      }
+    },
+    {
+      "id": "PYPHI-DPC-10",
+      "title": "backward_tpm() raises StateUnreachableError even when config.VALIDATE_SUBSYSTEM_STATES = False",
+      "file_line": "pyphi/subsystem.py:113; pyphi/tpm.py:675-709 (line 699)",
+      "reproduced": true,
+      "evidence": {
+        "unreachable_state": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "error_with_validation_disabled": "StateUnreachableError: The state (1, 0, 1, 0, 0) cannot be reached in the given TPM."
+      }
+    }
+  ]
+}

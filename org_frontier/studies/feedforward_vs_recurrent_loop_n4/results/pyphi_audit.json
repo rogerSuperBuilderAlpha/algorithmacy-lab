@@ -1,0 +1,77 @@
+{
+  "total_probes": 10,
+  "reproduced_count": 8,
+  "defects": {
+    "PYPHI-01_negative_raw_sia_phi": {
+      "location": "new_big_phi/__init__.py:297-413",
+      "reproduced": true,
+      "negative_count": 296,
+      "sweep_sia_calls": 18480,
+      "total_sia_calls_incl_c2": 19888,
+      "min_raw_phi": -1.781883926516723
+    },
+    "PYPHI-02_relabeling_asymmetry": {
+      "location": "new_big_phi/__init__.py:297-413",
+      "reproduced": true,
+      "total_pairs": 704,
+      "raw_asym_count": 9,
+      "max_raw_asym": 0.630140298692385,
+      "clamped_asym_count": 0,
+      "max_clamped_asym": 0.0
+    },
+    "PYPHI-03_infer_cm_mutations": {
+      "location": "tpm.py:478",
+      "reproduced": false,
+      "networks_tested": 45,
+      "mutated_networks": 0,
+      "false_edges": 0,
+      "missing_edges": 0
+    },
+    "PYPHI-04_cm_none_slowdown_and_drift": {
+      "location": "network.py:58-75",
+      "reproduced": false,
+      "t_with_cm_s": 5.4985,
+      "t_cm_none_s": 5.4924,
+      "slowdown_x": 0.999,
+      "drift_count": 0,
+      "max_clamped_drift": 0.0
+    },
+    "PYPHI-05_ghost_edge_1e9_sensitivity": {
+      "location": "tpm.py:478",
+      "reproduced": true,
+      "added_edges": 4
+    },
+    "PYPHI-06_maximal_complex_defects": {
+      "location": "new_big_phi/__init__.py:578",
+      "reproduced": true,
+      "states_tested": 48,
+      "singleton_count": 0,
+      "null_phi_structure_count": 10,
+      "relabeling_flip_count": 2
+    },
+    "PYPHI-07_null_phi_structure_attr_error": {
+      "location": "new_big_phi/__init__.py:519",
+      "reproduced": true,
+      "null_occurrences_in_mc": 10
+    },
+    "PYPHI-08_conditionally_independent_2d_sbn": {
+      "location": "tpm.py:329",
+      "reproduced": true,
+      "detail": "raised ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+    },
+    "PYPHI-09_state_unreachable_pickle_doubling": {
+      "location": "exceptions.py:13",
+      "reproduced": true,
+      "live_unreachable_count": 1140,
+      "live_pickle_doubled_count": 1140,
+      "direct_pickle_len_before": 58,
+      "direct_pickle_len_after": 104
+    },
+    "PYPHI-10_cut_matrices_symmetric_asymmetry": {
+      "location": "partition.py:721",
+      "reproduced": true,
+      "total_matrices": 63,
+      "asymmetric_count": 32
+    }
+  }
+}

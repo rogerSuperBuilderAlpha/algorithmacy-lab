@@ -1,0 +1,139 @@
+{
+  "pyphi_version": "unknown",
+  "pyphi_file": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/__init__.py",
+  "graphillion_stub_disclosed": true,
+  "total_forms_evaluated": 226,
+  "total_pyphi_seconds": 39.9835,
+  "by_n": {
+    "3": {
+      "forms": 140,
+      "seconds": 8.790819130983436,
+      "tied_forms": 134,
+      "spread_forms": 7,
+      "max_spread": 0.6666666666666666,
+      "flip_forms": 2,
+      "neg_phi_forms": 0
+    },
+    "4": {
+      "forms": 86,
+      "seconds": 31.19269526610151,
+      "tied_forms": 86,
+      "spread_forms": 6,
+      "max_spread": 1.0,
+      "flip_forms": 3,
+      "neg_phi_forms": 0
+    }
+  },
+  "flip_examples": [
+    "rand3_20261218_06",
+    "rand3_20261218_82",
+    "rand4_20261219_05",
+    "rand4_20261219_18",
+    "rand4_20261219_37"
+  ],
+  "slowest_forms": [
+    {
+      "form": "hub_s",
+      "n": 4,
+      "seconds": 4.503,
+      "max_tie_pairs": 4
+    },
+    {
+      "form": "rand4_20261219_79",
+      "n": 4,
+      "seconds": 2.6058,
+      "max_tie_pairs": 3
+    },
+    {
+      "form": "rand4_20261219_56",
+      "n": 4,
+      "seconds": 2.1996,
+      "max_tie_pairs": 4
+    },
+    {
+      "form": "rand4_20261219_68",
+      "n": 4,
+      "seconds": 1.6958,
+      "max_tie_pairs": 2
+    },
+    {
+      "form": "rand4_20261219_62",
+      "n": 4,
+      "seconds": 1.4373,
+      "max_tie_pairs": 2
+    }
+  ],
+  "upstream_issues": [
+    {
+      "id": "PYPHI-1",
+      "severity": "bug (wrong result)",
+      "location": "pyphi/new_big_phi/__init__.py:350-353",
+      "summary": "Dead-code check 'if partitions == \"GENERAL\":' inside 'if partitions is None:' fails to filter non-disconnecting general partitions, letting the no-op cut short-circuit sia() to 0.0.",
+      "reproducer_verified": {
+        "form": "ctrl_conjunctive_triad",
+        "state": [
+          1,
+          1,
+          1
+        ],
+        "phi_default": 2.0,
+        "phi_partition_scheme_GENERAL": 0.0,
+        "bug_triggered": true
+      }
+    },
+    {
+      "id": "PYPHI-2",
+      "severity": "silent ambiguity",
+      "location": "pyphi/new_big_phi/__init__.py:369-370",
+      "summary": "new_big_phi.sia() silently picks one arbitrary tied maximal intrinsic-information (cause, effect) state with no warning; different tied states yield different Phi and flip binary irreducibility verdicts.",
+      "empirical_counts": {
+        "forms_with_ties": 220,
+        "forms_with_phi_spread": 13,
+        "forms_with_verdict_flip": 5,
+        "max_phi_spread": 1.0,
+        "flip_examples": [
+          "rand3_20261218_06",
+          "rand3_20261218_82",
+          "rand4_20261219_05",
+          "rand4_20261219_18",
+          "rand4_20261219_37"
+        ]
+      }
+    },
+    {
+      "id": "PYPHI-3",
+      "severity": "API type mismatch bug",
+      "location": "pyphi/new_big_phi/__init__.py:578-582",
+      "summary": "maximal_complex() yields SystemIrreducibilityAnalysis on irreducible states but returns default=NullPhiStructure() on reducible states, which lacks .node_indices.",
+      "reproducer_verified": {
+        "form": "ctrl_dyadic_chain_3",
+        "state": [
+          0,
+          0,
+          0
+        ],
+        "returned_type": "NullPhiStructure",
+        "has_node_indices": false
+      }
+    },
+    {
+      "id": "PYPHI-4",
+      "severity": "ergonomics",
+      "location": "pyphi/models/cuts.py:301-305",
+      "summary": "GeneralSetPartition.cut_matrix(self, n) requires caller to pass n even though self.node_indices is stored on the partition object.",
+      "reproducer_verified": {
+        "cut_matrix_no_arg_raises_TypeError": true
+      }
+    },
+    {
+      "id": "PYPHI-5",
+      "severity": "performance / packaging",
+      "location": "pyphi/new_big_phi/__init__.py:410-411 & pyphi/combinatorics.py:9",
+      "summary": "CLEAR_SUBSYSTEM_CACHES_AFTER_COMPUTING_SIA clears subsystem caches between tied system_state calls on the same Subsystem; eager top-level 'from graphillion import setset' blocks Python 3.13 import despite new_big_phi.sia never calling graphillion.",
+      "n4_tie_explosion": {
+        "n4_max_tie_pairs": 11,
+        "n4_total_seconds": 31.1927
+      }
+    }
+  ]
+}

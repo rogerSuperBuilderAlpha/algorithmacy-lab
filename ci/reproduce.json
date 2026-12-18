@@ -7590,6 +7590,21 @@
       "source": "third_party/pyphi_iit4_mv/README.md"
     },
     {
+      "name": "pyphi2-controls",
+      "cmd": "python -m org_frontier.pyphi2.controls",
+      "expect": [
+        "pyphi2 reference: e2085e6e55164bd0f7b5b32418e44abd7961a7ea version 2.0.0rc5.dev170",
+        "iit4_2023 binary conjunctive (1,1,1) p=0.00 phi_s=2.000000 phi_c=2.000000 phi_e=2.000000 structure_phi=12.000000 distinctions=4 sum_phi_d=5.000000 relations=8 sum_phi_r=7.000000",
+        "iit4_2023 ternary (2,2,2) eps=0.00 phi_s=3.169925 structure_phi=16.906267",
+        "majority (1,1,1) iit4_2023 phi_s=0.000000 nties=4",
+        "majority A purview_ties: (0, 1)=0.500000 (0, 2)=0.500000 (1, 2)=0.500000",
+        "iit4_2023 ternary (1,1,1) eps=0.00 phi_s=0.194988 phi_c=0.194988 phi_e=0.584963 nties=3 structure_phi=7.258146",
+        "controls: match"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/pyphi2_controls/FINDINGS.md"
+    },
+    {
       "name": "graded-commit-verdict",
       "cmd": "python org_frontier/studies/graded_commit_verdict/analyze_graded.py",
       "expect": [
@@ -16371,6 +16386,1571 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "ai-newsroom-wire-factcheck-n4-quick",
+      "cmd": "python -m org_frontier.studies.ai_newsroom_wire_factcheck_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 W-decoupled control (0% W inclusion, Phi_4=0 across 3 rules): PASS",
+        "C2 node-relabeling invariance on untied positive states (max_diff=0.00e+00, n=3): PASS",
+        "C3 high-noise collapse at eps=0.50 (0 positive states across 12 cells): PASS",
+        "C4 synthetic-loop structure at (s=1, v=0): W has no edges to E/A/R and 0% W inclusion across 3 rules: PASS",
+        "H6 PyPhi 4.0 upstream audit issues logged: 9 (PYPHI-NEWS-01, PYPHI-NEWS-02, PYPHI-NEWS-03, PYPHI-NEWS-04, PYPHI-NEWS-05, PYPHI-NEWS-08, PYPHI-NEWS-09, PYPHI-NEWS-06, PYPHI-NEWS-07) -> S",
+        "tally: H1 S, H2 R, H3 R, H4 S, H5 S, H6 S",
+        "QUICK RUN COMPLETE"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/ai_newsroom_wire_factcheck_n4/FINDINGS.md"
+    },
+    {
+      "name": "o03-n4-nondirective-boundary",
+      "cmd": "python -m org_frontier.studies.o03_n4_nondirective_boundary.study --quick --jobs 2",
+      "expect": [
+        "C1=PASS C2=PASS directive_AND_phi=2.000000 transparent_CMC_phi=0.000000",
+        "A-D3                 3     1       1       1     1       0       0  3.000000",
+        "A-ND-Auto            1     1       1       1     1       0       0  3.000000",
+        "B-Dir-Facing         2     1       1       0     0       0       0  2.000000",
+        "B-Dir-Broadcast      1     1       0       0     0       0       1  1.000000",
+        "PyPhi probes: general_bug=True (default=3.000000, general=0.000000) null_mc_bug=True tie_drops=0"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/o03_n4_nondirective_boundary/FINDINGS.md"
+    },
+    {
+      "name": "dircut-exact-screen-n6",
+      "cmd": "python -m org_frontier.studies.dircut_exact_screen_n6.study",
+      "expect": [
+        "CONTROL C1 conjunctive_triad: pass=True max_phi=2.000000 tv=0.500000",
+        "CONTROL C2 factorized_dyad: pass=True max_phi=0.000000 tv=0.000000",
+        "CONTROL C3 tv_formula_equiv: pass=True max_diff_A1=0.00e+00 max_diff_P6=0.00e+00",
+        "A1_adv_det_n345: total=92 tv_zero=81 fn=0",
+        "A2_noisy_n34: total=80 det_zero=0 exact_zero=44 exact_fn=0 woke_up=0",
+        "P6_n6_k2: total=80 sc=10 tv_zero=73 (0.9125) fn=0 triadic=6 tv_auc=0.9955",
+        "TRANSFER n4_to_n6_BASE_CUT: auc=0.9932 miss=0.0250 fn_tri=0.1667 casc10=0.0000",
+        "TRANSFER n45_to_n6_BASE_CUT: auc=0.9910 miss=0.0250 fn_tri=0.1667 casc10=0.0000",
+        "VERDICTS: H1=S H2=R H3=S H4=R H5=S H6=R"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/dircut_exact_screen_n6/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-4-0-invariant-audit",
+      "cmd": "python org_frontier/studies/pyphi_4_0_invariant_audit/study.py --quick --jobs 2 --no-write",
+      "expect": [
+        "A1_GENERAL false_zeros=19/19 nan_norm=0 leaked_n3=17 leaked_n4=1605 leaked_n5=565080 H1a=SUPPORTED H1b=SUPPORTED",
+        "A2_NEG_PHI broken=13/13 max_spread=2.260673 fixed_broken=0 H2a=SUPPORTED H2b=SUPPORTED",
+        "A3_MAX_COMPLEX attr_err=95/95 id_flips=7/22 card_flips=3/22 and_card_flip=False H3a=SUPPORTED H3b=REFUTED",
+        "A4_STATE_TIES ties=18/22 phi_diff=2/22 verdict_flip=2/22 warnings=0 H4a=REFUTED H4b=SUPPORTED",
+        "A5_CUT_MATRIX type_err=20/20 idx_err=20/20 compat=20/20 H5a=SUPPORTED",
+        "A6_GRAPHILLION files=2 runtime_calls=0 sia_ok=10 mc_ok=8 H6a=SUPPORTED",
+        "dircut_fz=0/7 H7a=REFUTED H7b=SUPPORTED",
+        "A8_NULL_REPR none_attr_err=4/4 no_ce_val_err=1/1 H8a=SUPPORTED H8b=SUPPORTED"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/pyphi_4_0_invariant_audit/FINDINGS.md"
+    },
+    {
+      "name": "disintermediation-bypass-threshold-quick",
+      "cmd": "python org_frontier/studies/disintermediation_bypass_threshold/study.py --quick --jobs 2 --no-write",
+      "expect": [
+        "C1 deterministic endpoints & duality: FAIL (base=True, end=True, max_dual_diff=1.30e+00)",
+        "C2 one-way bypass entrenchment (n=3): PASS (expelled=0/5, max_peer_phi=0.000000)",
+        "n=3 gate=AND  gamma*=0.6 interp=0.5522 whole_phi@star=0.463014 peer_phi@star=0.651586 peak_whole=1.898808@g=0.0 single=True",
+        "n=3 gate=ASYM gamma*=0.6 interp=0.5136 whole_phi@star=0.398005 peer_phi@star=0.651586 peak_whole=1.898808@g=0.0 single=True",
+        "n=3 gate=XOR  gamma*=0.6 interp=0.5341 whole_phi@star=0.413852 peer_phi@star=0.633989 peak_whole=1.051838@g=0.4 single=True",
+        "n=4 gate=AND  gamma*=0.8 interp=0.7729 whole_phi@star=0.294219 peer_phi@star=0.320531 peak_whole=2.792762@g=0.2 single=True",
+        "n=4 gate=ASYM gamma*=0.7 interp=0.6350 whole_phi@star=0.051296 peer_phi@star=0.294295 peak_whole=2.709829@g=0.0 single=True",
+        "n=4 gate=XOR  gamma*=0.8 interp=0.7556 whole_phi@star=0.255785 peer_phi@star=0.314046 peak_whole=1.362403@g=0.6 single=True",
+        "n=4 gate=XNOR gamma*=0.7 interp=0.6374 whole_phi@star=0.000000 peer_phi@star=0.232279",
+        "tally: H1 S, H2 R, H3 R, H4 S, H5 S, H6 R",
+        "pyphi_audit: neg_events=1992 wc_mirror_breaks=3 general_silent_zero=True mc_reducible_type=NullPhiStructure"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/disintermediation_bypass_threshold/FINDINGS.md"
+    },
+    {
+      "name": "psi-phiid-vs-phi-n4-boundary",
+      "cmd": "python -m org_frontier.studies.psi_phiid_vs_phi_n4_boundary.study --quick --jobs 2",
+      "expect": [
+        "QUICK_CONTROLS_PASS=True",
+        "ANCHOR n3:D2:AND phi=2.000000 dircut=0.500000 psi=0.188722 phi_r=0.500000",
+        "ANCHOR n4:D3:MAJ3 phi=0.000000 dircut=0.000000 psi=0.433834 phi_r=0.500000",
+        "PANEL: N=234 | triadic=185 | full_core=85 | sc_dyads=39",
+        "VERDICTS: H1=SUPPORTED H2=SUPPORTED H3=SUPPORTED H4=REFUTED H5=REFUTED H6=SUPPORTED",
+        "max_state_min_dircut_tv   AUC(Phi>0)=0.9580  rho=+0.7539  AUC(full_core)=0.8276",
+        "max_state_min_dircut_tv   FP=7/39 (17.9%)",
+        "max_state_min_dircut_tv   FN=0/185 (0.0%)"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/psi_phiid_vs_phi_n4_boundary/FINDINGS.md"
+    },
+    {
+      "name": "stateful-mediator-memory-sweep-quick",
+      "cmd": "python -m org_frontier.studies.stateful_mediator_memory_sweep.study --quick --jobs 2",
+      "expect": [
+        "C1 inert-memory (16): max_whole=0.0e+00 max_peak_diff=0.0e+00 core_matches=16/16 PASS=True",
+        "C2 party-symmetry (6 pairs): max_whole_diff=0.0e+00 max_peak_diff=0.0e+00 core_matches=6/6 raw_mc_breaks=20 PASS=True",
+        "B0          n=64 whole>0=24/64 ( 37.5%) pos=56 full_in=24 ( 42.9%) focus_in= 0 (  0.0%) focus_strict= 0 (  0.0%) mean_whole=0.5625",
+        "TALLY (QUICK): H1:S H2:R H3:R H4a:S H4b:R H5:R H6:R",
+        "PYPHI AUDIT: null_attr_err_states=151 tied_states=206 c2_raw_mc_breaks=20 general_bug=True",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/stateful_mediator_memory_sweep/FINDINGS.md"
+    },
+    {
+      "name": "institutional-memory-turnover-n4-quick",
+      "cmd": "python -m org_frontier.studies.institutional_memory_turnover_n4.study --quick --jobs 2",
+      "expect": [
+        "A1 AND J_only p=0.00: whole=0.000000 top=1.533412 ties=SJP SPM=0.000000 PM=0.000000",
+        "A2 AND J_only p=0.00: whole=1.508465 top=1.533412 ties=SJP,SJM SPM=0.793929 PM=0.000000",
+        "A2 XOR J_only p=0.00: whole=0.833406 top=0.833406 ties=SJPM SPM=0.000000 PM=0.000000",
+        "A3 AND J_only p=0.00: whole=1.861354 top=1.861354 ties=SJPM SPM=1.477393 PM=0.806345",
+        "A3 AND J_only p=0.35: whole=0.451496 top=1.477393 ties=SPM SPM=1.477393 PM=0.806345",
+        "A3 AND SJ_sym p=1.00: whole=0.000000 top=0.806345 ties=PM SPM=0.000000 PM=0.806345",
+        "A4 AND J_only p=0.00: whole=0.754232 top=4.600235 ties=SJP SPM=0.793929 PM=0.000000",
+        "A4 AND J_only p=1.00: whole=0.000000 top=0.834302 ties=SM SPM=0.793929 PM=0.000000",
+        "A4 XOR J_only p=0.00: whole=0.833406 top=0.833406 ties=SJPM SPM=0.000000 PM=0.000000",
+        "QUICK RUN COMPLETE"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/institutional_memory_turnover_n4/FINDINGS.md"
+    },
+    {
+      "name": "coalition-exit-voice-loyalty-quick",
+      "cmd": "python -m org_frontier.studies.coalition_exit_voice_loyalty.study --quick --jobs 2",
+      "expect": [
+        "C1 TPM validity & boundary semantics: PASS",
+        "C2 zero-phi exogenous boundaries (v=0 pos=0, l=1 pos=0): PASS",
+        "directive (0,0,0): whole_phi_mean=0.000000, pos=0",
+        "asym (0,1,1,0): whole_phi_mean=0.000000, c_absent=3/3, dom=WP",
+        "bypass (1,1,0): whole_phi_mean=0.000000, wc_unique=8/8, dom=WC",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/coalition_exit_voice_loyalty/FINDINGS.md"
+    },
+    {
+      "name": "algorithmic-herding-feedback-n4-quick",
+      "cmd": "python org_frontier/studies/algorithmic_herding_feedback_n4/study.py --quick --jobs 2 --no-write",
+      "expect": [
+        "MODE: quick | cells=20 | states=320",
+        "C1 boundary controls: FAIL (B1=True, B3=True, B4=False)",
+        "C2 TPM symmetries: PASS (max_swap=0.00e+00, max_flip=1.11e-16, pyphi_sym_viol=48)",
+        "C3 Markov stationarity: PASS (max_row=0.00e+00, max_pi_resid=",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: REFUTED",
+        "H4: REFUTED"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_herding_feedback_n4/FINDINGS.md"
+    },
+    {
+      "name": "dircut-screen-stochastic-n5-n6",
+      "cmd": "python org_frontier/studies/dircut_screen_stochastic_n5_n6/study.py --quick",
+      "expect": [
+        "Quick reproduction PASS",
+        "H1_zero_tv_necessity: SUPPORTED",
+        "H4_weak_coupling_scaling: SUPPORTED",
+        "H6_negative_phi_order_dependence: SUPPORTED"
+      ],
+      "timeout": 60,
+      "source": "org_frontier/studies/dircut_screen_stochastic_n5_n6/FINDINGS.md"
+    },
+    {
+      "name": "correlated-noise-quorum-boundary-quick",
+      "cmd": "python -m org_frontier.studies.correlated_noise_quorum_boundary.study --quick --jobs 2",
+      "expect": [
+        "C1_GATE=PASS",
+        "1111q2  eta=0.40 rho=0.75 whole=0.035693 top=0.035693 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000",
+        "2211q3  eta=0.40 rho=0.75 whole=0.019262 top=0.019262 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000",
+        "C2_ANCHORS=PASS"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/correlated_noise_quorum_boundary/FINDINGS.md"
+    },
+    {
+      "name": "reputation-scoring-feedback-n4-quick",
+      "cmd": "python -m org_frontier.studies.reputation_scoring_feedback_n4.study --quick",
+      "expect": [
+        "C1 ungated max_r_bearing_phi=0.000000 PASS",
+        "C2 decoupled_R max_r_bearing_phi=0.000000 PASS",
+        "C4 frozen_lam1 max_r_bearing_phi=0.000000 PASS",
+        "C5 mutual pos_sym_breaks=0 PASS",
+        "one_sided lam=0.50 wR=0.50 WCPR=0.678137 WPR=0.222540 PR=0.000000",
+        "one_sided lam=0.50 wR=1.00 WCPR=0.270322 WPR=0.404594 PR=0.000000 c_excl=0.3000",
+        "mutual lam=0.50 wR=1.00 WCPR=0.270464 WPR=0.395175 PR=0.000000 wpr_unique=0.1667",
+        "platform_curated lam=0.50 wR=1.00 WCPR=0.069841 WPR=0.217171 PR=0.197143 c_excl=1.0000",
+        "near_identity one_sided lam=0.9999 wR=0.75 WCPR=0.000033 WPR=0.000020",
+        "QUICK OK"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/reputation_scoring_feedback_n4/FINDINGS.md"
+    },
+    {
+      "name": "asymmetric-observability-opacity-n4-quick",
+      "cmd": "python org_frontier/studies/asymmetric_observability_opacity_n4/run.py --quick --jobs 2",
+      "expect": [
+        "A_AND_sym25_tau0: max_UPC=1.184503 max_UPCT=0.000000 max_any_T=0.000000 max_top=1.184503 n_pos=12 n_t_top=0 n_upct_uniq=0 n_u_excl=4",
+        "A_AND_sym25_tau1: max_UPC=1.184503 max_UPCT=0.000000 max_any_T=0.000000 max_top=1.184503 n_pos=12 n_t_top=0 n_upct_uniq=0 n_u_excl=4",
+        "B_AND_w0_r10: max_UPC=0.000000 max_UPCT=0.946668 max_any_T=1.911805 max_top=1.911805 n_pos=12 n_t_top=12 n_upct_uniq=0 n_u_excl=4",
+        "B_XOR_w0_r10: max_UPC=0.000000 max_UPCT=0.482895 max_any_T=0.482895 max_top=0.482895 n_pos=8 n_t_top=8 n_upct_uniq=8 n_u_excl=0",
+        "C1_XOR_tau0_r10: max_UPC=0.000000 max_UPCT=0.000000 max_any_T=0.000000 max_top=0.000000 n_pos=0 n_t_top=0 n_upct_uniq=0 n_u_excl=0",
+        "C2_AND_decoupled: max_UPC=0.000000 max_UPCT=0.000000 max_any_T=0.000000 max_top=0.000000 n_pos=0 n_t_top=0 n_upct_uniq=0 n_u_excl=0"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/asymmetric_observability_opacity_n4/FINDINGS.md"
+    },
+    {
+      "name": "adversarial-gaming-goodhart-n4-quick",
+      "cmd": "python org_frontier/studies/adversarial_gaming_goodhart_n4/study.py --mode quick --jobs 2",
+      "expect": [
+        "QUICK_OK cells=14",
+        "F1_copy_cycle: g0_wmpo=1.893336 g1_wmpo=0.000000 g1_wmp=1.912460 g1_gam1_wpo=0.000000 null_wmpo=0.000000",
+        "F2_inverted_gaming: g0_wmpo=1.893336 g1_wmpo=0.000000 g1_wmp=1.912460 g1_gam1_wpo=1.912460 null_wmpo=0.000000",
+        "F3_synergy_gate: g0_wmpo=0.859493 g1_wmpo=0.000000 g1_wmp=1.788255 g1_gam1_wpo=0.000000 null_wmpo=0.000000",
+        "F1_k05_wmp=0.420078 F1_g075_gam05_o_inc=0.250000"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/adversarial_gaming_goodhart_n4/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-state-space-cache-benchmark",
+      "cmd": "python org_frontier/studies/pyphi_state_space_cache_benchmark/run_benchmark.py --mode quick --no-write",
+      "expect": [
+        "C1_PASS=True C2_PASS=True C2_FILES=77",
+        "PICKLE_CORRUPTED=20/20 FIXED=0/20 VALIDATE_BYPASS=20/20 GUARDED=0/20",
+        "TV_POS_MAX_DIFF=0.00e+00 CACHE_MAX_DIFF=0.00e+00 DEAD_CODE_GENERAL=True",
+        "HOIST_DIFF=0.00e+00"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/pyphi_state_space_cache_benchmark/FINDINGS.md"
+    },
+    {
+      "name": "shadow-work-informal-channels-n4-quick",
+      "cmd": "python -m org_frontier.studies.shadow_work_informal_channels_n4.study --quick --jobs 2",
+      "expect": [
+        "GRID: 39 cells (6864 exact IIT-4.0 sia calls), quick=True",
+        "C1 beta=0 formal-only boundary: PASS (whole_zero=96/96, B_in_top=0, formal_pos=6/6)",
+        "C2 beta=1 shadow-only boundary: PASS (whole_zero=96/96, P_in_top=0, shadow_pos=6/6)",
+        "C3 W1<->W2 positive-Phi symmetry: PASS",
+        "C4 P<->B beta=0.5 positive-Phi symmetry: PASS",
+        "TALLY: H1 R, H2 R, H3 R, H4 R, H5 S, H6 S",
+        "PYPHI_AUDIT: beta05_pb_ties=4, silent_drops=4, relabel_flips=4, neg_cells=35/39, neg_evals=651, worst_neg=-1.034606, w_neg_breaks=486, pb_neg_breaks=28, sys_tie_frac=0.2021"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/shadow_work_informal_channels_n4/FINDINGS.md"
+    },
+    {
+      "name": "coalition-sabotage-free-riding-n4-quick",
+      "cmd": "python -m org_frontier.studies.coalition_sabotage_free_riding_n4.study --quick --jobs 2",
+      "expect": [
+        "Quorum-2of3: whole(s=-1)=0.000000 whole(s=0)=0.000000 whole(s=+1)=0.000000 | PAB(s=0)=0.077687 PAB(const0)=0.077687 PAB(const1)=0.077687",
+        "Unanimous-AND: whole(s=-1)=0.000000 whole(s=0)=0.000000 whole(s=+1)=2.709829 | PAB(s=0)=1.895420 PAB(const0)=1.895420 PAB(const1)=1.895420",
+        "Division-of-Labor-XOR: whole(s=-1)=0.243911 whole(s=0)=0.000000 whole(s=+1)=0.243911 | PAB(s=0)=0.000000 PAB(const0)=0.000000 PAB(const1)=0.000000",
+        "Quarantine AND_AB (s_C=-1): whole=0.000000 PAB=1.898808 C_in_top=0/16",
+        "Quarantine OR_AB (s_C=-1): whole=0.000000 PAB=1.898808 C_in_top=0/16",
+        "Quarantine XOR_AB (s_C=-1): whole=0.000000 PAB=0.487773 C_in_top=0/16",
+        "C2 all-free-rider null: PASS",
+        "H1: R",
+        "H2: R",
+        "H3: S",
+        "H5: R",
+        "H6b_quarantine: R",
+        "QUICK OK"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/coalition_sabotage_free_riding_n4/FINDINGS.md"
+    },
+    {
+      "name": "hierarchical-federation-n5-quick",
+      "cmd": "python -m org_frontier.studies.hierarchical_federation_n5.study --quick --jobs 2 --no-write",
+      "expect": [
+        "C1 decoupled_upward: PASS",
+        "C2 decoupled_downward: PASS",
+        "C3 pure_product_noise: PASS",
+        "C4 beta_zero_reduction: PASS",
+        "C5 mirror_tpm_invariance: PASS",
+        "  main_Tree_COPY_MAJ_Balanced_b0.0: mean_whole=0.130034, mean_top=0.285878, whole_top=0.000, mgmt_top=0.000",
+        "  main_Tree_XOR_Balanced_b0.0: mean_whole=0.098191, mean_top=0.142724, whole_top=0.000, mgmt_top=0.500",
+        "  main_Bridged-Managers_COPY_MAJ_Balanced_b0.8: mean_whole=0.020032, mean_top=0.254720, whole_top=0.000, mgmt_top=0.500",
+        "  main_Bridged-Managers_XOR_Balanced_b0.8: mean_whole=0.098219, mean_top=0.178163, whole_top=0.000, mgmt_top=0.000",
+        "  main_Bridged-Workers_COPY_MAJ_Balanced_b0.8: mean_whole=0.250337, mean_top=0.393598, whole_top=0.500, mgmt_top=0.000",
+        "  main_Bridged-Workers_XOR_Balanced_b0.8: mean_whole=0.400806, mean_top=0.416127, whole_top=0.500, mgmt_top=0.250",
+        "  main_Ring-with-Hub_COPY_MAJ_Balanced_b0.8: mean_whole=0.023887, mean_top=0.353070, whole_top=0.000, mgmt_top=0.250",
+        "  main_Ring-with-Hub_XOR_Balanced_b0.8: mean_whole=0.506216, mean_top=0.556852, whole_top=0.500, mgmt_top=0.000",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/hierarchical_federation_n5/FINDINGS.md"
+    },
+    {
+      "name": "shock-resilience-perturbation-n4-quick",
+      "cmd": "python -m org_frontier.studies.shock_resilience_perturbation_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 q=0 baseline identity (max_diff=0.0e+00): PASS",
+        "C2 q=1 whole-system collapse (max_phi=0.0e+00): PASS",
+        "C3 structural symmetry invariance (max_diff=0.0e+00): PASS",
+        "C4 unreachable-state accounting (freeze8=True, noise_sym=True): PASS",
+        "H1 Mediated_Star P vs W: P_collapse=4/4, W_survive=1/4, q50_P<q50_W=3/4 -> R",
+        "H2 Peer_Backup_Ring vs Mediated_Star (shock P): collapse_red=75.00%, delta_phi=+1.200000 -> S",
+        "H3 Dual_Hub shock P resilience: collapses=3/4, retained=0.0674 (Star=0.0000, Ring=0.6750, Tree=0.7500) -> R",
+        "H4 freeze0 vs noise subcore at q=1: freeze0_wins=0/17 (0.00%), noise_wins=10, ties=7 -> R",
+        "H5 XOR vs AND shock P at q=1: XOR=1.000000, AND=0.217049, AND_freeze0_collapsed=3/3 -> S",
+        "TALLY: H1 R, H2 S, H3 R, H4 R, H5 S, H6 S"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/shock_resilience_perturbation_n4/FINDINGS.md"
+    },
+    {
+      "name": "algorithmic-collusion-pricing-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_collusion_pricing_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 Independent baseline & hub exclusion: PASS (e0_max=0.000000, any_A_max=0.000000)",
+        "C2 F1<->F2 positive Phi symmetry: PASS (checked=10, max_pos_diff=1.33e-15)",
+        "C3 TPM bounds & row sums: PASS (max_rowsum_err=2.22e-16)",
+        "Shared_Hub(c=1,e=0): cartel_phi=0.078230, cartel_unique=0.0000, d_in_ties=0.0000",
+        "Bilateral_TFT(c=1,e=0): duopoly_phi=1.864816",
+        "Shared_Hub(c=1,e=0.5): cartel_phi=0.106071, cartel_unique=0.0000, d_in_ties=0.0000",
+        "Shared_Hub(c=1,e=1.0): cartel_phi=0.108167, cartel_unique=0.0000, d_in_ties=0.0000",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/algorithmic_collusion_pricing_n4/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-tie-breaking-canonical-fix-quick",
+      "cmd": "python -m org_frontier.studies.pyphi_tie_breaking_canonical_fix.study --quick --jobs 2",
+      "expect": [
+        "C1 positive-Phi exact identity (B1): PASS (18 checked, 0 mismatches)",
+        "C2 weak-edge zero FN (D, atol=1e-12): PASS (8 checked, 0 FN)",
+        "C3 permutation isomorphism & determinism: PASS (max_iso_err=0.0e+00, det_mismatch=0/36)",
+        "Design A (maximal_complexes): base_fail=9/31 (29.03%), fix_set_fail=0/31 (0.00%), fix_canon_fail=0/31",
+        "Design B1 (clamped early-exit): neg_states=10, base_fail=5/10 (50.00%), b1_fail=0/10 (0.00%)",
+        "Design B2 (full minimization): b2_fail=0/10",
+        "Design C (system_state ties): tied=24/54 (44.44%), nonzero_spread=0/24 (0.00%)",
+        "Design D (infer_cm atol=1e-12): spurious_forms=6/10 (60.00%), spurious_edges=32->0 (elim=100.00%), FN=0 -> H5 S",
+        "pos_mismatch=0 -> H6 S"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/pyphi_tie_breaking_canonical_fix/FINDINGS.md"
+    },
+    {
+      "name": "gatekeeper-attention-bottleneck-n5-quick",
+      "cmd": "python -m org_frontier.studies.gatekeeper_attention_bottleneck_n5.study --quick --jobs 2",
+      "expect": [
+        "C1_decoupled_user: PASS (max_full_phi=0.000000)",
+        "C2_permutation: PASS (pos_checked=4, max_pos_diff=1.39e-17)",
+        "C3_starvation: PASS (max_full_phi=0.000000)",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: REFUTED",
+        "H4: REFUTED",
+        "H5: REFUTED",
+        "H6: SUPPORTED",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/gatekeeper_attention_bottleneck_n5/FINDINGS.md"
+    },
+    {
+      "name": "sia-precision-discontinuity-map-quick",
+      "cmd": "python org_frontier/studies/sia_precision_discontinuity_map/study.py --quick --jobs 2",
+      "expect": [
+        "C1 anchor (code=307, eps=1e-6): PASS",
+        "C2 deterministic baseline (3 orbits): PASS",
+        "patched jumps: 0",
+        "Zero-noise jumps (eps=0): 3-node=0, n=4=0",
+        "order mismatches unpatched=44 patched=0",
+        "H5: SUPPORTED",
+        "H6: SUPPORTED"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/sia_precision_discontinuity_map/FINDINGS.md"
+    },
+    {
+      "name": "algorithmic-recourse-contestability-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_recourse_contestability_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 decoupled Ombudsman O (0% O inclusion, Phi_4=0 across 3 rules): PASS",
+        "C2 decoupled Applicant A (0% A inclusion, Phi_4=0 across 3 rules): PASS",
+        "C3 node-relabeling invariance on positive states (max_diff=5.55e-17, n=3): PASS",
+        "H2 r=0 alpha>0 max_A_inc=0.0000 max_phi4=0.000000 min_POG=1.0000 -> S",
+        "H6 PyPhi 4.0 upstream audit issues logged: 6 (PYPHI-REC-01, PYPHI-REC-02, PYPHI-REC-03, PYPHI-REC-04, PYPHI-REC-05, PYPHI-REC-06) -> S",
+        "tally: H1 R, H2 S, H3 R, H4 R, H5 R, H6 S",
+        "QUICK RUN COMPLETE"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/algorithmic_recourse_contestability_n4/FINDINGS.md"
+    },
+    {
+      "name": "multi-agent-llm-tool-orchestrator-n4-quick",
+      "cmd": "python -m org_frontier.studies.multi_agent_llm_tool_orchestrator_n4.study --quick",
+      "expect": [
+        "CONTROLS: C1=True C2=True C3=True (pos_viol=0/24, neg_viol=19/27)",
+        "RULE AND: (0,0) phiOSE=0.238474 hIncl=0.0000 | (1,0) phi4=0.047140 hIncl=0.4375 | (0,1) phi4=0.047140 hIncl=0.1875 | (0.5,0.5) phi4=0.034643 | (1,1) phi4=0.103174 hIncl=0.1250",
+        "RULE XOR: (0,0) phiOSE=1.587858 hIncl=0.0000 | (1,0) phi4=0.208351 hIncl=0.5000 | (0,1) phi4=0.208351 hIncl=0.0000 | (0.5,0.5) phi4=0.041674 | (1,1) phi4=1.508465 hIncl=1.0000",
+        "RULE MAJ: (0,0) phiOSE=0.083583 hIncl=0.0000 | (1,0) phi4=0.000000 hIncl=0.2500 | (0,1) phi4=0.000000 hIncl=0.3750 | (0.5,0.5) phi4=0.000000 | (1,1) phi4=0.125221 hIncl=0.3750",
+        "QUICK OK"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/multi_agent_llm_tool_orchestrator_n4/FINDINGS.md"
+    },
+    {
+      "name": "intermediation-chain-depth-n5-quick",
+      "cmd": "python -m org_frontier.studies.intermediation_chain_depth_n5.study --quick --jobs 2",
+      "expect": [
+        "C1 broken M2 decoupled (4 systems): PASS",
+        "C2 A<->B reversal symmetry on Phi>0 (5 checked, 0 mismatches, max_diff=0.00e+00): PASS",
+        "H1 [S]: lin5_unique_mc_rate=0.0000 (0/103), L2->L5_declining_rules=4/4",
+        "H2 [S]: beta0_zero=4/4, beta01_unique_cells=0, monotone_ge_080=4/4",
+        "H3 [S]: end_wins=3/4 (mid=1, ties=0), thresh_end_le_mid=4/4",
+        "H4 [R]: mid1_excl=1.0000 (114/114), end1_excl=0.6733 (68/101)",
+        "TALLY: H1 S, H2 S, H3 S, H4 R, H5 N, H6 S",
+        "QUICK RUN COMPLETE"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/intermediation_chain_depth_n5/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-macro-coarse-graining-audit-quick",
+      "cmd": "python -m org_frontier.studies.pyphi_macro_coarse_graining_audit.study --quick --jobs 2",
+      "expect": [
+        "C1 baseline IIT 4.0 determinism (8 evals, max_diff=0.0e+00): PASS",
+        "C2 read-only PyPhi (77 files, modified=0, PRECISION=13): PASS",
+        "H1 macro entry failures: 4/5, helpers ok: 3/3 -> S",
+        "H2 NullPhiStructure=True, drift=4/4, val_defects=2 -> S",
+        "H4 defective serialized objects: 6/10 -> S",
+        "H5 partition defects reproduced: 6/7 -> S",
+        "H6 precision sweep (20 rows): mip_flips=0, irred_flips=0, diffs>1e-4=0, max_diff=0.000000 -> R",
+        "tally: H1 S, H2 S, H3 S, H4 S, H5 S, H6 R",
+        "upstream issues logged: 5",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/pyphi_macro_coarse_graining_audit/FINDINGS.md"
+    },
+    {
+      "name": "data-commons-cooperative-governance-n4-quick",
+      "cmd": "python -m org_frontier.studies.data_commons_cooperative_governance_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 decoupled Trust (v=0, f=0): max_phi4=0.000000 max_incl_T=0.000000: PASS",
+        "C2 A<->B permutation invariance: max_pos_diff=0.00e+00 incl_eq=True: PASS",
+        "C3 cyclic relabeling invariance (pos states=6): max_pos_diff=2.22e-16: PASS",
+        "H1 (1,1) vs (0,0) mean_phi4: AND=0.102578 XOR=0.416703 MAJ=0.000000 verdict=R",
+        "H2 veto(1,0) vs div(0,1) mean_phi4: AND=0.102578/0.102561 XOR=0.416703/0.416703 MAJ=0.000000/0.000000 verdict=R",
+        "H3 mid-governance drop (0.5,0.5) vs (1,1): AND=8.1% XOR=88.3% MAJ=0.0% verdict=R",
+        "H5 peer solidarity s=0.5: ext_all_gain=False full_u4_drops=0/3 verdict=R",
+        "H6 PyPhi 4.0 upstream audit issues=5 verdict=S",
+        "tally: H1 R, H2 R, H3 R, H4 R, H5 R, H6 S",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/data_commons_cooperative_governance_n4/FINDINGS.md"
+    },
+    {
+      "name": "dynamic-pricing-surge-coordination-n4-quick",
+      "cmd": "python -m org_frontier.studies.dynamic_pricing_surge_coordination_n4.run_study --quick --jobs 2",
+      "expect": [
+        "C1 exogenous_D: PASS (6 cells)",
+        "C2 static_price_kappa0: PASS (12 cells)",
+        "C3 relabeling_invariance: PASS (untied_pos=15, max_diff=5.83e-16, tied_pos_breaks=1, neg_breaks=44/68)",
+        "PYPHI_AUDIT: 6/6 reproducible issues",
+        "tally: H1 N, H2 R, H3 S, H4 R, H5 N, H6 S",
+        "QUICK RUN COMPLETE: controls pass; verdicts are the tally line"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/dynamic_pricing_surge_coordination_n4/FINDINGS.md"
+    },
+    {
+      "name": "supply-chain-bullwhip-cascades-n5-quick",
+      "cmd": "python -m org_frontier.studies.supply_chain_bullwhip_cascades_n5.study --quick --jobs 2",
+      "expect": [
+        "C1 decoupled F max|Phi_5|=0.000000 (24 states): PASS",
+        "C2 open serial DAG max|Phi|=0.000000 (156 checks): PASS",
+        "C3 relabeling positive max_diff=2.22e-16 (2 pos, 2/2 neg broken): PASS",
+        "REF32 XOR: CL=0.828827 (u5=1.0000) PB=0.414413 (u5=0.5000) BD=0.791736 (u5=1.0000)",
+        "H3 bypass vs broadcast: BD=0.263912 PB=0.138138 gain=91.05% rd_sub5 PB=1.0000 BD=0.0000 -> S",
+        "H6 PyPhi 4.0 audit: 4/4 core issues confirmed -> S",
+        "tally: H1 R, H2 R, H3 S, H4 R, H5 N, H6 S",
+        "QUICK OK"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/supply_chain_bullwhip_cascades_n5/FINDINGS.md"
+    },
+    {
+      "name": "dao-token-vs-quadratic-governance-n4-quick",
+      "cmd": "python -m org_frontier.studies.dao_token_vs_quadratic_governance_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 S-decoupled whale monopoly (w=1, q=0): pass=True: PASS",
+        "C2 W<->S symmetry at (w=0, q=0): max_pos_diff=0.00e+00: PASS",
+        "C3 cyclic relabeling invariance (pos states=4): max_pos_diff=1.67e-16: PASS",
+        "C4 high-apathy collapse (eps=0.50, cells=9): nonzero_sia=0: PASS",
+        "H1 plutocratic (1,0) incl_S/u4/wv_share_pos: AND=0.0000/0.0000/1.0000 XOR=0.0000/0.0000/1.0000 MAJ=0.0000/0.0000/1.0000 verdict=S",
+        "H2 w*: AND=0.5(mono=True) XOR=0.0(mono=False) MAJ=0.5(mono=False) verdict=R",
+        "H3 w=1 u4 q0->q1 / split q1: AND=0.0000->0.0000/0.2500 XOR=0.0000->0.0000/1.0000 MAJ=0.0000->0.0000/0.3750 verdict=R",
+        "H4 rule means phi4/u4: AND=0.025127/0.0000 XOR=0.093021/0.0179 MAJ=0.002029/0.0000 verdict=R",
+        "H5 apathy decay: retain_rules=0/3 verdict=R",
+        "H6 PyPhi 4.0 upstream audit issues=5 site_packages_untouched=True verdict=S",
+        "tally: H1 S, H2 R, H3 R, H4 R, H5 R, H6 S",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/dao_token_vs_quadratic_governance_n4/FINDINGS.md"
+    },
+    {
+      "name": "content-moderation-appeals-triad-n4-quick",
+      "cmd": "python -m org_frontier.studies.content_moderation_appeals_triad_n4.study --quick",
+      "expect": [
+        "C1 decoupled R control (max_whole=0.00e+00, r_incl=0.00): PASS",
+        "C2 symmetric asym=0 baseline (rerun_diff=0.0e+00): PASS",
+        "C3 node-relabeling invariance (max_pos_diff=1.48e-01): FAIL",
+        "RULE=AND e0_phi4max=0.317614 e05_phi4max=0.167165 e1_phi4max=0.000000 e0_R=0.636 e05_R=0.583 e1_R=0.125 e1_cma_unique=0.000 over05_clamp=0.012925 under05_clamp=0.006489",
+        "RULE=XOR e0_phi4max=0.317614 e05_phi4max=0.317293 e1_phi4max=0.317614 e0_R=0.545 e05_R=0.571 e1_R=0.455 e1_cma_unique=0.000 over05_clamp=0.066680 under05_clamp=0.052669",
+        "RULE=MAJ e0_phi4max=0.294920 e05_phi4max=0.334330 e1_phi4max=0.000000 e0_R=0.400 e05_R=0.667 e1_R=0.300 e1_cma_unique=0.000 over05_clamp=0.047229 under05_clamp=0.071214",
+        "PYPHI_AUDIT issues=5 ids=PYPHI-MOD-01,PYPHI-MOD-03,PYPHI-MOD-04,PYPHI-MOD-06,PYPHI-MOD-05",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/content_moderation_appeals_triad_n4/FINDINGS.md"
+    },
+    {
+      "name": "content-moderation-appeals-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_social_content_moderation_appeals_n4.study --quick",
+      "expect": [
+        "PYPHI_INTEGRITY: files=77 sha256_unchanged=True",
+        "C1 decoupled null (176 evals, max|Phi|=0.000000): PASS",
+        "C2 relabeling invariance (48 states, clamped_mismatches=0, raw_mismatches=20): PASS",
+        "C3 eps=0.50 collapse (528 evals, max|Phi|=0.000000): PASS",
+        "CORNER AND: (0,0)_CM=16/16 (1,0)_AB=16/16 (1,1)_CMAB=0/13 phi4=0.086841 C=0.3846 M=0.8462",
+        "CORNER XOR: (0,0)_CM=16/16 (1,0)_AB=16/16 (1,1)_CMAB=8/8 phi4=0.436225 C=1.0000 M=1.0000",
+        "CORNER MAJ: (0,0)_CM=16/16 (1,0)_AB=16/16 (1,1)_CMAB=0/16 phi4=0.018955 C=0.2500 M=0.7500",
+        "PYPHI_AUDIT_SMOKE: neg_sia=19 ci_value_error=True null_missing_node_indices=True pickle_doubled=True",
+        "QUICK_COMPLETE:"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_social_content_moderation_appeals_n4/FINDINGS.md"
+    },
+    {
+      "name": "federated-learning-consortium-n5-quick",
+      "cmd": "python -m org_frontier.studies.federated_learning_consortium_n5.study --quick --jobs 2",
+      "expect": [
+        "C1 U-decoupled control (v=0.0): PASS (max_inc_U=0.0000, max_phi_5=0.000000)",
+        "C2 H1<->H2 mirror symmetry: rate=0.947368 (4/76 violations, max_diff=0.699275)",
+        "C3 High-noise collapse (eps=0.50): PASS (pos_states=0)",
+        "H1 Full DP capture (dp=1.0, v=0.0): SUPPORTED (AP wins: AND=8/8, XOR=16/16, MAJ=24/24)",
+        "Full DP + validation (dp=1.0, v=0.50) XOR mirror-flip: 4 sign flips, max_diff=0.699275",
+        "PyPhi audit: 5/5 issues reproduced; pyphi_sha256_unchanged=True",
+        "QUICK RUN COMPLETE"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/federated_learning_consortium_n5/FINDINGS.md"
+    },
+    {
+      "name": "smart-grid-prosumer-vpp-triad-n4-quick",
+      "cmd": "python -m org_frontier.studies.smart_grid_prosumer_vpp_triad_n4.study --quick",
+      "expect": [
+        "C1 H-decoupled control (max_whole=0.00e+00, h_incl=0.00): PASS",
+        "C2 node-relabeling invariance on positive states (max_pos_diff=0.00e+00): PASS",
+        "C3 high-noise collapse at eps=0.50 (cells=12, max_pos_states=0): PASS",
+        "RULE=AND d0o0_phi4max=0.000000 d1o0_phi4max=0.000000 d1o1_phi4max=0.000000 d1o0_H=0.000 d1o0_bga_ga=0.667 d1o1_whole=0.000 d1o1_hb=0.800 d05o05_clamp=0.000000 eps015_clamp=0.000000",
+        "RULE=XOR d0o0_phi4max=0.000000 d1o0_phi4max=0.000000 d1o1_phi4max=0.000000 d1o0_H=0.000 d1o0_bga_ga=1.000 d1o1_whole=0.000 d1o1_hb=0.667 d05o05_clamp=0.017638 eps015_clamp=0.011410",
+        "RULE=MAJ d0o0_phi4max=0.000000 d1o0_phi4max=0.000000 d1o1_phi4max=0.000000 d1o0_H=0.000 d1o0_bga_ga=0.333 d1o1_whole=0.000 d1o1_hb=0.800 d05o05_clamp=0.000000 eps015_clamp=0.000000",
+        "PYPHI_AUDIT issues=7 ids=PYPHI-VPP-01,PYPHI-VPP-02,PYPHI-VPP-03,PYPHI-VPP-04,PYPHI-VPP-06,PYPHI-VPP-08,PYPHI-VPP-07",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/smart_grid_prosumer_vpp_triad_n4/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-graph-partition-subsystems-audit-quick",
+      "cmd": "python -m org_frontier.studies.pyphi_graph_partition_subsystems_audit.study --quick --jobs 2",
+      "expect": [
+        "\"C1_sha256_77_files_unchanged\": true",
+        "\"C2_baseline_sia_deterministic\": true",
+        "\"C3_clean_teardown\": true",
+        "\"patches_verified\": \"9/9\""
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/pyphi_graph_partition_subsystems_audit/FINDINGS.md"
+    },
+    {
+      "name": "algorithmic-welfare-benefits-eligibility-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_welfare_benefits_eligibility_n4.study --quick --jobs 2",
+      "expect": [
+        "STUDY: algorithmic_welfare_benefits_eligibility_n4 (QUICK)",
+        "PYPHI_SHA256_UNCHANGED: True (77 files)",
+        "SCALE: 21 cells, 3696 exact sia calls",
+        "C1_DECOUPLED_C: PASS (max_incl_C=0.0%, max_phi4=0.000000)",
+        "C2_RELABELING: PASS (pairs=48, max_diff=2.50e-15, mismatches=0)",
+        "C3_EPS050_COLLAPSE: PASS (max_phi=0.000000)",
+        "H1_AUTOMATED_EXPULSION: SUPPORTED",
+        "H2_FAIR_HEARING_RESTORES_C: SUPPORTED",
+        "H3_FULL_4NODE_REINTEGRATION: REFUTED (0/3 rules >=25%)",
+        "H4_RULE_ORDERING: SUPPORTED (XOR=0.196137, AND=0.035001, MAJ=0.000000)",
+        "H6_PYPHI_AUDIT: SUPPORTED (8/9 reproduced)",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/algorithmic_welfare_benefits_eligibility_n4/FINDINGS.md"
+    },
+    {
+      "name": "algorithmic-zoning-housing-appraisal-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_zoning_housing_appraisal_n4.study --quick",
+      "expect": [
+        "quick_corner rule=AND a=1.00 r=0.00 eps=0.05 phi4=0.000000 AM=1.0000 BLAM=0.0000 incB=0.0000 incL=0.0000",
+        "quick_corner rule=AND a=1.00 r=1.00 eps=0.05 phi4=0.094279 AM=0.2222 BLAM=0.0000 incB=0.6667 incL=0.4444",
+        "quick_corner rule=XOR a=1.00 r=1.00 eps=0.05 phi4=0.416703 AM=0.0000 BLAM=1.0000 incB=1.0000 incL=1.0000",
+        "quick_corner rule=MAJ a=1.00 r=1.00 eps=0.05 phi4=0.094279 AM=0.0000 BLAM=0.0000 incB=0.7500 incL=0.7500",
+        "C1 rule=AND a=0.00 r=0.00 eps=0.05 phi4=0.000000 AM=0.0000 BLAM=0.0000 incB=1.0000 incL=1.0000",
+        "C3 rule=AND a=1.00 r=1.00 eps=0.50 phi4=0.000000 AM=0.0000 BLAM=0.0000 incB=0.0000 incL=0.0000"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_zoning_housing_appraisal_n4/FINDINGS.md"
+    },
+    {
+      "name": "algorithmic-maritime-port-dispatch-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_maritime_port_dispatch_n4.study --quick --jobs 2",
+      "expect": [
+        "C1_DECOUPLED: PASS (cells=3)",
+        "C2_RELABELING: PASS (pos_pairs=222, max_diff=1.55e-15, neg_asym=4)",
+        "C3_NOISE_COLLAPSE: PASS (cells=3)",
+        "RULE=AND (1,0): inc_C=0.000 vtd=0.143 phi4=0.000000 | (1,1): inc_C=1.000 cd=1.000 full4_uniq=0.000 | (0.5,0.5): phi4=0.041777",
+        "RULE=XOR (1,0): inc_C=0.000 vtd=0.000 phi4=0.000000 | (1,1): inc_C=1.000 cd=1.000 full4_uniq=0.000 | (0.5,0.5): phi4=0.029471",
+        "RULE=MAJ (1,0): inc_C=0.000 vtd=0.125 phi4=0.000000 | (1,1): inc_C=1.000 cd=1.000 full4_uniq=0.000 | (0.5,0.5): phi4=0.019503",
+        "PYPHI_AUDIT: reproduced=6/8 unmodified=True sha256=cefe174c4b2a5828",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_maritime_port_dispatch_n4/FINDINGS.md"
+    },
+    {
+      "name": "algorithmic-crop-precision-agriculture-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_crop_precision_agriculture_n4.study --quick --jobs 2",
+      "expect": [
+        "PYPHI_SHA256_UNCHANGED: True (77 files)",
+        "C1_DECOUPLED_F: PASS",
+        "C2_RELABELING: PASS",
+        "C3_EPS_050_COLLAPSE: PASS",
+        "H1: SUPPORTED",
+        "H2: REFUTED",
+        "H3: REFUTED",
+        "H6: SUPPORTED (",
+        "QUICK RUN COMPLETE: 12 cells, 2112 exact sia calls"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_crop_precision_agriculture_n4/FINDINGS.md"
+    },
+    {
+      "name": "academic-peer-review-ai-screening-n4-quick",
+      "cmd": "python -m org_frontier.studies.academic_peer_review_ai_screening_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 A-decoupled desk-reject (s_ai=1, r_open=0): pass=True: PASS",
+        "C2 cyclic relabeling invariance (pos states=5): max_pos_diff=0.00e+00: PASS",
+        "C3 high-noise collapse (eps=0.50, cells=15): nonzero_sia=0: PASS",
+        "H1 desk-screen (1,0) incl_A/incl_R/u4/es_share_pos: AND=0.0000/0.0000/0.0000/1.0000 XOR=0.0000/0.0000/0.0000/1.0000 MAJ=0.0000/0.0000/0.0000/1.0000 verdict=S",
+        "H2 s_ai*: AND=0.5(mono=True) XOR=0.5(mono=True) MAJ=0.5(mono=True) verdict=S",
+        "H3 s_ai=1 u4 r0->r1 / human ARE r1: AND=0.0000->0.0000/0.0625 XOR=0.0000->0.5000/0.0000 MAJ=0.0000->0.0000/0.0000 verdict=R",
+        "H4 rule means phi4/u4: AND=0.049155/0.0000 XOR=0.143604/0.1000 MAJ=0.012737/0.0000 verdict=R",
+        "H5 noise decay: retain_rules=1/3 verdict=R",
+        "H6 PyPhi 4.0 upstream audit issues=5 site_packages_untouched=True verdict=S",
+        "tally: H1 S, H2 S, H3 R, H4 R, H5 R, H6 S",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/academic_peer_review_ai_screening_n4/FINDINGS.md"
+    },
+    {
+      "name": "algorithmic-decentralized-energy-microgrid-n5-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_decentralized_energy_microgrid_n5.study --quick --jobs 2",
+      "expect": [
+        "STUDY: algorithmic_decentralized_energy_microgrid_n5 (QUICK)",
+        "PYPHI_INTACT: True (77 files, sha256=cefe174c4b2a)",
+        "SCALE: 8 systems, 1824 exact sia calls,",
+        "CONTROLS: C1=PASS C2=PASS C3=PASS",
+        "H1: SUPPORTED",
+        "ANCHOR XOR(0.0,0.0) mean_phi5=0.104449 inc_U=0.00%",
+        "ANCHOR AND(1.0,0.0) unique_ms=100.00% inc_P1=0.00%",
+        "ANCHOR MAJ(1.0,1.0) p1p2_win_or_tie=100.00% inc_U=0.00%",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_decentralized_energy_microgrid_n5/FINDINGS.md"
+    },
+    {
+      "name": "algorithmic-customs-border-screening-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_customs_border_screening_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 X-decoupled control: PASS",
+        "C2 node-relabeling invariance (n=11 pos states): PASS",
+        "C3 eps=0.50 collapse: PASS (max_abs_phi=0.00e+00)",
+        "CORNER AND (d=1,i=0): incl_O=0.0000 xra_unique=2/14 phi4=0.000000",
+        "CORNER AND (d=1,i=1): incl_O=0.8333 whole_unique=1/12 phi4=0.229232",
+        "CORNER XOR (d=1,i=0): incl_O=0.0000 xra_unique=0/16 phi4=0.000000",
+        "CORNER XOR (d=1,i=1): incl_O=1.0000 whole_unique=16/16 phi4=2.262697",
+        "CORNER MAJ (d=1,i=0): incl_O=0.0000 xra_unique=2/16 phi4=0.000000",
+        "CORNER MAJ (d=1,i=1): incl_O=0.7500 whole_unique=0/16 phi4=0.017284",
+        "PYPHI_AUDIT reproduced=7/9",
+        "PYPHI_INTEGRITY intact=True files=77",
+        "QUICK_COMPLETE systems=12 sia_calls=2376"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_customs_border_screening_n4/FINDINGS.md"
+    },
+    {
+      "name": "algorithmic-music-royalty-streaming-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_music_royalty_streaming_n4.study --quick --jobs 2",
+      "expect": [
+        "PYPHI_INTEGRITY: PASS (77 files)",
+        "C1_R_DECOUPLED: PASS",
+        "C2_RELABEL_INVARIANCE: PASS (checked=44 max_dphi4=0.00e+00)",
+        "C3_EPS050_COLLAPSE: PASS",
+        "ANCHOR AND: (1,0) inc_R=0.0% top=PG | (1,1) inc_R=30.0% u4=3/10 top=LP | (0,1) inc_P=0.0% inc_G=0.0% top=RL",
+        "ANCHOR XOR: (1,0) inc_R=0.0% top=PG | (1,1) inc_R=100.0% u4=16/16 top=RLPG | (0,1) inc_P=0.0% inc_G=0.0% top=RL",
+        "ANCHOR MAJ: (1,0) inc_R=0.0% top=LP | (1,1) inc_R=0.0% u4=0/16 top=LP | (0,1) inc_P=0.0% inc_G=0.0% top=RL",
+        "PYPHI_AUDIT_ISSUES: 7",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_music_royalty_streaming_n4/FINDINGS.md"
+    },
+    {
+      "name": "sports-var-officiating-n4-quick",
+      "cmd": "python -m studies.algorithmic_sports_officiating_var_n4.study --quick",
+      "expect": [
+        "C1 cm_exact_matches=123/123: PASS",
+        "C2 relabeling max_diff=4.44e-16: PASS",
+        "C3 eps05_null max_phi=0.00e+00: PASS",
+        "H1 (a=1,c=0) unique_AL=100% P=0% R=0% across AND/XOR/MAJ: PASS",
+        "H2 (a=1,c=1) XOR_4node=1.0000 XOR_phi4=1.508465 AND_4node=0.2500 MAJ_4node=0.1667",
+        "PYPHI_AUDIT reproduced=6/8 sha_unmodified=True",
+        "VERDICTS H1:S H2:S H3:S H4:S H5:S H6:S",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "studies/algorithmic_sports_officiating_var_n4/FINDINGS.md"
+    },
+    {
+      "name": "cyber-soc-containment-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_cyber_soc_incident_response_n4.study --quick",
+      "expect": [
+        "CONTROLS: C1=True C2=True C3=True",
+        "ANCHOR_AUTO_NO_VETO: AND_ac=1.0000 XOR_ac=1.0000 MAJ_ac=1.0000",
+        "ANCHOR_FULL_VETO: XOR_4n=1.0000 XOR_phi4=0.436225 AND_4n=0.0000 AND_phi4=0.086841 MAJ_4n=0.0000 MAJ_phi4=0.000000",
+        "PYPHI_AUDIT: reproduced=8/8 sha256_unchanged=True",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_cyber_soc_incident_response_n4/FINDINGS.md"
+    },
+    {
+      "name": "algorithmic-patent-examination-prior-art-n4",
+      "cmd": "python studies/algorithmic_patent_examination_prior_art_n4/study.py --quick",
+      "expect": [
+        "PYPHI_SHA256_UNCHANGED: True (77 files)",
+        "C1_NULL_PASS: True (max_abs_phi=0.000000000)",
+        "C2_RELABEL_PASS: True (max_phi4_diff=0.000000000, mismatches=0)",
+        "C3_DET_CM_PASS: True (nonbinary=0, cm_mismatches=0)",
+        "CORNER_1_0_AND: phi4=0.000000 incl_I=0.0000 incl_A=0.8571 u4=0.0000 uEAB=0.1429 uIEB=0.0000 top={B,E}",
+        "CORNER_1_0_XOR: phi4=0.000000 incl_I=0.0000 incl_A=1.0000 u4=0.0000 uEAB=1.0000 uIEB=0.0000 top={A,B,E}",
+        "CORNER_1_0_MAJ: phi4=0.000000 incl_I=0.0000 incl_A=0.6667 u4=0.0000 uEAB=0.0000 uIEB=0.0000 top={B,E}",
+        "CORNER_0_1_AND: phi4=0.000000 incl_I=0.7857 incl_A=0.0000 u4=0.0000 uEAB=0.0000 uIEB=0.1429 top={E,I}",
+        "CORNER_0_1_XOR: phi4=0.000000 incl_I=1.0000 incl_A=0.0000 u4=0.0000 uEAB=0.0000 uIEB=1.0000 top={B,E,I}",
+        "CORNER_0_1_MAJ: phi4=0.000000 incl_I=0.6667 incl_A=0.0000 u4=0.0000 uEAB=0.0000 uIEB=0.0000 top={E,I}",
+        "CORNER_1_1_AND: phi4=0.094279 incl_I=0.5385 incl_A=0.5385 u4=0.0000 uEAB=0.0000 uIEB=0.0000 top={B,I}",
+        "CORNER_1_1_XOR: phi4=0.416703 incl_I=1.0000 incl_A=1.0000 u4=1.0000 uEAB=0.0000 uIEB=0.0000 top={A,B,E,I}",
+        "CORNER_1_1_MAJ: phi4=0.000000 incl_I=0.4444 incl_A=0.4444 u4=0.0000 uEAB=0.0000 uIEB=0.0000 top={B,E}",
+        "PYPHI_AUDIT_QUICK: reproduced=7/8",
+        "QUICK_OK"
+      ],
+      "timeout": 120,
+      "source": "studies/algorithmic_patent_examination_prior_art_n4/FINDINGS.md"
+    },
+    {
+      "name": "pharma-prior-auth-pbm-n4",
+      "cmd": "python studies/algorithmic_pharmaceutical_formulary_pbm_n4/study.py --verify",
+      "expect": [
+        "rule=AND a=1.00 r=0.00 eps=0.05 phi4=0.000000 pos=4 am=1.0000 full4=0.0000 D_any=0.0000 P_strict=0.0000",
+        "rule=XOR a=1.00 r=0.00 eps=0.05 phi4=0.000000 pos=8 am=1.0000 full4=0.0000 D_any=0.0000 P_strict=0.0000",
+        "rule=MAJ a=1.00 r=0.00 eps=0.05 phi4=0.000000 pos=16 am=0.7500 full4=0.0000 D_any=0.2500 P_strict=0.2500",
+        "rule=AND a=1.00 r=1.00 eps=0.05 phi4=0.047140 pos=8 am=0.0000 full4=0.0000 D_any=1.0000 P_strict=0.8750",
+        "rule=XOR a=1.00 r=1.00 eps=0.05 phi4=0.196381 pos=16 am=0.0000 full4=0.0000 D_any=1.0000 P_strict=1.0000",
+        "rule=MAJ a=1.00 r=1.00 eps=0.05 phi4=0.000000 pos=16 am=0.0000 full4=0.0000 D_any=1.0000 P_strict=1.0000",
+        "C1_check max_phi=0.000000 pos=0",
+        "AUDIT_cut_matrices_n4 asym=32/63"
+      ],
+      "timeout": 45
+    },
+    {
+      "name": "pyphi-network-validate-convert-timescale-audit",
+      "cmd": "python -m studies.pyphi_network_validate_convert_timescale_audit.study --quick",
+      "expect": [
+        "AUDIT SUMMARY: defects=11/11 probes=117/117 baseline_fail indiv_patch=117/117 all_patches=117/117",
+        "CONTROLS: C1_disk=True (0/77 modified) C2_teardown=True (0/42 mismatches) C3_sia=True (calls=45 max_delta_phi=0.000000 cuts=45/45)",
+        "HYPOTHESES: H1=SUPPORTED H2=SUPPORTED H3=SUPPORTED H4=SUPPORTED H5=SUPPORTED H6=SUPPORTED"
+      ],
+      "timeout": 45,
+      "source": "studies/pyphi_network_validate_convert_timescale_audit/FINDINGS.md"
+    },
+    {
+      "name": "university-admissions-ai-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_university_admissions_holistic_n4.study --quick --jobs 2",
+      "expect": [
+        "PYPHI_INTEGRITY files=77 unchanged=True",
+        "C1_PASS=True C2_PASS=True C3_PASS=True",
+        "ANCHOR rule=AND (1,0):OA=100.00% (0,1):A=0.00% SOF=14.29% (1,1):S=68.18% F=81.82% SOAF=0.00% phi4=0.047140",
+        "ANCHOR rule=XOR (1,0):OA=100.00% (0,1):A=0.00% SOF=100.00% (1,1):S=100.00% F=100.00% SOAF=50.00% phi4=0.416703",
+        "ANCHOR rule=MAJ (1,0):OA=100.00% (0,1):A=0.00% SOF=0.00% (1,1):S=60.00% F=80.00% SOAF=0.00% phi4=0.094279",
+        "PYPHI_AUDIT reproduced=9/9",
+        "QUICK_OK"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/algorithmic_university_admissions_holistic_n4/FINDINGS.md"
+    },
+    {
+      "name": "air-traffic-flow-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_air_traffic_flow_management_n4.study --quick",
+      "expect": [
+        "PYPHI_SHA256 77 7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011",
+        "C1_NULL: PASS=True positive_states=0 mean_phi4=0.000000",
+        "CORNER AND: manual_PC=4/16 capture_AD=4/16 capture_P=0.0000 capture_C=0.0000 veto_P=1.0000 veto_C=1.0000 veto_4node=1.0000 veto_phi4=0.188558 eps50_pos=0",
+        "CORNER XOR: manual_PC=8/16 capture_AD=8/16 capture_P=0.0000 capture_C=0.0000 veto_P=1.0000 veto_C=1.0000 veto_4node=1.0000 veto_phi4=2.262697 eps50_pos=0",
+        "CORNER MAJ: manual_PC=12/16 capture_AD=12/16 capture_P=0.0000 capture_C=0.0000 veto_P=0.6667 veto_C=0.6667 veto_4node=0.3333 veto_phi4=0.158807 eps50_pos=0",
+        "C2_RELABEL_XOR: PASS=True max_clamped_diff=4.44e-16",
+        "AUDIT_QUICK: sbn_rt_false_edges=2 pickle_doubled=True",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_air_traffic_flow_management_n4/FINDINGS.md"
+    },
+    {
+      "name": "clinical-trial-matching-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_clinical_trial_patient_matching_n4.study --quick --jobs 2",
+      "expect": [
+        "PYPHI_SHA256_UNCHANGED: True (77 files)",
+        "C1_NULL_CONTROL: PASS (sia_calls=176, max_phi=0.000000)",
+        "C2_RELABEL_CONTROL: PASS (states=48, clamped_asym=0, max_clamped_diff=0.000000)",
+        "C3_EPS05_COLLAPSE: PASS (networks=3)",
+        "ANCHOR_AND: (0,0)_PD=16/16 (1,0)_AS=16/16 (1,1)_PDAS=0/16 (1,1)_phi4=0.067970 (1,1)_incP=0.7500 (1,1)_incD=0.7500",
+        "ANCHOR_XOR: (0,0)_PD=16/16 (1,0)_AS=16/16 (1,1)_PDAS=16/16 (1,1)_phi4=1.508465 (1,1)_incP=1.0000 (1,1)_incD=1.0000",
+        "ANCHOR_MAJ: (0,0)_PD=16/16 (1,0)_AS=16/16 (1,1)_PDAS=0/16 (1,1)_phi4=0.020984 (1,1)_incP=0.6250 (1,1)_incD=0.6250",
+        "AUDIT_PROBES_REPRODUCED: 7/8",
+        "QUICK_OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_clinical_trial_patient_matching_n4/FINDINGS.md"
+    },
+    {
+      "name": "tax-audit-selection-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_tax_audit_selection_n4.run --quick",
+      "expect": [
+        "PYPHI_INTEGRITY: files=77 unmodified=True sha256=2366fbc64a4ed276",
+        "C1_NULL: passed=True max_phi=0.000000",
+        "C2_RELABEL_XOR11: passed=True matched=16/16",
+        "C3_NOISE_COLLAPSE: passed=True max_phi=0.000000",
+        "ANCHOR_AND: (0,0)_TE=100.00% (1,0)_EA=100.00%_T=0.00% (0,1)_TEO=100.00% (1,1)_T=100.00%_TEAO=0.00%_phi4=0.047140",
+        "ANCHOR_XOR: (0,0)_TE=100.00% (1,0)_EA=100.00%_T=0.00% (0,1)_TEO=100.00% (1,1)_T=100.00%_TEAO=50.00%_phi4=0.436225",
+        "ANCHOR_MAJ: (0,0)_TE=100.00% (1,0)_EA=100.00%_T=0.00% (0,1)_TEO=0.00% (1,1)_T=57.14%_TEAO=0.00%_phi4=0.000000",
+        "PYPHI_AUDIT_QUICK: rt_false_edges=0 null_missing_node_indices=True ci_value_error=True pickle_doubled=True asym_cut_mats=32/63",
+        "QUICK_OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_tax_audit_selection_n4/FINDINGS.md"
+    },
+    {
+      "name": "mortgage-underwriting-avm-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_mortgage_underwriting_appraisal_n4.study --quick",
+      "expect": [
+        "pyphi_files=77 sha256_unchanged=True",
+        "C1_null_pass=True C2_relabel_xor11_pass=True C3_eps05_pass=True",
+        "rule=AND (0,0)_BL=16/16 (1,0)_AG=16/16 (1,1)_4node_pct=0.00 (1,1)_B_pct=33.33 (1,1)_L_pct=66.67 (1,1)_phi4=0.094279",
+        "rule=XOR (0,0)_BL=16/16 (1,0)_AG=16/16 (1,1)_4node_pct=100.00 (1,1)_B_pct=100.00 (1,1)_L_pct=100.00 (1,1)_phi4=0.625054",
+        "rule=MAJ (0,0)_BL=16/16 (1,0)_AG=16/16 (1,1)_4node_pct=10.00 (1,1)_B_pct=70.00 (1,1)_L_pct=70.00 (1,1)_phi4=0.039702",
+        "pyphi_probes sbn_sbs_drift=True ci_valueerror=True null_missing_node_indices=True",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_mortgage_underwriting_appraisal_n4/FINDINGS.md"
+    },
+    {
+      "name": "wildfire-evacuation-routing-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_wildfire_evacuation_routing_n4.study --quick --jobs 2",
+      "expect": [
+        "QUICK CELLS: 9 (1584 exact sia calls)",
+        "H1_EXPULSION_RI_0PCT: True",
+        "H3_BASELINE_AD_0PCT: True",
+        "OVERRIDE_1_1_AND: mean_phi4=0.182093 R=0.5556 I=0.5556 RIAD_unique=0.1111",
+        "OVERRIDE_1_1_XOR: mean_phi4=0.115111 R=1.0000 I=1.0000 RIAD_unique=1.0000",
+        "OVERRIDE_1_1_MAJ: mean_phi4=0.364185 R=0.6667 I=0.6667 RIAD_unique=0.3333",
+        "C1_NULL_PASS: True",
+        "C3_EPS050_PASS: True",
+        "PYPHI_AUDIT_REPRODUCED: 7/10",
+        "PYPHI_SHA256_UNCHANGED: True",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_wildfire_evacuation_routing_n4/FINDINGS.md"
+    },
+    {
+      "name": "water-basin-allocation-n5-quick",
+      "cmd": "python org_frontier/studies/algorithmic_water_basin_allocation_n5/run.py --quick",
+      "expect": [
+        "g=1.00 f=0.00 rule=XOR eps=0.05 phi5=0.000000 u5=0.0000 uAB=1.0000 U=0.0000 D=0.0000 A=1.0000 B=1.0000 E=0.0000",
+        "g=1.00 f=0.00 rule=AND eps=0.05 phi5=0.000000 u5=0.0000 uAB=1.0000 U=0.0000 D=0.0000 A=1.0000 B=1.0000 E=0.0000",
+        "g=1.00 f=0.00 rule=MAJ eps=0.05 phi5=0.000000 u5=0.0000 uAB=1.0000 U=0.0000 D=0.0000 A=1.0000 B=1.0000 E=0.0000",
+        "g=0.00 f=0.00 rule=XOR eps=0.05 phi5=0.000000 u5=0.0000 uAB=0.0000 U=1.0000 D=1.0000 A=0.0000 B=1.0000 E=1.0000",
+        "g=1.00 f=1.00 rule=XOR eps=0.50 phi5=0.000000 u5=0.0000 uAB=0.0000 U=0.0000 D=0.0000 A=0.0000 B=0.0000 E=0.0000",
+        "g=1.00 f=1.00 rule=XOR eps=0.05 whole_system_phi5=0.172119 pos_states=8/32",
+        "audit cut_matrices_n5_asym=992/1023"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_water_basin_allocation_n5/FINDINGS.md"
+    },
+    {
+      "name": "organ-transplant-allocation-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_organ_transplant_allocation_n4.study --quick --jobs 2",
+      "expect": [
+        "PYPHI_SHA256_UNCHANGED: True (77 files)",
+        "C1_NULL_CONTROL: PASS (sia_calls=176, max_phi=0.000000)",
+        "C2_RELABEL_CONTROL: PASS (states=48, clamped_asym=0, max_clamped_diff=0.000000)",
+        "C3_EPS05_COLLAPSE: PASS (networks=3)",
+        "ANCHOR_AND: (0,0)_PS=16/16 (1,0)_AR=16/16 (1,1)_PSAR=0/16 (1,1)_phi4=0.067970 (1,1)_incP=0.7500 (1,1)_incS=0.7500",
+        "ANCHOR_XOR: (0,0)_PS=16/16 (1,0)_AR=16/16 (1,1)_PSAR=16/16 (1,1)_phi4=1.508465 (1,1)_incP=1.0000 (1,1)_incS=1.0000",
+        "ANCHOR_MAJ: (0,0)_PS=16/16 (1,0)_AR=16/16 (1,1)_PSAR=0/16 (1,1)_phi4=0.020984 (1,1)_incP=0.6250 (1,1)_incS=0.6250",
+        "AUDIT_PROBES_REPRODUCED: 7/8",
+        "QUICK_OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_organ_transplant_allocation_n4/FINDINGS.md"
+    },
+    {
+      "name": "emergency-911-dispatch-n4-quick",
+      "cmd": "python org_frontier/studies/algorithmic_emergency_911_dispatch_triage_n4/run.py --quick",
+      "expect": [
+        "C1_decoupled_null evals=176 max_clamped_phi=0.000000 pass=True",
+        "cell a=0.00 o=0.00 rule=XOR eps=0.05 mean_phi4=0.000000 mean_max_phi=1.671429 pos=16 C_pos=1.0000 D_pos=1.0000 u4_pos=0.0000",
+        "cell a=1.00 o=0.00 rule=XOR eps=0.05 mean_phi4=0.000000 mean_max_phi=1.671429 pos=16 C_pos=0.0000 D_pos=0.0000 u4_pos=0.0000",
+        "cell a=1.00 o=1.00 rule=AND eps=0.05 mean_phi4=0.182093 mean_max_phi=0.418751 pos=9 C_pos=0.4444 D_pos=0.6667 u4_pos=0.0000",
+        "cell a=1.00 o=1.00 rule=XOR eps=0.05 mean_phi4=0.654337 mean_max_phi=0.654337 pos=8 C_pos=1.0000 D_pos=1.0000 u4_pos=1.0000",
+        "cell a=1.00 o=1.00 rule=MAJ eps=0.05 mean_phi4=0.000000 mean_max_phi=0.350729 pos=14 C_pos=0.2857 D_pos=0.7143 u4_pos=0.0000",
+        "cell a=1.00 o=1.00 rule=XOR eps=0.50 mean_phi4=0.000000 mean_max_phi=0.000000 pos=0 C_pos=0.0000 D_pos=0.0000 u4_pos=0.0000"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_emergency_911_dispatch_triage_n4/FINDINGS.md"
+    },
+    {
+      "name": "sovereign-credit-rating-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_sovereign_debt_credit_rating_n4.run --quick --jobs 2",
+      "expect": [
+        "PYPHI_INTEGRITY: before=7bf48781b0d3824a after=7bf48781b0d3824a files=77 unchanged=True",
+        "C1_DECOUPLED_NULL: PASS=True max_phi=0.000000",
+        "C2_RELABELING_ISO: PASS=True raw_asym=88 clamped_asym=8",
+        "C3_EPS050_COLLAPSE: PASS=True max_phi=0.000000",
+        "ANCHOR AND: (0,0) MN=16/16 | (1,0) AI=16/16 M=0.00 N=0.00 | (0,1) MNI=2/14 | (1,1) MNAI=1/9 phi4=0.182093 M=0.5556 N=0.5556",
+        "ANCHOR XOR: (0,0) MN=16/16 | (1,0) AI=16/16 M=0.00 N=0.00 | (0,1) MNI=0/16 | (1,1) MNAI=4/4 phi4=0.115111 M=1.0000 N=1.0000",
+        "ANCHOR MAJ: (0,0) MN=16/16 | (1,0) AI=16/16 M=0.00 N=0.00 | (0,1) MNI=0/12 | (1,1) MNAI=2/6 phi4=0.364185 M=0.6667 N=0.6667",
+        "PYPHI_AUDIT: reproduced=10/10",
+        "QUICK_COMPLETE"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_sovereign_debt_credit_rating_n4/FINDINGS.md"
+    },
+    {
+      "name": "journal-peer-review-triage-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_journal_peer_review_triage_n4.study --quick",
+      "expect": [
+        "C1 decoupled null: PASS (calls=176, max_clamped_phi=0.000000)",
+        "C3 max-noise probe (1.0,1.0,XOR,0.50): PASS (mean_max_phi=0.000000)",
+        "anchor AND (1.0,0.0): mean_phi4=0.000000 unique_4node=0/4 U=0.00% R=0.00%",
+        "anchor XOR (1.0,0.0): mean_phi4=0.000000 unique_4node=0/8 U=0.00% R=0.00%",
+        "anchor MAJ (1.0,0.0): mean_phi4=0.000000 unique_4node=0/4 U=0.00% R=0.00%",
+        "anchor AND (1.0,1.0): mean_phi4=0.188558 unique_4node=1/1 U=100.00% R=100.00%",
+        "anchor XOR (1.0,1.0): mean_phi4=2.262697 unique_4node=16/16 U=100.00% R=100.00%",
+        "anchor MAJ (1.0,1.0): mean_phi4=0.158807 unique_4node=2/6 U=83.33% R=83.33%",
+        "PyPhi audit probes: NullPhiStructure.node_indices=False, _cut_matrices_asym=32/63, saved_reproduced=9/9",
+        "Verdicts: H1=REFUTED H2=SUPPORTED H3=REFUTED H4=SUPPORTED H5=REFUTED H6=SUPPORTED",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_journal_peer_review_triage_n4/FINDINGS.md"
+    },
+    {
+      "name": "electric-grid-demand-response-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_electric_grid_demand_response_n4.study --quick",
+      "expect": [
+        "PYPHI_INTEGRITY: files=77 immutable=True sha256=452919a51cbba613",
+        "C1_DECOUPLED_NULL: calls=176 max_clamped=0.000000 PASS=True",
+        "C2_RELABELING: comp=1056 tpm_err=0.0 raw_asym=63 clamped_asym=0",
+        "C3_NOISE_COLLAPSE: cells=3 max_phi=0.000000 PASS=True",
+        "H1: SUPPORTED",
+        "H2: REFUTED",
+        "H3: SUPPORTED",
+        "H6: SUPPORTED",
+        "PYPHI_AUDIT: reproduced=10/10",
+        "ANCHOR_AND: (1,0)_AR=16/16 (1,1)_H=0.4444 (1,1)_G=0.3333 (1,1)_4node=0.0000 (1,1)_phi4=0.094279",
+        "ANCHOR_XOR: (1,0)_AR=16/16 (1,1)_H=1.0000 (1,1)_G=1.0000 (1,1)_4node=1.0000 (1,1)_phi4=0.416703",
+        "ANCHOR_MAJ: (1,0)_AR=16/16 (1,1)_H=0.6000 (1,1)_G=0.6000 (1,1)_4node=0.0000 (1,1)_phi4=0.047140"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_electric_grid_demand_response_n4/FINDINGS.md"
+    },
+    {
+      "name": "port-customs-inspection-n4-quick",
+      "cmd": "python org_frontier/studies/algorithmic_maritime_port_customs_inspection_n4/run.py --quick",
+      "expect": [
+        "cell a=0.00 d=0.00 rule=XOR eps=0.05 phi4=0.000000 max_phi=1.671429 u4=0/16 incB=1.0000 incO=1.0000 incA=0.0000 incP=0.0000",
+        "cell a=1.00 d=0.00 rule=XOR eps=0.05 phi4=0.000000 max_phi=1.671429 u4=0/16 incB=0.0000 incO=0.0000 incA=1.0000 incP=1.0000",
+        "cell a=1.00 d=1.00 rule=XOR eps=0.05 phi4=0.115397 max_phi=0.115397 u4=4/4 incB=1.0000 incO=1.0000 incA=1.0000 incP=1.0000",
+        "cell a=1.00 d=1.00 rule=AND eps=0.05 phi4=0.182093 max_phi=0.411767 u4=0/10 incB=0.4500 incO=0.6000 incA=0.4500 incP=0.6000",
+        "cell a=1.00 d=1.00 rule=MAJ eps=0.05 phi4=0.119579 max_phi=0.597475 u4=2/14 incB=0.4286 incO=0.7143 incA=0.4286 incP=0.7143",
+        "C1_decoupled passed=True calls=176 max_phi=0.000000",
+        "C2_relabel tpm_ok=True raw_asym=22 clamped_asym=0",
+        "PYPHI_AUDIT reproduced=10/10 cut_asym=32/63",
+        "PYPHI_INTEGRITY files=77/77 unchanged=True"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_maritime_port_customs_inspection_n4/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-macro-dynamics-labels-ties-audit",
+      "cmd": "python studies/pyphi_macro_dynamics_labels_ties_audit/audit.py",
+      "expect": [
+        "PYPHI-MDLT AUDIT: 11 defects, 76 probes",
+        "BASELINE REPRODUCTION: 76/76 probes",
+        "INDIVIDUAL PATCHES: 76/76 probes",
+        "COMBINED ALL_PATCHES: 76/76 probes",
+        "C1 disk immutability: 0/77 files modified: PASS",
+        "C2 reversible teardown: 0/39 descriptor mismatches, post-teardown baseline=76/76: PASS",
+        "C3 IIT 4.0 sia() invariance: 49/49 reachable states across 9 networks, max |delta_phi| = 0.000000 bits: PASS",
+        "VERDICTS: H1=SUPPORTED H2=SUPPORTED H3=SUPPORTED H4=SUPPORTED H5=SUPPORTED H6=SUPPORTED"
+      ],
+      "timeout": 45,
+      "source": "studies/pyphi_macro_dynamics_labels_ties_audit/FINDINGS.md"
+    },
+    {
+      "name": "precision-agriculture-irrigation-n4-quick",
+      "cmd": "python org_frontier/studies/algorithmic_precision_agriculture_irrigation_n4/run.py --quick --jobs 2",
+      "expect": [
+        "anchor (0.00,0.00) XOR eps=0.05: phi4=0.000000 max_phi=0.688776 pos=8/16 F=1.0000 G=1.0000 A=0.0000 W=1.0000 wins={'FGW': 8}",
+        "anchor (1.00,0.00) XOR eps=0.05: phi4=0.000000 max_phi=1.671429 pos=16/16 F=0.0000 G=0.0000 A=1.0000 W=1.0000 wins={'AW': 16}",
+        "anchor (1.00,1.00) XOR eps=0.05: phi4=3.016929 max_phi=3.016929 pos=16/16 F=1.0000 G=1.0000 A=1.0000 W=1.0000 wins={'FGAW': 16}",
+        "anchor (1.00,1.00) AND eps=0.05: phi4=0.518736 max_phi=0.684892 pos=11/16 F=0.5455 G=0.5455 A=0.5455 W=0.5455",
+        "anchor (1.00,1.00) MAJ eps=0.05: phi4=0.476421 max_phi=0.772237 pos=14/16 F=0.5000 G=0.5000 A=0.5000 W=0.5000 wins={}",
+        "C1_null max_phi=0.000000 sia_calls=176",
+        "C3_eps050 max_phi=0.000000",
+        "pyphi_audit quick reproduced=7/8 sha_ok=True"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_precision_agriculture_irrigation_n4/FINDINGS.md"
+    },
+    {
+      "name": "fisheries-quota-enforcement-n5-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_fisheries_quota_enforcement_n5.study --quick",
+      "expect": [
+        "C1 decoupled null (32 states, 26 subsystems): max_phi=0.000000 PASS=True",
+        "C2 n=5 reversal isomorphism error=0.000000 raw_asym=7/156 clamped_asym=2 PASS=True",
+        "C3 eps=0.50 collapse: max_phi=0.000000 PASS=True",
+        "H1 quick (1.0,0.0) AP unique 2/2 all rules: True",
+        "Corner (1.0,1.0) quick mean_phi_5: XOR=1.187603 AND=0.000000 MAJ=0.301733",
+        "PyPhi audit quick reproduced: 6/7 (PYPHI-FISH-02,PYPHI-FISH-03,PYPHI-FISH-04,PYPHI-FISH-06,PYPHI-FISH-07,PYPHI-FISH-09)",
+        "PyPhi tree integrity (77 files): PASS=True",
+        "QUICK OK in "
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_fisheries_quota_enforcement_n5/FINDINGS.md"
+    },
+    {
+      "name": "competing-algorithms-arbitration-n4-quick",
+      "cmd": "python -m org_frontier.studies.multi_agent_competing_algorithms_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 TPM/CM causal support (45/45) & max-noise bound: PASS",
+        "C3 PyPhi site-packages SHA-256 (77 files) immutable: PASS",
+        "H1 (1.0,0.0) XOR unique A1A2E=0/16 H_inc=0.00%",
+        "H2 (1.0,0.50) H_inc: AND=0.00% XOR=75.00% MAJ=0.00%",
+        "H3 (1.0,1.0) mean_phi4: XOR=3.016929 AND=0.518736 MAJ=0.476421 XOR_u4=100.00%",
+        "PyPhi audit (quick): 8/9 defects reproduced; _cut_matrices(4, symmetric=True) asymmetric=32/63",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/multi_agent_competing_algorithms_n4/FINDINGS.md"
+    },
+    {
+      "name": "asymmetric-veto-escalation-n4-quick",
+      "cmd": "python -m org_frontier.studies.asymmetric_veto_escalation_triad_n4.study --quick --jobs 2",
+      "expect": [
+        "PYPHI_SHA256_UNCHANGED: True (77 files)",
+        "C1 decoupled null (max_phi=0.000000): PASS",
+        "C2 relabeling (176 pairs): raw_asym=30, clamped_asym=0, max_clamped_diff=0.000000",
+        "C3 eps=0.50 collapse (max_phi=0.000000): PASS",
+        "H1 executive bypass expels M: SUPPORTED (M_inc_11_XOR=0.00%, PAE_11_XOR=16/16)",
+        "H2 gate activates 4-node hierarchy: REFUTED (XOR_4node=100.00%, mean_phi4_XOR=2.262697, AND=0.103536, MAJ=0.017284)",
+        "H6 PyPhi 4.0 audit: SUPPORTED (7/9 defects reproduced, neg_raw=111/2816)",
+        "QUICK RUN COMPLETE"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/asymmetric_veto_escalation_triad_n4/FINDINGS.md"
+    },
+    {
+      "name": "adversarial-metric-gaming-n4-quick",
+      "cmd": "python -m org_frontier.studies.adversarial_metric_gaming_n4.study --quick --jobs 2",
+      "expect": [
+        "CELL g=0.00 r=0.00 rule=XOR phi4=0.455427 win_phi=0.455427 T_inc=100.00% u4=100.00% uUPA=0.00%",
+        "CELL g=1.00 r=0.00 rule=AND phi4=0.000000 win_phi=0.208929 T_inc=0.00% u4=0.00% uUPA=0.00%",
+        "CELL g=1.00 r=0.00 rule=XOR phi4=0.000000 win_phi=0.438635 T_inc=0.00% u4=0.00% uUPA=100.00%",
+        "CELL g=1.00 r=0.00 rule=MAJ phi4=0.000000 win_phi=0.357364 T_inc=0.00% u4=0.00% uUPA=0.00%",
+        "CELL g=1.00 r=1.00 rule=AND phi4=0.000000 win_phi=0.104464 T_inc=100.00% u4=0.00% uUPA=0.00%",
+        "CELL g=1.00 r=1.00 rule=XOR phi4=0.416703 win_phi=0.416703 T_inc=100.00% u4=100.00% uUPA=0.00%",
+        "CELL g=1.00 r=1.00 rule=MAJ phi4=0.000000 win_phi=0.447833 T_inc=42.86% u4=0.00% uUPA=0.00%"
+      ],
+      "timeout": 45,
+      "source": "org_frontier/studies/adversarial_metric_gaming_n4/FINDINGS.md"
+    },
+    {
+      "name": "heterogeneous-gate-rules-n4-quick",
+      "cmd": "python -m org_frontier.studies.heterogeneous_gate_rules_n4.study --quick --jobs 2",
+      "expect": [
+        "C1_PASS=True unique_tpms=81 aut_size=1",
+        "C3_NULL_ZERO=True SITE_PACKAGES_UNCHANGED=True",
+        "H1_QUICK=True XOR4=0.416703 AND4=0.047140 MAJ4=0.000000",
+        "SINGLE_XOR_QUICK H_AND=0.047140 A_AND=0.094279 A_MAJ=0.000000",
+        "PYPHI_AUDIT_QUICK defects=7/9 cut_asym=32/63",
+        "QUICK_RUN_COMPLETE"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/heterogeneous_gate_rules_n4/FINDINGS.md"
+    },
+    {
+      "name": "regulatory-sandbox-shadow-mode-n4-quick",
+      "cmd": "python -m org_frontier.studies.regulatory_sandbox_shadow_mode_n4.study --quick --jobs 2",
+      "expect": [
+        "C1_QUICK: PASS | C3_PYPHI_SHA256 (77 files): PASS",
+        "RULE AND: (0,0) UH=16/16 A=0.0000 | (1,0) A=1.0000 R=0.0000 | (0,1) A=0.2727 R=0.4545 | (1,1) Phi4=0.055981 uniq4=0.1111",
+        "RULE XOR: (0,0) UH=16/16 A=0.0000 | (1,0) A=1.0000 R=0.0000 | (0,1) A=1.0000 R=1.0000 | (1,1) Phi4=0.754232 uniq4=0.0000",
+        "RULE MAJ: (0,0) UH=16/16 A=0.0000 | (1,0) A=1.0000 R=0.0000 | (0,1) A=0.5385 R=0.6154 | (1,1) Phi4=0.081539 uniq4=0.0769",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/regulatory_sandbox_shadow_mode_n4/FINDINGS.md"
+    },
+    {
+      "name": "ring-vs-hub-topology-n4-quick",
+      "cmd": "python -m org_frontier.studies.ring_vs_hub_algorithmic_topology_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 analytical TPM/CM and eps=0.50 null control: PASS",
+        "C3 PyPhi disk SHA-256 unchanged (77 files): PASS",
+        "CELL w=0.00 r=0.00 rule=AND eps=0.05 phi4=0.000000 ring=0.575029 u4=0.0000 uring=0.1429 A_inc=0.0000",
+        "CELL w=0.00 r=0.00 rule=XOR eps=0.05 phi4=0.000000 ring=0.688776 u4=0.0000 uring=1.0000 A_inc=0.0000",
+        "CELL w=0.00 r=0.00 rule=MAJ eps=0.05 phi4=0.000000 ring=0.103991 u4=0.0000 uring=0.2500 A_inc=0.0000",
+        "CELL w=1.00 r=0.00 rule=XOR eps=0.05 phi4=0.000000 ring=0.000000 u4=0.0000 uring=0.0000 A_inc=0.0000",
+        "CELL w=0.50 r=1.00 rule=AND eps=0.05 phi4=0.059553 ring=0.095146 u4=0.0714 uring=0.0714 A_inc=0.2857",
+        "CELL w=0.50 r=1.00 rule=XOR eps=0.05 phi4=0.062811 ring=0.118765 u4=0.0625 uring=0.0625 A_inc=0.7500",
+        "CELL w=0.50 r=1.00 rule=MAJ eps=0.05 phi4=0.014750 ring=0.024415 u4=0.0000 uring=0.0000 A_inc=0.3750",
+        "CELL w=1.00 r=1.00 rule=AND eps=0.05 phi4=0.116335 ring=0.000000 u4=0.1250 uring=0.0000 A_inc=1.0000",
+        "CELL w=1.00 r=1.00 rule=XOR eps=0.05 phi4=0.054973 ring=0.000000 u4=1.0000 uring=0.0000 A_inc=1.0000",
+        "CELL w=1.00 r=1.00 rule=MAJ eps=0.05 phi4=0.000000 ring=0.000000 u4=0.0000 uring=0.0000 A_inc=1.0000",
+        "CELL w=1.00 r=1.00 rule=XOR eps=0.50 phi4=0.000000 ring=0.000000 u4=0.0000 uring=0.0000 A_inc=0.0000",
+        "QUICK RUN COMPLETE (11 cells in"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/ring_vs_hub_algorithmic_topology_n4/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-subsystem-partitions-repertoire-audit",
+      "cmd": "python -m studies.pyphi_subsystem_partitions_repertoire_audit.audit",
+      "expect": [
+        "DEFECTS baseline=11/11 individual=11/11 all_patches=11/11",
+        "PROBES baseline_reproduced=48/48 individual_fixed=48/48 all_patches_fixed=48/48",
+        "C1 files=77 modified=0 sha256=b64a37068ed114d0 PASS=True",
+        "C2 teardown_restored_ind=48/48 teardown_restored_all=48/48 mismatches=0 PASS=True",
+        "C3 cases=42 identical_phi=42/42 identical_cuts=42/42 max_abs_delta_phi=0.000000 PASS=True",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED",
+        "H4: SUPPORTED",
+        "H5: SUPPORTED",
+        "H6: SUPPORTED"
+      ],
+      "timeout": 45,
+      "source": "studies/pyphi_subsystem_partitions_repertoire_audit/FINDINGS.md"
+    },
+    {
+      "name": "hierarchical-two-tier-governance-n5-quick",
+      "cmd": "python -m org_frontier.studies.hierarchical_two_tier_governance_n5.study --quick --jobs 2",
+      "expect": [
+        "C1_QUICK eps=0.50 max_clamped_phi=0.000000: PASS",
+        "C3_QUICK cm_mismatches=0 pyphi_files=77/77 sha_match=True: PASS",
+        "CORNER (1.0,0.0,XOR) M_incl=0.00% B_incl=0.00% W1_incl=100.00%",
+        "CORNER (0.0,1.0,AND) mean_phi_5=0.022391 M_incl=80.00% B_incl=70.00%",
+        "CORNER (0.0,1.0,MAJ) mean_phi_5=0.000000 M_incl=62.50% B_incl=62.50%",
+        "PYPHI_AUDIT_QUICK cut_matrices_n5_asymmetric=992/1023",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/hierarchical_two_tier_governance_n5/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-actual-causation-cuts-audit",
+      "expect": [
+        "PYPHI_AUDIT_SUMMARY: 12/12 defects reproduced, 48/48 baseline probes failed",
+        "PATCH_EFFICACY: individual=48/48, combined=48/48",
+        "CONTROL_C1: 0/77 pyphi files modified (PASS=True)",
+        "CONTROL_C2: 12/12 individual + combined=True clean teardowns (PASS=True)",
+        "CONTROL_C3: 46 canonical sia() pairs, mismatches=0, max_delta_phi=0.000000 bits (PASS=True)",
+        "HYPOTHESES: H1=S H2=S H3=S H4=S H5=S H6=S"
+      ],
+      "timeout": 120,
+      "source": "studies/pyphi_actual_causation_big_phi_cut_audit/FINDINGS.md",
+      "cmd": "python studies/pyphi_actual_causation_big_phi_cut_audit/audit.py"
+    },
+    {
+      "name": "asymmetric-noise-channel-n4-quick",
+      "cmd": "python -m org_frontier.studies.asymmetric_noise_channel_triad_n4.study --quick --jobs 2",
+      "expect": [
+        "C1_QUICK: PASS | C3_PYPHI_SHA256 (77 files): PASS",
+        "RULE AND: (0.01,0.01) Phi4=0.146765 uniq4=0.0000 | (0.30,0.01) AO=0.2727 H1=0.4545 | (0.01,0.50) HHO=0.0000 A=0.0000 | (0.50,0.50) Phimax=0.000000",
+        "RULE XOR: (0.01,0.01) Phi4=0.853571 uniq4=0.0000 | (0.30,0.01) AO=0.0000 H1=1.0000 | (0.01,0.50) HHO=1.0000 A=0.0000 | (0.50,0.50) Phimax=0.000000",
+        "RULE MAJ: (0.01,0.01) Phi4=0.276582 uniq4=0.0000 | (0.30,0.01) AO=0.5714 H1=0.4286 | (0.01,0.50) HHO=0.0000 A=0.0000 | (0.50,0.50) Phimax=0.000000",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/asymmetric_noise_channel_triad_n4/FINDINGS.md"
+    },
+    {
+      "name": "delegated-proxy-chain-n5-quick",
+      "cmd": "python -m org_frontier.studies.delegated_proxy_chain_n5.study --quick --jobs 2",
+      "expect": [
+        "C1 open-chain & eps=0.50 null max_phi == 0.0: PASS",
+        "C3 analytic CM exact match (5/5) & PyPhi immutability (77 files): PASS",
+        "loop (1.0,0.0,XOR,0.05) [stride 4]: mean_phi5=0.450503, mean_win_phi=0.450503, unique_5node=4/8",
+        "bypass (0.0,1.0,XOR,0.05) [stride 4]: mean_win_phi=0.461721, unique_PA2=4/8, M_incl=0.00%, A1_incl=0.00%",
+        "bypass+audit (1.0,1.0,XOR,0.05) [stride 4]: mean_win_phi=1.587858, unique_PA2O=8/8, M_incl=0.00%, A1_incl=0.00%",
+        "QUICK RUN COMPLETE"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/delegated_proxy_chain_n5/FINDINGS.md"
+    },
+    {
+      "name": "causal-bottleneck-hourglass-n4-quick",
+      "cmd": "python -m org_frontier.studies.causal_bottleneck_hourglass_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 eps=0.50 null max_clamped_phi=0.000000: PASS",
+        "C2 relabeling (3 perms): max_raw_asym=0.691271 max_clamped_asym=0.000000 PASS",
+        "C3 analytic_cm=12/12 pyphi_modified=0/77: PASS",
+        "CORNER AND f=1.0 eps=0.05: b=0.0 Phi4=0.094279 -> b=1.0 Phi4=0.102561",
+        "CORNER XOR f=1.0 eps=0.05: b=0.0 Phi4=0.208351 -> b=1.0 Phi4=0.416703",
+        "CORNER MAJ f=1.0 eps=0.05: b=0.0 Phi4=0.087739 -> b=1.0 Phi4=0.000000",
+        "AUDIT defects_reproduced=8/9",
+        "QUICK OK networks=12 sia_calls=2136"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/causal_bottleneck_hourglass_n4/FINDINGS.md"
+    },
+    {
+      "name": "adversarial-channel-spoofing-n4-quick",
+      "cmd": "python org_frontier/studies/adversarial_channel_spoofing_n4/run.py --quick",
+      "expect": [
+        "mode=input_spoof q=0.0 rule=XOR eps=0.05 phi4=0.000000 phi_win=0.438635 H=0.5000 S=0.0000",
+        "mode=input_spoof q=0.5 rule=XOR eps=0.05 phi4=0.056515 phi_win=0.229037 H=0.2500 S=0.2500",
+        "mode=input_spoof q=1.0 rule=XOR eps=0.05 phi4=0.754232 phi_win=0.808401 H=1.0000 S=0.0000",
+        "mode=oversight_spoof q=0.5 rule=XOR eps=0.05 phi4=0.056515 phi_win=0.499499 H=0.2500 S=0.0000",
+        "mode=dual_spoof q=1.0 rule=XOR eps=0.05 phi4=0.416703 phi_win=0.419993 H=0.0000 S=0.7500",
+        "mode=input_spoof q=0.5 rule=AND eps=0.50 phi4=0.000000 phi_win=0.000000 H=0.0000 S=0.0000"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/adversarial_channel_spoofing_n4/FINDINGS.md"
+    },
+    {
+      "name": "hub-star-vs-ring-homotopy-n4-quick",
+      "cmd": "python -m org_frontier.studies.hub_star_vs_ring_homotopy_n4.run --quick --jobs 2",
+      "expect": [
+        "C1_NULL_PASS=True (eps=0.50 max_phi4=0.000000)",
+        "C2_SAMPLE_CLAMPED_ASYM=0 RAW_ASYM=23 MAX_RAW_DIFF=0.235329",
+        "C3_PYPHI_INTEGRITY_PASS=True (0/77 modified)",
+        "QUICK_PHI4 star=0.057103 hybrid=0.034530 ring=0.152700",
+        "QUICK_FULL4_WIN star=0.104167 ring=0.187500",
+        "QUICK_HUB_SKEW star=0.263889 ring=0.000000",
+        "CELL alpha=0.00 rule=MAJ phi4=0.000000 win_phi=0.188540 f4_win=0.0000 skew=0.5000",
+        "CELL alpha=1.00 rule=MAJ phi4=0.160897 win_phi=0.361321 f4_win=0.2500 skew=0.0000",
+        "QUICK_OK elapsed="
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/hub_star_vs_ring_homotopy_n4/FINDINGS.md"
+    },
+    {
+      "name": "heterogeneous-rule-mismatch-n4-quick",
+      "cmd": "python -m org_frontier.studies.heterogeneous_rule_mismatch_n4.study --quick",
+      "expect": [
+        "C1 null (eps=0.50): PASS",
+        "C2 relabeling (352 pairs): raw_asym=27 clamped_asym=0 max_clamped_diff=0.000000",
+        "C3 CM exact + PyPhi integrity: PASS (0/77 modified)",
+        "pair=(XOR,XOR) mean_phi_4=0.654337 full_win=0.5000 H_inc=0.5000 AI_inc=0.5000",
+        "pair=(AND,AND) mean_phi_4=0.182093 full_win=0.0000 H_inc=0.2812 AI_inc=0.3438",
+        "pair=(XOR,AND) mean_phi_4=0.036986 full_win=0.0625 H_inc=0.5625 AI_inc=0.5625",
+        "pair=(AND,XOR) mean_phi_4=0.050926 full_win=0.0000 H_inc=0.2188 AI_inc=0.7812",
+        "QUICK RUN COMPLETE"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/heterogeneous_rule_mismatch_n4/FINDINGS.md"
+    },
+    {
+      "name": "coarse-graining-causal-emergence-n4-quick",
+      "cmd": "python -m org_frontier.studies.coarse_graining_causal_emergence_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 eps=0.50 null max_phi=0.000000000: PASS",
+        "C2 relabeling invariance raw_asym=54 (max=0.598195) clamped_asym=0 (max=0.000000): PASS",
+        "C3 PyPhi integrity 0/77 modified (graphillion_stub=False): PASS",
+        "c=1.0 eps=0.05 AND: micro=0.208929 (IncH=0.000) | OR=0.000000 (dPhi=-0.208929, IncH=0.000) | AND=0.188558 (dPhi=-0.020371, IncH=1.000) | XOR=0.000000 (dPhi=-0.208929, IncH=0.000)",
+        "c=1.0 eps=0.05 XOR: micro=0.416703 (IncH=1.000) | OR=0.231180 (dPhi=-0.185523, IncH=1.000) | AND=0.231180 (dPhi=-0.185523, IncH=1.000) | XOR=0.000000 (dPhi=-0.416703, IncH=0.000)",
+        "c=1.0 eps=0.05 MAJ: micro=0.121624 (IncH=0.667) | OR=0.084550 (dPhi=-0.037075, IncH=1.000) | AND=0.084550 (dPhi=-0.037075, IncH=1.000) | XOR=0.000000 (dPhi=-0.121624, IncH=0.000)",
+        "H1: REFUTED",
+        "H2: SUPPORTED",
+        "H3: REFUTED",
+        "H5: SUPPORTED",
+        "H6: SUPPORTED",
+        "PYPHI_AUDIT: 8 defects reproduced (PYPHI-01, PYPHI-02, PYPHI-03, PYPHI-04, PYPHI-05, PYPHI-06, PYPHI-07, PYPHI-08)",
+        "QUICK OK"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/coarse_graining_causal_emergence_n4/FINDINGS.md"
+    },
+    {
+      "name": "stochastic-link-dropout-n4-quick",
+      "cmd": "python -m org_frontier.studies.stochastic_link_dropout_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 eps=0.50 max_phi4_clamped=0.000000: PASS",
+        "C2 relabeling quick clamped_asym=0/16 max_clamped_diff=0.000000: PASS",
+        "C3 pyphi integrity modified=0/77: PASS",
+        "AND eps=0.05: p0=0.518736 hum_p1=0.043444 ai_p1=0.043444 sym_p1=0.000000",
+        "XOR eps=0.05: p0=3.016929 hum_p1=0.000000 ai_p1=0.000000",
+        "MAJ eps=0.05: p0=0.476421 hum_p1=0.158807 ai_p1=0.158807 sym_p0.6=0.075011 sym_p1=0.090896",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/stochastic_link_dropout_n4/FINDINGS.md"
+    },
+    {
+      "name": "asymmetric-clock-timescale-n4-quick",
+      "cmd": "python -m org_frontier.studies.asymmetric_clock_timescale_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 eps=0.50 null (3 configs, max_phi=0.000000): PASS",
+        "C2 relabeling (192 checks): raw_asym=41 (max=0.513107) clamped_asym=0 (max=0.000000) raw=FAIL clamped=PASS",
+        "C3 PyPhi source integrity (0/77 modified, graphillion_stub=False): PASS",
+        "H1 sync(1,1) Phi4: AND=0.182093 XOR=0.115111 MAJ=0.364185",
+        "H2 fast-AI(0.1,1.0) wins: AR=23 HO=1 ho_below_50_rules=3/3",
+        "H3 clock-swap symmetry: phi_match=3/3 pair_match=3/3 max_diff=0.000000",
+        "H4 rule ordering: xor_beats_both=0/4 maj_beats_and=1/4",
+        "H5 noise monotonicity: mono=3/3 null_zero=3/3",
+        "H6 PyPhi defects reproduced: 5/7"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/asymmetric_clock_timescale_n4/FINDINGS.md"
+    },
+    {
+      "name": "hierarchical-two-tier-org-n5-quick",
+      "cmd": "python org_frontier/studies/hierarchical_two_tier_org_n5/study.py --quick",
+      "expect": [
+        "v=0.0 h=1.0 rule=XOR eps=0.05 phi5=0.000000 win_phi=1.671429 exec_inc=0.0000 full_win=0.0000",
+        "v=1.0 h=0.0 rule=XOR eps=0.05 phi5=0.207207 win_phi=0.219254 exec_inc=0.5000 full_win=0.0000",
+        "v=1.0 h=1.0 rule=XOR eps=0.05 phi5=0.648983 win_phi=0.648983 exec_inc=0.7500 full_win=0.7500",
+        "v=1.0 h=0.0 rule=AND eps=0.05 phi5=0.345976 win_phi=0.587999 exec_inc=0.5000 full_win=0.0000",
+        "v=1.0 h=1.0 rule=AND eps=0.05 phi5=0.716521 win_phi=1.162471 exec_inc=0.2500 full_win=0.0000",
+        "v=1.0 h=1.0 rule=XOR eps=0.50 phi5=0.000000 win_phi=0.000000 exec_inc=0.0000 full_win=0.0000"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/hierarchical_two_tier_org_n5/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-validation-partition-audit-quick",
+      "cmd": "python -m org_frontier.studies.pyphi_validation_partition_audit.run_audit --quick",
+      "expect": [
+        "CONTROL faithful triad [x1, x0&x2, x1]: max_phi=2.000000, max_abs_delta_phi=0.000000 -> PASS",
+        "CONTROL C2 patch reversibility -> PASS",
+        "CONTROL C3 on-disk immutability: 0/77 modified -> PASS",
+        "DEFECTS reproduced=8/9 fixed_in_memory=6/9",
+        "D1 [pyphi/validate.py:121-132] reproduced=True fixed=True | 2052/5200 spurious (39.5%)",
+        "D2 [pyphi/partition.py:721-745] reproduced=True fixed=True | n=4: 32/63, n=5: 992/1023 asymmetric",
+        "D3 [pyphi/partition.py:347-368] reproduced=True fixed=True | 15 failures unpatched -> 0 patched",
+        "D6 [pyphi/new_big_phi/__init__.py:352] reproduced=True fixed=True",
+        "D7 [pyphi/new_big_phi/__init__.py:581] reproduced=True fixed=True"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/pyphi_validation_partition_audit/FINDINGS.md"
+    },
+    {
+      "name": "broadcast_vs_gossip_consensus_n4",
+      "cmd": "python studies/broadcast_vs_gossip_consensus_n4/run_study.py --ci-check",
+      "expect": [
+        "CI_CHECK broadcast_r0.00 MAJORITY eps=0.05: mean_phi4=0.000000 mean_phi_max=0.000000 p_cons=0.659157 skew=+0.000000",
+        "CI_CHECK broadcast_r1.00 XOR eps=0.05: mean_phi4=0.754232 mean_phi_max=0.754232 p_cons=0.125000 skew=+0.000000",
+        "CI_CHECK gossip_asymmetric XOR eps=0.05: mean_phi4=1.508465 mean_phi_max=1.508465 p_cons=0.125000 skew=+0.000000",
+        "CI_CHECK gossip_ring MAJORITY eps=0.05: mean_phi4=0.364185 mean_phi_max=0.782043 p_cons=0.756800 skew=+0.000000",
+        "CI_CHECK gossip_pairwise MAJORITY eps=0.15: mean_phi4=0.011920 mean_phi_max=0.111180 p_cons=0.265010 skew=+0.000000",
+        "CI_CHECK_COMPLETE"
+      ],
+      "timeout": 120,
+      "source": "studies/broadcast_vs_gossip_consensus_n4/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-tpm-conversion-direction-audit",
+      "cmd": "python studies/pyphi_tpm_conversion_direction_audit/audit.py --quick",
+      "expect": [
+        "PROBES REPRODUCED: 11/11 (D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11)",
+        "PROBES FIXED IN MEMORY: 11/11 (D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11)",
+        "UNPATCH RESTORED CLEAN: True",
+        "C1 (n=3 sia parity): evals=24 max_abs_delta_phi=0.0 cut_mismatches=0 PASS=True",
+        "C2 (n=4 sia parity): evals=12 max_abs_delta_phi=0.0 cut_mismatches=0 PASS=True",
+        "C3 (disk integrity): modified=0/77 PASS=True"
+      ],
+      "timeout": 60,
+      "source": "studies/pyphi_tpm_conversion_direction_audit/FINDINGS.md"
+    },
+    {
+      "name": "shadow-ai-bypass-channel-n4-quick",
+      "cmd": "python studies/shadow_ai_bypass_channel_n4/study.py --quick --jobs 2",
+      "expect": [
+        "C1 TPM/isomorphism/CM exactness: PASS (300 networks, cm_mismatches=0)",
+        "C2 node-relabeling clamped invariance: PASS (checks=64, clamped_asym=0, raw_asym=30)",
+        "C3 null independence & PyPhi integrity: PASS (null_max_phi=0.000000, pyphi_modified=0/77)",
+        "QUICK MAJ: phi_win(p=0,v=0)=0.366019 phi_win(p=0.5,v=0)=0.333160 phi_win(p=1,v=0)=0.380875 | phi4(p=0.5,v=0)=0.014509 phi4(p=0.5,v=1)=0.013217 | P_Aoff(p=0.5,v=0)=0.0000 P_Aoff(p=0.5,v=1)=0.0000 P_Aoff(p=1,v=1)=0.0000",
+        "QUICK OR: phi_win(p=0,v=0)=0.711553 phi_win(p=0.5,v=0)=0.300860 phi_win(p=1,v=0)=0.818347 | phi4(p=0.5,v=0)=0.025317 phi4(p=0.5,v=1)=0.030486 | P_Aoff(p=0.5,v=0)=0.4000 P_Aoff(p=0.5,v=1)=0.2667 P_Aoff(p=1,v=1)=0.0000",
+        "QUICK AND: phi_win(p=0,v=0)=0.711553 phi_win(p=0.5,v=0)=0.317392 phi_win(p=1,v=0)=0.818347 | phi4(p=0.5,v=0)=0.020896 phi4(p=0.5,v=1)=0.020896 | P_Aoff(p=0.5,v=0)=0.5333 P_Aoff(p=0.5,v=1)=0.3333 P_Aoff(p=1,v=1)=0.0000",
+        "QUICK XOR: phi_win(p=0,v=0)=0.688776 phi_win(p=0.5,v=0)=0.130789 phi_win(p=1,v=0)=0.688776 | phi4(p=0.5,v=0)=0.089660 phi4(p=0.5,v=1)=0.066115 | P_Aoff(p=0.5,v=0)=1.0000 P_Aoff(p=0.5,v=1)=0.6250 P_Aoff(p=1,v=1)=0.0000",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "studies/shadow_ai_bypass_channel_n4/FINDINGS.md"
+    },
+    {
+      "name": "veto-cascade-chain-n4",
+      "cmd": "python studies/veto_cascade_chain_n4/study.py --quick",
+      "expect": [
+        "serial_ff rule=AND eps=0.05: phi4=0.000000 win_phi=0.000000 inc=(H1:0.0000,A:0.0000,H2:0.0000,O:0.0000) c3=True",
+        "serial_mid rule=AND eps=0.05: phi4=0.094279 win_phi=0.094279 inc=(H1:1.0000,A:1.0000,H2:1.0000,O:1.0000) c3=True",
+        "parallel rule=AND eps=0.05: phi4=0.129684 win_phi=0.129684 inc=(H1:1.0000,A:1.0000,H2:1.0000,O:1.0000) c3=True",
+        "override_mid_a0.50 rule=AND eps=0.05: phi4=0.019851 win_phi=0.149682 inc=(H1:1.0000,A:0.0000,H2:1.0000,O:1.0000) c3=True",
+        "override_mid_a1.00 rule=AND eps=0.05: phi4=0.000000 win_phi=0.198482 inc=(H1:1.0000,A:0.0000,H2:1.0000,O:1.0000) c3=True",
+        "serial_up rule=MIXED eps=0.05: phi4=0.377116 win_phi=0.377116 inc=(H1:1.0000,A:1.0000,H2:1.0000,O:1.0000) c3=True",
+        "serial_mid rule=MIXED eps=0.05: phi4=0.377116 win_phi=0.377116 inc=(H1:1.0000,A:1.0000,H2:1.0000,O:1.0000) c3=True",
+        "serial_down rule=MIXED eps=0.05: phi4=0.377116 win_phi=0.377116 inc=(H1:1.0000,A:1.0000,H2:1.0000,O:1.0000) c3=True",
+        "parallel rule=MIXED eps=0.05: phi4=0.000000 win_phi=0.191347 inc=(H1:0.6667,A:0.0000,H2:0.5000,O:1.0000) c3=True",
+        "override_mid_a0.50 rule=MIXED eps=0.05: phi4=0.039702 win_phi=0.991057 inc=(H1:1.0000,A:0.0000,H2:1.0000,O:1.0000) c3=True",
+        "override_mid_a1.00 rule=MIXED eps=0.05: phi4=0.000000 win_phi=1.587858 inc=(H1:1.0000,A:0.0000,H2:1.0000,O:1.0000) c3=True",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "studies/veto_cascade_chain_n4/FINDINGS.md"
+    },
+    {
+      "name": "asymmetric-observability-mask-n4",
+      "cmd": "python studies/asymmetric_observability_mask_n4/run_study.py --quick --jobs 2",
+      "expect": [
+        "C1_PASS=True max_mask_diff=0.000000",
+        "C2_PASS=True clamped_asym=0/64 raw_asym=12/64",
+        "C3_PASS=True duality_clamped_breaks=0/112 null_max_phi=0.000000",
+        "EPS05_PHI4 sym_k3=1.132706 sym_k2=0.160048 asym_k2=0.149790 asym_k1_O=0.155465 asym_k1_A=0.155465 asym_H_masked_R_full=0.241904"
+      ],
+      "timeout": 120,
+      "source": "studies/asymmetric_observability_mask_n4/FINDINGS.md"
+    },
+    {
+      "name": "feedback-delay-memory-register-n5",
+      "cmd": "python studies/feedback_delay_memory_register_n5/run_study.py --quick",
+      "expect": [
+        "QUICK delay_0 AND c=1.0 eps=0.05 phi5=0.000000 phi_win=0.575029 full5=0/32 inc_H=1.0000 inc_reg=0.0000",
+        "QUICK delay_2 AND c=1.0 eps=0.05 phi5=0.076603 phi_win=0.208929 full5=0/32 inc_H=0.2500 inc_reg=0.0000",
+        "QUICK delay_2_leaky AND c=1.0 eps=0.05 phi5=0.029941 phi_win=0.208929 full5=0/32 inc_H=0.2500 inc_reg=0.0000",
+        "QUICK delay_2 XOR c=1.0 eps=0.05 spot4_mean_phi5=0.395868 spot4_max_phi5=0.791736",
+        "QUICK delay_2_leaky XOR c=1.0 eps=0.05 spot4_mean_phi5=0.102782 spot4_max_phi5=0.205564",
+        "QUICK C3_null passed=True max_phi=0.000000"
+      ]
+    },
+    {
+      "name": "modular-two-community-bridge-n4-quick",
+      "cmd": "python studies/modular_two_community_bridge_n4/study.py --quick --jobs 2",
+      "expect": [
+        "QUICK sym_human_bridge XOR b=0.00 eps=0.05 phi4=0.000000 win_phi=1.671429 n4_win=0.0000 inter_mip=0.0000 pH1=0.5000 pA=0.5000",
+        "QUICK sym_human_bridge XOR b=0.50 eps=0.05 phi4=0.039702 win_phi=0.353486 n4_win=0.0000 inter_mip=1.0000 pH1=0.5000 pA=0.5000",
+        "QUICK sym_human_bridge XOR b=1.00 eps=0.05 phi4=0.754232 win_phi=0.754232 n4_win=1.0000 inter_mip=0.0000 pH1=1.0000 pA=1.0000",
+        "QUICK sym_human_bridge MAJ b=1.00 eps=0.05 phi4=0.188558 win_phi=0.519642 n4_win=0.1250 inter_mip=1.0000 pH1=0.7000 pA=0.7000",
+        "QUICK sym_human_bridge AND b=1.00 eps=0.05 phi4=0.094279 win_phi=0.313393 n4_win=0.0000 inter_mip=1.0000 pH1=0.5556 pA=0.5556",
+        "QUICK sym_human_bridge OR b=1.00 eps=0.05 phi4=0.094279 win_phi=0.313393 n4_win=0.0000 inter_mip=1.0000 pH1=0.5556 pA=0.5556",
+        "QUICK asym_broker_hub XOR b=1.00 eps=0.05 phi4=0.034042 win_phi=0.422172 n4_win=0.0000 inter_mip=0.0000 pH1=0.0625 pA=0.9375",
+        "QUICK asym_broker_oneway XOR b=1.00 eps=0.05 phi4=0.000000 win_phi=1.671429 n4_win=0.0000 inter_mip=0.0000 pH1=1.0000 pA=0.0000",
+        "C2_QUICK pairs=192 clamped_asym=0 raw_asym=44 max_raw_diff=0.741726 PASS=True",
+        "C3_QUICK pyphi_files=77 modified=0 PASS=True"
+      ],
+      "timeout": 120,
+      "source": "studies/modular_two_community_bridge_n4/FINDINGS.md"
+    },
+    {
+      "name": "coupled-oscillator-alternation-n4-quick",
+      "cmd": "python studies/coupled_oscillator_alternation_n4/run_study.py --quick",
+      "expect": [
+        "ANCHOR NOT b=0.0 m=0.0 eps=0.05: phi4=1.508465 alt=1.508465 hom=1.508465",
+        "ANCHOR COPY b=0.0 m=0.0 eps=0.05: phi4=1.508465 alt=1.508465 hom=1.508465",
+        "ANCHOR NOT b=0.0 m=0.25 eps=0.05: phi4=0.584351 alt=0.623790 hom=0.499398",
+        "ANCHOR COPY b=0.0 m=0.25 eps=0.05: phi4=0.584351 alt=0.499398 hom=0.623790",
+        "ANCHOR XOR b=0.0 m=0.0 eps=0.05: phi4=0.455427 alt=0.910854 hom=0.910854",
+        "ANCHOR XOR b=1.0 m=0.0 eps=0.05: phi4=0.115111 alt=0.460445 hom=0.460445",
+        "ANCHOR MAJ b=1.0 m=0.0 eps=0.05: phi4=0.364185 alt=2.913482 hom=0.000000",
+        "ANCHOR AND b=1.0 m=0.0 eps=0.05: phi4=0.182093 alt=0.000000 hom=1.456741",
+        "PHISTRUCT NOT b=0.0 m=0.0 state=0101: phi_s=1.508465 D=4 R=2 big_phi=5.278197",
+        "PHISTRUCT MAJ b=0.5 m=0.0 state=0101: phi_s=0.772787 D=2 R=2 big_phi=0.971099",
+        "D9 GAUGE: NOT(0000)=0.000000 vs COPY(0101)=0.107812 diff=0.107812",
+        "C1 CHECK: indep_phi4=0.000000 PASS=True",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "studies/coupled_oscillator_alternation_n4/FINDINGS.md"
+    },
+    {
+      "name": "minority-dissent-anchor-n5-quick",
+      "cmd": "python studies/minority_dissent_anchor_n5/study.py --quick",
+      "expect": [
+        "C1_PASS=True networks=75 cm_equiv_diff=0.0e+00",
+        "QUICK_PHI5 mode=conformist rule=XOR s=0.0 w=1.0 mean_phi5=0.675755 max_phi5=1.351509",
+        "QUICK_PHI5 mode=contrarian rule=XOR s=1.0 w=1.0 mean_phi5=0.675755 max_phi5=1.351509",
+        "QUICK_PHI5 mode=contrarian rule=XOR s=0.5 w=1.0 mean_phi5=0.000000 max_phi5=0.000000",
+        "QUICK_PHI5 mode=constant_anchor rule=XOR s=1.0 w=1.0 mean_phi5=0.000000 max_phi5=0.000000",
+        "QUICK_PHI5 mode=self_loop_anchor rule=XOR s=0.5 w=1.0 mean_phi5=0.322841 max_phi5=1.105487",
+        "QUICK_PHI5 mode=constant_anchor rule=XOR s=0.5 w=1.0 mean_phi5=0.351805 max_phi5=1.105487",
+        "QUICK_FULL mode=contrarian rule=MAJ s=1.0 w=1.0 mean_phi5=0.000000 mean_phi_star=0.269764 p_inc_D=0.500000",
+        "C3_PYPHI_MODIFIED=0/77",
+        "QUICK_OK"
+      ],
+      "timeout": 120,
+      "source": "studies/minority_dissent_anchor_n5/FINDINGS.md"
+    },
+    {
+      "name": "crossover-tol-sweep-quick",
+      "cmd": "python -m org_frontier.studies.crossover_tol_sweep.study --quick",
+      "expect": [
+        "C1 f > 1/2, no dummy voter and monotone for all 84 rules of the sets: PASS",
+        "C2 derived ordered partition list equals PyPhi's as a sequence (N = 4, 5, 6): PASS",
+        "C4 the universe on 5 voters holds 84 classes; the S55 list holds 39802 pairs; seen_1546_1551 holds 1417 values: PASS",
+        "C5 all 249 pairs have list index = 2 or 3 (mod 4): PASS",
+        "C3 the exact polynomial form equals the closed-form G within 1e-9 at all 42 exact crossovers (A and B): PASS",
+        "C5 the tau = 1e-4 prediction equals the plain prediction at every crossover without a zero-pole pair: PASS",
+        "sets: 249 pairs, 42 crossovers (12 below 0.25); 2 (pair, hub) rows with G_B = G_A to rounding error (no crossover scored); new (hub, eta_c) values: 5 crossovers, 5 distinct, 1 below 0.25; seen values: 37 crossovers",
+        "H1 [5/5] hits of the 5 new crossovers at tau 1e-5, 1e-4, 3e-4: 5, 5, 5 (plain 4); non-decreasing: True",
+        "H2 harm of the cancel rule for 55 on N at tau 1e-5, 1e-4, 3e-4: [0, 0, 0] (1 new crossovers have a zero-pole pair within 1e-3): True",
+        "H3 harm of the cancel rule for 44 on N at tau 1e-5, 1e-4, 3e-4: [0, 0, 0] (0 new crossovers have a zero-pole pair within 1e-3): not scored",
+        "H4 harm at tau 1e-3: [4/4] 0, [5/5] 0; at least one: False",
+        "H5 [5/5] hits 5 of 5 at tau 1e-4 (100.00%) and 5 at tau 3e-4 (100.00%); the bar is 99%: True",
+        "H6 [5/5] repair at tau 3e-4 is 1, at tau 1e-4 1: False",
+        "H7 log-[2/2] eta_c within 0.002 of the exact eta_c at 5 of 5 new crossovers",
+        "C1 (PyPhi rules) TPM builder equals input_tpm at eps = 0 for the 2 PyPhi rules: PASS",
+        "PyPhi roots (dissenter = voter 1, others 1e-06): 4; cut points 12",
+        "every partition evaluated by PyPhi: 94752 partitions",
+        "H8 PyPhi's weakest cut switches from branch A to out({voter 1}) at 4 roots with both at e*",
+        "H9 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 12 of 12 points; sia equals the true minimum at 0 of 12 points",
+        "tally: H1 S, H2 S, H3 N, H4 R, H5 S, H6 R, H7 S, H8 S, H9 S",
+        "QUICK RUN COMPLETE: controls pass, N non-empty, PyPhi roots found; the verdicts are the tally line",
+        ", e* equals eps_inf(G) within 1e-4, sign(e*_B - e*_A) = -sign(G_B - G_A) and it flips across the predicted crossover at 1 of 1 pairs: True"
+      ],
+      "timeout": 1500,
+      "source": "org_frontier/studies/crossover_tol_sweep/FINDINGS.md"
     }
   ]
 }

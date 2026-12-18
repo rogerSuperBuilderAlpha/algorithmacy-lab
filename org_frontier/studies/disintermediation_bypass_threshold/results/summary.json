@@ -1,0 +1,2311 @@
+{
+  "total_elapsed_s": 62.79466092400253,
+  "networks_evaluated": 205,
+  "verdicts": {
+    "quick_mode": false,
+    "C1": {
+      "pass": false,
+      "base_ok": true,
+      "end_ok": true,
+      "max_dual_diff": 1.3025349101469592
+    },
+    "C2": {
+      "pass": true,
+      "one_way_expelled_gates": 0,
+      "one_way_max_peer_phi": 0.0
+    },
+    "H1": {
+      "verdict": "S",
+      "count": 10,
+      "total": 10
+    },
+    "H2": {
+      "verdict": "R",
+      "n3": false,
+      "n4": false
+    },
+    "H3": {
+      "verdict": "R",
+      "n3": false,
+      "n4": true
+    },
+    "H4": {
+      "verdict": "S",
+      "monotone_count": 0,
+      "expulsion_precedes_collapse_count": 9
+    },
+    "H5": {
+      "verdict": "S",
+      "ge_count": 5,
+      "gt_count": 5
+    },
+    "H6": {
+      "verdict": "R",
+      "full_peer_coalition_count": 0,
+      "total": 5
+    },
+    "thresholds": {
+      "n3_AND": {
+        "gamma_star": 0.6,
+        "single_crossing": true,
+        "whole_phi_at_star": 0.46301443761266387,
+        "peer_phi_at_star": 0.6515863985747785,
+        "top_at_star": [
+          "W+C"
+        ],
+        "gamma_interp": 0.5522246569875146,
+        "monotone_nondec_whole": false,
+        "peak_whole_gamma": 0.0,
+        "peak_whole_phi": 1.8988084622170245
+      },
+      "n3_OR": {
+        "gamma_star": 0.6,
+        "single_crossing": true,
+        "whole_phi_at_star": 0.4630144376126638,
+        "peer_phi_at_star": 0.6515863985747784,
+        "top_at_star": [
+          "W+C"
+        ],
+        "gamma_interp": 0.5522246569875146,
+        "monotone_nondec_whole": false,
+        "peak_whole_gamma": 0.0,
+        "peak_whole_phi": 1.8988084622170245
+      },
+      "n3_ASYM": {
+        "gamma_star": 0.6,
+        "single_crossing": true,
+        "whole_phi_at_star": 0.39800510287071006,
+        "peer_phi_at_star": 0.6515863985747783,
+        "top_at_star": [
+          "W+C"
+        ],
+        "gamma_interp": 0.5136210094593934,
+        "monotone_nondec_whole": false,
+        "peak_whole_gamma": 0.0,
+        "peak_whole_phi": 1.8988084622170245
+      },
+      "n3_XOR": {
+        "gamma_star": 0.6,
+        "single_crossing": true,
+        "whole_phi_at_star": 0.4138524951527055,
+        "peer_phi_at_star": 0.6339891843350927,
+        "top_at_star": [
+          "W+C"
+        ],
+        "gamma_interp": 0.5340815876652936,
+        "monotone_nondec_whole": false,
+        "peak_whole_gamma": 0.4,
+        "peak_whole_phi": 1.0518382436081184
+      },
+      "n3_XNOR": {
+        "gamma_star": 0.6,
+        "single_crossing": true,
+        "whole_phi_at_star": 0.4138524951527055,
+        "peer_phi_at_star": 0.6339891843350927,
+        "top_at_star": [
+          "W+C"
+        ],
+        "gamma_interp": 0.5340815876652936,
+        "monotone_nondec_whole": false,
+        "peak_whole_gamma": 0.4,
+        "peak_whole_phi": 1.0518382436081188
+      },
+      "n4_AND": {
+        "gamma_star": 0.8,
+        "single_crossing": true,
+        "whole_phi_at_star": 0.29421941471521373,
+        "peer_phi_at_star": 0.32053125122273185,
+        "top_at_star": [
+          "P1+P2",
+          "P1+P3",
+          "P2+P3"
+        ],
+        "gamma_interp": 0.7729442091799817,
+        "monotone_nondec_whole": false,
+        "peak_whole_gamma": 0.2,
+        "peak_whole_phi": 2.792762097961867
+      },
+      "n4_OR": {
+        "gamma_star": 0.8,
+        "single_crossing": true,
+        "whole_phi_at_star": 0.29421941471521323,
+        "peer_phi_at_star": 0.3205312512227316,
+        "top_at_star": [
+          "P1+P2",
+          "P1+P3",
+          "P2+P3"
+        ],
+        "gamma_interp": 0.7729442091799816,
+        "monotone_nondec_whole": false,
+        "peak_whole_gamma": 0.2,
+        "peak_whole_phi": 2.792762097961867
+      },
+      "n4_ASYM": {
+        "gamma_star": 0.7,
+        "single_crossing": true,
+        "whole_phi_at_star": 0.05129620145787838,
+        "peer_phi_at_star": 0.29429540435773976,
+        "top_at_star": [
+          "P1+P2"
+        ],
+        "gamma_interp": 0.6349861922879723,
+        "monotone_nondec_whole": false,
+        "peak_whole_gamma": 0.0,
+        "peak_whole_phi": 2.7098290976577593
+      },
+      "n4_XOR": {
+        "gamma_star": 0.8,
+        "single_crossing": true,
+        "whole_phi_at_star": 0.25578490273294946,
+        "peer_phi_at_star": 0.31404582000114767,
+        "top_at_star": [
+          "P1+P2",
+          "P1+P3",
+          "P2+P3"
+        ],
+        "gamma_interp": 0.7555689212184165,
+        "monotone_nondec_whole": false,
+        "peak_whole_gamma": 0.6,
+        "peak_whole_phi": 1.3624025111637716
+      },
+      "n4_XNOR": {
+        "gamma_star": 0.7,
+        "single_crossing": true,
+        "whole_phi_at_star": 0.0,
+        "peer_phi_at_star": 0.23227941457484863,
+        "top_at_star": [
+          "P1+P2",
+          "P1+P3",
+          "P2+P3"
+        ],
+        "gamma_interp": 0.6374043433698852,
+        "monotone_nondec_whole": false,
+        "peak_whole_gamma": 0.1,
+        "peak_whole_phi": 0.34649531254358235
+      }
+    }
+  },
+  "fine_n3_rows": [
+    {
+      "n": 3,
+      "gate": "AND",
+      "gamma": 0.52,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.6077769619447752,
+      "mean_whole_phi": 0.09867002549047085,
+      "peer_phi": 0.4783452033434241,
+      "best_s_phi": 0.6077769619447752,
+      "best_peer_sub_phi": 0.4783452033434241,
+      "best_2peer_phi": 0.4783452033434241,
+      "global_max_phi": 0.6077769619447752,
+      "top_complexes": [
+        "W+S+C"
+      ],
+      "s_expelled": false,
+      "subset_max_phi": {
+        "W+S": 0.3835465536190365,
+        "W+C": 0.4783452033434241,
+        "S+C": 0.3835465536190365,
+        "W+S+C": 0.6077769619447752
+      },
+      "whole_best_state": "111",
+      "peer_best_state": "111",
+      "neg_phi_count": 6,
+      "neg_phi_min": -0.13799837155250352,
+      "neg_phi_sample": [
+        {
+          "state": [
+            1,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.07504398237544377
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.13799837155250352
+        },
+        {
+          "state": [
+            1,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.05282258167309656
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.20217966299969703
+    },
+    {
+      "n": 3,
+      "gate": "AND",
+      "gamma": 0.54,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.5697637439795648,
+      "mean_whole_phi": 0.09410285714306924,
+      "peer_phi": 0.518111282390486,
+      "best_s_phi": 0.5697637439795648,
+      "best_peer_sub_phi": 0.518111282390486,
+      "best_2peer_phi": 0.518111282390486,
+      "global_max_phi": 0.5697637439795648,
+      "top_complexes": [
+        "W+S+C"
+      ],
+      "s_expelled": false,
+      "subset_max_phi": {
+        "W+S": 0.3653061308517939,
+        "W+C": 0.518111282390486,
+        "S+C": 0.3653061308517939,
+        "W+S+C": 0.5697637439795648
+      },
+      "whole_best_state": "111",
+      "peer_best_state": "111",
+      "neg_phi_count": 6,
+      "neg_phi_min": -0.13424132228468627,
+      "neg_phi_sample": [
+        {
+          "state": [
+            1,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.0693148432733264
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.13424132228468627
+        },
+        {
+          "state": [
+            1,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.10765432465174228
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.2206305539875757
+    },
+    {
+      "n": 3,
+      "gate": "AND",
+      "gamma": 0.56,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.5329674756712157,
+      "mean_whole_phi": 0.08968261459949212,
+      "peer_phi": 0.5602196230618235,
+      "best_s_phi": 0.5329674756712157,
+      "best_peer_sub_phi": 0.5602196230618235,
+      "best_2peer_phi": 0.5602196230618235,
+      "global_max_phi": 0.5602196230618235,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.3472980160854029,
+        "W+C": 0.5602196230618235,
+        "S+C": 0.3472980160854029,
+        "W+S+C": 0.5329674756712157
+      },
+      "whole_best_state": "111",
+      "peer_best_state": "111",
+      "neg_phi_count": 6,
+      "neg_phi_min": -0.16463226135559905,
+      "neg_phi_sample": [
+        {
+          "state": [
+            1,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.06374849176574002
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.16209922009154124
+        },
+        {
+          "state": [
+            1,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.16463226135559905
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.1868798829964362
+    },
+    {
+      "n": 3,
+      "gate": "AND",
+      "gamma": 0.58,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.4973862582599034,
+      "mean_whole_phi": 0.08540874452300544,
+      "peer_phi": 0.6047053176679636,
+      "best_s_phi": 0.4973862582599034,
+      "best_peer_sub_phi": 0.6047053176679636,
+      "best_2peer_phi": 0.6047053176679636,
+      "global_max_phi": 0.6047053176679636,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.32951636635932363,
+        "W+C": 0.6047053176679636,
+        "S+C": 0.32951636635932363,
+        "W+S+C": 0.4973862582599034
+      },
+      "whole_best_state": "111",
+      "peer_best_state": "111",
+      "neg_phi_count": 6,
+      "neg_phi_min": -0.22390930256045508,
+      "neg_phi_sample": [
+        {
+          "state": [
+            1,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.058359725266883176
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.12873331686408715
+        },
+        {
+          "state": [
+            1,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.22390930256045508
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.20600984600605443
+    },
+    {
+      "n": 3,
+      "gate": "OR",
+      "gamma": 0.52,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.6077769619447752,
+      "mean_whole_phi": 0.09867002549047085,
+      "peer_phi": 0.4783452033434237,
+      "best_s_phi": 0.6077769619447752,
+      "best_peer_sub_phi": 0.4783452033434237,
+      "best_2peer_phi": 0.4783452033434237,
+      "global_max_phi": 0.6077769619447752,
+      "top_complexes": [
+        "W+S+C"
+      ],
+      "s_expelled": false,
+      "subset_max_phi": {
+        "W+S": 0.3835465536190365,
+        "W+C": 0.4783452033434237,
+        "S+C": 0.3835465536190365,
+        "W+S+C": 0.6077769619447752
+      },
+      "whole_best_state": "000",
+      "peer_best_state": "000",
+      "neg_phi_count": 6,
+      "neg_phi_min": -0.13799837155250358,
+      "neg_phi_sample": [
+        {
+          "state": [
+            1,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.05282258167309656
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.022768372215291915
+        },
+        {
+          "state": [
+            1,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.07504398237544377
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.18790591301512904
+    },
+    {
+      "n": 3,
+      "gate": "OR",
+      "gamma": 0.54,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.5697637439795644,
+      "mean_whole_phi": 0.09410285714306921,
+      "peer_phi": 0.5181112823904862,
+      "best_s_phi": 0.5697637439795644,
+      "best_peer_sub_phi": 0.5181112823904862,
+      "best_2peer_phi": 0.5181112823904862,
+      "global_max_phi": 0.5697637439795644,
+      "top_complexes": [
+        "W+S+C"
+      ],
+      "s_expelled": false,
+      "subset_max_phi": {
+        "W+S": 0.3653061308517939,
+        "W+C": 0.5181112823904862,
+        "S+C": 0.3653061308517939,
+        "W+S+C": 0.5697637439795644
+      },
+      "whole_best_state": "000",
+      "peer_best_state": "000",
+      "neg_phi_count": 6,
+      "neg_phi_min": -0.13424132228468627,
+      "neg_phi_sample": [
+        {
+          "state": [
+            1,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.10765432465174246
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.02897318925278886
+        },
+        {
+          "state": [
+            1,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.0693148432733264
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.21250577599857934
+    },
+    {
+      "n": 3,
+      "gate": "OR",
+      "gamma": 0.56,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.5329674756712157,
+      "mean_whole_phi": 0.08968261459949212,
+      "peer_phi": 0.560219623061823,
+      "best_s_phi": 0.5329674756712157,
+      "best_peer_sub_phi": 0.560219623061823,
+      "best_2peer_phi": 0.560219623061823,
+      "global_max_phi": 0.560219623061823,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.3472980160854029,
+        "W+C": 0.560219623061823,
+        "S+C": 0.3472980160854029,
+        "W+S+C": 0.5329674756712157
+      },
+      "whole_best_state": "000",
+      "peer_best_state": "000",
+      "neg_phi_count": 6,
+      "neg_phi_min": -0.16463226135559902,
+      "neg_phi_sample": [
+        {
+          "state": [
+            1,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.16463226135559902
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.07215889860535199
+        },
+        {
+          "state": [
+            1,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.06374849176574002
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.1908552749955561
+    },
+    {
+      "n": 3,
+      "gate": "OR",
+      "gamma": 0.58,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.49738625825990285,
+      "mean_whole_phi": 0.08540874452300538,
+      "peer_phi": 0.6047053176679639,
+      "best_s_phi": 0.49738625825990285,
+      "best_peer_sub_phi": 0.6047053176679639,
+      "best_2peer_phi": 0.6047053176679639,
+      "global_max_phi": 0.6047053176679639,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.32951636635932363,
+        "W+C": 0.6047053176679639,
+        "S+C": 0.32951636635932363,
+        "W+S+C": 0.49738625825990285
+      },
+      "whole_best_state": "000",
+      "peer_best_state": "000",
+      "neg_phi_count": 6,
+      "neg_phi_min": -0.2239093025604553,
+      "neg_phi_sample": [
+        {
+          "state": [
+            1,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.2239093025604553
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.09899032299704524
+        },
+        {
+          "state": [
+            1,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.058359725266882996
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.18429716798709705
+    },
+    {
+      "n": 3,
+      "gate": "ASYM",
+      "gamma": 0.52,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.39800510287071006,
+      "mean_whole_phi": 0.07244854310621271,
+      "peer_phi": 0.478345203343424,
+      "best_s_phi": 0.46145994190157574,
+      "best_peer_sub_phi": 0.478345203343424,
+      "best_2peer_phi": 0.478345203343424,
+      "global_max_phi": 0.478345203343424,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.46145994190157574,
+        "W+C": 0.478345203343424,
+        "S+C": 0.4614599419015757,
+        "W+S+C": 0.39800510287071006
+      },
+      "whole_best_state": "011",
+      "peer_best_state": "011",
+      "neg_phi_count": 6,
+      "neg_phi_min": -0.13799837155250352,
+      "neg_phi_sample": [
+        {
+          "state": [
+            0,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.07504398237544377
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.05282258167309656
+        },
+        {
+          "state": [
+            1,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.05257943185572123
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 1,
+      "warnings": [],
+      "elapsed_s": 0.18329870799789205
+    },
+    {
+      "n": 3,
+      "gate": "ASYM",
+      "gamma": 0.54,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.39800510287071006,
+      "mean_whole_phi": 0.0726330270044624,
+      "peer_phi": 0.518111282390486,
+      "best_s_phi": 0.44206208982827333,
+      "best_peer_sub_phi": 0.518111282390486,
+      "best_2peer_phi": 0.518111282390486,
+      "global_max_phi": 0.518111282390486,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.44206208982827333,
+        "W+C": 0.518111282390486,
+        "S+C": 0.44206208982827316,
+        "W+S+C": 0.39800510287071006
+      },
+      "whole_best_state": "011",
+      "peer_best_state": "011",
+      "neg_phi_count": 6,
+      "neg_phi_min": -0.13424132228468627,
+      "neg_phi_sample": [
+        {
+          "state": [
+            0,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.0693148432733264
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.10765432465174228
+        },
+        {
+          "state": [
+            1,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.10661021745945208
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 1,
+      "warnings": [],
+      "elapsed_s": 0.1861205839959439
+    },
+    {
+      "n": 3,
+      "gate": "ASYM",
+      "gamma": 0.56,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.39800510287071006,
+      "mean_whole_phi": 0.07281231799942892,
+      "peer_phi": 0.5602196230618232,
+      "best_s_phi": 0.4226647759018445,
+      "best_peer_sub_phi": 0.5602196230618232,
+      "best_2peer_phi": 0.5602196230618232,
+      "global_max_phi": 0.5602196230618232,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.4226647759018445,
+        "W+C": 0.5602196230618232,
+        "S+C": 0.4226647759018443,
+        "W+S+C": 0.39800510287071006
+      },
+      "whole_best_state": "011",
+      "peer_best_state": "011",
+      "neg_phi_count": 6,
+      "neg_phi_min": -0.16463226135559905,
+      "neg_phi_sample": [
+        {
+          "state": [
+            0,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.06374849176574002
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.16463226135559905
+        },
+        {
+          "state": [
+            1,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.16209922009154124
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.18529959899024107
+    },
+    {
+      "n": 3,
+      "gate": "ASYM",
+      "gamma": 0.58,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.39800510287071006,
+      "mean_whole_phi": 0.07298610009935627,
+      "peer_phi": 0.6047053176679632,
+      "best_s_phi": 0.40326807401704096,
+      "best_peer_sub_phi": 0.6047053176679632,
+      "best_2peer_phi": 0.6047053176679632,
+      "global_max_phi": 0.6047053176679632,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.40326807401704073,
+        "W+C": 0.6047053176679632,
+        "S+C": 0.40326807401704096,
+        "W+S+C": 0.39800510287071006
+      },
+      "whole_best_state": "011",
+      "peer_best_state": "011",
+      "neg_phi_count": 6,
+      "neg_phi_min": -0.2239093025604552,
+      "neg_phi_sample": [
+        {
+          "state": [
+            0,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.058359725266882996
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.22390930256045508
+        },
+        {
+          "state": [
+            1,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.0035049630503941223
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.1867459399800282
+    },
+    {
+      "n": 3,
+      "gate": "XOR",
+      "gamma": 0.52,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.5145922958448146,
+      "mean_whole_phi": 0.06432403698060182,
+      "peer_phi": 0.46234848682102225,
+      "best_s_phi": 0.5145922958448146,
+      "best_peer_sub_phi": 0.46234848682102225,
+      "best_2peer_phi": 0.46234848682102225,
+      "global_max_phi": 0.5145922958448146,
+      "top_complexes": [
+        "W+S+C"
+      ],
+      "s_expelled": false,
+      "subset_max_phi": {
+        "W+S": 0.2533558985244345,
+        "W+C": 0.46234848682102225,
+        "S+C": 0.2533558985244345,
+        "W+S+C": 0.5145922958448146
+      },
+      "whole_best_state": "000",
+      "peer_best_state": "000",
+      "neg_phi_count": 7,
+      "neg_phi_min": -0.07504398237544377,
+      "neg_phi_sample": [
+        {
+          "state": [
+            1,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.027195957012054073
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.028097124213344652
+        },
+        {
+          "state": [
+            1,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.07504398237544377
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 2,
+      "warnings": [],
+      "elapsed_s": 0.1812112900079228
+    },
+    {
+      "n": 3,
+      "gate": "XOR",
+      "gamma": 0.54,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.489490244028694,
+      "mean_whole_phi": 0.06118628050358675,
+      "peer_phi": 0.5014299064431408,
+      "best_s_phi": 0.489490244028694,
+      "best_peer_sub_phi": 0.5014299064431408,
+      "best_2peer_phi": 0.5014299064431408,
+      "global_max_phi": 0.5014299064431408,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.23830132653719052,
+        "W+C": 0.5014299064431408,
+        "S+C": 0.23830132653719066,
+        "W+S+C": 0.489490244028694
+      },
+      "whole_best_state": "000",
+      "peer_best_state": "000",
+      "neg_phi_count": 7,
+      "neg_phi_min": -0.0693148432733264,
+      "neg_phi_sample": [
+        {
+          "state": [
+            1,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.05546936380096084
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.057276157982593535
+        },
+        {
+          "state": [
+            1,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.0693148432733264
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.1819105200120248
+    },
+    {
+      "n": 3,
+      "gate": "XOR",
+      "gamma": 0.56,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.46428609398101206,
+      "mean_whole_phi": 0.05803576174762651,
+      "peer_phi": 0.5430276702481307,
+      "best_s_phi": 0.46428609398101206,
+      "best_peer_sub_phi": 0.5430276702481307,
+      "best_2peer_phi": 0.5430276702481307,
+      "global_max_phi": 0.5430276702481307,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.22375946054508838,
+        "W+C": 0.5430276702481307,
+        "S+C": 0.22375946054508855,
+        "W+S+C": 0.46428609398101206
+      },
+      "whole_best_state": "000",
+      "peer_best_state": "000",
+      "neg_phi_count": 7,
+      "neg_phi_min": -0.08762004535544812,
+      "neg_phi_sample": [
+        {
+          "state": [
+            1,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.08489888957282117
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.044054776562741975
+        },
+        {
+          "state": [
+            1,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.06374849176574002
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.17339286499191076
+    },
+    {
+      "n": 3,
+      "gate": "XOR",
+      "gamma": 0.58,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.43905017085156844,
+      "mean_whole_phi": 0.054881271356446056,
+      "peer_phi": 0.5872013992361891,
+      "best_s_phi": 0.43905017085156844,
+      "best_peer_sub_phi": 0.5872013992361891,
+      "best_2peer_phi": 0.5872013992361891,
+      "global_max_phi": 0.5872013992361891,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.20970995808974552,
+        "W+C": 0.5872013992361891,
+        "S+C": 0.20970995808974513,
+        "W+S+C": 0.43905017085156844
+      },
+      "whole_best_state": "000",
+      "peer_best_state": "000",
+      "neg_phi_count": 7,
+      "neg_phi_min": -0.11922136871363884,
+      "neg_phi_sample": [
+        {
+          "state": [
+            1,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.11557307972954323
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.11922136871363875
+        },
+        {
+          "state": [
+            1,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.058359725266882996
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.17373876602505334
+    },
+    {
+      "n": 3,
+      "gate": "XNOR",
+      "gamma": 0.52,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.5145922958448146,
+      "mean_whole_phi": 0.06432403698060182,
+      "peer_phi": 0.46234848682102225,
+      "best_s_phi": 0.5145922958448146,
+      "best_peer_sub_phi": 0.46234848682102225,
+      "best_2peer_phi": 0.46234848682102225,
+      "global_max_phi": 0.5145922958448146,
+      "top_complexes": [
+        "W+S+C"
+      ],
+      "s_expelled": false,
+      "subset_max_phi": {
+        "W+S": 0.2533558985244344,
+        "W+C": 0.46234848682102225,
+        "S+C": 0.2533558985244346,
+        "W+S+C": 0.5145922958448146
+      },
+      "whole_best_state": "111",
+      "peer_best_state": "010",
+      "neg_phi_count": 7,
+      "neg_phi_min": -0.07504398237544377,
+      "neg_phi_sample": [
+        {
+          "state": [
+            0,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.028097124213344656
+        },
+        {
+          "state": [
+            1,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.07504398237544377
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.014256814793568724
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 2,
+      "warnings": [],
+      "elapsed_s": 0.17330227501224726
+    },
+    {
+      "n": 3,
+      "gate": "XNOR",
+      "gamma": 0.54,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.48949024402869373,
+      "mean_whole_phi": 0.06118628050358672,
+      "peer_phi": 0.5014299064431408,
+      "best_s_phi": 0.48949024402869373,
+      "best_peer_sub_phi": 0.5014299064431408,
+      "best_2peer_phi": 0.5014299064431408,
+      "global_max_phi": 0.5014299064431408,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.23830132653719047,
+        "W+C": 0.5014299064431408,
+        "S+C": 0.2383013265371907,
+        "W+S+C": 0.48949024402869373
+      },
+      "whole_best_state": "111",
+      "peer_best_state": "010",
+      "neg_phi_count": 7,
+      "neg_phi_min": -0.0693148432733264,
+      "neg_phi_sample": [
+        {
+          "state": [
+            0,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.057276157982593535
+        },
+        {
+          "state": [
+            1,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.0693148432733264
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.028973189252788818
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.18239855600404553
+    },
+    {
+      "n": 3,
+      "gate": "XNOR",
+      "gamma": 0.56,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.46428609398101206,
+      "mean_whole_phi": 0.05803576174762651,
+      "peer_phi": 0.5430276702481307,
+      "best_s_phi": 0.46428609398101206,
+      "best_peer_sub_phi": 0.5430276702481307,
+      "best_2peer_phi": 0.5430276702481307,
+      "global_max_phi": 0.5430276702481307,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.22375946054508847,
+        "W+C": 0.5430276702481307,
+        "S+C": 0.2237594605450884,
+        "W+S+C": 0.46428609398101206
+      },
+      "whole_best_state": "111",
+      "peer_best_state": "010",
+      "neg_phi_count": 7,
+      "neg_phi_min": -0.08762004535544812,
+      "neg_phi_sample": [
+        {
+          "state": [
+            0,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.08762004535544812
+        },
+        {
+          "state": [
+            1,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.06374849176574002
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.044054776562741975
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.1800819810014218
+    },
+    {
+      "n": 3,
+      "gate": "XNOR",
+      "gamma": 0.58,
+      "eps": 0.01,
+      "mode": "two_way",
+      "whole_phi": 0.43905017085156844,
+      "mean_whole_phi": 0.054881271356446056,
+      "peer_phi": 0.5872013992361891,
+      "best_s_phi": 0.43905017085156844,
+      "best_peer_sub_phi": 0.5872013992361891,
+      "best_2peer_phi": 0.5872013992361891,
+      "global_max_phi": 0.5872013992361891,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.20970995808974552,
+        "W+C": 0.5872013992361891,
+        "S+C": 0.20970995808974516,
+        "W+S+C": 0.43905017085156844
+      },
+      "whole_best_state": "111",
+      "peer_best_state": "010",
+      "neg_phi_count": 7,
+      "neg_phi_min": -0.11922136871363884,
+      "neg_phi_sample": [
+        {
+          "state": [
+            0,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.11922136871363875
+        },
+        {
+          "state": [
+            1,
+            0,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.058359725266883176
+        },
+        {
+          "state": [
+            0,
+            1,
+            0
+          ],
+          "subset": "W+S+C",
+          "raw_phi": -0.05940091678900743
+        }
+      ],
+      "unreachable_events": 0,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.1693537500104867
+    }
+  ],
+  "deterministic_endpoints": [
+    {
+      "n": 3,
+      "gate": "AND",
+      "gamma": 0.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 2.0,
+      "mean_whole_phi": 0.25,
+      "peer_phi": 0.0,
+      "best_s_phi": 2.0,
+      "best_peer_sub_phi": 0.0,
+      "best_2peer_phi": 0.0,
+      "global_max_phi": 2.0,
+      "top_complexes": [
+        "W+S",
+        "S+C",
+        "W+S+C"
+      ],
+      "s_expelled": false,
+      "subset_max_phi": {
+        "W+S": 2.0,
+        "W+C": 0.0,
+        "S+C": 2.0,
+        "W+S+C": 2.0
+      },
+      "whole_best_state": "111",
+      "peer_best_state": "000",
+      "neg_phi_count": 0,
+      "neg_phi_min": 0.0,
+      "neg_phi_sample": [],
+      "unreachable_events": 20,
+      "per_state_ties": 2,
+      "warnings": [],
+      "elapsed_s": 0.09647697198670357
+    },
+    {
+      "n": 3,
+      "gate": "AND",
+      "gamma": 1.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 0.0,
+      "mean_whole_phi": 0.0,
+      "peer_phi": 2.0,
+      "best_s_phi": 0.0,
+      "best_peer_sub_phi": 2.0,
+      "best_2peer_phi": 2.0,
+      "global_max_phi": 2.0,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.0,
+        "W+C": 2.0,
+        "S+C": 0.0,
+        "W+S+C": 0.0
+      },
+      "whole_best_state": "000",
+      "peer_best_state": "000",
+      "neg_phi_count": 0,
+      "neg_phi_min": 0.0,
+      "neg_phi_sample": [],
+      "unreachable_events": 20,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.1057625470275525
+    },
+    {
+      "n": 3,
+      "gate": "OR",
+      "gamma": 0.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 2.0,
+      "mean_whole_phi": 0.25,
+      "peer_phi": 0.0,
+      "best_s_phi": 2.0,
+      "best_peer_sub_phi": 0.0,
+      "best_2peer_phi": 0.0,
+      "global_max_phi": 2.0,
+      "top_complexes": [
+        "W+S",
+        "S+C",
+        "W+S+C"
+      ],
+      "s_expelled": false,
+      "subset_max_phi": {
+        "W+S": 2.0,
+        "W+C": 0.0,
+        "S+C": 2.0,
+        "W+S+C": 2.0
+      },
+      "whole_best_state": "000",
+      "peer_best_state": "000",
+      "neg_phi_count": 0,
+      "neg_phi_min": 0.0,
+      "neg_phi_sample": [],
+      "unreachable_events": 20,
+      "per_state_ties": 2,
+      "warnings": [],
+      "elapsed_s": 0.07082379501662217
+    },
+    {
+      "n": 3,
+      "gate": "OR",
+      "gamma": 1.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 0.0,
+      "mean_whole_phi": 0.0,
+      "peer_phi": 2.0,
+      "best_s_phi": 0.0,
+      "best_peer_sub_phi": 2.0,
+      "best_2peer_phi": 2.0,
+      "global_max_phi": 2.0,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.0,
+        "W+C": 2.0,
+        "S+C": 0.0,
+        "W+S+C": 0.0
+      },
+      "whole_best_state": "000",
+      "peer_best_state": "000",
+      "neg_phi_count": 0,
+      "neg_phi_min": 0.0,
+      "neg_phi_sample": [],
+      "unreachable_events": 20,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.0784125959908124
+    },
+    {
+      "n": 3,
+      "gate": "ASYM",
+      "gamma": 0.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 2.0,
+      "mean_whole_phi": 0.25,
+      "peer_phi": 0.0,
+      "best_s_phi": 2.0,
+      "best_peer_sub_phi": 0.0,
+      "best_2peer_phi": 0.0,
+      "global_max_phi": 2.0,
+      "top_complexes": [
+        "W+S",
+        "S+C",
+        "W+S+C"
+      ],
+      "s_expelled": false,
+      "subset_max_phi": {
+        "W+S": 2.0,
+        "W+C": 0.0,
+        "S+C": 2.0,
+        "W+S+C": 2.0
+      },
+      "whole_best_state": "110",
+      "peer_best_state": "000",
+      "neg_phi_count": 0,
+      "neg_phi_min": 0.0,
+      "neg_phi_sample": [],
+      "unreachable_events": 20,
+      "per_state_ties": 2,
+      "warnings": [],
+      "elapsed_s": 0.06993724399944767
+    },
+    {
+      "n": 3,
+      "gate": "ASYM",
+      "gamma": 1.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 0.0,
+      "mean_whole_phi": 0.0,
+      "peer_phi": 2.0,
+      "best_s_phi": 0.0,
+      "best_peer_sub_phi": 2.0,
+      "best_2peer_phi": 2.0,
+      "global_max_phi": 2.0,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.0,
+        "W+C": 2.0,
+        "S+C": 0.0,
+        "W+S+C": 0.0
+      },
+      "whole_best_state": "000",
+      "peer_best_state": "000",
+      "neg_phi_count": 0,
+      "neg_phi_min": 0.0,
+      "neg_phi_sample": [],
+      "unreachable_events": 20,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.07795186000294052
+    },
+    {
+      "n": 3,
+      "gate": "XOR",
+      "gamma": 0.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 0.5,
+      "mean_whole_phi": 0.25,
+      "peer_phi": 0.0,
+      "best_s_phi": 0.5,
+      "best_peer_sub_phi": 0.0,
+      "best_2peer_phi": 0.0,
+      "global_max_phi": 0.5,
+      "top_complexes": [
+        "W+S+C"
+      ],
+      "s_expelled": false,
+      "subset_max_phi": {
+        "W+S": 0.0,
+        "W+C": 0.0,
+        "S+C": 0.0,
+        "W+S+C": 0.5
+      },
+      "whole_best_state": "000",
+      "peer_best_state": "000",
+      "neg_phi_count": 0,
+      "neg_phi_min": 0.0,
+      "neg_phi_sample": [],
+      "unreachable_events": 18,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.13208538500475697
+    },
+    {
+      "n": 3,
+      "gate": "XOR",
+      "gamma": 1.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 0.0,
+      "mean_whole_phi": 0.0,
+      "peer_phi": 2.0,
+      "best_s_phi": 0.0,
+      "best_peer_sub_phi": 2.0,
+      "best_2peer_phi": 2.0,
+      "global_max_phi": 2.0,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.0,
+        "W+C": 2.0,
+        "S+C": 0.0,
+        "W+S+C": 0.0
+      },
+      "whole_best_state": "000",
+      "peer_best_state": "000",
+      "neg_phi_count": 0,
+      "neg_phi_min": 0.0,
+      "neg_phi_sample": [],
+      "unreachable_events": 20,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.08476719801547006
+    },
+    {
+      "n": 3,
+      "gate": "XNOR",
+      "gamma": 0.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 0.5,
+      "mean_whole_phi": 0.25,
+      "peer_phi": 0.0,
+      "best_s_phi": 0.5,
+      "best_peer_sub_phi": 0.0,
+      "best_2peer_phi": 0.0,
+      "global_max_phi": 0.5,
+      "top_complexes": [
+        "W+S+C"
+      ],
+      "s_expelled": false,
+      "subset_max_phi": {
+        "W+S": 0.0,
+        "W+C": 0.0,
+        "S+C": 0.0,
+        "W+S+C": 0.5
+      },
+      "whole_best_state": "000",
+      "peer_best_state": "000",
+      "neg_phi_count": 0,
+      "neg_phi_min": 0.0,
+      "neg_phi_sample": [],
+      "unreachable_events": 18,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.13600667801802047
+    },
+    {
+      "n": 3,
+      "gate": "XNOR",
+      "gamma": 1.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 0.0,
+      "mean_whole_phi": 0.0,
+      "peer_phi": 2.0,
+      "best_s_phi": 0.0,
+      "best_peer_sub_phi": 2.0,
+      "best_2peer_phi": 2.0,
+      "global_max_phi": 2.0,
+      "top_complexes": [
+        "W+C"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "W+S": 0.0,
+        "W+C": 2.0,
+        "S+C": 0.0,
+        "W+S+C": 0.0
+      },
+      "whole_best_state": "000",
+      "peer_best_state": "100",
+      "neg_phi_count": 0,
+      "neg_phi_min": 0.0,
+      "neg_phi_sample": [],
+      "unreachable_events": 20,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.0782611480099149
+    },
+    {
+      "n": 4,
+      "gate": "AND",
+      "gamma": 0.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 3.0,
+      "mean_whole_phi": 0.1875,
+      "peer_phi": 0.0,
+      "best_s_phi": 3.0,
+      "best_peer_sub_phi": 0.0,
+      "best_2peer_phi": 0.0,
+      "global_max_phi": 3.0,
+      "top_complexes": [
+        "P1+P2+P3+S"
+      ],
+      "s_expelled": false,
+      "subset_max_phi": {
+        "P1+P2": 0.0,
+        "P1+P3": 0.0,
+        "P1+S": 2.0,
+        "P2+P3": 0.0,
+        "P2+S": 2.0,
+        "P3+S": 2.0,
+        "P1+P2+P3": 0.0,
+        "P1+P2+S": 2.0,
+        "P1+P3+S": 2.0,
+        "P2+P3+S": 2.0,
+        "P1+P2+P3+S": 3.0
+      },
+      "whole_best_state": "1111",
+      "peer_best_state": "0000",
+      "neg_phi_count": 0,
+      "neg_phi_min": 0.0,
+      "neg_phi_sample": [],
+      "unreachable_events": 146,
+      "per_state_ties": 1,
+      "warnings": [],
+      "elapsed_s": 0.3909938659926411
+    },
+    {
+      "n": 4,
+      "gate": "AND",
+      "gamma": 1.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 0.0,
+      "mean_whole_phi": 0.0,
+      "peer_phi": 0.4743285706043928,
+      "best_s_phi": 0.0,
+      "best_peer_sub_phi": 0.5250746661528145,
+      "best_2peer_phi": 0.5250746661528145,
+      "global_max_phi": 0.5250746661528145,
+      "top_complexes": [
+        "P1+P2",
+        "P1+P3",
+        "P2+P3"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "P1+P2": 0.5250746661528145,
+        "P1+P3": 0.5250746661528145,
+        "P1+S": 0.0,
+        "P2+P3": 0.5250746661528145,
+        "P2+S": 0.0,
+        "P3+S": 0.0,
+        "P1+P2+P3": 0.4743285706043928,
+        "P1+P2+S": 0.0,
+        "P1+P3+S": 0.0,
+        "P2+P3+S": 0.0,
+        "P1+P2+P3+S": 0.0
+      },
+      "whole_best_state": "0000",
+      "peer_best_state": "0000",
+      "neg_phi_count": 12,
+      "neg_phi_min": -0.056641667147437486,
+      "neg_phi_sample": [
+        {
+          "state": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "subset": "P1+P2+P3",
+          "raw_phi": -0.056641667147437486
+        },
+        {
+          "state": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "subset": "P1+P2+S",
+          "raw_phi": -0.03398500028846249
+        },
+        {
+          "state": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "subset": "P1+P2+P3+S",
+          "raw_phi": -0.042481250360578114
+        }
+      ],
+      "unreachable_events": 83,
+      "per_state_ties": 1,
+      "warnings": [],
+      "elapsed_s": 0.5992393140040804
+    },
+    {
+      "n": 4,
+      "gate": "OR",
+      "gamma": 0.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 3.0,
+      "mean_whole_phi": 0.1875,
+      "peer_phi": 0.0,
+      "best_s_phi": 3.0,
+      "best_peer_sub_phi": 0.0,
+      "best_2peer_phi": 0.0,
+      "global_max_phi": 3.0,
+      "top_complexes": [
+        "P1+P2+P3+S"
+      ],
+      "s_expelled": false,
+      "subset_max_phi": {
+        "P1+P2": 0.0,
+        "P1+P3": 0.0,
+        "P1+S": 2.0,
+        "P2+P3": 0.0,
+        "P2+S": 2.0,
+        "P3+S": 2.0,
+        "P1+P2+P3": 0.0,
+        "P1+P2+S": 2.0,
+        "P1+P3+S": 2.0,
+        "P2+P3+S": 2.0,
+        "P1+P2+P3+S": 3.0
+      },
+      "whole_best_state": "0000",
+      "peer_best_state": "0000",
+      "neg_phi_count": 0,
+      "neg_phi_min": 0.0,
+      "neg_phi_sample": [],
+      "unreachable_events": 146,
+      "per_state_ties": 1,
+      "warnings": [],
+      "elapsed_s": 0.4269494550244417
+    },
+    {
+      "n": 4,
+      "gate": "OR",
+      "gamma": 1.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 0.0,
+      "mean_whole_phi": 0.0,
+      "peer_phi": 0.4743285706043928,
+      "best_s_phi": 0.0,
+      "best_peer_sub_phi": 0.5250746661528145,
+      "best_2peer_phi": 0.5250746661528145,
+      "global_max_phi": 0.5250746661528145,
+      "top_complexes": [
+        "P1+P2",
+        "P1+P3",
+        "P2+P3"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "P1+P2": 0.5250746661528145,
+        "P1+P3": 0.5250746661528145,
+        "P1+S": 0.0,
+        "P2+P3": 0.5250746661528145,
+        "P2+S": 0.0,
+        "P3+S": 0.0,
+        "P1+P2+P3": 0.4743285706043928,
+        "P1+P2+S": 0.0,
+        "P1+P3+S": 0.0,
+        "P2+P3+S": 0.0,
+        "P1+P2+P3+S": 0.0
+      },
+      "whole_best_state": "0000",
+      "peer_best_state": "0000",
+      "neg_phi_count": 10,
+      "neg_phi_min": -0.056641667147437486,
+      "neg_phi_sample": [
+        {
+          "state": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "subset": "P1+P2+S",
+          "raw_phi": -0.0343905806190383
+        },
+        {
+          "state": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "subset": "P1+P3+S",
+          "raw_phi": -0.0343905806190383
+        },
+        {
+          "state": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "subset": "P2+P3+S",
+          "raw_phi": -0.0343905806190383
+        }
+      ],
+      "unreachable_events": 83,
+      "per_state_ties": 1,
+      "warnings": [],
+      "elapsed_s": 0.5963394840073306
+    },
+    {
+      "n": 4,
+      "gate": "ASYM",
+      "gamma": 0.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 3.0,
+      "mean_whole_phi": 0.1875,
+      "peer_phi": 0.0,
+      "best_s_phi": 3.0,
+      "best_peer_sub_phi": 0.0,
+      "best_2peer_phi": 0.0,
+      "global_max_phi": 3.0,
+      "top_complexes": [
+        "P1+P2+P3+S"
+      ],
+      "s_expelled": false,
+      "subset_max_phi": {
+        "P1+P2": 0.0,
+        "P1+P3": 0.0,
+        "P1+S": 2.0,
+        "P2+P3": 0.0,
+        "P2+S": 2.0,
+        "P3+S": 2.0,
+        "P1+P2+P3": 0.0,
+        "P1+P2+S": 2.0,
+        "P1+P3+S": 2.0,
+        "P2+P3+S": 2.0,
+        "P1+P2+P3+S": 3.0
+      },
+      "whole_best_state": "1101",
+      "peer_best_state": "0000",
+      "neg_phi_count": 0,
+      "neg_phi_min": 0.0,
+      "neg_phi_sample": [],
+      "unreachable_events": 146,
+      "per_state_ties": 1,
+      "warnings": [],
+      "elapsed_s": 0.41411404599784873
+    },
+    {
+      "n": 4,
+      "gate": "ASYM",
+      "gamma": 1.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 0.0,
+      "mean_whole_phi": 0.0,
+      "peer_phi": 0.4743285706043928,
+      "best_s_phi": 0.0,
+      "best_peer_sub_phi": 0.8300749985576875,
+      "best_2peer_phi": 0.8300749985576875,
+      "global_max_phi": 0.8300749985576875,
+      "top_complexes": [
+        "P1+P2"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "P1+P2": 0.8300749985576875,
+        "P1+P3": 0.4343064519930701,
+        "P1+S": 0.0,
+        "P2+P3": 0.4343064519930701,
+        "P2+S": 0.0,
+        "P3+S": 0.0,
+        "P1+P2+P3": 0.4743285706043928,
+        "P1+P2+S": 0.0,
+        "P1+P3+S": 0.0,
+        "P2+P3+S": 0.0,
+        "P1+P2+P3+S": 0.0
+      },
+      "whole_best_state": "0000",
+      "peer_best_state": "0000",
+      "neg_phi_count": 9,
+      "neg_phi_min": -0.29248125036057815,
+      "neg_phi_sample": [
+        {
+          "state": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "subset": "P1+P2+P3",
+          "raw_phi": -0.056641667147437486
+        },
+        {
+          "state": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "subset": "P1+P2+P3+S",
+          "raw_phi": -0.028320833573718743
+        },
+        {
+          "state": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "subset": "P1+P2+P3",
+          "raw_phi": -0.056641667147437486
+        }
+      ],
+      "unreachable_events": 70,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.6883727129898034
+    },
+    {
+      "n": 4,
+      "gate": "XOR",
+      "gamma": 0.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 0.25,
+      "mean_whole_phi": 0.0625,
+      "peer_phi": 0.0,
+      "best_s_phi": 0.25,
+      "best_peer_sub_phi": 0.0,
+      "best_2peer_phi": 0.0,
+      "global_max_phi": 0.25,
+      "top_complexes": [
+        "P1+P2+P3+S"
+      ],
+      "s_expelled": false,
+      "subset_max_phi": {
+        "P1+P2": 0.0,
+        "P1+P3": 0.0,
+        "P1+S": 0.0,
+        "P2+P3": 0.0,
+        "P2+S": 0.0,
+        "P3+S": 0.0,
+        "P1+P2+P3": 0.0,
+        "P1+P2+S": 0.0,
+        "P1+P3+S": 0.0,
+        "P2+P3+S": 0.0,
+        "P1+P2+P3+S": 0.25
+      },
+      "whole_best_state": "0000",
+      "peer_best_state": "0000",
+      "neg_phi_count": 0,
+      "neg_phi_min": 0.0,
+      "neg_phi_sample": [],
+      "unreachable_events": 140,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 1.007977517991094
+    },
+    {
+      "n": 4,
+      "gate": "XOR",
+      "gamma": 1.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 0.0,
+      "mean_whole_phi": 0.0,
+      "peer_phi": 0.4743285706043928,
+      "best_s_phi": 0.0,
+      "best_peer_sub_phi": 0.5250746661528145,
+      "best_2peer_phi": 0.5250746661528145,
+      "global_max_phi": 0.5250746661528145,
+      "top_complexes": [
+        "P1+P2",
+        "P1+P3",
+        "P2+P3"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "P1+P2": 0.5250746661528145,
+        "P1+P3": 0.5250746661528145,
+        "P1+S": 0.0,
+        "P2+P3": 0.5250746661528145,
+        "P2+S": 0.0,
+        "P3+S": 0.0,
+        "P1+P2+P3": 0.4743285706043928,
+        "P1+P2+S": 0.0,
+        "P1+P3+S": 0.0,
+        "P2+P3+S": 0.0,
+        "P1+P2+P3+S": 0.0
+      },
+      "whole_best_state": "0000",
+      "peer_best_state": "0000",
+      "neg_phi_count": 18,
+      "neg_phi_min": -0.14624062518028907,
+      "neg_phi_sample": [
+        {
+          "state": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "subset": "P1+P2+P3+S",
+          "raw_phi": -0.08496250072115623
+        },
+        {
+          "state": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "subset": "P1+P2+P3",
+          "raw_phi": -0.056641667147437486
+        },
+        {
+          "state": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "subset": "P1+P2+S",
+          "raw_phi": -0.14624062518028907
+        }
+      ],
+      "unreachable_events": 18,
+      "per_state_ties": 2,
+      "warnings": [],
+      "elapsed_s": 1.0642187320045196
+    },
+    {
+      "n": 4,
+      "gate": "XNOR",
+      "gamma": 0.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 0.25,
+      "mean_whole_phi": 0.0625,
+      "peer_phi": 0.0,
+      "best_s_phi": 0.25,
+      "best_peer_sub_phi": 0.0,
+      "best_2peer_phi": 0.0,
+      "global_max_phi": 0.25,
+      "top_complexes": [
+        "P1+P2+P3+S"
+      ],
+      "s_expelled": false,
+      "subset_max_phi": {
+        "P1+P2": 0.0,
+        "P1+P3": 0.0,
+        "P1+S": 0.0,
+        "P2+P3": 0.0,
+        "P2+S": 0.0,
+        "P3+S": 0.0,
+        "P1+P2+P3": 0.0,
+        "P1+P2+S": 0.0,
+        "P1+P3+S": 0.0,
+        "P2+P3+S": 0.0,
+        "P1+P2+P3+S": 0.25
+      },
+      "whole_best_state": "0000",
+      "peer_best_state": "0000",
+      "neg_phi_count": 0,
+      "neg_phi_min": 0.0,
+      "neg_phi_sample": [],
+      "unreachable_events": 140,
+      "per_state_ties": 0,
+      "warnings": [],
+      "elapsed_s": 0.9434122770035174
+    },
+    {
+      "n": 4,
+      "gate": "XNOR",
+      "gamma": 1.0,
+      "eps": 0.0,
+      "mode": "two_way",
+      "whole_phi": 0.0,
+      "mean_whole_phi": 0.0,
+      "peer_phi": 0.4743285706043928,
+      "best_s_phi": 0.0,
+      "best_peer_sub_phi": 0.5250746661528145,
+      "best_2peer_phi": 0.5250746661528145,
+      "global_max_phi": 0.5250746661528145,
+      "top_complexes": [
+        "P1+P2",
+        "P1+P3",
+        "P2+P3"
+      ],
+      "s_expelled": true,
+      "subset_max_phi": {
+        "P1+P2": 0.5250746661528145,
+        "P1+P3": 0.5250746661528145,
+        "P1+S": 0.0,
+        "P2+P3": 0.5250746661528145,
+        "P2+S": 0.0,
+        "P3+S": 0.0,
+        "P1+P2+P3": 0.4743285706043928,
+        "P1+P2+S": 0.0,
+        "P1+P3+S": 0.0,
+        "P2+P3+S": 0.0,
+        "P1+P2+P3+S": 0.0
+      },
+      "whole_best_state": "0000",
+      "peer_best_state": "0000",
+      "neg_phi_count": 18,
+      "neg_phi_min": -0.14624062518028907,
+      "neg_phi_sample": [
+        {
+          "state": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "subset": "P1+P2+S",
+          "raw_phi": -0.012751689835398131
+        },
+        {
+          "state": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "subset": "P1+P3+S",
+          "raw_phi": -0.012751689835398131
+        },
+        {
+          "state": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "subset": "P2+P3+S",
+          "raw_phi": -0.012751689835398131
+        }
+      ],
+      "unreachable_events": 18,
+      "per_state_ties": 2,
+      "warnings": [],
+      "elapsed_s": 1.0379701599886175
+    }
+  ]
+}

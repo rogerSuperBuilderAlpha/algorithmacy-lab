@@ -1,0 +1,83 @@
+{
+  "pyphi_pin": "b78d0e342",
+  "python_version": "3.13.5",
+  "graphillion_stub_used": true,
+  "system_partition_type": "SET_UNI/BI",
+  "system_partition_counts": {
+    "n=3": 22,
+    "n=4": 150,
+    "n=5": 1061,
+    "n=6": 7896
+  },
+  "max_rss_mb": 207.33,
+  "warnings_count": 0,
+  "unique_warnings": [],
+  "n6_sc_zero_shortcircuit_probe": {
+    "p6_idx": 61,
+    "state": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "total_partitions": 7896,
+    "partitions_evaluated_before_shortcircuit": 3,
+    "hit_partition": "2 parts: {n0,n1n2n3n4n5}",
+    "hit_phi": 0.0,
+    "elapsed_sec": 0.0064
+  },
+  "n6_general_deadcode_bug_probe": {
+    "p6_idx": 0,
+    "state": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "default_set_uni_bi_phi": 0.415037,
+    "general_scheme_phi_with_bug": 0.0,
+    "general_scheme_elapsed_sec": 0.0046,
+    "bug_silent_zero_on_triadic_n6": true
+  },
+  "wasted_pyphi_sec_on_sc_zero_tv": {
+    "P6_n6_k2_n_forms": 3,
+    "P6_n6_k2_sec": 37.5074,
+    "A1_adv_det_sec": 45.6311
+  },
+  "negative_phi_states_observed": {
+    "A1_adv_det_n345": 0,
+    "A2_noisy_n34": 188,
+    "P6_n6_k2": 0
+  },
+  "upstream_candidates": [
+    {
+      "id": "PYPHI-1",
+      "file": "pyphi/new_big_phi/__init__.py:350-360",
+      "severity": "bug (silent wrong answer)",
+      "summary": "Inside 'if partitions is None:', line 352 checks 'if partitions == \"GENERAL\":' instead of 'if partition_scheme == \"GENERAL\":'. Dead code lets the all-zeros no-op cut through, causing sia(sub, partition_scheme='GENERAL') to silently return phi=0.0 on true n=6 triadic systems."
+    },
+    {
+      "id": "PYPHI-2",
+      "file": "pyphi/new_big_phi/__init__.py:372-394",
+      "severity": "performance (exact short-circuit)",
+      "summary": "At n=6, SET_UNI/BI generates 7,896 system partitions. Strongly connected subsystems with an exact zero-TV directional cut bypass connectivity.is_strong and evaluate partitions in generator order before hitting shortcircuit_func=utils.is_falsy. Checking the 2^n - 2 directional bipartition cuts for zero forward-repertoire TV (exact necessary condition, 0% FN across all deterministic and stochastic panels) before enumerating 7,896 partitions eliminates this waste with zero approximation."
+    },
+    {
+      "id": "PYPHI-3",
+      "file": "pyphi/new_big_phi/__init__.py:381-394",
+      "severity": "correctness/symmetry (negative phi short-circuit)",
+      "summary": "Short-circuiting via utils.is_falsy returns the first partition with phi <= 0 in generator order, which can be strictly negative (observed across A1, A2, and P6) and breaks node-relabeling symmetry."
+    },
+    {
+      "id": "PYPHI-4",
+      "file": "pyphi/combinatorics.py:9, pyphi/relations.py:9",
+      "severity": "packaging/ergonomics (Python 3.13)",
+      "summary": "Eager top-level 'from graphillion import setset' blocks importing PyPhi on Python 3.13 even though new_big_phi.sia never invokes graphillion."
+    }
+  ],
+  "rebuild_wall_sec": 202.85
+}

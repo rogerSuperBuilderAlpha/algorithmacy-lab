@@ -1,0 +1,69 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "python_version": "3.13.5",
+  "graphillion_stub_disclosed": true,
+  "graphillion_stub_calls": 0,
+  "total_systems": 132,
+  "total_states_evaluated": 2080,
+  "totals": {
+    "mc_null_phi_structure_states": 1672,
+    "mc_attr_error_states": 1672,
+    "mc_phi_mismatch_states": 0,
+    "mc_silent_tie_drop_states": 176,
+    "mc_silent_tie_drop_systems": 93,
+    "mc_cardinality_tie_states": 60,
+    "mc_cardinality_tie_systems": 56,
+    "neg_whole_phi_states": 30,
+    "neg_whole_phi_systems": 19,
+    "neg_any_sub_phi_states": 152,
+    "whole_state_tie_states": 532,
+    "whole_state_tie_phi_spread_states": 12,
+    "whole_state_tie_phi_spread_systems": 9,
+    "whole_state_tie_max_spread": 0.3333333333333333,
+    "whole_state_tie_flips_pos_states": 2,
+    "passive_and_openloop_runtime_s": 18.935248657973716,
+    "total_runtime_s": 158.98895592908957
+  },
+  "probes": {
+    "partition_scheme_general_bug": {
+      "system": "R4:codet_maj_xor:XOR",
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "default_phi": 0.3333333333333333,
+      "general_scheme_phi": 0,
+      "silent_zero_collapse": true,
+      "pyphi_location": "pyphi/new_big_phi/__init__.py:350-360"
+    },
+    "negative_phi_permutation_asymmetry": {
+      "symmetric_pair_breaks_found": 0,
+      "max_abs_diff": 0,
+      "examples": [],
+      "pyphi_location": "pyphi/new_big_phi/__init__.py:381-394"
+    },
+    "maximal_complex_symmetry_breaks": {
+      "symmetric_pair_breaks_found": 0,
+      "examples": [],
+      "pyphi_location": "pyphi/new_big_phi/__init__.py:17-27, 578-582"
+    },
+    "state_unreachable_error_pickle_bug": {
+      "orig_str": "The state (1, 0, 0) cannot be reached in the given TPM.",
+      "orig_state": [
+        1,
+        0,
+        0
+      ],
+      "unpickled_str": "The state The state (1, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "unpickled_state": [
+        1,
+        0,
+        0
+      ],
+      "double_formatted": true,
+      "pyphi_location": "pyphi/exceptions.py:16-22"
+    }
+  }
+}

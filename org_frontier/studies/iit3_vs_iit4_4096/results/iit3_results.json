@@ -1,0 +1,6193 @@
+{
+ "pyphi_version": "1.2.0",
+ "mode": "orbits_plus_audit",
+ "n_evaluated": 559,
+ "elapsed_s": 150.8,
+ "orbit_mismatches": [],
+ "n_anomalies": 0,
+ "orbits": {
+  "0": {
+   "rep": 0,
+   "size": 8,
+   "code": 0,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 1,
+   "anomalies": []
+  },
+  "1": {
+   "rep": 1,
+   "size": 24,
+   "code": 1,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "2": {
+   "rep": 2,
+   "size": 48,
+   "code": 2,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "3": {
+   "rep": 3,
+   "size": 48,
+   "code": 3,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "4": {
+   "rep": 6,
+   "size": 24,
+   "code": 6,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "5": {
+   "rep": 7,
+   "size": 24,
+   "code": 7,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "6": {
+   "rep": 17,
+   "size": 24,
+   "code": 17,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "7": {
+   "rep": 18,
+   "size": 48,
+   "code": 18,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "8": {
+   "rep": 19,
+   "size": 48,
+   "code": 19,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 3,
+   "anomalies": []
+  },
+  "9": {
+   "rep": 20,
+   "size": 48,
+   "code": 20,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 3,
+   "anomalies": []
+  },
+  "10": {
+   "rep": 21,
+   "size": 48,
+   "code": 21,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "11": {
+   "rep": 22,
+   "size": 48,
+   "code": 22,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "12": {
+   "rep": 23,
+   "size": 48,
+   "code": 23,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 3,
+   "anomalies": []
+  },
+  "13": {
+   "rep": 24,
+   "size": 48,
+   "code": 24,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 3,
+   "anomalies": []
+  },
+  "14": {
+   "rep": 25,
+   "size": 48,
+   "code": 25,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "15": {
+   "rep": 26,
+   "size": 48,
+   "code": 26,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "16": {
+   "rep": 27,
+   "size": 48,
+   "code": 27,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 3,
+   "anomalies": []
+  },
+  "17": {
+   "rep": 28,
+   "size": 48,
+   "code": 28,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 3,
+   "anomalies": []
+  },
+  "18": {
+   "rep": 29,
+   "size": 24,
+   "code": 29,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "19": {
+   "rep": 51,
+   "size": 24,
+   "code": 51,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "20": {
+   "rep": 52,
+   "size": 48,
+   "code": 52,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 3,
+   "anomalies": []
+  },
+  "21": {
+   "rep": 53,
+   "size": 48,
+   "code": 53,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "22": {
+   "rep": 54,
+   "size": 48,
+   "code": 54,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "23": {
+   "rep": 55,
+   "size": 48,
+   "code": 55,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 3,
+   "anomalies": []
+  },
+  "24": {
+   "rep": 68,
+   "size": 24,
+   "code": 68,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "25": {
+   "rep": 69,
+   "size": 48,
+   "code": 69,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "26": {
+   "rep": 70,
+   "size": 48,
+   "code": 70,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "27": {
+   "rep": 71,
+   "size": 24,
+   "code": 71,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "28": {
+   "rep": 72,
+   "size": 48,
+   "code": 72,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "29": {
+   "rep": 73,
+   "size": 48,
+   "code": 73,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "30": {
+   "rep": 74,
+   "size": 48,
+   "code": 74,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "31": {
+   "rep": 85,
+   "size": 12,
+   "code": 85,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "32": {
+   "rep": 86,
+   "size": 24,
+   "code": 86,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "33": {
+   "rep": 89,
+   "size": 24,
+   "code": 89,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "34": {
+   "rep": 90,
+   "size": 12,
+   "code": 90,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "35": {
+   "rep": 102,
+   "size": 12,
+   "code": 102,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "36": {
+   "rep": 105,
+   "size": 12,
+   "code": 105,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "37": {
+   "rep": 273,
+   "size": 8,
+   "code": 273,
+   "whole_max_phi": 1.264445,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.264445,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 3,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "38": {
+   "rep": 274,
+   "size": 48,
+   "code": 274,
+   "whole_max_phi": 1.013888,
+   "whole_triadic": true,
+   "whole_best_state": "110",
+   "mc_max_phi": 1.013888,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 1,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "39": {
+   "rep": 275,
+   "size": 48,
+   "code": 275,
+   "whole_max_phi": 0.375,
+   "whole_triadic": true,
+   "whole_best_state": "111",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "40": {
+   "rep": 278,
+   "size": 24,
+   "code": 278,
+   "whole_max_phi": 1.883333,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.883333,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 1,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "41": {
+   "rep": 279,
+   "size": 24,
+   "code": 279,
+   "whole_max_phi": 0.263889,
+   "whole_triadic": true,
+   "whole_best_state": "111",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "42": {
+   "rep": 280,
+   "size": 24,
+   "code": 280,
+   "whole_max_phi": 1.286111,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.286111,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "43": {
+   "rep": 281,
+   "size": 24,
+   "code": 281,
+   "whole_max_phi": 1.789999,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.789999,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 1,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "44": {
+   "rep": 282,
+   "size": 48,
+   "code": 282,
+   "whole_max_phi": 0.708333,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 1,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "45": {
+   "rep": 283,
+   "size": 48,
+   "code": 283,
+   "whole_max_phi": 1.013888,
+   "whole_triadic": true,
+   "whole_best_state": "001",
+   "mc_max_phi": 1.013888,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 1,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "46": {
+   "rep": 286,
+   "size": 24,
+   "code": 286,
+   "whole_max_phi": 1.883054,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.883054,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 1,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "47": {
+   "rep": 290,
+   "size": 24,
+   "code": 290,
+   "whole_max_phi": 0.383056,
+   "whole_triadic": true,
+   "whole_best_state": "001",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "48": {
+   "rep": 291,
+   "size": 48,
+   "code": 291,
+   "whole_max_phi": 0.340278,
+   "whole_triadic": true,
+   "whole_best_state": "110",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "49": {
+   "rep": 292,
+   "size": 48,
+   "code": 292,
+   "whole_max_phi": 0.993055,
+   "whole_triadic": true,
+   "whole_best_state": "100",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "50": {
+   "rep": 293,
+   "size": 48,
+   "code": 293,
+   "whole_max_phi": 0.743055,
+   "whole_triadic": true,
+   "whole_best_state": "110",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "51": {
+   "rep": 294,
+   "size": 48,
+   "code": 294,
+   "whole_max_phi": 1.916666,
+   "whole_triadic": true,
+   "whole_best_state": "100",
+   "mc_max_phi": 1.916666,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "52": {
+   "rep": 295,
+   "size": 48,
+   "code": 295,
+   "whole_max_phi": 0.555556,
+   "whole_triadic": true,
+   "whole_best_state": "110",
+   "mc_max_phi": 0.555556,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "53": {
+   "rep": 307,
+   "size": 24,
+   "code": 307,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "001",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "54": {
+   "rep": 308,
+   "size": 48,
+   "code": 308,
+   "whole_max_phi": 0.708333,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 1,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "55": {
+   "rep": 309,
+   "size": 48,
+   "code": 309,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "101",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "56": {
+   "rep": 310,
+   "size": 48,
+   "code": 310,
+   "whole_max_phi": 1.0625,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0625,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "57": {
+   "rep": 311,
+   "size": 48,
+   "code": 311,
+   "whole_max_phi": 0.340278,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "58": {
+   "rep": 312,
+   "size": 48,
+   "code": 312,
+   "whole_max_phi": 0.743055,
+   "whole_triadic": true,
+   "whole_best_state": "001",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "59": {
+   "rep": 313,
+   "size": 48,
+   "code": 313,
+   "whole_max_phi": 2.145832,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 2.145832,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "60": {
+   "rep": 314,
+   "size": 48,
+   "code": 314,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "001",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "61": {
+   "rep": 315,
+   "size": 48,
+   "code": 315,
+   "whole_max_phi": 0.375,
+   "whole_triadic": true,
+   "whole_best_state": "001",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "62": {
+   "rep": 316,
+   "size": 48,
+   "code": 316,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "101",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "63": {
+   "rep": 317,
+   "size": 48,
+   "code": 317,
+   "whole_max_phi": 0.340278,
+   "whole_triadic": true,
+   "whole_best_state": "010",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "64": {
+   "rep": 318,
+   "size": 48,
+   "code": 318,
+   "whole_max_phi": 0.375,
+   "whole_triadic": true,
+   "whole_best_state": "011",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "65": {
+   "rep": 326,
+   "size": 48,
+   "code": 326,
+   "whole_max_phi": 2.458332,
+   "whole_triadic": true,
+   "whole_best_state": "001",
+   "mc_max_phi": 2.458332,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "66": {
+   "rep": 327,
+   "size": 48,
+   "code": 327,
+   "whole_max_phi": 0.993055,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "67": {
+   "rep": 328,
+   "size": 48,
+   "code": 328,
+   "whole_max_phi": 0.383056,
+   "whole_triadic": true,
+   "whole_best_state": "001",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "68": {
+   "rep": 329,
+   "size": 48,
+   "code": 329,
+   "whole_max_phi": 1.375,
+   "whole_triadic": true,
+   "whole_best_state": "011",
+   "mc_max_phi": 1.375,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 1,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "69": {
+   "rep": 330,
+   "size": 48,
+   "code": 330,
+   "whole_max_phi": 0.375,
+   "whole_triadic": true,
+   "whole_best_state": "011",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "70": {
+   "rep": 331,
+   "size": 24,
+   "code": 331,
+   "whole_max_phi": 0.993055,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 3,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "71": {
+   "rep": 332,
+   "size": 48,
+   "code": 332,
+   "whole_max_phi": 0.375,
+   "whole_triadic": true,
+   "whole_best_state": "111",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "72": {
+   "rep": 333,
+   "size": 48,
+   "code": 333,
+   "whole_max_phi": 0.993055,
+   "whole_triadic": true,
+   "whole_best_state": "110",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "73": {
+   "rep": 341,
+   "size": 24,
+   "code": 341,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "74": {
+   "rep": 342,
+   "size": 48,
+   "code": 342,
+   "whole_max_phi": 0.687499,
+   "whole_triadic": true,
+   "whole_best_state": "010",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "75": {
+   "rep": 344,
+   "size": 48,
+   "code": 344,
+   "whole_max_phi": 0.340278,
+   "whole_triadic": true,
+   "whole_best_state": "011",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "76": {
+   "rep": 345,
+   "size": 48,
+   "code": 345,
+   "whole_max_phi": 0.687499,
+   "whole_triadic": true,
+   "whole_best_state": "010",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "77": {
+   "rep": 346,
+   "size": 48,
+   "code": 346,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "78": {
+   "rep": 347,
+   "size": 48,
+   "code": 347,
+   "whole_max_phi": 0.375,
+   "whole_triadic": true,
+   "whole_best_state": "011",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "79": {
+   "rep": 348,
+   "size": 48,
+   "code": 348,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "011",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "80": {
+   "rep": 358,
+   "size": 24,
+   "code": 358,
+   "whole_max_phi": 3.229166,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 3.229166,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "81": {
+   "rep": 359,
+   "size": 48,
+   "code": 359,
+   "whole_max_phi": 1.375,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.375,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "82": {
+   "rep": 360,
+   "size": 48,
+   "code": 360,
+   "whole_max_phi": 1.916666,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.916666,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 1,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "83": {
+   "rep": 361,
+   "size": 48,
+   "code": 361,
+   "whole_max_phi": 2.1875,
+   "whole_triadic": true,
+   "whole_best_state": "101",
+   "mc_max_phi": 2.1875,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "84": {
+   "rep": 362,
+   "size": 48,
+   "code": 362,
+   "whole_max_phi": 2.3125,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 2.3125,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 3,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "85": {
+   "rep": 363,
+   "size": 24,
+   "code": 363,
+   "whole_max_phi": 2.041666,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 2.041666,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 1,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "86": {
+   "rep": 364,
+   "size": 48,
+   "code": 364,
+   "whole_max_phi": 2.145832,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 2.145832,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "87": {
+   "rep": 378,
+   "size": 48,
+   "code": 378,
+   "whole_max_phi": 0.340278,
+   "whole_triadic": true,
+   "whole_best_state": "011",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "88": {
+   "rep": 392,
+   "size": 24,
+   "code": 392,
+   "whole_max_phi": 0.383056,
+   "whole_triadic": true,
+   "whole_best_state": "001",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "89": {
+   "rep": 393,
+   "size": 48,
+   "code": 393,
+   "whole_max_phi": 1.816666,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.816666,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 1,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "90": {
+   "rep": 396,
+   "size": 48,
+   "code": 396,
+   "whole_max_phi": 0.340278,
+   "whole_triadic": true,
+   "whole_best_state": "110",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "91": {
+   "rep": 397,
+   "size": 16,
+   "code": 397,
+   "whole_max_phi": 0.243056,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 0.243056,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "92": {
+   "rep": 409,
+   "size": 24,
+   "code": 409,
+   "whole_max_phi": 3.229166,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 3.229166,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "93": {
+   "rep": 410,
+   "size": 48,
+   "code": 410,
+   "whole_max_phi": 2.3125,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 2.3125,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 3,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "94": {
+   "rep": 411,
+   "size": 24,
+   "code": 411,
+   "whole_max_phi": 2.5,
+   "whole_triadic": true,
+   "whole_best_state": "001",
+   "mc_max_phi": 2.5,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "95": {
+   "rep": 412,
+   "size": 48,
+   "code": 412,
+   "whole_max_phi": 1.0625,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0625,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "96": {
+   "rep": 426,
+   "size": 24,
+   "code": 426,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "97": {
+   "rep": 428,
+   "size": 48,
+   "code": 428,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "001",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 6,
+   "anomalies": []
+  },
+  "98": {
+   "rep": 443,
+   "size": 8,
+   "code": 443,
+   "whole_max_phi": 0.5,
+   "whole_triadic": true,
+   "whole_best_state": "001",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 1,
+   "n_reach": 5,
+   "anomalies": []
+  },
+  "99": {
+   "rep": 460,
+   "size": 24,
+   "code": 460,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "001",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "100": {
+   "rep": 819,
+   "size": 24,
+   "code": 819,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "101": {
+   "rep": 822,
+   "size": 12,
+   "code": 822,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "102": {
+   "rep": 851,
+   "size": 8,
+   "code": 851,
+   "whole_max_phi": 1.0,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 8,
+   "anomalies": []
+  },
+  "103": {
+   "rep": 854,
+   "size": 48,
+   "code": 854,
+   "whole_max_phi": 0.5,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 8,
+   "anomalies": []
+  },
+  "104": {
+   "rep": 858,
+   "size": 24,
+   "code": 858,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "105": {
+   "rep": 860,
+   "size": 8,
+   "code": 860,
+   "whole_max_phi": 1.0,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 8,
+   "anomalies": []
+  },
+  "106": {
+   "rep": 869,
+   "size": 24,
+   "code": 869,
+   "whole_max_phi": 0.25,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 4,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "107": {
+   "rep": 870,
+   "size": 24,
+   "code": 870,
+   "whole_max_phi": 2.25,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 2.25,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 8,
+   "anomalies": []
+  },
+  "108": {
+   "rep": 873,
+   "size": 24,
+   "code": 873,
+   "whole_max_phi": 2.25,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 2.25,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 8,
+   "anomalies": []
+  },
+  "109": {
+   "rep": 966,
+   "size": 12,
+   "code": 966,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "110": {
+   "rep": 1638,
+   "size": 2,
+   "code": 1638,
+   "whole_max_phi": 1.875,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.875,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "111": {
+   "rep": 1641,
+   "size": 6,
+   "code": 1641,
+   "whole_max_phi": 1.875,
+   "whole_triadic": true,
+   "whole_best_state": "100",
+   "mc_max_phi": 1.875,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    3
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  }
+ },
+ "strict_mediation": {
+  "W0_S0_C0": {
+   "code": 0,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 1,
+   "anomalies": []
+  },
+  "W2_S0_C0": {
+   "code": 5,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W1_S0_C0": {
+   "code": 10,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W3_S0_C0": {
+   "code": 15,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 1,
+   "anomalies": []
+  },
+  "W0_S1_C0": {
+   "code": 16,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S1_C0": {
+   "code": 21,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S1_C0": {
+   "code": 26,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S1_C0": {
+   "code": 31,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S2_C0": {
+   "code": 32,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S2_C0": {
+   "code": 37,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S2_C0": {
+   "code": 42,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S2_C0": {
+   "code": 47,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S3_C0": {
+   "code": 48,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S3_C0": {
+   "code": 53,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S3_C0": {
+   "code": 58,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S3_C0": {
+   "code": 63,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S4_C0": {
+   "code": 64,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S4_C0": {
+   "code": 69,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S4_C0": {
+   "code": 74,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S4_C0": {
+   "code": 79,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S5_C0": {
+   "code": 80,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S5_C0": {
+   "code": 85,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S5_C0": {
+   "code": 90,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S5_C0": {
+   "code": 95,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S6_C0": {
+   "code": 96,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S6_C0": {
+   "code": 101,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S6_C0": {
+   "code": 106,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S6_C0": {
+   "code": 111,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S7_C0": {
+   "code": 112,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S7_C0": {
+   "code": 117,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S7_C0": {
+   "code": 122,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S7_C0": {
+   "code": 127,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S8_C0": {
+   "code": 128,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S8_C0": {
+   "code": 133,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S8_C0": {
+   "code": 138,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S8_C0": {
+   "code": 143,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S9_C0": {
+   "code": 144,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S9_C0": {
+   "code": 149,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S9_C0": {
+   "code": 154,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S9_C0": {
+   "code": 159,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S10_C0": {
+   "code": 160,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S10_C0": {
+   "code": 165,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S10_C0": {
+   "code": 170,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S10_C0": {
+   "code": 175,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S11_C0": {
+   "code": 176,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S11_C0": {
+   "code": 181,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S11_C0": {
+   "code": 186,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S11_C0": {
+   "code": 191,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S12_C0": {
+   "code": 192,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S12_C0": {
+   "code": 197,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S12_C0": {
+   "code": 202,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S12_C0": {
+   "code": 207,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S13_C0": {
+   "code": 208,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S13_C0": {
+   "code": 213,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S13_C0": {
+   "code": 218,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S13_C0": {
+   "code": 223,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S14_C0": {
+   "code": 224,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S14_C0": {
+   "code": 229,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S14_C0": {
+   "code": 234,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S14_C0": {
+   "code": 239,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S15_C0": {
+   "code": 240,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 1,
+   "anomalies": []
+  },
+  "W2_S15_C0": {
+   "code": 245,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W1_S15_C0": {
+   "code": 250,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W3_S15_C0": {
+   "code": 255,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 1,
+   "anomalies": []
+  },
+  "W0_S0_C2": {
+   "code": 768,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S0_C2": {
+   "code": 773,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W1_S0_C2": {
+   "code": 778,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W3_S0_C2": {
+   "code": 783,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S1_C2": {
+   "code": 784,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S1_C2": {
+   "code": 789,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "010",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S1_C2": {
+   "code": 794,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "110",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S1_C2": {
+   "code": 799,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S2_C2": {
+   "code": 800,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S2_C2": {
+   "code": 805,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "010",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S2_C2": {
+   "code": 810,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "110",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S2_C2": {
+   "code": 815,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S3_C2": {
+   "code": 816,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S3_C2": {
+   "code": 821,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S3_C2": {
+   "code": 826,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S3_C2": {
+   "code": 831,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S4_C2": {
+   "code": 832,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S4_C2": {
+   "code": 837,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "010",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S4_C2": {
+   "code": 842,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "110",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S4_C2": {
+   "code": 847,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S5_C2": {
+   "code": 848,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S5_C2": {
+   "code": 853,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S5_C2": {
+   "code": 858,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S5_C2": {
+   "code": 863,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S6_C2": {
+   "code": 864,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S6_C2": {
+   "code": 869,
+   "whole_max_phi": 0.25,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 4,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S6_C2": {
+   "code": 874,
+   "whole_max_phi": 0.25,
+   "whole_triadic": true,
+   "whole_best_state": "100",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 4,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S6_C2": {
+   "code": 879,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S7_C2": {
+   "code": 880,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S7_C2": {
+   "code": 885,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S7_C2": {
+   "code": 890,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "100",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S7_C2": {
+   "code": 895,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S8_C2": {
+   "code": 896,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S8_C2": {
+   "code": 901,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "010",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S8_C2": {
+   "code": 906,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "110",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S8_C2": {
+   "code": 911,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S9_C2": {
+   "code": 912,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S9_C2": {
+   "code": 917,
+   "whole_max_phi": 0.25,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 4,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S9_C2": {
+   "code": 922,
+   "whole_max_phi": 0.25,
+   "whole_triadic": true,
+   "whole_best_state": "100",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 4,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S9_C2": {
+   "code": 927,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S10_C2": {
+   "code": 928,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S10_C2": {
+   "code": 933,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S10_C2": {
+   "code": 938,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S10_C2": {
+   "code": 943,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S11_C2": {
+   "code": 944,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S11_C2": {
+   "code": 949,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S11_C2": {
+   "code": 954,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "100",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S11_C2": {
+   "code": 959,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S12_C2": {
+   "code": 960,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S12_C2": {
+   "code": 965,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S12_C2": {
+   "code": 970,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S12_C2": {
+   "code": 975,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S13_C2": {
+   "code": 976,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S13_C2": {
+   "code": 981,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S13_C2": {
+   "code": 986,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "100",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S13_C2": {
+   "code": 991,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S14_C2": {
+   "code": 992,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S14_C2": {
+   "code": 997,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S14_C2": {
+   "code": 1002,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "100",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S14_C2": {
+   "code": 1007,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S15_C2": {
+   "code": 1008,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S15_C2": {
+   "code": 1013,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W1_S15_C2": {
+   "code": 1018,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W3_S15_C2": {
+   "code": 1023,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S0_C1": {
+   "code": 3072,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S0_C1": {
+   "code": 3077,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W1_S0_C1": {
+   "code": 3082,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W3_S0_C1": {
+   "code": 3087,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S1_C1": {
+   "code": 3088,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S1_C1": {
+   "code": 3093,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "110",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S1_C1": {
+   "code": 3098,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "010",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S1_C1": {
+   "code": 3103,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S2_C1": {
+   "code": 3104,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S2_C1": {
+   "code": 3109,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "110",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S2_C1": {
+   "code": 3114,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "010",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S2_C1": {
+   "code": 3119,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S3_C1": {
+   "code": 3120,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S3_C1": {
+   "code": 3125,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S3_C1": {
+   "code": 3130,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S3_C1": {
+   "code": 3135,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S4_C1": {
+   "code": 3136,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S4_C1": {
+   "code": 3141,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "110",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S4_C1": {
+   "code": 3146,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "010",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S4_C1": {
+   "code": 3151,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S5_C1": {
+   "code": 3152,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S5_C1": {
+   "code": 3157,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S5_C1": {
+   "code": 3162,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S5_C1": {
+   "code": 3167,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S6_C1": {
+   "code": 3168,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S6_C1": {
+   "code": 3173,
+   "whole_max_phi": 0.25,
+   "whole_triadic": true,
+   "whole_best_state": "100",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 4,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S6_C1": {
+   "code": 3178,
+   "whole_max_phi": 0.25,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 4,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S6_C1": {
+   "code": 3183,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S7_C1": {
+   "code": 3184,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S7_C1": {
+   "code": 3189,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "100",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S7_C1": {
+   "code": 3194,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S7_C1": {
+   "code": 3199,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S8_C1": {
+   "code": 3200,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S8_C1": {
+   "code": 3205,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "110",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S8_C1": {
+   "code": 3210,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "010",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S8_C1": {
+   "code": 3215,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S9_C1": {
+   "code": 3216,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S9_C1": {
+   "code": 3221,
+   "whole_max_phi": 0.25,
+   "whole_triadic": true,
+   "whole_best_state": "100",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 4,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S9_C1": {
+   "code": 3226,
+   "whole_max_phi": 0.25,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 4,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S9_C1": {
+   "code": 3231,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S10_C1": {
+   "code": 3232,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S10_C1": {
+   "code": 3237,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S10_C1": {
+   "code": 3242,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S10_C1": {
+   "code": 3247,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S11_C1": {
+   "code": 3248,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S11_C1": {
+   "code": 3253,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "100",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S11_C1": {
+   "code": 3258,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S11_C1": {
+   "code": 3263,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S12_C1": {
+   "code": 3264,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S12_C1": {
+   "code": 3269,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S12_C1": {
+   "code": 3274,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S12_C1": {
+   "code": 3279,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S13_C1": {
+   "code": 3280,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S13_C1": {
+   "code": 3285,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "100",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S13_C1": {
+   "code": 3290,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S13_C1": {
+   "code": 3295,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S14_C1": {
+   "code": 3296,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W2_S14_C1": {
+   "code": 3301,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "100",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S14_C1": {
+   "code": 3306,
+   "whole_max_phi": 0.4375,
+   "whole_triadic": true,
+   "whole_best_state": "000",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": true,
+   "mc_weak_whole": true,
+   "mc_max_size": 3,
+   "mc_sizes_seen": [
+    2,
+    3
+   ],
+   "mc_tied_states": 2,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S14_C1": {
+   "code": 3311,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W0_S15_C1": {
+   "code": 3312,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S15_C1": {
+   "code": 3317,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W1_S15_C1": {
+   "code": 3322,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W3_S15_C1": {
+   "code": 3327,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S0_C3": {
+   "code": 3840,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 1,
+   "anomalies": []
+  },
+  "W2_S0_C3": {
+   "code": 3845,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W1_S0_C3": {
+   "code": 3850,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W3_S0_C3": {
+   "code": 3855,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 1,
+   "anomalies": []
+  },
+  "W0_S1_C3": {
+   "code": 3856,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S1_C3": {
+   "code": 3861,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S1_C3": {
+   "code": 3866,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S1_C3": {
+   "code": 3871,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S2_C3": {
+   "code": 3872,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S2_C3": {
+   "code": 3877,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S2_C3": {
+   "code": 3882,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S2_C3": {
+   "code": 3887,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S3_C3": {
+   "code": 3888,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S3_C3": {
+   "code": 3893,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S3_C3": {
+   "code": 3898,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S3_C3": {
+   "code": 3903,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S4_C3": {
+   "code": 3904,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S4_C3": {
+   "code": 3909,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S4_C3": {
+   "code": 3914,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S4_C3": {
+   "code": 3919,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S5_C3": {
+   "code": 3920,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S5_C3": {
+   "code": 3925,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S5_C3": {
+   "code": 3930,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S5_C3": {
+   "code": 3935,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S6_C3": {
+   "code": 3936,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S6_C3": {
+   "code": 3941,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S6_C3": {
+   "code": 3946,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S6_C3": {
+   "code": 3951,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S7_C3": {
+   "code": 3952,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S7_C3": {
+   "code": 3957,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S7_C3": {
+   "code": 3962,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S7_C3": {
+   "code": 3967,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S8_C3": {
+   "code": 3968,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S8_C3": {
+   "code": 3973,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S8_C3": {
+   "code": 3978,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S8_C3": {
+   "code": 3983,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S9_C3": {
+   "code": 3984,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S9_C3": {
+   "code": 3989,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S9_C3": {
+   "code": 3994,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S9_C3": {
+   "code": 3999,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S10_C3": {
+   "code": 4000,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S10_C3": {
+   "code": 4005,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S10_C3": {
+   "code": 4010,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S10_C3": {
+   "code": 4015,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S11_C3": {
+   "code": 4016,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S11_C3": {
+   "code": 4021,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S11_C3": {
+   "code": 4026,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 1.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 2,
+   "mc_sizes_seen": [
+    2
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S11_C3": {
+   "code": 4031,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S12_C3": {
+   "code": 4032,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S12_C3": {
+   "code": 4037,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S12_C3": {
+   "code": 4042,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S12_C3": {
+   "code": 4047,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S13_C3": {
+   "code": 4048,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S13_C3": {
+   "code": 4053,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S13_C3": {
+   "code": 4058,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S13_C3": {
+   "code": 4063,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S14_C3": {
+   "code": 4064,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W2_S14_C3": {
+   "code": 4069,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W1_S14_C3": {
+   "code": 4074,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 4,
+   "anomalies": []
+  },
+  "W3_S14_C3": {
+   "code": 4079,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W0_S15_C3": {
+   "code": 4080,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 1,
+   "anomalies": []
+  },
+  "W2_S15_C3": {
+   "code": 4085,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W1_S15_C3": {
+   "code": 4090,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 2,
+   "anomalies": []
+  },
+  "W3_S15_C3": {
+   "code": 4095,
+   "whole_max_phi": 0.0,
+   "whole_triadic": false,
+   "whole_best_state": "",
+   "mc_max_phi": 0.0,
+   "mc_strict_whole": false,
+   "mc_weak_whole": false,
+   "mc_max_size": 0,
+   "mc_sizes_seen": [
+    0
+   ],
+   "mc_tied_states": 0,
+   "n_reach": 1,
+   "anomalies": []
+  }
+ }
+}

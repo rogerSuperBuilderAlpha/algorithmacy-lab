@@ -1,0 +1,21 @@
+# Parity rules hold a four-person group together under noise; consensus rules shatter into pairs
+
+*2026-12-18 · study: `org_frontier/studies/synergy_redundancy_logic_atlas_n4/`*
+
+When four people—or four nodes in an organization—pass signals around, does the *kind of decision rule* they use decide whether the whole group holds together as one unit, or splits into smaller cliques? We built a complete 120-network atlas across four standard four-node layouts (a hub-and-spokes star, a one-way ring, a two-way ring, and a fully connected clique), ten logic rules (three consensus rules: `AND`, `OR`, `MAJ`; two parity rules: `XOR`, `XNOR`; two inverted consensus rules: `NAND`, `NOR`; and three mixed hub-vs-peer combinations), and three noise levels (`0%`, `5%`, and `15%`).
+
+Every network was scored with exact IIT 4.0 (`PyPhi 4.0`, commit `b78d0e342`, `PRECISION = 13`, using a stub `graphillion` module that whole-system `sia` does not call) across all 16 states and all 11 multi-node subsets (**16,480** reachable subset checks in 217 seconds).
+
+## What we found
+
+- **Parity rules keep the whole group intact; consensus rules break into pairs and triples.** Across the three multi-input layouts, parity rules (`XOR` and `XNOR`) kept the full four-node group as the single winning core on **66.7%** of states (**100%** on the fully connected clique), with **zero** ties between competing sub-groups. Consensus rules (`AND`, `OR`, `MAJ`) held the full group together on only **9.1%** of states (**4.2%** for majority vote), and inverted consensus rules (`NAND`, `NOR`) were even weaker at **6.9%**. Simply flipping a rule to be non-monotone is not enough: the full-group advantage comes specifically from parity (pure synergy), where every input matters in every state.
+- **We expected noise to hurt parity faster than consensus. The exact opposite happened.** At `0%` noise, deterministic `AND` and `OR` cliques get a huge spike (**12.0 bits**) on their unanimous state, keeping the parity-to-consensus ratio modest at **1.46×** (`1.58` vs `1.08` bits). Adding just `5%` noise crashed consensus integration by **76.5%** (down to `0.25` bits), while parity kept **67.1%** of its strength (`1.06` bits). Instead of narrowing, the gap widened to **4.17×** at `5%` noise and **4.65×** at `15%` noise.
+- **Put synergy in the peers, not just the hub.** In mixed groups, giving the three peers parity rules and the coordinator a majority rule (`MIX_H_MAJ_L_XOR`) was the strongest hybrid in the atlas (**0.79 bits**, **52.8%** full four-node core). Putting parity only at the hub with `AND` peers (`MIX_H_XOR_L_AND`) dropped integration by more than tenfold (**0.065 bits**, **16.7%** full core) because the peers bottlenecked the signal before it reached the hub.
+- **Layout can override local rules.** On a pure one-way ring (where every node has one input, so every rule reduces to copy or flip), all ten rules produced the exact same result: **1.44 bits**, **100%** full four-node core, zero negative scores, and zero ties.
+- **Four concrete PyPhi 4.0 software bugs surfaced in the census.** On positive scores, flipping every `0` and `1` (`AND` vs `OR`, `NAND` vs `NOR`) matched PyPhi to `1.78e-15` across all **458** positive pairs. On negative scores, however, PyPhi's early-exit shortcut broke that exact symmetry on **45 of 302 (14.9%)** pairs by up to **0.50 bits**. We also logged `maximal_complex()` silently dropping tied winning sub-groups on **15.7%** of positive states (hitting **52.8%** on majority-vote networks, vs **0%** on parity), returning a mismatched empty-result object on **29.4%** of direct calls, and resolving silent internal state ties on **20.2%** of all evaluations.
+
+## Why it matters
+
+Redundant consensus rules look strong only when the system is noiseless and unanimous; add modest real-world noise and they collapse into tied two- and three-node sub-cliques. Groups that remain genuinely irreducible under noise are built on complementary, parity-like coupling—especially among the peers feeding a coordinator.
+
+Full tables, controls, hypothesis verdicts, and the PyPhi upstream issue audit: [`FINDINGS.md`](../../org_frontier/studies/synergy_redundancy_logic_atlas_n4/FINDINGS.md).

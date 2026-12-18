@@ -1,0 +1,91 @@
+{
+  "total_sia_calls": 39936,
+  "defects_reproduced": 8,
+  "defects_tested": 10,
+  "defects": {
+    "D1_negative_raw_sia_phi": {
+      "reproduced": true,
+      "count": 5831,
+      "min_raw_phi": -1.6633274079914258,
+      "worst_example": {
+        "regime": "adversarial_xor",
+        "rule": "AND",
+        "d": 1.0,
+        "f": 0.0,
+        "eps": 0.05,
+        "state": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "subset": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "raw_phi": -1.6633274079914258
+      },
+      "location": "pyphi/new_big_phi/__init__.py (sia)"
+    },
+    "D2_raw_relabeling_asymmetry": {
+      "reproduced": true,
+      "raw_asym_count": 634,
+      "checked_pairs": 2448,
+      "max_raw_diff": 0.6991414674058619,
+      "clamped_asym_count": 0,
+      "max_clamped_diff": 2.6245675817647517e-16,
+      "location": "pyphi/new_big_phi/__init__.py (sia partition tie-breaking)"
+    },
+    "D3a_unreachable_state_pickle_doubling": {
+      "reproduced": false,
+      "live_unreachable_count": 1074,
+      "pickle_doublings": 0,
+      "location": "pyphi/exceptions.py:13-19 (StateUnreachableError.__init__)"
+    },
+    "D3b_validate_subsystem_states_bypass": {
+      "reproduced": true,
+      "detail": "StateUnreachableError on state (1, 0, 1, 0)",
+      "location": "pyphi/subsystem.py:110-113 & pyphi/tpm.py:699 (_backward_tpm)"
+    },
+    "D4_cut_matrices_asymmetry_n4": {
+      "reproduced": true,
+      "asymmetric": 32,
+      "total": 63,
+      "location": "pyphi/partition.py:721-745 (_cut_matrices)"
+    },
+    "D5a_null_sia_to_json_keyerror": {
+      "reproduced": true,
+      "detail": "KeyError: '_ties'",
+      "location": "pyphi/new_big_phi/__init__.py:159-165 (NullSystemIrreducibilityAnalysis.to_json)"
+    },
+    "D5b_jsonify_dumps_tie_warning": {
+      "reproduced": true,
+      "warning_count": 7,
+      "location": "pyphi/jsonify.py:186"
+    },
+    "D6_dead_code_general_partition": {
+      "reproduced": true,
+      "line": 352,
+      "location": "pyphi/new_big_phi/__init__.py:352"
+    },
+    "D7_deepcopy_subsystem_strips_explicit_tpm": {
+      "reproduced": true,
+      "detail": "AttributeError: 'numpy.ndarray' object has no attribute 'condition_tpm'",
+      "location": "pyphi/subsystem.py & pyphi/tpm.py (ExplicitTPM.__deepcopy__)"
+    },
+    "D8_cache_mkdir_without_parents": {
+      "reproduced": false,
+      "location": null
+    }
+  },
+  "graphillion_stub": {
+    "path": "/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py",
+    "exists": true,
+    "size_bytes": 401,
+    "used_by_study": false
+  },
+  "pyphi_files_checked": 77,
+  "pyphi_files_modified": 0
+}

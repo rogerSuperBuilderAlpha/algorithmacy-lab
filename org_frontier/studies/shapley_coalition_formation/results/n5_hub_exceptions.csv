@@ -1,0 +1,9 @@
+form,node,core,phi_star,best_state,is_argmax,n_argmax_ties,shapley_agg,shapley_xstar,core_marg_xstar,core_marg_agg,neg_coal_count_xstar,pos_coal_count_xstar,mechanism
+34,P4,"S,P4",0.438722,00011,1,1,-0.004583,0.017340,0.438722,0.438722,1,1,A_state_aggregation
+43,P2,"P2,S,P3",0.596031,11010,1,1,-0.007107,0.011838,0.228479,0.228479,0,2,A_state_aggregation
+46,P1,"P1,S",0.276692,00010,1,1,-0.002250,0.013835,0.276692,0.276692,0,1,A_state_aggregation
+51,P4,"P1,S,P4",0.368922,11110,1,1,-0.032992,0.010097,0.211102,0.211102,2,2,A_state_aggregation
+55,P4,"S,P4",0.276692,01101,1,1,-0.006496,0.013835,0.276692,0.276692,0,1,A_state_aggregation
+80,P2,"P2,S,P3",0.500000,00000,1,1,-0.004513,0.020487,0.223308,0.223308,0,3,A_state_aggregation
+83,P3,"P1,S,P3,P4",0.250000,01001,1,2,-0.008563,-0.013943,0.151362,0.151362,2,4,B_fixed_state_antagonism
+145,P4,"S,P4",0.276692,10100,1,1,-0.058223,0.013835,0.276692,0.276692,0,1,A_state_aggregation

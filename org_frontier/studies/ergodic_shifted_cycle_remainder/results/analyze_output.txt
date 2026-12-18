@@ -1,0 +1,32 @@
+=== ergodic_shifted_cycle_remainder (Wave 2 O14 follow-up) ===
+Elapsed: 97.85s | PyPhi total: 39.98s
+Verdicts: H0=SUPPORTED, H1=SUPPORTED, H2=SUPPORTED, H3=REFUTED, H4=REFUTED, H5=REFUTED, H6=SUPPORTED
+
+--- Controls ---
+ctrl_conjunctive_triad   phi=2.000000 gap60=0.005903 gap64=0.005534 gap120=0.002951 trans64=0.004557
+ctrl_xor_triad           phi=0.500000 gap60=0.012500 gap64=0.011719 gap120=0.006250 trans64=0.011719
+ctrl_pure_cycle_3        phi=2.000000 gap60=0.000000 gap64=0.005208 gap120=0.000000 trans64=0.000000
+ctrl_dyadic_chain_3      phi=0.000000 gap60=0.010417 gap64=0.009766 gap120=0.005208 trans64=0.009766
+
+--- Panel_A_42 ---
+T= 32 tri=17/ 42 div_cyc+=18/ 37 | party=0.7506(p=0.0035) trans=0.6565 cyc=0.5188 delta=0.7118(p=0.0125) unsh=0.7271 | biv_delta_b=1.511(p=0.0171) | h4_ratio=8.892 prho=0.295
+T= 60 tri=17/ 42 div_cyc+=23/ 42 | party=0.7035(p=0.0190) trans=0.6600 cyc=0.5071 delta=0.6918(p=0.0280) unsh=0.6600 | biv_delta_b=0.966(p=0.0378) | h4_ratio=3.658 prho=0.254
+T= 64 tri=17/ 42 div_cyc+=18/ 37 | party=0.7294(p=0.0075) trans=0.6565 cyc=0.5118 delta=0.6906(p=0.0225) unsh=0.6824 | biv_delta_b=1.201(p=0.0183) | h4_ratio=10.672 prho=0.249
+T=120 tri=17/ 42 div_cyc+=23/ 42 | party=0.7035(p=0.0195) trans=0.6600 cyc=0.5071 delta=0.6918(p=0.0280) unsh=0.6600 | biv_delta_b=0.966(p=0.0378) | h4_ratio=3.658 prho=0.253
+T=128 tri=17/ 42 div_cyc+=18/ 37 | party=0.7529(p=0.0030) trans=0.6565 cyc=0.5188 delta=0.7118(p=0.0125) unsh=0.7247 | biv_delta_b=1.567(p=0.0188) | h4_ratio=8.835 prho=0.289
+--- Panel_B_new_100 ---
+T= 32 tri=24/100 div_cyc+=30/ 77 | party=0.7275(p=0.0005) trans=0.6195 cyc=0.5321 delta=0.6091(p=0.0810) unsh=0.7322 | biv_delta_b=0.912(p=0.0034) | h4_ratio=2.828 prho=0.384
+T= 60 tri=24/100 div_cyc+=50/ 98 | party=0.7240(p=0.0020) trans=0.6171 cyc=0.5258 delta=0.6623(p=0.0115) unsh=0.6812 | biv_delta_b=1.776(p=0.0138) | h4_ratio=5.027 prho=0.364
+T= 64 tri=24/100 div_cyc+=30/ 77 | party=0.6946(p=0.0025) trans=0.6195 cyc=0.5282 delta=0.6245(p=0.0460) unsh=0.7201 | biv_delta_b=0.806(p=0.0030) | h4_ratio=3.217 prho=0.313
+T=120 tri=24/100 div_cyc+=50/ 98 | party=0.7171(p=0.0015) trans=0.6171 cyc=0.5258 delta=0.6623(p=0.0115) unsh=0.6768 | biv_delta_b=1.578(p=0.0102) | h4_ratio=5.524 prho=0.356
+T=128 tri=24/100 div_cyc+=30/ 77 | party=0.7182(p=0.0005) trans=0.6195 cyc=0.5337 delta=0.6096(p=0.0790) unsh=0.7262 | biv_delta_b=0.901(p=0.0020) | h4_ratio=3.008 prho=0.369
+--- Panel_C_n4_80 ---
+T= 32 tri=16/ 80 div_cyc+=24/ 64 | party=0.6265(p=0.1165) trans=0.6245 cyc=0.5278 delta=0.4863(p=0.8510) unsh=0.6372 | biv_delta_b=0.271(p=0.3995) | h4_ratio=3.261 prho=0.077
+T= 60 tri=16/ 80 div_cyc+=38/ 78 | party=0.6221(p=0.1190) trans=0.6250 cyc=0.5225 delta=0.5410(p=0.6025) unsh=0.6182 | biv_delta_b=0.122(p=0.7096) | h4_ratio=2.254 prho=0.037
+T= 64 tri=16/ 80 div_cyc+=24/ 64 | party=0.6440(p=0.0750) trans=0.6245 cyc=0.5386 delta=0.4736(p=0.7255) unsh=0.6460 | biv_delta_b=0.400(p=0.2109) | h4_ratio=4.378 prho=0.181
+T=120 tri=16/ 80 div_cyc+=38/ 78 | party=0.6289(p=0.1055) trans=0.6250 cyc=0.5254 delta=0.5410(p=0.6025) unsh=0.6201 | biv_delta_b=0.191(p=0.5524) | h4_ratio=1.889 prho=0.021
+T=128 tri=16/ 80 div_cyc+=24/ 64 | party=0.6323(p=0.0995) trans=0.6245 cyc=0.5278 delta=0.4912(p=0.9075) unsh=0.6406 | biv_delta_b=0.391(p=0.2221) | h4_ratio=5.194 prho=0.108
+
+Panel_C_n4 Phi localization: rho_trans=0.2508 (p=0.0325, n=78) vs rho_attr=0.0228 (p=0.8490)
+PyPhi audit: {"3": {"forms": 140, "seconds": 8.790819130983436, "tied_forms": 134, "spread_forms": 7, "max_spread": 0.6666666666666666, "flip_forms": 2, "neg_phi_forms": 0}, "4": {"forms": 86, "seconds": 31.19269526610151, "tied_forms": 86, "spread_forms": 6, "max_spread": 1.0, "flip_forms": 3, "neg_phi_forms": 0}}
+PyPhi tie-flipped forms: ['rand3_20261218_06', 'rand3_20261218_82', 'rand4_20261219_05', 'rand4_20261219_18', 'rand4_20261219_37']

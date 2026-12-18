@@ -1,0 +1,496 @@
+{
+  "study": "algorithmic_tax_audit_selection_n4",
+  "elapsed_seconds": 145.03,
+  "unique_cells": 135,
+  "sweep_sia_calls": 23760,
+  "pyphi_integrity": {
+    "files_count": 77,
+    "pre_sha256_rel": "2366fbc64a4ed27670a01ca3a1162c1446c55062acec2ba27c6baa3f25ce8ae3",
+    "post_sha256_rel": "2366fbc64a4ed27670a01ca3a1162c1446c55062acec2ba27c6baa3f25ce8ae3",
+    "pre_sha256_abs": "54e4f3f404e52b9604cb7c08afd6eacc8c8d975a79bbe2c038d7089e5716d471",
+    "post_sha256_abs": "54e4f3f404e52b9604cb7c08afd6eacc8c8d975a79bbe2c038d7089e5716d471",
+    "unmodified": true
+  },
+  "controls": {
+    "C1": {
+      "passed": true,
+      "sia_calls": 176,
+      "max_clamped_phi": 0.0,
+      "positive_states": 0
+    },
+    "C2": {
+      "passed": false,
+      "total_states": 96,
+      "clamped_phi_matches": 90,
+      "winner_set_matches": 90,
+      "max_clamped_diff": 0.8692015514065566,
+      "raw_asym_count": 177,
+      "max_raw_diff": 0.9592148172091386,
+      "clamped_mismatches": [
+        {
+          "case": [
+            1.0,
+            1.0,
+            "MAJ",
+            0.05
+          ],
+          "state": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "b1": 0.3197969743675559,
+          "b2": 0.0,
+          "w1": [
+            [
+              0,
+              3
+            ]
+          ],
+          "w2": []
+        },
+        {
+          "case": [
+            1.0,
+            1.0,
+            "MAJ",
+            0.05
+          ],
+          "state": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "b1": 0.8692015514065565,
+          "b2": 0.0,
+          "w1": [
+            [
+              1,
+              2
+            ]
+          ],
+          "w2": []
+        },
+        {
+          "case": [
+            1.0,
+            1.0,
+            "MAJ",
+            0.05
+          ],
+          "state": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "b1": 0.3896932696165821,
+          "b2": 0.0,
+          "w1": [
+            [
+              0,
+              3
+            ]
+          ],
+          "w2": []
+        },
+        {
+          "case": [
+            1.0,
+            1.0,
+            "MAJ",
+            0.05
+          ],
+          "state": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "b1": 0.0,
+          "b2": 0.38969326961658185,
+          "w1": [],
+          "w2": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "case": [
+            1.0,
+            1.0,
+            "MAJ",
+            0.05
+          ],
+          "state": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "b1": 0.0,
+          "b2": 0.8692015514065566,
+          "w1": [],
+          "w2": [
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "case": [
+            1.0,
+            1.0,
+            "MAJ",
+            0.05
+          ],
+          "state": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "b1": 0.0,
+          "b2": 0.3197969743675559,
+          "w1": [],
+          "w2": [
+            [
+              0,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    "C3": {
+      "passed": true,
+      "networks": 12,
+      "sia_calls": 2112,
+      "max_clamped_phi": 0.0
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "supported": true,
+      "details": {
+        "AND": {
+          "EA_unique_pct": 100.0,
+          "T_inc_pct": 0.0,
+          "O_inc_pct": 0.0,
+          "mean_phi_4": 0.0,
+          "ok": true
+        },
+        "XOR": {
+          "EA_unique_pct": 100.0,
+          "T_inc_pct": 0.0,
+          "O_inc_pct": 0.0,
+          "mean_phi_4": 0.0,
+          "ok": true
+        },
+        "MAJ": {
+          "EA_unique_pct": 100.0,
+          "T_inc_pct": 0.0,
+          "O_inc_pct": 0.0,
+          "mean_phi_4": 0.0,
+          "ok": true
+        }
+      }
+    },
+    "H2": {
+      "supported": false,
+      "details": {
+        "AND": {
+          "T_inc_pct": 100.0,
+          "TEAO_unique_pct": 0.0,
+          "mean_phi_4": 0.04714,
+          "mean_max_phi": 0.208929,
+          "unique_win_pct": {
+            "TO": 50.0
+          }
+        },
+        "XOR": {
+          "T_inc_pct": 100.0,
+          "TEAO_unique_pct": 50.0,
+          "mean_phi_4": 0.436225,
+          "mean_max_phi": 0.51962,
+          "unique_win_pct": {
+            "TEAO": 50.0,
+            "TO": 50.0
+          }
+        },
+        "MAJ": {
+          "T_inc_pct": 57.14,
+          "TEAO_unique_pct": 0.0,
+          "mean_phi_4": 0.0,
+          "mean_max_phi": 0.313895,
+          "unique_win_pct": {
+            "EA": 42.86,
+            "TO": 57.14
+          }
+        }
+      }
+    },
+    "H3": {
+      "supported": false,
+      "details": {
+        "corner_00": {
+          "AND": {
+            "TE_unique_pct": 100.0,
+            "A_inc_pct": 0.0,
+            "O_inc_pct": 0.0,
+            "ok": true
+          },
+          "XOR": {
+            "TE_unique_pct": 100.0,
+            "A_inc_pct": 0.0,
+            "O_inc_pct": 0.0,
+            "ok": true
+          },
+          "MAJ": {
+            "TE_unique_pct": 100.0,
+            "A_inc_pct": 0.0,
+            "O_inc_pct": 0.0,
+            "ok": true
+          }
+        },
+        "corner_01": {
+          "AND": {
+            "TEO_unique_pct": 100.0,
+            "A_inc_pct": 0.0,
+            "unique_win_pct": {
+              "TEO": 100.0
+            },
+            "ok": true
+          },
+          "XOR": {
+            "TEO_unique_pct": 100.0,
+            "A_inc_pct": 0.0,
+            "unique_win_pct": {
+              "TEO": 100.0
+            },
+            "ok": true
+          },
+          "MAJ": {
+            "TEO_unique_pct": 0.0,
+            "A_inc_pct": 0.0,
+            "unique_win_pct": {
+              "EO": 33.33,
+              "TE": 33.33,
+              "TO": 33.33
+            },
+            "ok": false
+          }
+        }
+      }
+    },
+    "H4": {
+      "supported": true,
+      "details": {
+        "main_grid_mean_phi_4": {
+          "AND": 0.01305,
+          "XOR": 0.04126,
+          "MAJ": 0.000448
+        },
+        "strict_order_XOR_gt_AND_gt_MAJ": true,
+        "r0_taxpayer_expulsion": {
+          "AND": {
+            "T_seq_r0": [
+              100.0,
+              66.67,
+              66.67,
+              33.33,
+              0.0
+            ],
+            "monotonic_non_increasing": true
+          },
+          "XOR": {
+            "T_seq_r0": [
+              100.0,
+              100.0,
+              100.0,
+              0.0,
+              0.0
+            ],
+            "monotonic_non_increasing": true
+          },
+          "MAJ": {
+            "T_seq_r0": [
+              100.0,
+              71.43,
+              66.67,
+              42.86,
+              0.0
+            ],
+            "monotonic_non_increasing": true
+          }
+        }
+      }
+    },
+    "H5": {
+      "supported": false,
+      "details": {
+        "curves_total": 12,
+        "curves_passed": 8,
+        "curves": {
+          "a=0.0_r=0.0_AND": {
+            "mean_max_phi": [
+              0.5,
+              0.482944,
+              0.417857,
+              0.276549,
+              0.11893,
+              0.0
+            ],
+            "monotonic": true,
+            "zero_at_0.50": true
+          },
+          "a=0.0_r=0.0_XOR": {
+            "mean_max_phi": [
+              0.5,
+              0.4927,
+              0.461721,
+              0.371207,
+              0.205051,
+              0.0
+            ],
+            "monotonic": true,
+            "zero_at_0.50": true
+          },
+          "a=0.0_r=0.0_MAJ": {
+            "mean_max_phi": [
+              0.401692,
+              0.393031,
+              0.358294,
+              0.270687,
+              0.141141,
+              0.0
+            ],
+            "monotonic": true,
+            "zero_at_0.50": true
+          },
+          "a=1.0_r=0.0_AND": {
+            "mean_max_phi": [
+              0.5,
+              0.482944,
+              0.417857,
+              0.276549,
+              0.11893,
+              0.0
+            ],
+            "monotonic": true,
+            "zero_at_0.50": true
+          },
+          "a=1.0_r=0.0_XOR": {
+            "mean_max_phi": [
+              0.5,
+              0.4927,
+              0.461721,
+              0.371207,
+              0.205051,
+              0.0
+            ],
+            "monotonic": true,
+            "zero_at_0.50": true
+          },
+          "a=1.0_r=0.0_MAJ": {
+            "mean_max_phi": [
+              0.401692,
+              0.393031,
+              0.358294,
+              0.270687,
+              0.141141,
+              0.0
+            ],
+            "monotonic": true,
+            "zero_at_0.50": true
+          },
+          "a=0.0_r=1.0_AND": {
+            "mean_max_phi": [
+              0.75,
+              0.712053,
+              0.575029,
+              0.319427,
+              0.103846,
+              0.0
+            ],
+            "monotonic": true,
+            "zero_at_0.50": true
+          },
+          "a=0.0_r=1.0_XOR": {
+            "mean_max_phi": [
+              0.1875,
+              0.184781,
+              0.1736,
+              0.142753,
+              0.084376,
+              0.0
+            ],
+            "monotonic": true,
+            "zero_at_0.50": true
+          },
+          "a=0.0_r=1.0_MAJ": {
+            "mean_max_phi": [
+              0.0,
+              0.137861,
+              0.144067,
+              0.147779,
+              0.110633,
+              0.0
+            ],
+            "monotonic": false,
+            "zero_at_0.50": true
+          },
+          "a=1.0_r=1.0_AND": {
+            "mean_max_phi": [
+              0.125,
+              0.241472,
+              0.208929,
+              0.138275,
+              0.043367,
+              0.0
+            ],
+            "monotonic": false,
+            "zero_at_0.50": true
+          },
+          "a=1.0_r=1.0_XOR": {
+            "mean_max_phi": [
+              0.5,
+              0.587314,
+              0.51962,
+              0.344049,
+              0.119937,
+              0.0
+            ],
+            "monotonic": false,
+            "zero_at_0.50": true
+          },
+          "a=1.0_r=1.0_MAJ": {
+            "mean_max_phi": [
+              0.25,
+              0.362541,
+              0.313895,
+              0.185983,
+              0.068594,
+              0.0
+            ],
+            "monotonic": false,
+            "zero_at_0.50": true
+          }
+        }
+      }
+    },
+    "H6": {
+      "supported": true,
+      "details": {
+        "pyphi_sha_unmodified": true,
+        "probes_total": 9,
+        "probes_reproduced": 8
+      }
+    }
+  }
+}

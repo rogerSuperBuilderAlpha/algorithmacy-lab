@@ -1,0 +1,340 @@
+{
+  "pyphi_precision": 13,
+  "pyphi_path": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+  "graphillion": "stub graphillion (setset unavailable; not used by sia)",
+  "num_issues": 9,
+  "issues": [
+    {
+      "id": "PYPHI-CRED-01",
+      "title": "Negative sia.phi values; node-relabeling non-invariance on negative (and tied) states",
+      "source_location": "pyphi/new_big_phi/__init__.py:297-413 (sia)",
+      "severity": "high",
+      "metrics": {
+        "neg_sia_calls": 2558,
+        "total_sia_calls": 25425,
+        "neg_rate": 0.10061,
+        "worst_neg_phi": -1.815674357,
+        "relabel_pos_untied_checked": 5,
+        "relabel_pos_untied_max_diff": 1.3877787807814457e-16,
+        "relabel_pos_tied_checked": 0,
+        "relabel_pos_tied_broken": 0,
+        "relabel_pos_tied_max_diff": 0.0,
+        "relabel_neg_checked": 39,
+        "relabel_neg_broken": 35,
+        "relabel_neg_max_diff": 0.528895956,
+        "relabel_sign_flips": 0
+      },
+      "examples": [
+        {
+          "rule": "AND",
+          "state": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "phi_orig": -0.188351353,
+          "phi_perm": -0.011121903,
+          "abs_diff": 0.177229449,
+          "tied": true
+        },
+        {
+          "rule": "AND",
+          "state": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "phi_orig": -0.222480798,
+          "phi_perm": -0.039218757,
+          "abs_diff": 0.183262041,
+          "tied": true
+        },
+        {
+          "rule": "AND",
+          "state": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "phi_orig": 0.0,
+          "phi_perm": -0.024990597,
+          "abs_diff": 0.024990597,
+          "tied": true
+        },
+        {
+          "rule": "AND",
+          "state": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "phi_orig": -0.187005818,
+          "phi_perm": -0.032965252,
+          "abs_diff": 0.154040565,
+          "tied": true
+        },
+        {
+          "rule": "AND",
+          "state": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "phi_orig": -0.120946936,
+          "phi_perm": 0.0,
+          "abs_diff": 0.120946936,
+          "tied": true
+        },
+        {
+          "rule": "AND",
+          "state": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "phi_orig": -0.078133253,
+          "phi_perm": -0.038990705,
+          "abs_diff": 0.039142548,
+          "tied": true
+        }
+      ],
+      "reproducer": "Build (beta=0.5, tau=0.5, eps=0.05) network, relabel (A,S,L,R)->(R,L,S,A), compare pyphi.new_big_phi.sia on the 4-node subsystem."
+    },
+    {
+      "id": "PYPHI-CRED-02",
+      "title": "Network(tpm, cm=None) silently defaults to an all-ones CM, ignoring decoupled nodes (slowdown and possibly changed sia.phi)",
+      "source_location": "pyphi/network.py:94-106 (Network._build_cm)",
+      "severity": "medium",
+      "metrics": {
+        "mean_slowdown_x": 23.13,
+        "spurious_neg_states_total": 0,
+        "spurious_pos_states_total": 0,
+        "per_rule": [
+          {
+            "rule": "AND",
+            "exact_cm_edges": 5,
+            "dt_explicit_cm_s": 0.00912,
+            "dt_cm_none_s": 0.33081,
+            "slowdown_x": 36.26,
+            "states_changed": 0,
+            "spurious_neg_states": 0,
+            "spurious_pos_states": 0
+          },
+          {
+            "rule": "XOR",
+            "exact_cm_edges": 4,
+            "dt_explicit_cm_s": 0.00874,
+            "dt_cm_none_s": 0.14783,
+            "slowdown_x": 16.91,
+            "states_changed": 0,
+            "spurious_neg_states": 0,
+            "spurious_pos_states": 0
+          },
+          {
+            "rule": "MAJ",
+            "exact_cm_edges": 4,
+            "dt_explicit_cm_s": 0.00899,
+            "dt_cm_none_s": 0.14565,
+            "slowdown_x": 16.21,
+            "states_changed": 0,
+            "spurious_neg_states": 0,
+            "spurious_pos_states": 0
+          }
+        ]
+      },
+      "reproducer": "At (beta=1, tau=0, eps=0.05) A has no edges to S, L, R; compare sia on Network(tpm, cm=exact_cm) vs Network(tpm, cm=None)."
+    },
+    {
+      "id": "PYPHI-CRED-03",
+      "title": "maximal_complex() returns a single arbitrary winner on tied maximal complexes and an object without .node_indices on reducible states",
+      "source_location": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex)",
+      "severity": "medium",
+      "metrics": {
+        "direct_calls": 240,
+        "returns_without_node_indices": 10,
+        "null_rate": 0.041667,
+        "return_types_without_node_indices": {
+          "NullPhiStructure": 10
+        },
+        "positive_states": 173,
+        "tied_positive_states_collapsed": 1,
+        "tie_rate_among_positive": 0.00578
+      },
+      "reproducer": "Call pyphi.new_big_phi.maximal_complex(net, state) at the 5 corner (beta, tau) cells, eps=0.05; check hasattr(mc, 'node_indices') and compare with exhaustive tied winners."
+    },
+    {
+      "id": "PYPHI-CRED-04",
+      "title": "ExplicitTPM.infer_edge() exact != treats a tau=1e-6 ghost dispute edge (at beta=0.5) as a real edge (slowdown); PRECISION=6 drift on the ghost-edge network",
+      "source_location": "pyphi/tpm.py:446-488 (infer_edge, infer_cm); pyphi/new_big_phi/__init__.py:297-413 (sia)",
+      "severity": "medium",
+      "metrics": {
+        "mean_ghost_slowdown_x": 55.37,
+        "prec6_partition_flips": 14,
+        "prec6_max_abs_err": 0.191101674,
+        "prec6_false_pos_gt_1e4": 0,
+        "per_rule": [
+          {
+            "rule": "AND",
+            "cm_edges_tau0": 9,
+            "cm_edges_ghost": 12,
+            "dt_tau0_s": 0.00895,
+            "dt_ghost_s": 0.32439,
+            "slowdown_x": 36.25,
+            "max_abs_phi4_change_ghost_vs_tau0": 0.438867793,
+            "max_pos_phi4_ghost": 8.35e-07
+          },
+          {
+            "rule": "XOR",
+            "cm_edges_tau0": 7,
+            "cm_edges_ghost": 10,
+            "dt_tau0_s": 0.00921,
+            "dt_ghost_s": 0.59494,
+            "slowdown_x": 64.59,
+            "max_abs_phi4_change_ghost_vs_tau0": 0.191101431,
+            "max_pos_phi4_ghost": 4.63e-07
+          },
+          {
+            "rule": "MAJ",
+            "cm_edges_tau0": 7,
+            "cm_edges_ghost": 10,
+            "dt_tau0_s": 0.00915,
+            "dt_ghost_s": 0.59704,
+            "slowdown_x": 65.26,
+            "max_abs_phi4_change_ghost_vs_tau0": 0.324025538,
+            "max_pos_phi4_ghost": 1.4e-07
+          }
+        ]
+      },
+      "reproducer": "Compare (beta=0.5, tau=0) vs (beta=0.5, tau=1e-6) at eps=0.05 with ExplicitTPM(tpm).infer_cm(); then PRECISION=6 vs 13 on the ghost network."
+    },
+    {
+      "id": "PYPHI-CRED-05",
+      "title": "Silent cause/effect system_state ties (arbitrary tie-break) in system_intrinsic_information()",
+      "source_location": "pyphi/new_big_phi/__init__.py:32-62, 369-370 (system_intrinsic_information)",
+      "severity": "low",
+      "metrics": {
+        "system_state_tie_calls": 877,
+        "total_sia_calls": 25425,
+        "tie_rate": 0.034494,
+        "complex_tie_states_in_grid": 24
+      },
+      "reproducer": "Inspect len(sia(sub).system_state.cause.ties) / effect.ties across the credit grid."
+    },
+    {
+      "id": "PYPHI-CRED-08",
+      "title": "ExplicitTPM.conditionally_independent() crashes on a valid 2D state-by-node TPM (round-trip returns multidimensional shape)",
+      "source_location": "pyphi/tpm.py:329-345 (conditionally_independent); pyphi/convert.py:218-300 (state_by_state2state_by_node, state_by_node2state_by_state)",
+      "severity": "medium",
+      "metrics": {
+        "error": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      },
+      "reproducer": "from pyphi.tpm import ExplicitTPM; ExplicitTPM(tpm_16x4).conditionally_independent()"
+    },
+    {
+      "id": "PYPHI-CRED-09",
+      "title": "convert.sbn2sbs -> convert.sbs2sbn round-trip of a clean 16x4 TPM introduces ~1e-16 float drift and sbs2sbn returns multidimensional (2,2,2,2,4) rather than (16,4); ExplicitTPM.infer_cm() (exact !=) then adds spurious edges",
+      "source_location": "pyphi/convert.py:218-300 (state_by_state2state_by_node, state_by_node2state_by_state); pyphi/tpm.py:473-488 (infer_edge exact !=, infer_cm)",
+      "severity": "high",
+      "metrics": {
+        "networks_checked": 75,
+        "returned_shape": [
+          2,
+          2,
+          2,
+          2,
+          4
+        ],
+        "max_abs_drift": 1.1102230246251565e-16,
+        "networks_cm_changed": 74,
+        "spurious_edges_added": 432,
+        "example": {
+          "rule": "AND",
+          "beta": 0.0,
+          "tau": 0.0,
+          "cm_before": [
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              1
+            ]
+          ],
+          "cm_after": [
+            [
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "reproducer": "tp = build_tpm(rule, beta, tau, 0.05); rt = convert.sbs2sbn(convert.sbn2sbs(tp)); compare rt.shape and ExplicitTPM(tp).infer_cm() vs ExplicitTPM(convert.to_2dimensional(rt)).infer_cm()."
+    },
+    {
+      "id": "PYPHI-CRED-06",
+      "title": "StateUnreachableError double-wraps its message when unpickled (ProcessPoolExecutor workers)",
+      "source_location": "pyphi/exceptions.py (StateUnreachableError.__init__)",
+      "severity": "low",
+      "metrics": {
+        "original_str": "The state (1, 0, 0, 0) cannot be reached in the given TPM.",
+        "unpickled_str": "The state The state (1, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      },
+      "reproducer": "import pickle; e = StateUnreachableError((1,0,0,0)); print(pickle.loads(pickle.dumps(e)))"
+    },
+    {
+      "id": "PYPHI-CRED-07",
+      "title": "Dead code: the partitions == 'GENERAL' branch nested inside 'if partitions is None:' is unreachable",
+      "source_location": "pyphi/new_big_phi/__init__.py:350,352 (sia)",
+      "severity": "low",
+      "metrics": {
+        "general_line": 352,
+        "none_line": 350
+      },
+      "reproducer": "Inspect pyphi/new_big_phi/__init__.py around the 'partitions is None' check; partitions == 'GENERAL' can never hold there."
+    }
+  ],
+  "warnings_observed_parent_process": {}
+}

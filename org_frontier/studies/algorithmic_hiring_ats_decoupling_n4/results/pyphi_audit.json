@@ -1,0 +1,221 @@
+{
+  "pyphi_version": "unknown",
+  "pinned": "b78d0e342",
+  "precision": 13,
+  "graphillion": "stub (disclosed)",
+  "issues_count": 7,
+  "issues": [
+    {
+      "id": "PYPHI-ATS-01",
+      "title": "Network(tpm, cm=None) silently defaults to the all-ones CM, bypassing is_strong() pruning of the decoupled coach K",
+      "file_lines": "pyphi/network.py:94-106",
+      "severity": "medium",
+      "evidence": {
+        "regime": "g=0, s=0 (K decoupled), eps=0.05, 16 states x 3 rules, 4-node sia",
+        "per_rule": {
+          "AND": {
+            "slowdown_x": 31.059219786063576,
+            "cm_none_is_all_ones": true,
+            "max_abs_diff_pos": 0.0,
+            "neg_explicit": 0,
+            "neg_cm_none": 0,
+            "worst_cm_none": 0.0
+          },
+          "XOR": {
+            "slowdown_x": 65.29355307525583,
+            "cm_none_is_all_ones": true,
+            "max_abs_diff_pos": 0.0,
+            "neg_explicit": 0,
+            "neg_cm_none": 0,
+            "worst_cm_none": 0.0
+          },
+          "MAJ": {
+            "slowdown_x": 42.37841305814634,
+            "cm_none_is_all_ones": true,
+            "max_abs_diff_pos": 0.0,
+            "neg_explicit": 0,
+            "neg_cm_none": 0,
+            "worst_cm_none": 0.0
+          }
+        },
+        "min_slowdown_x": 31.059219786063576,
+        "max_slowdown_x": 65.29355307525583
+      },
+      "suggested_fix": "Infer cm from the TPM when cm=None, or emit a warning that full connectivity is assumed."
+    },
+    {
+      "id": "PYPHI-ATS-02",
+      "title": "Exact '!=' edge inference turns a g=1e-6 ghost gaming coupling into real K<->F/K->A edges; default PRECISION=6 can mis-rank near-tied partitions",
+      "file_lines": "pyphi/tpm.py:470-475; pyphi/tpm.py:478-488; pyphi/new_big_phi/__init__.py:290-295",
+      "severity": "high",
+      "evidence": {
+        "regime": "ghost gaming g=1e-6, s=0, eps=0.05",
+        "per_rule": {
+          "AND": {
+            "ghost_vs_zero_slowdown_x": 30.44046647292715,
+            "ghost_edges_inferred": 3,
+            "max_phi4_ghost_p13": 0.0,
+            "mip_flips_p6_vs_p13": 3,
+            "sign_flips_p6_vs_p13": 3,
+            "false_pos_phi4_p6": 1,
+            "max_abs_err_p6_vs_p13": 1.0933325570413513e-06
+          },
+          "XOR": {
+            "ghost_vs_zero_slowdown_x": 92.69910165625184,
+            "ghost_edges_inferred": 3,
+            "max_phi4_ghost_p13": 5.566183333131959e-07,
+            "mip_flips_p6_vs_p13": 10,
+            "sign_flips_p6_vs_p13": 10,
+            "false_pos_phi4_p6": 4,
+            "max_abs_err_p6_vs_p13": 1.1425329095314699e-06
+          },
+          "MAJ": {
+            "ghost_vs_zero_slowdown_x": 61.13901693025701,
+            "ghost_edges_inferred": 3,
+            "max_phi4_ghost_p13": 1.214743687663497e-16,
+            "mip_flips_p6_vs_p13": 10,
+            "sign_flips_p6_vs_p13": 12,
+            "false_pos_phi4_p6": 0,
+            "max_abs_err_p6_vs_p13": 7.853213970216965e-07
+          }
+        },
+        "total_mip_flips": 23,
+        "total_false_pos": 5,
+        "total_sign_flips": 25,
+        "max_abs_err": 1.1425329095314699e-06,
+        "max_slowdown_x": 92.69910165625184
+      },
+      "suggested_fix": "Add an atol to infer_edge(); raise default PRECISION or compare partition scores at full precision."
+    },
+    {
+      "id": "PYPHI-ATS-03",
+      "title": "Negative sia.phi values are returned for reducible systems and break node-relabeling invariance",
+      "file_lines": "pyphi/new_big_phi/__init__.py:381-405",
+      "severity": "high",
+      "evidence": {
+        "total_sia_calls": 23760,
+        "negative_sia_calls": 2273,
+        "negative_rate": 0.09566498316498316,
+        "worst_negative": -1.5320988187437559,
+        "relabel_pos_checked": 10,
+        "relabel_pos_max_diff": 1.1796119636642288e-16,
+        "relabel_neg_checked": 68,
+        "relabel_neg_breaks": 35,
+        "relabel_neg_max_diff": 0.1894907292578576
+      },
+      "suggested_fix": "Clamp non-positive sia.phi to 0.0 so Phi is relabeling-invariant."
+    },
+    {
+      "id": "PYPHI-ATS-04",
+      "title": "maximal_complex() returns NullPhiStructure without node_indices on reducible states and silently returns one of several tied maximal complexes",
+      "file_lines": "pyphi/new_big_phi/__init__.py:578-582",
+      "severity": "medium",
+      "evidence": {
+        "regimes": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.5,
+            0.5
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "calls": 240,
+        "null_phi_structure": 12,
+        "null_missing_node_indices": 12,
+        "tied_positive_states": 48,
+        "ties_collapsed_to_single_return": 48,
+        "errors": []
+      },
+      "suggested_fix": "Return NullSystemIrreducibilityAnalysis() and expose ties via a maximal_complexes() iterator."
+    },
+    {
+      "id": "PYPHI-ATS-05",
+      "title": "sbn2sbs -> sbs2sbn round trip introduces float drift that makes infer_cm() hallucinate edges; sbs2sbn output shape differs from input",
+      "file_lines": "pyphi/convert.py:218-300 (sbs2sbn at 218, sbn2sbs at 278); pyphi/tpm.py:470-475",
+      "severity": "high",
+      "evidence": {
+        "networks": 75,
+        "networks_with_spurious_edges": 75,
+        "spurious_edges": 596,
+        "shape_mismatch": 75,
+        "shapes": [
+          "(2, 2, 2, 2, 4)"
+        ],
+        "max_roundtrip_drift": 2.220446049250313e-16
+      },
+      "suggested_fix": "Round round-tripped TPMs or use a tolerance in infer_edge(); preserve SBN shape."
+    },
+    {
+      "id": "PYPHI-ATS-06",
+      "title": "jsonify.dumps raises KeyError: '_ties' on sia / NullPhiStructure results (tie serialization unsupported); StateUnreachableError on deterministic eps=0 states",
+      "file_lines": "pyphi/jsonify.py:186 (dumps); pyphi/new_big_phi/__init__.py:164 (del dct['_ties']); pyphi/warnings.py:13-22; pyphi/exceptions.py:13-19 (StateUnreachableError)",
+      "severity": "low",
+      "evidence": {
+        "pickle_sia": "ok",
+        "jsonify_sia": "KeyError: '_ties'",
+        "mc_type_at_g0_AND_0000": "NullPhiStructure",
+        "pickle_maximal_complex_reducible": "ok",
+        "jsonify_maximal_complex_reducible": "KeyError: '_ties'",
+        "deterministic_eps0_unreachable_or_errors": 8,
+        "examples": [
+          {
+            "state": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "error": "StateUnreachableError",
+            "msg": "The state (0, 0, 0, 0) cannot be reached in the given TPM."
+          },
+          {
+            "state": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "error": "StateUnreachableError",
+            "msg": "The state (1, 1, 0, 0) cannot be reached in the given TPM."
+          },
+          {
+            "state": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "error": "StateUnreachableError",
+            "msg": "The state (0, 0, 1, 0) cannot be reached in the given TPM."
+          }
+        ],
+        "pickle_state_error": "ok"
+      },
+      "suggested_fix": "Make result objects pickle/jsonify round-trippable and keep exception constructors pickle-safe."
+    },
+    {
+      "id": "PYPHI-ATS-07",
+      "title": "Unreachable 'if partitions == GENERAL' nested inside 'if partitions is None' in sia()",
+      "file_lines": "pyphi/new_big_phi/__init__.py:350-360",
+      "severity": "low",
+      "evidence": {
+        "observed": "partitions == 'GENERAL' can never be true when partitions is None"
+      },
+      "suggested_fix": "Test partition_scheme instead of partitions."
+    }
+  ]
+}

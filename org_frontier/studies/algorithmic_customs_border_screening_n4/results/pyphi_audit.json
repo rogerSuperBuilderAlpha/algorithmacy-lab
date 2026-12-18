@@ -1,0 +1,146 @@
+{
+  "study": "algorithmic_customs_border_screening_n4",
+  "pyphi_commit": "b78d0e342",
+  "reproduced_count": 7,
+  "total_checked": 9,
+  "issues": [
+    {
+      "id": "PYPHI-CUST-01",
+      "title": "new_big_phi.sia() returns negative phi values instead of clamping at 0",
+      "severity": "medium",
+      "file_line": "pyphi/new_big_phi/__init__.py:297-413",
+      "reproduced": true,
+      "metrics": {
+        "negative_sia_calls_in_main_sweep": 2206,
+        "min_raw_phi": -1.5571561364673785,
+        "example": {
+          "tag": "main",
+          "rule": "AND",
+          "d": 0.0,
+          "i": 1.0,
+          "eps": 0.05,
+          "state": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "subset": "{X,O,R,A}",
+          "raw_phi": -1.5571561364673785
+        }
+      },
+      "minimal_reproducer": "Run pyphi.new_big_phi.sia(Subsystem(net, state, subset)) on the example cell above; sia.phi is strictly negative."
+    },
+    {
+      "id": "PYPHI-CUST-02",
+      "title": "Network(tpm, cm=None) defaults to complete CM, causing large slowdown on sparse networks",
+      "severity": "medium",
+      "file_line": "pyphi/network.py:58-75",
+      "reproduced": true,
+      "metrics": {
+        "explicit_cm_edges": 7,
+        "none_cm_edges": 16,
+        "dt_explicit_s": 0.00236,
+        "dt_cm_none_s": 0.08463,
+        "slowdown_factor": 35.87,
+        "max_abs_phi_diff": 0.0
+      },
+      "minimal_reproducer": "Compare Network(tpm, cm=explicit_cm) vs Network(tpm, cm=None) on (d=1.0, i=0.0, rule='XOR', eps=0.05) for whole-system sia() across 4 states."
+    },
+    {
+      "id": "PYPHI-CUST-03",
+      "title": "1e-6 ghost-edge perturbation triggers infer_cm() edge insertion and severe sia() slowdown",
+      "severity": "medium",
+      "file_line": "pyphi/tpm.py:478-488",
+      "reproduced": true,
+      "metrics": {
+        "clean_cm_edges": 7,
+        "ghost_cm_edges": 8,
+        "dt_clean_s": 0.00236,
+        "dt_ghost_s": 0.69318,
+        "slowdown_factor": 293.81,
+        "max_abs_phi_diff": 6.184651676343302e-07
+      },
+      "minimal_reproducer": "Add 1e-6 to column 0 when O==1 on (d=1.0, i=0.0, rule='XOR', eps=0.05), call ExplicitTPM(tpm_ghost).infer_cm(), and time whole-system sia()."
+    },
+    {
+      "id": "PYPHI-CUST-04",
+      "title": "sbn2sbs -> sbs2sbn floating-point round-trip drift causes infer_cm() to inject false edges",
+      "severity": "high",
+      "file_line": "pyphi/convert.py:218-391",
+      "reproduced": true,
+      "metrics": {
+        "networks_checked": 75,
+        "networks_with_altered_cm": 75,
+        "total_false_edges_injected": 383,
+        "max_roundtrip_abs_drift": 2.220446049250313e-16
+      },
+      "minimal_reproducer": "sbn_rt = pyphi.convert.sbs2sbn(pyphi.convert.sbn2sbs(tpm)); ExplicitTPM(sbn_rt).infer_cm() != ExplicitTPM(tpm).infer_cm()."
+    },
+    {
+      "id": "PYPHI-CUST-05",
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on 2D state-by-node TPMs",
+      "severity": "medium",
+      "file_line": "pyphi/tpm.py:329-347",
+      "reproduced": true,
+      "metrics": {
+        "exception": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      },
+      "minimal_reproducer": "ExplicitTPM(tpm_16x4).conditionally_independent() raises ValueError instead of reshaping to multidimensional SBN or returning True."
+    },
+    {
+      "id": "PYPHI-CUST-06",
+      "title": "Default PRECISION=6 vs PRECISION=13 sensitivity check on asymmetric customs networks",
+      "severity": "low",
+      "file_line": "pyphi/new_big_phi/__init__.py:297-413",
+      "reproduced": false,
+      "metrics": {
+        "states_tested": 12,
+        "max_abs_phi_diff": 0.0,
+        "sign_flips": 0,
+        "worst_example": null
+      },
+      "minimal_reproducer": "Toggle pyphi.config.PRECISION between 6 and 13 on whole-system sia() for asymmetric (d, i) cells at eps=0.05."
+    },
+    {
+      "id": "PYPHI-CUST-07",
+      "title": "maximal_complex() searches singletons and/or flips winner labels under node relabeling ties",
+      "severity": "high",
+      "file_line": "pyphi/new_big_phi/__init__.py:578-582",
+      "reproduced": false,
+      "metrics": {
+        "maj_050_050_singleton_wins": 0,
+        "singleton_example": null,
+        "c2_relabeling_mc_label_flips": 0,
+        "c2_flip_examples": []
+      },
+      "minimal_reproducer": "Call pyphi.new_big_phi.maximal_complex(net, state) on MAJ (d=0.5, i=0.5, eps=0.05) or compare original vs cyclically permuted network."
+    },
+    {
+      "id": "PYPHI-CUST-08",
+      "title": "SystemPartition ignores direction in __eq__/__hash__ and Cut.from_json leaves lists instead of tuples",
+      "severity": "high",
+      "file_line": "pyphi/models/cuts.py:196-224",
+      "reproduced": true,
+      "metrics": {
+        "system_partition_cause_eq_effect": true,
+        "system_partition_set_len": 1,
+        "cut_from_json_eq_orig": false,
+        "cut_from_json_from_nodes_type": "list"
+      },
+      "minimal_reproducer": "len({SystemPartition(Direction.CAUSE,(0,1),(2,3)), SystemPartition(Direction.EFFECT,(0,1),(2,3))}) == 1; Cut((0,1),(2,3)) != Cut.from_json({'from_nodes':[0,1],'to_nodes':[2,3]})."
+    },
+    {
+      "id": "PYPHI-CUST-09",
+      "title": "StateUnreachableError duplicates its message text when pickled/unpickled across multiprocessing workers",
+      "severity": "low",
+      "file_line": "pyphi/exceptions.py:13-19",
+      "reproduced": true,
+      "metrics": {
+        "original_message": "The state (1, 0, 0, 0) cannot be reached in the given TPM.",
+        "unpickled_message": "The state The state (1, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      },
+      "minimal_reproducer": "err = pyphi.exceptions.StateUnreachableError((1, 0, 0, 0)); str(pickle.loads(pickle.dumps(err))) repeats 'The state ... cannot be reached in the given TPM.' twice."
+    }
+  ]
+}

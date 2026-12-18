@@ -1,0 +1,74 @@
+{
+  "probes_total": 8,
+  "probes_reproduced": 8,
+  "probes": {
+    "PYPHI-MORT-01_negative_sia_phi": {
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:297",
+      "main_grid_negative_calls": 2270,
+      "min_raw_phi_bits": -1.5415618652450611,
+      "raw_relabeling_asymmetries_in_C2": 31,
+      "max_raw_relabeling_diff_bits": 1.3772774715852572,
+      "summary": "new_big_phi.sia() returns negative phi values on non-trivial partitions instead of clamping or rejecting negative directional intrinsic info."
+    },
+    "PYPHI-MORT-02_sbn_sbs_roundtrip_infer_cm": {
+      "reproduced": true,
+      "location": "pyphi/tpm.py:478 / pyphi/convert.py:278",
+      "mutated_networks": 75,
+      "total_main_networks": 75,
+      "total_false_edges": 399,
+      "max_roundtrip_abs_diff": 2.220446049250313e-16,
+      "summary": "infer_cm() uses exact floating-point equality; ~1e-16 round-trip drift from sbn2sbs->sbs2sbn adds dense false edges."
+    },
+    "PYPHI-MORT-03_cm_none_and_ghost_edge": {
+      "reproduced": true,
+      "location": "pyphi/network.py:58",
+      "explicit_cm_edges": 4,
+      "cm_none_edges": 16,
+      "explicit_time_s": 0.0098,
+      "cm_none_time_s": 0.206,
+      "cm_none_slowdown_x": 20.99,
+      "cm_none_max_raw_phi_diff_bits": 0.0,
+      "ghost_1e9_edges": 7,
+      "ghost_1e9_time_s": 0.2166,
+      "ghost_1e9_slowdown_x": 22.06,
+      "summary": "Passing cm=None defaults to a dense all-ones CM (16 edges instead of 4), causing major slowdown and raw sia.phi drift; a single 1e-9 TPM perturbation triggers dense infer_cm() edges."
+    },
+    "PYPHI-MORT-04_NullPhiStructure_missing_node_indices": {
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:578",
+      "returned_type": "NullPhiStructure",
+      "missing_node_indices_states": 16,
+      "total_states_tested": 16,
+      "summary": "new_big_phi.maximal_complex() returns NullPhiStructure on zero-Phi states, which lacks .node_indices expected by callers inspecting PhiStructure."
+    },
+    "PYPHI-MORT-05_maximal_complex_singletons_and_relabeling": {
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:578",
+      "tested_states": 96,
+      "singleton_states": 19,
+      "relabeling_flip_states": 5,
+      "summary": "new_big_phi.maximal_complex() returns 1-node singletons on multi-node systems and can flip winning node sets under pure node relabeling."
+    },
+    "PYPHI-MORT-06_conditionally_independent_ValueError": {
+      "reproduced": true,
+      "location": "pyphi/tpm.py:329",
+      "error": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) ",
+      "summary": "pyphi.tpm.is_conditionally_independent() raises ValueError when passed a standard 2D state-by-node (16, 4) TPM accepted by pyphi.Network()."
+    },
+    "PYPHI-MORT-07_StateUnreachableError_pickle_doubling": {
+      "reproduced": true,
+      "location": "pyphi/exceptions.py:13",
+      "original_str": "The state (0, 0, 0, 0) cannot be reached in the given TPM.",
+      "unpickled_str": "The state The state (0, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "summary": "Unpickling StateUnreachableError re-wraps the already formatted message in a second error template."
+    },
+    "PYPHI-MORT-08_cut_matrices_asymmetric": {
+      "reproduced": true,
+      "location": "pyphi/partition.py:721",
+      "total_matrices": 63,
+      "asymmetric_matrices": 32,
+      "summary": "pyphi.partition._cut_matrices(4, symmetric=True) yields asymmetric matrices despite symmetric=True."
+    }
+  }
+}

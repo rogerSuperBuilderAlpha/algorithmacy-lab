@@ -1,0 +1,101 @@
+{
+  "PYPHI_ASYLUM_01_negative_sia_phi": {
+    "reproduced": true,
+    "location": "pyphi/new_big_phi/__init__.py:297-413",
+    "total_negative_calls": 4020,
+    "total_sweep_calls": 23760,
+    "min_raw_phi": -4.153615793173573,
+    "worst_cell": {
+      "a": 1.0,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.01,
+      "example": {
+        "state": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "raw_phi": -4.153615793173573
+      }
+    }
+  },
+  "PYPHI_ASYLUM_02_sbn2sbs_roundtrip_infer_cm": {
+    "reproduced": true,
+    "location": "pyphi/convert.py:218-391; pyphi/tpm.py:478-488",
+    "networks_tested": 75,
+    "networks_mutated": 60,
+    "total_false_edges": 166,
+    "max_float_drift": 2.220446049250313e-16,
+    "sample": {
+      "a": 0.0,
+      "r": 1.0,
+      "rule": "AND",
+      "drift": 5.551115123125783e-17,
+      "orig_edges": 9,
+      "rt_edges": 12,
+      "false_edges": 3
+    }
+  },
+  "PYPHI_ASYLUM_03_cm_none_slowdown_and_drift": {
+    "reproduced": true,
+    "location": "pyphi/network.py:58-75; pyphi/tpm.py:478-488",
+    "anchor": {
+      "a": 1.0,
+      "r": 0.0,
+      "rule": "XOR",
+      "eps": 0.05
+    },
+    "time_explicit_cm_s": 0.0093,
+    "time_cm_none_s": 0.1315,
+    "slowdown_factor": 14.09,
+    "max_raw_phi_drift": 0.0
+  },
+  "PYPHI_ASYLUM_04_ghost_edge_1e9_slowdown": {
+    "reproduced": false,
+    "location": "pyphi/tpm.py:478-488",
+    "true_edges": 4,
+    "inferred_ghost_edges": 8,
+    "time_explicit_cm_s": 0.0093,
+    "time_ghost_cm_s": 0.009,
+    "slowdown_factor": 0.97
+  },
+  "PYPHI_ASYLUM_05_null_phi_structure_missing_node_indices": {
+    "reproduced": true,
+    "location": "pyphi/new_big_phi/__init__.py:519-526",
+    "zero_phi_states_tested": 16,
+    "missing_node_indices_count": 16,
+    "type_returned": "NullPhiStructure"
+  },
+  "PYPHI_ASYLUM_06_maximal_complex_singletons_and_flips": {
+    "reproduced": true,
+    "location": "pyphi/new_big_phi/__init__.py:578-582",
+    "states_tested": 96,
+    "one_node_singletons": 74,
+    "relabeling_winner_flips": 2
+  },
+  "PYPHI_ASYLUM_07_conditionally_independent_value_error": {
+    "reproduced": true,
+    "location": "pyphi/tpm.py:329-347",
+    "error": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+  },
+  "PYPHI_ASYLUM_08_state_unreachable_pickle_doubling": {
+    "reproduced": true,
+    "location": "pyphi/exceptions.py:13-19",
+    "original_message": "The state (0, 0, 0, 0) cannot be reached in the given TPM.",
+    "unpickled_message": "The state The state (0, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+  },
+  "PYPHI_ASYLUM_09_cut_matrices_symmetric_asymmetry": {
+    "reproduced": true,
+    "location": "pyphi/partition.py:721-745",
+    "total_matrices": 63,
+    "asymmetric_matrices": 32
+  }
+}

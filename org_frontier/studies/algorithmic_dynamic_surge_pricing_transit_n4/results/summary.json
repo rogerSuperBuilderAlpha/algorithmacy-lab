@@ -1,0 +1,368 @@
+{
+  "study": "algorithmic_dynamic_surge_pricing_transit_n4",
+  "nodes": [
+    "C",
+    "O",
+    "A",
+    "R"
+  ],
+  "pyphi_pinned_commit": "b78d0e342",
+  "pyphi_file_count": 77,
+  "pyphi_tree_sha256": "cefe174c4b2a5828138a52d5a1f3d8bd39575ba248944625003c5bbd7a970b52",
+  "pyphi_sha256_unchanged": true,
+  "total_cells": 135,
+  "total_sia_calls": 22185,
+  "total_neg_sia_calls": 2759,
+  "min_sia_phi": -4.473491517,
+  "elapsed_s": 120.36,
+  "controls": {
+    "C1_decoupled_nodes": {
+      "pass": true,
+      "details": {
+        "AND": {
+          "A_total_degree": 0,
+          "R_total_degree": 0,
+          "any_inc_A": 0.0,
+          "any_inc_R": 0.0,
+          "uniq_CO": 1.0,
+          "positive_states": 16,
+          "pass": true
+        },
+        "XOR": {
+          "A_total_degree": 0,
+          "R_total_degree": 0,
+          "any_inc_A": 0.0,
+          "any_inc_R": 0.0,
+          "uniq_CO": 1.0,
+          "positive_states": 16,
+          "pass": true
+        },
+        "MAJ": {
+          "A_total_degree": 0,
+          "R_total_degree": 0,
+          "any_inc_A": 0.0,
+          "any_inc_R": 0.0,
+          "uniq_CO": 1.0,
+          "positive_states": 16,
+          "pass": true
+        }
+      }
+    },
+    "C2_relabeling_invariance": {
+      "pass": false,
+      "and_xor_pass": true,
+      "states_checked": 96,
+      "max_delta_max_phi": 0.387447318741,
+      "max_delta_and_xor": 0.0,
+      "winner_set_mismatches": 2,
+      "and_xor_mismatches": 0,
+      "raw_negative_phi_asymmetries_gt_1e-6": 123,
+      "max_raw_negative_phi_delta": 0.760671806,
+      "note": "2 MAJ states at (1.0, 1.0) flip {A,R} sia.phi between -0.281769 and +0.387447 due to PyPhi index-order cause tie-breaking (PYPHI-TRANSIT-10); all 64/64 AND/XOR states and 30/32 MAJ states are exact."
+    },
+    "C3_noise_collapse": {
+      "pass": true,
+      "cells_checked": 12,
+      "max_phi4_clamped": 0.0,
+      "max_mean_complex_phi": 0.0
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "supported": true,
+      "summary": {
+        "AND": {
+          "uniq_OA": 1.0,
+          "any_inc_C": 0.0,
+          "any_inc_R": 0.0,
+          "positive_states": 16
+        },
+        "XOR": {
+          "uniq_OA": 1.0,
+          "any_inc_C": 0.0,
+          "any_inc_R": 0.0,
+          "positive_states": 16
+        },
+        "MAJ": {
+          "uniq_OA": 1.0,
+          "any_inc_C": 0.0,
+          "any_inc_R": 0.0,
+          "positive_states": 16
+        }
+      }
+    },
+    "H2": {
+      "supported": false,
+      "summary": {
+        "AND": {
+          "any_inc_C": 0.1,
+          "strict_inc_C": 0.1,
+          "any_inc_R": 0.2,
+          "positive_states": 10
+        },
+        "XOR": {
+          "any_inc_C": 1.0,
+          "strict_inc_C": 1.0,
+          "any_inc_R": 1.0,
+          "positive_states": 16
+        },
+        "MAJ": {
+          "any_inc_C": 0.222222,
+          "strict_inc_C": 0.222222,
+          "any_inc_R": 0.555556,
+          "positive_states": 9
+        }
+      }
+    },
+    "H3": {
+      "supported": true,
+      "summary": {
+        "AND": {
+          "uniq_COAR": 0.0,
+          "mean_phi4_clamped": 0.094279,
+          "tied_positive_states": 0
+        },
+        "XOR": {
+          "uniq_COAR": 1.0,
+          "mean_phi4_clamped": 1.508465,
+          "tied_positive_states": 0
+        },
+        "MAJ": {
+          "uniq_COAR": 0.0,
+          "mean_phi4_clamped": 0.0,
+          "tied_positive_states": 0
+        }
+      }
+    },
+    "H4": {
+      "supported": true,
+      "main_grid_mean_phi4_clamped": {
+        "AND": 0.012965,
+        "XOR": 0.110954,
+        "MAJ": 0.0
+      }
+    },
+    "H5": {
+      "supported": true,
+      "non_monotone_curves": [],
+      "curves": {
+        "pure_public:AND": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pure_public:XOR": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pure_public:MAJ": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "surge_lockin:AND": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "surge_lockin:XOR": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "surge_lockin:MAJ": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "regulated_surge:AND": [
+          0.118333,
+          0.094279,
+          0.049952,
+          0.0194,
+          0.0
+        ],
+        "regulated_surge:XOR": [
+          1.893336,
+          1.508465,
+          0.799228,
+          0.233102,
+          0.0
+        ],
+        "regulated_surge:MAJ": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hybrid_center:AND": [
+          0.012491,
+          0.010684,
+          0.006888,
+          0.002866,
+          0.0
+        ],
+        "hybrid_center:XOR": [
+          0.029118,
+          0.025301,
+          0.016698,
+          0.006815,
+          0.0
+        ],
+        "hybrid_center:MAJ": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "H6": {
+      "supported": true,
+      "issues_reproduced": 9,
+      "issues_tested": 10
+    }
+  },
+  "deterministic_anchors_eps0": {
+    "pure_public:AND": {
+      "reachable_states": 2,
+      "unreachable_states": 14,
+      "positive_states": 2,
+      "mean_phi4_clamped": 0.0,
+      "any_inc_C": 1.0,
+      "uniq_OA": 0.0,
+      "uniq_COAR": 0.0
+    },
+    "pure_public:XOR": {
+      "reachable_states": 2,
+      "unreachable_states": 14,
+      "positive_states": 2,
+      "mean_phi4_clamped": 0.0,
+      "any_inc_C": 1.0,
+      "uniq_OA": 0.0,
+      "uniq_COAR": 0.0
+    },
+    "pure_public:MAJ": {
+      "reachable_states": 2,
+      "unreachable_states": 14,
+      "positive_states": 2,
+      "mean_phi4_clamped": 0.0,
+      "any_inc_C": 1.0,
+      "uniq_OA": 0.0,
+      "uniq_COAR": 0.0
+    },
+    "surge_lockin:AND": {
+      "reachable_states": 2,
+      "unreachable_states": 14,
+      "positive_states": 2,
+      "mean_phi4_clamped": 0.0,
+      "any_inc_C": 0.0,
+      "uniq_OA": 1.0,
+      "uniq_COAR": 0.0
+    },
+    "surge_lockin:XOR": {
+      "reachable_states": 2,
+      "unreachable_states": 14,
+      "positive_states": 2,
+      "mean_phi4_clamped": 0.0,
+      "any_inc_C": 0.0,
+      "uniq_OA": 1.0,
+      "uniq_COAR": 0.0
+    },
+    "surge_lockin:MAJ": {
+      "reachable_states": 2,
+      "unreachable_states": 14,
+      "positive_states": 2,
+      "mean_phi4_clamped": 0.0,
+      "any_inc_C": 0.0,
+      "uniq_OA": 1.0,
+      "uniq_COAR": 0.0
+    },
+    "regulated_surge:AND": {
+      "reachable_states": 2,
+      "unreachable_states": 14,
+      "positive_states": 1,
+      "mean_phi4_clamped": 1.0,
+      "any_inc_C": 1.0,
+      "uniq_OA": 0.0,
+      "uniq_COAR": 0.0
+    },
+    "regulated_surge:XOR": {
+      "reachable_states": 2,
+      "unreachable_states": 14,
+      "positive_states": 2,
+      "mean_phi4_clamped": 2.0,
+      "any_inc_C": 1.0,
+      "uniq_OA": 0.0,
+      "uniq_COAR": 0.0
+    },
+    "regulated_surge:MAJ": {
+      "reachable_states": 2,
+      "unreachable_states": 14,
+      "positive_states": 0,
+      "mean_phi4_clamped": 0.0,
+      "any_inc_C": 0.0,
+      "uniq_OA": 0.0,
+      "uniq_COAR": 0.0
+    },
+    "hybrid_center:AND": {
+      "reachable_states": 5,
+      "unreachable_states": 11,
+      "positive_states": 5,
+      "mean_phi4_clamped": 0.041504,
+      "any_inc_C": 0.6,
+      "uniq_OA": 0.2,
+      "uniq_COAR": 0.0
+    },
+    "hybrid_center:XOR": {
+      "reachable_states": 10,
+      "unreachable_states": 6,
+      "positive_states": 9,
+      "mean_phi4_clamped": 0.048163,
+      "any_inc_C": 0.666667,
+      "uniq_OA": 0.0,
+      "uniq_COAR": 0.111111
+    },
+    "hybrid_center:MAJ": {
+      "reachable_states": 10,
+      "unreachable_states": 6,
+      "positive_states": 10,
+      "mean_phi4_clamped": 0.0,
+      "any_inc_C": 0.7,
+      "uniq_OA": 0.3,
+      "uniq_COAR": 0.0
+    }
+  },
+  "hybrid_interior_peaks": {
+    "AND": [
+      0.0942790392388012,
+      1.0,
+      1.0
+    ],
+    "XOR": [
+      1.5084646278208191,
+      1.0,
+      1.0
+    ],
+    "MAJ": [
+      6.445800917759224e-18,
+      0.75,
+      0.5
+    ]
+  }
+}

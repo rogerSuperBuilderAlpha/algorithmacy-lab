@@ -1,0 +1,89 @@
+{
+  "probes_run": 10,
+  "probes_reproduced": 9,
+  "probes": {
+    "PYPHI-OTA-01_negative_sia_phi": {
+      "reproduced": true,
+      "location": "new_big_phi/__init__.py:297",
+      "total_sweep_sia_calls": 22626,
+      "negative_sia_calls": 2601,
+      "min_raw_sia_phi": -1.8082885560115949,
+      "summary": "pyphi.new_big_phi.sia() returns negative raw phi values on non-trivial subsystems/states."
+    },
+    "PYPHI-OTA-02_sbn2sbs_sbs2sbn_infer_cm_mutation": {
+      "reproduced": true,
+      "location": "convert.py:278 | convert.py:218 | tpm.py:478",
+      "checked_networks": 75,
+      "mutated_networks": 75,
+      "total_false_edges": 571,
+      "max_roundtrip_abs_err": 2.220446049250313e-16,
+      "summary": "sbn2sbs -> sbs2sbn introduces ~2.22e-16 float drift that causes ExplicitTPM.infer_cm() (using exact equality) to hallucinate false edges."
+    },
+    "PYPHI-OTA-03_cm_none_slowdown_and_drift": {
+      "reproduced": true,
+      "location": "network.py:58",
+      "explicit_cm_sec": 0.026368859980721027,
+      "cm_none_sec": 0.1589056709781289,
+      "slowdown_factor": 6.026262458608717,
+      "max_raw_phi_drift": 0.0,
+      "summary": "Passing cm=None defaults to an all-ones connectivity matrix, inflating cut evaluation time and shifting raw sia.phi."
+    },
+    "PYPHI-OTA-04_ghost_edge_1e9_slowdown": {
+      "reproduced": false,
+      "location": "tpm.py:478",
+      "ghost_false_edges": 4,
+      "explicit_cm_sec": 0.026368859980721027,
+      "ghost_cm_sec": 0.009263141982955858,
+      "slowdown_factor": 0.35129095416822675,
+      "summary": "A 1e-9 perturbation in a zero-sensitivity column creates ghost edges in infer_cm(), inflating sia() runtime."
+    },
+    "PYPHI-OTA-05_relabeling_asymmetry": {
+      "reproduced": true,
+      "location": "new_big_phi/__init__.py:297",
+      "c2_states_checked": 192,
+      "c2_subsystem_pairs_checked": 2112,
+      "raw_phi_asymmetries": 42,
+      "max_raw_phi_asymmetry": 0.43333178965708496,
+      "clamped_max_phi_asymmetries": 0,
+      "max_clamped_phi_asymmetry": 8.881784197001252e-16,
+      "winner_set_flips": 0,
+      "summary": "Node-order reversal (P,S,A,R)->(R,A,S,P) checked across C2 anchor pairs for raw sia.phi and maximal-complex invariance."
+    },
+    "PYPHI-OTA-06_maximal_complex_singletons_and_flips": {
+      "reproduced": true,
+      "location": "new_big_phi/__init__.py:578",
+      "states_checked": 48,
+      "singleton_returns": 0,
+      "relabel_winner_flips": 1,
+      "summary": "maximal_complex() returns 1-node singletons and/or flips tied winners under node-order reversal."
+    },
+    "PYPHI-OTA-07_null_phi_structure_missing_node_indices": {
+      "reproduced": true,
+      "location": "new_big_phi/__init__.py:519 | new_big_phi/__init__.py:529",
+      "checked_states": 16,
+      "missing_node_indices_count": 16,
+      "error_message": "'NullPhiStructure' object has no attribute 'node_indices'",
+      "summary": "NullPhiStructure lacks .node_indices (AttributeError) despite PhiStructure exposing it."
+    },
+    "PYPHI-OTA-08_conditionally_independent_value_error": {
+      "reproduced": true,
+      "location": "tpm.py:329",
+      "error_message": "operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) ",
+      "summary": "ExplicitTPM(tpm_2d).conditionally_independent() raises ValueError on a valid 2D state-by-node TPM."
+    },
+    "PYPHI-OTA-09_state_unreachable_error_pickle_doubling": {
+      "reproduced": true,
+      "location": "exceptions.py:13",
+      "original_str": "The state (0, 0, 0, 0) cannot be reached in the given TPM.",
+      "unpickled_str": "The state The state (0, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "summary": "Pickling and unpickling StateUnreachableError (e.g. across ProcessPoolExecutor workers) doubles its message text."
+    },
+    "PYPHI-OTA-10_cut_matrices_symmetric_flag_asymmetry": {
+      "reproduced": true,
+      "location": "partition.py:721",
+      "total_matrices": 63,
+      "asymmetric_matrices": 32,
+      "summary": "pyphi.partition._cut_matrices(4, symmetric=True) returns asymmetric cut matrices (M != M.T)."
+    }
+  }
+}

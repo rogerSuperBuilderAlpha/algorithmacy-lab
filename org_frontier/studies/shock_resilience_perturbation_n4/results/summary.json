@@ -1,0 +1,86 @@
+{
+  "study": "shock_resilience_perturbation_n4",
+  "mode": "full",
+  "elapsed_s": 480.93,
+  "n_unique_networks": 588,
+  "n_cells": 648,
+  "n_trajectories": 72,
+  "controls": {
+    "C1_q0_identity": {
+      "pass": true,
+      "max_diff": 0.0
+    },
+    "C2_q1_whole_collapse": {
+      "pass": true,
+      "max_q1_whole_phi": 0.0
+    },
+    "C3_symmetry_invariance": {
+      "pass": true,
+      "max_diff": 5.551115123125783e-17
+    },
+    "C4_unreachable_accounting": {
+      "pass": true,
+      "freeze_all_8_target1": true,
+      "noise_symmetric_target": true
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "verdict": "R",
+      "ms_p_collapses": 6,
+      "ms_w_survives": 3,
+      "ms_q50_strict": 1,
+      "n_pairs": 6
+    },
+    "H2": {
+      "verdict": "S",
+      "ms_p_collapses": 6,
+      "pbr_p_collapses": 1,
+      "collapse_reduction_frac": 0.8333,
+      "ms_p_global_phi_mean_q1": 0.0,
+      "pbr_p_global_phi_mean_q1": 0.92075,
+      "delta_phi": 0.92075
+    },
+    "H3": {
+      "verdict": "R",
+      "dh_p_collapses": 3,
+      "retained_global_frac_q1_by_topology": {
+        "Mediated_Star": 0.0,
+        "Peer_Backup_Ring": 0.584811,
+        "Dual_Hub": 0.274077,
+        "Hierarchical_Tree": 0.778598
+      }
+    },
+    "H4": {
+      "verdict": "R",
+      "nonzero_triples": 28,
+      "freeze0_wins": 0,
+      "noise_wins": 10,
+      "ties": 18,
+      "freeze0_win_frac": 0.0
+    },
+    "H5": {
+      "verdict": "S",
+      "xor_shock_p_global_phi_mean_q1": 1.0,
+      "and_shock_p_global_phi_mean_q1": 0.217049,
+      "and_freeze0_collapsed_topos": 3,
+      "and_freeze0_target_topos": 3
+    },
+    "H6": {
+      "verdict": "S",
+      "distinct_criteria_met": 3,
+      "a1_cm_none_slowdown_x": 32.04,
+      "a2_neg_sia_calls": 5602,
+      "a2_raw_sym_breaks": 42,
+      "a3_precision_mismatches": 3
+    }
+  },
+  "tally": {
+    "H1": "R",
+    "H2": "S",
+    "H3": "R",
+    "H4": "R",
+    "H5": "S",
+    "H6": "S"
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "study": "algorithmic_open_data_commons_governance_n5",
+  "n_nodes": 5,
+  "node_labels": [
+    "C1",
+    "C2",
+    "S",
+    "A",
+    "R"
+  ],
+  "pyphi_commit": "b78d0e342",
+  "pyphi_sha256_before": "cefe174c4b2a5828138a52d5a1f3d8bd39575ba248944625003c5bbd7a970b52",
+  "pyphi_sha256_after": "cefe174c4b2a5828138a52d5a1f3d8bd39575ba248944625003c5bbd7a970b52",
+  "pyphi_sha256_unchanged": true,
+  "pyphi_files_checked": 77,
+  "graphillion_stub_disclosed": true,
+  "total_networks": 87,
+  "main_grid_networks": 39,
+  "noise_extra_networks": 48,
+  "total_exact_sia_calls": 24384,
+  "runtime_sec": 256.41,
+  "controls": {
+    "C1_decoupled_node": {
+      "pass": true,
+      "max_phi5": 0.0
+    },
+    "C2_mirror_symmetry": {
+      "pass": true,
+      "max_tpm_mirror_diff": 0.0,
+      "tpm_invariant": true,
+      "phi5_mirror_asym_count": 20,
+      "phi5_mirror_max_asym": 0.338667735306765,
+      "phi5_mirror_asym_examples": [
+        {
+          "g": 0.5,
+          "f": 0.5,
+          "rule": "AND",
+          "state": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mirror_state": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "phi": -0.07729902562809621,
+          "mirror_phi": 0.0,
+          "abs_diff": 0.07729902562809621
+        },
+        {
+          "g": 0.5,
+          "f": 0.5,
+          "rule": "AND",
+          "state": [
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "mirror_state": [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "phi": 0.0,
+          "mirror_phi": -0.009939074645225528,
+          "abs_diff": 0.009939074645225528
+        },
+        {
+          "g": 0.5,
+          "f": 0.5,
+          "rule": "AND",
+          "state": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "mirror_state": [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "phi": 0.0,
+          "mirror_phi": -0.009989291343400566,
+          "abs_diff": 0.009989291343400566
+        },
+        {
+          "g": 0.5,
+          "f": 0.5,
+          "rule": "AND",
+          "state": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "mirror_state": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "phi": 0.0,
+          "mirror_phi": -0.022844325466228742,
+          "abs_diff": 0.022844325466228742
+        },
+        {
+          "g": 0.5,
+          "f": 0.5,
+          "rule": "AND",
+          "state": [
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "mirror_state": [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "phi": -0.07157319648839372,
+          "mirror_phi": -0.018884241825928506,
+          "abs_diff": 0.05268895466246522
+        }
+      ],
+      "mc_pairs_checked": 12,
+      "mc_mirror_flip_count": 0,
+      "mc_mirror_flip_examples": [],
+      "mc_singleton_count": 24,
+      "null_phi_missing_attr_count": 0
+    },
+    "C3_eps050_collapse": {
+      "pass": true,
+      "max_phi5": 0.0
+    }
+  },
+  "verdicts": {
+    "H1": {
+      "verdict": "SUPPORTED",
+      "details": {
+        "AND": {
+          "unique_AR_rate": 1.0,
+          "inc_C1": 0.0,
+          "inc_C2": 0.0,
+          "inc_S": 0.0,
+          "max_phi5": 0.0,
+          "pass": true
+        },
+        "XOR": {
+          "unique_AR_rate": 1.0,
+          "inc_C1": 0.0,
+          "inc_C2": 0.0,
+          "inc_S": 0.0,
+          "max_phi5": 0.0,
+          "pass": true
+        },
+        "MAJ": {
+          "unique_AR_rate": 1.0,
+          "inc_C1": 0.0,
+          "inc_C2": 0.0,
+          "inc_S": 0.0,
+          "max_phi5": 0.0,
+          "pass": true
+        }
+      }
+    },
+    "H2": {
+      "verdict": "REFUTED",
+      "details": {
+        "AND": {
+          "inc_C1": 0.7083333333333334,
+          "inc_C2": 0.7083333333333334,
+          "inc_S": 0.0,
+          "inc_A": 0.16666666666666666,
+          "inc_R": 0.5,
+          "max_phi5": 0.0,
+          "pass": true
+        },
+        "XOR": {
+          "inc_C1": 1.0,
+          "inc_C2": 1.0,
+          "inc_S": 0.0,
+          "inc_A": 1.0,
+          "inc_R": 1.0,
+          "max_phi5": 0.0,
+          "pass": true
+        },
+        "MAJ": {
+          "inc_C1": 0.38461538461538464,
+          "inc_C2": 0.38461538461538464,
+          "inc_S": 0.0,
+          "inc_A": 0.6153846153846154,
+          "inc_R": 0.6923076923076923,
+          "max_phi5": 0.0,
+          "pass": false
+        }
+      }
+    },
+    "H3": {
+      "verdict": "SUPPORTED",
+      "rules_gt_001": 2,
+      "details": {
+        "AND": {
+          "boundary_max_mean_phi5": 0.0,
+          "peak_g": 0.5,
+          "peak_f": 1.0,
+          "peak_mean_phi5": 0.018858323907339106,
+          "strictly_interior": true,
+          "pass": true
+        },
+        "XOR": {
+          "boundary_max_mean_phi5": 0.0,
+          "peak_g": 0.5,
+          "peak_f": 1.0,
+          "peak_mean_phi5": 0.04389876258317952,
+          "strictly_interior": true,
+          "pass": true
+        },
+        "MAJ": {
+          "boundary_max_mean_phi5": 0.0,
+          "peak_g": 0.75,
+          "peak_f": 0.5,
+          "peak_mean_phi5": 0.002401656186618267,
+          "strictly_interior": true,
+          "pass": true
+        }
+      }
+    },
+    "H4": {
+      "verdict": "SUPPORTED",
+      "main_grid_mean_phi5": {
+        "AND": 0.006395630718606411,
+        "XOR": 0.012523960733636126,
+        "MAJ": 0.0005495276559941911
+      }
+    },
+    "H5": {
+      "verdict": "SUPPORTED",
+      "details": {
+        "g=0.5_f=0.5_AND": {
+          "curve": [
+            0.013185025398235791,
+            0.011816951908134149,
+            0.006784543229677957,
+            0.0017295853930082796,
+            0.0
+          ],
+          "monotonic": true,
+          "zero_at_050": true,
+          "pass": true
+        },
+        "g=0.5_f=0.5_XOR": {
+          "curve": [
+            0.030251166712824185,
+            0.025609372404350676,
+            0.01522053059660328,
+            0.005415314053622272,
+            0.0
+          ],
+          "monotonic": true,
+          "zero_at_050": true,
+          "pass": true
+        },
+        "g=0.5_f=0.5_MAJ": {
+          "curve": [
+            0.0015804715039923316,
+            0.0014261637511573306,
+            0.0010276585366395883,
+            0.00044405154088334017,
+            0.0
+          ],
+          "monotonic": true,
+          "zero_at_050": true,
+          "pass": true
+        },
+        "g=0.5_f=1.0_AND": {
+          "curve": [
+            0.02146099134648371,
+            0.018858323907339106,
+            0.009222840297458335,
+            0.00233609339087605,
+            0.0
+          ],
+          "monotonic": true,
+          "zero_at_050": true,
+          "pass": true
+        },
+        "g=0.5_f=1.0_XOR": {
+          "curve": [
+            0.05062444267065806,
+            0.04389876258317952,
+            0.027472942573368395,
+            0.008794725850922112,
+            0.0
+          ],
+          "monotonic": true,
+          "zero_at_050": true,
+          "pass": true
+        },
+        "g=0.5_f=1.0_MAJ": {
+          "curve": [
+            0.0,
+            0.0,
+            1.072451728988763e-17,
+            0.0,
+            0.0
+          ],
+          "monotonic": true,
+          "zero_at_050": true,
+          "pass": true
+        }
+      }
+    },
+    "H6": {
+      "verdict": "SUPPORTED",
+      "reproduced_count": 6,
+      "total_probed": 7
+    }
+  }
+}

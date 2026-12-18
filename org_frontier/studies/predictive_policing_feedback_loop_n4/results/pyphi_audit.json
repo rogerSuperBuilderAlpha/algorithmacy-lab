@@ -1,0 +1,951 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "precision": 13,
+  "graphillion_stub": true,
+  "default_precision_installed": 13,
+  "issues_count": 6,
+  "issues": [
+    {
+      "id": "PYPHI-POL-01",
+      "title": "Network(tpm, cm=None) silently defaults to an all-ones CM, defeating structural pruning on the decoupled Community node",
+      "file_lines": "pyphi/network.py:58 (cm=None default), pyphi/network.py:94-100 (_build_cm all-ones fallback)",
+      "severity": "high",
+      "evidence": {
+        "regime": "(f_loop=1, c_over=0, eps=0.05): M has in-degree and out-degree 0",
+        "per_rule": {
+          "AND": {
+            "slowdown_x": 15.389183461065391,
+            "cm_none_is_all_ones": true,
+            "explicit_neg_states": 0,
+            "cm_none_neg_states": 0,
+            "explicit_worst": 0.0,
+            "cm_none_worst": 0.0,
+            "max_abs_diff_pos": 1.3732688993541576e-16
+          },
+          "XOR": {
+            "slowdown_x": 15.810891302852257,
+            "cm_none_is_all_ones": true,
+            "explicit_neg_states": 0,
+            "cm_none_neg_states": 0,
+            "explicit_worst": 0.0,
+            "cm_none_worst": 0.0,
+            "max_abs_diff_pos": 1.3732688993541576e-16
+          },
+          "MAJ": {
+            "slowdown_x": 17.27622931444808,
+            "cm_none_is_all_ones": true,
+            "explicit_neg_states": 0,
+            "cm_none_neg_states": 0,
+            "explicit_worst": 0.0,
+            "cm_none_worst": 0.0,
+            "max_abs_diff_pos": 1.3732688993541576e-16
+          }
+        }
+      },
+      "suggested_fix": "Infer cm from the TPM by default (ExplicitTPM.infer_cm()) or warn when cm is omitted."
+    },
+    {
+      "id": "PYPHI-POL-02",
+      "title": "Ghost couplings at c_over = 1e-6: exact '!=' edge inference treats 1e-6 dependencies as full edges, inflating runtime; coarse PRECISION can change MIPs",
+      "file_lines": "pyphi/tpm.py:446-477 (ExplicitTPM.infer_edge, exact '!=' at line 473); pyphi/conf.py:722 (PRECISION default = 13 in this install)",
+      "severity": "medium",
+      "evidence": {
+        "regime": "(f_loop=1, c_over=1e-6, eps=0.05); ghost community-oversight edges",
+        "per_rule": {
+          "AND": {
+            "ghost_edges_added_in_cm": 5,
+            "max_abs_phi13_ghost": 2.783083842090467e-06,
+            "mip_flips_p6_vs_p13": 3,
+            "sign_changes_p6": 6,
+            "max_abs_err_p6_vs_p13": 1.6698552056246842e-06,
+            "ghost_vs_closed_sia_slowdown_x": 37.86524769537661,
+            "infer_cm_ghost_vs_closed_slowdown_x": 1.461278578828002
+          },
+          "XOR": {
+            "ghost_edges_added_in_cm": 5,
+            "max_abs_phi13_ghost": 4.687282916789568e-06,
+            "mip_flips_p6_vs_p13": 8,
+            "sign_changes_p6": 6,
+            "max_abs_err_p6_vs_p13": 1.7284480956826585e-06,
+            "ghost_vs_closed_sia_slowdown_x": 68.53034562984553,
+            "infer_cm_ghost_vs_closed_slowdown_x": 1.0717753672550259
+          },
+          "MAJ": {
+            "ghost_edges_added_in_cm": 5,
+            "max_abs_phi13_ghost": 5.41967686686949e-06,
+            "mip_flips_p6_vs_p13": 8,
+            "sign_changes_p6": 11,
+            "max_abs_err_p6_vs_p13": 9.814057185402059e-07,
+            "ghost_vs_closed_sia_slowdown_x": 39.720550289371076,
+            "infer_cm_ghost_vs_closed_slowdown_x": 1.0749032846292106
+          }
+        }
+      },
+      "suggested_fix": "Add an atol tolerance to infer_edge(); document PRECISION sensitivity near degenerate couplings."
+    },
+    {
+      "id": "PYPHI-POL-03",
+      "title": "Negative sia.phi values are returned and break node-relabeling invariance on non-positive states",
+      "file_lines": "pyphi/new_big_phi/__init__.py:297-413 (sia; MIP selection 394-409)",
+      "severity": "high",
+      "evidence": {
+        "total_sia_calls": 23760,
+        "neg_sia_calls": 1780,
+        "neg_rate": 0.07491582491582492,
+        "worst_neg_sia": -1.3697950794253622,
+        "c2_relabel_pos_checked": 9,
+        "c2_relabel_pos_max_diff": 1.1102230246251565e-16,
+        "c2_relabel_nonpos_checked": 26,
+        "c2_relabel_nonpos_breaks": 20,
+        "c2_relabel_nonpos_max_diff": 0.3033630116605502,
+        "extended_relabel_regimes": 2,
+        "extended_pos_checked": 34,
+        "extended_pos_breaks": 1,
+        "extended_pos_max_diff": 0.2404066152351858,
+        "extended_nonpos_checked": 79,
+        "extended_nonpos_breaks": 46,
+        "extended_nonpos_max_diff": 0.4878932488727807,
+        "extended_pos_break_examples": [
+          {
+            "rule": "XOR",
+            "f": 0.75,
+            "c": 0.75,
+            "state": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "phi": 0.10724041605315626,
+            "relabeled_state": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "relabeled_phi": 0.34764703128834207
+          }
+        ]
+      },
+      "suggested_fix": "Clamp non-positive sia.phi to 0 or evaluate all partitions before returning."
+    },
+    {
+      "id": "PYPHI-POL-04",
+      "title": "maximal_complex() returns NullPhiStructure without .node_indices on reducible states and silently returns one winner on exact ties",
+      "file_lines": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex), pyphi/new_big_phi/__init__.py:519-526 (NullPhiStructure)",
+      "severity": "medium",
+      "evidence": {
+        "calls": 240,
+        "null_phi_structure": 25,
+        "missing_node_indices": 25,
+        "disagreements_with_census": 0,
+        "exact_ties_in_census": 18,
+        "ties_returned_as_single_winner": 18,
+        "exceptions": [],
+        "n_exceptions": 0
+      },
+      "suggested_fix": "Return a consistent null analysis object exposing node_indices; report ties explicitly."
+    },
+    {
+      "id": "PYPHI-POL-05",
+      "title": "ExplicitTPM.conditionally_independent() fails on a valid 2D state-by-node TPM",
+      "file_lines": "pyphi/tpm.py:329-345 (ExplicitTPM.conditionally_independent)",
+      "severity": "low",
+      "evidence": {
+        "result": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) ",
+        "location": "pyphi/tpm.py:329-345 (ExplicitTPM.conditionally_independent)"
+      },
+      "suggested_fix": "Convert 2D SBN input to multidimensional form before broadcasting."
+    },
+    {
+      "id": "PYPHI-POL-06",
+      "title": "Arbitrary tie-breaking among equally specified system cause states ('State ties are arbitrarily broken') makes positive sia.phi depend on node order",
+      "file_lines": "pyphi/new_big_phi/__init__.py:32-61 (system_intrinsic_information; note at line 40, TODO(ties) at line 50); pyphi/conf.py:901 (STATE_TIE_RESOLUTION)",
+      "severity": "high",
+      "evidence": {
+        "states_scanned": 64,
+        "states_with_system_state_ties": 17,
+        "ties_giving_different_phi4": 10,
+        "positive_phi_tie_dependent_states": [
+          {
+            "rule": "XOR",
+            "f_loop": 0.75,
+            "c_over": 0.75,
+            "state": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "tied_states": {
+              "CAUSE": [
+                [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "EFFECT": [
+                [
+                  0,
+                  1,
+                  1,
+                  1
+                ]
+              ]
+            },
+            "phi4_by_choice": {
+              "cause=(0, 1, 1, 1) effect=(0, 1, 1, 1)": 0.347647031288,
+              "cause=(1, 0, 0, 0) effect=(0, 1, 1, 1)": 0.107240416053
+            },
+            "phi4_default": 0.10724041605315626,
+            "default_cause": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "default_effect": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "relabeled_state": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "relabeled_phi4_default": 0.34764703128834207
+          }
+        ],
+        "tie_dependent_examples_nonpositive": [
+          {
+            "rule": "MAJ",
+            "f_loop": 0.5,
+            "c_over": 0.5,
+            "state": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "tied_states": {
+              "CAUSE": [
+                [
+                  0,
+                  1,
+                  0,
+                  1
+                ]
+              ],
+              "EFFECT": [
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ]
+              ]
+            },
+            "phi4_by_choice": {
+              "cause=(0, 1, 0, 1) effect=(0, 0, 0, 1)": -0.048484923047,
+              "cause=(0, 1, 0, 1) effect=(0, 0, 1, 0)": 0.0
+            },
+            "phi4_default": -0.04848492304712397,
+            "default_cause": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "default_effect": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "rule": "XOR",
+            "f_loop": 0.5,
+            "c_over": 0.5,
+            "state": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "tied_states": {
+              "CAUSE": [
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  1
+                ]
+              ],
+              "EFFECT": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "phi4_by_choice": {
+              "cause=(0, 0, 0, 1) effect=(0, 1, 0, 0)": -0.080776351275,
+              "cause=(0, 1, 0, 1) effect=(0, 1, 0, 0)": -0.044118484224
+            },
+            "phi4_default": -0.08077635127529675,
+            "default_cause": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "default_effect": [
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "rule": "XOR",
+            "f_loop": 0.5,
+            "c_over": 0.5,
+            "state": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "tied_states": {
+              "CAUSE": [
+                [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              ],
+              "EFFECT": [
+                [
+                  1,
+                  1,
+                  0,
+                  1
+                ]
+              ]
+            },
+            "phi4_by_choice": {
+              "cause=(0, 0, 1, 1) effect=(1, 1, 0, 1)": -0.017044294298,
+              "cause=(0, 1, 1, 1) effect=(1, 1, 0, 1)": 0.0,
+              "cause=(1, 0, 0, 0) effect=(1, 1, 0, 1)": -0.034154964575,
+              "cause=(1, 0, 1, 0) effect=(1, 1, 0, 1)": -0.034154964575,
+              "cause=(1, 1, 0, 1) effect=(1, 1, 0, 1)": -0.034154964575,
+              "cause=(1, 1, 1, 1) effect=(1, 1, 0, 1)": 0.0
+            },
+            "phi4_default": -0.03415496457521029,
+            "default_cause": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "default_effect": [
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "rule": "XOR",
+            "f_loop": 0.5,
+            "c_over": 0.5,
+            "state": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "tied_states": {
+              "CAUSE": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  1
+                ]
+              ],
+              "EFFECT": [
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ]
+              ]
+            },
+            "phi4_by_choice": {
+              "cause=(0, 1, 0, 0) effect=(1, 0, 1, 0)": -0.080776351275,
+              "cause=(0, 1, 0, 1) effect=(1, 0, 1, 0)": -0.022016372684
+            },
+            "phi4_default": -0.08077635127529675,
+            "default_cause": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "default_effect": [
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "rule": "XOR",
+            "f_loop": 0.5,
+            "c_over": 0.5,
+            "state": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "tied_states": {
+              "CAUSE": [
+                [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              ],
+              "EFFECT": [
+                [
+                  0,
+                  0,
+                  1,
+                  1
+                ]
+              ]
+            },
+            "phi4_by_choice": {
+              "cause=(0, 1, 1, 0) effect=(0, 0, 1, 1)": -0.017044294298,
+              "cause=(0, 1, 1, 1) effect=(0, 0, 1, 1)": 0.0,
+              "cause=(1, 0, 0, 0) effect=(0, 0, 1, 1)": -0.019635792738,
+              "cause=(1, 0, 1, 0) effect=(0, 0, 1, 1)": -0.019635792738,
+              "cause=(1, 1, 0, 1) effect=(0, 0, 1, 1)": -0.034154964575,
+              "cause=(1, 1, 1, 1) effect=(0, 0, 1, 1)": 0.0
+            },
+            "phi4_default": -0.01963579273814695,
+            "default_cause": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "default_effect": [
+              0,
+              0,
+              1,
+              1
+            ]
+          }
+        ],
+        "scope": "cells scanned: AND (0.5, 0.5), MAJ (0.5, 0.5), XOR (0.5, 0.5), XOR (0.75, 0.75)"
+      },
+      "minimal_reproducer": "XOR, f_loop=0.75, c_over=0.75, eps=0.05, state (M,O,P,D)=(0,1,1,1): cause states (0,1,1,1) and (1,0,0,0) tie at II_c=0.607771968399; PyPhi selects (1,0,0,0) giving Phi_4=0.107240, while forcing (0,1,1,1) gives 0.347647; the cyclically relabeled twin state (1,1,1,0) selects the image of (0,1,1,1) and returns 0.347647.",
+      "suggested_fix": "Evaluate sia for every tied system state and return the tie set (or a documented, order-invariant selection such as the minimum phi), instead of an arbitrary single choice."
+    }
+  ],
+  "system_state_probe": {
+    "states_scanned": 64,
+    "states_with_system_state_ties": 17,
+    "ties_giving_different_phi4": 10,
+    "positive_phi_tie_dependent_states": [
+      {
+        "rule": "XOR",
+        "f_loop": 0.75,
+        "c_over": 0.75,
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "tied_states": {
+          "CAUSE": [
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "EFFECT": [
+            [
+              0,
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        "phi4_by_choice": {
+          "cause=(0, 1, 1, 1) effect=(0, 1, 1, 1)": 0.347647031288,
+          "cause=(1, 0, 0, 0) effect=(0, 1, 1, 1)": 0.107240416053
+        },
+        "phi4_default": 0.10724041605315626,
+        "default_cause": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "default_effect": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "relabeled_state": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "relabeled_phi4_default": 0.34764703128834207
+      }
+    ],
+    "tie_dependent_examples_nonpositive": [
+      {
+        "rule": "MAJ",
+        "f_loop": 0.5,
+        "c_over": 0.5,
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "tied_states": {
+          "CAUSE": [
+            [
+              0,
+              1,
+              0,
+              1
+            ]
+          ],
+          "EFFECT": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        "phi4_by_choice": {
+          "cause=(0, 1, 0, 1) effect=(0, 0, 0, 1)": -0.048484923047,
+          "cause=(0, 1, 0, 1) effect=(0, 0, 1, 0)": 0.0
+        },
+        "phi4_default": -0.04848492304712397,
+        "default_cause": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "default_effect": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "rule": "XOR",
+        "f_loop": 0.5,
+        "c_over": 0.5,
+        "state": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "tied_states": {
+          "CAUSE": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              1
+            ]
+          ],
+          "EFFECT": [
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        "phi4_by_choice": {
+          "cause=(0, 0, 0, 1) effect=(0, 1, 0, 0)": -0.080776351275,
+          "cause=(0, 1, 0, 1) effect=(0, 1, 0, 0)": -0.044118484224
+        },
+        "phi4_default": -0.08077635127529675,
+        "default_cause": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "default_effect": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "rule": "XOR",
+        "f_loop": 0.5,
+        "c_over": 0.5,
+        "state": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "tied_states": {
+          "CAUSE": [
+            [
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "EFFECT": [
+            [
+              1,
+              1,
+              0,
+              1
+            ]
+          ]
+        },
+        "phi4_by_choice": {
+          "cause=(0, 0, 1, 1) effect=(1, 1, 0, 1)": -0.017044294298,
+          "cause=(0, 1, 1, 1) effect=(1, 1, 0, 1)": 0.0,
+          "cause=(1, 0, 0, 0) effect=(1, 1, 0, 1)": -0.034154964575,
+          "cause=(1, 0, 1, 0) effect=(1, 1, 0, 1)": -0.034154964575,
+          "cause=(1, 1, 0, 1) effect=(1, 1, 0, 1)": -0.034154964575,
+          "cause=(1, 1, 1, 1) effect=(1, 1, 0, 1)": 0.0
+        },
+        "phi4_default": -0.03415496457521029,
+        "default_cause": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "default_effect": [
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "rule": "XOR",
+        "f_loop": 0.5,
+        "c_over": 0.5,
+        "state": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "tied_states": {
+          "CAUSE": [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1
+            ]
+          ],
+          "EFFECT": [
+            [
+              1,
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        "phi4_by_choice": {
+          "cause=(0, 1, 0, 0) effect=(1, 0, 1, 0)": -0.080776351275,
+          "cause=(0, 1, 0, 1) effect=(1, 0, 1, 0)": -0.022016372684
+        },
+        "phi4_default": -0.08077635127529675,
+        "default_cause": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "default_effect": [
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "rule": "XOR",
+        "f_loop": 0.5,
+        "c_over": 0.5,
+        "state": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "tied_states": {
+          "CAUSE": [
+            [
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "EFFECT": [
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        "phi4_by_choice": {
+          "cause=(0, 1, 1, 0) effect=(0, 0, 1, 1)": -0.017044294298,
+          "cause=(0, 1, 1, 1) effect=(0, 0, 1, 1)": 0.0,
+          "cause=(1, 0, 0, 0) effect=(0, 0, 1, 1)": -0.019635792738,
+          "cause=(1, 0, 1, 0) effect=(0, 0, 1, 1)": -0.019635792738,
+          "cause=(1, 1, 0, 1) effect=(0, 0, 1, 1)": -0.034154964575,
+          "cause=(1, 1, 1, 1) effect=(0, 0, 1, 1)": 0.0
+        },
+        "phi4_default": -0.01963579273814695,
+        "default_cause": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "default_effect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "scope": "cells scanned: AND (0.5, 0.5), MAJ (0.5, 0.5), XOR (0.5, 0.5), XOR (0.75, 0.75)"
+  },
+  "warnings_caught": [],
+  "warnings_caught_count": 0,
+  "positive_relabel_breaks_c2": [],
+  "site_packages_untouched": true,
+  "site_packages_py_files_hashed": 77,
+  "manual_full_scan_system_state_ties": {
+    "note": "separate diagnostic scan (not part of study runtime) over the 60 main-grid cells with c_over > 0 (3 rules x 5 f_loop x 4 c_over x 16 states)",
+    "states_scanned": 960,
+    "states_with_system_state_ties": 366,
+    "ties_giving_different_phi4": 63,
+    "positive_phi_tie_dependent_states": 1
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "c2_examples": [
+    {
+      "relabeling": "twin_swap_H1_H2",
+      "eps_h": 0.01,
+      "eps_a": 0.01,
+      "rule": "AND",
+      "state": "1010",
+      "subset": "H1H2AO",
+      "orig_raw": -1.2670716998902334,
+      "relabeled_raw": -1.0651132653081352,
+      "raw_diff": 0.20195843458209817,
+      "clamped_diff": 0.0
+    },
+    {
+      "relabeling": "twin_swap_H1_H2",
+      "eps_h": 0.01,
+      "eps_a": 0.01,
+      "rule": "AND",
+      "state": "0110",
+      "subset": "H1H2AO",
+      "orig_raw": -1.0651132653081352,
+      "relabeled_raw": -1.2670716998902334,
+      "raw_diff": 0.20195843458209817,
+      "clamped_diff": 0.0
+    },
+    {
+      "relabeling": "twin_swap_H1_H2",
+      "eps_h": 0.01,
+      "eps_a": 0.01,
+      "rule": "AND",
+      "state": "1001",
+      "subset": "H1H2AO",
+      "orig_raw": -1.0350561150058384,
+      "relabeled_raw": -0.07072797632707294,
+      "raw_diff": 0.9643281386787654,
+      "clamped_diff": 0.0
+    },
+    {
+      "relabeling": "twin_swap_H1_H2",
+      "eps_h": 0.01,
+      "eps_a": 0.01,
+      "rule": "AND",
+      "state": "0101",
+      "subset": "H1H2AO",
+      "orig_raw": -0.07072797632707294,
+      "relabeled_raw": -1.0350561150058384,
+      "raw_diff": 0.9643281386787654,
+      "clamped_diff": 0.0
+    },
+    {
+      "relabeling": "twin_swap_H1_H2",
+      "eps_h": 0.01,
+      "eps_a": 0.01,
+      "rule": "AND",
+      "state": "1011",
+      "subset": "H1H2A",
+      "orig_raw": -0.8144583575110884,
+      "relabeled_raw": -1.6073722811089572,
+      "raw_diff": 0.7929139235978688,
+      "clamped_diff": 0.0
+    },
+    {
+      "relabeling": "twin_swap_H1_H2",
+      "eps_h": 0.01,
+      "eps_a": 0.01,
+      "rule": "AND",
+      "state": "1011",
+      "subset": "H1H2O",
+      "orig_raw": -0.1257359946384574,
+      "relabeled_raw": -0.8262242480759043,
+      "raw_diff": 0.7004882534374469,
+      "clamped_diff": 0.0
+    },
+    {
+      "relabeling": "full_reversal",
+      "eps_h": 0.01,
+      "eps_a": 0.01,
+      "rule": "AND",
+      "state": "1100",
+      "subset": "H1H2AO",
+      "orig_raw": -1.2670716998902334,
+      "relabeled_raw": 0.0,
+      "raw_diff": 1.2670716998902334,
+      "clamped_diff": 0.0
+    },
+    {
+      "relabeling": "full_reversal",
+      "eps_h": 0.01,
+      "eps_a": 0.01,
+      "rule": "AND",
+      "state": "1010",
+      "subset": "H1H2AO",
+      "orig_raw": -1.2670716998902334,
+      "relabeled_raw": -1.0744654194643943,
+      "raw_diff": 0.19260628042583905,
+      "clamped_diff": 0.0
+    },
+    {
+      "relabeling": "full_reversal",
+      "eps_h": 0.01,
+      "eps_a": 0.01,
+      "rule": "AND",
+      "state": "0110",
+      "subset": "H1H2AO",
+      "orig_raw": -1.0651132653081352,
+      "relabeled_raw": -1.0744654194643943,
+      "raw_diff": 0.009352154156259118,
+      "clamped_diff": 0.0
+    },
+    {
+      "relabeling": "full_reversal",
+      "eps_h": 0.01,
+      "eps_a": 0.01,
+      "rule": "AND",
+      "state": "1110",
+      "subset": "H1H2O",
+      "orig_raw": -0.2391665490646342,
+      "relabeled_raw": -1.331452338933569,
+      "raw_diff": 1.0922857898689349,
+      "clamped_diff": 0.0
+    },
+    {
+      "relabeling": "full_reversal",
+      "eps_h": 0.01,
+      "eps_a": 0.01,
+      "rule": "AND",
+      "state": "1110",
+      "subset": "H1AO",
+      "orig_raw": -0.23916654906463217,
+      "relabeled_raw": -1.3314523389335675,
+      "raw_diff": 1.0922857898689353,
+      "clamped_diff": 0.0
+    },
+    {
+      "relabeling": "full_reversal",
+      "eps_h": 0.01,
+      "eps_a": 0.01,
+      "rule": "AND",
+      "state": "1110",
+      "subset": "H2AO",
+      "orig_raw": -0.23916654906463217,
+      "relabeled_raw": -1.331452338933569,
+      "raw_diff": 1.0922857898689369,
+      "clamped_diff": 0.0
+    }
+  ],
+  "audit": {
+    "reproduced_count": 8,
+    "total_probes": 9,
+    "defects": {
+      "negative_raw_sia_phi": {
+        "reproduced": true,
+        "location": "pyphi/new_big_phi/__init__.py:297-413",
+        "total_sia_calls": 16918,
+        "negative_count": 669,
+        "min_raw_phi": -3.1588800577093905
+      },
+      "relabeling_sia_asymmetry": {
+        "reproduced": true,
+        "location": "pyphi/new_big_phi/__init__.py:297-413",
+        "paired_calls": 26400,
+        "raw_asym_count": 753,
+        "max_raw_diff": 2.4177926398854694,
+        "clamped_asym_count": 0,
+        "max_clamped_diff": 0.0
+      },
+      "infer_cm_false_edges": {
+        "reproduced": true,
+        "location": "pyphi/tpm.py:478-488",
+        "networks_tested": 75,
+        "mutated_networks": 27,
+        "false_edges_total": 0,
+        "missing_edges_total": 135
+      },
+      "cm_none_slowdown_and_drift": {
+        "reproduced": false,
+        "location": "pyphi/network.py:58-75",
+        "explicit_cm_edges": 12,
+        "cm_none_edges": 16,
+        "explicit_sec": 3.243277308996767,
+        "cm_none_sec": 3.322816852014512,
+        "slowdown_x": 1.0245244348354376,
+        "max_raw_phi_drift": 0.0
+      },
+      "ghost_edge_1e9_sensitivity": {
+        "reproduced": true,
+        "location": "pyphi/tpm.py:478-488",
+        "clean_inferred_edges": 12,
+        "ghost_inferred_edges": 13,
+        "added_edges": 1,
+        "slowdown_x_4states": 1.0156693590552273
+      },
+      "maximal_complex_and_null_phi_structure": {
+        "reproduced": true,
+        "location": "pyphi/new_big_phi/__init__.py:519-526,578-582",
+        "states_tested": 48,
+        "singleton_count": 0,
+        "null_phi_structure_count": 7,
+        "null_node_indices_attr_errors": 7,
+        "relabel_flips": 0
+      },
+      "conditionally_independent_and_null_structure": {
+        "reproduced": true,
+        "location": "pyphi/tpm.py:341,pyphi/new_big_phi/__init__.py:519-526",
+        "sbn_ok": false,
+        "sbn_error": "ValueError('operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) ')",
+        "sbn_conditionally_independent": null,
+        "sbs_ok": true,
+        "sbs_conditionally_independent": true,
+        "sbs_error": null,
+        "null_phi_structure_node_indices_attr_error": true
+      },
+      "state_unreachable_pickle_doubling": {
+        "reproduced": true,
+        "location": "pyphi/exceptions.py:13-19",
+        "live_unreachable_states_in_sweep": 213,
+        "direct_msg_len": 58,
+        "worker_msg_len": 104,
+        "direct_msg_sample": "The state (1, 1, 0, 0) cannot be reached in the given TPM.",
+        "worker_msg_sample": "The state The state (1, 1, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      },
+      "cut_matrices_symmetric_asymmetry": {
+        "reproduced": true,
+        "location": "pyphi/partition.py:721-745",
+        "total_cuts": 63,
+        "asymmetric_cuts": 32
+      }
+    }
+  }
+}

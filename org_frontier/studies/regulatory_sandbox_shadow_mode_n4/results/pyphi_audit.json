@@ -1,0 +1,175 @@
+{
+  "c2_examples": [
+    {
+      "p": 1.0,
+      "k": 0.0,
+      "rule": "AND",
+      "state": "1011",
+      "subset": "UHA",
+      "orig_raw": -0.45745212246271055,
+      "rev_raw": -0.47721467605971374,
+      "raw_diff": 0.019762553597003185,
+      "clamped_diff": 0.0
+    },
+    {
+      "p": 0.0,
+      "k": 1.0,
+      "rule": "AND",
+      "state": "1100",
+      "subset": "UHR",
+      "orig_raw": 0.0,
+      "rev_raw": -0.39618712227187636,
+      "raw_diff": 0.39618712227187636,
+      "clamped_diff": 0.0
+    },
+    {
+      "p": 0.0,
+      "k": 1.0,
+      "rule": "AND",
+      "state": "0110",
+      "subset": "UHAR",
+      "orig_raw": -0.45335394225672854,
+      "rev_raw": 0.0,
+      "raw_diff": 0.45335394225672854,
+      "clamped_diff": 0.0
+    },
+    {
+      "p": 0.0,
+      "k": 1.0,
+      "rule": "AND",
+      "state": "0001",
+      "subset": "UHR",
+      "orig_raw": 0.0,
+      "rev_raw": -0.48295959147956147,
+      "raw_diff": 0.48295959147956147,
+      "clamped_diff": 0.0
+    },
+    {
+      "p": 0.0,
+      "k": 1.0,
+      "rule": "AND",
+      "state": "0001",
+      "subset": "UHAR",
+      "orig_raw": 0.0,
+      "rev_raw": -0.23068267457930683,
+      "raw_diff": 0.23068267457930683,
+      "clamped_diff": 0.0
+    },
+    {
+      "p": 0.0,
+      "k": 1.0,
+      "rule": "AND",
+      "state": "0101",
+      "subset": "UHAR",
+      "orig_raw": 0.0,
+      "rev_raw": -0.3176965319887927,
+      "raw_diff": 0.3176965319887927,
+      "clamped_diff": 0.0
+    },
+    {
+      "p": 0.0,
+      "k": 1.0,
+      "rule": "AND",
+      "state": "1101",
+      "subset": "HAR",
+      "orig_raw": -0.08355623549326142,
+      "rev_raw": -0.47068091632478737,
+      "raw_diff": 0.38712468083152596,
+      "clamped_diff": 0.0
+    },
+    {
+      "p": 0.0,
+      "k": 1.0,
+      "rule": "AND",
+      "state": "1101",
+      "subset": "UHAR",
+      "orig_raw": -0.6290557093514407,
+      "rev_raw": -0.9828752865403882,
+      "raw_diff": 0.3538195771889475,
+      "clamped_diff": 0.0
+    }
+  ],
+  "audit": {
+    "reproduced_count": 8,
+    "total_probes": 9,
+    "defects": {
+      "negative_raw_sia_phi": {
+        "reproduced": true,
+        "location": "pyphi/new_big_phi/__init__.py:297-413",
+        "total_sia_calls": 16725,
+        "negative_count": 976,
+        "min_raw_phi": -2.606495172939835
+      },
+      "relabeling_sia_asymmetry": {
+        "reproduced": true,
+        "location": "pyphi/new_big_phi/__init__.py:297-413",
+        "paired_calls": 2112,
+        "raw_asym_count": 44,
+        "max_raw_diff": 0.8192832275027939,
+        "clamped_asym_count": 0,
+        "max_clamped_diff": 0.0
+      },
+      "infer_cm_false_edges": {
+        "reproduced": false,
+        "location": "pyphi/tpm.py:478-488",
+        "networks_tested": 45,
+        "mutated_networks": 0,
+        "false_edges_total": 0,
+        "missing_edges_total": 0
+      },
+      "cm_none_slowdown_and_drift": {
+        "reproduced": true,
+        "location": "pyphi/network.py:58-75",
+        "explicit_cm_edges": 7,
+        "cm_none_edges": 16,
+        "explicit_sec": 0.009339810989331454,
+        "cm_none_sec": 0.20656695801881142,
+        "slowdown_x": 22.116824232820747,
+        "max_raw_phi_drift": 0.08604277599633357
+      },
+      "ghost_edge_1e9_sensitivity": {
+        "reproduced": true,
+        "location": "pyphi/tpm.py:478-488",
+        "clean_inferred_edges": 7,
+        "ghost_inferred_edges": 10,
+        "added_edges": 3,
+        "slowdown_x_4states": 8.46552986944631
+      },
+      "maximal_complex_and_null_phi_structure": {
+        "reproduced": true,
+        "location": "pyphi/new_big_phi/__init__.py:519-526,578-582",
+        "states_tested": 48,
+        "singleton_count": 0,
+        "null_phi_structure_count": 10,
+        "null_node_indices_attr_errors": 10,
+        "relabel_flips": 0
+      },
+      "conditionally_independent_and_null_structure": {
+        "reproduced": true,
+        "location": "pyphi/tpm.py:341,pyphi/new_big_phi/__init__.py:519-526",
+        "sbn_ok": false,
+        "sbn_error": "ValueError('operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) ')",
+        "sbn_conditionally_independent": null,
+        "sbs_ok": true,
+        "sbs_conditionally_independent": true,
+        "sbs_error": null,
+        "null_phi_structure_node_indices_attr_error": true
+      },
+      "state_unreachable_pickle_doubling": {
+        "reproduced": true,
+        "location": "pyphi/exceptions.py:13-19",
+        "live_unreachable_states_in_sweep": 167,
+        "direct_msg_len": 58,
+        "worker_msg_len": 104,
+        "direct_msg_sample": "The state (1, 1, 0, 0) cannot be reached in the given TPM.",
+        "worker_msg_sample": "The state The state (1, 1, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      },
+      "cut_matrices_symmetric_asymmetry": {
+        "reproduced": true,
+        "location": "pyphi/partition.py:721-745",
+        "total_cuts": 63,
+        "asymmetric_cuts": 32
+      }
+    }
+  }
+}

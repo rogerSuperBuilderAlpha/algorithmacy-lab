@@ -1,0 +1,6 @@
+# Backlog — Stochastic Directional-Cut Screen & PyPhi Upstream PRs
+
+1. **Upstream PyPhi Issue / PR (`PYPHI-AUDIT-01`):** Open issue on `wmayner/pyphi` documenting that `MapReduce(..., shortcircuit_func=utils.is_falsy)` in `pyphi/new_big_phi/__init__.py:385-395` makes negative `sia.phi` partition-order dependent on 85.3% (291/341) of negative-`Φ` stochastic states (up to 7.94 bits diff), with the minimal `n = 4` logistic reproducer from `results/pyphi_audit.json`.
+2. **Upstream PyPhi PR (`PYPHI-PR-07`):** Implement ascending-TV unidirectional-bipartition pre-ordering inside `new_big_phi.sia()` strictly *after* `connectivity.is_strong()` and `_has_no_cause_or_effect()`, benchmarked on both deterministic (19.3x–113.0x) and strongly connected stochastic (1.37x–1.42x) `Φ <= 0` states.
+3. **Analytical proof of `Φ_4 <= n · min_dircut_tv`:** Derive the exact analytical constant `C(n)` bounding IIT-4.0 intrinsic difference `ID(P, P_cut)` in terms of product-Bernoulli total variation `TV(P, P_cut)`, testing whether `C <= 1.0` holds universally or if adversarial high-skew TPMs can exceed `C = 0.838`.
+4. **Full 64-state `n = 6` stochastic sweep with `PYPHI-PR-07` enabled:** Once `PYPHI-PR-07` is patched locally, evaluate all 64 states on `n = 6` weak-coupling and logistic panels to verify the `τ_bound(6, 0.05) = 0.0083` zero-FN screen without state stratification.
