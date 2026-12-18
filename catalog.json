@@ -14653,6 +14653,15 @@
   },
   {
    "kind": "study",
+   "id": "protocol_vs_platform_federation_n5",
+   "title": "protocol vs platform federation n5",
+   "finding": "1. **Protocol interoperability alone does not unify users under monotone or majority rules.** Under `AND` and `MAJ`, neither relay-mediated federation ($f > 0, p = 0$), direct peer federation ($f = 0, p > 0$), nor hybrid federation ($f = p = 1$) achieves even a single state of cross-instance user co-inclusion ($0.0\\%$ across all 20 federated cells)",
+   "path": "org_frontier/studies/protocol_vs_platform_federation_n5",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "proxy_replication",
    "title": "Proxy-audit replication (Dec 13)",
    "finding": "Pre-registered in [HYPOTHESES.md](org_frontier/studies/proxy_replication/HYPOTHESES.md) (commit 0ef5c9b8, pushed before `audit.py` or `analyze.py` existed)",

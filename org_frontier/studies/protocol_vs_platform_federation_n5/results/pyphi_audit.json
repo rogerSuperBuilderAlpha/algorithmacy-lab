@@ -1,0 +1,324 @@
+{
+  "cm_none_benchmark": [
+    {
+      "case": "walled_garden_XOR",
+      "n_states": 8,
+      "sparse_cm_s": 0.2265,
+      "cm_none_s": 1.328,
+      "slowdown_ratio": 5.86,
+      "whole5_spurious_neg_states": 1,
+      "whole5_worst_spurious_phi": -0.283731,
+      "cm_none_all_ones": true
+    },
+    {
+      "case": "walled_garden_AND",
+      "n_states": 8,
+      "sparse_cm_s": 0.2083,
+      "cm_none_s": 1.3162,
+      "slowdown_ratio": 6.32,
+      "whole5_spurious_neg_states": 0,
+      "whole5_worst_spurious_phi": 0,
+      "cm_none_all_ones": true
+    },
+    {
+      "case": "direct_peer_XOR",
+      "n_states": 8,
+      "sparse_cm_s": 1.3468,
+      "cm_none_s": 2.5033,
+      "slowdown_ratio": 1.86,
+      "whole5_spurious_neg_states": 4,
+      "whole5_worst_spurious_phi": -0.283731,
+      "cm_none_all_ones": true
+    }
+  ],
+  "maximal_complex_mirror_tie_bias": [
+    {
+      "case": "walled_garden_AND",
+      "mirror_tied_states": 2,
+      "picked_U1_S1": 0,
+      "picked_S2_U2": 2,
+      "null_phi_structure_returns": 0
+    },
+    {
+      "case": "walled_garden_XOR",
+      "mirror_tied_states": 8,
+      "picked_U1_S1": 0,
+      "picked_S2_U2": 8,
+      "null_phi_structure_returns": 0
+    },
+    {
+      "case": "walled_garden_MAJ",
+      "mirror_tied_states": 10,
+      "picked_U1_S1": 0,
+      "picked_S2_U2": 0,
+      "null_phi_structure_returns": 0
+    }
+  ],
+  "ghost_edge_and_precision": {
+    "rule": "XOR",
+    "f_ghost": 0.000001,
+    "inferred_edges_count": 13,
+    "clean_edges_count": 9,
+    "clean_w5_s": 0.00287,
+    "ghost_w5_s": 1.93447,
+    "ghost_slowdown_ratio": 674.9,
+    "ghost_p13_phis": [
+      1.6e-7,
+      -0.00000106,
+      0,
+      0
+    ],
+    "ghost_p6_phis": [
+      3.2e-7,
+      -0.00000106,
+      1.6e-7,
+      0
+    ],
+    "max_precision6_vs_13_diff": 1.6e-7
+  },
+  "explicit_tpm_bugs_n5": {
+    "conditionally_independent_2d_sbn_error": "ValueError: operands could not be broadcast together with shapes (32,5) (2,2,2,2,2,5) ",
+    "sbs2sbn_roundtrip_shape": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      5
+    ],
+    "sbs2sbn_expected_shape": [
+      32,
+      5
+    ],
+    "sbs2sbn_max_float_drift": 1.1102230246251565e-16,
+    "sbs2sbn_spurious_inferred_edges": 16
+  },
+  "core_grid_sia_anomalies": {
+    "total_sia_calls": 9024,
+    "negative_sia_count": 3150,
+    "negative_sia_pct": 34.907,
+    "worst_negative_sia_phi": -1.557726,
+    "system_state_tie_count": 2184,
+    "system_state_tie_pct": 24.202,
+    "mirror_pos_untied_pairs": 983,
+    "mirror_pos_untied_breaks": 5,
+    "mirror_pos_tied_pairs": 103,
+    "mirror_pos_tied_breaks": 29,
+    "mirror_pos_tied_max_diff": 0.881713,
+    "mirror_neg_pairs": 1678,
+    "mirror_neg_breaks": 768,
+    "mirror_neg_max_diff": 1.557726
+  },
+  "issues": [
+    {
+      "id": "PYPHI-FED5-01",
+      "severity": "High",
+      "file_line": "pyphi/network.py:58-75,93-105",
+      "title": "Network(tpm, cm=None) defaults to all-ones CM on n=5, bypassing is_strong() for massive slowdown and spurious negative sia.phi",
+      "evidence": [
+        {
+          "case": "walled_garden_XOR",
+          "n_states": 8,
+          "sparse_cm_s": 0.2265,
+          "cm_none_s": 1.328,
+          "slowdown_ratio": 5.86,
+          "whole5_spurious_neg_states": 1,
+          "whole5_worst_spurious_phi": -0.283731,
+          "cm_none_all_ones": true
+        },
+        {
+          "case": "walled_garden_AND",
+          "n_states": 8,
+          "sparse_cm_s": 0.2083,
+          "cm_none_s": 1.3162,
+          "slowdown_ratio": 6.32,
+          "whole5_spurious_neg_states": 0,
+          "whole5_worst_spurious_phi": 0,
+          "cm_none_all_ones": true
+        },
+        {
+          "case": "direct_peer_XOR",
+          "n_states": 8,
+          "sparse_cm_s": 1.3468,
+          "cm_none_s": 2.5033,
+          "slowdown_ratio": 1.86,
+          "whole5_spurious_neg_states": 4,
+          "whole5_worst_spurious_phi": -0.283731,
+          "cm_none_all_ones": true
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-FED5-02",
+      "severity": "High",
+      "file_line": "pyphi/new_big_phi/__init__.py:578-582",
+      "title": "maximal_complex() breaks exact mirror symmetry (U1,S1)<->(U2,S2) 100% deterministically on tied states and returns NullPhiStructure lacking .node_indices",
+      "evidence": [
+        {
+          "case": "walled_garden_AND",
+          "mirror_tied_states": 2,
+          "picked_U1_S1": 0,
+          "picked_S2_U2": 2,
+          "null_phi_structure_returns": 0
+        },
+        {
+          "case": "walled_garden_XOR",
+          "mirror_tied_states": 8,
+          "picked_U1_S1": 0,
+          "picked_S2_U2": 8,
+          "null_phi_structure_returns": 0
+        },
+        {
+          "case": "walled_garden_MAJ",
+          "mirror_tied_states": 10,
+          "picked_U1_S1": 0,
+          "picked_S2_U2": 0,
+          "null_phi_structure_returns": 0
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-FED5-03",
+      "severity": "High",
+      "file_line": "pyphi/new_big_phi/__init__.py:297-413",
+      "title": "Negative sia.phi breaks exact mirror symmetry (U1,S1)<->(U2,S2) on Phi<=0 evaluations",
+      "evidence": {
+        "total_sia_calls": 9024,
+        "negative_sia_count": 3150,
+        "negative_sia_pct": 34.907,
+        "worst_negative_sia_phi": -1.557726,
+        "system_state_tie_count": 2184,
+        "system_state_tie_pct": 24.202,
+        "mirror_pos_untied_pairs": 983,
+        "mirror_pos_untied_breaks": 5,
+        "mirror_pos_tied_pairs": 103,
+        "mirror_pos_tied_breaks": 29,
+        "mirror_pos_tied_max_diff": 0.881713,
+        "mirror_neg_pairs": 1678,
+        "mirror_neg_breaks": 768,
+        "mirror_neg_max_diff": 1.557726
+      }
+    },
+    {
+      "id": "PYPHI-FED5-04",
+      "severity": "High",
+      "file_line": "pyphi/tpm.py:329-347,446-476",
+      "title": "ExplicitTPM.conditionally_independent() crashes on valid 2D (32,5) SBN TPMs; sbn2sbs->sbs2sbn float drift causes infer_cm() edge hallucination and exact != ghost-edge slowdown",
+      "evidence": {
+        "explicit_tpm_bugs_n5": {
+          "conditionally_independent_2d_sbn_error": "ValueError: operands could not be broadcast together with shapes (32,5) (2,2,2,2,2,5) ",
+          "sbs2sbn_roundtrip_shape": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            5
+          ],
+          "sbs2sbn_expected_shape": [
+            32,
+            5
+          ],
+          "sbs2sbn_max_float_drift": 1.1102230246251565e-16,
+          "sbs2sbn_spurious_inferred_edges": 16
+        },
+        "ghost_edge_and_precision": {
+          "rule": "XOR",
+          "f_ghost": 0.000001,
+          "inferred_edges_count": 13,
+          "clean_edges_count": 9,
+          "clean_w5_s": 0.00287,
+          "ghost_w5_s": 1.93447,
+          "ghost_slowdown_ratio": 674.9,
+          "ghost_p13_phis": [
+            1.6e-7,
+            -0.00000106,
+            0,
+            0
+          ],
+          "ghost_p6_phis": [
+            3.2e-7,
+            -0.00000106,
+            1.6e-7,
+            0
+          ],
+          "max_precision6_vs_13_diff": 1.6e-7
+        }
+      }
+    },
+    {
+      "id": "PYPHI-FED5-05",
+      "severity": "Critical",
+      "file_line": "pyphi/subsystem.py:1015-1054",
+      "title": "Subsystem.intrinsic_information() uses exact float64 == instead of resolve_ties, dropping 1.665e-16 ULP ties and flipping sia.phi across zero under exact mirror symmetry",
+      "evidence": {
+        "rule": "MAJ",
+        "f": 1,
+        "p": 0,
+        "eps": 0.05,
+        "palindrome_state": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sub_left": [
+          0,
+          1,
+          2
+        ],
+        "sub_right": [
+          2,
+          3,
+          4
+        ],
+        "phi_left": 0.13042274582900348,
+        "phi_right": -0.04886720259995254,
+        "abs_diff": 0.17928994842895601,
+        "cause_ties_reported_left": 1,
+        "cause_ties_reported_right": 1,
+        "ii_top_two_diff": 1.6653345369377348e-16,
+        "total_untied_pos_breaks_in_grid": 5,
+        "max_untied_pos_break_in_grid": 0.18487196608003903
+      }
+    }
+  ],
+  "pyphi_site_packages_integrity": {
+    "pyphi_root": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+    "py_file_count": 77,
+    "tree_sha256": "cefe174c4b2a5828138a52d5a1f3d8bd39575ba248944625003c5bbd7a970b52",
+    "graphillion_stub": "/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py"
+  },
+  "ulp_tie_drop_symmetry_break": {
+    "rule": "MAJ",
+    "f": 1,
+    "p": 0,
+    "eps": 0.05,
+    "palindrome_state": [
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "sub_left": [
+      0,
+      1,
+      2
+    ],
+    "sub_right": [
+      2,
+      3,
+      4
+    ],
+    "phi_left": 0.13042274582900348,
+    "phi_right": -0.04886720259995254,
+    "abs_diff": 0.17928994842895601,
+    "cause_ties_reported_left": 1,
+    "cause_ties_reported_right": 1,
+    "ii_top_two_diff": 1.6653345369377348e-16,
+    "total_untied_pos_breaks_in_grid": 5,
+    "max_untied_pos_break_in_grid": 0.18487196608003903
+  }
+}
