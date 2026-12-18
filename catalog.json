@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -11419,6 +11419,17 @@
    "path": "org_frontier/studies/family_ties_r_ge2",
    "reproduce": [
     "python org_frontier/studies/family_ties_r_ge2/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "federated_learning_consortium_n5",
+   "title": "federated learning consortium n5",
+   "finding": "1. **Privacy Bottlenecks Split the Consortium into Internal Silos**:",
+   "path": "org_frontier/studies/federated_learning_consortium_n5",
+   "reproduce": [
+    "python -m org_frontier.studies.federated_learning_consortium_n5.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
