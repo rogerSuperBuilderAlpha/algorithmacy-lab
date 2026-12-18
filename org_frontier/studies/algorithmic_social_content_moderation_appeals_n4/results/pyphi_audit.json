@@ -1,0 +1,124 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "probes_total": 8,
+  "probes_reproduced": 6,
+  "probes": [
+    {
+      "id": "PYPHI-MOD-01",
+      "title": "Negative raw sia.phi values returned by new_big_phi.sia()",
+      "file_line": "pyphi/new_big_phi/__init__.py:297-413",
+      "reproduced": true,
+      "metrics": {
+        "negative_sia_calls_in_main_grid": 2055,
+        "min_raw_phi": -0.6633055775709306,
+        "worst_cell": {
+          "a": 0.0,
+          "r": 1.0,
+          "rule": "AND",
+          "detail": {
+            "state": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "subsystem": "CMB",
+            "raw_phi": -0.6633055775709306
+          }
+        },
+        "relabeling_raw_asymmetries_in_C2": 40,
+        "relabeling_max_raw_diff_in_C2": 0.47471616990233356
+      }
+    },
+    {
+      "id": "PYPHI-MOD-02",
+      "title": "sbn2sbs -> sbs2sbn round-trip floating-point drift mutates ExplicitTPM.infer_cm()",
+      "file_line": "pyphi/convert.py:218-391; pyphi/tpm.py:478-488",
+      "reproduced": true,
+      "metrics": {
+        "networks_tested": 75,
+        "networks_mutated": 75,
+        "total_false_edges": 495,
+        "max_roundtrip_abs_drift": 2.220446049250313e-16
+      }
+    },
+    {
+      "id": "PYPHI-MOD-03",
+      "title": "Network(tpm, cm=None) defaults to fully-connected CM causing major slowdown and raw phi drift",
+      "file_line": "pyphi/network.py:58-92",
+      "reproduced": true,
+      "metrics": {
+        "anchor": {
+          "a": 1.0,
+          "r": 0.0,
+          "rule": "AND",
+          "eps": 0.05
+        },
+        "explicit_cm_edges": 3,
+        "time_explicit_cm_s": 0.022098,
+        "time_cm_none_s": 0.392422,
+        "slowdown_factor": 17.758,
+        "max_raw_phi_diff": 0.39447896126787463
+      }
+    },
+    {
+      "id": "PYPHI-MOD-04",
+      "title": "Single 1e-9 floating-point perturbation creates ghost edges in infer_cm() and slows sia()",
+      "file_line": "pyphi/tpm.py:478-488",
+      "reproduced": false,
+      "metrics": {
+        "orig_cm_edges": 3,
+        "ghost_cm_edges": 7,
+        "added_ghost_edges": 4,
+        "time_orig_s": 0.022098,
+        "time_ghost_s": 0.021724,
+        "slowdown_factor": 0.983
+      }
+    },
+    {
+      "id": "PYPHI-MOD-05",
+      "title": "NullPhiStructure returned by maximal_complex() lacks .node_indices attribute",
+      "file_line": "pyphi/new_big_phi/__init__.py:519-526, 578-582",
+      "reproduced": true,
+      "metrics": {
+        "states_tested": 16,
+        "missing_node_indices_count": 16,
+        "returned_type": "NullPhiStructure"
+      }
+    },
+    {
+      "id": "PYPHI-MOD-06",
+      "title": "maximal_complex() returns 1-node singletons and/or flips tied winners under node relabeling",
+      "file_line": "pyphi/new_big_phi/__init__.py:565-582",
+      "reproduced": false,
+      "metrics": {
+        "states_tested": 96,
+        "singleton_returns": 0,
+        "relabeling_winner_flips": 0
+      }
+    },
+    {
+      "id": "PYPHI-MOD-07",
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on 2D state-by-node TPMs",
+      "file_line": "pyphi/tpm.py:329-347",
+      "reproduced": true,
+      "metrics": {
+        "tpm_shape": [
+          16,
+          4
+        ],
+        "exception": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      }
+    },
+    {
+      "id": "PYPHI-MOD-08",
+      "title": "StateUnreachableError pickle round-trip doubles error message string",
+      "file_line": "pyphi/exceptions.py:13-19",
+      "reproduced": true,
+      "metrics": {
+        "original_message": "The state (0, 0, 0, 0) cannot be reached in the given TPM.",
+        "unpickled_message": "The state The state (0, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      }
+    }
+  ]
+}
