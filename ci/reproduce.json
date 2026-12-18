@@ -16872,6 +16872,39 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/dao_token_vs_quadratic_governance_n4/FINDINGS.md"
+    },
+    {
+      "name": "content-moderation-appeals-triad-n4-quick",
+      "cmd": "python -m org_frontier.studies.content_moderation_appeals_triad_n4.study --quick",
+      "expect": [
+        "C1 decoupled R control (max_whole=0.00e+00, r_incl=0.00): PASS",
+        "C2 symmetric asym=0 baseline (rerun_diff=0.0e+00): PASS",
+        "C3 node-relabeling invariance (max_pos_diff=1.48e-01): FAIL",
+        "RULE=AND e0_phi4max=0.317614 e05_phi4max=0.167165 e1_phi4max=0.000000 e0_R=0.636 e05_R=0.583 e1_R=0.125 e1_cma_unique=0.000 over05_clamp=0.012925 under05_clamp=0.006489",
+        "RULE=XOR e0_phi4max=0.317614 e05_phi4max=0.317293 e1_phi4max=0.317614 e0_R=0.545 e05_R=0.571 e1_R=0.455 e1_cma_unique=0.000 over05_clamp=0.066680 under05_clamp=0.052669",
+        "RULE=MAJ e0_phi4max=0.294920 e05_phi4max=0.334330 e1_phi4max=0.000000 e0_R=0.400 e05_R=0.667 e1_R=0.300 e1_cma_unique=0.000 over05_clamp=0.047229 under05_clamp=0.071214",
+        "PYPHI_AUDIT issues=5 ids=PYPHI-MOD-01,PYPHI-MOD-03,PYPHI-MOD-04,PYPHI-MOD-06,PYPHI-MOD-05",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/content_moderation_appeals_triad_n4/FINDINGS.md"
+    },
+    {
+      "name": "content-moderation-appeals-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_social_content_moderation_appeals_n4.study --quick",
+      "expect": [
+        "PYPHI_INTEGRITY: files=77 sha256_unchanged=True",
+        "C1 decoupled null (176 evals, max|Phi|=0.000000): PASS",
+        "C2 relabeling invariance (48 states, clamped_mismatches=0, raw_mismatches=20): PASS",
+        "C3 eps=0.50 collapse (528 evals, max|Phi|=0.000000): PASS",
+        "CORNER AND: (0,0)_CM=16/16 (1,0)_AB=16/16 (1,1)_CMAB=0/13 phi4=0.086841 C=0.3846 M=0.8462",
+        "CORNER XOR: (0,0)_CM=16/16 (1,0)_AB=16/16 (1,1)_CMAB=8/8 phi4=0.436225 C=1.0000 M=1.0000",
+        "CORNER MAJ: (0,0)_CM=16/16 (1,0)_AB=16/16 (1,1)_CMAB=0/16 phi4=0.018955 C=0.2500 M=0.7500",
+        "PYPHI_AUDIT_SMOKE: neg_sia=19 ci_value_error=True null_missing_node_indices=True pickle_doubled=True",
+        "QUICK_COMPLETE:"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_social_content_moderation_appeals_n4/FINDINGS.md"
     }
   ]
 }
