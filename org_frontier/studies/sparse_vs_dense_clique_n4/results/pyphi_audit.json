@@ -1,0 +1,193 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "pyphi_files_count_before": 77,
+  "pyphi_sha256_before": "54e4f3f404e52b9604cb7c08afd6eacc8c8d975a79bbe2c038d7089e5716d471",
+  "pyphi_files_count_after": 77,
+  "pyphi_sha256_after": "54e4f3f404e52b9604cb7c08afd6eacc8c8d975a79bbe2c038d7089e5716d471",
+  "disk_unchanged": true,
+  "reproduced_count": 9,
+  "total_probes": 10,
+  "defects": {
+    "1_negative_raw_sia_phi": {
+      "reproduced": true,
+      "source_ref": "pyphi/new_big_phi/__init__.py:297 (sia)",
+      "neg_count": 1223,
+      "total_sia_calls": 16720,
+      "min_raw_phi": -3.8830571746410087,
+      "example": {
+        "topo": "K4P",
+        "rule": "AND",
+        "eps": 0.01,
+        "subset": "BCD",
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "raw_phi": -3.8830571746410087
+      }
+    },
+    "2_relabeling_asymmetry": {
+      "reproduced": true,
+      "source_ref": "pyphi/new_big_phi/__init__.py:290-330 (sia_minimization_key / sia)",
+      "total_checks": 5280,
+      "raw_asym_count": 98,
+      "max_raw_diff": 0.4140939372425202,
+      "clamped_asym_count": 0,
+      "max_clamped_diff": 0.0,
+      "worst_raw_example": {
+        "topo": "K4",
+        "perm": "cycle3",
+        "rule": "MAJ",
+        "subset": "ABCD",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_orig": -0.4140939372425202,
+        "raw_perm": 0.0,
+        "diff": 0.4140939372425202
+      },
+      "worst_clamped_example": null,
+      "per_perm": {
+        "C4:rotation": {
+          "checks": 880,
+          "raw_asym": 0,
+          "clamped_asym": 0
+        },
+        "C4:rotation2": {
+          "checks": 880,
+          "raw_asym": 0,
+          "clamped_asym": 0
+        },
+        "C4:reversal": {
+          "checks": 880,
+          "raw_asym": 0,
+          "clamped_asym": 0
+        },
+        "K4:cycle3": {
+          "checks": 880,
+          "raw_asym": 34,
+          "clamped_asym": 0
+        },
+        "K4:transposition": {
+          "checks": 880,
+          "raw_asym": 28,
+          "clamped_asym": 0
+        },
+        "K4:reversal": {
+          "checks": 880,
+          "raw_asym": 36,
+          "clamped_asym": 0
+        }
+      }
+    },
+    "3_infer_cm_false_edges": {
+      "reproduced": true,
+      "source_ref": "pyphi/tpm.py:478 (ExplicitTPM.infer_cm)",
+      "mutated_networks": 5,
+      "total_networks_tested": 35,
+      "total_false_edges": 0,
+      "total_missing_edges": 22,
+      "mutated": [
+        {
+          "topo": "C4",
+          "rule": "THRESH_2",
+          "false_edges": 0,
+          "missing_edges": 4
+        },
+        {
+          "topo": "C4",
+          "rule": "THRESH_3",
+          "false_edges": 0,
+          "missing_edges": 4
+        },
+        {
+          "topo": "B4",
+          "rule": "THRESH_3",
+          "false_edges": 0,
+          "missing_edges": 8
+        },
+        {
+          "topo": "CHORD",
+          "rule": "THRESH_3",
+          "false_edges": 0,
+          "missing_edges": 4
+        },
+        {
+          "topo": "K4E",
+          "rule": "THRESH_3",
+          "false_edges": 0,
+          "missing_edges": 2
+        }
+      ]
+    },
+    "4_cm_none_slowdown_and_drift": {
+      "reproduced": false,
+      "source_ref": "pyphi/network.py:98 (Network.__init__ cm is None)",
+      "probe": "K4 XOR eps=0.05, full system, 16 states",
+      "dt_explicit_cm_s": 3.232475,
+      "dt_cm_none_s": 3.301586,
+      "slowdown_factor": 1.021,
+      "max_raw_phi_drift": 0.0
+    },
+    "5_ghost_edge_1e9": {
+      "reproduced": true,
+      "source_ref": "pyphi/tpm.py:478 (ExplicitTPM.infer_cm zero-tolerance equality)",
+      "probe": "B4 XOR eps=0.05 + 1e-9 on absent A->C",
+      "ghost_false_edges_vs_cm": 1,
+      "inferred_clean_edges": 8,
+      "inferred_ghost_edges": 9,
+      "dt_explicit_cm_s": 0.893517,
+      "dt_ghost_s": 0.912369,
+      "slowdown_factor": 1.021,
+      "max_raw_phi_drift": 0.3573660500345736
+    },
+    "6_maximal_complex_and_null_phi_structure": {
+      "reproduced": true,
+      "source_ref": "pyphi/new_big_phi/__init__.py:519 (NullPhiStructure) & :578 (maximal_complex)",
+      "states_tested": 320,
+      "singleton_winners": 16,
+      "null_phi_structure_attr_errors": 127,
+      "relabeling_flips": 90
+    },
+    "7_state_unreachable_pickle_doubling": {
+      "reproduced": true,
+      "source_ref": "pyphi/exceptions.py:13-16 (StateUnreachableError.__init__)",
+      "live_unreachable_count": 1158,
+      "orig_msg": "The state (1, 0, 1, 0) cannot be reached in the given TPM.",
+      "unpickled_msg": "The state The state (1, 0, 1, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "pool_msg": "The state The state (1, 0, 1, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "pickle_doubled": true,
+      "pool_doubled": true
+    },
+    "8_conditionally_independent_2d_tpm": {
+      "reproduced": true,
+      "source_ref": "pyphi/tpm.py:329 (ExplicitTPM.conditionally_independent)",
+      "detail": "raised ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+    },
+    "9_cut_matrices_symmetric_asymmetry": {
+      "reproduced": true,
+      "source_ref": "pyphi/partition.py:721 (_cut_matrices)",
+      "total_matrices": 63,
+      "asymmetric_matrices": 32
+    },
+    "10_jsonify_dumps_sia_warnings_or_ties": {
+      "reproduced": true,
+      "source_ref": "pyphi/jsonify.py:186 (dumps)",
+      "warning_count": 7,
+      "sample_warnings": [
+        "PyPhiWarning: Serializing ties in SystemIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+        "PyPhiWarning: Serializing ties in RepertoireIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+        "PyPhiWarning: Serializing ties in StateSpecification is not currently supported; tie information will be lost.",
+        "PyPhiWarning: Serializing ties in RepertoireIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+        "PyPhiWarning: Serializing ties in StateSpecification is not currently supported; tie information will be lost."
+      ],
+      "has_ties_attr": true,
+      "ties_serialized": false
+    }
+  }
+}
