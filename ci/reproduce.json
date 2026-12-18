@@ -16360,6 +16360,21 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "mortgage-underwriting-avm-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_mortgage_underwriting_appraisal_n4.study --quick",
+      "expect": [
+        "pyphi_files=77 sha256_unchanged=True",
+        "C1_null_pass=True C2_relabel_xor11_pass=True C3_eps05_pass=True",
+        "rule=AND (0,0)_BL=16/16 (1,0)_AG=16/16 (1,1)_4node_pct=0.00 (1,1)_B_pct=33.33 (1,1)_L_pct=66.67 (1,1)_phi4=0.094279",
+        "rule=XOR (0,0)_BL=16/16 (1,0)_AG=16/16 (1,1)_4node_pct=100.00 (1,1)_B_pct=100.00 (1,1)_L_pct=100.00 (1,1)_phi4=0.625054",
+        "rule=MAJ (0,0)_BL=16/16 (1,0)_AG=16/16 (1,1)_4node_pct=10.00 (1,1)_B_pct=70.00 (1,1)_L_pct=70.00 (1,1)_phi4=0.039702",
+        "pyphi_probes sbn_sbs_drift=True ci_valueerror=True null_missing_node_indices=True",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_mortgage_underwriting_appraisal_n4/FINDINGS.md"
     }
   ]
 }
