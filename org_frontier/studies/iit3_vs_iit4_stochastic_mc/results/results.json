@@ -1,0 +1,491 @@
+{
+  "controls": {
+    "C1_pass": true,
+    "C2_pass": true,
+    "c2_neg_phi_sym_breaks_4": 13
+  },
+  "verdicts": {
+    "H1": {
+      "verdict": "REFUTED",
+      "zero_ties": 7,
+      "broken_to_2node": 0,
+      "broken_to_3node": 7,
+      "details": {
+        "53": {
+          "ties_3v2": 0,
+          "mc_strict_whole": true,
+          "mc_weak_whole": true,
+          "mc_sizes": [
+            0,
+            2,
+            3
+          ],
+          "whole_phi": 1.898808,
+          "mc_phi": 1.898808
+        },
+        "59": {
+          "ties_3v2": 0,
+          "mc_strict_whole": true,
+          "mc_weak_whole": true,
+          "mc_sizes": [
+            0,
+            2,
+            3
+          ],
+          "whole_phi": 1.91246,
+          "mc_phi": 1.91246
+        },
+        "86": {
+          "ties_3v2": 0,
+          "mc_strict_whole": true,
+          "mc_weak_whole": true,
+          "mc_sizes": [
+            0,
+            2,
+            3
+          ],
+          "whole_phi": 1.91246,
+          "mc_phi": 1.91246
+        },
+        "99": {
+          "ties_3v2": 0,
+          "mc_strict_whole": true,
+          "mc_weak_whole": true,
+          "mc_sizes": [
+            0,
+            2,
+            3
+          ],
+          "whole_phi": 1.898808,
+          "mc_phi": 1.898808
+        },
+        "103": {
+          "ties_3v2": 0,
+          "mc_strict_whole": true,
+          "mc_weak_whole": true,
+          "mc_sizes": [
+            3
+          ],
+          "whole_phi": 1.91246,
+          "mc_phi": 1.91246
+        },
+        "107": {
+          "ties_3v2": 0,
+          "mc_strict_whole": true,
+          "mc_weak_whole": true,
+          "mc_sizes": [
+            3
+          ],
+          "whole_phi": 1.91246,
+          "mc_phi": 1.91246
+        },
+        "108": {
+          "ties_3v2": 0,
+          "mc_strict_whole": true,
+          "mc_weak_whole": true,
+          "mc_sizes": [
+            3
+          ],
+          "whole_phi": 1.91246,
+          "mc_phi": 1.91246
+        }
+      }
+    },
+    "H2": {
+      "verdict": "REFUTED",
+      "max_strict_overlap_out_of_40": 16,
+      "by_eps": {
+        "0.0": {
+          "iit3_strict": 16,
+          "iit4_strict": 8,
+          "both_strict": 0,
+          "iit3_weak": 16,
+          "iit4_weak": 24,
+          "both_weak": 16
+        },
+        "0.001": {
+          "iit3_strict": 32,
+          "iit4_strict": 24,
+          "both_strict": 16,
+          "iit3_weak": 32,
+          "iit4_weak": 24,
+          "both_weak": 16
+        },
+        "0.01": {
+          "iit3_strict": 32,
+          "iit4_strict": 24,
+          "both_strict": 16,
+          "iit3_weak": 32,
+          "iit4_weak": 24,
+          "both_weak": 16
+        },
+        "0.05": {
+          "iit3_strict": 32,
+          "iit4_strict": 24,
+          "both_strict": 16,
+          "iit3_weak": 32,
+          "iit4_weak": 24,
+          "both_weak": 16
+        },
+        "0.1": {
+          "iit3_strict": 32,
+          "iit4_strict": 24,
+          "both_strict": 16,
+          "iit3_weak": 32,
+          "iit4_weak": 24,
+          "both_weak": 16
+        },
+        "0.2": {
+          "iit3_strict": 32,
+          "iit4_strict": 24,
+          "both_strict": 16,
+          "iit3_weak": 32,
+          "iit4_weak": 24,
+          "both_weak": 16
+        }
+      }
+    },
+    "H3": {
+      "verdict": "REFUTED",
+      "iit4_rescued_orbits": 0,
+      "iit4_rescued_forms": 0,
+      "iit3_kept_orbits": 7
+    },
+    "H4": {
+      "verdict": "REFUTED",
+      "iit4_kept_strict3": 3,
+      "iit3_not_strict3": 1
+    },
+    "H5": {
+      "verdict": "SUPPORTED",
+      "h5a_non_sc_zero": true,
+      "h5b_ctrl_agree_strict3": true
+    },
+    "H6": {
+      "verdict": "REFUTED",
+      "mono_violations": [],
+      "half_violations": [
+        [
+          "iit3",
+          53,
+          0.423075,
+          0.239231
+        ],
+        [
+          "iit3",
+          99,
+          0.423075,
+          0.239231
+        ],
+        [
+          "iit3",
+          106,
+          0.249898,
+          0.194636
+        ],
+        [
+          "iit4",
+          106,
+          0.487773,
+          0.255274
+        ]
+      ]
+    }
+  },
+  "sm_overlap_by_eps": {
+    "0.0": {
+      "iit3_strict": 16,
+      "iit4_strict": 8,
+      "both_strict": 0,
+      "iit3_weak": 16,
+      "iit4_weak": 24,
+      "both_weak": 16
+    },
+    "0.001": {
+      "iit3_strict": 32,
+      "iit4_strict": 24,
+      "both_strict": 16,
+      "iit3_weak": 32,
+      "iit4_weak": 24,
+      "both_weak": 16
+    },
+    "0.01": {
+      "iit3_strict": 32,
+      "iit4_strict": 24,
+      "both_strict": 16,
+      "iit3_weak": 32,
+      "iit4_weak": 24,
+      "both_weak": 16
+    },
+    "0.05": {
+      "iit3_strict": 32,
+      "iit4_strict": 24,
+      "both_strict": 16,
+      "iit3_weak": 32,
+      "iit4_weak": 24,
+      "both_weak": 16
+    },
+    "0.1": {
+      "iit3_strict": 32,
+      "iit4_strict": 24,
+      "both_strict": 16,
+      "iit3_weak": 32,
+      "iit4_weak": 24,
+      "both_weak": 16
+    },
+    "0.2": {
+      "iit3_strict": 32,
+      "iit4_strict": 24,
+      "both_strict": 16,
+      "iit3_weak": 32,
+      "iit4_weak": 24,
+      "both_weak": 16
+    }
+  },
+  "audit_iit4": {
+    "total_pairs": 167,
+    "total_elapsed_s": 33.23,
+    "pairs_with_neg_whole_phi": 88,
+    "total_neg_whole_phi_states": 252,
+    "total_neg_sub_phi_count": 252,
+    "min_neg_whole_phi": -3.971687,
+    "pairs_with_sia_state_ties": 147,
+    "pairs_with_sia_state_ties_noisy": 88,
+    "mc_null_attr_errors_total": 336,
+    "mc_null_attr_errors_noisy": 265,
+    "neg_phi_sym_breaks_c2": [
+      {
+        "orbit": 53,
+        "rep": 307,
+        "second": 789,
+        "eps": 0.001,
+        "negs_rep": [
+          -3.97169,
+          -2.97684,
+          -1.32743,
+          -1.25836
+        ],
+        "negs_second": [
+          -3.97169,
+          -3.97169,
+          -1.4938,
+          -1.32743
+        ]
+      },
+      {
+        "orbit": 53,
+        "rep": 307,
+        "second": 789,
+        "eps": 0.01,
+        "negs_rep": [
+          -2.26067,
+          -1.31099,
+          -0.77379,
+          -0.70565
+        ],
+        "negs_second": [
+          -2.26067,
+          -2.26067,
+          -0.93749,
+          -0.77379
+        ]
+      },
+      {
+        "orbit": 53,
+        "rep": 307,
+        "second": 789,
+        "eps": 0.05,
+        "negs_rep": [
+          -1.03461,
+          -0.39244,
+          -0.32857,
+          -0.2623
+        ],
+        "negs_second": [
+          -1.03461,
+          -1.03461,
+          -0.54411,
+          -0.39244
+        ]
+      },
+      {
+        "orbit": 62,
+        "rep": 316,
+        "second": 794,
+        "eps": 0.001,
+        "negs_rep": [
+          -3.97169,
+          -2.97684,
+          -1.32743,
+          -1.25836
+        ],
+        "negs_second": [
+          -3.97169,
+          -3.97169,
+          -1.4938,
+          -1.32743
+        ]
+      },
+      {
+        "orbit": 62,
+        "rep": 316,
+        "second": 794,
+        "eps": 0.01,
+        "negs_rep": [
+          -2.26067,
+          -1.31099,
+          -0.77379,
+          -0.70565
+        ],
+        "negs_second": [
+          -2.26067,
+          -2.26067,
+          -0.77379,
+          -0.77379
+        ]
+      },
+      {
+        "orbit": 62,
+        "rep": 316,
+        "second": 794,
+        "eps": 0.05,
+        "negs_rep": [
+          -1.03461,
+          -0.39244,
+          -0.32857,
+          -0.2623
+        ],
+        "negs_second": [
+          -1.03461,
+          -1.03461,
+          -0.54411
+        ]
+      },
+      {
+        "orbit": 62,
+        "rep": 316,
+        "second": 794,
+        "eps": 0.1,
+        "negs_rep": [
+          -0.55272,
+          -0.55272,
+          -0.23688,
+          -0.17861
+        ],
+        "negs_second": [
+          -0.55272,
+          -0.55272,
+          -0.37317,
+          -0.23688
+        ]
+      },
+      {
+        "orbit": 62,
+        "rep": 316,
+        "second": 794,
+        "eps": 0.2,
+        "negs_rep": [
+          -0.18396,
+          -0.18396,
+          -0.09906,
+          -0.05297
+        ],
+        "negs_second": [
+          -0.20337,
+          -0.18396,
+          -0.18396,
+          -0.09906
+        ]
+      },
+      {
+        "orbit": 99,
+        "rep": 460,
+        "second": 842,
+        "eps": 0.001,
+        "negs_rep": [
+          -3.97169,
+          -2.97684,
+          -1.32743,
+          -1.25836
+        ],
+        "negs_second": [
+          -3.97169,
+          -1.4938
+        ]
+      },
+      {
+        "orbit": 99,
+        "rep": 460,
+        "second": 842,
+        "eps": 0.01,
+        "negs_rep": [
+          -2.26067,
+          -1.31099,
+          -0.77379,
+          -0.70565
+        ],
+        "negs_second": [
+          -2.26067,
+          -2.26067,
+          -0.93749,
+          -0.93749
+        ]
+      },
+      {
+        "orbit": 99,
+        "rep": 460,
+        "second": 842,
+        "eps": 0.05,
+        "negs_rep": [
+          -1.03461,
+          -0.39244,
+          -0.32857,
+          -0.2623
+        ],
+        "negs_second": [
+          -1.03461
+        ]
+      },
+      {
+        "orbit": 99,
+        "rep": 460,
+        "second": 842,
+        "eps": 0.1,
+        "negs_rep": [
+          -0.55272,
+          -0.55272,
+          -0.23688
+        ],
+        "negs_second": [
+          -0.55272,
+          -0.37317
+        ]
+      },
+      {
+        "orbit": 99,
+        "rep": 460,
+        "second": 842,
+        "eps": 0.2,
+        "negs_rep": [
+          -0.18396,
+          -0.09906
+        ],
+        "negs_second": [
+          -0.20337,
+          -0.18396
+        ]
+      }
+    ],
+    "warnings": []
+  },
+  "audit_iit3": {
+    "total_pairs": 167,
+    "total_elapsed_s": 109.05,
+    "mean_s_det": 0.6741,
+    "mean_s_noisy": 1.6834,
+    "max_s_noisy": 3.8465,
+    "anomalies_count": 0,
+    "neg_phi_count": 0,
+    "warnings": []
+  }
+}

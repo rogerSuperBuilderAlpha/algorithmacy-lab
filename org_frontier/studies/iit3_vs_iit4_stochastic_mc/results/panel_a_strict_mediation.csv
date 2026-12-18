@@ -1,0 +1,25 @@
+eps,orbit_id,rep_code,sm_forms,node_types,iit3_whole_phi,iit3_mc_phi,iit3_mc_strict_whole,iit3_mc_weak_whole,iit3_mc_sizes,iit3_mc_ties_3v2,iit4_whole_phi,iit4_mc_phi,iit4_mc_strict_whole,iit4_mc_weak_whole,iit4_mc_sizes,iit4_mc_ties_3v2,iit4_det_reach_whole_phi,iit4_det_reach_mc_strict_whole
+0.0,53,307,8,and+one-input+one-input,0.4375,1.0,True,True,"[2, 3]",0,2.0,2.0,False,True,"[0, 2, 3]",1,2.0,False
+0.0,62,316,16,and+one-input+one-input,0.4375,1.0,False,False,[2],0,0.0,2.0,False,False,[2],0,0.0,False
+0.0,99,460,8,and+one-input+one-input,0.4375,1.0,True,True,"[2, 3]",0,2.0,2.0,False,True,"[0, 2, 3]",1,2.0,False
+0.0,106,869,8,one-input+one-input+xor,0.25,1.0,False,False,[2],0,0.5,0.5,True,True,[3],0,0.5,True
+0.001,53,307,8,and+one-input+one-input,0.436006,0.996004,True,True,"[2, 3]",0,1.989693,1.989693,True,True,"[0, 2, 3]",0,1.989693,True
+0.001,62,316,16,and+one-input+one-input,0.434759,0.996004,True,True,"[2, 3]",0,0.0,0.996556,False,False,"[0, 2]",0,0.0,False
+0.001,99,460,8,and+one-input+one-input,0.436006,0.996004,True,True,"[2, 3]",0,1.989693,1.989693,True,True,"[0, 2, 3]",0,1.989693,True
+0.001,106,869,8,one-input+one-input+xor,0.249999,0.996004,False,False,[2],0,0.498779,0.498779,True,True,"[0, 3]",0,0.498779,True
+0.01,53,307,8,and+one-input+one-input,0.423075,0.9604,True,True,"[2, 3]",0,1.898808,1.898808,True,True,"[0, 2, 3]",0,1.898808,True
+0.01,62,316,16,and+one-input+one-input,0.410852,0.9604,True,True,"[2, 3]",0,0.0,0.965418,False,False,"[0, 2]",0,0.0,False
+0.01,99,460,8,and+one-input+one-input,0.423075,0.9604,True,True,"[2, 3]",0,1.898808,1.898808,True,True,"[0, 2, 3]",0,1.898808,True
+0.01,106,869,8,one-input+one-input+xor,0.249898,0.9604,False,False,[2],0,0.487773,0.487773,True,True,"[0, 3]",0,0.487773,True
+0.05,53,307,8,and+one-input+one-input,0.374605,0.81,True,True,"[2, 3]",0,1.533412,1.533412,True,True,"[0, 2, 3]",0,1.533412,True
+0.05,62,316,16,and+one-input+one-input,0.31923,0.81,True,True,"[2, 3]",0,0.0,0.825703,False,False,"[0, 2]",0,0.0,False
+0.05,99,460,8,and+one-input+one-input,0.374605,0.81,True,True,"[2, 3]",0,1.533412,1.533412,True,True,"[0, 2, 3]",0,1.533412,True
+0.05,106,869,8,one-input+one-input+xor,0.247246,0.81,False,False,[2],0,0.438635,0.438635,True,True,"[0, 3]",0,0.438635,True
+0.1,53,307,8,and+one-input+one-input,0.326626,0.64,True,True,"[2, 3]",0,1.155438,1.155438,True,True,"[0, 2, 3]",0,1.155438,True
+0.1,62,316,16,and+one-input+one-input,0.231111,0.64,True,True,"[2, 3]",0,0.0,0.655332,False,False,"[0, 2]",0,0.0,False
+0.1,99,460,8,and+one-input+one-input,0.326626,0.64,True,True,"[2, 3]",0,1.155438,1.155438,True,True,"[0, 2, 3]",0,1.155438,True
+0.1,106,869,8,one-input+one-input+xor,0.237954,0.64,False,False,[2],0,0.376945,0.376945,True,True,"[0, 3]",0,0.376945,True
+0.2,53,307,8,and+one-input+one-input,0.239231,0.36,True,True,"[2, 3]",0,0.610634,0.610634,True,True,"[0, 2, 3]",0,0.610634,True
+0.2,62,316,16,and+one-input+one-input,0.113418,0.36,True,True,"[2, 3]",0,0.0,0.365018,False,False,"[0, 2]",0,0.0,False
+0.2,99,460,8,and+one-input+one-input,0.239231,0.36,True,True,"[2, 3]",0,0.610634,0.610634,True,True,"[0, 2, 3]",0,0.610634,True
+0.2,106,869,8,one-input+one-input+xor,0.194636,0.36,False,False,[2],0,0.255274,0.255274,True,True,"[0, 3]",0,0.255274,True

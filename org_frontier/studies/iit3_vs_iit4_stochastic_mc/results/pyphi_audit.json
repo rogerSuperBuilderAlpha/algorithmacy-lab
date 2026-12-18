@@ -1,0 +1,79 @@
+{
+  "study": "iit3_vs_iit4_stochastic_mc",
+  "date": "2026-12-17",
+  "environments": {
+    "iit3": {
+      "pyphi": "1.2.0",
+      "python": "3.9",
+      "elapsed_s": 109.05,
+      "pairs": 167
+    },
+    "iit4": {
+      "pyphi": "1.2.1.dev1470+gb78d0e342",
+      "python": "3.13",
+      "stub_graphillion": true,
+      "elapsed_s": 33.23,
+      "pairs": 167
+    }
+  },
+  "issues": [
+    {
+      "id": "PYPHI4-STOCH-1",
+      "severity": "high",
+      "category": "numerical_discontinuity_and_precision_sensitivity",
+      "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+      "location": "pyphi/new_big_phi/__init__.py:291-295 (sia_minimization_key) + pyphi.config.PRECISION",
+      "summary": "1.0-bit jump discontinuity in 2-node sia.phi at eps -> 0+ controlled by pyphi.config.PRECISION due to sia_minimization_key=(normalized_phi, -phi).",
+      "empirical_impact": "Explains all 240 exact 3-node vs 2-node major-complex ties across 7 orbits (53, 59, 86, 99, 103, 107, 108) and the 0/40 strict-mediation overlap at eps=0.0 in PR #1571. On code=307 state=(0,0,1) subsystem=(0,2), bidirectional cut (2 edges) has phi=2.0, normalized_phi=1.0 and unidirectional cut (1 edge) has phi=1.0, normalized_phi=1.0. At eps=1e-6, normalized_phi differs by 2e-12 (0.999996557303 vs 0.999996557305): under PRECISION=6 sia.phi returns 1.999993 (tie broken by -phi), whereas under PRECISION=12 sia.phi drops discontinuously by 1.0 bit to 0.999997.",
+      "reproducer": "code=307 (orbit 53), eps=1e-6, state=(0,0,1), Subsystem(net, (0,0,1), (0,2)): pyphi.config.PRECISION=6 -> sia.phi=1.999993; pyphi.config.PRECISION=12 -> sia.phi=0.999997."
+    },
+    {
+      "id": "PYPHI4-STOCH-2",
+      "severity": "high",
+      "category": "symmetry_violation",
+      "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+      "location": "pyphi/new_big_phi/__init__.py:381-394 (MapReduce shortcircuit_func=utils.is_falsy)",
+      "summary": "Node-permutation symmetry breaking on negative sia.phi persists across all noisy TPMs (eps in {0.001..0.20}), reaching min_neg_whole_phi=-3.971687.",
+      "empirical_impact": "13/24 noisy C2 orbit-invariance checks had mismatched negative whole_phi multisets between isomorphic S_3 x Z_2^3 orbit members (e.g., orbit 53 rep=307 vs member=789 at eps=0.001: [-3.97169, -2.97684, -1.32743, -1.25836] vs [-3.97169, -3.97169, -1.4938, -1.32743]). 88/167 pairs and 252 whole-system states returned negative sia.phi.",
+      "reproducer": "Orbit 53 codes 307 and 789 at eps=0.01: both are S_3 x Z_2^3 isomorphic, yet sorted negative whole_phi multisets differ ([-2.26067, -1.31099, -0.77379, -0.70565] vs [-2.26067, -2.26067, -0.93749, -0.77379])."
+    },
+    {
+      "id": "PYPHI4-STOCH-3",
+      "severity": "high",
+      "category": "silent_tie_ambiguity",
+      "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+      "location": "pyphi/new_big_phi/__init__.py:369-370 (system_intrinsic_information state ties)",
+      "summary": "Silent system_state tie ambiguity persists on noisy TPMs (eps=0.01): 88/108 noisy pairs have tied system_state, and 19 sampled states at eps=0.01 yield distinct sia.phi values across tied cause/effect states (spread up to 2.260673 bits).",
+      "empirical_impact": "Execution noise does not eliminate system_intrinsic_information ties when symmetric inputs tie. On code=316 eps=0.01 state=(1,1,1), 2 tied cause states produce distinct sia.phi values [-2.260673, 0.0] (spread 2.260673 bits) with zero warning.",
+      "reproducer": "code=316, eps=0.01, state=(1,1,1): system_intrinsic_information returns 2 tied cause states yielding sia.phi in {-2.260673, 0.0}."
+    },
+    {
+      "id": "PYPHI4-STOCH-4",
+      "severity": "medium",
+      "category": "api_return_type_bug",
+      "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+      "location": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex default=NullPhiStructure())",
+      "summary": "maximal_complex() returns NullPhiStructure (missing .node_indices) instead of NullSystemIrreducibilityAnalysis on 265 noisy reducible states (336 total).",
+      "empirical_impact": "Calling mc.node_indices raises AttributeError on any noisy reducible state. Fix: default=NullSystemIrreducibilityAnalysis().",
+      "reproducer": "code=316, eps=0.01, state=(1,1,0): new_big_phi.maximal_complex(net, (1,1,0)) returns NullPhiStructure with hasattr(mc, 'node_indices') == False."
+    },
+    {
+      "id": "PYPHI4-STOCH-5",
+      "severity": "medium",
+      "category": "dead_code_and_ergonomics",
+      "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+      "location": "pyphi/new_big_phi/__init__.py:352 (if partitions == 'GENERAL') and pyphi/models/cuts.py:301-305 (cut_matrix(n))",
+      "summary": "Confirmed dead-code check `if partitions == 'GENERAL':` inside `if partitions is None:` and `GeneralSetPartition.cut_matrix(n)` requiring full network size n (raises IndexError when passed subsystem size 2 for node_indices=(0,2)).",
+      "empirical_impact": "Independently encountered during partition-level diagnostic inspection on Subsystem(net, (0,0,1), (0,2))."
+    },
+    {
+      "id": "PYPHI3-STOCH-1",
+      "severity": "low",
+      "category": "performance_bottleneck",
+      "pyphi_version": "1.2.0",
+      "location": "pyphi/compute/network.py & pyphi/distance.py (EMD over non-deterministic 3-node TPMs)",
+      "summary": "2.5x per-form slowdown on noisy 3-node TPMs (mean 0.6741s deterministic -> 1.6834s noisy, max 3.8465s; 109.05s total vs 33.23s for PyPhi 4.0) with 0 anomalies and 0 negative phi values.",
+      "empirical_impact": "PyPhi 1.2.0 showed zero major_complex/complexes mismatches, zero negative phi, and zero orbit-invariance violations across all 167 pairs, but is 3.3x slower than PyPhi 4.0 on noisy 3-node networks."
+    }
+  ]
+}
