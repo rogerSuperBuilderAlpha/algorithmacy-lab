@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9466,6 +9466,17 @@
    "path": "org_frontier/studies/algo_transparency",
    "reproduce": [
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_cyber_soc_incident_response_n4",
+   "title": "algorithmic cyber soc incident response n4",
+   "finding": "When a security operations center delegates endpoint containment to an autonomous SOAR/EDR engine (`A`) without a human-in-the-loop veto, the engine and the CISO / Incident Commander (`C`) rapidly lock into a closed two-party loop `{A, C}`",
+   "path": "org_frontier/studies/algorithmic_cyber_soc_incident_response_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_cyber_soc_incident_response_n4.study --quick"
    ],
    "runtime": "fast"
   },
