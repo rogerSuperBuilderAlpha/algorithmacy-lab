@@ -1,0 +1,313 @@
+{
+  "pyphi_path": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/__init__.py",
+  "pyphi_precision": 13,
+  "total_sia_calls": 34496,
+  "total_neg_calls": 3934,
+  "cells_with_neg": 156,
+  "total_tied_states": 606,
+  "total_mc_tie_drops": 601,
+  "symmetry_cells_checked": 30,
+  "symmetry_max_pos_diff": 0.40801858257870244,
+  "symmetry_raw_breaks": 210,
+  "symmetry_mc_breaks": 152,
+  "direct_cm_mismatches": 0,
+  "roundtrip_cm_mismatches": 175,
+  "roundtrip_spurious_edges": 1000,
+  "cm_none_benchmarks": [
+    {
+      "regime": "Independent",
+      "c": 0,
+      "e": 0,
+      "eps": 0.05,
+      "time_with_exact_cm_ms": 12.04,
+      "time_with_cm_none_ms": 164.42,
+      "slowdown_factor": 13.66
+    },
+    {
+      "regime": "Bilateral_TitForTat",
+      "c": 1,
+      "e": 0,
+      "eps": 0.05,
+      "time_with_exact_cm_ms": 8.7,
+      "time_with_cm_none_ms": 221.84,
+      "slowdown_factor": 25.5
+    },
+    {
+      "regime": "Shared_Hub_RealPage",
+      "c": 1,
+      "e": 0,
+      "eps": 0.05,
+      "time_with_exact_cm_ms": 9.01,
+      "time_with_cm_none_ms": 220.68,
+      "slowdown_factor": 24.48
+    }
+  ],
+  "ci_2d_error": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) ",
+  "issues": [
+    {
+      "id": "PYPHI-COL-01",
+      "severity": "High",
+      "title": "ExplicitTPM.infer_edge() uses exact float != and invents spurious edges after state-by-state round-trip",
+      "location": "pyphi/tpm.py:470-488 (ExplicitTPM.infer_edge, ExplicitTPM.infer_cm)",
+      "summary": "Direct SBN infer_cm() mismatches: 0/196. After lossless state_by_node -> state_by_state -> state_by_node round-trip, infer_cm() invented 1000 spurious edges across 175/196 cells due to ~1e-16 float rounding.",
+      "reproducer": {
+        "regime": "Independent",
+        "c": 0,
+        "e": 0.25,
+        "eps": 0.05,
+        "exact_cm": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "pyphi_infer_cm_after_sbs_roundtrip": [
+          [
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "spurious_edges": 4,
+        "max_roundtrip_float_err": 2.220446049250313e-16
+      }
+    },
+    {
+      "id": "PYPHI-COL-02",
+      "severity": "High",
+      "title": "Negative sia.phi breaks exact F1 <-> F2 firm-swapping symmetry on symmetric market TPMs",
+      "location": "pyphi/new_big_phi/__init__.py:345-395 (sia partition scan & early return on non-positive phi)",
+      "summary": "Across 34496 exact evaluations, 3934 (11.40%) returned negative sia.phi (in 156/196 cells). Across 30 symmetric cells tested under exact F1<->F2 swap, positive max(0, Phi_4) had max diff 4.08e-01, whereas raw negative sia.phi broke symmetry 210 times.",
+      "worst_negative_phi": {
+        "regime": "Independent",
+        "c": 0,
+        "e": 0.5,
+        "eps": 0.02,
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "subset": [
+          0,
+          1,
+          3
+        ],
+        "subset_label": "F1+F2+D",
+        "raw_phi": -1.0211364215008643
+      },
+      "worst_symmetry_break": {
+        "regime": "Shared_Hub_RealPage",
+        "c": 1,
+        "e": 1,
+        "eps": 0.05,
+        "state": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "swapped_state": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "subset": [
+          0,
+          1,
+          2
+        ],
+        "mapped_subset": [
+          0,
+          1,
+          2
+        ],
+        "raw_phi_orig": 0,
+        "raw_phi_swapped": -0.9259534681791938,
+        "abs_diff": 0.9259534681791938
+      }
+    },
+    {
+      "id": "PYPHI-COL-03",
+      "severity": "Medium",
+      "title": "maximal_complex() silently drops tied complexes and breaks F1 <-> F2 relabeling equivariance",
+      "location": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex)",
+      "summary": "Silent tie-dropping occurred on 601 of 606 tied positive states. Under exact F1 <-> F2 node swap, maximal_complex() broke relabeling equivariance on 152 states across 30 symmetric cells.",
+      "example_mc_symmetry_break": {
+        "regime": "Independent",
+        "c": 0,
+        "e": 0.5,
+        "eps": 0.05,
+        "state": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "swapped_state": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mc_orig": [
+          1,
+          3
+        ],
+        "expected_mc_swapped": [
+          0,
+          3
+        ],
+        "actual_mc_swapped": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "id": "PYPHI-COL-04",
+      "severity": "Medium",
+      "title": "Network(tpm, cm=None) defaults to all-ones CM, defeating connectivity.is_strong() on decoupled nodes",
+      "location": "pyphi/network.py:70,93-105 (Network._build_cm)",
+      "summary": "Passing cm=None on markets with decoupled hub A or inelastic D bypasses strong-connectivity pruning and triggers full 4-node partition enumeration for Phi=0 states.",
+      "benchmarks": [
+        {
+          "regime": "Independent",
+          "c": 0,
+          "e": 0,
+          "eps": 0.05,
+          "time_with_exact_cm_ms": 12.04,
+          "time_with_cm_none_ms": 164.42,
+          "slowdown_factor": 13.66
+        },
+        {
+          "regime": "Bilateral_TitForTat",
+          "c": 1,
+          "e": 0,
+          "eps": 0.05,
+          "time_with_exact_cm_ms": 8.7,
+          "time_with_cm_none_ms": 221.84,
+          "slowdown_factor": 25.5
+        },
+        {
+          "regime": "Shared_Hub_RealPage",
+          "c": 1,
+          "e": 0,
+          "eps": 0.05,
+          "time_with_exact_cm_ms": 9.01,
+          "time_with_cm_none_ms": 220.68,
+          "slowdown_factor": 24.48
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-COL-05",
+      "severity": "High",
+      "title": "ExplicitTPM(2d_sbn).conditionally_independent() crashes with ValueError on valid 2D state-by-node TPMs",
+      "location": "pyphi/tpm.py:329-341 (ExplicitTPM.conditionally_independent)",
+      "summary": "Calling ExplicitTPM(tpm_16x4).conditionally_independent() fails because state_by_state2state_by_node() returns a 5D multidimensional array (2,2,2,2,4) while self._tpm is 2D (16,4).",
+      "error_observed": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+    },
+    {
+      "id": "PYPHI-COL-06",
+      "severity": "Critical",
+      "title": "Tied system_state selection in sia() breaks exact F1 <-> F2 symmetry on POSITIVE Phi_4 by 0.408019 bits (flipping binary irreducibility)",
+      "location": "pyphi/new_big_phi/__init__.py:369-370 (sia -> system_intrinsic_information tie selection)",
+      "summary": "On Two_Independent_Algos (c=0.0, e=1.0, eps=0.05), the TPM is bit-for-bit invariant under (F1, A1) <-> (F2, A2) (max abs diff = 0.0). Yet on subset (0, 1)={F1, F2}, state (1,0,0,0) returns sia.phi = +0.408019 (irreducible) while the exact symmetry-equivalent state (0,1,0,0) returns sia.phi = -0.413267 (clamped to 0.0, reducible; diff on positive max(0, Phi_4) = 0.408019 bits, raw diff = 0.821286 bits). Both states tie on cause/effect intrinsic information (II_c = 0.268860, II_e = 0.168508) between (1,0) and (0,1), and PyPhi silently picks the first tied state (1,0) in both cases rather than preserving node-relabeling equivariance.",
+      "reproducer": {
+        "regime": "Two_Independent_Algos",
+        "c": 0,
+        "e": 1,
+        "eps": 0.05,
+        "permutation": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "tpm_max_abs_diff": 0,
+        "subset": [
+          0,
+          1
+        ],
+        "state_orig": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "phi_orig": 0.40801858257870244,
+        "system_state_orig": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "state_swapped": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "phi_swapped": -0.41326672479877957,
+        "system_state_swapped": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "pos_phi_diff": 0.40801858257870244,
+        "raw_phi_diff": 0.821285307377482
+      }
+    }
+  ]
+}

@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Why shared pricing algorithms split into spokes—and why banning them isn't enough](2026-12-18-algorithmic-price-collusion-hub-spokes.md) | [`org_frontier/studies/algorithmic_collusion_pricing_n4/`](../../org_frontier/studies/algorithmic_collusion_pricing_n4/) |
 | 2026-12-18 | [Adding One Peer-to-Peer Link Beats Buying a Second Platform When an Outage Hits](2026-12-18-platform-outages-peer-backup-beats-second-platform.md) | [`org_frontier/studies/shock_resilience_perturbation_n4/`](../../org_frontier/studies/shock_resilience_perturbation_n4/) |
 | 2026-12-18 | [Parity rules hold a four-person group together under noise; consensus rules shatter into pairs](2026-12-18-synergy-redundancy-logic-atlas-n4.md) | [`org_frontier/studies/synergy_redundancy_logic_atlas_n4/`](../../org_frontier/studies/synergy_redundancy_logic_atlas_n4/) |
 | 2026-12-18 | [When does a human-in-the-loop stop being part of the system?](2026-12-18-automation-complacency-delegation-spectrum.md) | [`org_frontier/studies/asymmetric_agency_automation_n4/`](../../org_frontier/studies/asymmetric_agency_automation_n4/) |

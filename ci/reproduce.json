@@ -16676,6 +16676,22 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/shock_resilience_perturbation_n4/FINDINGS.md"
+    },
+    {
+      "name": "algorithmic-collusion-pricing-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_collusion_pricing_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 Independent baseline & hub exclusion: PASS (e0_max=0.000000, any_A_max=0.000000)",
+        "C2 F1<->F2 positive Phi symmetry: PASS (checked=10, max_pos_diff=1.33e-15)",
+        "C3 TPM bounds & row sums: PASS (max_rowsum_err=2.22e-16)",
+        "Shared_Hub(c=1,e=0): cartel_phi=0.078230, cartel_unique=0.0000, d_in_ties=0.0000",
+        "Bilateral_TFT(c=1,e=0): duopoly_phi=1.864816",
+        "Shared_Hub(c=1,e=0.5): cartel_phi=0.106071, cartel_unique=0.0000, d_in_ties=0.0000",
+        "Shared_Hub(c=1,e=1.0): cartel_phi=0.108167, cartel_unique=0.0000, d_in_ties=0.0000",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/algorithmic_collusion_pricing_n4/FINDINGS.md"
     }
   ]
 }
