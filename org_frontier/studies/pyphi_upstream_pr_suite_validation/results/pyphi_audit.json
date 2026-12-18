@@ -1,0 +1,26 @@
+{
+  "study": "pyphi_upstream_pr_suite_validation",
+  "pyphi_commit": "b78d0e342",
+  "site_packages_untouched": true,
+  "n_site_packages_py_files": 77,
+  "observations": [
+    {
+      "id": "PYPHI-VAL-01",
+      "target": "pyphi/subsystem.py:34",
+      "severity": "Low (maintainability / monkey-patch ergonomics)",
+      "detail": "subsystem.py imports `from .tpm import backward_tpm as _backward_tpm`, so downstream fixes or tests patching `pyphi.tpm.backward_tpm` must also patch `pyphi.subsystem._backward_tpm`."
+    },
+    {
+      "id": "PYPHI-VAL-02",
+      "target": "pyphi/new_big_phi/__init__.py:416,578-582",
+      "severity": "Low (API hygiene)",
+      "detail": "Module defines duplicate alias `_sia = sia` and `maximal_complex()` returns `NullPhiStructure()` (which lacks `.node_indices`) when no irreducible complex exists, instead of `NullSystemIrreducibilityAnalysis`."
+    },
+    {
+      "id": "PYPHI-VAL-03",
+      "target": "pyphi/new_big_phi/__init__.py:369-370",
+      "severity": "Critical (reproduced & fixed by PR-6; opt-in API recommended)",
+      "detail": "When `system_intrinsic_information()` produces tied maximal cause/effect states, unpatched `sia()` evaluates only `ties[0]`, breaking exact node-relabeling symmetry on positive Phi_4 by up to 0.821285 bits on Two_Independent_Algos (c=0, e=1). However, always-on enumeration slows symmetric XOR rings (overall strict speedup 0.71x vs default stack 1.53x), proving it should ship as an opt-in parameter."
+    }
+  ]
+}

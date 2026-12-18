@@ -1,0 +1,141 @@
+{
+  "target_repo": "wmayner/pyphi",
+  "tested_pyphi_commit": "b78d0e342",
+  "validation_study": "org_frontier/studies/pyphi_upstream_pr_suite_validation",
+  "combined_stack_headline": {
+    "overall_speedup_default": 1.527,
+    "overall_speedup_strict_col06": 0.708,
+    "sparse_macro_speedup": 115.557,
+    "coupled_n45_speedup_default": 1.427,
+    "coupled_n45_speedup_strict_col06": 0.658,
+    "interaction_errors": 0,
+    "non_tied_pos_max_abs_diff": 0.0,
+    "combined_col06_sym_breaks": 0
+  },
+  "prs": [
+    {
+      "id": "UPSTREAM-PR-01",
+      "recommended_order": 1,
+      "risk": "ZERO",
+      "title": "perf(new_big_phi): hoist subsystem.apply_cut(partition) out of CAUSE/EFFECT loop in evaluate_partition()",
+      "files": [
+        "pyphi/new_big_phi/__init__.py:199-250"
+      ],
+      "minimal_reproducer": "Call new_big_phi.sia(Subsystem(net, state)) on any n=4 or n=5 network and profile subsystem.apply_cut; it is invoked twice per partition (once for CAUSE, once for EFFECT).",
+      "before_after": {
+        "median_speedup_n45": 1.15,
+        "overall_speedup": 1.416,
+        "speedup_by_n": {
+          "n3": 1.31,
+          "n4": 1.237,
+          "n5": 1.513
+        },
+        "max_abs_diff": 0.0,
+        "n_calls": 70
+      }
+    },
+    {
+      "id": "UPSTREAM-PR-02",
+      "recommended_order": 2,
+      "risk": "ZERO",
+      "title": "fix(exceptions): implement StateUnreachableError.__reduce__ for pickle and multiprocessing.Pool",
+      "files": [
+        "pyphi/exceptions.py:13-19"
+      ],
+      "minimal_reproducer": "import pickle, pyphi; e = pyphi.exceptions.StateUnreachableError((0,1,0)); print(pickle.loads(pickle.dumps(e)))  # double-formats message & corrupts .state",
+      "before_after": {
+        "baseline_pickle_corrupted": "22/22",
+        "patched_pickle_corrupted": "0/22",
+        "baseline_pool_corrupted": "22/22",
+        "patched_pool_corrupted": "0/22"
+      }
+    },
+    {
+      "id": "UPSTREAM-PR-03",
+      "recommended_order": 3,
+      "risk": "LOW",
+      "title": "fix(parallel): guard shortcircuit_func=None in pyphi.parallel.shortcircuit()",
+      "files": [
+        "pyphi/parallel/__init__.py:68-80"
+      ],
+      "minimal_reproducer": "from pyphi.parallel import MapReduce; MapReduce(lambda x: x*x, [1,2,3], shortcircuit_func=None, parallel=False).run()  # raises TypeError: 'NoneType' object is not callable",
+      "before_after": {
+        "baseline_typeerrors": "20/20",
+        "patched_errors": "0/20"
+      }
+    },
+    {
+      "id": "UPSTREAM-PR-04",
+      "recommended_order": 4,
+      "risk": "LOW",
+      "title": "fix(subsystem,tpm): respect config.VALIDATE_SUBSYSTEM_STATES=False in backward_tpm()",
+      "files": [
+        "pyphi/subsystem.py:110-113",
+        "pyphi/tpm.py:697-699"
+      ],
+      "minimal_reproducer": "Set pyphi.config.VALIDATE_SUBSYSTEM_STATES = False and construct Subsystem(net, unreachable_state); backward_tpm() still raises StateUnreachableError unconditionally.",
+      "before_after": {
+        "baseline_crashes": "17/17",
+        "patched_crashes": "0/17",
+        "max_reachable_abs_diff": 0.0
+      }
+    },
+    {
+      "id": "UPSTREAM-PR-05",
+      "recommended_order": 5,
+      "risk": "LOW",
+      "title": "fix(tpm): add tolerance atol=1e-12 to ExplicitTPM.infer_edge() and infer_cm()",
+      "files": [
+        "pyphi/tpm.py:446-488"
+      ],
+      "minimal_reproducer": "Raise a decoupled modular SBS TPM to P^2, convert back to SBN, and call ExplicitTPM(tpm).infer_cm(); IEEE-754 ~1e-16 roundoff injects spurious all-to-all edges.",
+      "before_after": {
+        "baseline_spurious_edges": 46,
+        "patched_spurious_edges": 0,
+        "weak_edge_false_negatives_ge_1e6": 0,
+        "median_sia_speedup_n45": 39.63,
+        "pos_phi_mismatches": 0
+      }
+    },
+    {
+      "id": "UPSTREAM-PR-06",
+      "recommended_order": 6,
+      "risk": "LOW",
+      "title": "fix(new_big_phi): clamp short-circuited phi<=0 SIA values to 0.0 and add canonical maximal_complexes()",
+      "files": [
+        "pyphi/new_big_phi/__init__.py:345-413",
+        "pyphi/new_big_phi/__init__.py:578-583"
+      ],
+      "minimal_reproducer": "Relabel nodes on any symmetric n=4 network (e.g. ring4_AND or two_algos); negative sia.phi breaks permutation invariance and maximal_complex() silently drops exact ties or returns NullPhiStructure.",
+      "before_after": {
+        "baseline_neg_relabel_failures": "28/71",
+        "patched_neg_relabel_failures": "0/71",
+        "baseline_mc_relabel_failures": "2/24",
+        "patched_mc_relabel_failures": "0/24",
+        "baseline_null_phi_structure_hits": 22,
+        "patched_null_phi_structure_hits": 0,
+        "overhead_pct": -7.58
+      }
+    },
+    {
+      "id": "UPSTREAM-PR-07",
+      "recommended_order": 7,
+      "risk": "MEDIUM (opt-in API recommended for COL-06 due to tied-XOR overhead; PRECISION=9 safe default)",
+      "title": "fix(new_big_phi): opt-in canonical system_state tie resolution for positive-Phi symmetry (PYPHI-COL-06) and PRECISION=9 for near-outage TPMs (PYPHI-SHOCK-03)",
+      "files": [
+        "pyphi/new_big_phi/__init__.py:369-370",
+        "pyphi/new_big_phi/__init__.py:291-295",
+        "pyphi/conf.py (PRECISION)"
+      ],
+      "minimal_reproducer": "Evaluate subset {F1, F2} of Two_Independent_Algos (c=0, e=1, exact (1,0,3,2) symmetry) at states (1,0,0,0) vs (0,1,0,0): unpatched sia() returns +0.408019 vs -0.413267. Evaluate Mediated_Star AND at q=0.9999 state (0,0,0,0): PRECISION=6 returns false-positive Phi=2.029e-6 vs 0.0 at PRECISION=9,12.",
+      "before_after": {
+        "col06_baseline_pos_breaks": 22,
+        "col06_baseline_max_sym_err": 0.821285,
+        "col06_patched_pos_breaks": 0,
+        "col06_patched_max_sym_err": 1.3183898417423734e-16,
+        "shock03_baseline_p6_false_positives": 1,
+        "shock03_patched_p9_false_positives": 0
+      }
+    }
+  ]
+}
