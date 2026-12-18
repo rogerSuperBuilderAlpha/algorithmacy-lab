@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -10251,6 +10251,15 @@
     "python org_frontier/studies/delay_quorum/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "delayed_feedback_audit_memory_n4",
+   "title": "delayed feedback audit memory n4",
+   "finding": "We tested whether routing feedback in a human–algorithm coordination loop `(H, A, O)` through a **1-step lagged audit log / memory buffer `L`** expands the IIT 4.0 winning complex to 4 nodes `{H, A, O, L}` or fractures it into smaller sub-complexes",
+   "path": "org_frontier/studies/delayed_feedback_audit_memory_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
