@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Who Wins When Buyers and Sellers Leave the Platform? Exact IIT 4.0 on Two-Sided Matching](2026-12-18-bipartite-two-sided-platform-n4.md) | [`org_frontier/studies/bipartite_two_sided_platform_n4/`](../../org_frontier/studies/bipartite_two_sided_platform_n4/) |
 | 2026-12-18 | [Who Remembers Their Last Move Decides Who Belongs to the System](2026-12-18-self-loop-inertia-n4.md) | [`org_frontier/studies/self_loop_inertia_stickiness_n4/`](../../org_frontier/studies/self_loop_inertia_stickiness_n4/) |
 | 2026-12-18 | [Why partial board escalation binds a five-node hierarchy—and full escalation breaks it](2026-12-18-hierarchical-two-tier-governance-n5.md) | [`org_frontier/studies/hierarchical_two_tier_governance_n5/`](../../org_frontier/studies/hierarchical_two_tier_governance_n5/) |
 | 2026-12-18 | [Give an Algorithm 50% of the Vote, and All Three Humans Disappear From the System](2026-12-18-collective-quorum-veto-n5.md) | [`org_frontier/studies/collective_quorum_veto_threshold_n5/`](../../org_frontier/studies/collective_quorum_veto_threshold_n5/) |
