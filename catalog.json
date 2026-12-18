@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -11981,6 +11981,17 @@
    "path": "org_frontier/studies/heavy_light_switch_bisect",
    "reproduce": [
     "python -m org_frontier.studies.heavy_light_switch_bisect.run"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "hierarchical_two_tier_governance_n5",
+   "title": "hierarchical two tier governance n5",
+   "finding": "The four refutations (`H1–H4`) expose a striking structural phenomenon specific to the 3-layer `n = 5` hierarchy:",
+   "path": "org_frontier/studies/hierarchical_two_tier_governance_n5",
+   "reproduce": [
+    "python -m org_frontier.studies.hierarchical_two_tier_governance_n5.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },

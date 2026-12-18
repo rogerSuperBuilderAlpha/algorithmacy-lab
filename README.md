@@ -555,6 +555,7 @@ Multi-experiment batteries on one theme.
 - **[heavy_light_limit](org_frontier/studies/heavy_light_limit/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`. Hypotheses committed
 - **[heavy_light_pair_errors](org_frontier/studies/heavy_light_pair_errors/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`, `SYSTEM_PARTITION_TYPE = SET_UNI/BI`. Hypotheses committed
 - **[heavy_light_switch_bisect](org_frontier/studies/heavy_light_switch_bisect/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`105407c9`). Results:
+- **[hierarchical two tier governance n5](org_frontier/studies/hierarchical_two_tier_governance_n5)** — The four refutations (`H1–H4`) expose a striking structural phenomenon specific to the 3-layer `n = 5` hierarchy:
 - **[High-noise tie onset: where OR3 and ANY4 switch from one top group to a tie](org_frontier/studies/high_noise_tie_onset/README.md)** — Hypotheses were committed (c68fdb4a) before computing. Values seen beforehand: the η = 0.3 and 0.4 results
 - **[HITL rubber stamp (#39)](org_frontier/studies/hitl_rubber_stamp/README.md)** — system commit, counterpart), the human joins the major complex **iff**
 - **[HMC ↔ algorithmacy encoding boundary](org_frontier/studies/hmc_algo_boundary/README.md)** — 2-core. Adding a second human into S’s rule (∨ or ∧) expands to 3-core
