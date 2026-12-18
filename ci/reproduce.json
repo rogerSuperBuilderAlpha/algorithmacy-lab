@@ -16360,6 +16360,24 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "minority-dissent-anchor-n5-quick",
+      "cmd": "python studies/minority_dissent_anchor_n5/study.py --quick",
+      "expect": [
+        "C1_PASS=True networks=75 cm_equiv_diff=0.0e+00",
+        "QUICK_PHI5 mode=conformist rule=XOR s=0.0 w=1.0 mean_phi5=0.675755 max_phi5=1.351509",
+        "QUICK_PHI5 mode=contrarian rule=XOR s=1.0 w=1.0 mean_phi5=0.675755 max_phi5=1.351509",
+        "QUICK_PHI5 mode=contrarian rule=XOR s=0.5 w=1.0 mean_phi5=0.000000 max_phi5=0.000000",
+        "QUICK_PHI5 mode=constant_anchor rule=XOR s=1.0 w=1.0 mean_phi5=0.000000 max_phi5=0.000000",
+        "QUICK_PHI5 mode=self_loop_anchor rule=XOR s=0.5 w=1.0 mean_phi5=0.322841 max_phi5=1.105487",
+        "QUICK_PHI5 mode=constant_anchor rule=XOR s=0.5 w=1.0 mean_phi5=0.351805 max_phi5=1.105487",
+        "QUICK_FULL mode=contrarian rule=MAJ s=1.0 w=1.0 mean_phi5=0.000000 mean_phi_star=0.269764 p_inc_D=0.500000",
+        "C3_PYPHI_MODIFIED=0/77",
+        "QUICK_OK"
+      ],
+      "timeout": 120,
+      "source": "studies/minority_dissent_anchor_n5/FINDINGS.md"
     }
   ]
 }
