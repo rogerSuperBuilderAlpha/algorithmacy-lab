@@ -17702,6 +17702,23 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/stochastic_link_dropout_n4/FINDINGS.md"
+    },
+    {
+      "name": "asymmetric-clock-timescale-n4-quick",
+      "cmd": "python -m org_frontier.studies.asymmetric_clock_timescale_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 eps=0.50 null (3 configs, max_phi=0.000000): PASS",
+        "C2 relabeling (192 checks): raw_asym=41 (max=0.513107) clamped_asym=0 (max=0.000000) raw=FAIL clamped=PASS",
+        "C3 PyPhi source integrity (0/77 modified, graphillion_stub=True): PASS",
+        "H1 sync(1,1) Phi4: AND=0.182093 XOR=0.115111 MAJ=0.364185",
+        "H2 fast-AI(0.1,1.0) wins: AR=23 HO=1 ho_below_50_rules=3/3",
+        "H3 clock-swap symmetry: phi_match=3/3 pair_match=3/3 max_diff=0.000000",
+        "H4 rule ordering: xor_beats_both=0/4 maj_beats_and=1/4",
+        "H5 noise monotonicity: mono=3/3 null_zero=3/3",
+        "H6 PyPhi defects reproduced: 5/7"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/asymmetric_clock_timescale_n4/FINDINGS.md"
     }
   ]
 }

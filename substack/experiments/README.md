@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When AI runs ten times faster than human oversight, the human pair drops out of the system](2026-12-18-asymmetric-clock-timescale-n4.md) | [`org_frontier/studies/asymmetric_clock_timescale_n4/`](../../org_frontier/studies/asymmetric_clock_timescale_n4/) |
 | 2026-12-18 | [When oversight links flicker: majority rules rebound under double dropout while parity ejects the outcome](2026-12-18-stochastic-link-dropout-n4.md) | [`org_frontier/studies/stochastic_link_dropout_n4/`](../../org_frontier/studies/stochastic_link_dropout_n4/) |
 | 2026-12-18 | [Merging two redundant AI agents quadruples whole-system integration and brings the human back in](2026-12-18-coarse-graining-causal-emergence-n4.md) | [`org_frontier/studies/coarse_graining_causal_emergence_n4/`](../../org_frontier/studies/coarse_graining_causal_emergence_n4/) |
 | 2026-12-18 | [When humans and algorithms run different rules, the algorithm takes over the core](2026-12-18-heterogeneous-rule-mismatch-n4.md) | [`org_frontier/studies/heterogeneous_rule_mismatch_n4/`](../../org_frontier/studies/heterogeneous_rule_mismatch_n4/) |
