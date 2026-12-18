@@ -1,0 +1,592 @@
+{
+  "total_forms": 142,
+  "total_pyphi_s": 16.126473908137996,
+  "forms_with_ties": 134,
+  "total_tied_states": 321,
+  "forms_with_tie_phi_spread": 15,
+  "total_tie_phi_spread_states": 20,
+  "max_tie_phi_spread": 1.0,
+  "dflt_not_in_ties_total": 0,
+  "unreach_exceptions_total": 482,
+  "unreach_pos_phi_total": 0,
+  "total_events": 482,
+  "slowest_5_forms": [
+    {
+      "form": "hub_s",
+      "n": 4,
+      "t_pyphi_s": 4.2948
+    },
+    {
+      "form": "parity_hub",
+      "n": 3,
+      "t_pyphi_s": 0.5937
+    },
+    {
+      "form": "or_pool",
+      "n": 4,
+      "t_pyphi_s": 0.5893
+    },
+    {
+      "form": "and_pool",
+      "n": 4,
+      "t_pyphi_s": 0.5743
+    },
+    {
+      "form": "rand3_20261217_23",
+      "n": 3,
+      "t_pyphi_s": 0.455
+    }
+  ],
+  "sample_events": [
+    {
+      "form": "memoryless",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 0, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "memoryless",
+      "state": [
+        1,
+        1,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "memoryless",
+      "state": [
+        0,
+        0,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "memoryless",
+      "state": [
+        0,
+        1,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 1, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "sticky",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 0, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "sticky",
+      "state": [
+        1,
+        1,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "sticky",
+      "state": [
+        0,
+        0,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "sticky",
+      "state": [
+        1,
+        0,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "sticky",
+      "state": [
+        0,
+        1,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 1, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "xor_memory",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 0, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "xor_memory",
+      "state": [
+        1,
+        1,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "xor_memory",
+      "state": [
+        0,
+        0,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "xor_memory",
+      "state": [
+        0,
+        1,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 1, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "or_commit",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 0, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "or_commit",
+      "state": [
+        1,
+        1,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "or_commit",
+      "state": [
+        0,
+        0,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "or_commit",
+      "state": [
+        0,
+        1,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 1, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "sticky_or",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 0, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "sticky_or",
+      "state": [
+        1,
+        1,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "sticky_or",
+      "state": [
+        0,
+        0,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "sticky_or",
+      "state": [
+        1,
+        0,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "sticky_or",
+      "state": [
+        0,
+        1,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 1, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "sticky_parity",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 0, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "sticky_parity",
+      "state": [
+        1,
+        1,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "sticky_parity",
+      "state": [
+        0,
+        0,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "sticky_parity",
+      "state": [
+        1,
+        0,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "sticky_parity",
+      "state": [
+        0,
+        1,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 1, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "parity_hub",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 0, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "parity_hub",
+      "state": [
+        1,
+        1,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "parity_hub",
+      "state": [
+        0,
+        0,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "parity_hub",
+      "state": [
+        0,
+        1,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 1, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "maj3",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 0, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "maj3",
+      "state": [
+        0,
+        1,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "maj3",
+      "state": [
+        1,
+        1,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "maj3",
+      "state": [
+        0,
+        0,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "maj3",
+      "state": [
+        1,
+        0,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "maj3",
+      "state": [
+        0,
+        1,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 1, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "w_follows_c",
+      "state": [
+        0,
+        1,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "w_follows_c",
+      "state": [
+        0,
+        1,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 1, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "gig_dyadic_model",
+      "state": [
+        0,
+        0,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "gig_dyadic_model",
+      "state": [
+        0,
+        1,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 1, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "ats_triad_mediator",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 0, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "ats_triad_mediator",
+      "state": [
+        1,
+        1,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "ats_triad_mediator",
+      "state": [
+        0,
+        0,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "ats_triad_mediator",
+      "state": [
+        0,
+        1,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 1, 1) cannot be reached in the given TPM."
+    },
+    {
+      "form": "ats_feedback_factors",
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 0, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "ats_feedback_factors",
+      "state": [
+        0,
+        1,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "ats_feedback_factors",
+      "state": [
+        1,
+        1,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "gig_false_dyad",
+      "state": [
+        1,
+        1,
+        0
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (1, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "form": "gig_false_dyad",
+      "state": [
+        0,
+        0,
+        1
+      ],
+      "reachable": false,
+      "kind": "unreachable_exception",
+      "exc": "StateUnreachableError: The state (0, 0, 1) cannot be reached in the given TPM."
+    }
+  ]
+}
