@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14395,6 +14395,17 @@
    "path": "org_frontier/studies/proxy_replication",
    "reproduce": [
     "python org_frontier/studies/proxy_replication/analyze.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi_tie_breaking_canonical_fix",
+   "title": "pyphi tie breaking canonical fix",
+   "finding": "We predicted that disabling short-circuiting (`shortcircuit_func=None`) would eliminate 100% of negative-`Φ` permutation failures at high CPU cost. The CPU penalty was even steeper than predicted (**12.27×** at `n = 4`, **29.05×** at `n = 5`), **and B2 still failed on 3 / 211 (1.42%) negative-`Φ` states**:",
+   "path": "org_frontier/studies/pyphi_tie_breaking_canonical_fix",
+   "reproduce": [
+    "python -m org_frontier.studies.pyphi_tie_breaking_canonical_fix.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
