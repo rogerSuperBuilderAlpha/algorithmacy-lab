@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9466,6 +9466,17 @@
    "path": "org_frontier/studies/algo_transparency",
    "reproduce": [
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_sovereign_debt_credit_rating_n4",
+   "title": "algorithmic sovereign debt credit rating n4",
+   "finding": "We modeled sovereign debt credit rating and bond market coordination as a 4-node system: Finance Ministry `M`, Rating Analyst `N`, Quantitative Risk Model `A`, and Institutional Bond Investor `I`. Across **135 unique 4-node networks** and **22,111 exact `sia()` sweep evaluations** (plus 3,344 control evaluations; full runtime **108.95 s**):",
+   "path": "org_frontier/studies/algorithmic_sovereign_debt_credit_rating_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_sovereign_debt_credit_rating_n4.run --quick --jobs 2"
    ],
    "runtime": "fast"
   },
