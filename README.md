@@ -363,6 +363,7 @@ Multi-experiment batteries on one theme.
 - **[Cause selectivity at k = 7 (1/247) and k = 8 (1/502)](org_frontier/studies/cause_selectivity_k7/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_selectivity_k7/hypotheses.md) and committed (ad634ab8, branch `study/nov28-topo-batch20`) before any…
 - **[The cause half of "raw φ is the cut count"](org_frontier/studies/cause_side_derivation/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/cause_side_derivation/hypotheses.md) and committed (d13b037d, branch `study/nov28-topo-batch13`) before any…
 - **[Cause subset cuts](org_frontier/studies/cause_subset_cuts/README.md)** — Hypotheses and predictions were committed first (commit `54233e08`: `hypotheses.md`, `laws.py`, `predictions.json`)
+- **[coalition_exit_voice_loyalty](org_frontier/studies/coalition_exit_voice_loyalty/README.md)** — Across the 125-cell symmetric outside-option grid, **64/125 cells** have at least one positive-$\Phi$ subset state (all 64 require $v > 0$, $e < 1$, and $l < 1$)
 - **[Commit-noise phase transition (agenda #6)](org_frontier/studies/commit_noise_phase/README.md)** — down as a monotone glide on both the conjunctive hub (Φ 2.0→0) and the
 - **[Commit→response delay (agenda #10)](org_frontier/studies/commit_response_delay/README.md)** — pipeline) keeps the conjunctive triad **triadic** at every d=0…3 —
 - **[competency_ces](org_frontier/studies/competency_ces/README.md)** — Keeping Track leaves Φ unchanged under the AND arbiter but grows the structure (Σφ_d 3.352154 → 4.350888,

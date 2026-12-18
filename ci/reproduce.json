@@ -16489,6 +16489,20 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/institutional_memory_turnover_n4/FINDINGS.md"
+    },
+    {
+      "name": "coalition-exit-voice-loyalty-quick",
+      "cmd": "python -m org_frontier.studies.coalition_exit_voice_loyalty.study --quick --jobs 2",
+      "expect": [
+        "C1 TPM validity & boundary semantics: PASS",
+        "C2 zero-phi exogenous boundaries (v=0 pos=0, l=1 pos=0): PASS",
+        "directive (0,0,0): whole_phi_mean=0.000000, pos=0",
+        "asym (0,1,1,0): whole_phi_mean=0.000000, c_absent=3/3, dom=WP",
+        "bypass (1,1,0): whole_phi_mean=0.000000, wc_unique=8/8, dom=WC",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/coalition_exit_voice_loyalty/FINDINGS.md"
     }
   ]
 }
