@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -11895,6 +11895,15 @@
     "python org_frontier/studies/genuine_bistability/analyze_bistability.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "gig_dispatch_rider_restaurant_n4",
+   "title": "gig dispatch rider restaurant n4",
+   "finding": "At `b = 1.0, h = 0.0`:",
+   "path": "org_frontier/studies/gig_dispatch_rider_restaurant_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
