@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When Automated Port Scanners Lock Out Both the Customs Officer and the Shipper](2026-12-18-port-customs-inspection-n4.md) | [`org_frontier/studies/algorithmic_maritime_port_customs_inspection_n4/`](../../org_frontier/studies/algorithmic_maritime_port_customs_inspection_n4/) |
 | 2026-12-18 | [When automated load-shedding takes over the grid, a manual override button isn't enough](2026-12-18-electric-grid-demand-response-n4.md) | [`org_frontier/studies/algorithmic_electric_grid_demand_response_n4/`](../../org_frontier/studies/algorithmic_electric_grid_demand_response_n4/) |
 | 2026-12-18 | [When Automated Desk-Reject Expels Both the Author and the Referee](2026-12-18-journal-peer-review-triage-n4.md) | [`org_frontier/studies/algorithmic_journal_peer_review_triage_n4/`](../../org_frontier/studies/algorithmic_journal_peer_review_triage_n4/) |
 | 2026-12-18 | [When quantitative models take over sovereign credit ratings, institutional inertia out-integrates parity](2026-12-18-sovereign-credit-rating-n4.md) | [`org_frontier/studies/algorithmic_sovereign_debt_credit_rating_n4/`](../../org_frontier/studies/algorithmic_sovereign_debt_credit_rating_n4/) |

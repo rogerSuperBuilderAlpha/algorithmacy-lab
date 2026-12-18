@@ -17368,6 +17368,23 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/algorithmic_electric_grid_demand_response_n4/FINDINGS.md"
+    },
+    {
+      "name": "port-customs-inspection-n4-quick",
+      "cmd": "python org_frontier/studies/algorithmic_maritime_port_customs_inspection_n4/run.py --quick",
+      "expect": [
+        "cell a=0.00 d=0.00 rule=XOR eps=0.05 phi4=0.000000 max_phi=1.671429 u4=0/16 incB=1.0000 incO=1.0000 incA=0.0000 incP=0.0000",
+        "cell a=1.00 d=0.00 rule=XOR eps=0.05 phi4=0.000000 max_phi=1.671429 u4=0/16 incB=0.0000 incO=0.0000 incA=1.0000 incP=1.0000",
+        "cell a=1.00 d=1.00 rule=XOR eps=0.05 phi4=0.115397 max_phi=0.115397 u4=4/4 incB=1.0000 incO=1.0000 incA=1.0000 incP=1.0000",
+        "cell a=1.00 d=1.00 rule=AND eps=0.05 phi4=0.182093 max_phi=0.411767 u4=0/10 incB=0.4500 incO=0.6000 incA=0.4500 incP=0.6000",
+        "cell a=1.00 d=1.00 rule=MAJ eps=0.05 phi4=0.119579 max_phi=0.597475 u4=2/14 incB=0.4286 incO=0.7143 incA=0.4286 incP=0.7143",
+        "C1_decoupled passed=True calls=176 max_phi=0.000000",
+        "C2_relabel tpm_ok=True raw_asym=22 clamped_asym=0",
+        "PYPHI_AUDIT reproduced=10/10 cut_asym=32/63",
+        "PYPHI_INTEGRITY files=77/77 unchanged=True"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_maritime_port_customs_inspection_n4/FINDINGS.md"
     }
   ]
 }
