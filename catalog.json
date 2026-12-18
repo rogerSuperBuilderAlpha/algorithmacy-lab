@@ -9667,6 +9667,17 @@
   },
   {
    "kind": "study",
+   "id": "asymmetric_noise_channel_triad_n4",
+   "title": "asymmetric noise channel triad n4",
+   "finding": "At `(eps_H = 0.30, eps_A = 0.01)`:",
+   "path": "org_frontier/studies/asymmetric_noise_channel_triad_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.asymmetric_noise_channel_triad_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "asymmetric_noise_gates",
    "title": "asymmetric_noise_gates",
    "finding": "Hypotheses: [`hypotheses.md`](org_frontier/studies/asymmetric_noise_gates/hypotheses.md), pushed in commit 2256b56b before `run.py` existed. Every",
