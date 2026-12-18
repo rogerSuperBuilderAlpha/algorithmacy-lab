@@ -1,0 +1,71 @@
+{
+  "pyphi_root": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+  "pyphi_py_file_count": 77,
+  "pyphi_files_modified": 0,
+  "graphillion_stub_present": true,
+  "graphillion_stub_path": "/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py",
+  "graphillion_stub_bytes": 401,
+  "defects": {
+    "D1_negative_raw_sia_phi": {
+      "reproduced": true,
+      "count": 1454,
+      "min_raw_phi": -1.8891580147018832,
+      "source_ref": "pyphi/new_big_phi/__init__.py:297"
+    },
+    "D2_raw_relabeling_and_duality_asymmetry": {
+      "reproduced": true,
+      "c2_raw_asym_count": 340,
+      "c2_raw_asym_pairs": 4928,
+      "c2_max_raw_diff": 1.7576688326297578,
+      "c3_duality_raw_breaks": 176,
+      "c3_duality_max_raw_diff": 1.0276722062196673,
+      "source_ref": "pyphi/new_big_phi/__init__.py:297"
+    },
+    "D3_state_unreachable_and_pickle_doubling": {
+      "reproduced": true,
+      "live_unreachable_count": 3112,
+      "orig_msg_len": 58,
+      "unpickled_msg_len": 104,
+      "pickle_doubled": true,
+      "source_ref": "pyphi/exceptions.py:13"
+    },
+    "D4_validate_subsystem_states_bypass": {
+      "reproduced": true,
+      "source_ref_subsystem": "pyphi/subsystem.py:34",
+      "source_ref_validate": "pyphi/validate.py:132"
+    },
+    "D5_partition_cut_matrices_asymmetry": {
+      "reproduced": true,
+      "asymmetric_count": 32,
+      "total_matrices": 63,
+      "k_partitions_3_4_empty_or_err": true,
+      "source_ref": "pyphi/partition.py:721"
+    },
+    "D6_null_sia_to_json_and_jsonify_ties": {
+      "reproduced": true,
+      "null_to_json_error": "KeyError: '_ties'",
+      "jsonify_warning_count": 7,
+      "jsonify_sample_warning": "Serializing ties in SystemIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+      "source_ref_null": "pyphi/new_big_phi/__init__.py:168",
+      "source_ref_jsonify": "pyphi/jsonify.py:?"
+    },
+    "D7_deepcopy_subsystem_strips_explicit_tpm": {
+      "reproduced": true,
+      "error": "AttributeError: 'numpy.ndarray' object has no attribute 'marginalize_out'",
+      "source_ref": "pyphi/tpm.py:157"
+    },
+    "D8_tpm_1e9_ghost_edges": {
+      "reproduced": false,
+      "clean_edges": 16,
+      "perturbed_edges": 16,
+      "ghost_edges_added": 0,
+      "source_ref": "pyphi/tpm.py:478"
+    },
+    "D9_dead_code_general_partitions": {
+      "reproduced": true,
+      "source_ref": "pyphi/new_big_phi/__init__.py:352"
+    }
+  },
+  "reproduced_count": 8,
+  "total_checked": 9
+}
