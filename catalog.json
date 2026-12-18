@@ -9475,8 +9475,10 @@
    "title": "algorithmic recourse contestability n4",
    "finding": "`H1 R, H2 S, H3 R, H4 R, H5 R, H6 S`",
    "path": "org_frontier/studies/algorithmic_recourse_contestability_n4",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_recourse_contestability_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
