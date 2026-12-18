@@ -1,0 +1,172 @@
+{
+  "pyphi_dist_info": "pyphi-1.2.1.dev1470+gb78d0e342.dist-info",
+  "pyphi_files_checked": 77,
+  "pyphi_files_modified": 0,
+  "defects_tested": 8,
+  "defects_reproduced": 8,
+  "defects": [
+    {
+      "id": "D1_negative_raw_sia_phi",
+      "title": "Unclamped negative raw sia.phi returned by evaluate_partition/sia",
+      "location": "pyphi/new_big_phi/__init__.py:251-256",
+      "reproduced": true,
+      "count": 2147,
+      "min_raw_phi": -4.307221207411701,
+      "example": {
+        "alpha": 0.0,
+        "coupling": 1.0,
+        "rule": "AND",
+        "eps": 0.01,
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "subset": [
+          "H1",
+          "H2",
+          "A",
+          "O"
+        ],
+        "raw_phi": -4.307221207411701
+      }
+    },
+    {
+      "id": "D2_shortcircuit_raw_relabeling_asymmetry",
+      "title": "MapReduce shortcircuit_func=utils.is_falsy halts on first phi<=0 partition, breaking raw relabeling invariance",
+      "location": "pyphi/new_big_phi/__init__.py:115-117,389",
+      "reproduced": true,
+      "c2_raw_asym_count": 177,
+      "c2_clamped_asym_count": 0,
+      "c2_max_raw_diff": 1.663327407991426,
+      "example": {
+        "alpha": 0.0,
+        "rule": "AND",
+        "state": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "subset": [
+          "H1",
+          "H2",
+          "A",
+          "O"
+        ],
+        "raw_orig": -1.663327407991426,
+        "raw_perm": 0.0,
+        "diff": 1.663327407991426
+      },
+      "exhaustive_check": {
+        "sia_phi": -1.663327407991426,
+        "true_min_partition_phi": -2.3061846966429576,
+        "n_total_partitions": 150,
+        "n_nonpositive_partitions": 54
+      }
+    },
+    {
+      "id": "D3_dead_code_partitions_general_guard",
+      "title": "Dead-code (if partitions == GENERAL) inside (if partitions is None) skips disconnecting-partition filter",
+      "location": "pyphi/new_big_phi/__init__.py:350-352",
+      "reproduced": true,
+      "line_350": "if partitions is None:",
+      "line_352": "if partitions == \"GENERAL\":",
+      "general_partitions_total_n3": 64,
+      "general_partitions_still_strongly_connected": 3
+    },
+    {
+      "id": "D4_subset_state_unreachable_error_eps0",
+      "title": "validate.state_reachable checks conditioned effect_tpm and rejects subsets of reachable full states at eps=0.0",
+      "location": "pyphi/validate.py:121-132; pyphi/subsystem.py:110-111",
+      "reproduced": true,
+      "total_unreachable_errors": 728,
+      "unreachable_despite_full_state_reachable": 68,
+      "eps0_win_phi_impact": [
+        {
+          "alpha": 0.0,
+          "rule": "AND",
+          "mean_win_phi_validated": 0.19109810782411338,
+          "mean_win_phi_unvalidated": 0.19109810782411338,
+          "n_unreachable_validated": 146,
+          "n_unreachable_with_validate_false": 132,
+          "unreachable_full_reachable": 14
+        },
+        {
+          "alpha": 0.0,
+          "rule": "XOR",
+          "mean_win_phi_validated": 0.0625,
+          "mean_win_phi_unvalidated": 0.0625,
+          "n_unreachable_validated": 140,
+          "n_unreachable_with_validate_false": 132,
+          "unreachable_full_reachable": 8
+        },
+        {
+          "alpha": 1.0,
+          "rule": "AND",
+          "mean_win_phi_validated": 0.25,
+          "mean_win_phi_unvalidated": 0.25,
+          "n_unreachable_validated": 148,
+          "n_unreachable_with_validate_false": 132,
+          "unreachable_full_reachable": 16
+        },
+        {
+          "alpha": 1.0,
+          "rule": "XOR",
+          "mean_win_phi_validated": 0.125,
+          "mean_win_phi_unvalidated": 0.125,
+          "n_unreachable_validated": 136,
+          "n_unreachable_with_validate_false": 132,
+          "unreachable_full_reachable": 4
+        }
+      ]
+    },
+    {
+      "id": "D5_state_unreachable_pickle_doubling",
+      "title": "StateUnreachableError.__init__ formats message without __reduce__, doubling error text across pickle round-trip",
+      "location": "pyphi/exceptions.py:13-19",
+      "reproduced": true,
+      "live_doubled_count": 728,
+      "example": {
+        "alpha": 0.0,
+        "coupling": 1.0,
+        "rule": "AND",
+        "eps": 0.0,
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "subset": [
+          "H1",
+          "H2"
+        ],
+        "original": "The state (1, 0, 0, 0) cannot be reached in the given TPM.",
+        "unpickled": "The state The state (1, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      }
+    },
+    {
+      "id": "D6_null_sia_to_json_ties_keyerror",
+      "title": "SystemIrreducibilityAnalysis.to_json() unconditionally deletes dct['_ties'], raising KeyError on NullSIA",
+      "location": "pyphi/new_big_phi/__init__.py:159-165",
+      "reproduced": true,
+      "error": "KeyError: '_ties'"
+    },
+    {
+      "id": "D7_missing_pyphi_dunder_version",
+      "title": "pyphi package exposes no __version__ attribute at top level despite dist-info version metadata",
+      "location": "pyphi/__init__.py:1-50",
+      "reproduced": true,
+      "dist_info": "pyphi-1.2.1.dev1470+gb78d0e342.dist-info"
+    },
+    {
+      "id": "D8_validate_false_bypassed_by_backward_tpm",
+      "title": "Setting VALIDATE_SUBSYSTEM_STATES=False still raises StateUnreachableError unconditionally inside _backward_tpm",
+      "location": "pyphi/subsystem.py:110-113; pyphi/tpm.py:699",
+      "reproduced": true,
+      "unreachable_count_with_validate_false": 528
+    }
+  ]
+}

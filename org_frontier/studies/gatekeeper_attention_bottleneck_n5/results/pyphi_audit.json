@@ -1,0 +1,304 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "cm_cost_probes": [
+    {
+      "case": "WTA_alpha_1.0",
+      "n_states": 4,
+      "cm_inferred_edges": 5,
+      "cm_none_edges": 25,
+      "wall_s_infer_cm": 0.003,
+      "wall_s_cm_none": 0.17552,
+      "slowdown_factor": 58.43,
+      "max_phi_infer_cm": 0.0,
+      "max_phi_cm_none": 0.0,
+      "min_phi_infer_cm": 0.0,
+      "min_phi_cm_none": 0.0
+    },
+    {
+      "case": "Softmax_T_0.05",
+      "n_states": 4,
+      "cm_inferred_edges": 7,
+      "cm_none_edges": 25,
+      "wall_s_infer_cm": 6.29612,
+      "wall_s_cm_none": 6.76756,
+      "slowdown_factor": 1.07,
+      "max_phi_infer_cm": 3.18e-10,
+      "max_phi_cm_none": 3.18e-10,
+      "min_phi_infer_cm": 3.18e-10,
+      "min_phi_cm_none": 3.18e-10
+    },
+    {
+      "case": "Softmax_T_0.01",
+      "n_states": 4,
+      "cm_inferred_edges": 5,
+      "cm_none_edges": 25,
+      "wall_s_infer_cm": 0.00781,
+      "wall_s_cm_none": 0.18383,
+      "slowdown_factor": 23.53,
+      "max_phi_infer_cm": 0.0,
+      "max_phi_cm_none": 0.0,
+      "min_phi_infer_cm": 0.0,
+      "min_phi_cm_none": 0.0
+    }
+  ],
+  "permutation_control": {
+    "pos_checked": 32,
+    "max_pos_diff": 7.632783294297951e-17,
+    "pass_positive_invariance": true,
+    "n_neg_sia_breaks": 116,
+    "worst_neg_sia_break": 0.712034525,
+    "neg_breaks_sample": [
+      {
+        "regime": "Trending_Majority",
+        "param": null,
+        "perm": "cyclic_120",
+        "state": "10000",
+        "phi_base": -0.712034525,
+        "phi_perm": 0.0,
+        "abs_diff": 0.712034525
+      },
+      {
+        "regime": "Trending_Majority",
+        "param": null,
+        "perm": "cyclic_120",
+        "state": "01000",
+        "phi_base": 0.0,
+        "phi_perm": -0.712034525,
+        "abs_diff": 0.712034525
+      },
+      {
+        "regime": "Trending_Majority",
+        "param": null,
+        "perm": "cyclic_120",
+        "state": "10100",
+        "phi_base": 0.0,
+        "phi_perm": -0.712034525,
+        "abs_diff": 0.712034525
+      },
+      {
+        "regime": "Trending_Majority",
+        "param": null,
+        "perm": "cyclic_120",
+        "state": "01100",
+        "phi_base": -0.712034525,
+        "phi_perm": 0.0,
+        "abs_diff": 0.712034525
+      },
+      {
+        "regime": "Trending_Majority",
+        "param": null,
+        "perm": "cyclic_120",
+        "state": "10010",
+        "phi_base": -0.513552337,
+        "phi_perm": -0.116587961,
+        "abs_diff": 0.396964376
+      },
+      {
+        "regime": "Trending_Majority",
+        "param": null,
+        "perm": "cyclic_120",
+        "state": "01010",
+        "phi_base": -0.13019942,
+        "phi_perm": -0.513552337,
+        "abs_diff": 0.383352917
+      },
+      {
+        "regime": "Trending_Majority",
+        "param": null,
+        "perm": "cyclic_120",
+        "state": "11010",
+        "phi_base": -0.116587961,
+        "phi_perm": -0.13019942,
+        "abs_diff": 0.013611459
+      },
+      {
+        "regime": "Trending_Majority",
+        "param": null,
+        "perm": "cyclic_120",
+        "state": "00110",
+        "phi_base": -0.116587961,
+        "phi_perm": -0.13019942,
+        "abs_diff": 0.013611459
+      },
+      {
+        "regime": "Trending_Majority",
+        "param": null,
+        "perm": "cyclic_120",
+        "state": "10110",
+        "phi_base": -0.13019942,
+        "phi_perm": -0.513552337,
+        "abs_diff": 0.383352917
+      },
+      {
+        "regime": "Trending_Majority",
+        "param": null,
+        "perm": "cyclic_120",
+        "state": "01110",
+        "phi_base": -0.513552337,
+        "phi_perm": -0.116587961,
+        "abs_diff": 0.396964376
+      }
+    ],
+    "mc_checked": 24,
+    "n_mc_tie_breaks": 3,
+    "mc_breaks_sample": [
+      {
+        "regime": "WinnerTakeAll_Top1",
+        "param": 0.3333333333333333,
+        "perm": "cyclic_120",
+        "state": "00000",
+        "mc_base": "C3FU",
+        "mc_perm_mapped": "C1FU",
+        "phi_base": 0.18496633,
+        "phi_perm": 0.18496633
+      },
+      {
+        "regime": "WinnerTakeAll_Top1",
+        "param": 0.3333333333333333,
+        "perm": "cyclic_120",
+        "state": "11100",
+        "mc_base": "C3FU",
+        "mc_perm_mapped": "C1FU",
+        "phi_base": 0.18496633,
+        "phi_perm": 0.18496633
+      },
+      {
+        "regime": "WinnerTakeAll_Top1",
+        "param": 0.3333333333333333,
+        "perm": "cyclic_120",
+        "state": "00011",
+        "mc_base": "C3FU",
+        "mc_perm_mapped": "C1FU",
+        "phi_base": 0.18496633,
+        "phi_perm": 0.18496633
+      }
+    ]
+  },
+  "partition_order_repro": {
+    "regime": "Trending_Majority",
+    "state": "10000",
+    "n_partitions": 1061,
+    "phi_default_order": -0.712034525,
+    "phi_reversed_order": -0.116587961,
+    "abs_diff": 0.595446564
+  },
+  "sys_state_tie_divergences": [],
+  "null_mc_probe": {
+    "tested": 8,
+    "attr_errors": 8
+  },
+  "totals": {
+    "total_neg_full_evals": 404,
+    "total_neg_subset_evals": 2086,
+    "worst_neg_phi": -0.712034525,
+    "total_tied_states": 108,
+    "total_sys_state_tie_states": 392,
+    "total_subset_unreachable_evals": 340
+  },
+  "issues": [
+    {
+      "id": "PYPHI-BOTTLENECK-01",
+      "severity": "High",
+      "title": "Network(tpm, cm=None) defaults to all-ones CM, defeating connectivity.is_strong() on starved WinnerTakeAll TPMs",
+      "location": "pyphi/network.py:94-106; pyphi/new_big_phi/__init__.py:297-413",
+      "evidence": {
+        "case": "WTA_alpha_1.0",
+        "n_states": 4,
+        "cm_inferred_edges": 5,
+        "cm_none_edges": 25,
+        "wall_s_infer_cm": 0.003,
+        "wall_s_cm_none": 0.17552,
+        "slowdown_factor": 58.43,
+        "max_phi_infer_cm": 0.0,
+        "max_phi_cm_none": 0.0,
+        "min_phi_infer_cm": 0.0,
+        "min_phi_cm_none": 0.0
+      }
+    },
+    {
+      "id": "PYPHI-BOTTLENECK-02",
+      "severity": "High",
+      "title": "Negative sia.phi short-circuiting breaks C1/C2/C3 node-permutation invariance and partition-order invariance",
+      "location": "pyphi/new_big_phi/__init__.py:297-413",
+      "evidence": {
+        "total_neg_full_evals": 404,
+        "total_neg_subset_evals": 2086,
+        "worst_neg_phi": -0.712034525,
+        "n_permutation_breaks": 116,
+        "worst_permutation_break": 0.712034525,
+        "partition_order_repro": {
+          "regime": "Trending_Majority",
+          "state": "10000",
+          "n_partitions": 1061,
+          "phi_default_order": -0.712034525,
+          "phi_reversed_order": -0.116587961,
+          "abs_diff": 0.595446564
+        }
+      }
+    },
+    {
+      "id": "PYPHI-BOTTLENECK-03",
+      "severity": "Medium",
+      "title": "maximal_complex() silently drops tied maximal complexes and breaks symmetric C1/C2/C3 permutation invariance",
+      "location": "pyphi/new_big_phi/__init__.py:578-582",
+      "evidence": {
+        "total_tied_states": 108,
+        "mc_checked": 24,
+        "n_mc_permutation_breaks": 3,
+        "sample_breaks": [
+          {
+            "regime": "WinnerTakeAll_Top1",
+            "param": 0.3333333333333333,
+            "perm": "cyclic_120",
+            "state": "00000",
+            "mc_base": "C3FU",
+            "mc_perm_mapped": "C1FU",
+            "phi_base": 0.18496633,
+            "phi_perm": 0.18496633
+          },
+          {
+            "regime": "WinnerTakeAll_Top1",
+            "param": 0.3333333333333333,
+            "perm": "cyclic_120",
+            "state": "11100",
+            "mc_base": "C3FU",
+            "mc_perm_mapped": "C1FU",
+            "phi_base": 0.18496633,
+            "phi_perm": 0.18496633
+          },
+          {
+            "regime": "WinnerTakeAll_Top1",
+            "param": 0.3333333333333333,
+            "perm": "cyclic_120",
+            "state": "00011",
+            "mc_base": "C3FU",
+            "mc_perm_mapped": "C1FU",
+            "phi_base": 0.18496633,
+            "phi_perm": 0.18496633
+          }
+        ]
+      }
+    },
+    {
+      "id": "PYPHI-BOTTLENECK-04",
+      "severity": "Medium",
+      "title": "maximal_complex() returns NullPhiStructure lacking .node_indices/.phi on decoupled zero-Phi states",
+      "location": "pyphi/new_big_phi/__init__.py:578-582",
+      "evidence": {
+        "tested_states": 8,
+        "attr_error_count": 8
+      }
+    },
+    {
+      "id": "PYPHI-BOTTLENECK-05",
+      "severity": "Medium",
+      "title": "system_intrinsic_information() ties on symmetric n=5 bottleneck states and sia.phi sensitivity",
+      "location": "pyphi/new_big_phi/__init__.py:32-62",
+      "evidence": {
+        "total_sys_state_tie_states": 392,
+        "n_divergent_tie_states_probed": 0,
+        "sample_divergences": []
+      }
+    }
+  ]
+}

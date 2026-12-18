@@ -1,0 +1,101 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "python_version": "3.13.5",
+  "graphillion_stub_disclosed": true,
+  "n_systems_audited": 234,
+  "total_pyphi_sec": 366.0509,
+  "issues": [
+    {
+      "id": "PYPHI-BUG-01",
+      "severity": "critical",
+      "location": "pyphi/new_big_phi/__init__.py:352",
+      "summary": "if partitions == 'GENERAL' instead of partition_scheme == 'GENERAL' leaks no-op cut and returns false phi=0.0",
+      "verified_cases": [
+        {
+          "system_id": "n3:D2:AND",
+          "n": 3,
+          "state": [
+            1,
+            1,
+            1
+          ],
+          "phi_default": 2.0,
+          "phi_general_bug": 0.0,
+          "false_zero": true
+        },
+        {
+          "system_id": "n3:D2:XOR",
+          "n": 3,
+          "state": [
+            0,
+            0,
+            0
+          ],
+          "phi_default": 0.5,
+          "phi_general_bug": 0.0,
+          "false_zero": true
+        },
+        {
+          "system_id": "n4:D3:AND3",
+          "n": 4,
+          "state": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_default": 3.0,
+          "phi_general_bug": 0.0,
+          "false_zero": true
+        },
+        {
+          "system_id": "n4:A-ND-Cycle:Pure:0000",
+          "n": 4,
+          "state": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "phi_default": 2.0,
+          "phi_general_bug": 0.0,
+          "false_zero": true
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-BUG-02",
+      "severity": "high",
+      "location": "pyphi/new_big_phi/__init__.py:578-582",
+      "summary": "maximal_complex() returns NullPhiStructure() on reducible states (AttributeError on .node_indices) and silently drops tied complexes",
+      "n_systems_null_mc_attr_error": 162,
+      "n_systems_with_mc_ties": 131
+    },
+    {
+      "id": "PYPHI-BUG-03",
+      "severity": "medium",
+      "location": "pyphi/new_big_phi/__init__.py:369-370",
+      "summary": "Silent state-tie Phi ambiguity across tied maximal intrinsic-information states",
+      "n_systems_with_state_ties": 0,
+      "n_systems_with_nonzero_phi_spread": 0,
+      "n_systems_flipping_irreducibility": 0,
+      "max_phi_spread_bits": 0.0
+    },
+    {
+      "id": "PYPHI-PERF-01",
+      "severity": "medium",
+      "location": "pyphi/new_big_phi/__init__.py:372-392",
+      "summary": "Zero-TV directional-cut pre-screen eliminates strongly-connected reducible SIA waste with 0 false negatives",
+      "n_sc_dyads": 39,
+      "n_sc_dyads_screened_by_zero_tv": 32,
+      "sc_dyad_pyphi_sec": 21.6733,
+      "sc_dyad_zero_tv_pyphi_sec": 16.2545
+    },
+    {
+      "id": "PYPHI-PKG-01",
+      "severity": "medium",
+      "location": "pyphi/combinatorics.py:9, pyphi/relations.py:9",
+      "summary": "Eager top-level 'from graphillion import setset' fails on Python 3.13 despite zero runtime calls in new_big_phi.sia / maximal_complex"
+    }
+  ]
+}

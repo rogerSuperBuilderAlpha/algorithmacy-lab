@@ -1,0 +1,11 @@
+case,description,accepted,error
+false_zero_cm,XOR TPM with all-zero CM,True,
+false_one_cm,Constant TPM with all-ones CM,True,
+nan_tpm,SBN TPM containing np.nan,True,
+inf_tpm,SBN TPM containing np.inf,False,"ValueError: Invalid TPM: probabilities must be in the interval [0, 1]."
+hi_1e-15_tpm,SBN TPM with 1.0 + 1e-15,False,"ValueError: Invalid TPM: probabilities must be in the interval [0, 1]."
+lo_-1e-15_tpm,SBN TPM with -1e-15,False,"ValueError: Invalid TPM: probabilities must be in the interval [0, 1]."
+float_bool_state,"validate.node_states((0.0, 1.0, True))",True,
+nonbinary_3state_tpm,3-row non-power-of-2 TPM,False,"ValueError: Invalid shape for 2-D TPM: (3, 2)
+For a state-by-node TPM, there must be 2^N rows and N columns, where N is the number of nodes. State-by-state TPM must be square. See the documentation on TPM conventions and the `pyphi.Network` object for more information on TPM forms."
+unreachable_with_flag_false,"Subsystem((1, 0)) with VALIDATE_SUBSYSTEM_STATES=False",False,"StateUnreachableError: The state (1, 0) cannot be reached in the given TPM."

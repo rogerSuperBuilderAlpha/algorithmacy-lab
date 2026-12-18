@@ -1,0 +1,359 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "graphillion_stub_disclosed": true,
+  "run_mode": "full",
+  "unique_networks_evaluated": 304,
+  "total_sia_calls": 53504,
+  "unreachable_calls": 62,
+  "issues": {
+    "PYPHI-PA-01_negative_sia_phi": {
+      "file": "pyphi/new_big_phi/__init__.py:372-415",
+      "count": 4969,
+      "rate_pct": 9.287,
+      "worst_case": {
+        "net_key": "N0030_Ali_TwoW_AND_d1.0_m1.0_e0.05",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "subset": "PrAgAlMo",
+        "phi": -2.1090445060260903
+      }
+    },
+    "PYPHI-PA-02_symmetry_breaks": {
+      "file": "pyphi/new_big_phi/__init__.py:369-415",
+      "bit_flip_duality_MAJ": {
+        "pass": true,
+        "unique_networks": 21,
+        "pairs_checked": 1848,
+        "max_tpm_duality_err": 1.1102230246251565e-16,
+        "pos_phi_breaks": 0,
+        "max_pos_phi_diff": 1.1102230246251565e-15,
+        "nonpos_phi_breaks": 22,
+        "max_nonpos_phi_diff": 0.45445175320230075
+      },
+      "pr_ag_swap_symmetry": {
+        "pass": true,
+        "unique_networks": 7,
+        "pairs_checked": 756,
+        "max_tpm_sym_err": 0.0,
+        "pos_phi_breaks": 0,
+        "max_pos_phi_diff": 4.440892098500626e-16,
+        "nonpos_phi_breaks": 18,
+        "max_nonpos_phi_diff": 0.7723050454845339
+      }
+    },
+    "PYPHI-PA-03_system_state_ties": {
+      "file": "pyphi/new_big_phi/__init__.py:369-370",
+      "total_sia_calls_with_ties": 3199,
+      "rate_pct": 5.979,
+      "divergence_probe": {
+        "file": "pyphi/new_big_phi/__init__.py:369-370",
+        "states_checked": 64,
+        "states_with_ties": 14,
+        "states_with_phi_divergence": 1,
+        "states_flipping_pos_irreducibility": 0,
+        "max_phi_spread": 0.178641,
+        "examples": [
+          {
+            "label": "Gaming_TwoWay_AND_d1.0_m0.5",
+            "state": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "n_tied_pairs": 6,
+            "phis": [
+              0.0,
+              0.0,
+              -0.178641,
+              0.0,
+              0.0,
+              -0.158506
+            ],
+            "spread": 0.178641,
+            "flips_positive_phi": false
+          }
+        ]
+      }
+    },
+    "PYPHI-PA-04_maximal_complex_tie_drops": {
+      "file": "pyphi/new_big_phi/__init__.py:578-583",
+      "states_with_exact_max_ties": 40,
+      "probe": {
+        "file": "pyphi/new_big_phi/__init__.py:578-583",
+        "tested_tied_states": 8,
+        "cases": [
+          {
+            "net_key": "N0006_Ali_OneW_AND_d1.0_m0.0_e0.05",
+            "state": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "tied_winners": [
+              "PrAl",
+              "AgAl"
+            ],
+            "max_phi": 0.14606955601283667,
+            "maximal_complex_picked": "AgAl",
+            "pr_ag_symmetric": true,
+            "picked_under_swap": "AgAl",
+            "winner_flipped_under_swap": true
+          },
+          {
+            "net_key": "N0006_Ali_OneW_AND_d1.0_m0.0_e0.05",
+            "state": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "tied_winners": [
+              "PrAl",
+              "AgAl"
+            ],
+            "max_phi": 0.14606955601283667,
+            "maximal_complex_picked": "AgAl",
+            "pr_ag_symmetric": true,
+            "picked_under_swap": "AgAl",
+            "winner_flipped_under_swap": true
+          },
+          {
+            "net_key": "N0014_Ali_OneW_MAJ_d1.0_m0.0_e0.05",
+            "state": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "tied_winners": [
+              "PrAl",
+              "AgAl"
+            ],
+            "max_phi": 0.2993620275991237,
+            "maximal_complex_picked": "AgAl",
+            "pr_ag_symmetric": true,
+            "picked_under_swap": "AgAl",
+            "winner_flipped_under_swap": true
+          },
+          {
+            "net_key": "N0014_Ali_OneW_MAJ_d1.0_m0.0_e0.05",
+            "state": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "tied_winners": [
+              "PrAl",
+              "AgAl"
+            ],
+            "max_phi": 0.2993620275991237,
+            "maximal_complex_picked": "AgAl",
+            "pr_ag_symmetric": true,
+            "picked_under_swap": "AgAl",
+            "winner_flipped_under_swap": true
+          },
+          {
+            "net_key": "N0014_Ali_OneW_MAJ_d1.0_m0.0_e0.05",
+            "state": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "tied_winners": [
+              "PrAl",
+              "AgAl"
+            ],
+            "max_phi": 0.2993620275991237,
+            "maximal_complex_picked": "AgAl",
+            "pr_ag_symmetric": true,
+            "picked_under_swap": "AgAl",
+            "winner_flipped_under_swap": true
+          },
+          {
+            "net_key": "N0014_Ali_OneW_MAJ_d1.0_m0.0_e0.05",
+            "state": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "tied_winners": [
+              "PrAl",
+              "AgAl"
+            ],
+            "max_phi": 0.2993620275991239,
+            "maximal_complex_picked": "AgAl",
+            "pr_ag_symmetric": true,
+            "picked_under_swap": "AgAl",
+            "winner_flipped_under_swap": true
+          },
+          {
+            "net_key": "N0014_Ali_OneW_MAJ_d1.0_m0.0_e0.05",
+            "state": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "tied_winners": [
+              "PrAl",
+              "AgAl"
+            ],
+            "max_phi": 0.29936202759912367,
+            "maximal_complex_picked": "AgAl",
+            "pr_ag_symmetric": true,
+            "picked_under_swap": "AgAl",
+            "winner_flipped_under_swap": true
+          },
+          {
+            "net_key": "N0014_Ali_OneW_MAJ_d1.0_m0.0_e0.05",
+            "state": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "tied_winners": [
+              "PrAl",
+              "AgAl"
+            ],
+            "max_phi": 0.29936202759912395,
+            "maximal_complex_picked": "AgAl",
+            "pr_ag_symmetric": true,
+            "picked_under_swap": "AgAl",
+            "winner_flipped_under_swap": true
+          }
+        ],
+        "swap_flips_observed": 8
+      }
+    },
+    "PYPHI-PA-05_infer_cm_spurious_edges": {
+      "file": "pyphi/tpm.py:478",
+      "total_spurious_edges": 0,
+      "networks_affected": 0,
+      "total_networks": 304
+    },
+    "PYPHI-PA-06_cm_none_slowdown": {
+      "file": "pyphi/network.py:98-100",
+      "trials": [
+        {
+          "label": "Aligned_m0_d0.5_XOR",
+          "explicit_cm_s": 0.00416,
+          "default_cm_none_s": 0.06202,
+          "slowdown_x": 14.91
+        },
+        {
+          "label": "Aligned_m0_d0.0_AND",
+          "explicit_cm_s": 0.00176,
+          "default_cm_none_s": 0.03824,
+          "slowdown_x": 21.74
+        }
+      ],
+      "max_slowdown_x": 21.74
+    },
+    "PYPHI-PA-07_precision_sensitivity": {
+      "file": "pyphi/new_big_phi/__init__.py:290-295",
+      "trials": [
+        {
+          "label": "near_deterministic_1e-4",
+          "max_diff_prec6_vs_12": 0.0,
+          "max_diff_prec4_vs_12": 0.0,
+          "n_shifted_prec6_vs_12": 0,
+          "n_shifted_prec4_vs_12": 0,
+          "by_prec": {
+            "4": [
+              0.0,
+              0.20746069,
+              0.0,
+              -0.07565338
+            ],
+            "6": [
+              0.0,
+              0.20746069,
+              0.0,
+              -0.07565338
+            ],
+            "8": [
+              0.0,
+              0.20746069,
+              0.0,
+              -0.07565338
+            ],
+            "12": [
+              0.0,
+              0.20746069,
+              0.0,
+              -0.07565338
+            ]
+          }
+        },
+        {
+          "label": "baseline_0.05",
+          "max_diff_prec6_vs_12": 0.0,
+          "max_diff_prec4_vs_12": 0.0,
+          "n_shifted_prec6_vs_12": 0,
+          "n_shifted_prec4_vs_12": 0,
+          "by_prec": {
+            "4": [
+              0.0,
+              0.17822214,
+              0.0,
+              -0.05322051
+            ],
+            "6": [
+              0.0,
+              0.17822214,
+              0.0,
+              -0.05322051
+            ],
+            "8": [
+              0.0,
+              0.17822214,
+              0.0,
+              -0.05322051
+            ],
+            "12": [
+              0.0,
+              0.17822214,
+              0.0,
+              -0.05322051
+            ]
+          }
+        }
+      ]
+    },
+    "PYPHI-PA-08_state_unreachable_pickling_and_validation": {
+      "files": [
+        "pyphi/exceptions.py:13-20",
+        "pyphi/subsystem.py",
+        "pyphi/tpm.py"
+      ],
+      "unreachable_state_tested": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "original_message": "The state (1, 0, 0, 0) cannot be reached in the given TPM.",
+      "unpickled_message": "The state The state (1, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "pickle_corrupted": true,
+      "pool_message": "The state The state (1, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "pool_corrupted": true,
+      "validate_false_crashed": true,
+      "validate_false_exception": "StateUnreachableError: The state (1, 0, 0, 0) cannot be reached in the given TPM."
+    },
+    "PYPHI-PA-09_conditionally_independent_2d_sbn": {
+      "file": "pyphi/tpm.py:329",
+      "crashed_on_valid_2d_sbn": true,
+      "exception": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+    }
+  }
+}

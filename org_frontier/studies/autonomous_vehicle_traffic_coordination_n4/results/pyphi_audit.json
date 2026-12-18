@@ -1,0 +1,329 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "pyphi_dir": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+  "precision": 13,
+  "graphillion_stub_disclosed": true,
+  "graphillion_note": "graphillion is replaced by an unused stub on this box; this study uses sia / maximal_complex only, which do not call graphillion.",
+  "site_packages_py_files": 77,
+  "site_packages_unchanged": true,
+  "site_packages_sha256_aggregate_before": "8ce4a27ed606dff5944d9eff0ac792d3c2f9c811b8aa1f367ab6c44ccfbad222",
+  "site_packages_sha256_aggregate_after": "8ce4a27ed606dff5944d9eff0ac792d3c2f9c811b8aa1f367ab6c44ccfbad222",
+  "n_issues_logged": 9,
+  "n_reproducible": 8,
+  "issues": [
+    {
+      "id": "PYPHI-AV-01",
+      "title": "Network(tpm, cm=None) defaults to an all-ones CM, so decoupled boundaries (proprietary no-V2I corner, eps = 0.50 noise collapse) are treated as fully connected",
+      "location": "pyphi/network.py:94 (_build_cm); default cm=None",
+      "reproducible": true,
+      "evidence": [
+        {
+          "case": "proprietary_no_v2i_XOR",
+          "rule": "XOR",
+          "a": 1.0,
+          "m": 0.0,
+          "eps": 0.05,
+          "inferred_cm_edges": 4,
+          "t_explicit_cm_s": 0.009163,
+          "t_cm_none_s": 0.351887,
+          "slowdown_x": 38.4,
+          "explicit_cm_max_abs_phi": 0.0,
+          "cm_none_neg_states": 0,
+          "cm_none_max_pos_phi": 0.0,
+          "cm_none_max_abs_phi": 0.0,
+          "max_abs_phi_diff": 0.0
+        },
+        {
+          "case": "noise_eps050",
+          "rule": "AND",
+          "a": 0.5,
+          "m": 0.5,
+          "eps": 0.5,
+          "inferred_cm_edges": 0,
+          "t_explicit_cm_s": 0.017749,
+          "t_cm_none_s": 0.287649,
+          "slowdown_x": 16.21,
+          "explicit_cm_max_abs_phi": 0.0,
+          "cm_none_neg_states": 0,
+          "cm_none_max_pos_phi": 0.0,
+          "cm_none_max_abs_phi": 0.0,
+          "max_abs_phi_diff": 0.0
+        },
+        {
+          "case": "proprietary_no_v2i_MAJ",
+          "rule": "MAJ",
+          "a": 1.0,
+          "m": 0.0,
+          "eps": 0.05,
+          "inferred_cm_edges": 4,
+          "t_explicit_cm_s": 0.015637,
+          "t_cm_none_s": 0.901689,
+          "slowdown_x": 57.66,
+          "explicit_cm_max_abs_phi": 0.0,
+          "cm_none_neg_states": 8,
+          "cm_none_max_pos_phi": 0.0,
+          "cm_none_max_abs_phi": 0.54058141,
+          "max_abs_phi_diff": 0.54058141
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-AV-02",
+      "title": "sia returns negative phi; negative values break node-relabeling invariance on Phi_4",
+      "location": "pyphi/new_big_phi/__init__.py:389 (sia MapReduce, shortcircuit_func=utils.is_falsy)",
+      "reproducible": true,
+      "evidence": {
+        "total_sia_calls_grid_sweep": 13536,
+        "negative_sia_calls": 4420,
+        "negative_rate": 0.326537,
+        "worst_negative_phi": -2.602098,
+        "c2_neg_pairs": 71,
+        "c2_neg_breaks": 61,
+        "c2_neg_max_diff": 1.35005956
+      }
+    },
+    {
+      "id": "PYPHI-AV-03",
+      "title": "maximal_complex() picks one winner with Python max() (silently dropping tied complexes), returns NullPhiStructure without .node_indices on reducible states, and can change its winner under node relabeling",
+      "location": "pyphi/new_big_phi/__init__.py:578 (maximal_complex); pyphi/new_big_phi/__init__.py:519 (NullPhiStructure)",
+      "reproducible": true,
+      "evidence": {
+        "states_tested": 144,
+        "null_without_node_indices": 21,
+        "null_type": "NullPhiStructure",
+        "positive_states": 123,
+        "silent_tie_drops": 20,
+        "relabel_winner_compared": 123,
+        "relabel_winner_changed": 3,
+        "grid_tied_max_states": 6
+      }
+    },
+    {
+      "id": "PYPHI-AV-04",
+      "title": "ExplicitTPM.infer_edge() uses exact !=, so a 1e-6 ghost autonomy/V2I coupling counts as a real edge and triggers the full partition search",
+      "location": "pyphi/tpm.py:446 (ExplicitTPM.infer_edge)",
+      "reproducible": true,
+      "evidence": [
+        {
+          "rule": "AND",
+          "ghost_a": 1e-06,
+          "ghost_m": 0.0,
+          "cm_edges_base": 9,
+          "cm_edges_ghost": 9,
+          "t_base_s": 0.899515,
+          "t_ghost_s": 1.076394,
+          "slowdown_x": 1.2,
+          "max_pos_phi4_ghost": 0.7542323139
+        },
+        {
+          "rule": "AND",
+          "ghost_a": 0.0,
+          "ghost_m": 1e-06,
+          "cm_edges_base": 9,
+          "cm_edges_ghost": 14,
+          "t_base_s": 0.899515,
+          "t_ghost_s": 0.788608,
+          "slowdown_x": 0.88,
+          "max_pos_phi4_ghost": 0.7542331488
+        },
+        {
+          "rule": "XOR",
+          "ghost_a": 1e-06,
+          "ghost_m": 0.0,
+          "cm_edges_base": 8,
+          "cm_edges_ghost": 8,
+          "t_base_s": 0.019348,
+          "t_ghost_s": 0.019848,
+          "slowdown_x": 1.03,
+          "max_pos_phi4_ghost": 0.0
+        },
+        {
+          "rule": "XOR",
+          "ghost_a": 0.0,
+          "ghost_m": 1e-06,
+          "cm_edges_base": 8,
+          "cm_edges_ghost": 14,
+          "t_base_s": 0.019348,
+          "t_ghost_s": 3.12618,
+          "slowdown_x": 161.58,
+          "max_pos_phi4_ghost": 5.566e-07
+        },
+        {
+          "rule": "MAJ",
+          "ghost_a": 1e-06,
+          "ghost_m": 0.0,
+          "cm_edges_base": 8,
+          "cm_edges_ghost": 8,
+          "t_base_s": 1.24728,
+          "t_ghost_s": 1.828588,
+          "slowdown_x": 1.47,
+          "max_pos_phi4_ghost": 0.754231761
+        },
+        {
+          "rule": "MAJ",
+          "ghost_a": 0.0,
+          "ghost_m": 1e-06,
+          "cm_edges_base": 8,
+          "cm_edges_ghost": 13,
+          "t_base_s": 1.24728,
+          "t_ghost_s": 1.804036,
+          "slowdown_x": 1.45,
+          "max_pos_phi4_ghost": 0.7542315715
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-AV-05",
+      "title": "PRECISION=6 rounding changes Phi_4 relative to PRECISION=13 at ghost couplings (a or m in {1e-6, 1e-4})",
+      "location": "pyphi/data_structures/pyphi_float.py:9; pyphi/conf.py:41 (PRECISION)",
+      "reproducible": true,
+      "evidence": [
+        {
+          "rule": "AND",
+          "a": 1e-06,
+          "m": 0.0,
+          "max_abs_diff": 8.3e-07,
+          "pos_nonpos_flips": 4,
+          "partition_or_value_changes_gt_1e-6": 0,
+          "n_pos_p13": 1,
+          "n_pos_p6": 5
+        },
+        {
+          "rule": "AND",
+          "a": 0.0,
+          "m": 1e-06,
+          "max_abs_diff": 5.6e-07,
+          "pos_nonpos_flips": 1,
+          "partition_or_value_changes_gt_1e-6": 0,
+          "n_pos_p13": 1,
+          "n_pos_p6": 2
+        },
+        {
+          "rule": "AND",
+          "a": 0.0001,
+          "m": 0.5,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "partition_or_value_changes_gt_1e-6": 0,
+          "n_pos_p13": 1,
+          "n_pos_p6": 1
+        },
+        {
+          "rule": "XOR",
+          "a": 1e-06,
+          "m": 0.0,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "partition_or_value_changes_gt_1e-6": 0,
+          "n_pos_p13": 0,
+          "n_pos_p6": 0
+        },
+        {
+          "rule": "XOR",
+          "a": 0.0,
+          "m": 1e-06,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "partition_or_value_changes_gt_1e-6": 0,
+          "n_pos_p13": 4,
+          "n_pos_p6": 4
+        },
+        {
+          "rule": "XOR",
+          "a": 0.0001,
+          "m": 0.5,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "partition_or_value_changes_gt_1e-6": 0,
+          "n_pos_p13": 2,
+          "n_pos_p6": 2
+        },
+        {
+          "rule": "MAJ",
+          "a": 1e-06,
+          "m": 0.0,
+          "max_abs_diff": 5.6e-07,
+          "pos_nonpos_flips": 4,
+          "partition_or_value_changes_gt_1e-6": 0,
+          "n_pos_p13": 2,
+          "n_pos_p6": 6
+        },
+        {
+          "rule": "MAJ",
+          "a": 0.0,
+          "m": 1e-06,
+          "max_abs_diff": 1.03e-06,
+          "pos_nonpos_flips": 6,
+          "partition_or_value_changes_gt_1e-6": 2,
+          "n_pos_p13": 2,
+          "n_pos_p6": 8
+        },
+        {
+          "rule": "MAJ",
+          "a": 0.0001,
+          "m": 0.5,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "partition_or_value_changes_gt_1e-6": 0,
+          "n_pos_p13": 2,
+          "n_pos_p6": 2
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-AV-06",
+      "title": "System cause/effect state ties are broken without a relabeling-invariant rule; tied positive states can change Phi_4 under node relabeling",
+      "location": "pyphi/new_big_phi/__init__.py:32 (system_intrinsic_information)",
+      "reproducible": false,
+      "evidence": {
+        "tied_pos_pairs": 0,
+        "tied_pos_breaks": 0,
+        "breaks": []
+      }
+    },
+    {
+      "id": "PYPHI-AV-07",
+      "title": "Dead code: 'if partitions == GENERAL' is nested inside 'if partitions is None:', so the GENERAL disconnecting-partition filter is never installed",
+      "location": "pyphi/new_big_phi/__init__.py:350-353 (sia)",
+      "reproducible": true,
+      "evidence": {
+        "static_inspection": true,
+        "lines": [
+          "    if partitions is None:",
+          "        filter_func = None",
+          "        if partitions == \"GENERAL\":",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "PYPHI-AV-08",
+      "title": "Exiting config.override(PROGRESS_BARS=False) emits a spurious cache warning about an option that was never changed",
+      "location": "pyphi/conf.py:288 (Config.override)",
+      "reproducible": true,
+      "evidence": {
+        "warnings_on_exit": [
+          "PyPhiWarning: \n    IMPORTANT: Changes to `DISTINCTION_PHI_NORMALIZATION` will not be reflected in\n    new MICE computations for existing Subsystem objects if the MICE have been\n    previously computed, since they are cached.\n\n    Make sure to call `subsystem.clear_caches()` before re-computing MICE with\n    the new setting.\n            "
+        ]
+      }
+    },
+    {
+      "id": "PYPHI-AV-09",
+      "title": "jsonify.dumps() on sia results warns that tie information cannot be serialized and is silently dropped",
+      "location": "pyphi/warnings.py:21 (tie-serialization warning, emitted from jsonify.py:131); pyphi/jsonify.py:186 (jsonify.dumps)",
+      "reproducible": true,
+      "evidence": {
+        "probe": "AND a=0.25 m=0.75 state=(1,1,1,1)",
+        "sia_result": "ok",
+        "ties_key_present": false,
+        "warnings": [
+          "PyPhiWarning: Serializing ties in RepertoireIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+          "PyPhiWarning: Serializing ties in StateSpecification is not currently supported; tie information will be lost.",
+          "PyPhiWarning: Serializing ties in SystemIrreducibilityAnalysis is not currently supported; tie information will be lost."
+        ]
+      }
+    }
+  ],
+  "warnings_seen_during_audit": [],
+  "notes": []
+}

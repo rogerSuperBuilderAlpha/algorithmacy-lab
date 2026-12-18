@@ -1,0 +1,53 @@
+{
+  "D1_negative_raw_phi": {
+    "reproduced": true,
+    "count": 5151,
+    "min_raw_phi": -2.0,
+    "location": "pyphi/new_big_phi/__init__.py (sia)"
+  },
+  "D2_raw_relabeling_asymmetry": {
+    "reproduced": true,
+    "count": 176,
+    "total_pairs": 880,
+    "max_raw_diff": 0.7417257082034341,
+    "clamped_asym": 0,
+    "location": "pyphi/new_big_phi/__init__.py (short-circuit partition scan order)"
+  },
+  "D3_state_unreachable_pickle_doubling": {
+    "reproduced": true,
+    "live_unreachable_count": 3606,
+    "orig_str": "The state (1, 0, 0, 0) cannot be reached in the given TPM.",
+    "unpickled_str": "The state The state (1, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+    "location": "pyphi/exceptions.py:13-19"
+  },
+  "D4_symmetric_cut_matrices_asymmetric": {
+    "reproduced": true,
+    "asymmetric_count": 32,
+    "total_count": 63,
+    "location": "pyphi/partition.py:721-745"
+  },
+  "D5_validate_subsystem_states_bypass": {
+    "reproduced": true,
+    "error": "The state (1, 0, 0, 0) cannot be reached in the given TPM.",
+    "location": "pyphi/subsystem.py:110-113 & pyphi/tpm.py (backward_tpm)"
+  },
+  "D6_null_sia_to_json_and_jsonify_ties": {
+    "reproduced": true,
+    "null_sia_keyerror_ties": true,
+    "jsonify_tie_warnings": 7,
+    "location": "pyphi/new_big_phi/__init__.py:159-168 & pyphi/jsonify.py"
+  },
+  "D7_dead_code_general_partitions": {
+    "reproduced": true,
+    "lines": [
+      352
+    ],
+    "location": "pyphi/new_big_phi/__init__.py:352"
+  },
+  "D8_relations_graphillion_stub": {
+    "reproduced": true,
+    "error": "graphillion stub: setset is not available",
+    "stub_path": "/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py",
+    "location": "pyphi/relations.py"
+  }
+}

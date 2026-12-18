@@ -1,0 +1,1204 @@
+{
+  "study": "pyphi_ces_relations_partitions_audit",
+  "mode": "full",
+  "pyphi_file_count": 77,
+  "corpus_size": 48,
+  "wall_time_s": 45.547,
+  "controls": {
+    "C1_sha256_integrity": true,
+    "C2_determinism": true,
+    "C3_analytical_vs_bruteforce": true
+  },
+  "verdicts": {
+    "H1": "R",
+    "H2": "R",
+    "H3": "R",
+    "H4": "S",
+    "H5": "R",
+    "H6": "R"
+  },
+  "tally": "H1 R, H2 R, H3 R, H4 S, H5 R, H6 R",
+  "h1": {
+    "pos_pairs_tested": 51,
+    "pos_pairs_broken": 9,
+    "max_pos_drift": 11,
+    "pos_break_examples": [
+      {
+        "network": "n3_C3_self_AND_e0.00",
+        "state": [
+          1,
+          1,
+          1
+        ],
+        "perm": [
+          2,
+          1,
+          0
+        ],
+        "orig": {
+          "sia_phi": 2.0,
+          "n_distinctions": 7,
+          "sum_phi_distinctions": 9.5,
+          "min_distinction_phi": 0.5,
+          "n_relations": 87,
+          "sum_phi_relations": 30.666666666666664,
+          "big_phi": 40.166666666666664
+        },
+        "permuted": {
+          "sia_phi": 2.0,
+          "n_distinctions": 7,
+          "sum_phi_distinctions": 9.5,
+          "min_distinction_phi": 0.5,
+          "n_relations": 98,
+          "sum_phi_relations": 33.75,
+          "big_phi": 43.25
+        },
+        "drifts": {
+          "sia_phi": 0.0,
+          "n_distinctions": 0,
+          "sum_phi_distinctions": 0.0,
+          "n_relations": 11,
+          "sum_phi_relations": 3.0833333333333357,
+          "big_phi": 3.0833333333333357
+        }
+      },
+      {
+        "network": "n3_C3_self_AND_e0.05",
+        "state": [
+          1,
+          1,
+          1
+        ],
+        "perm": [
+          2,
+          1,
+          0
+        ],
+        "orig": {
+          "sia_phi": 1.5878575029692834,
+          "n_distinctions": 7,
+          "sum_phi_distinctions": 7.9788155175423014,
+          "min_distinction_phi": 0.43124823812503255,
+          "n_relations": 87,
+          "sum_phi_relations": 25.86246736156071,
+          "big_phi": 33.84128287910301
+        },
+        "permuted": {
+          "sia_phi": 1.5878575029692834,
+          "n_distinctions": 7,
+          "sum_phi_distinctions": 7.9788155175423014,
+          "min_distinction_phi": 0.43124823812503255,
+          "n_relations": 98,
+          "sum_phi_relations": 28.521831496665076,
+          "big_phi": 36.500647014207374
+        },
+        "drifts": {
+          "sia_phi": 0.0,
+          "n_distinctions": 0,
+          "sum_phi_distinctions": 0.0,
+          "n_relations": 11,
+          "sum_phi_relations": 2.659364135104365,
+          "big_phi": 2.6593641351043615
+        }
+      },
+      {
+        "network": "n3_Asym3_AND_e0.00",
+        "state": [
+          1,
+          1,
+          1
+        ],
+        "perm": [
+          1,
+          2,
+          0
+        ],
+        "orig": {
+          "sia_phi": 2.0,
+          "n_distinctions": 3,
+          "sum_phi_distinctions": 2.0,
+          "min_distinction_phi": 0.5,
+          "n_relations": 6,
+          "sum_phi_relations": 2.0,
+          "big_phi": 4.0
+        },
+        "permuted": {
+          "sia_phi": 2.0,
+          "n_distinctions": 3,
+          "sum_phi_distinctions": 2.0,
+          "min_distinction_phi": 0.5,
+          "n_relations": 4,
+          "sum_phi_relations": 1.5,
+          "big_phi": 3.5
+        },
+        "drifts": {
+          "sia_phi": 0.0,
+          "n_distinctions": 0,
+          "sum_phi_distinctions": 0.0,
+          "n_relations": 2,
+          "sum_phi_relations": 0.5,
+          "big_phi": 0.5
+        }
+      },
+      {
+        "network": "n3_Asym3_AND_e0.00",
+        "state": [
+          1,
+          1,
+          1
+        ],
+        "perm": [
+          2,
+          1,
+          0
+        ],
+        "orig": {
+          "sia_phi": 2.0,
+          "n_distinctions": 3,
+          "sum_phi_distinctions": 2.0,
+          "min_distinction_phi": 0.5,
+          "n_relations": 6,
+          "sum_phi_relations": 2.0,
+          "big_phi": 4.0
+        },
+        "permuted": {
+          "sia_phi": 2.0,
+          "n_distinctions": 3,
+          "sum_phi_distinctions": 2.0,
+          "min_distinction_phi": 0.5,
+          "n_relations": 4,
+          "sum_phi_relations": 1.5,
+          "big_phi": 3.5
+        },
+        "drifts": {
+          "sia_phi": 0.0,
+          "n_distinctions": 0,
+          "sum_phi_distinctions": 0.0,
+          "n_relations": 2,
+          "sum_phi_relations": 0.5,
+          "big_phi": 0.5
+        }
+      },
+      {
+        "network": "n3_Asym3_AND_e0.05",
+        "state": [
+          1,
+          1,
+          1
+        ],
+        "perm": [
+          1,
+          2,
+          0
+        ],
+        "orig": {
+          "sia_phi": 1.5878575029692834,
+          "n_distinctions": 3,
+          "sum_phi_distinctions": 1.742195923878477,
+          "min_distinction_phi": 0.43124823812503255,
+          "n_relations": 6,
+          "sum_phi_relations": 1.7335944381893036,
+          "big_phi": 3.4757903620677806
+        },
+        "permuted": {
+          "sia_phi": 1.5878575029692834,
+          "n_distinctions": 3,
+          "sum_phi_distinctions": 1.742195923878477,
+          "min_distinction_phi": 0.43124823812503255,
+          "n_relations": 4,
+          "sum_phi_relations": 1.302346200064271,
+          "big_phi": 3.044542123942748
+        },
+        "drifts": {
+          "sia_phi": 0.0,
+          "n_distinctions": 0,
+          "sum_phi_distinctions": 0.0,
+          "n_relations": 2,
+          "sum_phi_relations": 0.43124823812503266,
+          "big_phi": 0.43124823812503266
+        }
+      },
+      {
+        "network": "n3_Asym3_AND_e0.05",
+        "state": [
+          1,
+          1,
+          1
+        ],
+        "perm": [
+          2,
+          1,
+          0
+        ],
+        "orig": {
+          "sia_phi": 1.5878575029692834,
+          "n_distinctions": 3,
+          "sum_phi_distinctions": 1.742195923878477,
+          "min_distinction_phi": 0.43124823812503255,
+          "n_relations": 6,
+          "sum_phi_relations": 1.7335944381893036,
+          "big_phi": 3.4757903620677806
+        },
+        "permuted": {
+          "sia_phi": 1.5878575029692834,
+          "n_distinctions": 3,
+          "sum_phi_distinctions": 1.742195923878477,
+          "min_distinction_phi": 0.43124823812503255,
+          "n_relations": 4,
+          "sum_phi_relations": 1.302346200064271,
+          "big_phi": 3.044542123942748
+        },
+        "drifts": {
+          "sia_phi": 0.0,
+          "n_distinctions": 0,
+          "sum_phi_distinctions": 0.0,
+          "n_relations": 2,
+          "sum_phi_relations": 0.43124823812503266,
+          "big_phi": 0.43124823812503266
+        }
+      },
+      {
+        "network": "n3_Asym3_XOR_e0.00",
+        "state": [
+          1,
+          1,
+          1
+        ],
+        "perm": [
+          2,
+          1,
+          0
+        ],
+        "orig": {
+          "sia_phi": 1.0,
+          "n_distinctions": 1,
+          "sum_phi_distinctions": 0.5,
+          "min_distinction_phi": 0.5,
+          "n_relations": 1,
+          "sum_phi_relations": 0.25,
+          "big_phi": 0.75
+        },
+        "permuted": {
+          "sia_phi": 1.0,
+          "n_distinctions": 1,
+          "sum_phi_distinctions": 0.5,
+          "min_distinction_phi": 0.5,
+          "n_relations": 0,
+          "sum_phi_relations": 0.0,
+          "big_phi": 0.5
+        },
+        "drifts": {
+          "sia_phi": 0.0,
+          "n_distinctions": 0,
+          "sum_phi_distinctions": 0.0,
+          "n_relations": 1,
+          "sum_phi_relations": 0.25,
+          "big_phi": 0.25
+        }
+      },
+      {
+        "network": "n3_Asym3_XOR_e0.05",
+        "state": [
+          1,
+          1,
+          1
+        ],
+        "perm": [
+          2,
+          1,
+          0
+        ],
+        "orig": {
+          "sia_phi": 0.8772693386570628,
+          "n_distinctions": 1,
+          "sum_phi_distinctions": 0.4398497238142059,
+          "min_distinction_phi": 0.4398497238142059,
+          "n_relations": 1,
+          "sum_phi_relations": 0.21992486190710295,
+          "big_phi": 0.6597745857213089
+        },
+        "permuted": {
+          "sia_phi": 0.8772693386570627,
+          "n_distinctions": 1,
+          "sum_phi_distinctions": 0.4398497238142059,
+          "min_distinction_phi": 0.4398497238142059,
+          "n_relations": 0,
+          "sum_phi_relations": 0.0,
+          "big_phi": 0.4398497238142059
+        },
+        "drifts": {
+          "sia_phi": 1.1102230246251565e-16,
+          "n_distinctions": 0,
+          "sum_phi_distinctions": 0.0,
+          "n_relations": 1,
+          "sum_phi_relations": 0.21992486190710295,
+          "big_phi": 0.21992486190710298
+        }
+      },
+      {
+        "network": "n4_Asym4_AND_e0.00",
+        "state": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "perm": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "orig": {
+          "sia_phi": 1.0,
+          "n_distinctions": 5,
+          "sum_phi_distinctions": 5.0,
+          "min_distinction_phi": 0.5,
+          "n_relations": 20,
+          "sum_phi_relations": 5.499999999999999,
+          "big_phi": 10.5
+        },
+        "permuted": {
+          "sia_phi": 1.0,
+          "n_distinctions": 5,
+          "sum_phi_distinctions": 5.0,
+          "min_distinction_phi": 0.5,
+          "n_relations": 20,
+          "sum_phi_relations": 4.916666666666666,
+          "big_phi": 9.916666666666666
+        },
+        "drifts": {
+          "sia_phi": 0.0,
+          "n_distinctions": 0,
+          "sum_phi_distinctions": 0.0,
+          "n_relations": 0,
+          "sum_phi_relations": 0.583333333333333,
+          "big_phi": 0.5833333333333339
+        }
+      }
+    ],
+    "neg_distinction_count": 0,
+    "neg_relation_sum_count": 0,
+    "concrete_cases": [
+      {
+        "case": "empty_ces_0_distinctions",
+        "status": "CRASH",
+        "error": "RuntimeError: graphillion stub: setset is not available"
+      },
+      {
+        "case": "singleton_ces_1_distinction",
+        "status": "CRASH",
+        "error": "RuntimeError: graphillion stub: setset is not available"
+      },
+      {
+        "case": "n2_K2_AND_phi_structure",
+        "status": "CRASH",
+        "error": "RuntimeError: graphillion stub: setset is not available"
+      }
+    ],
+    "concrete_all_failed": true,
+    "c2_checked": 6,
+    "c2_max_drift": 0.0,
+    "c2_pass": true,
+    "c3_checked": 69,
+    "c3_max_count_err": 0,
+    "c3_max_phi_err": 2.842170943040401e-14,
+    "c3_pass": true,
+    "h1_part1_invariance_pass": false,
+    "h1_supported": false
+  },
+  "h2": {
+    "system_partition_schemes": [
+      "DIRECTED_BI",
+      "DIRECTED_BI_CUT_ONE",
+      "DIRECTED_BI_SIMPLE",
+      "TEMPORAL_DIRECTED_BI",
+      "TEMPORAL_DIRECTED_BI_CUT_ONE",
+      "GENERAL",
+      "GENERAL_BIDIRECTIONAL",
+      "SET_UNI/BI"
+    ],
+    "mechanism_partition_schemes": [
+      "BI",
+      "TRI",
+      "ALL"
+    ],
+    "scheme_crashes": {},
+    "scheme_relab_breaks": {
+      "DIRECTED_BI": 0,
+      "DIRECTED_BI_CUT_ONE": 0,
+      "DIRECTED_BI_SIMPLE": 0,
+      "TEMPORAL_DIRECTED_BI": 0,
+      "TEMPORAL_DIRECTED_BI_CUT_ONE": 0,
+      "GENERAL": 0,
+      "GENERAL_BIDIRECTIONAL": 0,
+      "SET_UNI/BI": 0
+    },
+    "general_diffs": [
+      {
+        "network": "n3_K3_AND_e0.05",
+        "state": "111",
+        "raw_count": 64,
+        "disconnecting_count": 47,
+        "non_disconnecting_leaked": 17,
+        "buggy_phi": 4.600235003428622,
+        "fixed_phi": 4.600235003428622,
+        "phi_diff": 0.0,
+        "buggy_cut_disconnects": true
+      },
+      {
+        "network": "n3_K3_XOR_e0.05",
+        "state": "111",
+        "raw_count": 64,
+        "disconnecting_count": 47,
+        "non_disconnecting_leaked": 17,
+        "buggy_phi": -0.24476220574573096,
+        "fixed_phi": -0.24476220574573096,
+        "phi_diff": 0.0,
+        "buggy_cut_disconnects": true
+      },
+      {
+        "network": "n3_K3_MAJ_e0.05",
+        "state": "111",
+        "raw_count": 64,
+        "disconnecting_count": 47,
+        "non_disconnecting_leaked": 17,
+        "buggy_phi": 0.0,
+        "fixed_phi": 0.0,
+        "phi_diff": 0.0,
+        "buggy_cut_disconnects": false
+      },
+      {
+        "network": "n3_Asym3_AND_e0.05",
+        "state": "111",
+        "raw_count": 64,
+        "disconnecting_count": 57,
+        "non_disconnecting_leaked": 7,
+        "buggy_phi": 0.0,
+        "fixed_phi": 0.7939287514846416,
+        "phi_diff": 0.7939287514846416,
+        "buggy_cut_disconnects": false
+      },
+      {
+        "network": "n3_Asym3_XOR_e0.05",
+        "state": "111",
+        "raw_count": 64,
+        "disconnecting_count": 57,
+        "non_disconnecting_leaked": 7,
+        "buggy_phi": 0.0,
+        "fixed_phi": 0.43863466932853135,
+        "phi_diff": 0.43863466932853135,
+        "buggy_cut_disconnects": false
+      }
+    ],
+    "general_phi_changed_any": true,
+    "general_leaked_any": true,
+    "mech_results": [
+      {
+        "network": "n3_K3_AND_e0.05",
+        "partition_type": "BI",
+        "status": "OK",
+        "n_distinctions": 7,
+        "perm_n_distinctions": 7,
+        "sum_phi": 7.978815518,
+        "perm_sum_phi": 7.978815518,
+        "diff": 0.0,
+        "elapsed_s": 0.0515
+      },
+      {
+        "network": "n3_K3_AND_e0.05",
+        "partition_type": "TRI",
+        "status": "OK",
+        "n_distinctions": 7,
+        "perm_n_distinctions": 7,
+        "sum_phi": 7.978815518,
+        "perm_sum_phi": 7.978815518,
+        "diff": 0.0,
+        "elapsed_s": 0.0579
+      },
+      {
+        "network": "n3_K3_AND_e0.05",
+        "partition_type": "ALL",
+        "status": "OK",
+        "n_distinctions": 7,
+        "perm_n_distinctions": 7,
+        "sum_phi": 7.978815518,
+        "perm_sum_phi": 7.978815518,
+        "diff": 0.0,
+        "elapsed_s": 0.0736
+      },
+      {
+        "network": "n3_K3_XOR_e0.05",
+        "partition_type": "BI",
+        "status": "OK",
+        "n_distinctions": 3,
+        "perm_n_distinctions": 3,
+        "sum_phi": 2.507143426,
+        "perm_sum_phi": 2.507143426,
+        "diff": 0.0,
+        "elapsed_s": 0.0476
+      },
+      {
+        "network": "n3_K3_XOR_e0.05",
+        "partition_type": "TRI",
+        "status": "OK",
+        "n_distinctions": 3,
+        "perm_n_distinctions": 3,
+        "sum_phi": 1.253571713,
+        "perm_sum_phi": 1.253571713,
+        "diff": 0.0,
+        "elapsed_s": 0.0808
+      },
+      {
+        "network": "n3_K3_XOR_e0.05",
+        "partition_type": "ALL",
+        "status": "OK",
+        "n_distinctions": 3,
+        "perm_n_distinctions": 3,
+        "sum_phi": 1.253571713,
+        "perm_sum_phi": 1.253571713,
+        "diff": 0.0,
+        "elapsed_s": 0.1886
+      },
+      {
+        "network": "n3_K3_MAJ_e0.05",
+        "partition_type": "BI",
+        "status": "OK",
+        "n_distinctions": 3,
+        "perm_n_distinctions": 3,
+        "sum_phi": 0.766446605,
+        "perm_sum_phi": 0.766446605,
+        "diff": 0.0,
+        "elapsed_s": 0.0742
+      },
+      {
+        "network": "n3_K3_MAJ_e0.05",
+        "partition_type": "TRI",
+        "status": "OK",
+        "n_distinctions": 3,
+        "perm_n_distinctions": 3,
+        "sum_phi": 0.766446605,
+        "perm_sum_phi": 0.766446605,
+        "diff": 0.0,
+        "elapsed_s": 0.1007
+      },
+      {
+        "network": "n3_K3_MAJ_e0.05",
+        "partition_type": "ALL",
+        "status": "OK",
+        "n_distinctions": 3,
+        "perm_n_distinctions": 3,
+        "sum_phi": 0.766446605,
+        "perm_sum_phi": 0.766446605,
+        "diff": 0.0,
+        "elapsed_s": 0.1102
+      },
+      {
+        "network": "n3_Asym3_AND_e0.05",
+        "partition_type": "BI",
+        "status": "OK",
+        "n_distinctions": 3,
+        "perm_n_distinctions": 3,
+        "sum_phi": 1.742195924,
+        "perm_sum_phi": 1.742195924,
+        "diff": 0.0,
+        "elapsed_s": 0.0184
+      },
+      {
+        "network": "n3_Asym3_AND_e0.05",
+        "partition_type": "TRI",
+        "status": "OK",
+        "n_distinctions": 3,
+        "perm_n_distinctions": 3,
+        "sum_phi": 1.742195924,
+        "perm_sum_phi": 1.742195924,
+        "diff": 0.0,
+        "elapsed_s": 0.0161
+      },
+      {
+        "network": "n3_Asym3_AND_e0.05",
+        "partition_type": "ALL",
+        "status": "OK",
+        "n_distinctions": 3,
+        "perm_n_distinctions": 3,
+        "sum_phi": 1.742195924,
+        "perm_sum_phi": 1.742195924,
+        "diff": 0.0,
+        "elapsed_s": 0.0152
+      }
+    ],
+    "mech_crashes": {},
+    "mech_relab_breaks": {
+      "BI": 0,
+      "TRI": 0,
+      "ALL": 0
+    },
+    "any_crash_or_relab": false,
+    "h2_supported": false
+  },
+  "h3": {
+    "n_unreachable_tested": 8,
+    "proper_still_raises_count": 8,
+    "full_succeeds_count": 0,
+    "mc_swallows_null_count": 8,
+    "reducible_has_big_phi": true,
+    "unreachable_tests": [
+      {
+        "network": "n3_K3_AND_e0.00",
+        "n": 3,
+        "state": "110",
+        "val_true_full_sub": "StateUnreachableError",
+        "val_false_full_sub": "StateUnreachableError",
+        "val_false_full_sia_phi": null,
+        "val_false_proper_sub": "StateUnreachableError",
+        "maximal_complex_type": "NullPhiStructure"
+      },
+      {
+        "network": "n3_K3_AND_e0.00",
+        "n": 3,
+        "state": "101",
+        "val_true_full_sub": "StateUnreachableError",
+        "val_false_full_sub": "StateUnreachableError",
+        "val_false_full_sia_phi": null,
+        "val_false_proper_sub": "StateUnreachableError",
+        "maximal_complex_type": "NullPhiStructure"
+      },
+      {
+        "network": "n3_K3_XOR_e0.00",
+        "n": 3,
+        "state": "100",
+        "val_true_full_sub": "StateUnreachableError",
+        "val_false_full_sub": "StateUnreachableError",
+        "val_false_full_sia_phi": null,
+        "val_false_proper_sub": "StateUnreachableError",
+        "maximal_complex_type": "NullPhiStructure"
+      },
+      {
+        "network": "n3_K3_XOR_e0.00",
+        "n": 3,
+        "state": "010",
+        "val_true_full_sub": "StateUnreachableError",
+        "val_false_full_sub": "StateUnreachableError",
+        "val_false_full_sia_phi": null,
+        "val_false_proper_sub": "StateUnreachableError",
+        "maximal_complex_type": "NullPhiStructure"
+      },
+      {
+        "network": "n3_K3_MAJ_e0.00",
+        "n": 3,
+        "state": "100",
+        "val_true_full_sub": "StateUnreachableError",
+        "val_false_full_sub": "StateUnreachableError",
+        "val_false_full_sia_phi": null,
+        "val_false_proper_sub": "StateUnreachableError",
+        "maximal_complex_type": "NullPhiStructure"
+      },
+      {
+        "network": "n3_K3_MAJ_e0.00",
+        "n": 3,
+        "state": "010",
+        "val_true_full_sub": "StateUnreachableError",
+        "val_false_full_sub": "StateUnreachableError",
+        "val_false_full_sia_phi": null,
+        "val_false_proper_sub": "StateUnreachableError",
+        "maximal_complex_type": "NullPhiStructure"
+      },
+      {
+        "network": "n3_C3_self_AND_e0.00",
+        "n": 3,
+        "state": "110",
+        "val_true_full_sub": "StateUnreachableError",
+        "val_false_full_sub": "StateUnreachableError",
+        "val_false_full_sia_phi": null,
+        "val_false_proper_sub": "StateUnreachableError",
+        "maximal_complex_type": "NullPhiStructure"
+      },
+      {
+        "network": "n3_C3_self_AND_e0.00",
+        "n": 3,
+        "state": "101",
+        "val_true_full_sub": "StateUnreachableError",
+        "val_false_full_sub": "StateUnreachableError",
+        "val_false_full_sia_phi": null,
+        "val_false_proper_sub": "StateUnreachableError",
+        "maximal_complex_type": "NullPhiStructure"
+      }
+    ],
+    "reducible_ps_tests": [
+      {
+        "case": "n3_feedforward_not_strong",
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "sia_phi": 0.0,
+        "bool_ps": false,
+        "n_distinctions": 1,
+        "n_relations": 0,
+        "big_phi": 0.8796994476284118
+      },
+      {
+        "case": "n3_K3_AND_e0.05_100",
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "sia_phi": 0.0,
+        "bool_ps": false,
+        "n_distinctions": 2,
+        "n_relations": 3,
+        "big_phi": 0.8941877057936172
+      },
+      {
+        "case": "n3_K3_XOR_e0.05_111",
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "sia_phi": -0.24476220574573096,
+        "bool_ps": false,
+        "n_distinctions": 1,
+        "n_relations": 0,
+        "big_phi": 0.8357144752469914
+      }
+    ],
+    "h3_supported": false
+  },
+  "h4": {
+    "matrix": [
+      {
+        "class": "PhiStructure",
+        "eq_recompute": false,
+        "eq_none": "ERR:AttributeError",
+        "hash_ok": true,
+        "hash_match": false,
+        "deepcopy": "OK",
+        "pickle": "OK",
+        "jsonify": "ERR:TypeError: 'AnalyticalRelations' object is not iterable",
+        "bool": true
+      },
+      {
+        "class": "NullPhiStructure",
+        "eq_recompute": true,
+        "eq_none": "ERR:AttributeError",
+        "hash_ok": true,
+        "hash_match": true,
+        "deepcopy": "OK",
+        "pickle": "OK",
+        "jsonify": "ERR:KeyError: '_ties'",
+        "bool": false
+      },
+      {
+        "class": "AnalyticalRelations",
+        "eq_recompute": false,
+        "eq_none": false,
+        "hash_ok": true,
+        "hash_match": false,
+        "deepcopy": "OK",
+        "pickle": "OK",
+        "jsonify": "ERR:TypeError: 'AnalyticalRelations' object is not iterable",
+        "bool": true
+      },
+      {
+        "class": "ConcreteRelations",
+        "eq_recompute": true,
+        "eq_none": false,
+        "hash_ok": true,
+        "hash_match": true,
+        "deepcopy": "OK",
+        "pickle": "OK",
+        "jsonify": "OK",
+        "bool": false
+      },
+      {
+        "class": "Relation",
+        "eq_recompute": true,
+        "eq_none": false,
+        "hash_ok": true,
+        "hash_match": true,
+        "deepcopy": "ERR:ValueError: phi keyword argument is required",
+        "pickle": "ERR:ValueError: phi keyword argument is required",
+        "jsonify": "OK",
+        "bool": true
+      },
+      {
+        "class": "RelationFace",
+        "eq_recompute": true,
+        "eq_none": false,
+        "hash_ok": true,
+        "hash_match": true,
+        "deepcopy": "ERR:ValueError: phi keyword argument is required",
+        "pickle": "ERR:ValueError: phi keyword argument is required",
+        "jsonify": "ERR:ValueError: phi keyword argument is required",
+        "bool": true
+      },
+      {
+        "class": "SystemIrreducibilityAnalysis",
+        "eq_recompute": true,
+        "eq_none": false,
+        "hash_ok": true,
+        "hash_match": true,
+        "deepcopy": "OK",
+        "pickle": "OK",
+        "jsonify": "OK",
+        "bool": true
+      },
+      {
+        "class": "CauseEffectStructure",
+        "eq_recompute": true,
+        "eq_none": false,
+        "hash_ok": true,
+        "hash_match": true,
+        "deepcopy": "OK",
+        "pickle": "OK",
+        "jsonify": "OK",
+        "bool": true
+      },
+      {
+        "class": "Concept",
+        "eq_recompute": true,
+        "eq_none": false,
+        "hash_ok": true,
+        "hash_match": true,
+        "deepcopy": "OK",
+        "pickle": "OK",
+        "jsonify": "OK",
+        "bool": true
+      },
+      {
+        "class": "RepertoireIrreducibilityAnalysis",
+        "eq_recompute": true,
+        "eq_none": false,
+        "hash_ok": true,
+        "hash_match": true,
+        "deepcopy": "OK",
+        "pickle": "OK",
+        "jsonify": "OK",
+        "bool": true
+      }
+    ],
+    "traps": {
+      "ps_eq_recompute_false": true,
+      "ps_hash_mismatch": true,
+      "ps_components_crash": "TypeError: 'AnalyticalRelations' object is not iterable",
+      "ps_jsonify_crash": "TypeError: 'AnalyticalRelations' object is not iterable",
+      "concrete_relations_sum_phi_crash": null,
+      "concrete_relations_num_relations_crash": null,
+      "relation_face_from_json_crash": "ValueError: phi keyword argument is required",
+      "relation_face_lt_by_phi": true,
+      "relation_face_gt_by_phi_broken": true,
+      "relation_face_lt_wrapped_class": "<class 'function'>",
+      "ps_eq_none_crash": "AttributeError: 'NoneType' object has no attribute 'sia'"
+    },
+    "distinct_contract_bugs": 5,
+    "h4_supported": true
+  },
+  "h5": {
+    "rows": [
+      {
+        "network": "n2_K2_AND_e0.05",
+        "n": 2,
+        "rule": "AND",
+        "n_distinctions": 3,
+        "n_relations": 7,
+        "sum_phi_relations": 5.384476,
+        "sia_s": 0.004912,
+        "ces_s": 0.007355,
+        "relations_s": 0.000236,
+        "total_s": 0.012502,
+        "ces_plus_rel_share": 0.6071
+      },
+      {
+        "network": "n2_K2_XOR_e0.05",
+        "n": 2,
+        "rule": "XOR",
+        "n_distinctions": 1,
+        "n_relations": 1,
+        "sum_phi_relations": 0.307814,
+        "sia_s": 0.003621,
+        "ces_s": 0.010526,
+        "relations_s": 0.000173,
+        "total_s": 0.014319,
+        "ces_plus_rel_share": 0.7472
+      },
+      {
+        "network": "n2_K2_MAJ_e0.05",
+        "n": 2,
+        "rule": "MAJ",
+        "n_distinctions": 2,
+        "n_relations": 3,
+        "sum_phi_relations": 0.510964,
+        "sia_s": 0.001833,
+        "ces_s": 0.010638,
+        "relations_s": 0.000185,
+        "total_s": 0.012656,
+        "ces_plus_rel_share": 0.8552
+      },
+      {
+        "network": "n3_K3_AND_e0.05",
+        "n": 3,
+        "rule": "AND",
+        "n_distinctions": 7,
+        "n_relations": 37,
+        "sum_phi_relations": 15.388524,
+        "sia_s": 0.029035,
+        "ces_s": 0.049016,
+        "relations_s": 0.00039,
+        "total_s": 0.078441,
+        "ces_plus_rel_share": 0.6299
+      },
+      {
+        "network": "n3_K3_XOR_e0.05",
+        "n": 3,
+        "rule": "XOR",
+        "n_distinctions": 1,
+        "n_relations": 0,
+        "sum_phi_relations": 0.0,
+        "sia_s": 0.00341,
+        "ces_s": 0.054708,
+        "relations_s": 0.000219,
+        "total_s": 0.058336,
+        "ces_plus_rel_share": 0.9416
+      },
+      {
+        "network": "n3_K3_MAJ_e0.05",
+        "n": 3,
+        "rule": "MAJ",
+        "n_distinctions": 3,
+        "n_relations": 6,
+        "sum_phi_relations": 0.766447,
+        "sia_s": 0.005247,
+        "ces_s": 0.0332,
+        "relations_s": 0.000234,
+        "total_s": 0.038681,
+        "ces_plus_rel_share": 0.8644
+      },
+      {
+        "network": "n3_C3_self_XOR_e0.05",
+        "n": 3,
+        "rule": "XOR",
+        "n_distinctions": 1,
+        "n_relations": 1,
+        "sum_phi_relations": 0.278571,
+        "sia_s": 0.010546,
+        "ces_s": 0.091591,
+        "relations_s": 0.000189,
+        "total_s": 0.102326,
+        "ces_plus_rel_share": 0.8969
+      },
+      {
+        "network": "n4_K4_AND_e0.05",
+        "n": 4,
+        "rule": "AND",
+        "n_distinctions": 15,
+        "n_relations": 6879,
+        "sum_phi_relations": 928.508955,
+        "sia_s": 0.193798,
+        "ces_s": 0.432695,
+        "relations_s": 0.001625,
+        "total_s": 0.628119,
+        "ces_plus_rel_share": 0.6915
+      },
+      {
+        "network": "n4_K4_XOR_e0.05",
+        "n": 4,
+        "rule": "XOR",
+        "n_distinctions": 5,
+        "n_relations": 31,
+        "sum_phi_relations": 26.768814,
+        "sia_s": 0.186296,
+        "ces_s": 0.572657,
+        "relations_s": 0.000694,
+        "total_s": 0.759647,
+        "ces_plus_rel_share": 0.7548
+      },
+      {
+        "network": "n4_K4_MAJ_e0.05",
+        "n": 4,
+        "rule": "MAJ",
+        "n_distinctions": 13,
+        "n_relations": 1716,
+        "sum_phi_relations": 274.291684,
+        "sia_s": 0.011185,
+        "ces_s": 0.405046,
+        "relations_s": 0.000875,
+        "total_s": 0.417106,
+        "ces_plus_rel_share": 0.9732
+      },
+      {
+        "network": "n4_Asym4_XOR_e0.05",
+        "n": 4,
+        "rule": "XOR",
+        "n_distinctions": 2,
+        "n_relations": 1,
+        "sum_phi_relations": 0.146617,
+        "sia_s": 0.008583,
+        "ces_s": 0.045706,
+        "relations_s": 0.000264,
+        "total_s": 0.054553,
+        "ces_plus_rel_share": 0.8427
+      }
+    ],
+    "by_n": {
+      "2": {
+        "count": 3,
+        "mean_total_s": 0.013158999999999999,
+        "mean_sia_s": 0.003455333333333333,
+        "mean_ces_s": 0.009506333333333334,
+        "mean_relations_s": 0.00019799999999999996,
+        "ces_plus_rel_share": 0.7374673860729033,
+        "ces_plus_rel_over_sia": 2.808508585761143
+      },
+      "3": {
+        "count": 4,
+        "mean_total_s": 0.069446,
+        "mean_sia_s": 0.0120595,
+        "mean_ces_s": 0.05712875,
+        "mean_relations_s": 0.000258,
+        "ces_plus_rel_share": 0.8263506897445498,
+        "ces_plus_rel_over_sia": 4.758634271735976
+      },
+      "4": {
+        "count": 4,
+        "mean_total_s": 0.46485625,
+        "mean_sia_s": 0.0999655,
+        "mean_ces_s": 0.364026,
+        "mean_relations_s": 0.0008644999999999999,
+        "ces_plus_rel_share": 0.784953413017465,
+        "ces_plus_rel_over_sia": 3.6501643066858067
+      }
+    },
+    "ratio_2_to_3": 5.277452693973706,
+    "ratio_3_to_4": 6.693780059326672,
+    "n4_ces_plus_rel_share": 0.784953413017465,
+    "n4_ces_plus_rel_over_sia": 3.6501643066858067,
+    "top_pyphi_hotspots": [
+      {
+        "location": "pyphi/new_big_phi/__init__.py:529",
+        "function": "phi_structure",
+        "ncalls": 1,
+        "tottime_s": 8e-05,
+        "cumtime_s": 2.09231
+      },
+      {
+        "location": "pyphi/parallel/__init__.py:431",
+        "function": "run",
+        "ncalls": 1718,
+        "tottime_s": 0.00103,
+        "cumtime_s": 2.06538
+      },
+      {
+        "location": "pyphi/parallel/__init__.py:409",
+        "function": "_run_sequential",
+        "ncalls": 1718,
+        "tottime_s": 0.00796,
+        "cumtime_s": 2.06538
+      },
+      {
+        "location": "pyphi/parallel/__init__.py:161",
+        "function": "_reduce",
+        "ncalls": 1718,
+        "tottime_s": 0.00099,
+        "cumtime_s": 2.06536
+      },
+      {
+        "location": "pyphi/parallel/__init__.py:68",
+        "function": "shortcircuit",
+        "ncalls": 8081,
+        "tottime_s": 0.01016,
+        "cumtime_s": 2.065
+      },
+      {
+        "location": "pyphi/parallel/__init__.py:156",
+        "function": "_map_sequential",
+        "ncalls": 6777,
+        "tottime_s": 0.01061,
+        "cumtime_s": 2.06389
+      },
+      {
+        "location": "pyphi/parallel/__init__.py:150",
+        "function": "_flatten",
+        "ncalls": 1717,
+        "tottime_s": 0.00367,
+        "cumtime_s": 2.00087
+      },
+      {
+        "location": "pyphi/compute/subsystem.py:29",
+        "function": "ces",
+        "ncalls": 1,
+        "tottime_s": 2e-05,
+        "cumtime_s": 1.68888
+      },
+      {
+        "location": "pyphi/compute/subsystem.py:105",
+        "function": "_only_positive_phi",
+        "ncalls": 1,
+        "tottime_s": 4e-05,
+        "cumtime_s": 1.6888
+      },
+      {
+        "location": "pyphi/compute/subsystem.py:75",
+        "function": "compute_concept",
+        "ncalls": 15,
+        "tottime_s": 6e-05,
+        "cumtime_s": 1.68842
+      },
+      {
+        "location": "pyphi/subsystem.py:1202",
+        "function": "concept",
+        "ncalls": 15,
+        "tottime_s": 0.00019,
+        "cumtime_s": 1.68836
+      },
+      {
+        "location": "pyphi/subsystem.py:1089",
+        "function": "find_mice",
+        "ncalls": 30,
+        "tottime_s": 0.00052,
+        "cumtime_s": 1.6861
+      }
+    ],
+    "h5_supported": false
+  },
+  "h6": {
+    "patches": [
+      {
+        "patch_id": "PATCH-01",
+        "target": "pyphi/new_big_phi/__init__.py:353",
+        "before_bug": "GENERAL cut disconnects=True, phi=4.600235",
+        "patched_ok": true,
+        "reverted_ok": true
+      },
+      {
+        "patch_id": "PATCH-02",
+        "target": "pyphi/relations.py:258-315, pyphi/new_big_phi/__init__.py:471-480",
+        "before_bug": "ps_a == ps_b is False",
+        "patched_ok": true,
+        "reverted_ok": true
+      },
+      {
+        "patch_id": "PATCH-03",
+        "target": "pyphi/relations.py:225-248",
+        "before_bug": "ConcreteRelations([]).sum_phi() raises AttributeError=False",
+        "patched_ok": false,
+        "reverted_ok": false
+      },
+      {
+        "patch_id": "PATCH-04",
+        "target": "pyphi/relations.py:25-95",
+        "before_bug": "RelationFace.from_json raises ValueError=True",
+        "patched_ok": true,
+        "reverted_ok": true
+      },
+      {
+        "patch_id": "PATCH-05",
+        "target": "pyphi/relations.py:185-205",
+        "before_bug": "all_relations(1-distinction) calls graphillion=True",
+        "patched_ok": true,
+        "reverted_ok": true
+      },
+      {
+        "patch_id": "PATCH-06",
+        "target": "pyphi/tpm.py:675-705; pyphi/subsystem.py:110-115",
+        "before_bug": "backward_tpm ignores VALIDATE_SUBSYSTEM_STATES=False=True",
+        "patched_ok": true,
+        "reverted_ok": true
+      }
+    ],
+    "passed_count": 5,
+    "total_count": 6,
+    "h6_supported": false,
+    "c1_pass": true
+  }
+}

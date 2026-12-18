@@ -1,0 +1,132 @@
+{
+  "pyphi_pin": "b78d0e342",
+  "pyphi_path": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+  "graphillion_note": "Stub graphillion installed in /workspace/obgs-venv; does not affect IIT 4.0 sia() or SET_UNI/BI partitions.",
+  "c2_site_packages_unchanged": true,
+  "hoist_apply_cut_benchmark": {
+    "n_cases": 38,
+    "overall_median_speedup": 1.3659642072766265,
+    "overall_max_abs_diff": 0.0,
+    "by_n": {
+      "n3": {
+        "n_cases": 16,
+        "median_speedup": 1.323506720812762,
+        "mean_speedup": 1.3592060137061992,
+        "max_abs_diff": 0.0
+      },
+      "n4": {
+        "n_cases": 16,
+        "median_speedup": 1.4053697997458596,
+        "mean_speedup": 1.3797856298750528,
+        "max_abs_diff": 0.0
+      },
+      "n5": {
+        "n_cases": 6,
+        "median_speedup": 1.1826092141192586,
+        "mean_speedup": 1.2042035645300397,
+        "max_abs_diff": 0.0
+      }
+    }
+  },
+  "ranked_upstream_prs": [
+    {
+      "rank": 1,
+      "pr_id": "PYPHI-PR-01",
+      "title": "Hoist subsystem.apply_cut(partition) out of per-direction loop in evaluate_partition()",
+      "category": "performance",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "196-247",
+      "measured_impact": "apply_cut() accounts for ~60-65% of sia() wall time and is called 2x redundantly per partition (CAUSE + EFFECT); hoisting achieves 1.37x median wall-clock speedup across n=3,4,5 (38 cases) with max_abs_diff=0.00e+00 on 100% of states (including Phi<=0)",
+      "minimal_reproducer": "Profile pyphi.new_big_phi.evaluate_partition(): integration_value() calls subsystem.apply_cut(partition) separately for CAUSE and EFFECT.",
+      "risk_and_compat": "Zero \u2014 pure refactor; cut_subsystem is mathematically identical for both directions."
+    },
+    {
+      "rank": 2,
+      "pr_id": "PYPHI-PR-02",
+      "title": "Fix 1.0-bit jump discontinuity & PRECISION sensitivity in sia_minimization_key",
+      "category": "correctness",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "291-295, 398-406",
+      "measured_impact": "0/68 (0.0%) near-deterministic & sticky states flipped by >1e-3 bits across PRECISION in {4,6,8,12}, max jump 0.000083 bits",
+      "minimal_reproducer": "pyphi.config.PRECISION = 6 vs 12 on neardet_and_or_1e6_n3 (S=P1&P2, P1=S|P2, P2=S&P1, eps=1e-6)",
+      "risk_and_compat": "Medium \u2014 touches MIP tie-breaking tolerance; requires explicit float-tolerance option or documented tie epsilon."
+    },
+    {
+      "rank": 3,
+      "pr_id": "PYPHI-PR-03",
+      "title": "Add post-check ascending directional-cut TV partition pre-ordering in sia()",
+      "category": "performance",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "345-395",
+      "measured_impact": "Median speedup on SC Phi<=0 states: n=4 0.96x, n=5 0.43x; max_abs_diff=0.00e+00 on 100% of Phi>0 states",
+      "minimal_reproducer": "Sort system_partitions by ascending directional-cut TV strictly AFTER connectivity.is_strong() and _has_no_cause_or_effect().",
+      "risk_and_compat": "Low on Phi>0 (exact, 0.0 diff); note Phi<0 order-dependence (PR-06) should be fixed alongside."
+    },
+    {
+      "rank": 4,
+      "pr_id": "PYPHI-PR-04",
+      "title": "Retain subsystem repertoire caches across tied system_state / repeated sia() calls",
+      "category": "performance",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "410-411",
+      "measured_impact": "Median speedup 1.02x on tied system_state enumeration (25 cases) and 1.10x on repeated subset reuse; max_abs_diff=0.00e+00",
+      "minimal_reproducer": "Compare config.CLEAR_SUBSYSTEM_CACHES_AFTER_COMPUTING_SIA=True vs False across tied (cause, effect) SystemStateSpecification pairs on symmetric_tied forms.",
+      "risk_and_compat": "Low \u2014 opt-in parameter clear_caches=False on sia() or context manager preserves default memory behavior."
+    },
+    {
+      "rank": 5,
+      "pr_id": "PYPHI-PR-05",
+      "title": "Add __reduce__ to StateUnreachableError to prevent pickle/multiprocessing message double-wrapping",
+      "category": "bug",
+      "file": "pyphi/exceptions.py",
+      "lines": "13-19",
+      "measured_impact": "20/20 (100%) pickle and 20/20 (100%) multiprocessing round-trips corrupted in stock PyPhi; 0/20 after 2-line __reduce__ fix",
+      "minimal_reproducer": "pickle.loads(pickle.dumps(pyphi.exceptions.StateUnreachableError((0, 0, 0))))",
+      "risk_and_compat": "Zero \u2014 2-line strictly backward-compatible fix."
+    },
+    {
+      "rank": 6,
+      "pr_id": "PYPHI-PR-06",
+      "title": "Respect config.VALIDATE_SUBSYSTEM_STATES = False inside Subsystem.__init__ / _backward_tpm",
+      "category": "bug",
+      "file": "pyphi/subsystem.py:111-113 & pyphi/tpm.py:697-699",
+      "lines": "subsystem.py:111-113; tpm.py:697-699",
+      "measured_impact": "Stock PyPhi raised StateUnreachableError on 20/20 (100%) unreachable states despite VALIDATE_SUBSYSTEM_STATES=False; guarded fallback raised 0/20 with cause_tpm max_abs_diff=0.00e+00 on reachable states",
+      "minimal_reproducer": "pyphi.config.VALIDATE_SUBSYSTEM_STATES = False; pyphi.Subsystem(det_net, unreachable_state, det_net.node_indices)",
+      "risk_and_compat": "Low \u2014 only triggers when VALIDATE_SUBSYSTEM_STATES=False and normalization==0.0."
+    },
+    {
+      "rank": 7,
+      "pr_id": "PYPHI-PR-07",
+      "title": "Fix negative-Phi short-circuit order dependence in sia() MapReduce",
+      "category": "correctness",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "386",
+      "measured_impact": "Reordering partitions changed returned negative sia.phi on 50/64 (78.1%) Phi<0 states (max diff 3.428924 bits)",
+      "minimal_reproducer": "Evaluate sia() with reversed vs default system_partitions on any stochastic Phi<0 state.",
+      "risk_and_compat": "Low-Medium \u2014 clamping negative phi to 0 before short-circuiting or documenting exact short-circuit semantics restores permutation invariance."
+    },
+    {
+      "rank": 8,
+      "pr_id": "PYPHI-PR-08",
+      "title": "Fix dead code if partitions == 'GENERAL' inside if partitions is None block",
+      "category": "bug",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "340-346",
+      "measured_impact": "Dead branch confirmed present=True; partition_scheme='GENERAL' never activates is_disconnecting_partition filter",
+      "minimal_reproducer": "Inspect pyphi/new_big_phi/__init__.py lines 340-342: if partitions is None -> if partitions == 'GENERAL'",
+      "risk_and_compat": "Low \u2014 1-token typo fix (partitions -> partition_scheme), though existing callers of GENERAL may see filtered partition counts."
+    },
+    {
+      "rank": 9,
+      "pr_id": "PYPHI-PR-09",
+      "title": "Fix maximal_complex() NullPhiStructure type mismatch & silent tie-dropping",
+      "category": "ergonomics",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "579-583",
+      "measured_impact": "Returns NullPhiStructure (has_node_indices=False) on null networks and drops 1 tied complex(es) on symmetric 2-dyad networks",
+      "minimal_reproducer": "pyphi.new_big_phi.maximal_complex(pyphi.Network(np.full((8,3), 0.5)), (0,0,0)).node_indices",
+      "risk_and_compat": "Low \u2014 returning NullSystemIrreducibilityAnalysis() matches irreducible_complexes element type; tie-returning helper is additive."
+    }
+  ]
+}

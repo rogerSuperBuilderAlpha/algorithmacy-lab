@@ -1,0 +1,26 @@
+# Eleven Reproducible Bugs in PyPhi 4.0's Macro, Dynamics, Labels, Tie-Breaking, and Data-Structure Layers
+
+**Study:** [`studies/pyphi_macro_dynamics_labels_ties_audit/`](../../studies/pyphi_macro_dynamics_labels_ties_audit/)  
+**Date:** 2026-12-18
+
+When we run large-scale Integrated Information Theory (IIT 4.0) experiments in PyPhi 4.0, most researchers only ever touch `Network`, `Subsystem`, and `sia()`. Under the hood, however, PyPhi ships a wide ring of supporting modules—coarse-graining and blackboxing (`macro.py`), trajectory simulation (`dynamics.py`), compositional-state conflict resolution (`compositional_state.py`), node labeling (`labels.py`), tie-breaking (`resolve_ties.py`), network generation (`network_generator/`), bundled examples (`examples.py`), and custom containers (`data_structures/`).
+
+We audited all of these modules read-only on PyPhi 4.0 (commit `b78d0e342`, Python 3.13.5, NumPy 2.5.5, pandas 3.1.2), pre-registered **11 concrete defects** (`PYPHI-MDLT-01` through `PYPHI-MDLT-11`), and tested every one with reversible in-memory patches—never touching a single file in `site-packages/pyphi/` on disk.
+
+## What We Found
+
+All **11/11** pre-registered defects reproduced cleanly across **76/76** baseline probes, and all **76/76** probes passed both under individual reversible patches and under `all_patches()` together (with `0/77` PyPhi files altered on disk, `0/39` teardown mismatches, and `max |ΔΦ| = 0.000000` bits across **49/49** reachable states of 9 canonical networks).
+
+The sharpest bugs are everyday traps that bite any scientist who calls the public API as documented:
+
+1. **`network_generator.build_tpm("ising", weights)` crashes on string names (`PYPHI-MDLT-06`).** `build_tpm` checks `isinstance(unit_functions, Iterable)` without excluding `str`, so Python splits `"ising"` into `['i', 's', 'i', 'n', 'g']` and raises `ValueError` (or `KeyError: 'i'` on a 5-node network). Passing a Python list-of-lists for `weights` also crashes with `AttributeError`.
+2. **`CompositionalState` misidentifies conflicted mechanisms (`PYPHI-MDLT-03`).** `CompositionalState()` never sets `self.node_labels`, `mechanisms()` crashes on empty states, and `_mechanism_has_conflicts(mechanism)` never actually inspects `mechanism`—it flags every mechanism in the state as conflicted whenever any purview has a conflict, while `resolve_conflicts()` sorts by stale pre-removal conflict counts and deletes unconflicted mechanisms.
+3. **`macro.all_macro_systems()` crashes on its first iteration (`PYPHI-MDLT-01`).** It iterates `powerset(network.node_indices)` including the empty set `()`, which immediately raises `IndexError` in `SystemAttrs.node_labels`. Meanwhile, `_partitions_list(-1)` silently returns the 9-node partition list via Python negative indexing, and `run_tpm(..., steps=0)` attempts to invert the TPM (`LinAlgError` on deterministic networks).
+4. **`NodeLabels.coerce_to_labels(None)` returns integers instead of labels (`PYPHI-MDLT-04`).** A copy-paste from `coerce_to_indices` causes `label_string(None, state)` to crash with `AttributeError: 'int' object has no attribute 'upper'`. Both coercion methods also exhaust single-pass generators during `all(...)` and silently return `()`, and `coerce_to_labels` misses NumPy integer types like `np.int32`.
+5. **`PyPhiFloat` and `resolve_ties` break precision and hashing (`PYPHI-MDLT-10`, `PYPHI-MDLT-05`).** `PyPhiFloat(1.0) == None` raises `TypeError` instead of returning `False`; unary negation drops the `PyPhiFloat` wrapper into a plain `float`, silently turning off `config.PRECISION` tolerance under `NEGATIVE_PHI` tie-breaking; pairs straddling a rounding midpoint at `config.PRECISION = 13` satisfy `a == b` yet produce different hashes; and `resolve(..., strategy=["NONE"])` raises `NotImplementedError`.
+6. **`dynamics.simulate()` breaks on pandas DataFrames and generator clamps (`PYPHI-MDLT-02`).** With a `pandas.DataFrame` TPM, `initial_state=None` crashes with `AttributeError: 'DataFrame' object has no attribute 'number_of_units'`, and `simulate_one_timestep_from_pandas_state_by_state` ignores the caller's `rng` completely, breaking seeded reproducibility.
+7. **Container and utility edge cases (`PYPHI-MDLT-07`–`09`, `11`).** `HashableOrderedSet.__eq__` checks only `hash(self) == hash(other)` (contradicting its own docstring on list equality); `ArrayLike.__array_function__` fails to unwrap sequences in `np.concatenate`/`np.stack`; `DeepChainMap` crashes when a nested mapping overrides a scalar; `unit_functions.boolean_function()` crashes on its own default `on_inputs=()`; `to_topological_ordering()` executes `raise NotImplemented(...)` instead of `NotImplementedError`; and `examples.basic_network(cm=False)` has inverted `cm` logic that discards both `cm=True` and custom connectivity matrices.
+
+## Why This Matters
+
+Each of these 11 findings is backed by a minimal reproducer, a reversible in-memory patch, and an exact IIT 4.0 `sia()` invariance check (`max |ΔΦ| = 0.000000` bits across 49 reachable states). Together they form a clean, empirically grounded queue of upstream PRs for PyPhi 4.0—caught not by static guessing, but by running real scientific harnesses against the library.

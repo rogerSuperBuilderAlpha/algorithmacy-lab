@@ -1,0 +1,513 @@
+Control gate
+  C1a factoring control (C decoupled): dyadic Φ=0.000000  PASS
+  C1a irreducible control (full coupling): triadic Φ=0.830075  PASS
+  C1b AND (3-of-3): triadic Φ=3.000000 core={S,P1,P2,P3}  PASS
+  C1b OR (1-of-3): triadic Φ=3.000000 core={S,P1,P2,P3}  PASS
+  C1b 2-of-3: dyadic Φ=0.000000 core=none  PASS
+C1_GATE=PASS
+Running 264 initial cells (Tier 1 + Tier 2 base) with jobs=2...
+111q2   eta=0.20 rho=0.50 whole=0.017822 top=0.071286 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.20 rho=0.60 whole=0.014177 top=0.056708 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.20 rho=0.70 whole=0.010572 top=0.042289 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.20 rho=0.75 whole=0.008785 top=0.035139 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.20 rho=0.80 whole=0.007007 top=0.028030 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.20 rho=0.85 whole=0.005240 top=0.020961 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.20 rho=0.90 whole=0.003483 top=0.013933 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.20 rho=0.95 whole=0.001736 top=0.006946 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.25 rho=0.50 whole=0.017424 top=0.069697 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.25 rho=0.60 whole=0.013858 top=0.055432 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.25 rho=0.70 whole=0.010332 top=0.041327 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.25 rho=0.75 whole=0.008584 top=0.034336 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.25 rho=0.80 whole=0.006846 top=0.027386 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.25 rho=0.85 whole=0.005119 top=0.020477 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.25 rho=0.90 whole=0.003402 top=0.013609 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.25 rho=0.95 whole=0.001696 top=0.006784 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.30 rho=0.50 whole=0.015594 top=0.062376 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.30 rho=0.60 whole=0.012405 top=0.049620 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.30 rho=0.70 whole=0.009251 top=0.037003 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.30 rho=0.75 whole=0.007687 top=0.030747 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.30 rho=0.80 whole=0.006131 top=0.024526 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.30 rho=0.85 whole=0.004585 top=0.018341 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.30 rho=0.90 whole=0.003048 top=0.012191 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.30 rho=0.95 whole=0.001519 top=0.006077 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.35 rho=0.50 whole=0.012626 top=0.050502 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.35 rho=0.60 whole=0.010050 top=0.040201 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.35 rho=0.70 whole=0.007500 top=0.030000 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.35 rho=0.75 whole=0.006234 top=0.024936 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.35 rho=0.80 whole=0.004975 top=0.019898 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.35 rho=0.85 whole=0.003721 top=0.014885 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.35 rho=0.90 whole=0.002474 top=0.009898 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.35 rho=0.95 whole=0.001234 top=0.004936 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.40 rho=0.50 whole=0.008827 top=0.035308 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3]
+111q2   eta=0.40 rho=0.60 whole=0.007035 top=0.028138 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.40 rho=0.70 whole=0.005256 top=0.021022 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.40 rho=0.75 whole=0.004371 top=0.017484 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.40 rho=0.80 whole=0.003490 top=0.013960 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.40 rho=0.85 whole=0.002612 top=0.010449 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.40 rho=0.90 whole=0.001738 top=0.006953 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.40 rho=0.95 whole=0.000867 top=0.003469 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.45 rho=0.50 whole=0.004513 top=0.018053 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3]
+111q2   eta=0.45 rho=0.60 whole=0.003603 top=0.014410 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.45 rho=0.70 whole=0.002696 top=0.010784 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.45 rho=0.75 whole=0.002244 top=0.008977 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.45 rho=0.80 whole=0.001793 top=0.007173 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.45 rho=0.85 whole=0.001344 top=0.005374 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.45 rho=0.90 whole=0.000895 top=0.003579 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.45 rho=0.95 whole=0.000447 top=0.001787 ratio=  4.0000 full=NO   ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+211q2   eta=0.20 rho=0.50 whole=0.016066 top=0.582765 ratio= 36.2735 full=NO   ties=[SP1]
+211q2   eta=0.20 rho=0.60 whole=0.022005 top=0.590468 ratio= 26.8328 full=NO   ties=[SP1] neg=-0.024001(0111,1111)
+211q2   eta=0.20 rho=0.70 whole=0.028060 top=0.598014 ratio= 21.3117 full=NO   ties=[SP1] neg=-0.016621(0111,1111)
+211q2   eta=0.20 rho=0.75 whole=0.031130 top=0.601723 ratio= 19.3292 full=NO   ties=[SP1] neg=-0.025692(0111,1111)
+211q2   eta=0.20 rho=0.80 whole=0.013934 top=0.605387 ratio= 43.4457 full=NO   ties=[SP1] neg=-0.034692(0111,1111)
+211q2   eta=0.20 rho=0.85 whole=0.010435 top=0.609004 ratio= 58.3633 full=NO   ties=[SP1] neg=-0.043620(0111,1111)
+211q2   eta=0.20 rho=0.90 whole=0.006946 top=0.612574 ratio= 88.1925 full=NO   ties=[SP1] neg=-0.052476(0111,1111)
+211q2   eta=0.20 rho=0.95 whole=0.003468 top=0.616095 ratio=177.6677 full=NO   ties=[SP1] neg=-0.061260(0111,1111)
+211q2   eta=0.25 rho=0.50 whole=0.021141 top=0.477504 ratio= 22.5861 full=NO   ties=[SP1] neg=-0.011218(0111,1111)
+211q2   eta=0.25 rho=0.60 whole=0.028554 top=0.484873 ratio= 16.9807 full=NO   ties=[SP1] neg=-0.008982(0111,1111)
+211q2   eta=0.25 rho=0.70 whole=0.036142 top=0.492060 ratio= 13.6146 full=NO   ties=[SP1] neg=-0.028935(0111,1111)
+211q2   eta=0.25 rho=0.75 whole=0.017042 top=0.495579 ratio= 29.0795 full=NO   ties=[SP1] neg=-0.038777(0111,1111)
+211q2   eta=0.25 rho=0.80 whole=0.013612 top=0.499045 ratio= 36.6632 full=NO   ties=[SP1] neg=-0.048528(0111,1111)
+211q2   eta=0.25 rho=0.85 whole=0.010192 top=0.502457 ratio= 49.2979 full=NO   ties=[SP1] neg=-0.058188(0111,1111)
+211q2   eta=0.25 rho=0.90 whole=0.006784 top=0.505812 ratio= 74.5597 full=NO   ties=[SP1] neg=-0.067755(0111,1111)
+211q2   eta=0.25 rho=0.95 whole=0.003387 top=0.509109 ratio=150.3292 full=NO   ties=[SP1] neg=-0.077229(0111,1111)
+211q2   eta=0.30 rho=0.50 whole=0.026941 top=0.373653 ratio= 13.8692 full=NO   ties=[SP1] neg=-0.002162(0111,1111)
+211q2   eta=0.30 rho=0.60 whole=0.035793 top=0.380057 ratio= 10.6181 full=NO   ties=[SP1] neg=-0.023126(0111,1111)
+211q2   eta=0.30 rho=0.70 whole=0.018348 top=0.386279 ratio= 21.0527 full=NO   ties=[SP1] neg=-0.043679(0111,1111)
+211q2   eta=0.30 rho=0.75 whole=0.015266 top=0.389315 ratio= 25.5025 full=NO   ties=[SP1] neg=-0.053798(0111,1111)
+211q2   eta=0.30 rho=0.80 whole=0.012193 top=0.392297 ratio= 32.1732 full=NO   ties=[SP1] neg=-0.063812(0111,1111)
+211q2   eta=0.30 rho=0.85 whole=0.009131 top=0.395224 ratio= 43.2852 full=NO   ties=[SP1] neg=-0.073720(0111,1111)
+211q2   eta=0.30 rho=0.90 whole=0.006078 top=0.398093 ratio= 65.5002 full=NO   ties=[SP1] neg=-0.083519(0111,1111)
+211q2   eta=0.30 rho=0.95 whole=0.003034 top=0.400902 ratio=132.1264 full=NO   ties=[SP1] neg=-0.093209(0111,1111)
+211q2   eta=0.35 rho=0.50 whole=0.033648 top=0.272492 ratio=  8.0984 full=NO   ties=[SP1] neg=-0.019386(0111,1111)
+211q2   eta=0.35 rho=0.60 whole=0.019913 top=0.277478 ratio= 13.9342 full=NO   ties=[SP1] neg=-0.040104(0111,1111)
+211q2   eta=0.35 rho=0.70 whole=0.014892 top=0.282306 ratio= 18.9573 full=NO   ties=[SP1] neg=-0.060378(0111,1111)
+211q2   eta=0.35 rho=0.75 whole=0.012392 top=0.284655 ratio= 22.9707 full=NO   ties=[SP1] neg=-0.070345(0111,1111)
+211q2   eta=0.35 rho=0.80 whole=0.009900 top=0.286957 ratio= 28.9862 full=NO   ties=[SP1] neg=-0.080197(0111,1111)
+211q2   eta=0.35 rho=0.85 whole=0.007415 top=0.289210 ratio= 39.0056 full=NO   ties=[SP1] neg=-0.089933(0111,1111)
+211q2   eta=0.35 rho=0.90 whole=0.004936 top=0.291412 ratio= 59.0342 full=NO   ties=[SP1] neg=-0.099552(0111,1111)
+211q2   eta=0.35 rho=0.95 whole=0.002465 top=0.293563 ratio=119.0994 full=NO   ties=[SP1] neg=-0.109052(0111,1111)
+211q2   eta=0.40 rho=0.50 whole=0.017503 top=0.175459 ratio= 10.0244 full=NO   ties=[SP1] neg=-0.039577(0111,1111)
+211q2   eta=0.40 rho=0.60 whole=0.013970 top=0.178771 ratio= 12.7971 full=NO   ties=[SP1] neg=-0.059279(0111,1111)
+211q2   eta=0.40 rho=0.70 whole=0.010453 top=0.181968 ratio= 17.4075 full=NO   ties=[SP1] neg=-0.078527(0111,1111)
+211q2   eta=0.40 rho=0.75 whole=0.008702 top=0.183519 ratio= 21.0903 full=NO   ties=[SP1] neg=-0.087977(0111,1111)
+211q2   eta=0.40 rho=0.80 whole=0.006954 top=0.185037 ratio= 26.6098 full=NO   ties=[SP1] neg=-0.097309(0111,1111)
+211q2   eta=0.40 rho=0.85 whole=0.005210 top=0.186519 ratio= 35.8020 full=NO   ties=[SP1] neg=-0.004892(0111,1111)
+211q2   eta=0.40 rho=0.90 whole=0.003470 top=0.187965 ratio= 54.1759 full=NO   ties=[SP1] neg=-0.015162(0111,1111)
+211q2   eta=0.40 rho=0.95 whole=0.001733 top=0.189373 ratio=109.2758 full=NO   ties=[SP1] neg=-0.025311(0111,1111)
+211q2   eta=0.45 rho=0.50 whole=0.008983 top=0.084098 ratio=  9.3618 full=NO   ties=[SP1] neg=-0.009953(0111,1111)
+211q2   eta=0.45 rho=0.60 whole=0.007177 top=0.085681 ratio= 11.9390 full=NO   ties=[SP1] neg=-0.029155(0111,1111)
+211q2   eta=0.45 rho=0.70 whole=0.005375 top=0.087206 ratio= 16.2234 full=NO   ties=[SP1] neg=-0.047914(0111,1111)
+211q2   eta=0.45 rho=0.75 whole=0.004477 top=0.087945 ratio= 19.6453 full=NO   ties=[SP1] neg=-0.057124(0111,1111)
+211q2   eta=0.45 rho=0.80 whole=0.003579 top=0.088666 ratio= 24.7735 full=NO   ties=[SP1] neg=-0.066221(0111,1111)
+211q2   eta=0.45 rho=0.85 whole=0.002683 top=0.089369 ratio= 33.3136 full=NO   ties=[SP1] neg=-0.002672(0111,1111)
+211q2   eta=0.45 rho=0.90 whole=0.001787 top=0.090055 ratio= 50.3833 full=NO   ties=[SP1] neg=-0.001783(0111,1111)
+211q2   eta=0.45 rho=0.95 whole=0.000893 top=0.090720 ratio=101.5708 full=NO   ties=[SP1] neg=-0.000892(0111,1111)
+1111q2  eta=0.20 rho=0.50 whole=0.023882 top=0.086203 ratio=  3.6096 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4]
+1111q2  eta=0.20 rho=0.60 whole=0.013690 top=0.068451 ratio=  5.0000 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4]
+1111q2  eta=0.20 rho=0.70 whole=0.010192 top=0.050960 ratio=  5.0000 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.014571(01111,11111)
+1111q2  eta=0.20 rho=0.75 whole=0.010852 top=0.042311 ratio=  3.8991 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.023999(01111,11111)
+1111q2  eta=0.20 rho=0.80 whole=0.012888 top=0.033725 ratio=  2.6168 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.033351(01111,11111)
+1111q2  eta=0.20 rho=0.85 whole=0.014952 top=0.025202 ratio=  1.6855 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.042625(01111,11111)
+1111q2  eta=0.20 rho=0.90 whole=0.025404 top=0.025404 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.051820(01111,11111)
+1111q2  eta=0.20 rho=0.95 whole=0.008340 top=0.008340 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.060936(01111,11111)
+1111q2  eta=0.25 rho=0.50 whole=0.019885 top=0.078910 ratio=  3.9684 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4]
+1111q2  eta=0.25 rho=0.60 whole=0.012531 top=0.062654 ratio=  5.0000 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.002252(01111,11111)
+1111q2  eta=0.25 rho=0.70 whole=0.012798 top=0.046643 ratio=  3.6446 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.023985(01111,11111)
+1111q2  eta=0.25 rho=0.75 whole=0.021662 top=0.038727 ratio=  1.7878 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.034695(01111,11111)
+1111q2  eta=0.25 rho=0.80 whole=0.023755 top=0.030869 ratio=  1.2995 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.045299(01111,11111)
+1111q2  eta=0.25 rho=0.85 whole=0.025874 top=0.025874 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.001971(01111,11111)
+1111q2  eta=0.25 rho=0.90 whole=0.028017 top=0.028017 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.016224(01111,11111)
+1111q2  eta=0.25 rho=0.95 whole=0.007635 top=0.007635 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.030291(01111,11111)
+1111q2  eta=0.30 rho=0.50 whole=0.013159 top=0.065794 ratio=  5.0000 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4]
+1111q2  eta=0.30 rho=0.60 whole=0.017281 top=0.052265 ratio=  3.0244 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.013595(01111,11111)
+1111q2  eta=0.30 rho=0.70 whole=0.021677 top=0.038930 ratio=  1.7959 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.036691(01111,11111)
+1111q2  eta=0.30 rho=0.75 whole=0.023919 top=0.032332 ratio=  1.3517 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.012087(01111,11111)
+1111q2  eta=0.30 rho=0.80 whole=0.026191 top=0.026191 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.027404(01111,11111)
+1111q2  eta=0.30 rho=0.85 whole=0.028492 top=0.028492 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.042494(01111,11111)
+1111q2  eta=0.30 rho=0.90 whole=0.030821 top=0.030821 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.057354(01111,11111)
+1111q2  eta=0.30 rho=0.95 whole=0.006382 top=0.006382 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.071979(01111,11111)
+1111q2  eta=0.35 rho=0.50 whole=0.014906 top=0.049368 ratio=  3.3119 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.006011(01111,11111)
+1111q2  eta=0.35 rho=0.60 whole=0.019431 top=0.039256 ratio=  2.0203 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.006247(01111,11111)
+1111q2  eta=0.35 rho=0.70 whole=0.024090 top=0.029272 ratio=  1.2151 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.037812(01111,11111)
+1111q2  eta=0.35 rho=0.75 whole=0.026469 top=0.026469 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.053220(01111,11111)
+1111q2  eta=0.35 rho=0.80 whole=0.028879 top=0.028879 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.068373(01111,11111)
+1111q2  eta=0.35 rho=0.85 whole=0.041171 top=0.041171 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.005714(01111,11111)
+1111q2  eta=0.35 rho=0.90 whole=0.009650 top=0.016650 ratio=  1.7254 full=NO   ties=[SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.021612(01111,11111)
+1111q2  eta=0.35 rho=0.95 whole=0.004813 top=0.004813 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.037241(01111,11111)
+1111q2  eta=0.40 rho=0.50 whole=0.017186 top=0.031806 ratio=  1.8506 full=NO   ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.020850(01111,11111)
+1111q2  eta=0.40 rho=0.60 whole=0.028021 top=0.028021 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.051556(01111,11111)
+1111q2  eta=0.40 rho=0.70 whole=0.033101 top=0.033101 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.030192(01111,11111)
+1111q2  eta=0.40 rho=0.75 whole=0.035693 top=0.035693 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.045487(01111,11111)
+1111q2  eta=0.40 rho=0.80 whole=0.038318 top=0.038318 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.060513(01111,11111)
+1111q2  eta=0.40 rho=0.85 whole=0.009401 top=0.015223 ratio=  1.6192 full=NO   ties=[SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.075266(01111,11111)
+1111q2  eta=0.40 rho=0.90 whole=0.006255 top=0.006255 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.089741(01111,11111)
+1111q2  eta=0.40 rho=0.95 whole=0.003122 top=0.003122 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.002074(01111,11111)
+1111q2  eta=0.45 rho=0.50 whole=0.022763 top=0.022763 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.046778(01111,11111)
+1111q2  eta=0.45 rho=0.60 whole=0.027758 top=0.027758 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.074885(01111,11111)
+1111q2  eta=0.45 rho=0.70 whole=0.032899 top=0.032899 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.102002(01111,11111)
+1111q2  eta=0.45 rho=0.75 whole=0.007402 top=0.007402 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.005994(01111,11111)
+1111q2  eta=0.45 rho=0.80 whole=0.005915 top=0.005915 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.004801(01111,11111)
+1111q2  eta=0.45 rho=0.85 whole=0.004432 top=0.004432 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.003605(01111,11111)
+1111q2  eta=0.45 rho=0.90 whole=0.002951 top=0.002951 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.002406(01111,11111)
+1111q2  eta=0.45 rho=0.95 whole=0.001474 top=0.001474 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.001204(01111,11111)
+2111q2  eta=0.20 rho=0.50 whole=0.014213 top=0.636218 ratio= 44.7637 full=NO   ties=[SP1] neg=-0.014917(01111,11111)
+2111q2  eta=0.20 rho=0.75 whole=0.007012 top=0.716357 ratio=102.1662 full=NO   ties=[SP1] neg=-0.077143(01111,11111)
+2111q2  eta=0.20 rho=0.90 whole=0.002783 top=0.766115 ratio=275.2347 full=NO   ties=[SP1] neg=-0.112845(01111,11111)
+2111q2  eta=0.35 rho=0.50 whole=0.008163 top=0.352005 ratio= 43.1198 full=NO   ties=[SP1] neg=-0.068965(01111,11111)
+2111q2  eta=0.35 rho=0.75 whole=0.004037 top=0.417184 ratio=103.3334 full=NO   ties=[SP1] neg=-0.052251(01111,11111)
+2111q2  eta=0.35 rho=0.90 whole=0.001606 top=0.460197 ratio=286.6051 full=NO   ties=[SP1] neg=-0.102423(01111,11111)
+2111q2  eta=0.40 rho=0.50 whole=0.005271 top=0.229556 ratio= 43.5521 full=NO   ties=[SP1] neg=-0.029027(01111,11111)
+2111q2  eta=0.40 rho=0.75 whole=0.002614 top=0.274233 ratio=104.9059 full=NO   ties=[SP1] neg=-0.115655(01111,11111)
+2111q2  eta=0.40 rho=0.90 whole=0.001041 top=0.303966 ratio=291.9013 full=NO   ties=[SP1] neg=-0.002763(01111,11111)
+2111q2  eta=0.45 rho=0.50 whole=0.002474 top=0.110220 ratio= 44.5452 full=NO   ties=[SP1] neg=-0.097008(01111,11111)
+2111q2  eta=0.45 rho=0.75 whole=0.001232 top=0.131707 ratio=106.9320 full=NO   ties=[SP1] neg=-0.004003(01111,11111)
+2111q2  eta=0.45 rho=0.90 whole=0.000492 top=0.146003 ratio=296.9930 full=NO   ties=[SP1] neg=-0.001605(01111,11111)
+2111q3  eta=0.20 rho=0.50 whole=0.004391 top=0.108550 ratio= 24.7239 full=NO   ties=[SP1]
+2111q3  eta=0.20 rho=0.75 whole=0.002180 top=0.053106 ratio= 24.3609 full=NO   ties=[SP1]
+2111q3  eta=0.20 rho=0.90 whole=0.000868 top=0.020962 ratio= 24.1441 full=NO   ties=[SP1]
+2111q3  eta=0.35 rho=0.50 whole=0.003116 top=0.076757 ratio= 24.6329 full=NO   ties=[SP1]
+2111q3  eta=0.35 rho=0.75 whole=0.001548 top=0.037651 ratio= 24.3157 full=NO   ties=[SP1]
+2111q3  eta=0.35 rho=0.90 whole=0.000617 top=0.014886 ratio= 24.1261 full=NO   ties=[SP1]
+2111q3  eta=0.40 rho=0.50 whole=0.002185 top=0.053495 ratio= 24.4817 full=NO   ties=[SP1]
+2111q3  eta=0.40 rho=0.75 whole=0.001087 top=0.026358 ratio= 24.2404 full=NO   ties=[SP1]
+2111q3  eta=0.40 rho=0.90 whole=0.000434 top=0.010450 ratio= 24.0961 full=NO   ties=[SP1]
+2111q3  eta=0.45 rho=0.50 whole=0.001122 top=0.027232 ratio= 24.2705 full=NO   ties=[SP1]
+2111q3  eta=0.45 rho=0.75 whole=0.000559 top=0.013503 ratio= 24.1351 full=NO   ties=[SP1]
+2111q3  eta=0.45 rho=0.90 whole=0.000223 top=0.005374 ratio= 24.0540 full=NO   ties=[SP1]
+2211q2  eta=0.20 rho=0.50 whole=0.009361 top=1.160244 ratio=123.9457 full=NO   ties=[SP1P2] neg=-0.045637(01111,11111)
+2211q2  eta=0.20 rho=0.75 whole=0.004646 top=1.308770 ratio=281.6811 full=NO   ties=[SP1P2] neg=-0.108435(01111,11111)
+2211q2  eta=0.20 rho=0.90 whole=0.001851 top=1.397124 ratio=754.7119 full=NO   ties=[SP1P2] neg=-0.144365(01111,11111)
+2211q2  eta=0.35 rho=0.50 whole=0.005392 top=0.635009 ratio=117.7630 full=NO   ties=[SP1P2] neg=-0.032528(01111,11111)
+2211q2  eta=0.35 rho=0.75 whole=0.002680 top=0.804532 ratio=300.2481 full=NO   ties=[SP1P2] neg=-0.125783(01111,11111)
+2211q2  eta=0.35 rho=0.90 whole=0.001069 top=0.905912 ratio=847.7572 full=NO   ties=[SP1P2] neg=-0.001720(01111,11111)
+2211q2  eta=0.40 rho=0.50 whole=0.003490 top=0.484112 ratio=138.6983 full=NO   ties=[SP1P2] neg=-0.088199(01111,11111)
+2211q2  eta=0.40 rho=0.75 whole=0.001737 top=0.647159 ratio=372.5320 full=NO   ties=[SP1P2] neg=-0.003450(01111,11111)
+2211q2  eta=0.40 rho=0.90 whole=0.000693 top=0.745274 ratio=1074.8590 full=NO   ties=[SP1P2] neg=-0.001383(01111,11111)
+2211q2  eta=0.45 rho=0.50 whole=0.001644 top=0.347428 ratio=211.3779 full=NO   ties=[SP1P2] neg=-0.145114(01111,11111)
+2211q2  eta=0.45 rho=0.75 whole=0.000820 top=0.498722 ratio=608.3802 full=NO   ties=[SP1P2] neg=-0.002005(01111,11111)
+2211q2  eta=0.45 rho=0.90 whole=0.000328 top=0.590611 ratio=1803.2488 full=NO   ties=[SP1P2] neg=-0.000803(01111,11111)
+2211q3  eta=0.20 rho=0.50 whole=0.015604 top=0.093623 ratio=  6.0000 full=NO   ties=[SP1,SP2,SP1P2,SP3P4]
+2211q3  eta=0.20 rho=0.60 whole=0.012385 top=0.074311 ratio=  6.0000 full=NO   ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4]
+2211q3  eta=0.20 rho=0.70 whole=0.010404 top=0.055297 ratio=  5.3149 full=NO   ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4] neg=-0.008396(01111,11111)
+2211q3  eta=0.20 rho=0.75 whole=0.012509 top=0.045901 ratio=  3.6693 full=NO   ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4] neg=-0.018895(01111,11111)
+2211q3  eta=0.20 rho=0.80 whole=0.014642 top=0.036577 ratio=  2.4980 full=NO   ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4] neg=-0.029300(01111,11111)
+2211q3  eta=0.20 rho=0.85 whole=0.016803 top=0.027326 ratio=  1.6262 full=NO   ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4] neg=-0.039611(01111,11111)
+2211q3  eta=0.20 rho=0.90 whole=0.018146 top=0.018146 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.049827(01111,11111)
+2211q3  eta=0.20 rho=0.95 whole=0.009038 top=0.009038 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.059947(01111,11111)
+2211q3  eta=0.25 rho=0.50 whole=0.014660 top=0.087961 ratio=  6.0000 full=NO   ties=[SP1,SP2,SP1P2,SP3P4]
+2211q3  eta=0.25 rho=0.60 whole=0.011634 top=0.069804 ratio=  6.0000 full=NO   ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4]
+2211q3  eta=0.25 rho=0.70 whole=0.014653 top=0.051935 ratio=  3.5444 full=NO   ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4] neg=-0.019003(01111,11111)
+2211q3  eta=0.25 rho=0.75 whole=0.017115 top=0.043107 ratio=  2.5188 full=NO   ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4] neg=-0.030582(01111,11111)
+2211q3  eta=0.25 rho=0.80 whole=0.019613 top=0.034349 ratio=  1.7514 full=NO   ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4] neg=-0.042038(01111,11111)
+2211q3  eta=0.25 rho=0.85 whole=0.033166 top=0.033166 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.053370(01111,11111)
+2211q3  eta=0.25 rho=0.90 whole=0.017040 top=0.017040 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.064576(01111,11111)
+2211q3  eta=0.25 rho=0.95 whole=0.008486 top=0.008486 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.075656(01111,11111)
+2211q3  eta=0.30 rho=0.50 whole=0.012579 top=0.075471 ratio=  6.0000 full=NO   ties=[SP1,SP2,SP1P2,SP3P4]
+2211q3  eta=0.30 rho=0.60 whole=0.014076 top=0.059916 ratio=  4.2566 full=NO   ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4] neg=-0.008794(01111,11111)
+2211q3  eta=0.30 rho=0.70 whole=0.028156 top=0.044599 ratio=  1.5840 full=NO   ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4] neg=-0.033160(01111,11111)
+2211q3  eta=0.30 rho=0.75 whole=0.031090 top=0.037027 ratio=  1.1910 full=NO   ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4] neg=-0.045131(01111,11111)
+2211q3  eta=0.30 rho=0.80 whole=0.034067 top=0.034067 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.056957(01111,11111)
+2211q3  eta=0.30 rho=0.85 whole=0.022053 top=0.022053 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.068638(01111,11111)
+2211q3  eta=0.30 rho=0.90 whole=0.014648 top=0.014648 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.011164(01111,11111)
+2211q3  eta=0.30 rho=0.95 whole=0.007297 top=0.007297 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.023376(01111,11111)
+2211q3  eta=0.35 rho=0.50 whole=0.019431 top=0.058450 ratio=  3.0081 full=NO   ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4] neg=-0.002333(01111,11111)
+2211q3  eta=0.35 rho=0.60 whole=0.025437 top=0.046450 ratio=  1.8261 full=NO   ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4] neg=-0.026767(01111,11111)
+2211q3  eta=0.35 rho=0.70 whole=0.031650 top=0.034611 ratio=  1.0935 full=NO   ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4] neg=-0.050609(01111,11111)
+2211q3  eta=0.35 rho=0.75 whole=0.034832 top=0.034832 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.010133(01111,11111)
+2211q3  eta=0.35 rho=0.80 whole=0.022928 top=0.022928 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.022320(01111,11111)
+2211q3  eta=0.35 rho=0.85 whole=0.017142 top=0.017142 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.034352(01111,11111)
+2211q3  eta=0.35 rho=0.90 whole=0.011393 top=0.011393 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.046227(01111,11111)
+2211q3  eta=0.35 rho=0.95 whole=0.005679 top=0.005679 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.057942(01111,11111)
+2211q3  eta=0.40 rho=0.50 whole=0.022607 top=0.039003 ratio=  1.7253 full=NO   ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4] neg=-0.026194(01111,11111)
+2211q3  eta=0.40 rho=0.60 whole=0.038478 top=0.038478 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.013922(01111,11111)
+2211q3  eta=0.40 rho=0.70 whole=0.045495 top=0.045495 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.036834(01111,11111)
+2211q3  eta=0.40 rho=0.75 whole=0.019262 top=0.019262 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.048069(01111,11111)
+2211q3  eta=0.40 rho=0.80 whole=0.015374 top=0.015374 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.059154(01111,11111)
+2211q3  eta=0.40 rho=0.85 whole=0.011504 top=0.011504 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.000750(01111,11111)
+2211q3  eta=0.40 rho=0.90 whole=0.007652 top=0.007652 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.012435(01111,11111)
+2211q3  eta=0.40 rho=0.95 whole=0.003817 top=0.003817 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.023965(01111,11111)
+2211q3  eta=0.45 rho=0.50 whole=0.030983 top=0.030983 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000 neg=-0.001973(01111,11111)
+2211q3  eta=0.45 rho=0.60 whole=0.015151 top=0.015151 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.022919(01111,11111)
+2211q3  eta=0.45 rho=0.70 whole=0.011333 top=0.011333 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.043351(01111,11111)
+2211q3  eta=0.45 rho=0.75 whole=0.009431 top=0.009431 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.053370(01111,11111)
+2211q3  eta=0.45 rho=0.80 whole=0.007535 top=0.007535 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.063256(01111,11111)
+2211q3  eta=0.45 rho=0.85 whole=0.005644 top=0.005644 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.005067(01111,11111)
+2211q3  eta=0.45 rho=0.90 whole=0.003758 top=0.003758 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.003383(01111,11111)
+2211q3  eta=0.45 rho=0.95 whole=0.001877 top=0.001877 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000 neg=-0.001694(01111,11111)
+3111q3  eta=0.20 rho=0.50 whole=0.012693 top=0.557010 ratio= 43.8848 full=NO   ties=[SP1]
+3111q3  eta=0.20 rho=0.75 whole=0.003468 top=0.564915 ratio=162.9086 full=NO   ties=[SP1] neg=-0.054150(01111,11111)
+3111q3  eta=0.20 rho=0.90 whole=0.001386 top=0.569808 ratio=411.1707 full=NO   ties=[SP1] neg=-0.021103(01111,11111)
+3111q3  eta=0.35 rho=0.50 whole=0.024331 top=0.254838 ratio= 10.4737 full=NO   ties=[SP1] neg=-0.046651(01111,11111)
+3111q3  eta=0.35 rho=0.75 whole=0.004318 top=0.259856 ratio= 60.1822 full=NO   ties=[SP1] neg=-0.028042(01111,11111)
+3111q3  eta=0.35 rho=0.90 whole=0.001725 top=0.263004 ratio=152.4914 full=NO   ties=[SP1] neg=-0.048019(01111,11111)
+3111q3  eta=0.40 rho=0.50 whole=0.006954 top=0.163605 ratio= 23.5277 full=NO   ties=[SP1] neg=-0.009759(01111,11111)
+3111q3  eta=0.40 rho=0.75 whole=0.003470 top=0.166931 ratio= 48.1135 full=NO   ties=[SP1] neg=-0.040064(01111,11111)
+3111q3  eta=0.40 rho=0.90 whole=0.001386 top=0.169021 ratio=121.9397 full=NO   ties=[SP1] neg=-0.057730(01111,11111)
+3111q3  eta=0.45 rho=0.50 whole=0.004028 top=0.078384 ratio= 19.4612 full=NO   ties=[SP1] neg=-0.026720(01111,11111)
+3111q3  eta=0.45 rho=0.75 whole=0.002011 top=0.079976 ratio= 39.7671 full=NO   ties=[SP1] neg=-0.052437(01111,11111)
+3111q3  eta=0.45 rho=0.90 whole=0.000804 top=0.080977 ratio=100.7414 full=NO   ties=[SP1] neg=-0.007200(01111,11111)
+3211q3  eta=0.20 rho=0.50 whole=0.009190 top=0.621588 ratio= 67.6405 full=NO   ties=[SP1] neg=-0.021741(01111,11111)
+3211q3  eta=0.20 rho=0.75 whole=0.004547 top=0.660477 ratio=145.2715 full=NO   ties=[SP1] neg=-0.051683(01111,11111)
+3211q3  eta=0.20 rho=0.90 whole=0.001808 top=0.683234 ratio=377.9799 full=NO   ties=[SP1] neg=-0.083041(01111,11111)
+3211q3  eta=0.35 rho=0.50 whole=0.005759 top=0.300301 ratio= 52.1453 full=NO   ties=[SP1] neg=-0.044425(01111,11111)
+3211q3  eta=0.35 rho=0.75 whole=0.002854 top=0.326927 ratio=114.5672 full=NO   ties=[SP1] neg=-0.111019(01111,11111)
+3211q3  eta=0.35 rho=0.90 whole=0.001136 top=0.342223 ratio=301.2953 full=NO   ties=[SP1] neg=-0.024975(01111,11111)
+3211q3  eta=0.40 rho=0.50 whole=0.003858 top=0.194263 ratio= 50.3586 full=NO   ties=[SP1] neg=-0.068600(01111,11111)
+3211q3  eta=0.40 rho=0.75 whole=0.001916 top=0.212073 ratio=110.7062 full=NO   ties=[SP1] neg=-0.052053(01111,11111)
+3211q3  eta=0.40 rho=0.90 whole=0.000763 top=0.222244 ratio=291.0985 full=NO   ties=[SP1] neg=-0.092230(01111,11111)
+3211q3  eta=0.45 rho=0.50 whole=0.001888 top=0.093173 ratio= 49.3536 full=NO   ties=[SP1] neg=-0.054379(01111,11111)
+3211q3  eta=0.45 rho=0.75 whole=0.000940 top=0.101683 ratio=108.1369 full=NO   ties=[SP1] neg=-0.004225(01111,11111)
+3211q3  eta=0.45 rho=0.90 whole=0.000375 top=0.106513 ratio=283.7495 full=NO   ties=[SP1] neg=-0.001694(01111,11111)
+3221q4  eta=0.20 rho=0.50 whole=0.004003 top=0.101072 ratio= 25.2472 full=NO   ties=[SP1]
+3221q4  eta=0.20 rho=0.75 whole=0.014539 top=0.049499 ratio=  3.4046 full=NO   ties=[SP1] neg=-0.013770(01111,11111)
+3221q4  eta=0.20 rho=0.90 whole=0.005553 top=0.019553 ratio=  3.5211 full=NO   ties=[SP1] neg=-0.047831(01111,11111)
+3221q4  eta=0.35 rho=0.50 whole=0.015183 top=0.067581 ratio=  4.4510 full=NO   ties=[SP1]
+3221q4  eta=0.35 rho=0.75 whole=0.008034 top=0.033193 ratio=  4.1314 full=NO   ties=[SP1] neg=-0.060533(01111,11111)
+3221q4  eta=0.35 rho=0.90 whole=0.003206 top=0.013138 ratio=  4.0985 full=NO   ties=[SP1] neg=-0.095753(01111,11111)
+3221q4  eta=0.40 rho=0.50 whole=0.029431 top=0.046235 ratio=  1.5709 full=NO   ties=[SP1] neg=-0.024493(01111,11111)
+3221q4  eta=0.40 rho=0.75 whole=0.005209 top=0.022805 ratio=  4.3777 full=NO   ties=[SP1] neg=-0.080818(01111,11111)
+3221q4  eta=0.40 rho=0.90 whole=0.002080 top=0.009050 ratio=  4.3508 full=NO   ties=[SP1] neg=-0.020590(01111,11111)
+3221q4  eta=0.45 rho=0.50 whole=0.004925 top=0.038169 ratio=  7.7493 full=NO   ties=[SP1P2P3] neg=-0.001077(01111,11111)
+3221q4  eta=0.45 rho=0.75 whole=0.002459 top=0.011465 ratio=  4.6632 full=NO   ties=[SP1] neg=-0.031489(01111,11111)
+3221q4  eta=0.45 rho=0.90 whole=0.000983 top=0.004566 ratio=  4.6469 full=NO   ties=[SP1] neg=-0.005606(01111,11111)
+
+=== SUMMARY ===
+{
+  "n_total_cells": 264,
+  "n_tier1_cells": 120,
+  "n_h1_scope_cells": 192,
+  "extra_tier2_classes": [],
+  "controls": {
+    "C2_anchors_pass": true,
+    "C2_details": {
+      "1111q2_0.40_0.75": true,
+      "2211q3_0.40_0.75": true,
+      "111q2_0.20_0.50": true,
+      "3221q4_0.40_0.50": true
+    }
+  },
+  "verdicts": {
+    "H1": "REFUTED",
+    "H2": "REFUTED",
+    "H3": "REFUTED",
+    "H4": "SUPPORTED",
+    "H5": "SUPPORTED",
+    "H6": "SUPPORTED"
+  },
+  "details": {
+    "H1": {
+      "self_dual_violations": [],
+      "unique_leader_violations": [
+        [
+          "3221q4",
+          0.45,
+          0.5,
+          [
+            "SP1P2P3"
+          ]
+        ]
+      ],
+      "other_breaking_classes": []
+    },
+    "H2": {
+      "1111q2": {
+        "n_breaking": 27,
+        "n_unique": 16,
+        "min_eta": 0.2,
+        "min_rho": 0.5,
+        "max_rho": 0.95,
+        "persists_095_at_040": true,
+        "intervals_by_eta": {
+          "0.20": {
+            "full_in_top": [
+              0.9,
+              0.95
+            ],
+            "unique": [
+              0.9
+            ]
+          },
+          "0.25": {
+            "full_in_top": [
+              0.85,
+              0.9,
+              0.95
+            ],
+            "unique": [
+              0.85,
+              0.9
+            ]
+          },
+          "0.30": {
+            "full_in_top": [
+              0.8,
+              0.85,
+              0.9,
+              0.95
+            ],
+            "unique": [
+              0.8,
+              0.85,
+              0.9
+            ]
+          },
+          "0.35": {
+            "full_in_top": [
+              0.75,
+              0.8,
+              0.85,
+              0.95
+            ],
+            "unique": [
+              0.75,
+              0.8,
+              0.85
+            ]
+          },
+          "0.40": {
+            "full_in_top": [
+              0.6,
+              0.7,
+              0.75,
+              0.8,
+              0.9,
+              0.95
+            ],
+            "unique": [
+              0.6,
+              0.7,
+              0.75,
+              0.8
+            ]
+          },
+          "0.45": {
+            "full_in_top": [
+              0.5,
+              0.6,
+              0.7,
+              0.75,
+              0.8,
+              0.85,
+              0.9,
+              0.95
+            ],
+            "unique": [
+              0.5,
+              0.6,
+              0.7
+            ]
+          }
+        }
+      },
+      "2211q3": {
+        "n_breaking": 29,
+        "n_unique": 6,
+        "min_eta": 0.2,
+        "min_rho": 0.5,
+        "max_rho": 0.95,
+        "persists_095_at_040": true,
+        "intervals_by_eta": {
+          "0.20": {
+            "full_in_top": [
+              0.9,
+              0.95
+            ],
+            "unique": []
+          },
+          "0.25": {
+            "full_in_top": [
+              0.85,
+              0.9,
+              0.95
+            ],
+            "unique": [
+              0.85
+            ]
+          },
+          "0.30": {
+            "full_in_top": [
+              0.8,
+              0.85,
+              0.9,
+              0.95
+            ],
+            "unique": [
+              0.8
+            ]
+          },
+          "0.35": {
+            "full_in_top": [
+              0.75,
+              0.8,
+              0.85,
+              0.9,
+              0.95
+            ],
+            "unique": [
+              0.75
+            ]
+          },
+          "0.40": {
+            "full_in_top": [
+              0.6,
+              0.7,
+              0.75,
+              0.8,
+              0.85,
+              0.9,
+              0.95
+            ],
+            "unique": [
+              0.6,
+              0.7
+            ]
+          },
+          "0.45": {
+            "full_in_top": [
+              0.5,
+              0.6,
+              0.7,
+              0.75,
+              0.8,
+              0.85,
+              0.9,
+              0.95
+            ],
+            "unique": [
+              0.5
+            ]
+          }
+        }
+      }
+    },
+    "H3": {
+      "1111q2_unique_frac": 0.5925925925925926,
+      "1111q2_unique_count": 16,
+      "1111q2_breaking_count": 27,
+      "2211q3_unique_count": 6,
+      "2211q3_breaking_count": 29
+    },
+    "H4": {
+      "n_breaking_cells": 56,
+      "violations": []
+    },
+    "H5": {
+      "total_tie_audits": 56,
+      "max_tie_spread": 2.7755575615628914e-17,
+      "max_cause_ties": 6,
+      "max_effect_ties": 1,
+      "violations": []
+    },
+    "H6": {
+      "breaking_cells_total": 56,
+      "breaking_cells_with_neg": 56,
+      "state_overlaps": [],
+      "non_breaking_nsd_total": 148,
+      "non_breaking_nsd_with_neg": 135,
+      "non_breaking_nsd_neg_frac": 0.9121621621621622,
+      "self_dual_cells_with_neg": 0
+    }
+  }
+}
+
+TOTAL_SECONDS=893.55

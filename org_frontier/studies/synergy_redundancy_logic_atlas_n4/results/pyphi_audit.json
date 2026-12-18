@@ -1,0 +1,693 @@
+{
+  "pyphi_pin": "b78d0e342",
+  "precision": 13,
+  "system_partition_type": "SET_UNI/BI",
+  "graphillion_stub": true,
+  "by_gate_class": {
+    "monotone": {
+      "n_networks": 36,
+      "reachable_sub_evals": 4798,
+      "neg_sub_evals": 425,
+      "neg_sub_rate": 0.0885785744060025,
+      "pos_sub_evals": 793,
+      "ss_tie_evals_nonzero_ii": 541,
+      "ss_tie_rate_nonzero_ii": 0.11275531471446436,
+      "ss_tie_evals_all": 1211,
+      "pos_mc_states": 341,
+      "mc_tie_states": 104,
+      "mc_tie_rate_over_pos": 0.30498533724340177,
+      "part_tie_evals_pos": 221,
+      "worst_neg_phi": -1.2367817442441316
+    },
+    "affine": {
+      "n_networks": 24,
+      "reachable_sub_evals": 3432,
+      "neg_sub_evals": 80,
+      "neg_sub_rate": 0.023310023310023312,
+      "pos_sub_evals": 1136,
+      "ss_tie_evals_nonzero_ii": 1064,
+      "ss_tie_rate_nonzero_ii": 0.31002331002331,
+      "ss_tie_evals_all": 1445,
+      "pos_mc_states": 240,
+      "mc_tie_states": 0,
+      "mc_tie_rate_over_pos": 0.0,
+      "part_tie_evals_pos": 120,
+      "worst_neg_phi": -0.1832335849643455
+    },
+    "nonmon_nonaffine": {
+      "n_networks": 24,
+      "reachable_sub_evals": 3228,
+      "neg_sub_evals": 275,
+      "neg_sub_rate": 0.08519206939281289,
+      "pos_sub_evals": 496,
+      "ss_tie_evals_nonzero_ii": 397,
+      "ss_tie_rate_nonzero_ii": 0.12298636926889715,
+      "ss_tie_evals_all": 900,
+      "pos_mc_states": 224,
+      "mc_tie_states": 34,
+      "mc_tie_rate_over_pos": 0.15178571428571427,
+      "part_tie_evals_pos": 104,
+      "worst_neg_phi": -1.2367817442441316
+    },
+    "mixed": {
+      "n_networks": 36,
+      "reachable_sub_evals": 5022,
+      "neg_sub_evals": 368,
+      "neg_sub_rate": 0.07327757865392275,
+      "pos_sub_evals": 1157,
+      "ss_tie_evals_nonzero_ii": 1322,
+      "ss_tie_rate_nonzero_ii": 0.2632417363600159,
+      "ss_tie_evals_all": 1515,
+      "pos_mc_states": 388,
+      "mc_tie_states": 49,
+      "mc_tie_rate_over_pos": 0.12628865979381443,
+      "part_tie_evals_pos": 197,
+      "worst_neg_phi": -1.0204701193398946
+    }
+  },
+  "by_gate_config": {
+    "AND": {
+      "gate_class": "monotone",
+      "reachable_sub_evals": 1596,
+      "neg_sub_evals": 148,
+      "neg_sub_rate": 0.09273182957393483,
+      "ss_tie_rate_nonzero_ii": 0.11904761904761904,
+      "mc_tie_rate_over_pos": 0.17592592592592593,
+      "worst_neg_phi": -1.2367817442441316
+    },
+    "OR": {
+      "gate_class": "monotone",
+      "reachable_sub_evals": 1596,
+      "neg_sub_evals": 152,
+      "neg_sub_rate": 0.09523809523809523,
+      "ss_tie_rate_nonzero_ii": 0.12468671679197994,
+      "mc_tie_rate_over_pos": 0.17592592592592593,
+      "worst_neg_phi": -1.23678174424413
+    },
+    "MAJ": {
+      "gate_class": "monotone",
+      "reachable_sub_evals": 1606,
+      "neg_sub_evals": 125,
+      "neg_sub_rate": 0.07783312577833126,
+      "ss_tie_rate_nonzero_ii": 0.09464508094645081,
+      "mc_tie_rate_over_pos": 0.528,
+      "worst_neg_phi": -0.49736233450787115
+    },
+    "XOR": {
+      "gate_class": "affine",
+      "reachable_sub_evals": 1716,
+      "neg_sub_evals": 40,
+      "neg_sub_rate": 0.023310023310023312,
+      "ss_tie_rate_nonzero_ii": 0.3076923076923077,
+      "mc_tie_rate_over_pos": 0.0,
+      "worst_neg_phi": -0.1832335849643455
+    },
+    "XNOR": {
+      "gate_class": "affine",
+      "reachable_sub_evals": 1716,
+      "neg_sub_evals": 40,
+      "neg_sub_rate": 0.023310023310023312,
+      "ss_tie_rate_nonzero_ii": 0.3123543123543124,
+      "mc_tie_rate_over_pos": 0.0,
+      "worst_neg_phi": -0.1832335849643455
+    },
+    "NAND": {
+      "gate_class": "nonmon_nonaffine",
+      "reachable_sub_evals": 1614,
+      "neg_sub_evals": 132,
+      "neg_sub_rate": 0.08178438661710037,
+      "ss_tie_rate_nonzero_ii": 0.12577447335811648,
+      "mc_tie_rate_over_pos": 0.15178571428571427,
+      "worst_neg_phi": -1.23678174424413
+    },
+    "NOR": {
+      "gate_class": "nonmon_nonaffine",
+      "reachable_sub_evals": 1614,
+      "neg_sub_evals": 143,
+      "neg_sub_rate": 0.0885997521685254,
+      "ss_tie_rate_nonzero_ii": 0.12019826517967781,
+      "mc_tie_rate_over_pos": 0.15178571428571427,
+      "worst_neg_phi": -1.2367817442441316
+    },
+    "MIX_H_AND_L_XOR": {
+      "gate_class": "mixed",
+      "reachable_sub_evals": 1678,
+      "neg_sub_evals": 126,
+      "neg_sub_rate": 0.07508939213349225,
+      "ss_tie_rate_nonzero_ii": 0.300357568533969,
+      "mc_tie_rate_over_pos": 0.08208955223880597,
+      "worst_neg_phi": -1.0204701193398946
+    },
+    "MIX_H_XOR_L_AND": {
+      "gate_class": "mixed",
+      "reachable_sub_evals": 1621,
+      "neg_sub_evals": 134,
+      "neg_sub_rate": 0.08266502159161011,
+      "ss_tie_rate_nonzero_ii": 0.23010487353485504,
+      "mc_tie_rate_over_pos": 0.12962962962962962,
+      "worst_neg_phi": -1.0077600335543895
+    },
+    "MIX_H_MAJ_L_XOR": {
+      "gate_class": "mixed",
+      "reachable_sub_evals": 1723,
+      "neg_sub_evals": 108,
+      "neg_sub_rate": 0.06268136970400465,
+      "ss_tie_rate_nonzero_ii": 0.2582704585026117,
+      "mc_tie_rate_over_pos": 0.1643835616438356,
+      "worst_neg_phi": -0.43310978411690215
+    }
+  },
+  "demorgan_duality": {
+    "total_pairs": 4224,
+    "both_reachable": 3210,
+    "reach_mismatch": 0,
+    "pos_pairs": 458,
+    "pos_breaks_gt_1e9": 0,
+    "pos_max_diff": 1.7763568394002505e-15,
+    "neg_pairs": 302,
+    "neg_breaks_gt_1e6": 45,
+    "neg_break_rate": 0.1490066225165563,
+    "neg_max_diff": 0.49736233450787115,
+    "sign_flip_pairs": 0,
+    "zero_pairs": 2450,
+    "by_pair_family": {
+      "AND_vs_OR": {
+        "total": 2112,
+        "pos_pairs": 210,
+        "pos_breaks": 0,
+        "neg_pairs": 152,
+        "neg_breaks": 13,
+        "neg_max_diff": 0.2637305818346721
+      },
+      "NAND_vs_NOR": {
+        "total": 2112,
+        "pos_pairs": 248,
+        "pos_breaks": 0,
+        "neg_pairs": 150,
+        "neg_breaks": 32,
+        "neg_max_diff": 0.49736233450787115
+      }
+    },
+    "reproducers": [
+      {
+        "pair": "AND_vs_OR",
+        "topology": "Bidirectional_Ring",
+        "eps": 0.05,
+        "state_a": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "state_b": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "subset": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "phi_a": 0.0,
+        "phi_b": -0.05057270159835579,
+        "abs_diff": 0.05057270159835579
+      },
+      {
+        "pair": "AND_vs_OR",
+        "topology": "Bidirectional_Ring",
+        "eps": 0.05,
+        "state_a": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "state_b": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "subset": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "phi_a": -0.3212018310057781,
+        "phi_b": -0.19947653416871333,
+        "abs_diff": 0.12172529683706476
+      },
+      {
+        "pair": "AND_vs_OR",
+        "topology": "Bidirectional_Ring",
+        "eps": 0.05,
+        "state_a": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "state_b": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "subset": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "phi_a": 0.0,
+        "phi_b": -0.15060661684785076,
+        "abs_diff": 0.15060661684785076
+      },
+      {
+        "pair": "AND_vs_OR",
+        "topology": "Bidirectional_Ring",
+        "eps": 0.05,
+        "state_a": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "state_b": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "subset": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "phi_a": -0.49736233450787115,
+        "phi_b": -0.3644536140499618,
+        "abs_diff": 0.13290872045790936
+      },
+      {
+        "pair": "AND_vs_OR",
+        "topology": "Bidirectional_Ring",
+        "eps": 0.15,
+        "state_a": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "state_b": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "subset": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "phi_a": 0.0,
+        "phi_b": -0.05269099372689142,
+        "abs_diff": 0.05269099372689142
+      },
+      {
+        "pair": "AND_vs_OR",
+        "topology": "Bidirectional_Ring",
+        "eps": 0.15,
+        "state_a": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "state_b": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "subset": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "phi_a": -0.17896927095229123,
+        "phi_b": -0.05269099372689142,
+        "abs_diff": 0.1262782772253998
+      }
+    ]
+  },
+  "cm_none_benchmark": {
+    "cases": [
+      {
+        "topology": "Star_Hub",
+        "gate": "AND",
+        "eps": 0.05,
+        "cm_matches_inferred": true,
+        "cm_none_is_all_ones": true,
+        "explicit_cm_s": 0.245,
+        "none_cm_s": 0.1937,
+        "slowdown_factor": 0.79,
+        "max_phi_diff": 2.220446049250313e-16
+      },
+      {
+        "topology": "Directed_Ring",
+        "gate": "AND",
+        "eps": 0.05,
+        "cm_matches_inferred": true,
+        "cm_none_is_all_ones": true,
+        "explicit_cm_s": 1.0085,
+        "none_cm_s": 1.3613,
+        "slowdown_factor": 1.35,
+        "max_phi_diff": 2.220446049250313e-16
+      }
+    ]
+  },
+  "issues": [
+    {
+      "id": "PYPHI-ATLAS-01",
+      "severity": "High",
+      "title": "Negative sia.phi short-circuit breaks exact 0 <-> 1 De Morgan duality on AND/OR and NAND/NOR",
+      "location": "pyphi/new_big_phi/__init__.py:385-396 (sia MapReduce shortcircuit_func=utils.is_falsy)",
+      "counts": {
+        "total_neg_sub_evals": 1148,
+        "total_reachable_sub_evals": 16480,
+        "neg_rate": 0.06966019417475729,
+        "demorgan_pos_breaks": 0,
+        "demorgan_neg_pairs": 302,
+        "demorgan_neg_breaks": 45,
+        "demorgan_neg_break_rate": 0.1490066225165563,
+        "demorgan_neg_max_diff": 0.49736233450787115
+      },
+      "worst_neg_reproducer": {
+        "topology": "Dense_Clique",
+        "gate_config": "AND",
+        "eps": 0.05,
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "subset": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "phi": -1.2367817442441316
+      },
+      "demorgan_reproducers": [
+        {
+          "pair": "AND_vs_OR",
+          "topology": "Bidirectional_Ring",
+          "eps": 0.05,
+          "state_a": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "state_b": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "phi_a": 0.0,
+          "phi_b": -0.05057270159835579,
+          "abs_diff": 0.05057270159835579
+        },
+        {
+          "pair": "AND_vs_OR",
+          "topology": "Bidirectional_Ring",
+          "eps": 0.05,
+          "state_a": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "state_b": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "phi_a": -0.3212018310057781,
+          "phi_b": -0.19947653416871333,
+          "abs_diff": 0.12172529683706476
+        },
+        {
+          "pair": "AND_vs_OR",
+          "topology": "Bidirectional_Ring",
+          "eps": 0.05,
+          "state_a": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "state_b": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "phi_a": 0.0,
+          "phi_b": -0.15060661684785076,
+          "abs_diff": 0.15060661684785076
+        },
+        {
+          "pair": "AND_vs_OR",
+          "topology": "Bidirectional_Ring",
+          "eps": 0.05,
+          "state_a": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "state_b": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "phi_a": -0.49736233450787115,
+          "phi_b": -0.3644536140499618,
+          "abs_diff": 0.13290872045790936
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-ATLAS-02",
+      "severity": "High",
+      "title": "maximal_complex() silently drops tied maximal complexes and returns NullPhiStructure lacking .node_indices on empty complexes",
+      "location": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex max(..., default=NullPhiStructure()))",
+      "counts": {
+        "atlas_pos_mc_states": 1193,
+        "atlas_mc_tie_states": 187,
+        "atlas_mc_tie_rate": 0.1567476948868399,
+        "api_checked_states": 384,
+        "api_silent_tie_drops": 56,
+        "api_null_phi_structure_returns": 113
+      },
+      "reproducers": [
+        {
+          "topology": "Star_Hub",
+          "gate_config": "AND",
+          "eps": 0.05,
+          "state": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "returned_nodes": [
+            0,
+            3
+          ],
+          "returned_phi": 0.054069264414574894,
+          "all_tied_subsets": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "n_ties": 3
+        },
+        {
+          "topology": "Star_Hub",
+          "gate_config": "MAJ",
+          "eps": 0.05,
+          "state": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "returned_nodes": [
+            0,
+            3
+          ],
+          "returned_phi": 0.25138656570842843,
+          "all_tied_subsets": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "n_ties": 2
+        },
+        {
+          "topology": "Star_Hub",
+          "gate_config": "MAJ",
+          "eps": 0.05,
+          "state": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "returned_nodes": [
+            0,
+            3
+          ],
+          "returned_phi": 0.2513865657084285,
+          "all_tied_subsets": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "n_ties": 2
+        },
+        {
+          "topology": "Star_Hub",
+          "gate_config": "NAND",
+          "eps": 0.05,
+          "state": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "returned_nodes": [
+            0,
+            3
+          ],
+          "returned_phi": 0.054069264414574894,
+          "all_tied_subsets": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "n_ties": 3
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-ATLAS-03",
+      "severity": "Medium",
+      "title": "High-frequency system_state ties inside sia() resolved silently without exposing tie sensitivity",
+      "location": "pyphi/new_big_phi/__init__.py:32-115 and :370 (system_intrinsic_information)",
+      "counts": {
+        "nonzero_ii_ss_tie_evals": 3324,
+        "total_reachable_sub_evals": 16480,
+        "nonzero_ii_ss_tie_rate": 0.2016990291262136
+      }
+    },
+    {
+      "id": "PYPHI-ATLAS-04",
+      "severity": "Medium",
+      "title": "Network(tpm, cm=None) defaults to all-ones CM, bypassing connectivity.is_strong() on sparse topologies",
+      "location": "pyphi/network.py:93-105 (Network.__init__ default cm=np.ones)",
+      "benchmark": {
+        "cases": [
+          {
+            "topology": "Star_Hub",
+            "gate": "AND",
+            "eps": 0.05,
+            "cm_matches_inferred": true,
+            "cm_none_is_all_ones": true,
+            "explicit_cm_s": 0.245,
+            "none_cm_s": 0.1937,
+            "slowdown_factor": 0.79,
+            "max_phi_diff": 2.220446049250313e-16
+          },
+          {
+            "topology": "Directed_Ring",
+            "gate": "AND",
+            "eps": 0.05,
+            "cm_matches_inferred": true,
+            "cm_none_is_all_ones": true,
+            "explicit_cm_s": 1.0085,
+            "none_cm_s": 1.3613,
+            "slowdown_factor": 1.35,
+            "max_phi_diff": 2.220446049250313e-16
+          }
+        ]
+      }
+    }
+  ]
+}

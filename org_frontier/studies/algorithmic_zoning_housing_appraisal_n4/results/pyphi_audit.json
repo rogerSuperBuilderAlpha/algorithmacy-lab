@@ -1,0 +1,336 @@
+{
+  "pyphi_pinned_commit": "b78d0e342",
+  "total_checks": 8,
+  "reproduced_count": 8,
+  "issues": [
+    {
+      "id": "PYPHI-HA-01",
+      "title": "new_big_phi.sia() returns negative phi values on valid non-singleton subsystems",
+      "severity": "medium",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:297-413",
+      "evidence": {
+        "total_negative_sia_calls_main_grid": 3667,
+        "main_grid_cells_affected": 72,
+        "min_raw_phi": -1.0213816065493102,
+        "sample": {
+          "section": "main",
+          "rule": "AND",
+          "a": 0.0,
+          "r": 0.0,
+          "eps": 0.05,
+          "state": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "subset": [
+            "B",
+            "L",
+            "M"
+          ],
+          "raw_phi": -0.4772146760597136
+        }
+      },
+      "reproducer": "Compute new_big_phi.sia() across the 75-cell main grid at eps=0.05; s.phi < 0 occurs when partitioned phi_s exceeds unpartitioned phi_s."
+    },
+    {
+      "id": "PYPHI-HA-02",
+      "title": "sbn2sbs -> sbs2sbn round-trip floating-point drift injects false edges in ExplicitTPM.infer_cm()",
+      "severity": "high",
+      "reproduced": true,
+      "location": "pyphi/convert.py:218-391; pyphi/tpm.py:478-488",
+      "evidence": {
+        "networks_tested": 75,
+        "networks_mutated": 75,
+        "total_false_edges_injected": 322,
+        "max_roundtrip_abs_drift": 2.220446049250313e-16,
+        "sample": {
+          "rule": "AND",
+          "a": 0.0,
+          "r": 0.0,
+          "max_drift": 2.220446049250313e-16,
+          "true_edges": 8,
+          "inferred_rt_edges": 12,
+          "false_edges": 4
+        }
+      },
+      "reproducer": "tpm_rt = pyphi.convert.sbs2sbn(pyphi.convert.sbn2sbs(tpm)); ExplicitTPM(tpm_rt).infer_cm() returns extra 1s where exact cm has 0s."
+    },
+    {
+      "id": "PYPHI-HA-03",
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on valid 2D state-by-node TPMs",
+      "severity": "medium",
+      "reproduced": true,
+      "location": "pyphi/tpm.py:329-347",
+      "evidence": {
+        "tpm_shape": [
+          16,
+          4
+        ],
+        "exception": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      },
+      "reproducer": "ExplicitTPM(tpm_2d_16x4).conditionally_independent() raises ValueError instead of returning True or handling 2D state-by-node form."
+    },
+    {
+      "id": "PYPHI-HA-04",
+      "title": "Network(tpm, cm=None) assumes all-to-all connectivity, causing large slowdowns on sparse networks",
+      "severity": "high",
+      "reproduced": true,
+      "location": "pyphi/network.py:58-75",
+      "evidence": {
+        "max_slowdown_factor": 19.19,
+        "max_abs_phi_diff": 0.23033953164965515,
+        "checks": [
+          {
+            "rule": "XOR",
+            "a": 1.0,
+            "r": 0.0,
+            "time_explicit_cm_s": 0.00408,
+            "time_cm_none_s": 0.05103,
+            "slowdown_factor": 12.5,
+            "max_abs_phi_diff": 0.0
+          },
+          {
+            "rule": "AND",
+            "a": 1.0,
+            "r": 0.0,
+            "time_explicit_cm_s": 0.00244,
+            "time_cm_none_s": 0.04686,
+            "slowdown_factor": 19.19,
+            "max_abs_phi_diff": 0.0
+          },
+          {
+            "rule": "MAJ",
+            "a": 0.0,
+            "r": 0.0,
+            "time_explicit_cm_s": 0.00238,
+            "time_cm_none_s": 0.04397,
+            "slowdown_factor": 18.5,
+            "max_abs_phi_diff": 0.23033953164965515
+          }
+        ]
+      },
+      "reproducer": "Compare pyphi.Network(tpm, cm=exact_cm) vs pyphi.Network(tpm, cm=None) on sparse (a=1.0, r=0.0) housing-appraisal TPMs."
+    },
+    {
+      "id": "PYPHI-HA-05",
+      "title": "Near-zero 1e-9 ghost edges defeat sparse CM pruning and cause severe sia() slowdown",
+      "severity": "high",
+      "reproduced": true,
+      "location": "pyphi/tpm.py:478-488; pyphi/new_big_phi/__init__.py:297-413",
+      "evidence": {
+        "clean_edges": 4,
+        "ghost_edges": 16,
+        "clean_time_s": 0.00077,
+        "ghost_time_s": 0.01611,
+        "slowdown_factor": 20.91,
+        "phi_clean": 0.0,
+        "phi_ghost": 0.0
+      },
+      "reproducer": "Perturb sparse (a=1, r=0, XOR) TPM by +/-1e-9; infer_cm() promotes all 16 edges to 1 and slows sia() dramatically with negligible physical change."
+    },
+    {
+      "id": "PYPHI-HA-06",
+      "title": "Default PRECISION=6 diverges from PRECISION=13 on asymmetric/ghost-edge networks",
+      "severity": "high",
+      "reproduced": true,
+      "location": "pyphi/conf.py; pyphi/new_big_phi/__init__.py:297-413",
+      "evidence": {
+        "divergent_cases": 2,
+        "sign_flips": 2,
+        "max_abs_diff": 5.760952936373387e-09,
+        "samples": [
+          {
+            "case": "ghost_a1_r0_XOR",
+            "state": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "phi_prec6": 6.833872222302612e-10,
+            "phi_prec13": 0.0,
+            "abs_diff": 6.833872222302612e-10,
+            "sign_flip": true
+          },
+          {
+            "case": "ghost_a1_r0_XOR",
+            "state": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "phi_prec6": 2.05016124069908e-09,
+            "phi_prec13": -3.7107916956743077e-09,
+            "abs_diff": 5.760952936373387e-09,
+            "sign_flip": true
+          }
+        ]
+      },
+      "reproducer": "Toggle pyphi.config.PRECISION between 6 and 13 on ghost-edge and asymmetric housing-appraisal networks and compare sia().phi."
+    },
+    {
+      "id": "PYPHI-HA-07",
+      "title": "maximal_complex() selects single-node complexes and/or flips tied winners under node relabeling",
+      "severity": "medium",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:578-582",
+      "evidence": {
+        "singleton_wins_count": 12,
+        "relabel_flips_count": 11,
+        "singleton_samples": [
+          {
+            "rule": "MAJ",
+            "state": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "node": [
+              "L"
+            ],
+            "phi": 0.6087716547823331
+          },
+          {
+            "rule": "MAJ",
+            "state": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "node": [
+              "A"
+            ],
+            "phi": 0.16051892621988262
+          },
+          {
+            "rule": "MAJ",
+            "state": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "node": [
+              "A"
+            ],
+            "phi": 0.7135342271997661
+          }
+        ],
+        "relabel_flip_samples": [
+          {
+            "rule": "AND",
+            "state": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "orig_winner": [
+              "A",
+              "M"
+            ],
+            "rev_winner": [
+              "B",
+              "M"
+            ],
+            "phi_orig": 0.23206668551526136,
+            "phi_rev": 0.23206668551526136
+          },
+          {
+            "rule": "AND",
+            "state": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "orig_winner": [
+              "L",
+              "A"
+            ],
+            "rev_winner": [
+              "B",
+              "L"
+            ],
+            "phi_orig": 0.24219118353162922,
+            "phi_rev": 0.24219118353162902
+          },
+          {
+            "rule": "AND",
+            "state": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "orig_winner": [
+              "B",
+              "A",
+              "M"
+            ],
+            "rev_winner": [
+              "B",
+              "L",
+              "A"
+            ],
+            "phi_orig": 1.5334116678095417,
+            "phi_rev": 1.5334116678095415
+          }
+        ]
+      },
+      "reproducer": "Run pyphi.new_big_phi.maximal_complex() on (a=1.0, r=1.0) across AND/XOR/MAJ and compare against node-reversed network (M, A, L, B)."
+    },
+    {
+      "id": "PYPHI-HA-08",
+      "title": "maximal_complex() returns NullPhiStructure (incompatible type lacking .node_indices) instead of SystemIrreducibilityAnalysis on zero-phi states",
+      "severity": "medium",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:459,578-582",
+      "evidence": {
+        "null_structure_count": 17,
+        "samples": [
+          {
+            "rule": "AND",
+            "state": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "orig_type": "NullPhiStructure",
+            "rev_type": "NullPhiStructure"
+          },
+          {
+            "rule": "AND",
+            "state": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "orig_type": "NullPhiStructure",
+            "rev_type": "NullPhiStructure"
+          },
+          {
+            "rule": "AND",
+            "state": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "orig_type": "NullPhiStructure",
+            "rev_type": "NullPhiStructure"
+          }
+        ]
+      },
+      "reproducer": "Call pyphi.new_big_phi.maximal_complex(net, state) on a zero-phi state of (a=1.0, r=1.0); accessing .node_indices raises AttributeError on NullPhiStructure (whereas positive states return SystemIrreducibilityAnalysis with .node_indices)."
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "mode": "full",
+  "wall_time_s": 43.753,
+  "controls": {
+    "C1": {
+      "n_files": 77,
+      "changed_files": 0,
+      "passed": true
+    },
+    "C2": {
+      "n_cases": 4,
+      "max_phi_drift": 0.0,
+      "partitions_identical": true,
+      "distinction_counts_identical": true,
+      "passed": true
+    },
+    "C3": {
+      "passed": true,
+      "diff_keys": []
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "verdict": "R",
+      "no_ray": true,
+      "parallel_true_warnings": [
+        "MissingOptionalDependenciesWarning"
+      ],
+      "sia_raised_missing_dep": false,
+      "direct_mapreduce_raised_missing_dep": true,
+      "multiprocessing_max_diff": 0.0,
+      "n_le_3_overhead_all_positive": true,
+      "pickle_failures": 2,
+      "pickle_total": 9,
+      "part1_ray_warning_and_sia_error": false,
+      "part2_mp_determinism_and_overhead": true,
+      "part3_pickle_ge_2_failures": true
+    },
+    "H2": {
+      "verdict": "S",
+      "ray_config_leaked": true,
+      "parallel_cut_eval_leaked": true,
+      "spurious_warnings_count": 1,
+      "spurious_warnings": [
+        "PyPhiWarning: IMPORTANT: Changes to `DISTINCTION_PHI_NORMALIZATION` will not be reflected in"
+      ],
+      "decorator_clobbered_unrelated_option": true,
+      "part1_shallow_leak": true,
+      "part2_spurious_warning": true,
+      "part3_decorator_clobber": true
+    },
+    "H3": {
+      "verdict": "R",
+      "mutable_default_collision": true,
+      "maxmem_none_cache_info": [
+        0,
+        3,
+        1
+      ],
+      "none_miss_bug": true,
+      "subsystem_has_mice_cache": false,
+      "any_stale_diff": false,
+      "config_mutation_probes": [
+        {
+          "option": "DISTINCTION_PHI_NORMALIZATION",
+          "new_value": "NONE",
+          "stale_phi": 0.41785723762349575,
+          "fresh_phi": 0.41785723762349575,
+          "diff": 0.0,
+          "error": ""
+        },
+        {
+          "option": "REPERTOIRE_DISTANCE",
+          "new_value": "KLD",
+          "stale_phi": null,
+          "fresh_phi": null,
+          "diff": null,
+          "error": "TypeError: kld() got an unexpected keyword argument 'direction'"
+        },
+        {
+          "option": "REPERTOIRE_DISTANCE",
+          "new_value": "IIT_4.0_SMALL_PHI",
+          "stale_phi": null,
+          "fresh_phi": null,
+          "diff": null,
+          "error": "IndexError: only integers, slices (`:`), ellipsis (`...`), numpy.newaxis (`None`) and integer or boolean arrays are valid indices"
+        },
+        {
+          "option": "PARTITION_TYPE",
+          "new_value": "BI",
+          "stale_phi": 0.8357144752469914,
+          "fresh_phi": 0.8357144752469914,
+          "diff": 0.0,
+          "error": ""
+        },
+        {
+          "option": "PRECISION",
+          "new_value": 2,
+          "stale_phi": 0.41785723762349575,
+          "fresh_phi": 0.41785723762349575,
+          "diff": 0.0,
+          "error": ""
+        }
+      ],
+      "part1_collision": true,
+      "part2_none_miss": true,
+      "part3_stale_subsystem_cache": false
+    },
+    "H4": {
+      "verdict": "R",
+      "core_objects_failed": 2,
+      "core_objects_total": 8,
+      "loadable_models_sia_class": "pyphi.new_big_phi.SystemIrreducibilityAnalysis",
+      "class_name_collision": true,
+      "numpy_scalar_results": {
+        "np.bool_": "TypeError: Object of type bool is not JSON serializable",
+        "np.float32": "TypeError: Object of type float32 is not JSON serializable",
+        "np.int8": "TypeError: Object of type int8 is not JSON serializable"
+      },
+      "all_3_numpy_scalars_failed": true,
+      "part1_ge_4_of_8_failed": false
+    },
+    "H5": {
+      "verdict": "S",
+      "false_zero_cm_accepted": true,
+      "false_one_cm_accepted": true,
+      "nan_tpm_accepted": true,
+      "inf_tpm_accepted": false,
+      "hi_1e_15_accepted": false,
+      "lo_neg_1e_15_accepted": false,
+      "float_bool_state_accepted": true,
+      "nonbinary_3state_accepted": false,
+      "unreachable_flag_false_accepted": false
+    },
+    "H6": {
+      "verdict": "S",
+      "actual_entry_points_failed": [
+        "account",
+        "directed_account_CAUSE",
+        "directed_account_EFFECT",
+        "sia"
+      ],
+      "actual_failed_calls": 12,
+      "actual_total_calls": 18,
+      "patches_passed": 6,
+      "patches_total": 6
+    }
+  },
+  "patches": [
+    {
+      "patch_id": "PATCH-01",
+      "target": "pyphi/actual.py:291",
+      "issue_id": "PYPHI-PCCA-01",
+      "summary": "Handle empty-purview / size-1 repertoire in Transition.state_probability()",
+      "passed": true,
+      "detail": {
+        "before_error": "IndexError: invalid index to scalar variable.",
+        "after_directed_account_len": 4,
+        "after_account_len": 8,
+        "after_sia_alpha": 4.7039976742248
+      }
+    },
+    {
+      "patch_id": "PATCH-02",
+      "target": "pyphi/conf.py:177,276,307-320",
+      "issue_id": "PYPHI-PCCA-02",
+      "summary": "Deep-copy Config.snapshot(), capture in _override.__enter__(), and skip no-op Option.__set__()",
+      "passed": true,
+      "detail": {
+        "no_shallow_leak": true,
+        "no_spurious_warning": true,
+        "no_decorator_clobber": true
+      }
+    },
+    {
+      "patch_id": "PATCH-03",
+      "target": "pyphi/cache/__init__.py:21,61-74",
+      "issue_id": "PYPHI-PCCA-03",
+      "summary": "Replace mutable default cache={} with cache=None and use sentinel in maxmem branch",
+      "passed": true,
+      "detail": {
+        "no_cross_function_collision": true,
+        "none_cache_info": [
+          2,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "patch_id": "PATCH-04",
+      "target": "pyphi/jsonify.py:55-97,139-143",
+      "issue_id": "PYPHI-PCCA-04",
+      "summary": "Convert np.bool_/np.integer/np.floating in jsonify() and guard _ties in NullSystemIrreducibilityAnalysis.to_json()",
+      "passed": true,
+      "detail": {
+        "numpy_scalars_ok": true,
+        "null_phi_structure_dumps_ok": true
+      }
+    },
+    {
+      "patch_id": "PATCH-05",
+      "target": "pyphi/tpm.py:ExplicitTPM.validate",
+      "issue_id": "PYPHI-PCCA-05",
+      "summary": "Reject NaN/Inf probabilities in ExplicitTPM.validate()",
+      "passed": true,
+      "detail": {
+        "nan_rejected": true,
+        "valid_tpm_accepted": true
+      }
+    },
+    {
+      "patch_id": "PATCH-06",
+      "target": "pyphi/metrics/distribution.py:731-739",
+      "issue_id": "PYPHI-PCCA-06",
+      "summary": "Add 2-arg func(r1, r2) fallback in repertoire_distance() so KLD/L1 work in find_mice()",
+      "passed": true,
+      "detail": {
+        "kld_find_mice_phi": 0.7136030428840439
+      }
+    }
+  ]
+}

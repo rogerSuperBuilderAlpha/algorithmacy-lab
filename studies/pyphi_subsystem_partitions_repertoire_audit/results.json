@@ -1,0 +1,857 @@
+{
+  "study": "pyphi_subsystem_partitions_repertoire_audit",
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "runtime_seconds": 12.376,
+  "summary": {
+    "total_defects": 11,
+    "defects_reproduced": 11,
+    "defects_fixed_individual": 11,
+    "defects_fixed_all_patches": 11,
+    "total_probes": 48,
+    "baseline_reproduced": 48,
+    "individual_fixed": 48,
+    "combined_fixed": 48
+  },
+  "controls": {
+    "C1": {
+      "file_count": 77,
+      "before_sha256": "b64a37068ed114d0ce4cd62b0e41a6b0ea8501defc0b88952a250c2301763bba",
+      "after_sha256": "b64a37068ed114d0ce4cd62b0e41a6b0ea8501defc0b88952a250c2301763bba",
+      "modified_files": 0,
+      "passed": true
+    },
+    "C2": {
+      "total_probes": 48,
+      "individual_teardown_restored": 48,
+      "all_patches_teardown_restored": 48,
+      "teardown_mismatches": 0,
+      "passed": true
+    },
+    "C3": {
+      "total_cases": 42,
+      "identical_phi_cases": 42,
+      "identical_cuts": 42,
+      "max_abs_delta_phi": 0.0,
+      "mismatches": [],
+      "passed": true
+    }
+  },
+  "hypotheses": {
+    "H1": "SUPPORTED",
+    "H2": "SUPPORTED",
+    "H3": "SUPPORTED",
+    "H4": "SUPPORTED",
+    "H5": "SUPPORTED",
+    "H6": "SUPPORTED"
+  },
+  "defects": {
+    "PYPHI-SPR-01": {
+      "baseline": [
+        {
+          "name": "spr01_basic_network_general_filter",
+          "ok": false,
+          "detail": "evaluated=3, non_disconnecting=1"
+        },
+        {
+          "name": "spr01_3node_clique_general_filter",
+          "ok": false,
+          "detail": "3node_clique evaluated=2, non_disconnecting=1"
+        },
+        {
+          "name": "spr01_config_system_partition_type_general",
+          "ok": false,
+          "detail": "via_config evaluated=3, non_disconnecting=1"
+        }
+      ],
+      "individual": [
+        {
+          "name": "spr01_basic_network_general_filter",
+          "ok": true,
+          "detail": "evaluated=55, non_disconnecting=0"
+        },
+        {
+          "name": "spr01_3node_clique_general_filter",
+          "ok": true,
+          "detail": "3node_clique evaluated=57, non_disconnecting=0"
+        },
+        {
+          "name": "spr01_config_system_partition_type_general",
+          "ok": true,
+          "detail": "via_config evaluated=55, non_disconnecting=0"
+        }
+      ],
+      "all_patches": [
+        {
+          "name": "spr01_basic_network_general_filter",
+          "ok": true,
+          "detail": "evaluated=55, non_disconnecting=0"
+        },
+        {
+          "name": "spr01_3node_clique_general_filter",
+          "ok": true,
+          "detail": "3node_clique evaluated=57, non_disconnecting=0"
+        },
+        {
+          "name": "spr01_config_system_partition_type_general",
+          "ok": true,
+          "detail": "via_config evaluated=55, non_disconnecting=0"
+        }
+      ]
+    },
+    "PYPHI-SPR-02": {
+      "baseline": [
+        {
+          "name": "spr02_pmi_vector_zero_p",
+          "ok": false,
+          "detail": "v=[-1.7976931348623157e+308, 0.0]"
+        },
+        {
+          "name": "spr02_pmi_vector_zero_q",
+          "ok": false,
+          "detail": "v=[1.7976931348623157e+308, 0.0]"
+        },
+        {
+          "name": "spr02_gid_no_1e308_explosion",
+          "ok": false,
+          "detail": "gid=[8.988465674311579e+307, 0.0]"
+        },
+        {
+          "name": "spr02_no_negative_sia_3node_maj",
+          "ok": false,
+          "detail": "neg_count=4/8, min_phi=-0.584115"
+        },
+        {
+          "name": "spr02_no_negative_sia_4node_mixed",
+          "ok": false,
+          "detail": "neg_count=6/16, min_phi=-0.995628"
+        }
+      ],
+      "individual": [
+        {
+          "name": "spr02_pmi_vector_zero_p",
+          "ok": true,
+          "detail": "v=[0.0, 0.0]"
+        },
+        {
+          "name": "spr02_pmi_vector_zero_q",
+          "ok": true,
+          "detail": "v=[0.0, 0.0]"
+        },
+        {
+          "name": "spr02_gid_no_1e308_explosion",
+          "ok": true,
+          "detail": "gid=[0.0, 0.0]"
+        },
+        {
+          "name": "spr02_no_negative_sia_3node_maj",
+          "ok": true,
+          "detail": "neg_count=0/8, min_phi=0.000000"
+        },
+        {
+          "name": "spr02_no_negative_sia_4node_mixed",
+          "ok": true,
+          "detail": "neg_count=0/16, min_phi=0.000000"
+        }
+      ],
+      "all_patches": [
+        {
+          "name": "spr02_pmi_vector_zero_p",
+          "ok": true,
+          "detail": "v=[0.0, 0.0]"
+        },
+        {
+          "name": "spr02_pmi_vector_zero_q",
+          "ok": true,
+          "detail": "v=[0.0, 0.0]"
+        },
+        {
+          "name": "spr02_gid_no_1e308_explosion",
+          "ok": true,
+          "detail": "gid=[0.0, 0.0]"
+        },
+        {
+          "name": "spr02_no_negative_sia_3node_maj",
+          "ok": true,
+          "detail": "neg_count=0/8, min_phi=0.000000"
+        },
+        {
+          "name": "spr02_no_negative_sia_4node_mixed",
+          "ok": true,
+          "detail": "neg_count=0/16, min_phi=0.000000"
+        }
+      ]
+    },
+    "PYPHI-SPR-03": {
+      "baseline": [
+        {
+          "name": "spr03_c2_zero_to_pos_reverse",
+          "ok": false,
+          "detail": "state=(0, 1, 1), perm=(2, 1, 0), phi1=0.000000, phi2=0.175963, diff=0.175963"
+        },
+        {
+          "name": "spr03_c2_zero_to_pos_swap01",
+          "ok": false,
+          "detail": "state=(0, 1, 1), perm=(1, 0, 2), phi1=0.000000, phi2=0.175963, diff=0.175963"
+        },
+        {
+          "name": "spr03_c2_pos_to_pos_reverse_clamped",
+          "ok": false,
+          "detail": "state=(0, 1, 1), perm=(2, 1, 0), phi1=0.449245, phi2=0.189181, diff=0.260064"
+        },
+        {
+          "name": "spr03_c2_pos_to_pos_reverse_raw",
+          "ok": false,
+          "detail": "raw pos-pos: phi1=0.449245, phi2=0.189181, diff=0.260064"
+        }
+      ],
+      "individual": [
+        {
+          "name": "spr03_c2_zero_to_pos_reverse",
+          "ok": true,
+          "detail": "state=(0, 1, 1), perm=(2, 1, 0), phi1=0.175963, phi2=0.175963, diff=0.000000"
+        },
+        {
+          "name": "spr03_c2_zero_to_pos_swap01",
+          "ok": true,
+          "detail": "state=(0, 1, 1), perm=(1, 0, 2), phi1=0.175963, phi2=0.175963, diff=0.000000"
+        },
+        {
+          "name": "spr03_c2_pos_to_pos_reverse_clamped",
+          "ok": true,
+          "detail": "state=(0, 1, 1), perm=(2, 1, 0), phi1=0.449245, phi2=0.449245, diff=0.000000"
+        },
+        {
+          "name": "spr03_c2_pos_to_pos_reverse_raw",
+          "ok": true,
+          "detail": "raw pos-pos: phi1=0.449245, phi2=0.449245, diff=0.000000"
+        }
+      ],
+      "all_patches": [
+        {
+          "name": "spr03_c2_zero_to_pos_reverse",
+          "ok": true,
+          "detail": "state=(0, 1, 1), perm=(2, 1, 0), phi1=0.175963, phi2=0.175963, diff=0.000000"
+        },
+        {
+          "name": "spr03_c2_zero_to_pos_swap01",
+          "ok": true,
+          "detail": "state=(0, 1, 1), perm=(1, 0, 2), phi1=0.175963, phi2=0.175963, diff=0.000000"
+        },
+        {
+          "name": "spr03_c2_pos_to_pos_reverse_clamped",
+          "ok": true,
+          "detail": "state=(0, 1, 1), perm=(2, 1, 0), phi1=0.449245, phi2=0.449245, diff=0.000000"
+        },
+        {
+          "name": "spr03_c2_pos_to_pos_reverse_raw",
+          "ok": true,
+          "detail": "raw pos-pos: phi1=0.449245, phi2=0.449245, diff=0.000000"
+        }
+      ]
+    },
+    "PYPHI-SPR-04": {
+      "baseline": [
+        {
+          "name": "spr04_maximal_complex_default_is_sia",
+          "ok": false,
+          "detail": "type=NullPhiStructure"
+        },
+        {
+          "name": "spr04_maximal_complex_empty_has_node_indices",
+          "ok": false,
+          "detail": "AttributeError: 'NullPhiStructure' object has no attribute 'node_indices'"
+        },
+        {
+          "name": "spr04_null_phi_structure_inherits_node_indices",
+          "ok": false,
+          "detail": "AttributeError: 'NullPhiStructure' object has no attribute 'node_indices'"
+        },
+        {
+          "name": "spr04_maximal_complex_tie_relabeling_invariant",
+          "ok": false,
+          "detail": "orig=['C', 'D'], reversed=['A', 'B']"
+        }
+      ],
+      "individual": [
+        {
+          "name": "spr04_maximal_complex_default_is_sia",
+          "ok": true,
+          "detail": "type=NullSystemIrreducibilityAnalysis"
+        },
+        {
+          "name": "spr04_maximal_complex_empty_has_node_indices",
+          "ok": true,
+          "detail": "node_indices=()"
+        },
+        {
+          "name": "spr04_null_phi_structure_inherits_node_indices",
+          "ok": true,
+          "detail": "node_indices=None, node_labels=None"
+        },
+        {
+          "name": "spr04_maximal_complex_tie_relabeling_invariant",
+          "ok": true,
+          "detail": "orig=['C', 'D'], reversed=['C', 'D']"
+        }
+      ],
+      "all_patches": [
+        {
+          "name": "spr04_maximal_complex_default_is_sia",
+          "ok": true,
+          "detail": "type=NullSystemIrreducibilityAnalysis"
+        },
+        {
+          "name": "spr04_maximal_complex_empty_has_node_indices",
+          "ok": true,
+          "detail": "node_indices=()"
+        },
+        {
+          "name": "spr04_null_phi_structure_inherits_node_indices",
+          "ok": true,
+          "detail": "node_indices=None, node_labels=None"
+        },
+        {
+          "name": "spr04_maximal_complex_tie_relabeling_invariant",
+          "ok": true,
+          "detail": "orig=['C', 'D'], reversed=['C', 'D']"
+        }
+      ]
+    },
+    "PYPHI-SPR-05": {
+      "baseline": [
+        {
+          "name": "spr05_null_sia_to_json_no_ties_keyerror",
+          "ok": false,
+          "detail": "KeyError: '_ties'"
+        },
+        {
+          "name": "spr05_evaluate_partition_to_json_no_ties_keyerror",
+          "ok": false,
+          "detail": "KeyError: '_ties'"
+        },
+        {
+          "name": "spr05_null_sia_repr_node_labels_none",
+          "ok": false,
+          "detail": "AttributeError: 'NoneType' object has no attribute 'coerce_to_labels'"
+        },
+        {
+          "name": "spr05_null_sia_repr_with_system_state",
+          "ok": false,
+          "detail": "ValueError: too many values to unpack (expected 2)"
+        },
+        {
+          "name": "spr05_sia_repr_with_enum_reasons",
+          "ok": false,
+          "detail": "TypeError: sequence item 0: expected str instance, ShortCircuitConditions found"
+        }
+      ],
+      "individual": [
+        {
+          "name": "spr05_null_sia_to_json_no_ties_keyerror",
+          "ok": true,
+          "detail": "keys=10"
+        },
+        {
+          "name": "spr05_evaluate_partition_to_json_no_ties_keyerror",
+          "ok": true,
+          "detail": "keys=10"
+        },
+        {
+          "name": "spr05_null_sia_repr_node_labels_none",
+          "ok": true,
+          "detail": "len=221"
+        },
+        {
+          "name": "spr05_null_sia_repr_with_system_state",
+          "ok": true,
+          "detail": "len=439"
+        },
+        {
+          "name": "spr05_sia_repr_with_enum_reasons",
+          "ok": true,
+          "detail": "len=755"
+        }
+      ],
+      "all_patches": [
+        {
+          "name": "spr05_null_sia_to_json_no_ties_keyerror",
+          "ok": true,
+          "detail": "keys=10"
+        },
+        {
+          "name": "spr05_evaluate_partition_to_json_no_ties_keyerror",
+          "ok": true,
+          "detail": "keys=10"
+        },
+        {
+          "name": "spr05_null_sia_repr_node_labels_none",
+          "ok": true,
+          "detail": "len=221"
+        },
+        {
+          "name": "spr05_null_sia_repr_with_system_state",
+          "ok": true,
+          "detail": "len=439"
+        },
+        {
+          "name": "spr05_sia_repr_with_enum_reasons",
+          "ok": true,
+          "detail": "len=755"
+        }
+      ]
+    },
+    "PYPHI-SPR-06": {
+      "baseline": [
+        {
+          "name": "spr06_cut_matrices_sym_n4",
+          "ok": false,
+          "detail": "n=4, total=63, asymmetric=32"
+        },
+        {
+          "name": "spr06_cut_matrices_sym_n5",
+          "ok": false,
+          "detail": "n=5, total=1023, asymmetric=992"
+        },
+        {
+          "name": "spr06_general_bidirectional_n4_symmetric",
+          "ok": false,
+          "detail": "n=4 cuts=63, asymmetric=32"
+        },
+        {
+          "name": "spr06_complete_partition_empty",
+          "ok": false,
+          "detail": "StopIteration: "
+        }
+      ],
+      "individual": [
+        {
+          "name": "spr06_cut_matrices_sym_n4",
+          "ok": true,
+          "detail": "n=4, total=63, asymmetric=0"
+        },
+        {
+          "name": "spr06_cut_matrices_sym_n5",
+          "ok": true,
+          "detail": "n=5, total=1023, asymmetric=0"
+        },
+        {
+          "name": "spr06_general_bidirectional_n4_symmetric",
+          "ok": true,
+          "detail": "n=4 cuts=63, asymmetric=0"
+        },
+        {
+          "name": "spr06_complete_partition_empty",
+          "ok": true,
+          "detail": "cp= \u2205     \u2205 \n\u2500\u2500\u2500 \u2715 \u2500\u2500\u2500\n \u2205     \u2205 "
+        }
+      ],
+      "all_patches": [
+        {
+          "name": "spr06_cut_matrices_sym_n4",
+          "ok": true,
+          "detail": "n=4, total=63, asymmetric=0"
+        },
+        {
+          "name": "spr06_cut_matrices_sym_n5",
+          "ok": true,
+          "detail": "n=5, total=1023, asymmetric=0"
+        },
+        {
+          "name": "spr06_general_bidirectional_n4_symmetric",
+          "ok": true,
+          "detail": "n=4 cuts=63, asymmetric=0"
+        },
+        {
+          "name": "spr06_complete_partition_empty",
+          "ok": true,
+          "detail": "cp= \u2205     \u2205 \n\u2500\u2500\u2500 \u2715 \u2500\u2500\u2500\n \u2205     \u2205 "
+        }
+      ]
+    },
+    "PYPHI-SPR-07": {
+      "baseline": [
+        {
+          "name": "spr07_intrinsic_information_iit4_small_phi",
+          "ok": false,
+          "detail": "TypeError: generalized_intrinsic_difference() got an unexpected keyword argument 'direction'"
+        },
+        {
+          "name": "spr07_intrinsic_information_apmi",
+          "ok": false,
+          "detail": "TypeError: generalized_intrinsic_difference() got an unexpected keyword argument 'direction'"
+        },
+        {
+          "name": "spr07_intrinsic_information_no_abs",
+          "ok": false,
+          "detail": "TypeError: generalized_intrinsic_difference() got an unexpected keyword argument 'direction'"
+        },
+        {
+          "name": "spr07_all_distinctions_forwards_kwargs",
+          "ok": false,
+          "detail": "TypeError: Subsystem.distinction() got an unexpected keyword argument 'purviews'"
+        }
+      ],
+      "individual": [
+        {
+          "name": "spr07_intrinsic_information_iit4_small_phi",
+          "ok": true,
+          "detail": "ii=0.138346"
+        },
+        {
+          "name": "spr07_intrinsic_information_apmi",
+          "ok": true,
+          "detail": "ii=0.000000"
+        },
+        {
+          "name": "spr07_intrinsic_information_no_abs",
+          "ok": true,
+          "detail": "ii=2.000000"
+        },
+        {
+          "name": "spr07_all_distinctions_forwards_kwargs",
+          "ok": true,
+          "detail": "len=2"
+        }
+      ],
+      "all_patches": [
+        {
+          "name": "spr07_intrinsic_information_iit4_small_phi",
+          "ok": true,
+          "detail": "ii=0.138346"
+        },
+        {
+          "name": "spr07_intrinsic_information_apmi",
+          "ok": true,
+          "detail": "ii=0.000000"
+        },
+        {
+          "name": "spr07_intrinsic_information_no_abs",
+          "ok": true,
+          "detail": "ii=2.000000"
+        },
+        {
+          "name": "spr07_all_distinctions_forwards_kwargs",
+          "ok": true,
+          "detail": "len=2"
+        }
+      ]
+    },
+    "PYPHI-SPR-08": {
+      "baseline": [
+        {
+          "name": "spr08_unflatten_little_endian_roundtrip",
+          "ok": false,
+          "detail": "TypeError: argument of type 'int' is not iterable"
+        },
+        {
+          "name": "spr08_unflatten_big_endian_roundtrip",
+          "ok": false,
+          "detail": "TypeError: argument of type 'int' is not iterable"
+        },
+        {
+          "name": "spr08_unflatten_none",
+          "ok": false,
+          "detail": "AttributeError: 'NoneType' object has no attribute 'reshape'"
+        },
+        {
+          "name": "spr08_independent_exact_product_float_noise",
+          "ok": false,
+          "detail": "independent=False"
+        },
+        {
+          "name": "spr08_independent_0d_array",
+          "ok": false,
+          "detail": "IndexError: list index out of range"
+        },
+        {
+          "name": "spr08_purview_size_none",
+          "ok": false,
+          "detail": "TypeError: object of type 'NoneType' has no len()"
+        }
+      ],
+      "individual": [
+        {
+          "name": "spr08_unflatten_little_endian_roundtrip",
+          "ok": true,
+          "detail": "shape=(2, 1, 2)"
+        },
+        {
+          "name": "spr08_unflatten_big_endian_roundtrip",
+          "ok": true,
+          "detail": "shape=(2, 1, 2)"
+        },
+        {
+          "name": "spr08_unflatten_none",
+          "ok": true,
+          "detail": "res=None"
+        },
+        {
+          "name": "spr08_independent_exact_product_float_noise",
+          "ok": true,
+          "detail": "independent=True"
+        },
+        {
+          "name": "spr08_independent_0d_array",
+          "ok": true,
+          "detail": "independent_0d=True"
+        },
+        {
+          "name": "spr08_purview_size_none",
+          "ok": true,
+          "detail": "purview_size(None)=0"
+        }
+      ],
+      "all_patches": [
+        {
+          "name": "spr08_unflatten_little_endian_roundtrip",
+          "ok": true,
+          "detail": "shape=(2, 1, 2)"
+        },
+        {
+          "name": "spr08_unflatten_big_endian_roundtrip",
+          "ok": true,
+          "detail": "shape=(2, 1, 2)"
+        },
+        {
+          "name": "spr08_unflatten_none",
+          "ok": true,
+          "detail": "res=None"
+        },
+        {
+          "name": "spr08_independent_exact_product_float_noise",
+          "ok": true,
+          "detail": "independent=True"
+        },
+        {
+          "name": "spr08_independent_0d_array",
+          "ok": true,
+          "detail": "independent_0d=True"
+        },
+        {
+          "name": "spr08_purview_size_none",
+          "ok": true,
+          "detail": "purview_size(None)=0"
+        }
+      ]
+    },
+    "PYPHI-SPR-09": {
+      "baseline": [
+        {
+          "name": "spr09_relation_face_json_roundtrip",
+          "ok": false,
+          "detail": "ValueError: phi keyword argument is required"
+        },
+        {
+          "name": "spr09_relation_face_phi_total_ordering",
+          "ok": false,
+          "detail": "lt=True, le=False, gt=False, ge=False"
+        },
+        {
+          "name": "spr09_relation_face_empty_overlap",
+          "ok": false,
+          "detail": "TypeError: unbound method set.intersection() needs an argument"
+        },
+        {
+          "name": "spr09_relation_empty_purview_phi",
+          "ok": false,
+          "detail": "TypeError: unbound method set.intersection() needs an argument"
+        },
+        {
+          "name": "spr09_analytical_relations_to_json",
+          "ok": false,
+          "detail": "TypeError: 'AnalyticalRelations' object is not iterable"
+        }
+      ],
+      "individual": [
+        {
+          "name": "spr09_relation_face_json_roundtrip",
+          "ok": true,
+          "detail": "data={'relata': ['b', 'a'], 'phi': 0.75}, phi2=0.75"
+        },
+        {
+          "name": "spr09_relation_face_phi_total_ordering",
+          "ok": true,
+          "detail": "lt=True, le=True, gt=True, ge=True"
+        },
+        {
+          "name": "spr09_relation_face_empty_overlap",
+          "ok": true,
+          "detail": "overlap=set()"
+        },
+        {
+          "name": "spr09_relation_empty_purview_phi",
+          "ok": true,
+          "detail": "purview=set(), phi=0.0"
+        },
+        {
+          "name": "spr09_analytical_relations_to_json",
+          "ok": true,
+          "detail": "keys=['sum_phi', 'num_relations', 'distinctions']"
+        }
+      ],
+      "all_patches": [
+        {
+          "name": "spr09_relation_face_json_roundtrip",
+          "ok": true,
+          "detail": "data={'relata': ['b', 'a'], 'phi': 0.75}, phi2=0.75"
+        },
+        {
+          "name": "spr09_relation_face_phi_total_ordering",
+          "ok": true,
+          "detail": "lt=True, le=True, gt=True, ge=True"
+        },
+        {
+          "name": "spr09_relation_face_empty_overlap",
+          "ok": true,
+          "detail": "overlap=set()"
+        },
+        {
+          "name": "spr09_relation_empty_purview_phi",
+          "ok": true,
+          "detail": "purview=set(), phi=0.0"
+        },
+        {
+          "name": "spr09_analytical_relations_to_json",
+          "ok": true,
+          "detail": "keys=['sum_phi', 'num_relations', 'distinctions']"
+        }
+      ]
+    },
+    "PYPHI-SPR-10": {
+      "baseline": [
+        {
+          "name": "spr10_psq2_2d_matches_1d",
+          "ok": false,
+          "detail": "1d=0.106068, 2d=0.056068"
+        },
+        {
+          "name": "spr10_mp2q_2d_matches_1d",
+          "ok": false,
+          "detail": "1d=0.106068, 2d=0.212136"
+        },
+        {
+          "name": "spr10_mp2q_0_over_0_no_nan",
+          "ok": false,
+          "detail": "mp2q([0,1],[0,1])=nan"
+        },
+        {
+          "name": "spr10_intrinsic_difference_q_zero_spec",
+          "ok": false,
+          "detail": "id=inf"
+        },
+        {
+          "name": "spr10_hamming_matrix_negative_raises",
+          "ok": false,
+          "detail": "returned shape=(512, 512) instead of ValueError"
+        }
+      ],
+      "individual": [
+        {
+          "name": "spr10_psq2_2d_matches_1d",
+          "ok": true,
+          "detail": "1d=0.106068, 2d=0.106068"
+        },
+        {
+          "name": "spr10_mp2q_2d_matches_1d",
+          "ok": true,
+          "detail": "1d=0.106068, 2d=0.106068"
+        },
+        {
+          "name": "spr10_mp2q_0_over_0_no_nan",
+          "ok": true,
+          "detail": "mp2q([0,1],[0,1])=0.0"
+        },
+        {
+          "name": "spr10_intrinsic_difference_q_zero_spec",
+          "ok": true,
+          "detail": "id=0.0"
+        },
+        {
+          "name": "spr10_hamming_matrix_negative_raises",
+          "ok": true,
+          "detail": "raised ValueError: N must be non-negative, got -1"
+        }
+      ],
+      "all_patches": [
+        {
+          "name": "spr10_psq2_2d_matches_1d",
+          "ok": true,
+          "detail": "1d=0.106068, 2d=0.106068"
+        },
+        {
+          "name": "spr10_mp2q_2d_matches_1d",
+          "ok": true,
+          "detail": "1d=0.106068, 2d=0.106068"
+        },
+        {
+          "name": "spr10_mp2q_0_over_0_no_nan",
+          "ok": true,
+          "detail": "mp2q([0,1],[0,1])=0.0"
+        },
+        {
+          "name": "spr10_intrinsic_difference_q_zero_spec",
+          "ok": true,
+          "detail": "id=0.0"
+        },
+        {
+          "name": "spr10_hamming_matrix_negative_raises",
+          "ok": true,
+          "detail": "raised ValueError: N must be non-negative, got -1"
+        }
+      ]
+    },
+    "PYPHI-SPR-11": {
+      "baseline": [
+        {
+          "name": "spr11_ces_emd_invokes__emd_with_distance_matrix",
+          "ok": false,
+          "detail": "TypeError: probes_spr_11.<locals>.run_with_mock_emd.<locals>.mock_compute() missing 1 required positional argument: 'dist_mat'"
+        },
+        {
+          "name": "spr11_ces__emd_nonnegative_when_sum_d2_gt_sum_d1",
+          "ok": false,
+          "detail": "TypeError: probes_spr_11.<locals>.run_with_mock_emd.<locals>.mock_compute() missing 1 required positional argument: 'dist_mat'"
+        },
+        {
+          "name": "spr11_ces_distance_emd_dispatch",
+          "ok": false,
+          "detail": "TypeError: probes_spr_11.<locals>.p_ces_distance_emd_dispatch.<locals>.mock_compute() missing 1 required positional argument: 'dist_mat'"
+        }
+      ],
+      "individual": [
+        {
+          "name": "spr11_ces_emd_invokes__emd_with_distance_matrix",
+          "ok": true,
+          "detail": "val=0.8, shape=(3, 3), d1=[0.8 0.  0. ], d2=[0.  0.3 0.5]"
+        },
+        {
+          "name": "spr11_ces__emd_nonnegative_when_sum_d2_gt_sum_d1",
+          "ok": true,
+          "detail": "val=0.9, d1=[0.2 0.  0.7], d2=[0.  0.9 0. ]"
+        },
+        {
+          "name": "spr11_ces_distance_emd_dispatch",
+          "ok": true,
+          "detail": "val=0.6, shape=(3, 3)"
+        }
+      ],
+      "all_patches": [
+        {
+          "name": "spr11_ces_emd_invokes__emd_with_distance_matrix",
+          "ok": true,
+          "detail": "val=0.8, shape=(3, 3), d1=[0.8 0.  0. ], d2=[0.  0.3 0.5]"
+        },
+        {
+          "name": "spr11_ces__emd_nonnegative_when_sum_d2_gt_sum_d1",
+          "ok": true,
+          "detail": "val=0.9, d1=[0.2 0.  0.7], d2=[0.  0.9 0. ]"
+        },
+        {
+          "name": "spr11_ces_distance_emd_dispatch",
+          "ok": true,
+          "detail": "val=0.6, shape=(3, 3)"
+        }
+      ]
+    }
+  }
+}

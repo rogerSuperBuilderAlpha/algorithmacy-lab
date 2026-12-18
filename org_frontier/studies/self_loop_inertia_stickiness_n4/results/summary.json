@@ -1,0 +1,6217 @@
+{
+  "study": "self_loop_inertia_stickiness_n4",
+  "mode": "full",
+  "elapsed_s": 49.46,
+  "unique_networks": 105,
+  "total_sia_calls": 19888,
+  "controls": {
+    "C1": {
+      "pass": true,
+      "all_tpms_match_analytical": true,
+      "all_cms_match_spec": true,
+      "null_networks": 12,
+      "max_null_clamped_phi": 0.0
+    },
+    "C2": {
+      "pass": true,
+      "total_pairs": 704,
+      "raw_asym_count": 46,
+      "max_raw_asym": 0.1901662689898054,
+      "clamped_asym_count": 0,
+      "max_clamped_asym": 0.0
+    },
+    "C3": {
+      "pass": true,
+      "pyphi_file_count": 77,
+      "pyphi_sha256_before": "7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011",
+      "pyphi_sha256_after": "7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011",
+      "sha256_unchanged": true
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "verdict": "SUPPORTED",
+      "details": {
+        "AND": {
+          "mean_phi4_clamped": 0.0,
+          "mean_winning_phi": 0.2674066653802736,
+          "positive_phi_states": 4,
+          "node_inclusion": {
+            "H": 0.0,
+            "A": 1.0,
+            "O": 1.0,
+            "R": 0.0
+          },
+          "unique_winner_counts": {
+            "AO": 4
+          },
+          "unique_winner_frac": {
+            "AO": 1.0
+          }
+        },
+        "XOR": {
+          "mean_phi4_clamped": 0.0,
+          "mean_winning_phi": 1.402153923676157,
+          "positive_phi_states": 16,
+          "node_inclusion": {
+            "H": 0.0,
+            "A": 1.0,
+            "O": 1.0,
+            "R": 0.0
+          },
+          "unique_winner_counts": {
+            "AO": 16
+          },
+          "unique_winner_frac": {
+            "AO": 1.0
+          }
+        },
+        "MAJ": {
+          "mean_phi4_clamped": 0.0,
+          "mean_winning_phi": 0.6571101783610056,
+          "positive_phi_states": 8,
+          "node_inclusion": {
+            "H": 0.0,
+            "A": 1.0,
+            "O": 1.0,
+            "R": 0.0
+          },
+          "unique_winner_counts": {
+            "AO": 8
+          },
+          "unique_winner_frac": {
+            "AO": 1.0
+          }
+        }
+      }
+    },
+    "H2": {
+      "verdict": "REFUTED",
+      "details": {
+        "AND": {
+          "phi4_by_sH_at_sA0": {
+            "0.0": 0.1820926355523831,
+            "0.25": 0.06446996865979959,
+            "0.5": 0.03970173454176656,
+            "0.75": 0.018513556320182922,
+            "1.0": 0.0
+          },
+          "phi4_sH0": 0.1820926355523831,
+          "phi4_moderate_mean": 0.05208585160078308,
+          "pass": false
+        },
+        "XOR": {
+          "phi4_by_sH_at_sA0": {
+            "0.0": 0.11511130824920024,
+            "0.25": 0.12286807448452469,
+            "0.5": 0.020112072816588722,
+            "0.75": 0.0128032339557197,
+            "1.0": 0.0
+          },
+          "phi4_sH0": 0.11511130824920024,
+          "phi4_moderate_mean": 0.0714900736505567,
+          "pass": false
+        },
+        "MAJ": {
+          "phi4_by_sH_at_sA0": {
+            "0.0": 0.47642081450119855,
+            "0.25": 0.1822423363624805,
+            "0.5": 0.05310897725298353,
+            "0.75": 0.0,
+            "1.0": 0.0
+          },
+          "phi4_sH0": 0.47642081450119855,
+          "phi4_moderate_mean": 0.11767565680773201,
+          "pass": false
+        }
+      }
+    },
+    "H3": {
+      "verdict": "SUPPORTED",
+      "details": {
+        "sH=0.50_AND": {
+          "mean_phi4_clamped": 0.03970173454176656,
+          "mean_winning_phi": 0.2875943616827564,
+          "positive_phi_states": 9,
+          "node_inclusion": {
+            "H": 0.3333333333333333,
+            "A": 0.6666666666666666,
+            "O": 0.6666666666666666,
+            "R": 0.3333333333333333
+          },
+          "unique_winner_counts": {
+            "OR": 2,
+            "HR": 1,
+            "AO": 4,
+            "HA": 2
+          },
+          "unique_winner_frac": {
+            "AO": 0.4444444444444444,
+            "HA": 0.2222222222222222,
+            "HR": 0.1111111111111111,
+            "OR": 0.2222222222222222
+          },
+          "HAOR_unique_frac": 0.0,
+          "passes": true
+        },
+        "sH=0.50_XOR": {
+          "mean_phi4_clamped": 0.020112072816588722,
+          "mean_winning_phi": 0.4403371288369978,
+          "positive_phi_states": 16,
+          "node_inclusion": {
+            "H": 0.0625,
+            "A": 1.0,
+            "O": 1.0,
+            "R": 0.0625
+          },
+          "unique_winner_counts": {
+            "HAOR": 1,
+            "AO": 15
+          },
+          "unique_winner_frac": {
+            "AO": 0.9375,
+            "HAOR": 0.0625
+          },
+          "HAOR_unique_frac": 0.0625,
+          "passes": true
+        },
+        "sH=0.50_MAJ": {
+          "mean_phi4_clamped": 0.05310897725298353,
+          "mean_winning_phi": 0.6301227791350048,
+          "positive_phi_states": 14,
+          "node_inclusion": {
+            "H": 0.35714285714285715,
+            "A": 0.6428571428571429,
+            "O": 0.6428571428571429,
+            "R": 0.35714285714285715
+          },
+          "unique_winner_counts": {
+            "AO": 8,
+            "HR": 4
+          },
+          "unique_winner_frac": {
+            "AO": 0.5714285714285714,
+            "HR": 0.2857142857142857
+          },
+          "HAOR_unique_frac": 0.0,
+          "passes": true
+        },
+        "sH=0.75_AND": {
+          "mean_phi4_clamped": 0.018513556320182922,
+          "mean_winning_phi": 0.24142263054408575,
+          "positive_phi_states": 7,
+          "node_inclusion": {
+            "H": 0.2857142857142857,
+            "A": 0.7142857142857143,
+            "O": 0.7142857142857143,
+            "R": 0.2857142857142857
+          },
+          "unique_winner_counts": {
+            "OR": 1,
+            "HR": 1,
+            "AO": 4,
+            "HA": 1
+          },
+          "unique_winner_frac": {
+            "AO": 0.5714285714285714,
+            "HA": 0.14285714285714285,
+            "HR": 0.14285714285714285,
+            "OR": 0.14285714285714285
+          },
+          "HAOR_unique_frac": 0.0,
+          "passes": true
+        },
+        "sH=0.75_XOR": {
+          "mean_phi4_clamped": 0.0128032339557197,
+          "mean_winning_phi": 0.6796090338626918,
+          "positive_phi_states": 16,
+          "node_inclusion": {
+            "H": 0.0,
+            "A": 1.0,
+            "O": 1.0,
+            "R": 0.0
+          },
+          "unique_winner_counts": {
+            "AO": 16
+          },
+          "unique_winner_frac": {
+            "AO": 1.0
+          },
+          "HAOR_unique_frac": 0.0,
+          "passes": true
+        },
+        "sH=0.75_MAJ": {
+          "mean_phi4_clamped": 0.0,
+          "mean_winning_phi": 0.5925686607569296,
+          "positive_phi_states": 12,
+          "node_inclusion": {
+            "H": 0.3333333333333333,
+            "A": 0.6666666666666666,
+            "O": 0.6666666666666666,
+            "R": 0.3333333333333333
+          },
+          "unique_winner_counts": {
+            "AO": 8,
+            "HR": 4
+          },
+          "unique_winner_frac": {
+            "AO": 0.6666666666666666,
+            "HR": 0.3333333333333333
+          },
+          "HAOR_unique_frac": 0.0,
+          "passes": true
+        }
+      }
+    },
+    "H4": {
+      "verdict": "REFUTED",
+      "details": {
+        "mean_phi4_by_rule": {
+          "AND": 0.028989453586952714,
+          "XOR": 0.023424334056405472,
+          "MAJ": 0.05451444380901524
+        },
+        "mean_AO_inclusion_sA0": {
+          "AND": 0.7206349206349206,
+          "XOR": 0.95,
+          "MAJ": 0.7047619047619047
+        },
+        "mean_AO_inclusion_sA1": {
+          "AND": 0.0,
+          "XOR": 0.0,
+          "MAJ": 0.0
+        },
+        "mean_HR_inclusion_by_sH": {
+          "AND": {
+            "0.0": 0.7407407407407408,
+            "0.25": 0.6666666666666666,
+            "0.5": 0.6444444444444445,
+            "0.75": 0.5619047619047619,
+            "1.0": 0.0
+          },
+          "XOR": {
+            "0.0": 1.0,
+            "0.25": 0.8958333333333334,
+            "0.5": 0.5763888888888888,
+            "0.75": 0.48148148148148145,
+            "1.0": 0.0
+          },
+          "MAJ": {
+            "0.0": 0.7142857142857143,
+            "0.25": 0.6904761904761904,
+            "0.5": 0.7116402116402116,
+            "0.75": 0.611111111111111,
+            "1.0": 0.0
+          }
+        },
+        "grid_phi4": {
+          "AND": {
+            "sH=0.00,sA=0.00": 0.1820926355523831,
+            "sH=0.00,sA=0.50": 0.03970173454176655,
+            "sH=0.00,sA=1.00": 0.0,
+            "sH=0.25,sA=0.00": 0.06446996865979959,
+            "sH=0.25,sA=0.50": 0.032123053057018944,
+            "sH=0.25,sA=1.00": 0.0,
+            "sH=0.50,sA=0.00": 0.03970173454176656,
+            "sH=0.50,sA=0.50": 0.04548908099932056,
+            "sH=0.50,sA=1.00": 0.0,
+            "sH=0.75,sA=0.00": 0.018513556320182922,
+            "sH=0.75,sA=0.50": 0.012750040132052519,
+            "sH=0.75,sA=1.00": 0.0,
+            "sH=1.00,sA=0.00": 0.0,
+            "sH=1.00,sA=0.50": 0.0,
+            "sH=1.00,sA=1.00": 0.0
+          },
+          "XOR": {
+            "sH=0.00,sA=0.00": 0.11511130824920024,
+            "sH=0.00,sA=0.50": 0.02011207281658872,
+            "sH=0.00,sA=1.00": 0.0,
+            "sH=0.25,sA=0.00": 0.12286807448452469,
+            "sH=0.25,sA=0.50": 0.02702141778131475,
+            "sH=0.25,sA=1.00": 0.0,
+            "sH=0.50,sA=0.00": 0.020112072816588722,
+            "sH=0.50,sA=0.50": 0.021928526643731027,
+            "sH=0.50,sA=1.00": 0.0,
+            "sH=0.75,sA=0.00": 0.0128032339557197,
+            "sH=0.75,sA=0.50": 0.011408304098414177,
+            "sH=0.75,sA=1.00": 0.0,
+            "sH=1.00,sA=0.00": 0.0,
+            "sH=1.00,sA=0.50": 0.0,
+            "sH=1.00,sA=1.00": 0.0
+          },
+          "MAJ": {
+            "sH=0.00,sA=0.00": 0.47642081450119855,
+            "sH=0.00,sA=0.50": 0.06348016273772383,
+            "sH=0.00,sA=1.00": 0.0,
+            "sH=0.25,sA=0.00": 0.1822423363624805,
+            "sH=0.25,sA=0.50": 0.036718557148022156,
+            "sH=0.25,sA=1.00": 0.0,
+            "sH=0.50,sA=0.00": 0.05310897725298353,
+            "sH=0.50,sA=0.50": 0.005745809132820112,
+            "sH=0.50,sA=1.00": 0.0,
+            "sH=0.75,sA=0.00": 0.0,
+            "sH=0.75,sA=0.50": 0.0,
+            "sH=0.75,sA=1.00": 0.0,
+            "sH=1.00,sA=0.00": 0.0,
+            "sH=1.00,sA=0.50": 0.0,
+            "sH=1.00,sA=1.00": 0.0
+          }
+        },
+        "grid_unique_winners": {
+          "AND": {
+            "sH=0.00,sA=0.00": {
+              "OR": 1,
+              "HR": 1,
+              "AO": 1,
+              "HA": 1,
+              "HAOR": 1
+            },
+            "sH=0.00,sA=0.50": {
+              "OR": 2,
+              "HR": 4,
+              "AO": 1,
+              "HA": 2
+            },
+            "sH=0.00,sA=1.00": {
+              "HR": 4
+            },
+            "sH=0.25,sA=0.00": {
+              "OR": 2,
+              "HR": 1,
+              "AO": 4,
+              "HA": 2
+            },
+            "sH=0.25,sA=0.50": {
+              "OR": 2,
+              "HR": 4,
+              "AO": 1,
+              "HA": 2
+            },
+            "sH=0.25,sA=1.00": {
+              "HR": 4
+            },
+            "sH=0.50,sA=0.00": {
+              "OR": 2,
+              "HR": 1,
+              "AO": 4,
+              "HA": 2
+            },
+            "sH=0.50,sA=0.50": {
+              "OR": 1,
+              "HR": 1,
+              "AO": 1,
+              "HA": 1,
+              "HAOR": 1
+            },
+            "sH=0.50,sA=1.00": {
+              "HR": 2
+            },
+            "sH=0.75,sA=0.00": {
+              "OR": 1,
+              "HR": 1,
+              "AO": 4,
+              "HA": 1
+            },
+            "sH=0.75,sA=0.50": {
+              "OR": 1,
+              "HR": 1,
+              "AO": 2,
+              "HA": 1
+            },
+            "sH=0.75,sA=1.00": {
+              "HR": 2
+            },
+            "sH=1.00,sA=0.00": {
+              "AO": 4
+            },
+            "sH=1.00,sA=0.50": {
+              "AO": 2
+            },
+            "sH=1.00,sA=1.00": {}
+          },
+          "XOR": {
+            "sH=0.00,sA=0.00": {
+              "HAOR": 4
+            },
+            "sH=0.00,sA=0.50": {
+              "HAOR": 1,
+              "HR": 15
+            },
+            "sH=0.00,sA=1.00": {
+              "HR": 16
+            },
+            "sH=0.25,sA=0.00": {
+              "HAOR": 4,
+              "HAR": 4,
+              "HOR": 4,
+              "AO": 4
+            },
+            "sH=0.25,sA=0.50": {
+              "HAOR": 1,
+              "HR": 8,
+              "HAR": 3,
+              "HOR": 3,
+              "AO": 1
+            },
+            "sH=0.25,sA=1.00": {
+              "HR": 16
+            },
+            "sH=0.50,sA=0.00": {
+              "HAOR": 1,
+              "AO": 15
+            },
+            "sH=0.50,sA=0.50": {
+              "HAOR": 1,
+              "HA": 1,
+              "AO": 1,
+              "HOR": 1,
+              "HR": 1,
+              "AOR": 1,
+              "OR": 1,
+              "HAO": 1,
+              "HAR": 1
+            },
+            "sH=0.50,sA=1.00": {
+              "HR": 4
+            },
+            "sH=0.75,sA=0.00": {
+              "AO": 16
+            },
+            "sH=0.75,sA=0.50": {
+              "AO": 4,
+              "HA": 1,
+              "HOR": 1,
+              "HR": 1,
+              "OR": 1,
+              "HAR": 1
+            },
+            "sH=0.75,sA=1.00": {
+              "HR": 4
+            },
+            "sH=1.00,sA=0.00": {
+              "AO": 16
+            },
+            "sH=1.00,sA=0.50": {
+              "AO": 4
+            },
+            "sH=1.00,sA=1.00": {}
+          },
+          "MAJ": {
+            "sH=0.00,sA=0.00": {},
+            "sH=0.00,sA=0.50": {
+              "AO": 4,
+              "HR": 8
+            },
+            "sH=0.00,sA=1.00": {
+              "HR": 8
+            },
+            "sH=0.25,sA=0.00": {
+              "AO": 8,
+              "HR": 4,
+              "HAOR": 2
+            },
+            "sH=0.25,sA=0.50": {
+              "AO": 4,
+              "HR": 8
+            },
+            "sH=0.25,sA=1.00": {
+              "HR": 8
+            },
+            "sH=0.50,sA=0.00": {
+              "AO": 8,
+              "HR": 4
+            },
+            "sH=0.50,sA=0.50": {
+              "AOR": 2,
+              "HOR": 2,
+              "HAR": 2,
+              "HAO": 2,
+              "HAOR": 1
+            },
+            "sH=0.50,sA=1.00": {
+              "HR": 4
+            },
+            "sH=0.75,sA=0.00": {
+              "AO": 8,
+              "HR": 4
+            },
+            "sH=0.75,sA=0.50": {
+              "AO": 4,
+              "HOR": 2,
+              "HAR": 2
+            },
+            "sH=0.75,sA=1.00": {
+              "HR": 4
+            },
+            "sH=1.00,sA=0.00": {
+              "AO": 8
+            },
+            "sH=1.00,sA=0.50": {
+              "AO": 4
+            },
+            "sH=1.00,sA=1.00": {}
+          }
+        }
+      }
+    },
+    "H5": {
+      "verdict": "REFUTED",
+      "details": {
+        "monotonic_winning_curves": 10,
+        "monotonic_phi4_curves": 12,
+        "total_curves": 12,
+        "non_monotonic_curves": [
+          "sH=0.00_sA=0.00_AND",
+          "sH=0.00_sA=0.00_MAJ"
+        ],
+        "curves": {
+          "sH=0.00_sA=0.00_AND": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.25,
+              0.3929735027951954,
+              0.3264462331650711,
+              0.20059758095631336,
+              0.08375267762471186,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.25,
+              0.23497754719935682,
+              0.1820926355523831,
+              0.09050434239469328,
+              0.02423073959825383,
+              0.0
+            ],
+            "unreachable_counts": [
+              148,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": false,
+            "monotonic_phi4": true
+          },
+          "sH=0.00_sA=0.00_XOR": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.125,
+              0.12316241988278695,
+              0.11511130824920024,
+              0.08999908161651249,
+              0.04330818267076956,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.125,
+              0.12316241988278695,
+              0.11511130824920024,
+              0.08999908161651249,
+              0.04330818267076955,
+              0.0
+            ],
+            "unreachable_counts": [
+              136,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          },
+          "sH=0.00_sA=0.00_MAJ": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.75,
+              0.9045057249586541,
+              0.7722367297827926,
+              0.44237063192324666,
+              0.1687503033099081,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.6225562489182657,
+              0.5910375777630046,
+              0.47642081450119855,
+              0.26040960839882366,
+              0.08009463054432164,
+              0.0
+            ],
+            "unreachable_counts": [
+              124,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": false,
+            "monotonic_phi4": true
+          },
+          "sH=1.00_sA=0.00_AND": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.5,
+              0.34888219570939194,
+              0.2674066653802736,
+              0.14665212423593094,
+              0.05200321276755963,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "unreachable_counts": [
+              95,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          },
+          "sH=1.00_sA=0.00_XOR": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              2.0,
+              1.86614263577778,
+              1.402153923676157,
+              0.6386254526795895,
+              0.14406316904139582,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "unreachable_counts": [
+              48,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          },
+          "sH=1.00_sA=0.00_MAJ": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              1.0,
+              0.907019421222708,
+              0.6571101783610056,
+              0.32506443946845887,
+              0.10777361589461798,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "unreachable_counts": [
+              90,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          },
+          "sH=0.50_sA=0.50_AND": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.17059151403148948,
+              0.16476496556781345,
+              0.14242153285278839,
+              0.09374447532367236,
+              0.037314238695955036,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.052159377316356746,
+              0.05084616372350087,
+              0.04548908099932056,
+              0.03155892865061494,
+              0.01044204814390195,
+              0.0
+            ],
+            "unreachable_counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          },
+          "sH=0.50_sA=0.50_XOR": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.18728575773460027,
+              0.17880966307417567,
+              0.14803828946920647,
+              0.08776489650561686,
+              0.024375940743284433,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.025153787835081442,
+              0.02452302938743629,
+              0.021928526643731027,
+              0.015159417361888548,
+              0.00599367146673863,
+              0.0
+            ],
+            "unreachable_counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          },
+          "sH=0.50_sA=0.50_MAJ": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.5409176437289012,
+              0.507534594308219,
+              0.39839806492642965,
+              0.11502378666302347,
+              0.0491800634614131,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.006484960926231935,
+              0.0063351789132757175,
+              0.005745809132820112,
+              0.0043364683676392025,
+              0.0,
+              0.0
+            ],
+            "unreachable_counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          },
+          "sH=1.00_sA=1.00_AND": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "unreachable_counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          },
+          "sH=1.00_sA=1.00_XOR": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "unreachable_counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          },
+          "sH=1.00_sA=1.00_MAJ": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "unreachable_counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          }
+        }
+      }
+    },
+    "H6": {
+      "verdict": "SUPPORTED",
+      "details": {
+        "reproduced_count": 9,
+        "total_probes": 10,
+        "pyphi_sha256_unchanged": true
+      }
+    }
+  },
+  "records": [
+    {
+      "s_H": 0.0,
+      "s_A": 0.0,
+      "rule": "AND",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 148,
+      "unreachable_pickle_doubled": 148,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 4.0,
+      "mean_phi4_clamped": 0.25,
+      "mean_phi4_raw": 0.25,
+      "mean_winning_phi": 0.25,
+      "positive_phi_states": 1,
+      "unique_winner_counts": {
+        "HAOR": 1
+      },
+      "unique_winner_frac": {
+        "HAOR": 1.0
+      },
+      "any_winner_counts": {
+        "HAOR": 1.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.125,
+        "HO": 0.0,
+        "HR": 0.125,
+        "AO": 0.125,
+        "AR": 0.0,
+        "OR": 0.125,
+        "HAO": 0.125,
+        "HAR": 0.125,
+        "HOR": 0.125,
+        "AOR": 0.125,
+        "HAOR": 0.25
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.0,
+      "rule": "AND",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 18,
+      "min_raw_phi": -0.6751494630208674,
+      "max_clamped_phi": 3.759640755189709,
+      "mean_phi4_clamped": 0.23497754719935682,
+      "mean_phi4_raw": 0.11614006315161955,
+      "mean_winning_phi": 0.3929735027951954,
+      "positive_phi_states": 9,
+      "unique_winner_counts": {
+        "OR": 1,
+        "HR": 1,
+        "AO": 1,
+        "HA": 1,
+        "HAOR": 1
+      },
+      "unique_winner_frac": {
+        "AO": 0.1111111111111111,
+        "HA": 0.1111111111111111,
+        "HAOR": 0.1111111111111111,
+        "HR": 0.1111111111111111,
+        "OR": 0.1111111111111111
+      },
+      "any_winner_counts": {
+        "OR": 2.0,
+        "HR": 2.0,
+        "AO": 2.0,
+        "HA": 2.0,
+        "HAOR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.5555555555555556,
+        "A": 0.5555555555555556,
+        "O": 0.5555555555555556,
+        "R": 0.5555555555555556
+      },
+      "subset_mean_clamped": {
+        "HA": 0.17709771131005392,
+        "HO": 0.0,
+        "HR": 0.17709771131005395,
+        "AO": 0.17709771131005395,
+        "AR": 0.0,
+        "OR": 0.17709771131005395,
+        "HAO": 0.11867552888856403,
+        "HAR": 0.11867552888856403,
+        "HOR": 0.11867552888856403,
+        "AOR": 0.11867552888856403,
+        "HAOR": 0.23497754719935682
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 16,
+      "min_raw_phi": -0.38903762813460596,
+      "max_clamped_phi": 2.9134821688381294,
+      "mean_phi4_clamped": 0.1820926355523831,
+      "mean_phi4_raw": 0.15988199923751417,
+      "mean_winning_phi": 0.3264462331650711,
+      "positive_phi_states": 9,
+      "unique_winner_counts": {
+        "OR": 1,
+        "HR": 1,
+        "AO": 1,
+        "HA": 1,
+        "HAOR": 1
+      },
+      "unique_winner_frac": {
+        "AO": 0.1111111111111111,
+        "HA": 0.1111111111111111,
+        "HAOR": 0.1111111111111111,
+        "HR": 0.1111111111111111,
+        "OR": 0.1111111111111111
+      },
+      "any_winner_counts": {
+        "OR": 2.0,
+        "HR": 2.0,
+        "AO": 2.0,
+        "HA": 2.0,
+        "HAOR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.5555555555555556,
+        "A": 0.5555555555555556,
+        "O": 0.5555555555555556,
+        "R": 0.5555555555555556
+      },
+      "subset_mean_clamped": {
+        "HA": 0.15562080359748365,
+        "HO": 0.0,
+        "HR": 0.15562080359748365,
+        "AO": 0.15562080359748365,
+        "AR": 0.0,
+        "OR": 0.15562080359748365,
+        "HAO": 0.09583822923809635,
+        "HAR": 0.09583822923809635,
+        "HOR": 0.09583822923809636,
+        "AOR": 0.09583822923809635,
+        "HAOR": 0.1820926355523831
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.0,
+      "rule": "AND",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 20,
+      "min_raw_phi": -0.2550418637930074,
+      "max_clamped_phi": 1.4480694783150925,
+      "mean_phi4_clamped": 0.09050434239469328,
+      "mean_phi4_raw": 0.03132445608561218,
+      "mean_winning_phi": 0.20059758095631336,
+      "positive_phi_states": 9,
+      "unique_winner_counts": {
+        "OR": 1,
+        "HR": 1,
+        "AO": 1,
+        "HA": 1,
+        "HAOR": 1
+      },
+      "unique_winner_frac": {
+        "AO": 0.1111111111111111,
+        "HA": 0.1111111111111111,
+        "HAOR": 0.1111111111111111,
+        "HR": 0.1111111111111111,
+        "OR": 0.1111111111111111
+      },
+      "any_winner_counts": {
+        "OR": 2.0,
+        "HR": 2.0,
+        "AO": 2.0,
+        "HA": 2.0,
+        "HAOR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.5555555555555556,
+        "A": 0.5555555555555556,
+        "O": 0.5555555555555556,
+        "R": 0.5555555555555556
+      },
+      "subset_mean_clamped": {
+        "HA": 0.10574941316161629,
+        "HO": 0.0,
+        "HR": 0.10574941316161626,
+        "AO": 0.10574941316161628,
+        "AR": 0.0,
+        "OR": 0.10574941316161628,
+        "HAO": 0.05323784846746665,
+        "HAR": 0.05323784846746665,
+        "HOR": 0.05323784846746665,
+        "AOR": 0.05323784846746665,
+        "HAOR": 0.09050434239469328
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.0,
+      "rule": "AND",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 20,
+      "min_raw_phi": -0.07852564102564105,
+      "max_clamped_phi": 0.3876918335720613,
+      "mean_phi4_clamped": 0.02423073959825383,
+      "mean_phi4_raw": 0.010134179464966314,
+      "mean_winning_phi": 0.08375267762471186,
+      "positive_phi_states": 9,
+      "unique_winner_counts": {
+        "OR": 1,
+        "HR": 1,
+        "AO": 1,
+        "HA": 1,
+        "HAOR": 1
+      },
+      "unique_winner_frac": {
+        "AO": 0.1111111111111111,
+        "HA": 0.1111111111111111,
+        "HAOR": 0.1111111111111111,
+        "HR": 0.1111111111111111,
+        "OR": 0.1111111111111111
+      },
+      "any_winner_counts": {
+        "OR": 2.0,
+        "HR": 2.0,
+        "AO": 2.0,
+        "HA": 2.0,
+        "HAOR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.5555555555555556,
+        "A": 0.5555555555555556,
+        "O": 0.5555555555555556,
+        "R": 0.5555555555555556
+      },
+      "subset_mean_clamped": {
+        "HA": 0.04372746888540729,
+        "HO": 0.0,
+        "HR": 0.04372746888540728,
+        "AO": 0.04372746888540728,
+        "AR": 0.0,
+        "OR": 0.04372746888540728,
+        "HAO": 0.01730767114160988,
+        "HAR": 0.01730767114160988,
+        "HOR": 0.01730767114160988,
+        "AOR": 0.01730767114160988,
+        "HAOR": 0.02423073959825383
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.0,
+      "rule": "AND",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.0,
+      "rule": "MAJ",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 124,
+      "unreachable_pickle_doubled": 124,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 2.0,
+      "mean_phi4_clamped": 0.6225562489182657,
+      "mean_phi4_raw": 0.6225562489182657,
+      "mean_winning_phi": 0.75,
+      "positive_phi_states": 6,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {
+        "HO": 1.0,
+        "HR": 1.0,
+        "AO": 1.0,
+        "AR": 1.0,
+        "HA": 1.0,
+        "OR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.5,
+        "A": 0.5,
+        "O": 0.5,
+        "R": 0.5
+      },
+      "subset_mean_clamped": {
+        "HA": 0.5,
+        "HO": 0.5,
+        "HR": 0.5,
+        "AO": 0.5,
+        "AR": 0.5,
+        "OR": 0.5,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.6225562489182658
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.0,
+      "rule": "MAJ",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 7,
+      "min_raw_phi": -0.4590600780599078,
+      "max_clamped_phi": 1.929079432982438,
+      "mean_phi4_clamped": 0.5910375777630046,
+      "mean_phi4_raw": 0.4040859506412292,
+      "mean_winning_phi": 0.9045057249586541,
+      "positive_phi_states": 14,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {
+        "AO": 2.333333333333333,
+        "AR": 2.333333333333333,
+        "OR": 2.333333333333333,
+        "HO": 2.333333333333333,
+        "HR": 2.333333333333333,
+        "HA": 2.333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.49999999999999994,
+        "A": 0.49999999999999994,
+        "O": 0.49999999999999994,
+        "R": 0.4999999999999999
+      },
+      "subset_mean_clamped": {
+        "HA": 0.5728203270407294,
+        "HO": 0.5728203270407294,
+        "HR": 0.5728203270407295,
+        "AO": 0.5728203270407294,
+        "AR": 0.5728203270407295,
+        "OR": 0.5728203270407294,
+        "HAO": 0.3018769404520873,
+        "HAR": 0.30187694045208724,
+        "HOR": 0.30187694045208724,
+        "AOR": 0.30187694045208724,
+        "HAOR": 0.5910375777630046
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 4,
+      "min_raw_phi": -0.4140939372425202,
+      "max_clamped_phi": 1.6119028282215053,
+      "mean_phi4_clamped": 0.47642081450119855,
+      "mean_phi4_raw": 0.41618364624272625,
+      "mean_winning_phi": 0.7722367297827926,
+      "positive_phi_states": 14,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {
+        "AO": 2.333333333333333,
+        "AR": 2.333333333333333,
+        "OR": 2.333333333333333,
+        "HO": 2.333333333333333,
+        "HR": 2.333333333333333,
+        "HA": 2.333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.49999999999999994,
+        "A": 0.49999999999999994,
+        "O": 0.49999999999999994,
+        "R": 0.4999999999999999
+      },
+      "subset_mean_clamped": {
+        "HA": 0.4868622916552402,
+        "HO": 0.48686229165524025,
+        "HR": 0.48686229165524025,
+        "AO": 0.4868622916552402,
+        "AR": 0.48686229165524025,
+        "OR": 0.4868622916552402,
+        "HAO": 0.2331599145312137,
+        "HAR": 0.23315991453121382,
+        "HOR": 0.2331599145312137,
+        "AOR": 0.2331599145312138,
+        "HAOR": 0.4764208145011985
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.0,
+      "rule": "MAJ",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 6,
+      "min_raw_phi": -0.21056336271561807,
+      "max_clamped_phi": 0.8207440494732297,
+      "mean_phi4_clamped": 0.26040960839882366,
+      "mean_phi4_raw": 0.22784925797167918,
+      "mean_winning_phi": 0.44237063192324666,
+      "positive_phi_states": 14,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {
+        "AO": 2.333333333333333,
+        "AR": 2.333333333333333,
+        "OR": 2.333333333333333,
+        "HO": 2.333333333333333,
+        "HR": 2.333333333333333,
+        "HA": 2.333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.49999999999999994,
+        "A": 0.49999999999999994,
+        "O": 0.49999999999999994,
+        "R": 0.4999999999999999
+      },
+      "subset_mean_clamped": {
+        "HA": 0.2724818190537001,
+        "HO": 0.2724818190537001,
+        "HR": 0.2724818190537001,
+        "AO": 0.2724818190537001,
+        "AR": 0.2724818190537001,
+        "OR": 0.2724818190537001,
+        "HAO": 0.09162835761033089,
+        "HAR": 0.09162835761033092,
+        "HOR": 0.09162835761033092,
+        "AOR": 0.0916283576103309,
+        "HAOR": 0.26040960839882366
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.0,
+      "rule": "MAJ",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 6,
+      "min_raw_phi": -0.07782610800462089,
+      "max_clamped_phi": 0.23472277091520716,
+      "mean_phi4_clamped": 0.08009463054432164,
+      "mean_phi4_raw": 0.05731768339693738,
+      "mean_winning_phi": 0.1687503033099081,
+      "positive_phi_states": 14,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {
+        "AO": 2.333333333333333,
+        "AR": 2.333333333333333,
+        "OR": 2.333333333333333,
+        "HO": 2.333333333333333,
+        "HR": 2.333333333333333,
+        "HA": 2.333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.49999999999999994,
+        "A": 0.49999999999999994,
+        "O": 0.49999999999999994,
+        "R": 0.4999999999999999
+      },
+      "subset_mean_clamped": {
+        "HA": 0.09904532483715449,
+        "HO": 0.09904532483715446,
+        "HR": 0.09904532483715446,
+        "AO": 0.09904532483715446,
+        "AR": 0.09904532483715446,
+        "OR": 0.09904532483715446,
+        "HAO": 0.017442083296250185,
+        "HAR": 0.017442083296250185,
+        "HOR": 0.017442083296250185,
+        "AOR": 0.01744208329625019,
+        "HAOR": 0.08009463054432166
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.0,
+      "rule": "MAJ",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.0,
+      "rule": "XOR",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 136,
+      "unreachable_pickle_doubled": 136,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.5,
+      "mean_phi4_clamped": 0.125,
+      "mean_phi4_raw": 0.125,
+      "mean_winning_phi": 0.125,
+      "positive_phi_states": 4,
+      "unique_winner_counts": {
+        "HAOR": 4
+      },
+      "unique_winner_frac": {
+        "HAOR": 1.0
+      },
+      "any_winner_counts": {
+        "HAOR": 4.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.125
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.0,
+      "rule": "XOR",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 8,
+      "min_raw_phi": -0.45906007805990773,
+      "max_clamped_phi": 0.4926496795311478,
+      "mean_phi4_clamped": 0.12316241988278695,
+      "mean_phi4_raw": -0.09097074587286993,
+      "mean_winning_phi": 0.12316241988278695,
+      "positive_phi_states": 4,
+      "unique_winner_counts": {
+        "HAOR": 4
+      },
+      "unique_winner_frac": {
+        "HAOR": 1.0
+      },
+      "any_winner_counts": {
+        "HAOR": 4.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 4.9553003730887e-18,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.12316241988278695
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 8,
+      "min_raw_phi": -0.18323358496434566,
+      "max_clamped_phi": 0.46044523299680107,
+      "mean_phi4_clamped": 0.11511130824920024,
+      "mean_phi4_raw": 0.03792328778441332,
+      "mean_winning_phi": 0.11511130824920024,
+      "positive_phi_states": 4,
+      "unique_winner_counts": {
+        "HAOR": 4
+      },
+      "unique_winner_frac": {
+        "HAOR": 1.0
+      },
+      "any_winner_counts": {
+        "HAOR": 4.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 1.9020344866401073e-17,
+        "HOR": 4.7550862166002675e-18,
+        "AOR": 0.0,
+        "HAOR": 0.11511130824920024
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.0,
+      "rule": "XOR",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 8,
+      "min_raw_phi": -0.02495972035076881,
+      "max_clamped_phi": 0.35999632646604995,
+      "mean_phi4_clamped": 0.08999908161651249,
+      "mean_phi4_raw": 0.07751922144112808,
+      "mean_winning_phi": 0.08999908161651249,
+      "positive_phi_states": 4,
+      "unique_winner_counts": {
+        "HAOR": 4
+      },
+      "unique_winner_frac": {
+        "HAOR": 1.0
+      },
+      "any_winner_counts": {
+        "HAOR": 4.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.08999908161651249
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.0,
+      "rule": "XOR",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 8,
+      "min_raw_phi": -0.0778261080046209,
+      "max_clamped_phi": 0.1732327306830782,
+      "mean_phi4_clamped": 0.04330818267076955,
+      "mean_phi4_raw": 0.017210815377156213,
+      "mean_winning_phi": 0.04330818267076956,
+      "positive_phi_states": 4,
+      "unique_winner_counts": {
+        "HAOR": 4
+      },
+      "unique_winner_frac": {
+        "HAOR": 1.0
+      },
+      "any_winner_counts": {
+        "HAOR": 4.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 3.503747738547565e-18,
+        "HOR": 3.5037477385475665e-18,
+        "AOR": 0.0,
+        "HAOR": 0.043308182670769545
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.0,
+      "rule": "XOR",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.5,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 39,
+      "min_raw_phi": -0.558418447589917,
+      "max_clamped_phi": 1.6638437061895583,
+      "mean_phi4_clamped": 0.03970173454176655,
+      "mean_phi4_raw": -0.06567065659572711,
+      "mean_winning_phi": 0.28759436168275637,
+      "positive_phi_states": 9,
+      "unique_winner_counts": {
+        "OR": 2,
+        "HR": 4,
+        "AO": 1,
+        "HA": 2
+      },
+      "unique_winner_frac": {
+        "AO": 0.1111111111111111,
+        "HA": 0.2222222222222222,
+        "HR": 0.4444444444444444,
+        "OR": 0.2222222222222222
+      },
+      "any_winner_counts": {
+        "OR": 2.0,
+        "HR": 4.0,
+        "AO": 1.0,
+        "HA": 2.0
+      },
+      "node_inclusion": {
+        "H": 0.6666666666666666,
+        "A": 0.3333333333333333,
+        "O": 0.3333333333333333,
+        "R": 0.6666666666666666
+      },
+      "subset_mean_clamped": {
+        "HA": 0.05313500453658283,
+        "HO": 0.0,
+        "HR": 0.1941971064199498,
+        "AO": 0.048331256804959824,
+        "AR": 0.0,
+        "OR": 0.05313500453658284,
+        "HAO": 0.01895172429839624,
+        "HAR": 0.0208956497588245,
+        "HOR": 0.0208956497588245,
+        "AOR": 0.018951724298396245,
+        "HAOR": 0.03970173454176655
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.5,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 78,
+      "min_raw_phi": -0.387865925893616,
+      "max_clamped_phi": 1.4819293642353866,
+      "mean_phi4_clamped": 0.06348016273772383,
+      "mean_phi4_raw": -0.022946437188443948,
+      "mean_winning_phi": 0.6301227791350048,
+      "positive_phi_states": 14,
+      "unique_winner_counts": {
+        "AO": 4,
+        "HR": 8
+      },
+      "unique_winner_frac": {
+        "AO": 0.2857142857142857,
+        "HR": 0.5714285714285714
+      },
+      "any_winner_counts": {
+        "AO": 4.0,
+        "HR": 8.0,
+        "HA": 0.5,
+        "HO": 0.5,
+        "AR": 0.5,
+        "OR": 0.5
+      },
+      "node_inclusion": {
+        "H": 0.6428571428571429,
+        "A": 0.35714285714285715,
+        "O": 0.35714285714285715,
+        "R": 0.6428571428571429
+      },
+      "subset_mean_clamped": {
+        "HA": 0.08477420630369584,
+        "HO": 0.08477420630369584,
+        "HR": 0.4825684609572831,
+        "AO": 0.09634358990037405,
+        "AR": 0.08477420630369582,
+        "OR": 0.08477420630369582,
+        "HAO": 0.0023370828923858777,
+        "HAR": 0.038139776206812456,
+        "HOR": 0.038139776206812456,
+        "AOR": 0.002337082892385872,
+        "HAOR": 0.06348016273772385
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 0.5,
+      "rule": "XOR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 75,
+      "min_raw_phi": -0.27488761945240603,
+      "max_clamped_phi": 1.0578891695032575,
+      "mean_phi4_clamped": 0.02011207281658872,
+      "mean_phi4_raw": -0.1028941716940498,
+      "mean_winning_phi": 0.4403371288369977,
+      "positive_phi_states": 16,
+      "unique_winner_counts": {
+        "HAOR": 1,
+        "HR": 15
+      },
+      "unique_winner_frac": {
+        "HAOR": 0.0625,
+        "HR": 0.9375
+      },
+      "any_winner_counts": {
+        "HAOR": 1.0,
+        "HR": 15.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 0.0625,
+        "O": 0.0625,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.11004741731506446,
+        "HO": 0.0,
+        "HR": 0.43917667522162085,
+        "AO": 0.0369078470087798,
+        "AR": 0.0,
+        "OR": 0.1100474173150644,
+        "HAO": 0.02702293727493674,
+        "HAR": 0.030063856722833363,
+        "HOR": 0.03006385672283332,
+        "AOR": 0.027022937274936744,
+        "HAOR": 0.02011207281658872
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 1.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 1.6699474644493417,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.2674066653802736,
+      "positive_phi_states": 4,
+      "unique_winner_counts": {
+        "HR": 4
+      },
+      "unique_winner_frac": {
+        "HR": 1.0
+      },
+      "any_winner_counts": {
+        "HR": 4.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.2674066653802736,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 1.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 1.616821828844726,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.6571101783610058,
+      "positive_phi_states": 8,
+      "unique_winner_counts": {
+        "HR": 8
+      },
+      "unique_winner_frac": {
+        "HR": 1.0
+      },
+      "any_winner_counts": {
+        "HR": 8.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.6571101783610057,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.0,
+      "s_A": 1.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 1.4021539236761575,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 1.402153923676157,
+      "positive_phi_states": 16,
+      "unique_winner_counts": {
+        "HR": 16
+      },
+      "unique_winner_frac": {
+        "HR": 1.0
+      },
+      "any_winner_counts": {
+        "HR": 16.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 1.4021539236761569,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.25,
+      "s_A": 0.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 30,
+      "min_raw_phi": -0.6049209344913566,
+      "max_clamped_phi": 1.6652033840103257,
+      "mean_phi4_clamped": 0.06446996865979959,
+      "mean_phi4_raw": -0.1136084726401857,
+      "mean_winning_phi": 0.2617864863758208,
+      "positive_phi_states": 9,
+      "unique_winner_counts": {
+        "OR": 2,
+        "HR": 1,
+        "AO": 4,
+        "HA": 2
+      },
+      "unique_winner_frac": {
+        "AO": 0.4444444444444444,
+        "HA": 0.2222222222222222,
+        "HR": 0.1111111111111111,
+        "OR": 0.2222222222222222
+      },
+      "any_winner_counts": {
+        "OR": 2.0,
+        "HR": 1.0,
+        "AO": 4.0,
+        "HA": 2.0
+      },
+      "node_inclusion": {
+        "H": 0.3333333333333333,
+        "A": 0.6666666666666666,
+        "O": 0.6666666666666666,
+        "R": 0.3333333333333333
+      },
+      "subset_mean_clamped": {
+        "HA": 0.06899247849165568,
+        "HO": 0.0,
+        "HR": 0.10458675294775294,
+        "AO": 0.17341817617432406,
+        "AR": 0.0,
+        "OR": 0.06899247849165563,
+        "HAO": 0.03393156245252609,
+        "HAR": 0.039399376809668804,
+        "HOR": 0.039399376809668804,
+        "AOR": 0.03393156245252609,
+        "HAOR": 0.06446996865979959
+      }
+    },
+    {
+      "s_H": 0.25,
+      "s_A": 0.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 32,
+      "min_raw_phi": -0.4284514273626407,
+      "max_clamped_phi": 1.5237679912450175,
+      "mean_phi4_clamped": 0.1822423363624805,
+      "mean_phi4_raw": 0.02190789500837726,
+      "mean_winning_phi": 0.6927203516450251,
+      "positive_phi_states": 14,
+      "unique_winner_counts": {
+        "AO": 8,
+        "HR": 4,
+        "HAOR": 2
+      },
+      "unique_winner_frac": {
+        "AO": 0.5714285714285714,
+        "HAOR": 0.14285714285714285,
+        "HR": 0.2857142857142857
+      },
+      "any_winner_counts": {
+        "AO": 8.0,
+        "HR": 4.0,
+        "HAOR": 2.0
+      },
+      "node_inclusion": {
+        "H": 0.42857142857142855,
+        "A": 0.7142857142857143,
+        "O": 0.7142857142857143,
+        "R": 0.42857142857142855
+      },
+      "subset_mean_clamped": {
+        "HA": 0.1920679459426861,
+        "HO": 0.19206794594268614,
+        "HR": 0.36981268860264793,
+        "AO": 0.468855881893699,
+        "AR": 0.1920679459426861,
+        "OR": 0.19206794594268614,
+        "HAO": 0.11199376668420413,
+        "HAR": 0.09334960348223671,
+        "HOR": 0.09334960348223671,
+        "AOR": 0.11199376668420412,
+        "HAOR": 0.1822423363624805
+      }
+    },
+    {
+      "s_H": 0.25,
+      "s_A": 0.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 56,
+      "min_raw_phi": -0.613400500347346,
+      "max_clamped_phi": 0.6896336501399222,
+      "mean_phi4_clamped": 0.12286807448452469,
+      "mean_phi4_raw": -0.15983124419315956,
+      "mean_winning_phi": 0.42585594213005884,
+      "positive_phi_states": 16,
+      "unique_winner_counts": {
+        "HAOR": 4,
+        "HAR": 4,
+        "HOR": 4,
+        "AO": 4
+      },
+      "unique_winner_frac": {
+        "AO": 0.25,
+        "HAOR": 0.25,
+        "HAR": 0.25,
+        "HOR": 0.25
+      },
+      "any_winner_counts": {
+        "HAOR": 4.0,
+        "HAR": 4.0,
+        "HOR": 4.0,
+        "AO": 4.0
+      },
+      "node_inclusion": {
+        "H": 0.75,
+        "A": 0.75,
+        "O": 0.75,
+        "R": 0.75
+      },
+      "subset_mean_clamped": {
+        "HA": 0.07805411627488548,
+        "HO": 0.0,
+        "HR": 0.02189379441290639,
+        "AO": 0.23605620409683128,
+        "AR": 0.0,
+        "OR": 0.07805411627488552,
+        "HAO": 0.057239915969205545,
+        "HAR": 0.07400325672698638,
+        "HOR": 0.07400325672698638,
+        "AOR": 0.05723991596920553,
+        "HAOR": 0.12286807448452469
+      }
+    },
+    {
+      "s_H": 0.25,
+      "s_A": 0.5,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 50,
+      "min_raw_phi": -0.3077289587173689,
+      "max_clamped_phi": 0.8325739710318503,
+      "mean_phi4_clamped": 0.032123053057018944,
+      "mean_phi4_raw": -0.02728276277645176,
+      "mean_winning_phi": 0.19203386306156886,
+      "positive_phi_states": 9,
+      "unique_winner_counts": {
+        "OR": 2,
+        "HR": 4,
+        "AO": 1,
+        "HA": 2
+      },
+      "unique_winner_frac": {
+        "AO": 0.1111111111111111,
+        "HA": 0.2222222222222222,
+        "HR": 0.4444444444444444,
+        "OR": 0.2222222222222222
+      },
+      "any_winner_counts": {
+        "OR": 2.0,
+        "HR": 4.0,
+        "AO": 1.0,
+        "HA": 2.0
+      },
+      "node_inclusion": {
+        "H": 0.6666666666666666,
+        "A": 0.3333333333333333,
+        "O": 0.3333333333333333,
+        "R": 0.6666666666666666
+      },
+      "subset_mean_clamped": {
+        "HA": 0.04217509381218025,
+        "HO": 0.0,
+        "HR": 0.11520114344456739,
+        "AO": 0.050624336969353215,
+        "AR": 0.0,
+        "OR": 0.042175093812180264,
+        "HAO": 0.020374034874035312,
+        "HAR": 0.01430095436214347,
+        "HOR": 0.014300954362143473,
+        "AOR": 0.020374034874035312,
+        "HAOR": 0.032123053057018944
+      }
+    },
+    {
+      "s_H": 0.25,
+      "s_A": 0.5,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 90,
+      "min_raw_phi": -0.3583893345479786,
+      "max_clamped_phi": 0.722697735345138,
+      "mean_phi4_clamped": 0.036718557148022156,
+      "mean_phi4_raw": -0.0790464248936246,
+      "mean_winning_phi": 0.41696497001136335,
+      "positive_phi_states": 14,
+      "unique_winner_counts": {
+        "AO": 4,
+        "HR": 8
+      },
+      "unique_winner_frac": {
+        "AO": 0.2857142857142857,
+        "HR": 0.5714285714285714
+      },
+      "any_winner_counts": {
+        "AO": 4.0,
+        "HR": 8.0,
+        "HA": 0.5,
+        "HO": 0.5,
+        "AR": 0.5,
+        "OR": 0.5
+      },
+      "node_inclusion": {
+        "H": 0.6428571428571429,
+        "A": 0.35714285714285715,
+        "O": 0.35714285714285715,
+        "R": 0.6428571428571429
+      },
+      "subset_mean_clamped": {
+        "HA": 0.06800408534856428,
+        "HO": 0.06800408534856428,
+        "HR": 0.3006793775510059,
+        "AO": 0.08778904025452777,
+        "AR": 0.06800408534856427,
+        "OR": 0.0680040853485643,
+        "HAO": 0.01718630559987698,
+        "HAR": 0.028725377960474793,
+        "HOR": 0.028725377960474793,
+        "AOR": 0.01718630559987696,
+        "HAOR": 0.03671855714802215
+      }
+    },
+    {
+      "s_H": 0.25,
+      "s_A": 0.5,
+      "rule": "XOR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 93,
+      "min_raw_phi": -0.2680264501201049,
+      "max_clamped_phi": 0.6032860330806512,
+      "mean_phi4_clamped": 0.02702141778131475,
+      "mean_phi4_raw": -0.0745963553382368,
+      "mean_winning_phi": 0.2335915208596101,
+      "positive_phi_states": 16,
+      "unique_winner_counts": {
+        "HAOR": 1,
+        "HR": 8,
+        "HAR": 3,
+        "HOR": 3,
+        "AO": 1
+      },
+      "unique_winner_frac": {
+        "AO": 0.0625,
+        "HAOR": 0.0625,
+        "HAR": 0.1875,
+        "HOR": 0.1875,
+        "HR": 0.5
+      },
+      "any_winner_counts": {
+        "HAOR": 1.0,
+        "HR": 8.0,
+        "HAR": 3.0,
+        "HOR": 3.0,
+        "AO": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.9375,
+        "A": 0.3125,
+        "O": 0.3125,
+        "R": 0.9375
+      },
+      "subset_mean_clamped": {
+        "HA": 0.04129647777413769,
+        "HO": 0.0,
+        "HR": 0.16904360145289996,
+        "AO": 0.02735606217320417,
+        "AR": 0.0,
+        "OR": 0.041296477774137696,
+        "HAO": 0.02915526866938407,
+        "HAR": 0.04796000464706407,
+        "HOR": 0.04796000464706408,
+        "AOR": 0.02915526866938408,
+        "HAOR": 0.02702141778131475
+      }
+    },
+    {
+      "s_H": 0.25,
+      "s_A": 1.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 2,
+      "min_raw_phi": -0.007138393313025481,
+      "max_clamped_phi": 0.9501036498336576,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.2204383412382348,
+      "positive_phi_states": 4,
+      "unique_winner_counts": {
+        "HR": 4
+      },
+      "unique_winner_frac": {
+        "HR": 1.0
+      },
+      "any_winner_counts": {
+        "HR": 4.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.2204383412382348,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.25,
+      "s_A": 1.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 4,
+      "min_raw_phi": -0.10156556559540518,
+      "max_clamped_phi": 0.9501036498336576,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.4141657053527165,
+      "positive_phi_states": 8,
+      "unique_winner_counts": {
+        "HR": 8
+      },
+      "unique_winner_frac": {
+        "HR": 1.0
+      },
+      "any_winner_counts": {
+        "HR": 8.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.4141657053527166,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.25,
+      "s_A": 1.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.9501036498336578,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.6133692640422808,
+      "positive_phi_states": 16,
+      "unique_winner_counts": {
+        "HR": 16
+      },
+      "unique_winner_frac": {
+        "HR": 1.0
+      },
+      "any_winner_counts": {
+        "HR": 16.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.6133692640422806,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 50,
+      "min_raw_phi": -0.5965892918469291,
+      "max_clamped_phi": 1.6638437061895586,
+      "mean_phi4_clamped": 0.03970173454176656,
+      "mean_phi4_raw": -0.11357080574746592,
+      "mean_winning_phi": 0.2875943616827564,
+      "positive_phi_states": 9,
+      "unique_winner_counts": {
+        "OR": 2,
+        "HR": 1,
+        "AO": 4,
+        "HA": 2
+      },
+      "unique_winner_frac": {
+        "AO": 0.4444444444444444,
+        "HA": 0.2222222222222222,
+        "HR": 0.1111111111111111,
+        "OR": 0.2222222222222222
+      },
+      "any_winner_counts": {
+        "OR": 2.0,
+        "HR": 1.0,
+        "AO": 4.0,
+        "HA": 2.0
+      },
+      "node_inclusion": {
+        "H": 0.3333333333333333,
+        "A": 0.6666666666666666,
+        "O": 0.6666666666666666,
+        "R": 0.3333333333333333
+      },
+      "subset_mean_clamped": {
+        "HA": 0.05313500453658285,
+        "HO": 0.0,
+        "HR": 0.048331256804959824,
+        "AO": 0.1941971064199498,
+        "AR": 0.0,
+        "OR": 0.05313500453658283,
+        "HAO": 0.0208956497588245,
+        "HAR": 0.018951724298396245,
+        "HOR": 0.018951724298396245,
+        "AOR": 0.020895649758824485,
+        "HAOR": 0.03970173454176656
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 88,
+      "min_raw_phi": -0.38786592589361585,
+      "max_clamped_phi": 1.4819293642353866,
+      "mean_phi4_clamped": 0.05310897725298353,
+      "mean_phi4_raw": -0.05854031868738068,
+      "mean_winning_phi": 0.6301227791350048,
+      "positive_phi_states": 14,
+      "unique_winner_counts": {
+        "AO": 8,
+        "HR": 4
+      },
+      "unique_winner_frac": {
+        "AO": 0.5714285714285714,
+        "HR": 0.2857142857142857
+      },
+      "any_winner_counts": {
+        "AO": 8.0,
+        "HR": 4.0,
+        "HA": 0.5,
+        "HO": 0.5,
+        "AR": 0.5,
+        "OR": 0.5
+      },
+      "node_inclusion": {
+        "H": 0.35714285714285715,
+        "A": 0.6428571428571429,
+        "O": 0.6428571428571429,
+        "R": 0.35714285714285715
+      },
+      "subset_mean_clamped": {
+        "HA": 0.08477420630369584,
+        "HO": 0.08477420630369582,
+        "HR": 0.09634358990037406,
+        "AO": 0.48256846095728323,
+        "AR": 0.08477420630369584,
+        "OR": 0.08477420630369582,
+        "HAO": 0.03813977620681244,
+        "HAR": 0.0023370828923858777,
+        "HOR": 0.0023370828923858777,
+        "AOR": 0.03813977620681244,
+        "HAOR": 0.05310897725298353
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 75,
+      "min_raw_phi": -0.2748876194524061,
+      "max_clamped_phi": 1.057889169503258,
+      "mean_phi4_clamped": 0.020112072816588722,
+      "mean_phi4_raw": -0.13833754041008936,
+      "mean_winning_phi": 0.4403371288369978,
+      "positive_phi_states": 16,
+      "unique_winner_counts": {
+        "HAOR": 1,
+        "AO": 15
+      },
+      "unique_winner_frac": {
+        "AO": 0.9375,
+        "HAOR": 0.0625
+      },
+      "any_winner_counts": {
+        "HAOR": 1.0,
+        "AO": 15.0
+      },
+      "node_inclusion": {
+        "H": 0.0625,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0625
+      },
+      "subset_mean_clamped": {
+        "HA": 0.11004741731506441,
+        "HO": 0.0,
+        "HR": 0.0369078470087798,
+        "AO": 0.43917667522162107,
+        "AR": 0.0,
+        "OR": 0.11004741731506436,
+        "HAO": 0.03006385672283336,
+        "HAR": 0.027022937274936737,
+        "HOR": 0.027022937274936758,
+        "AOR": 0.030063856722833356,
+        "HAOR": 0.020112072816588722
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.5,
+      "rule": "AND",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 75,
+      "min_raw_phi": -0.38134163959428685,
+      "max_clamped_phi": 0.8345500370617079,
+      "mean_phi4_clamped": 0.052159377316356746,
+      "mean_phi4_raw": -0.0010364127356610534,
+      "mean_winning_phi": 0.17059151403148948,
+      "positive_phi_states": 5,
+      "unique_winner_counts": {
+        "OR": 1,
+        "HR": 1,
+        "AO": 1,
+        "HA": 1,
+        "HAOR": 1
+      },
+      "unique_winner_frac": {
+        "AO": 0.2,
+        "HA": 0.2,
+        "HAOR": 0.2,
+        "HR": 0.2,
+        "OR": 0.2
+      },
+      "any_winner_counts": {
+        "OR": 1.0,
+        "HR": 1.0,
+        "AO": 1.0,
+        "HA": 1.0,
+        "HAOR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.6,
+        "A": 0.6,
+        "O": 0.6,
+        "R": 0.6
+      },
+      "subset_mean_clamped": {
+        "HA": 0.061805860834329644,
+        "HO": 0.0,
+        "HR": 0.061805860834329644,
+        "AO": 0.061805860834329644,
+        "AR": 0.0,
+        "OR": 0.061805860834329644,
+        "HAO": 0.02463458788547759,
+        "HAR": 0.02463458788547759,
+        "HOR": 0.024634587885477583,
+        "AOR": 0.02463458788547759,
+        "HAOR": 0.052159377316356746
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.5,
+      "rule": "AND",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 75,
+      "min_raw_phi": -0.36931800823715244,
+      "max_clamped_phi": 0.8135386195760139,
+      "mean_phi4_clamped": 0.05084616372350087,
+      "mean_phi4_raw": 0.00028313285456875795,
+      "mean_winning_phi": 0.16476496556781345,
+      "positive_phi_states": 5,
+      "unique_winner_counts": {
+        "OR": 1,
+        "HR": 1,
+        "AO": 1,
+        "HA": 1,
+        "HAOR": 1
+      },
+      "unique_winner_frac": {
+        "AO": 0.2,
+        "HA": 0.2,
+        "HAOR": 0.2,
+        "HR": 0.2,
+        "OR": 0.2
+      },
+      "any_winner_counts": {
+        "OR": 1.0,
+        "HR": 1.0,
+        "AO": 1.0,
+        "HA": 1.0,
+        "HAOR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.6,
+        "A": 0.6,
+        "O": 0.6,
+        "R": 0.6
+      },
+      "subset_mean_clamped": {
+        "HA": 0.059999708607899944,
+        "HO": 0.0,
+        "HR": 0.059999708607899944,
+        "AO": 0.059999708607899944,
+        "AR": 0.0,
+        "OR": 0.059999708607899944,
+        "HAO": 0.0240672674998974,
+        "HAR": 0.024067267499897408,
+        "HOR": 0.0240672674998974,
+        "AOR": 0.0240672674998974,
+        "HAOR": 0.05084616372350087
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.5,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 75,
+      "min_raw_phi": -0.3218992932433887,
+      "max_clamped_phi": 0.7278252959891289,
+      "mean_phi4_clamped": 0.04548908099932056,
+      "mean_phi4_raw": 0.004317237112966575,
+      "mean_winning_phi": 0.14242153285278839,
+      "positive_phi_states": 5,
+      "unique_winner_counts": {
+        "OR": 1,
+        "HR": 1,
+        "AO": 1,
+        "HA": 1,
+        "HAOR": 1
+      },
+      "unique_winner_frac": {
+        "AO": 0.2,
+        "HA": 0.2,
+        "HAOR": 0.2,
+        "HR": 0.2,
+        "OR": 0.2
+      },
+      "any_winner_counts": {
+        "OR": 1.0,
+        "HR": 1.0,
+        "AO": 1.0,
+        "HA": 1.0,
+        "HAOR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.6,
+        "A": 0.6,
+        "O": 0.6,
+        "R": 0.6
+      },
+      "subset_mean_clamped": {
+        "HA": 0.05293994677789514,
+        "HO": 0.0,
+        "HR": 0.05293994677789513,
+        "AO": 0.05293994677789514,
+        "AR": 0.0,
+        "OR": 0.05293994677789514,
+        "HAO": 0.02174913179796924,
+        "HAR": 0.021749131797969258,
+        "HOR": 0.02174913179796925,
+        "AOR": 0.02174913179796924,
+        "HAOR": 0.04548908099932056
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.5,
+      "rule": "AND",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 75,
+      "min_raw_phi": -0.2175891301433846,
+      "max_clamped_phi": 0.504942858409839,
+      "mean_phi4_clamped": 0.03155892865061494,
+      "mean_phi4_raw": 0.007556354506751357,
+      "mean_winning_phi": 0.09374447532367236,
+      "positive_phi_states": 5,
+      "unique_winner_counts": {
+        "OR": 1,
+        "HR": 1,
+        "AO": 1,
+        "HA": 1,
+        "HAOR": 1
+      },
+      "unique_winner_frac": {
+        "AO": 0.2,
+        "HA": 0.2,
+        "HAOR": 0.2,
+        "HR": 0.2,
+        "OR": 0.2
+      },
+      "any_winner_counts": {
+        "OR": 1.0,
+        "HR": 1.0,
+        "AO": 1.0,
+        "HA": 1.0,
+        "HAOR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.6,
+        "A": 0.6,
+        "O": 0.6,
+        "R": 0.6
+      },
+      "subset_mean_clamped": {
+        "HA": 0.03660705762770332,
+        "HO": 0.0,
+        "HR": 0.03660705762770332,
+        "AO": 0.03660705762770332,
+        "AR": 0.0,
+        "OR": 0.03660705762770332,
+        "HAO": 0.01569154751915805,
+        "HAR": 0.015691547519158047,
+        "HOR": 0.015691547519158057,
+        "AOR": 0.01569154751915805,
+        "HAOR": 0.03155892865061494
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.5,
+      "rule": "AND",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 76,
+      "min_raw_phi": -0.13151720291689692,
+      "max_clamped_phi": 0.1670727703024312,
+      "mean_phi4_clamped": 0.01044204814390195,
+      "mean_phi4_raw": 0.0028599508238347357,
+      "mean_winning_phi": 0.037314238695955036,
+      "positive_phi_states": 5,
+      "unique_winner_counts": {
+        "OR": 1,
+        "HR": 1,
+        "AO": 1,
+        "HA": 1,
+        "HAOR": 1
+      },
+      "unique_winner_frac": {
+        "AO": 0.2,
+        "HA": 0.2,
+        "HAOR": 0.2,
+        "HR": 0.2,
+        "OR": 0.2
+      },
+      "any_winner_counts": {
+        "OR": 1.0,
+        "HR": 1.0,
+        "AO": 1.0,
+        "HA": 1.0,
+        "HAOR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.6,
+        "A": 0.6,
+        "O": 0.6,
+        "R": 0.6
+      },
+      "subset_mean_clamped": {
+        "HA": 0.016053681053942413,
+        "HO": 0.0,
+        "HR": 0.01605368105394241,
+        "AO": 0.016053681053942396,
+        "AR": 0.0,
+        "OR": 0.016053681053942396,
+        "HAO": 0.006762738013800755,
+        "HAR": 0.006762738013800755,
+        "HOR": 0.006762738013800755,
+        "AOR": 0.006762738013800755,
+        "HAOR": 0.01044204814390195
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.5,
+      "rule": "AND",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.5,
+      "rule": "MAJ",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 109,
+      "min_raw_phi": -0.4212602768430213,
+      "max_clamped_phi": 1.0688653656053386,
+      "mean_phi4_clamped": 0.006484960926231935,
+      "mean_phi4_raw": -0.18600746867792137,
+      "mean_winning_phi": 0.5409176437289012,
+      "positive_phi_states": 9,
+      "unique_winner_counts": {
+        "AOR": 2,
+        "HOR": 2,
+        "HAR": 2,
+        "HAO": 2,
+        "HAOR": 1
+      },
+      "unique_winner_frac": {
+        "AOR": 0.2222222222222222,
+        "HAO": 0.2222222222222222,
+        "HAOR": 0.1111111111111111,
+        "HAR": 0.2222222222222222,
+        "HOR": 0.2222222222222222
+      },
+      "any_winner_counts": {
+        "AOR": 2.0,
+        "HOR": 2.0,
+        "HAR": 2.0,
+        "HAO": 2.0,
+        "HAOR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.7777777777777778,
+        "A": 0.7777777777777778,
+        "O": 0.7777777777777778,
+        "R": 0.7777777777777778
+      },
+      "subset_mean_clamped": {
+        "HA": 0.11799713744261264,
+        "HO": 0.11799713744261264,
+        "HR": 0.11799713744261264,
+        "AO": 0.11799713744261264,
+        "AR": 0.11799713744261264,
+        "OR": 0.11799713744261264,
+        "HAO": 0.13360817070066733,
+        "HAR": 0.13360817070066733,
+        "HOR": 0.13360817070066733,
+        "AOR": 0.13360817070066733,
+        "HAOR": 0.006484960926231935
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.5,
+      "rule": "MAJ",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 109,
+      "min_raw_phi": -0.40682361653984306,
+      "max_clamped_phi": 1.0023988307898868,
+      "mean_phi4_clamped": 0.0063351789132757175,
+      "mean_phi4_raw": -0.17556506840975722,
+      "mean_winning_phi": 0.507534594308219,
+      "positive_phi_states": 9,
+      "unique_winner_counts": {
+        "AOR": 2,
+        "HOR": 2,
+        "HAR": 2,
+        "HAO": 2,
+        "HAOR": 1
+      },
+      "unique_winner_frac": {
+        "AOR": 0.2222222222222222,
+        "HAO": 0.2222222222222222,
+        "HAOR": 0.1111111111111111,
+        "HAR": 0.2222222222222222,
+        "HOR": 0.2222222222222222
+      },
+      "any_winner_counts": {
+        "AOR": 2.0,
+        "HOR": 2.0,
+        "HAR": 2.0,
+        "HAO": 2.0,
+        "HAOR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.7777777777777778,
+        "A": 0.7777777777777778,
+        "O": 0.7777777777777778,
+        "R": 0.7777777777777778
+      },
+      "subset_mean_clamped": {
+        "HA": 0.11169550907814521,
+        "HO": 0.11169550907814518,
+        "HR": 0.11169550907814518,
+        "AO": 0.11169550907814521,
+        "AR": 0.11169550907814521,
+        "OR": 0.11169550907814522,
+        "HAO": 0.1252998538487358,
+        "HAR": 0.12529985384873582,
+        "HOR": 0.12529985384873582,
+        "AOR": 0.1252998538487358,
+        "HAOR": 0.0063351789132757175
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.5,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 109,
+      "min_raw_phi": -0.3484435176670828,
+      "max_clamped_phi": 0.7853045115872193,
+      "mean_phi4_clamped": 0.005745809132820112,
+      "mean_phi4_raw": -0.13955954957798467,
+      "mean_winning_phi": 0.39839806492642965,
+      "positive_phi_states": 9,
+      "unique_winner_counts": {
+        "AOR": 2,
+        "HOR": 2,
+        "HAR": 2,
+        "HAO": 2,
+        "HAOR": 1
+      },
+      "unique_winner_frac": {
+        "AOR": 0.2222222222222222,
+        "HAO": 0.2222222222222222,
+        "HAOR": 0.1111111111111111,
+        "HAR": 0.2222222222222222,
+        "HOR": 0.2222222222222222
+      },
+      "any_winner_counts": {
+        "AOR": 2.0,
+        "HOR": 2.0,
+        "HAR": 2.0,
+        "HAO": 2.0,
+        "HAOR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.7777777777777778,
+        "A": 0.7777777777777778,
+        "O": 0.7777777777777778,
+        "R": 0.7777777777777778
+      },
+      "subset_mean_clamped": {
+        "HA": 0.09049601365799367,
+        "HO": 0.09049601365799367,
+        "HR": 0.0904960136579937,
+        "AO": 0.09049601365799367,
+        "AR": 0.0904960136579937,
+        "OR": 0.09049601365799369,
+        "HAO": 0.09816306394840238,
+        "HAR": 0.09816306394840238,
+        "HOR": 0.09816306394840238,
+        "AOR": 0.09816306394840238,
+        "HAOR": 0.005745809132820112
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.5,
+      "rule": "MAJ",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 109,
+      "min_raw_phi": -0.22365705958296206,
+      "max_clamped_phi": 0.22137463659076856,
+      "mean_phi4_clamped": 0.0043364683676392025,
+      "mean_phi4_raw": -0.07761616913796687,
+      "mean_winning_phi": 0.11502378666302347,
+      "positive_phi_states": 9,
+      "unique_winner_counts": {
+        "HAOR": 1
+      },
+      "unique_winner_frac": {
+        "HAOR": 0.1111111111111111
+      },
+      "any_winner_counts": {
+        "AO": 1.3333333333333333,
+        "AR": 1.3333333333333333,
+        "OR": 1.3333333333333333,
+        "HO": 1.3333333333333333,
+        "HR": 1.3333333333333333,
+        "HA": 1.3333333333333333,
+        "HAOR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.5555555555555556,
+        "A": 0.5555555555555556,
+        "O": 0.5555555555555555,
+        "R": 0.5555555555555555
+      },
+      "subset_mean_clamped": {
+        "HA": 0.05534365914769214,
+        "HO": 0.05534365914769211,
+        "HR": 0.05534365914769211,
+        "AO": 0.05534365914769214,
+        "AR": 0.05534365914769214,
+        "OR": 0.05534365914769213,
+        "HAO": 0.01852899077063042,
+        "HAR": 0.01852899077063042,
+        "HOR": 0.01852899077063042,
+        "AOR": 0.018528990770630405,
+        "HAOR": 0.0043364683676392025
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.5,
+      "rule": "MAJ",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 110,
+      "min_raw_phi": -0.13151720291689692,
+      "max_clamped_phi": 0.09836012692282628,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.033781042279148396,
+      "mean_winning_phi": 0.0491800634614131,
+      "positive_phi_states": 8,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {
+        "AO": 1.3333333333333333,
+        "AR": 1.3333333333333333,
+        "OR": 1.3333333333333333,
+        "HO": 1.3333333333333333,
+        "HR": 1.3333333333333333,
+        "HA": 1.3333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.5,
+        "A": 0.5,
+        "O": 0.5,
+        "R": 0.5
+      },
+      "subset_mean_clamped": {
+        "HA": 0.02459003173070654,
+        "HO": 0.024590031730706553,
+        "HR": 0.024590031730706525,
+        "AO": 0.02459003173070654,
+        "AR": 0.02459003173070651,
+        "OR": 0.024590031730706525,
+        "HAO": 0.007439566913037434,
+        "HAR": 0.007439566913037432,
+        "HOR": 0.007439566913037417,
+        "AOR": 0.007439566913037443,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.5,
+      "rule": "MAJ",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.5,
+      "rule": "XOR",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 119,
+      "min_raw_phi": -0.3355055565170972,
+      "max_clamped_phi": 0.4271745466493586,
+      "mean_phi4_clamped": 0.025153787835081442,
+      "mean_phi4_raw": -0.08601677467347538,
+      "mean_winning_phi": 0.18728575773460027,
+      "positive_phi_states": 9,
+      "unique_winner_counts": {
+        "HAOR": 1,
+        "HA": 1,
+        "AO": 1,
+        "HOR": 1,
+        "HR": 1,
+        "AOR": 1,
+        "OR": 1,
+        "HAO": 1,
+        "HAR": 1
+      },
+      "unique_winner_frac": {
+        "AO": 0.1111111111111111,
+        "AOR": 0.1111111111111111,
+        "HA": 0.1111111111111111,
+        "HAO": 0.1111111111111111,
+        "HAOR": 0.1111111111111111,
+        "HAR": 0.1111111111111111,
+        "HOR": 0.1111111111111111,
+        "HR": 0.1111111111111111,
+        "OR": 0.1111111111111111
+      },
+      "any_winner_counts": {
+        "HAOR": 1.0,
+        "HA": 1.0,
+        "AO": 1.0,
+        "HOR": 1.0,
+        "HR": 1.0,
+        "AOR": 1.0,
+        "OR": 1.0,
+        "HAO": 1.0,
+        "HAR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.6666666666666666,
+        "A": 0.6666666666666666,
+        "O": 0.6666666666666666,
+        "R": 0.6666666666666666
+      },
+      "subset_mean_clamped": {
+        "HA": 0.05945057517430945,
+        "HO": 0.0,
+        "HR": 0.05945057517430945,
+        "AO": 0.05945057517430945,
+        "AR": 0.0,
+        "OR": 0.05945057517430945,
+        "HAO": 0.027693319543943468,
+        "HAR": 0.027693319543943468,
+        "HOR": 0.027693319543943468,
+        "AOR": 0.027693319543943468,
+        "HAOR": 0.025153787835081442
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.5,
+      "rule": "XOR",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 119,
+      "min_raw_phi": -0.314184940293782,
+      "max_clamped_phi": 0.40044393172270026,
+      "mean_phi4_clamped": 0.02452302938743629,
+      "mean_phi4_raw": -0.07322992010602498,
+      "mean_winning_phi": 0.17880966307417567,
+      "positive_phi_states": 9,
+      "unique_winner_counts": {
+        "HAOR": 1,
+        "HA": 1,
+        "AO": 1,
+        "HOR": 1,
+        "HR": 1,
+        "AOR": 1,
+        "OR": 1,
+        "HAO": 1,
+        "HAR": 1
+      },
+      "unique_winner_frac": {
+        "AO": 0.1111111111111111,
+        "AOR": 0.1111111111111111,
+        "HA": 0.1111111111111111,
+        "HAO": 0.1111111111111111,
+        "HAOR": 0.1111111111111111,
+        "HAR": 0.1111111111111111,
+        "HOR": 0.1111111111111111,
+        "HR": 0.1111111111111111,
+        "OR": 0.1111111111111111
+      },
+      "any_winner_counts": {
+        "HAOR": 1.0,
+        "HA": 1.0,
+        "AO": 1.0,
+        "HOR": 1.0,
+        "HR": 1.0,
+        "AOR": 1.0,
+        "OR": 1.0,
+        "HAO": 1.0,
+        "HAR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.6666666666666666,
+        "A": 0.6666666666666666,
+        "O": 0.6666666666666666,
+        "R": 0.6666666666666666
+      },
+      "subset_mean_clamped": {
+        "HA": 0.05677656541595791,
+        "HO": 0.0,
+        "HR": 0.0567765654159579,
+        "AO": 0.056776565415957894,
+        "AR": 0.0,
+        "OR": 0.05677656541595791,
+        "HAO": 0.027062012608031278,
+        "HAR": 0.027062012608031275,
+        "HOR": 0.027062012608031278,
+        "AOR": 0.027062012608031275,
+        "HAOR": 0.02452302938743629
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.5,
+      "rule": "XOR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 119,
+      "min_raw_phi": -0.2680264501201049,
+      "max_clamped_phi": 0.35085642629969643,
+      "mean_phi4_clamped": 0.021928526643731027,
+      "mean_phi4_raw": -0.06302628311870528,
+      "mean_winning_phi": 0.14803828946920647,
+      "positive_phi_states": 9,
+      "unique_winner_counts": {
+        "HAOR": 1,
+        "HA": 1,
+        "AO": 1,
+        "HOR": 1,
+        "HR": 1,
+        "AOR": 1,
+        "OR": 1,
+        "HAO": 1,
+        "HAR": 1
+      },
+      "unique_winner_frac": {
+        "AO": 0.1111111111111111,
+        "AOR": 0.1111111111111111,
+        "HA": 0.1111111111111111,
+        "HAO": 0.1111111111111111,
+        "HAOR": 0.1111111111111111,
+        "HAR": 0.1111111111111111,
+        "HOR": 0.1111111111111111,
+        "HR": 0.1111111111111111,
+        "OR": 0.1111111111111111
+      },
+      "any_winner_counts": {
+        "HAOR": 1.0,
+        "HA": 1.0,
+        "AO": 1.0,
+        "HOR": 1.0,
+        "HR": 1.0,
+        "AOR": 1.0,
+        "OR": 1.0,
+        "HAO": 1.0,
+        "HAR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.6666666666666666,
+        "A": 0.6666666666666666,
+        "O": 0.6666666666666666,
+        "R": 0.6666666666666666
+      },
+      "subset_mean_clamped": {
+        "HA": 0.04687156407457089,
+        "HO": 0.0,
+        "HR": 0.046871564074570875,
+        "AO": 0.04687156407457088,
+        "AR": 0.0,
+        "OR": 0.0468715640745709,
+        "HAO": 0.02441670395240491,
+        "HAR": 0.024416703952404913,
+        "HOR": 0.024416703952404917,
+        "AOR": 0.024416703952404913,
+        "HAOR": 0.021928526643731027
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.5,
+      "rule": "XOR",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 119,
+      "min_raw_phi": -0.21647970363805316,
+      "max_clamped_phi": 0.24255067779021677,
+      "mean_phi4_clamped": 0.015159417361888548,
+      "mean_phi4_raw": -0.03319377041463246,
+      "mean_winning_phi": 0.08776489650561686,
+      "positive_phi_states": 9,
+      "unique_winner_counts": {
+        "HAOR": 1,
+        "HA": 1,
+        "AO": 1,
+        "HOR": 1,
+        "HR": 1,
+        "AOR": 1,
+        "OR": 1,
+        "HAO": 1,
+        "HAR": 1
+      },
+      "unique_winner_frac": {
+        "AO": 0.1111111111111111,
+        "AOR": 0.1111111111111111,
+        "HA": 0.1111111111111111,
+        "HAO": 0.1111111111111111,
+        "HAOR": 0.1111111111111111,
+        "HAR": 0.1111111111111111,
+        "HOR": 0.1111111111111111,
+        "HR": 0.1111111111111111,
+        "OR": 0.1111111111111111
+      },
+      "any_winner_counts": {
+        "HAOR": 1.0,
+        "HA": 1.0,
+        "AO": 1.0,
+        "HOR": 1.0,
+        "HR": 1.0,
+        "AOR": 1.0,
+        "OR": 1.0,
+        "HAO": 1.0,
+        "HAR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.6666666666666666,
+        "A": 0.6666666666666666,
+        "O": 0.6666666666666666,
+        "R": 0.6666666666666666
+      },
+      "subset_mean_clamped": {
+        "HA": 0.026688802480724742,
+        "HO": 0.0,
+        "HR": 0.026688802480724756,
+        "AO": 0.026688802480724742,
+        "AR": 0.0,
+        "OR": 0.026688802480724777,
+        "HAO": 0.01699292236082668,
+        "HAR": 0.01699292236082668,
+        "HOR": 0.01699292236082669,
+        "AOR": 0.01699292236082669,
+        "HAOR": 0.015159417361888548
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.5,
+      "rule": "XOR",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 119,
+      "min_raw_phi": -0.13151720291689692,
+      "max_clamped_phi": 0.09589874346781808,
+      "mean_phi4_clamped": 0.00599367146673863,
+      "mean_phi4_raw": -0.011413817623778999,
+      "mean_winning_phi": 0.024375940743284433,
+      "positive_phi_states": 9,
+      "unique_winner_counts": {
+        "HAOR": 1,
+        "HA": 1,
+        "AO": 1,
+        "HOR": 1,
+        "HR": 1,
+        "AOR": 1,
+        "OR": 1,
+        "HAO": 1,
+        "HAR": 1
+      },
+      "unique_winner_frac": {
+        "AO": 0.1111111111111111,
+        "AOR": 0.1111111111111111,
+        "HA": 0.1111111111111111,
+        "HAO": 0.1111111111111111,
+        "HAOR": 0.1111111111111111,
+        "HAR": 0.1111111111111111,
+        "HOR": 0.1111111111111111,
+        "HR": 0.1111111111111111,
+        "OR": 0.1111111111111111
+      },
+      "any_winner_counts": {
+        "HAOR": 1.0,
+        "HA": 1.0,
+        "AO": 1.0,
+        "HOR": 1.0,
+        "HR": 1.0,
+        "AOR": 1.0,
+        "OR": 1.0,
+        "HAO": 1.0,
+        "HAR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.6666666666666666,
+        "A": 0.6666666666666666,
+        "O": 0.6666666666666666,
+        "R": 0.6666666666666666
+      },
+      "subset_mean_clamped": {
+        "HA": 0.007447460119839494,
+        "HO": 0.0,
+        "HR": 0.00744746011983948,
+        "AO": 0.007447460119839502,
+        "AR": 0.0,
+        "OR": 0.007447460119839479,
+        "HAO": 0.004276710053545681,
+        "HAR": 0.004276710053545675,
+        "HOR": 0.0042767100535456865,
+        "AOR": 0.00427671005354568,
+        "HAOR": 0.00599367146673863
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 0.5,
+      "rule": "XOR",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 1.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 8,
+      "min_raw_phi": -0.40890869814246084,
+      "max_clamped_phi": 0.4924045820627684,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.059394738092757526,
+      "positive_phi_states": 2,
+      "unique_winner_counts": {
+        "HR": 2
+      },
+      "unique_winner_frac": {
+        "HR": 1.0
+      },
+      "any_winner_counts": {
+        "HR": 2.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.059394738092757526,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 1.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 8,
+      "min_raw_phi": -0.3956767272426614,
+      "max_clamped_phi": 0.4449524708827707,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.11123811772069266,
+      "positive_phi_states": 4,
+      "unique_winner_counts": {
+        "HR": 4
+      },
+      "unique_winner_frac": {
+        "HR": 1.0
+      },
+      "any_winner_counts": {
+        "HR": 4.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.11123811772069266,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.5,
+      "s_A": 1.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 12,
+      "min_raw_phi": -0.37923474516335964,
+      "max_clamped_phi": 0.4629328104333233,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.11573320260833082,
+      "positive_phi_states": 4,
+      "unique_winner_counts": {
+        "HR": 4
+      },
+      "unique_winner_frac": {
+        "HR": 1.0
+      },
+      "any_winner_counts": {
+        "HR": 4.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.11573320260833082,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.75,
+      "s_A": 0.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 61,
+      "min_raw_phi": -0.3691935207023701,
+      "max_clamped_phi": 1.6654568887490844,
+      "mean_phi4_clamped": 0.018513556320182922,
+      "mean_phi4_raw": -0.06514042352453542,
+      "mean_winning_phi": 0.24142263054408575,
+      "positive_phi_states": 7,
+      "unique_winner_counts": {
+        "OR": 1,
+        "HR": 1,
+        "AO": 4,
+        "HA": 1
+      },
+      "unique_winner_frac": {
+        "AO": 0.5714285714285714,
+        "HA": 0.14285714285714285,
+        "HR": 0.14285714285714285,
+        "OR": 0.14285714285714285
+      },
+      "any_winner_counts": {
+        "OR": 1.0,
+        "HR": 1.0,
+        "AO": 4.0,
+        "HA": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.2857142857142857,
+        "A": 0.7142857142857143,
+        "O": 0.7142857142857143,
+        "R": 0.2857142857142857
+      },
+      "subset_mean_clamped": {
+        "HA": 0.012013756785933152,
+        "HO": 0.0,
+        "HR": 0.025358695963450206,
+        "AO": 0.21974684567218178,
+        "AR": 0.0,
+        "OR": 0.012013756785933152,
+        "HAO": 0.009743977010622589,
+        "HAR": 0.007988274567800366,
+        "HOR": 0.007988274567800374,
+        "AOR": 0.009743977010622589,
+        "HAOR": 0.018513556320182922
+      }
+    },
+    {
+      "s_H": 0.75,
+      "s_A": 0.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 101,
+      "min_raw_phi": -0.3414817817834102,
+      "max_clamped_phi": 1.5323974710804127,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.0958864740068247,
+      "mean_winning_phi": 0.5925686607569296,
+      "positive_phi_states": 12,
+      "unique_winner_counts": {
+        "AO": 8,
+        "HR": 4
+      },
+      "unique_winner_frac": {
+        "AO": 0.6666666666666666,
+        "HR": 0.3333333333333333
+      },
+      "any_winner_counts": {
+        "AO": 8.0,
+        "HR": 4.0
+      },
+      "node_inclusion": {
+        "H": 0.3333333333333333,
+        "A": 0.6666666666666666,
+        "O": 0.6666666666666666,
+        "R": 0.3333333333333333
+      },
+      "subset_mean_clamped": {
+        "HA": 0.015732400857545223,
+        "HO": 0.015732400857545223,
+        "HR": 0.05102408074860294,
+        "AO": 0.5415445800083267,
+        "AR": 0.015732400857545223,
+        "OR": 0.015732400857545223,
+        "HAO": 0.015372584539618806,
+        "HAR": 0.002056812533846707,
+        "HOR": 0.002056812533846707,
+        "AOR": 0.01537258453961881,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.75,
+      "s_A": 0.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 98,
+      "min_raw_phi": -0.2187737403408732,
+      "max_clamped_phi": 1.267916378091346,
+      "mean_phi4_clamped": 0.0128032339557197,
+      "mean_phi4_raw": -0.11318119755192323,
+      "mean_winning_phi": 0.6796090338626918,
+      "positive_phi_states": 16,
+      "unique_winner_counts": {
+        "AO": 16
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 16.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.03382952042019978,
+        "HO": 0.0,
+        "HR": 0.008522237000987058,
+        "AO": 0.6796090338626919,
+        "AR": 0.0,
+        "OR": 0.03382952042019976,
+        "HAO": 0.021172484798766215,
+        "HAR": 0.009856723026064225,
+        "HOR": 0.009856723026064218,
+        "AOR": 0.021172484798766187,
+        "HAOR": 0.0128032339557197
+      }
+    },
+    {
+      "s_H": 0.75,
+      "s_A": 0.5,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 79,
+      "min_raw_phi": -0.4446682162667235,
+      "max_clamped_phi": 0.46866142630297325,
+      "mean_phi4_clamped": 0.012750040132052519,
+      "mean_phi4_raw": -0.07741008412736364,
+      "mean_winning_phi": 0.08205253285372324,
+      "positive_phi_states": 5,
+      "unique_winner_counts": {
+        "OR": 1,
+        "HR": 1,
+        "AO": 2,
+        "HA": 1
+      },
+      "unique_winner_frac": {
+        "AO": 0.4,
+        "HA": 0.2,
+        "HR": 0.2,
+        "OR": 0.2
+      },
+      "any_winner_counts": {
+        "OR": 1.0,
+        "HR": 1.0,
+        "AO": 2.0,
+        "HA": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.4,
+        "A": 0.6,
+        "O": 0.6,
+        "R": 0.4
+      },
+      "subset_mean_clamped": {
+        "HA": 0.013352843461854044,
+        "HO": 0.0,
+        "HR": 0.0270125180665167,
+        "AO": 0.05580914840116452,
+        "AR": 0.0,
+        "OR": 0.013352843461854044,
+        "HAO": 0.006087117525815812,
+        "HAR": 0.009765635263789879,
+        "HOR": 0.009765635263789879,
+        "AOR": 0.006087117525815812,
+        "HAOR": 0.012750040132052519
+      }
+    },
+    {
+      "s_H": 0.75,
+      "s_A": 0.5,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 110,
+      "min_raw_phi": -0.4262171610291674,
+      "max_clamped_phi": 0.3981269551423206,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.11978430576263904,
+      "mean_winning_phi": 0.16849536527132808,
+      "positive_phi_states": 8,
+      "unique_winner_counts": {
+        "AO": 4,
+        "HOR": 2,
+        "HAR": 2
+      },
+      "unique_winner_frac": {
+        "AO": 0.5,
+        "HAR": 0.25,
+        "HOR": 0.25
+      },
+      "any_winner_counts": {
+        "AO": 4.0,
+        "HOR": 2.0,
+        "HAR": 2.0
+      },
+      "node_inclusion": {
+        "H": 0.5,
+        "A": 0.75,
+        "O": 0.75,
+        "R": 0.5
+      },
+      "subset_mean_clamped": {
+        "HA": 0.02300921312837141,
+        "HO": 0.023009213128371425,
+        "HR": 0.04837358435202056,
+        "AO": 0.09953173878558012,
+        "AR": 0.02300921312837141,
+        "OR": 0.0230092131283714,
+        "HAO": 0.018848691466829638,
+        "HAR": 0.03448181324287398,
+        "HOR": 0.034481813242873985,
+        "AOR": 0.018848691466829628,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.75,
+      "s_A": 0.5,
+      "rule": "XOR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 119,
+      "min_raw_phi": -0.29356671852825467,
+      "max_clamped_phi": 0.4204375946969236,
+      "mean_phi4_clamped": 0.011408304098414177,
+      "mean_phi4_raw": -0.0720323766537788,
+      "mean_winning_phi": 0.09749218205905694,
+      "positive_phi_states": 9,
+      "unique_winner_counts": {
+        "AO": 4,
+        "HA": 1,
+        "HOR": 1,
+        "HR": 1,
+        "OR": 1,
+        "HAR": 1
+      },
+      "unique_winner_frac": {
+        "AO": 0.4444444444444444,
+        "HA": 0.1111111111111111,
+        "HAR": 0.1111111111111111,
+        "HOR": 0.1111111111111111,
+        "HR": 0.1111111111111111,
+        "OR": 0.1111111111111111
+      },
+      "any_winner_counts": {
+        "AO": 4.0,
+        "HA": 1.0,
+        "HOR": 1.0,
+        "HR": 1.0,
+        "OR": 1.0,
+        "HAR": 1.0
+      },
+      "node_inclusion": {
+        "H": 0.4444444444444444,
+        "A": 0.6666666666666666,
+        "O": 0.6666666666666666,
+        "R": 0.4444444444444444
+      },
+      "subset_mean_clamped": {
+        "HA": 0.02091435652777476,
+        "HO": 0.0,
+        "HR": 0.020814566862844934,
+        "AO": 0.0677324146408679,
+        "AR": 0.0,
+        "OR": 0.020914356527774736,
+        "HAO": 0.01018014199499664,
+        "HAR": 0.012128408509020893,
+        "HOR": 0.012128408509020902,
+        "AOR": 0.010180141994996651,
+        "HAOR": 0.011408304098414177
+      }
+    },
+    {
+      "s_H": 0.75,
+      "s_A": 1.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 8,
+      "min_raw_phi": -0.28997812113075705,
+      "max_clamped_phi": 0.24528013641524044,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.030094109977380105,
+      "positive_phi_states": 2,
+      "unique_winner_counts": {
+        "HR": 2
+      },
+      "unique_winner_frac": {
+        "HR": 1.0
+      },
+      "any_winner_counts": {
+        "HR": 2.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.030094109977380105,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.75,
+      "s_A": 1.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 8,
+      "min_raw_phi": -0.26832633105748205,
+      "max_clamped_phi": 0.23131216391255816,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.05782804097813951,
+      "positive_phi_states": 4,
+      "unique_winner_counts": {
+        "HR": 4
+      },
+      "unique_winner_frac": {
+        "HR": 1.0
+      },
+      "any_winner_counts": {
+        "HR": 4.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.05782804097813951,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 0.75,
+      "s_A": 1.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 12,
+      "min_raw_phi": -0.2631803618078563,
+      "max_clamped_phi": 0.23332107359221746,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.05833026839805436,
+      "positive_phi_states": 4,
+      "unique_winner_counts": {
+        "HR": 4
+      },
+      "unique_winner_frac": {
+        "HR": 1.0
+      },
+      "any_winner_counts": {
+        "HR": 4.0
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 1.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.05833026839805435,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.0,
+      "rule": "AND",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 95,
+      "unreachable_pickle_doubled": 95,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 2.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.5,
+      "positive_phi_states": 4,
+      "unique_winner_counts": {
+        "AO": 4
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 4.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.5,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.0,
+      "rule": "AND",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 1.9317645618744586,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.34888219570939194,
+      "positive_phi_states": 4,
+      "unique_winner_counts": {
+        "AO": 4
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 4.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.3488821957093919,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 1.6699474644493415,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.2674066653802736,
+      "positive_phi_states": 4,
+      "unique_winner_counts": {
+        "AO": 4
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 4.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.2674066653802736,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.0,
+      "rule": "AND",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 1.078710231191097,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.14665212423593094,
+      "positive_phi_states": 4,
+      "unique_winner_counts": {
+        "AO": 4
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 4.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.14665212423593094,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.0,
+      "rule": "AND",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.38914974643608896,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.05200321276755963,
+      "positive_phi_states": 4,
+      "unique_winner_counts": {
+        "AO": 4
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 4.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.05200321276755962,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.0,
+      "rule": "AND",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.0,
+      "rule": "MAJ",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 90,
+      "unreachable_pickle_doubled": 90,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 2.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 1.0,
+      "positive_phi_states": 8,
+      "unique_winner_counts": {
+        "AO": 8
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 8.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 1.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.0,
+      "rule": "MAJ",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 1.9291317232558327,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.907019421222708,
+      "positive_phi_states": 8,
+      "unique_winner_counts": {
+        "AO": 8
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 8.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.9070194212227078,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 1.6168218288447251,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.6571101783610056,
+      "positive_phi_states": 8,
+      "unique_winner_counts": {
+        "AO": 8
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 8.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.6571101783610056,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.0,
+      "rule": "MAJ",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.8589226180611361,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.32506443946845887,
+      "positive_phi_states": 8,
+      "unique_winner_counts": {
+        "AO": 8
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 8.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.32506443946845887,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.0,
+      "rule": "MAJ",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.24983072919096225,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.10777361589461798,
+      "positive_phi_states": 8,
+      "unique_winner_counts": {
+        "AO": 8
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 8.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.10777361589461798,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.0,
+      "rule": "MAJ",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.0,
+      "rule": "XOR",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 48,
+      "unreachable_pickle_doubled": 48,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 2.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 2.0,
+      "positive_phi_states": 16,
+      "unique_winner_counts": {
+        "AO": 16
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 16.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 2.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.0,
+      "rule": "XOR",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 1.8661426357777804,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 1.86614263577778,
+      "positive_phi_states": 16,
+      "unique_winner_counts": {
+        "AO": 16
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 16.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 1.8661426357777802,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 1.4021539236761575,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 1.402153923676157,
+      "positive_phi_states": 16,
+      "unique_winner_counts": {
+        "AO": 16
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 16.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 1.402153923676157,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.0,
+      "rule": "XOR",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.6386254526795896,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.6386254526795895,
+      "positive_phi_states": 16,
+      "unique_winner_counts": {
+        "AO": 16
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 16.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.6386254526795893,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.0,
+      "rule": "XOR",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.1440631690413959,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.14406316904139582,
+      "positive_phi_states": 16,
+      "unique_winner_counts": {
+        "AO": 16
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 16.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.1440631690413958,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.0,
+      "rule": "XOR",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.5,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 8,
+      "min_raw_phi": -0.40890869814246084,
+      "max_clamped_phi": 0.4924045820627683,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0593947380927575,
+      "positive_phi_states": 2,
+      "unique_winner_counts": {
+        "AO": 2
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 2.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0593947380927575,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.5,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 8,
+      "min_raw_phi": -0.39567672724266134,
+      "max_clamped_phi": 0.4449524708827708,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.11123811772069267,
+      "positive_phi_states": 4,
+      "unique_winner_counts": {
+        "AO": 4
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 4.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.11123811772069267,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 0.5,
+      "rule": "XOR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 12,
+      "min_raw_phi": -0.37923474516335964,
+      "max_clamped_phi": 0.4629328104333237,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.11573320260833084,
+      "positive_phi_states": 4,
+      "unique_winner_counts": {
+        "AO": 4
+      },
+      "unique_winner_frac": {
+        "AO": 1.0
+      },
+      "any_winner_counts": {
+        "AO": 4.0
+      },
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 1.0,
+        "O": 1.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.11573320260833082,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 1.0,
+      "rule": "AND",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 1.0,
+      "rule": "AND",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 1.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 1.0,
+      "rule": "AND",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 1.0,
+      "rule": "AND",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 1.0,
+      "rule": "AND",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 1.0,
+      "rule": "MAJ",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 1.0,
+      "rule": "MAJ",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 1.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 1.0,
+      "rule": "MAJ",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 1.0,
+      "rule": "MAJ",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 1.0,
+      "rule": "MAJ",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 1.0,
+      "rule": "XOR",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 1.0,
+      "rule": "XOR",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 1.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 1.0,
+      "rule": "XOR",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 1.0,
+      "rule": "XOR",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    },
+    {
+      "s_H": 1.0,
+      "s_A": 1.0,
+      "rule": "XOR",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm_ok": true,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "any_winner_counts": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "R": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HR": 0.0,
+        "AO": 0.0,
+        "AR": 0.0,
+        "OR": 0.0,
+        "HAO": 0.0,
+        "HAR": 0.0,
+        "HOR": 0.0,
+        "AOR": 0.0,
+        "HAOR": 0.0
+      }
+    }
+  ],
+  "c2_relabeling": {
+    "networks_tested": [
+      [
+        1.0,
+        0.0,
+        "AND",
+        0.05
+      ],
+      [
+        1.0,
+        0.0,
+        "XOR",
+        0.05
+      ],
+      [
+        1.0,
+        0.0,
+        "MAJ",
+        0.05
+      ],
+      [
+        0.5,
+        0.5,
+        "XOR",
+        0.05
+      ]
+    ],
+    "total_pairs": 704,
+    "sia_calls": 1408,
+    "raw_asym_count": 46,
+    "max_raw_asym": 0.1901662689898054,
+    "clamped_asym_count": 0,
+    "max_clamped_asym": 0.0,
+    "raw_examples": [
+      {
+        "cell": [
+          0.5,
+          0.5,
+          "XOR",
+          0.05
+        ],
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "subset": "HA",
+        "raw_orig": -0.2680264501201049,
+        "raw_rev": -0.12458790430539061,
+        "diff": 0.14343854581471427
+      },
+      {
+        "cell": [
+          0.5,
+          0.5,
+          "XOR",
+          0.05
+        ],
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "subset": "HR",
+        "raw_orig": -0.2680264501201049,
+        "raw_rev": -0.12458790430539061,
+        "diff": 0.14343854581471427
+      },
+      {
+        "cell": [
+          0.5,
+          0.5,
+          "XOR",
+          0.05
+        ],
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "subset": "HAO",
+        "raw_orig": -0.21632583662124338,
+        "raw_rev": -0.10744154894067028,
+        "diff": 0.10888428768057311
+      },
+      {
+        "cell": [
+          0.5,
+          0.5,
+          "XOR",
+          0.05
+        ],
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "subset": "HAR",
+        "raw_orig": -0.20101983759007866,
+        "raw_rev": -0.16695953610255393,
+        "diff": 0.03406030148752473
+      },
+      {
+        "cell": [
+          0.5,
+          0.5,
+          "XOR",
+          0.05
+        ],
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "subset": "HOR",
+        "raw_orig": -0.21632583662124347,
+        "raw_rev": -0.16535021989568033,
+        "diff": 0.05097561672556314
+      }
+    ],
+    "clamped_examples": []
+  }
+}

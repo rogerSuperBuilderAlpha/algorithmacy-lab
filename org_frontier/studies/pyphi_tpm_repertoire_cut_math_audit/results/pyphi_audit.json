@@ -1,0 +1,142 @@
+{
+  "pyphi_commit_pin": "b78d0e342",
+  "site_packages_sha256_manifest": "2366fbc64a4ed27670a01ca3a1162c1446c55062acec2ba27c6baa3f25ce8ae3",
+  "site_packages_file_count": 77,
+  "site_packages_immutable": true,
+  "bug_count": 8,
+  "issues": [
+    {
+      "id": "PYPHI-MATH-01",
+      "severity": "High",
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on valid 2D state-by-node TPMs",
+      "location": "pyphi/tpm.py:329-341",
+      "observed": {
+        "ok": false,
+        "error_type": "ValueError",
+        "error": "operands could not be broadcast together with shapes (8,3) (2,2,2,3) ",
+        "shape": [
+          8,
+          3
+        ]
+      },
+      "expected": "Return True for any valid 2D state-by-node TPM (matching MD SBN and 2D SBS).",
+      "minimal_reproducer": "ExplicitTPM(np.full((8, 3), 0.5)).conditionally_independent()",
+      "proposed_fix": "Use self.to_multidimensional_state_by_node() before subtracting there_and_back_again."
+    },
+    {
+      "id": "PYPHI-MATH-03",
+      "severity": "High",
+      "title": "ExplicitTPM.infer_edge() uses exact != with no tolerance, turning 1e-16 float noise into full CM edges",
+      "location": "pyphi/tpm.py:470-476",
+      "observed": {
+        "min_delta_flagged_as_edge": 1e-16,
+        "flagged_count": 7
+      },
+      "expected": "Optional tolerance parameter (or utils.eq) so sub-PRECISION float noise does not create ghost edges.",
+      "minimal_reproducer": "t = np.full((8, 3), 0.5); t[1, 1] += 1e-15; ExplicitTPM(convert.to_multidimensional(t)).infer_cm()[0, 1]",
+      "proposed_fix": "Add optional atol parameter to infer_edge/infer_cm and vectorize context comparison."
+    },
+    {
+      "id": "PYPHI-MATH-04",
+      "severity": "Low",
+      "title": "ExplicitTPM.infer_cm() redundantly invokes to_multidimensional_state_by_node() (n^2 + 1) times",
+      "location": "pyphi/tpm.py:475,482-487",
+      "observed": {
+        "n": 3,
+        "calls_for_single_infer_cm": 10,
+        "expected_minimal_calls": 1,
+        "cm_matches_true": true
+      },
+      "expected": "Convert once in infer_cm() and reuse the multidimensional array across all (a, b) pairs.",
+      "minimal_reproducer": "Count ExplicitTPM.to_multidimensional_state_by_node calls during infer_cm() (10 calls for n=3).",
+      "proposed_fix": "Factor out _infer_edge_md(tpm_md, a, b, contexts) called by both infer_edge and infer_cm."
+    },
+    {
+      "id": "PYPHI-MATH-05",
+      "severity": "Medium",
+      "title": "float32 TPMs propagate float32 precision drift into Subsystem repertoires without upcasting or warning",
+      "location": "pyphi/tpm.py:226-235, pyphi/subsystem.py:534-628",
+      "observed": {
+        "f32_max_l1_drift": 1.0587665710826144e-07,
+        "f32_repertoire_dtypes": [
+          "float64"
+        ],
+        "sbs_f32_max_rowsum_err": 0.0
+      },
+      "expected": "Upcast floating TPMs to np.float64 in ExplicitTPM.__init__ or warn explicitly.",
+      "minimal_reproducer": "pyphi.Subsystem(pyphi.Network(tpm.astype(np.float32), cm=cm), state).cause_repertoire((0,), (0, 1))",
+      "proposed_fix": "Coerce floating TPM arrays to np.float64 in ExplicitTPM.__init__."
+    },
+    {
+      "id": "PYPHI-MATH-06",
+      "severity": "High",
+      "title": "SystemPartition inherits Cut.__eq__ and Cut.__hash__, silently ignoring self.direction",
+      "location": "pyphi/models/cuts.py:171-176,202-225",
+      "observed": {
+        "sp_cause_repr": "SystemPartition [0] \u25c0\u2501\u2501/ /\u2501\u2501 [1,2]",
+        "sp_effect_repr": "SystemPartition [0] \u2501\u2501/ /\u2501\u2501\u25b6 [1,2]",
+        "eq_returns_true": true,
+        "hash_equal": true,
+        "set_len_collapsed_to_1": true,
+        "bug_present": true
+      },
+      "expected": "SystemPartition(Direction.CAUSE, (0,), (1, 2)) != SystemPartition(Direction.EFFECT, (0,), (1, 2)) with distinct hashes.",
+      "minimal_reproducer": "SystemPartition(Direction.CAUSE, (0,), (1, 2)) == SystemPartition(Direction.EFFECT, (0,), (1, 2))",
+      "proposed_fix": "Override __eq__ and __hash__ on SystemPartition to include self.direction."
+    },
+    {
+      "id": "PYPHI-MATH-07",
+      "severity": "Medium",
+      "title": "Cut.from_json() preserves JSON lists instead of tuples, breaking equality and raising TypeError on hash()",
+      "location": "pyphi/models/cuts.py:192-199",
+      "observed": {
+        "orig_types": [
+          "tuple",
+          "tuple"
+        ],
+        "roundtrip_types": [
+          "list",
+          "list"
+        ],
+        "eq_after_json_roundtrip": false,
+        "roundtrip_hashable": false,
+        "roundtrip_hash_err": "TypeError: unhashable type: 'list'",
+        "bug_present": true
+      },
+      "expected": "Cut.from_json(json.loads(json.dumps(cut.to_json()))) == cut and hashable.",
+      "minimal_reproducer": "c = Cut((0,), (1, 2)); c2 = Cut.from_json(json.loads(json.dumps(c.to_json()))); hash(c2)",
+      "proposed_fix": "Convert from_nodes and to_nodes to tuple(...) in Cut.from_json."
+    },
+    {
+      "id": "PYPHI-MATH-08",
+      "severity": "Low",
+      "title": "GeneralKCut.normalization_factor() divides by zero (returns inf) on an all-zero cut matrix",
+      "location": "pyphi/models/cuts.py:293-295",
+      "observed": {
+        "value": "inf",
+        "error": "",
+        "bug_present": true
+      },
+      "expected": "Guard sum == 0 (return 0.0 or raise ValueError) instead of returning inf.",
+      "minimal_reproducer": "GeneralKCut((0, 1, 2), np.zeros((3, 3), dtype=int)).normalization_factor()",
+      "proposed_fix": "Check total = np.sum(self._cut_matrix); handle total == 0 explicitly."
+    },
+    {
+      "id": "PYPHI-MATH-09",
+      "severity": "Critical",
+      "title": "pointwise_mutual_information_vector() converts +-inf to +-1.7977e+308 via bare np.nan_to_num(), corrupting GID and APMI",
+      "location": "pyphi/metrics/distribution.py:629-666",
+      "observed": {
+        "pmi_vector_posinf_replaced_with": 1.7976931348623157e+308,
+        "equals_finfo_max": true,
+        "pmi_scalar_same_input": 0.0,
+        "gid_with_p_pos_q_zero": 8.988465674311579e+307,
+        "gid_with_p_zero_q_pos_distinct_selectivity": -8.988465674311579e+307,
+        "bug_present": true
+      },
+      "expected": "Consistent +-inf or 0.0 semantics (matching scalar PMI), never silent float64 max 1.7976931348623157e+308.",
+      "minimal_reproducer": "pyphi.metrics.distribution.pointwise_mutual_information_vector(np.array([0.5, 0.5]), np.array([0.0, 1.0]))",
+      "proposed_fix": "Pass posinf/neginf explicitly or use np.where((p == 0) | (q == 0), 0.0, np.log2(p / q)) in pointwise_mutual_information_vector and APMI."
+    }
+  ]
+}

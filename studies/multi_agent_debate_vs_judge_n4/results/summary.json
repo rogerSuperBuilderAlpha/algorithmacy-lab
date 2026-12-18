@@ -1,0 +1,359 @@
+{
+  "study": "multi_agent_debate_vs_judge_n4",
+  "elapsed_s": 389.1072858030093,
+  "unique_networks": 213,
+  "total_sia_calls": 39936,
+  "controls": {
+    "C1_pass": true,
+    "C1_disc_max_phi4": 0.0,
+    "C1_ff_max_phi4": 0.0,
+    "C3_pass": true,
+    "C3_max_d0_equiv_diff": 0.0,
+    "C3_errors": [],
+    "C2_pass": true,
+    "C2_checked_pairs": 2448,
+    "C2_raw_asym_count": 634,
+    "C2_clamped_asym_count": 0,
+    "C2_max_raw_diff": 0.6991414674058619,
+    "C2_max_clamped_diff": 2.6245675817647517e-16
+  },
+  "hypotheses": {
+    "H1": {
+      "verdict": "SUPPORTED",
+      "detail": {
+        "adversarial_XOR": {
+          "mean_phi4": 0.0,
+          "p_ai_dyad": 1.0,
+          "p_H": 0.0,
+          "pass": true
+        },
+        "adversarial_MAJ": {
+          "mean_phi4": 0.0,
+          "p_ai_dyad": 1.0,
+          "p_H": 0.0,
+          "pass": true
+        },
+        "adversarial_AND": {
+          "mean_phi4": 0.0,
+          "p_ai_dyad": 1.0,
+          "p_H": 0.0,
+          "pass": true
+        },
+        "cooperative_XOR": {
+          "mean_phi4": 0.0,
+          "p_ai_dyad": 1.0,
+          "p_H": 0.0,
+          "pass": true
+        },
+        "cooperative_MAJ": {
+          "mean_phi4": 0.0,
+          "p_ai_dyad": 1.0,
+          "p_H": 0.0,
+          "pass": true
+        },
+        "cooperative_AND": {
+          "mean_phi4": 0.0,
+          "p_ai_dyad": 1.0,
+          "p_H": 0.0,
+          "pass": true
+        }
+      }
+    },
+    "H2": {
+      "verdict": "REFUTED",
+      "detail": {
+        "XOR": {
+          "adv_mean_phi4": 0.05495739859490297,
+          "coop_mean_phi4": 0.06258904122654309,
+          "pass": false
+        },
+        "MAJ": {
+          "adv_mean_phi4": 0.02208958185980369,
+          "coop_mean_phi4": 0.010329066192820872,
+          "pass": true
+        },
+        "AND": {
+          "adv_mean_phi4": 0.010460256353382168,
+          "coop_mean_phi4": 0.055576696462560624,
+          "pass": false
+        }
+      }
+    },
+    "H3": {
+      "verdict": "REFUTED",
+      "detail": {
+        "adv_mean_phi4": 0.023234456847834737,
+        "ind_mean_phi4": 0.05221628989366492,
+        "adv_mean_pH": 0.5393518518518519,
+        "ind_mean_pH": 0.6666666666666666
+      }
+    },
+    "H4": {
+      "verdict": "REFUTED",
+      "detail": {
+        "adversarial": {
+          "mono_all": true,
+          "lifted_rules": 1,
+          "pass": false,
+          "per_rule": {
+            "XOR": {
+              "pH_seq": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.625
+              ],
+              "is_mono": true,
+              "phi4_at_f1": 0.04684672757207513
+            },
+            "MAJ": {
+              "pH_seq": [
+                0.0,
+                0.25,
+                0.25,
+                0.5,
+                0.5
+              ],
+              "is_mono": true,
+              "phi4_at_f1": 0.0
+            },
+            "AND": {
+              "pH_seq": [
+                0.0,
+                0.0,
+                0.0625,
+                0.125,
+                0.25
+              ],
+              "is_mono": true,
+              "phi4_at_f1": 0.0
+            }
+          }
+        },
+        "cooperative": {
+          "mono_all": true,
+          "lifted_rules": 2,
+          "pass": true,
+          "per_rule": {
+            "XOR": {
+              "pH_seq": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.625
+              ],
+              "is_mono": true,
+              "phi4_at_f1": 0.04684672757207513
+            },
+            "MAJ": {
+              "pH_seq": [
+                0.0,
+                0.25,
+                0.25,
+                0.5,
+                0.5
+              ],
+              "is_mono": true,
+              "phi4_at_f1": 0.0
+            },
+            "AND": {
+              "pH_seq": [
+                0.0,
+                0.0,
+                0.0625,
+                0.25,
+                0.25
+              ],
+              "is_mono": true,
+              "phi4_at_f1": 0.039701734541766544
+            }
+          }
+        }
+      }
+    },
+    "H5": {
+      "verdict": "REFUTED",
+      "detail": {
+        "adversarial": {
+          "means": {
+            "XOR": 0.05495739859490297,
+            "MAJ": 0.02208958185980369,
+            "AND": 0.010460256353382168
+          },
+          "pass": true
+        },
+        "cooperative": {
+          "means": {
+            "XOR": 0.06258904122654309,
+            "MAJ": 0.010329066192820872,
+            "AND": 0.055576696462560624
+          },
+          "pass": false
+        }
+      }
+    },
+    "H6": {
+      "verdict": "SUPPORTED",
+      "detail": {
+        "eps0_unreachable": 1074,
+        "eps05_unreachable": 0,
+        "eps05_mean_win_phi": 0.46046623733387615,
+        "max_c2_clamped_diff": 2.6245675817647517e-16
+      }
+    }
+  },
+  "regime_summary": {
+    "independent_d0": {
+      "n": 15,
+      "mean_phi4": 0.09078048575976826,
+      "mean_win_phi": 0.27134559895725957,
+      "p_H": 0.6416666666666667,
+      "p_ai_dyad": 0.0,
+      "p_full_sys": 0.058333333333333334,
+      "p_ho_dyad": 0.3597222222222222
+    },
+    "adversarial_dgt0": {
+      "n": 60,
+      "mean_phi4": 0.02916907893602961,
+      "mean_win_phi": 0.49238712193222534,
+      "p_H": 0.40208333333333335,
+      "p_ai_dyad": 0.59375,
+      "p_full_sys": 0.03333333333333333,
+      "p_ho_dyad": 0.17083333333333334
+    },
+    "cooperative_dgt0": {
+      "n": 60,
+      "mean_phi4": 0.04283160129397486,
+      "mean_win_phi": 0.4953103520622933,
+      "p_H": 0.4041666666666667,
+      "p_ai_dyad": 0.5916666666666667,
+      "p_full_sys": 0.040625,
+      "p_ho_dyad": 0.17604166666666668
+    },
+    "adversarial_xor": {
+      "n": 18,
+      "mean_phi4": 0.016998118781732397,
+      "mean_win_phi": 0.39551677155850196,
+      "p_H": 0.5034722222222222,
+      "p_ai_dyad": 0.3159722222222222,
+      "p_full_sys": 0.006944444444444444,
+      "p_ho_dyad": 0.3784722222222222
+    }
+  },
+  "by_regime_rule": {
+    "independent_XOR": {
+      "n": 5,
+      "mean_phi4": 0.12752927921815987,
+      "mean_win_phi": 0.35265652934392117,
+      "p_H": 0.75,
+      "p_ai_dyad": 0.0,
+      "p_full_sys": 0.1,
+      "p_ho_dyad": 0.65
+    },
+    "independent_MAJ": {
+      "n": 5,
+      "mean_phi4": 0.06531927016268349,
+      "mean_win_phi": 0.25551893540722326,
+      "p_H": 0.75,
+      "p_ai_dyad": 0.0,
+      "p_full_sys": 0.05,
+      "p_ho_dyad": 0.3
+    },
+    "independent_AND": {
+      "n": 5,
+      "mean_phi4": 0.07949290789846145,
+      "mean_win_phi": 0.20586133212063434,
+      "p_H": 0.425,
+      "p_ai_dyad": 0.0,
+      "p_full_sys": 0.025,
+      "p_ho_dyad": 0.12916666666666668
+    },
+    "adversarial_XOR": {
+      "n": 20,
+      "mean_phi4": 0.05495739859490297,
+      "mean_win_phi": 0.5083302230557716,
+      "p_H": 0.50625,
+      "p_ai_dyad": 0.49375,
+      "p_full_sys": 0.08125,
+      "p_ho_dyad": 0.1
+    },
+    "adversarial_MAJ": {
+      "n": 20,
+      "mean_phi4": 0.02208958185980369,
+      "mean_win_phi": 0.51413294326166,
+      "p_H": 0.525,
+      "p_ai_dyad": 0.46875,
+      "p_full_sys": 0.01875,
+      "p_ho_dyad": 0.325
+    },
+    "adversarial_AND": {
+      "n": 20,
+      "mean_phi4": 0.010460256353382168,
+      "mean_win_phi": 0.4546981994792447,
+      "p_H": 0.175,
+      "p_ai_dyad": 0.81875,
+      "p_full_sys": 0.0,
+      "p_ho_dyad": 0.0875
+    },
+    "cooperative_XOR": {
+      "n": 20,
+      "mean_phi4": 0.06258904122654309,
+      "mean_win_phi": 0.5110121366134788,
+      "p_H": 0.5125,
+      "p_ai_dyad": 0.4875,
+      "p_full_sys": 0.09375,
+      "p_ho_dyad": 0.1
+    },
+    "cooperative_MAJ": {
+      "n": 20,
+      "mean_phi4": 0.010329066192820872,
+      "mean_win_phi": 0.5004146231231734,
+      "p_H": 0.51875,
+      "p_ai_dyad": 0.475,
+      "p_full_sys": 0.0125,
+      "p_ho_dyad": 0.3375
+    },
+    "cooperative_AND": {
+      "n": 20,
+      "mean_phi4": 0.055576696462560624,
+      "mean_win_phi": 0.4745042964502278,
+      "p_H": 0.18125,
+      "p_ai_dyad": 0.8125,
+      "p_full_sys": 0.015625,
+      "p_ho_dyad": 0.090625
+    },
+    "adversarial_xor_XOR": {
+      "n": 6,
+      "mean_phi4": 0.04098580673058378,
+      "mean_win_phi": 0.47315113428971856,
+      "p_H": 0.6875,
+      "p_ai_dyad": 0.14583333333333334,
+      "p_full_sys": 0.020833333333333332,
+      "p_ho_dyad": 0.6666666666666666
+    },
+    "adversarial_xor_MAJ": {
+      "n": 6,
+      "mean_phi4": 0.0070016986220239824,
+      "mean_win_phi": 0.4053563601836629,
+      "p_H": 0.5625,
+      "p_ai_dyad": 0.4166666666666667,
+      "p_full_sys": 0.0,
+      "p_ho_dyad": 0.375
+    },
+    "adversarial_xor_AND": {
+      "n": 6,
+      "mean_phi4": 0.0030068509925894327,
+      "mean_win_phi": 0.30804282020212465,
+      "p_H": 0.2604166666666667,
+      "p_ai_dyad": 0.3854166666666667,
+      "p_full_sys": 0.0,
+      "p_ho_dyad": 0.09375
+    }
+  },
+  "pyphi_integrity": {
+    "files_checked": 77,
+    "files_modified": 0
+  }
+}

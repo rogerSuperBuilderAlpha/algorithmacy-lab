@@ -1,0 +1,364 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "pyphi_dir": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+  "precision": 13,
+  "graphillion_stub_disclosed": true,
+  "site_packages_py_files": 77,
+  "site_packages_unchanged": true,
+  "n_issues_logged": 9,
+  "n_reproducible": 8,
+  "issues": [
+    {
+      "id": "PYPHI-GIG-01",
+      "title": "Network(tpm, cm=None) defaults to an all-ones CM, so decoupled nodes (kitchen unread at b=1, h=0; fully noisy channels at eps=0.50) are treated as connected",
+      "location": "pyphi/network.py:94-106 (Network._build_cm; cm=None -> all-ones at lines 98-100)",
+      "reproducible": true,
+      "evidence": [
+        {
+          "case": "kitchen_unread_b1_h0",
+          "rule": "AND",
+          "b": 1.0,
+          "h": 0.0,
+          "eps": 0.05,
+          "inferred_cm_edges": 6,
+          "t_explicit_cm_s": 0.01977,
+          "t_cm_none_s": 0.416108,
+          "slowdown_x": 21.05,
+          "explicit_cm_max_abs_phi": 0.0,
+          "cm_none_neg_states": 5,
+          "cm_none_max_abs_phi": 1.02479888,
+          "max_abs_phi_diff": 1.02479888
+        },
+        {
+          "case": "noise_eps050",
+          "rule": "XOR",
+          "b": 0.5,
+          "h": 0.5,
+          "eps": 0.5,
+          "inferred_cm_edges": 0,
+          "t_explicit_cm_s": 0.02241,
+          "t_cm_none_s": 0.261783,
+          "slowdown_x": 11.68,
+          "explicit_cm_max_abs_phi": 0.0,
+          "cm_none_neg_states": 0,
+          "cm_none_max_abs_phi": 0.0,
+          "max_abs_phi_diff": 0.0
+        },
+        {
+          "case": "kitchen_unread_b1_h0_MAJ",
+          "rule": "MAJ",
+          "b": 1.0,
+          "h": 0.0,
+          "eps": 0.05,
+          "inferred_cm_edges": 6,
+          "t_explicit_cm_s": 0.019331,
+          "t_cm_none_s": 0.409671,
+          "slowdown_x": 21.19,
+          "explicit_cm_max_abs_phi": 0.0,
+          "cm_none_neg_states": 6,
+          "cm_none_max_abs_phi": 0.90854018,
+          "max_abs_phi_diff": 0.90854018
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-GIG-02",
+      "title": "sia returns negative phi (first falsy partition via shortcircuit_func=utils.is_falsy); negative values break node-relabeling invariance",
+      "location": "pyphi/new_big_phi/__init__.py:381-410 (sia MapReduce, shortcircuit_func=utils.is_falsy)",
+      "reproducible": true,
+      "evidence": {
+        "total_sia_calls": 16464,
+        "negative_sia_calls": 2917,
+        "negative_rate": 0.177174,
+        "worst_negative_phi": -4.350728,
+        "c2_neg_pairs": 62,
+        "c2_neg_breaks": 47,
+        "c2_neg_max_diff": 1.287972
+      }
+    },
+    {
+      "id": "PYPHI-GIG-03",
+      "title": "maximal_complex() picks one winner with Python max() (silently dropping tied complexes), returns NullPhiStructure without .node_indices on reducible states, and can change its winner under node relabeling",
+      "location": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex); pyphi/new_big_phi/__init__.py:519 (NullPhiStructure)",
+      "reproducible": true,
+      "evidence": {
+        "states_tested": 144,
+        "null_without_node_indices": 30,
+        "null_type": "NullPhiStructure",
+        "positive_states": 114,
+        "silent_tie_drops": 24,
+        "relabel_winner_compared": 114,
+        "relabel_winner_changed": 21,
+        "grid_tied_max_states": 244
+      }
+    },
+    {
+      "id": "PYPHI-GIG-04",
+      "title": "ExplicitTPM.infer_edge() uses exact !=, so a 1e-6 ghost edge is a real edge: at b=1, h=1e-6 adds 6 edges to the kitchen-unread system and triggers the full search (large slowdown); a b=1e-6 ghost opacity edge changes negative Phi_4 on AND",
+      "location": "pyphi/tpm.py:446-476 (ExplicitTPM.infer_edge; exact comparison at line 473)",
+      "reproducible": true,
+      "evidence": [
+        {
+          "rule": "AND",
+          "probe": "h=1e-6 at b=0.5",
+          "cm_edges_base": 7,
+          "cm_edges_ghost": 13,
+          "t_base_s": 0.416438,
+          "t_ghost_s": 0.615944,
+          "slowdown_x": 1.48,
+          "max_abs_phi4_diff_ghost_vs_base": 0.77806564
+        },
+        {
+          "rule": "AND",
+          "probe": "h=1e-6 at b=1.0",
+          "cm_edges_base": 6,
+          "cm_edges_ghost": 12,
+          "t_base_s": 0.010031,
+          "t_ghost_s": 0.430322,
+          "slowdown_x": 42.9,
+          "max_abs_phi4_diff_ghost_vs_base": 1.02479606
+        },
+        {
+          "rule": "AND",
+          "probe": "b=1e-6 at h=0.5",
+          "cm_edges_base": 12,
+          "cm_edges_ghost": 13,
+          "t_base_s": 0.475361,
+          "t_ghost_s": 0.479173,
+          "slowdown_x": 1.01,
+          "max_abs_phi4_diff_ghost_vs_base": 0.50752818
+        },
+        {
+          "rule": "XOR",
+          "probe": "h=1e-6 at b=0.5",
+          "cm_edges_base": 7,
+          "cm_edges_ghost": 13,
+          "t_base_s": 0.684602,
+          "t_ghost_s": 0.695689,
+          "slowdown_x": 1.02,
+          "max_abs_phi4_diff_ghost_vs_base": 4.55e-06
+        },
+        {
+          "rule": "XOR",
+          "probe": "h=1e-6 at b=1.0",
+          "cm_edges_base": 6,
+          "cm_edges_ghost": 12,
+          "t_base_s": 0.009085,
+          "t_ghost_s": 0.652551,
+          "slowdown_x": 71.83,
+          "max_abs_phi4_diff_ghost_vs_base": 0.5405806
+        },
+        {
+          "rule": "XOR",
+          "probe": "b=1e-6 at h=0.5",
+          "cm_edges_base": 12,
+          "cm_edges_ghost": 13,
+          "t_base_s": 1.05566,
+          "t_ghost_s": 1.746531,
+          "slowdown_x": 1.65,
+          "max_abs_phi4_diff_ghost_vs_base": 1.32e-06
+        },
+        {
+          "rule": "MAJ",
+          "probe": "h=1e-6 at b=0.5",
+          "cm_edges_base": 7,
+          "cm_edges_ghost": 13,
+          "t_base_s": 0.282825,
+          "t_ghost_s": 0.315982,
+          "slowdown_x": 1.12,
+          "max_abs_phi4_diff_ghost_vs_base": 0.15165819
+        },
+        {
+          "rule": "MAJ",
+          "probe": "h=1e-6 at b=1.0",
+          "cm_edges_base": 6,
+          "cm_edges_ghost": 12,
+          "t_base_s": 0.01002,
+          "t_ghost_s": 0.279345,
+          "slowdown_x": 27.88,
+          "max_abs_phi4_diff_ghost_vs_base": 0.90853959
+        },
+        {
+          "rule": "MAJ",
+          "probe": "b=1e-6 at h=0.5",
+          "cm_edges_base": 12,
+          "cm_edges_ghost": 13,
+          "t_base_s": 0.328634,
+          "t_ghost_s": 0.332955,
+          "slowdown_x": 1.01,
+          "max_abs_phi4_diff_ghost_vs_base": 0.0
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-GIG-05",
+      "title": "Default-scale PRECISION=6 rounding changes Phi_4 relative to PRECISION=13 at ghost opacity (b in {1e-6, 1e-4})",
+      "location": "pyphi/data_structures/pyphi_float.py:33; pyphi/metrics/distribution.py:282; pyphi/conf.py:722-724 (PRECISION default 13)",
+      "reproducible": true,
+      "evidence": [
+        {
+          "rule": "AND",
+          "b": 1e-06,
+          "h": 0.0,
+          "max_abs_diff": 5.6e-07,
+          "pos_nonpos_flips": 1,
+          "n_pos_p13": 1,
+          "n_pos_p6": 2
+        },
+        {
+          "rule": "AND",
+          "b": 1e-06,
+          "h": 0.5,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 1,
+          "n_pos_p6": 1
+        },
+        {
+          "rule": "AND",
+          "b": 0.0001,
+          "h": 0.0,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 1,
+          "n_pos_p6": 1
+        },
+        {
+          "rule": "AND",
+          "b": 0.0001,
+          "h": 0.5,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 1,
+          "n_pos_p6": 1
+        },
+        {
+          "rule": "XOR",
+          "b": 1e-06,
+          "h": 0.0,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 4,
+          "n_pos_p6": 4
+        },
+        {
+          "rule": "XOR",
+          "b": 1e-06,
+          "h": 0.5,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 4,
+          "n_pos_p6": 4
+        },
+        {
+          "rule": "XOR",
+          "b": 0.0001,
+          "h": 0.0,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 4,
+          "n_pos_p6": 4
+        },
+        {
+          "rule": "XOR",
+          "b": 0.0001,
+          "h": 0.5,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 4,
+          "n_pos_p6": 4
+        },
+        {
+          "rule": "MAJ",
+          "b": 1e-06,
+          "h": 0.0,
+          "max_abs_diff": 0.45259996,
+          "pos_nonpos_flips": 4,
+          "n_pos_p13": 0,
+          "n_pos_p6": 4
+        },
+        {
+          "rule": "MAJ",
+          "b": 1e-06,
+          "h": 0.5,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 0,
+          "n_pos_p6": 0
+        },
+        {
+          "rule": "MAJ",
+          "b": 0.0001,
+          "h": 0.0,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 0,
+          "n_pos_p6": 0
+        },
+        {
+          "rule": "MAJ",
+          "b": 0.0001,
+          "h": 0.5,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 0,
+          "n_pos_p6": 0
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-GIG-06",
+      "title": "system_intrinsic_information() breaks cause/effect state ties arbitrarily; tied positive states can change Phi_4 under node relabeling",
+      "location": "pyphi/new_big_phi/__init__.py:32-61 (system_intrinsic_information, NOTE at lines 38-39)",
+      "reproducible": false,
+      "evidence": {
+        "tied_pos_pairs": 8,
+        "tied_pos_breaks": 0,
+        "breaks": []
+      }
+    },
+    {
+      "id": "PYPHI-GIG-07",
+      "title": "Dead code: 'if partitions == GENERAL' is nested inside 'if partitions is None:', so the GENERAL disconnecting-partition filter is never installed",
+      "location": "pyphi/new_big_phi/__init__.py:350-353 (sia)",
+      "reproducible": true,
+      "evidence": {
+        "static_inspection": true,
+        "lines": [
+          "    if partitions is None:",
+          "        filter_func = None",
+          "        if partitions == \"GENERAL\":",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "PYPHI-GIG-08",
+      "title": "Exiting config.override(PROGRESS_BARS=False) emits a warning about an unrelated cached option",
+      "location": "pyphi/conf.py:336-338 (_override.__exit__ calls load_dict on the full snapshot); pyphi/conf.py:376-388 (on_change_distinction_phi_normalization warns whenever DISTINCTION_PHI_NORMALIZATION is assigned, even to its current value)",
+      "reproducible": true,
+      "evidence": [
+        {
+          "category": "PyPhiWarning",
+          "message": "\n    IMPORTANT: Changes to `DISTINCTION_PHI_NORMALIZATION` will not be reflected in\n    new MICE computations for existing Subsystem objects if the MICE have been\n    previously computed, since they are cached.\n\n    Make sure to call `subsystem.clear_caches()` before re-computing MICE with\n    the n"
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-GIG-09",
+      "title": "jsonify.dumps() serializes a sia result but warns that tie information is dropped, so tied cause/effect states cannot be recovered from the JSON",
+      "location": "pyphi/jsonify.py:131 (to_json tie warning); pyphi/jsonify.py:186 (dumps)",
+      "reproducible": true,
+      "evidence": {
+        "sia": "ok",
+        "tie_warnings": [
+          "Serializing ties in RepertoireIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+          "Serializing ties in StateSpecification is not currently supported; tie information will be lost.",
+          "Serializing ties in SystemIrreducibilityAnalysis is not currently supported; tie information will be lost."
+        ],
+        "ties_in_output": false
+      }
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,109 @@
+{
+  "pyphi_path": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+  "total_probes": 9,
+  "reproduced_count": 8,
+  "issues": [
+    {
+      "id": "PYPHI-FISH-01",
+      "title": "Negative raw sia.phi values returned via MapReduce utils.is_falsy short-circuit",
+      "file_line": "pyphi/new_big_phi/__init__.py:375-387",
+      "reproduced": true,
+      "evidence": {
+        "negative_sia_calls": 3251,
+        "total_main_grid_sia_calls": 22464,
+        "min_raw_phi": -1.176582
+      }
+    },
+    {
+      "id": "PYPHI-FISH-02",
+      "title": "n = 5 node-relabeling (0,1,2,3,4)->(4,3,2,1,0) breaks raw and clamped sia.phi invariance",
+      "file_line": "pyphi/new_big_phi/__init__.py:297-413",
+      "reproduced": true,
+      "evidence": {
+        "total_paired_evaluations": 2496,
+        "raw_asym_count": 233,
+        "max_raw_asym": 1.176582,
+        "clamped_asym_count": 8,
+        "max_clamped_asym": 0.436754,
+        "max_tpm_isomorphism_error": 0.0
+      }
+    },
+    {
+      "id": "PYPHI-FISH-03",
+      "title": "Unreachable dead-code branch 'if partitions == GENERAL:' inside 'if partitions is None:'",
+      "file_line": "pyphi/new_big_phi/__init__.py:354-364",
+      "reproduced": true,
+      "evidence": {
+        "dead_branch_literal_present": true,
+        "bug": "Checks partitions == 'GENERAL' instead of partition_scheme == 'GENERAL' inside if partitions is None:, so is_disconnecting_partition filter_func is never attached."
+      }
+    },
+    {
+      "id": "PYPHI-FISH-04",
+      "title": "sbn2sbs -> sbs2sbn ~1e-16 round-trip drift mutates ExplicitTPM.infer_cm() with false edges",
+      "file_line": "pyphi/tpm.py:478; pyphi/convert.py",
+      "reproduced": true,
+      "evidence": {
+        "networks_tested": 27,
+        "networks_mutated": 27,
+        "total_false_edges": 287,
+        "max_roundtrip_drift": 2.220446049250313e-16
+      }
+    },
+    {
+      "id": "PYPHI-FISH-05",
+      "title": "Network(tpm, cm=None) defaults to all-ones CM, causing severe n = 5 runtime slowdown",
+      "file_line": "pyphi/network.py:98-106",
+      "reproduced": true,
+      "evidence": {
+        "sparse_cm_edges": 5,
+        "none_cm_edges": 25,
+        "dt_sparse_s": 0.0222,
+        "dt_cm_none_s": 0.1806,
+        "slowdown_factor": 8.13,
+        "max_raw_phi_drift": 0.0
+      }
+    },
+    {
+      "id": "PYPHI-FISH-06",
+      "title": "_cut_matrices(5, symmetric=True) emits non-symmetric cut matrices",
+      "file_line": "pyphi/partition.py:721",
+      "reproduced": true,
+      "evidence": {
+        "n": 5,
+        "total_matrices": 1023,
+        "asymmetric_matrices": 992
+      }
+    },
+    {
+      "id": "PYPHI-FISH-07",
+      "title": "StateUnreachableError pickle round-trip wraps and doubles error message",
+      "file_line": "pyphi/exceptions.py:13-19",
+      "reproduced": true,
+      "evidence": {
+        "orig_len": 61,
+        "unpickled_len": 107,
+        "orig_msg": "The state (0, 1, 0, 1, 0) cannot be reached in the given TPM.",
+        "unpickled_msg": "The state The state (0, 1, 0, 1, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      }
+    },
+    {
+      "id": "PYPHI-FISH-08",
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on n = 5 state-by-node TPM",
+      "file_line": "pyphi/tpm.py:329",
+      "reproduced": false,
+      "evidence": {
+        "exception": null
+      }
+    },
+    {
+      "id": "PYPHI-FISH-09",
+      "title": "NullPhiStructure lacks .node_indices attribute present on PhiStructure",
+      "file_line": "pyphi/new_big_phi/__init__.py",
+      "reproduced": true,
+      "evidence": {
+        "has_node_indices": false
+      }
+    }
+  ]
+}

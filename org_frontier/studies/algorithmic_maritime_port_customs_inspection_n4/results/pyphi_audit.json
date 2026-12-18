@@ -1,0 +1,113 @@
+{
+  "reproduced_count": 10,
+  "total_probes": 10,
+  "probes": {
+    "PYPHI-PORT-01": {
+      "title": "Negative raw sia.phi returned on valid stochastic 4-node TPMs",
+      "location": "pyphi/new_big_phi/__init__.py:297-413",
+      "reproduced": true,
+      "main_grid_negative_calls": 2061,
+      "main_grid_total_calls": 13200,
+      "full_sweep_negative_calls": 2314,
+      "full_sweep_total_calls": 22972,
+      "min_raw_phi": -4.158638756913
+    },
+    "PYPHI-PORT-02": {
+      "title": "Node-relabeling asymmetry in sia.phi under exact TPM isomorphism",
+      "location": "pyphi/new_big_phi/__init__.py:297-413",
+      "reproduced": true,
+      "raw_asym_count": 55,
+      "max_raw_diff": 1.2879719952833601,
+      "worst_raw_example": {
+        "anchor": [
+          1.0,
+          1.0,
+          "AND"
+        ],
+        "state": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "subsystem": "BOAP",
+        "orig_phi": 0.0,
+        "rev_phi": -1.2879719952833601,
+        "abs_diff": 1.2879719952833601
+      },
+      "clamped_asym_count": 0,
+      "max_clamped_diff": 0.0,
+      "worst_clamped_example": null
+    },
+    "PYPHI-PORT-03": {
+      "title": "sbn2sbs -> sbs2sbn float round-trip drift mutates ExplicitTPM.infer_cm()",
+      "location": "pyphi/convert.py:218-391; pyphi/tpm.py:478-488",
+      "reproduced": true,
+      "tested_networks": 75,
+      "mutated_networks": 72,
+      "total_false_edges": 396,
+      "max_roundtrip_drift": 2.220446049250313e-16
+    },
+    "PYPHI-PORT-04": {
+      "title": "Network(tpm, cm=None) dense-CM default causes severe slowdown and raw sia.phi drift",
+      "location": "pyphi/network.py:58-75",
+      "reproduced": true,
+      "sparse_cm_edges": 2,
+      "dense_cm_edges": 16,
+      "sparse_seconds": 0.011369,
+      "dense_seconds": 0.036741,
+      "slowdown_factor": 3.23,
+      "max_raw_phi_diff": 0.0,
+      "max_clamped_phi_diff": 0.0
+    },
+    "PYPHI-PORT-05": {
+      "title": "Single 1e-9 ghost perturbation in TPM inflates ExplicitTPM.infer_cm() and slows sia()",
+      "location": "pyphi/tpm.py:478-488",
+      "reproduced": true,
+      "orig_cm_edges": 2,
+      "ghost_cm_edges": 6,
+      "added_false_edges": 4,
+      "slowdown_factor": 1.07
+    },
+    "PYPHI-PORT-06": {
+      "title": "NullPhiStructure missing .node_indices attribute on zero-Phi / decoupled systems",
+      "location": "pyphi/new_big_phi/__init__.py:459,519-526",
+      "reproduced": true,
+      "null_phi_structure_has_node_indices": false,
+      "c1_states_missing_node_indices": 16,
+      "c2_states_missing_node_indices": 30
+    },
+    "PYPHI-PORT-07": {
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on valid 2D SBN TPM",
+      "location": "pyphi/tpm.py:329-347",
+      "reproduced": true,
+      "error": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+    },
+    "PYPHI-PORT-08": {
+      "title": "StateUnreachableError pickle round-trip doubles error message",
+      "location": "pyphi/exceptions.py:13-19",
+      "reproduced": true,
+      "orig_len": 58,
+      "pickled_len": 104,
+      "orig_msg": "The state (0, 0, 0, 0) cannot be reached in the given TPM.",
+      "pickled_msg": "The state The state (0, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "pool_live_msg": "The state The state (1, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "pool_live_len": 104
+    },
+    "PYPHI-PORT-09": {
+      "title": "_cut_matrices(4, symmetric=True) returns asymmetric cut matrices",
+      "location": "pyphi/partition.py:721",
+      "reproduced": true,
+      "total_matrices": 63,
+      "asymmetric_matrices": 32
+    },
+    "PYPHI-PORT-10": {
+      "title": "maximal_complex() returns 1-node singletons and/or flips winner under node relabeling",
+      "location": "pyphi/new_big_phi/__init__.py:578-582",
+      "reproduced": true,
+      "total_states_checked": 192,
+      "singleton_returns": 0,
+      "relabel_flips": 19
+    }
+  }
+}

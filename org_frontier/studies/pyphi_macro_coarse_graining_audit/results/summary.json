@@ -1,0 +1,767 @@
+{
+  "study": "pyphi_macro_coarse_graining_audit",
+  "mode": "full",
+  "elapsed_s": 24.91,
+  "controls": {
+    "C1": {
+      "passed": true,
+      "n_evals": 24,
+      "max_abs_diff": 0.0,
+      "errors": [],
+      "sample_phis": {
+        "Triad_XOR_Ring:(0, 0, 0)": 1.5,
+        "Triad_XOR_Ring:(1, 1, 0)": 1.5,
+        "Triad_XOR_Ring:(1, 0, 1)": 1.5,
+        "Triad_XOR_Ring:(0, 1, 1)": 1.5,
+        "Triad_MAJ_Clique:(0, 0, 0)": 0.0,
+        "Triad_MAJ_Clique:(1, 1, 1)": 0.0,
+        "Triad_Noisy_Chain:(0, 0, 0)": 1.5878575029692834,
+        "Triad_Noisy_Chain:(1, 0, 0)": 1.5878575029692834,
+        "Triad_Noisy_Chain:(1, 0, 1)": 1.5878575029692836,
+        "Triad_Noisy_Chain:(1, 1, 1)": 1.5878575029692836,
+        "Triad_Unreachable:(1, 0, 1)": 0.0,
+        "Triad_Unreachable:(1, 1, 1)": 0.0,
+        "Triad_Disconnected:(0, 0, 0)": 0.0,
+        "Triad_Disconnected:(1, 0, 1)": 0.0,
+        "Org4_XOR_Ring:(0, 0, 0, 0)": 0.5,
+        "Org4_XOR_Ring:(1, 0, 1, 0)": 0.5,
+        "Org4_XOR_Ring:(0, 1, 0, 1)": 0.5,
+        "Org4_XOR_Ring:(1, 1, 1, 1)": 0.5,
+        "Org4_Hub_MAJ:(0, 0, 0, 0)": 0.0,
+        "Org4_Hub_MAJ:(1, 1, 1, 1)": 0.0,
+        "Org4_Hub_MAJ:(1, 1, 0, 0)": -0.12272416997371761,
+        "Org4_Block2x2:(0, 0, 0, 0)": 2.0797877934463016,
+        "Org4_Block2x2:(1, 1, 0, 0)": 0.0,
+        "Org4_Block2x2:(1, 1, 1, 1)": 0.0
+      }
+    },
+    "C2": {
+      "passed": true,
+      "pyphi_path": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+      "files_checked": 77,
+      "files_modified": 0,
+      "start_precision": 13,
+      "end_precision": 13,
+      "graphillion": {
+        "present": true,
+        "file": "/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py"
+      }
+    }
+  },
+  "verdicts": {
+    "H1": "S",
+    "H2": "S",
+    "H3": "S",
+    "H4": "S",
+    "H5": "S",
+    "H6": "R"
+  },
+  "tally": "H1 S, H2 S, H3 S, H4 S, H5 S, H6 R",
+  "H1_macro": {
+    "supported": true,
+    "n_entry_failed": 4,
+    "n_entry_total": 5,
+    "n_helpers_ok": 3,
+    "n_helpers_total": 3,
+    "entry_results": {
+      "MacroSubsystem": {
+        "failed": true,
+        "probes": [
+          {
+            "probe": "Triad_Noisy_Chain+CoarseGrain",
+            "ok": false,
+            "error": {
+              "type": "ConditionallyDependentError",
+              "message": "TPM is not conditionally independent.\nSee the conditional independence example in the documentation for more info.",
+              "pyphi_frames": [
+                "macro.py:231 in __init__",
+                "macro.py:344 in _coarsegrain_space",
+                "macro.py:641 in macro_tpm",
+                "tpm.py:342 in conditionally_independent"
+              ]
+            }
+          },
+          {
+            "probe": "Triad_Noisy_Chain+Blackbox",
+            "ok": true,
+            "phi": 0.0
+          },
+          {
+            "probe": "Org4_Block2x2+CoarseGrain",
+            "ok": false,
+            "error": {
+              "type": "ValueError",
+              "message": "non-broadcastable output operand with shape (2,2,1,1) doesn't match the broadcast shape (2,2,2,2)",
+              "pyphi_frames": [
+                "subsystem.py:480 in repertoire",
+                "subsystem.py:385 in cause_repertoire",
+                "__init__.py:196 in wrapper",
+                "subsystem.py:350 in _cause_repertoire"
+              ]
+            }
+          },
+          {
+            "probe": "Org4_Block2x2+Blackbox",
+            "ok": false,
+            "error": {
+              "type": "ValueError",
+              "message": "non-broadcastable output operand with shape (2,2,1,1) doesn't match the broadcast shape (2,2,2,2)",
+              "pyphi_frames": [
+                "subsystem.py:480 in repertoire",
+                "subsystem.py:385 in cause_repertoire",
+                "__init__.py:196 in wrapper",
+                "subsystem.py:350 in _cause_repertoire"
+              ]
+            }
+          }
+        ]
+      },
+      "coarse_graining": {
+        "failed": true,
+        "error": {
+          "type": "MissingOptionalDependenciesError",
+          "message": "Please re-install PyPhi with `pyphi[parallel]` to use this feature.",
+          "pyphi_frames": [
+            "subsystem.py:277 in _sia",
+            "subsystem.py:201 in _ces",
+            "subsystem.py:84 in ces",
+            "__init__.py:311 in __init__"
+          ]
+        }
+      },
+      "emergence": {
+        "failed": true,
+        "error": {
+          "type": "MissingOptionalDependenciesError",
+          "message": "Please re-install PyPhi with `pyphi[parallel]` to use this feature.",
+          "pyphi_frames": [
+            "subsystem.py:277 in _sia",
+            "subsystem.py:201 in _ces",
+            "subsystem.py:84 in ces",
+            "__init__.py:311 in __init__"
+          ]
+        }
+      },
+      "phi_by_grain": {
+        "failed": true,
+        "error": {
+          "type": "MissingOptionalDependenciesError",
+          "message": "Please re-install PyPhi with `pyphi[parallel]` to use this feature.",
+          "pyphi_frames": [
+            "subsystem.py:277 in _sia",
+            "subsystem.py:201 in _ces",
+            "subsystem.py:84 in ces",
+            "__init__.py:311 in __init__"
+          ]
+        }
+      },
+      "effective_info": {
+        "failed": false,
+        "probes": [
+          {
+            "probe": "Triad_XOR_Ring",
+            "ok": true,
+            "value": 2.0
+          },
+          {
+            "probe": "Org4_Block2x2",
+            "ok": true,
+            "value": 1.1902841352792919
+          }
+        ]
+      }
+    },
+    "helper_results": {
+      "CoarseGrain_helpers": {
+        "ok": true,
+        "mapping_len": 16,
+        "macro_tpm_sbs_shape": [
+          4,
+          4
+        ],
+        "macro_tpm_shape": [
+          2,
+          2,
+          2
+        ],
+        "macro_state": [
+          1,
+          0
+        ],
+        "row_sums_ok": true
+      },
+      "Blackbox_helpers": {
+        "ok": true,
+        "macro_state": [
+          1,
+          0
+        ],
+        "hidden_indices": [
+          1,
+          3
+        ],
+        "outputs_of_0": [
+          0
+        ],
+        "in_same_box_0_1": true,
+        "in_same_box_0_2": false
+      },
+      "enumerators": {
+        "ok": true,
+        "n_coarse_grains_n3": 16,
+        "n_blackboxes_n3": 16
+      }
+    }
+  },
+  "H2_api_drift": {
+    "supported": true,
+    "all_reducible_return_null_phi_struct": true,
+    "reducible_cases": [
+      {
+        "network": "Triad_Disconnected",
+        "state": [
+          0,
+          0,
+          0
+        ],
+        "type": "NullPhiStructure",
+        "is_NullPhiStructure": true,
+        "is_SIA": false,
+        "has_node_indices": false,
+        "has_subsystem": false,
+        "has_phi": true,
+        "phi": 0.0,
+        "bool_val": false
+      },
+      {
+        "network": "Triad_Disconnected",
+        "state": [
+          1,
+          0,
+          1
+        ],
+        "type": "NullPhiStructure",
+        "is_NullPhiStructure": true,
+        "is_SIA": false,
+        "has_node_indices": false,
+        "has_subsystem": false,
+        "has_phi": true,
+        "phi": 0.0,
+        "bool_val": false
+      }
+    ],
+    "drift_count": 10,
+    "drift_total": 10,
+    "drift_frac": 1.0,
+    "drift_cases": [
+      {
+        "network": "Triad_XOR_Ring",
+        "state": [
+          0,
+          0,
+          0
+        ],
+        "new_type": "SystemIrreducibilityAnalysis",
+        "new_phi": 1.5,
+        "old_type": null,
+        "old_phi": null,
+        "old_error": {
+          "type": "MissingOptionalDependenciesError",
+          "message": "Please re-install PyPhi with `pyphi[parallel]` to use this feature.",
+          "pyphi_frames": [
+            "subsystem.py:277 in _sia",
+            "subsystem.py:201 in _ces",
+            "subsystem.py:84 in ces",
+            "__init__.py:311 in __init__"
+          ]
+        },
+        "diverged": true
+      },
+      {
+        "network": "Triad_XOR_Ring",
+        "state": [
+          1,
+          1,
+          0
+        ],
+        "new_type": "SystemIrreducibilityAnalysis",
+        "new_phi": 1.5,
+        "old_type": null,
+        "old_phi": null,
+        "old_error": {
+          "type": "MissingOptionalDependenciesError",
+          "message": "Please re-install PyPhi with `pyphi[parallel]` to use this feature.",
+          "pyphi_frames": [
+            "subsystem.py:277 in _sia",
+            "subsystem.py:201 in _ces",
+            "subsystem.py:84 in ces",
+            "__init__.py:311 in __init__"
+          ]
+        },
+        "diverged": true
+      },
+      {
+        "network": "Triad_MAJ_Clique",
+        "state": [
+          0,
+          0,
+          0
+        ],
+        "new_type": "NullPhiStructure",
+        "new_phi": 0.0,
+        "old_type": null,
+        "old_phi": null,
+        "old_error": {
+          "type": "MissingOptionalDependenciesError",
+          "message": "Please re-install PyPhi with `pyphi[parallel]` to use this feature.",
+          "pyphi_frames": [
+            "subsystem.py:277 in _sia",
+            "subsystem.py:201 in _ces",
+            "subsystem.py:84 in ces",
+            "__init__.py:311 in __init__"
+          ]
+        },
+        "diverged": true
+      },
+      {
+        "network": "Triad_MAJ_Clique",
+        "state": [
+          1,
+          1,
+          1
+        ],
+        "new_type": "NullPhiStructure",
+        "new_phi": 0.0,
+        "old_type": null,
+        "old_phi": null,
+        "old_error": {
+          "type": "MissingOptionalDependenciesError",
+          "message": "Please re-install PyPhi with `pyphi[parallel]` to use this feature.",
+          "pyphi_frames": [
+            "subsystem.py:277 in _sia",
+            "subsystem.py:201 in _ces",
+            "subsystem.py:84 in ces",
+            "__init__.py:311 in __init__"
+          ]
+        },
+        "diverged": true
+      },
+      {
+        "network": "Triad_Noisy_Chain",
+        "state": [
+          0,
+          0,
+          0
+        ],
+        "new_type": "SystemIrreducibilityAnalysis",
+        "new_phi": 1.5878575029692834,
+        "old_type": null,
+        "old_phi": null,
+        "old_error": {
+          "type": "MissingOptionalDependenciesError",
+          "message": "Please re-install PyPhi with `pyphi[parallel]` to use this feature.",
+          "pyphi_frames": [
+            "subsystem.py:277 in _sia",
+            "subsystem.py:201 in _ces",
+            "subsystem.py:84 in ces",
+            "__init__.py:311 in __init__"
+          ]
+        },
+        "diverged": true
+      },
+      {
+        "network": "Triad_Noisy_Chain",
+        "state": [
+          1,
+          0,
+          0
+        ],
+        "new_type": "SystemIrreducibilityAnalysis",
+        "new_phi": 1.5878575029692834,
+        "old_type": null,
+        "old_phi": null,
+        "old_error": {
+          "type": "MissingOptionalDependenciesError",
+          "message": "Please re-install PyPhi with `pyphi[parallel]` to use this feature.",
+          "pyphi_frames": [
+            "subsystem.py:277 in _sia",
+            "subsystem.py:201 in _ces",
+            "subsystem.py:84 in ces",
+            "__init__.py:311 in __init__"
+          ]
+        },
+        "diverged": true
+      },
+      {
+        "network": "Triad_Disconnected",
+        "state": [
+          0,
+          0,
+          0
+        ],
+        "new_type": "NullPhiStructure",
+        "new_phi": 0.0,
+        "old_type": "SystemIrreducibilityAnalysis",
+        "old_phi": 0.0,
+        "old_error": null,
+        "diverged": true
+      },
+      {
+        "network": "Triad_Disconnected",
+        "state": [
+          1,
+          0,
+          1
+        ],
+        "new_type": "NullPhiStructure",
+        "new_phi": 0.0,
+        "old_type": "SystemIrreducibilityAnalysis",
+        "old_phi": 0.0,
+        "old_error": null,
+        "diverged": true
+      },
+      {
+        "network": "Org4_Hub_MAJ",
+        "state": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "new_type": "NullPhiStructure",
+        "new_phi": 0.0,
+        "old_type": null,
+        "old_phi": null,
+        "old_error": {
+          "type": "MissingOptionalDependenciesError",
+          "message": "Please re-install PyPhi with `pyphi[parallel]` to use this feature.",
+          "pyphi_frames": [
+            "subsystem.py:277 in _sia",
+            "subsystem.py:201 in _ces",
+            "subsystem.py:84 in ces",
+            "__init__.py:311 in __init__"
+          ]
+        },
+        "diverged": true
+      },
+      {
+        "network": "Org4_Hub_MAJ",
+        "state": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "new_type": "NullPhiStructure",
+        "new_phi": 0.0,
+        "old_type": null,
+        "old_phi": null,
+        "old_error": {
+          "type": "MissingOptionalDependenciesError",
+          "message": "Please re-install PyPhi with `pyphi[parallel]` to use this feature.",
+          "pyphi_frames": [
+            "subsystem.py:277 in _sia",
+            "subsystem.py:201 in _ces",
+            "subsystem.py:84 in ces",
+            "__init__.py:311 in __init__"
+          ]
+        },
+        "diverged": true
+      }
+    ],
+    "validation_defect_count": 2,
+    "validation_probes": [
+      {
+        "probe": "Subsystem_unreachable",
+        "defect": false,
+        "detail": "Raised StateUnreachableError((0, 0, 0))"
+      },
+      {
+        "probe": "maximal_complex_on_unreachable_state",
+        "defect": true,
+        "detail": "Silent swallowing: maximal_complex((0, 0, 0)) returned NullPhiStructure (all_complexes yielded 0 subsystems) instead of raising StateUnreachableError"
+      },
+      {
+        "probe": "Subsystem_nonbinary_state",
+        "defect": false,
+        "detail": "Raised ValueError: Invalid state: states must consist of only zeros and ones."
+      },
+      {
+        "probe": "Subsystem_empty_nodes_sia",
+        "defect": false,
+        "detail": "Empty subsystem SIA returned NullSystemIrreducibilityAnalysis phi=0.0"
+      },
+      {
+        "probe": "Network_cm_None_all_ones_on_constant_tpm",
+        "defect": true,
+        "detail": "Network(constant_0.5_tpm, cm=None).cm sum=9 (all_ones=True) despite zero causal edges"
+      }
+    ]
+  },
+  "H3_config": {
+    "supported": true,
+    "writes_per_override": 44.0,
+    "spurious_warnings_per_override": 1.0,
+    "ms_per_override_real": 124.12,
+    "ms_per_override_noop": 0.857,
+    "disk_io_speedup_factor": 144.75,
+    "load_dict_leaked": true,
+    "load_dict_leaked_value": 7,
+    "load_dict_exception": "ConfigurationError: NONEXISTENT_OPTION_XYZ is not a valid config option",
+    "thread_mismatches": 1,
+    "thread_errors": [],
+    "post_thread_precision": 11,
+    "mp_results": [
+      {
+        "worker_id": 0,
+        "mismatches": 0,
+        "errors": []
+      },
+      {
+        "worker_id": 1,
+        "mismatches": 0,
+        "errors": []
+      }
+    ],
+    "concurrency_interference": true
+  },
+  "H4_serialization": {
+    "supported": true,
+    "n_defective_objects": 6,
+    "n_total_objects": 10,
+    "objects": [
+      {
+        "object": "Network",
+        "pickle": {
+          "ok": true,
+          "equal": true,
+          "bytes": 1385,
+          "defect": null
+        },
+        "jsonify": {
+          "ok": true,
+          "equal": true,
+          "chars": 489,
+          "defect": null
+        },
+        "any_defect": false
+      },
+      {
+        "object": "Subsystem",
+        "pickle": {
+          "ok": true,
+          "equal": true,
+          "bytes": 55924,
+          "defect": null
+        },
+        "jsonify": {
+          "ok": true,
+          "equal": true,
+          "chars": 745,
+          "defect": null
+        },
+        "any_defect": false
+      },
+      {
+        "object": "new_big_phi.SystemIrreducibilityAnalysis",
+        "pickle": {
+          "ok": true,
+          "equal": true,
+          "bytes": 2220,
+          "defect": null
+        },
+        "jsonify": {
+          "ok": true,
+          "equal": true,
+          "chars": 5149,
+          "defect": null
+        },
+        "any_defect": false
+      },
+      {
+        "object": "PhiStructure",
+        "pickle": {
+          "ok": false,
+          "equal": false,
+          "bytes": 16449,
+          "defect": null
+        },
+        "jsonify": {
+          "ok": false,
+          "error": {
+            "type": "TypeError",
+            "message": "'AnalyticalRelations' object is not iterable",
+            "pyphi_frames": [
+              "jsonify.py:148 in jsonify",
+              "jsonify.py:102 in _jsonify_dict",
+              "jsonify.py:131 in jsonify",
+              "relations.py:263 in to_json"
+            ]
+          }
+        },
+        "any_defect": true
+      },
+      {
+        "object": "NullPhiStructure",
+        "pickle": {
+          "ok": true,
+          "equal": true,
+          "bytes": 655,
+          "defect": null
+        },
+        "jsonify": {
+          "ok": false,
+          "error": {
+            "type": "KeyError",
+            "message": "'_ties'",
+            "pyphi_frames": [
+              "jsonify.py:148 in jsonify",
+              "jsonify.py:102 in _jsonify_dict",
+              "jsonify.py:131 in jsonify",
+              "__init__.py:164 in to_json"
+            ]
+          }
+        },
+        "any_defect": true
+      },
+      {
+        "object": "CauseEffectStructure",
+        "pickle": {
+          "ok": true,
+          "equal": true,
+          "bytes": 15161,
+          "defect": null
+        },
+        "jsonify": {
+          "ok": true,
+          "equal": true,
+          "chars": 14009,
+          "defect": null
+        },
+        "any_defect": false
+      },
+      {
+        "object": "StateUnreachableError",
+        "pickle": {
+          "ok": false,
+          "equal": false,
+          "bytes": 139,
+          "defect": "state=(0, 0, 0), msg='The state The state (0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.'"
+        },
+        "jsonify": {
+          "ok": false,
+          "equal": false,
+          "chars": 17,
+          "defect": null
+        },
+        "any_defect": true
+      },
+      {
+        "object": "CoarseGrain",
+        "pickle": {
+          "ok": true,
+          "equal": true,
+          "bytes": 72,
+          "defect": null
+        },
+        "jsonify": {
+          "ok": false,
+          "equal": false,
+          "chars": 2,
+          "defect": null
+        },
+        "any_defect": true
+      },
+      {
+        "object": "Blackbox",
+        "pickle": {
+          "ok": true,
+          "equal": true,
+          "bytes": 61,
+          "defect": null
+        },
+        "jsonify": {
+          "ok": false,
+          "equal": false,
+          "chars": 2,
+          "defect": null
+        },
+        "any_defect": true
+      },
+      {
+        "object": "Bipartition",
+        "pickle": {
+          "ok": true,
+          "equal": true,
+          "bytes": 312,
+          "defect": null
+        },
+        "jsonify": {
+          "ok": false,
+          "equal": true,
+          "chars": 356,
+          "defect": "node_labels dropped: None"
+        },
+        "any_defect": true
+      }
+    ]
+  },
+  "H5_partition": {
+    "supported": true,
+    "n_reproduced": 6,
+    "n_tested": 7,
+    "defects": [
+      {
+        "id": "PART-01",
+        "name": "Bipartition_missing_documented_part0_part1",
+        "reproduced": true,
+        "detail": "hasattr(bp, 'part0')=False, hasattr(bp, 'part1')=False despite docstring 'Attributes: part0 (Part), part1 (Part)'"
+      },
+      {
+        "id": "PART-02",
+        "name": "KPartition_mechanism_unsorted_vs_purview_sorted",
+        "reproduced": true,
+        "detail": "mechanism=(2, 0) (unsorted) vs purview=(0, 2) (sorted)"
+      },
+      {
+        "id": "PART-03",
+        "name": "KPartition_order_sensitive_eq_hash",
+        "reproduced": true,
+        "detail": "KPartition(p0, p1) == KPartition(p1, p0) is False, hashes equal=False, after normalize equal=True"
+      },
+      {
+        "id": "PART-04",
+        "name": "KPartition_Bipartition_to_json_drops_node_labels",
+        "reproduced": true,
+        "detail": "Original node_labels=NodeLabels(('A', 'B', 'C')); after to_json/from_json: bp=None, kp=None"
+      },
+      {
+        "id": "PART-05",
+        "name": "Bipartition_duplicate_slots",
+        "reproduced": true,
+        "detail": "Bipartition.__slots__ duplicates parent KPartition.__slots__: ['_mechanism', '_purview', 'node_labels', 'parts']"
+      },
+      {
+        "id": "PART-06",
+        "name": "Bipartition_no_arity_validation_to_json_IndexError",
+        "reproduced": true,
+        "detail": "Bipartition accepted len=3 and len=1 without ValueError; bp_one.to_json() raised IndexError=True"
+      },
+      {
+        "id": "PART-07",
+        "name": "system_partitions_n1_edge_cases",
+        "reproduced": false,
+        "detail": "{\"DIRECTED_BI\": {\"ok\": true, \"count\": 0}, \"DIRECTED_BI_CUT_ONE\": {\"ok\": true, \"count\": 2}, \"DIRECTED_BI_SIMPLE\": {\"ok\": true, \"count\": 0}, \"TEMPORAL_DIRECTED_BI\": {\"ok\": true, \"count\": 0}, \"TEMPORAL_DIRECTED_BI_CUT_ONE\": {\"ok\": true, \"count\": 4}, \"GENERAL\": {\"ok\": true, \"count\": 1}, \"GENERAL_BIDIRECTIONAL\": {\"ok\": true, \"count\": 1}, \"SET_UNI/BI\": {\"ok\": true, \"count\": 1}}"
+      }
+    ]
+  },
+  "H6_precision": {
+    "supported": false,
+    "n_rows": 64,
+    "mip_flips": 0,
+    "irred_flips": 0,
+    "large_phi_diffs_gt_1e4": 0,
+    "max_phi_diff": 0.0
+  },
+  "upstream_issue_count": 5
+}

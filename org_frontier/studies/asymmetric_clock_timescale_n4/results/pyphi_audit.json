@@ -1,0 +1,75 @@
+{
+  "pyphi_path": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+  "pyphi_file_count": 77,
+  "modified_files_count": 0,
+  "defects_checked": 7,
+  "defects_reproduced": 5,
+  "defects": [
+    {
+      "id": "PYPHI-01",
+      "name": "negative_raw_sia_phi_unclamped",
+      "reproduced": true,
+      "file_line": "pyphi/new_big_phi/__init__.py:251-256",
+      "count_in_study": 8825,
+      "min_observed_phi": -1.0003880211873386,
+      "summary": "evaluate_partition() returns unclamped negative raw phi values instead of clamping intrinsic information loss at 0."
+    },
+    {
+      "id": "PYPHI-02",
+      "name": "state_unreachable_error_blocks_subset_sia",
+      "reproduced": true,
+      "file_line": "pyphi/validate.py:121-132 (called from pyphi/subsystem.py:110-111)",
+      "unreachable_full_count": 38,
+      "unreachable_subset_count": 604,
+      "summary": "Subsystem() raises StateUnreachableError on eps=0.0 states/subsets after conditioning on background nodes, blocking candidate-complex evaluation."
+    },
+    {
+      "id": "PYPHI-03",
+      "name": "state_unreachable_error_pickle_message_doubling",
+      "reproduced": true,
+      "file_line": "pyphi/exceptions.py:13-19",
+      "example_after_roundtrip": "The state The state (0, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "summary": "StateUnreachableError.__init__(state) formats msg into ValueError without __reduce__, so pickle round-tripping passes the formatted message string back as state and doubles the message."
+    },
+    {
+      "id": "PYPHI-04",
+      "name": "relabeling_asymmetry_raw_sia_phi",
+      "reproduced": true,
+      "file_line": "pyphi/new_big_phi/__init__.py:380-392 (shortcircuit_func=utils.is_falsy) & pyphi/resolve_ties.py",
+      "raw_asym_count": 754,
+      "max_raw_diff": 0.5131072261098788,
+      "clamped_asym_count": 0,
+      "max_clamped_diff": 0.0,
+      "summary": "MapReduce short-circuits on the first partition with phi <= 0 in node-label-dependent enumeration order, making raw sia.phi depend on arbitrary node numbering."
+    },
+    {
+      "id": "PYPHI-05",
+      "name": "relabeling_asymmetry_clamped_sia_phi",
+      "reproduced": false,
+      "file_line": "pyphi/new_big_phi/__init__.py:369-370 & pyphi/resolve_ties.py",
+      "clamped_asym_count": 0,
+      "max_clamped_diff": 0.0,
+      "summary": "Lexicographic tie-breaking in system_intrinsic_information can alter positive clamped sia.phi under isomorphic node relabeling."
+    },
+    {
+      "id": "PYPHI-06",
+      "name": "dead_code_partitions_equals_general",
+      "reproduced": true,
+      "file_line": "pyphi/new_big_phi/__init__.py:350-352",
+      "summary": "Inside if partitions is None, PyPhi checks if partitions == 'GENERAL' (unreachable dead code; meant partition_scheme == 'GENERAL'), silently disabling disconnecting-partition filtering for GENERAL scheme."
+    },
+    {
+      "id": "PYPHI-07",
+      "name": "monad_selfloop_numpy_indexing_indexerror",
+      "reproduced": false,
+      "file_line": "pyphi/new_big_phi/__init__.py:339",
+      "error": "",
+      "summary": "For a 1-node subsystem with node_index >= 1, subsystem.cm[subsystem.node_indices][subsystem.node_indices] indexes a (1, N) array at row k >= 1 and crashes with IndexError."
+    }
+  ],
+  "environment_disclosure": {
+    "graphillion_stub_present": true,
+    "graphillion_stub_path": "/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py",
+    "note": "Minimal graphillion.py stub exists in site-packages because C++ graphillion wheel is not built on this Linux box; whole-system sia() never imports or calls setset."
+  }
+}

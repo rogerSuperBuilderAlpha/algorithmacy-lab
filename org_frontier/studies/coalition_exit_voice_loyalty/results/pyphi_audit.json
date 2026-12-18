@@ -1,0 +1,600 @@
+{
+  "pyphi_path": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/__init__.py",
+  "precision": 13,
+  "cells_evaluated": 164,
+  "elapsed_s": 107.46,
+  "state_unreachable_error_pickle_bug": {
+    "file": "pyphi/exceptions.py",
+    "lines": "13-19",
+    "description": "StateUnreachableError.__init__(self, state) formats a message string and passes it to super().__init__ without defining __reduce__. Pickling/unpickling (e.g. across ProcessPoolExecutor) passes the formatted message back as 'state', corrupting err.state and double-wrapping the error message."
+  },
+  "dead_code_general_filter_bug": {
+    "file": "pyphi/new_big_phi/__init__.py",
+    "lines": "349-351",
+    "description": "Inside 'if partitions is None:', line 351 checks 'if partitions == \"GENERAL\":' instead of 'if partition_scheme == \"GENERAL\":', making the disconnecting-partition filter dead code whenever partitions is None."
+  },
+  "negative_phi": {
+    "total_events": 4462,
+    "cells_affected": 150,
+    "worst_event": {
+      "arm": "sym",
+      "mode": "outside",
+      "e_w": 0.0,
+      "e_c": 0.0,
+      "v": 0.0,
+      "l": 0.25,
+      "state": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "subset": "WP",
+      "phi": -1.3219280948873622
+    }
+  },
+  "maximal_complex_silent_tie_dropping": {
+    "positive_states": 460,
+    "tied_states": 113,
+    "cells_affected": 56
+  },
+  "system_state_ties": {
+    "tied_wcpv_states": 108,
+    "max_tied_pairs": 20,
+    "tie_spread_events_count": 17,
+    "tie_spread_examples": [
+      {
+        "e_w": 0.0,
+        "e_c": 0.0,
+        "v": 0.5,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "n_pairs": 9,
+        "min_phi": -0.07312031259014454,
+        "max_phi": 0.0,
+        "spread": 0.07312031259014454
+      },
+      {
+        "e_w": 0.0,
+        "e_c": 0.0,
+        "v": 0.5,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "n_pairs": 9,
+        "min_phi": -0.07312031259014454,
+        "max_phi": 0.0,
+        "spread": 0.07312031259014454
+      },
+      {
+        "e_w": 0.0,
+        "e_c": 0.0,
+        "v": 1.0,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "n_pairs": 9,
+        "min_phi": -0.29248125036057815,
+        "max_phi": 0.0,
+        "spread": 0.29248125036057815
+      },
+      {
+        "e_w": 0.0,
+        "e_c": 0.0,
+        "v": 1.0,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "n_pairs": 9,
+        "min_phi": -0.19498750024038541,
+        "max_phi": 0.0,
+        "spread": 0.19498750024038541
+      },
+      {
+        "e_w": 0.0,
+        "e_c": 0.0,
+        "v": 1.0,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "n_pairs": 9,
+        "min_phi": -0.19498750024038541,
+        "max_phi": 0.0,
+        "spread": 0.19498750024038541
+      },
+      {
+        "e_w": 0.0,
+        "e_c": 0.0,
+        "v": 1.0,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "n_pairs": 9,
+        "min_phi": -0.29248125036057815,
+        "max_phi": 0.0,
+        "spread": 0.29248125036057815
+      },
+      {
+        "e_w": 0.5,
+        "e_c": 0.5,
+        "v": 0.5,
+        "l": 0.0,
+        "mode": "outside",
+        "state": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "n_pairs": 12,
+        "min_phi": -0.29248125036057815,
+        "max_phi": -0.042481250360578114,
+        "spread": 0.25000000000000006
+      },
+      {
+        "e_w": 0.5,
+        "e_c": 0.5,
+        "v": 0.5,
+        "l": 0.0,
+        "mode": "outside",
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "n_pairs": 10,
+        "min_phi": -0.14624062518028907,
+        "max_phi": 0.0,
+        "spread": 0.14624062518028907
+      },
+      {
+        "e_w": 0.5,
+        "e_c": 0.5,
+        "v": 0.5,
+        "l": 0.0,
+        "mode": "outside",
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "n_pairs": 12,
+        "min_phi": -0.07312031259014454,
+        "max_phi": 0.0,
+        "spread": 0.07312031259014454
+      },
+      {
+        "e_w": 0.5,
+        "e_c": 0.5,
+        "v": 0.5,
+        "l": 0.0,
+        "mode": "outside",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "n_pairs": 12,
+        "min_phi": -0.14624062518028907,
+        "max_phi": -0.042481250360578114,
+        "spread": 0.10375937481971095
+      },
+      {
+        "e_w": 0.5,
+        "e_c": 0.5,
+        "v": 0.5,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "n_pairs": 6,
+        "min_phi": -0.22672264890212965,
+        "max_phi": -0.08048202372184057,
+        "spread": 0.14624062518028907
+      },
+      {
+        "e_w": 0.5,
+        "e_c": 0.5,
+        "v": 0.5,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "n_pairs": 6,
+        "min_phi": -0.12110323830864062,
+        "max_phi": -0.062547868500876,
+        "spread": 0.058555369807764615
+      },
+      {
+        "e_w": 0.5,
+        "e_c": 0.5,
+        "v": 1.0,
+        "l": 0.0,
+        "mode": "outside",
+        "state": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "n_pairs": 12,
+        "min_phi": -0.29248125036057815,
+        "max_phi": -0.14624062518028907,
+        "spread": 0.14624062518028907
+      },
+      {
+        "e_w": 0.5,
+        "e_c": 0.5,
+        "v": 1.0,
+        "l": 0.0,
+        "mode": "outside",
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "n_pairs": 10,
+        "min_phi": -0.14624062518028907,
+        "max_phi": 0.0,
+        "spread": 0.14624062518028907
+      },
+      {
+        "e_w": 0.5,
+        "e_c": 0.5,
+        "v": 1.0,
+        "l": 0.0,
+        "mode": "outside",
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "n_pairs": 12,
+        "min_phi": -0.14624062518028907,
+        "max_phi": 0.0,
+        "spread": 0.14624062518028907
+      }
+    ]
+  },
+  "wc_relabeling_symmetry_c3": {
+    "cells_checked": 10,
+    "violations_count": 24,
+    "violations": [
+      {
+        "e": 0.0,
+        "v": 0.5,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "subset": "WCPV",
+        "phi_orig": -0.19498750024038541,
+        "phi_swapped": 0.0,
+        "diff": 0.19498750024038541
+      },
+      {
+        "e": 0.0,
+        "v": 0.5,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "subset": "WCPV",
+        "phi_orig": 0.0,
+        "phi_swapped": -0.19498750024038541,
+        "diff": 0.19498750024038541
+      },
+      {
+        "e": 0.0,
+        "v": 0.5,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "subset": "WCPV",
+        "phi_orig": 0.0,
+        "phi_swapped": -0.19498750024038541,
+        "diff": 0.19498750024038541
+      },
+      {
+        "e": 0.0,
+        "v": 0.5,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "subset": "WCPV",
+        "phi_orig": -0.19498750024038541,
+        "phi_swapped": 0.0,
+        "diff": 0.19498750024038541
+      },
+      {
+        "e": 0.0,
+        "v": 1.0,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "subset": "WCPV",
+        "phi_orig": -0.19498750024038541,
+        "phi_swapped": 0.0,
+        "diff": 0.19498750024038541
+      },
+      {
+        "e": 0.0,
+        "v": 1.0,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "subset": "WCPV",
+        "phi_orig": 0.0,
+        "phi_swapped": -0.19498750024038541,
+        "diff": 0.19498750024038541
+      },
+      {
+        "e": 0.0,
+        "v": 1.0,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "subset": "WCPV",
+        "phi_orig": 0.0,
+        "phi_swapped": -0.29248125036057815,
+        "diff": 0.29248125036057815
+      },
+      {
+        "e": 0.0,
+        "v": 1.0,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "subset": "WCPV",
+        "phi_orig": -0.29248125036057815,
+        "phi_swapped": 0.0,
+        "diff": 0.29248125036057815
+      },
+      {
+        "e": 0.5,
+        "v": 0.5,
+        "l": 0.0,
+        "mode": "outside",
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "subset": "WCPV",
+        "phi_orig": 0.0,
+        "phi_swapped": -0.042481250360578114,
+        "diff": 0.042481250360578114
+      },
+      {
+        "e": 0.5,
+        "v": 0.5,
+        "l": 0.0,
+        "mode": "outside",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "subset": "WCPV",
+        "phi_orig": -0.042481250360578114,
+        "phi_swapped": 0.0,
+        "diff": 0.042481250360578114
+      },
+      {
+        "e": 0.5,
+        "v": 0.5,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "subset": "WCPV",
+        "phi_orig": -0.16096404744368115,
+        "phi_swapped": -0.29248125036057815,
+        "diff": 0.131517202916897
+      },
+      {
+        "e": 0.5,
+        "v": 0.5,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "subset": "WCPV",
+        "phi_orig": -0.29248125036057815,
+        "phi_swapped": -0.16096404744368115,
+        "diff": 0.131517202916897
+      },
+      {
+        "e": 0.5,
+        "v": 0.5,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "subset": "WCPV",
+        "phi_orig": -0.10730936496245409,
+        "phi_swapped": 0.0,
+        "diff": 0.10730936496245409
+      },
+      {
+        "e": 0.5,
+        "v": 0.5,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "subset": "WCPV",
+        "phi_orig": 0.0,
+        "phi_swapped": -0.10730936496245409,
+        "diff": 0.10730936496245409
+      },
+      {
+        "e": 0.5,
+        "v": 0.5,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "subset": "WCPV",
+        "phi_orig": 0.0,
+        "phi_swapped": -0.07698199200107815,
+        "diff": 0.07698199200107815
+      },
+      {
+        "e": 0.5,
+        "v": 0.5,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "subset": "WCPV",
+        "phi_orig": -0.07698199200107815,
+        "phi_swapped": 0.0,
+        "diff": 0.07698199200107815
+      },
+      {
+        "e": 0.5,
+        "v": 1.0,
+        "l": 0.0,
+        "mode": "outside",
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "subset": "WCPV",
+        "phi_orig": 0.0,
+        "phi_swapped": -0.29248125036057815,
+        "diff": 0.29248125036057815
+      },
+      {
+        "e": 0.5,
+        "v": 1.0,
+        "l": 0.0,
+        "mode": "outside",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "subset": "WCPV",
+        "phi_orig": -0.29248125036057815,
+        "phi_swapped": 0.0,
+        "diff": 0.29248125036057815
+      },
+      {
+        "e": 0.5,
+        "v": 1.0,
+        "l": 0.5,
+        "mode": "outside",
+        "state": [

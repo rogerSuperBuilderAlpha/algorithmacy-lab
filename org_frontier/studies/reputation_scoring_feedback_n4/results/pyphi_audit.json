@@ -1,0 +1,181 @@
+{
+  "pyphi_file": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/__init__.py",
+  "default_precision": 13,
+  "summary_counts": {
+    "precision_diffs": 1,
+    "precision_tested": 216,
+    "total_neg_phi": 6526,
+    "cells_with_neg_phi": 148,
+    "min_neg_phi": -1.6609640474436822,
+    "mutual_pos_sym_breaks": 0,
+    "mutual_neg_sym_breaks": 158,
+    "max_sym_neg_diff": 1.3575409726855965,
+    "total_mc_silent_ties": 150,
+    "total_mc_null_unreach": 106,
+    "total_unreachable": 2026,
+    "validate_bypass_confirmed": true,
+    "pickle_double_wrap_confirmed": true
+  },
+  "issues": [
+    {
+      "id": "PYPHI-REP-01",
+      "severity": "high",
+      "title": "PRECISION-dependent sia.phi / MIP truncation on near-identity (lambda -> 1) Markov chains",
+      "file_refs": [
+        "pyphi/new_big_phi/__init__.py:291-295 (sia_minimization_key rounds normalized_phi to config.PRECISION)",
+        "pyphi/utils.py (eq / round_phi precision quantization)"
+      ],
+      "observed_count": 1,
+      "tested_count": 216,
+      "ultra_probe": [
+        {
+          "delta": 0.01,
+          "lam": 0.99,
+          "phi_WCPR_p6": 0.0033148420894537726,
+          "phi_WPR_p6": 0.002000142933097069,
+          "part_WPR_p6": "2 parts: {WP,R}\n[[0 0 1]\n [0 0 1]\n [0 0 0]]",
+          "phi_WCPR_p13": 0.0033148420894537726,
+          "phi_WPR_p13": 0.002000142933097069,
+          "part_WPR_p13": "2 parts: {WP,R}\n[[0 0 1]\n [0 0 1]\n [0 0 0]]"
+        },
+        {
+          "delta": 0.001,
+          "lam": 0.999,
+          "phi_WCPR_p6": 0.0003283690051278429,
+          "phi_WPR_p6": 0.0001979810113321732,
+          "part_WPR_p6": "2 parts: {WP,R}\n[[0 0 1]\n [0 0 1]\n [0 0 0]]",
+          "phi_WCPR_p13": 0.0003283690051278429,
+          "phi_WPR_p13": 0.0001979810113321732,
+          "part_WPR_p13": "2 parts: {WP,R}\n[[0 0 1]\n [0 0 1]\n [0 0 0]]"
+        },
+        {
+          "delta": 0.0001,
+          "lam": 0.9999,
+          "phi_WCPR_p6": 3.2806010377770045e-05,
+          "phi_WPR_p6": 1.9777956842473873e-05,
+          "part_WPR_p6": "2 parts: {WP,R}\n[[0 0 1]\n [0 0 1]\n [0 0 0]]",
+          "phi_WCPR_p13": 3.2806010377770045e-05,
+          "phi_WPR_p13": 1.9777956842473873e-05,
+          "part_WPR_p13": "2 parts: {WP,R}\n[[0 0 1]\n [0 0 1]\n [0 0 0]]"
+        },
+        {
+          "delta": 1e-05,
+          "lam": 0.99999,
+          "phi_WCPR_p6": 3.280292396199891e-06,
+          "phi_WPR_p6": 1.977594428210924e-06,
+          "part_WPR_p6": "2 parts: {WP,R}\n[[0 0 1]\n [0 0 1]\n [0 0 0]]",
+          "phi_WCPR_p13": 3.280292396199891e-06,
+          "phi_WPR_p13": 1.977594428210924e-06,
+          "part_WPR_p13": "2 parts: {WP,R}\n[[0 0 1]\n [0 0 1]\n [0 0 0]]"
+        },
+        {
+          "delta": 1e-06,
+          "lam": 0.999999,
+          "phi_WCPR_p6": 3.280261535869942e-07,
+          "phi_WPR_p6": 1.9775743061627435e-07,
+          "part_WPR_p6": "2 parts: {WP,R}\n[[0 0 1]\n [0 0 1]\n [0 0 0]]",
+          "phi_WCPR_p13": 3.280261535869942e-07,
+          "phi_WPR_p13": 1.9775743061627435e-07,
+          "part_WPR_p13": "2 parts: {WP,R}\n[[0 0 1]\n [0 0 1]\n [0 0 0]]"
+        },
+        {
+          "delta": 1e-07,
+          "lam": 0.9999999,
+          "phi_WCPR_p6": 3.2802584448353265e-08,
+          "phi_WPR_p6": 1.977572303857806e-08,
+          "part_WPR_p6": "2 parts: {WP,R}\n[[0 0 1]\n [0 0 1]\n [0 0 0]]",
+          "phi_WCPR_p13": 3.2802584448353265e-08,
+          "phi_WPR_p13": 1.977572303857806e-08,
+          "part_WPR_p13": "2 parts: {WP,R}\n[[0 0 1]\n [0 0 1]\n [0 0 0]]"
+        },
+        {
+          "delta": 1e-08,
+          "lam": 0.99999999,
+          "phi_WCPR_p6": 3.2802580954291726e-09,
+          "phi_WPR_p6": 1.9775720706941573e-09,
+          "part_WPR_p6": "2 parts: {WP,R}\n[[0 0 1]\n [0 0 1]\n [0 0 0]]",
+          "phi_WCPR_p13": 3.2802580954291726e-09,
+          "phi_WPR_p13": 1.9775720706941573e-09,
+          "part_WPR_p13": "2 parts: {WP,R}\n[[0 0 1]\n [0 0 1]\n [0 0 0]]"
+        }
+      ],
+      "examples": [
+        {
+          "arch": "platform_curated",
+          "lam": 0.9999,
+          "w_r": 1.0,
+          "state": "1111",
+          "subset": "WCPR",
+          "spread": 1.3489336111512507e-05,
+          "by_precision": {
+            "6": {
+              "phi": 2.248194582049522e-05,
+              "partition": "3 parts: {W,C,PR}\n[[0 1 1 1]\n [1 0 1 1]\n [0 0 0 0]\n [0 0 0 0]]"
+            },
+            "9": {
+              "phi": 8.992609708982713e-06,
+              "partition": "2 parts: {C,WPR}\n[[0 0 0 0]\n [1 0 1 1]\n [0 0 0 0]\n [0 0 0 0]]"
+            },
+            "13": {
+              "phi": 8.992609708982713e-06,
+              "partition": "2 parts: {C,WPR}\n[[0 0 0 0]\n [1 0 1 1]\n [0 0 0 0]\n [0 0 0 0]]"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-REP-02",
+      "severity": "high",
+      "title": "Negative sia.phi breaks exact W <-> C permutation symmetry in mutual architecture",
+      "file_refs": [
+        "pyphi/new_big_phi/__init__.py:345-395 (short-circuit on first non-positive partition in sia)"
+      ],
+      "total_neg_phi_evals": 6526,
+      "cells_with_neg_phi": 148,
+      "min_neg_phi": -1.6609640474436822,
+      "mutual_pos_sym_breaks": 0,
+      "mutual_neg_sym_breaks": 158,
+      "max_sym_neg_diff": 1.3575409726855965,
+      "minimal_reproducer": {
+        "arch": "mutual",
+        "lam": 0.0,
+        "w_r": 0.0,
+        "eps": 0.05,
+        "state_a": "0100",
+        "phi_a": -0.27682734124061364,
+        "state_b": "1000",
+        "phi_b": 0.0,
+        "diff": 0.27682734124061364
+      }
+    },
+    {
+      "id": "PYPHI-REP-03",
+      "severity": "medium",
+      "title": "Silent tie-dropping in maximal_complex() and silent NullPhiStructure on unreachable states",
+      "file_refs": [
+        "pyphi/new_big_phi/__init__.py:604-640 (maximal_complex returns first argmax; swallows unreachable states)"
+      ],
+      "silent_tie_states": 150,
+      "null_on_unreachable_states": 106,
+      "cause_tie_evals": 9601,
+      "effect_tie_evals": 3986
+    },
+    {
+      "id": "PYPHI-REP-04",
+      "severity": "medium",
+      "title": "VALIDATE_SUBSYSTEM_STATES=False bypassed by _backward_tpm & StateUnreachableError pickle message doubling",
+      "file_refs": [
+        "pyphi/subsystem.py:111-113 (_backward_tpm called unconditionally)",
+        "pyphi/tpm.py:697-699 (raises StateUnreachableError on zero normalization)",
+        "pyphi/exceptions.py:13-19 (StateUnreachableError lacks __reduce__)"
+      ],
+      "validate_bypass_confirmed": true,
+      "pickle_double_wrap_confirmed": true,
+      "example_unreachable_state": "1000",
+      "pickle_orig_msg": "The state (1, 0, 0, 0) cannot be reached in the given TPM.",
+      "pickle_roundtrip_msg": "The state The state (1, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "total_unreachable_evals": 2026
+    }
+  ]
+}

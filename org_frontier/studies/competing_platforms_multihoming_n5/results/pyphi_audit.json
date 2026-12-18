@@ -1,0 +1,85 @@
+{
+  "pyphi_file": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/__init__.py",
+  "python_version": "3.13.5",
+  "graphillion_stub_used": true,
+  "findings": [
+    {
+      "id": "PYPHI-AUDIT-01",
+      "severity": "High",
+      "location": "pyphi/new_big_phi/__init__.py:578-582",
+      "issue": "maximal_complex() silently breaks ties by generator order, violating node-relabeling invariance",
+      "empirical_n5_evidence": {
+        "systems_with_per_state_mc_ties": "100/180",
+        "systems_with_global_top_ties": "84/180",
+        "tied_states_total": "365/1606",
+        "c2_relabeling_mismatches_in_single_pick": 1
+      }
+    },
+    {
+      "id": "PYPHI-AUDIT-02",
+      "severity": "High",
+      "location": "pyphi/new_big_phi/__init__.py:581 and 179-191",
+      "issue": "maximal_complex() returns NullPhiStructure on reducible states (missing .node_indices) and repr() crashes",
+      "empirical_n5_evidence": {
+        "test_system": "CTRL_inert_platforms state (0,0,0,0,0)",
+        "returned_type": "NullPhiStructure",
+        "has_node_indices": false,
+        "repr_error": "AttributeError: 'NoneType' object has no attribute 'coerce_to_labels'",
+        "states_with_empty_irreducible_complexes_in_run": 524
+      }
+    },
+    {
+      "id": "PYPHI-AUDIT-03",
+      "severity": "Critical",
+      "location": "pyphi/new_big_phi/__init__.py:350-360",
+      "issue": "Dead-code check 'if partitions == \"GENERAL\":' instead of 'partition_scheme == \"GENERAL\"' leaks no-op cut and returns silent phi=0.0 at n=5",
+      "empirical_n5_evidence": {
+        "tested": true,
+        "sys_id": "SH_coupled__S1=AND_S2=COPY__op=AND",
+        "state": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "default_phi": 2.0,
+        "general_scheme_phi": 0.0,
+        "false_zero_triggered": true,
+        "general_call_s": 0.0078
+      }
+    },
+    {
+      "id": "PYPHI-AUDIT-04",
+      "severity": "Medium",
+      "location": "pyphi/new_big_phi/__init__.py:369-370",
+      "issue": "Silent selection of ties[0] in system_state() can change whole-system Phi at n=5 without warning",
+      "empirical_n5_evidence": {
+        "strongly_connected_triadic_systems_sampled": 10,
+        "systems_with_nonzero_tie_phi_spread": 0,
+        "examples": []
+      }
+    },
+    {
+      "id": "PYPHI-AUDIT-05",
+      "severity": "Medium (Performance)",
+      "location": "pyphi/new_big_phi/__init__.py:372-392",
+      "issue": "Strongly-connected reducible n=5 systems evaluate up to 1,061 partitions per state without pre-checking zero-effect directional cuts",
+      "empirical_n5_evidence": {
+        "n_strongly_connected_reducible_systems": "62/180",
+        "runtime_s_on_sc_reducible": 104.813,
+        "share_of_total_runtime_pct": 8.7
+      }
+    },
+    {
+      "id": "PYPHI-AUDIT-06",
+      "severity": "Medium (Packaging/Python 3.13)",
+      "location": "pyphi/combinatorics.py:9 and pyphi/relations.py:9",
+      "issue": "Eager top-level 'from graphillion import setset' blocks Python 3.13 import despite 0 calls during new_big_phi.sia / irreducible_complexes",
+      "empirical_n5_evidence": {
+        "systems_completed_with_one_file_stub": 180,
+        "graphillion_runtime_calls": 0
+      }
+    }
+  ]
+}

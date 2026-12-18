@@ -1,0 +1,144 @@
+{
+  "study": "adversarial_channel_spoofing_n4",
+  "elapsed_s": 135.69053164299112,
+  "scale": {
+    "unique_sweep_networks": 117,
+    "c2_relabeling_networks": 12,
+    "total_network_evaluations": 129,
+    "total_sia_calls": 22704,
+    "jobs": 2
+  },
+  "controls": {
+    "C1_null_eps050": {
+      "pass": true,
+      "max_phi": 0.0,
+      "networks": 12
+    },
+    "C2_relabeling": {
+      "pass_raw": false,
+      "pass_clamped": true,
+      "checked_pairs": 2112,
+      "raw_asym_count": 150,
+      "max_raw_diff": 1.1882912248773396,
+      "clamped_asym_count": 0,
+      "max_clamped_diff": 0.0,
+      "worst_raw_example": {
+        "mode": "input_spoof",
+        "q": 0.5,
+        "rule": "AND",
+        "orig_subset": "HAO",
+        "rev_subset": "OAH",
+        "state": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "orig_raw": 0.0,
+        "rev_raw": -1.1882912248773396,
+        "diff": 1.1882912248773396
+      },
+      "worst_clamped_example": null
+    },
+    "C3_pyphi_integrity": {
+      "pass": true,
+      "py_files_before": 77,
+      "py_files_after": 77,
+      "sha256_before": "7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011",
+      "sha256_after": "7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011"
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "supported": false,
+      "modes": {
+        "input_spoof": {
+          "phi4_by_q": {
+            "0.2": 0.01774205821048747,
+            "0.4": 0.04152955076904989,
+            "0.5": 0.05651492461461429,
+            "0.6": 0.24748187432715452,
+            "0.8": 0.4905795508265791,
+            "1.0": 0.7542323139104098
+          },
+          "phi4_q0": 0.0,
+          "min_active_q": 0.2,
+          "delta_1_minus_05": 0.6977173892957955,
+          "supported": false
+        },
+        "oversight_spoof": {
+          "phi4_by_q": {
+            "0.2": 0.01774205821048747,
+            "0.4": 0.04152955076904989,
+            "0.5": 0.05651492461461429,
+            "0.6": 0.1792567251261613,
+            "0.8": 0.9367738217908635,
+            "1.0": 1.5084646278208198
+          },
+          "phi4_q0": 0.0,
+          "min_active_q": 0.2,
+          "delta_1_minus_05": 1.4519497032062054,
+          "supported": false
+        },
+        "dual_spoof": {
+          "phi4_by_q": {
+            "0.2": 0.03770816601867853,
+            "0.4": 0.08684620383170304,
+            "0.5": 0.19071996267696478,
+            "0.6": 0.30285918829663394,
+            "0.8": 0.4098378381567489,
+            "1.0": 0.4167029358621049
+          },
+          "phi4_q0": 0.0,
+          "min_active_q": 0.2,
+          "delta_1_minus_05": 0.2259829731851401,
+          "supported": false
+        }
+      }
+    },
+    "H2": {
+      "supported": true,
+      "mean_phi_win_input_spoof": 0.30373105723693544,
+      "mean_phi_win_oversight_spoof": 0.4135852664224517,
+      "abs_win_diff": 0.10985420918551625,
+      "mean_phi_4_input_spoof": 0.09699395897570323,
+      "mean_phi_4_oversight_spoof": 0.1522378726851109
+    },
+    "H3": {
+      "supported": false,
+      "s_incl_q0": 0.0,
+      "s_incl_q1_mean": 0.2708333333333333,
+      "s_incl_q1_by_mode": {
+        "input_spoof": 0.08333333333333333,
+        "oversight_spoof": 0.375,
+        "dual_spoof": 0.3541666666666667
+      }
+    },
+    "H4": {
+      "supported": false,
+      "h_incl_oversight_q0": 0.2916666666666667,
+      "h_incl_oversight_q05": 0.20833333333333334,
+      "h_incl_oversight_q1": 0.4583333333333333,
+      "drop_q0_to_q05": 0.08333333333333334
+    },
+    "H5": {
+      "supported": true,
+      "mean_phi_win_by_rule": {
+        "AND": 0.1791150727979466,
+        "XOR": 0.5067607017881457,
+        "MAJ": 0.2856111575410336
+      },
+      "mean_phi_4_by_rule": {
+        "AND": 6.472928629216313e-18,
+        "XOR": 0.3048966460964803,
+        "MAJ": 0.019169770597861548
+      },
+      "xor_minus_and_win": 0.3276456289901991
+    },
+    "H6": {
+      "supported": true,
+      "reproduced_count": 8,
+      "total_probes": 10
+    }
+  }
+}

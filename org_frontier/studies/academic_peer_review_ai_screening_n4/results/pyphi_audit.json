@@ -1,0 +1,1090 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "precision": 13,
+  "graphillion_stub": true,
+  "issues": [
+    {
+      "id": "PYPHI-PRAI-01",
+      "title": "Network(tpm, cm=None) silently defaults to an all-ones CM, defeating is_strong() pruning on sink nodes",
+      "file_lines": "pyphi/network.py:94-106 (Network._build_cm, cm=None default)",
+      "severity": "high",
+      "evidence": {
+        "regime": "(s_ai=1, r_open=0, eps=0.05): A and R are read-only sinks",
+        "per_rule": {
+          "AND": {
+            "slowdown_x": 18.258874965172595,
+            "cm_none_is_all_ones": true,
+            "explicit_neg_states": 0,
+            "cm_none_neg_states": 4,
+            "cm_none_worst": -0.7495100264089616,
+            "max_abs_diff_pos": 0.0
+          },
+          "XOR": {
+            "slowdown_x": 19.64304716496936,
+            "cm_none_is_all_ones": true,
+            "explicit_neg_states": 0,
+            "cm_none_neg_states": 4,
+            "cm_none_worst": -0.7495100264089616,
+            "max_abs_diff_pos": 0.0
+          },
+          "MAJ": {
+            "slowdown_x": 19.547574395207107,
+            "cm_none_is_all_ones": true,
+            "explicit_neg_states": 0,
+            "cm_none_neg_states": 4,
+            "cm_none_worst": -0.7495100264089616,
+            "max_abs_diff_pos": 0.0
+          }
+        }
+      },
+      "suggested_fix": "Infer cm from the TPM by default (ExplicitTPM.infer_cm()) or warn when cm is omitted."
+    },
+    {
+      "id": "PYPHI-PRAI-02",
+      "title": "Ghost edges at desk-screening s_ai = 1 - 1e-6: exact '!=' edge inference treats 1e-6 couplings as full edges; coarser PRECISION=6 can change MIPs",
+      "file_lines": "pyphi/tpm.py:470-477 (ExplicitTPM.infer_edge); pyphi/conf.py:722 (PRECISION default is 13)",
+      "severity": "medium",
+      "evidence": {
+        "regime": "(s_ai=1-1e-6, r_open=0, eps=0.05)",
+        "per_rule": {
+          "AND": {
+            "ghost_edges_in_cm": 3,
+            "max_phi13_ghost": 1.6227972450402388e-07,
+            "mip_flips_p6_vs_p13": 4,
+            "false_pos_p6": 0,
+            "sign_changes_p6": 2,
+            "max_abs_err_p6_vs_p13": 1.1132370675386122e-06,
+            "ghost_vs_lockin_sia_slowdown_x": 62.440364292733456,
+            "infer_cm_ghost_vs_lockin_slowdown_x": 1.2355255989226537,
+            "phi13_ghost": [
+              1.622797244279536e-07,
+              -0.7495097180264326,
+              -0.5405804505383383,
+              -1.1132352217819704e-06,
+              -1.1132362765573243e-06,
+              -0.7495097180264326,
+              -1.1132352216515102e-06,
+              -2.6379097296949544e-13,
+              -2.637909729694954e-13,
+              -1.1132352217819704e-06,
+              -0.7495097180264328,
+              -1.1132362765573243e-06,
+              -1.1132352216515102e-06,
+              -0.5405804505383384,
+              -0.749509718026433,
+              1.6227972450402388e-07
+            ]
+          },
+          "XOR": {
+            "ghost_edges_in_cm": 3,
+            "max_phi13_ghost": 1.6227972450402388e-07,
+            "mip_flips_p6_vs_p13": 4,
+            "false_pos_p6": 0,
+            "sign_changes_p6": 2,
+            "max_abs_err_p6_vs_p13": 1.1132370675386122e-06,
+            "ghost_vs_lockin_sia_slowdown_x": 58.35680264975594,
+            "infer_cm_ghost_vs_lockin_slowdown_x": 1.1524776861699157,
+            "phi13_ghost": [
+              1.622797244279536e-07,
+              -0.7495097180264326,
+              -0.5405804505383383,
+              -1.1132352217819704e-06,
+              -1.1132362765573243e-06,
+              -0.7495097180264326,
+              -1.1132352216515102e-06,
+              -2.6379097296949544e-13,
+              -2.637909729694954e-13,
+              -1.1132352217819704e-06,
+              -0.7495097180264328,
+              -1.1132362765573243e-06,
+              -1.1132352216515102e-06,
+              -0.5405804505383384,
+              -0.749509718026433,
+              1.6227972450402388e-07
+            ]
+          },
+          "MAJ": {
+            "ghost_edges_in_cm": 3,
+            "max_phi13_ghost": 1.6227972450402388e-07,
+            "mip_flips_p6_vs_p13": 4,
+            "false_pos_p6": 0,
+            "sign_changes_p6": 2,
+            "max_abs_err_p6_vs_p13": 1.1132370675386122e-06,
+            "ghost_vs_lockin_sia_slowdown_x": 60.41999839737541,
+            "infer_cm_ghost_vs_lockin_slowdown_x": 1.1624966728550028,
+            "phi13_ghost": [
+              1.622797244279536e-07,
+              -0.7495097180264326,
+              -0.5405804505383383,
+              -1.1132352217819704e-06,
+              -1.1132362765573243e-06,
+              -0.7495097180264326,
+              -1.1132352216515102e-06,
+              -2.6379097296949544e-13,
+              -2.637909729694954e-13,
+              -1.1132352217819704e-06,
+              -0.7495097180264328,
+              -1.1132362765573243e-06,
+              -1.1132352216515102e-06,
+              -0.5405804505383384,
+              -0.749509718026433,
+              1.6227972450402388e-07
+            ]
+          }
+        }
+      },
+      "suggested_fix": "Add an atol tolerance to infer_edge(); document PRECISION sensitivity near degenerate couplings."
+    },
+    {
+      "id": "PYPHI-PRAI-03",
+      "title": "Negative sia.phi values are returned and break node-relabeling invariance on non-positive states",
+      "file_lines": "pyphi/new_big_phi/__init__.py:297-413 (sia partition search)",
+      "severity": "high",
+      "evidence": {
+        "total_sia_calls": 23760,
+        "neg_sia_calls": 3001,
+        "neg_rate": 0.1263047138047138,
+        "worst_neg_sia": -1.667952450792477,
+        "relabel_pos_checked": 5,
+        "relabel_pos_max_diff": 0.0,
+        "relabel_neg_checked": 32,
+        "relabel_neg_breaks": 25,
+        "relabel_neg_max_diff": 0.21770579587242758,
+        "per_rule": {
+          "AND": {
+            "pos_states": 2,
+            "pos_max_diff": 0.0,
+            "neg_states": 14,
+            "neg_breaks": 9,
+            "neg_max_diff": 0.21609050119678466
+          },
+          "XOR": {
+            "pos_states": 1,
+            "pos_max_diff": 0.0,
+            "neg_states": 6,
+            "neg_breaks": 6,
+            "neg_max_diff": 0.13758573285041673
+          },
+          "MAJ": {
+            "pos_states": 2,
+            "pos_max_diff": 0.0,
+            "neg_states": 12,
+            "neg_breaks": 10,
+            "neg_max_diff": 0.21770579587242758
+          }
+        }
+      },
+      "suggested_fix": "Clamp non-positive sia.phi to 0 or evaluate all partitions before returning."
+    },
+    {
+      "id": "PYPHI-PRAI-04",
+      "title": "maximal_complex() returns NullPhiStructure without .node_indices on reducible states; ties among complexes resolved by iteration order",
+      "file_lines": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex)",
+      "severity": "medium",
+      "evidence": {
+        "calls": 240,
+        "null_phi_structure": 34,
+        "missing_node_indices": 34,
+        "null_types": [
+          "NullPhiStructure"
+        ],
+        "exceptions": [],
+        "n_exceptions": 0
+      },
+      "suggested_fix": "Return a consistent null analysis object exposing node_indices."
+    },
+    {
+      "id": "PYPHI-PRAI-05",
+      "title": "ExplicitTPM.conditionally_independent() fails on a valid 2D state-by-node TPM",
+      "file_lines": "pyphi/tpm.py:329-345 (ExplicitTPM.conditionally_independent)",
+      "severity": "low",
+      "evidence": {
+        "result": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      },
+      "suggested_fix": "Convert 2D SBN input to multidimensional form before the round-trip comparison.",
+      "confirmed": true
+    },
+    {
+      "id": "PYPHI-PRAI-06",
+      "title": "Arbitrary system cause/effect-state tie-breaking: specified system states are not equivariant under node relabeling (tie sets differ in size between labellings)",
+      "file_lines": "pyphi/new_big_phi/__init__.py:32-61 (system_intrinsic_information; docstring line 41)",
+      "severity": "medium",
+      "evidence": {
+        "per_perm": {
+          "cycle(A,R,E,S)->(R,E,S,A)": {
+            "system_state_checks": 1200,
+            "tied_system_states": 321,
+            "specified_state_mismatches": 67,
+            "mismatches_with_tie": 58,
+            "positive_phi_checks": 217,
+            "positive_phi_relabel_breaks": 0,
+            "nonpositive_phi_relabel_breaks": 538,
+            "mismatch_examples": [
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.5,
+                "state": [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "cause_state": [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "cause_ties": 4,
+                "relabeled_state": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "cause_state_relabeled": [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "cause_ties_relabeled": 2
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 1.0,
+                "state": [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "cause_state": [
+                  1,
+                  1,
+                  0,
+                  1
+                ],
+                "cause_ties": 1,
+                "relabeled_state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "cause_state_relabeled": [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "cause_ties_relabeled": 3
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.25,
+                "r_open": 1.0,
+                "state": [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "cause_state": [
+                  1,
+                  1,
+                  0,
+                  1
+                ],
+                "cause_ties": 1,
+                "relabeled_state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "cause_state_relabeled": [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "cause_ties_relabeled": 3
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.5,
+                "r_open": 0.0,
+                "state": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "cause_state": [
+                  1,
+                  1,
+                  0,
+                  1
+                ],
+                "cause_ties": 1,
+                "relabeled_state": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "cause_state_relabeled": [
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "cause_ties_relabeled": 1
+              }
+            ],
+            "nonpositive_break_examples": [
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.25,
+                "state": [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "phi": -0.23011690639465907,
+                "relabeled_state": [
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "phi_relabeled": -0.45853350264526355
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.25,
+                "state": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "phi": -0.2969021625244223,
+                "relabeled_state": [
+                  1,
+                  1,
+                  0,
+                  1
+                ],
+                "phi_relabeled": -0.16023882056867841
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.25,
+                "state": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "phi": -0.0704342282377957,
+                "relabeled_state": [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "phi_relabeled": -0.1272176137060284
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.25,
+                "state": [
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "phi": -0.10277681573013275,
+                "relabeled_state": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "phi_relabeled": -0.2969073805306384
+              }
+            ]
+          },
+          "A<->R": {
+            "system_state_checks": 1200,
+            "tied_system_states": 321,
+            "specified_state_mismatches": 9,
+            "mismatches_with_tie": 3,
+            "positive_phi_checks": 217,
+            "positive_phi_relabel_breaks": 0,
+            "nonpositive_phi_relabel_breaks": 508,
+            "mismatch_examples": [
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.5,
+                "state": [
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "cause_state": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "cause_ties": 1,
+                "relabeled_state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "cause_state_relabeled": [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "cause_ties_relabeled": 2
+              },
+              {
+                "rule": "XOR",
+                "s_ai": 0.0,
+                "r_open": 0.25,
+                "state": [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "cause_state": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "cause_ties": 1,
+                "relabeled_state": [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "cause_state_relabeled": [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "cause_ties_relabeled": 2
+              },
+              {
+                "rule": "XOR",
+                "s_ai": 0.0,
+                "r_open": 0.25,
+                "state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "cause_state": [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "cause_ties": 2,
+                "relabeled_state": [
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "cause_state_relabeled": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "cause_ties_relabeled": 1
+              },
+              {
+                "rule": "XOR",
+                "s_ai": 0.0,
+                "r_open": 0.25,
+                "state": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "cause_state": [
+                  1,
+                  1,
+                  0,
+                  1
+                ],
+                "cause_ties": 1,
+                "relabeled_state": [
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "cause_state_relabeled": [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "cause_ties_relabeled": 1
+              }
+            ],
+            "nonpositive_break_examples": [
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.25,
+                "state": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "phi": -0.07794036860063443,
+                "relabeled_state": [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "phi_relabeled": -0.1617917981466707
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.25,
+                "state": [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "phi": -0.23011690639465907,
+                "relabeled_state": [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "phi_relabeled": -0.45853350264526355
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.25,
+                "state": [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "phi": -0.03015669756753006,
+                "relabeled_state": [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "phi_relabeled": -0.02472007256698311
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.25,
+                "state": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "phi": -0.2969021625244223,
+                "relabeled_state": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "phi_relabeled": -0.27021475536265777
+              }
+            ]
+          },
+          "reverse": {
+            "system_state_checks": 1200,
+            "tied_system_states": 321,
+            "specified_state_mismatches": 93,
+            "mismatches_with_tie": 82,
+            "positive_phi_checks": 217,
+            "positive_phi_relabel_breaks": 0,
+            "nonpositive_phi_relabel_breaks": 497,
+            "mismatch_examples": [
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.5,
+                "state": [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "cause_state": [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "cause_ties": 4,
+                "relabeled_state": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "cause_state_relabeled": [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "cause_ties_relabeled": 2
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.5,
+                "state": [
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "cause_state": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "cause_ties": 1,
+                "relabeled_state": [
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "cause_state_relabeled": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "cause_ties_relabeled": 2
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 1.0,
+                "state": [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "cause_state": [
+                  1,
+                  1,
+                  0,
+                  1
+                ],
+                "cause_ties": 1,
+                "relabeled_state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "cause_state_relabeled": [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "cause_ties_relabeled": 3
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 1.0,
+                "state": [
+                  1,
+                  1,
+                  0,
+                  1
+                ],
+                "cause_state": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "cause_ties": 2,
+                "relabeled_state": [
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "cause_state_relabeled": [
+                  1,
+                  1,
+                  0,
+                  1
+                ],
+                "cause_ties_relabeled": 2
+              }
+            ],
+            "nonpositive_break_examples": [
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.25,
+                "state": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "phi": -0.07794036860063443,
+                "relabeled_state": [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "phi_relabeled": -0.31496211644334215
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.25,
+                "state": [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "phi": -0.23011690639465907,
+                "relabeled_state": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "phi_relabeled": -0.07534020682988822
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.25,
+                "state": [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "phi": -0.03015669756753006,
+                "relabeled_state": [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "phi_relabeled": -0.36127463084077366
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.25,
+                "state": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "phi": -0.2969021625244223,
+                "relabeled_state": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "phi_relabeled": -0.828002637287359
+              }
+            ]
+          },
+          "E<->S": {
+            "system_state_checks": 1200,
+            "tied_system_states": 321,
+            "specified_state_mismatches": 30,
+            "mismatches_with_tie": 19,
+            "positive_phi_checks": 217,
+            "positive_phi_relabel_breaks": 0,
+            "nonpositive_phi_relabel_breaks": 62,
+            "mismatch_examples": [
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.5,
+                "state": [
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "cause_state": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "cause_ties": 1,
+                "relabeled_state": [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "cause_state_relabeled": [
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "cause_ties_relabeled": 2
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 1.0,
+                "state": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "cause_state": [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "cause_ties": 2,
+                "relabeled_state": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "cause_state_relabeled": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "cause_ties_relabeled": 2
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.25,
+                "r_open": 1.0,
+                "state": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "cause_state": [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "cause_ties": 2,
+                "relabeled_state": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "cause_state_relabeled": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "cause_ties_relabeled": 2
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.5,
+                "r_open": 0.0,
+                "state": [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "cause_state": [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "cause_ties": 1,
+                "relabeled_state": [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "cause_state_relabeled": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "cause_ties_relabeled": 1
+              }
+            ],
+            "nonpositive_break_examples": [
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.5,
+                "state": [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "phi": 0.0,
+                "relabeled_state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "phi_relabeled": -0.15462995255695047
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.5,
+                "state": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "phi": 0.0,
+                "relabeled_state": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "phi_relabeled": -0.07163731222871375
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.75,
+                "state": [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "phi": 0.0,
+                "relabeled_state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "phi_relabeled": -0.03413085324067934
+              },
+              {
+                "rule": "AND",
+                "s_ai": 0.0,
+                "r_open": 0.75,
+                "state": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "phi": 0.0,
+                "relabeled_state": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "phi_relabeled": -0.5090575413785297
+              }
+            ]
+          }
+        },
+        "tied_system_states": 321,
+        "system_state_checks": 1200,
+        "tie_docstring": "pyphi/new_big_phi/__init__.py:41 'State ties are arbitrarily broken (for now).'"
+      },
+      "suggested_fix": "Resolve system-state ties canonically (independent of node order) or return the full tied set.",
+      "confirmed": true
+    },
+    {
+      "id": "PYPHI-PRAI-07",
+      "title": "Dead code: 'if partitions == \"GENERAL\"' nested inside 'if partitions is None' can never execute",
+      "file_lines": "pyphi/new_big_phi/__init__.py:350-352",
+      "severity": "low",
+      "evidence": {
+        "observation": "static inspection: the inner condition is unreachable"
+      },
+      "suggested_fix": "Move the GENERAL branch out of the 'partitions is None' block or delete it."
+    }
+  ],
+  "warnings_caught": [],
+  "warnings_caught_count": 0,
+  "site_packages_untouched": true,
+  "site_packages_py_files_hashed": 77,
+  "issues_count": 7
+}

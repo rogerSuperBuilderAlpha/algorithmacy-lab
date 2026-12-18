@@ -1,0 +1,1269 @@
+{
+  "study": "federated_learning_consortium_n5",
+  "date": "2026-12-18",
+  "pyphi_commit": "b78d0e342",
+  "pyphi_source_sha256_before": "328f29aa5b6ed5c38079a1dc3f2e0c51b015b18efcbdf6f99b1afb15989cd332",
+  "pyphi_source_sha256_after": "328f29aa5b6ed5c38079a1dc3f2e0c51b015b18efcbdf6f99b1afb15989cd332",
+  "pyphi_source_unchanged": true,
+  "graphillion_stub_disclosed": true,
+  "n_core_systems": 36,
+  "n_collapse_systems": 3,
+  "n_total_systems": 39,
+  "total_sia_calls": 10176,
+  "total_neg_sia_calls": 3432,
+  "total_wall_s": 357.144,
+  "controls": {
+    "C1_U_decoupled": {
+      "pass": true,
+      "n_systems": 12,
+      "max_inc_U": 0.0,
+      "max_phi_5": 0.0
+    },
+    "C2_mirror_symmetry": {
+      "exact_pass": false,
+      "symm_rate": 0.982083,
+      "pos_pairs": 893,
+      "pos_violations": 16,
+      "pos_max_diff": 0.6992746882
+    },
+    "C3_noise_collapse": {
+      "pass": true,
+      "n_systems": 3,
+      "total_pos_states": 0,
+      "max_mean_phi": 0.0
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "verdict": "SUPPORTED",
+      "details": [
+        [
+          "AND",
+          true,
+          8,
+          8
+        ],
+        [
+          "XOR",
+          true,
+          16,
+          16
+        ],
+        [
+          "MAJ",
+          true,
+          24,
+          24
+        ]
+      ]
+    },
+    "H2": {
+      "verdict": "SUPPORTED",
+      "details": {
+        "AND": {
+          "internal_capture": 12,
+          "pos_states": 14,
+          "frac": 0.857143,
+          "gt_50pct": true
+        },
+        "XOR": {
+          "internal_capture": 50,
+          "pos_states": 50,
+          "frac": 1.0,
+          "gt_50pct": true
+        },
+        "MAJ": {
+          "internal_capture": 56,
+          "pos_states": 60,
+          "frac": 0.933333,
+          "gt_50pct": true
+        }
+      }
+    },
+    "H3": {
+      "verdict": "REFUTED",
+      "rules_with_unique_5node": 0,
+      "all_rules_u_increased": false,
+      "details": {
+        "AND": {
+          "unique_5node_wins": 0,
+          "tied_5node_wins": 0,
+          "mean_inc_U_v_gt_0": 0.0,
+          "mean_inc_U_v0": 0.0,
+          "u_inc_increased": false
+        },
+        "XOR": {
+          "unique_5node_wins": 0,
+          "tied_5node_wins": 0,
+          "mean_inc_U_v_gt_0": 0.078125,
+          "mean_inc_U_v0": 0.0,
+          "u_inc_increased": true
+        },
+        "MAJ": {
+          "unique_5node_wins": 0,
+          "tied_5node_wins": 0,
+          "mean_inc_U_v_gt_0": 0.085938,
+          "mean_inc_U_v0": 0.0,
+          "u_inc_increased": true
+        }
+      }
+    },
+    "H4": {
+      "verdict": "REFUTED",
+      "details": {
+        "AND": {
+          "mean_phi_5": 0.01366187,
+          "mean_inc_U": 0.0
+        },
+        "XOR": {
+          "mean_phi_5": 0.01794262,
+          "mean_inc_U": 0.078125
+        },
+        "MAJ": {
+          "mean_phi_5": 0.0,
+          "mean_inc_U": 0.085938
+        }
+      }
+    },
+    "H5": {
+      "verdict": "REFUTED",
+      "pos_symm_rate": 0.982083,
+      "neg_violations": 327,
+      "mc_tied_states": 101,
+      "mc_h1_wins": 0,
+      "mc_h2_wins": 4
+    },
+    "H6": {
+      "verdict": "SUPPORTED",
+      "max_cm_none_slowdown_x": 77.94,
+      "n_reproduced_issues": 5
+    }
+  },
+  "winner_histograms": {
+    "AND_dp0.00_v0.00": {
+      "{H1,A} | {H2,A}": 4
+    },
+    "XOR_dp0.00_v0.00": {
+      "{H1,H2,A}": 16
+    },
+    "MAJ_dp0.00_v0.00": {
+      "{H1,H2,A}": 8,
+      "{H2,A}": 8,
+      "{H1,A}": 8,
+      "{H1,A} | {H2,A}": 8
+    },
+    "AND_dp0.00_v0.50": {
+      "{H1,H2,A}": 6,
+      "{H1,A} | {H2,A} | {H1,H2,A}": 2,
+      "{H2,A}": 4,
+      "{H1,A}": 4,
+      "{H1,H2}": 2
+    },
+    "XOR_dp0.00_v0.50": {
+      "{H1,H2,A,U}": 8,
+      "{H1,H2}": 16
+    },
+    "MAJ_dp0.00_v0.50": {
+      "{H1,H2,A}": 4,
+      "{H2,A}": 8,
+      "{H1,A}": 8,
+      "{H1,A} | {H2,A}": 4,
+      "{H1,H2}": 8
+    },
+    "AND_dp0.00_v1.00": {
+      "{H2,A}": 2,
+      "{H1,A}": 2,
+      "{H1,A} | {H2,A}": 2,
+      "{H1,H2}": 6,
+      "{H1,H2,A}": 2
+    },
+    "XOR_dp0.00_v1.00": {
+      "{H1,H2}": 32
+    },
+    "MAJ_dp0.00_v1.00": {
+      "{H2,A}": 4,
+      "{H1,A}": 4,
+      "{H1,A} | {H2,A}": 4,
+      "{H1,A,U} | {H2,A,U}": 4,
+      "{H1,H2}": 12
+    },
+    "AND_dp0.25_v0.00": {
+      "{H1,H2,A}": 4
+    },
+    "XOR_dp0.25_v0.00": {
+      "{H1,H2,A}": 16,
+      "{H1,A} | {H2,A}": 16
+    },
+    "MAJ_dp0.25_v0.00": {
+      "{H1,A} | {H2,A}": 16,
+      "{H2,A}": 8,
+      "{H1,A}": 8
+    },
+    "AND_dp0.25_v0.50": {
+      "{H1,A} | {H2,A} | {H1,H2,A}": 1,
+      "{H1,H2,A}": 4,
+      "{H1,A} | {H2,A}": 1,
+      "{H2,A}": 4,
+      "{H1,A}": 4,
+      "{H1,H2}": 2
+    },
+    "XOR_dp0.25_v0.50": {
+      "{H1,H2,A,U}": 8,
+      "{H1,H2}": 16,
+      "{A,P}": 1
+    },
+    "MAJ_dp0.25_v0.50": {
+      "{H1,A} | {H2,A}": 8,
+      "{H2,A}": 8,
+      "{H1,A}": 8,
+      "{H1,H2}": 6,
+      "{H1,H2,A}": 2
+    },
+    "AND_dp0.25_v1.00": {
+      "{A,P}": 1,
+      "{H2,A}": 2,
+      "{H1,A}": 2,
+      "{H1,A} | {H2,A}": 2,
+      "{H1,H2}": 8
+    },
+    "XOR_dp0.25_v1.00": {
+      "{H1,H2}": 32
+    },
+    "MAJ_dp0.25_v1.00": {
+      "{A,P}": 2,
+      "{H2,A}": 4,
+      "{H1,A}": 4,
+      "{H1,A} | {H2,A}": 4,
+      "{H1,A,U} | {H2,A,U}": 4,
+      "{H1,H2}": 12
+    },
+    "AND_dp0.50_v0.00": {
+      "{H1,H2,A}": 2,
+      "{A,P}": 6,
+      "{H1,A,P} | {H2,A,P}": 2
+    },
+    "XOR_dp0.50_v0.00": {
+      "{H1,H2,A}": 8,
+      "{A,P}": 4,
+      "{H1,A} | {H2,A}": 2,
+      "{H2,A}": 2,
+      "{H1,A}": 2
+    },
+    "MAJ_dp0.50_v0.00": {
+      "{H1,H2,A,P}": 4,
+      "{H2,A}": 8,
+      "{H1,A}": 8,
+      "{A,P}": 4,
+      "{H1,A} | {H2,A}": 4
+    },
+    "AND_dp0.50_v0.50": {
+      "{H1,A} | {H2,A}": 1,
+      "{H1,H2,A}": 3,
+      "{A,P}": 5,
+      "{H1,A,P} | {H2,A,P}": 1,
+      "{H2,A}": 3,
+      "{H1,A}": 3,
+      "{H1,H2}": 2,
+      "{H1,H2,A,P}": 1
+    },
+    "XOR_dp0.50_v0.50": {
+      "{H1,H2}": 22,
+      "{A,P}": 2,
+      "{H1,H2,A,U}": 2
+    },
+    "MAJ_dp0.50_v0.50": {
+      "{H1,H2,A,P}": 2,
+      "{H2,A}": 6,
+      "{H1,A}": 6,
+      "{H1,A} | {H2,A}": 4,
+      "{H1,H2}": 12,
+      "{H1,H2,A}": 2
+    },
+    "AND_dp0.50_v1.00": {
+      "{A,P}": 4,
+      "{H2,A}": 2,
+      "{H1,A}": 2,
+      "{H1,A} | {H2,A}": 2,
+      "{H1,H2}": 8
+    },
+    "XOR_dp0.50_v1.00": {
+      "{H1,H2}": 32
+    },
+    "MAJ_dp0.50_v1.00": {
+      "{A,P}": 6,
+      "{H1,A,U} | {H2,A,U}": 5,
+      "{H1,H2,A,U}": 2,
+      "{H1,H2}": 13,
+      "{H2,A}": 2,
+      "{H1,A}": 2
+    },
+    "AND_dp1.00_v0.00": {
+      "{A,P}": 8
+    },
+    "XOR_dp1.00_v0.00": {
+      "{A,P}": 16
+    },
+    "MAJ_dp1.00_v0.00": {
+      "{A,P}": 24
+    },
+    "AND_dp1.00_v0.50": {
+      "{A,P}": 8,
+      "{H1,H2}": 2
+    },
+    "XOR_dp1.00_v0.50": {
+      "{A,P}": 16,
+      "{H1,H2}": 12
+    },
+    "MAJ_dp1.00_v0.50": {
+      "{A,P}": 24,
+      "{H1,H2}": 4
+    },
+    "AND_dp1.00_v1.00": {
+      "{A,P}": 8,
+      "{H1,H2}": 4
+    },
+    "XOR_dp1.00_v1.00": {
+      "{H1,H2}": 32
+    },
+    "MAJ_dp1.00_v1.00": {
+      "{A,P}": 15,
+      "{H1,H2}": 13
+    }
+  },
+  "pos_violation_examples": [
+    {
+      "rule": "XOR",
+      "dp": 0.0,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subset": [
+        0,
+        1
+      ],
+      "mirror_state": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1
+      ],
+      "phi": -0.2680264501201049,
+      "mirror_phi": 0.4312482381250326,
+      "abs_diff": 0.6992746882451375
+    },
+    {
+      "rule": "XOR",
+      "dp": 0.0,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "subset": [
+        0,
+        1
+      ],
+      "mirror_state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1
+      ],
+      "phi": 0.4312482381250326,
+      "mirror_phi": -0.2680264501201049,
+      "abs_diff": 0.6992746882451375
+    },
+    {
+      "rule": "XOR",
+      "dp": 0.0,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "subset": [
+        0,
+        1
+      ],
+      "mirror_state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1
+      ],
+      "phi": -0.2680264501201049,
+      "mirror_phi": 0.4312482381250326,
+      "abs_diff": 0.6992746882451375
+    },
+    {
+      "rule": "XOR",
+      "dp": 0.0,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "subset": [
+        0,
+        1
+      ],
+      "mirror_state": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1
+      ],
+      "phi": 0.4312482381250326,
+      "mirror_phi": -0.2680264501201049,
+      "abs_diff": 0.6992746882451375
+    },
+    {
+      "rule": "XOR",
+      "dp": 0.25,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subset": [
+        0,
+        1
+      ],
+      "mirror_state": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1
+      ],
+      "phi": -0.2680264501201049,
+      "mirror_phi": 0.4312482381250326,
+      "abs_diff": 0.6992746882451375
+    },
+    {
+      "rule": "XOR",
+      "dp": 0.25,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "subset": [
+        0,
+        1
+      ],
+      "mirror_state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1
+      ],
+      "phi": 0.4312482381250326,
+      "mirror_phi": -0.2680264501201049,
+      "abs_diff": 0.6992746882451375
+    },
+    {
+      "rule": "XOR",
+      "dp": 0.25,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "subset": [
+        0,
+        1
+      ],
+      "mirror_state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1
+      ],
+      "phi": -0.2680264501201049,
+      "mirror_phi": 0.4312482381250326,
+      "abs_diff": 0.6992746882451375
+    },
+    {
+      "rule": "XOR",
+      "dp": 0.25,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "subset": [
+        0,
+        1
+      ],
+      "mirror_state": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1
+      ],
+      "phi": 0.4312482381250326,
+      "mirror_phi": -0.2680264501201049,
+      "abs_diff": 0.6992746882451375
+    },
+    {
+      "rule": "XOR",
+      "dp": 0.5,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subset": [
+        0,
+        1
+      ],
+      "mirror_state": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1
+      ],
+      "phi": -0.2680264501201049,
+      "mirror_phi": 0.4312482381250326,
+      "abs_diff": 0.6992746882451375
+    },
+    {
+      "rule": "XOR",
+      "dp": 0.5,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "subset": [
+        0,
+        1
+      ],
+      "mirror_state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1
+      ],
+      "phi": 0.4312482381250326,
+      "mirror_phi": -0.2680264501201049,
+      "abs_diff": 0.6992746882451375
+    },
+    {
+      "rule": "XOR",
+      "dp": 0.5,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "subset": [
+        0,
+        1
+      ],
+      "mirror_state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1
+      ],
+      "phi": -0.2680264501201049,
+      "mirror_phi": 0.4312482381250326,
+      "abs_diff": 0.6992746882451375
+    },
+    {
+      "rule": "XOR",
+      "dp": 0.5,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "subset": [
+        0,
+        1
+      ],
+      "mirror_state": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1
+      ],
+      "phi": 0.4312482381250326,
+      "mirror_phi": -0.2680264501201049,
+      "abs_diff": 0.6992746882451375
+    },
+    {
+      "rule": "XOR",
+      "dp": 1.0,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subset": [
+        0,
+        1
+      ],
+      "mirror_state": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1
+      ],
+      "phi": -0.2680264501201049,
+      "mirror_phi": 0.4312482381250326,
+      "abs_diff": 0.6992746882451375
+    },
+    {
+      "rule": "XOR",
+      "dp": 1.0,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "subset": [
+        0,
+        1
+      ],
+      "mirror_state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1
+      ],
+      "phi": 0.4312482381250326,
+      "mirror_phi": -0.2680264501201049,
+      "abs_diff": 0.6992746882451375
+    },
+    {
+      "rule": "XOR",
+      "dp": 1.0,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "subset": [
+        0,
+        1
+      ],
+      "mirror_state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1
+      ],
+      "phi": -0.2680264501201049,
+      "mirror_phi": 0.4312482381250326,
+      "abs_diff": 0.6992746882451375
+    }
+  ],
+  "neg_violation_examples": [
+    {
+      "rule": "AND",
+      "dp": 0.0,
+      "v": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "mirror_state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1,
+        2
+      ],
+      "phi": -0.7456295277202952,
+      "mirror_phi": 0.0,
+      "abs_diff": 0.7456295277202952
+    },
+    {
+      "rule": "AND",
+      "dp": 0.0,
+      "v": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "mirror_state": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "mirror_subset": [
+        0,
+        1,
+        2
+      ],
+      "phi": -0.7456295277202946,
+      "mirror_phi": 0.0,
+      "abs_diff": 0.7456295277202946
+    },
+    {
+      "rule": "AND",
+      "dp": 0.0,
+      "v": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "mirror_state": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "mirror_subset": [
+        0,
+        1,
+        2
+      ],
+      "phi": 0.0,
+      "mirror_phi": -0.7456295277202943,
+      "abs_diff": 0.7456295277202943
+    },
+    {
+      "rule": "XOR",
+      "dp": 0.0,
+      "v": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "mirror_state": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1,
+        2
+      ],
+      "phi": -0.39895306833742766,
+      "mirror_phi": -0.2447622057457312,
+      "abs_diff": 0.15419086259169645
+    },
+    {
+      "rule": "XOR",
+      "dp": 0.0,
+      "v": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "mirror_state": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "mirror_subset": [
+        0,
+        1,
+        2
+      ],
+      "phi": -0.3989530683374267,
+      "mirror_phi": -0.24476220574573118,
+      "abs_diff": 0.15419086259169554
+    },
+    {
+      "rule": "MAJ",
+      "dp": 0.0,
+      "v": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "mirror_state": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1,
+        2
+      ],
+      "phi": -0.3192791568828837,
+      "mirror_phi": -0.04351130496175131,
+      "abs_diff": 0.2757678519211324
+    },
+    {
+      "rule": "MAJ",
+      "dp": 0.0,
+      "v": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "mirror_state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1,
+        2
+      ],
+      "phi": -0.15963957844144192,
+      "mirror_phi": -0.043511304961751276,
+      "abs_diff": 0.11612827347969064
+    },
+    {
+      "rule": "MAJ",
+      "dp": 0.0,
+      "v": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "mirror_state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1,
+        2
+      ],
+      "phi": -0.31927915688288366,
+      "mirror_phi": -0.04351130496175122,
+      "abs_diff": 0.27576785192113246
+    },
+    {
+      "rule": "MAJ",
+      "dp": 0.0,
+      "v": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "mirror_state": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1,
+        2
+      ],
+      "phi": -0.15963957844144183,
+      "mirror_phi": -0.04351130496175123,
+      "abs_diff": 0.1161282734796906
+    },
+    {
+      "rule": "MAJ",
+      "dp": 0.0,
+      "v": 0.0,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "mirror_state": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "mirror_subset": [
+        0,
+        1,
+        2
+      ],
+      "phi": -0.04351130496175117,
+      "mirror_phi": -0.1596395784414418,
+      "abs_diff": 0.11612827347969062
+    },
+    {
+      "rule": "AND",
+      "dp": 0.0,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "mirror_state": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1,
+        2
+      ],
+      "phi": -0.04437436898080811,
+      "mirror_phi": -0.06575032031402724,
+      "abs_diff": 0.021375951333219123
+    },
+    {
+      "rule": "AND",
+      "dp": 0.0,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "mirror_state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1,
+        2
+      ],
+      "phi": 0.0,
+      "mirror_phi": -0.5304491925474868,
+      "abs_diff": 0.5304491925474868
+    },
+    {
+      "rule": "AND",
+      "dp": 0.0,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "subset": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "mirror_state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "phi": 0.0,
+      "mirror_phi": -0.2669961037223027,
+      "abs_diff": 0.2669961037223027
+    },
+    {
+      "rule": "AND",
+      "dp": 0.0,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "mirror_state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1,
+        2
+      ],
+      "phi": -0.04437436898080811,
+      "mirror_phi": -0.06575032031402735,
+      "abs_diff": 0.021375951333219234
+    },
+    {
+      "rule": "AND",
+      "dp": 0.0,
+      "v": 0.5,
+      "state": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "mirror_state": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "mirror_subset": [
+        0,
+        1,
+        2
+      ],
+      "phi": 0.0,
+      "mirror_phi": -0.5304491925474868,
+      "abs_diff": 0.5304491925474868
+    }
+  ]
+}

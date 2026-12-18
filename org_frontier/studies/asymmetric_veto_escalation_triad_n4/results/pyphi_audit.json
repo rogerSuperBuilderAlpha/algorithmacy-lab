@@ -1,0 +1,88 @@
+{
+  "pyphi_fingerprint_before": {
+    "pyphi_dir": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+    "py_file_count": 77,
+    "sha256": "cefe174c4b2a5828138a52d5a1f3d8bd39575ba248944625003c5bbd7a970b52"
+  },
+  "pyphi_fingerprint_after": {
+    "pyphi_dir": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+    "py_file_count": 77,
+    "sha256": "cefe174c4b2a5828138a52d5a1f3d8bd39575ba248944625003c5bbd7a970b52"
+  },
+  "pyphi_unmodified": true,
+  "defects_reproduced": 8,
+  "total_defects": 9,
+  "defects": {
+    "D1_negative_raw_sia_phi": {
+      "source": "pyphi/new_big_phi/__init__.py:297-413",
+      "reproduced": true,
+      "count": 1182,
+      "total_calls": 21452,
+      "min_raw_phi": -2.445275
+    },
+    "D2_relabeling_asymmetry": {
+      "source": "pyphi/new_big_phi/__init__.py:297-413",
+      "reproduced": true,
+      "pairs_checked": 2112,
+      "raw_asym": 67,
+      "clamped_asym": 0,
+      "max_raw_diff": 0.996661,
+      "max_clamped_diff": 0.0
+    },
+    "D3_infer_cm_mutation": {
+      "source": "pyphi/tpm.py:478-488",
+      "networks_tested": 45,
+      "mutated_count": 0,
+      "false_edges_added": 0,
+      "missed_edges": 0,
+      "reproduced": false
+    },
+    "D4_cm_none_slowdown_drift": {
+      "source": "pyphi/network.py:58-75, 94-106",
+      "explicit_cm_edges": 9,
+      "none_cm_edges": 16,
+      "explicit_s": 3.1952,
+      "none_s": 3.1295,
+      "slowdown_x": 0.979,
+      "max_phi_drift": 0.0,
+      "reproduced": true
+    },
+    "D5_null_phi_structure_friction": {
+      "source": "pyphi/new_big_phi/__init__.py:519-526",
+      "missing_attrs": [
+        "node_indices",
+        "subsystem"
+      ],
+      "reproduced": true,
+      "live_mc_attr_errors": 11
+    },
+    "D6_conditionally_independent": {
+      "source": "pyphi/tpm.py:329-347",
+      "result": null,
+      "exception": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) ",
+      "reproduced": true
+    },
+    "D7_state_unreachable_pickle_doubling": {
+      "source": "pyphi/exceptions.py:13-19",
+      "orig_str": "The state (0, 0, 0, 0) cannot be reached in the given TPM.",
+      "unpickled_str": "The state The state (0, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "doubled": true,
+      "reproduced": true,
+      "live_unreachable_exceptions": 147,
+      "live_worker_pickle_doubled": 12
+    },
+    "D8_cut_matrices_symmetric_asymmetry": {
+      "source": "pyphi/partition.py:721-745",
+      "total_matrices": 63,
+      "asymmetric_count": 32,
+      "reproduced": true
+    },
+    "D9_maximal_complex_singletons_flips": {
+      "source": "pyphi/new_big_phi/__init__.py:578-582",
+      "states_checked": 192,
+      "singletons": 80,
+      "relabeling_flips": 1,
+      "reproduced": true
+    }
+  }
+}

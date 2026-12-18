@@ -1,0 +1,10 @@
+object,pickle_ok,pickle_bytes,pickle_error,jsonify_ok,jsonify_warnings,jsonify_error
+Network,True,1388,,True,0,
+Subsystem,True,55935,,True,0,
+new_big_phi.SystemIrreducibilityAnalysis,True,2333,,True,11,
+PhiStructure,False,5370,round-trip equality False,False,11,TypeError: 'AnalyticalRelations' object is not iterable
+CauseEffectStructure,True,3617,,True,8,
+NullPhiStructure,True,655,,False,1,KeyError: '_ties'
+Concept,True,3409,,True,8,
+RepertoireIrreducibilityAnalysis,True,2331,,True,4,
+RelationFace,False,0,ValueError: phi keyword argument is required,,,

@@ -1,0 +1,93 @@
+{
+  "defects": {
+    "D1_bijective_subset_unreachable": {
+      "reproduced": true,
+      "location": "pyphi/validate.py:121-132; pyphi/subsystem.py:110-111",
+      "details": {
+        "NOT": {
+          "is_exact_permutation_matrix": true,
+          "full_unreachable": 0,
+          "subset_unreachable": 88,
+          "subset_calls": 160
+        },
+        "COPY": {
+          "is_exact_permutation_matrix": true,
+          "full_unreachable": 0,
+          "subset_unreachable": 88,
+          "subset_calls": 160
+        }
+      }
+    },
+    "D2_negative_raw_sia_phi": {
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:310-370",
+      "negative_count": 8677,
+      "total_sia_calls": 28512,
+      "min_raw_phi": -1.3219280948873622
+    },
+    "D3_raw_relabeling_asymmetry": {
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:310-370; pyphi/partition.py",
+      "raw_asymmetries": 80,
+      "paired_checks": 384,
+      "max_raw_diff": 0.788384573530295,
+      "clamped_asymmetries": 0
+    },
+    "D4_cut_matrices_symmetric_flag": {
+      "reproduced": true,
+      "location": "pyphi/partition.py:721-745",
+      "asymmetric_count": 32,
+      "total_matrices": 63
+    },
+    "D5_state_unreachable_pickle_doubling": {
+      "reproduced": true,
+      "location": "pyphi/exceptions.py:13-19",
+      "original_str": "The state (0, 1, 0, 1) cannot be reached in the given TPM.",
+      "unpickled_str": "The state The state (0, 1, 0, 1) cannot be reached in the given TPM. cannot be reached in the given TPM."
+    },
+    "D6_validate_flag_bypassed_by_backward_tpm": {
+      "reproduced": false,
+      "location": "pyphi/subsystem.py:110-113; pyphi/tpm.py:699",
+      "error_message": ""
+    },
+    "D7_serialization_deepcopy_and_relations": {
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:159-168; pyphi/relations.py:232,359,385; pyphi/tpm.py",
+      "details": {
+        "null_sia_to_json_error": "KeyError: '_ties'",
+        "deepcopy_subsystem_error": "AttributeError: 'numpy.ndarray' object has no attribute 'marginalize_out'",
+        "concrete_relations_error": "RuntimeError: graphillion stub: setset is not available",
+        "jsonify_sia_warnings": [
+          "Serializing ties in SystemIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+          "Serializing ties in RepertoireIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+          "Serializing ties in StateSpecification is not currently supported; tie information will be lost.",
+          "Serializing ties in RepertoireIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+          "Serializing ties in StateSpecification is not currently supported; tie information will be lost.",
+          "Serializing ties in StateSpecification is not currently supported; tie information will be lost.",
+          "Serializing ties in StateSpecification is not currently supported; tie information will be lost."
+        ]
+      }
+    },
+    "D8_dead_code_general_partitions": {
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:352"
+    },
+    "D9_state_value_gauge_symmetry_violation": {
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:370",
+      "violated_states": 8,
+      "total_states": 16,
+      "max_clamped_diff": 0.17596336639010104,
+      "example_not_0000_clamped": 0.0,
+      "example_copy_0101_clamped": 0.10781205953125819
+    }
+  },
+  "reproduced_count": 8,
+  "total_checked": 9,
+  "graphillion_stub": {
+    "exists": true,
+    "path": "/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py",
+    "size_bytes": 401,
+    "sha256": "9a83063404b8821364a844e6fd9ee815cb512361a266071abe72d961ff30e65f"
+  }
+}

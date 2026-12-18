@@ -1,0 +1,147 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "python_env": "/workspace/obgs-venv/bin/python",
+  "graphillion_stub_disclosed": true,
+  "issues": [
+    {
+      "id": "PYPHI-MACRO-01",
+      "severity": "High",
+      "location": "pyphi/tpm.py:329-341",
+      "title": "ExplicitTPM.conditionally_independent() crashes with ValueError on 2D state-by-node TPMs",
+      "tested": 14,
+      "triggered": 14,
+      "sample_error": "operands could not be broadcast together with shapes (8,3) (2,2,2,3) ",
+      "reproducer": "ExplicitTPM(np.zeros((8, 3))).conditionally_independent()",
+      "fix": "Convert tpm to multidimensional via convert.to_multidimensional(tpm) before subtracting there_and_back_again (or return True directly for state-by-node TPMs, which are conditionally independent by definition)."
+    },
+    {
+      "id": "PYPHI-MACRO-02",
+      "severity": "High",
+      "location": "pyphi/tpm.py:470-476",
+      "title": "ExplicitTPM.infer_edge() / infer_cm() uses exact float inequality (!=), inventing spurious edges on matrix-powered TPMs P^k",
+      "noisy_k2_4_tested": 396,
+      "rows_with_spurious_edges": 184,
+      "total_spurious_edges": 934,
+      "examples": [
+        {
+          "form_id": "n3_sm_CONST_0",
+          "n": 3,
+          "k": 2,
+          "spurious_edges": 3,
+          "max_diff": 2.7755575615628914e-17
+        },
+        {
+          "form_id": "n3_sm_CONST_0",
+          "n": 3,
+          "k": 4,
+          "spurious_edges": 3,
+          "max_diff": 1.3877787807814457e-17
+        },
+        {
+          "form_id": "n3_sm_AND",
+          "n": 3,
+          "k": 2,
+          "spurious_edges": 2,
+          "max_diff": 1.1102230246251565e-16
+        },
+        {
+          "form_id": "n3_sm_AND",
+          "n": 3,
+          "k": 3,
+          "spurious_edges": 5,
+          "max_diff": 3.3306690738754696e-16
+        },
+        {
+          "form_id": "n3_sm_AND",
+          "n": 3,
+          "k": 4,
+          "spurious_edges": 4,
+          "max_diff": 2.220446049250313e-16
+        },
+        {
+          "form_id": "n3_sm_W_AND_NOT_C",
+          "n": 3,
+          "k": 2,
+          "spurious_edges": 5,
+          "max_diff": 1.1102230246251565e-16
+        },
+        {
+          "form_id": "n3_sm_W_AND_NOT_C",
+          "n": 3,
+          "k": 3,
+          "spurious_edges": 6,
+          "max_diff": 4.163336342344337e-17
+        },
+        {
+          "form_id": "n3_sm_W_AND_NOT_C",
+          "n": 3,
+          "k": 4,
+          "spurious_edges": 8,
+          "max_diff": 8.326672684688674e-17
+        },
+        {
+          "form_id": "n3_sm_W",
+          "n": 3,
+          "k": 2,
+          "spurious_edges": 3,
+          "max_diff": 3.3306690738754696e-16
+        },
+        {
+          "form_id": "n3_sm_W",
+          "n": 3,
+          "k": 3,
+          "spurious_edges": 3,
+          "max_diff": 1.1102230246251565e-16
+        }
+      ],
+      "fix": "Replace tpm[a_off][b] != tpm[a_on][b] with not np.isclose(tpm[a_off][b], tpm[a_on][b], rtol=0.0, atol=1e-12)."
+    },
+    {
+      "id": "PYPHI-MACRO-03",
+      "severity": "Medium",
+      "location": "pyphi/tpm.py:329-347 & pyphi/convert.py:218-275",
+      "title": "ConditionallyDependentError gives zero diagnostic (no residual/state), while sbs2sbn() and VALIDATE_CONDITIONAL_INDEPENDENCE=False silently drop cross-node correlations with 0 warnings",
+      "noisy_k2_total": 132,
+      "noisy_k2_ci_violating": 126,
+      "sbn_silent_zero_warnings": 126,
+      "valoff_silent_zero_warnings": 126,
+      "median_tv_loss_k2": 0.129008,
+      "max_tv_loss_k2": 0.297148,
+      "fix": "Include max |P - P_proj|, max-row TV distance, and worst row index in ConditionallyDependentError; emit a RuntimeWarning when VALIDATE_CONDITIONAL_INDEPENDENCE=False drops non-trivial dependence."
+    },
+    {
+      "id": "PYPHI-MACRO-04",
+      "severity": "Medium",
+      "location": "pyphi/convert.py:288-293 vs 374, 388",
+      "title": "state_by_node2state_by_state() docstring claims big-endian output while code outputs little-endian",
+      "verified_little_endian_col_for_state_10": 1,
+      "docstring_contradiction_confirmed": true,
+      "reproducer": "convert.state_by_node2state_by_state(np.array([[0,0],[1,0],[0,1],[1,1]], float))[1]  # peaks at col 1 (LE), not col 2 (BE)"
+    },
+    {
+      "id": "PYPHI-MACRO-05",
+      "severity": "Low",
+      "location": "pyphi/tpm.py:279",
+      "title": "ExplicitTPM._validate_shape() accepts non-power-of-2 square matrices (e.g., 3x3) as valid state-by-state TPMs",
+      "accepted_3x3_shape": true,
+      "fix": "Check (tpm.shape[0] & (tpm.shape[0] - 1)) == 0 and tpm.shape[0] >= 2 for state-by-state TPMs."
+    },
+    {
+      "id": "PYPHI-MACRO-06",
+      "severity": "Low",
+      "location": "pyphi/tpm.py:254-256",
+      "title": "_validate_probabilities() sets atol=1e-15 but leaves default rtol=1e-5, silently accepting rows summing to 1.000008",
+      "accepted_row_sum_1_000008": true,
+      "fix": "Pass rtol=0.0, atol=1e-12 to np.isclose."
+    },
+    {
+      "id": "PYPHI-MACRO-07",
+      "severity": "Medium",
+      "location": "pyphi/tpm.py:699 & pyphi/subsystem.py:113",
+      "title": "VALIDATE_SUBSYSTEM_STATES=False does not prevent StateUnreachableError inside backward_tpm()",
+      "reproduced_on_const0_state_100": true,
+      "reproducer": "pyphi.config.VALIDATE_SUBSYSTEM_STATES = False; pyphi.Subsystem(Network(np.zeros((8,3))), (1,0,0), (0,1,2))",
+      "fix": "Either document that IIT-4.0 backward_tpm unconditionally requires reachable states regardless of VALIDATE_SUBSYSTEM_STATES, or handle unreachable cause_tpm gracefully when VALIDATE_SUBSYSTEM_STATES is False."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+Control gate
+  C1a factoring control (C decoupled): dyadic Φ=0.000000  PASS
+  C1a irreducible control (full coupling): triadic Φ=0.830075  PASS
+  C1b AND (3-of-3): triadic Φ=3.000000 core={S,P1,P2,P3}  PASS
+  C1b OR (1-of-3): triadic Φ=3.000000 core={S,P1,P2,P3}  PASS
+  C1b 2-of-3: dyadic Φ=0.000000 core=none  PASS
+C1 gate_c1() baseline: PASS
+111q1   eta=0.20 whole=1.041518 top=1.041518 ratio=   1.0000 full=Y ties=[SP1P2P3]
+1111q2  eta=0.20 whole=0.035822 top=0.179110 ratio=   5.0000 full=N ties=[SP1,SP2,SP3,SP4]
+2111q3  eta=0.20 whole=0.008897 top=0.226478 ratio=  25.4566 full=N ties=[SP1]
+211q2   eta=0.40 whole=0.013087 top=0.132569 ratio=  10.1301 full=N ties=[SP1]
+2211q2  eta=0.40 whole=0.007095 top=0.037470 ratio=   5.2810 full=N ties=[SP1,SP2,SP1P2] neg=-0.153450(00000,10000)
+C2 anchors (OR3, 2of4, 2111q3 at eta=0.2): PASS
+QUICK OK

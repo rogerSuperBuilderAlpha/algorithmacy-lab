@@ -1,0 +1,142 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "graphillion_stub": true,
+  "total_sia_calls": 21120,
+  "issues": [
+    {
+      "id": "PYPHI-ERG4-01",
+      "severity": "Medium",
+      "component": "pyphi/new_big_phi/__init__.py:297-413",
+      "title": "Exact AND/OR 0<->1 bit-flip duality breaks in raw sia.phi",
+      "raw_breaks_gt_1e-9": 220,
+      "positive_phi_breaks_gt_1e-9": 0,
+      "max_raw_abs_diff": 2.258366801811376,
+      "max_pos_abs_diff": 0.0,
+      "examples": [
+        {
+          "topology": "Mediated_Star",
+          "eps": 0.01,
+          "state_AND": "1000",
+          "state_OR": "0111",
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "phi_AND": 0.0,
+          "phi_OR": -0.7411525280061018,
+          "abs_diff": 0.7411525280061018
+        },
+        {
+          "topology": "Mediated_Star",
+          "eps": 0.01,
+          "state_AND": "1000",
+          "state_OR": "0111",
+          "subset": [
+            0,
+            2,
+            3
+          ],
+          "phi_AND": 0.0,
+          "phi_OR": -0.7411525280061018,
+          "abs_diff": 0.7411525280061018
+        },
+        {
+          "topology": "Mediated_Star",
+          "eps": 0.01,
+          "state_AND": "1000",
+          "state_OR": "0111",
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "phi_AND": -0.797052370547292,
+          "phi_OR": -0.6578752852819003,
+          "abs_diff": 0.13917708526539174
+        },
+        {
+          "topology": "Mediated_Star",
+          "eps": 0.01,
+          "state_AND": "0100",
+          "state_OR": "1011",
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "phi_AND": -0.7893632101918907,
+          "phi_OR": 0.0,
+          "abs_diff": 0.7893632101918907
+        },
+        {
+          "topology": "Mediated_Star",
+          "eps": 0.01,
+          "state_AND": "0100",
+          "state_OR": "1011",
+          "subset": [
+            1,
+            2,
+            3
+          ],
+          "phi_AND": 0.0,
+          "phi_OR": -0.7411525280061001,
+          "abs_diff": 0.7411525280061001
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-ERG4-02",
+      "severity": "High",
+      "component": "pyphi/tpm.py:478-488 & pyphi/convert.py:218-391",
+      "title": "ExplicitTPM.infer_cm() zero-tolerance edge inference produces spurious edges after sbn2sbs->sbs2sbn round-trip",
+      "networks_checked": 120,
+      "direct_spurious_edges_total": 0,
+      "direct_missing_edges_total": 0,
+      "roundtrip_max_tpm_err": 2.220446049250313e-16,
+      "roundtrip_spurious_edges_total": 528,
+      "roundtrip_networks_with_spurious_edges": 99,
+      "roundtrip_missing_edges_total": 0
+    },
+    {
+      "id": "PYPHI-ERG4-03",
+      "severity": "Medium",
+      "component": "pyphi/new_big_phi/__init__.py:297-413",
+      "title": "Negative sia.phi returned under SHORTCIRCUIT_SIA=True",
+      "neg_sia_calls": 1625,
+      "neg_sia_fraction": 0.07694128787878787,
+      "worst_neg_sia": -4.307221207411705
+    },
+    {
+      "id": "PYPHI-ERG4-04",
+      "severity": "Medium",
+      "component": "pyphi/new_big_phi/__init__.py:578-582",
+      "title": "maximal_complex() silently drops exact argmax subset ties",
+      "states_with_exact_ties": 284,
+      "states_where_maximal_complex_dropped_ties": 284
+    },
+    {
+      "id": "PYPHI-ERG4-05",
+      "severity": "High",
+      "component": "pyphi/new_big_phi/__init__.py:350-375",
+      "title": "system_state (cause, effect) ties and sia.phi spread across tied states",
+      "whole_system_calls_with_ties": 179,
+      "calls_with_nonzero_phi_spread": 41,
+      "max_phi_spread": 0.9398244845253436
+    },
+    {
+      "id": "PYPHI-ERG4-06",
+      "severity": "Low",
+      "component": "pyphi/conf.py & pyphi/new_big_phi/__init__.py",
+      "title": "PRECISION sensitivity (6 vs 9 vs 13) at low noise eps=0.01",
+      "total_states_checked": 192,
+      "shifts_p6_vs_p13_gt_1e-6": 0,
+      "shifts_p9_vs_p13_gt_1e-9": 0,
+      "false_pos_p6_vs_p13": 0,
+      "max_abs_diff_p6_vs_p13": 0.0,
+      "max_abs_diff_p9_vs_p13": 0.0,
+      "examples": []
+    }
+  ]
+}

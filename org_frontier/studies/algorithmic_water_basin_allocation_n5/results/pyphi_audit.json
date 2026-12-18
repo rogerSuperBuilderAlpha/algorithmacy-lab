@@ -1,0 +1,224 @@
+{
+  "reproduced_count": 8,
+  "total_probes": 8,
+  "issues": [
+    {
+      "id": "PYPHI-WB-01",
+      "title": "Network(tpm, cm=None) defaults to all-ones 5x5 cm causing severe n=5 slowdown",
+      "location": "pyphi/network.py (Network.__init__ cm default)",
+      "reproduced": true,
+      "max_slowdown_x": 88.63,
+      "details": [
+        {
+          "g": 1.0,
+          "f": 0.0,
+          "rule": "XOR",
+          "explicit_edges": 7,
+          "dt_explicit_s": 0.00409,
+          "dt_none_s": 0.155308,
+          "slowdown_x": 37.97,
+          "max_abs_phi_drift": 0.39338924038039425
+        },
+        {
+          "g": 0.0,
+          "f": 0.0,
+          "rule": "XOR",
+          "explicit_edges": 9,
+          "dt_explicit_s": 0.003068,
+          "dt_none_s": 0.271888,
+          "slowdown_x": 88.63,
+          "max_abs_phi_drift": 0.04302138799816675
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-WB-02",
+      "title": "pyphi.new_big_phi.sia() returns negative raw phi values",
+      "location": "pyphi/new_big_phi/__init__.py:297-413",
+      "reproduced": true,
+      "neg_sia_calls": 7415,
+      "total_sweep_sia_calls": 52416,
+      "min_raw_phi": -4.160216905111278,
+      "worst_example": {
+        "g": 1.0,
+        "f": 1.0,
+        "rule": "AND",
+        "eps": 0.01,
+        "state": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "subset": "UDABE",
+        "raw_phi": -4.160216905111278
+      }
+    },
+    {
+      "id": "PYPHI-WB-03",
+      "title": "sbn2sbs -> sbs2sbn floating-point drift mutates ExplicitTPM.infer_cm()",
+      "location": "pyphi/convert.py:218-391; pyphi/tpm.py:478-488",
+      "reproduced": true,
+      "mutated_networks": 39,
+      "networks_tested": 39,
+      "total_false_edges": 349,
+      "max_roundtrip_abs_drift": 3.3306690738754696e-16
+    },
+    {
+      "id": "PYPHI-WB-04",
+      "title": "partition._cut_matrices(5, symmetric=True) yields asymmetric cut matrices",
+      "location": "pyphi/partition.py:721",
+      "reproduced": true,
+      "asymmetric_count": 992,
+      "total_matrices": 1023,
+      "asymmetric_fraction": 0.969697
+    },
+    {
+      "id": "PYPHI-WB-05",
+      "title": "NullPhiStructure returned by maximal_complex() lacks .node_indices attribute",
+      "location": "pyphi/new_big_phi/__init__.py:519-526",
+      "reproduced": true,
+      "missing_count": 32,
+      "states_tested": 32
+    },
+    {
+      "id": "PYPHI-WB-06",
+      "title": "maximal_complex() returns 1-node singletons and/or flips winners under U<->D symmetry",
+      "location": "pyphi/new_big_phi/__init__.py:578-582",
+      "reproduced": true,
+      "singletons": 0,
+      "mc_swap_winner_flips": 6,
+      "mc_states_tested": 96,
+      "sia_c2_swap_raw_mismatches": 54,
+      "sia_c2_rev_raw_mismatches": 76,
+      "flip_examples": [
+        {
+          "g": 1.0,
+          "f": 1.0,
+          "rule": "AND",
+          "state": [
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "orig_nodes": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "swap_mapped_nodes": [
+            0,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "g": 1.0,
+          "f": 1.0,
+          "rule": "AND",
+          "state": [
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "orig_nodes": [
+            1,
+            3,
+            4
+          ],
+          "swap_mapped_nodes": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "g": 1.0,
+          "f": 1.0,
+          "rule": "MAJ",
+          "state": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "orig_nodes": [
+            1,
+            3,
+            4
+          ],
+          "swap_mapped_nodes": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "g": 1.0,
+          "f": 1.0,
+          "rule": "MAJ",
+          "state": [
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "orig_nodes": [
+            1,
+            3,
+            4
+          ],
+          "swap_mapped_nodes": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "g": 1.0,
+          "f": 1.0,
+          "rule": "MAJ",
+          "state": [
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "orig_nodes": [
+            1,
+            2
+          ],
+          "swap_mapped_nodes": [
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-WB-07",
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on valid 2D state-by-node TPM",
+      "location": "pyphi/tpm.py:329-347",
+      "reproduced": true,
+      "error": "ValueError: operands could not be broadcast together with shapes (32,5) (2,2,2,2,2,5) "
+    },
+    {
+      "id": "PYPHI-WB-08",
+      "title": "StateUnreachableError doubles its error message upon pickle round-trip",
+      "location": "pyphi/exceptions.py:13-19",
+      "reproduced": true,
+      "original_str": "The state (0, 0, 0, 0, 0) cannot be reached in the given TPM.",
+      "unpickled_str": "The state The state (0, 0, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+    }
+  ]
+}

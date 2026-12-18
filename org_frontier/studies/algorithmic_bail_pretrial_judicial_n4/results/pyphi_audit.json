@@ -1,0 +1,2941 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "precision": 13,
+  "graphillion": "stub module graphillion.py",
+  "probes": {
+    "cm_none_vs_infer_cm_decoupled_dc": [
+      {
+        "rule": "AND",
+        "t_cm_none_s": 0.1831676890142262,
+        "t_infer_cm_s": 0.01003132900223136,
+        "slowdown": 18.259563510825192,
+        "neg_states_cm_none": 0,
+        "min_cm_none": 0.0,
+        "neg_states_infer_cm": 0,
+        "min_infer_cm": 0.0,
+        "max_abs_diff": 0.0
+      },
+      {
+        "rule": "XOR",
+        "t_cm_none_s": 0.1721263219951652,
+        "t_infer_cm_s": 0.01994029199704528,
+        "slowdown": 8.632086331567793,
+        "neg_states_cm_none": 0,
+        "min_cm_none": 0.0,
+        "neg_states_infer_cm": 0,
+        "min_infer_cm": 0.0,
+        "max_abs_diff": 0.0
+      },
+      {
+        "rule": "MAJ",
+        "t_cm_none_s": 0.22849539600429125,
+        "t_infer_cm_s": 0.017315053002675995,
+        "slowdown": 13.196344011709227,
+        "neg_states_cm_none": 0,
+        "min_cm_none": 0.0,
+        "neg_states_infer_cm": 0,
+        "min_infer_cm": 0.0,
+        "max_abs_diff": 0.0
+      }
+    ],
+    "ghost_edge_ladder_delta_to_0": [
+      {
+        "rule": "AND",
+        "delta": 0.0,
+        "r_to_j_edge": 0,
+        "elapsed_16_states_s": 0.015362382982857525,
+        "max_phi": 0.0,
+        "min_phi": 0.0,
+        "neg_states": 0
+      },
+      {
+        "rule": "AND",
+        "delta": 1e-06,
+        "r_to_j_edge": 1,
+        "elapsed_16_states_s": 0.009987810015445575,
+        "max_phi": 0.0,
+        "min_phi": 0.0,
+        "neg_states": 0
+      },
+      {
+        "rule": "AND",
+        "delta": 0.0001,
+        "r_to_j_edge": 1,
+        "elapsed_16_states_s": 0.008955669996794313,
+        "max_phi": 0.0,
+        "min_phi": 0.0,
+        "neg_states": 0
+      },
+      {
+        "rule": "AND",
+        "delta": 0.01,
+        "r_to_j_edge": 1,
+        "elapsed_16_states_s": 0.019722981000086293,
+        "max_phi": 0.0,
+        "min_phi": 0.0,
+        "neg_states": 0
+      },
+      {
+        "rule": "AND",
+        "delta": 0.25,
+        "r_to_j_edge": 1,
+        "elapsed_16_states_s": 0.012264901015441865,
+        "max_phi": 0.0,
+        "min_phi": 0.0,
+        "neg_states": 0
+      },
+      {
+        "rule": "XOR",
+        "delta": 0.0,
+        "r_to_j_edge": 0,
+        "elapsed_16_states_s": 0.01082572402083315,
+        "max_phi": 0.0,
+        "min_phi": 0.0,
+        "neg_states": 0
+      },
+      {
+        "rule": "XOR",
+        "delta": 1e-06,
+        "r_to_j_edge": 1,
+        "elapsed_16_states_s": 0.020923431002302095,
+        "max_phi": 0.0,
+        "min_phi": 0.0,
+        "neg_states": 0
+      },
+      {
+        "rule": "XOR",
+        "delta": 0.0001,
+        "r_to_j_edge": 1,
+        "elapsed_16_states_s": 0.00883920700289309,
+        "max_phi": 0.0,
+        "min_phi": 0.0,
+        "neg_states": 0
+      },
+      {
+        "rule": "XOR",
+        "delta": 0.01,
+        "r_to_j_edge": 1,
+        "elapsed_16_states_s": 0.008688670990522951,
+        "max_phi": 0.0,
+        "min_phi": 0.0,
+        "neg_states": 0
+      },
+      {
+        "rule": "XOR",
+        "delta": 0.25,
+        "r_to_j_edge": 1,
+        "elapsed_16_states_s": 0.008911040989914909,
+        "max_phi": 0.0,
+        "min_phi": 0.0,
+        "neg_states": 0
+      },
+      {
+        "rule": "MAJ",
+        "delta": 0.0,
+        "r_to_j_edge": 0,
+        "elapsed_16_states_s": 0.009675672015873715,
+        "max_phi": 0.0,
+        "min_phi": 0.0,
+        "neg_states": 0
+      },
+      {
+        "rule": "MAJ",
+        "delta": 1e-06,
+        "r_to_j_edge": 1,
+        "elapsed_16_states_s": 0.008440587989753112,
+        "max_phi": 0.0,
+        "min_phi": 0.0,
+        "neg_states": 0
+      },
+      {
+        "rule": "MAJ",
+        "delta": 0.0001,
+        "r_to_j_edge": 1,
+        "elapsed_16_states_s": 0.011775939987273887,
+        "max_phi": 0.0,
+        "min_phi": 0.0,
+        "neg_states": 0
+      },
+      {
+        "rule": "MAJ",
+        "delta": 0.01,
+        "r_to_j_edge": 1,
+        "elapsed_16_states_s": 0.010828341008163989,
+        "max_phi": 0.0,
+        "min_phi": 0.0,
+        "neg_states": 0
+      },
+      {
+        "rule": "MAJ",
+        "delta": 0.25,
+        "r_to_j_edge": 1,
+        "elapsed_16_states_s": 0.011439502995926887,
+        "max_phi": 0.0,
+        "min_phi": 0.0,
+        "neg_states": 0
+      }
+    ],
+    "ghost_edge_ratio_1e-6_vs_0": 1.097258294672003,
+    "precision_6_vs_13": [
+      {
+        "rule": "AND",
+        "delta": 0.01,
+        "max_abs_diff": 0.0,
+        "sign_flips": 0,
+        "phi13": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "phi6": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rule": "AND",
+        "delta": 0.0001,
+        "max_abs_diff": 0.0,
+        "sign_flips": 0,
+        "phi13": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "phi6": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rule": "AND",
+        "delta": 1e-06,
+        "max_abs_diff": 0.0,
+        "sign_flips": 0,
+        "phi13": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "phi6": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rule": "XOR",
+        "delta": 0.01,
+        "max_abs_diff": 0.0,
+        "sign_flips": 0,
+        "phi13": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "phi6": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rule": "XOR",
+        "delta": 0.0001,
+        "max_abs_diff": 0.0,
+        "sign_flips": 0,
+        "phi13": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "phi6": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rule": "XOR",
+        "delta": 1e-06,
+        "max_abs_diff": 0.0,
+        "sign_flips": 0,
+        "phi13": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "phi6": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rule": "MAJ",
+        "delta": 0.01,
+        "max_abs_diff": 0.0,
+        "sign_flips": 0,
+        "phi13": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "phi6": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rule": "MAJ",
+        "delta": 0.0001,
+        "max_abs_diff": 0.0,
+        "sign_flips": 0,
+        "phi13": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "phi6": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rule": "MAJ",
+        "delta": 1e-06,
+        "max_abs_diff": 0.0,
+        "sign_flips": 0,
+        "phi13": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "phi6": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "relabeling_positive_breaks": {
+      "tied": [],
+      "untied": []
+    },
+    "maximal_complex_vs_subset_scan": [
+      {
+        "rule": "AND",
+        "delta": 1.0,
+        "a": 0.0,
+        "positive_states": 16,
+        "tie_states": 0,
+        "null_returns_on_positive_states": 0,
+        "winner_mismatch": 0,
+        "monad_returns_see_PYPHI_BAIL_08": 0,
+        "tie_detail": []
+      },
+      {
+        "rule": "AND",
+        "delta": 0.5,
+        "a": 0.5,
+        "positive_states": 16,
+        "tie_states": 0,
+        "null_returns_on_positive_states": 0,
+        "winner_mismatch": 0,
+        "monad_returns_see_PYPHI_BAIL_08": 0,
+        "tie_detail": []
+      },
+      {
+        "rule": "AND",
+        "delta": 0.0,
+        "a": 0.0,
+        "positive_states": 16,
+        "tie_states": 0,
+        "null_returns_on_positive_states": 0,
+        "winner_mismatch": 0,
+        "monad_returns_see_PYPHI_BAIL_08": 0,
+        "tie_detail": []
+      },
+      {
+        "rule": "AND",
+        "delta": 1.0,
+        "a": 1.0,
+        "positive_states": 15,
+        "tie_states": 0,
+        "null_returns_on_positive_states": 0,
+        "winner_mismatch": 0,
+        "monad_returns_see_PYPHI_BAIL_08": 0,
+        "tie_detail": []
+      },
+      {
+        "rule": "AND",
+        "delta": 1.0,
+        "a": 0.5,
+        "positive_states": 16,
+        "tie_states": 1,
+        "null_returns_on_positive_states": 0,
+        "winner_mismatch": 0,
+        "monad_returns_see_PYPHI_BAIL_08": 0,
+        "tie_detail": [
+          {
+            "state": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "tied_complexes": [
+              "DC",
+              "JR"
+            ],
+            "phi": 0.18522459620010634,
+            "maximal_complex_returned": "JR"
+          }
+        ]
+      },
+      {
+        "rule": "XOR",
+        "delta": 1.0,
+        "a": 0.0,
+        "positive_states": 16,
+        "tie_states": 0,
+        "null_returns_on_positive_states": 0,
+        "winner_mismatch": 0,
+        "monad_returns_see_PYPHI_BAIL_08": 0,
+        "tie_detail": []
+      },
+      {
+        "rule": "XOR",
+        "delta": 0.5,
+        "a": 0.5,
+        "positive_states": 16,
+        "tie_states": 0,
+        "null_returns_on_positive_states": 0,
+        "winner_mismatch": 0,
+        "monad_returns_see_PYPHI_BAIL_08": 0,
+        "tie_detail": []
+      },
+      {
+        "rule": "XOR",
+        "delta": 0.0,
+        "a": 0.0,
+        "positive_states": 16,
+        "tie_states": 0,
+        "null_returns_on_positive_states": 0,
+        "winner_mismatch": 0,
+        "monad_returns_see_PYPHI_BAIL_08": 0,
+        "tie_detail": []
+      },
+      {
+        "rule": "XOR",
+        "delta": 1.0,
+        "a": 1.0,
+        "positive_states": 16,
+        "tie_states": 0,
+        "null_returns_on_positive_states": 0,
+        "winner_mismatch": 0,
+        "monad_returns_see_PYPHI_BAIL_08": 0,
+        "tie_detail": []
+      },
+      {
+        "rule": "XOR",
+        "delta": 1.0,
+        "a": 0.5,
+        "positive_states": 16,
+        "tie_states": 3,
+        "null_returns_on_positive_states": 0,
+        "winner_mismatch": 0,
+        "monad_returns_see_PYPHI_BAIL_08": 0,
+        "tie_detail": [
+          {
+            "state": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "tied_complexes": [
+              "DC",
+              "JR"
+            ],
+            "phi": 0.18522459620010634,
+            "maximal_complex_returned": "JR"
+          },
+          {
+            "state": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "tied_complexes": [
+              "DC",
+              "JR"
+            ],
+            "phi": 0.18522459620010634,
+            "maximal_complex_returned": "JR"
+          },
+          {
+            "state": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "tied_complexes": [
+              "DC",
+              "JR"
+            ],
+            "phi": 0.18522459620010634,
+            "maximal_complex_returned": "JR"
+          }
+        ]
+      },
+      {
+        "rule": "MAJ",
+        "delta": 1.0,
+        "a": 0.0,
+        "positive_states": 16,
+        "tie_states": 0,
+        "null_returns_on_positive_states": 0,
+        "winner_mismatch": 0,
+        "monad_returns_see_PYPHI_BAIL_08": 0,
+        "tie_detail": []
+      },
+      {
+        "rule": "MAJ",
+        "delta": 0.5,
+        "a": 0.5,
+        "positive_states": 16,
+        "tie_states": 0,
+        "null_returns_on_positive_states": 0,
+        "winner_mismatch": 0,
+        "monad_returns_see_PYPHI_BAIL_08": 6,
+        "tie_detail": []
+      },
+      {
+        "rule": "MAJ",
+        "delta": 0.0,
+        "a": 0.0,
+        "positive_states": 16,
+        "tie_states": 0,
+        "null_returns_on_positive_states": 0,
+        "winner_mismatch": 0,
+        "monad_returns_see_PYPHI_BAIL_08": 0,
+        "tie_detail": []
+      },
+      {
+        "rule": "MAJ",
+        "delta": 1.0,
+        "a": 1.0,
+        "positive_states": 14,
+        "tie_states": 0,
+        "null_returns_on_positive_states": 0,
+        "winner_mismatch": 0,
+        "monad_returns_see_PYPHI_BAIL_08": 4,
+        "tie_detail": []
+      },
+      {
+        "rule": "MAJ",
+        "delta": 1.0,
+        "a": 0.5,
+        "positive_states": 16,
+        "tie_states": 2,
+        "null_returns_on_positive_states": 0,
+        "winner_mismatch": 0,
+        "monad_returns_see_PYPHI_BAIL_08": 2,
+        "tie_detail": [
+          {
+            "state": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "tied_complexes": [
+              "DC",
+              "JR"
+            ],
+            "phi": 0.18522459620010634,
+            "maximal_complex_returned": "J"
+          },
+          {
+            "state": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "tied_complexes": [
+              "DC",
+              "JR"
+            ],
+            "phi": 0.18522459620010634,
+            "maximal_complex_returned": "JR"
+          }
+        ]
+      }
+    ],
+    "maximal_complex_monad_returns": {
+      "scope": "all 75 main cells",
+      "positive_states": 1185,
+      "monad_returns": 75,
+      "multi_node_mismatch": 0,
+      "rows_with_monad_returns": [
+        {
+          "rule": "MAJ",
+          "delta": 0.0,
+          "a": 0.25,
+          "positive_states": 16,
+          "monad_returns": 6,
+          "multi_node_mismatch": 0,
+          "examples": [
+            {
+              "state": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.40808367869026246,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.48944445084927113
+            },
+            {
+              "state": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.4287340815758042,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.5222834624243647
+            },
+            {
+              "state": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.43612866974991976,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.6985163623361107
+            }
+          ]
+        },
+        {
+          "rule": "MAJ",
+          "delta": 0.0,
+          "a": 0.5,
+          "positive_states": 16,
+          "monad_returns": 6,
+          "multi_node_mismatch": 0,
+          "examples": [
+            {
+              "state": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.1787049066341329,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.36923480766738564
+            },
+            {
+              "state": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.19068052050881384,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.4858136804535104
+            },
+            {
+              "state": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DJ"
+              ],
+              "scan_top_phi": 0.18804728936625073,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.5774980669680525
+            }
+          ]
+        },
+        {
+          "rule": "MAJ",
+          "delta": 0.0,
+          "a": 0.75,
+          "positive_states": 16,
+          "monad_returns": 5,
+          "multi_node_mismatch": 0,
+          "examples": [
+            {
+              "state": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "scan_top_multi_node": [
+                "CJR"
+              ],
+              "scan_top_phi": 0.09506952853504393,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.33001899450917216
+            },
+            {
+              "state": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.11479752495005106,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.5214326191942273
+            },
+            {
+              "state": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DJ"
+              ],
+              "scan_top_phi": 0.3950303911515934,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.4575420829847864
+            }
+          ]
+        },
+        {
+          "rule": "MAJ",
+          "delta": 0.0,
+          "a": 1.0,
+          "positive_states": 14,
+          "monad_returns": 4,
+          "multi_node_mismatch": 0,
+          "examples": [
+            {
+              "state": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "scan_top_multi_node": [
+                "CJR"
+              ],
+              "scan_top_phi": 0.163735277955777,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.3344811758510411
+            },
+            {
+              "state": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "scan_top_multi_node": [
+                "CJR"
+              ],
+              "scan_top_phi": 0.025739451348704125,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.664982301554025
+            },
+            {
+              "state": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "scan_top_multi_node": [
+                "CJR"
+              ],
+              "scan_top_phi": 0.16474180350955048,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.25632332976847993
+            }
+          ]
+        },
+        {
+          "rule": "MAJ",
+          "delta": 0.25,
+          "a": 0.25,
+          "positive_states": 16,
+          "monad_returns": 3,
+          "multi_node_mismatch": 0,
+          "examples": [
+            {
+              "state": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.43612866974991976,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.5212491689775085
+            },
+            {
+              "state": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.43612866974991954,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.4787100079680365
+            },
+            {
+              "state": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.4117799795505318,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.44269704412214766
+            }
+          ]
+        },
+        {
+          "rule": "MAJ",
+          "delta": 0.25,
+          "a": 0.5,
+          "positive_states": 16,
+          "monad_returns": 6,
+          "multi_node_mismatch": 0,
+          "examples": [
+            {
+              "state": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.18019644401646334,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.3381927915325421
+            },
+            {
+              "state": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.19732146059789588,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.4464136603780834
+            },
+            {
+              "state": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.18522459620010634,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.4801112503199229
+            }
+          ]
+        },
+        {
+          "rule": "MAJ",
+          "delta": 0.25,
+          "a": 0.75,
+          "positive_states": 16,
+          "monad_returns": 5,
+          "multi_node_mismatch": 0,
+          "examples": [
+            {
+              "state": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "scan_top_multi_node": [
+                "DCJ"
+              ],
+              "scan_top_phi": 0.0740631623459751,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.3210916109003654
+            },
+            {
+              "state": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.11479752495005106,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.5059230186135703
+            },
+            {
+              "state": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DJ"
+              ],
+              "scan_top_phi": 0.3842579306188655,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.4270250021772377
+            }
+          ]
+        },
+        {
+          "rule": "MAJ",
+          "delta": 0.25,
+          "a": 1.0,
+          "positive_states": 14,
+          "monad_returns": 4,
+          "multi_node_mismatch": 0,
+          "examples": [
+            {
+              "state": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "scan_top_multi_node": [
+                "CJR"
+              ],
+              "scan_top_phi": 0.163735277955777,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.3344811758510411
+            },
+            {
+              "state": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "scan_top_multi_node": [
+                "CJR"
+              ],
+              "scan_top_phi": 0.025739451348704125,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.664982301554025
+            },
+            {
+              "state": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "scan_top_multi_node": [
+                "CJR"
+              ],
+              "scan_top_phi": 0.16474180350955048,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.25632332976847993
+            }
+          ]
+        },
+        {
+          "rule": "MAJ",
+          "delta": 0.5,
+          "a": 0.5,
+          "positive_states": 16,
+          "monad_returns": 6,
+          "multi_node_mismatch": 0,
+          "examples": [
+            {
+              "state": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.1820313590224222,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.29882527012164994
+            },
+            {
+              "state": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.20517835560280395,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.3921630478511613
+            },
+            {
+              "state": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.18522459620010634,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.3812280818877883
+            }
+          ]
+        },
+        {
+          "rule": "MAJ",
+          "delta": 0.5,
+          "a": 0.75,
+          "positive_states": 16,
+          "monad_returns": 4,
+          "multi_node_mismatch": 0,
+          "examples": [
+            {
+              "state": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "scan_top_multi_node": [
+                "DCJ"
+              ],
+              "scan_top_phi": 0.07348021304001513,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.3106670786622916
+            },
+            {
+              "state": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.11479752495005106,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.48730837015562256
+            },
+            {
+              "state": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DJ"
+              ],
+              "scan_top_phi": 0.3733185867823076,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.39285954886822594
+            }
+          ]
+        },
+        {
+          "rule": "MAJ",
+          "delta": 0.5,
+          "a": 1.0,
+          "positive_states": 14,
+          "monad_returns": 4,
+          "multi_node_mismatch": 0,
+          "examples": [
+            {
+              "state": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "scan_top_multi_node": [
+                "CJR"
+              ],
+              "scan_top_phi": 0.163735277955777,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.3344811758510411
+            },
+            {
+              "state": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "scan_top_multi_node": [
+                "CJR"
+              ],
+              "scan_top_phi": 0.025739451348704125,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.664982301554025
+            },
+            {
+              "state": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "scan_top_multi_node": [
+                "CJR"
+              ],
+              "scan_top_phi": 0.16474180350955048,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.25632332976847993
+            }
+          ]
+        },
+        {
+          "rule": "MAJ",
+          "delta": 0.75,
+          "a": 0.5,
+          "positive_states": 16,
+          "monad_returns": 6,
+          "multi_node_mismatch": 0,
+          "examples": [
+            {
+              "state": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.1843450194177137,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.2508625499334576
+            },
+            {
+              "state": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.21462124384249612,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.32496198614185456
+            },
+            {
+              "state": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.18522459620010634,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.2888770810317775
+            }
+          ]
+        },
+        {
+          "rule": "MAJ",
+          "delta": 0.75,
+          "a": 0.75,
+          "positive_states": 16,
+          "monad_returns": 3,
+          "multi_node_mismatch": 0,
+          "examples": [
+            {
+              "state": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "scan_top_multi_node": [
+                "DCJ"
+              ],
+              "scan_top_phi": 0.07279010788305508,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.2985143201147647
+            },
+            {
+              "state": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.11479752495005106,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.46524577066769374
+            },
+            {
+              "state": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DCJ"
+              ],
+              "scan_top_phi": 0.07279768840058616,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.405421912652597
+            }
+          ]
+        },
+        {
+          "rule": "MAJ",
+          "delta": 0.75,
+          "a": 1.0,
+          "positive_states": 14,
+          "monad_returns": 4,
+          "multi_node_mismatch": 0,
+          "examples": [
+            {
+              "state": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "scan_top_multi_node": [
+                "CJR"
+              ],
+              "scan_top_phi": 0.163735277955777,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.3344811758510411
+            },
+            {
+              "state": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "scan_top_multi_node": [
+                "CJR"
+              ],
+              "scan_top_phi": 0.025739451348704125,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.664982301554025
+            },
+            {
+              "state": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "scan_top_multi_node": [
+                "CJR"
+              ],
+              "scan_top_phi": 0.16474180350955048,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.25632332976847993
+            }
+          ]
+        },
+        {
+          "rule": "MAJ",
+          "delta": 1.0,
+          "a": 0.5,
+          "positive_states": 16,
+          "monad_returns": 2,
+          "multi_node_mismatch": 0,
+          "examples": [
+            {
+              "state": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DC",
+                "JR"
+              ],
+              "scan_top_phi": 0.18522459620010634,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.20758833939081112
+            },
+            {
+              "state": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "scan_top_multi_node": [
+                "JR"
+              ],
+              "scan_top_phi": 0.2338626105817081,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.23757192977305014
+            }
+          ]
+        },
+        {
+          "rule": "MAJ",
+          "delta": 1.0,
+          "a": 0.75,
+          "positive_states": 16,
+          "monad_returns": 3,
+          "multi_node_mismatch": 0,
+          "examples": [
+            {
+              "state": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "scan_top_multi_node": [
+                "DCJ"
+              ],
+              "scan_top_phi": 0.16742113553375726,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.2843872968248689
+            },
+            {
+              "state": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DC"
+              ],
+              "scan_top_phi": 0.11479752495005106,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.43944650208847186
+            },
+            {
+              "state": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "scan_top_multi_node": [
+                "DCJ"
+              ],
+              "scan_top_phi": 0.16742113553375723,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.3857166622316857
+            }
+          ]
+        },
+        {
+          "rule": "MAJ",
+          "delta": 1.0,
+          "a": 1.0,
+          "positive_states": 14,
+          "monad_returns": 4,
+          "multi_node_mismatch": 0,
+          "examples": [
+            {
+              "state": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "scan_top_multi_node": [
+                "CJR"
+              ],
+              "scan_top_phi": 0.163735277955777,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.3344811758510411
+            },
+            {
+              "state": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "scan_top_multi_node": [
+                "CJR"
+              ],
+              "scan_top_phi": 0.025739451348704125,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.664982301554025
+            },
+            {
+              "state": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "scan_top_multi_node": [
+                "CJR"
+              ],
+              "scan_top_phi": 0.16474180350955048,
+              "maximal_complex_returned": "J",
+              "maximal_complex_phi": 0.25632332976847993
+            }
+          ]
+        }
+      ]
+    },
+    "dead_general_branch_in_sia": {
+      "if_partitions_is_none_line": 350,
+      "nested_general_line": 352
+    },
+    "conditionally_independent_2d": {
+      "raised": true,
+      "error": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+    }
+  },
+  "issues": [
+    {
+      "id": "PYPHI-BAIL-01",
+      "severity": "Medium",
+      "title": "Network(tpm, cm=None) silently assumes all-ones connectivity; when D and C are causally isolated this defeats reducibility short-circuits, slowing sia and/or producing spurious negative sia.phi",
+      "file_line": "pyphi/network.py:96-100",
+      "evidence": [
+        {
+          "rule": "AND",
+          "t_cm_none_s": 0.1831676890142262,
+          "t_infer_cm_s": 0.01003132900223136,
+          "slowdown": 18.259563510825192,
+          "neg_states_cm_none": 0,
+          "min_cm_none": 0.0,
+          "neg_states_infer_cm": 0,
+          "min_infer_cm": 0.0,
+          "max_abs_diff": 0.0
+        },
+        {
+          "rule": "XOR",
+          "t_cm_none_s": 0.1721263219951652,
+          "t_infer_cm_s": 0.01994029199704528,
+          "slowdown": 8.632086331567793,
+          "neg_states_cm_none": 0,
+          "min_cm_none": 0.0,
+          "neg_states_infer_cm": 0,
+          "min_infer_cm": 0.0,
+          "max_abs_diff": 0.0
+        },
+        {
+          "rule": "MAJ",
+          "t_cm_none_s": 0.22849539600429125,
+          "t_infer_cm_s": 0.017315053002675995,
+          "slowdown": 13.196344011709227,
+          "neg_states_cm_none": 0,
+          "min_cm_none": 0.0,
+          "neg_states_infer_cm": 0,
+          "min_infer_cm": 0.0,
+          "max_abs_diff": 0.0
+        }
+      ],
+      "suggested_fix": "Warn when cm is omitted, or default to ExplicitTPM(tpm).infer_cm()."
+    },
+    {
+      "id": "PYPHI-BAIL-04",
+      "severity": "Medium",
+      "title": "sia.phi returns negative integrated information; negative values are not invariant under node relabeling",
+      "file_line": "pyphi/new_big_phi/__init__.py:297-415 (sia)",
+      "evidence": {
+        "neg_sia_count": 3033,
+        "sia_calls": 19536,
+        "min_neg_sia": -1.4634648167756532,
+        "relabel_neg_breaks": 45,
+        "relabel_max_neg_diff": 0.38822921832989815,
+        "relabel_neg_states": 26
+      },
+      "suggested_fix": "Clamp integrated information at zero or document the signed convention; ensure partition normalization is label-invariant."
+    },
+    {
+      "id": "PYPHI-BAIL-06",
+      "severity": "Low",
+      "title": "maximal_complex() returns a single complex (one arbitrary member of a tie) or NullPhiStructure without node_indices; tied maximal complexes are hidden",
+      "file_line": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex); pyphi/new_big_phi/__init__.py:565-569 (all_complexes includes 1-node subsystems)",
+      "evidence": [
+        {
+          "rule": "AND",
+          "delta": 1.0,
+          "a": 0.0,
+          "positive_states": 16,
+          "tie_states": 0,
+          "null_returns_on_positive_states": 0,
+          "winner_mismatch": 0,
+          "monad_returns_see_PYPHI_BAIL_08": 0,
+          "tie_detail": []
+        },
+        {
+          "rule": "AND",
+          "delta": 0.5,
+          "a": 0.5,
+          "positive_states": 16,
+          "tie_states": 0,
+          "null_returns_on_positive_states": 0,
+          "winner_mismatch": 0,
+          "monad_returns_see_PYPHI_BAIL_08": 0,
+          "tie_detail": []
+        },
+        {
+          "rule": "AND",
+          "delta": 0.0,
+          "a": 0.0,
+          "positive_states": 16,
+          "tie_states": 0,
+          "null_returns_on_positive_states": 0,
+          "winner_mismatch": 0,
+          "monad_returns_see_PYPHI_BAIL_08": 0,
+          "tie_detail": []
+        },
+        {
+          "rule": "AND",
+          "delta": 1.0,
+          "a": 1.0,
+          "positive_states": 15,
+          "tie_states": 0,
+          "null_returns_on_positive_states": 0,
+          "winner_mismatch": 0,
+          "monad_returns_see_PYPHI_BAIL_08": 0,
+          "tie_detail": []
+        },
+        {
+          "rule": "AND",
+          "delta": 1.0,
+          "a": 0.5,
+          "positive_states": 16,
+          "tie_states": 1,
+          "null_returns_on_positive_states": 0,
+          "winner_mismatch": 0,
+          "monad_returns_see_PYPHI_BAIL_08": 0,
+          "tie_detail": [
+            {
+              "state": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "tied_complexes": [
+                "DC",
+                "JR"
+              ],
+              "phi": 0.18522459620010634,
+              "maximal_complex_returned": "JR"
+            }
+          ]
+        },
+        {
+          "rule": "XOR",
+          "delta": 1.0,
+          "a": 0.0,
+          "positive_states": 16,
+          "tie_states": 0,
+          "null_returns_on_positive_states": 0,
+          "winner_mismatch": 0,
+          "monad_returns_see_PYPHI_BAIL_08": 0,
+          "tie_detail": []
+        },
+        {
+          "rule": "XOR",
+          "delta": 0.5,
+          "a": 0.5,
+          "positive_states": 16,
+          "tie_states": 0,
+          "null_returns_on_positive_states": 0,
+          "winner_mismatch": 0,
+          "monad_returns_see_PYPHI_BAIL_08": 0,
+          "tie_detail": []
+        },
+        {
+          "rule": "XOR",
+          "delta": 0.0,
+          "a": 0.0,
+          "positive_states": 16,
+          "tie_states": 0,
+          "null_returns_on_positive_states": 0,
+          "winner_mismatch": 0,
+          "monad_returns_see_PYPHI_BAIL_08": 0,
+          "tie_detail": []
+        },
+        {
+          "rule": "XOR",
+          "delta": 1.0,
+          "a": 1.0,
+          "positive_states": 16,
+          "tie_states": 0,
+          "null_returns_on_positive_states": 0,
+          "winner_mismatch": 0,
+          "monad_returns_see_PYPHI_BAIL_08": 0,
+          "tie_detail": []
+        },
+        {
+          "rule": "XOR",
+          "delta": 1.0,
+          "a": 0.5,
+          "positive_states": 16,
+          "tie_states": 3,
+          "null_returns_on_positive_states": 0,
+          "winner_mismatch": 0,
+          "monad_returns_see_PYPHI_BAIL_08": 0,
+          "tie_detail": [
+            {
+              "state": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "tied_complexes": [
+                "DC",
+                "JR"
+              ],
+              "phi": 0.18522459620010634,
+              "maximal_complex_returned": "JR"
+            },
+            {
+              "state": [
+                0,
+                0,
+                1,
+                0
+              ],
+              "tied_complexes": [
+                "DC",
+                "JR"
+              ],
+              "phi": 0.18522459620010634,
+              "maximal_complex_returned": "JR"
+            },
+            {
+              "state": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "tied_complexes": [
+                "DC",
+                "JR"
+              ],
+              "phi": 0.18522459620010634,
+              "maximal_complex_returned": "JR"
+            }
+          ]
+        },
+        {
+          "rule": "MAJ",
+          "delta": 1.0,
+          "a": 0.0,
+          "positive_states": 16,
+          "tie_states": 0,
+          "null_returns_on_positive_states": 0,
+          "winner_mismatch": 0,
+          "monad_returns_see_PYPHI_BAIL_08": 0,
+          "tie_detail": []
+        },
+        {
+          "rule": "MAJ",
+          "delta": 0.5,
+          "a": 0.5,
+          "positive_states": 16,
+          "tie_states": 0,
+          "null_returns_on_positive_states": 0,
+          "winner_mismatch": 0,
+          "monad_returns_see_PYPHI_BAIL_08": 6,
+          "tie_detail": []
+        },
+        {
+          "rule": "MAJ",
+          "delta": 0.0,
+          "a": 0.0,
+          "positive_states": 16,
+          "tie_states": 0,
+          "null_returns_on_positive_states": 0,
+          "winner_mismatch": 0,
+          "monad_returns_see_PYPHI_BAIL_08": 0,
+          "tie_detail": []
+        },
+        {
+          "rule": "MAJ",
+          "delta": 1.0,
+          "a": 1.0,
+          "positive_states": 14,
+          "tie_states": 0,
+          "null_returns_on_positive_states": 0,
+          "winner_mismatch": 0,
+          "monad_returns_see_PYPHI_BAIL_08": 4,
+          "tie_detail": []
+        },
+        {
+          "rule": "MAJ",
+          "delta": 1.0,
+          "a": 0.5,
+          "positive_states": 16,
+          "tie_states": 2,
+          "null_returns_on_positive_states": 0,
+          "winner_mismatch": 0,
+          "monad_returns_see_PYPHI_BAIL_08": 2,
+          "tie_detail": [
+            {
+              "state": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "tied_complexes": [
+                "DC",
+                "JR"
+              ],
+              "phi": 0.18522459620010634,
+              "maximal_complex_returned": "J"
+            },
+            {
+              "state": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "tied_complexes": [
+                "DC",
+                "JR"
+              ],
+              "phi": 0.18522459620010634,
+              "maximal_complex_returned": "JR"
+            }
+          ]
+        }
+      ],
+      "suggested_fix": "Expose all tied maximal complexes."
+    },
+    {
+      "id": "PYPHI-BAIL-08",
+      "severity": "Medium",
+      "title": "maximal_complex() considers 1-node subsystems (monads with self-loops have phi by default, config.SINGLE_MICRO_NODES_WITH_SELFLOOPS_HAVE_PHI = True) and can return a single node whose phi exceeds every multi-node subset, so it disagrees with a maximal-complex scan over |S| >= 2",
+      "file_line": "pyphi/new_big_phi/__init__.py:565-569, 578-582; pyphi/new_big_phi/__init__.py:342-347; pyphi/conf.py:757-763",
+      "evidence": {
+        "scope": "all 75 main cells",
+        "positive_states": 1185,
+        "monad_returns": 75,
+        "multi_node_mismatch": 0,
+        "rows_with_monad_returns": [
+          {
+            "rule": "MAJ",
+            "delta": 0.0,
+            "a": 0.25,
+            "positive_states": 16,
+            "monad_returns": 6,
+            "multi_node_mismatch": 0,
+            "examples": [
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.40808367869026246,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.48944445084927113
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.4287340815758042,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.5222834624243647
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.43612866974991976,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.6985163623361107
+              }
+            ]
+          },
+          {
+            "rule": "MAJ",
+            "delta": 0.0,
+            "a": 0.5,
+            "positive_states": 16,
+            "monad_returns": 6,
+            "multi_node_mismatch": 0,
+            "examples": [
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.1787049066341329,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.36923480766738564
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.19068052050881384,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.4858136804535104
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DJ"
+                ],
+                "scan_top_phi": 0.18804728936625073,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.5774980669680525
+              }
+            ]
+          },
+          {
+            "rule": "MAJ",
+            "delta": 0.0,
+            "a": 0.75,
+            "positive_states": 16,
+            "monad_returns": 5,
+            "multi_node_mismatch": 0,
+            "examples": [
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "CJR"
+                ],
+                "scan_top_phi": 0.09506952853504393,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.33001899450917216
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.11479752495005106,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.5214326191942273
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DJ"
+                ],
+                "scan_top_phi": 0.3950303911515934,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.4575420829847864
+              }
+            ]
+          },
+          {
+            "rule": "MAJ",
+            "delta": 0.0,
+            "a": 1.0,
+            "positive_states": 14,
+            "monad_returns": 4,
+            "multi_node_mismatch": 0,
+            "examples": [
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "CJR"
+                ],
+                "scan_top_phi": 0.163735277955777,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.3344811758510411
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "CJR"
+                ],
+                "scan_top_phi": 0.025739451348704125,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.664982301554025
+              },
+              {
+                "state": [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "CJR"
+                ],
+                "scan_top_phi": 0.16474180350955048,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.25632332976847993
+              }
+            ]
+          },
+          {
+            "rule": "MAJ",
+            "delta": 0.25,
+            "a": 0.25,
+            "positive_states": 16,
+            "monad_returns": 3,
+            "multi_node_mismatch": 0,
+            "examples": [
+              {
+                "state": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.43612866974991976,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.5212491689775085
+              },
+              {
+                "state": [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.43612866974991954,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.4787100079680365
+              },
+              {
+                "state": [
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.4117799795505318,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.44269704412214766
+              }
+            ]
+          },
+          {
+            "rule": "MAJ",
+            "delta": 0.25,
+            "a": 0.5,
+            "positive_states": 16,
+            "monad_returns": 6,
+            "multi_node_mismatch": 0,
+            "examples": [
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.18019644401646334,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.3381927915325421
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.19732146059789588,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.4464136603780834
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.18522459620010634,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.4801112503199229
+              }
+            ]
+          },
+          {
+            "rule": "MAJ",
+            "delta": 0.25,
+            "a": 0.75,
+            "positive_states": 16,
+            "monad_returns": 5,
+            "multi_node_mismatch": 0,
+            "examples": [
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "DCJ"
+                ],
+                "scan_top_phi": 0.0740631623459751,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.3210916109003654
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.11479752495005106,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.5059230186135703
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DJ"
+                ],
+                "scan_top_phi": 0.3842579306188655,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.4270250021772377
+              }
+            ]
+          },
+          {
+            "rule": "MAJ",
+            "delta": 0.25,
+            "a": 1.0,
+            "positive_states": 14,
+            "monad_returns": 4,
+            "multi_node_mismatch": 0,
+            "examples": [
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "CJR"
+                ],
+                "scan_top_phi": 0.163735277955777,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.3344811758510411
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "CJR"
+                ],
+                "scan_top_phi": 0.025739451348704125,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.664982301554025
+              },
+              {
+                "state": [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "CJR"
+                ],
+                "scan_top_phi": 0.16474180350955048,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.25632332976847993
+              }
+            ]
+          },
+          {
+            "rule": "MAJ",
+            "delta": 0.5,
+            "a": 0.5,
+            "positive_states": 16,
+            "monad_returns": 6,
+            "multi_node_mismatch": 0,
+            "examples": [
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.1820313590224222,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.29882527012164994
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.20517835560280395,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.3921630478511613
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.18522459620010634,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.3812280818877883
+              }
+            ]
+          },
+          {
+            "rule": "MAJ",
+            "delta": 0.5,
+            "a": 0.75,
+            "positive_states": 16,
+            "monad_returns": 4,
+            "multi_node_mismatch": 0,
+            "examples": [
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "DCJ"
+                ],
+                "scan_top_phi": 0.07348021304001513,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.3106670786622916
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.11479752495005106,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.48730837015562256
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DJ"
+                ],
+                "scan_top_phi": 0.3733185867823076,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.39285954886822594
+              }
+            ]
+          },
+          {
+            "rule": "MAJ",
+            "delta": 0.5,
+            "a": 1.0,
+            "positive_states": 14,
+            "monad_returns": 4,
+            "multi_node_mismatch": 0,
+            "examples": [
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "CJR"
+                ],
+                "scan_top_phi": 0.163735277955777,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.3344811758510411
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "CJR"
+                ],
+                "scan_top_phi": 0.025739451348704125,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.664982301554025
+              },
+              {
+                "state": [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "CJR"
+                ],
+                "scan_top_phi": 0.16474180350955048,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.25632332976847993
+              }
+            ]
+          },
+          {
+            "rule": "MAJ",
+            "delta": 0.75,
+            "a": 0.5,
+            "positive_states": 16,
+            "monad_returns": 6,
+            "multi_node_mismatch": 0,
+            "examples": [
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.1843450194177137,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.2508625499334576
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.21462124384249612,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.32496198614185456
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.18522459620010634,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.2888770810317775
+              }
+            ]
+          },
+          {
+            "rule": "MAJ",
+            "delta": 0.75,
+            "a": 0.75,
+            "positive_states": 16,
+            "monad_returns": 3,
+            "multi_node_mismatch": 0,
+            "examples": [
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "DCJ"
+                ],
+                "scan_top_phi": 0.07279010788305508,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.2985143201147647
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.11479752495005106,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.46524577066769374
+              },
+              {
+                "state": [
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DCJ"
+                ],
+                "scan_top_phi": 0.07279768840058616,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.405421912652597
+              }
+            ]
+          },
+          {
+            "rule": "MAJ",
+            "delta": 0.75,
+            "a": 1.0,
+            "positive_states": 14,
+            "monad_returns": 4,
+            "multi_node_mismatch": 0,
+            "examples": [
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "CJR"
+                ],
+                "scan_top_phi": 0.163735277955777,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.3344811758510411
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "CJR"
+                ],
+                "scan_top_phi": 0.025739451348704125,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.664982301554025
+              },
+              {
+                "state": [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "CJR"
+                ],
+                "scan_top_phi": 0.16474180350955048,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.25632332976847993
+              }
+            ]
+          },
+          {
+            "rule": "MAJ",
+            "delta": 1.0,
+            "a": 0.5,
+            "positive_states": 16,
+            "monad_returns": 2,
+            "multi_node_mismatch": 0,
+            "examples": [
+              {
+                "state": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DC",
+                  "JR"
+                ],
+                "scan_top_phi": 0.18522459620010634,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.20758833939081112
+              },
+              {
+                "state": [
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "JR"
+                ],
+                "scan_top_phi": 0.2338626105817081,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.23757192977305014
+              }
+            ]
+          },
+          {
+            "rule": "MAJ",
+            "delta": 1.0,
+            "a": 0.75,
+            "positive_states": 16,
+            "monad_returns": 3,
+            "multi_node_mismatch": 0,
+            "examples": [
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "DCJ"
+                ],
+                "scan_top_phi": 0.16742113553375726,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.2843872968248689
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DC"
+                ],
+                "scan_top_phi": 0.11479752495005106,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.43944650208847186
+              },
+              {
+                "state": [
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "DCJ"
+                ],
+                "scan_top_phi": 0.16742113553375723,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.3857166622316857
+              }
+            ]
+          },
+          {
+            "rule": "MAJ",
+            "delta": 1.0,
+            "a": 1.0,
+            "positive_states": 14,
+            "monad_returns": 4,
+            "multi_node_mismatch": 0,
+            "examples": [
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "CJR"
+                ],
+                "scan_top_phi": 0.163735277955777,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.3344811758510411
+              },
+              {
+                "state": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "scan_top_multi_node": [
+                  "CJR"
+                ],
+                "scan_top_phi": 0.025739451348704125,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.664982301554025
+              },
+              {
+                "state": [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "scan_top_multi_node": [
+                  "CJR"
+                ],
+                "scan_top_phi": 0.16474180350955048,
+                "maximal_complex_returned": "J",
+                "maximal_complex_phi": 0.25632332976847993
+              }
+            ]
+          }
+        ]
+      },
+      "suggested_fix": "Document that complexes may be monads, or add an option to restrict maximal_complex() to subsystems with |S| >= 2."
+    },
+    {
+      "id": "PYPHI-BAIL-09",
+      "severity": "Low",
+      "title": "Dead code in sia(): if partitions == GENERAL is nested inside if partitions is None and can never execute",
+      "file_line": "pyphi/new_big_phi/__init__.py:350-357",
+      "evidence": {
+        "if_partitions_is_none_line": 350,
+        "nested_general_line": 352
+      },
+      "suggested_fix": "Move the GENERAL filter out of the partitions is None branch or delete it."
+    },
+    {
+      "id": "PYPHI-BAIL-07",
+      "severity": "Low",
+      "title": "ExplicitTPM.conditionally_independent() raises on a valid 2D state-by-node TPM",
+      "file_line": "pyphi/tpm.py:329-340 (ExplicitTPM.conditionally_independent)",
+      "evidence": {
+        "raised": true,
+        "error": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      },
+      "suggested_fix": "Accept 2D state-by-node TPMs or raise a clear error naming the expected shape."
+    }
+  ],
+  "sweep_negative_sia": {
+    "neg_sia_count": 3033,
+    "sia_calls": 19536,
+    "min_neg_sia": -1.4634648167756532,
+    "relabel_neg_breaks": 45,
+    "relabel_max_neg_diff": 0.38822921832989815,
+    "relabel_neg_states": 26
+  }
+}

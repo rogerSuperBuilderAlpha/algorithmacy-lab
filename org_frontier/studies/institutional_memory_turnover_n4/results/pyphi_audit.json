@@ -1,0 +1,239 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "pyphi_file": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/__init__.py",
+  "default_precision": 13,
+  "graphillion_stub": true,
+  "total_cells": 144,
+  "total_positive_states": 1134,
+  "total_multi_tie_states": 50,
+  "total_sia_partition_tie_events": 82,
+  "total_sjpm_cause_state_ties": 1963,
+  "total_sjpm_effect_state_ties": 768,
+  "neg_phi_event_count": 2259,
+  "neg_phi_cells": 132,
+  "min_neg_phi": -1.6633274079914269,
+  "warnings": [],
+  "maximal_complex_tie_checks": [
+    {
+      "arch": "A1",
+      "rule": "AND",
+      "panel": "J_only",
+      "p_turn": 0.0,
+      "state": "1100",
+      "true_top_ties": [
+        "SP",
+        "JP"
+      ],
+      "true_top_phi": 0.146069556,
+      "maximal_complex_returned": "JP",
+      "maximal_complex_phi": 0.146069556,
+      "maximal_complex_ties_attr_len": 1,
+      "silently_dropped_tied_subsets": true
+    },
+    {
+      "arch": "A1",
+      "rule": "AND",
+      "panel": "SJ_sym",
+      "p_turn": 0.0,
+      "state": "1100",
+      "true_top_ties": [
+        "SP",
+        "JP"
+      ],
+      "true_top_phi": 0.146069556,
+      "maximal_complex_returned": "JP",
+      "maximal_complex_phi": 0.146069556,
+      "maximal_complex_ties_attr_len": 1,
+      "silently_dropped_tied_subsets": true
+    },
+    {
+      "arch": "A1",
+      "rule": "AND",
+      "panel": "SJ_sym",
+      "p_turn": 0.05,
+      "state": "1100",
+      "true_top_ties": [
+        "SP",
+        "JP"
+      ],
+      "true_top_phi": 0.142610014,
+      "maximal_complex_returned": "JP",
+      "maximal_complex_phi": 0.142610014,
+      "maximal_complex_ties_attr_len": 1,
+      "silently_dropped_tied_subsets": true
+    },
+    {
+      "arch": "A1",
+      "rule": "AND",
+      "panel": "SJ_sym",
+      "p_turn": 0.1,
+      "state": "1100",
+      "true_top_ties": [
+        "SP",
+        "JP"
+      ],
+      "true_top_phi": 0.139150472,
+      "maximal_complex_returned": "JP",
+      "maximal_complex_phi": 0.139150472,
+      "maximal_complex_ties_attr_len": 1,
+      "silently_dropped_tied_subsets": true
+    },
+    {
+      "arch": "A1",
+      "rule": "AND",
+      "panel": "SJ_sym",
+      "p_turn": 0.2,
+      "state": "1100",
+      "true_top_ties": [
+        "SP",
+        "JP"
+      ],
+      "true_top_phi": 0.132231388,
+      "maximal_complex_returned": "JP",
+      "maximal_complex_phi": 0.132231388,
+      "maximal_complex_ties_attr_len": 1,
+      "silently_dropped_tied_subsets": true
+    },
+    {
+      "arch": "A1",
+      "rule": "AND",
+      "panel": "SJ_sym",
+      "p_turn": 0.35,
+      "state": "1100",
+      "true_top_ties": [
+        "SP",
+        "JP"
+      ],
+      "true_top_phi": 0.121852761,
+      "maximal_complex_returned": "JP",
+      "maximal_complex_phi": 0.121852761,
+      "maximal_complex_ties_attr_len": 1,
+      "silently_dropped_tied_subsets": true
+    },
+    {
+      "arch": "A1",
+      "rule": "AND",
+      "panel": "SJ_sym",
+      "p_turn": 0.5,
+      "state": "1100",
+      "true_top_ties": [
+        "SP",
+        "JP"
+      ],
+      "true_top_phi": 0.111474135,
+      "maximal_complex_returned": "JP",
+      "maximal_complex_phi": 0.111474135,
+      "maximal_complex_ties_attr_len": 1,
+      "silently_dropped_tied_subsets": true
+    },
+    {
+      "arch": "A1",
+      "rule": "AND",
+      "panel": "SJ_sym",
+      "p_turn": 0.7,
+      "state": "1100",
+      "true_top_ties": [
+        "SP",
+        "JP"
+      ],
+      "true_top_phi": 0.097635966,
+      "maximal_complex_returned": "JP",
+      "maximal_complex_phi": 0.097635966,
+      "maximal_complex_ties_attr_len": 1,
+      "silently_dropped_tied_subsets": true
+    }
+  ],
+  "neg_phi_permutation_checks": [
+    {
+      "arch": "A1",
+      "rule": "AND",
+      "panel": "J_only",
+      "p_turn": 0.0,
+      "state": "0110",
+      "subset": "SJP",
+      "phi": -0.2623005192948222,
+      "mip": "2 parts: {SJ,P}\n[[0 0 1]\n [0 0 1]\n [1 1 0]]",
+      "reversed_order_phi": -0.262300519,
+      "abs_diff": 0.0,
+      "symmetry_broken": false
+    },
+    {
+      "arch": "A1",
+      "rule": "AND",
+      "panel": "J_only",
+      "p_turn": 0.0,
+      "state": "0110",
+      "subset": "SJPM",
+      "phi": -0.1311502596474111,
+      "mip": "2 parts: {SJ,PM}\n[[0 0 1 1]\n [0 0 1 1]\n [1 1 0 0]\n [1 1 0 0]]",
+      "reversed_order_phi": 0.0,
+      "abs_diff": 0.13115026,
+      "symmetry_broken": true
+    },
+    {
+      "arch": "A1",
+      "rule": "AND",
+      "panel": "J_only",
+      "p_turn": 0.0,
+      "state": "0111",
+      "subset": "SJP",
+      "phi": -0.2623005192948222,
+      "mip": "2 parts: {SJ,P}\n[[0 0 1]\n [0 0 1]\n [1 1 0]]",
+      "reversed_order_phi": -0.262300519,
+      "abs_diff": 0.0,
+      "symmetry_broken": false
+    },
+    {
+      "arch": "A1",
+      "rule": "AND",
+      "panel": "J_only",
+      "p_turn": 0.0,
+      "state": "0111",
+      "subset": "SJPM",
+      "phi": -0.1311502596474111,
+      "mip": "2 parts: {SJ,PM}\n[[0 0 1 1]\n [0 0 1 1]\n [1 1 0 0]\n [1 1 0 0]]",
+      "reversed_order_phi": 0.0,
+      "abs_diff": 0.13115026,
+      "symmetry_broken": true
+    },
+    {
+      "arch": "A1",
+      "rule": "AND",
+      "panel": "J_only",
+      "p_turn": 0.0,
+      "state": "1000",
+      "subset": "SJP",
+      "phi": -0.5441089120936208,
+      "mip": "2 parts: {S,JP}\n[[0 1 1]\n [1 0 0]\n [1 0 0]]",
+      "reversed_order_phi": -0.328566043,
+      "abs_diff": 0.215542869,
+      "symmetry_broken": true
+    }
+  ],
+  "precision_checks": [
+    {
+      "arch": "A3",
+      "rule": "AND",
+      "p_turn": 0.05,
+      "diffs_gt_1e5": []
+    },
+    {
+      "arch": "A3",
+      "rule": "XOR",
+      "p_turn": 0.05,
+      "diffs_gt_1e5": []
+    },
+    {
+      "arch": "A2",
+      "rule": "AND",
+      "p_turn": 0.1,
+      "diffs_gt_1e5": []
+    },
+    {
+      "arch": "A4",
+      "rule": "XOR",
+      "p_turn": 0.1,
+      "diffs_gt_1e5": []
+    }
+  ]
+}

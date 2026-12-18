@@ -1,0 +1,50 @@
+probe,module,expected,observed,passed
+n3_cause_repertoire_empty_mech_nodes_0,pyphi/subsystem.py,"shape=(2, 1, 1)","shape=(2,)",False
+n3_cause_repertoire_empty_mech_nodes_1,pyphi/subsystem.py,"shape=(1, 2, 1)","shape=(2,)",False
+n3_cause_repertoire_empty_mech_nodes_2,pyphi/subsystem.py,"shape=(1, 1, 2)","shape=(2,)",False
+n3_cause_repertoire_empty_mech_nodes_01,pyphi/subsystem.py,"shape=(1, 2, 1)","shape=(1, 2)",False
+n3_cause_repertoire_empty_mech_nodes_02,pyphi/subsystem.py,"shape=(1, 1, 2)","shape=(1, 2)",False
+n3_cause_repertoire_empty_mech_nodes_12,pyphi/subsystem.py,"shape=(1, 1, 2)","shape=(1, 2)",False
+n3_cause_repertoire_empty_mech_nodes_012,pyphi/subsystem.py,"shape=(1, 1, 2)","shape=(1, 1, 2)",True
+n4_cause_repertoire_empty_mech_nodes_0,pyphi/subsystem.py,"shape=(2, 1, 1, 1)","shape=(2,)",False
+n4_cause_repertoire_empty_mech_nodes_1,pyphi/subsystem.py,"shape=(1, 2, 1, 1)","shape=(2,)",False
+n4_cause_repertoire_empty_mech_nodes_2,pyphi/subsystem.py,"shape=(1, 1, 2, 1)","shape=(2,)",False
+n4_cause_repertoire_empty_mech_nodes_3,pyphi/subsystem.py,"shape=(1, 1, 1, 2)","shape=(2,)",False
+n4_cause_repertoire_empty_mech_nodes_01,pyphi/subsystem.py,"shape=(1, 2, 1, 1)","shape=(1, 2)",False
+n4_cause_repertoire_empty_mech_nodes_02,pyphi/subsystem.py,"shape=(1, 1, 2, 1)","shape=(1, 2)",False
+n4_cause_repertoire_empty_mech_nodes_03,pyphi/subsystem.py,"shape=(1, 1, 1, 2)","shape=(1, 2)",False
+n4_cause_repertoire_empty_mech_nodes_12,pyphi/subsystem.py,"shape=(1, 1, 2, 1)","shape=(1, 2)",False
+n4_cause_repertoire_empty_mech_nodes_13,pyphi/subsystem.py,"shape=(1, 1, 1, 2)","shape=(1, 2)",False
+n4_cause_repertoire_empty_mech_nodes_23,pyphi/subsystem.py,"shape=(1, 1, 1, 2)","shape=(1, 2)",False
+n4_cause_repertoire_empty_mech_nodes_012,pyphi/subsystem.py,"shape=(1, 1, 2, 1)","shape=(1, 1, 2)",False
+n4_cause_repertoire_empty_mech_nodes_013,pyphi/subsystem.py,"shape=(1, 1, 1, 2)","shape=(1, 1, 2)",False
+n4_cause_repertoire_empty_mech_nodes_023,pyphi/subsystem.py,"shape=(1, 1, 1, 2)","shape=(1, 1, 2)",False
+n4_cause_repertoire_empty_mech_nodes_123,pyphi/subsystem.py,"shape=(1, 1, 1, 2)","shape=(1, 1, 2)",False
+n4_cause_repertoire_empty_mech_nodes_0123,pyphi/subsystem.py,"shape=(1, 1, 1, 2)","shape=(1, 1, 1, 2)",True
+partitioned_repertoire_proper_sub01_axis_alignment,pyphi/subsystem.py,"pr.shape==(2, 2, 1), diff.shape==(2, 2, 1)","pr.shape==(2, 1, 2), diff.shape==(2, 2, 2)",False
+subsystem_int_generator_nodes,pyphi/subsystem.py,"(0, 1)","(1,)",False
+subsystem_str_generator_nodes,pyphi/subsystem.py,"(0, 1)",(),False
+subsystem_clear_caches_forward_caches,pyphi/subsystem.py,"fwd_after==(0, 0) and 4 keys in cache_info","fwd_before=(0, 1), fwd_after=(0, 1), keys=['single_node_repertoire', 'repertoire']",False
+subsystem_order_antisymmetry,pyphi/subsystem.py,not (a<=b and a>=b and a!=b),"le=True, ge=True, eq=False",False
+subsystem_jsonify_roundtrip,pyphi/subsystem.py,roundtrip == original,eq=True,True
+block_cm_1x2_connected,pyphi/connectivity.py,False,True,False
+block_cm_1x3_connected,pyphi/connectivity.py,False,True,False
+block_cm_2x1_connected,pyphi/connectivity.py,False,True,False
+block_cm_3x1_connected,pyphi/connectivity.py,False,True,False
+block_cm_1x1_connected,pyphi/connectivity.py,False,True,False
+block_cm_2x2_full,pyphi/connectivity.py,False,False,True
+block_cm_2x2_diag_reducible,pyphi/connectivity.py,True,True,True
+block_cm_2x2_L_connected,pyphi/connectivity.py,False,False,True
+block_cm_3x3_chain_connected,pyphi/connectivity.py,False,False,True
+block_cm_3x3_two_blocks,pyphi/connectivity.py,True,True,True
+block_cm_2x3_zero_col,pyphi/connectivity.py,True,True,True
+block_cm_0x0_empty,pyphi/connectivity.py,True,True,True
+arraylike_list_block_cm,pyphi/connectivity.py,accepts ArrayLike list,EXC AttributeError: 'list' object has no attribute 'sum',False
+arraylike_list_subadjacency,pyphi/connectivity.py,accepts ArrayLike list,"EXC TypeError: list indices must be integers or slices, not tuple",False
+arraylike_list_get_inputs_from_cm,pyphi/connectivity.py,accepts ArrayLike list,EXC AttributeError: 'list' object has no attribute 'shape',False
+arraylike_list_get_outputs_from_cm,pyphi/connectivity.py,accepts ArrayLike list,EXC AttributeError: 'list' object has no attribute 'shape',False
+arraylike_list_causally_significant_nodes,pyphi/connectivity.py,accepts ArrayLike list,EXC AttributeError: 'list' object has no attribute 'sum',False
+arraylike_list_is_full,pyphi/connectivity.py,accepts ArrayLike list,"EXC TypeError: list indices must be integers or slices, not tuple",False
+is_full_return_type,pyphi/connectivity.py,bool,numpy.bool,False
+causally_significant_nodes_elem_type,pyphi/connectivity.py,int,"['int64', 'int64']",False
+is_strong_vs_is_weak_asym_2node,pyphi/connectivity.py,"strong=False, weak=True","strong=False, weak=True",True

@@ -1,0 +1,107 @@
+{
+  "study": "pyphi_validation_partition_audit",
+  "mode": "full",
+  "runtime_seconds": 131.89,
+  "pyphi_version": "unknown",
+  "graphillion_stub": {
+    "stub_present": true,
+    "path": "/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py",
+    "is_stub": true,
+    "excerpt": "\"\"\"Minimal stub: graphillion could not be built on this box. setset is only used by\nrelations/combinatorics code paths, which whole-system sia does not call.\"\"\"\nclass setset:\n    def __init__(self, *a, **k):\n        raise RuntimeError(\"graphillion stub: setset is not available\")\n    @staticmethod"
+  },
+  "defects_total": 9,
+  "defects_reproduced": 8,
+  "defects_fixed_in_memory": 6,
+  "defects": [
+    {
+      "id": "D1",
+      "module": "pyphi/validate.py:121-132",
+      "name": "state_reachable_false_unreachable_on_bijective_tpms",
+      "reproduced": true,
+      "fixed_in_memory": true,
+      "metric": "2052/5200 spurious (39.5%)"
+    },
+    {
+      "id": "D2",
+      "module": "pyphi/partition.py:721-745",
+      "name": "cut_matrices_symmetric_true_asymmetry_n_ge_4",
+      "reproduced": true,
+      "fixed_in_memory": true,
+      "metric": "n=4: 32/63, n=5: 992/1023 asymmetric"
+    },
+    {
+      "id": "D3",
+      "module": "pyphi/partition.py:347-368",
+      "name": "k_partitions_missing_k_gt_n_guard",
+      "reproduced": true,
+      "fixed_in_memory": true,
+      "metric": "15 failures unpatched -> 0 patched"
+    },
+    {
+      "id": "D4",
+      "module": "pyphi/exceptions.py:13-19",
+      "name": "state_unreachable_error_pickle_deepcopy_doubling",
+      "reproduced": true,
+      "fixed_in_memory": true,
+      "metric": "pickle/deepcopy doubles message and corrupts .state tuple->str"
+    },
+    {
+      "id": "D5",
+      "module": "pyphi/new_big_phi/__init__.py:339",
+      "name": "sia_singleton_index_error_node_ge_1",
+      "reproduced": false,
+      "fixed_in_memory": false,
+      "metric": "0/6 singleton cases crash unpatched -> 0/6 patched"
+    },
+    {
+      "id": "D6",
+      "module": "pyphi/new_big_phi/__init__.py:352",
+      "name": "sia_general_partition_dead_code_filter",
+      "reproduced": true,
+      "fixed_in_memory": true,
+      "metric": "unpatched phi=0.000000 (still strong) -> patched phi=0.000000 (disconnected)"
+    },
+    {
+      "id": "D7",
+      "module": "pyphi/new_big_phi/__init__.py:581",
+      "name": "maximal_complex_returns_null_phi_structure_missing_node_indices",
+      "reproduced": true,
+      "fixed_in_memory": true,
+      "metric": "NullPhiStructure lacks .node_indices -> patched returns NullSystemIrreducibilityAnalysis"
+    },
+    {
+      "id": "D8",
+      "module": "pyphi/new_big_phi/__init__.py:251",
+      "name": "negative_raw_sia_phi_under_gid",
+      "reproduced": true,
+      "fixed_in_memory": false,
+      "metric": "10/428 negative, min=-0.372084"
+    },
+    {
+      "id": "D9",
+      "module": "pyphi/new_big_phi/__init__.py:297-413",
+      "name": "relabeling_invariance_asymmetry",
+      "reproduced": true,
+      "fixed_in_memory": false,
+      "metric": "raw=3/226 (max=0.805012), clamped=3"
+    }
+  ],
+  "controls": {
+    "C1_canonical_invariance": {
+      "pass": true,
+      "control_evals": 10,
+      "max_abs_delta_phi": 0.0,
+      "faithful_triad_max_phi": 2.0
+    },
+    "C2_patch_reversibility": {
+      "pass": true,
+      "inside_changed": true
+    },
+    "C3_on_disk_immutability": {
+      "pass": true,
+      "total_pyphi_files": 77,
+      "modified_files_count": 0,
+      "modified_files": []
+    }
+  }
+}
