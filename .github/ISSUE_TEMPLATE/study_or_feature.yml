@@ -1,0 +1,52 @@
+name: Study or feature
+description: A research question, probe, tooling change, documentation change, or correction.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A study or probe that you are ready to run is usually a pull request into `contrib`. Follow PUBLISHING.md and GETTING_STARTED.md. Open this issue when you want to place the question first, propose a change, or record a correction.
+
+        Search open issues and open pull requests before you file. Place a research question with `python tools/build_catalog.py --find "<keywords>"`. Open threads are listed in OPEN_QUESTIONS.md.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is this?
+      options:
+        - Question about the lab
+        - New study or research question
+        - Probe
+        - Feature or tooling
+        - Documentation
+        - Correction to a published result
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: State the question, the change, or the correction in a few sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: prior
+    attributes:
+      label: What is already in the tree
+      description: Name the nearest question, probe, study, or open pull request. For a research question, paste the relevant lines from `python tools/build_catalog.py --find`.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: If this will compute exact Φ, say that the result will be evidence about the model. State any hypothesis you intend to fix before computing.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before filing
+      options:
+        - label: I searched open issues and open pull requests, and this does not duplicate work already in flight.
+          required: true
+        - label: I agree to the Code of Conduct (CODE_OF_CONDUCT.md).
+          required: true
