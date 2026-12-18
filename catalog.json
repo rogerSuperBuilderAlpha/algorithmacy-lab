@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14397,6 +14397,15 @@
     "python org_frontier/studies/proxy_replication/analyze.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi_upstream_pr_suite_validation",
+   "title": "pyphi upstream pr suite validation",
+   "finding": "We validated the six highest-value upstream PyPhi 4.0 pull requests—derived from Waves 5–6 of `algorithmacy-lab`—**individually and as a combined stack** across a diverse corpus of real lab TPMs (`n = 3, 4, 5`), strictly via reversible in-memory monkey-patches with **zero disk modifications** to site-packages `pyphi/`",
+   "path": "org_frontier/studies/pyphi_upstream_pr_suite_validation",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
