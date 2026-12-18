@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -15002,6 +15002,17 @@
    "path": "org_frontier/studies/shared_share_ties",
    "reproduce": [
     "python org_frontier/studies/shared_share_ties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "sia_precision_discontinuity_map",
+   "title": "SIA Precision Discontinuity Map (PyPhi 4.0)",
+   "finding": "Sweeping `pyphi.config.PRECISION ∈ {4, 6, 8, 10, 12, 15}` and infinitesimal uniform execution noise `ε ∈ {0.0, 1e-9, 1e-6, 1e-4, 1e-2}` across **all 112 three-node Boolean wiring orbits (4,096 forms)** and **40 stratified four-node networks** reveals that PyPhi 4.0's `sia_minimization_key = (sia.normalized_phi, -sia.phi)` (`pyphi/new_big_phi/__init__.py:291-295`) induces `PRECISION`-dependent…",
+   "path": "org_frontier/studies/sia_precision_discontinuity_map",
+   "reproduce": [
+    "python org_frontier/studies/sia_precision_discontinuity_map/study.py --quick --jobs 2"
    ],
    "runtime": "fast"
   },
