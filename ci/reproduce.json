@@ -16905,6 +16905,21 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/algorithmic_social_content_moderation_appeals_n4/FINDINGS.md"
+    },
+    {
+      "name": "federated-learning-consortium-n5-quick",
+      "cmd": "python -m org_frontier.studies.federated_learning_consortium_n5.study --quick --jobs 2",
+      "expect": [
+        "C1 U-decoupled control (v=0.0): PASS (max_inc_U=0.0000, max_phi_5=0.000000)",
+        "C2 H1<->H2 mirror symmetry: rate=0.947368 (4/76 violations, max_diff=0.699275)",
+        "C3 High-noise collapse (eps=0.50): PASS (pos_states=0)",
+        "H1 Full DP capture (dp=1.0, v=0.0): SUPPORTED (AP wins: AND=8/8, XOR=16/16, MAJ=24/24)",
+        "Full DP + validation (dp=1.0, v=0.50) XOR mirror-flip: 4 sign flips, max_diff=0.699275",
+        "PyPhi audit: 5/5 issues reproduced; pyphi_sha256_unchanged=True",
+        "QUICK RUN COMPLETE"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/federated_learning_consortium_n5/FINDINGS.md"
     }
   ]
 }

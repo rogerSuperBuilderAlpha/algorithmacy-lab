@@ -11597,6 +11597,17 @@
   },
   {
    "kind": "study",
+   "id": "federated_learning_consortium_n5",
+   "title": "federated learning consortium n5",
+   "finding": "1. **Privacy Bottlenecks Split the Consortium into Internal Silos**:",
+   "path": "org_frontier/studies/federated_learning_consortium_n5",
+   "reproduce": [
+    "python -m org_frontier.studies.federated_learning_consortium_n5.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "fielded_w_landmark",
    "title": "Fielded W × Φ landmark (agenda V4 #6)",
    "finding": "still predicts HUB / RING4 / POOL (acc=1.000), but a **fielded rater-",

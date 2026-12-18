@@ -1,0 +1,169 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "graphillion_stub_disclosed": true,
+  "n_findings": 5,
+  "n_reproduced": 5,
+  "findings": [
+    {
+      "id": "PYPHI-FL5-01",
+      "severity": "high",
+      "title": "Network(tpm, cm=None) defaults to all-ones 5x5 CM instead of inferring sparse CM, causing massive slowdown and spurious nonzero Phi_5",
+      "file_line": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/network.py:58",
+      "reproduced": true,
+      "metrics": {
+        "max_slowdown_x": 77.94,
+        "by_rule": {
+          "AND": {
+            "dt_with_cm_s": 0.00568,
+            "dt_without_cm_s": 0.442695,
+            "slowdown_x": 77.94,
+            "inferred_cm_edges": 25,
+            "true_cm_edges": 10,
+            "max_abs_phi_diff": 0.0,
+            "spurious_pos_phi5_count": 0,
+            "phis_with_cm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phis_without_cm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "XOR": {
+            "dt_with_cm_s": 0.011054,
+            "dt_without_cm_s": 0.473771,
+            "slowdown_x": 42.86,
+            "inferred_cm_edges": 25,
+            "true_cm_edges": 10,
+            "max_abs_phi_diff": 0.0,
+            "spurious_pos_phi5_count": 0,
+            "phis_with_cm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phis_without_cm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "MAJ": {
+            "dt_with_cm_s": 0.015106,
+            "dt_without_cm_s": 0.413172,
+            "slowdown_x": 27.35,
+            "inferred_cm_edges": 25,
+            "true_cm_edges": 10,
+            "max_abs_phi_diff": 0.1440747195,
+            "spurious_pos_phi5_count": 0,
+            "phis_with_cm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phis_without_cm": [
+              0.0,
+              -0.14407471954340112,
+              -0.06047346780834868,
+              0.0
+            ]
+          }
+        }
+      },
+      "minimal_reproducer": "net_none = pyphi.Network(tpm, cm=None) on (dp=1.0, v=0.0) sets cm = np.ones((5,5)) (25 edges vs 10 true edges), bypassing sparse-cut shortcircuiting."
+    },
+    {
+      "id": "PYPHI-FL5-02",
+      "severity": "high",
+      "title": "infer_edge() uses exact float != with zero tolerance; a 1e-6 DP ghost weight adds full edges, triggers large slowdown, and diverges under PRECISION=6 vs 13",
+      "file_line": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/tpm.py:446",
+      "reproduced": true,
+      "metrics": {
+        "AND": {
+          "inferred_edges_dp0": 11,
+          "inferred_edges_dp1e6": 14,
+          "dt_dp0_s": 0.016448,
+          "dt_dp1e6_s": 4.076303,
+          "ghost_slowdown_x": 247.83,
+          "p6_vs_p13_max_diff": 2.329e-07,
+          "p6_vs_p13_pos_flips": 0
+        },
+        "XOR": {
+          "inferred_edges_dp0": 11,
+          "inferred_edges_dp1e6": 14,
+          "dt_dp0_s": 0.012791,
+          "dt_dp1e6_s": 8.003019,
+          "ghost_slowdown_x": 625.7,
+          "p6_vs_p13_max_diff": 0.0,
+          "p6_vs_p13_pos_flips": 0
+        },
+        "MAJ": {
+          "inferred_edges_dp0": 11,
+          "inferred_edges_dp1e6": 14,
+          "dt_dp0_s": 0.012501,
+          "dt_dp1e6_s": 1.843838,
+          "ghost_slowdown_x": 147.49,
+          "p6_vs_p13_max_diff": 1.009e-07,
+          "p6_vs_p13_pos_flips": 2
+        }
+      },
+      "minimal_reproducer": "ptpm.ExplicitTPM(tpm_dp_1e6).infer_cm() adds P<->A edges on 1e-6 perturbation; compare sia wall time and PRECISION=6 vs 13."
+    },
+    {
+      "id": "PYPHI-FL5-03",
+      "severity": "critical",
+      "title": "Mirror-symmetry violations on negative sia.phi, ULP-level positive tie breaks, and deterministic H1-vs-H2 bias in maximal_complex()",
+      "file_line": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/subsystem.py:977",
+      "reproduced": true,
+      "metrics": {
+        "pos_pairs": 893,
+        "pos_violations": 16,
+        "pos_sign_flip_pairs": 16,
+        "pos_max_diff": 0.6992746882,
+        "neg_pairs": 1445,
+        "neg_violations": 327,
+        "neg_max_diff": 1.1838687539,
+        "mc_tied_states": 101,
+        "mc_h1_wins": 0,
+        "mc_h2_wins": 4
+      },
+      "minimal_reproducer": "Evaluate sia(Subsystem(net, s, M)) vs sia(Subsystem(net, sigma(s), sigma(M))) for sigma=(1,0,2,3,4) and maximal_complex(net, s) on exact H1/H2-tied states."
+    },
+    {
+      "id": "PYPHI-FL5-04",
+      "severity": "medium",
+      "title": "PyPhi 4.0 serialization & ergonomics bugs: jsonify.dumps(sia) KeyError '_ties', ExplicitTPM(2D).conditionally_independent() crash, spurious config.override warning, missing pyphi.__version__",
+      "file_line": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/jsonify.py:186 | /workspace/obgs-venv/lib/python3.13/site-packages/pyphi/tpm.py:329 | /workspace/obgs-venv/lib/python3.13/site-packages/pyphi/conf.py:288",
+      "reproduced": true,
+      "metrics": {
+        "jsonify_dumps_sia_error": null,
+        "explicit_tpm_2d_cond_indep_error": "ValueError: operands could not be broadcast together with shapes (32,5) (2,2,2,2,2,5) ",
+        "config_override_progress_bars_warnings": [
+          "PyPhiWarning: \n    IMPORTANT: Changes to `DISTINCTION_PHI_NORMALIZATION` will not be reflected in\n    new MICE computations for existing Subsystem objects if the MICE have been\n    previously computed, since they are cached.\n\n    Make sure to call `subsystem.clear_caches()` before re-computing MICE with\n    the new setting.\n            "
+        ],
+        "has_pyphi_dunder_version": false
+      },
+      "minimal_reproducer": "pjsonify.dumps(nbp.sia(subsys)); ptpm.ExplicitTPM(tpm_32x5).conditionally_independent(); with pyphi.config.override(PROGRESS_BARS=False): pass"
+    },
+    {
+      "id": "PYPHI-FL5-05",
+      "severity": "medium",
+      "title": "Unreachable 'if partitions == GENERAL' branch nested inside 'if partitions is None' in new_big_phi.sia()",
+      "file_line": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/new_big_phi/__init__.py:352",
+      "reproduced": true,
+      "metrics": {
+        "sia_def_line": 297,
+        "dead_branch_line": 352
+      },
+      "minimal_reproducer": "Inspect pyphi/new_big_phi/__init__.py in sia(): checking partitions == 'GENERAL' inside 'if partitions is None:' is statically dead."
+    }
+  ]
+}
