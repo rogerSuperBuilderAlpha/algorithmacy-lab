@@ -1,0 +1,154 @@
+{
+  "study_slug": "algorithmic_crop_precision_agriculture_n4",
+  "pyphi_commit_pinned": "b78d0e342",
+  "pyphi_py_count": 77,
+  "pyphi_sha256_before": "cefe174c4b2a5828138a52d5a1f3d8bd39575ba248944625003c5bbd7a970b52",
+  "pyphi_sha256_after": "cefe174c4b2a5828138a52d5a1f3d8bd39575ba248944625003c5bbd7a970b52",
+  "pyphi_sha256_unchanged": true,
+  "graphillion_stub_disclosed": true,
+  "n_cells_total": 150,
+  "n_main_cells": 75,
+  "total_sia_calls": 24818,
+  "elapsed_total_s": 202.27,
+  "controls": {
+    "C1_decoupled_F": {
+      "pass": true,
+      "n_cells": 3,
+      "max_phi4": 0.0,
+      "max_inc_F": 0.0
+    },
+    "C2_relabeling_invariance": {
+      "pass": true,
+      "n_cells": 12,
+      "n_positive_state_pairs": 116,
+      "max_phi4_diff": 4.440892098500626e-16,
+      "max_sub_phi_diff": 4.440892098500626e-16
+    },
+    "C3_eps_050_collapse": {
+      "pass": true,
+      "n_cells": 12,
+      "max_phi4": 0.0,
+      "max_sub_phi": 0.0
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "verdict": "SUPPORTED",
+      "detail": {
+        "AND": {
+          "unique_SI_frac": 1.0,
+          "inc_F": 0.0,
+          "n_positive_states": 4,
+          "pass": true
+        },
+        "XOR": {
+          "unique_SI_frac": 1.0,
+          "inc_F": 0.0,
+          "n_positive_states": 8,
+          "pass": true
+        },
+        "MAJ": {
+          "unique_SI_frac": 1.0,
+          "inc_F": 0.0,
+          "n_positive_states": 4,
+          "pass": true
+        }
+      }
+    },
+    "H2": {
+      "verdict": "REFUTED",
+      "detail": {
+        "AND": {
+          "inc_F": 0.4,
+          "unique_full4_frac": 0.0,
+          "n_positive_states": 5
+        },
+        "XOR": {
+          "inc_F": 0.0,
+          "unique_full4_frac": 0.0,
+          "n_positive_states": 4
+        },
+        "MAJ": {
+          "inc_F": 0.5555555555555556,
+          "unique_full4_frac": 0.0,
+          "n_positive_states": 9
+        }
+      },
+      "rules_low_full4": 3
+    },
+    "H3": {
+      "verdict": "REFUTED",
+      "rule_mean_phi4": {
+        "AND": 0.08452781567129501,
+        "XOR": 0.23686001476870683,
+        "MAJ": 0.030970927011293066
+      }
+    },
+    "H4": {
+      "verdict": "SUPPORTED",
+      "detail": {
+        "AND": {
+          "curve": {
+            "0.01": 0.6967770009661908,
+            "0.05": 0.5187361827681505,
+            "0.15": 0.24006223455273104,
+            "0.3": 0.06002499999999998,
+            "0.5": 0.0
+          },
+          "monotone": true,
+          "strict_decay": true,
+          "pass": true
+        },
+        "XOR": {
+          "curve": {
+            "0.01": 3.786671124816622,
+            "0.05": 3.0169292556416396,
+            "0.15": 1.5984556887745551,
+            "0.3": 0.4662039248143,
+            "0.5": 0.0
+          },
+          "monotone": true,
+          "strict_decay": true,
+          "pass": true
+        },
+        "MAJ": {
+          "curve": {
+            "0.01": 0.5910375777630046,
+            "0.05": 0.47642081450119855,
+            "0.15": 0.26040960839882366,
+            "0.3": 0.08009463054432164,
+            "0.5": 0.0
+          },
+          "monotone": true,
+          "strict_decay": true,
+          "pass": true
+        }
+      }
+    },
+    "H5": {
+      "verdict": "REFUTED",
+      "detail": {
+        "AND": {
+          "mean_inc_G": 0.34848484848484845,
+          "mean_inc_F": 0.37878787878787884,
+          "G_gt_F": false
+        },
+        "XOR": {
+          "mean_inc_G": 0.6041666666666666,
+          "mean_inc_F": 0.6041666666666666,
+          "G_gt_F": false
+        },
+        "MAJ": {
+          "mean_inc_G": 0.38571428571428573,
+          "mean_inc_F": 0.18095238095238098,
+          "G_gt_F": true
+        }
+      }
+    },
+    "H6": {
+      "verdict": "SUPPORTED",
+      "issues_logged": 10,
+      "issues_reproduced": 10
+    }
+  }
+}

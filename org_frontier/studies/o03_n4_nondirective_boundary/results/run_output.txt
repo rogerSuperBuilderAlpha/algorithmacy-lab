@@ -1,0 +1,26 @@
+O03 n=4 construct boundary (FULL, jobs=2)
+C1=PASS C2=PASS directive_AND_phi=2.000000 transparent_CMC_phi=0.000000
+
+Family               N Phi>0 FullTie FullUnq RawMC TieDrop S1S2Cap    MaxPhi
+A-D3                12     5       5       5     5       0       0  3.000000
+A-D2                16     7       3       3     3       0       0  3.000000
+A-D1                16     7       3       3     3       0       0  3.000000
+A-ND-Auto           48    25      15      15    15       0       0  3.000000
+A-ND-Peer           48    46      17      13    17       0       0  5.000000
+A-ND-Cycle-Pure      4     4       4       4     4       0       0  2.000000
+A-ND-Cycle-Joint     8     7       3       1     3       0       0  2.000000
+B-Dir-Facing        36    22       2       0     1       0      20  2.000000
+B-Dir-Broadcast     16    11       7       1     4       0       3  2.000000
+B-ND-Auto           36    14       8       4     7       0       6  2.000000
+B-ND-Peer           36    23      11       6     8       0       8  4.000000
+
+Hypotheses tally: H1 S, H2 R, H3 S, H4 S, H5 S, H6 S, H7 R
+  H1: {'verdict': 'SUPPORTED', 'ad3_zero': 7, 'ad3_pos': 5, 'n': 12}
+  H2: {'verdict': 'REFUTED', 'ad2_full': 3, 'ad2_n': 16, 'ad1_full': 3, 'ad1_n': 16}
+  H3: {'verdict': 'SUPPORTED', 'and_auto_full': 15, 'n': 48}
+  H4: {'verdict': 'SUPPORTED', 'and_peer_pos': 46, 'and_peer_uniq_full': 13, 'uniq_frac': 0.2826, 'n': 48}
+  H5: {'verdict': 'SUPPORTED', 'arch_b_pos': 70, 's1s2_strict_capture': 37, 's1s2_in_best_top_ties': 51, 'strict_frac': 0.5286}
+  H6: {'verdict': 'SUPPORTED', 'b_nd_full': 19, 'b_nd_n': 72, 'b_dir_zero': 19, 'b_dir_n': 52}
+  H7: {'verdict': 'REFUTED', 'n_systems_tie_drops_full': 0, 'n': 276}
+PyPhi probes: general_bug=True (default=3.000000, general=0.000000) null_mc_bug=True tie_drops=0
+Elapsed: 290.67s | systems=276 | audit_events=0 | warnings=0

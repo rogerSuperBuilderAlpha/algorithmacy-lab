@@ -1,0 +1,187 @@
+{
+  "pyphi_commit_pinned": "b78d0e342",
+  "graphillion_stub_disclosed": true,
+  "graphillion_stub_note": "Unused minimal stub at site-packages/graphillion.py; whole-system sia() never calls graphillion.",
+  "total_probes": 11,
+  "reproduced_count": 10,
+  "issues": [
+    {
+      "id": "PYPHI-SC-01",
+      "title": "new_big_phi.sia() returns negative phi values and exhibits node-relabeling asymmetry on negative values",
+      "severity": "high",
+      "reproduced": true,
+      "file_line": "pyphi/new_big_phi/__init__.py:297-413",
+      "metrics": {
+        "negative_sia_calls": 4454,
+        "total_grid_sia_calls": 24689,
+        "fraction_negative": 0.180404,
+        "min_raw_phi": -1.539244,
+        "worst_cell": {
+          "rule": "MAJ",
+          "a": 1.0,
+          "m": 1.0,
+          "eps": 0.01
+        },
+        "c2_raw_negative_relabeling_asymmetries": 207,
+        "c2_max_raw_negative_diff": 1.111812
+      },
+      "minimal_reproducer": "tpm, cm = build_tpm_and_cm(a=1.0, m=1.0, rule='AND', eps=0.05); net = pyphi.Network(tpm, cm=cm); min(float(new_big_phi.sia(pyphi.Subsystem(net, s, (0,1,2,3))).phi) for s in ALL_STATES)",
+      "upstream_recommendation": "Clamp or surface negative integrated information cleanly in SystemIrreducibilityAnalysis (and ensure tie-breaking over negative partition differences is permutation-invariant)."
+    },
+    {
+      "id": "PYPHI-SC-02",
+      "title": "Network(tpm, cm=None) defaults to all-ones dense CM, causing massive slowdown and sia.phi drift vs exact sparse CM",
+      "severity": "high",
+      "reproduced": true,
+      "file_line": "pyphi/network.py:58-75",
+      "metrics": {
+        "exact_cm_edges": 8,
+        "none_cm_edges": 16,
+        "t_exact_cm_sec": 0.008958,
+        "t_cm_none_sec": 0.198483,
+        "slowdown_factor": 22.156,
+        "max_abs_phi_drift": 0.896237
+      },
+      "minimal_reproducer": "tpm, cm = build_tpm_and_cm(1.0, 0.0, 'AND', 0.05); net1 = pyphi.Network(tpm, cm=cm); net2 = pyphi.Network(tpm, cm=None); # compare sia(Subsystem(net, st, (0,1,2,3))).phi and runtime",
+      "upstream_recommendation": "Warn or provide an opt-in auto_infer_cm flag in Network.__init__ when cm=None on a sparse TPM, rather than silently using an all-ones dense matrix."
+    },
+    {
+      "id": "PYPHI-SC-03",
+      "title": "infer_cm() uses exact floating-point equality without tolerance; a single 1e-9 perturbation injects ghost edges and slows sia()",
+      "severity": "high",
+      "reproduced": true,
+      "file_line": "pyphi/tpm.py:478-488",
+      "metrics": {
+        "clean_cm_edges": 8,
+        "ghost_cm_edges": 10,
+        "false_edges_injected": 2,
+        "slowdown_factor": 22.0
+      },
+      "minimal_reproducer": "tpm, _ = build_tpm_and_cm(1.0, 0.0, 'AND', 0.05); tpm2 = tpm.copy(); tpm2[0, 0] += 1e-9; int(infer_cm(tpm2).sum() - infer_cm(tpm).sum())",
+      "upstream_recommendation": "Add an rtol/atol tolerance parameter (defaulting to ~1e-12) to pyphi.tpm.infer_cm() instead of exact == comparison."
+    },
+    {
+      "id": "PYPHI-SC-04",
+      "title": "sbn2sbs -> sbs2sbn round-trip introduces ~2.22e-16 float drift that injects false edges into infer_cm()",
+      "severity": "high",
+      "reproduced": true,
+      "file_line": "pyphi/convert.py:218-275",
+      "metrics": {
+        "networks_tested": 75,
+        "networks_with_mutated_cm": 58,
+        "total_false_edges": 170,
+        "max_roundtrip_abs_drift": 2.220446049250313e-16
+      },
+      "minimal_reproducer": "tpm, _ = build_tpm_and_cm(1.0, 0.0, 'AND', 0.05); rt = convert.sbs2sbn(convert.sbn2sbs(tpm)); int(np.sum(infer_cm(rt) != infer_cm(tpm)))",
+      "upstream_recommendation": "Use tolerance-aware comparison in infer_cm() so 1-ULP representation round-trips cannot alter inferred network topology."
+    },
+    {
+      "id": "PYPHI-SC-05",
+      "title": "new_big_phi.maximal_complex() returns 1-node singletons and flips winning complex under node relabeling on ties",
+      "severity": "medium",
+      "reproduced": true,
+      "file_line": "pyphi/new_big_phi/__init__.py:578-582",
+      "metrics": {
+        "states_tested": 192,
+        "singleton_complex_returns": 45,
+        "relabeling_winner_flips": 20
+      },
+      "minimal_reproducer": "tpm, cm = build_tpm_and_cm(1.0, 0.0, 'AND', 0.05); net = pyphi.Network(tpm, cm=cm); mc = new_big_phi.maximal_complex(net, (0,0,0,0)); len(mc.subsystem.node_indices)",
+      "upstream_recommendation": "Return all tied maximal complexes (or document deterministic canonical tie-breaking) and clarify singleton vs multi-node complex semantics."
+    },
+    {
+      "id": "PYPHI-SC-06",
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on valid 2D state-by-node TPMs",
+      "severity": "medium",
+      "reproduced": true,
+      "file_line": "pyphi/tpm.py:329-347",
+      "metrics": {
+        "tpm_shape": [
+          16,
+          4
+        ],
+        "error_type": "ValueError",
+        "error_message": "operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      },
+      "minimal_reproducer": "tpm, _ = build_tpm_and_cm(1.0, 0.0, 'AND', 0.05); ExplicitTPM(tpm).conditionally_independent()",
+      "upstream_recommendation": "Convert 2D state-by-node TPMs to multidimensional form (or return True directly since state-by-node TPMs are conditionally independent by construction)."
+    },
+    {
+      "id": "PYPHI-SC-07",
+      "title": "NullPhiStructure lacks .node_indices attribute (and NullSystemIrreducibilityAnalysis has None system_state)",
+      "severity": "low",
+      "reproduced": true,
+      "file_line": "pyphi/new_big_phi/__init__.py:519-526",
+      "metrics": {
+        "null_phi_structure_missing_node_indices": true,
+        "zero_phi_states_tested": 16,
+        "zero_phi_sia_missing_node_indices": 0
+      },
+      "minimal_reproducer": "from pyphi import new_big_phi; hasattr(new_big_phi.NullPhiStructure(), 'node_indices')",
+      "upstream_recommendation": "Define .node_indices on NullPhiStructure (and ensure uniform null-object API parity with PhiStructure)."
+    },
+    {
+      "id": "PYPHI-SC-08",
+      "title": "StateUnreachableError pickle round-trip mutates/duplicates its error message (breaks multiprocessing error reporting)",
+      "severity": "low",
+      "reproduced": true,
+      "file_line": "pyphi/exceptions.py:13-19",
+      "metrics": {
+        "original_str": "The state (0, 0, 0, 0) cannot be reached in the given TPM.",
+        "unpickled_str": "The state The state (0, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+        "message_mutated": true
+      },
+      "minimal_reproducer": "import pickle; from pyphi.exceptions import StateUnreachableError; e = StateUnreachableError((0,0,0,0)); str(pickle.loads(pickle.dumps(e))) != str(e)",
+      "upstream_recommendation": "Implement __reduce__ on StateUnreachableError returning (self.__class__, (self.state,))."
+    },
+    {
+      "id": "PYPHI-SC-09",
+      "title": "pyphi.config.PRECISION=6 (default) vs PRECISION=13 sensitivity check on hybrid supply-chain sia()",
+      "severity": "medium",
+      "reproduced": false,
+      "file_line": "pyphi/utils.py:104-108",
+      "metrics": {
+        "states_tested": 48,
+        "sign_or_positivity_flips": 0,
+        "max_abs_diff": 0.0
+      },
+      "minimal_reproducer": "tpm, cm = build_tpm_and_cm(0.5, 0.5, 'XOR', 0.05); net = pyphi.Network(tpm, cm=cm); # compare sia.phi under pyphi.config.PRECISION = 6 vs 13",
+      "upstream_recommendation": "Document PRECISION=6 rounding effects on near-zero tie-breaking and expose per-call tolerance overrides."
+    },
+    {
+      "id": "PYPHI-SC-10",
+      "title": "pyphi.jsonify.dumps(sia) emits PyPhiWarning and drops non-JSON-serializable fields",
+      "severity": "low",
+      "reproduced": true,
+      "file_line": "pyphi/jsonify.py:186-188",
+      "metrics": {
+        "warnings_emitted": 7
+      },
+      "minimal_reproducer": "tpm, cm = build_tpm_and_cm(1.0, 1.0, 'XOR', 0.05); net = pyphi.Network(tpm, cm=cm); jsonify.dumps(new_big_phi.sia(pyphi.Subsystem(net, (0,0,0,0), (0,1,2,3))))",
+      "upstream_recommendation": "Add full JSON serializers for IIT 4.0 SystemIrreducibilityAnalysis and partition objects so results round-trip without silent loss."
+    },
+    {
+      "id": "PYPHI-SC-11",
+      "title": "CRITICAL: new_big_phi.sia() flips positive phi and complex existence (-0.281769 vs +0.387447 bits) under pure node relabeling when specified II_e states tie",
+      "severity": "critical",
+      "reproduced": true,
+      "file_line": "pyphi/new_big_phi/__init__.py:297-413",
+      "metrics": {
+        "network": "full_auto_full_override MAJ (a=1.0, m=1.0, eps=0.05)",
+        "subsystem": "{A,B} -> {B,A} under perm=(2,0,3,1)",
+        "state": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "phi_original_order": -0.281769,
+        "phi_permuted_order": 0.387447,
+        "abs_phi_jump": 0.669216,
+        "c2_winner_mismatches_out_of_192": 2
+      },
+      "minimal_reproducer": "tpm, cm = build_tpm_and_cm(1.0, 1.0, 'MAJ', 0.05); p_tpm, p_cm = permute_tpm_and_cm(tpm, cm, (2, 0, 3, 1)); r1 = new_big_phi.sia(pyphi.Subsystem(pyphi.Network(tpm, cm=cm), (1,0,1,0), (2,3))); r2 = new_big_phi.sia(pyphi.Subsystem(pyphi.Network(p_tpm, cm=p_cm), (0,0,1,1), (1,3))); (float(r1.phi), float(r2.phi))",
+      "upstream_recommendation": "When multiple specified system states tie for maximal intrinsic information (II_c or II_e), evaluate sia across all tied specified states (or apply a permutation-invariant tie-breaker) instead of picking the first in node-index order."
+    }
+  ]
+}

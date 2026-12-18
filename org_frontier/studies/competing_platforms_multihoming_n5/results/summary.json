@@ -1,0 +1,168 @@
+{
+  "n_systems": 180,
+  "wall_s": 613.258,
+  "controls": {
+    "C1": {
+      "pass": true,
+      "sh_indep_all_zero_and_nonspanning": true,
+      "inert_zero_and_empty": true,
+      "n_sh_indep_checked": 3
+    },
+    "C2": {
+      "pass": true,
+      "cases": [
+        {
+          "case": "FM_indep_MAJ_MAJ_het_AOX__swap_S1_S2",
+          "perm": [
+            0,
+            1,
+            2,
+            4,
+            3
+          ],
+          "whole_phi_orig": 0.0,
+          "whole_phi_perm": 0.0,
+          "global_mc_phi_orig": 0.6640599988461501,
+          "global_mc_phi_perm": 0.6640599988461501,
+          "ties_match": true,
+          "pass": true,
+          "pyphi_maximal_complex_single_pick_relabeling_mismatches": 1
+        },
+        {
+          "case": "PM_coupled_AND_AND_P2XOR_opOR__swap_P1P3_S1S2",
+          "perm": [
+            2,
+            1,
+            0,
+            4,
+            3
+          ],
+          "whole_phi_orig": 0.0,
+          "whole_phi_perm": 0.0,
+          "global_mc_phi_orig": 2.0,
+          "global_mc_phi_perm": 2.0,
+          "ties_match": true,
+          "pass": true,
+          "pyphi_maximal_complex_single_pick_relabeling_mismatches": 0
+        }
+      ]
+    }
+  },
+  "regimes": {
+    "SH_indep": {
+      "n": 3,
+      "whole_triadic": 0,
+      "s1s2_in_top": 0,
+      "s1s2_unique": 0,
+      "single_platform_in_top": 3,
+      "full_ecosystem_in_top": 0,
+      "full_ecosystem_unique": 0,
+      "mean_whole_phi_max": 0.0,
+      "max_whole_phi_max": 0.0
+    },
+    "SH_coupled": {
+      "n": 9,
+      "whole_triadic": 6,
+      "s1s2_in_top": 6,
+      "s1s2_unique": 0,
+      "single_platform_in_top": 7,
+      "full_ecosystem_in_top": 0,
+      "full_ecosystem_unique": 0,
+      "mean_whole_phi_max": 0.7778,
+      "max_whole_phi_max": 2.0
+    },
+    "PM_indep": {
+      "n": 18,
+      "whole_triadic": 10,
+      "s1s2_in_top": 0,
+      "s1s2_unique": 0,
+      "single_platform_in_top": 18,
+      "full_ecosystem_in_top": 5,
+      "full_ecosystem_unique": 0,
+      "mean_whole_phi_max": 0.5833,
+      "max_whole_phi_max": 2.0
+    },
+    "PM_coupled": {
+      "n": 54,
+      "whole_triadic": 29,
+      "s1s2_in_top": 41,
+      "s1s2_unique": 16,
+      "single_platform_in_top": 32,
+      "full_ecosystem_in_top": 2,
+      "full_ecosystem_unique": 1,
+      "mean_whole_phi_max": 0.5746,
+      "max_whole_phi_max": 3.0
+    },
+    "FM_indep": {
+      "n": 24,
+      "whole_triadic": 17,
+      "s1s2_in_top": 0,
+      "s1s2_unique": 0,
+      "single_platform_in_top": 11,
+      "full_ecosystem_in_top": 11,
+      "full_ecosystem_unique": 9,
+      "mean_whole_phi_max": 0.7288,
+      "max_whole_phi_max": 6.0
+    },
+    "FM_coupled": {
+      "n": 72,
+      "whole_triadic": 53,
+      "s1s2_in_top": 57,
+      "s1s2_unique": 44,
+      "single_platform_in_top": 21,
+      "full_ecosystem_in_top": 11,
+      "full_ecosystem_unique": 3,
+      "mean_whole_phi_max": 0.7927,
+      "max_whole_phi_max": 6.0
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "verdict": "SUPPORTED",
+      "sh_indep_single_platform_in_top": "3/3",
+      "sh_indep_whole_triadic": "0/3",
+      "sh_coupled_whole_triadic": "6/9",
+      "sh_coupled_s1s2_in_top": "6/9"
+    },
+    "H2": {
+      "verdict": "SUPPORTED",
+      "pm_indep_whole_triadic": "10/18 (0.5556)",
+      "pm_indep_xor_bridge_rate": 0.6667,
+      "pm_indep_monotone_bridge_rate": 0.5
+    },
+    "H3": {
+      "verdict": "REFUTED",
+      "fm_indep_whole_triadic_rate": 0.7083,
+      "pm_indep_whole_triadic_rate": 0.5556,
+      "fm_indep_het_rate": 0.5,
+      "fm_indep_hom_rate": 0.7778
+    },
+    "H4": {
+      "verdict": "REFUTED",
+      "diff_triadic_rate": 0.7143,
+      "ident_triadic_rate": 0.5714,
+      "diff_mean_whole_phi_max": 0.6018,
+      "ident_mean_whole_phi_max": 0.7311
+    },
+    "H5": {
+      "verdict": "SUPPORTED",
+      "coupled_s1s2_in_top_rate": 0.7704,
+      "indep_s1s2_in_top_rate": 0.0,
+      "coupled_s1s2_in_top_count": "104/135",
+      "indep_s1s2_in_top_count": "0/45"
+    },
+    "H6": {
+      "verdict": "SUPPORTED",
+      "parity_triadic_rate": 0.819,
+      "monotone_triadic_rate": 0.3651,
+      "parity_count": "86/105",
+      "monotone_count": "23/63"
+    },
+    "H7": {
+      "verdict": "SUPPORTED",
+      "full_ecosystem_unique_among_triadic": "13/115 (0.1130)",
+      "full_ecosystem_in_top_among_triadic": "29/115"
+    }
+  },
+  "tally": "H1 S, H2 S, H3 R, H4 R, H5 S, H6 S, H7 S"
+}

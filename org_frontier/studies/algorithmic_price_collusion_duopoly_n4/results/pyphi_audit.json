@@ -1,0 +1,302 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "precision": 13,
+  "graphillion_stub_disclosed": true,
+  "warnings_caught": {},
+  "issue_count": 7,
+  "issues": [
+    {
+      "id": "PYPHI-COLL-01",
+      "title": "Network(tpm, cm=None) silently assumes all-ones connectivity, defeating the is_strong() short-circuit when C (or P) is decoupled",
+      "source_ref": "pyphi/network.py:94-106 (_build_cm); pyphi/new_big_phi/__init__.py:325-327 (is_strong short-circuit)",
+      "severity": "high",
+      "metrics": {
+        "t_inferred_cm_s": 3.0069,
+        "t_cm_none_s": 7.7926,
+        "slowdown_factor": 2.59,
+        "negative_sia_under_cm_none": 41,
+        "edges": {
+          "AND": {
+            "inferred": 4,
+            "cm_none": 16
+          },
+          "XOR": {
+            "inferred": 4,
+            "cm_none": 16
+          },
+          "MAJ": {
+            "inferred": 4,
+            "cm_none": 16
+          }
+        }
+      },
+      "reproducer": "tpm = build_tpm(rule, h=1.0, e=0.0, eps=0.05); compare Network(tpm, cm=ExplicitTPM(tpm).infer_cm()) with Network(tpm, cm=None) over all 11 subsets x 16 states"
+    },
+    {
+      "id": "PYPHI-COLL-02",
+      "title": "Negative sia.phi values are returned (Phi should be non-negative); F1<->F2 symmetry breaks concentrate on non-positive states",
+      "source_ref": "pyphi/new_big_phi/__init__.py:290-295 (sia_minimization_key) & :404-413 (MIP selection)",
+      "severity": "high",
+      "metrics": {
+        "total_sia_calls_grid_noise": 23760,
+        "negative_sia_count": 5822,
+        "negative_sia_pct": 24.503,
+        "worst_negative_phi": -2.260673,
+        "c2_positive_states_checked": 988,
+        "c2_positive_breaks": 0,
+        "c2_nonpositive_states_checked": 212,
+        "c2_nonpositive_breaks": 54,
+        "c2_nonpositive_max_diff": 0.219925,
+        "nonpositive_break_examples": [
+          {
+            "rule": "AND",
+            "h": 0.0,
+            "e": 0.25,
+            "state": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "diff": 0.056908081446957526
+          },
+          {
+            "rule": "AND",
+            "h": 0.0,
+            "e": 0.25,
+            "state": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "diff": 0.056908081446957526
+          },
+          {
+            "rule": "AND",
+            "h": 0.0,
+            "e": 0.25,
+            "state": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "diff": 0.05690808144695772
+          },
+          {
+            "rule": "AND",
+            "h": 0.0,
+            "e": 0.25,
+            "state": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "diff": 0.05690808144695772
+          },
+          {
+            "rule": "AND",
+            "h": 0.0,
+            "e": 0.25,
+            "state": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "diff": 0.008087789750429092
+          }
+        ]
+      },
+      "reproducer": "Swap nodes 0<->1 on main-grid cells and compare subset sia.phi on states with no positive complex"
+    },
+    {
+      "id": "PYPHI-COLL-03",
+      "title": "maximal_complex() silently drops tied complexes via max(), can return single-node (monad) complexes because SINGLE_MICRO_NODES_WITH_SELFLOOPS_HAVE_PHI defaults to True, and returns NullPhiStructure lacking node_indices",
+      "source_ref": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex), :572-575 (irreducible_complexes); pyphi/conf.py:757 (SINGLE_MICRO_NODES_WITH_SELFLOOPS_HAVE_PHI default True); pyphi/new_big_phi/__init__.py:335-341 (monad handling)",
+      "severity": "medium",
+      "metrics": {
+        "probe_calls": 192,
+        "null_phi_structure": 16,
+        "null_missing_node_indices": 16,
+        "probe_tied_states": 118,
+        "probe_unique_mismatches": 22,
+        "grid_noise_tie_states": 690,
+        "grid_noise_pos_states": 1652,
+        "examples": [
+          {
+            "rule": "AND",
+            "h": 1.0,
+            "e": 0.0,
+            "state": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "tied_winners": [
+              "{F1,P}",
+              "{F2,P}"
+            ],
+            "maximal_complex_returned": "{F2,P}"
+          },
+          {
+            "rule": "AND",
+            "h": 1.0,
+            "e": 0.0,
+            "state": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "tied_winners": [
+              "{F1,P}",
+              "{F2,P}"
+            ],
+            "maximal_complex_returned": "{F2,P}"
+          },
+          {
+            "rule": "AND",
+            "h": 0.5,
+            "e": 0.5,
+            "state": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "tied_winners": [
+              "{F1,C}",
+              "{F2,C}"
+            ],
+            "maximal_complex_returned": "{F2,C}"
+          },
+          {
+            "rule": "AND",
+            "h": 0.5,
+            "e": 0.5,
+            "state": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "tied_winners": [
+              "{F1,C}",
+              "{F2,C}"
+            ],
+            "maximal_complex_returned": "{F2,C}"
+          },
+          {
+            "rule": "AND",
+            "h": 0.5,
+            "e": 0.5,
+            "state": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "tied_winners": [
+              "{F1,C}",
+              "{F2,C}"
+            ],
+            "maximal_complex_returned": "{F2,C}"
+          },
+          {
+            "rule": "AND",
+            "h": 0.5,
+            "e": 0.5,
+            "state": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "tied_winners": [
+              "{F1,C}",
+              "{F2,C}"
+            ],
+            "maximal_complex_returned": "{F2}"
+          }
+        ],
+        "main_grid_maximal_complex_calls": 1200,
+        "main_grid_monad_returns": 418,
+        "main_grid_monad_return_pct": 34.83
+      },
+      "reproducer": "new_big_phi.maximal_complex(net, state) at (h,e) in {(1,0),(0.5,0.5),(1,1),(0,1)} across AND/XOR/MAJ",
+      "note": "The study's complex census enumerates the 11 subsets of size >= 2; 22 probe states with a unique >=2 winner got a monad from maximal_complex(). Users comparing maximal_complex() against a |S|>=2 census will see spurious mismatches."
+    },
+    {
+      "id": "PYPHI-COLL-04",
+      "title": "Exact '!=' comparison in ExplicitTPM.infer_edge() treats 1e-6 ghost couplings as real edges, inflating runtime; PRECISION=6 changes Phi",
+      "source_ref": "pyphi/tpm.py:446-475 (infer_edge, exact != at line 473); pyphi/tpm.py:478-488 (infer_cm)",
+      "severity": "medium",
+      "metrics": {
+        "ghost_point": "h=1-1e-6, e=1e-6",
+        "by_rule": {
+          "AND": {
+            "sia_slowdown": 62.37,
+            "infer_cm_slowdown": 1.06,
+            "ghost_cm_edges": 10,
+            "exact_cm_edges": 4
+          },
+          "XOR": {
+            "sia_slowdown": 37.51,
+            "infer_cm_slowdown": 1.07,
+            "ghost_cm_edges": 10,
+            "exact_cm_edges": 4
+          },
+          "MAJ": {
+            "sia_slowdown": 32.3,
+            "infer_cm_slowdown": 1.15,
+            "ghost_cm_edges": 10,
+            "exact_cm_edges": 4
+          }
+        },
+        "p6_vs_p13_max_abs_err": 0.164282,
+        "p6_sign_flips": 11,
+        "p6_false_positive_gt_1e-5": 0
+      },
+      "reproducer": "build_tpm(rule, h=1-1e-6, e=1e-6) vs build_tpm(rule, h=1.0, e=0.0); time sia and infer_cm; repeat sia with pyphi.config.PRECISION=6"
+    },
+    {
+      "id": "PYPHI-COLL-05",
+      "title": "system_intrinsic_information() arbitrarily breaks cause/effect state ties (documented TODO), a known source of relabeling dependence",
+      "source_ref": "pyphi/new_big_phi/__init__.py:32-61 (NOTE line 40, TODO(ties) line 50)",
+      "severity": "low",
+      "metrics": {
+        "sia_calls_with_system_state_ties_grid_noise": 1647,
+        "total_sia_calls_grid_noise": 23760,
+        "c2_positive_breaks": 0,
+        "c2_positive_break_examples": []
+      },
+      "reproducer": "Count sia results whose system_state cause/effect has >1 ties; compare F1<->F2 swapped networks (C2)"
+    },
+    {
+      "id": "PYPHI-COLL-06",
+      "title": "Dead code: if partitions == GENERAL nested inside if partitions is None can never be true",
+      "source_ref": "pyphi/new_big_phi/__init__.py:350-352",
+      "severity": "low",
+      "metrics": {
+        "verified_by_inspection": true
+      },
+      "reproducer": "Inspect pyphi/new_big_phi/__init__.py lines 348-352"
+    },
+    {
+      "id": "PYPHI-COLL-07",
+      "title": "ExplicitTPM.conditionally_independent() behaviour on valid 2D state-by-node TPMs",
+      "source_ref": "pyphi/tpm.py:329-345 (conditionally_independent)",
+      "severity": "low",
+      "metrics": {
+        "AND": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) ",
+        "XOR": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) ",
+        "MAJ": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      },
+      "reproducer": "ExplicitTPM(build_tpm(rule, 0.5, 0.5)).conditionally_independent()"
+    }
+  ]
+}

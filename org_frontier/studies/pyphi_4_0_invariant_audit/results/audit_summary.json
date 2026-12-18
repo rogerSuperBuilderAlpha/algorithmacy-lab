@@ -1,0 +1,362 @@
+{
+  "mode": "full",
+  "seed": 20261217,
+  "pyphi_commit": "b78d0e342",
+  "python_version": "3.13.5",
+  "graphillion_stub_disclosed": true,
+  "elapsed_sec": 155.182,
+  "suite_counts": {
+    "A1": 12,
+    "A2": 10,
+    "B1": 60,
+    "B2": 30,
+    "C1": 8,
+    "C2": 6,
+    "D": 6
+  },
+  "verdicts": {
+    "H1a": "SUPPORTED",
+    "H1b": "SUPPORTED",
+    "H2a": "SUPPORTED",
+    "H2b": "REFUTED",
+    "H3a": "SUPPORTED",
+    "H3b": "REFUTED",
+    "H4a": "SUPPORTED",
+    "H4b": "SUPPORTED",
+    "H5a": "SUPPORTED",
+    "H6a": "SUPPORTED",
+    "H7a": "REFUTED",
+    "H7b": "SUPPORTED",
+    "H8a": "SUPPORTED",
+    "H8b": "SUPPORTED"
+  },
+  "audit_1": {
+    "irreducible_states_tested": 23,
+    "false_zeros_buggy": 23,
+    "false_zero_rate": 1.0,
+    "false_zeros_fixed": 0,
+    "nan_normalized_phi_count": 0,
+    "leak_counts": {
+      "n=3_clique": {
+        "total_general": 64,
+        "disconnecting": 47,
+        "leaked_nondisconnecting": 17
+      },
+      "n=4_clique": {
+        "total_general": 4096,
+        "disconnecting": 2491,
+        "leaked_nondisconnecting": 1605
+      },
+      "n=5_clique": {
+        "total_general": 1048577,
+        "disconnecting": 483497,
+        "leaked_nondisconnecting": 565080
+      },
+      "n=5_star_2211q2": {
+        "total_general": 1048577,
+        "disconnecting": 1044481,
+        "leaked_nondisconnecting": 4096
+      }
+    },
+    "H1a_supported": true,
+    "H1b_supported": true
+  },
+  "audit_2": {
+    "forms_scanned": 46,
+    "forms_with_neg_phi": 40,
+    "neg_pairs_tested": 116,
+    "broken_pairs": 105,
+    "broken_rate": 0.9051724137931034,
+    "max_spread": 2.260672647978011,
+    "fixed_broken_pairs": 21,
+    "max_spread_fixed": 1.06691818705902,
+    "worst_example": {
+      "form": "A2_noisy_AND",
+      "n": 3,
+      "state": [
+        0,
+        1,
+        1
+      ],
+      "min_phi": -2.260672647978011,
+      "max_phi": 0.0,
+      "spread": 2.260672647978011,
+      "fixed_phi": -2.7389302097436166
+    },
+    "H2a_supported": true,
+    "H2b_supported": false
+  },
+  "audit_3": {
+    "forms_tested": 72,
+    "reducible_states": 293,
+    "attr_errors_on_reducible": 293,
+    "attr_error_rate": 1.0,
+    "forms_with_identity_flip": 33,
+    "forms_identity_flip_rate": 0.4583333333333333,
+    "forms_with_cardinality_flip": 11,
+    "and_triad_cardinality_flip": false,
+    "examples": [
+      {
+        "form": "A1_triad_AND",
+        "state": [
+          1,
+          0,
+          1
+        ],
+        "physical_sets": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "cardinalities": [
+          2
+        ]
+      },
+      {
+        "form": "A1_triad_OR",
+        "state": [
+          0,
+          1,
+          0
+        ],
+        "physical_sets": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "cardinalities": [
+          2
+        ]
+      },
+      {
+        "form": "B1_rand3_det_05",
+        "state": [
+          1,
+          1,
+          0
+        ],
+        "physical_sets": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "cardinalities": [
+          1
+        ]
+      },
+      {
+        "form": "B1_rand3_det_06",
+        "state": [
+          0,
+          0,
+          0
+        ],
+        "physical_sets": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "cardinalities": [
+          1
+        ]
+      },
+      {
+        "form": "B1_rand3_det_07",
+        "state": [
+          1,
+          0,
+          0
+        ],
+        "physical_sets": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "cardinalities": [
+          2,
+          3
+        ]
+      }
+    ],
+    "H3a_supported": true,
+    "H3b_supported": false
+  },
+  "audit_4": {
+    "forms_tested": 72,
+    "forms_with_state_ties": 66,
+    "state_ties_rate": 0.9166666666666666,
+    "forms_with_phi_diff": 16,
+    "phi_diff_rate": 0.2222222222222222,
+    "forms_with_verdict_flip": 11,
+    "verdict_flip_rate": 0.1527777777777778,
+    "max_phi_spread": 0.8300749985576875,
+    "warnings_emitted": 0,
+    "flip_examples": [
+      {
+        "form": "B1_rand3_det_02",
+        "state": [
+          0,
+          0,
+          0
+        ],
+        "n_cause_ties": 3,
+        "n_effect_ties": 1,
+        "min_phi": 0.0,
+        "max_phi": 0.2766916661858958,
+        "spread": 0.2766916661858958
+      },
+      {
+        "form": "B1_rand3_det_09",
+        "state": [
+          1,
+          1,
+          0
+        ],
+        "n_cause_ties": 2,
+        "n_effect_ties": 1,
+        "min_phi": 0.0,
+        "max_phi": 0.41503749927884376,
+        "spread": 0.41503749927884376
+      },
+      {
+        "form": "B1_rand3_det_30",
+        "state": [
+          1,
+          1,
+          0
+        ],
+        "n_cause_ties": 2,
+        "n_effect_ties": 1,
+        "min_phi": 0.0,
+        "max_phi": 0.41503749927884376,
+        "spread": 0.41503749927884376
+      },
+      {
+        "form": "B1_rand3_det_34",
+        "state": [
+          1,
+          1,
+          0
+        ],
+        "n_cause_ties": 2,
+        "n_effect_ties": 1,
+        "min_phi": 0.0,
+        "max_phi": 0.8300749985576875,
+        "spread": 0.8300749985576875
+      },
+      {
+        "form": "B1_rand3_det_36",
+        "state": [
+          1,
+          1,
+          1
+        ],
+        "n_cause_ties": 2,
+        "n_effect_ties": 1,
+        "min_phi": 0.0,
+        "max_phi": 0.20751874963942188,
+        "spread": 0.20751874963942188
+      }
+    ],
+    "H4a_supported": true,
+    "H4b_supported": true
+  },
+  "audit_5": {
+    "instances_tested": 20,
+    "no_arg_type_errors": 20,
+    "small_n_index_errors": 20,
+    "proposed_backward_compat": 20,
+    "H5a_supported": true
+  },
+  "audit_6": {
+    "import_sites": [
+      {
+        "file": "pyphi/combinatorics.py",
+        "line": 9,
+        "names": [
+          "setset"
+        ]
+      },
+      {
+        "file": "pyphi/relations.py",
+        "line": 9,
+        "names": [
+          "setset"
+        ]
+      }
+    ],
+    "files_importing_graphillion": [
+      "pyphi/combinatorics.py",
+      "pyphi/relations.py"
+    ],
+    "sia_calls_succeeded": 11,
+    "maximal_complex_calls_succeeded": 9,
+    "graphillion_runtime_invocations": 0,
+    "H6a_supported": true
+  },
+  "audit_7": {
+    "audit_7a_cache_clearing": {
+      "tied_subsystems_tested": 14,
+      "total_sia_evals_per_mode": 310,
+      "t_clear_true_sec": 5.431232,
+      "t_clear_false_sec": 4.997007,
+      "speedup": 1.087,
+      "max_abs_phi_diff": 0.0,
+      "H7a_supported": false
+    },
+    "audit_7b_zero_tv_dircut": {
+      "timings": {
+        "C1_sc_zero_tv_dyad_n4": {
+          "n": 4,
+          "base_phi": 0.0,
+          "opt_phi": 0.0,
+          "t_base_sec": 0.036708,
+          "t_opt_sec": 0.001904,
+          "speedup": 19.28
+        },
+        "D_sc_zero_tv_dyad_n5": {
+          "n": 5,
+          "base_phi": 0.0,
+          "opt_phi": 0.0,
+          "t_base_sec": 0.252542,
+          "t_opt_sec": 0.002235,
+          "speedup": 113.0
+        }
+      },
+      "irreducible_forms_checked": 9,
+      "false_zeros": 0,
+      "n5_speedup": 113.0,
+      "H7b_supported": true
+    }
+  },
+  "audit_8": {
+    "null_none_labels_tested": 4,
+    "null_none_labels_attr_errors": 4,
+    "no_cause_effect_tested": 1,
+    "no_cause_effect_value_errors": 1,
+    "H8a_supported": true,
+    "H8b_supported": true
+  }
+}

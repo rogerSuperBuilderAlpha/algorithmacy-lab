@@ -1,0 +1,167 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "precision": 13,
+  "graphillion_stub": true,
+  "issues_count": 5,
+  "issues": [
+    {
+      "id": "PYPHI-DAO-01",
+      "title": "Network(tpm, cm=None) silently defaults to an all-ones CM, defeating is_strong() pruning on sink nodes",
+      "file_lines": "pyphi/network.py:94-106 (Network._build_cm: cm=None -> np.ones)",
+      "severity": "high",
+      "evidence": {
+        "regime": "(w=1, q=0, eps=0.05): S and D are read-only sinks",
+        "per_rule": {
+          "AND": {
+            "slowdown_x": 22.00096707569503,
+            "cm_none_is_all_ones": true,
+            "explicit_neg_states": 0,
+            "cm_none_neg_states": 8,
+            "cm_none_worst": -0.18323358496434566,
+            "max_abs_diff_pos": 0.0
+          },
+          "XOR": {
+            "slowdown_x": 27.323519808752714,
+            "cm_none_is_all_ones": true,
+            "explicit_neg_states": 0,
+            "cm_none_neg_states": 8,
+            "cm_none_worst": -0.18323358496434566,
+            "max_abs_diff_pos": 0.0
+          },
+          "MAJ": {
+            "slowdown_x": 11.569784913570894,
+            "cm_none_is_all_ones": true,
+            "explicit_neg_states": 0,
+            "cm_none_neg_states": 8,
+            "cm_none_worst": -0.18323358496434566,
+            "max_abs_diff_pos": 0.0
+          }
+        }
+      },
+      "suggested_fix": "Infer cm from the TPM by default (ExplicitTPM.infer_cm()) or warn when cm is omitted."
+    },
+    {
+      "id": "PYPHI-DAO-02",
+      "title": "Ghost edges at whale dominance w = 1 - 1e-6: exact '!=' edge inference treats 1e-6 couplings as full edges; PRECISION=6 vs 13 flips MIPs and changes sia.phi",
+      "file_lines": "pyphi/tpm.py:470-477 (a_affects_b_in_context exact '!='); pyphi/new_big_phi/__init__.py:290-294 (sia_minimization_key rounds via PRECISION)",
+      "severity": "medium",
+      "evidence": {
+        "regime": "(w=1-1e-6, q=0, eps=0.05)",
+        "per_rule": {
+          "AND": {
+            "ghost_edges_in_cm": 4,
+            "max_phi13_ghost": 1.6990311264086838e-07,
+            "max_phi13_ghost_pos": 1.6990311264086838e-07,
+            "mip_flips_p6_vs_p13": 1,
+            "false_pos_p6": 0,
+            "sign_changes_p6": 1,
+            "max_abs_err_p6_vs_p13": 1.6990311268037796e-07,
+            "ghost_vs_whale_sia_slowdown_x": 39.514197229585506,
+            "infer_cm_ghost_vs_whale_slowdown_x": 1.235733130213269
+          },
+          "XOR": {
+            "ghost_edges_in_cm": 4,
+            "max_phi13_ghost": 1.699030637622023e-07,
+            "max_phi13_ghost_pos": 1.699030637622023e-07,
+            "mip_flips_p6_vs_p13": 6,
+            "false_pos_p6": 0,
+            "sign_changes_p6": 0,
+            "max_abs_err_p6_vs_p13": 0.3573678107142129,
+            "ghost_vs_whale_sia_slowdown_x": 31.817663483396615,
+            "infer_cm_ghost_vs_whale_slowdown_x": 1.2106491536382138
+          },
+          "MAJ": {
+            "ghost_edges_in_cm": 4,
+            "max_phi13_ghost": 0.0,
+            "max_phi13_ghost_pos": 0.0,
+            "mip_flips_p6_vs_p13": 2,
+            "false_pos_p6": 0,
+            "sign_changes_p6": 3,
+            "max_abs_err_p6_vs_p13": 3.398060595910853e-07,
+            "ghost_vs_whale_sia_slowdown_x": 31.832406526549207,
+            "infer_cm_ghost_vs_whale_slowdown_x": 1.0400334997211387
+          }
+        }
+      },
+      "suggested_fix": "Add an atol tolerance to infer_edge(); document PRECISION sensitivity near degenerate couplings."
+    },
+    {
+      "id": "PYPHI-DAO-03",
+      "title": "Negative sia.phi values are returned and break node-relabeling invariance on non-positive states",
+      "file_lines": "pyphi/new_big_phi/__init__.py:381-405 (MapReduce partition search with shortcircuit_func=utils.is_falsy at :389; MIP selection :395-405)",
+      "severity": "high",
+      "evidence": {
+        "total_sia_calls": 23760,
+        "neg_sia_calls": 2870,
+        "neg_rate": 0.1207912457912458,
+        "worst_neg_sia": -4.080849552964238,
+        "relabel_pos_checked": 4,
+        "relabel_pos_max_diff": 1.6653345369377348e-16,
+        "relabel_neg_checked": 32,
+        "relabel_neg_breaks": 16,
+        "relabel_neg_max_diff": 1.072660534235996,
+        "per_rule": {
+          "AND": {
+            "pos_states": 1,
+            "pos_max_diff": 1.6653345369377348e-16,
+            "neg_states": 13,
+            "neg_breaks": 8,
+            "neg_max_diff": 1.072660534235996
+          },
+          "XOR": {
+            "pos_states": 1,
+            "pos_max_diff": 1.1102230246251565e-16,
+            "neg_states": 5,
+            "neg_breaks": 2,
+            "neg_max_diff": 0.12672627551178864
+          },
+          "MAJ": {
+            "pos_states": 2,
+            "pos_max_diff": 0.0,
+            "neg_states": 14,
+            "neg_breaks": 6,
+            "neg_max_diff": 0.1404185481270389
+          }
+        }
+      },
+      "suggested_fix": "Clamp non-positive sia.phi to 0 or evaluate all partitions before returning."
+    },
+    {
+      "id": "PYPHI-DAO-04",
+      "title": "maximal_complex() returns NullPhiStructure without .node_indices on reducible states",
+      "file_lines": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex default=NullPhiStructure()); :519-526 (NullPhiStructure)",
+      "severity": "medium",
+      "evidence": {
+        "calls": 240,
+        "null_phi_structure": 25,
+        "missing_node_indices": 25,
+        "null_types": [
+          "NullPhiStructure"
+        ],
+        "exceptions": [],
+        "n_exceptions": 0
+      },
+      "suggested_fix": "Return a consistent null analysis object exposing node_indices."
+    },
+    {
+      "id": "PYPHI-DAO-05",
+      "title": "ExplicitTPM.conditionally_independent() fails on a valid 2D state-by-node TPM",
+      "file_lines": "pyphi/tpm.py:329-345 (ExplicitTPM.conditionally_independent)",
+      "severity": "medium",
+      "evidence": {
+        "result": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      },
+      "suggested_fix": "Convert 2D SBN input to multidimensional form before broadcasting."
+    }
+  ],
+  "warnings_caught": [],
+  "warnings_caught_count": 0,
+  "site_packages_untouched": true,
+  "site_packages_py_files_hashed": 77,
+  "notes": [
+    "Installed PyPhi default PRECISION is 13 (pyphi/conf.py:722); PRECISION=6 probe is a coarser non-default setting.",
+    "No Python warnings were emitted during the audit probes.",
+    "graphillion is a stub module in this environment (disclosed).",
+    "SHA-256 of all 77 site-packages pyphi/*.py files identical before and after the run."
+  ]
+}

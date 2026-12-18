@@ -1,0 +1,161 @@
+{
+  "total_probes": 10,
+  "reproduced_count": 10,
+  "issues": [
+    {
+      "id": "PYPHI-GRID-01",
+      "title": "Negative raw sia.phi returned by pyphi.new_big_phi.sia()",
+      "file_line": "pyphi/new_big_phi/__init__.py:297-413",
+      "reproduced": true,
+      "evidence": {
+        "total_sweep_sia_calls": 22244,
+        "negative_raw_calls": 2416,
+        "min_raw_phi": -2.3671702941549566,
+        "worst_cell": {
+          "a": 1.0,
+          "o": 1.0,
+          "rule": "AND",
+          "eps": 0.01,
+          "detail": {
+            "state": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "subsystem": "HAR",
+            "raw_phi": -2.3671702941549566
+          }
+        }
+      }
+    },
+    {
+      "id": "PYPHI-GRID-02",
+      "title": "Node-relabeling asymmetry under exact graph isomorphism (H,G,A,R)->(R,A,G,H)",
+      "file_line": "pyphi/new_big_phi/__init__.py:297-413",
+      "reproduced": true,
+      "evidence": {
+        "comparisons": 2112,
+        "max_tpm_iso_err": 0.0,
+        "raw_asymmetries": 71,
+        "max_raw_diff": 0.8185947799411554,
+        "worst_raw": {
+          "a": 1.0,
+          "o": 1.0,
+          "rule": "AND",
+          "eps": 0.05,
+          "state": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "subsystem": "HAR",
+          "phi_orig": 0.0,
+          "phi_rev": -0.8185947799411554,
+          "diff": 0.8185947799411554
+        },
+        "clamped_asymmetries": 0,
+        "max_clamped_diff": 0.0,
+        "worst_clamped": null
+      }
+    },
+    {
+      "id": "PYPHI-GRID-03",
+      "title": "sbn2sbs -> sbs2sbn ~1e-16 round-trip float drift mutates ExplicitTPM.infer_cm()",
+      "file_line": "pyphi/convert.py:218-391; pyphi/tpm.py:478-488",
+      "reproduced": true,
+      "evidence": {
+        "networks_checked": 75,
+        "networks_mutated": 75,
+        "false_edges_injected": 480,
+        "max_roundtrip_abs_err": 2.220446049250313e-16
+      }
+    },
+    {
+      "id": "PYPHI-GRID-04",
+      "title": "Network(tpm, cm=None) defaults to all-ones CM, causing severe slowdown and raw sia.phi drift",
+      "file_line": "pyphi/network.py:98-106; pyphi/tpm.py:478-488",
+      "reproduced": true,
+      "evidence": {
+        "explicit_cm_edges": 4,
+        "none_cm_edges": 16,
+        "explicit_sec": 0.0111,
+        "cm_none_sec": 0.1714,
+        "slowdown_factor": 15.47,
+        "max_raw_phi_drift": 0.4140939372425202
+      }
+    },
+    {
+      "id": "PYPHI-GRID-05",
+      "title": "Single 1e-9 ghost perturbation injects false edge in ExplicitTPM.infer_cm() and slows sia()",
+      "file_line": "pyphi/tpm.py:478-488",
+      "reproduced": true,
+      "evidence": {
+        "base_edges": 4,
+        "ghost_edges": 7,
+        "false_edges_added": 3,
+        "base_sec": 0.0111,
+        "ghost_sec": 0.1967,
+        "slowdown_factor": 17.76
+      }
+    },
+    {
+      "id": "PYPHI-GRID-06",
+      "title": "maximal_complex() returns 1-node singletons and/or flips winners under node relabeling",
+      "file_line": "pyphi/new_big_phi/__init__.py:578",
+      "reproduced": true,
+      "evidence": {
+        "states_checked": 48,
+        "singleton_wins": 0,
+        "relabeling_flips": 1,
+        "null_phi_structure_returns": 6
+      }
+    },
+    {
+      "id": "PYPHI-GRID-07",
+      "title": "NullPhiStructure lacks .node_indices attribute expected on PhiStructure",
+      "file_line": "pyphi/new_big_phi/__init__.py:519-526",
+      "reproduced": true,
+      "evidence": {
+        "has_node_indices": false,
+        "phi": 0.0,
+        "live_maximal_complex_null_returns": 6
+      }
+    },
+    {
+      "id": "PYPHI-GRID-08",
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on valid state-by-node TPM",
+      "file_line": "pyphi/tpm.py:329-347",
+      "reproduced": true,
+      "evidence": {
+        "exception_type": "ValueError",
+        "message": "operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      }
+    },
+    {
+      "id": "PYPHI-GRID-09",
+      "title": "StateUnreachableError duplicates its message on pickle / ProcessPoolExecutor transfer",
+      "file_line": "pyphi/exceptions.py:13-19",
+      "reproduced": true,
+      "evidence": {
+        "orig_len": 58,
+        "unpickled_len": 104,
+        "orig_msg": "The state (0, 0, 0, 1) cannot be reached in the given TPM.",
+        "unpickled_msg": "The state The state (0, 0, 0, 1) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+        "live_pool_doubled": true,
+        "live_pool_len": 104
+      }
+    },
+    {
+      "id": "PYPHI-GRID-10",
+      "title": "partition._cut_matrices(4, symmetric=True) returns asymmetric cut matrices",
+      "file_line": "pyphi/partition.py:721",
+      "reproduced": true,
+      "evidence": {
+        "total_matrices": 63,
+        "asymmetric_matrices": 32
+      }
+    }
+  ]
+}

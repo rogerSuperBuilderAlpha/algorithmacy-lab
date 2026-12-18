@@ -1,0 +1,5020 @@
+{
+  "study": "sparse_vs_dense_clique_n4",
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "runtime_s": 276.36,
+  "unique_networks": 95,
+  "total_sia_calls": 16720,
+  "c2_sia_calls": 7040,
+  "controls": {
+    "C1": {
+      "passed": true,
+      "shape_ok": true,
+      "bounds_ok": true,
+      "cm_ok": true,
+      "structural_only_edges_rule_inert": 22,
+      "max_analytic_err": 0.0,
+      "edge_counts": {
+        "C4": 4,
+        "B4": 8,
+        "CHORD": 10,
+        "W4": 12,
+        "K4E": 11,
+        "K4": 12,
+        "K4P": 16
+      },
+      "eps05_cells_checked": 12,
+      "max_winner_phi_at_eps05": 0.0,
+      "max_subset_phi_at_eps05": 0.0
+    },
+    "C2": {
+      "total_checks": 5280,
+      "sia_calls": 7040,
+      "automorphism_verified": {
+        "C4:rotation": true,
+        "C4:rotation2": true,
+        "C4:reversal": true,
+        "K4:cycle3": true,
+        "K4:transposition": true,
+        "K4:reversal": true
+      },
+      "per_perm": {
+        "C4:rotation": {
+          "checks": 880,
+          "raw_asym": 0,
+          "clamped_asym": 0
+        },
+        "C4:rotation2": {
+          "checks": 880,
+          "raw_asym": 0,
+          "clamped_asym": 0
+        },
+        "C4:reversal": {
+          "checks": 880,
+          "raw_asym": 0,
+          "clamped_asym": 0
+        },
+        "K4:cycle3": {
+          "checks": 880,
+          "raw_asym": 34,
+          "clamped_asym": 0
+        },
+        "K4:transposition": {
+          "checks": 880,
+          "raw_asym": 28,
+          "clamped_asym": 0
+        },
+        "K4:reversal": {
+          "checks": 880,
+          "raw_asym": 36,
+          "clamped_asym": 0
+        }
+      },
+      "raw_asym_count": 98,
+      "max_raw_diff": 0.4140939372425202,
+      "worst_raw_example": {
+        "topo": "K4",
+        "perm": "cycle3",
+        "rule": "MAJ",
+        "subset": "ABCD",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_orig": -0.4140939372425202,
+        "raw_perm": 0.0,
+        "diff": 0.4140939372425202
+      },
+      "clamped_asym_count": 0,
+      "max_clamped_diff": 0.0,
+      "worst_clamped_example": null,
+      "clamped_invariant": true
+    },
+    "C3": {
+      "passed": true,
+      "pyphi_files": 77,
+      "sha256": "54e4f3f404e52b9604cb7c08afd6eacc8c8d975a79bbe2c038d7089e5716d471"
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "verdict": "REFUTED",
+      "detail": {
+        "AND": {
+          "curve_mean_phi_4": {
+            "C4": 1.508465,
+            "B4": 0.182093,
+            "CHORD": 0.182093,
+            "K4E": 0.091046,
+            "W4": 0.518736,
+            "K4": 0.518736,
+            "K4P": 0.518736
+          },
+          "peak_topologies": [
+            "C4"
+          ],
+          "peak_phi_4": 1.508465,
+          "ok": true
+        },
+        "XOR": {
+          "curve_mean_phi_4": {
+            "C4": 1.508465,
+            "B4": 0.115111,
+            "CHORD": 0.115397,
+            "K4E": 0.654337,
+            "W4": 3.016929,
+            "K4": 3.016929,
+            "K4P": 0.057875
+          },
+          "peak_topologies": [
+            "W4",
+            "K4"
+          ],
+          "peak_phi_4": 3.016929,
+          "ok": false
+        },
+        "MAJ": {
+          "curve_mean_phi_4": {
+            "C4": 1.508465,
+            "B4": 0.160897,
+            "CHORD": 0.119579,
+            "K4E": 0.158807,
+            "W4": 0.476421,
+            "K4": 0.476421,
+            "K4P": 0.0
+          },
+          "peak_topologies": [
+            "C4"
+          ],
+          "peak_phi_4": 1.508465,
+          "ok": true
+        },
+        "THRESH_2": {
+          "curve_mean_phi_4": {
+            "C4": 0.0,
+            "B4": 0.182093,
+            "CHORD": 0.0,
+            "K4E": 0.080546,
+            "W4": 0.476421,
+            "K4": 0.476421,
+            "K4P": 0.0
+          },
+          "peak_topologies": [
+            "W4",
+            "K4"
+          ],
+          "peak_phi_4": 0.476421,
+          "ok": false
+        },
+        "THRESH_3": {
+          "curve_mean_phi_4": {
+            "C4": 0.0,
+            "B4": 0.0,
+            "CHORD": 0.0,
+            "K4E": 0.0,
+            "W4": 0.518736,
+            "K4": 0.518736,
+            "K4P": 0.0
+          },
+          "peak_topologies": [
+            "W4",
+            "K4"
+          ],
+          "peak_phi_4": 0.518736,
+          "ok": false
+        }
+      }
+    },
+    "H2": {
+      "verdict": "SUPPORTED",
+      "detail": {
+        "AND": {
+          "max_subset_phi": 1.508465,
+          "mean_winner_phi": 1.508465,
+          "mean_phi_4": 1.508465,
+          "pos_states": 16
+        },
+        "XOR": {
+          "max_subset_phi": 1.508465,
+          "mean_winner_phi": 1.508465,
+          "mean_phi_4": 1.508465,
+          "pos_states": 16
+        },
+        "MAJ": {
+          "max_subset_phi": 1.508465,
+          "mean_winner_phi": 1.508465,
+          "mean_phi_4": 1.508465,
+          "pos_states": 16
+        },
+        "THRESH_2": {
+          "max_subset_phi": 0.0,
+          "mean_winner_phi": 0.0,
+          "mean_phi_4": 0.0,
+          "pos_states": 0
+        },
+        "THRESH_3": {
+          "max_subset_phi": 0.0,
+          "mean_winner_phi": 0.0,
+          "mean_phi_4": 0.0,
+          "pos_states": 0
+        }
+      }
+    },
+    "H3": {
+      "verdict": "REFUTED",
+      "detail": {
+        "K4": {
+          "mean_phi_4": {
+            "AND": 0.518736,
+            "XOR": 3.016929,
+            "MAJ": 0.476421,
+            "THRESH_2": 0.476421,
+            "THRESH_3": 0.518736
+          },
+          "ok": false
+        },
+        "K4P": {
+          "mean_phi_4": {
+            "AND": 0.518736,
+            "XOR": 0.057875,
+            "MAJ": 0.0,
+            "THRESH_2": 0.0,
+            "THRESH_3": 0.0
+          },
+          "ok": false
+        },
+        "main_grid_grand_mean_phi_4": {
+          "AND": 0.502844,
+          "XOR": 1.212149,
+          "MAJ": 0.41437,
+          "THRESH_2": 0.17364,
+          "THRESH_3": 0.14821
+        },
+        "grand_order_ok": false
+      }
+    },
+    "H4": {
+      "verdict": "SUPPORTED",
+      "detail": {
+        "automorphism_verified": {
+          "C4:rotation": true,
+          "C4:rotation2": true,
+          "C4:reversal": true,
+          "K4:cycle3": true,
+          "K4:transposition": true,
+          "K4:reversal": true
+        },
+        "clamped_asym_count": 0,
+        "raw_asym_count": 98,
+        "total_checks": 5280,
+        "W4_vs_K4": {
+          "AND": {
+            "W4": 0.518736183,
+            "K4": 0.518736183,
+            "abs_diff": 0.0
+          },
+          "XOR": {
+            "W4": 3.016929256,
+            "K4": 3.016929256,
+            "abs_diff": 0.0
+          },
+          "MAJ": {
+            "W4": 0.476420815,
+            "K4": 0.476420815,
+            "abs_diff": 0.0
+          },
+          "THRESH_2": {
+            "W4": 0.476420815,
+            "K4": 0.476420815,
+            "abs_diff": 0.0
+          },
+          "THRESH_3": {
+            "W4": 0.518736183,
+            "K4": 0.518736183,
+            "abs_diff": 0.0
+          }
+        },
+        "W4_K4_agree": true
+      }
+    },
+    "H5": {
+      "verdict": "REFUTED",
+      "detail": {
+        "monotonic_curves": 9,
+        "total_curves": 12,
+        "non_monotonic": [
+          "B4,AND",
+          "K4,AND",
+          "K4,MAJ"
+        ],
+        "curves": {
+          "C4,AND": {
+            "monotonic": true,
+            "values": [
+              2.0,
+              1.893336,
+              1.508465,
+              0.799228,
+              0.233102,
+              0.0
+            ]
+          },
+          "C4,XOR": {
+            "monotonic": true,
+            "values": [
+              2.0,
+              1.893336,
+              1.508465,
+              0.799228,
+              0.233102,
+              0.0
+            ]
+          },
+          "C4,MAJ": {
+            "monotonic": true,
+            "values": [
+              2.0,
+              1.893336,
+              1.508465,
+              0.799228,
+              0.233102,
+              0.0
+            ]
+          },
+          "B4,AND": {
+            "monotonic": false,
+            "values": [
+              0.25,
+              0.392974,
+              0.326446,
+              0.200598,
+              0.083753,
+              0.0
+            ]
+          },
+          "B4,XOR": {
+            "monotonic": true,
+            "values": [
+              0.125,
+              0.123162,
+              0.115111,
+              0.089999,
+              0.043308,
+              0.0
+            ]
+          },
+          "B4,MAJ": {
+            "monotonic": true,
+            "values": [
+              0.41322,
+              0.402789,
+              0.361321,
+              0.260361,
+              0.124939,
+              0.0
+            ]
+          },
+          "K4,AND": {
+            "monotonic": false,
+            "values": [
+              0.75,
+              0.927814,
+              0.684892,
+              0.313194,
+              0.08847,
+              0.0
+            ]
+          },
+          "K4,XOR": {
+            "monotonic": true,
+            "values": [
+              4.0,
+              3.786671,
+              3.016929,
+              1.598456,
+              0.466204,
+              0.0
+            ]
+          },
+          "K4,MAJ": {
+            "monotonic": false,
+            "values": [
+              0.75,
+              0.904506,
+              0.772237,
+              0.442371,
+              0.16875,
+              0.0
+            ]
+          },
+          "K4P,AND": {
+            "monotonic": true,
+            "values": [
+              0.75,
+              0.696777,
+              0.518736,
+              0.240062,
+              0.060025,
+              0.0
+            ]
+          },
+          "K4P,XOR": {
+            "monotonic": true,
+            "values": [
+              0.0625,
+              0.061594,
+              0.057875,
+              0.0478,
+              0.029349,
+              0.0
+            ]
+          },
+          "K4P,MAJ": {
+            "monotonic": true,
+            "values": [
+              0.417251,
+              0.380297,
+              0.29887,
+              0.200202,
+              0.107446,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "H6": {
+      "verdict": "SUPPORTED",
+      "detail": {
+        "reproduced_count": 9,
+        "total_probes": 10,
+        "disk_unchanged": true
+      }
+    }
+  },
+  "cells": [
+    {
+      "topo": "C4",
+      "rule": "AND",
+      "eps": 0.05,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 1.5084646278208198,
+      "max_phi_4": 1.5084646278208198,
+      "mean_winner_phi": 1.5084646278208198,
+      "max_subset_phi": 1.5084646278208198,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 1.5084646278208198
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "XOR",
+      "eps": 0.05,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 1.5084646278208198,
+      "max_phi_4": 1.5084646278208198,
+      "mean_winner_phi": 1.5084646278208198,
+      "max_subset_phi": 1.5084646278208198,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 1.5084646278208198
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "MAJ",
+      "eps": 0.05,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 1.5084646278208198,
+      "max_phi_4": 1.5084646278208198,
+      "mean_winner_phi": 1.5084646278208198,
+      "max_subset_phi": 1.5084646278208198,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 1.5084646278208198
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "THRESH_2",
+      "eps": 0.05,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.0,
+      "max_subset_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "THRESH_3",
+      "eps": 0.05,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.0,
+      "max_subset_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "AND",
+      "eps": 0.05,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 16,
+      "min_raw_phi": -0.38903762813460596,
+      "min_raw_example": {
+        "topo": "B4",
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "BCD",
+        "state": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "raw_phi": -0.38903762813460596
+      },
+      "mean_phi_4": 0.1820926355523831,
+      "max_phi_4": 2.9134821688381294,
+      "mean_winner_phi": 0.3264462331650711,
+      "max_subset_phi": 2.9134821688381294,
+      "pos_states": 9,
+      "tie_states": 4,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.1111111111111111,
+      "node_inclusion_pos": {
+        "A": 0.6666666666666666,
+        "B": 0.6666666666666666,
+        "C": 0.6666666666666666,
+        "D": 0.6666666666666666
+      },
+      "unique_wins_by_subset": {
+        "AB": 1,
+        "AD": 1,
+        "BC": 1,
+        "CD": 1,
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.15562080359748365,
+        "AC": 0.0,
+        "AD": 0.15562080359748365,
+        "BC": 0.15562080359748365,
+        "BD": 0.0,
+        "CD": 0.15562080359748365,
+        "ABC": 0.09583822923809635,
+        "ABD": 0.09583822923809635,
+        "ACD": 0.09583822923809636,
+        "BCD": 0.09583822923809635,
+        "ABCD": 0.1820926355523831
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "XOR",
+      "eps": 0.05,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.18323358496434566,
+      "min_raw_example": {
+        "topo": "B4",
+        "rule": "XOR",
+        "eps": 0.05,
+        "subset": "ABCD",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.18323358496434566
+      },
+      "mean_phi_4": 0.11511130824920024,
+      "max_phi_4": 0.46044523299680107,
+      "mean_winner_phi": 0.11511130824920024,
+      "max_subset_phi": 0.46044523299680107,
+      "pos_states": 4,
+      "tie_states": 0,
+      "unique_4_wins": 4,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 4
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 1.9020344866401073e-17,
+        "ACD": 4.7550862166002675e-18,
+        "BCD": 0.0,
+        "ABCD": 0.11511130824920024
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "MAJ",
+      "eps": 0.05,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 24,
+      "min_raw_phi": -0.11223061500933741,
+      "min_raw_example": {
+        "topo": "B4",
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "ACD",
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "raw_phi": -0.11223061500933741
+      },
+      "mean_phi_4": 0.16089658253270972,
+      "max_phi_4": 0.643586330130839,
+      "mean_winner_phi": 0.36132094016402105,
+      "max_subset_phi": 0.643586330130839,
+      "pos_states": 16,
+      "tie_states": 12,
+      "unique_4_wins": 4,
+      "unique_4_rate_pos": 0.25,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 4
+      },
+      "subset_means": {
+        "AB": 0.2987890314269245,
+        "AC": 0.0,
+        "AD": 0.2987890314269245,
+        "BC": 0.2987890314269245,
+        "BD": 0.0,
+        "CD": 0.2987890314269245,
+        "ABC": 0.060722304990639304,
+        "ABD": 0.0607223049906393,
+        "ACD": 0.0607223049906393,
+        "BCD": 0.0607223049906393,
+        "ABCD": 0.16089658253270972
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "THRESH_2",
+      "eps": 0.05,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 16,
+      "min_raw_phi": -0.38903762813460596,
+      "min_raw_example": {
+        "topo": "B4",
+        "rule": "THRESH_2",
+        "eps": 0.05,
+        "subset": "BCD",
+        "state": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "raw_phi": -0.38903762813460596
+      },
+      "mean_phi_4": 0.1820926355523831,
+      "max_phi_4": 2.9134821688381294,
+      "mean_winner_phi": 0.3264462331650711,
+      "max_subset_phi": 2.9134821688381294,
+      "pos_states": 9,
+      "tie_states": 4,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.1111111111111111,
+      "node_inclusion_pos": {
+        "A": 0.6666666666666666,
+        "B": 0.6666666666666666,
+        "C": 0.6666666666666666,
+        "D": 0.6666666666666666
+      },
+      "unique_wins_by_subset": {
+        "AB": 1,
+        "AD": 1,
+        "BC": 1,
+        "CD": 1,
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.15562080359748365,
+        "AC": 0.0,
+        "AD": 0.15562080359748365,
+        "BC": 0.15562080359748365,
+        "BD": 0.0,
+        "CD": 0.15562080359748365,
+        "ABC": 0.09583822923809635,
+        "ABD": 0.09583822923809635,
+        "ACD": 0.09583822923809636,
+        "BCD": 0.09583822923809635,
+        "ABCD": 0.1820926355523831
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "THRESH_3",
+      "eps": 0.05,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.0,
+      "max_subset_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "CHORD",
+      "rule": "AND",
+      "eps": 0.05,
+      "edges": 10,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 22,
+      "min_raw_phi": -1.2879719952833621,
+      "min_raw_example": {
+        "topo": "CHORD",
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "ABCD",
+        "state": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -1.2879719952833621
+      },
+      "mean_phi_4": 0.1820926355523831,
+      "max_phi_4": 2.9134821688381294,
+      "mean_winner_phi": 0.41176746989477203,
+      "max_subset_phi": 4.600235003428625,
+      "pos_states": 10,
+      "tie_states": 5,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.7,
+        "B": 0.6,
+        "C": 0.7,
+        "D": 0.6
+      },
+      "unique_wins_by_subset": {
+        "AB": 1,
+        "AC": 1,
+        "AD": 1,
+        "BC": 1,
+        "CD": 1
+      },
+      "subset_means": {
+        "AB": 0.11312807787781808,
+        "AC": 0.11577263366692236,
+        "AD": 0.11312807787781805,
+        "BC": 0.11312807787781808,
+        "BD": 0.0,
+        "CD": 0.11312807787781805,
+        "ABC": 0.28751468771428906,
+        "ABD": 0.09583822923809635,
+        "ACD": 0.28751468771428906,
+        "BCD": 0.09583822923809635,
+        "ABCD": 0.1820926355523831
+      }
+    },
+    {
+      "topo": "CHORD",
+      "rule": "XOR",
+      "eps": 0.05,
+      "edges": 10,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 12,
+      "min_raw_phi": -0.12272416997371803,
+      "min_raw_example": {
+        "topo": "CHORD",
+        "rule": "XOR",
+        "eps": 0.05,
+        "subset": "ABCD",
+        "state": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.12272416997371803
+      },
+      "mean_phi_4": 0.11539662085532584,
+      "max_phi_4": 0.46158648342130343,
+      "mean_winner_phi": 0.11539662085532584,
+      "max_subset_phi": 0.46158648342130343,
+      "pos_states": 4,
+      "tie_states": 0,
+      "unique_4_wins": 4,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 4
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 9.510172433200537e-18,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.11539662085532584
+      }
+    },
+    {
+      "topo": "CHORD",
+      "rule": "MAJ",
+      "eps": 0.05,
+      "edges": 10,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 33,
+      "min_raw_phi": -0.13679883404498203,
+      "min_raw_example": {
+        "topo": "CHORD",
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "BCD",
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "raw_phi": -0.13679883404498203
+      },
+      "mean_phi_4": 0.1195790355536811,
+      "max_phi_4": 0.9566322844294488,
+      "mean_winner_phi": 0.5974749989145732,
+      "max_subset_phi": 1.3788445994779182,
+      "pos_states": 14,
+      "tie_states": 8,
+      "unique_4_wins": 2,
+      "unique_4_rate_pos": 0.14285714285714285,
+      "node_inclusion_pos": {
+        "A": 0.8571428571428571,
+        "B": 0.5714285714285714,
+        "C": 0.8571428571428571,
+        "D": 0.5714285714285714
+      },
+      "unique_wins_by_subset": {
+        "AC": 4,
+        "ABCD": 2
+      },
+      "subset_means": {
+        "AB": 0.12567747906944388,
+        "AC": 0.36648309809775326,
+        "AD": 0.12567747906944393,
+        "BC": 0.12567747906944388,
+        "BD": 0.0,
+        "CD": 0.12567747906944388,
+        "ABC": 0.027004389459461035,
+        "ABD": 0.05902458483833817,
+        "ACD": 0.027004389459461008,
+        "BCD": 0.05902458483833818,
+        "ABCD": 0.1195790355536811
+      }
+    },
+    {
+      "topo": "CHORD",
+      "rule": "THRESH_2",
+      "eps": 0.05,
+      "edges": 10,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 19,
+      "min_raw_phi": -0.5814800674677184,
+      "min_raw_example": {
+        "topo": "CHORD",
+        "rule": "THRESH_2",
+        "eps": 0.05,
+        "subset": "ABCD",
+        "state": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "raw_phi": -0.5814800674677184
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.38110929321605413,
+      "max_subset_phi": 1.253181962056733,
+      "pos_states": 11,
+      "tie_states": 3,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.9090909090909091,
+        "B": 0.36363636363636365,
+        "C": 0.9090909090909091,
+        "D": 0.36363636363636365
+      },
+      "unique_wins_by_subset": {
+        "AC": 6,
+        "ABD": 1,
+        "BCD": 1
+      },
+      "subset_means": {
+        "AB": 0.03599536815113534,
+        "AC": 0.36157798920221773,
+        "AD": 0.03599536815113536,
+        "BC": 0.03599536815113534,
+        "BD": 0.0,
+        "CD": 0.03599536815113537,
+        "ABC": 0.011641738935612643,
+        "ABD": 0.012933636117477214,
+        "ACD": 0.011641738935612643,
+        "BCD": 0.012933636117477228,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "CHORD",
+      "rule": "THRESH_3",
+      "eps": 0.05,
+      "edges": 10,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.1488660255480642,
+      "max_subset_phi": 1.6630145309929594,
+      "pos_states": 4,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 0.0,
+        "C": 1.0,
+        "D": 0.0
+      },
+      "unique_wins_by_subset": {
+        "AC": 4
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.1488660255480642,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "W4",
+      "rule": "AND",
+      "eps": 0.05,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 21,
+      "min_raw_phi": -1.2367817442441313,
+      "min_raw_example": {
+        "topo": "W4",
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "ABCD",
+        "state": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -1.2367817442441313
+      },
+      "mean_phi_4": 0.5187361827681505,
+      "max_phi_4": 8.299778924290408,
+      "mean_winner_phi": 0.684891726741456,
+      "max_subset_phi": 8.299778924290408,
+      "pos_states": 11,
+      "tie_states": 4,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.09090909090909091,
+      "node_inclusion_pos": {
+        "A": 0.7272727272727273,
+        "B": 0.7272727272727273,
+        "C": 0.7272727272727273,
+        "D": 0.7272727272727273
+      },
+      "unique_wins_by_subset": {
+        "AB": 1,
+        "AC": 1,
+        "AD": 1,
+        "BC": 1,
+        "BD": 1,
+        "CD": 1,
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.18564853682725352,
+        "AC": 0.1856485368272535,
+        "AD": 0.1856485368272535,
+        "BC": 0.1856485368272535,
+        "BD": 0.1856485368272535,
+        "CD": 0.1856485368272535,
+        "ABC": 0.28751468771428906,
+        "ABD": 0.28751468771428906,
+        "ACD": 0.28751468771428906,
+        "BCD": 0.28751468771428906,
+        "ABCD": 0.5187361827681505
+      }
+    },
+    {
+      "topo": "W4",
+      "rule": "XOR",
+      "eps": 0.05,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 3.0169292556416396,
+      "max_phi_4": 3.0169292556416396,
+      "mean_winner_phi": 3.0169292556416396,
+      "max_subset_phi": 3.0169292556416396,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 1.1807363264910116,
+        "AC": 1.1807363264910116,
+        "AD": 1.1807363264910116,
+        "BC": 1.1807363264910116,
+        "BD": 1.1807363264910116,
+        "CD": 1.1807363264910116,
+        "ABC": 0.9666369354144357,
+        "ABD": 0.966636935414436,
+        "ACD": 0.966636935414436,
+        "BCD": 0.966636935414436,
+        "ABCD": 3.0169292556416396
+      }
+    },
+    {
+      "topo": "W4",
+      "rule": "MAJ",
+      "eps": 0.05,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 4,
+      "min_raw_phi": -0.4140939372425202,
+      "min_raw_example": {
+        "topo": "W4",
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "ABCD",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.4140939372425202
+      },
+      "mean_phi_4": 0.47642081450119855,
+      "max_phi_4": 1.2704555053365296,
+      "mean_winner_phi": 0.7722367297827926,
+      "max_subset_phi": 1.6119028282215053,
+      "pos_states": 14,
+      "tie_states": 14,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.8571428571428571,
+        "B": 0.8571428571428571,
+        "C": 0.8571428571428571,
+        "D": 0.8571428571428571
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.48686229165524025,
+        "AC": 0.4868622916552402,
+        "AD": 0.4868622916552403,
+        "BC": 0.4868622916552402,
+        "BD": 0.4868622916552403,
+        "CD": 0.4868622916552402,
+        "ABC": 0.2331599145312137,
+        "ABD": 0.23315991453121382,
+        "ACD": 0.2331599145312137,
+        "BCD": 0.23315991453121376,
+        "ABCD": 0.47642081450119855
+      }
+    },
+    {
+      "topo": "W4",
+      "rule": "THRESH_2",
+      "eps": 0.05,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 4,
+      "min_raw_phi": -0.4140939372425202,
+      "min_raw_example": {
+        "topo": "W4",
+        "rule": "THRESH_2",
+        "eps": 0.05,
+        "subset": "ABCD",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.4140939372425202
+      },
+      "mean_phi_4": 0.47642081450119855,
+      "max_phi_4": 1.2704555053365296,
+      "mean_winner_phi": 0.7722367297827926,
+      "max_subset_phi": 1.6119028282215053,
+      "pos_states": 14,
+      "tie_states": 14,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.8571428571428571,
+        "B": 0.8571428571428571,
+        "C": 0.8571428571428571,
+        "D": 0.8571428571428571
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.48686229165524025,
+        "AC": 0.4868622916552402,
+        "AD": 0.4868622916552403,
+        "BC": 0.4868622916552402,
+        "BD": 0.4868622916552403,
+        "CD": 0.4868622916552402,
+        "ABC": 0.2331599145312137,
+        "ABD": 0.23315991453121382,
+        "ACD": 0.2331599145312137,
+        "BCD": 0.23315991453121376,
+        "ABCD": 0.47642081450119855
+      }
+    },
+    {
+      "topo": "W4",
+      "rule": "THRESH_3",
+      "eps": 0.05,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 21,
+      "min_raw_phi": -1.2367817442441313,
+      "min_raw_example": {
+        "topo": "W4",
+        "rule": "THRESH_3",
+        "eps": 0.05,
+        "subset": "ABCD",
+        "state": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -1.2367817442441313
+      },
+      "mean_phi_4": 0.5187361827681505,
+      "max_phi_4": 8.299778924290408,
+      "mean_winner_phi": 0.684891726741456,
+      "max_subset_phi": 8.299778924290408,
+      "pos_states": 11,
+      "tie_states": 4,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.09090909090909091,
+      "node_inclusion_pos": {
+        "A": 0.7272727272727273,
+        "B": 0.7272727272727273,
+        "C": 0.7272727272727273,
+        "D": 0.7272727272727273
+      },
+      "unique_wins_by_subset": {
+        "AB": 1,
+        "AC": 1,
+        "AD": 1,
+        "BC": 1,
+        "BD": 1,
+        "CD": 1,
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.18564853682725352,
+        "AC": 0.1856485368272535,
+        "AD": 0.1856485368272535,
+        "BC": 0.1856485368272535,
+        "BD": 0.1856485368272535,
+        "CD": 0.1856485368272535,
+        "ABC": 0.28751468771428906,
+        "ABD": 0.28751468771428906,
+        "ACD": 0.28751468771428906,
+        "BCD": 0.28751468771428906,
+        "ABCD": 0.5187361827681505
+      }
+    },
+    {
+      "topo": "K4E",
+      "rule": "AND",
+      "eps": 0.05,
+      "edges": 11,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 23,
+      "min_raw_phi": -1.2939225845839528,
+      "min_raw_example": {
+        "topo": "K4E",
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "ABCD",
+        "state": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -1.2939225845839528
+      },
+      "mean_phi_4": 0.09104631777619154,
+      "max_phi_4": 1.4567410844190647,
+      "mean_winner_phi": 0.4589070199406224,
+      "max_subset_phi": 4.600235003428625,
+      "pos_states": 10,
+      "tie_states": 3,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.7,
+        "B": 0.7,
+        "C": 0.6,
+        "D": 0.4
+      },
+      "unique_wins_by_subset": {
+        "AB": 1,
+        "AC": 2,
+        "AD": 1,
+        "BC": 2,
+        "BD": 1
+      },
+      "subset_means": {
+        "AB": 0.132047210721588,
+        "AC": 0.18522121950764148,
+        "AD": 0.11241438394648591,
+        "BC": 0.18522121950764145,
+        "BD": 0.11241438394648591,
+        "CD": 0.0,
+        "ABC": 0.28751468771428906,
+        "ABD": 0.28751468771428906,
+        "ACD": 0.06913965849129809,
+        "BCD": 0.0691396584912981,
+        "ABCD": 0.09104631777619154
+      }
+    },
+    {
+      "topo": "K4E",
+      "rule": "XOR",
+      "eps": 0.05,
+      "edges": 11,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 16,
+      "min_raw_phi": -0.08604277599633352,
+      "min_raw_example": {
+        "topo": "K4E",
+        "rule": "XOR",
+        "eps": 0.05,
+        "subset": "ABCD",
+        "state": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "raw_phi": -0.08604277599633352
+      },
+      "mean_phi_4": 0.6543368830917378,
+      "max_phi_4": 1.3086737661834758,
+      "mean_winner_phi": 0.6543368830917378,
+      "max_subset_phi": 1.3086737661834758,
+      "pos_states": 8,
+      "tie_states": 0,
+      "unique_4_wins": 8,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 8
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.6141871151589278,
+        "ABD": 9.510172433200537e-18,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.6543368830917378
+      }
+    },
+    {
+      "topo": "K4E",
+      "rule": "MAJ",
+      "eps": 0.05,
+      "edges": 11,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 12,
+      "min_raw_phi": -0.32342418072522844,
+      "min_raw_example": {
+        "topo": "K4E",
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "BCD",
+        "state": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "raw_phi": -0.32342418072522844
+      },
+      "mean_phi_4": 0.1588069381670662,
+      "max_phi_4": 1.2704555053365296,
+      "mean_winner_phi": 0.6701257737909292,
+      "max_subset_phi": 1.5035976536853606,
+      "pos_states": 14,
+      "tie_states": 4,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.7142857142857143,
+        "B": 0.7142857142857143,
+        "C": 0.5714285714285714,
+        "D": 0.2857142857142857
+      },
+      "unique_wins_by_subset": {
+        "AB": 2,
+        "AC": 2,
+        "AD": 2,
+        "BC": 2,
+        "BD": 2
+      },
+      "subset_means": {
+        "AB": 0.21253730499077877,
+        "AC": 0.4131345480594786,
+        "AD": 0.13039494430194454,
+        "BC": 0.41313454805947863,
+        "BD": 0.13039494430194454,
+        "CD": 0.0,
+        "ABC": 0.19847237814323043,
+        "ABD": 0.03350475121645513,
+        "ACD": 0.03321125206313249,
+        "BCD": 0.03321125206313248,
+        "ABCD": 0.1588069381670662
+      }
+    },
+    {
+      "topo": "K4E",
+      "rule": "THRESH_2",
+      "eps": 0.05,
+      "edges": 11,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 18,
+      "min_raw_phi": -0.8123908858233493,
+      "min_raw_example": {
+        "topo": "K4E",
+        "rule": "THRESH_2",
+        "eps": 0.05,
+        "subset": "ABCD",
+        "state": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "raw_phi": -0.8123908858233493
+      },
+      "mean_phi_4": 0.08054551865664293,
+      "max_phi_4": 0.32809656147320115,
+      "mean_winner_phi": 0.6303292067121635,
+      "max_subset_phi": 1.6254370836490215,
+      "pos_states": 14,
+      "tie_states": 4,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.7142857142857143,
+        "B": 0.7142857142857143,
+        "C": 0.8571428571428571,
+        "D": 0.0
+      },
+      "unique_wins_by_subset": {
+        "AB": 2,
+        "AC": 4,
+        "BC": 4
+      },
+      "subset_means": {
+        "AB": 0.20816959506461008,
+        "AC": 0.4096637554544741,
+        "AD": 0.046377883943555506,
+        "BC": 0.4096637554544741,
+        "BD": 0.046377883943555506,
+        "CD": 0.0,
+        "ABC": 0.1840925925423289,
+        "ABD": 0.04028350382903298,
+        "ACD": 0.0030163414916908916,
+        "BCD": 0.0030163414916908916,
+        "ABCD": 0.08054551865664293
+      }
+    },
+    {
+      "topo": "K4E",
+      "rule": "THRESH_3",
+      "eps": 0.05,
+      "edges": 11,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.5074702277863888,
+      "min_raw_example": {
+        "topo": "K4E",
+        "rule": "THRESH_3",
+        "eps": 0.05,
+        "subset": "ABC",
+        "state": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "raw_phi": -0.5074702277863888
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.3428819376679473,
+      "max_subset_phi": 4.600235003428625,
+      "pos_states": 7,
+      "tie_states": 3,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.8571428571428571,
+        "B": 0.8571428571428571,
+        "C": 0.8571428571428571,
+        "D": 0.0
+      },
+      "unique_wins_by_subset": {
+        "AB": 1,
+        "AC": 1,
+        "BC": 1,
+        "ABC": 1
+      },
+      "subset_means": {
+        "AB": 0.14046964422547614,
+        "AC": 0.14046964422547614,
+        "AD": 0.0,
+        "BC": 0.14046964422547614,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.28751468771428906,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "AND",
+      "eps": 0.05,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 21,
+      "min_raw_phi": -1.2367817442441313,
+      "min_raw_example": {
+        "topo": "K4",
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "ABCD",
+        "state": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -1.2367817442441313
+      },
+      "mean_phi_4": 0.5187361827681505,
+      "max_phi_4": 8.299778924290408,
+      "mean_winner_phi": 0.684891726741456,
+      "max_subset_phi": 8.299778924290408,
+      "pos_states": 11,
+      "tie_states": 4,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.09090909090909091,
+      "node_inclusion_pos": {
+        "A": 0.7272727272727273,
+        "B": 0.7272727272727273,
+        "C": 0.7272727272727273,
+        "D": 0.7272727272727273
+      },
+      "unique_wins_by_subset": {
+        "AB": 1,
+        "AC": 1,
+        "AD": 1,
+        "BC": 1,
+        "BD": 1,
+        "CD": 1,
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.18564853682725352,
+        "AC": 0.1856485368272535,
+        "AD": 0.1856485368272535,
+        "BC": 0.1856485368272535,
+        "BD": 0.1856485368272535,
+        "CD": 0.1856485368272535,
+        "ABC": 0.28751468771428906,
+        "ABD": 0.28751468771428906,
+        "ACD": 0.28751468771428906,
+        "BCD": 0.28751468771428906,
+        "ABCD": 0.5187361827681505
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "XOR",
+      "eps": 0.05,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 3.0169292556416396,
+      "max_phi_4": 3.0169292556416396,
+      "mean_winner_phi": 3.0169292556416396,
+      "max_subset_phi": 3.0169292556416396,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 1.1807363264910116,
+        "AC": 1.1807363264910116,
+        "AD": 1.1807363264910116,
+        "BC": 1.1807363264910116,
+        "BD": 1.1807363264910116,
+        "CD": 1.1807363264910116,
+        "ABC": 0.9666369354144357,
+        "ABD": 0.966636935414436,
+        "ACD": 0.966636935414436,
+        "BCD": 0.966636935414436,
+        "ABCD": 3.0169292556416396
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "MAJ",
+      "eps": 0.05,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 4,
+      "min_raw_phi": -0.4140939372425202,
+      "min_raw_example": {
+        "topo": "K4",
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "ABCD",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.4140939372425202
+      },
+      "mean_phi_4": 0.47642081450119855,
+      "max_phi_4": 1.2704555053365296,
+      "mean_winner_phi": 0.7722367297827926,
+      "max_subset_phi": 1.6119028282215053,
+      "pos_states": 14,
+      "tie_states": 14,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.8571428571428571,
+        "B": 0.8571428571428571,
+        "C": 0.8571428571428571,
+        "D": 0.8571428571428571
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.48686229165524025,
+        "AC": 0.4868622916552402,
+        "AD": 0.4868622916552403,
+        "BC": 0.4868622916552402,
+        "BD": 0.4868622916552403,
+        "CD": 0.4868622916552402,
+        "ABC": 0.2331599145312137,
+        "ABD": 0.23315991453121382,
+        "ACD": 0.2331599145312137,
+        "BCD": 0.23315991453121376,
+        "ABCD": 0.47642081450119855
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "THRESH_2",
+      "eps": 0.05,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 4,
+      "min_raw_phi": -0.4140939372425202,
+      "min_raw_example": {
+        "topo": "K4",
+        "rule": "THRESH_2",
+        "eps": 0.05,
+        "subset": "ABCD",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.4140939372425202
+      },
+      "mean_phi_4": 0.47642081450119855,
+      "max_phi_4": 1.2704555053365296,
+      "mean_winner_phi": 0.7722367297827926,
+      "max_subset_phi": 1.6119028282215053,
+      "pos_states": 14,
+      "tie_states": 14,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.8571428571428571,
+        "B": 0.8571428571428571,
+        "C": 0.8571428571428571,
+        "D": 0.8571428571428571
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.48686229165524025,
+        "AC": 0.4868622916552402,
+        "AD": 0.4868622916552403,
+        "BC": 0.4868622916552402,
+        "BD": 0.4868622916552403,
+        "CD": 0.4868622916552402,
+        "ABC": 0.2331599145312137,
+        "ABD": 0.23315991453121382,
+        "ACD": 0.2331599145312137,
+        "BCD": 0.23315991453121376,
+        "ABCD": 0.47642081450119855
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "THRESH_3",
+      "eps": 0.05,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 21,
+      "min_raw_phi": -1.2367817442441313,
+      "min_raw_example": {
+        "topo": "K4",
+        "rule": "THRESH_3",
+        "eps": 0.05,
+        "subset": "ABCD",
+        "state": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -1.2367817442441313
+      },
+      "mean_phi_4": 0.5187361827681505,
+      "max_phi_4": 8.299778924290408,
+      "mean_winner_phi": 0.684891726741456,
+      "max_subset_phi": 8.299778924290408,
+      "pos_states": 11,
+      "tie_states": 4,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.09090909090909091,
+      "node_inclusion_pos": {
+        "A": 0.7272727272727273,
+        "B": 0.7272727272727273,
+        "C": 0.7272727272727273,
+        "D": 0.7272727272727273
+      },
+      "unique_wins_by_subset": {
+        "AB": 1,
+        "AC": 1,
+        "AD": 1,
+        "BC": 1,
+        "BD": 1,
+        "CD": 1,
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.18564853682725352,
+        "AC": 0.1856485368272535,
+        "AD": 0.1856485368272535,
+        "BC": 0.1856485368272535,
+        "BD": 0.1856485368272535,
+        "CD": 0.1856485368272535,
+        "ABC": 0.28751468771428906,
+        "ABD": 0.28751468771428906,
+        "ACD": 0.28751468771428906,
+        "BCD": 0.28751468771428906,
+        "ABCD": 0.5187361827681505
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "AND",
+      "eps": 0.05,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 40,
+      "min_raw_phi": -1.411288462916879,
+      "min_raw_example": {
+        "topo": "K4P",
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "ABCD",
+        "state": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "raw_phi": -1.411288462916879
+      },
+      "mean_phi_4": 0.5187361827681505,
+      "max_phi_4": 8.299778924290408,
+      "mean_winner_phi": 0.5187361827681505,
+      "max_subset_phi": 8.299778924290408,
+      "pos_states": 1,
+      "tie_states": 0,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.10446430940587395,
+        "AC": 0.10446430940587395,
+        "AD": 0.10446430940587395,
+        "BC": 0.10446430940587395,
+        "BD": 0.10446430940587395,
+        "CD": 0.10446430940587395,
+        "ABC": 0.28751468771428906,
+        "ABD": 0.28751468771428906,
+        "ACD": 0.28751468771428906,
+        "BCD": 0.28751468771428906,
+        "ABCD": 0.5187361827681505
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "XOR",
+      "eps": 0.05,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.06780340882525855,
+      "min_raw_example": {
+        "topo": "K4P",
+        "rule": "XOR",
+        "eps": 0.05,
+        "subset": "ABCD",
+        "state": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -0.06780340882525855
+      },
+      "mean_phi_4": 0.057874519567717636,
+      "max_phi_4": 0.4629961565417411,
+      "mean_winner_phi": 0.057874519567717636,
+      "max_subset_phi": 0.4629961565417411,
+      "pos_states": 2,
+      "tie_states": 0,
+      "unique_4_wins": 2,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 2
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.057874519567717636
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "MAJ",
+      "eps": 0.05,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 70,
+      "min_raw_phi": -0.3802160459143936,
+      "min_raw_example": {
+        "topo": "K4P",
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "ACD",
+        "state": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.3802160459143936
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.29887034330288,
+      "max_subset_phi": 0.4312482381250326,
+      "pos_states": 14,
+      "tie_states": 13,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.7142857142857143,
+        "B": 0.8571428571428571,
+        "C": 0.8571428571428571,
+        "D": 0.7142857142857143
+      },
+      "unique_wins_by_subset": {
+        "BC": 1
+      },
+      "subset_means": {
+        "AB": 0.17456361742564286,
+        "AC": 0.17456361742564286,
+        "AD": 0.17456361742564286,
+        "BC": 0.17456361742564286,
+        "BD": 0.17456361742564283,
+        "CD": 0.17456361742564283,
+        "ABC": 0.012797576288523061,
+        "ABD": 0.012797576288523061,
+        "ACD": 0.012797576288523061,
+        "BCD": 0.012797576288523061,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "THRESH_2",
+      "eps": 0.05,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 51,
+      "min_raw_phi": -0.6603612567479835,
+      "min_raw_example": {
+        "topo": "K4P",
+        "rule": "THRESH_2",
+        "eps": 0.05,
+        "subset": "ABCD",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.6603612567479835
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.14666509239784142,
+      "max_subset_phi": 0.3440599337507302,
+      "pos_states": 10,
+      "tie_states": 4,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.6,
+        "B": 0.6,
+        "C": 0.6,
+        "D": 0.6
+      },
+      "unique_wins_by_subset": {
+        "AB": 1,
+        "AC": 1,
+        "AD": 1,
+        "BC": 1,
+        "BD": 1,
+        "CD": 1
+      },
+      "subset_means": {
+        "AB": 0.053115843212201086,
+        "AC": 0.053115843212201086,
+        "AD": 0.053115843212201086,
+        "BC": 0.053115843212201086,
+        "BD": 0.053115843212201086,
+        "CD": 0.053115843212201086,
+        "ABC": 0.007044769490790942,
+        "ABD": 0.007044769490790942,
+        "ACD": 0.007044769490790941,
+        "BCD": 0.007044769490790941,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "THRESH_3",
+      "eps": 0.05,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 55,
+      "min_raw_phi": -0.46247407168606297,
+      "min_raw_example": {
+        "topo": "K4P",
+        "rule": "THRESH_3",
+        "eps": 0.05,
+        "subset": "AD",
+        "state": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -0.46247407168606297
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.1466650923978412,
+      "max_subset_phi": 0.34405993375073013,
+      "pos_states": 10,
+      "tie_states": 4,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.6,
+        "B": 0.6,
+        "C": 0.6,
+        "D": 0.6
+      },
+      "unique_wins_by_subset": {
+        "AB": 1,
+        "AC": 1,
+        "AD": 1,
+        "BC": 1,
+        "BD": 1,
+        "CD": 1
+      },
+      "subset_means": {
+        "AB": 0.053115843212201044,
+        "AC": 0.053115843212201044,
+        "AD": 0.053115843212201044,
+        "BC": 0.053115843212201044,
+        "BD": 0.053115843212201044,
+        "CD": 0.053115843212201044,
+        "ABC": 0.007044769490790956,
+        "ABD": 0.007044769490790971,
+        "ACD": 0.00704476949079097,
+        "BCD": 0.007044769490790971,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "AND",
+      "eps": 0.0,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 88,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 2.0,
+      "max_phi_4": 2.0,
+      "mean_winner_phi": 2.0,
+      "max_subset_phi": 2.0,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 2.0
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "AND",
+      "eps": 0.01,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 1.893335562408311,
+      "max_phi_4": 1.8933355624083112,
+      "mean_winner_phi": 1.893335562408311,
+      "max_subset_phi": 1.8933355624083112,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 1.893335562408311
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "AND",
+      "eps": 0.15,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.7992278443872775,
+      "max_phi_4": 0.7992278443872776,
+      "mean_winner_phi": 0.7992278443872775,
+      "max_subset_phi": 0.7992278443872776,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.7992278443872775
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "AND",
+      "eps": 0.3,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.23310196240715003,
+      "max_phi_4": 0.23310196240715006,
+      "mean_winner_phi": 0.23310196240715003,
+      "max_subset_phi": 0.23310196240715006,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.23310196240715003
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "AND",
+      "eps": 0.5,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.0,
+      "max_subset_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "XOR",
+      "eps": 0.0,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 88,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 2.0,
+      "max_phi_4": 2.0,
+      "mean_winner_phi": 2.0,
+      "max_subset_phi": 2.0,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 2.0
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "XOR",
+      "eps": 0.01,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 1.893335562408311,
+      "max_phi_4": 1.8933355624083112,
+      "mean_winner_phi": 1.893335562408311,
+      "max_subset_phi": 1.8933355624083112,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 1.893335562408311
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "XOR",
+      "eps": 0.15,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.7992278443872775,
+      "max_phi_4": 0.7992278443872776,
+      "mean_winner_phi": 0.7992278443872775,
+      "max_subset_phi": 0.7992278443872776,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.7992278443872775
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "XOR",
+      "eps": 0.3,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.23310196240715003,
+      "max_phi_4": 0.23310196240715006,
+      "mean_winner_phi": 0.23310196240715003,
+      "max_subset_phi": 0.23310196240715006,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.23310196240715003
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "XOR",
+      "eps": 0.5,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.0,
+      "max_subset_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "MAJ",
+      "eps": 0.0,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 88,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 2.0,
+      "max_phi_4": 2.0,
+      "mean_winner_phi": 2.0,
+      "max_subset_phi": 2.0,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 2.0
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "MAJ",
+      "eps": 0.01,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 1.893335562408311,
+      "max_phi_4": 1.8933355624083112,
+      "mean_winner_phi": 1.893335562408311,
+      "max_subset_phi": 1.8933355624083112,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 1.893335562408311
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "MAJ",
+      "eps": 0.15,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.7992278443872775,
+      "max_phi_4": 0.7992278443872776,
+      "mean_winner_phi": 0.7992278443872775,
+      "max_subset_phi": 0.7992278443872776,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.7992278443872775
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "MAJ",
+      "eps": 0.3,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.23310196240715003,
+      "max_phi_4": 0.23310196240715006,
+      "mean_winner_phi": 0.23310196240715003,
+      "max_subset_phi": 0.23310196240715006,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.23310196240715003
+      }
+    },
+    {
+      "topo": "C4",
+      "rule": "MAJ",
+      "eps": 0.5,
+      "edges": 4,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.0,
+      "max_subset_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "AND",
+      "eps": 0.0,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 148,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.25,
+      "max_phi_4": 4.0,
+      "mean_winner_phi": 0.25,
+      "max_subset_phi": 4.0,
+      "pos_states": 1,
+      "tie_states": 0,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.125,
+        "AC": 0.0,
+        "AD": 0.125,
+        "BC": 0.125,
+        "BD": 0.0,
+        "CD": 0.125,
+        "ABC": 0.125,
+        "ABD": 0.125,
+        "ACD": 0.125,
+        "BCD": 0.125,
+        "ABCD": 0.25
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "AND",
+      "eps": 0.01,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 18,
+      "min_raw_phi": -0.6751494630208674,
+      "min_raw_example": {
+        "topo": "B4",
+        "rule": "AND",
+        "eps": 0.01,
+        "subset": "ABCD",
+        "state": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "raw_phi": -0.6751494630208674
+      },
+      "mean_phi_4": 0.23497754719935682,
+      "max_phi_4": 3.759640755189709,
+      "mean_winner_phi": 0.3929735027951954,
+      "max_subset_phi": 3.759640755189709,
+      "pos_states": 9,
+      "tie_states": 4,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.1111111111111111,
+      "node_inclusion_pos": {
+        "A": 0.6666666666666666,
+        "B": 0.6666666666666666,
+        "C": 0.6666666666666666,
+        "D": 0.6666666666666666
+      },
+      "unique_wins_by_subset": {
+        "AB": 1,
+        "AD": 1,
+        "BC": 1,
+        "CD": 1,
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.17709771131005392,
+        "AC": 0.0,
+        "AD": 0.17709771131005397,
+        "BC": 0.17709771131005395,
+        "BD": 0.0,
+        "CD": 0.17709771131005392,
+        "ABC": 0.11867552888856403,
+        "ABD": 0.11867552888856403,
+        "ACD": 0.11867552888856403,
+        "BCD": 0.11867552888856403,
+        "ABCD": 0.23497754719935682
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "AND",
+      "eps": 0.15,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 20,
+      "min_raw_phi": -0.2550418637930074,
+      "min_raw_example": {
+        "topo": "B4",
+        "rule": "AND",
+        "eps": 0.15,
+        "subset": "ABCD",
+        "state": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "raw_phi": -0.2550418637930074
+      },
+      "mean_phi_4": 0.09050434239469328,
+      "max_phi_4": 1.4480694783150925,
+      "mean_winner_phi": 0.20059758095631336,
+      "max_subset_phi": 1.4480694783150925,
+      "pos_states": 9,
+      "tie_states": 4,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.1111111111111111,
+      "node_inclusion_pos": {
+        "A": 0.6666666666666666,
+        "B": 0.6666666666666666,
+        "C": 0.6666666666666666,
+        "D": 0.6666666666666666
+      },
+      "unique_wins_by_subset": {
+        "AB": 1,
+        "AD": 1,
+        "BC": 1,
+        "CD": 1,
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.10574941316161629,
+        "AC": 0.0,
+        "AD": 0.10574941316161626,
+        "BC": 0.10574941316161628,
+        "BD": 0.0,
+        "CD": 0.10574941316161628,
+        "ABC": 0.05323784846746665,
+        "ABD": 0.05323784846746665,
+        "ACD": 0.05323784846746665,
+        "BCD": 0.05323784846746665,
+        "ABCD": 0.09050434239469328
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "AND",
+      "eps": 0.3,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 20,
+      "min_raw_phi": -0.07852564102564105,
+      "min_raw_example": {
+        "topo": "B4",
+        "rule": "AND",
+        "eps": 0.3,
+        "subset": "ABCD",
+        "state": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "raw_phi": -0.07852564102564105
+      },
+      "mean_phi_4": 0.02423073959825383,
+      "max_phi_4": 0.3876918335720613,
+      "mean_winner_phi": 0.08375267762471186,
+      "max_subset_phi": 0.3876918335720613,
+      "pos_states": 9,
+      "tie_states": 4,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.1111111111111111,
+      "node_inclusion_pos": {
+        "A": 0.6666666666666666,
+        "B": 0.6666666666666666,
+        "C": 0.6666666666666666,
+        "D": 0.6666666666666666
+      },
+      "unique_wins_by_subset": {
+        "AB": 1,
+        "AD": 1,
+        "BC": 1,
+        "CD": 1,
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.04372746888540729,
+        "AC": 0.0,
+        "AD": 0.04372746888540728,
+        "BC": 0.04372746888540728,
+        "BD": 0.0,
+        "CD": 0.04372746888540728,
+        "ABC": 0.01730767114160988,
+        "ABD": 0.01730767114160988,
+        "ACD": 0.01730767114160988,
+        "BCD": 0.01730767114160988,
+        "ABCD": 0.02423073959825383
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "AND",
+      "eps": 0.5,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.0,
+      "max_subset_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "XOR",
+      "eps": 0.0,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 136,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.125,
+      "max_phi_4": 0.5,
+      "mean_winner_phi": 0.125,
+      "max_subset_phi": 0.5,
+      "pos_states": 4,
+      "tie_states": 0,
+      "unique_4_wins": 4,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 4
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.125
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "XOR",
+      "eps": 0.01,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.45906007805990773,
+      "min_raw_example": {
+        "topo": "B4",
+        "rule": "XOR",
+        "eps": 0.01,
+        "subset": "ABCD",
+        "state": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.45906007805990773
+      },
+      "mean_phi_4": 0.12316241988278695,
+      "max_phi_4": 0.4926496795311478,
+      "mean_winner_phi": 0.12316241988278695,
+      "max_subset_phi": 0.4926496795311478,
+      "pos_states": 4,
+      "tie_states": 0,
+      "unique_4_wins": 4,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 4
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 4.9553003730887e-18,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.12316241988278695
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "XOR",
+      "eps": 0.15,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.02495972035076881,
+      "min_raw_example": {
+        "topo": "B4",
+        "rule": "XOR",
+        "eps": 0.15,
+        "subset": "ABCD",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.02495972035076881
+      },
+      "mean_phi_4": 0.08999908161651249,
+      "max_phi_4": 0.35999632646604995,
+      "mean_winner_phi": 0.08999908161651249,
+      "max_subset_phi": 0.35999632646604995,
+      "pos_states": 4,
+      "tie_states": 0,
+      "unique_4_wins": 4,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 4
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.08999908161651249
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "XOR",
+      "eps": 0.3,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.0778261080046209,
+      "min_raw_example": {
+        "topo": "B4",
+        "rule": "XOR",
+        "eps": 0.3,
+        "subset": "ABCD",
+        "state": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "raw_phi": -0.0778261080046209
+      },
+      "mean_phi_4": 0.04330818267076955,
+      "max_phi_4": 0.1732327306830782,
+      "mean_winner_phi": 0.04330818267076956,
+      "max_subset_phi": 0.1732327306830782,
+      "pos_states": 4,
+      "tie_states": 0,
+      "unique_4_wins": 4,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 4
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 3.503747738547565e-18,
+        "ACD": 3.5037477385475665e-18,
+        "BCD": 0.0,
+        "ABCD": 0.04330818267076955
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "XOR",
+      "eps": 0.5,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.0,
+      "max_subset_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "MAJ",
+      "eps": 0.0,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 12,
+      "neg_raw_count": 32,
+      "min_raw_phi": -0.14624062518028907,
+      "min_raw_example": {
+        "topo": "B4",
+        "rule": "MAJ",
+        "eps": 0.0,
+        "subset": "ABC",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.14624062518028907
+      },
+      "mean_phi_4": 0.18446111079059724,
+      "max_phi_4": 0.737844443162389,
+      "mean_winner_phi": 0.41322048561030816,
+      "max_subset_phi": 0.737844443162389,
+      "pos_states": 16,
+      "tie_states": 12,
+      "unique_4_wins": 4,
+      "unique_4_rate_pos": 0.25,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 4
+      },
+      "subset_means": {
+        "AB": 0.33733598781797836,
+        "AC": 0.0,
+        "AD": 0.33733598781797836,
+        "BC": 0.33733598781797836,
+        "BD": 0.0,
+        "CD": 0.33733598781797836,
+        "ABC": 0.05596610114419341,
+        "ABD": 0.055966101144193404,
+        "ACD": 0.0559661011441934,
+        "BCD": 0.055966101144193404,
+        "ABCD": 0.18446111079059724
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "MAJ",
+      "eps": 0.01,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 24,
+      "min_raw_phi": -0.13890758017598084,
+      "min_raw_example": {
+        "topo": "B4",
+        "rule": "MAJ",
+        "eps": 0.01,
+        "subset": "ACD",
+        "state": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "raw_phi": -0.13890758017598084
+      },
+      "mean_phi_4": 0.17983865055119191,
+      "max_phi_4": 0.7193546022047677,
+      "mean_winner_phi": 0.40278906118191393,
+      "max_subset_phi": 0.7193546022047677,
+      "pos_states": 16,
+      "tie_states": 12,
+      "unique_4_wins": 4,
+      "unique_4_rate_pos": 0.25,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 4
+      },
+      "subset_means": {
+        "AB": 0.3294954838433839,
+        "AC": 0.0,
+        "AD": 0.3294954838433839,
+        "BC": 0.3294954838433839,
+        "BD": 0.0,
+        "CD": 0.3294954838433839,
+        "ABC": 0.06727982449314625,
+        "ABD": 0.06727982449314623,
+        "ACD": 0.06727982449314626,
+        "BCD": 0.06727982449314625,
+        "ABCD": 0.17983865055119191
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "MAJ",
+      "eps": 0.15,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 24,
+      "min_raw_phi": -0.06139402050262242,
+      "min_raw_example": {
+        "topo": "B4",
+        "rule": "MAJ",
+        "eps": 0.15,
+        "subset": "ABC",
+        "state": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -0.06139402050262242
+      },
+      "mean_phi_4": 0.11200232615552379,
+      "max_phi_4": 0.4480093046220952,
+      "mean_winner_phi": 0.2603606328047676,
+      "max_subset_phi": 0.4480093046220952,
+      "pos_states": 16,
+      "tie_states": 12,
+      "unique_4_wins": 4,
+      "unique_4_rate_pos": 0.25,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 4
+      },
+      "subset_means": {
+        "AB": 0.2256380859082655,
+        "AC": 0.0,
+        "AD": 0.2256380859082655,
+        "BC": 0.2256380859082655,
+        "BD": 0.0,
+        "CD": 0.2256380859082655,
+        "ABC": 0.044855967737345126,
+        "ABD": 0.044855967737345126,
+        "ACD": 0.044855967737345105,
+        "BCD": 0.04485596773734511,
+        "ABCD": 0.11200232615552379
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "MAJ",
+      "eps": 0.3,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 24,
+      "min_raw_phi": -0.017418742871410077,
+      "min_raw_example": {
+        "topo": "B4",
+        "rule": "MAJ",
+        "eps": 0.3,
+        "subset": "BCD",
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "raw_phi": -0.017418742871410077
+      },
+      "mean_phi_4": 0.04577882404225061,
+      "max_phi_4": 0.18311529616900243,
+      "mean_winner_phi": 0.12493850963704929,
+      "max_subset_phi": 0.18311529616900243,
+      "pos_states": 16,
+      "tie_states": 12,
+      "unique_4_wins": 4,
+      "unique_4_rate_pos": 0.25,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 4
+      },
+      "subset_means": {
+        "AB": 0.12249016112455519,
+        "AC": 0.0,
+        "AD": 0.12249016112455517,
+        "BC": 0.12249016112455519,
+        "BD": 0.0,
+        "CD": 0.12249016112455519,
+        "ABC": 0.02296137345028327,
+        "ABD": 0.022961373450283273,
+        "ACD": 0.022961373450283255,
+        "BCD": 0.02296137345028327,
+        "ABCD": 0.04577882404225061
+      }
+    },
+    {
+      "topo": "B4",
+      "rule": "MAJ",
+      "eps": 0.5,
+      "edges": 8,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.0,
+      "max_subset_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "AND",
+      "eps": 0.0,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 134,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.75,
+      "max_phi_4": 12.0,
+      "mean_winner_phi": 0.75,
+      "max_subset_phi": 12.0,
+      "pos_states": 1,
+      "tie_states": 0,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.125,
+        "AC": 0.125,
+        "AD": 0.125,
+        "BC": 0.125,
+        "BD": 0.125,
+        "CD": 0.125,
+        "ABC": 0.375,
+        "ABD": 0.375,
+        "ACD": 0.375,
+        "BCD": 0.375,
+        "ABCD": 0.75
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "AND",
+      "eps": 0.01,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 21,
+      "min_raw_phi": -3.376189107918163,
+      "min_raw_example": {
+        "topo": "K4",
+        "rule": "AND",
+        "eps": 0.01,
+        "subset": "ABCD",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "raw_phi": -3.376189107918163
+      },
+      "mean_phi_4": 0.6967770009661908,
+      "max_phi_4": 11.148432015459052,
+      "mean_winner_phi": 0.9278143816484544,
+      "max_subset_phi": 11.148432015459052,
+      "pos_states": 11,
+      "tie_states": 4,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.09090909090909091,
+      "node_inclusion_pos": {
+        "A": 0.7272727272727273,
+        "B": 0.7272727272727273,
+        "C": 0.7272727272727273,
+        "D": 0.7272727272727273
+      },
+      "unique_wins_by_subset": {
+        "AB": 1,
+        "AC": 1,
+        "AD": 1,
+        "BC": 1,
+        "BD": 1,
+        "CD": 1,
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.23582036239876666,
+        "AC": 0.2358203623987667,
+        "AD": 0.2358203623987667,
+        "BC": 0.2358203623987667,
+        "BD": 0.23582036239876666,
+        "CD": 0.2358203623987667,
+        "ABC": 0.35602658666569215,
+        "ABD": 0.35602658666569215,
+        "ACD": 0.35602658666569215,
+        "BCD": 0.35602658666569215,
+        "ABCD": 0.6967770009661908
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "AND",
+      "eps": 0.15,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 21,
+      "min_raw_phi": -0.45217326164278365,
+      "min_raw_example": {
+        "topo": "K4",
+        "rule": "AND",
+        "eps": 0.15,
+        "subset": "ABC",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "raw_phi": -0.45217326164278365
+      },
+      "mean_phi_4": 0.24006223455273104,
+      "max_phi_4": 3.8409957528436967,
+      "mean_winner_phi": 0.31319359398391217,
+      "max_subset_phi": 3.8409957528436967,
+      "pos_states": 11,
+      "tie_states": 4,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.09090909090909091,
+      "node_inclusion_pos": {
+        "A": 0.7272727272727273,
+        "B": 0.7272727272727273,
+        "C": 0.7272727272727273,
+        "D": 0.7272727272727273
+      },
+      "unique_wins_by_subset": {
+        "AB": 1,
+        "AC": 1,
+        "AD": 1,
+        "BC": 1,
+        "BD": 1,
+        "CD": 1,
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.10093671659414963,
+        "AC": 0.10093671659414963,
+        "AD": 0.10093671659414963,
+        "BC": 0.10093671659414963,
+        "BD": 0.10093671659414963,
+        "CD": 0.10093671659414963,
+        "ABC": 0.15971354540239993,
+        "ABD": 0.15971354540239993,
+        "ACD": 0.15971354540239993,
+        "BCD": 0.15971354540239993,
+        "ABCD": 0.24006223455273104
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "AND",
+      "eps": 0.3,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 21,
+      "min_raw_phi": -0.2543940728557433,
+      "min_raw_example": {
+        "topo": "K4",
+        "rule": "AND",
+        "eps": 0.3,
+        "subset": "ABCD",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "raw_phi": -0.2543940728557433
+      },
+      "mean_phi_4": 0.06002499999999998,
+      "max_phi_4": 0.9603999999999997,
+      "mean_winner_phi": 0.08846979034500209,
+      "max_subset_phi": 0.9603999999999997,
+      "pos_states": 11,
+      "tie_states": 4,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.09090909090909091,
+      "node_inclusion_pos": {
+        "A": 0.7272727272727273,
+        "B": 0.7272727272727273,
+        "C": 0.7272727272727273,
+        "D": 0.7272727272727273
+      },
+      "unique_wins_by_subset": {
+        "AB": 1,
+        "AC": 1,
+        "AD": 1,
+        "BC": 1,
+        "BD": 1,
+        "CD": 1,
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.031317950397428476,
+        "AC": 0.031317950397428476,
+        "AD": 0.03131795039742847,
+        "BC": 0.031317950397428476,
+        "BD": 0.031317950397428476,
+        "CD": 0.031317950397428476,
+        "ABC": 0.051923013424829634,
+        "ABD": 0.051923013424829634,
+        "ACD": 0.051923013424829634,
+        "BCD": 0.051923013424829634,
+        "ABCD": 0.06002499999999998
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "AND",
+      "eps": 0.5,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.0,
+      "max_subset_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "XOR",
+      "eps": 0.0,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 32,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 4.0,
+      "max_phi_4": 4.0,
+      "mean_winner_phi": 4.0,
+      "max_subset_phi": 4.0,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 2.0,
+        "AC": 2.0,
+        "AD": 2.0,
+        "BC": 2.0,
+        "BD": 2.0,
+        "CD": 2.0,
+        "ABC": 0.75,
+        "ABD": 0.75,
+        "ACD": 0.75,
+        "BCD": 0.75,
+        "ABCD": 4.0
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "XOR",
+      "eps": 0.01,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 3.786671124816622,
+      "max_phi_4": 3.786671124816622,
+      "mean_winner_phi": 3.786671124816622,
+      "max_subset_phi": 3.786671124816622,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 1.8029885889395185,
+        "AC": 1.8029885889395185,
+        "AD": 1.8029885889395185,
+        "BC": 1.8029885889395187,
+        "BD": 1.8029885889395185,
+        "CD": 1.802988588939519,
+        "ABC": 1.4074411288786501,
+        "ABD": 1.4074411288786501,
+        "ACD": 1.4074411288786504,
+        "BCD": 1.4074411288786501,
+        "ABCD": 3.786671124816622
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "XOR",
+      "eps": 0.15,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 1.5984556887745551,
+      "max_phi_4": 1.5984556887745551,
+      "mean_winner_phi": 1.5984556887745551,
+      "max_subset_phi": 1.5984556887745551,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 0.38368962479036406,
+        "AC": 0.38368962479036406,
+        "AD": 0.38368962479036406,
+        "BC": 0.38368962479036406,
+        "BD": 0.38368962479036406,
+        "CD": 0.38368962479036406,
+        "ABC": 0.21899395214070028,
+        "ABD": 0.21899395214070025,
+        "ACD": 0.21899395214070025,
+        "BCD": 0.21899395214070022,
+        "ABCD": 1.5984556887745551
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "XOR",
+      "eps": 0.3,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.4662039248143,
+      "max_phi_4": 0.46620392481430006,
+      "mean_winner_phi": 0.4662039248143,
+      "max_subset_phi": 0.46620392481430006,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 16,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 16
+      },
+      "subset_means": {
+        "AB": 0.05066024928617238,
+        "AC": 0.05066024928617238,
+        "AD": 0.05066024928617237,
+        "BC": 0.05066024928617238,
+        "BD": 0.05066024928617237,
+        "CD": 0.050660249286172354,
+        "ABC": 0.014752715041178522,
+        "ABD": 0.01475271504117851,
+        "ACD": 0.01475271504117852,
+        "BCD": 0.014752715041178508,
+        "ABCD": 0.4662039248143
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "XOR",
+      "eps": 0.5,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.0,
+      "max_subset_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "MAJ",
+      "eps": 0.0,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 124,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.6225562489182657,
+      "max_phi_4": 1.6601499971153753,
+      "mean_winner_phi": 0.75,
+      "max_subset_phi": 2.0,
+      "pos_states": 6,
+      "tie_states": 6,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.5,
+        "AC": 0.5,
+        "AD": 0.5,
+        "BC": 0.5,
+        "BD": 0.5,
+        "CD": 0.5,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.6225562489182657
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "MAJ",
+      "eps": 0.01,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 7,
+      "min_raw_phi": -0.4590600780599078,
+      "min_raw_example": {
+        "topo": "K4",
+        "rule": "MAJ",
+        "eps": 0.01,
+        "subset": "ABCD",
+        "state": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.4590600780599078
+      },
+      "mean_phi_4": 0.5910375777630046,
+      "max_phi_4": 1.5761002073680122,
+      "mean_winner_phi": 0.9045057249586541,
+      "max_subset_phi": 1.929079432982438,
+      "pos_states": 14,
+      "tie_states": 14,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.8571428571428571,
+        "B": 0.8571428571428571,
+        "C": 0.8571428571428571,
+        "D": 0.8571428571428571
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.5728203270407295,
+        "AC": 0.5728203270407295,
+        "AD": 0.5728203270407294,
+        "BC": 0.5728203270407295,
+        "BD": 0.5728203270407295,
+        "CD": 0.5728203270407294,
+        "ABC": 0.30187694045208724,
+        "ABD": 0.30187694045208724,
+        "ACD": 0.30187694045208724,
+        "BCD": 0.30187694045208724,
+        "ABCD": 0.5910375777630046
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "MAJ",
+      "eps": 0.15,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 6,
+      "min_raw_phi": -0.21056336271561807,
+      "min_raw_example": {
+        "topo": "K4",
+        "rule": "MAJ",
+        "eps": 0.15,
+        "subset": "ABCD",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.21056336271561807
+      },
+      "mean_phi_4": 0.26040960839882366,
+      "max_phi_4": 0.6944256223968632,
+      "mean_winner_phi": 0.44237063192324666,
+      "max_subset_phi": 0.8207440494732297,
+      "pos_states": 14,
+      "tie_states": 14,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.8571428571428571,
+        "B": 0.8571428571428571,
+        "C": 0.8571428571428571,
+        "D": 0.8571428571428571
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.27248181905370006,
+        "AC": 0.2724818190537001,
+        "AD": 0.27248181905370006,
+        "BC": 0.2724818190537001,
+        "BD": 0.27248181905370006,
+        "CD": 0.2724818190537001,
+        "ABC": 0.09162835761033089,
+        "ABD": 0.09162835761033092,
+        "ACD": 0.09162835761033092,
+        "BCD": 0.0916283576103309,
+        "ABCD": 0.26040960839882366
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "MAJ",
+      "eps": 0.3,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 6,
+      "min_raw_phi": -0.07782610800462089,
+      "min_raw_example": {
+        "topo": "K4",
+        "rule": "MAJ",
+        "eps": 0.3,
+        "subset": "ABCD",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.07782610800462089
+      },
+      "mean_phi_4": 0.08009463054432164,
+      "max_phi_4": 0.21358568145152443,
+      "mean_winner_phi": 0.1687503033099081,
+      "max_subset_phi": 0.23472277091520716,
+      "pos_states": 14,
+      "tie_states": 14,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.8571428571428571,
+        "B": 0.8571428571428571,
+        "C": 0.8571428571428571,
+        "D": 0.8571428571428571
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.0990453248371545,
+        "AC": 0.09904532483715447,
+        "AD": 0.09904532483715447,
+        "BC": 0.09904532483715447,
+        "BD": 0.09904532483715447,
+        "CD": 0.09904532483715447,
+        "ABC": 0.017442083296250188,
+        "ABD": 0.017442083296250188,
+        "ACD": 0.017442083296250188,
+        "BCD": 0.01744208329625019,
+        "ABCD": 0.08009463054432164
+      }
+    },
+    {
+      "topo": "K4",
+      "rule": "MAJ",
+      "eps": 0.5,
+      "edges": 12,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.0,
+      "max_subset_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "AND",
+      "eps": 0.0,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 154,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.75,
+      "max_phi_4": 12.0,
+      "mean_winner_phi": 0.75,
+      "max_subset_phi": 12.0,
+      "pos_states": 1,
+      "tie_states": 0,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.125,
+        "AC": 0.125,
+        "AD": 0.125,
+        "BC": 0.125,
+        "BD": 0.125,
+        "CD": 0.125,
+        "ABC": 0.375,
+        "ABD": 0.375,
+        "ACD": 0.375,
+        "BCD": 0.375,
+        "ABCD": 0.75
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "AND",
+      "eps": 0.01,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 40,
+      "min_raw_phi": -3.8830571746410087,
+      "min_raw_example": {
+        "topo": "K4P",
+        "rule": "AND",
+        "eps": 0.01,
+        "subset": "BCD",
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "raw_phi": -3.8830571746410087
+      },
+      "mean_phi_4": 0.6967770009661908,
+      "max_phi_4": 11.148432015459052,
+      "mean_winner_phi": 0.6967770009661908,
+      "max_subset_phi": 11.148432015459052,
+      "pos_states": 1,
+      "tie_states": 0,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.1207361214677272,
+        "AC": 0.1207361214677272,
+        "AD": 0.1207361214677272,
+        "BC": 0.1207361214677272,
+        "BD": 0.1207361214677272,
+        "CD": 0.1207361214677272,
+        "ABC": 0.35602658666569215,
+        "ABD": 0.35602658666569215,
+        "ACD": 0.35602658666569215,
+        "BCD": 0.35602658666569215,
+        "ABCD": 0.6967770009661908
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "AND",
+      "eps": 0.15,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 40,
+      "min_raw_phi": -0.7197349233629508,
+      "min_raw_example": {
+        "topo": "K4P",
+        "rule": "AND",
+        "eps": 0.15,
+        "subset": "BCD",
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "raw_phi": -0.7197349233629508
+      },
+      "mean_phi_4": 0.24006223455273104,
+      "max_phi_4": 3.8409957528436967,
+      "mean_winner_phi": 0.24006223455273104,
+      "max_subset_phi": 3.8409957528436967,
+      "pos_states": 1,
+      "tie_states": 0,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.06913735678090635,
+        "AC": 0.06913735678090635,
+        "AD": 0.06913735678090635,
+        "BC": 0.06913735678090635,
+        "BD": 0.06913735678090635,
+        "CD": 0.06913735678090635,
+        "ABC": 0.15971354540239996,
+        "ABD": 0.15971354540239996,
+        "ACD": 0.15971354540239996,
+        "BCD": 0.15971354540239996,
+        "ABCD": 0.24006223455273104
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "AND",
+      "eps": 0.3,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 17,
+      "min_raw_phi": -0.2970564328998742,
+      "min_raw_example": {
+        "topo": "K4P",
+        "rule": "AND",
+        "eps": 0.3,
+        "subset": "ABCD",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "raw_phi": -0.2970564328998742
+      },
+      "mean_phi_4": 0.06002499999999998,
+      "max_phi_4": 0.9603999999999997,
+      "mean_winner_phi": 0.06002499999999998,
+      "max_subset_phi": 0.9603999999999997,
+      "pos_states": 1,
+      "tie_states": 0,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 1
+      },
+      "subset_means": {
+        "AB": 0.028893919387798558,
+        "AC": 0.028893919387798558,
+        "AD": 0.028893919387798558,
+        "BC": 0.028893919387798558,
+        "BD": 0.028893919387798558,
+        "CD": 0.028893919387798558,
+        "ABC": 0.051923013424829634,
+        "ABD": 0.051923013424829634,
+        "ACD": 0.051923013424829634,
+        "BCD": 0.051923013424829634,
+        "ABCD": 0.06002499999999998
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "AND",
+      "eps": 0.5,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.0,
+      "max_subset_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "XOR",
+      "eps": 0.0,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 154,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0625,
+      "max_phi_4": 0.5,
+      "mean_winner_phi": 0.0625,
+      "max_subset_phi": 0.5,
+      "pos_states": 2,
+      "tie_states": 0,
+      "unique_4_wins": 2,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 2
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.0625
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "XOR",
+      "eps": 0.01,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.3358850918655319,
+      "min_raw_example": {
+        "topo": "K4P",
+        "rule": "XOR",
+        "eps": 0.01,
+        "subset": "ABCD",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.3358850918655319
+      },
+      "mean_phi_4": 0.061593776252851555,
+      "max_phi_4": 0.49275021002281244,
+      "mean_winner_phi": 0.061593776252851555,
+      "max_subset_phi": 0.49275021002281244,
+      "pos_states": 2,
+      "tie_states": 0,
+      "unique_4_wins": 2,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 2
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.061593776252851555
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "XOR",
+      "eps": 0.15,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.21056336271561807,
+      "min_raw_example": {
+        "topo": "K4P",
+        "rule": "XOR",
+        "eps": 0.15,
+        "subset": "ABCD",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.21056336271561807
+      },
+      "mean_phi_4": 0.04779956486610832,
+      "max_phi_4": 0.38239651892886656,
+      "mean_winner_phi": 0.04779956486610832,
+      "max_subset_phi": 0.38239651892886656,
+      "pos_states": 2,
+      "tie_states": 0,
+      "unique_4_wins": 2,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 2
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.04779956486610832
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "XOR",
+      "eps": 0.3,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.07782610800462089,
+      "min_raw_example": {
+        "topo": "K4P",
+        "rule": "XOR",
+        "eps": 0.3,
+        "subset": "ABCD",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.07782610800462089
+      },
+      "mean_phi_4": 0.029349058522253984,
+      "max_phi_4": 0.23479246817803187,
+      "mean_winner_phi": 0.029349058522253984,
+      "max_subset_phi": 0.23479246817803187,
+      "pos_states": 2,
+      "tie_states": 0,
+      "unique_4_wins": 2,
+      "unique_4_rate_pos": 1.0,
+      "node_inclusion_pos": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "unique_wins_by_subset": {
+        "ABCD": 2
+      },
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.029349058522253984
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "XOR",
+      "eps": 0.5,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.0,
+      "max_subset_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "MAJ",
+      "eps": 0.0,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 77,
+      "min_raw_phi": -0.47605411532754827,
+      "min_raw_example": {
+        "topo": "K4P",
+        "rule": "MAJ",
+        "eps": 0.0,
+        "subset": "ABC",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.47605411532754827
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.4172512877412352,
+      "max_subset_phi": 0.5,
+      "pos_states": 14,
+      "tie_states": 12,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.6428571428571429,
+        "B": 0.7857142857142857,
+        "C": 0.8571428571428571,
+        "D": 0.7142857142857143
+      },
+      "unique_wins_by_subset": {
+        "BC": 1,
+        "CD": 1
+      },
+      "subset_means": {
+        "AB": 0.20750071541179735,
+        "AC": 0.20750071541179735,
+        "AD": 0.20750071541179738,
+        "BC": 0.20750071541179735,
+        "BD": 0.20750071541179738,
+        "CD": 0.20750071541179735,
+        "ABC": 0.02082649491269144,
+        "ABD": 0.02082649491269144,
+        "ACD": 0.02082649491269144,
+        "BCD": 0.02082649491269144,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "MAJ",
+      "eps": 0.01,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 70,
+      "min_raw_phi": -0.45455494834753996,
+      "min_raw_example": {
+        "topo": "K4P",
+        "rule": "MAJ",
+        "eps": 0.01,
+        "subset": "ABC",
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "raw_phi": -0.45455494834753996
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.3802966235350666,
+      "max_subset_phi": 0.4857154239016146,
+      "pos_states": 14,
+      "tie_states": 13,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.7142857142857143,
+        "B": 0.8571428571428571,
+        "C": 0.8571428571428571,
+        "D": 0.7142857142857143
+      },
+      "unique_wins_by_subset": {
+        "BC": 1
+      },
+      "subset_means": {
+        "AB": 0.21756372589853995,
+        "AC": 0.21756372589853995,
+        "AD": 0.21756372589853995,
+        "BC": 0.21756372589853995,
+        "BD": 0.21756372589853992,
+        "CD": 0.21756372589853995,
+        "ABC": 0.018177840315626005,
+        "ABD": 0.018177840315625995,
+        "ACD": 0.018177840315626005,
+        "BCD": 0.018177840315625998,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "MAJ",
+      "eps": 0.15,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 71,
+      "min_raw_phi": -0.24681505157868322,
+      "min_raw_example": {
+        "topo": "K4P",
+        "rule": "MAJ",
+        "eps": 0.15,
+        "subset": "ABD",
+        "state": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "raw_phi": -0.24681505157868322
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.20020206899229862,
+      "max_subset_phi": 0.29717455549337135,
+      "pos_states": 14,
+      "tie_states": 14,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.8571428571428571,
+        "B": 0.8571428571428571,
+        "C": 0.8571428571428571,
+        "D": 0.8571428571428571
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.11618183821607622,
+        "AC": 0.11618183821607624,
+        "AD": 0.11618183821607622,
+        "BC": 0.11618183821607624,
+        "BD": 0.11618183821607622,
+        "CD": 0.11618183821607622,
+        "ABC": 0.008306028933127265,
+        "ABD": 0.008306028933127265,
+        "ACD": 0.00830602893312726,
+        "BCD": 0.008306028933127266,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "MAJ",
+      "eps": 0.3,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 65,
+      "min_raw_phi": -0.13151720291689692,
+      "min_raw_example": {
+        "topo": "K4P",
+        "rule": "MAJ",
+        "eps": 0.3,
+        "subset": "AC",
+        "state": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.13151720291689692
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.10744612440903646,
+      "max_subset_phi": 0.14559667779105268,
+      "pos_states": 14,
+      "tie_states": 14,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.8571428571428571,
+        "B": 0.8571428571428571,
+        "C": 0.8571428571428571,
+        "D": 0.8571428571428571
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.060240951502114344,
+        "AC": 0.06024095150211433,
+        "AD": 0.060240951502114296,
+        "BC": 0.06024095150211433,
+        "BD": 0.060240951502114296,
+        "CD": 0.060240951502114316,
+        "ABC": 0.005056369648412962,
+        "ABD": 0.005056369648412967,
+        "ACD": 0.005056369648412962,
+        "BCD": 0.005056369648412962,
+        "ABCD": 0.0
+      }
+    },
+    {
+      "topo": "K4P",
+      "rule": "MAJ",
+      "eps": 0.5,
+      "edges": 16,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_winner_phi": 0.0,
+      "max_subset_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "node_inclusion_pos": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "AB": 0.0,
+        "AC": 0.0,
+        "AD": 0.0,
+        "BC": 0.0,
+        "BD": 0.0,
+        "CD": 0.0,
+        "ABC": 0.0,
+        "ABD": 0.0,
+        "ACD": 0.0,
+        "BCD": 0.0,
+        "ABCD": 0.0
+      }
+    }
+  ]
+}

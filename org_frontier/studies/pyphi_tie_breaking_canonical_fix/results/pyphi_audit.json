@@ -1,0 +1,126 @@
+{
+  "pyphi_pin": "b78d0e342",
+  "graphillion_stub_disclosed": true,
+  "corpus_size": 324,
+  "pr_specs": [
+    {
+      "id": "PYPHI-PR-A",
+      "title": "Add tie-preserving maximal_complexes() and canonical tie-break option to maximal_complex()",
+      "target_file": "pyphi/new_big_phi/__init__.py",
+      "target_lines": "578-583",
+      "severity": "High",
+      "backward_compatible": true,
+      "root_cause": "maximal_complex() calls Python max() over irreducible_complexes(), silently dropping tied maximal complexes in node-index iteration order and returning NullPhiStructure() (causing AttributeError on .phi/.node_indices) when empty.",
+      "diff_outline": [
+        "Add maximal_complexes(network, state, **kwargs) -> list[SystemIrreducibilityAnalysis] returning all tied maximal irreducible complexes ([] if none).",
+        "Update maximal_complex(network, state, tie_break='first'|'canonical', **kwargs) to call maximal_complexes(), attach .set_ties(ties), and return NullSystemIrreducibilityAnalysis(...) instead of NullPhiStructure() when empty."
+      ],
+      "before_after": {
+        "relabeling_failure_rate_before": 0.242215,
+        "relabeling_failure_rate_after_set": 0.0,
+        "relabeling_failure_rate_after_canonical": 0.0,
+        "null_phi_structure_hits_before": 149,
+        "wall_clock_overhead_pct": -1.94
+      },
+      "unit_test_outline": "test_maximal_complexes_node_relabeling_invariance: assert set of node-label frozensets from maximal_complexes(net, s) equals maximal_complexes(permute(net, pi), pi(s)) on symmetric 3-node XOR/AND and 4-node ring/quorum networks."
+    },
+    {
+      "id": "PYPHI-PR-B",
+      "title": "Clamp non-positive early-exit sia() phi to 0.0 (default) and add shortcircuit=False full-minimization option",
+      "target_file": "pyphi/new_big_phi/__init__.py",
+      "target_lines": "345-405",
+      "severity": "High",
+      "backward_compatible": true,
+      "root_cause": "MapReduce(..., shortcircuit_func=utils.is_falsy) exits on the first partition with phi_s <= 0, returning a raw negative sia.phi that depends on partition enumeration order (and hence node numbering).",
+      "diff_outline": [
+        "B1 (recommended default): After MapReduce.run() in sia(), if not mip_sia and mip_sia.phi < 0, clamp mip_sia.phi = PyPhiFloat(0.0) and mip_sia.normalized_phi = PyPhiFloat(0.0). Preserves 100% of phi > 0 results and exact early-exit speed.",
+        "B2 (opt-in diagnostic): Expose shortcircuit: bool = True parameter in sia() so callers needing exact global minimum negative phi_s can pass shortcircuit=False."
+      ],
+      "before_after": {
+        "neg_phi_perm_fail_rate_before": 0.57346,
+        "neg_phi_perm_fail_rate_after_B1": 0.0,
+        "neg_phi_perm_fail_rate_after_B2": 0.014218,
+        "max_base_neg_diff_bits": 1.222136,
+        "B1_overhead_pct": -5.04,
+        "B2_slowdown_by_n": {
+          "3": {
+            "states": 163,
+            "base_time_s": 1.128818,
+            "b2_time_s": 5.248136,
+            "slowdown_x": 4.649
+          },
+          "4": {
+            "states": 159,
+            "base_time_s": 3.147944,
+            "b2_time_s": 38.628849,
+            "slowdown_x": 12.271
+          },
+          "5": {
+            "states": 32,
+            "base_time_s": 1.981668,
+            "b2_time_s": 57.558761,
+            "slowdown_x": 29.046
+          }
+        }
+      },
+      "unit_test_outline": "test_sia_negative_phi_permutation_invariance: verify sia(sub).phi == sia(permuted_sub).phi == 0.0 under B1 and identical negative global min under B2 across relabeled stochastic logistic and quorum networks."
+    },
+    {
+      "id": "PYPHI-PR-C",
+      "title": "Expose system_intrinsic_information_ties() and tie_resolution='first'|'min'|'max'|'all' in sia()",
+      "target_file": "pyphi/new_big_phi/__init__.py",
+      "target_lines": "35-65, 369-370",
+      "severity": "Medium",
+      "backward_compatible": true,
+      "root_cause": "system_intrinsic_information() drops cause.ties and effect.ties (returning ties[0]), even though tied (cause, effect) system states can produce different sia.phi values and flip irreducibility under node relabeling.",
+      "diff_outline": [
+        "Add system_intrinsic_information_ties(subsystem, ...) -> list[SystemStateSpecification] returning the Cartesian product of cause.ties x effect.ties.",
+        "Add optional system_state_ties='first'|'min'|'max'|'all' argument to sia() with default 'first' for backward compatibility and zero overhead when len(ties) == 1."
+      ],
+      "before_after": {
+        "tied_state_prevalence": 0.430884,
+        "nonzero_spread_rate_of_tied": 0.008671,
+        "flips_irreducibility_states": 3,
+        "max_spread_bits": 0.415037,
+        "default_perm_fail_rate_on_spread": 0.0,
+        "min_max_perm_fail_count": 0,
+        "all_ties_overhead_x": 1.498
+      },
+      "unit_test_outline": "test_system_state_ties_invariance: verify min/max/all tie resolution is invariant under node relabeling on tied-state networks where default ties[0] diverges."
+    },
+    {
+      "id": "PYPHI-PR-D",
+      "title": "Add atol=1e-12 tolerance parameter to ExplicitTPM.infer_edge() and infer_cm()",
+      "target_file": "pyphi/tpm.py",
+      "target_lines": "470-489",
+      "severity": "High",
+      "backward_compatible": true,
+      "root_cause": "ExplicitTPM.infer_edge() uses exact float != (tpm[a_off][b] != tpm[a_on][b]), inventing spurious edges from 1e-17..1e-15 rounding residuals in matrix powers (P^k) and marginalized observer TPMs, defeating connectivity.is_strong().",
+      "diff_outline": [
+        "Change infer_edge(self, a, b, contexts, atol=1e-12) to test abs(tpm[a_off][b] - tpm[a_on][b]) > atol.",
+        "Change infer_cm(self, atol=1e-12) to forward atol to infer_edge(); atol=0.0 preserves exact legacy != behavior."
+      ],
+      "before_after": {
+        "spurious_form_rate_before": 0.826087,
+        "spurious_edges_before": 513,
+        "spurious_edges_after": 0,
+        "spurious_elim_rate": 1.0,
+        "false_negatives_after": 0,
+        "median_sia_speedup_vs_all_ones": 45.07,
+        "median_sia_speedup_vs_exact_spurious_fb": 41.87,
+        "pos_phi_mismatch": 0
+      },
+      "unit_test_outline": "test_infer_cm_atol_matrix_power_and_weak_edge: verify infer_cm(atol=1e-12) removes 1e-16 spurious edges on noisy P^2/P^3 and read-only observer TPMs while retaining genuine 1e-6 weak edges."
+    }
+  ],
+  "additional_pyphi_issues_observed": [
+    {
+      "id": "PYPHI-ERG-01",
+      "title": "MapReduce(..., shortcircuit_func=None) crashes with TypeError in sequential execution",
+      "target_file": "pyphi/parallel/__init__.py",
+      "target_lines": "77",
+      "severity": "Low",
+      "description": "Passing shortcircuit_func=None explicitly to MapReduce() raises TypeError: 'NoneType' object is not callable in shortcircuit() during _run_sequential(). Callers must omit the kwarg or pass lambda _: False."
+    }
+  ]
+}

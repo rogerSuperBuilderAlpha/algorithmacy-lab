@@ -1,0 +1,54 @@
+{
+  "study": "sia_precision_discontinuity_map",
+  "date": "2026-12-17",
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "python_version": "3.13.5",
+  "stub_graphillion": true,
+  "elapsed_s": 602.73,
+  "issues": [
+    {
+      "id": "PYPHI4-PREC-1",
+      "severity": "high",
+      "category": "numerical_discontinuity_and_precision_sensitivity",
+      "location": "pyphi/new_big_phi/__init__.py:291-295 (sia_minimization_key) & lines 397-408 (sia MIP loop)",
+      "summary": "sia_minimization_key=(sia.normalized_phi, -sia.phi) couples MIP selection to pyphi.config.PRECISION via PyPhiFloat.__eq__ while unary -sia.phi strips PyPhiFloat, producing >= 1.0-bit jump discontinuities under infinitesimal noise.",
+      "empirical_impact": "71/112 3-node orbits (2936/4096 forms, 71.7%) and 21/40 n=4 forms exhibit PRECISION-dependent sia.phi jumps > 0.05 bits; 28 3-node orbits (1248 forms) flip maximal complex identity/cardinality.",
+      "reproducer": "results/test_sia_precision_reproducer.py",
+      "patch_preview": "results/upstream_patch_preview.diff",
+      "patch_verification": {
+        "3node_jumps_after_patch": 0,
+        "n4_jumps_after_patch": 0,
+        "max_interior_control_diff": 0.0,
+        "reversed_partition_order_mismatches_unpatched": 739,
+        "reversed_partition_order_mismatches_patched": 0,
+        "live_end_to_end_verified": 15,
+        "live_vs_replay_max_diff": 3.91e-10
+      }
+    },
+    {
+      "id": "PYPHI4-PREC-2",
+      "severity": "medium",
+      "category": "non_transitive_comparison_and_unary_type_stripping",
+      "location": "pyphi/data_structures/pyphi_float.py:13-30 & pyphi/new_big_phi/__init__.py:295,397-408",
+      "summary": "Single-pass min over PyPhiFloat tuples is non-transitive (partition-order sensitive when partitions lie within 10**(-PRECISION)), and unary -sia.phi returns plain float rather than PyPhiFloat.",
+      "empirical_impact": "739 partition-order mismatches observed under reversed partition iteration (reduced to 0 by two-pass select_mip_sia).",
+      "fix": "Two-pass exact min_norm + tolerance-aware near_min selection in select_mip_sia()."
+    },
+    {
+      "id": "PYPHI4-PREC-4",
+      "severity": "medium",
+      "category": "performance_bottleneck",
+      "location": "pyphi/conf.py:295-330 (config.override context manager)",
+      "summary": "pyphi.config.override(PRECISION=...) takes ~87ms per enter/exit (~8.7s for 100 no-op calls), >1,000,000x slower than direct config.PRECISION assignment.",
+      "reproducer": "100 empty 'with pyphi.config.override(PRECISION=6): pass' iterations take 8.69s vs 0.000s for 20,000 direct assignments."
+    },
+    {
+      "id": "PYPHI4-PREC-3",
+      "severity": "medium",
+      "category": "shortcircuit_precision_coupling",
+      "location": "pyphi/new_big_phi/__init__.py:390 (MapReduce shortcircuit_func=utils.is_falsy)",
+      "summary": "shortcircuit_func=utils.is_falsy invokes SystemIrreducibilityAnalysis.__bool__ -> utils.is_positive(sia.phi), which treats phi <= 10**(-config.PRECISION) as zero and short-circuits before evaluating remaining partitions.",
+      "fix": "Use explicit float(s.phi) <= 0.0 for short-circuiting so positive small-phi partitions are not prematurely dropped at low PRECISION."
+    }
+  ]
+}

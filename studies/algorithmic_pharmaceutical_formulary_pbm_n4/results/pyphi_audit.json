@@ -1,0 +1,222 @@
+{
+  "pyphi_pinned_commit": "b78d0e342",
+  "pyphi_dir": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+  "py_file_count": 77,
+  "pyphi_sha256_before": "452919a51cbba61310537ca451e77fc6ad8561589ba8340f784747f75d70bc20",
+  "pyphi_sha256_after": "452919a51cbba61310537ca451e77fc6ad8561589ba8340f784747f75d70bc20",
+  "pyphi_untouched": true,
+  "graphillion_stub_disclosed": true,
+  "reproduced_count": 8,
+  "total_probes": 9,
+  "issues": [
+    {
+      "id": "PYPHI-AUDIT-01",
+      "name": "negative_raw_sia_phi",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:297",
+      "summary": "4333 exact sia() calls returned raw phi < -1e-9 (min = -3.129337 bits); C2 raw relabeling asymmetries = 79 (max |delta raw phi| = 1.338264).",
+      "metrics": {
+        "negative_calls": 4333,
+        "min_raw_phi": -3.129337113776069,
+        "c2_raw_asymmetries": 79,
+        "c2_max_raw_diff": 1.3382642425066251
+      },
+      "examples": [
+        {
+          "sweep": "unique",
+          "rule": "AND",
+          "a": 0.0,
+          "r": 0.0,
+          "eps": 0.05,
+          "state": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "subset": [
+            "P",
+            "D",
+            "M"
+          ],
+          "raw_phi": -0.18614875562858235
+        },
+        {
+          "sweep": "unique",
+          "rule": "AND",
+          "a": 0.0,
+          "r": 0.0,
+          "eps": 0.05,
+          "state": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "subset": [
+            "P",
+            "D",
+            "M"
+          ],
+          "raw_phi": -0.18614875562858307
+        },
+        {
+          "sweep": "unique",
+          "rule": "AND",
+          "a": 0.0,
+          "r": 0.0,
+          "eps": 0.05,
+          "state": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "subset": [
+            "D",
+            "M"
+          ],
+          "raw_phi": -0.028456219565450924
+        },
+        {
+          "sweep": "unique",
+          "rule": "AND",
+          "a": 0.0,
+          "r": 0.25,
+          "eps": 0.05,
+          "state": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "subset": [
+            "P",
+            "D",
+            "M"
+          ],
+          "raw_phi": -0.18614875562858235
+        },
+        {
+          "sweep": "unique",
+          "rule": "AND",
+          "a": 0.0,
+          "r": 0.25,
+          "eps": 0.05,
+          "state": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "subset": [
+            "P",
+            "D",
+            "M"
+          ],
+          "raw_phi": -0.18614875562858307
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-AUDIT-02",
+      "name": "cm_none_and_ghost_edge_slowdown",
+      "reproduced": true,
+      "location": "pyphi/network.py:58",
+      "summary": "On lock-in XOR (a=1, r=0, eps=0.05), cm=None (dense 16 edges vs sparse 8) runs 26.03x slower (0.237s vs 0.009s, max |delta phi|=0.000000); a single 1e-9 perturbation adds 1 ghost edge(s) via infer_cm and slows sia() by 114.34x.",
+      "metrics": {
+        "sparse_edges": 8,
+        "none_edges": 16,
+        "ghost_edges_added": 1,
+        "t_sparse_s": 0.0091248539974913,
+        "t_none_s": 0.23748582098050974,
+        "t_ghost_s": 1.0433420919871423,
+        "slowdown_cm_none": 26.02625982243681,
+        "slowdown_ghost_edge": 114.3406888783085,
+        "max_phi_drift_cm_none": 0.0
+      }
+    },
+    {
+      "id": "PYPHI-AUDIT-03",
+      "name": "sbn_sbs_roundtrip_infer_cm_mutation",
+      "reproduced": true,
+      "location": "pyphi/tpm.py:478",
+      "summary": "sbn2sbs -> sbs2sbn round-trip floating-point drift (max 2.220e-16) mutated infer_cm() on 59/75 main-grid networks, injecting 186 false edges.",
+      "metrics": {
+        "networks_checked": 75,
+        "networks_mutated": 59,
+        "total_false_edges": 186,
+        "max_roundtrip_drift": 2.220446049250313e-16
+      }
+    },
+    {
+      "id": "PYPHI-AUDIT-04",
+      "name": "maximal_complex_singletons_and_relabeling_flips",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:578",
+      "summary": "Across 144 anchor states, maximal_complex() returned 1-node singletons on 40/144 states and flipped winning node sets under node reversal on 8/144 states.",
+      "metrics": {
+        "states_checked": 144,
+        "singleton_returns": 40,
+        "relabeling_winner_flips": 8
+      }
+    },
+    {
+      "id": "PYPHI-AUDIT-05",
+      "name": "explicit_tpm_conditionally_independent_valueerror",
+      "reproduced": true,
+      "location": "pyphi/tpm.py:329",
+      "summary": "Calling net.tpm.conditionally_independent() on a valid (16, 4) state-by-node ExplicitTPM raised ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) .",
+      "metrics": {
+        "error": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      }
+    },
+    {
+      "id": "PYPHI-AUDIT-06",
+      "name": "null_phi_structure_missing_node_indices",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:519",
+      "summary": "On zero-Phi states (eps=0.50), maximal_complex() returns NullPhiStructure (instead of NullSystemIrreducibilityAnalysis) which raises AttributeError: 'NullPhiStructure' object has no attribute 'node_indices' on .node_indices.",
+      "metrics": {
+        "type": "NullPhiStructure",
+        "error": "AttributeError: 'NullPhiStructure' object has no attribute 'node_indices'"
+      }
+    },
+    {
+      "id": "PYPHI-AUDIT-07",
+      "name": "state_unreachable_error_pickle_duplication",
+      "reproduced": true,
+      "location": "pyphi/exceptions.py:13",
+      "summary": "Pickling/unpickling StateUnreachableError from eps=0.0 lock-in anchor grew message from 58 to 104 chars.",
+      "metrics": {
+        "orig_len": 58,
+        "unpickled_len": 104,
+        "orig_msg": "The state (1, 1, 0, 0) cannot be reached in the given TPM.",
+        "unpickled_msg": "The state The state (1, 1, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      }
+    },
+    {
+      "id": "PYPHI-AUDIT-08",
+      "name": "cut_matrices_symmetric_broken_at_n4",
+      "reproduced": true,
+      "location": "pyphi/partition.py:721",
+      "summary": "_cut_matrices(4, symmetric=True) yielded 32/63 asymmetric matrices at n=4.",
+      "metrics": {
+        "total_matrices": 63,
+        "asymmetric_matrices": 32
+      }
+    },
+    {
+      "id": "PYPHI-AUDIT-09",
+      "name": "precision_6_vs_13_sensitivity",
+      "reproduced": false,
+      "location": "pyphi/conf.py",
+      "summary": "Comparing PRECISION=6 vs 13 on hybrid (a=0.5, r=0.5, eps=0.05) produced 0/48 positivity flips and max |delta phi| = 0.000000e+00.",
+      "metrics": {
+        "states_checked": 48,
+        "positivity_flips": 0,
+        "max_diff": 0.0
+      }
+    }
+  ]
+}

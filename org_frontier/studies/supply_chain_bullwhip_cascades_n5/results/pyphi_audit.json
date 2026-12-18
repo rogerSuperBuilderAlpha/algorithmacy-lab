@@ -1,0 +1,174 @@
+{
+  "pyphi_version": "4.0-dev",
+  "pyphi_file": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/__init__.py",
+  "precision": 13,
+  "graphillion_stub": true,
+  "confirmed_core_issues": 4,
+  "issues": [
+    {
+      "id": "PYPHI-SC-01",
+      "title": "Network(tpm, cm=None) defaults to all-ones CM, bypassing is_strong() on decoupled F",
+      "location": {
+        "file": "pyphi/network.py",
+        "start_line": 58,
+        "end_line": 75
+      },
+      "severity": "high",
+      "metrics": {
+        "calls_compared": 96,
+        "explicit_cm_total_s": 0.0824,
+        "cm_none_total_s": 10.5423,
+        "slowdown_factor": 127.89,
+        "spurious_negative_phi_states": 35,
+        "worst_spurious_neg_phi": -0.657839
+      },
+      "reproducible": true
+    },
+    {
+      "id": "PYPHI-SC-02",
+      "title": "Negative sia.phi values break node-relabeling invariance at n = 5",
+      "location": {
+        "file": "pyphi/new_big_phi/__init__.py",
+        "start_line": 297,
+        "end_line": 413
+      },
+      "severity": "high",
+      "metrics": {
+        "grid_phi5_calls": 768,
+        "grid_negative_phi5_calls": 228,
+        "grid_negative_rate": 0.2969,
+        "worst_grid_negative_phi5": -0.778557,
+        "relabel_positive_checked": 27,
+        "relabel_positive_max_diff": 9.43689570931383e-16,
+        "relabel_negative_checked": 29,
+        "relabel_negative_broken": 26,
+        "relabel_negative_max_diff": 1.000164,
+        "examples": [
+          {
+            "topology": "Closed_Loop_Platform",
+            "beta": 0.5,
+            "rule": "AND",
+            "state": "11001",
+            "phi_orig": 0.0,
+            "phi_perm": -1.000164,
+            "abs_diff": 1.000164
+          },
+          {
+            "topology": "Closed_Loop_Platform",
+            "beta": 1.0,
+            "rule": "AND",
+            "state": "00110",
+            "phi_orig": -0.469015,
+            "phi_perm": 0.0,
+            "abs_diff": 0.469015
+          },
+          {
+            "topology": "Closed_Loop_Platform",
+            "beta": 1.0,
+            "rule": "AND",
+            "state": "10101",
+            "phi_orig": 0.0,
+            "phi_perm": -0.468934,
+            "abs_diff": 0.468934
+          },
+          {
+            "topology": "Closed_Loop_Platform",
+            "beta": 1.0,
+            "rule": "XOR",
+            "state": "01010",
+            "phi_orig": -0.081741,
+            "phi_perm": -0.499212,
+            "abs_diff": 0.417472
+          },
+          {
+            "topology": "Closed_Loop_Platform",
+            "beta": 0.5,
+            "rule": "MAJ",
+            "state": "11001",
+            "phi_orig": -0.406718,
+            "phi_perm": 0.0,
+            "abs_diff": 0.406718
+          }
+        ]
+      },
+      "reproducible": true
+    },
+    {
+      "id": "PYPHI-SC-03",
+      "title": "maximal_complex() returns NullPhiStructure (no .node_indices) and silently drops tied complexes",
+      "location": {
+        "file": "pyphi/new_big_phi/__init__.py",
+        "start_line": 578,
+        "end_line": 582
+      },
+      "severity": "medium",
+      "metrics": {
+        "calls": 48,
+        "null_phi_structure_returns": 16,
+        "missing_node_indices_attr": 16,
+        "silent_tie_drops": 2,
+        "examples": [
+          {
+            "topology": "Closed_Loop_Platform",
+            "rule": "AND",
+            "state": "11111",
+            "tied_winners": "CRF|RDF|DMF",
+            "maximal_complex_returned": "(2, 3, 4)",
+            "phi": 4.600235
+          },
+          {
+            "topology": "Bypass_Direct",
+            "rule": "MAJ",
+            "state": "10000",
+            "tied_winners": "CRF|CMF",
+            "maximal_complex_returned": "(0, 3, 4)",
+            "phi": 0.14759
+          }
+        ]
+      },
+      "reproducible": true
+    },
+    {
+      "id": "PYPHI-SC-04",
+      "title": "Ghost edge beta=1e-6 triggers full n=5 partition scan via exact != in infer_edge() and PRECISION=6 sensitivity",
+      "location": {
+        "file": "pyphi/tpm.py",
+        "start_line": 446,
+        "end_line": 476
+      },
+      "severity": "medium",
+      "metrics": {
+        "calls_compared": 18,
+        "beta0_total_s": 0.0183,
+        "beta1e6_total_s": 13.8081,
+        "slowdown_factor": 753.82,
+        "ghost_max_abs_phi5_prec13": 0.22089667,
+        "prec6_flips_gt_1e5": 0,
+        "prec6_max_abs_err": 0.0,
+        "prec6_false_positives_gt_1e3": 0
+      },
+      "reproducible": true
+    },
+    {
+      "id": "PYPHI-SC-05",
+      "title": "n=5 positive-Phi partition scan vs early-exit timing asymmetry and system_state tie prevalence",
+      "location": {
+        "file": "pyphi/new_big_phi/__init__.py",
+        "start_line": 297,
+        "end_line": 413
+      },
+      "severity": "low",
+      "metrics": {
+        "positive_phi5_mean_ms": 1602.34,
+        "nonpositive_phi5_mean_ms": 58.61,
+        "pos_to_nonpos_time_ratio": 27.34,
+        "grid_states_with_system_state_ties": 318
+      },
+      "reproducible": true
+    }
+  ],
+  "reference_census_sia_calls": 9984,
+  "reference_census_neg_calls": 613,
+  "reference_census_neg_rate": 0.0614,
+  "reference_census_tie_calls": 2495
+}

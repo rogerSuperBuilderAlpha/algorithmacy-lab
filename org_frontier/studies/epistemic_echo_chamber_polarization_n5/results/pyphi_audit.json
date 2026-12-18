@@ -1,0 +1,570 @@
+{
+  "pyphi_git_ref": "b78d0e342",
+  "python_executable": "/workspace/obgs-venv/bin/python",
+  "graphillion_disclosure": {
+    "path": "/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py",
+    "is_stub": true,
+    "note": "Stub graphillion on box; unused on exact pyphi.new_big_phi.sia() path."
+  },
+  "total_exact_sia_calls": 69888,
+  "issues": [
+    {
+      "id": "PYPHI-EC-01",
+      "title": "Negative sia.phi and permutation-invariance breaks under exact bloc and intra-bloc symmetries",
+      "severity": "High",
+      "file_ref": "pyphi/new_big_phi/__init__.py:297-413",
+      "summary": {
+        "neg_phi_calls": 21479,
+        "neg_phi_rate": 0.307335,
+        "worst_neg_phi": -0.7506565439791012,
+        "symmetry_breaks": {
+          "bloc": {
+            "pos_breaks": 0,
+            "nonpos_breaks": 12174,
+            "max_pos_diff": 0.0,
+            "max_nonpos_diff": 0.7506565439791002,
+            "worst_pos_example": null,
+            "worst_nonpos_example": {
+              "rule": "Engagement_Amplifier",
+              "h": 0.5,
+              "f": 1.0,
+              "sym": "bloc",
+              "state": [
+                1,
+                0,
+                0,
+                0,
+                1
+              ],
+              "subset": [
+                0,
+                2,
+                3,
+                4
+              ],
+              "phi": -0.7506565439791002,
+              "perm_state": [
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "perm_subset": [
+                0,
+                1,
+                2,
+                4
+              ],
+              "perm_phi": 0.0,
+              "diff": 0.7506565439791002
+            }
+          },
+          "intra_L": {
+            "pos_breaks": 0,
+            "nonpos_breaks": 4590,
+            "max_pos_diff": 0.0,
+            "max_nonpos_diff": 0.6869564605096035,
+            "worst_pos_example": null,
+            "worst_nonpos_example": {
+              "rule": "Consensus_Bridge",
+              "h": 0.5,
+              "f": 1.0,
+              "sym": "intra_L",
+              "state": [
+                1,
+                0,
+                0,
+                1,
+                0
+              ],
+              "subset": [
+                0,
+                1,
+                2,
+                4
+              ],
+              "phi": -0.6869564605096035,
+              "perm_state": [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              "perm_subset": [
+                0,
+                1,
+                2,
+                4
+              ],
+              "perm_phi": 0.0,
+              "diff": 0.6869564605096035
+            }
+          },
+          "intra_R": {
+            "pos_breaks": 0,
+            "nonpos_breaks": 2652,
+            "max_pos_diff": 0.0,
+            "max_nonpos_diff": 0.6204242354524443,
+            "worst_pos_example": null,
+            "worst_nonpos_example": {
+              "rule": "Consensus_Bridge",
+              "h": 0.5,
+              "f": 1.0,
+              "sym": "intra_R",
+              "state": [
+                1,
+                0,
+                1,
+                0,
+                0
+              ],
+              "subset": [
+                1,
+                2,
+                4
+              ],
+              "phi": -0.6204242354524443,
+              "perm_state": [
+                1,
+                0,
+                0,
+                1,
+                0
+              ],
+              "perm_subset": [
+                1,
+                3,
+                4
+              ],
+              "perm_phi": 0.0,
+              "diff": 0.6204242354524443
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "PYPHI-EC-02",
+      "title": "maximal_complex() silently drops exact symmetric {L1,L2} vs {R1,R2} echo-chamber ties and flips winner under L<->R relabeling",
+      "severity": "High",
+      "file_ref": "pyphi/new_big_phi/__init__.py:578-582",
+      "summary": {
+        "states_tested": 12,
+        "silent_tie_drops": 12,
+        "relabel_flips": 12,
+        "cases": [
+          {
+            "rule": "Engagement_Amplifier",
+            "h": 1.0,
+            "f": 0.0,
+            "state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "mc_nodes": [
+              "R1",
+              "R2"
+            ],
+            "mc_phi": 1.6714289504939843,
+            "relabeled_mc_orig_nodes": [
+              "L1",
+              "L2"
+            ],
+            "is_tie_drop": true,
+            "relabel_flipped": true
+          },
+          {
+            "rule": "Engagement_Amplifier",
+            "h": 1.0,
+            "f": 0.0,
+            "state": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "mc_nodes": [
+              "R1",
+              "R2"
+            ],
+            "mc_phi": 1.6714289504939828,
+            "relabeled_mc_orig_nodes": [
+              "L1",
+              "L2"
+            ],
+            "is_tie_drop": true,
+            "relabel_flipped": true
+          },
+          {
+            "rule": "Engagement_Amplifier",
+            "h": 1.0,
+            "f": 0.0,
+            "state": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "mc_nodes": [
+              "R1",
+              "R2"
+            ],
+            "mc_phi": 1.6714289504939828,
+            "relabeled_mc_orig_nodes": [
+              "L1",
+              "L2"
+            ],
+            "is_tie_drop": true,
+            "relabel_flipped": true
+          },
+          {
+            "rule": "Engagement_Amplifier",
+            "h": 1.0,
+            "f": 0.0,
+            "state": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "mc_nodes": [
+              "R1",
+              "R2"
+            ],
+            "mc_phi": 1.6714289504939817,
+            "relabeled_mc_orig_nodes": [
+              "L1",
+              "L2"
+            ],
+            "is_tie_drop": true,
+            "relabel_flipped": true
+          },
+          {
+            "rule": "Engagement_Amplifier",
+            "h": 1.0,
+            "f": 0.5,
+            "state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "mc_nodes": [
+              "R1",
+              "R2"
+            ],
+            "mc_phi": 0.34186378758076624,
+            "relabeled_mc_orig_nodes": [
+              "L1",
+              "L2"
+            ],
+            "is_tie_drop": true,
+            "relabel_flipped": true
+          },
+          {
+            "rule": "Engagement_Amplifier",
+            "h": 1.0,
+            "f": 0.5,
+            "state": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "mc_nodes": [
+              "R1",
+              "R2"
+            ],
+            "mc_phi": 0.33840437128357664,
+            "relabeled_mc_orig_nodes": [
+              "L1",
+              "L2"
+            ],
+            "is_tie_drop": true,
+            "relabel_flipped": true
+          },
+          {
+            "rule": "Engagement_Amplifier",
+            "h": 1.0,
+            "f": 0.5,
+            "state": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "mc_nodes": [
+              "R1",
+              "R2"
+            ],
+            "mc_phi": 0.342615067376218,
+            "relabeled_mc_orig_nodes": [
+              "L1",
+              "L2"
+            ],
+            "is_tie_drop": true,
+            "relabel_flipped": true
+          },
+          {
+            "rule": "Engagement_Amplifier",
+            "h": 1.0,
+            "f": 0.5,
+            "state": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "mc_nodes": [
+              "R1",
+              "R2"
+            ],
+            "mc_phi": 0.33634384776255194,
+            "relabeled_mc_orig_nodes": [
+              "L1",
+              "L2"
+            ],
+            "is_tie_drop": true,
+            "relabel_flipped": true
+          },
+          {
+            "rule": "Consensus_Bridge",
+            "h": 1.0,
+            "f": 0.5,
+            "state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "mc_nodes": [
+              "R1",
+              "R2"
+            ],
+            "mc_phi": 0.34287860484090094,
+            "relabeled_mc_orig_nodes": [
+              "L1",
+              "L2"
+            ],
+            "is_tie_drop": true,
+            "relabel_flipped": true
+          },
+          {
+            "rule": "Consensus_Bridge",
+            "h": 1.0,
+            "f": 0.5,
+            "state": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "mc_nodes": [
+              "R1",
+              "R2"
+            ],
+            "mc_phi": 0.34198322951599,
+            "relabeled_mc_orig_nodes": [
+              "L1",
+              "L2"
+            ],
+            "is_tie_drop": true,
+            "relabel_flipped": true
+          },
+          {
+            "rule": "Consensus_Bridge",
+            "h": 1.0,
+            "f": 0.5,
+            "state": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "mc_nodes": [
+              "R1",
+              "R2"
+            ],
+            "mc_phi": 0.33626565210072745,
+            "relabeled_mc_orig_nodes": [
+              "L1",
+              "L2"
+            ],
+            "is_tie_drop": true,
+            "relabel_flipped": true
+          },
+          {
+            "rule": "Consensus_Bridge",
+            "h": 1.0,
+            "f": 0.5,
+            "state": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "mc_nodes": [
+              "R1",
+              "R2"
+            ],
+            "mc_phi": 0.33607315985330066,
+            "relabeled_mc_orig_nodes": [
+              "L1",
+              "L2"
+            ],
+            "is_tie_drop": true,
+            "relabel_flipped": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "PYPHI-EC-03",
+      "title": "system_state cause/effect ties and sia.phi divergence across tied (cause, effect) pairs on n = 5",
+      "severity": "Medium",
+      "file_ref": "pyphi/new_big_phi/__init__.py:32-62",
+      "summary": {
+        "whole5_states_audited": 256,
+        "states_with_ties": 113,
+        "states_with_phi_spread": 45,
+        "states_flipping_pos_irreducibility": 0,
+        "max_phi_spread": 0.11121138237666749,
+        "worst_example": {
+          "rule": "Engagement_Amplifier",
+          "h": 0.5,
+          "f": 0.5,
+          "state": [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "n_cause_ties": 2,
+          "n_effect_ties": 1,
+          "min_phi": -0.11121138237666749,
+          "max_phi": 0.0,
+          "spread": 0.11121138237666749,
+          "pairs": [
+            [
+              [
+                1,
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              -0.11121138237666749
+            ],
+            [
+              [
+                0,
+                1,
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "PYPHI-EC-04",
+      "title": "n = 5 wall-clock hotspot: evaluate_partition and redundant double Subsystem.apply_cut() in integration_value()",
+      "severity": "High",
+      "file_ref": "pyphi/new_big_phi/__init__.py:199-228",
+      "summary": {
+        "profiled_whole5_calls": 32,
+        "wall_time_s": 22.594,
+        "sia_cum_s": 22.552,
+        "evaluate_partition_pct": 77.02,
+        "apply_cut_pct": 51.38,
+        "apply_cut_calls": 11368
+      }
+    },
+    {
+      "id": "PYPHI-EC-05",
+      "title": "Default cm=None all-ones CM slowdown on sparse n = 5 topologies and infer_cm() spurious edge audit",
+      "severity": "Medium",
+      "file_ref": "pyphi/network.py:15-200 ; pyphi/tpm.py:478-488",
+      "summary": {
+        "cm_none_benchmarks": [
+          {
+            "label": "decoupled_sink_f0_h1",
+            "rule": "Engagement_Amplifier",
+            "h": 1.0,
+            "f": 0.0,
+            "exact_cm_edges": 8,
+            "default_cm_edges": 25,
+            "n_states": 6,
+            "exact_cm_ms": 4.35,
+            "cm_none_ms": 216.16,
+            "slowdown_x": 49.64,
+            "max_pos_phi_diff": 0.0
+          },
+          {
+            "label": "pure_star_f1",
+            "rule": "Engagement_Amplifier",
+            "h": 0.5,
+            "f": 1.0,
+            "exact_cm_edges": 8,
+            "default_cm_edges": 25,
+            "n_states": 6,
+            "exact_cm_ms": 267.75,
+            "cm_none_ms": 269.21,
+            "slowdown_x": 1.01,
+            "max_pos_phi_diff": 0.0
+          },
+          {
+            "label": "homophily_bridge_h1_f05",
+            "rule": "Consensus_Bridge",
+            "h": 1.0,
+            "f": 0.5,
+            "exact_cm_edges": 12,
+            "default_cm_edges": 25,
+            "n_states": 6,
+            "exact_cm_ms": 1735.59,
+            "cm_none_ms": 1771.23,
+            "slowdown_x": 1.02,
+            "max_pos_phi_diff": 0.0
+          }
+        ],
+        "infer_cm_total_spurious_edges": 0,
+        "infer_cm_configs_with_spurious_edges": 0,
+        "total_configs": 84
+      }
+    }
+  ]
+}

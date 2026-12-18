@@ -1,0 +1,17 @@
+probe,module,expected,observed,passed
+nodelabels_coerce_to_labels_None,pyphi/labels.py,"('A', 'B', 'C')","(0, 1, 2)",False
+nodelabels_label_string_None,pyphi/labels.py,AbC,EXC AttributeError: 'int' object has no attribute 'upper',False
+nodelabels_coerce_to_labels_int,pyphi/labels.py,"('A', 'B')","('A', 'B')",True
+nodelabels_coerce_to_labels_np.int64,pyphi/labels.py,"('A', 'B')","('A', 'B')",True
+nodelabels_coerce_to_labels_np.int32,pyphi/labels.py,"('A', 'B')","(np.int32(0), np.int32(1))",False
+nodelabels_coerce_to_labels_np.int16,pyphi/labels.py,"('A', 'B')","(np.int16(0), np.int16(1))",False
+nodelabels_coerce_to_labels_np.int8,pyphi/labels.py,"('A', 'B')","(np.int8(0), np.int8(1))",False
+nodelabels_coerce_to_labels_np.uint8,pyphi/labels.py,"('A', 'B')","(np.uint8(0), np.uint8(1))",False
+nodelabels_coerce_to_indices_int_gen,pyphi/labels.py,"(0, 1)","(1,)",False
+nodelabels_coerce_to_indices_str_gen,pyphi/labels.py,"(0, 1)",(),False
+nodelabels_coerce_to_labels_int_gen,pyphi/labels.py,"('A', 'B')",(),False
+nodelabels_coerce_to_labels_str_gen,pyphi/labels.py,"('A', 'B')","('B',)",False
+nodelabels_duplicate_node_indices,pyphi/validate.py,raises ValueError,ACCEPTED _i2l={0: 'B'},False
+direction_bidirectional_flip,pyphi/direction.py,raises ValueError,"returned CAUSE (flip().flip()=EFFECT, involution=False)",False
+direction_bidirectional_order,pyphi/direction.py,raises ValueError,"ValueError: `direction` must be one of `Direction.{CAUSE, EFFECT}`; got <enum 'Direction'> `BIDIRECTIONAL`",True
+registry_duplicate_register_guard,pyphi/registry.py,warns or raises on duplicate key,"warned=False, value=2",False

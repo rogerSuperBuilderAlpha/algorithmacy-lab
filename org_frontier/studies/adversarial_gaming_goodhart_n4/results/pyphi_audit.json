@@ -1,0 +1,187 @@
+{
+  "pyphi_path": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/__init__.py",
+  "pyphi_has_dunder_version": false,
+  "aggregate_counts": {
+    "total_cells": 195,
+    "s1_cells": 150,
+    "total_neg_phi_cells": 161,
+    "s1_neg_phi_cells": 129,
+    "s1_neg_phi_fraction": 0.86,
+    "total_neg_phi_evals": 3018,
+    "worst_neg_phi": -5.44886192,
+    "worst_neg_phi_cell": "F2_inverted_gaming|g=0.999999|k=1.0|gam=0.5|eps=1e-06",
+    "total_tied_top_states": 48,
+    "total_system_state_ties": 27229,
+    "total_unreachable_subset_evals": 257,
+    "f1_s1_bitflip_pos_breaks": 0,
+    "f1_s1_bitflip_neg_breaks": 7,
+    "f1_s1_bitflip_neg_break_cells": 3,
+    "f1_s1_bitflip_max_neg_diff": 0.89994138,
+    "f1_s1_bitflip_example": {
+      "cell_id": "F1_copy_cycle|g=0.0|k=1.0|gam=1.0|eps=0.02",
+      "subset": "WMPO",
+      "state": "0010",
+      "flip_state": "1101",
+      "phi": -0.89994138,
+      "flip_phi": 0.0,
+      "diff": 0.89994138
+    }
+  },
+  "precision_jumps": [],
+  "maximal_complex_and_unreachable_probe": {
+    "subsystem_default": "StateUnreachableError: The state (0, 0, 0, 1) cannot be reached in the given TPM.",
+    "pickle_message_doubled": true,
+    "pickled_message": "The state The state (0, 0, 0, 1) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+    "validate_false_bypass": "still_raised_StateUnreachableError: The state (0, 0, 0, 1) cannot be reached in the given TPM.",
+    "maximal_complex_on_unreachable": "NullPhiStructure(phi=0.0)",
+    "maximal_complex_on_valid": "AttributeError: 'SystemIrreducibilityAnalysis' object has no attribute 'subsystem'"
+  },
+  "near_decoupled_boundary": [
+    {
+      "cell_id": "F1_copy_cycle|g=0.0|k=1.0|gam=0.0|eps=1e-06",
+      "min_dircut_tv_whole": 0.4999995,
+      "whole_phi_max": 1.99999456,
+      "wmp_phi_max": 0.0,
+      "neg_phi_count": 0,
+      "min_raw_phi": 0.0
+    },
+    {
+      "cell_id": "F1_copy_cycle|g=0.0|k=1.0|gam=0.5|eps=1e-06",
+      "min_dircut_tv_whole": 0.24999975,
+      "whole_phi_max": 0.27669114,
+      "wmp_phi_max": 0.0,
+      "neg_phi_count": 0,
+      "min_raw_phi": 0.0
+    },
+    {
+      "cell_id": "F1_copy_cycle|g=0.999999|k=1.0|gam=0.0|eps=1e-06",
+      "min_dircut_tv_whole": 5e-07,
+      "whole_phi_max": 3.6e-07,
+      "wmp_phi_max": 1.99999384,
+      "neg_phi_count": 20,
+      "min_raw_phi": -3.6e-07
+    },
+    {
+      "cell_id": "F1_copy_cycle|g=0.999999|k=1.0|gam=0.5|eps=1e-06",
+      "min_dircut_tv_whole": 5e-07,
+      "whole_phi_max": 7.2e-07,
+      "wmp_phi_max": 0.33979824,
+      "neg_phi_count": 20,
+      "min_raw_phi": -0.1462404
+    },
+    {
+      "cell_id": "F1_copy_cycle|g=1.0|k=1.0|gam=0.0|eps=1e-06",
+      "min_dircut_tv_whole": 0.0,
+      "whole_phi_max": 0.0,
+      "wmp_phi_max": 1.99999556,
+      "neg_phi_count": 0,
+      "min_raw_phi": 0.0
+    },
+    {
+      "cell_id": "F1_copy_cycle|g=1.0|k=1.0|gam=0.5|eps=1e-06",
+      "min_dircut_tv_whole": 0.0,
+      "whole_phi_max": 0.0,
+      "wmp_phi_max": 0.33979821,
+      "neg_phi_count": 8,
+      "min_raw_phi": -0.14624036
+    },
+    {
+      "cell_id": "F2_inverted_gaming|g=0.0|k=1.0|gam=0.0|eps=1e-06",
+      "min_dircut_tv_whole": 0.4999995,
+      "whole_phi_max": 1.99999456,
+      "wmp_phi_max": 0.0,
+      "neg_phi_count": 0,
+      "min_raw_phi": 0.0
+    },
+    {
+      "cell_id": "F2_inverted_gaming|g=0.0|k=1.0|gam=0.5|eps=1e-06",
+      "min_dircut_tv_whole": 0.24999975,
+      "whole_phi_max": 0.27669114,
+      "wmp_phi_max": 0.0,
+      "neg_phi_count": 0,
+      "min_raw_phi": 0.0
+    },
+    {
+      "cell_id": "F2_inverted_gaming|g=0.999999|k=1.0|gam=0.0|eps=1e-06",
+      "min_dircut_tv_whole": 5e-07,
+      "whole_phi_max": 3.6e-07,
+      "wmp_phi_max": 1.99999384,
+      "neg_phi_count": 28,
+      "min_raw_phi": -4.90398118
+    },
+    {
+      "cell_id": "F2_inverted_gaming|g=0.999999|k=1.0|gam=0.5|eps=1e-06",
+      "min_dircut_tv_whole": 0.24999975,
+      "whole_phi_max": 0.0,
+      "wmp_phi_max": 0.36755155,
+      "neg_phi_count": 36,
+      "min_raw_phi": -5.44886192
+    },
+    {
+      "cell_id": "F2_inverted_gaming|g=1.0|k=1.0|gam=0.0|eps=1e-06",
+      "min_dircut_tv_whole": 0.0,
+      "whole_phi_max": 0.0,
+      "wmp_phi_max": 1.99999556,
+      "neg_phi_count": 8,
+      "min_raw_phi": -4.48288802
+    },
+    {
+      "cell_id": "F2_inverted_gaming|g=1.0|k=1.0|gam=0.5|eps=1e-06",
+      "min_dircut_tv_whole": 0.24999975,
+      "whole_phi_max": 0.0,
+      "wmp_phi_max": 0.33979821,
+      "neg_phi_count": 16,
+      "min_raw_phi": -4.48288802
+    }
+  ],
+  "upstream_issues": [
+    {
+      "id": "PYPHI-GH-01",
+      "severity": "high",
+      "title": "Negative sia.phi breaks exact 0<->1 bit-flip symmetry on stochastic TPMs",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "345-415",
+      "empirical_evidence": "129/150 S1 cells (3018 total subset-state evals, min=-5.44886192); 7 exact 0<->1 symmetry breaks across 3/50 F1_copy_cycle S1 cells (max diff 0.899941 bits), with 0 breaks on positive-Phi states.",
+      "reproducer": {
+        "cell_id": "F1_copy_cycle|g=0.0|k=1.0|gam=1.0|eps=0.02",
+        "subset": "WMPO",
+        "state": "0010",
+        "flip_state": "1101",
+        "phi": -0.89994138,
+        "flip_phi": 0.0,
+        "diff": 0.89994138
+      }
+    },
+    {
+      "id": "PYPHI-GH-02",
+      "severity": "medium",
+      "title": "VALIDATE_SUBSYSTEM_STATES = False is bypassed by _backward_tpm raising StateUnreachableError",
+      "file": "pyphi/subsystem.py:111-113 & pyphi/tpm.py:697-699",
+      "empirical_evidence": "still_raised_StateUnreachableError: The state (0, 0, 0, 1) cannot be reached in the given TPM.",
+      "reproducer": "F3_synergy_gate(g=0, kappa=1, gamma=0, eps=0), state=(0,0,0,1), nodes=(0,1,2,3)"
+    },
+    {
+      "id": "PYPHI-GH-03",
+      "severity": "medium",
+      "title": "StateUnreachableError lacks __reduce__, doubling its message across multiprocessing pickle",
+      "file": "pyphi/exceptions.py:13-19",
+      "empirical_evidence": "pickle_message_doubled=True",
+      "reproducer": "The state The state (0, 0, 0, 1) cannot be reached in the given TPM. cannot be reached in the given TPM."
+    },
+    {
+      "id": "PYPHI-GH-04",
+      "severity": "medium",
+      "title": "maximal_complex() API inconsistency on unreachable states & silent tie-dropping",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "empirical_evidence": "On unreachable state (0,0,0,1): NullPhiStructure(phi=0.0); on valid state: AttributeError: 'SystemIrreducibilityAnalysis' object has no attribute 'subsystem'; 48 tied maximal-complex states across 195 cells."
+    },
+    {
+      "id": "PYPHI-GH-05",
+      "severity": "low",
+      "title": "PRECISION sensitivity on near-decoupled (g=0.999999, eps=1e-6) transitions",
+      "file": "pyphi/new_big_phi/__init__.py:291-295",
+      "empirical_evidence": "0/7 probe cases showed >1e-5 spread across PRECISION in {6,9,12}.",
+      "cases": []
+    }
+  ]
+}

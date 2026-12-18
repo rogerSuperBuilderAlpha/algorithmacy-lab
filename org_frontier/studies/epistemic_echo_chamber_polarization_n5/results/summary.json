@@ -1,0 +1,207 @@
+{
+  "study": "epistemic_echo_chamber_polarization_n5",
+  "date": "2026-12-18",
+  "n_nodes": 5,
+  "node_labels": [
+    "L1",
+    "L2",
+    "R1",
+    "R2",
+    "F"
+  ],
+  "eta": 0.05,
+  "n_configs": 84,
+  "n_states": 32,
+  "n_subsets": 26,
+  "total_exact_sia_calls": 69888,
+  "total_wall_s": 623.33,
+  "controls": {
+    "C1_decoupled_sink_f0_h1": {
+      "pass": true,
+      "n_configs": 4,
+      "max_whole_phi_pos": 0.0,
+      "min_echo_dyad_frac_share": 1.0
+    },
+    "C2_pure_star_f1": {
+      "pass": true,
+      "n_configs": 4,
+      "max_non_feed_phi": 0.0
+    },
+    "C3_inter_bloc_symmetry": {
+      "pass": true,
+      "max_tpm_err": 0.0,
+      "phi_pos_breaks": 0,
+      "phi_nonpos_breaks": 12174
+    },
+    "C4_intra_bloc_symmetry": {
+      "pass": true,
+      "max_tpm_err": 0.0,
+      "phi_pos_breaks": 0,
+      "phi_nonpos_breaks": 7242
+    }
+  },
+  "hypotheses": {
+    "H1_homophily_echo_split": {
+      "supported": true,
+      "partisan_echo_or_bloc_feed_share": 0.9375,
+      "whole5_share": 0.0,
+      "per_f": {
+        "0.25": {
+          "echo_dyad": 1.0,
+          "bloc_feed": 0.0,
+          "whole5": 0.0
+        },
+        "0.5": {
+          "echo_dyad": 0.75,
+          "bloc_feed": 0.125,
+          "whole5": 0.0
+        }
+      }
+    },
+    "H2_contrarian_xor_max_whole": {
+      "supported": true,
+      "pooled_mean_whole_phi_pos_by_rule": {
+        "Engagement_Amplifier": 0.004262077999001978,
+        "Consensus_Bridge": 0.0050894581267918295,
+        "Majority_Feed": 0.004821808604968521,
+        "Contrarian_XOR_Feed": 0.01681027272448636
+      },
+      "xor_over_majority_ratio": 3.4863002872334263,
+      "xor_over_bridge_ratio": 3.302959235678557
+    },
+    "H3_bridge_beats_engagement_high_h": {
+      "supported": false,
+      "bridge_mean_whole_phi_pos": 0.005545267326252709,
+      "engagement_mean_whole_phi_pos": 0.00573191185418631,
+      "bridge_whole5_win_rate": 0.0,
+      "engagement_whole5_win_rate": 0.0
+    },
+    "H4_nonmonotonic_feed_peak": {
+      "supported": true,
+      "n_rules_with_intermediate_peak": 4,
+      "per_rule": {
+        "Engagement_Amplifier": {
+          "best_f": "0.25",
+          "intermediate_peak": true,
+          "curve": {
+            "0.0": 0.0,
+            "0.25": 0.005983115051363075,
+            "0.5": 0.005284686653719431,
+            "0.75": 0.002370847891723822,
+            "1.0": 0.0
+          }
+        },
+        "Consensus_Bridge": {
+          "best_f": "0.25",
+          "intermediate_peak": true,
+          "curve": {
+            "0.0": 0.0,
+            "0.25": 0.009631999226141882,
+            "0.5": 0.00492043019029305,
+            "0.75": 0.0017338365892989218,
+            "1.0": 0.0
+          }
+        },
+        "Majority_Feed": {
+          "best_f": "0.25",
+          "intermediate_peak": true,
+          "curve": {
+            "0.0": 0.0,
+            "0.25": 0.008653983795306682,
+            "0.5": 0.0049663863735375565,
+            "0.75": 0.0018094173670550255,
+            "1.0": 0.0
+          }
+        },
+        "Contrarian_XOR_Feed": {
+          "best_f": "0.5",
+          "intermediate_peak": true,
+          "curve": {
+            "0.0": 0.0,
+            "0.25": 0.017974497174255144,
+            "0.5": 0.01805016232617918,
+            "0.75": 0.015019173538455438,
+            "1.0": 0.013745198397332938
+          }
+        }
+      }
+    },
+    "H5_cross_bloc_suppresses_echo_dyads": {
+      "supported": true,
+      "per_rule": {
+        "Engagement_Amplifier": {
+          "h1_echo_share": 0.75,
+          "h0_echo_share": 0.0,
+          "drop_pp": 75.0,
+          "pass": true
+        },
+        "Consensus_Bridge": {
+          "h1_echo_share": 0.875,
+          "h0_echo_share": 0.0,
+          "drop_pp": 87.5,
+          "pass": true
+        },
+        "Majority_Feed": {
+          "h1_echo_share": 0.875,
+          "h0_echo_share": 0.0,
+          "drop_pp": 87.5,
+          "pass": true
+        },
+        "Contrarian_XOR_Feed": {
+          "h1_echo_share": 0.75,
+          "h0_echo_share": 0.0,
+          "drop_pp": 75.0,
+          "pass": true
+        }
+      }
+    },
+    "H6_bloc_feed_capture_engagement": {
+      "supported": true,
+      "bloc_feed_pos_state_frac": 0.515625,
+      "mean_bloc_feed_phi_pos": 0.09723341301811603,
+      "mean_whole_phi_pos": 0.0040044830830004,
+      "per_f": {
+        "0.5": {
+          "bloc_feed_pos_state_frac": 0.4375,
+          "mean_bloc_feed_phi_pos": 0.06882900830583087,
+          "mean_whole_phi_pos": 0.004436302360796443
+        },
+        "0.75": {
+          "bloc_feed_pos_state_frac": 0.59375,
+          "mean_bloc_feed_phi_pos": 0.12563781773040117,
+          "mean_whole_phi_pos": 0.0035726638052043557
+        }
+      }
+    }
+  },
+  "rule_summary_mediated": {
+    "Engagement_Amplifier": {
+      "mean_whole_phi_pos": 0.004262077999001978,
+      "max_whole_phi_pos": 0.3116959283446343,
+      "mean_whole5_win_share": 0.0,
+      "mean_echo_dyad_win_share": 0.37109375,
+      "mean_bloc_feed_win_share": 0.04296875
+    },
+    "Consensus_Bridge": {
+      "mean_whole_phi_pos": 0.0050894581267918295,
+      "max_whole_phi_pos": 0.3493412656023212,
+      "mean_whole5_win_share": 0.0,
+      "mean_echo_dyad_win_share": 0.3828125,
+      "mean_bloc_feed_win_share": 0.11104910714285715
+    },
+    "Majority_Feed": {
+      "mean_whole_phi_pos": 0.004821808604968521,
+      "max_whole_phi_pos": 0.19085874388179852,
+      "mean_whole5_win_share": 0.0,
+      "mean_echo_dyad_win_share": 0.328125,
+      "mean_bloc_feed_win_share": 0.0625
+    },
+    "Contrarian_XOR_Feed": {
+      "mean_whole_phi_pos": 0.01681027272448636,
+      "max_whole_phi_pos": 0.8322089344805591,
+      "mean_whole5_win_share": 0.1015625,
+      "mean_echo_dyad_win_share": 0.322265625,
+      "mean_bloc_feed_win_share": 0.00390625
+    }
+  }
+}

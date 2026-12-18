@@ -1,0 +1,268 @@
+{
+  "study": "collective_bargaining_union_triad_n5",
+  "quick_mode": false,
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "graphillion_stub_disclosed": true,
+  "n_configs": 72,
+  "total_subset_outcomes": 59904,
+  "total_sia_calls_actual": 40704,
+  "total_elapsed_s": 537.25,
+  "controls": {
+    "C1_boundary_reduction": {
+      "passed": true,
+      "max_s0_diff": 0.0,
+      "max_r0_diff": 0.0
+    },
+    "C2_atomized_union_exclusion": {
+      "passed": true,
+      "n_atomized_configs": 3,
+      "whole5_pos_states": 0,
+      "max_U_inclusion": 0.0
+    },
+    "C3_w1_w2_symmetry": {
+      "passed": true,
+      "n_unreduced_audit_configs": 12,
+      "max_tpm_sym_err": 0.0,
+      "pos_sym_breaks": 0,
+      "pos_sign_flips": 0,
+      "neg_sym_breaks": 696
+    },
+    "C4_noise_monotonicity": {
+      "passed": true,
+      "pairs_tested": 9,
+      "strict_drops": 8,
+      "details": [
+        {
+          "regime": "Worker_Solidarity_Only",
+          "rule": "AND",
+          "phi_eps005": 0.04478254363843057,
+          "phi_eps015": 0.025506612421227672,
+          "dropped": true
+        },
+        {
+          "regime": "Worker_Solidarity_Only",
+          "rule": "MAJ",
+          "phi_eps005": 0.0,
+          "phi_eps015": 2.3087214500110425e-18,
+          "dropped": false
+        },
+        {
+          "regime": "Worker_Solidarity_Only",
+          "rule": "XOR",
+          "phi_eps005": 0.1833621497588541,
+          "phi_eps015": 0.09783186157741319,
+          "dropped": true
+        },
+        {
+          "regime": "Formal_Bargaining",
+          "rule": "AND",
+          "phi_eps005": 0.04478254363843057,
+          "phi_eps015": 0.021229489616537055,
+          "dropped": true
+        },
+        {
+          "regime": "Formal_Bargaining",
+          "rule": "MAJ",
+          "phi_eps005": 0.03278332844464222,
+          "phi_eps015": 0.017575067522003704,
+          "dropped": true
+        },
+        {
+          "regime": "Formal_Bargaining",
+          "rule": "XOR",
+          "phi_eps005": 0.09730838418108781,
+          "phi_eps015": 0.05545487727385999,
+          "dropped": true
+        },
+        {
+          "regime": "Tripartite_With_Boycott",
+          "rule": "AND",
+          "phi_eps005": 0.11035403955454974,
+          "phi_eps015": 0.04578898631961371,
+          "dropped": true
+        },
+        {
+          "regime": "Tripartite_With_Boycott",
+          "rule": "MAJ",
+          "phi_eps005": 0.10412798689971499,
+          "phi_eps015": 0.048133218188694926,
+          "dropped": true
+        },
+        {
+          "regime": "Tripartite_With_Boycott",
+          "rule": "XOR",
+          "phi_eps005": 0.03782083937180274,
+          "phi_eps015": 0.024692007516332905,
+          "dropped": true
+        }
+      ]
+    }
+  },
+  "hypotheses": {
+    "H1_solidarity_only_splits": {
+      "supported": true,
+      "whole5_win_rate": 0.010416666666666666,
+      "worker_union_coalition_win_rate": 0.10837542087542086,
+      "platform_customer_dyad_win_rate": 0.5519983488733489
+    },
+    "H2_formal_bargaining_restores": {
+      "supported": false,
+      "sol_mean_whole_phi_pos": 0.044092540991203466,
+      "form_mean_whole_phi_pos": 0.05304464974635781,
+      "rel_gain_pct": 20.303000357680233,
+      "sol_whole5_win_rate": 0.010416666666666666,
+      "form_whole5_win_rate": 0.013888888888888888,
+      "win_diff_pp": 0.3472222222222222
+    },
+    "H3_boycott_maximizes_whole5_and_C": {
+      "supported": false,
+      "best_phi": false,
+      "best_win": true,
+      "trip_mean_whole_phi_pos": 0.05165163471507103,
+      "trip_whole5_win_rate": 0.1317752849002849,
+      "form_inclusion_C": 0.4395177262824322,
+      "trip_inclusion_C": 0.42705280830280823,
+      "c_inc_diff_pp": -1.2464917979623957
+    },
+    "H4_solidarity_dose_response": {
+      "supported": true,
+      "monotone_curves": 5,
+      "total_curves": 6,
+      "mean_gain_s1_minus_s025": 0.11168202043607621,
+      "curves": [
+        {
+          "regime": "Formal_Bargaining",
+          "rule": "AND",
+          "vals_by_s": [
+            0.007265720060445078,
+            0.018449398962315032,
+            0.04478254363843057,
+            0.04478254363843057
+          ],
+          "monotone": true,
+          "gain_s1_minus_s025": 0.0375168235779855
+        },
+        {
+          "regime": "Formal_Bargaining",
+          "rule": "MAJ",
+          "vals_by_s": [
+            0.0,
+            0.009108200446990265,
+            0.03278332844464222,
+            0.14894282606854908
+          ],
+          "monotone": true,
+          "gain_s1_minus_s025": 0.14894282606854908
+        },
+        {
+          "regime": "Formal_Bargaining",
+          "rule": "XOR",
+          "vals_by_s": [
+            0.002748401254693183,
+            0.032430555726210245,
+            0.09730838418108781,
+            0.19793389453449972
+          ],
+          "monotone": true,
+          "gain_s1_minus_s025": 0.19518549327980653
+        },
+        {
+          "regime": "Tripartite_With_Boycott",
+          "rule": "AND",
+          "vals_by_s": [
+            0.008154639953381178,
+            0.020482176726672543,
+            0.11035403955454974,
+            0.1231998434074357
+          ],
+          "monotone": true,
+          "gain_s1_minus_s025": 0.11504520345405453
+        },
+        {
+          "regime": "Tripartite_With_Boycott",
+          "rule": "MAJ",
+          "vals_by_s": [
+            0.0,
+            0.018915590169798463,
+            0.10412798689971499,
+            0.14701906087838532
+          ],
+          "monotone": true,
+          "gain_s1_minus_s025": 0.14701906087838532
+        },
+        {
+          "regime": "Tripartite_With_Boycott",
+          "rule": "XOR",
+          "vals_by_s": [
+            0.002474387038577737,
+            0.018413950184280124,
+            0.03782083937180274,
+            0.02885710239625393
+          ],
+          "monotone": false,
+          "gain_s1_minus_s025": 0.026382715357676195
+        }
+      ]
+    },
+    "H5_rule_hierarchy_xor": {
+      "supported": false,
+      "rule_means": {
+        "AND": 0.04061316627559596,
+        "MAJ": 0.038408082742340026,
+        "XOR": 0.06976757643469632
+      },
+      "xor_to_next_ratio": 1.7178561248158322
+    },
+    "H6_retaliation_destroys_and_expels": {
+      "supported": true,
+      "r0_mean_whole_phi_pos": 0.06716982494357421,
+      "r1_mean_whole_phi_pos": 0.04678009890681991,
+      "phi_drop_pct": 30.355484853329035,
+      "r0_worker_inclusion": 0.5201719576719577,
+      "r1_worker_inclusion": 0.3915407509157509,
+      "worker_inc_drop_pp": 12.863120675620676
+    },
+    "regime_pooled": {
+      "Atomized": {
+        "n": 3,
+        "mean_whole_phi_pos": 0.0,
+        "whole5_win_rate": 0.0,
+        "worker_union_coalition_win_rate": 0.0,
+        "platform_customer_dyad_win_rate": 0.20833333333333334,
+        "inclusion_U": 0.0,
+        "inclusion_C": 0.5833333333333334,
+        "inclusion_worker_any": 0.7916666666666666
+      },
+      "Worker_Solidarity_Only": {
+        "n": 12,
+        "mean_whole_phi_pos": 0.044092540991203466,
+        "whole5_win_rate": 0.010416666666666666,
+        "worker_union_coalition_win_rate": 0.10837542087542086,
+        "platform_customer_dyad_win_rate": 0.5519983488733489,
+        "inclusion_U": 0.14140604765604767,
+        "inclusion_C": 0.6250040468790469,
+        "inclusion_worker_any": 0.44800165112665113
+      },
+      "Formal_Bargaining": {
+        "n": 12,
+        "mean_whole_phi_pos": 0.05304464974635781,
+        "whole5_win_rate": 0.013888888888888888,
+        "worker_union_coalition_win_rate": 0.16083895679483914,
+        "platform_customer_dyad_win_rate": 0.29931360170330756,
+        "inclusion_U": 0.37125014147072966,
+        "inclusion_C": 0.4395177262824322,
+        "inclusion_worker_any": 0.5404814072093483
+      },
+      "Tripartite_With_Boycott": {
+        "n": 12,
+        "mean_whole_phi_pos": 0.05165163471507103,
+        "whole5_win_rate": 0.1317752849002849,
+        "worker_union_coalition_win_rate": 0.050587606837606845,
+        "platform_customer_dyad_win_rate": 0.15924145299145298,
+        "inclusion_U": 0.41651912901912896,
+        "inclusion_C": 0.42705280830280823,
+        "inclusion_worker_any": 0.6265453296703297
+      }
+    }
+  }
+}

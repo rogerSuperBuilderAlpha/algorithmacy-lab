@@ -1,0 +1,154 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "issues_reproduced_count": 8,
+  "issues": [
+    {
+      "id": "PYPHI-STR-01",
+      "title": "pyphi.new_big_phi.sia() returns negative raw phi values",
+      "severity": "medium",
+      "location": "pyphi/new_big_phi/__init__.py:297",
+      "reproduced": true,
+      "measured_impact": {
+        "negative_sia_calls_main_grid": 2195,
+        "min_raw_phi": -1.726226343587741
+      },
+      "minimal_reproducer": "import pyphi; from pyphi import Subsystem; from pyphi.new_big_phi import sia; from org_frontier.studies.algorithmic_music_royalty_streaming_n4.study import build_tpm_and_cm; tpm, cm = build_tpm_and_cm(0.5, 0.5, 'AND', 0.05); net = pyphi.Network(tpm, cm=cm); print(min(float(sia(Subsystem(net, tuple((i>>k)&1 for k in range(4)), (0,1,2,3))).phi) for i in range(16)))"
+    },
+    {
+      "id": "PYPHI-STR-02",
+      "title": "Network(tpm, cm=None) defaults to all-ones CM, causing large slowdowns and phi drift",
+      "severity": "high",
+      "location": "pyphi/network.py:58",
+      "reproduced": true,
+      "measured_impact": {
+        "max_slowdown_ratio": 25.72,
+        "max_phi_drift": 0.12272416997371803,
+        "cases": [
+          {
+            "p": 1.0,
+            "u": 0.0,
+            "rule": "XOR",
+            "ratio": 17.54,
+            "max_drift": 0.0
+          },
+          {
+            "p": 1.0,
+            "u": 0.0,
+            "rule": "AND",
+            "ratio": 25.72,
+            "max_drift": 0.0
+          },
+          {
+            "p": 0.0,
+            "u": 1.0,
+            "rule": "XOR",
+            "ratio": 18.3,
+            "max_drift": 0.12272416997371803
+          },
+          {
+            "p": 1.0,
+            "u": 1.0,
+            "rule": "AND",
+            "ratio": 1.06,
+            "max_drift": 0.0
+          }
+        ]
+      },
+      "minimal_reproducer": "import pyphi; from pyphi import Subsystem; from pyphi.new_big_phi import sia; from org_frontier.studies.algorithmic_music_royalty_streaming_n4.study import build_tpm_and_cm; tpm, cm = build_tpm_and_cm(1.0, 0.0, 'XOR', 0.05); print(sia(Subsystem(pyphi.Network(tpm, cm=cm), (1,0,1,0), (0,1,2,3))).phi, sia(Subsystem(pyphi.Network(tpm, cm=None), (1,0,1,0), (0,1,2,3))).phi)"
+    },
+    {
+      "id": "PYPHI-STR-03",
+      "title": "Near-zero 1e-12 ghost edges inflate CM and cause severe sia() slowdown",
+      "severity": "medium",
+      "location": "pyphi/new_big_phi/__init__.py:297",
+      "reproduced": true,
+      "measured_impact": {
+        "max_slowdown_ratio": 17.44,
+        "cases": [
+          {
+            "rule": "XOR",
+            "cm_edges_clean": 6,
+            "cm_edges_ghost": 8,
+            "slowdown_ratio": 14.34,
+            "phi_clean": 0.0,
+            "phi_ghost": 0.0
+          },
+          {
+            "rule": "AND",
+            "cm_edges_clean": 6,
+            "cm_edges_ghost": 8,
+            "slowdown_ratio": 17.44,
+            "phi_clean": 0.0,
+            "phi_ghost": 0.0
+          }
+        ]
+      },
+      "minimal_reproducer": "import time, pyphi; from pyphi import Subsystem; from pyphi.new_big_phi import sia; from org_frontier.studies.algorithmic_music_royalty_streaming_n4.study import build_tpm_and_cm; t0, c0 = build_tpm_and_cm(1.0, 0.0, 'XOR', 0.05); tg, cg = build_tpm_and_cm(1.0-1e-12, 0.0, 'XOR', 0.05); print(c0.sum(), cg.sum())"
+    },
+    {
+      "id": "PYPHI-STR-05",
+      "title": "sbn2sbs -> sbs2sbn round-trip float drift causes infer_cm() to inject false edges",
+      "severity": "high",
+      "location": "pyphi/tpm.py:478",
+      "reproduced": true,
+      "measured_impact": {
+        "networks_tested": 75,
+        "networks_altered": 74,
+        "false_edges_injected": 512,
+        "max_tpm_roundtrip_drift": 2.220446049250313e-16
+      },
+      "minimal_reproducer": "from pyphi import convert; from org_frontier.studies.algorithmic_music_royalty_streaming_n4.study import build_tpm_and_cm; tpm, cm = build_tpm_and_cm(1.0, 0.0, 'XOR', 0.05); rt = convert.state_by_state2state_by_node(convert.state_by_node2state_by_state(tpm)); print(int(cm.sum()), int(ExplicitTPM(rt).infer_cm().sum()))"
+    },
+    {
+      "id": "PYPHI-STR-06",
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on 2D state-by-node TPMs",
+      "severity": "medium",
+      "location": "pyphi/tpm.py:329",
+      "reproduced": true,
+      "measured_impact": {
+        "error": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      },
+      "minimal_reproducer": "from pyphi.tpm import ExplicitTPM; from org_frontier.studies.algorithmic_music_royalty_streaming_n4.study import build_tpm_and_cm; tpm, _ = build_tpm_and_cm(0.5, 0.5, 'XOR', 0.05); ExplicitTPM(tpm).conditionally_independent()"
+    },
+    {
+      "id": "PYPHI-STR-09",
+      "title": "maximal_complex() returns NullPhiStructure lacking .node_indices attribute (breaks polymorphism with SystemIrreducibilityAnalysis)",
+      "severity": "medium",
+      "location": "pyphi/new_big_phi/__init__.py:459",
+      "reproduced": true,
+      "measured_impact": {
+        "states_checked": 240,
+        "null_phi_structure_attribute_errors": 14
+      },
+      "minimal_reproducer": "import pyphi; from pyphi.new_big_phi import maximal_complex; from org_frontier.studies.algorithmic_music_royalty_streaming_n4.study import build_tpm_and_cm; tpm, cm = build_tpm_and_cm(0.0, 0.0, 'AND', 0.05); mc = maximal_complex(pyphi.Network(tpm, cm=cm), (0,0,0,0)); print(type(mc), hasattr(mc, 'node_indices'))"
+    },
+    {
+      "id": "PYPHI-STR-07",
+      "title": "maximal_complex() returns singletons or flips tied winners under node relabeling",
+      "severity": "medium",
+      "location": "pyphi/new_big_phi/__init__.py:578",
+      "reproduced": true,
+      "measured_impact": {
+        "states_checked_for_singletons": 240,
+        "singleton_wins": 0,
+        "relabel_checked_positive_states": 178,
+        "relabel_winner_flips": 6
+      },
+      "minimal_reproducer": "import pyphi; from pyphi.new_big_phi import maximal_complex; from org_frontier.studies.algorithmic_music_royalty_streaming_n4.study import build_tpm_and_cm; tpm, cm = build_tpm_and_cm(0.5, 0.5, 'MAJ', 0.05); net = pyphi.Network(tpm, cm=cm); print([(i, maximal_complex(net, tuple((i>>k)&1 for k in range(4))).node_indices) for i in range(16)])"
+    },
+    {
+      "id": "PYPHI-STR-08",
+      "title": "StateUnreachableError doubles its error message after pickle round-trip",
+      "severity": "low",
+      "location": "pyphi/exceptions.py:13",
+      "reproduced": true,
+      "measured_impact": {
+        "original_msg_len": 58,
+        "unpickled_msg_len": 104,
+        "original_msg": "The state (0, 0, 1, 0) cannot be reached in the given TPM.",
+        "unpickled_msg": "The state The state (0, 0, 1, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      },
+      "minimal_reproducer": "import pickle; from pyphi.exceptions import StateUnreachableError; e = StateUnreachableError((1, 0, 1, 0)); print(repr(str(e)), repr(str(pickle.loads(pickle.dumps(e)))))"
+    }
+  ]
+}

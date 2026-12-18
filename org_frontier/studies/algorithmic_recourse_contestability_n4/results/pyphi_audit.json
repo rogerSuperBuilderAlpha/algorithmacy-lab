@@ -1,0 +1,205 @@
+{
+  "pyphi_precision": 13,
+  "pyphi_file": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/__init__.py",
+  "num_issues": 6,
+  "issues": [
+    {
+      "id": "PYPHI-REC-01",
+      "title": "Negative sia.phi values and node-relabeling non-invariance on negative states",
+      "source_location": "pyphi/new_big_phi/__init__.py:297-413 (sia)",
+      "severity": "high",
+      "metrics": {
+        "neg_sia_calls": 1425,
+        "total_sia_calls": 14386,
+        "neg_rate": 0.099055,
+        "worst_neg_phi": -1.024798877,
+        "relabel_pos_checked": 3,
+        "relabel_pos_max_diff": 5.551115123125783e-17,
+        "relabel_neg_checked": 36,
+        "relabel_neg_broken": 36,
+        "relabel_neg_max_diff": 0.279323177
+      },
+      "examples": [
+        {
+          "rule": "AND",
+          "state": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "phi_orig": -0.137129988,
+          "phi_perm": 0.0,
+          "abs_diff": 0.137129988
+        },
+        {
+          "rule": "AND",
+          "state": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "phi_orig": -0.229799178,
+          "phi_perm": -0.06263398,
+          "abs_diff": 0.167165198
+        },
+        {
+          "rule": "AND",
+          "state": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "phi_orig": -0.229799178,
+          "phi_perm": -0.06263398,
+          "abs_diff": 0.167165198
+        },
+        {
+          "rule": "AND",
+          "state": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "phi_orig": -0.120946936,
+          "phi_perm": 0.0,
+          "abs_diff": 0.120946936
+        },
+        {
+          "rule": "AND",
+          "state": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "phi_orig": -0.120946936,
+          "phi_perm": -0.300921419,
+          "abs_diff": 0.179974484
+        }
+      ],
+      "reproducer": "Build (alpha=0.5, r=0.5, eps=0.05) network, relabel (P,A,O,G)->(G,O,A,P), call pyphi.new_big_phi.sia on 4-node subsystem."
+    },
+    {
+      "id": "PYPHI-REC-02",
+      "title": "Network(tpm, cm=None) defaults to all-ones CM, bypassing is_strong() early exit on decoupled boundary systems",
+      "source_location": "pyphi/network.py:58-92 (Network.__init__, Network.cm)",
+      "severity": "medium",
+      "metrics": {
+        "mean_slowdown_x": 27.11,
+        "spurious_neg_states_total": 21,
+        "worst_spurious_neg_phi": -0.661528343,
+        "per_rule": [
+          {
+            "rule": "AND",
+            "dt_explicit_cm_s": 0.00926,
+            "dt_cm_none_s": 0.2445,
+            "slowdown_x": 26.42,
+            "spurious_neg_states": 5,
+            "spurious_pos_states": 0
+          },
+          {
+            "rule": "XOR",
+            "dt_explicit_cm_s": 0.00921,
+            "dt_cm_none_s": 0.28137,
+            "slowdown_x": 30.55,
+            "spurious_neg_states": 8,
+            "spurious_pos_states": 0
+          },
+          {
+            "rule": "MAJ",
+            "dt_explicit_cm_s": 0.00911,
+            "dt_cm_none_s": 0.22195,
+            "slowdown_x": 24.37,
+            "spurious_neg_states": 8,
+            "spurious_pos_states": 0
+          }
+        ]
+      },
+      "reproducer": "Construct Network(tpm, cm=None) vs Network(tpm, cm=exact_cm) at (alpha=0.0, r=0.0, eps=0.05) where O is a sink and A is a source, and run sia on (0,1,2,3)."
+    },
+    {
+      "id": "PYPHI-REC-03",
+      "title": "maximal_complex() silently drops tied maximal complexes and returns NullPhiStructure without .node_indices",
+      "source_location": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex)",
+      "severity": "medium",
+      "metrics": {
+        "direct_calls": 144,
+        "null_without_node_indices": 14,
+        "null_rate": 0.097222,
+        "silent_tie_drops": 2,
+        "tie_drop_rate": 0.013889
+      },
+      "reproducer": "Call pyphi.new_big_phi.maximal_complex(net, state) across (0,0), (0.5,0.5), (1,1) at eps=0.05; check hasattr(mc, 'node_indices') and compare with exhaustive tied winners."
+    },
+    {
+      "id": "PYPHI-REC-04",
+      "title": "ExplicitTPM.infer_edge() uses exact != (no tolerance), triggering large slowdown on 1e-6 ghost edges, and PRECISION=6 induces MIP/value drift",
+      "source_location": "pyphi/tpm.py:446-488 (infer_edge, infer_cm) & pyphi/new_big_phi/__init__.py:297-413 (sia)",
+      "severity": "medium",
+      "metrics": {
+        "mean_ghost_slowdown_x": 46.48,
+        "max_ghost_pos_phi4_p13": 3.396558025494256e-07,
+        "prec6_mip_flips_of_48": 0,
+        "prec6_max_abs_err": 1.113e-06,
+        "prec6_false_pos_gt_1e4": 0,
+        "per_rule": [
+          {
+            "rule": "AND",
+            "cm0_edges": 7,
+            "cm_ghost_edges": 9,
+            "dt_zero_s": 0.00892,
+            "dt_ghost_s": 0.38535,
+            "slowdown_x": 43.2,
+            "max_pos_phi4_ghost_p13": 3.396558025494256e-07
+          },
+          {
+            "rule": "XOR",
+            "cm0_edges": 7,
+            "cm_ghost_edges": 9,
+            "dt_zero_s": 0.00917,
+            "dt_ghost_s": 0.63281,
+            "slowdown_x": 68.98,
+            "max_pos_phi4_ghost_p13": 3.219312687619842e-07
+          },
+          {
+            "rule": "MAJ",
+            "cm0_edges": 8,
+            "cm_ghost_edges": 10,
+            "dt_zero_s": 0.00942,
+            "dt_ghost_s": 0.25695,
+            "slowdown_x": 27.26,
+            "max_pos_phi4_ghost_p13": 0.0
+          }
+        ]
+      },
+      "reproducer": "Compare alpha=r=0.0 vs alpha=r=1e-6 at eps=0.05 using ExplicitTPM(tpm).infer_cm(), and compare PRECISION=13 vs PRECISION=6."
+    },
+    {
+      "id": "PYPHI-REC-05",
+      "title": "Silent cause/effect system_state ties in system_intrinsic_information()",
+      "source_location": "pyphi/new_big_phi/__init__.py:32-62 (system_intrinsic_information)",
+      "severity": "low",
+      "metrics": {
+        "system_state_tie_calls": 1009,
+        "total_sia_calls": 14386,
+        "tie_rate": 0.070138
+      },
+      "reproducer": "Inspect sia(sub).system_state.cause.ties / effect.ties across the 4-node recourse grid."
+    },
+    {
+      "id": "PYPHI-REC-06",
+      "title": "StateUnreachableError.__init__ double-wraps its message when unpickled (e.g., across ProcessPoolExecutor workers)",
+      "source_location": "pyphi/exceptions.py:13-19 (StateUnreachableError.__init__)",
+      "severity": "low",
+      "metrics": {
+        "original_str": "The state (1, 0, 0, 0) cannot be reached in the given TPM.",
+        "unpickled_str": "The state The state (1, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      },
+      "reproducer": "import pickle; from pyphi.exceptions import StateUnreachableError; e = StateUnreachableError((1,0,0,0)); print(pickle.loads(pickle.dumps(e)))"
+    }
+  ]
+}

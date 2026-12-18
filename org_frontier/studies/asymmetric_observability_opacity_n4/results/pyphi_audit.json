@@ -1,0 +1,370 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "pyphi_file": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/__init__.py",
+  "graphillion_stub": true,
+  "issues": [
+    {
+      "id": "PYPHI-OBS-01",
+      "severity": "high",
+      "title": "3.33e-16 ULP rounding noise in backward_tpm() marginalization of a strictly read-only observer node triggers a 0.937486-bit jump in sia.phi",
+      "file": "pyphi/tpm.py",
+      "lines": "675-715",
+      "secondary_file": "pyphi/new_big_phi/__init__.py",
+      "secondary_lines": "290-405",
+      "mechanism": "When read-only audit node T (P->T, r=0) has tau=0 vs tau=1, forward_tpm is constant over T_{t-1} so backward_tpm of {U,P,C} is mathematically identical. Floating-point summation over T_{t-1} in backward_tpm() introduces 3.33e-16 (1.5 ULP) difference in proper_cause_tpm, which flips sia.phi on state (0,0,1,0) from 0.0 to -0.937486179 (21 negative-phi states affected across Sweep A; 0 positive-phi states affected).",
+      "evidence": {
+        "rule": "AND",
+        "omega": 0.0,
+        "r": 0.0,
+        "state": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "subset": [
+          "U",
+          "P",
+          "C"
+        ],
+        "tau_0_phi": 0.0,
+        "tau_1_phi": -0.9374861791739946,
+        "abs_phi_jump": 0.9374861791739946,
+        "max_proper_cause_tpm_diff": 3.3306690738754696e-16,
+        "max_proper_effect_tpm_diff": 0.0,
+        "tau_0_partition": "2 parts: {U,PC}\n[[0 1 1]\n [0 0 0]\n [0 0 0]]",
+        "tau_1_partition": "2 parts: {U,PC}\n[[0 1 1]\n [1 0 0]\n [1 0 0]]"
+      }
+    },
+    {
+      "id": "PYPHI-OBS-02",
+      "severity": "high",
+      "title": "Network(tpm, cm=None) defaults to an all-ones CM, defeating connectivity.is_strong() on read-only observer nodes; ExplicitTPM.infer_cm() uses exact float != with zero tolerance",
+      "file": "pyphi/network.py",
+      "lines": "93-105",
+      "secondary_file": "pyphi/tpm.py",
+      "secondary_lines": "457-490",
+      "mechanism": "Network._build_cm(None) constructs np.ones((n, n)), so a read-only observer T with zero outgoing edges passes connectivity.is_strong() and burns ~35ms/state instead of short-circuiting in <0.1ms (>300x slowdown). Even when passing cm=ExplicitTPM(tpm).infer_cm(), infer_edge() checks tpm[a_off][b] != tpm[a_on][b] with zero tolerance, so machine-epsilon ghost edges (r=1e-15) still bypass NO_STRONG_CONNECTIVITY and trigger full MIP search.",
+      "evidence": [
+        {
+          "r": 0.0,
+          "default_is_strong": true,
+          "default_phi": 0.0,
+          "default_ms": 37.083,
+          "infer_cm_T_to_U": 0,
+          "infer_cm_is_strong": false,
+          "infer_cm_phi": 0.0,
+          "infer_cm_ms": 0.707,
+          "speedup_factor": 52.5
+        },
+        {
+          "r": 1e-15,
+          "default_is_strong": true,
+          "default_phi": 6.218409745708041e-16,
+          "default_ms": 35.177,
+          "infer_cm_T_to_U": 1,
+          "infer_cm_is_strong": true,
+          "infer_cm_phi": 6.218409745708041e-16,
+          "infer_cm_ms": 35.49,
+          "speedup_factor": 1.0
+        },
+        {
+          "r": 1e-12,
+          "default_is_strong": true,
+          "default_phi": 6.931972264031464e-13,
+          "default_ms": 182.672,
+          "infer_cm_T_to_U": 1,
+          "infer_cm_is_strong": true,
+          "infer_cm_phi": 6.931972264031464e-13,
+          "infer_cm_ms": 180.008,
+          "speedup_factor": 1.0
+        },
+        {
+          "r": 1e-09,
+          "default_is_strong": true,
+          "default_phi": 6.930587116686761e-10,
+          "default_ms": 182.995,
+          "infer_cm_T_to_U": 1,
+          "infer_cm_is_strong": true,
+          "infer_cm_phi": 6.930587116686761e-10,
+          "infer_cm_ms": 180.69,
+          "speedup_factor": 1.0
+        },
+        {
+          "r": 1e-06,
+          "default_is_strong": true,
+          "default_phi": 6.930595254842711e-07,
+          "default_ms": 183.227,
+          "infer_cm_T_to_U": 1,
+          "infer_cm_is_strong": true,
+          "infer_cm_phi": 6.930595254842711e-07,
+          "infer_cm_ms": 180.747,
+          "speedup_factor": 1.0
+        },
+        {
+          "r": 0.001,
+          "default_is_strong": true,
+          "default_phi": 0.0006939167325095863,
+          "default_ms": 183.243,
+          "infer_cm_T_to_U": 1,
+          "infer_cm_is_strong": true,
+          "infer_cm_phi": 0.0006939167325095863,
+          "infer_cm_ms": 179.579,
+          "speedup_factor": 1.0
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-OBS-03",
+      "severity": "high",
+      "title": "Negative sia.phi values break exact U <-> C node-permutation symmetry on symmetric stochastic TPMs",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "290-405",
+      "mechanism": "Across 153 cells (26,928 sia evaluations), 3,595 evaluations across 147/153 cells returned negative sia.phi (min -2.337052 bits), causing 1,522 exact U <-> C mirror-symmetry breaks (max diff 2.337052 bits; 0 breaks on positive Phi_4 > 0).",
+      "evidence": {
+        "n_cells": 153,
+        "total_sia_evals": 26928,
+        "total_neg_phi_events": 3595,
+        "cells_with_neg_phi": 147,
+        "min_neg_phi": -2.337051796825219,
+        "total_mirror_symmetry_breaks": 1522,
+        "total_mirror_positive_phi_breaks": 0,
+        "max_mirror_diff": 2.337051796825219,
+        "total_maximal_complex_tie_drops": 138,
+        "cells_with_maximal_complex_ties": 50,
+        "total_maximal_complex_attr_errors": 0
+      }
+    },
+    {
+      "id": "PYPHI-OBS-04",
+      "severity": "medium",
+      "title": "new_big_phi.maximal_complex() silently drops tied maximal complexes by returning only the first argmax",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "578-615",
+      "mechanism": "On symmetric mediated networks (e.g. UP vs PC dyads or UPT vs PCT triads), maximal_complex() silently dropped tied maximal complexes on 138 states across 50/153 cells.",
+      "evidence": {
+        "total_maximal_complex_tie_drops": 138,
+        "cells_with_maximal_complex_ties": 50,
+        "total_maximal_complex_attr_errors": 0
+      }
+    }
+  ],
+  "probe_readonly_observer_background": {
+    "description": "Compare Subsystem(net, s, (U,P,C)) for read-only T (P->T, r=0) at tau=0 vs tau=1 on AND, omega=0",
+    "max_proper_cause_tpm_diff": 3.3306690738754696e-16,
+    "max_proper_effect_tpm_diff": 0.0,
+    "max_sia_phi_diff": 0.9374861791739946,
+    "net0_cm": [
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "net1_cm": [
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "probe_weak_outgoing_edge_cliff": [
+    {
+      "r": 0.0,
+      "cm_T_to_U": 1,
+      "cm_T_to_C": 1,
+      "is_strong_UPCT": true,
+      "sia_phi_1111": 0.0,
+      "sia_reasons": [],
+      "elapsed_ms": 35.205
+    },
+    {
+      "r": 1e-15,
+      "cm_T_to_U": 1,
+      "cm_T_to_C": 1,
+      "is_strong_UPCT": true,
+      "sia_phi_1111": 6.218409745708041e-16,
+      "sia_reasons": [],
+      "elapsed_ms": 34.359
+    },
+    {
+      "r": 1e-12,
+      "cm_T_to_U": 1,
+      "cm_T_to_C": 1,
+      "is_strong_UPCT": true,
+      "sia_phi_1111": 6.931972264031464e-13,
+      "sia_reasons": [],
+      "elapsed_ms": 185.226
+    },
+    {
+      "r": 1e-09,
+      "cm_T_to_U": 1,
+      "cm_T_to_C": 1,
+      "is_strong_UPCT": true,
+      "sia_phi_1111": 6.930587116686761e-10,
+      "sia_reasons": [],
+      "elapsed_ms": 178.871
+    },
+    {
+      "r": 1e-06,
+      "cm_T_to_U": 1,
+      "cm_T_to_C": 1,
+      "is_strong_UPCT": true,
+      "sia_phi_1111": 6.930595254842711e-07,
+      "sia_reasons": [],
+      "elapsed_ms": 178.53
+    },
+    {
+      "r": 0.001,
+      "cm_T_to_U": 1,
+      "cm_T_to_C": 1,
+      "is_strong_UPCT": true,
+      "sia_phi_1111": 0.0006939167325095863,
+      "sia_reasons": [],
+      "elapsed_ms": 178.132
+    }
+  ],
+  "aggregate_experiment_metrics": {
+    "n_cells": 153,
+    "total_sia_evals": 26928,
+    "total_neg_phi_events": 3595,
+    "cells_with_neg_phi": 147,
+    "min_neg_phi": -2.337051796825219,
+    "total_mirror_symmetry_breaks": 1522,
+    "total_mirror_positive_phi_breaks": 0,
+    "max_mirror_diff": 2.337051796825219,
+    "total_maximal_complex_tie_drops": 138,
+    "cells_with_maximal_complex_ties": 50,
+    "total_maximal_complex_attr_errors": 0
+  },
+  "probe_cm_default_vs_infer_cm": [
+    {
+      "r": 0.0,
+      "default_is_strong": true,
+      "default_phi": 0.0,
+      "default_ms": 37.083,
+      "infer_cm_T_to_U": 0,
+      "infer_cm_is_strong": false,
+      "infer_cm_phi": 0.0,
+      "infer_cm_ms": 0.707,
+      "speedup_factor": 52.5
+    },
+    {
+      "r": 1e-15,
+      "default_is_strong": true,
+      "default_phi": 6.218409745708041e-16,
+      "default_ms": 35.177,
+      "infer_cm_T_to_U": 1,
+      "infer_cm_is_strong": true,
+      "infer_cm_phi": 6.218409745708041e-16,
+      "infer_cm_ms": 35.49,
+      "speedup_factor": 1.0
+    },
+    {
+      "r": 1e-12,
+      "default_is_strong": true,
+      "default_phi": 6.931972264031464e-13,
+      "default_ms": 182.672,
+      "infer_cm_T_to_U": 1,
+      "infer_cm_is_strong": true,
+      "infer_cm_phi": 6.931972264031464e-13,
+      "infer_cm_ms": 180.008,
+      "speedup_factor": 1.0
+    },
+    {
+      "r": 1e-09,
+      "default_is_strong": true,
+      "default_phi": 6.930587116686761e-10,
+      "default_ms": 182.995,
+      "infer_cm_T_to_U": 1,
+      "infer_cm_is_strong": true,
+      "infer_cm_phi": 6.930587116686761e-10,
+      "infer_cm_ms": 180.69,
+      "speedup_factor": 1.0
+    },
+    {
+      "r": 1e-06,
+      "default_is_strong": true,
+      "default_phi": 6.930595254842711e-07,
+      "default_ms": 183.227,
+      "infer_cm_T_to_U": 1,
+      "infer_cm_is_strong": true,
+      "infer_cm_phi": 6.930595254842711e-07,
+      "infer_cm_ms": 180.747,
+      "speedup_factor": 1.0
+    },
+    {
+      "r": 0.001,
+      "default_is_strong": true,
+      "default_phi": 0.0006939167325095863,
+      "default_ms": 183.243,
+      "infer_cm_T_to_U": 1,
+      "infer_cm_is_strong": true,
+      "infer_cm_phi": 0.0006939167325095863,
+      "infer_cm_ms": 179.579,
+      "speedup_factor": 1.0
+    }
+  ],
+  "probe_ulp_to_0937_bit_jump": {
+    "rule": "AND",
+    "omega": 0.0,
+    "r": 0.0,
+    "state": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "subset": [
+      "U",
+      "P",
+      "C"
+    ],
+    "tau_0_phi": 0.0,
+    "tau_1_phi": -0.9374861791739946,
+    "abs_phi_jump": 0.9374861791739946,
+    "max_proper_cause_tpm_diff": 3.3306690738754696e-16,
+    "max_proper_effect_tpm_diff": 0.0,
+    "tau_0_partition": "2 parts: {U,PC}\n[[0 1 1]\n [0 0 0]\n [0 0 0]]",
+    "tau_1_partition": "2 parts: {U,PC}\n[[0 1 1]\n [1 0 0]\n [1 0 0]]"
+  }
+}

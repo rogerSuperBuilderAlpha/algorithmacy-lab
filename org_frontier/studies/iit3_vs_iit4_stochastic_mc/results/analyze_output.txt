@@ -1,0 +1,90 @@
+=== O05 Follow-Up: IIT 3.0 vs IIT 4.0 Stochastic Major-Complex Study ===
+IIT 4.0 evaluated 167 unique (code, eps) pairs in 33.23s (jobs=2, ci=False)
+IIT 3.0 loaded 167 pairs from results/iit3_results.json (elapsed 109.05s)
+
+Control C1 (eps=0.0 match to PR #1571): PASS (panel_b_mismatches=0, sm40_mismatches=0)
+Control C2 (positive-Phi & MC orbit invariance under noise): PASS (iit3=0, iit4=0, iit4_neg_phi_sym_breaks=13)
+
+=== Panel A: 40 All-Links-Live Strict-Mediation Forms across Noise ===
+  eps=0.000: strict 3-node MC -> IIT3=16/40, IIT4= 8/40, overlap= 0/40 | weak -> IIT3=16, IIT4=24, overlap=16
+  eps=0.001: strict 3-node MC -> IIT3=32/40, IIT4=24/40, overlap=16/40 | weak -> IIT3=32, IIT4=24, overlap=16
+  eps=0.010: strict 3-node MC -> IIT3=32/40, IIT4=24/40, overlap=16/40 | weak -> IIT3=32, IIT4=24, overlap=16
+  eps=0.050: strict 3-node MC -> IIT3=32/40, IIT4=24/40, overlap=16/40 | weak -> IIT3=32, IIT4=24, overlap=16
+  eps=0.100: strict 3-node MC -> IIT3=32/40, IIT4=24/40, overlap=16/40 | weak -> IIT3=32, IIT4=24, overlap=16
+  eps=0.200: strict 3-node MC -> IIT3=32/40, IIT4=24/40, overlap=16/40 | weak -> IIT3=32, IIT4=24, overlap=16
+
+  Per-orbit detail (Panel A):
+  Orbit 53 (rep=307, sm_forms=8, and+one-input+one-input):
+    eps=0.000 | IIT3: whole=0.4375 mc=1.0000 strict3=True  sizes=[2, 3] | IIT4: whole=2.0000 mc=2.0000 strict3=False sizes=[0, 2, 3] ties3v2=1 (det_reach_strict3=False)
+    eps=0.001 | IIT3: whole=0.4360 mc=0.9960 strict3=True  sizes=[2, 3] | IIT4: whole=1.9897 mc=1.9897 strict3=True  sizes=[0, 2, 3] ties3v2=0 (det_reach_strict3=True)
+    eps=0.010 | IIT3: whole=0.4231 mc=0.9604 strict3=True  sizes=[2, 3] | IIT4: whole=1.8988 mc=1.8988 strict3=True  sizes=[0, 2, 3] ties3v2=0 (det_reach_strict3=True)
+    eps=0.050 | IIT3: whole=0.3746 mc=0.8100 strict3=True  sizes=[2, 3] | IIT4: whole=1.5334 mc=1.5334 strict3=True  sizes=[0, 2, 3] ties3v2=0 (det_reach_strict3=True)
+    eps=0.100 | IIT3: whole=0.3266 mc=0.6400 strict3=True  sizes=[2, 3] | IIT4: whole=1.1554 mc=1.1554 strict3=True  sizes=[0, 2, 3] ties3v2=0 (det_reach_strict3=True)
+    eps=0.200 | IIT3: whole=0.2392 mc=0.3600 strict3=True  sizes=[2, 3] | IIT4: whole=0.6106 mc=0.6106 strict3=True  sizes=[0, 2, 3] ties3v2=0 (det_reach_strict3=True)
+  Orbit 62 (rep=316, sm_forms=16, and+one-input+one-input):
+    eps=0.000 | IIT3: whole=0.4375 mc=1.0000 strict3=False sizes=[2] | IIT4: whole=0.0000 mc=2.0000 strict3=False sizes=[2] ties3v2=0 (det_reach_strict3=False)
+    eps=0.001 | IIT3: whole=0.4348 mc=0.9960 strict3=True  sizes=[2, 3] | IIT4: whole=0.0000 mc=0.9966 strict3=False sizes=[0, 2] ties3v2=0 (det_reach_strict3=False)
+    eps=0.010 | IIT3: whole=0.4109 mc=0.9604 strict3=True  sizes=[2, 3] | IIT4: whole=0.0000 mc=0.9654 strict3=False sizes=[0, 2] ties3v2=0 (det_reach_strict3=False)
+    eps=0.050 | IIT3: whole=0.3192 mc=0.8100 strict3=True  sizes=[2, 3] | IIT4: whole=0.0000 mc=0.8257 strict3=False sizes=[0, 2] ties3v2=0 (det_reach_strict3=False)
+    eps=0.100 | IIT3: whole=0.2311 mc=0.6400 strict3=True  sizes=[2, 3] | IIT4: whole=0.0000 mc=0.6553 strict3=False sizes=[0, 2] ties3v2=0 (det_reach_strict3=False)
+    eps=0.200 | IIT3: whole=0.1134 mc=0.3600 strict3=True  sizes=[2, 3] | IIT4: whole=0.0000 mc=0.3650 strict3=False sizes=[0, 2] ties3v2=0 (det_reach_strict3=False)
+  Orbit 99 (rep=460, sm_forms=8, and+one-input+one-input):
+    eps=0.000 | IIT3: whole=0.4375 mc=1.0000 strict3=True  sizes=[2, 3] | IIT4: whole=2.0000 mc=2.0000 strict3=False sizes=[0, 2, 3] ties3v2=1 (det_reach_strict3=False)
+    eps=0.001 | IIT3: whole=0.4360 mc=0.9960 strict3=True  sizes=[2, 3] | IIT4: whole=1.9897 mc=1.9897 strict3=True  sizes=[0, 2, 3] ties3v2=0 (det_reach_strict3=True)
+    eps=0.010 | IIT3: whole=0.4231 mc=0.9604 strict3=True  sizes=[2, 3] | IIT4: whole=1.8988 mc=1.8988 strict3=True  sizes=[0, 2, 3] ties3v2=0 (det_reach_strict3=True)
+    eps=0.050 | IIT3: whole=0.3746 mc=0.8100 strict3=True  sizes=[2, 3] | IIT4: whole=1.5334 mc=1.5334 strict3=True  sizes=[0, 2, 3] ties3v2=0 (det_reach_strict3=True)
+    eps=0.100 | IIT3: whole=0.3266 mc=0.6400 strict3=True  sizes=[2, 3] | IIT4: whole=1.1554 mc=1.1554 strict3=True  sizes=[0, 2, 3] ties3v2=0 (det_reach_strict3=True)
+    eps=0.200 | IIT3: whole=0.2392 mc=0.3600 strict3=True  sizes=[2, 3] | IIT4: whole=0.6106 mc=0.6106 strict3=True  sizes=[0, 2, 3] ties3v2=0 (det_reach_strict3=True)
+  Orbit 106 (rep=869, sm_forms=8, one-input+one-input+xor):
+    eps=0.000 | IIT3: whole=0.2500 mc=1.0000 strict3=False sizes=[2] | IIT4: whole=0.5000 mc=0.5000 strict3=True  sizes=[3] ties3v2=0 (det_reach_strict3=True)
+    eps=0.001 | IIT3: whole=0.2500 mc=0.9960 strict3=False sizes=[2] | IIT4: whole=0.4988 mc=0.4988 strict3=True  sizes=[0, 3] ties3v2=0 (det_reach_strict3=True)
+    eps=0.010 | IIT3: whole=0.2499 mc=0.9604 strict3=False sizes=[2] | IIT4: whole=0.4878 mc=0.4878 strict3=True  sizes=[0, 3] ties3v2=0 (det_reach_strict3=True)
+    eps=0.050 | IIT3: whole=0.2472 mc=0.8100 strict3=False sizes=[2] | IIT4: whole=0.4386 mc=0.4386 strict3=True  sizes=[0, 3] ties3v2=0 (det_reach_strict3=True)
+    eps=0.100 | IIT3: whole=0.2380 mc=0.6400 strict3=False sizes=[2] | IIT4: whole=0.3769 mc=0.3769 strict3=True  sizes=[0, 3] ties3v2=0 (det_reach_strict3=True)
+    eps=0.200 | IIT3: whole=0.1946 mc=0.3600 strict3=False sizes=[2] | IIT4: whole=0.2553 mc=0.2553 strict3=True  sizes=[0, 3] ties3v2=0 (det_reach_strict3=True)
+
+=== Panel B: 25 Representative Orbits across Noise ===
+  Group [sc_non_binding] (7 orbits, 288 forms):
+    O 41(rep=279,sz=24,and+and+and): e=0.00[3:w=0.264,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.01[3:w=0.560,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.05[3:w=0.703,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.10[3:w=0.716,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]
+    O 52(rep=295,sz=48,and+and+and): e=0.00[3:w=0.556,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0]]  e=0.01[3:w=0.776,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0]]  e=0.05[3:w=0.640,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0]]  e=0.10[3:w=0.493,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0]]
+    O 62(rep=316,sz=48,and+one-input+one-input): e=0.00[3:w=0.438,s3=0|4:w=0.000,s3=0,w3=0,t=0,sz=[2]]  e=0.01[3:w=0.411,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.05[3:w=0.319,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.10[3:w=0.231,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]
+    O 63(rep=317,sz=48,and+and+one-input): e=0.00[3:w=0.340,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.01[3:w=0.530,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.05[3:w=0.438,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.10[3:w=0.340,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]
+    O 64(rep=318,sz=48,and+and+one-input): e=0.00[3:w=0.375,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.01[3:w=1.098,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.05[3:w=0.918,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.10[3:w=0.720,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]
+    O 72(rep=333,sz=48,and+and+and): e=0.00[3:w=0.993,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.01[3:w=1.326,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.05[3:w=1.194,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.10[3:w=0.998,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]
+    O 88(rep=392,sz=24,and+and+and): e=0.00[3:w=0.383,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.01[3:w=1.429,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.05[3:w=1.348,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.10[3:w=1.167,s3=1|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]
+  Group [iit4_only_strict_mc] (3 orbits, 120 forms):
+    O 74(rep=342,sz=48,and+one-input+xor): e=0.00[3:w=0.687,s3=0|4:w=0.415,s3=1,w3=1,t=0,sz=[2, 3]]  e=0.01[3:w=1.086,s3=1|4:w=0.398,s3=1,w3=1,t=0,sz=[2, 3]]  e=0.05[3:w=0.913,s3=1|4:w=0.334,s3=1,w3=1,t=0,sz=[2, 3]]  e=0.10[3:w=0.718,s3=1|4:w=0.264,s3=1,w3=1,t=0,sz=[2, 3]]
+    O 76(rep=345,sz=48,and+one-input+xor): e=0.00[3:w=0.687,s3=0|4:w=0.415,s3=1,w3=1,t=0,sz=[2, 3]]  e=0.01[3:w=1.086,s3=1|4:w=0.398,s3=1,w3=1,t=0,sz=[2, 3]]  e=0.05[3:w=0.913,s3=1|4:w=0.334,s3=1,w3=1,t=0,sz=[2, 3]]  e=0.10[3:w=0.718,s3=1|4:w=0.264,s3=1,w3=1,t=0,sz=[2, 3]]
+    O106(rep=869,sz=24,one-input+one-input+xor): e=0.00[3:w=0.250,s3=0|4:w=0.500,s3=1,w3=1,t=0,sz=[3]]  e=0.01[3:w=0.250,s3=0|4:w=0.488,s3=1,w3=1,t=0,sz=[0, 3]]  e=0.05[3:w=0.247,s3=0|4:w=0.439,s3=1,w3=1,t=0,sz=[0, 3]]  e=0.10[3:w=0.238,s3=0|4:w=0.377,s3=1,w3=1,t=0,sz=[0, 3]]
+  Group [iit4_tied_mc] (7 orbits, 240 forms):
+    O 53(rep=307,sz=24,and+one-input+one-input): e=0.00[3:w=0.438,s3=1|4:w=2.000,s3=0,w3=1,t=1,sz=[0, 2, 3]]  e=0.01[3:w=0.423,s3=1|4:w=1.899,s3=1,w3=1,t=0,sz=[0, 2, 3]]  e=0.05[3:w=0.375,s3=1|4:w=1.533,s3=1,w3=1,t=0,sz=[0, 2, 3]]  e=0.10[3:w=0.327,s3=1|4:w=1.155,s3=1,w3=1,t=0,sz=[0, 2, 3]]
+    O 59(rep=313,sz=48,and+one-input+xor): e=0.00[3:w=2.146,s3=1|4:w=2.000,s3=0,w3=1,t=1,sz=[0, 2, 3]]  e=0.01[3:w=2.063,s3=1|4:w=1.912,s3=1,w3=1,t=0,sz=[0, 2, 3]]  e=0.05[3:w=1.722,s3=1|4:w=1.588,s3=1,w3=1,t=0,sz=[0, 2, 3]]  e=0.10[3:w=1.326,s3=1|4:w=1.236,s3=1,w3=1,t=0,sz=[0, 2, 3]]
+    O 86(rep=364,sz=48,and+one-input+xor): e=0.00[3:w=2.146,s3=1|4:w=2.000,s3=0,w3=1,t=1,sz=[0, 2, 3]]  e=0.01[3:w=2.063,s3=1|4:w=1.912,s3=1,w3=1,t=0,sz=[0, 2, 3]]  e=0.05[3:w=1.722,s3=1|4:w=1.588,s3=1,w3=1,t=0,sz=[0, 2, 3]]  e=0.10[3:w=1.326,s3=1|4:w=1.236,s3=1,w3=1,t=0,sz=[0, 2, 3]]
+    O 99(rep=460,sz=24,and+one-input+one-input): e=0.00[3:w=0.438,s3=1|4:w=2.000,s3=0,w3=1,t=1,sz=[0, 2, 3]]  e=0.01[3:w=0.423,s3=1|4:w=1.899,s3=1,w3=1,t=0,sz=[0, 2, 3]]  e=0.05[3:w=0.375,s3=1|4:w=1.533,s3=1,w3=1,t=0,sz=[0, 2, 3]]  e=0.10[3:w=0.327,s3=1|4:w=1.155,s3=1,w3=1,t=0,sz=[0, 2, 3]]
+    O103(rep=854,sz=48,one-input+one-input+xor): e=0.00[3:w=0.500,s3=0|4:w=2.000,s3=0,w3=1,t=8,sz=[2, 3]]  e=0.01[3:w=0.480,s3=0|4:w=1.912,s3=1,w3=1,t=0,sz=[3]]  e=0.05[3:w=0.405,s3=0|4:w=1.588,s3=1,w3=1,t=0,sz=[3]]  e=0.10[3:w=0.320,s3=0|4:w=1.236,s3=1,w3=1,t=0,sz=[3]]
+    O107(rep=870,sz=24,one-input+xor+xor): e=0.00[3:w=2.250,s3=1|4:w=2.000,s3=0,w3=1,t=8,sz=[2, 3]]  e=0.01[3:w=2.142,s3=1|4:w=1.912,s3=1,w3=1,t=0,sz=[3]]  e=0.05[3:w=1.744,s3=1|4:w=1.588,s3=1,w3=1,t=0,sz=[3]]  e=0.10[3:w=1.318,s3=1|4:w=1.236,s3=1,w3=1,t=0,sz=[3]]
+    O108(rep=873,sz=24,one-input+xor+xor): e=0.00[3:w=2.250,s3=1|4:w=2.000,s3=0,w3=1,t=8,sz=[2, 3]]  e=0.01[3:w=2.142,s3=1|4:w=1.912,s3=1,w3=1,t=0,sz=[3]]  e=0.05[3:w=1.744,s3=1|4:w=1.588,s3=1,w3=1,t=0,sz=[3]]  e=0.10[3:w=1.318,s3=1|4:w=1.236,s3=1,w3=1,t=0,sz=[3]]
+  Group [ctrl_agree_strict_mc] (3 orbits, 120 forms):
+    O 40(rep=278,sz=24,and+and+xor): e=0.00[3:w=1.883,s3=1|4:w=0.830,s3=1,w3=1,t=0,sz=[2, 3]]  e=0.01[3:w=1.813,s3=1|4:w=0.796,s3=1,w3=1,t=0,sz=[0, 2, 3]]  e=0.05[3:w=1.540,s3=1|4:w=0.669,s3=1,w3=1,t=0,sz=[0, 2, 3]]  e=0.10[3:w=1.225,s3=1|4:w=0.529,s3=1,w3=1,t=0,sz=[0, 2, 3]]
+    O 50(rep=293,sz=48,and+and+one-input): e=0.00[3:w=0.743,s3=1|4:w=0.830,s3=1,w3=1,t=0,sz=[0, 2, 3]]  e=0.01[3:w=0.706,s3=1|4:w=0.773,s3=1,w3=1,t=0,sz=[0, 2, 3]]  e=0.05[3:w=0.574,s3=1|4:w=0.591,s3=1,w3=1,t=0,sz=[0, 2, 3]]  e=0.10[3:w=0.435,s3=1|4:w=0.432,s3=1,w3=1,t=0,sz=[0, 2, 3]]
+    O 60(rep=314,sz=48,and+one-input+one-input): e=0.00[3:w=0.438,s3=1|4:w=2.000,s3=1,w3=1,t=1,sz=[0, 2, 3]]  e=0.01[3:w=0.411,s3=1|4:w=1.912,s3=1,w3=1,t=0,sz=[0, 2, 3]]  e=0.05[3:w=0.319,s3=1|4:w=1.588,s3=1,w3=1,t=0,sz=[0, 2, 3]]  e=0.10[3:w=0.231,s3=1|4:w=1.236,s3=1,w3=1,t=0,sz=[0, 2, 3]]
+  Group [ctrl_iit3_only_strict_mc] (3 orbits, 80 forms):
+    O 37(rep=273,sz= 8,and+and+and): e=0.00[3:w=1.264,s3=1|4:w=0.830,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.01[3:w=1.231,s3=1|4:w=0.788,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.05[3:w=1.098,s3=1|4:w=0.640,s3=1,w3=1,t=0,sz=[0, 2, 3]]  e=0.10[3:w=0.934,s3=1|4:w=0.489,s3=1,w3=1,t=0,sz=[0, 2, 3]]
+    O 38(rep=274,sz=48,and+and+and): e=0.00[3:w=1.014,s3=1|4:w=0.830,s3=0,w3=0,t=0,sz=[2]]  e=0.01[3:w=1.674,s3=1|4:w=0.796,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.05[3:w=1.397,s3=1|4:w=0.669,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.10[3:w=1.080,s3=1|4:w=0.529,s3=1,w3=1,t=0,sz=[0, 2, 3]]
+    O 46(rep=286,sz=24,and+and+and): e=0.00[3:w=1.883,s3=1|4:w=0.830,s3=0,w3=0,t=0,sz=[2]]  e=0.01[3:w=1.938,s3=1|4:w=0.788,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.05[3:w=1.823,s3=1|4:w=0.640,s3=1,w3=1,t=0,sz=[0, 2, 3]]  e=0.10[3:w=1.451,s3=1|4:w=0.489,s3=1,w3=1,t=0,sz=[0, 2, 3]]
+  Group [ctrl_non_sc] (2 orbits, 48 forms):
+    O  1(rep=  1,sz=24,and+const+const): e=0.00[3:w=0.000,s3=0|4:w=0.000,s3=0,w3=0,t=0,sz=[0]]  e=0.01[3:w=0.000,s3=0|4:w=0.000,s3=0,w3=0,t=0,sz=[0]]  e=0.05[3:w=0.000,s3=0|4:w=0.000,s3=0,w3=0,t=0,sz=[0]]  e=0.10[3:w=0.000,s3=0|4:w=0.000,s3=0,w3=0,t=0,sz=[0]]
+    O  6(rep= 17,sz=24,and+and+const): e=0.00[3:w=0.000,s3=0|4:w=0.000,s3=0,w3=0,t=0,sz=[2]]  e=0.01[3:w=0.000,s3=0|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.05[3:w=0.000,s3=0|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]  e=0.10[3:w=0.000,s3=0|4:w=0.000,s3=0,w3=0,t=0,sz=[0, 2]]
+
+=== Hypothesis Verdicts ===
+  H1: REFUTED -> {'zero_ties': 7, 'broken_to_2node': 0, 'broken_to_3node': 7}
+  H2: REFUTED -> {'max_strict_overlap_out_of_40': 16}
+  H3: REFUTED -> {'iit4_rescued_orbits': 0, 'iit4_rescued_forms': 0, 'iit3_kept_orbits': 7}
+  H4: REFUTED -> {'iit4_kept_strict3': 3, 'iit3_not_strict3': 1}
+  H5: SUPPORTED -> {'h5a_non_sc_zero': True, 'h5b_ctrl_agree_strict3': True}
+  H6: REFUTED -> {'mono_violations': [], 'half_violations': [('iit3', 53, 0.423075, 0.239231), ('iit3', 99, 0.423075, 0.239231), ('iit3', 106, 0.249898, 0.194636), ('iit4', 106, 0.487773, 0.255274)]}
+
+=== PyPhi Runtime & Issue Audit ===
+  IIT 4.0: {"total_pairs": 167, "total_elapsed_s": 33.23, "pairs_with_neg_whole_phi": 88, "total_neg_whole_phi_states": 252, "total_neg_sub_phi_count": 252, "min_neg_whole_phi": -3.971687, "pairs_with_sia_state_ties": 147, "pairs_with_sia_state_ties_noisy": 88, "mc_null_attr_errors_total": 336, "mc_null_attr_errors_noisy": 265, "warnings": []}
+  IIT 4.0 neg-phi symmetry breaks in C2: 13
+  IIT 3.0: {"total_pairs": 167, "total_elapsed_s": 109.05, "mean_s_det": 0.6741, "mean_s_noisy": 1.6834, "max_s_noisy": 3.8465, "anomalies_count": 0, "neg_phi_count": 0, "warnings": []}

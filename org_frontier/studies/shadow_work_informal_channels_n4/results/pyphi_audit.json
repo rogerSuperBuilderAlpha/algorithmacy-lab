@@ -1,0 +1,341 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "stub_graphillion": true,
+  "summary": {
+    "cells_audited": 158,
+    "total_sia_evals": 27808,
+    "beta05_pb_tied_states": 4,
+    "maximal_complex_silent_drops_on_beta05": 4,
+    "maximal_complex_relabel_flips_on_beta05": 4,
+    "cells_with_negative_phi": 146,
+    "cells_with_negative_phi_frac": 0.9240506329113924,
+    "total_negative_phi_evals": 5558,
+    "worst_negative_phi": -1.034605564779359,
+    "worst_negative_example": {
+      "cell_id": "AB_OR_b1.00",
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "subset": "W1W2B",
+      "phi": -1.034605564779359
+    },
+    "w1_w2_neg_phi_symmetry_breaks": 2842,
+    "w1_w2_neg_phi_max_diff": 1.034605564779359,
+    "p_b_neg_phi_symmetry_breaks_beta05": 28,
+    "p_b_neg_phi_max_diff_beta05": 0.3724416601988916,
+    "any_system_state_tie_evals": 6149,
+    "any_system_state_tie_frac": 0.221123417721519,
+    "cause_tie_evals": 5549,
+    "effect_tie_evals": 1258,
+    "tied_system_state_phi_divergence_cases": 8,
+    "cm_none_slowdown_at_beta0": 18.87,
+    "cm_none_exact_ms": 24.361,
+    "cm_none_default_ms": 459.75,
+    "precision_6_vs_13_divergences": 0,
+    "infer_cm_mismatches": 0
+  },
+  "issues": [
+    {
+      "id": "PYPHI-SW-01",
+      "severity": "High",
+      "location": "pyphi/new_big_phi/__init__.py:578-582",
+      "title": "maximal_complex() silently drops exact ties and breaks node-permutation invariance on P <-> B symmetry plane",
+      "evidence": {
+        "beta05_pb_tied_states": 4,
+        "silent_drops": 4,
+        "relabel_flips": 4,
+        "probes": [
+          {
+            "cell_id": "AB_XOR_b0.50",
+            "state": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "exact_top_subsets": [
+              "W1W2B",
+              "W1W2P"
+            ],
+            "top_phi": 0.21992486190710295,
+            "maximal_complex_returned": "W1W2B",
+            "maximal_complex_after_PB_relabel": "W1W2P",
+            "relabel_flipped_winner": true
+          },
+          {
+            "cell_id": "AB_XOR_b0.50",
+            "state": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "exact_top_subsets": [
+              "W1W2B",
+              "W1W2P"
+            ],
+            "top_phi": 0.21992486190710295,
+            "maximal_complex_returned": "W1W2B",
+            "maximal_complex_after_PB_relabel": "W1W2P",
+            "relabel_flipped_winner": true
+          },
+          {
+            "cell_id": "AB_XOR_b0.50",
+            "state": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "exact_top_subsets": [
+              "W1W2B",
+              "W1W2P"
+            ],
+            "top_phi": 0.21992486190710295,
+            "maximal_complex_returned": "W1W2B",
+            "maximal_complex_after_PB_relabel": "W1W2P",
+            "relabel_flipped_winner": true
+          },
+          {
+            "cell_id": "AB_XOR_b0.50",
+            "state": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "exact_top_subsets": [
+              "W1W2B",
+              "W1W2P"
+            ],
+            "top_phi": 0.21992486190710295,
+            "maximal_complex_returned": "W1W2B",
+            "maximal_complex_after_PB_relabel": "W1W2P",
+            "relabel_flipped_winner": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "PYPHI-SW-02",
+      "severity": "High",
+      "location": "pyphi/new_big_phi/__init__.py:297-413",
+      "title": "Negative sia.phi evaluations break exact W1 <-> W2 and P <-> B permutation invariance on reducible/non-integrated states",
+      "evidence": {
+        "cells_with_neg": 146,
+        "total_neg_evals": 5558,
+        "worst_neg": {
+          "state": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "subset": "W1W2B",
+          "phi": -1.034605564779359
+        },
+        "worst_cell": "AB_OR_b1.00",
+        "w_swap_neg_breaks": 2842,
+        "w_swap_neg_max_diff": 1.034605564779359,
+        "pb_swap_neg_breaks": 28,
+        "pb_swap_neg_max_diff": 0.3724416601988916
+      }
+    },
+    {
+      "id": "PYPHI-SW-03",
+      "severity": "Medium",
+      "location": "pyphi/new_big_phi/__init__.py:140-260",
+      "title": "system_state cause/effect ties occur on stochastic states and can diverge in sia.phi",
+      "evidence": {
+        "any_tie_evals": 6149,
+        "any_tie_frac": 0.221123417721519,
+        "divergence_cases": [
+          {
+            "cell_id": "AB_AND_b0.50",
+            "state": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "n_cause_ties": 3,
+            "n_effect_ties": 2,
+            "phis": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.23605180696474426,
+              -0.23605180696474426
+            ],
+            "spread": 0.23605180696474426
+          },
+          {
+            "cell_id": "AB_AND_b0.50",
+            "state": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "n_cause_ties": 6,
+            "n_effect_ties": 2,
+            "phis": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.25167318028688446,
+              -0.25167318028688446,
+              0.0,
+              0.0
+            ],
+            "spread": 0.25167318028688446
+          },
+          {
+            "cell_id": "AB_AND_b0.50",
+            "state": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "n_cause_ties": 6,
+            "n_effect_ties": 2,
+            "phis": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.25167318028688446,
+              -0.25167318028688446,
+              0.0,
+              0.0
+            ],
+            "spread": 0.25167318028688446
+          },
+          {
+            "cell_id": "AB_AND_b0.50",
+            "state": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "n_cause_ties": 3,
+            "n_effect_ties": 2,
+            "phis": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.23605180696474426,
+              -0.23605180696474426
+            ],
+            "spread": 0.23605180696474426
+          },
+          {
+            "cell_id": "AB_AND_b0.50",
+            "state": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "n_cause_ties": 3,
+            "n_effect_ties": 2,
+            "phis": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.23605180696474426,
+              -0.23605180696474426
+            ],
+            "spread": 0.23605180696474426
+          },
+          {
+            "cell_id": "AB_AND_b0.50",
+            "state": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "n_cause_ties": 6,
+            "n_effect_ties": 2,
+            "phis": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.25167318028688446,
+              -0.25167318028688446,
+              0.0,
+              0.0
+            ],
+            "spread": 0.25167318028688446
+          },
+          {
+            "cell_id": "AB_AND_b0.50",
+            "state": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "n_cause_ties": 6,
+            "n_effect_ties": 2,
+            "phis": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.25167318028688446,
+              -0.25167318028688446,
+              0.0,
+              0.0
+            ],
+            "spread": 0.25167318028688446
+          },
+          {
+            "cell_id": "AB_AND_b0.50",
+            "state": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "n_cause_ties": 3,
+            "n_effect_ties": 2,
+            "phis": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.2360518069647443,
+              -0.2360518069647443
+            ],
+            "spread": 0.2360518069647443
+          }
+        ]
+      }
+    },
+    {
+      "id": "PYPHI-SW-04",
+      "severity": "Medium",
+      "location": "pyphi/network.py:93-105",
+      "title": "Network(tpm, cm=None) defaults to all-ones CM, defeating is_strong() short-circuit on beta=0 read-only backchannel",
+      "evidence": {
+        "exact_cm_ms_16_states": 24.361,
+        "cm_none_ms_16_states": 459.75,
+        "slowdown_factor": 18.87
+      }
+    }
+  ],
+  "precision_diffs": [],
+  "infer_cm_mismatches": []
+}

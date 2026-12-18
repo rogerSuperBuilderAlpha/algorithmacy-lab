@@ -1,0 +1,94 @@
+{
+  "pyphi_commit": "b78d0e342d37175cbd55cf35a6d52ae035b4c50f",
+  "c3_integrity": {
+    "pinned_commit": "b78d0e342d37175cbd55cf35a6d52ae035b4c50f",
+    "total_py_files": 77,
+    "modified_files": 0,
+    "modified_list": [],
+    "pass": true,
+    "graphillion_stub_present": true
+  },
+  "defects_reproduced": 8,
+  "defects": [
+    {
+      "id": "PYPHI-01",
+      "title": "Negative raw sia.phi values returned unclamped by new_big_phi.sia()",
+      "file_line": "pyphi/new_big_phi/__init__.py:251-258",
+      "reproduced": true,
+      "count": 2839,
+      "min_raw_phi": -2.321525565537194,
+      "detail": "evaluate_partition() sets phi = min(cause.phi, effect.phi) without clamping at 0.0, yielding strictly negative sia.phi values."
+    },
+    {
+      "id": "PYPHI-02",
+      "title": "StateUnreachableError raised on deterministic (eps=0.0) background-conditioned subsystems",
+      "file_line": "pyphi/validate.py:121-132 (called from pyphi/subsystem.py:110-111)",
+      "reproduced": true,
+      "count_full": 49,
+      "count_subset": 432,
+      "count_total": 481,
+      "detail": "validate.state_reachable() checks reachability on background-conditioned effect_tpm, raising StateUnreachableError on deterministic corners."
+    },
+    {
+      "id": "PYPHI-03",
+      "title": "StateUnreachableError lacks __reduce__; pickling doubles message and corrupts .state",
+      "file_line": "pyphi/exceptions.py:13-19",
+      "reproduced": true,
+      "count": 481,
+      "example": {
+        "orig_state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "orig_msg": "The state (1, 0, 0, 0) cannot be reached in the given TPM.",
+        "unpickled_state_type": "tuple",
+        "unpickled_msg": "The state The state (1, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      },
+      "detail": "Unpickling passes formatted message string back into __init__(self, state), replacing tuple .state with str and duplicating the error text."
+    },
+    {
+      "id": "PYPHI-04",
+      "title": "Dead-code bug in sia(): checks partitions == GENERAL inside if partitions is None",
+      "file_line": "pyphi/new_big_phi/__init__.py:350-360",
+      "reproduced": true,
+      "detail": "is_disconnecting_partition filter_func is unreachable because partitions is guaranteed None on line 352; meant partition_scheme == GENERAL."
+    },
+    {
+      "id": "PYPHI-05",
+      "title": "sia() MapReduce short-circuits on first non-positive partition (order-dependent MIP)",
+      "file_line": "pyphi/new_big_phi/__init__.py:380-392",
+      "reproduced": true,
+      "detail": "shortcircuit_func=utils.is_falsy halts partition scan at the first partition with phi <= 0 (including negative phi), making raw sia.phi depend on partition enumeration order."
+    },
+    {
+      "id": "PYPHI-06",
+      "title": "Exact coarse-grained macro state-by-state TPM rejected by ConditionallyDependentError",
+      "file_line": "pyphi/validate.py:67-82 (pyphi/network.py)",
+      "reproduced": true,
+      "count": 67,
+      "detail": "Uniform micro-state coarse-graining of a conditionally independent micro TPM produces a mixture of product distributions that violates conditional independence across macro nodes; Network(macro_sbs) raises ConditionallyDependentError, forcing state-by-node marginalization."
+    },
+    {
+      "id": "PYPHI-07",
+      "title": "Node-relabeling asymmetry in sia() under node index permutations",
+      "file_line": "pyphi/new_big_phi/__init__.py:380-408",
+      "reproduced": true,
+      "raw_asymmetries": 124,
+      "clamped_asymmetries": 0,
+      "max_raw_diff": 0.7606718057179203,
+      "max_clamped_diff": 0.0,
+      "detail": "Short-circuiting and exact-equality tie handling depend on node-index partition ordering, producing relabeling discrepancies."
+    },
+    {
+      "id": "PYPHI-08",
+      "title": "Packaging/ergonomics: pyphi.__version__ is missing and PROGRESS_BARS defaults to True",
+      "file_line": "pyphi/__init__.py & pyphi/conf.py (defaults)",
+      "reproduced": true,
+      "has_version": false,
+      "default_progress_bars": true,
+      "detail": "Package exposes no __version__ attribute for provenance logging, and PROGRESS_BARS=True floods stderr in non-interactive runs unless overridden."
+    }
+  ]
+}

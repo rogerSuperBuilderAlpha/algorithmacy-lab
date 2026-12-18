@@ -1,0 +1,258 @@
+{
+  "mode": "full",
+  "study": "platform_enshittification_phase_transition_n4",
+  "date": "2026-12-18",
+  "n_unique_systems": 294,
+  "total_sia_calls": 51744,
+  "elapsed_s": 119.65,
+  "controls": {
+    "C1_stage1_A_decoupling": {
+      "pass": true,
+      "max_A_subset_pos_states": 0
+    },
+    "C2_exact_UB_symmetry_pos": {
+      "pass": true,
+      "max_tpm_err": 0.0,
+      "pos_breaks": 0,
+      "max_pos_diff": 3.3306690738754696e-16
+    },
+    "C3_stage3_extractive_closure": {
+      "pass": true,
+      "forbidden_subset_pos_states": 0,
+      "min_PA_win_share": 1.0
+    },
+    "C4_high_noise_collapse": {
+      "pass": true,
+      "total_pos_states_at_eps_0_50": 0
+    }
+  },
+  "hypotheses": {
+    "H1_sharp_stage1_to_stage3_flip": {
+      "verdict": "REFUTED",
+      "tau0_UBP_share": {
+        "AND": 0.14285714285714285,
+        "MAJ": 0.25,
+        "XOR": 1.0
+      },
+      "tau1_PA_share": {
+        "AND": 1.0,
+        "MAJ": 1.0,
+        "XOR": 1.0
+      },
+      "tau_PA_star": {
+        "AND": 0.65,
+        "MAJ": 0.65,
+        "XOR": 0.7
+      }
+    },
+    "H2_stage2_BP_business_capture": {
+      "verdict": "SUPPORTED",
+      "BP_share_at_u0_x02": {
+        "AND": 0.6666666666666666,
+        "MAJ": 0.8333333333333334,
+        "XOR": 1.0
+      },
+      "U_inclusion_at_u0_x02": {
+        "AND": 0.0,
+        "MAJ": 0.0,
+        "XOR": 0.0
+      },
+      "rules_BP_gt_50pct": 3,
+      "rules_U_lt_25pct": 3
+    },
+    "H3_XOR_extraction_resistance": {
+      "verdict": "REFUTED",
+      "mean_UBP_phi_tau_0_to_04": {
+        "AND": 0.131386429317573,
+        "MAJ": 0.04797272885967699,
+        "XOR": 0.14750779551393148
+      },
+      "margin_XOR_minus_AND": 0.016121366196358483,
+      "margin_XOR_minus_MAJ": 0.09953506665425449,
+      "tau_PA_star": {
+        "AND": 0.65,
+        "MAJ": 0.65,
+        "XOR": 0.7
+      },
+      "later_or_equal_ok": true
+    },
+    "H4_interop_only_escapes_not_reintegrates": {
+      "verdict": "SUPPORTED",
+      "UB_share_e0": {
+        "AND": 0.0,
+        "MAJ": 0.0,
+        "XOR": 0.0
+      },
+      "UB_share_e1": {
+        "AND": 0.5714285714285714,
+        "MAJ": 0.8571428571428571,
+        "XOR": 0.6666666666666666
+      },
+      "max_WHOLE4_or_UBP_share": 0.0
+    },
+    "H5_exit_discipline_restores_multisided": {
+      "verdict": "REFUTED",
+      "PA_share_e0": {
+        "AND": 1.0,
+        "MAJ": 0.6666666666666666,
+        "XOR": 0.8888888888888888
+      },
+      "PA_share_e1": {
+        "AND": 0.0,
+        "MAJ": 0.0,
+        "XOR": 0.0
+      },
+      "multisided_share_e06_e08": {
+        "AND": {
+          "e0.6": 0.07692307692307693,
+          "e0.8": 0.0,
+          "max": 0.07692307692307693
+        },
+        "MAJ": {
+          "e0.6": 0.0,
+          "e0.8": 0.0,
+          "max": 0.0
+        },
+        "XOR": {
+          "e0.6": 0.0,
+          "e0.8": 0.0,
+          "max": 0.0
+        }
+      },
+      "rules_restored_ge_50pct": 0
+    },
+    "H6_monotonic_noise_decay_invariant_phase": {
+      "verdict": "REFUTED",
+      "strictly_decreasing_series": "9/9",
+      "modal_invariant_stage1_stage3": false,
+      "series": {
+        "Stage1_AND": {
+          "mean_best_phi": [
+            0.8703878112081158,
+            0.711553341599878,
+            0.4177026833126975,
+            0.16614456775539518
+          ],
+          "strictly_decreasing": true,
+          "modals_001_005_015": [
+            "BP",
+            "BP",
+            "BP"
+          ]
+        },
+        "Stage1_MAJ": {
+          "mean_best_phi": [
+            0.3897654871481292,
+            0.36601855711273495,
+            0.29688840071163913,
+            0.1640429842234764
+          ],
+          "strictly_decreasing": true,
+          "modals_001_005_015": [
+            "BP",
+            "BP",
+            "BP"
+          ]
+        },
+        "Stage1_XOR": {
+          "mean_best_phi": [
+            0.738899152189273,
+            0.6887756664123554,
+            0.5250938489689092,
+            0.23472941971718925
+          ],
+          "strictly_decreasing": true,
+          "modals_001_005_015": [
+            "UBP",
+            "UBP",
+            "UBP"
+          ]
+        },
+        "Stage2_AND": {
+          "mean_best_phi": [
+            0.16374567515171426,
+            0.14617511539824235,
+            0.10307379915006495,
+            0.050189669881978094
+          ],
+          "strictly_decreasing": true,
+          "modals_001_005_015": [
+            "BP",
+            "BP",
+            "BP"
+          ]
+        },
+        "Stage2_MAJ": {
+          "mean_best_phi": [
+            0.10440645768203757,
+            0.09581517169358886,
+            0.0688619245467918,
+            0.03644756182565852
+          ],
+          "strictly_decreasing": true,
+          "modals_001_005_015": [
+            "BP",
+            "BP",
+            "BP"
+          ]
+        },
+        "Stage2_XOR": {
+          "mean_best_phi": [
+            0.08265461430400818,
+            0.07540110569307905,
+            0.056301544347301696,
+            0.036623494191244194
+          ],
+          "strictly_decreasing": true,
+          "modals_001_005_015": [
+            "BP",
+            "BP",
+            "BP"
+          ]
+        },
+        "Stage3_AND": {
+          "mean_best_phi": [
+            0.4829444858709088,
+            0.4178572376234958,
+            0.2765494271236254,
+            0.11892957265670918
+          ],
+          "strictly_decreasing": true,
+          "modals_001_005_015": [
+            "PA",
+            "PA",
+            "PA"
+          ]
+        },
+        "Stage3_MAJ": {
+          "mean_best_phi": [
+            0.3930309073435031,
+            0.35829371987303904,
+            0.2706865952782349,
+            0.14114127709690122
+          ],
+          "strictly_decreasing": true,
+          "modals_001_005_015": [
+            "PA",
+            "PA",
+            "PA"
+          ]
+        },
+        "Stage3_XOR": {
+          "mean_best_phi": [
+            0.4926999447775034,
+            0.46172070455634884,
+            0.3712072847296986,
+            0.20505098733915378
+          ],
+          "strictly_decreasing": true,
+          "modals_001_005_015": [
+            "PA",
+            "PA",
+            "PA"
+          ]
+        }
+      }
+    }
+  }
+}

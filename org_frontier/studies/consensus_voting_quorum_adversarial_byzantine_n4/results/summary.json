@@ -1,0 +1,212 @@
+{
+  "study": "consensus_voting_quorum_adversarial_byzantine_n4",
+  "date": "2026-12-18",
+  "elapsed_sec": 350.4420314829913,
+  "n_unique_networks": 200,
+  "controls": {
+    "C1_S4_q0_symmetry": {
+      "pass": true,
+      "max_tpm_err": 0.0
+    },
+    "C2_S3_and_V2V3_symmetry": {
+      "pass": true,
+      "max_s3_tpm_err": 0.0,
+      "max_v2v3_tpm_err": 0.0
+    },
+    "C3_CF_q05_equals_RN_q10": {
+      "pass": true,
+      "max_tpm_err": 0.0,
+      "max_phi_err": 0.0
+    },
+    "C4_pure_noise_floor": {
+      "pass": true,
+      "max_phi": 0.0
+    }
+  },
+  "hypotheses": {
+    "H1_passive_quarantine": {
+      "supported": false,
+      "max_whole_phi_passive_q1": 0.0,
+      "honest_triad_unique_win_rates": {
+        "Crash_Zero": {
+          "honest_unique_wins": 0,
+          "n_pos": 8,
+          "rate": 0.0
+        },
+        "Random_Noise": {
+          "honest_unique_wins": 0,
+          "n_pos": 21,
+          "rate": 0.0
+        }
+      }
+    },
+    "H2_unanimity_crash_vs_babble": {
+      "supported": true,
+      "crash_zero_mean_max_phi": 0.0,
+      "random_noise_mean_max_phi": 0.2875146877142889
+    },
+    "H3_contrarian_hijacking": {
+      "supported": false,
+      "per_rule_mean_whole_phi": {
+        "Majority_2of3": 0.0,
+        "Supermajority_3of4": 0.0,
+        "Unanimous_AND": 1.3345145955008139e-18,
+        "Parity_XOR": 0.05787451956771763
+      },
+      "whole_unique_wins": 2,
+      "n_pos": 27,
+      "whole_unique_win_rate": 0.07407407407407407
+    },
+    "H4_contrarian_v_shape": {
+      "supported": false,
+      "max_whole_phi_at_q05": 0.0,
+      "rebound": {
+        "Majority_2of3": {
+          "q0": 0.47642081450119844,
+          "q1": 0.0,
+          "ratio": 0.0
+        },
+        "Supermajority_3of4": {
+          "q0": 0.0,
+          "q1": 0.0,
+          "ratio": 0.0
+        },
+        "Unanimous_AND": {
+          "q0": 0.5187361827681504,
+          "q1": 1.3345145955008139e-18,
+          "ratio": 2.572626779916134e-18
+        },
+        "Parity_XOR": {
+          "q0": 0.05787451956771763,
+          "q1": 0.05787451956771763,
+          "ratio": 1.0
+        }
+      },
+      "rules_ge_80pct": 1
+    },
+    "H5_equivocation_split_binding": {
+      "supported": false,
+      "whole_unique_wins": 4,
+      "n_pos": 24,
+      "whole_unique_win_rate": 0.16666666666666666,
+      "mean_whole_phi_equivocating": 0.09242634676612667,
+      "mean_whole_phi_random_noise": 0.0,
+      "delta_vs_rn": 0.09242634676612667,
+      "threshold_rel_changes": {
+        "Majority_2of3": {
+          "q0": 0.47642081450119844,
+          "q1": 0.31183086749678907,
+          "rel_change": 0.3454717803980316
+        },
+        "Supermajority_3of4": {
+          "q0": 0.0,
+          "q1": 0.0,
+          "rel_change": 0.0
+        }
+      }
+    },
+    "H6_rule_hierarchy_and_noise": {
+      "supported": false,
+      "rule_means_eps05": {
+        "Majority_2of3": 0.1706168960355044,
+        "Supermajority_3of4": 2.8683327835123153e-19,
+        "Unanimous_AND": 0.1360775758104873,
+        "Parity_XOR": 0.025903142918745504
+      },
+      "xor_is_top": false,
+      "xor_over_and_ratio": 0.19035570529872115,
+      "noise_drop_pairs": 13,
+      "noise_pair_details": {
+        "Majority_2of3:Crash_Zero": {
+          "eps05": 0.19291585038084602,
+          "eps15": 0.10564282481690701,
+          "dropped": true
+        },
+        "Majority_2of3:Random_Noise": {
+          "eps05": 0.17481831492365407,
+          "eps15": 0.09619610784722701,
+          "dropped": true
+        },
+        "Majority_2of3:Contrarian_Flip": {
+          "eps05": 0.12480462223393737,
+          "eps15": 0.06864901564636046,
+          "dropped": true
+        },
+        "Majority_2of3:Equivocating_Split": {
+          "eps05": 0.18992879660358014,
+          "eps15": 0.10533700742192034,
+          "dropped": true
+        },
+        "Supermajority_3of4:Crash_Zero": {
+          "eps05": 0.0,
+          "eps15": 0.0,
+          "dropped": false
+        },
+        "Supermajority_3of4:Random_Noise": {
+          "eps05": 0.0,
+          "eps15": 0.0,
+          "dropped": false
+        },
+        "Supermajority_3of4:Contrarian_Flip": {
+          "eps05": 0.0,
+          "eps15": 0.0,
+          "dropped": false
+        },
+        "Supermajority_3of4:Equivocating_Split": {
+          "eps05": 1.1473331134049261e-18,
+          "eps15": 9.099371326689015e-19,
+          "dropped": true
+        },
+        "Unanimous_AND:Crash_Zero": {
+          "eps05": 0.18155766396885262,
+          "eps15": 0.08402178209345587,
+          "dropped": true
+        },
+        "Unanimous_AND:Random_Noise": {
+          "eps05": 0.13201785360699536,
+          "eps15": 0.06228672127765365,
+          "dropped": true
+        },
+        "Unanimous_AND:Contrarian_Flip": {
+          "eps05": 0.1125277628108254,
+          "eps15": 0.052532138274162955,
+          "dropped": true
+        },
+        "Unanimous_AND:Equivocating_Split": {
+          "eps05": 0.11820702285527582,
+          "eps15": 0.06214274947786158,
+          "dropped": true
+        },
+        "Parity_XOR:Crash_Zero": {
+          "eps05": 0.030774546071910568,
+          "eps15": 0.021609513607418897,
+          "dropped": true
+        },
+        "Parity_XOR:Random_Noise": {
+          "eps05": 0.01649027281684748,
+          "eps15": 0.013532888446376973,
+          "dropped": true
+        },
+        "Parity_XOR:Contrarian_Flip": {
+          "eps05": 0.026499953186816,
+          "eps15": 0.02181868096058704,
+          "dropped": true
+        },
+        "Parity_XOR:Equivocating_Split": {
+          "eps05": 0.029847799599407955,
+          "eps15": 0.024493027005124283,
+          "dropped": true
+        }
+      }
+    }
+  },
+  "pyphi_audit_summary": {
+    "total_unique_networks": 200,
+    "total_sia_calls": 34496,
+    "total_negative_phi_calls": 5844,
+    "negative_phi_rate": 0.16941094619666047,
+    "worst_negative_phi": -1.6326030272578034,
+    "total_unreachable_errors": 704,
+    "total_system_state_tied_calls": 31648
+  }
+}

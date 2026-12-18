@@ -1,0 +1,5 @@
+# Backlog — `iit3_vs_iit4_stochastic_mc`
+
+1. **Upstream PyPhi 4.0 PR — `sia_minimization_key` discontinuity & `PRECISION` sensitivity (`pyphi/new_big_phi/__init__.py:291-295`):** Open an empirically grounded issue/PR documenting the 1.0-bit jump discontinuity at `ε = 1e-6` between `PRECISION=6` (`1.999993`) and `PRECISION=12` (`0.999997`) on 2-node deterministic subsystems when bidirectional and unidirectional cuts tie on `normalized_phi`.
+2. **Full 112-orbit stochastic census:** Extend Panel B from the 25 targeted orbits to all 112 symmetry orbits at `ε = 0.01` to measure the exact global 4,096-form IIT 3.0 vs IIT 4.0 major-complex agreement rate once the zero-noise tie artifact is removed.
+3. **Asymmetric / non-uniform noise on the 7 strongly connected non-binding orbits:** Verify whether heterogeneous per-node noise (`ε_W ≠ ε_S ≠ ε_C`) also keeps `Φ_4 = 0` on all 7 strongly connected non-binding orbits, or whether breaking bit-flip symmetry ever induces positive IIT 4.0 integration.

@@ -1,0 +1,12 @@
+defect_id,module,severity,total_probes,baseline_failures,individual_patch_passes,all_patches_passes
+PYPHI-NVCT-01,pyphi/timescale.py,Critical,15,15,15,15
+PYPHI-NVCT-02,pyphi/network.py,High,13,13,13,13
+PYPHI-NVCT-03,pyphi/network.py,High,4,4,4,4
+PYPHI-NVCT-04,pyphi/node.py,High,11,11,11,11
+PYPHI-NVCT-05,pyphi/connectivity.py,High,13,13,13,13
+PYPHI-NVCT-06,pyphi/convert.py,High,13,13,13,13
+PYPHI-NVCT-07,pyphi/convert.py,High,8,8,8,8
+PYPHI-NVCT-08,pyphi/validate.py,High,10,10,10,10
+PYPHI-NVCT-09,pyphi/validate.py,High,6,6,6,6
+PYPHI-NVCT-10,pyphi/utils.py,Medium,9,9,9,9
+PYPHI-NVCT-11,pyphi/utils.py,Medium,15,15,15,15

@@ -1,0 +1,220 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "pyphi_precision": 13,
+  "graphillion_stub": true,
+  "elapsed_s": 1139.153,
+  "reversal_symmetry": {
+    "sym_systems_tested": 60,
+    "sym_systems_with_any_break": 47,
+    "sym_systems_break_rate": 0.7833333333333333,
+    "c2_positive_phi_checked": 153,
+    "c2_positive_phi_mismatches": 0,
+    "c2_max_positive_phi_diff": 4.440892098500626e-16,
+    "negative_phi_systems_broken": 45,
+    "negative_phi_total_breaks": 222,
+    "negative_phi_max_diff": 2.5911591582670024,
+    "negative_phi_example": {
+      "sys_id": "bypass_mid__gamma=1.0__noisy_or__eps=0.0",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "reversed_state": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_orig": -2.6552349094757273,
+      "phi_reversed": -0.06407575120872472,
+      "abs_diff": 2.5911591582670024
+    },
+    "maximal_complex_systems_broken": 24,
+    "maximal_complex_total_breaks": 49,
+    "maximal_complex_example": {
+      "sys_id": "chain_depth__L=5__copy_maj__eps=0.0",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reversed_state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mc_orig_indices": [
+        2,
+        3,
+        4
+      ],
+      "mc_orig_phi": 0.41503749927884376,
+      "mc_rev_indices": [
+        2,
+        3,
+        4
+      ],
+      "expected_rev_indices": [
+        0,
+        1,
+        2
+      ],
+      "mc_rev_phi": 0.41503749927884376
+    },
+    "null_phi_structure_no_node_indices_count": 73
+  },
+  "partition_preordering": {
+    "phi_le_0_states_tested": 40,
+    "default_median_partitions": 4,
+    "ordered_median_partitions": 2,
+    "default_mean_partitions": 8.625,
+    "ordered_mean_partitions": 9.6,
+    "speedup_ratio": 0.9904092425782987,
+    "positive_phi_checked": 0,
+    "positive_phi_mismatches": 0,
+    "negative_phi_changed_by_reorder": 21,
+    "negative_phi_reorder_max_diff": 0.19498750024038536
+  },
+  "upstream_issues": [
+    {
+      "id": "PYPHI-CHAIN-01",
+      "severity": "High",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "368-395",
+      "title": "Early-stop on negative sia.phi breaks A <-> B node-reversal invariance on n=5 chains",
+      "mechanism": "MapReduce(..., shortcircuit_func=utils.is_falsy) halts at the first partition with phi <= 0 in lexicographic node-index order, so reversing (A,M1,M2,M3,B) -> (B,M3,M2,M1,A) visits partitions in a different order and returns a different negative sia.phi.",
+      "reproducer": {
+        "sys_id": "bypass_mid__gamma=1.0__noisy_or__eps=0.0",
+        "state": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "reversed_state": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "phi_orig": -2.6552349094757273,
+        "phi_reversed": -0.06407575120872472,
+        "abs_diff": 2.5911591582670024
+      }
+    },
+    {
+      "id": "PYPHI-CHAIN-02",
+      "severity": "Medium",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "570-586",
+      "title": "maximal_complex() silent tie-breaking breaks A <-> B reversal symmetry and returns NullPhiStructure on empty complexes",
+      "mechanism": "max(irreducible_complexes(...), default=NullPhiStructure()) keeps the first tied subset in reachable_subsystems order, causing mirror-symmetric chains to pick different endpoints/subchains under reversal; NullPhiStructure lacks node_indices.",
+      "reproducer": {
+        "sys_id": "chain_depth__L=5__copy_maj__eps=0.0",
+        "state": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reversed_state": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mc_orig_indices": [
+          2,
+          3,
+          4
+        ],
+        "mc_orig_phi": 0.41503749927884376,
+        "mc_rev_indices": [
+          2,
+          3,
+          4
+        ],
+        "expected_rev_indices": [
+          0,
+          1,
+          2
+        ],
+        "mc_rev_phi": 0.41503749927884376
+      }
+    },
+    {
+      "id": "PYPHI-CHAIN-03",
+      "severity": "Medium",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "345-395",
+      "title": "Default SET_UNI/BI partition order on n=5 chains (1,061 partitions) lacks ascending-TV pre-ordering",
+      "mechanism": "Pre-ordering partitions by ascending directed-cut TV reduces evaluations on strongly-connected Phi<=0 states while preserving 100% of positive Phi values."
+    },
+    {
+      "id": "PYPHI-CHAIN-04",
+      "severity": "High",
+      "file": "pyphi/tpm.py",
+      "lines": "470-476",
+      "title": "ExplicitTPM.infer_cm() uses exact float inequality (!=), sensitive to floating-point rounding",
+      "mechanism": "Comparing marginal/conditional TPM entries with != instead of np.isclose(..., atol=1e-12) risks inventing ghost edges in stochastic chains."
+    },
+    {
+      "id": "PYPHI-CHAIN-05",
+      "severity": "High",
+      "file": "pyphi/network.py",
+      "lines": "93-105",
+      "title": "Network(tpm, cm=None) defaults to all-ones CM, bypassing is_strong() for 28.7x-41.2x slowdown on n=5 chains",
+      "mechanism": "Omitting cm builds an all-ones connectivity matrix instead of inferring sparsity, defeating connectivity.is_strong() on decoupled (C1) and feedforward (beta_back=0) n=5 chains.",
+      "reproducer": {
+        "control_c1_decoupled_m2": {
+          "with_explicit_cm_ms": 1.3,
+          "with_cm_none_ms": 37.27,
+          "slowdown_x": 28.7,
+          "phi_both": 0
+        },
+        "asym_dir_beta0": {
+          "with_explicit_cm_ms": 0.8,
+          "with_cm_none_ms": 33.02,
+          "slowdown_x": 41.2,
+          "phi_both": 0
+        }
+      }
+    }
+  ],
+  "sweep_aggregates": {
+    "total_systems": 240,
+    "total_neg_phi_evals": 18691,
+    "worst_neg_phi": -3.7104152612918035,
+    "total_spurious_pyphi_cm_edges": 0,
+    "total_silent_tie_states": 884,
+    "total_unreachable_states": 373,
+    "total_zero_tv_ce_fn": 0,
+    "total_zero_tv_eff_fn": 7
+  },
+  "cm_none_benchmark": {
+    "control_c1_decoupled_m2": {
+      "with_explicit_cm_ms": 1.3,
+      "with_cm_none_ms": 37.27,
+      "slowdown_x": 28.7,
+      "phi_both": 0
+    },
+    "asym_dir_beta0": {
+      "with_explicit_cm_ms": 0.8,
+      "with_cm_none_ms": 33.02,
+      "slowdown_x": 41.2,
+      "phi_both": 0
+    }
+  }
+}

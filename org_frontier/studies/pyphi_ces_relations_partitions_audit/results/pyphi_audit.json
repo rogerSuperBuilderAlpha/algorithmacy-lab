@@ -1,0 +1,393 @@
+{
+  "pyphi_version": "unknown",
+  "pyphi_file_count": 77,
+  "c1_site_packages_untouched": true,
+  "graphillion_stub_disclosed": true,
+  "issues_count": 7,
+  "issues": [
+    {
+      "id": "PYPHI-CES-01",
+      "severity": "Critical",
+      "title": "Purview tie-breaking in find_mice() breaks node-relabeling invariance of PhiStructure.big_phi and n_relations on positive-sia systems",
+      "location": "pyphi/subsystem.py:1089-1155; pyphi/compute/subsystem.py:29-70",
+      "evidence": {
+        "positive_sia_pairs_tested": 51,
+        "positive_sia_pairs_broken": 9,
+        "max_drift": 11,
+        "sample_breaks": [
+          {
+            "network": "n3_C3_self_AND_e0.00",
+            "state": [
+              1,
+              1,
+              1
+            ],
+            "perm": [
+              2,
+              1,
+              0
+            ],
+            "orig": {
+              "sia_phi": 2.0,
+              "n_distinctions": 7,
+              "sum_phi_distinctions": 9.5,
+              "min_distinction_phi": 0.5,
+              "n_relations": 87,
+              "sum_phi_relations": 30.666666666666664,
+              "big_phi": 40.166666666666664
+            },
+            "permuted": {
+              "sia_phi": 2.0,
+              "n_distinctions": 7,
+              "sum_phi_distinctions": 9.5,
+              "min_distinction_phi": 0.5,
+              "n_relations": 98,
+              "sum_phi_relations": 33.75,
+              "big_phi": 43.25
+            },
+            "drifts": {
+              "sia_phi": 0.0,
+              "n_distinctions": 0,
+              "sum_phi_distinctions": 0.0,
+              "n_relations": 11,
+              "sum_phi_relations": 3.0833333333333357,
+              "big_phi": 3.0833333333333357
+            }
+          },
+          {
+            "network": "n3_C3_self_AND_e0.05",
+            "state": [
+              1,
+              1,
+              1
+            ],
+            "perm": [
+              2,
+              1,
+              0
+            ],
+            "orig": {
+              "sia_phi": 1.5878575029692834,
+              "n_distinctions": 7,
+              "sum_phi_distinctions": 7.9788155175423014,
+              "min_distinction_phi": 0.43124823812503255,
+              "n_relations": 87,
+              "sum_phi_relations": 25.86246736156071,
+              "big_phi": 33.84128287910301
+            },
+            "permuted": {
+              "sia_phi": 1.5878575029692834,
+              "n_distinctions": 7,
+              "sum_phi_distinctions": 7.9788155175423014,
+              "min_distinction_phi": 0.43124823812503255,
+              "n_relations": 98,
+              "sum_phi_relations": 28.521831496665076,
+              "big_phi": 36.500647014207374
+            },
+            "drifts": {
+              "sia_phi": 0.0,
+              "n_distinctions": 0,
+              "sum_phi_distinctions": 0.0,
+              "n_relations": 11,
+              "sum_phi_relations": 2.659364135104365,
+              "big_phi": 2.6593641351043615
+            }
+          },
+          {
+            "network": "n3_Asym3_AND_e0.00",
+            "state": [
+              1,
+              1,
+              1
+            ],
+            "perm": [
+              1,
+              2,
+              0
+            ],
+            "orig": {
+              "sia_phi": 2.0,
+              "n_distinctions": 3,
+              "sum_phi_distinctions": 2.0,
+              "min_distinction_phi": 0.5,
+              "n_relations": 6,
+              "sum_phi_relations": 2.0,
+              "big_phi": 4.0
+            },
+            "permuted": {
+              "sia_phi": 2.0,
+              "n_distinctions": 3,
+              "sum_phi_distinctions": 2.0,
+              "min_distinction_phi": 0.5,
+              "n_relations": 4,
+              "sum_phi_relations": 1.5,
+              "big_phi": 3.5
+            },
+            "drifts": {
+              "sia_phi": 0.0,
+              "n_distinctions": 0,
+              "sum_phi_distinctions": 0.0,
+              "n_relations": 2,
+              "sum_phi_relations": 0.5,
+              "big_phi": 0.5
+            }
+          },
+          {
+            "network": "n3_Asym3_AND_e0.00",
+            "state": [
+              1,
+              1,
+              1
+            ],
+            "perm": [
+              2,
+              1,
+              0
+            ],
+            "orig": {
+              "sia_phi": 2.0,
+              "n_distinctions": 3,
+              "sum_phi_distinctions": 2.0,
+              "min_distinction_phi": 0.5,
+              "n_relations": 6,
+              "sum_phi_relations": 2.0,
+              "big_phi": 4.0
+            },
+            "permuted": {
+              "sia_phi": 2.0,
+              "n_distinctions": 3,
+              "sum_phi_distinctions": 2.0,
+              "min_distinction_phi": 0.5,
+              "n_relations": 4,
+              "sum_phi_relations": 1.5,
+              "big_phi": 3.5
+            },
+            "drifts": {
+              "sia_phi": 0.0,
+              "n_distinctions": 0,
+              "sum_phi_distinctions": 0.0,
+              "n_relations": 2,
+              "sum_phi_relations": 0.5,
+              "big_phi": 0.5
+            }
+          }
+        ]
+      },
+      "pr_sketch": "Preserve all tied purviews (or resolve purview ties via a permutation-invariant criterion / warn and expose tied PhiStructures) instead of silently picking the first tuple in node-index order.",
+      "patch_verified": null
+    },
+    {
+      "id": "PYPHI-CES-02",
+      "severity": "High",
+      "title": "Dead code (if partitions == 'GENERAL': inside if partitions is None:) silently disables disconnecting-partition filter in new_big_phi.sia()",
+      "location": "pyphi/new_big_phi/__init__.py:351-365",
+      "evidence": {
+        "networks_tested": 5,
+        "networks_with_leaked_non_disconnecting_cuts": 5,
+        "networks_with_wrong_phi": 2,
+        "all_general_diffs": [
+          {
+            "network": "n3_K3_AND_e0.05",
+            "state": "111",
+            "raw_count": 64,
+            "disconnecting_count": 47,
+            "non_disconnecting_leaked": 17,
+            "buggy_phi": 4.600235003428622,
+            "fixed_phi": 4.600235003428622,
+            "phi_diff": 0.0,
+            "buggy_cut_disconnects": true
+          },
+          {
+            "network": "n3_K3_XOR_e0.05",
+            "state": "111",
+            "raw_count": 64,
+            "disconnecting_count": 47,
+            "non_disconnecting_leaked": 17,
+            "buggy_phi": -0.24476220574573096,
+            "fixed_phi": -0.24476220574573096,
+            "phi_diff": 0.0,
+            "buggy_cut_disconnects": true
+          },
+          {
+            "network": "n3_K3_MAJ_e0.05",
+            "state": "111",
+            "raw_count": 64,
+            "disconnecting_count": 47,
+            "non_disconnecting_leaked": 17,
+            "buggy_phi": 0.0,
+            "fixed_phi": 0.0,
+            "phi_diff": 0.0,
+            "buggy_cut_disconnects": false
+          },
+          {
+            "network": "n3_Asym3_AND_e0.05",
+            "state": "111",
+            "raw_count": 64,
+            "disconnecting_count": 57,
+            "non_disconnecting_leaked": 7,
+            "buggy_phi": 0.0,
+            "fixed_phi": 0.7939287514846416,
+            "phi_diff": 0.7939287514846416,
+            "buggy_cut_disconnects": false
+          },
+          {
+            "network": "n3_Asym3_XOR_e0.05",
+            "state": "111",
+            "raw_count": 64,
+            "disconnecting_count": 57,
+            "non_disconnecting_leaked": 7,
+            "buggy_phi": 0.0,
+            "fixed_phi": 0.43863466932853135,
+            "phi_diff": 0.43863466932853135,
+            "buggy_cut_disconnects": false
+          }
+        ]
+      },
+      "pr_sketch": "Change (if partitions == 'GENERAL':) to (if partition_scheme == 'GENERAL':).",
+      "patch_verified": "PATCH-01"
+    },
+    {
+      "id": "PYPHI-CES-03",
+      "severity": "High",
+      "title": "config.VALIDATE_SUBSYSTEM_STATES = False is completely ineffective for unreachable states (tpm.backward_tpm raises unconditionally even on full-network Subsystems), while maximal_complex() silently swallows StateUnreachableError and returns NullPhiStructure",
+      "location": "pyphi/tpm.py:675-705; pyphi/subsystem.py:110-115; pyphi/new_big_phi/__init__.py:567-582",
+      "evidence": {
+        "unreachable_tested": 8,
+        "full_subsystem_still_raises": 8,
+        "proper_subsystem_still_raises": 8,
+        "maximal_complex_returns_NullPhiStructure": 8,
+        "reducible_ps_tests": [
+          {
+            "case": "n3_feedforward_not_strong",
+            "sia_type": "NullSystemIrreducibilityAnalysis",
+            "sia_phi": 0.0,
+            "bool_ps": false,
+            "n_distinctions": 1,
+            "n_relations": 0,
+            "big_phi": 0.8796994476284118
+          },
+          {
+            "case": "n3_K3_AND_e0.05_100",
+            "sia_type": "SystemIrreducibilityAnalysis",
+            "sia_phi": 0.0,
+            "bool_ps": false,
+            "n_distinctions": 2,
+            "n_relations": 3,
+            "big_phi": 0.8941877057936172
+          },
+          {
+            "case": "n3_K3_XOR_e0.05_111",
+            "sia_type": "SystemIrreducibilityAnalysis",
+            "sia_phi": -0.24476220574573096,
+            "bool_ps": false,
+            "n_distinctions": 1,
+            "n_relations": 0,
+            "big_phi": 0.8357144752469914
+          }
+        ]
+      },
+      "pr_sketch": "Honor config.VALIDATE_SUBSYSTEM_STATES in tpm.backward_tpm() (or skip backward_tpm when background_indices is empty), return NullSystemIrreducibilityAnalysis from maximal_complex(), and document/short-circuit phi_structure() when not sia.",
+      "patch_verified": "PATCH-06"
+    },
+    {
+      "id": "PYPHI-CES-04",
+      "severity": "High",
+      "title": "AnalyticalRelations breaks PhiStructure value equality, hashing, .components iteration, and jsonify.dumps(); PhiStructure.__eq__(None) raises AttributeError",
+      "location": "pyphi/relations.py:258-315; pyphi/new_big_phi/__init__.py:456-480",
+      "evidence": {
+        "ps_eq_recompute_false": true,
+        "ps_hash_mismatch": true,
+        "ps_components_crash": "TypeError: 'AnalyticalRelations' object is not iterable",
+        "ps_jsonify_crash": "TypeError: 'AnalyticalRelations' object is not iterable",
+        "ps_eq_none_crash": "AttributeError: 'NoneType' object has no attribute 'sia'"
+      },
+      "pr_sketch": "Implement __eq__, __hash__, and to_json on AnalyticalRelations; guard PhiStructure.__eq__ with isinstance(other, PhiStructure); handle non-iterable Relations in PhiStructure.components.",
+      "patch_verified": "PATCH-02"
+    },
+    {
+      "id": "PYPHI-CES-05",
+      "severity": "High",
+      "title": "RelationFace.__new__(*, phi=None) breaks copy.deepcopy(), pickle, and to_json()/from_json() on both RelationFace and Relation, and misapplies @total_ordering to __lt__ leaving >, <=, >= as frozenset subset ops",
+      "location": "pyphi/relations.py:22-96",
+      "evidence": {
+        "from_json_crash": "ValueError: phi keyword argument is required",
+        "gt_by_phi_broken": true,
+        "lt_attr_type": "<class 'function'>",
+        "relation_matrix_row": {
+          "class": "Relation",
+          "eq_recompute": true,
+          "eq_none": false,
+          "hash_ok": true,
+          "hash_match": true,
+          "deepcopy": "ERR:ValueError: phi keyword argument is required",
+          "pickle": "ERR:ValueError: phi keyword argument is required",
+          "jsonify": "OK",
+          "bool": true
+        },
+        "relation_face_matrix_row": {
+          "class": "RelationFace",
+          "eq_recompute": true,
+          "eq_none": false,
+          "hash_ok": true,
+          "hash_match": true,
+          "deepcopy": "ERR:ValueError: phi keyword argument is required",
+          "pickle": "ERR:ValueError: phi keyword argument is required",
+          "jsonify": "ERR:ValueError: phi keyword argument is required",
+          "bool": true
+        }
+      },
+      "pr_sketch": "Implement __reduce_ex__ / __deepcopy__ on RelationFace, explicitly define __le__/__gt__/__ge__ by phi, and include phi in to_json()/from_json().",
+      "patch_verified": "PATCH-04"
+    },
+    {
+      "id": "PYPHI-CES-06",
+      "severity": "High",
+      "title": "Default RELATION_COMPUTATION = CONCRETE crashes via graphillion.setset even when len(distinctions) < 2, with no automatic fallback to ANALYTICAL",
+      "location": "pyphi/conf.py:893; pyphi/relations.py:185-205",
+      "evidence": {
+        "concrete_cases": [
+          {
+            "case": "empty_ces_0_distinctions",
+            "status": "CRASH",
+            "error": "RuntimeError: graphillion stub: setset is not available"
+          },
+          {
+            "case": "singleton_ces_1_distinction",
+            "status": "CRASH",
+            "error": "RuntimeError: graphillion stub: setset is not available"
+          },
+          {
+            "case": "n2_K2_AND_phi_structure",
+            "status": "CRASH",
+            "error": "RuntimeError: graphillion stub: setset is not available"
+          }
+        ],
+        "c3_analytical_vs_bruteforce_cases": 69,
+        "c3_analytical_vs_bruteforce_max_phi_err": 2.842170943040401e-14
+      },
+      "pr_sketch": "Short-circuit all_relations() when len(distinctions) < min_degree and make graphillion optional with automatic ANALYTICAL fallback when graphillion is unavailable.",
+      "patch_verified": "PATCH-05"
+    },
+    {
+      "id": "PYPHI-CES-07",
+      "severity": "Medium",
+      "title": "NullPhiStructure crashes jsonify.dumps() with KeyError('_ties') and NullPhiStructure == None raises AttributeError",
+      "location": "pyphi/new_big_phi/__init__.py:471-505",
+      "evidence": {
+        "null_ps_matrix_row": {
+          "class": "NullPhiStructure",
+          "eq_recompute": true,
+          "eq_none": "ERR:AttributeError",
+          "hash_ok": true,
+          "hash_match": true,
+          "deepcopy": "OK",
+          "pickle": "OK",
+          "jsonify": "ERR:KeyError: '_ties'",
+          "bool": false
+        }
+      },
+      "pr_sketch": "Initialize _ties on NullSystemIrreducibilityAnalysis or access self.ties property in to_json(), and guard PhiStructure.__eq__ with isinstance(other, PhiStructure).",
+      "patch_verified": "PATCH-02"
+    }
+  ]
+}

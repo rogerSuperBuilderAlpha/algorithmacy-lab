@@ -1,0 +1,792 @@
+{
+  "pyphi_file": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/__init__.py",
+  "default_precision": 13,
+  "probes": {
+    "cm_none_vs_infer_cm_v0": [
+      {
+        "rule": "AND",
+        "t_cm_none_s": 0.21461727301357314,
+        "t_infer_cm_s": 0.008857540000462905,
+        "slowdown_ratio": 24.229895998477794,
+        "max_pos_phi_none": 0.0,
+        "min_phi_none": -0.7676922103380196,
+        "neg_states_cm_none": 2,
+        "max_pos_phi_inf": 0.0,
+        "min_phi_inf": 0.0,
+        "h_out_degree_inferred": 0
+      },
+      {
+        "rule": "XOR",
+        "t_cm_none_s": 0.18599178601289168,
+        "t_infer_cm_s": 0.01732160698156804,
+        "slowdown_ratio": 10.737559523825126,
+        "max_pos_phi_none": 0.0,
+        "min_phi_none": -0.5254867343826665,
+        "neg_states_cm_none": 2,
+        "max_pos_phi_inf": 0.0,
+        "min_phi_inf": 0.0,
+        "h_out_degree_inferred": 0
+      },
+      {
+        "rule": "MAJ",
+        "t_cm_none_s": 0.2068036450073123,
+        "t_infer_cm_s": 0.016021001007175073,
+        "slowdown_ratio": 12.90828487650019,
+        "max_pos_phi_none": 0.0,
+        "min_phi_none": -0.5334590935295097,
+        "neg_states_cm_none": 2,
+        "max_pos_phi_inf": 0.0,
+        "min_phi_inf": 0.0,
+        "h_out_degree_inferred": 0
+      }
+    ],
+    "ghost_edge_ladder": [
+      {
+        "rule": "AND",
+        "v": 0.0,
+        "h_to_p_edge_inferred": 0,
+        "elapsed_16_states_s": 0.011495988990645856,
+        "max_phi": 0.0,
+        "min_phi": 0.0,
+        "pos_states": 0,
+        "neg_states": 0
+      },
+      {
+        "rule": "AND",
+        "v": 1e-06,
+        "h_to_p_edge_inferred": 1,
+        "elapsed_16_states_s": 0.38787356799002737,
+        "max_phi": 3.227713337363724e-07,
+        "min_phi": -0.7676925645494576,
+        "pos_states": 1,
+        "neg_states": 5
+      },
+      {
+        "rule": "AND",
+        "v": 0.0001,
+        "h_to_p_edge_inferred": 1,
+        "elapsed_16_states_s": 0.35179195200908,
+        "max_phi": 3.227924528837318e-05,
+        "min_phi": -0.76772763345101,
+        "pos_states": 1,
+        "neg_states": 5
+      },
+      {
+        "rule": "AND",
+        "v": 0.01,
+        "h_to_p_edge_inferred": 1,
+        "elapsed_16_states_s": 0.553273382014595,
+        "max_phi": 0.0032491576074705026,
+        "min_phi": -0.7712543339578539,
+        "pos_states": 1,
+        "neg_states": 5
+      },
+      {
+        "rule": "XOR",
+        "v": 0.0,
+        "h_to_p_edge_inferred": 0,
+        "elapsed_16_states_s": 0.009185211005387828,
+        "max_phi": 0.0,
+        "min_phi": 0.0,
+        "pos_states": 0,
+        "neg_states": 0
+      },
+      {
+        "rule": "XOR",
+        "v": 1e-06,
+        "h_to_p_edge_inferred": 1,
+        "elapsed_16_states_s": 1.7094305039790925,
+        "max_phi": 3.2193125368019326e-07,
+        "min_phi": -0.5254875793087529,
+        "pos_states": 4,
+        "neg_states": 12
+      },
+      {
+        "rule": "XOR",
+        "v": 0.0001,
+        "h_to_p_edge_inferred": 1,
+        "elapsed_16_states_s": 1.507809061993612,
+        "max_phi": 3.219507465941218e-05,
+        "min_phi": -0.5255707860432729,
+        "pos_states": 4,
+        "neg_states": 12
+      },
+      {
+        "rule": "XOR",
+        "v": 0.01,
+        "h_to_p_edge_inferred": 1,
+        "elapsed_16_states_s": 1.0753073639934883,
+        "max_phi": 0.0032389619329548226,
+        "min_phi": -0.5300095736046604,
+        "pos_states": 4,
+        "neg_states": 12
+      },
+      {
+        "rule": "MAJ",
+        "v": 0.0,
+        "h_to_p_edge_inferred": 0,
+        "elapsed_16_states_s": 0.021544663002714515,
+        "max_phi": 0.0,
+        "min_phi": 0.0,
+        "pos_states": 0,
+        "neg_states": 0
+      },
+      {
+        "rule": "MAJ",
+        "v": 1e-06,
+        "h_to_p_edge_inferred": 1,
+        "elapsed_16_states_s": 1.1197883849963546,
+        "max_phi": 2.7830916804495956e-07,
+        "min_phi": -0.5334616397835998,
+        "pos_states": 2,
+        "neg_states": 4
+      },
+      {
+        "rule": "MAJ",
+        "v": 0.0001,
+        "h_to_p_edge_inferred": 1,
+        "elapsed_16_states_s": 0.8857204239757266,
+        "max_phi": 2.7828632800861087e-05,
+        "min_phi": -0.5337132098585331,
+        "pos_states": 2,
+        "neg_states": 4
+      },
+      {
+        "rule": "MAJ",
+        "v": 0.01,
+        "h_to_p_edge_inferred": 1,
+        "elapsed_16_states_s": 0.6910237860283814,
+        "max_phi": 0.002759997542816197,
+        "min_phi": -0.5542305426520096,
+        "pos_states": 2,
+        "neg_states": 4
+      }
+    ],
+    "backward_tpm_readonly_H_v0": [
+      {
+        "rule": "AND",
+        "max_btpm_diff": 1.1102230246251565e-16,
+        "max_phi_diff_all": 1.1102230246251565e-16,
+        "max_phi_diff_pos": 5.551115123125783e-17,
+        "max_phi_diff_neg": 1.1102230246251565e-16,
+        "worst_case": {
+          "state_4": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "phi_in_4node": -0.7456295277202943,
+          "phi_standalone_3node": -0.7456295277202942,
+          "abs_diff": 1.1102230246251565e-16,
+          "btpm_max_diff": 6.938893903907228e-18
+        }
+      },
+      {
+        "rule": "XOR",
+        "max_btpm_diff": 0.0,
+        "max_phi_diff_all": 0.0,
+        "max_phi_diff_pos": 0.0,
+        "max_phi_diff_neg": 0.0,
+        "worst_case": null
+      },
+      {
+        "rule": "MAJ",
+        "max_btpm_diff": 0.0,
+        "max_phi_diff_all": 0.0,
+        "max_phi_diff_pos": 0.0,
+        "max_phi_diff_neg": 0.0,
+        "worst_case": null
+      }
+    ],
+    "precision_6_vs_13": [
+      {
+        "rule": "AND",
+        "v": 0.01,
+        "max_abs_err": 0.0,
+        "max_rel_err": 0.0,
+        "mip_switches": 0,
+        "worst_state": null
+      },
+      {
+        "rule": "AND",
+        "v": 0.0001,
+        "max_abs_err": 0.0,
+        "max_rel_err": 0.0,
+        "mip_switches": 0,
+        "worst_state": null
+      },
+      {
+        "rule": "AND",
+        "v": 1e-06,
+        "max_abs_err": 5.56618665601097e-07,
+        "max_rel_err": null,
+        "mip_switches": 0,
+        "worst_state": {
+          "state": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "phi_p6": 1.5792858563498425e-07,
+          "phi_p13": 0.0,
+          "rel_err": null,
+          "mip_p6": "2 parts: {H,APC}\n[[0 1 1 1]\n [0 0 0 0]\n [0 0 0 0]\n [0 0 0 0]]",
+          "mip_p13": "2 parts: {H,APC}\n[[0 1 1 1]\n [0 0 0 0]\n [0 0 0 0]\n [0 0 0 0]]"
+        }
+      },
+      {
+        "rule": "XOR",
+        "v": 0.01,
+        "max_abs_err": 0.0,
+        "max_rel_err": 0.0,
+        "mip_switches": 0,
+        "worst_state": null
+      },
+      {
+        "rule": "XOR",
+        "v": 0.0001,
+        "max_abs_err": 0.0,
+        "max_rel_err": 0.0,
+        "mip_switches": 0,
+        "worst_state": null
+      },
+      {
+        "rule": "XOR",
+        "v": 1e-06,
+        "max_abs_err": 0.3790075284968837,
+        "max_rel_err": 1.5783700380784715,
+        "mip_switches": 4,
+        "worst_state": {
+          "state": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "phi_p6": 3.2193125368019326e-07,
+          "phi_p13": -5.566181380172299e-07,
+          "rel_err": 1.5783700380784715,
+          "mip_p6": "2 parts: {H,APC}\n[[0 1 1 1]\n [0 0 0 0]\n [0 0 0 0]\n [0 0 0 0]]",
+          "mip_p13": "2 parts: {H,APC}\n[[0 1 1 1]\n [0 0 0 0]\n [0 0 0 0]\n [0 0 0 0]]"
+        }
+      },
+      {
+        "rule": "MAJ",
+        "v": 0.01,
+        "max_abs_err": 0.0,
+        "max_rel_err": 0.0,
+        "mip_switches": 0,
+        "worst_state": null
+      },
+      {
+        "rule": "MAJ",
+        "v": 0.0001,
+        "max_abs_err": 0.0,
+        "max_rel_err": 0.0,
+        "mip_switches": 0,
+        "worst_state": null
+      },
+      {
+        "rule": "MAJ",
+        "v": 1e-06,
+        "max_abs_err": 3.211789090100968e-07,
+        "max_rel_err": null,
+        "mip_switches": 2,
+        "worst_state": {
+          "state": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "phi_p6": 3.211789088595409e-07,
+          "phi_p13": 0.0,
+          "rel_err": null,
+          "mip_p6": "2 parts: {H,APC}\n[[0 1 1 1]\n [0 0 0 0]\n [0 0 0 0]\n [0 0 0 0]]",
+          "mip_p13": "2 parts: {H,APC}\n[[0 1 1 1]\n [0 0 0 0]\n [0 0 0 0]\n [0 0 0 0]]"
+        }
+      }
+    ],
+    "permutation_invariance_d05_v05": [
+      {
+        "rule": "AND",
+        "max_pos_diff": 5.551115123125783e-17,
+        "max_neg_diff": 0.633016724291693,
+        "neg_symmetry_breaks": 7,
+        "worst_neg_break": {
+          "state_orig": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "phi_orig": 0.0,
+          "phi_perm": -0.633016724291693,
+          "abs_diff": 0.633016724291693
+        }
+      },
+      {
+        "rule": "XOR",
+        "max_pos_diff": 1.3877787807814457e-17,
+        "max_neg_diff": 0.047671186072593595,
+        "neg_symmetry_breaks": 2,
+        "worst_neg_break": {
+          "state_orig": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "phi_orig": 0.0,
+          "phi_perm": -0.047671186072593595,
+          "abs_diff": 0.047671186072593595
+        }
+      },
+      {
+        "rule": "MAJ",
+        "max_pos_diff": 0.0,
+        "max_neg_diff": 0.17985107855581564,
+        "neg_symmetry_breaks": 6,
+        "worst_neg_break": {
+          "state_orig": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "phi_orig": 0.0,
+          "phi_perm": -0.17985107855581564,
+          "abs_diff": 0.17985107855581564
+        }
+      }
+    ]
+  },
+  "issues": [
+    {
+      "id": "PYPHI-AUTO-01",
+      "severity": "High",
+      "title": "Network(tpm, cm=None) defaults to all-ones CM, defeating is_strong() and generating spurious negative sia.phi on read-only rubber-stamp nodes",
+      "file_line": "pyphi/network.py:94-106; pyphi/new_big_phi/__init__.py:330-332",
+      "evidence": {
+        "max_slowdown_ratio": 24.229895998477794,
+        "neg_states_with_cm_none_at_v0": 6,
+        "rows": [
+          {
+            "rule": "AND",
+            "t_cm_none_s": 0.21461727301357314,
+            "t_infer_cm_s": 0.008857540000462905,
+            "slowdown_ratio": 24.229895998477794,
+            "max_pos_phi_none": 0.0,
+            "min_phi_none": -0.7676922103380196,
+            "neg_states_cm_none": 2,
+            "max_pos_phi_inf": 0.0,
+            "min_phi_inf": 0.0,
+            "h_out_degree_inferred": 0
+          },
+          {
+            "rule": "XOR",
+            "t_cm_none_s": 0.18599178601289168,
+            "t_infer_cm_s": 0.01732160698156804,
+            "slowdown_ratio": 10.737559523825126,
+            "max_pos_phi_none": 0.0,
+            "min_phi_none": -0.5254867343826665,
+            "neg_states_cm_none": 2,
+            "max_pos_phi_inf": 0.0,
+            "min_phi_inf": 0.0,
+            "h_out_degree_inferred": 0
+          },
+          {
+            "rule": "MAJ",
+            "t_cm_none_s": 0.2068036450073123,
+            "t_infer_cm_s": 0.016021001007175073,
+            "slowdown_ratio": 12.90828487650019,
+            "max_pos_phi_none": 0.0,
+            "min_phi_none": -0.5334590935295097,
+            "neg_states_cm_none": 2,
+            "max_pos_phi_inf": 0.0,
+            "min_phi_inf": 0.0,
+            "h_out_degree_inferred": 0
+          }
+        ]
+      },
+      "minimal_reproducer": "tpm = build_tpm('AND', d=1.0, v=0.0, eps=0.05); Network(tpm, cm=None) vs Network(tpm, cm=ExplicitTPM(tpm).infer_cm())"
+    },
+    {
+      "id": "PYPHI-AUTO-02",
+      "severity": "Medium",
+      "title": "backward_tpm() marginalization of a strictly read-only sink node (v=0) introduces floating-point ULP drift in proper_cause_tpm",
+      "file_line": "pyphi/tpm.py:675-709",
+      "evidence": {
+        "max_btpm_ulp_diff": 1.1102230246251565e-16,
+        "max_phi_diff_all": 1.1102230246251565e-16,
+        "rows": [
+          {
+            "rule": "AND",
+            "max_btpm_diff": 1.1102230246251565e-16,
+            "max_phi_diff_all": 1.1102230246251565e-16,
+            "max_phi_diff_pos": 5.551115123125783e-17,
+            "max_phi_diff_neg": 1.1102230246251565e-16,
+            "worst_case": {
+              "state_4": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "phi_in_4node": -0.7456295277202943,
+              "phi_standalone_3node": -0.7456295277202942,
+              "abs_diff": 1.1102230246251565e-16,
+              "btpm_max_diff": 6.938893903907228e-18
+            }
+          },
+          {
+            "rule": "XOR",
+            "max_btpm_diff": 0.0,
+            "max_phi_diff_all": 0.0,
+            "max_phi_diff_pos": 0.0,
+            "max_phi_diff_neg": 0.0,
+            "worst_case": null
+          },
+          {
+            "rule": "MAJ",
+            "max_btpm_diff": 0.0,
+            "max_phi_diff_all": 0.0,
+            "max_phi_diff_pos": 0.0,
+            "max_phi_diff_neg": 0.0,
+            "worst_case": null
+          }
+        ]
+      },
+      "minimal_reproducer": "Compare sia(Subsystem(net4_v0, (h,a,p,c), (1,2,3))) vs standalone 3-node net3 at (a,p,c)"
+    },
+    {
+      "id": "PYPHI-AUTO-03",
+      "severity": "High",
+      "title": "Fixed-decimal PRECISION=6 quantizes vanishing O(v) normalized_phi at v=1e-4..1e-6, causing >10% phi error and MIP partition switches",
+      "file_line": "pyphi/new_big_phi/__init__.py:290-295; pyphi/conf.py (PRECISION)",
+      "evidence": {
+        "max_rel_err": null,
+        "total_mip_switches": 6,
+        "rows": [
+          {
+            "rule": "AND",
+            "v": 0.01,
+            "max_abs_err": 0.0,
+            "max_rel_err": 0.0,
+            "mip_switches": 0,
+            "worst_state": null
+          },
+          {
+            "rule": "AND",
+            "v": 0.0001,
+            "max_abs_err": 0.0,
+            "max_rel_err": 0.0,
+            "mip_switches": 0,
+            "worst_state": null
+          },
+          {
+            "rule": "AND",
+            "v": 1e-06,
+            "max_abs_err": 5.56618665601097e-07,
+            "max_rel_err": null,
+            "mip_switches": 0,
+            "worst_state": {
+              "state": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "phi_p6": 1.5792858563498425e-07,
+              "phi_p13": 0.0,
+              "rel_err": null,
+              "mip_p6": "2 parts: {H,APC}\n[[0 1 1 1]\n [0 0 0 0]\n [0 0 0 0]\n [0 0 0 0]]",
+              "mip_p13": "2 parts: {H,APC}\n[[0 1 1 1]\n [0 0 0 0]\n [0 0 0 0]\n [0 0 0 0]]"
+            }
+          },
+          {
+            "rule": "XOR",
+            "v": 0.01,
+            "max_abs_err": 0.0,
+            "max_rel_err": 0.0,
+            "mip_switches": 0,
+            "worst_state": null
+          },
+          {
+            "rule": "XOR",
+            "v": 0.0001,
+            "max_abs_err": 0.0,
+            "max_rel_err": 0.0,
+            "mip_switches": 0,
+            "worst_state": null
+          },
+          {
+            "rule": "XOR",
+            "v": 1e-06,
+            "max_abs_err": 0.3790075284968837,
+            "max_rel_err": 1.5783700380784715,
+            "mip_switches": 4,
+            "worst_state": {
+              "state": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "phi_p6": 3.2193125368019326e-07,
+              "phi_p13": -5.566181380172299e-07,
+              "rel_err": 1.5783700380784715,
+              "mip_p6": "2 parts: {H,APC}\n[[0 1 1 1]\n [0 0 0 0]\n [0 0 0 0]\n [0 0 0 0]]",
+              "mip_p13": "2 parts: {H,APC}\n[[0 1 1 1]\n [0 0 0 0]\n [0 0 0 0]\n [0 0 0 0]]"
+            }
+          },
+          {
+            "rule": "MAJ",
+            "v": 0.01,
+            "max_abs_err": 0.0,
+            "max_rel_err": 0.0,
+            "mip_switches": 0,
+            "worst_state": null
+          },
+          {
+            "rule": "MAJ",
+            "v": 0.0001,
+            "max_abs_err": 0.0,
+            "max_rel_err": 0.0,
+            "mip_switches": 0,
+            "worst_state": null
+          },
+          {
+            "rule": "MAJ",
+            "v": 1e-06,
+            "max_abs_err": 3.211789090100968e-07,
+            "max_rel_err": null,
+            "mip_switches": 2,
+            "worst_state": {
+              "state": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "phi_p6": 3.211789088595409e-07,
+              "phi_p13": 0.0,
+              "rel_err": null,
+              "mip_p6": "2 parts: {H,APC}\n[[0 1 1 1]\n [0 0 0 0]\n [0 0 0 0]\n [0 0 0 0]]",
+              "mip_p13": "2 parts: {H,APC}\n[[0 1 1 1]\n [0 0 0 0]\n [0 0 0 0]\n [0 0 0 0]]"
+            }
+          }
+        ]
+      },
+      "minimal_reproducer": "Evaluate sia(Subsystem(net, state, (0,1,2,3))) at d=1.0, v=1e-4/1e-6 with PRECISION=6 vs 13"
+    },
+    {
+      "id": "PYPHI-AUTO-04",
+      "severity": "High",
+      "title": "Negative sia.phi breaks node-permutation invariance due to partition-order-dependent short-circuiting",
+      "file_line": "pyphi/new_big_phi/__init__.py:350-415",
+      "evidence": {
+        "total_neg_symmetry_breaks": 15,
+        "max_neg_diff": 0.633016724291693,
+        "rows": [
+          {
+            "rule": "AND",
+            "max_pos_diff": 5.551115123125783e-17,
+            "max_neg_diff": 0.633016724291693,
+            "neg_symmetry_breaks": 7,
+            "worst_neg_break": {
+              "state_orig": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "phi_orig": 0.0,
+              "phi_perm": -0.633016724291693,
+              "abs_diff": 0.633016724291693
+            }
+          },
+          {
+            "rule": "XOR",
+            "max_pos_diff": 1.3877787807814457e-17,
+            "max_neg_diff": 0.047671186072593595,
+            "neg_symmetry_breaks": 2,
+            "worst_neg_break": {
+              "state_orig": [
+                1,
+                1,
+                1,
+                0
+              ],
+              "phi_orig": 0.0,
+              "phi_perm": -0.047671186072593595,
+              "abs_diff": 0.047671186072593595
+            }
+          },
+          {
+            "rule": "MAJ",
+            "max_pos_diff": 0.0,
+            "max_neg_diff": 0.17985107855581564,
+            "neg_symmetry_breaks": 6,
+            "worst_neg_break": {
+              "state_orig": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "phi_orig": 0.0,
+              "phi_perm": -0.17985107855581564,
+              "abs_diff": 0.17985107855581564
+            }
+          }
+        ]
+      },
+      "minimal_reproducer": "Relabel (H,A,P,C)->(P,C,H,A) at d=0.5, v=0.5 and compare negative sia.phi states"
+    },
+    {
+      "id": "PYPHI-AUTO-05",
+      "severity": "Medium",
+      "title": "ExplicitTPM.infer_edge() uses exact float !=, so v=1e-6 ghost causal weight triggers full 4-node partition search for O(1e-6) phi",
+      "file_line": "pyphi/tpm.py:470-489",
+      "evidence": {
+        "mean_t_v1e6_s": 1.0723641523218248,
+        "mean_t_v0_s": 0.0140752876662494,
+        "slowdown_ratio": 76.18772544828383,
+        "rows": [
+          {
+            "rule": "AND",
+            "v": 0.0,
+            "h_to_p_edge_inferred": 0,
+            "elapsed_16_states_s": 0.011495988990645856,
+            "max_phi": 0.0,
+            "min_phi": 0.0,
+            "pos_states": 0,
+            "neg_states": 0
+          },
+          {
+            "rule": "AND",
+            "v": 1e-06,
+            "h_to_p_edge_inferred": 1,
+            "elapsed_16_states_s": 0.38787356799002737,
+            "max_phi": 3.227713337363724e-07,
+            "min_phi": -0.7676925645494576,
+            "pos_states": 1,
+            "neg_states": 5
+          },
+          {
+            "rule": "AND",
+            "v": 0.0001,
+            "h_to_p_edge_inferred": 1,
+            "elapsed_16_states_s": 0.35179195200908,
+            "max_phi": 3.227924528837318e-05,
+            "min_phi": -0.76772763345101,
+            "pos_states": 1,
+            "neg_states": 5
+          },
+          {
+            "rule": "AND",
+            "v": 0.01,
+            "h_to_p_edge_inferred": 1,
+            "elapsed_16_states_s": 0.553273382014595,
+            "max_phi": 0.0032491576074705026,
+            "min_phi": -0.7712543339578539,
+            "pos_states": 1,
+            "neg_states": 5
+          },
+          {
+            "rule": "XOR",
+            "v": 0.0,
+            "h_to_p_edge_inferred": 0,
+            "elapsed_16_states_s": 0.009185211005387828,
+            "max_phi": 0.0,
+            "min_phi": 0.0,
+            "pos_states": 0,
+            "neg_states": 0
+          },
+          {
+            "rule": "XOR",
+            "v": 1e-06,
+            "h_to_p_edge_inferred": 1,
+            "elapsed_16_states_s": 1.7094305039790925,
+            "max_phi": 3.2193125368019326e-07,
+            "min_phi": -0.5254875793087529,
+            "pos_states": 4,
+            "neg_states": 12
+          },
+          {
+            "rule": "XOR",
+            "v": 0.0001,
+            "h_to_p_edge_inferred": 1,
+            "elapsed_16_states_s": 1.507809061993612,
+            "max_phi": 3.219507465941218e-05,
+            "min_phi": -0.5255707860432729,
+            "pos_states": 4,
+            "neg_states": 12
+          },
+          {
+            "rule": "XOR",
+            "v": 0.01,
+            "h_to_p_edge_inferred": 1,
+            "elapsed_16_states_s": 1.0753073639934883,
+            "max_phi": 0.0032389619329548226,
+            "min_phi": -0.5300095736046604,
+            "pos_states": 4,
+            "neg_states": 12
+          },
+          {
+            "rule": "MAJ",
+            "v": 0.0,
+            "h_to_p_edge_inferred": 0,
+            "elapsed_16_states_s": 0.021544663002714515,
+            "max_phi": 0.0,
+            "min_phi": 0.0,
+            "pos_states": 0,
+            "neg_states": 0
+          },
+          {
+            "rule": "MAJ",
+            "v": 1e-06,
+            "h_to_p_edge_inferred": 1,
+            "elapsed_16_states_s": 1.1197883849963546,
+            "max_phi": 2.7830916804495956e-07,
+            "min_phi": -0.5334616397835998,
+            "pos_states": 2,
+            "neg_states": 4
+          },
+          {
+            "rule": "MAJ",
+            "v": 0.0001,
+            "h_to_p_edge_inferred": 1,
+            "elapsed_16_states_s": 0.8857204239757266,
+            "max_phi": 2.7828632800861087e-05,
+            "min_phi": -0.5337132098585331,
+            "pos_states": 2,
+            "neg_states": 4
+          },
+          {
+            "rule": "MAJ",
+            "v": 0.01,
+            "h_to_p_edge_inferred": 1,
+            "elapsed_16_states_s": 0.6910237860283814,
+            "max_phi": 0.002759997542816197,
+            "min_phi": -0.5542305426520096,
+            "pos_states": 2,
+            "neg_states": 4
+          }
+        ]
+      },
+      "minimal_reproducer": "Compare infer_cm() and sia() timing at d=1.0, v=0.0 vs v=1e-6"
+    }
+  ],
+  "sweep_totals": {
+    "main_cells": 147,
+    "total_sia_calls": 25872,
+    "total_neg_sia_calls": 2063,
+    "cells_with_neg_sia": 138,
+    "worst_neg_sia": -1.6633274079914264,
+    "total_tie_states": 5
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "D1_negative_raw_sia_phi": {
+    "file_line": "pyphi/new_big_phi/__init__.py:297-413",
+    "reproduced": true,
+    "negative_calls": 2942,
+    "total_calls": 68068,
+    "fraction": 0.043221,
+    "min_raw_phi": -3.347737949617821,
+    "example": {
+      "b": 0.0,
+      "e": 0.0,
+      "rule": "AND",
+      "eps": 0.01,
+      "subset": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "raw_phi": -3.347737949617821
+    }
+  },
+  "D2_node_relabeling_asymmetry": {
+    "file_line": "pyphi/new_big_phi/__init__.py:297-413",
+    "reproduced": true,
+    "tested_networks": 12,
+    "total_subset_state_pairs": 9984,
+    "raw_asym_count": 356,
+    "max_raw_diff": 2.109045,
+    "clamped_asym_count": 0,
+    "max_clamped_diff": 0.0,
+    "clamped_examples": [],
+    "raw_examples": [
+      {
+        "b": 0.0,
+        "e": 0.0,
+        "rule": "AND",
+        "subset": "{W1,W2,A,M}",
+        "state": [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "orig_raw": 0.0,
+        "rev_raw": -2.1090445060260925,
+        "diff": 2.1090445060260925
+      },
+      {
+        "b": 0.0,
+        "e": 0.0,
+        "rule": "MAJ",
+        "subset": "{W1,A,M}",
+        "state": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "orig_raw": -0.3785912616693177,
+        "rev_raw": 0.0,
+        "diff": 0.3785912616693177
+      },
+      {
+        "b": 1.0,
+        "e": 0.0,
+        "rule": "AND",
+        "subset": "{W1,W2,A}",
+        "state": [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "orig_raw": -0.6242754819340176,
+        "rev_raw": -0.18903727080212876,
+        "diff": 0.4352382111318889
+      },
+      {
+        "b": 1.0,
+        "e": 0.0,
+        "rule": "MAJ",
+        "subset": "{W1,W2,A}",
+        "state": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "orig_raw": -0.04351130496175132,
+        "rev_raw": 0.0,
+        "diff": 0.04351130496175132
+      },
+      {
+        "b": 0.0,
+        "e": 1.0,
+        "rule": "AND",
+        "subset": "{W1,W2,A,M}",
+        "state": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "orig_raw": 0.0,
+        "rev_raw": -0.9212676898919725,
+        "diff": 0.9212676898919725
+      }
+    ]
+  },
+  "D3_infer_cm_mutations": {
+    "file_line": "pyphi/tpm.py:478-488",
+    "reproduced": false,
+    "mutated_networks": 0,
+    "tested_networks": 27,
+    "total_false_edges": 0,
+    "total_missing_edges": 0,
+    "example": null
+  },
+  "D4_cm_none_slowdown_and_drift": {
+    "file_line": "pyphi/network.py:58-75",
+    "reproduced": true,
+    "explicit_cm_edges": 8,
+    "cm_none_edges": 25,
+    "t_explicit_s": 0.0146,
+    "t_cm_none_s": 0.4463,
+    "slowdown_ratio": 30.481,
+    "max_phi_drift": 0.220898
+  },
+  "D5_ghost_edge_1e9": {
+    "file_line": "pyphi/tpm.py:478-488",
+    "reproduced": true,
+    "false_edges_added": 1,
+    "t_explicit_s": 0.0146,
+    "t_ghost_s": 0.0055,
+    "slowdown_ratio": 0.376
+  },
+  "D6_maximal_complex_defects": {
+    "file_line": "pyphi/new_big_phi/__init__.py:578-582",
+    "reproduced": true,
+    "tested_states": 24,
+    "singleton_returns": 8,
+    "null_phi_structure_returns": 0,
+    "relabeling_flips": 0
+  },
+  "D7_conditionally_independent_raises": {
+    "file_line": "pyphi/tpm.py:329-347",
+    "reproduced": true,
+    "exception_raised": "ConditionallyDependentError"
+  },
+  "D8_state_unreachable_pickle_doubling": {
+    "file_line": "pyphi/exceptions.py:13-19",
+    "reproduced": true,
+    "live_unreachable_states_across_12_eps0_nets": 166,
+    "networks_with_unreachable_states": 11,
+    "pickle_doubled_count": 11,
+    "live_processpool_propagation_doubled": true,
+    "sample_before": "The state (1, 0, 0, 0, 0) cannot be reached in the given TPM.",
+    "sample_after_processpool": "The state The state (1, 0, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+  },
+  "D9_cut_matrices_n5_asymmetry": {
+    "file_line": "pyphi/partition.py:721-745",
+    "reproduced": true,
+    "asymmetric_count": 992,
+    "total_matrices": 1023
+  },
+  "D10_null_phi_structure_attrs": {
+    "file_line": "pyphi/new_big_phi/__init__.py:519-526",
+    "reproduced": true,
+    "missing_attributes": [
+      "subsystem"
+    ]
+  },
+  "summary": {
+    "reproduced_count": 9,
+    "total_probed": 10
+  }
+}

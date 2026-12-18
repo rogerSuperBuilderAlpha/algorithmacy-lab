@@ -1,0 +1,101 @@
+group,orbit_id,rep_code,orbit_size,node_types,eps,iit3_whole_phi,iit3_whole_triadic,iit3_mc_phi,iit3_mc_strict_whole,iit3_mc_weak_whole,iit3_mc_sizes,iit4_whole_phi,iit4_whole_triadic,iit4_mc_phi,iit4_mc_strict_whole,iit4_mc_weak_whole,iit4_mc_sizes,iit4_mc_ties_3v2,iit4_det_reach_whole_phi,iit4_det_reach_mc_strict_whole
+sc_non_binding,41,279,24,and+and+and,0.0,0.263889,True,1.0,True,True,"[2, 3]",0.0,False,0.368922,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,41,279,24,and+and+and,0.01,0.559703,True,0.9604,True,True,"[2, 3]",0.0,False,1.931109,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,41,279,24,and+and+and,0.05,0.703069,True,0.81,True,True,"[2, 3]",0.0,False,1.656715,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,41,279,24,and+and+and,0.1,0.715818,True,0.715818,True,True,"[2, 3]",0.0,False,1.325082,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,52,295,48,and+and+and,0.0,0.555556,True,0.555556,True,True,[3],0.0,False,0.0,False,False,[0],0,0.0,False
+sc_non_binding,52,295,48,and+and+and,0.01,0.775617,True,0.775617,True,True,[3],0.0,False,0.0,False,False,[0],0,0.0,False
+sc_non_binding,52,295,48,and+and+and,0.05,0.639716,True,0.639716,True,True,[3],0.0,False,0.0,False,False,[0],0,0.0,False
+sc_non_binding,52,295,48,and+and+and,0.1,0.493333,True,0.493333,True,True,[3],0.0,False,0.0,False,False,[0],0,0.0,False
+sc_non_binding,62,316,48,and+one-input+one-input,0.0,0.4375,True,1.0,False,False,[2],0.0,False,2.0,False,False,[2],0,0.0,False
+sc_non_binding,62,316,48,and+one-input+one-input,0.01,0.410852,True,0.9604,True,True,"[2, 3]",0.0,False,0.965418,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,62,316,48,and+one-input+one-input,0.05,0.31923,True,0.81,True,True,"[2, 3]",0.0,False,0.825703,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,62,316,48,and+one-input+one-input,0.1,0.231111,True,0.64,True,True,"[2, 3]",0.0,False,0.655332,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,63,317,48,and+and+one-input,0.0,0.340278,True,1.0,True,True,"[2, 3]",0.0,False,0.276692,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,63,317,48,and+and+one-input,0.01,0.530373,True,0.9604,True,True,"[2, 3]",0.0,False,0.965194,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,63,317,48,and+and+one-input,0.05,0.438239,True,0.81,True,True,"[2, 3]",0.0,False,0.821884,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,63,317,48,and+and+one-input,0.1,0.339864,True,0.64,True,True,"[2, 3]",0.0,False,0.646508,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,64,318,48,and+and+one-input,0.0,0.375,True,1.0,True,True,"[2, 3]",0.0,False,2.0,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,64,318,48,and+and+one-input,0.01,1.097635,True,1.097635,True,True,"[2, 3]",0.0,False,1.931109,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,64,318,48,and+and+one-input,0.05,0.917942,True,0.917942,True,True,"[2, 3]",0.0,False,1.656715,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,64,318,48,and+and+one-input,0.1,0.720272,True,0.720272,True,True,"[2, 3]",0.0,False,1.325082,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,72,333,48,and+and+and,0.0,0.993055,True,1.0,True,True,"[2, 3]",0.0,False,0.368922,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,72,333,48,and+and+and,0.01,1.326099,True,1.326099,True,True,"[2, 3]",0.0,False,1.931109,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,72,333,48,and+and+and,0.05,1.193621,True,1.193621,True,True,"[2, 3]",0.0,False,1.656715,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,72,333,48,and+and+and,0.1,0.997869,True,0.997869,True,True,"[2, 3]",0.0,False,1.325082,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,88,392,24,and+and+and,0.0,0.383056,True,1.0,True,True,"[2, 3]",0.0,False,0.368922,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,88,392,24,and+and+and,0.01,1.429428,True,1.429428,True,True,"[2, 3]",0.0,False,1.931109,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,88,392,24,and+and+and,0.05,1.347899,True,1.347899,True,True,"[2, 3]",0.0,False,1.656715,False,False,"[0, 2]",0,0.0,False
+sc_non_binding,88,392,24,and+and+and,0.1,1.167162,True,1.167162,True,True,"[2, 3]",0.0,False,1.325082,False,False,"[0, 2]",0,0.0,False
+iit4_only_strict_mc,74,342,48,and+one-input+xor,0.0,0.687499,True,1.0,False,False,[2],0.415037,True,2.0,True,True,"[2, 3]",0,0.415037,True
+iit4_only_strict_mc,74,342,48,and+one-input+xor,0.01,1.086135,True,1.086135,True,True,"[2, 3]",0.398005,True,0.919291,True,True,"[2, 3]",0,0.398005,True
+iit4_only_strict_mc,74,342,48,and+one-input+xor,0.05,0.912635,True,0.912635,True,True,"[2, 3]",0.33433,True,0.644711,True,True,"[2, 3]",0,0.33433,True
+iit4_only_strict_mc,74,342,48,and+one-input+xor,0.1,0.717551,True,0.717551,True,True,"[2, 3]",0.264314,True,0.395643,True,True,"[2, 3]",0,0.264314,True
+iit4_only_strict_mc,76,345,48,and+one-input+xor,0.0,0.687499,True,1.0,False,False,[2],0.415037,True,2.0,True,True,"[2, 3]",0,0.415037,True
+iit4_only_strict_mc,76,345,48,and+one-input+xor,0.01,1.086135,True,1.086135,True,True,"[2, 3]",0.398005,True,0.919291,True,True,"[2, 3]",0,0.398005,True
+iit4_only_strict_mc,76,345,48,and+one-input+xor,0.05,0.912635,True,0.912635,True,True,"[2, 3]",0.33433,True,0.644711,True,True,"[2, 3]",0,0.33433,True
+iit4_only_strict_mc,76,345,48,and+one-input+xor,0.1,0.717551,True,0.717551,True,True,"[2, 3]",0.264314,True,0.395643,True,True,"[2, 3]",0,0.264314,True
+iit4_only_strict_mc,106,869,24,one-input+one-input+xor,0.0,0.25,True,1.0,False,False,[2],0.5,True,0.5,True,True,[3],0,0.5,True
+iit4_only_strict_mc,106,869,24,one-input+one-input+xor,0.01,0.249898,True,0.9604,False,False,[2],0.487773,True,0.487773,True,True,"[0, 3]",0,0.487773,True
+iit4_only_strict_mc,106,869,24,one-input+one-input+xor,0.05,0.247246,True,0.81,False,False,[2],0.438635,True,0.438635,True,True,"[0, 3]",0,0.438635,True
+iit4_only_strict_mc,106,869,24,one-input+one-input+xor,0.1,0.237954,True,0.64,False,False,[2],0.376945,True,0.376945,True,True,"[0, 3]",0,0.376945,True
+iit4_tied_mc,53,307,24,and+one-input+one-input,0.0,0.4375,True,1.0,True,True,"[2, 3]",2.0,True,2.0,False,True,"[0, 2, 3]",1,2.0,False
+iit4_tied_mc,53,307,24,and+one-input+one-input,0.01,0.423075,True,0.9604,True,True,"[2, 3]",1.898808,True,1.898808,True,True,"[0, 2, 3]",0,1.898808,True
+iit4_tied_mc,53,307,24,and+one-input+one-input,0.05,0.374605,True,0.81,True,True,"[2, 3]",1.533412,True,1.533412,True,True,"[0, 2, 3]",0,1.533412,True
+iit4_tied_mc,53,307,24,and+one-input+one-input,0.1,0.326626,True,0.64,True,True,"[2, 3]",1.155438,True,1.155438,True,True,"[0, 2, 3]",0,1.155438,True
+iit4_tied_mc,59,313,48,and+one-input+xor,0.0,2.145832,True,2.145832,True,True,"[2, 3]",2.0,True,2.0,False,True,"[0, 2, 3]",1,2.0,False
+iit4_tied_mc,59,313,48,and+one-input+xor,0.01,2.062723,True,2.062723,True,True,"[2, 3]",1.91246,True,1.91246,True,True,"[0, 2, 3]",0,1.91246,True
+iit4_tied_mc,59,313,48,and+one-input+xor,0.05,1.722033,True,1.722033,True,True,"[2, 3]",1.587858,True,1.587858,True,True,"[0, 2, 3]",0,1.587858,True
+iit4_tied_mc,59,313,48,and+one-input+xor,0.1,1.326368,True,1.326368,True,True,"[2, 3]",1.236379,True,1.236379,True,True,"[0, 2, 3]",0,1.236379,True
+iit4_tied_mc,86,364,48,and+one-input+xor,0.0,2.145832,True,2.145832,True,True,"[2, 3]",2.0,True,2.0,False,True,"[0, 2, 3]",1,2.0,False
+iit4_tied_mc,86,364,48,and+one-input+xor,0.01,2.062723,True,2.062723,True,True,"[2, 3]",1.91246,True,1.91246,True,True,"[0, 2, 3]",0,1.91246,True
+iit4_tied_mc,86,364,48,and+one-input+xor,0.05,1.722033,True,1.722033,True,True,"[2, 3]",1.587858,True,1.587858,True,True,"[0, 2, 3]",0,1.587858,True
+iit4_tied_mc,86,364,48,and+one-input+xor,0.1,1.326368,True,1.326368,True,True,"[2, 3]",1.236379,True,1.236379,True,True,"[0, 2, 3]",0,1.236379,True
+iit4_tied_mc,99,460,24,and+one-input+one-input,0.0,0.4375,True,1.0,True,True,"[2, 3]",2.0,True,2.0,False,True,"[0, 2, 3]",1,2.0,False
+iit4_tied_mc,99,460,24,and+one-input+one-input,0.01,0.423075,True,0.9604,True,True,"[2, 3]",1.898808,True,1.898808,True,True,"[0, 2, 3]",0,1.898808,True
+iit4_tied_mc,99,460,24,and+one-input+one-input,0.05,0.374605,True,0.81,True,True,"[2, 3]",1.533412,True,1.533412,True,True,"[0, 2, 3]",0,1.533412,True
+iit4_tied_mc,99,460,24,and+one-input+one-input,0.1,0.326626,True,0.64,True,True,"[2, 3]",1.155438,True,1.155438,True,True,"[0, 2, 3]",0,1.155438,True
+iit4_tied_mc,103,854,48,one-input+one-input+xor,0.0,0.5,True,1.0,False,False,[2],2.0,True,2.0,False,True,"[2, 3]",8,2.0,False
+iit4_tied_mc,103,854,48,one-input+one-input+xor,0.01,0.4802,True,0.9604,False,False,[2],1.91246,True,1.91246,True,True,[3],0,1.91246,True
+iit4_tied_mc,103,854,48,one-input+one-input+xor,0.05,0.405,True,0.81,False,False,[2],1.587858,True,1.587858,True,True,[3],0,1.587858,True
+iit4_tied_mc,103,854,48,one-input+one-input+xor,0.1,0.32,True,0.64,False,False,[2],1.236379,True,1.236379,True,True,[3],0,1.236379,True
+iit4_tied_mc,107,870,24,one-input+xor+xor,0.0,2.25,True,2.25,True,True,[3],2.0,True,2.0,False,True,"[2, 3]",8,2.0,False
+iit4_tied_mc,107,870,24,one-input+xor+xor,0.01,2.141788,True,2.141788,True,True,[3],1.91246,True,1.91246,True,True,[3],0,1.91246,True
+iit4_tied_mc,107,870,24,one-input+xor+xor,0.05,1.743525,True,1.743525,True,True,[3],1.587858,True,1.587858,True,True,[3],0,1.587858,True
+iit4_tied_mc,107,870,24,one-input+xor+xor,0.1,1.3184,True,1.3184,True,True,[3],1.236379,True,1.236379,True,True,[3],0,1.236379,True
+iit4_tied_mc,108,873,24,one-input+xor+xor,0.0,2.25,True,2.25,True,True,[3],2.0,True,2.0,False,True,"[2, 3]",8,2.0,False
+iit4_tied_mc,108,873,24,one-input+xor+xor,0.01,2.141788,True,2.141788,True,True,[3],1.91246,True,1.91246,True,True,[3],0,1.91246,True
+iit4_tied_mc,108,873,24,one-input+xor+xor,0.05,1.743525,True,1.743525,True,True,[3],1.587858,True,1.587858,True,True,[3],0,1.587858,True
+iit4_tied_mc,108,873,24,one-input+xor+xor,0.1,1.3184,True,1.3184,True,True,[3],1.236379,True,1.236379,True,True,[3],0,1.236379,True
+ctrl_agree_strict_mc,40,278,24,and+and+xor,0.0,1.883333,True,1.883333,True,True,"[2, 3]",0.830075,True,2.0,True,True,"[2, 3]",0,0.830075,True
+ctrl_agree_strict_mc,40,278,24,and+and+xor,0.01,1.812621,True,1.812621,True,True,"[2, 3]",0.79601,True,1.931764,True,True,"[0, 2, 3]",0,0.79601,True
+ctrl_agree_strict_mc,40,278,24,and+and+xor,0.05,1.540112,True,1.540112,True,True,"[2, 3]",0.668661,True,1.669801,True,True,"[0, 2, 3]",0,0.668661,True
+ctrl_agree_strict_mc,40,278,24,and+and+xor,0.1,1.224747,True,1.224747,True,True,"[2, 3]",0.528627,True,1.361888,True,True,"[0, 2, 3]",0,0.528627,True
+ctrl_agree_strict_mc,50,293,48,and+and+one-input,0.0,0.743055,True,1.0,True,True,"[2, 3]",0.830075,True,2.0,True,True,"[0, 2, 3]",0,0.830075,True
+ctrl_agree_strict_mc,50,293,48,and+and+one-input,0.01,0.706481,True,0.9604,True,True,"[2, 3]",0.773423,True,0.965646,True,True,"[0, 2, 3]",0,0.773423,True
+ctrl_agree_strict_mc,50,293,48,and+and+one-input,0.05,0.573927,True,0.81,True,True,"[2, 3]",0.591474,True,0.829921,True,True,"[0, 2, 3]",0,0.591474,True
+ctrl_agree_strict_mc,50,293,48,and+and+one-input,0.1,0.435102,True,0.64,True,True,"[2, 3]",0.431885,True,0.665987,True,True,"[0, 2, 3]",0,0.431885,True
+ctrl_agree_strict_mc,60,314,48,and+one-input+one-input,0.0,0.4375,True,1.0,True,True,"[2, 3]",2.0,True,2.0,True,True,"[0, 2, 3]",1,2.0,True
+ctrl_agree_strict_mc,60,314,48,and+one-input+one-input,0.01,0.410852,True,0.9604,True,True,"[2, 3]",1.91246,True,1.91246,True,True,"[0, 2, 3]",0,1.91246,True
+ctrl_agree_strict_mc,60,314,48,and+one-input+one-input,0.05,0.31923,True,0.81,True,True,"[2, 3]",1.587858,True,1.587858,True,True,"[0, 2, 3]",0,1.587858,True
+ctrl_agree_strict_mc,60,314,48,and+one-input+one-input,0.1,0.231111,True,0.64,True,True,"[2, 3]",1.236379,True,1.236379,True,True,"[0, 2, 3]",0,1.236379,True
+ctrl_iit3_only_strict_mc,37,273,8,and+and+and,0.0,1.264445,True,1.264445,True,True,"[2, 3]",0.830075,True,2.0,False,False,"[0, 2]",0,0.830075,False
+ctrl_iit3_only_strict_mc,37,273,8,and+and+and,0.01,1.230968,True,1.230968,True,True,"[2, 3]",0.788285,True,1.931109,False,False,"[0, 2]",0,0.788285,False
+ctrl_iit3_only_strict_mc,37,273,8,and+and+and,0.05,1.098054,True,1.098054,True,True,"[2, 3]",0.639867,True,1.656715,True,True,"[0, 2, 3]",0,0.639867,True
+ctrl_iit3_only_strict_mc,37,273,8,and+and+and,0.1,0.934432,True,0.934432,True,True,"[2, 3]",0.48947,True,1.325082,True,True,"[0, 2, 3]",0,0.48947,True
+ctrl_iit3_only_strict_mc,38,274,48,and+and+and,0.0,1.013888,True,1.013888,True,True,"[2, 3]",0.830075,True,2.0,False,False,[2],0,0.830075,False
+ctrl_iit3_only_strict_mc,38,274,48,and+and+and,0.01,1.674054,True,1.674054,True,True,"[2, 3]",0.79601,True,1.931758,False,False,"[0, 2]",0,0.79601,False
+ctrl_iit3_only_strict_mc,38,274,48,and+and+and,0.05,1.396709,True,1.396709,True,True,"[2, 3]",0.668661,True,1.66918,False,False,"[0, 2]",0,0.668661,False
+ctrl_iit3_only_strict_mc,38,274,48,and+and+and,0.1,1.080302,True,1.080302,True,True,"[2, 3]",0.528627,True,1.358617,True,True,"[0, 2, 3]",0,0.528627,True
+ctrl_iit3_only_strict_mc,46,286,24,and+and+and,0.0,1.883054,True,1.883054,True,True,"[2, 3]",0.830075,True,2.0,False,False,[2],0,0.830075,False
+ctrl_iit3_only_strict_mc,46,286,24,and+and+and,0.01,1.937735,True,1.937735,True,True,"[2, 3]",0.788285,True,1.931771,False,False,"[0, 2]",0,0.788285,False
+ctrl_iit3_only_strict_mc,46,286,24,and+and+and,0.05,1.823399,True,1.823399,True,True,"[2, 3]",0.639867,True,1.670531,True,True,"[0, 2, 3]",0,0.639867,True
+ctrl_iit3_only_strict_mc,46,286,24,and+and+and,0.1,1.451443,True,1.451443,True,True,"[2, 3]",0.48947,True,1.366537,True,True,"[0, 2, 3]",0,0.48947,True
+ctrl_non_sc,1,1,24,and+const+const,0.0,0.0,False,0.0,False,False,[0],0.0,False,0.0,False,False,[0],0,0.0,False
+ctrl_non_sc,1,1,24,and+const+const,0.01,0.0,False,0.0,False,False,[0],0.0,False,0.0,False,False,[0],0,0.0,False
+ctrl_non_sc,1,1,24,and+const+const,0.05,0.0,False,0.0,False,False,[0],0.0,False,0.0,False,False,[0],0,0.0,False
+ctrl_non_sc,1,1,24,and+const+const,0.1,0.0,False,0.0,False,False,[0],0.0,False,0.0,False,False,[0],0,0.0,False
+ctrl_non_sc,6,17,24,and+and+const,0.0,0.0,False,1.0,False,False,[2],0.0,False,2.0,False,False,[2],0,0.0,False
+ctrl_non_sc,6,17,24,and+and+const,0.01,0.0,False,0.9604,False,False,"[0, 2]",0.0,False,1.931751,False,False,"[0, 2]",0,0.0,False
+ctrl_non_sc,6,17,24,and+and+const,0.05,0.0,False,0.81,False,False,"[0, 2]",0.0,False,1.668616,False,False,"[0, 2]",0,0.0,False
+ctrl_non_sc,6,17,24,and+and+const,0.1,0.0,False,0.64,False,False,"[0, 2]",0.0,False,1.35588,False,False,"[0, 2]",0,0.0,False

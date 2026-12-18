@@ -1,0 +1,1030 @@
+{
+  "pyphi_version": "unknown",
+  "pyphi_path": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+  "runtime_seconds": 18.339,
+  "n_defects": 12,
+  "defects_reproduced": 12,
+  "total_probes": 48,
+  "baseline_reproduced": 48,
+  "individual_fixed": 48,
+  "combined_fixed": 48,
+  "controls": {
+    "C1": {
+      "total_py_files": 77,
+      "modified_files": 0,
+      "passed": true
+    },
+    "C2": {
+      "individual_teardowns_clean": 12,
+      "total_defects": 12,
+      "combined_teardown_clean": true,
+      "passed": true
+    },
+    "C3": {
+      "n_pairs": 46,
+      "mismatches": 0,
+      "max_abs_delta_phi": 0.0,
+      "passed": true,
+      "sample_rows": [
+        {
+          "network": "basic_network",
+          "state": [
+            0,
+            0,
+            0
+          ],
+          "phi_baseline": 2.0,
+          "phi_patched": 2.0,
+          "delta": 0.0
+        },
+        {
+          "network": "basic_network",
+          "state": [
+            1,
+            0,
+            0
+          ],
+          "phi_baseline": 0.41503749927884376,
+          "phi_patched": 0.41503749927884376,
+          "delta": 0.0
+        },
+        {
+          "network": "basic_network",
+          "state": [
+            1,
+            1,
+            0
+          ],
+          "phi_baseline": 0.20751874963942188,
+          "phi_patched": 0.20751874963942188,
+          "delta": 0.0
+        },
+        {
+          "network": "basic_network",
+          "state": [
+            0,
+            0,
+            1
+          ],
+          "phi_baseline": 0.41503749927884376,
+          "phi_patched": 0.41503749927884376,
+          "delta": 0.0
+        },
+        {
+          "network": "basic_network",
+          "state": [
+            1,
+            0,
+            1
+          ],
+          "phi_baseline": 0.41503749927884376,
+          "phi_patched": 0.41503749927884376,
+          "delta": 0.0
+        },
+        {
+          "network": "basic_network",
+          "state": [
+            1,
+            1,
+            1
+          ],
+          "phi_baseline": 0.20751874963942188,
+          "phi_patched": 0.20751874963942188,
+          "delta": 0.0
+        },
+        {
+          "network": "triad_XOR_010",
+          "state": [
+            0,
+            0,
+            0
+          ],
+          "phi_baseline": 1.2265669541241242,
+          "phi_patched": 1.2265669541241242,
+          "delta": 0.0
+        },
+        {
+          "network": "triad_XOR_010",
+          "state": [
+            1,
+            0,
+            0
+          ],
+          "phi_baseline": -0.10389482955732467,
+          "phi_patched": -0.10389482955732467,
+          "delta": 0.0
+        }
+      ]
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "description": "All 12/12 pre-registered defects reproduce deterministically on unmodified PyPhi 4.0",
+      "supported": true,
+      "evidence": "12/12 defects, 48/48 probes reproduced"
+    },
+    "H2": {
+      "description": "Every individual patch resolves 100% of its target probes",
+      "supported": true,
+      "evidence": "48/48 probes fixed individually"
+    },
+    "H3": {
+      "description": "Combined all_patches() resolves 100% of probes simultaneously with zero conflicts",
+      "supported": true,
+      "evidence": "48/48 probes fixed simultaneously"
+    },
+    "H4": {
+      "description": "Actual-causation patches (01-05) restore end-to-end Transition/find_mip/nice_true_ces integrity",
+      "supported": true,
+      "evidence": "20/20 AC probes fixed"
+    },
+    "H5": {
+      "description": "Cut-model patches (06-09) restore SystemPartition/Cut/CompleteGeneralKCut/Part invariants",
+      "supported": true,
+      "evidence": "16/16 cut probes fixed"
+    },
+    "H6": {
+      "description": "Validator, utility, and concept-style patches (10-12) resolve all API/validation defects",
+      "supported": true,
+      "evidence": "12/12 validator/util/concept-style probes fixed"
+    }
+  },
+  "defects": {
+    "PYPHI-ACV-01": {
+      "n_probes": 4,
+      "baseline_reproduced": 4,
+      "individual_fixed": 4,
+      "teardown_clean": true,
+      "baseline": [
+        {
+          "probe": "p01_backward_tpm_flag",
+          "ok": false,
+          "detail": "raised StateUnreachableError: The state (0, 0, 1) cannot be reached in the given TPM."
+        },
+        {
+          "probe": "p01_subsystem_unreachable",
+          "ok": false,
+          "detail": "raised StateUnreachableError: The state (0, 0, 1) cannot be reached in the given TPM."
+        },
+        {
+          "probe": "p01_transition_unreachable_before",
+          "ok": false,
+          "detail": "raised StateUnreachableError: The state (0, 0, 1) cannot be reached in the given TPM."
+        },
+        {
+          "probe": "p01_still_raises_when_enabled",
+          "ok": false,
+          "detail": "raised under False: The state (1, 1, 1) cannot be reached in the given TPM."
+        }
+      ],
+      "individual_patched": [
+        {
+          "probe": "p01_backward_tpm_flag",
+          "ok": true,
+          "detail": "shape=(2, 2, 1, 3)"
+        },
+        {
+          "probe": "p01_subsystem_unreachable",
+          "ok": true,
+          "detail": "sub=Subsystem(A, B)"
+        },
+        {
+          "probe": "p01_transition_unreachable_before",
+          "ok": true,
+          "detail": "Transition built"
+        },
+        {
+          "probe": "p01_still_raises_when_enabled",
+          "ok": true,
+          "detail": "False->ok(remove_bg), True->raises"
+        }
+      ],
+      "combined_fixed": 4,
+      "combined_patched": [
+        {
+          "probe": "p01_backward_tpm_flag",
+          "ok": true,
+          "detail": "shape=(2, 2, 1, 3)"
+        },
+        {
+          "probe": "p01_subsystem_unreachable",
+          "ok": true,
+          "detail": "sub=Subsystem(A, B)"
+        },
+        {
+          "probe": "p01_transition_unreachable_before",
+          "ok": true,
+          "detail": "Transition built"
+        },
+        {
+          "probe": "p01_still_raises_when_enabled",
+          "ok": true,
+          "detail": "False->ok(remove_bg), True->raises"
+        }
+      ]
+    },
+    "PYPHI-ACV-02": {
+      "n_probes": 4,
+      "baseline_reproduced": 4,
+      "individual_fixed": 4,
+      "teardown_clean": true,
+      "baseline": [
+        {
+          "probe": "p02_external_indices_str_vs_int",
+          "ok": false,
+          "detail": "int_ext=(2,), str_ext=(0, 1, 2)"
+        },
+        {
+          "probe": "p02_effect_tpm_matches",
+          "ok": false,
+          "detail": "tpm_equal=False"
+        },
+        {
+          "probe": "p02_cause_ratio_matches",
+          "ok": false,
+          "detail": "r_int=0.925999, r_str=0.000000"
+        },
+        {
+          "probe": "p02_single_label_subset",
+          "ok": false,
+          "detail": "int_ext=(1, 2), str_ext=(0, 1, 2)"
+        }
+      ],
+      "individual_patched": [
+        {
+          "probe": "p02_external_indices_str_vs_int",
+          "ok": true,
+          "detail": "int_ext=(2,), str_ext=(2,)"
+        },
+        {
+          "probe": "p02_effect_tpm_matches",
+          "ok": true,
+          "detail": "tpm_equal=True"
+        },
+        {
+          "probe": "p02_cause_ratio_matches",
+          "ok": true,
+          "detail": "r_int=0.925999, r_str=0.925999"
+        },
+        {
+          "probe": "p02_single_label_subset",
+          "ok": true,
+          "detail": "int_ext=(1, 2), str_ext=(1, 2)"
+        }
+      ],
+      "combined_fixed": 4,
+      "combined_patched": [
+        {
+          "probe": "p02_external_indices_str_vs_int",
+          "ok": true,
+          "detail": "int_ext=(2,), str_ext=(2,)"
+        },
+        {
+          "probe": "p02_effect_tpm_matches",
+          "ok": true,
+          "detail": "tpm_equal=True"
+        },
+        {
+          "probe": "p02_cause_ratio_matches",
+          "ok": true,
+          "detail": "r_int=0.925999, r_str=0.925999"
+        },
+        {
+          "probe": "p02_single_label_subset",
+          "ok": true,
+          "detail": "int_ext=(1, 2), str_ext=(1, 2)"
+        }
+      ]
+    },
+    "PYPHI-ACV-03": {
+      "n_probes": 4,
+      "baseline_reproduced": 4,
+      "individual_fixed": 4,
+      "teardown_clean": true,
+      "baseline": [
+        {
+          "probe": "p03_apply_cut_preserves_noise_bg",
+          "ok": false,
+          "detail": "orig_ext=(), cut_ext=(2,)"
+        },
+        {
+          "probe": "p03_to_json_roundtrip_noise_bg",
+          "ok": false,
+          "detail": "to_json keys missing noise_background: ['after_state', 'before_state', 'cause_indices', 'cut', 'effect_indices', 'network']"
+        },
+        {
+          "probe": "p03_eq_distinguishes_noise_bg",
+          "ok": false,
+          "detail": "eq=True"
+        },
+        {
+          "probe": "p03_eq_none_no_crash",
+          "ok": false,
+          "detail": "raised AttributeError: 'NoneType' object has no attribute 'cause_indices'"
+        }
+      ],
+      "individual_patched": [
+        {
+          "probe": "p03_apply_cut_preserves_noise_bg",
+          "ok": true,
+          "detail": "orig_ext=(), cut_ext=()"
+        },
+        {
+          "probe": "p03_to_json_roundtrip_noise_bg",
+          "ok": true,
+          "detail": "roundtrip_ext=()"
+        },
+        {
+          "probe": "p03_eq_distinguishes_noise_bg",
+          "ok": true,
+          "detail": "eq=False"
+        },
+        {
+          "probe": "p03_eq_none_no_crash",
+          "ok": true,
+          "detail": "tr==None -> False"
+        }
+      ],
+      "combined_fixed": 4,
+      "combined_patched": [
+        {
+          "probe": "p03_apply_cut_preserves_noise_bg",
+          "ok": true,
+          "detail": "orig_ext=(), cut_ext=()"
+        },
+        {
+          "probe": "p03_to_json_roundtrip_noise_bg",
+          "ok": true,
+          "detail": "roundtrip_ext=()"
+        },
+        {
+          "probe": "p03_eq_distinguishes_noise_bg",
+          "ok": true,
+          "detail": "eq=False"
+        },
+        {
+          "probe": "p03_eq_none_no_crash",
+          "ok": true,
+          "detail": "tr==None -> False"
+        }
+      ]
+    },
+    "PYPHI-ACV-04": {
+      "n_probes": 4,
+      "baseline_reproduced": 4,
+      "individual_fixed": 4,
+      "teardown_clean": true,
+      "baseline": [
+        {
+          "probe": "p04_empty_mech_cause",
+          "ok": false,
+          "detail": "raised UnboundLocalError: cannot access local variable 'acria' where it is not associated with a value"
+        },
+        {
+          "probe": "p04_empty_mech_effect",
+          "ok": false,
+          "detail": "raised UnboundLocalError: cannot access local variable 'acria' where it is not associated with a value"
+        },
+        {
+          "probe": "p04_empty_mech_two_node_purview",
+          "ok": false,
+          "detail": "raised UnboundLocalError: cannot access local variable 'acria' where it is not associated with a value"
+        },
+        {
+          "probe": "p04_empty_mech_allow_neg",
+          "ok": false,
+          "detail": "raised UnboundLocalError: cannot access local variable 'acria' where it is not associated with a value"
+        }
+      ],
+      "individual_patched": [
+        {
+          "probe": "p04_empty_mech_cause",
+          "ok": true,
+          "detail": "alpha=0.0"
+        },
+        {
+          "probe": "p04_empty_mech_effect",
+          "ok": true,
+          "detail": "alpha=0.0"
+        },
+        {
+          "probe": "p04_empty_mech_two_node_purview",
+          "ok": true,
+          "detail": "alpha=0.0"
+        },
+        {
+          "probe": "p04_empty_mech_allow_neg",
+          "ok": true,
+          "detail": "alpha=0.0"
+        }
+      ],
+      "combined_fixed": 4,
+      "combined_patched": [
+        {
+          "probe": "p04_empty_mech_cause",
+          "ok": true,
+          "detail": "alpha=0.0"
+        },
+        {
+          "probe": "p04_empty_mech_effect",
+          "ok": true,
+          "detail": "alpha=0.0"
+        },
+        {
+          "probe": "p04_empty_mech_two_node_purview",
+          "ok": true,
+          "detail": "alpha=0.0"
+        },
+        {
+          "probe": "p04_empty_mech_allow_neg",
+          "ok": true,
+          "detail": "alpha=0.0"
+        }
+      ]
+    },
+    "PYPHI-ACV-05": {
+      "n_probes": 4,
+      "baseline_reproduced": 4,
+      "individual_fixed": 4,
+      "teardown_clean": true,
+      "baseline": [
+        {
+          "probe": "p05_cause_only_account",
+          "ok": false,
+          "detail": "raised IndexError: list index out of range"
+        },
+        {
+          "probe": "p05_more_causes_than_effects",
+          "ok": false,
+          "detail": "raised IndexError: list index out of range"
+        },
+        {
+          "probe": "p05_more_effects_than_causes",
+          "ok": false,
+          "detail": "len=1"
+        },
+        {
+          "probe": "p05_effect_only_account",
+          "ok": false,
+          "detail": "len=0"
+        }
+      ],
+      "individual_patched": [
+        {
+          "probe": "p05_cause_only_account",
+          "ok": true,
+          "detail": "out=[(['0.5000', (0,), '<--', (1,)], None)]"
+        },
+        {
+          "probe": "p05_more_causes_than_effects",
+          "ok": true,
+          "detail": "len=2"
+        },
+        {
+          "probe": "p05_more_effects_than_causes",
+          "ok": true,
+          "detail": "len=2"
+        },
+        {
+          "probe": "p05_effect_only_account",
+          "ok": true,
+          "detail": "len=1"
+        }
+      ],
+      "combined_fixed": 4,
+      "combined_patched": [
+        {
+          "probe": "p05_cause_only_account",
+          "ok": true,
+          "detail": "out=[(['0.5000', (0,), '<--', (1,)], None)]"
+        },
+        {
+          "probe": "p05_more_causes_than_effects",
+          "ok": true,
+          "detail": "len=2"
+        },
+        {
+          "probe": "p05_more_effects_than_causes",
+          "ok": true,
+          "detail": "len=2"
+        },
+        {
+          "probe": "p05_effect_only_account",
+          "ok": true,
+          "detail": "len=1"
+        }
+      ]
+    },
+    "PYPHI-ACV-06": {
+      "n_probes": 4,
+      "baseline_reproduced": 4,
+      "individual_fixed": 4,
+      "teardown_clean": true,
+      "baseline": [
+        {
+          "probe": "p06_cause_vs_effect_neq",
+          "ok": false,
+          "detail": "eq=True"
+        },
+        {
+          "probe": "p06_set_dedup_preserves_both",
+          "ok": false,
+          "detail": "set_len=1"
+        },
+        {
+          "probe": "p06_dict_key_distinct",
+          "ok": false,
+          "detail": "dict_len=1"
+        },
+        {
+          "probe": "p06_bidir_vs_cause_neq",
+          "ok": false,
+          "detail": "eq=True"
+        }
+      ],
+      "individual_patched": [
+        {
+          "probe": "p06_cause_vs_effect_neq",
+          "ok": true,
+          "detail": "eq=False"
+        },
+        {
+          "probe": "p06_set_dedup_preserves_both",
+          "ok": true,
+          "detail": "set_len=2"
+        },
+        {
+          "probe": "p06_dict_key_distinct",
+          "ok": true,
+          "detail": "dict_len=2"
+        },
+        {
+          "probe": "p06_bidir_vs_cause_neq",
+          "ok": true,
+          "detail": "eq=False"
+        }
+      ],
+      "combined_fixed": 4,
+      "combined_patched": [
+        {
+          "probe": "p06_cause_vs_effect_neq",
+          "ok": true,
+          "detail": "eq=False"
+        },
+        {
+          "probe": "p06_set_dedup_preserves_both",
+          "ok": true,
+          "detail": "set_len=2"
+        },
+        {
+          "probe": "p06_dict_key_distinct",
+          "ok": true,
+          "detail": "dict_len=2"
+        },
+        {
+          "probe": "p06_bidir_vs_cause_neq",
+          "ok": true,
+          "detail": "eq=False"
+        }
+      ]
+    },
+    "PYPHI-ACV-07": {
+      "n_probes": 4,
+      "baseline_reproduced": 4,
+      "individual_fixed": 4,
+      "teardown_clean": true,
+      "baseline": [
+        {
+          "probe": "p07_cut_format_no_labels",
+          "ok": false,
+          "detail": "raised AttributeError: 'Cut' object has no attribute 'mechanism'"
+        },
+        {
+          "probe": "p07_cut_format_with_labels",
+          "ok": false,
+          "detail": "raised AttributeError: 'Cut' object has no attribute 'mechanism'"
+        },
+        {
+          "probe": "p07_cut_format_multi_node",
+          "ok": false,
+          "detail": "raised AttributeError: 'Cut' object has no attribute 'mechanism'"
+        },
+        {
+          "probe": "p07_syspart_format",
+          "ok": false,
+          "detail": "raised AttributeError: 'SystemPartition' object has no attribute 'mechanism'"
+        }
+      ],
+      "individual_patched": [
+        {
+          "probe": "p07_cut_format_no_labels",
+          "ok": true,
+          "detail": "formatted='Cut [0] \u2501\u2501/ /\u2501\u2501\u25b6 [1]'"
+        },
+        {
+          "probe": "p07_cut_format_with_labels",
+          "ok": true,
+          "detail": "formatted='Cut [A] \u2501\u2501/ /\u2501\u2501\u25b6 [B]'"
+        },
+        {
+          "probe": "p07_cut_format_multi_node",
+          "ok": true,
+          "detail": "formatted='Cut [A,B] \u2501\u2501/ /\u2501\u2501\u25b6 [C]'"
+        },
+        {
+          "probe": "p07_syspart_format",
+          "ok": true,
+          "detail": "formatted='SystemPartition [A] \u25c0\u2501\u2501/ /\u2501\u2501 [B]'"
+        }
+      ],
+      "combined_fixed": 4,
+      "combined_patched": [
+        {
+          "probe": "p07_cut_format_no_labels",
+          "ok": true,
+          "detail": "formatted='Cut [0] \u2501\u2501/ /\u2501\u2501\u25b6 [1]'"
+        },
+        {
+          "probe": "p07_cut_format_with_labels",
+          "ok": true,
+          "detail": "formatted='Cut [A] \u2501\u2501/ /\u2501\u2501\u25b6 [B]'"
+        },
+        {
+          "probe": "p07_cut_format_multi_node",
+          "ok": true,
+          "detail": "formatted='Cut [A,B] \u2501\u2501/ /\u2501\u2501\u25b6 [C]'"
+        },
+        {
+          "probe": "p07_syspart_format",
+          "ok": true,
+          "detail": "formatted='SystemPartition [A] \u25c0\u2501\u2501/ /\u2501\u2501 [B]'"
+        }
+      ]
+    },
+    "PYPHI-ACV-08": {
+      "n_probes": 4,
+      "baseline_reproduced": 4,
+      "individual_fixed": 4,
+      "teardown_clean": true,
+      "baseline": [
+        {
+          "probe": "p08_complete_general_kcut_from_json",
+          "ok": false,
+          "detail": "raised TypeError: CompleteGeneralKCut.__init__() got an unexpected keyword argument 'cut_matrix'"
+        },
+        {
+          "probe": "p08_complete_general_kcut_jsonify_roundtrip",
+          "ok": false,
+          "detail": "raised KeyError: 'CompleteGeneralKCut'"
+        },
+        {
+          "probe": "p08_complete_general_set_part_from_json",
+          "ok": false,
+          "detail": "raised TypeError: CompleteGeneralKCut.__init__() got an unexpected keyword argument 'cut_matrix'"
+        },
+        {
+          "probe": "p08_complete_general_set_part_jsonify_roundtrip",
+          "ok": false,
+          "detail": "raised KeyError: 'CompleteGeneralSetPartition'"
+        }
+      ],
+      "individual_patched": [
+        {
+          "probe": "p08_complete_general_kcut_from_json",
+          "ok": true,
+          "detail": "from_json_eq=True"
+        },
+        {
+          "probe": "p08_complete_general_kcut_jsonify_roundtrip",
+          "ok": true,
+          "detail": "roundtrip_eq=True"
+        },
+        {
+          "probe": "p08_complete_general_set_part_from_json",
+          "ok": true,
+          "detail": "from_json_eq=True"
+        },
+        {
+          "probe": "p08_complete_general_set_part_jsonify_roundtrip",
+          "ok": true,
+          "detail": "roundtrip_eq=True"
+        }
+      ],
+      "combined_fixed": 4,
+      "combined_patched": [
+        {
+          "probe": "p08_complete_general_kcut_from_json",
+          "ok": true,
+          "detail": "from_json_eq=True"
+        },
+        {
+          "probe": "p08_complete_general_kcut_jsonify_roundtrip",
+          "ok": true,
+          "detail": "roundtrip_eq=True"
+        },
+        {
+          "probe": "p08_complete_general_set_part_from_json",
+          "ok": true,
+          "detail": "from_json_eq=True"
+        },
+        {
+          "probe": "p08_complete_general_set_part_jsonify_roundtrip",
+          "ok": true,
+          "detail": "roundtrip_eq=True"
+        }
+      ]
+    },
+    "PYPHI-ACV-09": {
+      "n_probes": 4,
+      "baseline_reproduced": 4,
+      "individual_fixed": 4,
+      "teardown_clean": true,
+      "baseline": [
+        {
+          "probe": "p09_part_eq_none",
+          "ok": false,
+          "detail": "raised AttributeError: 'NoneType' object has no attribute 'mechanism'"
+        },
+        {
+          "probe": "p09_part_eq_tuple",
+          "ok": false,
+          "detail": "raised AttributeError: 'tuple' object has no attribute 'mechanism'"
+        },
+        {
+          "probe": "p09_part_lt_mixed_labels",
+          "ok": false,
+          "detail": "raised TypeError: '<' not supported between instances of 'NodeLabels' and 'NoneType'"
+        },
+        {
+          "probe": "p09_kpartition_normalize_mixed_labels",
+          "ok": false,
+          "detail": "raised TypeError: '<' not supported between instances of 'NoneType' and 'NodeLabels'"
+        }
+      ],
+      "individual_patched": [
+        {
+          "probe": "p09_part_eq_none",
+          "ok": true,
+          "detail": "p==None -> False"
+        },
+        {
+          "probe": "p09_part_eq_tuple",
+          "ok": true,
+          "detail": "p==tuple -> False"
+        },
+        {
+          "probe": "p09_part_lt_mixed_labels",
+          "ok": true,
+          "detail": "p1<p2 -> False"
+        },
+        {
+          "probe": "p09_kpartition_normalize_mixed_labels",
+          "ok": true,
+          "detail": "normalized_len=2"
+        }
+      ],
+      "combined_fixed": 4,
+      "combined_patched": [
+        {
+          "probe": "p09_part_eq_none",
+          "ok": true,
+          "detail": "p==None -> False"
+        },
+        {
+          "probe": "p09_part_eq_tuple",
+          "ok": true,
+          "detail": "p==tuple -> False"
+        },
+        {
+          "probe": "p09_part_lt_mixed_labels",
+          "ok": true,
+          "detail": "p1<p2 -> False"
+        },
+        {
+          "probe": "p09_kpartition_normalize_mixed_labels",
+          "ok": true,
+          "detail": "normalized_len=2"
+        }
+      ]
+    },
+    "PYPHI-ACV-10": {
+      "n_probes": 4,
+      "baseline_reproduced": 4,
+      "individual_fixed": 4,
+      "teardown_clean": true,
+      "baseline": [
+        {
+          "probe": "p10_coarse_grain_overlap",
+          "ok": false,
+          "detail": "silently accepted overlapping grouping ((0, 1), (1,))"
+        },
+        {
+          "probe": "p10_coarse_grain_empty_side",
+          "ok": false,
+          "detail": "silently accepted empty ON group ((0, 1), ())"
+        },
+        {
+          "probe": "p10_coarse_grain_multi_overlap",
+          "ok": false,
+          "detail": "silently accepted overlapping grouping ((0, 1), (1, 2))"
+        },
+        {
+          "probe": "p10_time_scale_bool_true",
+          "ok": false,
+          "detail": "silently accepted bool True as time_scale"
+        }
+      ],
+      "individual_patched": [
+        {
+          "probe": "p10_coarse_grain_overlap",
+          "ok": true,
+          "detail": "rejected: state grouping ((0, 1), (1,)) has overlapping OFF and ON states: {1}"
+        },
+        {
+          "probe": "p10_coarse_grain_empty_side",
+          "ok": true,
+          "detail": "rejected: state grouping ((0, 1), ()) must have non-empty OFF and ON groups"
+        },
+        {
+          "probe": "p10_coarse_grain_multi_overlap",
+          "ok": true,
+          "detail": "rejected: state grouping ((0, 1), (1, 2)) has overlapping OFF and ON states: {1}"
+        },
+        {
+          "probe": "p10_time_scale_bool_true",
+          "ok": true,
+          "detail": "rejected: time scale must be a positive integer"
+        }
+      ],
+      "combined_fixed": 4,
+      "combined_patched": [
+        {
+          "probe": "p10_coarse_grain_overlap",
+          "ok": true,
+          "detail": "rejected: state grouping ((0, 1), (1,)) has overlapping OFF and ON states: {1}"
+        },
+        {
+          "probe": "p10_coarse_grain_empty_side",
+          "ok": true,
+          "detail": "rejected: state grouping ((0, 1), ()) must have non-empty OFF and ON groups"
+        },
+        {
+          "probe": "p10_coarse_grain_multi_overlap",
+          "ok": true,
+          "detail": "rejected: state grouping ((0, 1), (1, 2)) has overlapping OFF and ON states: {1}"
+        },
+        {
+          "probe": "p10_time_scale_bool_true",
+          "ok": true,
+          "detail": "rejected: time scale must be a positive integer"
+        }
+      ]
+    },
+    "PYPHI-ACV-11": {
+      "n_probes": 4,
+      "baseline_reproduced": 4,
+      "individual_fixed": 4,
+      "teardown_clean": true,
+      "baseline": [
+        {
+          "probe": "p11_all_are_equal_list",
+          "ok": false,
+          "detail": "raised TypeError: 'list' object is not an iterator"
+        },
+        {
+          "probe": "p11_all_are_identical_tuple",
+          "ok": false,
+          "detail": "raised TypeError: 'tuple' object is not an iterator"
+        },
+        {
+          "probe": "p11_all_minima_list",
+          "ok": false,
+          "detail": "raised TypeError: 'list' object is not an iterator"
+        },
+        {
+          "probe": "p11_all_maxima_ndarray",
+          "ok": false,
+          "detail": "raised TypeError: 'numpy.ndarray' object is not an iterator"
+        }
+      ],
+      "individual_patched": [
+        {
+          "probe": "p11_all_are_equal_list",
+          "ok": true,
+          "detail": "res=True"
+        },
+        {
+          "probe": "p11_all_are_identical_tuple",
+          "ok": true,
+          "detail": "res=True"
+        },
+        {
+          "probe": "p11_all_minima_list",
+          "ok": true,
+          "detail": "res=[1, 1]"
+        },
+        {
+          "probe": "p11_all_maxima_ndarray",
+          "ok": true,
+          "detail": "res=[np.int64(4), np.int64(4)]"
+        }
+      ],
+      "combined_fixed": 4,
+      "combined_patched": [
+        {
+          "probe": "p11_all_are_equal_list",
+          "ok": true,
+          "detail": "res=True"
+        },
+        {
+          "probe": "p11_all_are_identical_tuple",
+          "ok": true,
+          "detail": "res=True"
+        },
+        {
+          "probe": "p11_all_minima_list",
+          "ok": true,
+          "detail": "res=[1, 1]"
+        },
+        {
+          "probe": "p11_all_maxima_ndarray",
+          "ok": true,
+          "detail": "res=[np.int64(4), np.int64(4)]"
+        }
+      ]
+    },
+    "PYPHI-ACV-12": {
+      "n_probes": 4,
+      "baseline_reproduced": 4,
+      "individual_fixed": 4,
+      "teardown_clean": true,
+      "baseline": [
+        {
+          "probe": "p12_concept_style_system_concept_kwargs",
+          "ok": false,
+          "detail": "raised TypeError: ConceptStyleSystem.concept() got an unexpected keyword argument 'directions'"
+        },
+        {
+          "probe": "p12_sia_concept_style_direct",
+          "ok": false,
+          "detail": "raised TypeError: ConceptStyleSystem.concept() got an unexpected keyword argument 'directions'"
+        },
+        {
+          "probe": "p12_sia_with_progress_kwarg",
+          "ok": false,
+          "detail": "raised TypeError: sia_concept_style() got an unexpected keyword argument 'progress'"
+        },
+        {
+          "probe": "p12_major_complex_concept_style",
+          "ok": false,
+          "detail": "raised TypeError: sia_concept_style() got an unexpected keyword argument 'progress'"
+        }
+      ],
+      "individual_patched": [
+        {
+          "probe": "p12_concept_style_system_concept_kwargs",
+          "ok": true,
+          "detail": "phi=0.0"
+        },
+        {
+          "probe": "p12_sia_concept_style_direct",
+          "ok": true,
+          "detail": "phi=0.0"
+        },
+        {
+          "probe": "p12_sia_with_progress_kwarg",
+          "ok": true,
+          "detail": "phi=0"
+        },
+        {
+          "probe": "p12_major_complex_concept_style",
+          "ok": true,
+          "detail": "phi=0.0"
+        }
+      ],
+      "combined_fixed": 4,
+      "combined_patched": [
+        {
+          "probe": "p12_concept_style_system_concept_kwargs",
+          "ok": true,
+          "detail": "phi=0.0"
+        },
+        {
+          "probe": "p12_sia_concept_style_direct",
+          "ok": true,
+          "detail": "phi=0.0"
+        },
+        {
+          "probe": "p12_sia_with_progress_kwarg",
+          "ok": true,
+          "detail": "phi=0"
+        },
+        {
+          "probe": "p12_major_complex_concept_style",
+          "ok": true,
+          "detail": "phi=0.0"
+        }
+      ]
+    }
+  }
+}

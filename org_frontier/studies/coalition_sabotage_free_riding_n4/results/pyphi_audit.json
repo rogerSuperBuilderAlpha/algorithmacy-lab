@@ -1,0 +1,157 @@
+{
+  "pyphi_path": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+  "pyphi_commit": "b78d0e342",
+  "stub_graphillion": true,
+  "summary_counts": {
+    "cells_evaluated": 81,
+    "cells_with_negative_phi": 65,
+    "total_negative_phi_events": 1411,
+    "b1_negative_phi_by_regime": {
+      "sabotage_s<0": 313,
+      "freerider_s=0": 40,
+      "coop_s>0": 315
+    },
+    "min_raw_phi_overall": -4.307221207412,
+    "min_raw_phi_cell": "C1_Unanimous-AND_s-1.00_rev_e0.01",
+    "min_raw_phi_detail": {
+      "state": "1000",
+      "subset": "PABC",
+      "phi": -4.307221207411702
+    },
+    "total_unreachable_state_events": 1196,
+    "whole_cause_tie_states": 1031,
+    "whole_effect_tie_states": 360,
+    "mc_silent_tie_drops": 166,
+    "mc_attr_errors": 0,
+    "mc_null_on_unreach": 96
+  },
+  "issues": [
+    {
+      "id": "PYPHI-NEG-SYM-01",
+      "severity": "high",
+      "location": "pyphi/new_big_phi/__init__.py:345-395",
+      "title": "Negative sia.phi short-circuiting breaks node-relabeling permutation symmetry on stochastic cooperative & sabotage TPMs",
+      "reproduced": true,
+      "details": [
+        {
+          "rule": "Quorum-2of3",
+          "s_c": -1.0,
+          "n_pos_breaks": 0,
+          "n_raw_breaks": 12,
+          "max_raw_diff": 0.724416728807,
+          "example_raw_break": {
+            "state": "0000",
+            "base": -0.658469134093,
+            "rev": -1.3828858629,
+            "diff": 0.724416728807
+          }
+        },
+        {
+          "rule": "Quorum-2of3",
+          "s_c": 0.0,
+          "n_pos_breaks": 0,
+          "n_raw_breaks": 8,
+          "max_raw_diff": 0.454515846984,
+          "example_raw_break": {
+            "state": "0100",
+            "base": -0.454515846984,
+            "rev": 0.0,
+            "diff": 0.454515846984
+          }
+        },
+        {
+          "rule": "Unanimous-AND",
+          "s_c": -1.0,
+          "n_pos_breaks": 0,
+          "n_raw_breaks": 12,
+          "max_raw_diff": 3.593949582608,
+          "example_raw_break": {
+            "state": "0000",
+            "base": -0.491785731914,
+            "rev": -0.797052370547,
+            "diff": 0.30526663863299996
+          }
+        },
+        {
+          "rule": "Unanimous-AND",
+          "s_c": 0.0,
+          "n_pos_breaks": 0,
+          "n_raw_breaks": 8,
+          "max_raw_diff": 0.82044830095,
+          "example_raw_break": {
+            "state": "0100",
+            "base": -0.318668089485,
+            "rev": 0.0,
+            "diff": 0.318668089485
+          }
+        },
+        {
+          "rule": "Division-of-Labor-XOR",
+          "s_c": -1.0,
+          "n_pos_breaks": 0,
+          "n_raw_breaks": 8,
+          "max_raw_diff": 0.4829444858709999,
+          "example_raw_break": {
+            "state": "0000",
+            "base": -0.658469134093,
+            "rev": -1.141413619964,
+            "diff": 0.4829444858709999
+          }
+        },
+        {
+          "rule": "Division-of-Labor-XOR",
+          "s_c": 0.0,
+          "n_pos_breaks": 0,
+          "n_raw_breaks": 8,
+          "max_raw_diff": 0.454515846984,
+          "example_raw_break": {
+            "state": "0100",
+            "base": -0.454515846984,
+            "rev": 0.0,
+            "diff": 0.454515846984
+          }
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-MC-TIES-02",
+      "severity": "medium",
+      "location": "pyphi/new_big_phi/__init__.py:maximal_complex",
+      "title": "maximal_complex() silently drops tied maximal complexes and returns NullPhiStructure on unreachable states",
+      "reproduced": true,
+      "mc_silent_tie_drops": 166,
+      "mc_attr_errors": 0,
+      "mc_null_on_unreach": 96
+    },
+    {
+      "id": "PYPHI-UNREACH-PICKLE-03",
+      "severity": "low",
+      "location": "pyphi/exceptions.py:13-19",
+      "title": "StateUnreachableError lacks __reduce__, double-wrapping message when pickled across worker processes",
+      "reproduced": true,
+      "orig_msg": "The state (0, 0, 1, 0) cannot be reached in the given TPM.",
+      "unpickled_msg": "The state The state (0, 0, 1, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+    },
+    {
+      "id": "PYPHI-VAL-BYPASS-04",
+      "severity": "medium",
+      "location": "pyphi/subsystem.py:111-113 and pyphi/tpm.py:697-699",
+      "title": "config.VALIDATE_SUBSYSTEM_STATES = False is silently bypassed because _backward_tpm unconditionally raises StateUnreachableError",
+      "reproduced": true,
+      "example_state": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "PYPHI-PARITY-RAW-05",
+      "severity": "info",
+      "location": "pyphi/new_big_phi/__init__.py:345-395",
+      "title": "Division-of-Labor-XOR s=+1 vs s=-1 raw negative-Phi multiset check",
+      "n_raw_mismatches": 0,
+      "examples": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "study": "pyphi_models_metrics_distance_serialization_audit",
+  "runtime_seconds": 3.737,
+  "total_probes": 114,
+  "defect_probes": 94,
+  "control_probes": 20,
+  "baseline_defect_failures": 91,
+  "patchable_probes": 92,
+  "patched_passes": 92,
+  "exact_iit4_sia_calls": 49,
+  "canonical_states_checked": 24,
+  "max_abs_delta_phi": 0.0,
+  "issues_reproduced": 11,
+  "issues_total": 11,
+  "patches_verified": 11,
+  "pyphi_files_hashed": 77,
+  "pyphi_files_modified_on_disk": 0,
+  "controls": {
+    "C1_canonical_sia_invariance": true,
+    "C2_valid_baseline_inputs": true,
+    "C3_disk_sha256_and_teardown": true
+  },
+  "controls_passed": 3,
+  "verdicts": {
+    "H1": "SUPPORTED",
+    "H2": "SUPPORTED",
+    "H3": "SUPPORTED",
+    "H4": "SUPPORTED",
+    "H5": "SUPPORTED",
+    "H6": "SUPPORTED"
+  },
+  "hypotheses_supported": 6
+}
