@@ -16636,6 +16636,28 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/coalition_sabotage_free_riding_n4/FINDINGS.md"
+    },
+    {
+      "name": "hierarchical-federation-n5-quick",
+      "cmd": "python -m org_frontier.studies.hierarchical_federation_n5.study --quick --jobs 2 --no-write",
+      "expect": [
+        "C1 decoupled_upward: PASS",
+        "C2 decoupled_downward: PASS",
+        "C3 pure_product_noise: PASS",
+        "C4 beta_zero_reduction: PASS",
+        "C5 mirror_tpm_invariance: PASS",
+        "  main_Tree_COPY_MAJ_Balanced_b0.0: mean_whole=0.130034, mean_top=0.285878, whole_top=0.000, mgmt_top=0.000",
+        "  main_Tree_XOR_Balanced_b0.0: mean_whole=0.098191, mean_top=0.142724, whole_top=0.000, mgmt_top=0.500",
+        "  main_Bridged-Managers_COPY_MAJ_Balanced_b0.8: mean_whole=0.020032, mean_top=0.254720, whole_top=0.000, mgmt_top=0.500",
+        "  main_Bridged-Managers_XOR_Balanced_b0.8: mean_whole=0.098219, mean_top=0.178163, whole_top=0.000, mgmt_top=0.000",
+        "  main_Bridged-Workers_COPY_MAJ_Balanced_b0.8: mean_whole=0.250337, mean_top=0.393598, whole_top=0.500, mgmt_top=0.000",
+        "  main_Bridged-Workers_XOR_Balanced_b0.8: mean_whole=0.400806, mean_top=0.416127, whole_top=0.500, mgmt_top=0.250",
+        "  main_Ring-with-Hub_COPY_MAJ_Balanced_b0.8: mean_whole=0.023887, mean_top=0.353070, whole_top=0.000, mgmt_top=0.250",
+        "  main_Ring-with-Hub_XOR_Balanced_b0.8: mean_whole=0.506216, mean_top=0.556852, whole_top=0.500, mgmt_top=0.000",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/hierarchical_federation_n5/FINDINGS.md"
     }
   ]
 }
