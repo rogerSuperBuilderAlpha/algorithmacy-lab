@@ -1,0 +1,879 @@
+{
+  "pyphi_file": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/__init__.py",
+  "default_config": {
+    "PRECISION": 13,
+    "SHORTCIRCUIT_SIA": true,
+    "VALIDATE_SUBSYSTEM_STATES": true
+  },
+  "graphillion_disclosure": "Local stub graphillion.py exposing setset; not invoked by n=4 exact sia().",
+  "main_sweep_aggregates": {
+    "total_unique_networks": 200,
+    "total_sia_calls": 34496,
+    "total_negative_phi_calls": 5844,
+    "negative_phi_rate": 0.16941094619666047,
+    "worst_negative_phi": -1.6326030272578034,
+    "total_unreachable_errors": 704,
+    "total_system_state_tied_calls": 31648
+  },
+  "PYPHI_BYZ_01_permutation_invariance": {
+    "source": "pyphi/new_big_phi/__init__.py:297-413 (sia) & 32-62 (system_intrinsic_information)",
+    "s4_q0": {
+      "checked_pos": 36,
+      "pos_breaks": 0,
+      "pos_max_diff": 0.0,
+      "pos_examples": [],
+      "checked_neg": 220,
+      "neg_breaks": 30,
+      "neg_max_diff": 0.1832335849643455,
+      "neg_examples": [
+        {
+          "rule": "Majority_2of3",
+          "perm": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "state": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "phi_orig": 0.0,
+          "phi_perm": -0.18323358496434547,
+          "diff": 0.18323358496434547
+        },
+        {
+          "rule": "Majority_2of3",
+          "perm": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "state": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "phi_orig": -0.18323358496434547,
+          "phi_perm": 0.0,
+          "diff": 0.18323358496434547
+        },
+        {
+          "rule": "Majority_2of3",
+          "perm": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "state": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "phi_orig": 0.0,
+          "phi_perm": -0.1832335849643455,
+          "diff": 0.1832335849643455
+        },
+        {
+          "rule": "Majority_2of3",
+          "perm": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "state": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "phi_orig": -0.08363528877865813,
+          "phi_perm": -0.18323358496434544,
+          "diff": 0.09959829618568732
+        },
+        {
+          "rule": "Majority_2of3",
+          "perm": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "state": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "phi_orig": -0.1832335849643455,
+          "phi_perm": 0.0,
+          "diff": 0.1832335849643455
+        }
+      ]
+    },
+    "s3_honest_nodes": {
+      "checked_pos": 186,
+      "pos_breaks": 0,
+      "pos_max_diff": 0.0,
+      "pos_examples": [],
+      "checked_neg": 2022,
+      "neg_breaks": 262,
+      "neg_max_diff": 1.1697046665593147,
+      "neg_examples": [
+        {
+          "rule": "Majority_2of3",
+          "mode": "Crash_Zero",
+          "q": 0.25,
+          "perm": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "state": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "phi_orig": 0.0,
+          "phi_perm": -0.0862272335245278,
+          "diff": 0.0862272335245278
+        },
+        {
+          "rule": "Majority_2of3",
+          "mode": "Crash_Zero",
+          "q": 0.25,
+          "perm": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "state": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "phi_orig": -0.0862272335245278,
+          "phi_perm": 0.0,
+          "diff": 0.0862272335245278
+        },
+        {
+          "rule": "Majority_2of3",
+          "mode": "Crash_Zero",
+          "q": 0.25,
+          "perm": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "state": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "phi_orig": 0.0,
+          "phi_perm": -0.08622723352452777,
+          "diff": 0.08622723352452777
+        },
+        {
+          "rule": "Majority_2of3",
+          "mode": "Crash_Zero",
+          "q": 0.25,
+          "perm": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "state": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "phi_orig": -0.08622723352452777,
+          "phi_perm": 0.0,
+          "diff": 0.08622723352452777
+        },
+        {
+          "rule": "Majority_2of3",
+          "mode": "Crash_Zero",
+          "q": 0.25,
+          "perm": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "state": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "phi_orig": 0.0,
+          "phi_perm": -0.08622723352452777,
+          "diff": 0.08622723352452777
+        }
+      ]
+    }
+  },
+  "PYPHI_BYZ_02_system_state_ties": {
+    "source": "pyphi/new_big_phi/__init__.py:32-62 (system_intrinsic_information)",
+    "states_checked": 192,
+    "states_with_ties": 192,
+    "divergent_phi_states": 37,
+    "max_phi_spread": 0.7001649371130548,
+    "examples": [
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.0,
+        "state": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "n_cause_ties": 6,
+        "n_effect_ties": 2,
+        "min_phi": -0.18323358496434547,
+        "max_phi": 0.0,
+        "spread": 0.18323358496434547
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.0,
+        "state": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "n_cause_ties": 6,
+        "n_effect_ties": 2,
+        "min_phi": -0.18323358496434544,
+        "max_phi": 0.0,
+        "spread": 0.18323358496434544
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.0,
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "n_cause_ties": 6,
+        "n_effect_ties": 2,
+        "min_phi": -0.18323358496434544,
+        "max_phi": 0.0,
+        "spread": 0.18323358496434544
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.0,
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "n_cause_ties": 6,
+        "n_effect_ties": 2,
+        "min_phi": -0.4140939372425199,
+        "max_phi": -0.18323358496434544,
+        "spread": 0.23086035227817447
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Contrarian_Flip",
+        "q": 1.0,
+        "state": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "n_cause_ties": 6,
+        "n_effect_ties": 2,
+        "min_phi": -0.18323358496434544,
+        "max_phi": 0.0,
+        "spread": 0.18323358496434544
+      }
+    ]
+  },
+  "PYPHI_BYZ_03_maximal_complex_ties": {
+    "source": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex)",
+    "tied_positive_states_at_q_0_05_1": 93,
+    "tested_examples": 32,
+    "relabel_flips_in_tested": 14,
+    "examples": [
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.0,
+        "state": "1000",
+        "tied_winners": "V2V3|V2B|V3B",
+        "mc_orig": "V3B",
+        "mc_permuted_mapped_back": "V3B",
+        "flipped_by_relabeling": false
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.0,
+        "state": "0100",
+        "tied_winners": "V1V3|V1B|V3B",
+        "mc_orig": "V3B",
+        "mc_permuted_mapped_back": "V3B",
+        "flipped_by_relabeling": false
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.0,
+        "state": "1100",
+        "tied_winners": "V1V3|V1B|V2V3|V2B",
+        "mc_orig": "V2B",
+        "mc_permuted_mapped_back": "V1B",
+        "flipped_by_relabeling": true
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.0,
+        "state": "0010",
+        "tied_winners": "V1V2|V1B|V2B",
+        "mc_orig": "V2B",
+        "mc_permuted_mapped_back": "V1B",
+        "flipped_by_relabeling": true
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.0,
+        "state": "1010",
+        "tied_winners": "V1V2|V1B|V2V3|V3B",
+        "mc_orig": "V3B",
+        "mc_permuted_mapped_back": "V3B",
+        "flipped_by_relabeling": false
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.0,
+        "state": "0110",
+        "tied_winners": "V1V2|V1V3|V2B|V3B",
+        "mc_orig": "V3B",
+        "mc_permuted_mapped_back": "V3B",
+        "flipped_by_relabeling": false
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.0,
+        "state": "1110",
+        "tied_winners": "V1V2|V1V3|V2V3",
+        "mc_orig": "V2V3",
+        "mc_permuted_mapped_back": "V1V3",
+        "flipped_by_relabeling": true
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.0,
+        "state": "0001",
+        "tied_winners": "V1V2|V1V3|V2V3",
+        "mc_orig": "V2V3",
+        "mc_permuted_mapped_back": "V1V3",
+        "flipped_by_relabeling": true
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.0,
+        "state": "1001",
+        "tied_winners": "V1V2|V1V3|V2B|V3B",
+        "mc_orig": "V3B",
+        "mc_permuted_mapped_back": "V3B",
+        "flipped_by_relabeling": false
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.0,
+        "state": "0101",
+        "tied_winners": "V1V2|V1B|V2V3|V3B",
+        "mc_orig": "V3B",
+        "mc_permuted_mapped_back": "V3B",
+        "flipped_by_relabeling": false
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.0,
+        "state": "1101",
+        "tied_winners": "V1V2|V1B|V2B",
+        "mc_orig": "V2B",
+        "mc_permuted_mapped_back": "V1B",
+        "flipped_by_relabeling": true
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.0,
+        "state": "0011",
+        "tied_winners": "V1V3|V1B|V2V3|V2B",
+        "mc_orig": "V2B",
+        "mc_permuted_mapped_back": "V1B",
+        "flipped_by_relabeling": true
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.0,
+        "state": "1011",
+        "tied_winners": "V1V3|V1B|V3B",
+        "mc_orig": "V3B",
+        "mc_permuted_mapped_back": "V3B",
+        "flipped_by_relabeling": false
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.0,
+        "state": "0111",
+        "tied_winners": "V2V3|V2B|V3B",
+        "mc_orig": "V3B",
+        "mc_permuted_mapped_back": "V3B",
+        "flipped_by_relabeling": false
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.5,
+        "state": "1000",
+        "tied_winners": "V2B|V3B",
+        "mc_orig": "V3B",
+        "mc_permuted_mapped_back": "V3B",
+        "flipped_by_relabeling": false
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.5,
+        "state": "0100",
+        "tied_winners": "V1B|V3B",
+        "mc_orig": "V3B",
+        "mc_permuted_mapped_back": "V3B",
+        "flipped_by_relabeling": false
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.5,
+        "state": "1100",
+        "tied_winners": "V1V3|V2V3",
+        "mc_orig": "V2V3",
+        "mc_permuted_mapped_back": "V1V3",
+        "flipped_by_relabeling": true
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.5,
+        "state": "0010",
+        "tied_winners": "V1B|V2B",
+        "mc_orig": "V2B",
+        "mc_permuted_mapped_back": "V1B",
+        "flipped_by_relabeling": true
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.5,
+        "state": "1010",
+        "tied_winners": "V1V2|V2V3",
+        "mc_orig": "V2V3",
+        "mc_permuted_mapped_back": "V2V3",
+        "flipped_by_relabeling": false
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.5,
+        "state": "0110",
+        "tied_winners": "V1V2|V1V3",
+        "mc_orig": "V1V3",
+        "mc_permuted_mapped_back": "V1V3",
+        "flipped_by_relabeling": false
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.5,
+        "state": "1110",
+        "tied_winners": "V1V2|V1V3|V2V3",
+        "mc_orig": "V2V3",
+        "mc_permuted_mapped_back": "V1V3",
+        "flipped_by_relabeling": true
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.5,
+        "state": "0001",
+        "tied_winners": "V1V2|V1V3|V2V3",
+        "mc_orig": "V2V3",
+        "mc_permuted_mapped_back": "V1V3",
+        "flipped_by_relabeling": true
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.5,
+        "state": "1001",
+        "tied_winners": "V1V2|V1V3",
+        "mc_orig": "V1V3",
+        "mc_permuted_mapped_back": "V1V3",
+        "flipped_by_relabeling": false
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.5,
+        "state": "0101",
+        "tied_winners": "V1V2|V2V3",
+        "mc_orig": "V2V3",
+        "mc_permuted_mapped_back": "V2V3",
+        "flipped_by_relabeling": false
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.5,
+        "state": "1101",
+        "tied_winners": "V1V2|V1B|V2B",
+        "mc_orig": "V2B",
+        "mc_permuted_mapped_back": "V1B",
+        "flipped_by_relabeling": true
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.5,
+        "state": "0011",
+        "tied_winners": "V1V3|V2V3",
+        "mc_orig": "V2V3",
+        "mc_permuted_mapped_back": "V1V3",
+        "flipped_by_relabeling": true
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.5,
+        "state": "1011",
+        "tied_winners": "V1V3|V1B|V3B",
+        "mc_orig": "V3B",
+        "mc_permuted_mapped_back": "V3B",
+        "flipped_by_relabeling": false
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 0.5,
+        "state": "0111",
+        "tied_winners": "V2V3|V2B|V3B",
+        "mc_orig": "V3B",
+        "mc_permuted_mapped_back": "V3B",
+        "flipped_by_relabeling": false
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Random_Noise",
+        "q": 0.5,
+        "state": "1000",
+        "tied_winners": "V2B|V3B",
+        "mc_orig": "V3B",
+        "mc_permuted_mapped_back": "V3B",
+        "flipped_by_relabeling": false
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Random_Noise",
+        "q": 0.5,
+        "state": "0100",
+        "tied_winners": "V1B|V3B",
+        "mc_orig": "V3B",
+        "mc_permuted_mapped_back": "V3B",
+        "flipped_by_relabeling": false
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Random_Noise",
+        "q": 0.5,
+        "state": "1100",
+        "tied_winners": "V1V3|V2V3",
+        "mc_orig": "V2V3",
+        "mc_permuted_mapped_back": "V1V3",
+        "flipped_by_relabeling": true
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Random_Noise",
+        "q": 0.5,
+        "state": "0010",
+        "tied_winners": "V1B|V2B",
+        "mc_orig": "V2B",
+        "mc_permuted_mapped_back": "V1B",
+        "flipped_by_relabeling": true
+      }
+    ]
+  },
+  "PYPHI_BYZ_04_precision_near_q1": {
+    "source": "pyphi/new_big_phi/__init__.py:297-413 & pyphi/conf.py (PRECISION)",
+    "states_tested": 18,
+    "p6_false_positive_phi_gt_0": 0,
+    "p6_mip_flips_vs_p13": 0,
+    "max_slowdown_q09999_vs_q1": 136.87272974780095,
+    "results": [
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "state": "0000",
+        "by_precision": {
+          "6": {
+            "phi": 0.0,
+            "ms": 11.794343998190016,
+            "slowdown_vs_q1": 2.809899193232455,
+            "partition": "2 parts: {V1,V2V3B}\n[[0 1 1 1]\n [0 0 0 0]\n [0 0 0 0]\n [0 0 0 0]]"
+          },
+          "9": {
+            "phi": 0.0,
+            "ms": 11.61949901143089,
+            "slowdown_vs_q1": 2.7682439059769193,
+            "partition": "2 parts: {V1,V2V3B}\n[[0 1 1 1]\n [0 0 0 0]\n [0 0 0 0]\n [0 0 0 0]]"
+          },
+          "13": {
+            "phi": 0.0,
+            "ms": 11.606789979850873,
+            "slowdown_vs_q1": 2.765216090475783,
+            "partition": "2 parts: {V1,V2V3B}\n[[0 1 1 1]\n [0 0 0 0]\n [0 0 0 0]\n [0 0 0 0]]"
+          }
+        },
+        "q1_phi": 0.0,
+        "q1_ms": 4.197426023893058
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "state": "1110",
+        "by_precision": {
+          "6": {
+            "phi": -5.566062725685178e-05,
+            "ms": 37.51944500254467,
+            "slowdown_vs_q1": 12.273879415555935,
+            "partition": "2 parts: {V1V2V3,B}\n[[0 0 0 1]\n [0 0 0 1]\n [0 0 0 1]\n [1 1 1 0]]"
+          },
+          "9": {
+            "phi": -5.566062725685178e-05,
+            "ms": 41.378013003850356,
+            "slowdown_vs_q1": 13.53614751044744,
+            "partition": "2 parts: {V1V2V3,B}\n[[0 0 0 1]\n [0 0 0 1]\n [0 0 0 1]\n [1 1 1 0]]"
+          },
+          "13": {
+            "phi": -5.566062725685178e-05,
+            "ms": 37.208623019978404,
+            "slowdown_vs_q1": 12.17219903266478,
+            "partition": "2 parts: {V1V2V3,B}\n[[0 0 0 1]\n [0 0 0 1]\n [0 0 0 1]\n [1 1 1 0]]"
+          }
+        },
+        "q1_phi": 0.0,
+        "q1_ms": 3.05685299099423
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "state": "1010",
+        "by_precision": {
+          "6": {
+            "phi": -5.566062725685178e-05,
+            "ms": 44.729526998708025,
+            "slowdown_vs_q1": 13.911229394923668,
+            "partition": "2 parts: {V1V2V3,B}\n[[0 0 0 1]\n [0 0 0 1]\n [0 0 0 1]\n [0 0 0 0]]"
+          },
+          "9": {
+            "phi": -5.566062725685178e-05,
+            "ms": 40.25361698586494,
+            "slowdown_vs_q1": 12.519186708188025,
+            "partition": "2 parts: {V1V2V3,B}\n[[0 0 0 1]\n [0 0 0 1]\n [0 0 0 1]\n [0 0 0 0]]"
+          },
+          "13": {
+            "phi": -5.566062725685178e-05,
+            "ms": 40.08987999986857,
+            "slowdown_vs_q1": 12.46826323715077,
+            "partition": "2 parts: {V1V2V3,B}\n[[0 0 0 1]\n [0 0 0 1]\n [0 0 0 1]\n [0 0 0 0]]"
+          }
+        },
+        "q1_phi": 0.0,
+        "q1_ms": 3.215353994164616
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Random_Noise",
+        "state": "0000",
+        "by_precision": {
+          "6": {
+            "phi": 0.0,
+            "ms": 11.958867980865762,
+            "slowdown_vs_q1": 3.8813782443586042,
+            "partition": "2 parts: {V1,V2V3B}\n[[0 1 1 1]\n [0 0 0 0]\n [0 0 0 0]\n [0 0 0 0]]"
+          },
+          "9": {
+            "phi": 0.0,
+            "ms": 11.651250999420881,
+            "slowdown_vs_q1": 3.7815378697273436,
+            "partition": "2 parts: {V1,V2V3B}\n[[0 1 1 1]\n [0 0 0 0]\n [0 0 0 0]\n [0 0 0 0]]"
+          },
+          "13": {
+            "phi": 0.0,
+            "ms": 12.498809985117987,
+            "slowdown_vs_q1": 4.05662218482798,
+            "partition": "2 parts: {V1,V2V3B}\n[[0 1 1 1]\n [0 0 0 0]\n [0 0 0 0]\n [0 0 0 0]]"
+          }
+        },
+        "q1_phi": 0.0,
+        "q1_ms": 3.081088012550026
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Random_Noise",
+        "state": "1110",
+        "by_precision": {
+          "6": {
+            "phi": -2.5130508821829676e-05,
+            "ms": 38.56207799981348,
+            "slowdown_vs_q1": 11.349084349632676,
+            "partition": "2 parts: {V1V2V3,B}\n[[0 0 0 1]\n [0 0 0 1]\n [0 0 0 1]\n [1 1 1 0]]"
+          },
+          "9": {
+            "phi": -2.5130508821829676e-05,
+            "ms": 41.0546179919038,
+            "slowdown_vs_q1": 12.082655984833522,
+            "partition": "2 parts: {V1V2V3,B}\n[[0 0 0 1]\n [0 0 0 1]\n [0 0 0 1]\n [1 1 1 0]]"
+          },
+          "13": {
+            "phi": -2.5130508821829676e-05,
+            "ms": 37.10735999629833,
+            "slowdown_vs_q1": 10.920950852083541,
+            "partition": "2 parts: {V1V2V3,B}\n[[0 0 0 1]\n [0 0 0 1]\n [0 0 0 1]\n [1 1 1 0]]"
+          }
+        },
+        "q1_phi": 0.0,
+        "q1_ms": 3.397814027266577
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Random_Noise",
+        "state": "1010",
+        "by_precision": {
+          "6": {
+            "phi": 5.566438444009826e-05,
+            "ms": 314.41668601473793,
+            "slowdown_vs_q1": 100.97079286457584,
+            "partition": "2 parts: {V1V2V3,B}\n[[0 0 0 1]\n [0 0 0 1]\n [0 0 0 1]\n [0 0 0 0]]"
+          },
+          "9": {
+            "phi": 5.566438444009826e-05,
+            "ms": 258.29221500316635,
+            "slowdown_vs_q1": 82.94715547760315,
+            "partition": "2 parts: {V1V2V3,B}\n[[0 0 0 1]\n [0 0 0 1]\n [0 0 0 1]\n [0 0 0 0]]"
+          },
+          "13": {
+            "phi": 5.566438444009826e-05,
+            "ms": 426.21305500506423,
+            "slowdown_vs_q1": 136.87272974780095,
+            "partition": "2 parts: {V1V2V3,B}\n[[0 0 0 1]\n [0 0 0 1]\n [0 0 0 1]\n [0 0 0 0]]"
+          }
+        },
+        "q1_phi": 0.0,
+        "q1_ms": 3.1139369821175933
+      }
+    ]
+  },
+  "PYPHI_BYZ_05_cm_none_and_infer_cm": {
+    "source": "pyphi/network.py:58-75 (Network.__init__) & pyphi/tpm.py:478-488 (ExplicitTPM.infer_cm)",
+    "total_spurious_infer_cm_edges": 0,
+    "benchmarks": [
+      {
+        "rule": "Majority_2of3",
+        "mode": "Crash_Zero",
+        "q": 1.0,
+        "cm_none_ms": 38.89161301776767,
+        "cm_exact_ms": 0.6498609727714211,
+        "slowdown_x": 59.846051151385595,
+        "phi_none": 0.0,
+        "phi_exact": 0.0,
+        "spurious_infer_cm_edges": 0
+      },
+      {
+        "rule": "Majority_2of3",
+        "mode": "Random_Noise",
+        "q": 1.0,
+        "cm_none_ms": 39.02823000680655,
+        "cm_exact_ms": 0.6232850137166679,
+        "slowdown_x": 62.61698765076992,
+        "phi_none": 0.0,
+        "phi_exact": 0.0,
+        "spurious_infer_cm_edges": 0
+      },
+      {
+        "rule": "Parity_XOR",
+        "mode": "Crash_Zero",
+        "q": 1.0,
+        "cm_none_ms": 37.04645001562312,
+        "cm_exact_ms": 0.6316869985312223,
+        "slowdown_x": 58.64684582991624,
+        "phi_none": 0.0,
+        "phi_exact": 0.0,
+        "spurious_infer_cm_edges": 0
+      },
+      {
+        "rule": "Parity_XOR",
+        "mode": "Random_Noise",
+        "q": 1.0,
+        "cm_none_ms": 36.870349023956805,
+        "cm_exact_ms": 0.7765709888190031,
+        "slowdown_x": 47.47840127279111,
+        "phi_none": 0.0,
+        "phi_exact": 0.0,
+        "spurious_infer_cm_edges": 0
+      }
+    ],
+    "max_cm_none_slowdown_x": 62.61698765076992
+  },
+  "PYPHI_BYZ_06_state_unreachable_error": {
+    "source": "pyphi/exceptions.py:13-19 (StateUnreachableError) & pyphi/subsystem.py (VALIDATE_SUBSYSTEM_STATES)",
+    "pickle_corrupted": true,
+    "orig_msg": "The state (0, 0, 0, 1) cannot be reached in the given TPM.",
+    "roundtrip_msg": "The state The state (0, 0, 0, 1) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+    "validate_false_outcome": "StateUnreachableError: The state (0, 0, 0, 1) cannot be reached in the given TPM."
+  }
+}
