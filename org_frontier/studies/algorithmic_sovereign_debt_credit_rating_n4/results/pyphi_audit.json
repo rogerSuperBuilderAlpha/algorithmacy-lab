@@ -1,0 +1,167 @@
+{
+  "reproduced_count": 10,
+  "total_probes": 10,
+  "findings": [
+    {
+      "id": "PYPHI-SOV-01",
+      "title": "Negative raw sia.phi values returned by pyphi.new_big_phi.sia()",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:297-413",
+      "evidence": {
+        "negative_calls": 3142,
+        "total_calls": 13200,
+        "min_raw_phi": -0.8341455530374404,
+        "worst_cell": {
+          "a": 0.0,
+          "d": 1.0,
+          "rule": "MAJ",
+          "detail": {
+            "state": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "subsystem": "NI",
+            "raw_phi": -0.8341455530374404
+          }
+        }
+      }
+    },
+    {
+      "id": "PYPHI-SOV-02",
+      "title": "Node-relabeling invariance breaks in pyphi.new_big_phi.sia() under exact TPM isomorphism",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:297-413",
+      "evidence": {
+        "evals": 1056,
+        "max_tpm_iso_err": 0.0,
+        "raw_asym_count": 124,
+        "max_raw_asym": 0.8891365539720598,
+        "max_raw_detail": {
+          "a": 1.0,
+          "d": 1.0,
+          "rule": "MAJ",
+          "state": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "subsystem": "MN",
+          "phi_orig": -0.012264159732885187,
+          "phi_rev": 0.8768723942391746,
+          "diff": 0.8891365539720598
+        },
+        "clamped_asym_count": 8,
+        "max_clamped_asym": 0.8768723942391746,
+        "max_clamped_detail": {
+          "a": 1.0,
+          "d": 1.0,
+          "rule": "MAJ",
+          "state": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "subsystem": "MN",
+          "phi_orig": 0.0,
+          "phi_rev": 0.8768723942391746,
+          "diff": 0.8768723942391746
+        }
+      }
+    },
+    {
+      "id": "PYPHI-SOV-03",
+      "title": "sbn2sbs -> sbs2sbn floating-point round-trip drift mutates ExplicitTPM.infer_cm()",
+      "reproduced": true,
+      "location": "pyphi/convert.py:278-391; pyphi/convert.py:218-275; pyphi/tpm.py:478-488",
+      "evidence": {
+        "checked_networks": 75,
+        "mutated_networks": 68,
+        "total_false_edges": 246,
+        "max_roundtrip_drift": 2.220446049250313e-16
+      }
+    },
+    {
+      "id": "PYPHI-SOV-04",
+      "title": "Network(tpm, cm=None) defaults to all-ones CM causing major slowdown and raw sia.phi drift",
+      "reproduced": true,
+      "location": "pyphi/network.py:58-75",
+      "evidence": {
+        "cell": "(1.0, 0.0, XOR, eps=0.05)",
+        "states_timed": 16,
+        "explicit_cm_sec": 0.0093,
+        "cm_none_sec": 0.2479,
+        "slowdown_ratio": 26.71,
+        "max_raw_phi_drift": 0.41409393724251997
+      }
+    },
+    {
+      "id": "PYPHI-SOV-05",
+      "title": "Single 1e-9 TPM perturbation triggers false edge in ExplicitTPM.infer_cm() and slows sia()",
+      "reproduced": true,
+      "location": "pyphi/tpm.py:478-488",
+      "evidence": {
+        "extra_edges_inferred": 3,
+        "explicit_cm_sec": 0.0093,
+        "ghost_cm_sec": 0.221,
+        "slowdown_ratio": 23.81
+      }
+    },
+    {
+      "id": "PYPHI-SOV-06",
+      "title": "NullPhiStructure lacks .node_indices attribute present on PhiStructure",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:519-526",
+      "evidence": {
+        "states_checked": 16,
+        "missing_node_indices_count": 16
+      }
+    },
+    {
+      "id": "PYPHI-SOV-07",
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on valid 2D state-by-node TPM",
+      "reproduced": true,
+      "location": "pyphi/tpm.py:329-347",
+      "evidence": {
+        "error": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      }
+    },
+    {
+      "id": "PYPHI-SOV-08",
+      "title": "StateUnreachableError doubles its error message upon pickle round-trip",
+      "reproduced": true,
+      "location": "pyphi/exceptions.py:13-19",
+      "evidence": {
+        "len_before": 58,
+        "len_after": 104,
+        "msg_before": "The state (0, 1, 0, 1) cannot be reached in the given TPM.",
+        "msg_after": "The state The state (0, 1, 0, 1) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+        "live_eps0_unreachable_doubled": 309
+      }
+    },
+    {
+      "id": "PYPHI-SOV-09",
+      "title": "pyphi.partition._cut_matrices(4, symmetric=True) returns asymmetric cut matrices",
+      "reproduced": true,
+      "location": "pyphi/partition.py:721-745",
+      "evidence": {
+        "total_matrices": 63,
+        "asymmetric_matrices": 32
+      }
+    },
+    {
+      "id": "PYPHI-SOV-10",
+      "title": "pyphi.new_big_phi.maximal_complex() returns 1-node singletons and/or flips under node reversal",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:578-582",
+      "evidence": {
+        "states_checked": 48,
+        "singleton_returns": 8,
+        "relabeling_flips": 14
+      }
+    }
+  ]
+}
