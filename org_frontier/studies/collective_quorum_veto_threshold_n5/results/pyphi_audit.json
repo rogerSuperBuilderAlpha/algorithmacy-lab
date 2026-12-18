@@ -1,0 +1,111 @@
+{
+  "reproduced_count": 8,
+  "total_probes": 10,
+  "defects": {
+    "D1_negative_raw_sia_phi": {
+      "reproduced": true,
+      "file_line": "pyphi/new_big_phi/__init__.py:297",
+      "neg_calls": 4649,
+      "total_calls": 60770,
+      "fraction": 0.076502,
+      "min_raw_phi": -4.307221207411739,
+      "witness": {
+        "quorum": "k1_OR",
+        "a": 0.0,
+        "eps": 0.01,
+        "reversed_nodes": false,
+        "state": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "subset": "H1,H2,H3,O",
+        "raw_phi": -4.307221207411739
+      }
+    },
+    "D2_c2_relabeling_asymmetry": {
+      "reproduced": true,
+      "file_line": "pyphi/new_big_phi/__init__.py:297",
+      "paired_calls": 3328,
+      "raw_asymmetries": 781,
+      "max_raw_diff": 0.729214415638475,
+      "clamped_asymmetries": 0,
+      "max_clamped_diff": 0.0
+    },
+    "D3_c3_demorgan_duality": {
+      "reproduced": true,
+      "file_line": "pyphi/new_big_phi/__init__.py:297",
+      "max_tpm_diff": 1.1102230246251565e-16,
+      "paired_calls": 4160,
+      "raw_violations": 275,
+      "max_raw_diff": 0.766405335801596,
+      "clamped_violations": 0,
+      "max_clamped_diff": 0.0
+    },
+    "D4_infer_cm_round_trip_mutation": {
+      "reproduced": false,
+      "file_line": "pyphi/tpm.py:478",
+      "mutated_networks": 0,
+      "tested_networks": 20,
+      "false_edges_added": 0,
+      "false_edges_dropped": 0,
+      "witness": null
+    },
+    "D5_cm_none_slowdown_and_drift": {
+      "reproduced": true,
+      "file_line": "pyphi/network.py:58",
+      "t_sparse_s": 0.0086,
+      "t_none_s": 1.1541,
+      "slowdown_x": 134.972,
+      "max_abs_phi_drift": 0.2837305730482611,
+      "sparse_edges": 7,
+      "none_cm_edges": 25
+    },
+    "D6_1e9_ghost_edge": {
+      "reproduced": true,
+      "file_line": "pyphi/tpm.py:478",
+      "true_edges": 5,
+      "clean_inferred_edges": 5,
+      "ghost_inferred_edges": 6,
+      "ghost_false_edges": 1,
+      "t_clean_s": 0.00089,
+      "t_ghost_s": 0.02799,
+      "slowdown_x": 31.576
+    },
+    "D7_maximal_complex_anomalies": {
+      "reproduced": false,
+      "file_line": "pyphi/new_big_phi/__init__.py:578 / pyphi/new_big_phi/__init__.py:519",
+      "tested_pairs": 24,
+      "singletons": 0,
+      "null_phi_structure_attr_errors": 0,
+      "relabeling_flips": 0
+    },
+    "D8_conditionally_independent": {
+      "reproduced": true,
+      "file_line": "pyphi/tpm.py:329 (crash at pyphi/tpm.py:341)",
+      "sbn_conditionally_independent": null,
+      "sbn_error": "ValueError: operands could not be broadcast together with shapes (32,5) (2,2,2,2,2,5) ",
+      "sbs_conditionally_independent": true,
+      "sbs_error": null
+    },
+    "D9_state_unreachable_pickle_doubling": {
+      "reproduced": true,
+      "file_line": "pyphi/exceptions.py:13",
+      "live_unreachable_calls": 9118,
+      "pickle_doubled": true,
+      "orig_msg_len": 61,
+      "unpickled_msg_len": 107,
+      "pool_msg_len": 107
+    },
+    "D10_cut_matrices_n5_symmetric_asymmetry": {
+      "reproduced": true,
+      "file_line": "pyphi/partition.py:721",
+      "n": 5,
+      "total_matrices": 1023,
+      "asymmetric_matrices": 992,
+      "fraction_asymmetric": 0.969697
+    }
+  }
+}
