@@ -16360,6 +16360,22 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-4-0-invariant-audit",
+      "cmd": "python org_frontier/studies/pyphi_4_0_invariant_audit/study.py --quick --jobs 2 --no-write",
+      "expect": [
+        "A1_GENERAL false_zeros=19/19 nan_norm=0 leaked_n3=17 leaked_n4=1605 leaked_n5=565080 H1a=SUPPORTED H1b=SUPPORTED",
+        "A2_NEG_PHI broken=13/13 max_spread=2.260673 fixed_broken=0 H2a=SUPPORTED H2b=SUPPORTED",
+        "A3_MAX_COMPLEX attr_err=95/95 id_flips=7/22 card_flips=3/22 and_card_flip=False H3a=SUPPORTED H3b=REFUTED",
+        "A4_STATE_TIES ties=18/22 phi_diff=2/22 verdict_flip=2/22 warnings=0 H4a=REFUTED H4b=SUPPORTED",
+        "A5_CUT_MATRIX type_err=20/20 idx_err=20/20 compat=20/20 H5a=SUPPORTED",
+        "A6_GRAPHILLION files=2 runtime_calls=0 sia_ok=10 mc_ok=8 H6a=SUPPORTED",
+        "dircut_fz=0/7 H7a=REFUTED H7b=SUPPORTED",
+        "A8_NULL_REPR none_attr_err=4/4 no_ce_val_err=1/1 H8a=SUPPORTED H8b=SUPPORTED"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/pyphi_4_0_invariant_audit/FINDINGS.md"
     }
   ]
 }
