@@ -1,0 +1,127 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "precision": 13,
+  "graphillion_stub": true,
+  "issues_count": 5,
+  "issues": [
+    {
+      "id": "PYPHI-DATA-01",
+      "title": "Network(tpm, cm=None) defaults to all-ones CM, bypassing is_strong() pruning and emitting spurious negative sia.phi on decoupled Trust states",
+      "file_lines": "pyphi/network.py:94-106",
+      "severity": "high",
+      "evidence": {
+        "regime": "extractive hub (v=0.0, f=0.0, s=0.0) across AND, XOR, MAJ (48 states)",
+        "min_slowdown_x": 20.50649624068453,
+        "max_slowdown_x": 53.66889832856446,
+        "spurious_neg_states": 28,
+        "worst_spurious_neg": -0.8754354778902241,
+        "per_rule": {
+          "AND": {
+            "dt_explicit_cm_s": 0.009833251999225467,
+            "dt_cm_none_s": 0.2081318470009137,
+            "slowdown_x": 21.166125613104143,
+            "spurious_neg_states": 6,
+            "worst_spurious_neg": -0.8754354778902241
+          },
+          "XOR": {
+            "dt_explicit_cm_s": 0.014432565978495404,
+            "dt_cm_none_s": 0.29596135998144746,
+            "slowdown_x": 20.50649624068453,
+            "spurious_neg_states": 12,
+            "worst_spurious_neg": -0.3316527887854659
+          },
+          "MAJ": {
+            "dt_explicit_cm_s": 0.009491025004535913,
+            "dt_cm_none_s": 0.509372856002301,
+            "slowdown_x": 53.66889832856446,
+            "spurious_neg_states": 10,
+            "worst_spurious_neg": -0.5851643902820972
+          }
+        }
+      },
+      "suggested_fix": "Default cm=None to ExplicitTPM(tpm).infer_cm() (or warn loudly) so sink/decoupled nodes are pruned by is_strong()."
+    },
+    {
+      "id": "PYPHI-DATA-02",
+      "title": "PyPhi default PRECISION=6 causes MIP flips and quantitative errors at ghost veto v=1e-6, while exact != in infer_edge() induces large slowdown",
+      "file_lines": "pyphi/tpm.py:446-476; pyphi/new_big_phi/__init__.py:381-405",
+      "severity": "high",
+      "evidence": {
+        "regime": "ghost veto (v=1e-6, f=0.0, s=0.0) across AND, XOR, MAJ (48 states)",
+        "total_mip_flips_p6_vs_p13": 0,
+        "total_false_pos_p6": 0,
+        "max_abs_err_p6_vs_p13": 7.26942771352414e-07,
+        "min_ghost_slowdown_x": 38.538085614494555,
+        "max_ghost_slowdown_x": 76.33223312637003,
+        "per_rule": {
+          "AND": {
+            "max_phi13_ghost": 3.3881831037742213e-07,
+            "mip_flips_p6_vs_p13": 0,
+            "false_pos_p6": 0,
+            "max_abs_err_p6_vs_p13": 0.0,
+            "ghost_vs_zero_slowdown_x": 49.17552466626121
+          },
+          "XOR": {
+            "max_phi13_ghost": 1.703241056714757e-07,
+            "mip_flips_p6_vs_p13": 0,
+            "false_pos_p6": 0,
+            "max_abs_err_p6_vs_p13": 7.26942771352414e-07,
+            "ghost_vs_zero_slowdown_x": 76.33223312637003
+          },
+          "MAJ": {
+            "max_phi13_ghost": 0.0,
+            "mip_flips_p6_vs_p13": 0,
+            "false_pos_p6": 0,
+            "max_abs_err_p6_vs_p13": 2.9498346423365756e-07,
+            "ghost_vs_zero_slowdown_x": 38.538085614494555
+          }
+        }
+      },
+      "suggested_fix": "Raise default PRECISION or decouple partition comparison rounding from floating-point tolerance; add optional atol parameter to ExplicitTPM.infer_edge()."
+    },
+    {
+      "id": "PYPHI-DATA-03",
+      "title": "Negative sia.phi from short-circuiting on first falsy partition breaks node-relabeling invariance",
+      "file_lines": "pyphi/new_big_phi/__init__.py:381-405",
+      "severity": "high",
+      "evidence": {
+        "total_sia_calls": 18480,
+        "neg_sia_calls": 2346,
+        "neg_sia_rate": 0.12694805194805195,
+        "worst_neg_sia": -1.3772774715852583,
+        "relabel_pos_checked": 6,
+        "relabel_pos_max_diff": 2.220446049250313e-16,
+        "relabel_neg_checked": 0,
+        "relabel_neg_breaks": 0,
+        "relabel_neg_max_diff": 0.0
+      },
+      "suggested_fix": "Clamp short-circuited non-positive sia.phi to 0.0 (or evaluate all partitions before returning a negative value) so node-relabeling invariance holds unconditionally."
+    },
+    {
+      "id": "PYPHI-DATA-04",
+      "title": "maximal_complex() returns NullPhiStructure (missing .node_indices) instead of NullSystemIrreducibilityAnalysis, and silently breaks A<->B contributor symmetry on tied complexes",
+      "file_lines": "pyphi/new_big_phi/__init__.py:519-526, 578-582",
+      "severity": "medium",
+      "evidence": {
+        "direct_maximal_complex_calls": 240,
+        "null_phi_structure_returns": 78,
+        "missing_node_indices_count": 78,
+        "symmetric_AB_ties_silently_dropped": 33,
+        "picked_A_over_B": 0,
+        "picked_B_over_A": 33
+      },
+      "suggested_fix": "Return NullSystemIrreducibilityAnalysis() as default in maximal_complex() to match irreducible_complexes() element type, and expose all tied maximal complexes."
+    },
+    {
+      "id": "PYPHI-DATA-05",
+      "title": "Unreachable dead-code check if partitions == GENERAL nested inside if partitions is None in sia()",
+      "file_lines": "pyphi/new_big_phi/__init__.py:350-360",
+      "severity": "low",
+      "evidence": {
+        "code_pattern": "if partitions is None: ... if partitions == 'GENERAL':",
+        "impact": "When partition_scheme='GENERAL' is passed with partitions=None, is_disconnecting_partition filter_func is never attached."
+      },
+      "suggested_fix": "Change if partitions == 'GENERAL' to if partition_scheme == 'GENERAL'."
+    }
+  ]
+}
