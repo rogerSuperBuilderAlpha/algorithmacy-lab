@@ -1,0 +1,383 @@
+{
+  "pyphi_path": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+  "pyphi_commit": "b78d0e342",
+  "precision_default": 13,
+  "graphillion": {
+    "present": true,
+    "file": "/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py"
+  },
+  "issues": [
+    {
+      "id": "PYPHI-MACRO-01",
+      "severity": "critical",
+      "surface": "pyphi.macro",
+      "location": "pyphi/macro.py:176-265,936,1009,1021,1047,1058",
+      "title": "pyphi.macro high-level API (MacroSubsystem, coarse_graining, emergence, phi_by_grain) broken or stale under IIT 4.0",
+      "evidence": {
+        "n_entry_failed": 4,
+        "n_entry_total": 5,
+        "entry_results": {
+          "MacroSubsystem": {
+            "failed": true,
+            "probes": [
+              {
+                "probe": "Triad_Noisy_Chain+CoarseGrain",
+                "ok": false,
+                "error": {
+                  "type": "ConditionallyDependentError",
+                  "message": "TPM is not conditionally independent.\nSee the conditional independence example in the documentation for more info.",
+                  "pyphi_frames": [
+                    "macro.py:231 in __init__",
+                    "macro.py:344 in _coarsegrain_space",
+                    "macro.py:641 in macro_tpm",
+                    "tpm.py:342 in conditionally_independent"
+                  ]
+                }
+              },
+              {
+                "probe": "Triad_Noisy_Chain+Blackbox",
+                "ok": true,
+                "phi": 0.0
+              },
+              {
+                "probe": "Org4_Block2x2+CoarseGrain",
+                "ok": false,
+                "error": {
+                  "type": "ValueError",
+                  "message": "non-broadcastable output operand with shape (2,2,1,1) doesn't match the broadcast shape (2,2,2,2)",
+                  "pyphi_frames": [
+                    "subsystem.py:480 in repertoire",
+                    "subsystem.py:385 in cause_repertoire",
+                    "__init__.py:196 in wrapper",
+                    "subsystem.py:350 in _cause_repertoire"
+                  ]
+                }
+              },
+              {
+                "probe": "Org4_Block2x2+Blackbox",
+                "ok": false,
+                "error": {
+                  "type": "ValueError",
+                  "message": "non-broadcastable output operand with shape (2,2,1,1) doesn't match the broadcast shape (2,2,2,2)",
+                  "pyphi_frames": [
+                    "subsystem.py:480 in repertoire",
+                    "subsystem.py:385 in cause_repertoire",
+                    "__init__.py:196 in wrapper",
+                    "subsystem.py:350 in _cause_repertoire"
+                  ]
+                }
+              }
+            ]
+          },
+          "coarse_graining": {
+            "failed": true,
+            "error": {
+              "type": "MissingOptionalDependenciesError",
+              "message": "Please re-install PyPhi with `pyphi[parallel]` to use this feature.",
+              "pyphi_frames": [
+                "subsystem.py:277 in _sia",
+                "subsystem.py:201 in _ces",
+                "subsystem.py:84 in ces",
+                "__init__.py:311 in __init__"
+              ]
+            }
+          },
+          "emergence": {
+            "failed": true,
+            "error": {
+              "type": "MissingOptionalDependenciesError",
+              "message": "Please re-install PyPhi with `pyphi[parallel]` to use this feature.",
+              "pyphi_frames": [
+                "subsystem.py:277 in _sia",
+                "subsystem.py:201 in _ces",
+                "subsystem.py:84 in ces",
+                "__init__.py:311 in __init__"
+              ]
+            }
+          },
+          "phi_by_grain": {
+            "failed": true,
+            "error": {
+              "type": "MissingOptionalDependenciesError",
+              "message": "Please re-install PyPhi with `pyphi[parallel]` to use this feature.",
+              "pyphi_frames": [
+                "subsystem.py:277 in _sia",
+                "subsystem.py:201 in _ces",
+                "subsystem.py:84 in ces",
+                "__init__.py:311 in __init__"
+              ]
+            }
+          },
+          "effective_info": {
+            "failed": false,
+            "probes": [
+              {
+                "probe": "Triad_XOR_Ring",
+                "ok": true,
+                "value": 2.0
+              },
+              {
+                "probe": "Org4_Block2x2",
+                "ok": true,
+                "value": 1.1902841352792919
+              }
+            ]
+          }
+        }
+      },
+      "minimal_reproducer": "import numpy as np, pyphi\nfrom pyphi import macro\ntpm = np.array([[0.05,0.05,0.05],[0.05,0.95,0.05],[0.05,0.05,0.95],[0.05,0.95,0.95],[0.95,0.05,0.05],[0.95,0.95,0.05],[0.95,0.05,0.95],[0.95,0.95,0.95]])\nnet = pyphi.Network(tpm)\ncg = macro.CoarseGrain(((0,1),(2,)), (((0,1),(2,)), ((0,),(1,))))\nmacro.MacroSubsystem(net, (1,0,0), (0,1,2), coarse_grain=cg)\n"
+    },
+    {
+      "id": "PYPHI-MACRO-02",
+      "severity": "high",
+      "surface": "pyphi.conf",
+      "location": "pyphi/conf.py:150-158,262-265,324-338,1004-1025",
+      "title": "config.override triggers full-snapshot YAML disk write amplification (~N_options writes per exit) and config.load_dict leaks state on partial failure",
+      "evidence": {
+        "writes_per_override": 44.0,
+        "ms_per_override_real": 124.12,
+        "ms_per_override_noop": 0.857,
+        "disk_io_speedup_factor": 144.75,
+        "load_dict_leaked": true,
+        "thread_mismatches": 1
+      },
+      "minimal_reproducer": "import pyphi\nfrom pyphi import conf\nn = 0; orig = conf.write_to_cache\ndef cnt(c): nonlocal n; n += 1; return orig(c)\nconf.write_to_cache = cnt\nwith pyphi.config.override(PRECISION=6): pass\nconf.write_to_cache = orig\nprint('write_to_cache calls for 1-key override:', n)\n"
+    },
+    {
+      "id": "PYPHI-MACRO-03",
+      "severity": "high",
+      "surface": "pyphi.new_big_phi / pyphi.compute.network",
+      "location": "pyphi/new_big_phi/__init__.py:519-526,565-582; pyphi/compute/network.py:114-140",
+      "title": "new_big_phi.maximal_complex returns incompatible NullPhiStructure on reducible/unreachable states and drifts from compute.network.major_complex",
+      "evidence": {
+        "reducible_cases": [
+          {
+            "network": "Triad_Disconnected",
+            "state": [
+              0,
+              0,
+              0
+            ],
+            "type": "NullPhiStructure",
+            "is_NullPhiStructure": true,
+            "is_SIA": false,
+            "has_node_indices": false,
+            "has_subsystem": false,
+            "has_phi": true,
+            "phi": 0.0,
+            "bool_val": false
+          },
+          {
+            "network": "Triad_Disconnected",
+            "state": [
+              1,
+              0,
+              1
+            ],
+            "type": "NullPhiStructure",
+            "is_NullPhiStructure": true,
+            "is_SIA": false,
+            "has_node_indices": false,
+            "has_subsystem": false,
+            "has_phi": true,
+            "phi": 0.0,
+            "bool_val": false
+          }
+        ],
+        "drift_count": 10,
+        "drift_total": 10,
+        "validation_probes": [
+          {
+            "probe": "Subsystem_unreachable",
+            "defect": false,
+            "detail": "Raised StateUnreachableError((0, 0, 0))"
+          },
+          {
+            "probe": "maximal_complex_on_unreachable_state",
+            "defect": true,
+            "detail": "Silent swallowing: maximal_complex((0, 0, 0)) returned NullPhiStructure (all_complexes yielded 0 subsystems) instead of raising StateUnreachableError"
+          },
+          {
+            "probe": "Subsystem_nonbinary_state",
+            "defect": false,
+            "detail": "Raised ValueError: Invalid state: states must consist of only zeros and ones."
+          },
+          {
+            "probe": "Subsystem_empty_nodes_sia",
+            "defect": false,
+            "detail": "Empty subsystem SIA returned NullSystemIrreducibilityAnalysis phi=0.0"
+          },
+          {
+            "probe": "Network_cm_None_all_ones_on_constant_tpm",
+            "defect": true,
+            "detail": "Network(constant_0.5_tpm, cm=None).cm sum=9 (all_ones=True) despite zero causal edges"
+          }
+        ]
+      },
+      "minimal_reproducer": "import numpy as np, pyphi\nfrom pyphi import new_big_phi\nnet = pyphi.Network(np.full((8, 3), 0.5), cm=np.zeros((3, 3), dtype=int))\nmc = new_big_phi.maximal_complex(net, (0, 0, 0))\nprint(type(mc), hasattr(mc, 'node_indices'), hasattr(mc, 'subsystem'))\n"
+    },
+    {
+      "id": "PYPHI-MACRO-04",
+      "severity": "high",
+      "surface": "pyphi.exceptions / pyphi.jsonify / pickle",
+      "location": "pyphi/relations.py:263; pyphi/new_big_phi/__init__.py:164; pyphi/jsonify.py:102-148; pyphi/models/cuts.py:524-550",
+      "title": "pyphi.jsonify crashes on NullPhiStructure (KeyError: _ties) and PhiStructure (TypeError on AnalyticalRelations), silently empties CoarseGrain/Blackbox to {}, and drops Bipartition.node_labels; PhiStructure fails pickle equality",
+      "evidence": {
+        "n_defective_objects": 6,
+        "defective_objects": [
+          {
+            "object": "PhiStructure",
+            "pickle": {
+              "ok": false,
+              "equal": false,
+              "bytes": 16449,
+              "defect": null
+            },
+            "jsonify": {
+              "ok": false,
+              "error": {
+                "type": "TypeError",
+                "message": "'AnalyticalRelations' object is not iterable",
+                "pyphi_frames": [
+                  "jsonify.py:148 in jsonify",
+                  "jsonify.py:102 in _jsonify_dict",
+                  "jsonify.py:131 in jsonify",
+                  "relations.py:263 in to_json"
+                ]
+              }
+            }
+          },
+          {
+            "object": "NullPhiStructure",
+            "pickle": {
+              "ok": true,
+              "equal": true,
+              "bytes": 655,
+              "defect": null
+            },
+            "jsonify": {
+              "ok": false,
+              "error": {
+                "type": "KeyError",
+                "message": "'_ties'",
+                "pyphi_frames": [
+                  "jsonify.py:148 in jsonify",
+                  "jsonify.py:102 in _jsonify_dict",
+                  "jsonify.py:131 in jsonify",
+                  "__init__.py:164 in to_json"
+                ]
+              }
+            }
+          },
+          {
+            "object": "StateUnreachableError",
+            "pickle": {
+              "ok": false,
+              "equal": false,
+              "bytes": 139,
+              "defect": "state=(0, 0, 0), msg='The state The state (0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.'"
+            },
+            "jsonify": {
+              "ok": false,
+              "equal": false,
+              "chars": 17,
+              "defect": null
+            }
+          },
+          {
+            "object": "CoarseGrain",
+            "pickle": {
+              "ok": true,
+              "equal": true,
+              "bytes": 72,
+              "defect": null
+            },
+            "jsonify": {
+              "ok": false,
+              "equal": false,
+              "chars": 2,
+              "defect": null
+            }
+          },
+          {
+            "object": "Blackbox",
+            "pickle": {
+              "ok": true,
+              "equal": true,
+              "bytes": 61,
+              "defect": null
+            },
+            "jsonify": {
+              "ok": false,
+              "equal": false,
+              "chars": 2,
+              "defect": null
+            }
+          },
+          {
+            "object": "Bipartition",
+            "pickle": {
+              "ok": true,
+              "equal": true,
+              "bytes": 312,
+              "defect": null
+            },
+            "jsonify": {
+              "ok": false,
+              "equal": true,
+              "chars": 356,
+              "defect": "node_labels dropped: None"
+            }
+          }
+        ]
+      },
+      "minimal_reproducer": "from pyphi import jsonify\nfrom pyphi.new_big_phi import NullPhiStructure\nfrom pyphi.macro import CoarseGrain\ncg = CoarseGrain(((0,1),(2,)), (((0,1),(2,)), ((0,),(1,))))\nprint('CoarseGrain jsonify:', jsonify.dumps(cg))  # '{}'\njsonify.dumps(NullPhiStructure())  # raises KeyError: '_ties'\n"
+    },
+    {
+      "id": "PYPHI-MACRO-05",
+      "severity": "medium",
+      "surface": "pyphi.models.cuts / pyphi.partition",
+      "location": "pyphi/models/cuts.py:437-550; pyphi/partition.py:803-811",
+      "title": "KPartition / Bipartition contract defects (missing part0/part1, asymmetric mechanism/purview sort, dropped node_labels, unchecked arity)",
+      "evidence": [
+        {
+          "id": "PART-01",
+          "name": "Bipartition_missing_documented_part0_part1",
+          "reproduced": true,
+          "detail": "hasattr(bp, 'part0')=False, hasattr(bp, 'part1')=False despite docstring 'Attributes: part0 (Part), part1 (Part)'"
+        },
+        {
+          "id": "PART-02",
+          "name": "KPartition_mechanism_unsorted_vs_purview_sorted",
+          "reproduced": true,
+          "detail": "mechanism=(2, 0) (unsorted) vs purview=(0, 2) (sorted)"
+        },
+        {
+          "id": "PART-03",
+          "name": "KPartition_order_sensitive_eq_hash",
+          "reproduced": true,
+          "detail": "KPartition(p0, p1) == KPartition(p1, p0) is False, hashes equal=False, after normalize equal=True"
+        },
+        {
+          "id": "PART-04",
+          "name": "KPartition_Bipartition_to_json_drops_node_labels",
+          "reproduced": true,
+          "detail": "Original node_labels=NodeLabels(('A', 'B', 'C')); after to_json/from_json: bp=None, kp=None"
+        },
+        {
+          "id": "PART-05",
+          "name": "Bipartition_duplicate_slots",
+          "reproduced": true,
+          "detail": "Bipartition.__slots__ duplicates parent KPartition.__slots__: ['_mechanism', '_purview', 'node_labels', 'parts']"
+        },
+        {
+          "id": "PART-06",
+          "name": "Bipartition_no_arity_validation_to_json_IndexError",
+          "reproduced": true,
+          "detail": "Bipartition accepted len=3 and len=1 without ValueError; bp_one.to_json() raised IndexError=True"
+        }
+      ],
+      "minimal_reproducer": "from pyphi.models.cuts import Bipartition, KPartition, Part\nbp = Bipartition(Part((0,), (1,)), Part((1,), (0,)))\nprint('has part0:', hasattr(bp, 'part0'))\nkp = KPartition(Part((2,), (2,)), Part((0,), (0,)))\nprint('mech:', kp.mechanism, 'purv:', kp.purview)\n"
+    }
+  ]
+}

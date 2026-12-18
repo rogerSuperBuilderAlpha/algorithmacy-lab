@@ -16786,6 +16786,24 @@
       ],
       "timeout": 600,
       "source": "org_frontier/studies/intermediation_chain_depth_n5/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-macro-coarse-graining-audit-quick",
+      "cmd": "python -m org_frontier.studies.pyphi_macro_coarse_graining_audit.study --quick --jobs 2",
+      "expect": [
+        "C1 baseline IIT 4.0 determinism (8 evals, max_diff=0.0e+00): PASS",
+        "C2 read-only PyPhi (77 files, modified=0, PRECISION=13): PASS",
+        "H1 macro entry failures: 4/5, helpers ok: 3/3 -> S",
+        "H2 NullPhiStructure=True, drift=4/4, val_defects=2 -> S",
+        "H4 defective serialized objects: 6/10 -> S",
+        "H5 partition defects reproduced: 6/7 -> S",
+        "H6 precision sweep (20 rows): mip_flips=0, irred_flips=0, diffs>1e-4=0, max_diff=0.000000 -> R",
+        "tally: H1 S, H2 S, H3 S, H4 S, H5 S, H6 R",
+        "upstream issues logged: 5",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/pyphi_macro_coarse_graining_audit/FINDINGS.md"
     }
   ]
 }
