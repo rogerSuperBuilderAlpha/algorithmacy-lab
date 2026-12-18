@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9468,6 +9468,15 @@
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_supply_chain_inventory_bullwhip_n4",
+   "title": "algorithmic supply chain inventory bullwhip n4",
+   "finding": "We tested how an automated demand-forecasting and auto-replenishment AI (`A`) reshapes causal coordination among an Upstream Supplier (`S`), Regional Distributor (`D`), and Retail Buyer (`B`) across 5×5 combinations of auto-replenishment autonomy $a \\in \\{0, 0.25, 0.50, 0.75, 1\\}$ and manual distributor buffer override $m \\in \\{0, 0.25, 0.50, 0.75, 1\\}$ under three decision rules (`AND`, `XOR`…",
+   "path": "org_frontier/studies/algorithmic_supply_chain_inventory_bullwhip_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
