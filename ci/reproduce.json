@@ -17750,6 +17750,20 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/pyphi_validation_partition_audit/FINDINGS.md"
+    },
+    {
+      "name": "broadcast_vs_gossip_consensus_n4",
+      "cmd": "python studies/broadcast_vs_gossip_consensus_n4/run_study.py --ci-check",
+      "expect": [
+        "CI_CHECK broadcast_r0.00 MAJORITY eps=0.05: mean_phi4=0.000000 mean_phi_max=0.000000 p_cons=0.659157 skew=+0.000000",
+        "CI_CHECK broadcast_r1.00 XOR eps=0.05: mean_phi4=0.754232 mean_phi_max=0.754232 p_cons=0.125000 skew=+0.000000",
+        "CI_CHECK gossip_asymmetric XOR eps=0.05: mean_phi4=1.508465 mean_phi_max=1.508465 p_cons=0.125000 skew=+0.000000",
+        "CI_CHECK gossip_ring MAJORITY eps=0.05: mean_phi4=0.364185 mean_phi_max=0.782043 p_cons=0.756800 skew=+0.000000",
+        "CI_CHECK gossip_pairwise MAJORITY eps=0.15: mean_phi4=0.011920 mean_phi_max=0.111180 p_cons=0.265010 skew=+0.000000",
+        "CI_CHECK_COMPLETE"
+      ],
+      "timeout": 120,
+      "source": "studies/broadcast_vs_gossip_consensus_n4/FINDINGS.md"
     }
   ]
 }
