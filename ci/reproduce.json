@@ -16692,6 +16692,23 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/algorithmic_collusion_pricing_n4/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-tie-breaking-canonical-fix-quick",
+      "cmd": "python -m org_frontier.studies.pyphi_tie_breaking_canonical_fix.study --quick --jobs 2",
+      "expect": [
+        "C1 positive-Phi exact identity (B1): PASS (18 checked, 0 mismatches)",
+        "C2 weak-edge zero FN (D, atol=1e-12): PASS (8 checked, 0 FN)",
+        "C3 permutation isomorphism & determinism: PASS (max_iso_err=0.0e+00, det_mismatch=0/36)",
+        "Design A (maximal_complexes): base_fail=9/31 (29.03%), fix_set_fail=0/31 (0.00%), fix_canon_fail=0/31",
+        "Design B1 (clamped early-exit): neg_states=10, base_fail=5/10 (50.00%), b1_fail=0/10 (0.00%)",
+        "Design B2 (full minimization): b2_fail=0/10",
+        "Design C (system_state ties): tied=24/54 (44.44%), nonzero_spread=0/24 (0.00%)",
+        "Design D (infer_cm atol=1e-12): spurious_forms=6/10 (60.00%), spurious_edges=32->0 (elim=100.00%), FN=0 -> H5 S",
+        "pos_mismatch=0 -> H6 S"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/pyphi_tie_breaking_canonical_fix/FINDINGS.md"
     }
   ]
 }
