@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9468,6 +9468,15 @@
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_border_asylum_credibility_screening_n4",
+   "title": "algorithmic border asylum credibility screening n4",
+   "finding": "At `(a = 1.0, r = 0.0, eps = 0.05)`, the Officer–Screener dyad `{O, A}` uniquely wins **100.0%** of positive-`Phi` states across all three rules, expelling Applicant `P` and Appellate Board `B` to **0.0%** inclusion with `mean clamped Phi_4 = 0.000000` bits:",
+   "path": "org_frontier/studies/algorithmic_border_asylum_credibility_screening_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
