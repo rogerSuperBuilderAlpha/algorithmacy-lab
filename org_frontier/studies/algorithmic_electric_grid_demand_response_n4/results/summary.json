@@ -1,0 +1,297 @@
+{
+  "study": "algorithmic_electric_grid_demand_response_n4",
+  "mode": "full",
+  "elapsed_sec": 74.34,
+  "unique_cells": 135,
+  "total_sweep_sia_calls": 22244,
+  "pyphi_integrity": {
+    "file_count": 77,
+    "sha256_before": "452919a51cbba61310537ca451e77fc6ad8561589ba8340f784747f75d70bc20",
+    "sha256_after": "452919a51cbba61310537ca451e77fc6ad8561589ba8340f784747f75d70bc20",
+    "immutable": true
+  },
+  "controls": {
+    "C1_decoupled_null": {
+      "calls": 176,
+      "max_clamped_phi": 0.0,
+      "max_abs_raw_phi": 0.0,
+      "passed": true
+    },
+    "C2_node_relabeling": {
+      "anchors_checked": 12,
+      "total_comparisons": 2112,
+      "max_tpm_iso_err": 0.0,
+      "raw_asymmetries": 71,
+      "max_raw_diff": 0.8185947799411554,
+      "clamped_asymmetries": 0,
+      "max_clamped_diff": 0.0,
+      "clamped_invariant": true
+    },
+    "C3_noise_collapse": {
+      "cells_checked": 12,
+      "max_mean_max_phi": 0.0,
+      "max_cm_edges": 0,
+      "passed": true
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "verdict": "SUPPORTED",
+      "details": {
+        "AND": {
+          "unique_AR": 16,
+          "reachable": 16,
+          "H_incl": 0.0,
+          "G_incl": 0.0,
+          "mean_phi4": 0.0,
+          "pass": true
+        },
+        "XOR": {
+          "unique_AR": 16,
+          "reachable": 16,
+          "H_incl": 0.0,
+          "G_incl": 0.0,
+          "mean_phi4": 0.0,
+          "pass": true
+        },
+        "MAJ": {
+          "unique_AR": 16,
+          "reachable": 16,
+          "H_incl": 0.0,
+          "G_incl": 0.0,
+          "mean_phi4": 0.0,
+          "pass": true
+        }
+      }
+    },
+    "H2": {
+      "verdict": "REFUTED",
+      "details": {
+        "AND": {
+          "H_incl": 0.4444444444444444,
+          "G_incl": 0.3333333333333333,
+          "positive_states": 9,
+          "pass": false
+        },
+        "XOR": {
+          "H_incl": 1.0,
+          "G_incl": 1.0,
+          "positive_states": 8,
+          "pass": true
+        },
+        "MAJ": {
+          "H_incl": 0.6,
+          "G_incl": 0.6,
+          "positive_states": 10,
+          "pass": true
+        }
+      }
+    },
+    "H3": {
+      "verdict": "SUPPORTED",
+      "details": {
+        "AND": {
+          "unique_4node_rate_pos": 0.0,
+          "unique_4node_count": 0,
+          "positive_states": 9,
+          "mean_phi4": 0.09427903923880125
+        },
+        "XOR": {
+          "unique_4node_rate_pos": 1.0,
+          "unique_4node_count": 8,
+          "positive_states": 8,
+          "mean_phi4": 0.4167029358621049
+        },
+        "MAJ": {
+          "unique_4node_rate_pos": 0.0,
+          "unique_4node_count": 0,
+          "positive_states": 10,
+          "mean_phi4": 0.0471395196194006
+        }
+      }
+    },
+    "H4": {
+      "verdict": "SUPPORTED",
+      "details": {
+        "rule_mean_phi4": {
+          "AND": 0.02311172787870272,
+          "XOR": 0.04401503130472733,
+          "MAJ": 0.014516533634847647
+        },
+        "order_ok": true,
+        "o0_mono": {
+          "AND": {
+            "seq": [
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "monotone": true
+          },
+          "XOR": {
+            "seq": [
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "monotone": true
+          },
+          "MAJ": {
+            "seq": [
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "monotone": true
+          }
+        }
+      }
+    },
+    "H5": {
+      "verdict": "SUPPORTED",
+      "details": {
+        "total_curves": 12,
+        "monotone_curves": 12,
+        "curves": {
+          "(0.0,0.0)_AND": {
+            "seq": [
+              1.9317779434836349,
+              1.6714289504939828,
+              1.1061977084945018,
+              0.47571829062683685,
+              0.0
+            ],
+            "monotone": true
+          },
+          "(0.0,0.0)_XOR": {
+            "seq": [
+              1.9317779434836349,
+              1.6714289504939828,
+              1.1061977084945018,
+              0.47571829062683685,
+              0.0
+            ],
+            "monotone": true
+          },
+          "(0.0,0.0)_MAJ": {
+            "seq": [
+              1.9317779434836349,
+              1.6714289504939828,
+              1.1061977084945018,
+              0.47571829062683685,
+              0.0
+            ],
+            "monotone": true
+          },
+          "(1.0,0.0)_AND": {
+            "seq": [
+              1.9317779434836349,
+              1.671428950493983,
+              1.1061977084945018,
+              0.47571829062683685,
+              0.0
+            ],
+            "monotone": true
+          },
+          "(1.0,0.0)_XOR": {
+            "seq": [
+              1.9317779434836349,
+              1.671428950493983,
+              1.1061977084945018,
+              0.47571829062683685,
+              0.0
+            ],
+            "monotone": true
+          },
+          "(1.0,0.0)_MAJ": {
+            "seq": [
+              1.9317779434836349,
+              1.671428950493983,
+              1.1061977084945018,
+              0.47571829062683685,
+              0.0
+            ],
+            "monotone": true
+          },
+          "(0.0,1.0)_AND": {
+            "seq": [
+              0.5248797554493594,
+              0.44078537642777693,
+              0.2760783360611434,
+              0.10927588752966222,
+              0.0
+            ],
+            "monotone": true
+          },
+          "(0.0,1.0)_XOR": {
+            "seq": [
+              1.912460164048799,
+              1.587857502969284,
+              0.9402680522203268,
+              0.33300280343878574,
+              0.0
+            ],
+            "monotone": true
+          },
+          "(0.0,1.0)_MAJ": {
+            "seq": [
+              0.5248797554493594,
+              0.44078537642777704,
+              0.2760783360611434,
+              0.10927588752966216,
+              0.0
+            ],
+            "monotone": true
+          },
+          "(1.0,1.0)_AND": {
+            "seq": [
+              0.28864441514866224,
+              0.23574042160139308,
+              0.1352781080681557,
+              0.060893457291535294,
+              0.0
+            ],
+            "monotone": true
+          },
+          "(1.0,1.0)_XOR": {
+            "seq": [
+              0.4828952158764311,
+              0.41670293586210494,
+              0.2681972632172072,
+              0.10047498379618536,
+              0.0
+            ],
+            "monotone": true
+          },
+          "(1.0,1.0)_MAJ": {
+            "seq": [
+              0.27626416634126005,
+              0.2368046235214598,
+              0.15747015281132162,
+              0.07511318338281828,
+              0.0
+            ],
+            "monotone": true
+          }
+        }
+      }
+    },
+    "H6": {
+      "verdict": "SUPPORTED",
+      "details": {
+        "reproduced_count": 10,
+        "total_probes": 10
+      }
+    }
+  },
+  "pyphi_audit_summary": {
+    "reproduced_count": 10,
+    "total_probes": 10
+  }
+}
