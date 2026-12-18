@@ -17297,6 +17297,21 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/algorithmic_organ_transplant_allocation_n4/FINDINGS.md"
+    },
+    {
+      "name": "emergency-911-dispatch-n4-quick",
+      "cmd": "python org_frontier/studies/algorithmic_emergency_911_dispatch_triage_n4/run.py --quick",
+      "expect": [
+        "C1_decoupled_null evals=176 max_clamped_phi=0.000000 pass=True",
+        "cell a=0.00 o=0.00 rule=XOR eps=0.05 mean_phi4=0.000000 mean_max_phi=1.671429 pos=16 C_pos=1.0000 D_pos=1.0000 u4_pos=0.0000",
+        "cell a=1.00 o=0.00 rule=XOR eps=0.05 mean_phi4=0.000000 mean_max_phi=1.671429 pos=16 C_pos=0.0000 D_pos=0.0000 u4_pos=0.0000",
+        "cell a=1.00 o=1.00 rule=AND eps=0.05 mean_phi4=0.182093 mean_max_phi=0.418751 pos=9 C_pos=0.4444 D_pos=0.6667 u4_pos=0.0000",
+        "cell a=1.00 o=1.00 rule=XOR eps=0.05 mean_phi4=0.654337 mean_max_phi=0.654337 pos=8 C_pos=1.0000 D_pos=1.0000 u4_pos=1.0000",
+        "cell a=1.00 o=1.00 rule=MAJ eps=0.05 mean_phi4=0.000000 mean_max_phi=0.350729 pos=14 C_pos=0.2857 D_pos=0.7143 u4_pos=0.0000",
+        "cell a=1.00 o=1.00 rule=XOR eps=0.50 mean_phi4=0.000000 mean_max_phi=0.000000 pos=0 C_pos=0.0000 D_pos=0.0000 u4_pos=0.0000"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_emergency_911_dispatch_triage_n4/FINDINGS.md"
     }
   ]
 }

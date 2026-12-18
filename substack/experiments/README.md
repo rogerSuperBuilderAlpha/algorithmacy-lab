@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When AI Takes Over 911 Triage, Field Override Saves the Dispatcher—Not Always the Caller](2026-12-18-emergency-911-dispatch-n4.md) | [`org_frontier/studies/algorithmic_emergency_911_dispatch_triage_n4/`](../../org_frontier/studies/algorithmic_emergency_911_dispatch_triage_n4/) |
 | 2026-12-18 | [When an allocation algorithm decides who gets the organ, a clinical exception brings the patient and surgeon back—but often by going around the algorithm](2026-12-18-organ-transplant-allocation-n4.md) | [`org_frontier/studies/algorithmic_organ_transplant_allocation_n4/`](../../org_frontier/studies/algorithmic_organ_transplant_allocation_n4/) |
 | 2026-12-18 | [When an algorithm allocates a river basin, giving the environmental trust a veto still leaves farmers and cities outside the core](2026-12-18-water-basin-allocation-n5.md) | [`org_frontier/studies/algorithmic_water_basin_allocation_n5/`](../../org_frontier/studies/algorithmic_water_basin_allocation_n5/) |
 | 2026-12-18 | [When automated wildfire routing locks out the field — and when majority override beats parity](2026-12-18-wildfire-evacuation-routing-n4.md) | [`org_frontier/studies/algorithmic_wildfire_evacuation_routing_n4/`](../../org_frontier/studies/algorithmic_wildfire_evacuation_routing_n4/) |
