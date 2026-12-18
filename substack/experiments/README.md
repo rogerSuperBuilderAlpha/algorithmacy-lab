@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When the judge rubber-stamps the risk score, the defendant and defense counsel still hold the core](2026-12-18-algorithmic-bail-pretrial-judicial.md) | [`org_frontier/studies/algorithmic_bail_pretrial_judicial_n4/`](../../org_frontier/studies/algorithmic_bail_pretrial_judicial_n4/) |
 | 2026-12-18 | [An AI Tutor Can Push the Teacher Out, but Only Parity-Style Feedback Brings the Whole Classroom Together](2026-12-18-ai-tutor-student-teacher-curriculum.md) | [`org_frontier/studies/ai_tutor_student_teacher_curriculum_n4/`](../../org_frontier/studies/ai_tutor_student_teacher_curriculum_n4/) |
 | 2026-12-18 | [Predictive Policing Feedback Locks Out the Community, and Oversight Reunites Everyone Only Under One Rule](2026-12-18-predictive-policing-feedback-loop.md) | [`org_frontier/studies/predictive_policing_feedback_loop_n4/`](../../org_frontier/studies/predictive_policing_feedback_loop_n4/) |
 | 2026-12-18 | [Programmable money leaves the commercial bank out, but rarely pulls everyone into one system](2026-12-18-central-bank-cbdc-programmable-money.md) | [`org_frontier/studies/central_bank_cbdc_programmable_money_n4/`](../../org_frontier/studies/central_bank_cbdc_programmable_money_n4/) |
