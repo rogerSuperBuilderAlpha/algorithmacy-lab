@@ -9794,8 +9794,10 @@
    "title": "coalition sabotage free riding n4",
    "finding": "Does an active saboteur stay bound inside a mediated collective while a free-rider drops out? **It depends sharply on the collective's aggregation rule.**",
    "path": "org_frontier/studies/coalition_sabotage_free_riding_n4",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python -m org_frontier.studies.coalition_sabotage_free_riding_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
