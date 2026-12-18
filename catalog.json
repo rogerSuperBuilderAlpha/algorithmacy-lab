@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9787,6 +9787,15 @@
     "python org_frontier/studies/cause_subset_cuts/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "clinical_ai_diagnostic_triad_n4",
+   "title": "clinical ai diagnostic triad n4",
+   "finding": "All three explicit controls (**C1, C2, C3**) passed. Across the six pre-registered hypotheses, four were **SUPPORTED** (**H1, H3, H5, H6**) and two were **REFUTED** (**H2, H4**):",
+   "path": "org_frontier/studies/clinical_ai_diagnostic_triad_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
