@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -10216,6 +10216,17 @@
    "path": "org_frontier/studies/cut_ties",
    "reproduce": [
     "python org_frontier/studies/cut_ties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "data_commons_cooperative_governance_n4",
+   "title": "data commons cooperative governance n4",
+   "finding": "The experiment uncovered a striking **Platform–Trust Regulatory Capture Paradox**: giving a Collective Data Trust `T` direct, full-strength revocation/veto authority (`v = 1.0`) over Platform `P` does **not** unite the 4-node cooperative `{A, B, P, T}`. Instead, it closes a tight two-node feedback loop between Platform and Steward (`P <-> T`)",
+   "path": "org_frontier/studies/data_commons_cooperative_governance_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.data_commons_cooperative_governance_n4.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
