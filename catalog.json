@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -11873,6 +11873,15 @@
     "python org_frontier/studies/gate_source/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "gatekeeper_attention_bottleneck_n5",
+   "title": "gatekeeper attention bottleneck n5",
+   "finding": "We evaluated exact IIT-4.0 integrated information (`Φ_4`, `pyphi.new_big_phi.sia`) across a 5-node creator–feed–user ecosystem `(C1, C2, C3, F, U)` under four algorithmic curation regimes (`WinnerTakeAll_Top1`, `Trending_Majority`, `Diversity_Parity`, and `Softmax_Exploration`), two creator-feedback modes (`user_only` vs",
+   "path": "org_frontier/studies/gatekeeper_attention_bottleneck_n5",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
