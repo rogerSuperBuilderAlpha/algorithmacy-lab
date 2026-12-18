@@ -1,0 +1,10 @@
+patch_id,bug_id,fix_verified,teardown_clean,detail
+PATCH-01,PYPHI-GPS-01,True,True,"asymmetric matrices across n=[2, 3, 4, 5]: 0"
+PATCH-02,PYPHI-GPS-02,True,True,"pr.shape=(2, 2, 1), ur.shape=(2, 2, 1)"
+PATCH-03,PYPHI-GPS-03,True,True,None/np.int32/int-gen/str-gen/Subsystem-gen all fixed
+PATCH-04,PYPHI-GPS-04,True,True,"Stirling violations across n=0..4, k=0..6: 0"
+PATCH-05,PYPHI-GPS-05,True,True,"block_cm_exact=True, arraylike_and_types=True"
+PATCH-06,PYPHI-GPS-06,True,True,BIDIRECTIONAL.flip() raised ValueError=True
+PATCH-07,PYPHI-GPS-07,True,True,"dbo2_len=2, cp_empty_len=2, isolated_copy=True"
+PATCH-08,PYPHI-GPS-08,True,True,all 4 subsystem caches cleared and reported
+PATCH-09,PYPHI-GPS-09,True,True,"dup_node_indices_raised=True, reg_warnings=1"

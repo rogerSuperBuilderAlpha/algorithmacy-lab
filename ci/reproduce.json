@@ -16936,6 +16936,18 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/smart_grid_prosumer_vpp_triad_n4/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-graph-partition-subsystems-audit-quick",
+      "cmd": "python -m org_frontier.studies.pyphi_graph_partition_subsystems_audit.study --quick --jobs 2",
+      "expect": [
+        "\"C1_sha256_77_files_unchanged\": true",
+        "\"C2_baseline_sia_deterministic\": true",
+        "\"C3_clean_teardown\": true",
+        "\"patches_verified\": \"9/9\""
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/pyphi_graph_partition_subsystems_audit/FINDINGS.md"
     }
   ]
 }
