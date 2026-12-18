@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9785,6 +9785,17 @@
    "path": "org_frontier/studies/cause_subset_cuts",
    "reproduce": [
     "python org_frontier/studies/cause_subset_cuts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "coalition_exit_voice_loyalty",
+   "title": "coalition_exit_voice_loyalty",
+   "finding": "Across the 125-cell symmetric outside-option grid, **64/125 cells** have at least one positive-$\\Phi$ subset state (all 64 require $v > 0$, $e < 1$, and $l < 1$). The full 4-node system `WCPV` never achieves positive $\\Phi$ (**0/164 cells**), because the deterministic grievance detector `V` ($V_{t+1} = \\mathbb{I}[\\neg(W_t = C_t = P_t)]$) has no self-loop and cuts cleanly from `{W, C, P}` at zero…",
+   "path": "org_frontier/studies/coalition_exit_voice_loyalty",
+   "reproduce": [
+    "python -m org_frontier.studies.coalition_exit_voice_loyalty.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
