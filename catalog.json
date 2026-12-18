@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14397,6 +14397,15 @@
     "python org_frontier/studies/proxy_replication/analyze.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "psi_phiid_vs_phi_n4_boundary",
+   "title": "Rosas Ψ, Exact CCS-ΦID, and Directional-Cut TV vs. Exact IIT-4.0 Φ (`n = 3, 4`)",
+   "finding": "1. **Directional-cut TV dominates both information-theoretic emergence families (`H1`, `H2` supported).** Across all 234 `n = 3, 4` systems (`185` irreducible, `85` full-core, `39` strongly-connected dyads), the zero-PyPhi feature `max_state_min_dircut_tv` achieves **AUC `0.9580`** and **Spearman `ρ = +0.7539`** for predicting exact IIT-4.0 irreducibility (`Φ > 0`), with **0 / 185 (0.0%) false…",
+   "path": "org_frontier/studies/psi_phiid_vs_phi_n4_boundary",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
