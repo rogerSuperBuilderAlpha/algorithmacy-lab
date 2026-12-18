@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -13843,6 +13843,15 @@
     "python org_frontier/studies/oscillatory_scaling/analyze_osc.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "oss_maintainer_ai_agent_ci_n4",
+   "title": "oss maintainer ai agent ci n4",
+   "finding": "At `rho = 0.0, alpha = 1.0`:",
+   "path": "org_frontier/studies/oss_maintainer_ai_agent_ci_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
