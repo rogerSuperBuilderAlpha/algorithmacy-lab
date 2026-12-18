@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [An AI Tutor Can Push the Teacher Out, but Only Parity-Style Feedback Brings the Whole Classroom Together](2026-12-18-ai-tutor-student-teacher-curriculum.md) | [`org_frontier/studies/ai_tutor_student_teacher_curriculum_n4/`](../../org_frontier/studies/ai_tutor_student_teacher_curriculum_n4/) |
 | 2026-12-18 | [Predictive Policing Feedback Locks Out the Community, and Oversight Reunites Everyone Only Under One Rule](2026-12-18-predictive-policing-feedback-loop.md) | [`org_frontier/studies/predictive_policing_feedback_loop_n4/`](../../org_frontier/studies/predictive_policing_feedback_loop_n4/) |
 | 2026-12-18 | [Programmable money leaves the commercial bank out, but rarely pulls everyone into one system](2026-12-18-central-bank-cbdc-programmable-money.md) | [`org_frontier/studies/central_bank_cbdc_programmable_money_n4/`](../../org_frontier/studies/central_bank_cbdc_programmable_money_n4/) |
 | 2026-12-18 | [Opaque delivery dispatch cuts the kitchen out early — and letting kitchen, rider and customer coordinate directly only reunites all four under one rule](2026-12-18-gig-dispatch-rider-restaurant.md) | [`org_frontier/studies/gig_dispatch_rider_restaurant_n4/`](../../org_frontier/studies/gig_dispatch_rider_restaurant_n4/) |

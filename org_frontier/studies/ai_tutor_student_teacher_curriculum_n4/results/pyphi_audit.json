@@ -1,0 +1,237 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "precision": 13,
+  "graphillion_stub": true,
+  "issues_count": 7,
+  "issues": [
+    {
+      "id": "PYPHI-TUTOR-01",
+      "title": "Network(tpm, cm=None) silently defaults to an all-ones CM, defeating is_strong() pruning on the sidelined read-only teacher",
+      "file_lines": "pyphi/network.py:98 (Network._build_cm, cm=None default)",
+      "severity": "high",
+      "evidence": {
+        "regime": "(a=1, p=0, eps=0.05): T is a read-only sink",
+        "per_rule": {
+          "AND": {
+            "slowdown_x": 23.07292982304574,
+            "cm_none_is_all_ones": true,
+            "explicit_neg_states": 0,
+            "cm_none_neg_states": 7,
+            "cm_none_worst": -0.7606718057179207,
+            "max_abs_diff_pos": 0.0,
+            "max_abs_diff_raw": 0.7606718057179207
+          },
+          "XOR": {
+            "slowdown_x": 20.011786169135988,
+            "cm_none_is_all_ones": true,
+            "explicit_neg_states": 0,
+            "cm_none_neg_states": 12,
+            "cm_none_worst": -0.12272416997371803,
+            "max_abs_diff_pos": 0.0,
+            "max_abs_diff_raw": 0.12272416997371803
+          },
+          "MAJ": {
+            "slowdown_x": 20.54349468890085,
+            "cm_none_is_all_ones": true,
+            "explicit_neg_states": 0,
+            "cm_none_neg_states": 1,
+            "cm_none_worst": -0.03929295907866069,
+            "max_abs_diff_pos": 0.0,
+            "max_abs_diff_raw": 0.03929295907866069
+          }
+        }
+      },
+      "suggested_fix": "Infer cm from the TPM by default (ExplicitTPM.infer_cm()) or warn when cm is omitted."
+    },
+    {
+      "id": "PYPHI-TUTOR-02",
+      "title": "Ghost teacher edges at automation a = 1 - 1e-6: exact '!=' edge inference treats 1e-6 couplings as full edges; coarse PRECISION=6 can change MIPs and signs",
+      "file_lines": "pyphi/tpm.py:473 (ExplicitTPM.infer_edge exact '!='); pyphi/conf.py:722 (PRECISION default)",
+      "severity": "medium",
+      "evidence": {
+        "regime": "(a=1-1e-6, p=0, eps=0.05)",
+        "per_rule": {
+          "AND": {
+            "ghost_edges_added_in_cm": 4,
+            "max_phi13_ghost": 1.0219143292761352e-06,
+            "min_phi13_ghost": -0.760664369076996,
+            "mip_flips_p6_vs_p13": 1,
+            "false_pos_p6": 0,
+            "sign_changes_p6": 2,
+            "max_abs_err_p6_vs_p13": 0.1471554495229842,
+            "ghost_vs_closed_sia_slowdown_x": 43.157291415695326,
+            "infer_cm_ghost_vs_closed_slowdown_x": 0.9516288848412333
+          },
+          "XOR": {
+            "ghost_edges_added_in_cm": 4,
+            "max_phi13_ghost": 5.109727857329196e-07,
+            "min_phi13_ghost": -0.1227241176525531,
+            "mip_flips_p6_vs_p13": 0,
+            "false_pos_p6": 0,
+            "sign_changes_p6": 2,
+            "max_abs_err_p6_vs_p13": 7.269418936003181e-07,
+            "ghost_vs_closed_sia_slowdown_x": 52.932012141365526,
+            "infer_cm_ghost_vs_closed_slowdown_x": 1.1040005122222443
+          },
+          "MAJ": {
+            "ghost_edges_added_in_cm": 4,
+            "max_phi13_ghost": 3.234246045237182e-07,
+            "min_phi13_ghost": -0.03428430710221693,
+            "mip_flips_p6_vs_p13": 6,
+            "false_pos_p6": 0,
+            "sign_changes_p6": 8,
+            "max_abs_err_p6_vs_p13": 0.03428461178202528,
+            "ghost_vs_closed_sia_slowdown_x": 49.24802349349576,
+            "infer_cm_ghost_vs_closed_slowdown_x": 1.1977787906960116
+          }
+        }
+      },
+      "suggested_fix": "Add an atol tolerance to infer_edge(); document PRECISION sensitivity near degenerate couplings."
+    },
+    {
+      "id": "PYPHI-TUTOR-03",
+      "title": "Negative sia.phi values are returned and break node-relabeling invariance on non-positive states",
+      "file_lines": "pyphi/new_big_phi/__init__.py:297-413 (sia)",
+      "severity": "high",
+      "evidence": {
+        "total_sia_calls": 23760,
+        "neg_sia_calls": 2977,
+        "neg_rate": 0.1252946127946128,
+        "worst_neg_sia": -3.376189107918163,
+        "relabel_pos_checked": 9,
+        "relabel_pos_max_diff": 2.220446049250313e-16,
+        "relabel_neg_checked": 24,
+        "relabel_neg_breaks": 22,
+        "relabel_neg_max_diff": 0.33561961538173923,
+        "per_rule": {
+          "AND": {
+            "pos_states": 1,
+            "pos_max_diff": 2.220446049250313e-16,
+            "neg_states": 12,
+            "neg_breaks": 10,
+            "neg_max_diff": 0.33561961538173923
+          },
+          "XOR": {
+            "pos_states": 2,
+            "pos_max_diff": 0.0,
+            "neg_states": 4,
+            "neg_breaks": 4,
+            "neg_max_diff": 0.12420140800028567
+          },
+          "MAJ": {
+            "pos_states": 6,
+            "pos_max_diff": 9.020562075079397e-17,
+            "neg_states": 8,
+            "neg_breaks": 8,
+            "neg_max_diff": 0.10920189857084268
+          }
+        }
+      },
+      "suggested_fix": "Clamp non-positive sia.phi to 0 or evaluate all partitions before returning."
+    },
+    {
+      "id": "PYPHI-TUTOR-04",
+      "title": "maximal_complex() returns NullPhiStructure without .node_indices on reducible states",
+      "file_lines": "pyphi/new_big_phi/__init__.py:578-582, 519 (maximal_complex default=NullPhiStructure())",
+      "severity": "medium",
+      "evidence": {
+        "calls": 240,
+        "null_phi_structure": 38,
+        "missing_node_indices": 38,
+        "exceptions": [],
+        "n_exceptions": 0
+      },
+      "suggested_fix": "Return a consistent null analysis object exposing node_indices."
+    },
+    {
+      "id": "PYPHI-TUTOR-05",
+      "title": "ExplicitTPM.conditionally_independent() fails on a valid 2D state-by-node TPM",
+      "file_lines": "pyphi/tpm.py:329 (ExplicitTPM.conditionally_independent)",
+      "severity": "low",
+      "evidence": {
+        "result": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      },
+      "suggested_fix": "Convert 2D SBN input to multidimensional form before comparing."
+    },
+    {
+      "id": "PYPHI-TUTOR-06",
+      "title": "maximal_complex() silently resolves exact ties among maximal complexes by returning a single candidate",
+      "file_lines": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex uses max(), which returns the first maximal element on ties)",
+      "severity": "high",
+      "evidence": {
+        "regime": "MAJ (a=1, p=1, eps=0.05)",
+        "tie_states": 14,
+        "states": 16,
+        "example_state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "tied_complexes": [
+          "TA",
+          "TE",
+          "AE"
+        ],
+        "tied_phi": 0.335546,
+        "returned_node_indices": [
+          2,
+          3
+        ],
+        "example_state_2": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "tied_complexes_2": [
+          "SA",
+          "SE",
+          "TA",
+          "TE"
+        ],
+        "tied_phi_2": 1.611903,
+        "returned_node_indices_2": [
+          1,
+          3
+        ],
+        "specified_state_tie_probe": {
+          "cells": 75,
+          "checked_states": 1200,
+          "positive_relabel_breaks": 0,
+          "nonpositive_relabel_breaks": 365,
+          "location": "pyphi/new_big_phi/__init__.py:40"
+        },
+        "relabeling_sweep": {
+          "permutations": [
+            "cyc (S,T,A,E)->(T,A,E,S)",
+            "rev",
+            "swapST",
+            "swapAE"
+          ],
+          "maximal_complex_calls": 4800,
+          "tie_state_relabeled_evaluations": 408,
+          "returned_complex_changed_under_relabeling": 250,
+          "cells_affected": 33,
+          "note": "in the 12 logged examples the returned complex is always one of the tied candidates; which one depends on node labeling",
+          "log": "results/mc_tie_probe.txt"
+        }
+      },
+      "suggested_fix": "Return the set of tied maximal complexes or flag ties instead of silently picking one."
+    },
+    {
+      "id": "PYPHI-TUTOR-07",
+      "title": "Dead code: 'if partitions == \"GENERAL\":' nested inside 'if partitions is None:' can never be true",
+      "file_lines": "pyphi/new_big_phi/__init__.py:350-352",
+      "severity": "low",
+      "evidence": {
+        "observed_by_inspection": true
+      },
+      "suggested_fix": "Move the GENERAL branch out of the None branch or remove it."
+    }
+  ],
+  "warnings_caught": [],
+  "warnings_caught_count": 0,
+  "site_packages_untouched": true,
+  "site_packages_py_files_hashed": 77
+}
