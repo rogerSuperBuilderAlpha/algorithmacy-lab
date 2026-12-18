@@ -11990,8 +11990,10 @@
    "title": "hierarchical two tier org n5",
    "finding": "We ran an exact `n = 5` Integrated Information Theory (IIT 4.0) study of a two-tier hierarchical organization `(E, M_H, M_A, W1, W2)` — top executive `E`, middle-tier human manager `M_H` and algorithmic manager `M_A`, and frontline workers `W1, W2` — sweeping vertical command/feedback coupling `v in {0.0, 0.5, 1.0}`, horizontal cross-tier peer coordination `h in {0.0, 0.5, 1.0}`, logic rules…",
    "path": "org_frontier/studies/hierarchical_two_tier_org_n5",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/hierarchical_two_tier_org_n5/study.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
