@@ -14819,6 +14819,17 @@
   },
   {
    "kind": "study",
+   "id": "reputation_scoring_feedback_n4",
+   "title": "reputation scoring feedback n4",
+   "finding": "We tested whether sticky algorithmic reputation (`λ → 1`) and heavy rating-gated matching (`w_R → 1`) cause a two-sided platform `(Worker W, Customer C, Platform Matcher P, Reputation Score R)` to collapse into a `C`-excluding \"reputation lock-in\" complex `{W, P, R}` under exact IIT 4.0",
+   "path": "org_frontier/studies/reputation_scoring_feedback_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.reputation_scoring_feedback_n4.study --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "residual_phase_boundary",
    "title": "Residual phase boundary (F28)",
    "finding": "that instability is shared with other classifier-uncertain forms (H3 refuted).** One-bit flips in",

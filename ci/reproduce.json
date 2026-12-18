@@ -16543,6 +16543,24 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/correlated_noise_quorum_boundary/FINDINGS.md"
+    },
+    {
+      "name": "reputation-scoring-feedback-n4-quick",
+      "cmd": "python -m org_frontier.studies.reputation_scoring_feedback_n4.study --quick",
+      "expect": [
+        "C1 ungated max_r_bearing_phi=0.000000 PASS",
+        "C2 decoupled_R max_r_bearing_phi=0.000000 PASS",
+        "C4 frozen_lam1 max_r_bearing_phi=0.000000 PASS",
+        "C5 mutual pos_sym_breaks=0 PASS",
+        "one_sided lam=0.50 wR=0.50 WCPR=0.678137 WPR=0.222540 PR=0.000000",
+        "one_sided lam=0.50 wR=1.00 WCPR=0.270322 WPR=0.404594 PR=0.000000 c_excl=0.3000",
+        "mutual lam=0.50 wR=1.00 WCPR=0.270464 WPR=0.395175 PR=0.000000 wpr_unique=0.1667",
+        "platform_curated lam=0.50 wR=1.00 WCPR=0.069841 WPR=0.217171 PR=0.197143 c_excl=1.0000",
+        "near_identity one_sided lam=0.9999 wR=0.75 WCPR=0.000033 WPR=0.000020",
+        "QUICK OK"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/reputation_scoring_feedback_n4/FINDINGS.md"
     }
   ]
 }
