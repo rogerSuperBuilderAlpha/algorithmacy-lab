@@ -346,6 +346,7 @@ Multi-experiment batteries on one theme.
 - **[asymmetric_party_noise](org_frontier/studies/asymmetric_party_noise/README.md)** — Hypotheses: [`hypotheses.md`](org_frontier/studies/asymmetric_party_noise/hypotheses.md), fixed on 7 Dec 2026 in commit fbfe9e6e before `run.py`
 - **[One-way relay](org_frontier/studies/asymmetric_relay/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[Asymmetric sides: which side does a two-sided platform bind?](org_frontier/studies/asymmetric_sides/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
+- **[bipartite two sided platform n4](org_frontier/studies/bipartite_two_sided_platform_n4)** — Mean clamped `Phi_max` over all 16 states:
 - **[branch_b_condition](org_frontier/studies/branch_b_condition/README.md)** — Exact IIT 4.0, PyPhi pin `b78d0e342` (`1.2.1.dev1470+gb78d0e342`, built with a **stub `graphillion` module**; the `SET_UNI/BI` partitions and every quantity used…
 - **[Cause cut repertoire](org_frontier/studies/cause_cut_repertoire/README.md)** — Hypotheses and predictions were committed first (commit `798ace81`: `hypotheses.md`, `laws.py`, `predictions.json`)
 - **[Cause and effect link cuts](org_frontier/studies/cause_effect_link_cuts/README.md)** — Hypotheses and predictions were committed first (commit `c26c18f5`: `hypotheses.md`, `laws.py`, `predictions.json`)

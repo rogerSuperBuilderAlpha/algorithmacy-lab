@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9677,6 +9677,15 @@
     "python org_frontier/studies/asymmetric_sides/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "bipartite_two_sided_platform_n4",
+   "title": "bipartite two sided platform n4",
+   "finding": "Mean clamped `Phi_max` over all 16 states:",
+   "path": "org_frontier/studies/bipartite_two_sided_platform_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
