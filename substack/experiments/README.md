@@ -548,3 +548,4 @@ every number in it.
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
 The noisy-majorities post reached main in #913 (contrib copy in #911).
+| 2026-12-17 | [Where PyPhi 4.0 Actually Spends Its Time — and Nine Concrete Fixes We Found by Running Real Experiments](2026-12-17-pyphi-hot-paths-and-upstream-fixes.md) | [`org_frontier/studies/pyphi_state_space_cache_benchmark/`](../../org_frontier/studies/pyphi_state_space_cache_benchmark/) |
