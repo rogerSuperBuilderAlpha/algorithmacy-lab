@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9466,6 +9466,17 @@
    "path": "org_frontier/studies/algo_transparency",
    "reproduce": [
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_journal_peer_review_triage_n4",
+   "title": "algorithmic journal peer review triage n4",
+   "finding": "We modeled an academic journal's manuscript triage and peer-review loop as a 4-node binary dynamical network—Author (`U`), Handling Editor (`E`), Automated Desk-Reject / Integrity Screener (`A`), and Peer Referee (`R`)—and evaluated exact Integrated Information Theory (IIT 4.0) system integrated information (`pyphi.new_big_phi.sia()`) across **135 unique 4-node networks** (**22,574 exact `sia()`…",
+   "path": "org_frontier/studies/algorithmic_journal_peer_review_triage_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_journal_peer_review_triage_n4.study --quick"
    ],
    "runtime": "fast"
   },
