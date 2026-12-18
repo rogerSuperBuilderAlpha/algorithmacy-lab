@@ -1,0 +1,284 @@
+{
+  "pyphi_path": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+  "graphillion_stub_path": "/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py",
+  "telemetry": {
+    "total_systems": 492,
+    "total_reachable_states_evaluated": 3636,
+    "mc_null_attr_errors_states": 606,
+    "mc_null_attr_errors_systems": 251,
+    "mc_tied_states": 662,
+    "mc_tied_systems": 276,
+    "c2_raw_maximal_complex_symmetry_breaks": 37,
+    "c2_symmetry_break_examples": [
+      {
+        "pair_idx": 0,
+        "state_wm": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "state_cm": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "wm_pick": [
+          "C",
+          "S"
+        ],
+        "cm_pick": [
+          "C",
+          "M_C"
+        ],
+        "expected_cm_pick": [
+          "S",
+          "W"
+        ],
+        "ties_wm": [
+          [
+            "C",
+            "S"
+          ],
+          [
+            "M_W",
+            "W"
+          ]
+        ],
+        "phi": 2
+      },
+      {
+        "pair_idx": 1,
+        "state_wm": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_cm": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "wm_pick": [
+          "C",
+          "S"
+        ],
+        "cm_pick": [
+          "C",
+          "M_C"
+        ],
+        "expected_cm_pick": [
+          "S",
+          "W"
+        ],
+        "ties_wm": [
+          [
+            "C",
+            "S"
+          ],
+          [
+            "M_W",
+            "W"
+          ]
+        ],
+        "phi": 2
+      },
+      {
+        "pair_idx": 1,
+        "state_wm": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "state_cm": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "wm_pick": [
+          "C",
+          "S"
+        ],
+        "cm_pick": [
+          "C",
+          "M_C"
+        ],
+        "expected_cm_pick": [
+          "S",
+          "W"
+        ],
+        "ties_wm": [
+          [
+            "C",
+            "S"
+          ],
+          [
+            "M_W",
+            "W"
+          ]
+        ],
+        "phi": 2
+      },
+      {
+        "pair_idx": 1,
+        "state_wm": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "state_cm": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "wm_pick": [
+          "C",
+          "S"
+        ],
+        "cm_pick": [
+          "C",
+          "M_C"
+        ],
+        "expected_cm_pick": [
+          "S",
+          "W"
+        ],
+        "ties_wm": [
+          [
+            "C",
+            "S"
+          ],
+          [
+            "M_W",
+            "W"
+          ],
+          [
+            "S",
+            "W"
+          ]
+        ],
+        "phi": 2
+      },
+      {
+        "pair_idx": 1,
+        "state_wm": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "state_cm": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "wm_pick": [
+          "C",
+          "S"
+        ],
+        "cm_pick": [
+          "C",
+          "S"
+        ],
+        "expected_cm_pick": [
+          "S",
+          "W"
+        ],
+        "ties_wm": [
+          [
+            "C",
+            "S"
+          ],
+          [
+            "S",
+            "W"
+          ]
+        ],
+        "phi": 2
+      }
+    ],
+    "warnings_count": 0,
+    "slowest_systems": [
+      {
+        "sys_id": "P_party_WM_r040",
+        "arch": "P_party_WM",
+        "n_reachable": 16,
+        "runtime_s": 7.5885
+      },
+      {
+        "sys_id": "CAN_P_party_WM_XOR_PARITY_XOR_MODULATED_XOR",
+        "arch": "P_party_WM",
+        "n_reachable": 16,
+        "runtime_s": 4.5098
+      },
+      {
+        "sys_id": "P_ledger_r042",
+        "arch": "P_ledger",
+        "n_reachable": 11,
+        "runtime_s": 4.3447
+      },
+      {
+        "sys_id": "CAN_P_party_WM_XOR_DELAY_MODULATED_XOR",
+        "arch": "P_party_WM",
+        "n_reachable": 16,
+        "runtime_s": 4.2227
+      },
+      {
+        "sys_id": "CAN_P_ledger_AND_DELAY_MODULATED_XOR",
+        "arch": "P_ledger",
+        "n_reachable": 8,
+        "runtime_s": 4.0436
+      }
+    ]
+  },
+  "probes": {
+    "partition_scheme_general_silent_zero": {
+      "sys_id": "P_plat_SM_r013",
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "default_sia_phi": 0.6780719051126377,
+      "general_scheme_sia_phi": 0,
+      "bug_triggered": true,
+      "location": "pyphi/new_big_phi/__init__.py:350-360 (if partitions == 'GENERAL' instead of partition_scheme == 'GENERAL')"
+    },
+    "maximal_complex_null_phi_structure": {
+      "sys_id": "P_plat_SM_r001",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "returned_type": "NullPhiStructure",
+      "has_node_indices": false,
+      "repr_error": "AttributeError: 'NoneType' object has no attribute 'coerce_to_labels'",
+      "location": "pyphi/new_big_phi/__init__.py:578-582 (default=NullPhiStructure() instead of NullSystemIrreducibilityAnalysis())"
+    },
+    "unreachable_whole_state_subset_leakage": {
+      "sys_id": "P_plat_SM_r000",
+      "unreachable_state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "whole_subsystem_error": "StateUnreachableError: The state (0, 0, 0, 0) cannot be reached in the given TPM.",
+      "irreducible_complexes_count_on_unreachable_state": 0,
+      "irreducible_complexes_max_phi_on_unreachable_state": 0,
+      "note": "On a whole-system unreachable state, Subsystem(net, state) raises StateUnreachableError, whereas irreducible_complexes(net, state) silently yields 0 complexes (verified 0 leaked complexes across 366 unreachable states) and maximal_complex(net, state) silently returns NullPhiStructure() instead of raising StateUnreachableError.",
+      "location": "pyphi/compute/network.py (reachable_subsystems) and pyphi/new_big_phi/__init__.py:578-582 (maximal_complex)"
+    }
+  }
+}

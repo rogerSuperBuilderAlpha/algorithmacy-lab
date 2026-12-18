@@ -15294,6 +15294,17 @@
   },
   {
    "kind": "study",
+   "id": "stateful_mediator_memory_sweep",
+   "title": "stateful_mediator_memory_sweep",
+   "finding": "Adding an explicit 1-bit memory register (`n = 4`) to a 2-party + 1-platform strict star (`B0`, `n = 3`) produces three crisp structural laws:",
+   "path": "org_frontier/studies/stateful_mediator_memory_sweep",
+   "reproduce": [
+    "python -m org_frontier.studies.stateful_mediator_memory_sweep.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "step_from_tables",
    "title": "step_from_tables: read the up-step position off the transition table, then test it at settings nobody had computed",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), whole Φ = largest Φ over reachable states, `noisy_tpm`. Hypotheses and the derivation committed first (`7c4ba664bd4783cb384f1513a53a7602b48094dd`)",
