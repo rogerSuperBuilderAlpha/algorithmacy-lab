@@ -545,6 +545,8 @@ every number in it.
 | 2026-11-28 | [Flip every yes and no, and PyPhi's default can change its answer: the reason is the order of ties](2026-11-28-flip-the-tie-order.md) | [`org_frontier/studies/flip_default_pick/`](../../org_frontier/studies/flip_default_pick/) |
 | 2026-11-28 | [The tie-order explanation holds for all 62 five-voter rules, not just the 24 we tried first](2026-11-28-the-other-thirty-eight.md) | [`org_frontier/studies/flip_default_rest/`](../../org_frontier/studies/flip_default_rest/) |
 
+| 2026-12-17 | [When competing platforms couple, they hijack the ecosystem — even under full multi-homing](2026-12-17-competing-platforms-multihoming-n5.md) | [`org_frontier/studies/competing_platforms_multihoming_n5/`](../../org_frontier/studies/competing_platforms_multihoming_n5/) |
+
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
 The noisy-majorities post reached main in #913 (contrib copy in #911).
