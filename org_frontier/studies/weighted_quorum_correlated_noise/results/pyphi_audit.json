@@ -1,0 +1,81 @@
+{
+  "study": "weighted_quorum_correlated_noise",
+  "pyphi_pin": "b78d0e342",
+  "python_version": "3.13.5",
+  "graphillion_stub": true,
+  "run_stats": {
+    "n_cells": 180,
+    "elapsed_seconds": 518.01,
+    "warnings_count": 0,
+    "cells_with_negative_whole_phi": 81,
+    "states_with_negative_whole_phi": 162,
+    "min_whole_phi_observed": -0.18305495239670463,
+    "cells_with_multiple_tied_max_complexes": 98,
+    "states_with_multiple_tied_max_complexes": 266,
+    "positive_states_total": 597
+  },
+  "findings": [
+    {
+      "id": "PYPHI-1",
+      "severity": "bug",
+      "title": "Negative sia.phi breaks node-permutation invariance via shortcircuit_func=utils.is_falsy",
+      "location": "pyphi/new_big_phi/__init__.py:381-394",
+      "empirical_scope": "81/180 cells (162 reachable states) returned negative sia.phi (min -0.183055)",
+      "reproducer": {
+        "system": "211q2 vs relabeled 121q2 at eta=0.20, rho=1.00, state=(0,1,1,1)",
+        "phi_211q2": -0.06997027300027155,
+        "cut_211q2": "2 parts: {SP1,P2P3}\n[[0 0 0 0]\n [0 0 0 0]\n [1 1 0 0]\n [1 1 0 0]]",
+        "phi_121q2": 0.0,
+        "cut_121q2": "2 parts: {P1,SP2P3}\n[[0 0 0 0]\n [1 0 1 1]\n [0 0 0 0]\n [0 0 0 0]]",
+        "asymmetry": 0.06997027300027155
+      },
+      "suggested_fix": "Clamp phi at 0 on short-circuit or finish evaluating partitions when returning negative values, rather than returning the first partition with phi <= 0 in enumeration order."
+    },
+    {
+      "id": "PYPHI-2",
+      "severity": "ergonomics/correctness",
+      "title": "maximal_complex() silently drops tied maximal complexes and returns NullPhiStructure on reducible states",
+      "location": "pyphi/new_big_phi/__init__.py:578-582",
+      "empirical_scope": "266/597 positive states across 98/180 cells had >=2 tied maximal complexes; all 30 interior rho=1.00 zero-core cells hit the NullPhiStructure fallback",
+      "reproducer": {
+        "tie_drop_system": "2211q2 at eta=0.10, rho=1.00, state=(0,0,0,0,0) (true ties: SP1 and SP2 at 1.800000)",
+        "maximal_complex_returned_nodes": [
+          "S",
+          "P2"
+        ],
+        "maximal_complex_returned_phi": 1.8000000000000005,
+        "reducible_system": "111q2 at eta=0.20, rho=1.00, state=(0,0,0,0)",
+        "null_return_type": "NullPhiStructure",
+        "null_has_node_indices": false
+      },
+      "suggested_fix": "Return NullSystemIrreducibilityAnalysis() as default and expose a maximal_complexes() helper (or .ties attribute) so symmetric ties are not silently broken by generator order."
+    },
+    {
+      "id": "PYPHI-3",
+      "severity": "bug",
+      "title": "Dead-code 'if partitions == \"GENERAL\":' lets no-op cut leak through and zeroes out true Phi=2.563197",
+      "location": "pyphi/new_big_phi/__init__.py:350-360",
+      "reproducer": {
+        "system": "111q1 at eta=0.10, rho=1.00, state=(0,0,0,0)",
+        "phi_default": 2.563197215899455,
+        "phi_general": 0.0
+      },
+      "suggested_fix": "Change 'if partitions == \"GENERAL\":' to 'if partition_scheme == \"GENERAL\":'."
+    },
+    {
+      "id": "PYPHI-4",
+      "severity": "packaging",
+      "title": "Eager 'from graphillion import setset' blocks Python 3.13 import even though new_big_phi.sia never uses graphillion",
+      "location": "pyphi/combinatorics.py:9 and pyphi/relations.py:9",
+      "empirical_scope": "180/180 cells (518s wall time) ran exact new_big_phi.sia with a one-file stub graphillion.py without ever invoking setset",
+      "suggested_fix": "Make graphillion import lazy/optional inside the functions that require it."
+    }
+  ],
+  "h3_violation_sanity_check": {
+    "system": "1111q2 eta=0.40 rho=0.75 state=(1,0,0,0,0)",
+    "sia_phi": 0.03569288516868226,
+    "sia_partition": "5 parts: {S,P1,P2,P3,P4}\n[[0 0 0 0 0]\n [1 0 1 1 1]\n [1 1 0 1 1]\n [1 1 1 0 1]\n [1 1 1 1 0]]",
+    "cause_ties": 5,
+    "effect_ties": 1
+  }
+}
