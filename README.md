@@ -388,6 +388,7 @@ Multi-experiment batteries on one theme.
 - **[Coordination-logic atlas](org_frontier/studies/coordination_logic_atlas/README.md)** — Fifty coordination forms, classified by exact IIT-4.0 Φ. Thirty-six verdicts matched the
 - **[The core-membership law](org_frontier/studies/core_membership_law/README.md)** — A pre-registered confirmatory run of the two-condition account of major-complex membership. The
 - **[correlated_errors_n4](org_frontier/studies/correlated_errors_n4/README.md)** — Exact IIT 4.0 Φ, PyPhi pin `b78d0e342`. Hypotheses committed first (`2d7c573e`). Results:
+- **[correlated_noise_quorum_boundary](org_frontier/studies/correlated_noise_quorum_boundary/README.md)** — Hypotheses were pre-registered and pushed alone in Commit 1 (`6cd65348`) before `study.py` existed
 - **[Correlated output noise (agenda #5)](org_frontier/studies/correlated_output_noise/README.md)** — (a shared-coin SBS TPM that is not conditionally independent) does
 - **[Correlated party duty cycles (agenda V3 #16)](org_frontier/studies/correlated_party_duty/README.md)** — two parties (each δ≈0.5, never jointly observed) does **not** soften
 - **[crossover_cancel](org_frontier/studies/crossover_cancel/README.md)** — Exact IIT 4.0, PyPhi pin `b78d0e342` (`1.2.1.dev1470+gb78d0e342`, built with a **stub `graphillion` module**; the `SET_UNI/BI` partitions and every quantity used…

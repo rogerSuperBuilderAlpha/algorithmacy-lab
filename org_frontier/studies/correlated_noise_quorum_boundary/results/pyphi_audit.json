@@ -1,0 +1,126 @@
+{
+  "study": "correlated_noise_quorum_boundary",
+  "pyphi_pin": "b78d0e342",
+  "python_version": "3.13.5",
+  "graphillion_stub": true,
+  "run_stats": {
+    "n_cells": 264,
+    "elapsed_seconds": 893.55,
+    "warnings_count": 0,
+    "cells_with_negative_whole_phi": 191,
+    "states_with_negative_whole_phi": 382,
+    "min_whole_phi_observed": -0.14511436628522825,
+    "min_whole_phi_cell": "2211q2 eta=0.45 rho=0.50",
+    "cells_with_multiple_tied_max_complexes": 122,
+    "states_with_multiple_tied_max_complexes": 651,
+    "positive_states_total": 1056
+  },
+  "findings": [
+    {
+      "id": "PYPHI-1",
+      "severity": "ergonomics/correctness",
+      "title": "maximal_complex() silently masks a 7-way boundary tie on 2211q3 as a single full-group complex SP1P2P3P4, dropping 6 smaller tied subsets",
+      "location": "pyphi/new_big_phi/__init__.py:578-582",
+      "empirical_scope": "651/1056 positive states across 122/264 cells had >=2 tied maximal complexes",
+      "reproducer": {
+        "system": "2211q3 at eta=0.40, rho=0.75, state=(1,0,0,0,0)",
+        "true_ties": [
+          "SP1",
+          "SP2",
+          "SP1P2",
+          "SP3P4",
+          "SP1P3P4",
+          "SP2P3P4",
+          "SP1P2P3P4"
+        ],
+        "maximal_complex_returned_nodes": "SP1P2P3P4",
+        "maximal_complex_returned_phi": 0.01926239638597305,
+        "drops_full_group": false,
+        "dropped_tied_subsets": [
+          "SP1",
+          "SP2",
+          "SP1P2",
+          "SP3P4",
+          "SP1P3P4",
+          "SP2P3P4"
+        ]
+      },
+      "suggested_fix": "Expose maximal_complexes() returning all tied maximal complexes (or attach .ties) rather than returning only the first maximizer in generator order."
+    },
+    {
+      "id": "PYPHI-2",
+      "severity": "bug",
+      "title": "Negative sia.phi breaks node-permutation invariance on breaking-class interior boundary cells",
+      "location": "pyphi/new_big_phi/__init__.py:381-394",
+      "empirical_scope": "191/264 cells (382 reachable states, min -0.145114) returned negative sia.phi",
+      "reproducer": {
+        "system": "2211q3 vs relabeled 1122q3 at eta=0.40, rho=0.75, state=(0,1,1,1,1)",
+        "phi_2211q3": -0.04806855751031454,
+        "cut_2211q3": "2 parts: {SP1,P2P3P4}\n[[0 0 0 0 0]\n [0 0 0 0 0]\n [1 1 0 0 0]\n [1 1 0 0 0]\n [1 1 0 0 0]]",
+        "phi_1122q3": -0.013178417508775816,
+        "cut_1122q3": "2 parts: {SP1,P2P3P4}\n[[0 0 0 0 0]\n [0 0 0 0 0]\n [1 1 0 0 0]\n [1 1 0 0 0]\n [1 1 0 0 0]]",
+        "asymmetry": 0.03489014000153872
+      },
+      "suggested_fix": "Clamp phi at 0 on short-circuit or evaluate all partitions before returning a negative phi, so partition enumeration order cannot break node-relabeling symmetry."
+    },
+    {
+      "id": "PYPHI-3",
+      "severity": "performance",
+      "title": "CLEAR_SUBSYSTEM_CACHES_AFTER_COMPUTING_SIA clears subsystem caches between tied (cause, effect) system-state audits",
+      "location": "pyphi/new_big_phi/__init__.py:410-411",
+      "reproducer": {
+        "system": "1111q2 at eta=0.40, rho=0.75, state=(1,0,0,0,0) (5 tied cause states x 1 effect state)",
+        "n_pairs": 5,
+        "seconds_clear_true": 7.7157,
+        "seconds_clear_false": 7.6589,
+        "speedup_ratio": 1.007
+      },
+      "suggested_fix": "Provide a batch sia_over_ties() or context flag so evaluating tied SystemStateSpecifications on the same Subsystem reuses TPM/repertoire caches."
+    },
+    {
+      "id": "PYPHI-4",
+      "severity": "stability_check",
+      "title": "PRECISION sensitivity check (PRECISION=6 vs 12) on 1111q2 boundary cells",
+      "location": "pyphi/new_big_phi/__init__.py:291-295",
+      "reproducer": [
+        {
+          "cell": "1111q2 eta=0.40 rho=0.70",
+          "phi_prec12": 0.033101360198461376,
+          "phi_prec6": 0.033101360198461376,
+          "diff": 0,
+          "part_same": true
+        },
+        {
+          "cell": "1111q2 eta=0.40 rho=0.75",
+          "phi_prec12": 0.03569288516868226,
+          "phi_prec6": 0.03569288516868226,
+          "diff": 0,
+          "part_same": true
+        },
+        {
+          "cell": "1111q2 eta=0.40 rho=0.80",
+          "phi_prec12": 0.03831792894396478,
+          "phi_prec6": 0.03831792894396478,
+          "diff": 0,
+          "part_same": true
+        },
+        {
+          "cell": "1111q2 eta=0.45 rho=0.75",
+          "phi_prec12": 0.007401593559958299,
+          "phi_prec6": 0.007401593559958299,
+          "diff": 0,
+          "part_same": true
+        }
+      ],
+      "note": "Verifies whether sia_minimization_key rounding causes any jump discontinuity on the correlated-noise quorum boundary."
+    },
+    {
+      "id": "PYPHI-5",
+      "severity": "packaging",
+      "title": "Eager 'from graphillion import setset' blocks Python 3.13 import though new_big_phi.sia never calls graphillion",
+      "location": "pyphi/combinatorics.py:9 and pyphi/relations.py:9",
+      "empirical_scope": "264/264 cells ran exact new_big_phi.sia under Python 3.13.5 with a one-file stub graphillion.py without ever invoking setset",
+      "suggested_fix": "Make graphillion import lazy/optional inside functions that actually use setset."
+    }
+  ]
+}

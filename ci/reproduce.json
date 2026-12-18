@@ -16531,6 +16531,18 @@
       ],
       "timeout": 60,
       "source": "org_frontier/studies/dircut_screen_stochastic_n5_n6/FINDINGS.md"
+    },
+    {
+      "name": "correlated-noise-quorum-boundary-quick",
+      "cmd": "python -m org_frontier.studies.correlated_noise_quorum_boundary.study --quick --jobs 2",
+      "expect": [
+        "C1_GATE=PASS",
+        "1111q2  eta=0.40 rho=0.75 whole=0.035693 top=0.035693 ratio=  1.0000 full=UNIQ ties=[SP1P2P3P4] brk=10000",
+        "2211q3  eta=0.40 rho=0.75 whole=0.019262 top=0.019262 ratio=  1.0000 full=TIE  ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] brk=10000",
+        "C2_ANCHORS=PASS"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/correlated_noise_quorum_boundary/FINDINGS.md"
     }
   ]
 }
