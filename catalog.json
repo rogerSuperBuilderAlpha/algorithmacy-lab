@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9466,6 +9466,17 @@
    "path": "org_frontier/studies/algo_transparency",
    "reproduce": [
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_decentralized_energy_microgrid_n5",
+   "title": "algorithmic decentralized energy microgrid n5",
+   "finding": "Note: Unique 5-node winning complexes were `0.0%` across all 27 main cells—even at `(m = 0.0, b = 0.0)`, smaller feedback cores (e.g., `{P1, P2, M, S}` under `XOR`) out-integrate the full 5-node consortium",
+   "path": "org_frontier/studies/algorithmic_decentralized_energy_microgrid_n5",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_decentralized_energy_microgrid_n5.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
