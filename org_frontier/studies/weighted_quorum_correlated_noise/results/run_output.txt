@@ -1,0 +1,192 @@
+C1 instrument gate: PASS
+111q1   eta=0.10 rho=0.00 whole=1.854569 top=1.854569 ratio=   1.0000 full=Y ties=[SP1P2P3]
+111q1   eta=0.10 rho=0.25 whole=2.026774 top=2.026774 ratio=   1.0000 full=Y ties=[SP1P2P3] neg=-0.001082(0111,1111)
+111q1   eta=0.10 rho=0.50 whole=2.202397 top=2.202397 ratio=   1.0000 full=Y ties=[SP1P2P3] neg=-0.036303(0111,1111)
+111q1   eta=0.10 rho=0.75 whole=2.381259 top=2.381259 ratio=   1.0000 full=Y ties=[SP1P2P3] neg=-0.070594(0111,1111)
+111q1   eta=0.10 rho=1.00 whole=2.563197 top=2.563197 ratio=   1.0000 full=Y ties=[SP1P2P3] neg=-0.103929(0111,1111)
+111q1   eta=0.20 rho=0.00 whole=1.041518 top=1.041518 ratio=   1.0000 full=Y ties=[SP1P2P3]
+111q1   eta=0.20 rho=0.25 whole=1.298840 top=1.298840 ratio=   1.0000 full=Y ties=[SP1P2P3] neg=-0.008629(0111,1111)
+111q1   eta=0.20 rho=0.50 whole=1.569000 top=1.569000 ratio=   1.0000 full=Y ties=[SP1P2P3] neg=-0.075648(0111,1111)
+111q1   eta=0.20 rho=0.75 whole=1.850584 top=1.850584 ratio=   1.0000 full=Y ties=[SP1P2P3] neg=-0.038346(0111,1111)
+111q1   eta=0.20 rho=1.00 whole=2.142458 top=2.142458 ratio=   1.0000 full=Y ties=[SP1P2P3] neg=-0.103426(0111,1111)
+111q1   eta=0.40 rho=0.00 whole=0.023283 top=0.023283 ratio=   1.0000 full=Y ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3,SP1P2P3] neg=-0.124209(0000,1000)
+111q1   eta=0.40 rho=0.25 whole=0.411721 top=0.411721 ratio=   1.0000 full=Y ties=[SP1P2P3] neg=-0.032742(0111,1111)
+111q1   eta=0.40 rho=0.50 whole=0.696310 top=0.696310 ratio=   1.0000 full=Y ties=[SP1P2P3] neg=-0.144520(0111,1111)
+111q1   eta=0.40 rho=0.75 whole=1.013794 top=1.013794 ratio=   1.0000 full=Y ties=[SP1P2P3]
+111q1   eta=0.40 rho=1.00 whole=1.357821 top=1.357821 ratio=   1.0000 full=Y ties=[SP1P2P3]
+111q2   eta=0.10 rho=0.00 whole=0.026981 top=0.107922 ratio=   4.0000 full=N ties=[SP1,SP2,SP3]
+111q2   eta=0.10 rho=0.25 whole=0.020049 top=0.080197 ratio=   4.0000 full=N ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.10 rho=0.50 whole=0.013241 top=0.052962 ratio=   4.0000 full=N ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.10 rho=0.75 whole=0.006557 top=0.026226 ratio=   4.0000 full=N ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.10 rho=1.00 whole=0.000000 top=0.000000 ratio=        - full=N ties=[-]
+111q2   eta=0.20 rho=0.00 whole=0.036624 top=0.146495 ratio=   4.0000 full=N ties=[SP1,SP2,SP3]
+111q2   eta=0.20 rho=0.25 whole=0.027104 top=0.108414 ratio=   4.0000 full=N ties=[SP1,SP2,SP3]
+111q2   eta=0.20 rho=0.50 whole=0.017822 top=0.071286 ratio=   4.0000 full=N ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.20 rho=0.75 whole=0.008785 top=0.035139 ratio=   4.0000 full=N ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.20 rho=1.00 whole=0.000000 top=0.000000 ratio=        - full=N ties=[-]
+111q2   eta=0.40 rho=0.00 whole=0.017987 top=0.071948 ratio=   4.0000 full=N ties=[SP1,SP2,SP3]
+111q2   eta=0.40 rho=0.25 whole=0.013366 top=0.053465 ratio=   4.0000 full=N ties=[SP1,SP2,SP3]
+111q2   eta=0.40 rho=0.50 whole=0.008827 top=0.035308 ratio=   4.0000 full=N ties=[SP1,SP2,SP3]
+111q2   eta=0.40 rho=0.75 whole=0.004371 top=0.017484 ratio=   4.0000 full=N ties=[SP1,SP2,SP3,SP1P2,SP1P3,SP2P3]
+111q2   eta=0.40 rho=1.00 whole=0.000000 top=0.000000 ratio=        - full=N ties=[-]
+211q2   eta=0.10 rho=0.00 whole=0.017672 top=0.755565 ratio=  42.7554 full=N ties=[SP1]
+211q2   eta=0.10 rho=0.25 whole=0.013185 top=0.778486 ratio=  59.0454 full=N ties=[SP1]
+211q2   eta=0.10 rho=0.50 whole=0.008744 top=0.793453 ratio=  90.7389 full=N ties=[SP1]
+211q2   eta=0.10 rho=0.75 whole=0.014886 top=0.808041 ratio=  54.2821 full=N ties=[SP1] neg=-0.006835(0111,1111)
+211q2   eta=0.10 rho=1.00 whole=0.000000 top=0.822201 ratio=        - full=N ties=[SP1] neg=-0.035576(0111,1111)
+211q2   eta=0.20 rho=0.00 whole=0.023836 top=0.520759 ratio=  21.8476 full=N ties=[SP1]
+211q2   eta=0.20 rho=0.25 whole=0.017727 top=0.562919 ratio=  31.7553 full=N ties=[SP1]
+211q2   eta=0.20 rho=0.50 whole=0.016066 top=0.582765 ratio=  36.2735 full=N ties=[SP1]
+211q2   eta=0.20 rho=0.75 whole=0.031130 top=0.601723 ratio=  19.3292 full=N ties=[SP1] neg=-0.025692(0111,1111)
+211q2   eta=0.20 rho=1.00 whole=0.000000 top=0.619565 ratio=        - full=N ties=[SP1] neg=-0.069970(0111,1111)
+211q2   eta=0.40 rho=0.00 whole=0.013087 top=0.132569 ratio=  10.1301 full=N ties=[SP1]
+211q2   eta=0.40 rho=0.25 whole=0.014314 top=0.166793 ratio=  11.6523 full=N ties=[SP1] neg=-0.002881(0111,1111)
+211q2   eta=0.40 rho=0.50 whole=0.017503 top=0.175459 ratio=  10.0244 full=N ties=[SP1] neg=-0.039577(0111,1111)
+211q2   eta=0.40 rho=0.75 whole=0.008702 top=0.183519 ratio=  21.0903 full=N ties=[SP1] neg=-0.087977(0111,1111)
+211q2   eta=0.40 rho=1.00 whole=0.000000 top=0.190742 ratio=        - full=N ties=[SP1] neg=-0.035336(0111,1111)
+1111q1  eta=0.10 rho=0.00 whole=2.225483 top=2.225483 ratio=   1.0000 full=Y ties=[SP1P2P3P4]
+1111q1  eta=0.10 rho=0.25 whole=2.524244 top=2.524244 ratio=   1.0000 full=Y ties=[SP1P2P3P4] neg=-0.018026(01111,11111)
+1111q1  eta=0.10 rho=0.50 whole=2.830495 top=2.830495 ratio=   1.0000 full=Y ties=[SP1P2P3P4] neg=-0.053130(01111,11111)
+1111q1  eta=0.10 rho=0.75 whole=3.143647 top=3.143647 ratio=   1.0000 full=Y ties=[SP1P2P3P4] neg=-0.017949(01111,11111)
+1111q1  eta=0.10 rho=1.00 whole=3.463197 top=3.463197 ratio=   1.0000 full=Y ties=[SP1P2P3P4] neg=-0.053004(01111,11111)
+1111q1  eta=0.20 rho=0.00 whole=1.110953 top=1.110953 ratio=   1.0000 full=Y ties=[SP1P2P3P4]
+1111q1  eta=0.20 rho=0.25 whole=1.532062 top=1.532062 ratio=   1.0000 full=Y ties=[SP1P2P3P4] neg=-0.037286(01111,11111)
+1111q1  eta=0.20 rho=0.50 whole=1.980436 top=1.980436 ratio=   1.0000 full=Y ties=[SP1P2P3P4] neg=-0.054111(01111,11111)
+1111q1  eta=0.20 rho=0.75 whole=2.451632 top=2.451632 ratio=   1.0000 full=Y ties=[SP1P2P3P4] neg=-0.120673(01111,11111)
+1111q1  eta=0.20 rho=1.00 whole=2.942458 top=2.942458 ratio=   1.0000 full=Y ties=[SP1P2P3P4] neg=-0.183055(01111,11111)
+1111q1  eta=0.40 rho=0.00 whole=0.009264 top=0.009264 ratio=   1.0000 full=Y ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4,SP1P2P3P4] neg=-0.093255(00000,10000)
+1111q1  eta=0.40 rho=0.25 whole=0.490383 top=0.490383 ratio=   1.0000 full=Y ties=[SP1P2P3P4] neg=-0.079276(01111,11111)
+1111q1  eta=0.40 rho=0.50 whole=0.928481 top=0.928481 ratio=   1.0000 full=Y ties=[SP1P2P3P4]
+1111q1  eta=0.40 rho=0.75 whole=1.422261 top=1.422261 ratio=   1.0000 full=Y ties=[SP1P2P3P4]
+1111q1  eta=0.40 rho=1.00 whole=1.957821 top=1.957821 ratio=   1.0000 full=Y ties=[SP1P2P3P4]
+1111q2  eta=0.10 rho=0.00 whole=0.029591 top=0.147954 ratio=   5.0000 full=N ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4]
+1111q2  eta=0.10 rho=0.25 whole=0.021899 top=0.109495 ratio=   5.0000 full=N ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4]
+1111q2  eta=0.10 rho=0.50 whole=0.014405 top=0.072027 ratio=   5.0000 full=N ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4]
+1111q2  eta=0.10 rho=0.75 whole=0.007107 top=0.035533 ratio=   5.0000 full=N ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.009416(01111,11111)
+1111q2  eta=0.10 rho=1.00 whole=0.000000 top=0.000000 ratio=        - full=N ties=[-]
+1111q2  eta=0.20 rho=0.00 whole=0.035822 top=0.179110 ratio=   5.0000 full=N ties=[SP1,SP2,SP3,SP4]
+1111q2  eta=0.20 rho=0.25 whole=0.026354 top=0.131769 ratio=   5.0000 full=N ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4]
+1111q2  eta=0.20 rho=0.50 whole=0.023882 top=0.086203 ratio=   3.6096 full=N ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4]
+1111q2  eta=0.20 rho=0.75 whole=0.010852 top=0.042311 ratio=   3.8991 full=N ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.023999(01111,11111)
+1111q2  eta=0.20 rho=1.00 whole=0.000000 top=0.000000 ratio=        - full=N ties=[-]
+1111q2  eta=0.40 rho=0.00 whole=0.013068 top=0.065342 ratio=   5.0000 full=N ties=[SP1,SP2,SP3,SP4]
+1111q2  eta=0.40 rho=0.25 whole=0.009661 top=0.111593 ratio=  11.5507 full=N ties=[SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4]
+1111q2  eta=0.40 rho=0.50 whole=0.017186 top=0.031806 ratio=   1.8506 full=N ties=[SP1,SP2,SP3,SP4,SP1P2,SP1P3,SP1P4,SP2P3,SP2P4,SP3P4,SP1P2P3,SP1P2P4,SP1P3P4,SP2P3P4] neg=-0.020850(01111,11111)
+1111q2  eta=0.40 rho=0.75 whole=0.035693 top=0.035693 ratio=   1.0000 full=Y ties=[SP1P2P3P4] neg=-0.045487(01111,11111)
+1111q2  eta=0.40 rho=1.00 whole=0.000000 top=0.000000 ratio=        - full=N ties=[-]
+2111q2  eta=0.10 rho=0.00 whole=0.024283 top=0.741828 ratio=  30.5498 full=N ties=[SP1]
+2111q2  eta=0.10 rho=0.25 whole=0.018031 top=0.780052 ratio=  43.2624 full=N ties=[SP1] neg=-0.005903(01111,11111)
+2111q2  eta=0.10 rho=0.50 whole=0.011905 top=0.819138 ratio=  68.8091 full=N ties=[SP1] neg=-0.002018(01111,11111)
+2111q2  eta=0.10 rho=0.75 whole=0.005897 top=0.859111 ratio= 145.6979 full=N ties=[SP1] neg=-0.036571(01111,11111)
+2111q2  eta=0.10 rho=1.00 whole=0.000000 top=1.800000 ratio=        - full=N ties=[SP1] neg=-0.070202(01111,11111)
+2111q2  eta=0.20 rho=0.00 whole=0.029299 top=0.486042 ratio=  16.5890 full=N ties=[SP1]
+2111q2  eta=0.20 rho=0.25 whole=0.021631 top=0.559477 ratio=  25.8648 full=N ties=[SP1] neg=-0.002306(01111,11111)
+2111q2  eta=0.20 rho=0.50 whole=0.014213 top=0.636218 ratio=  44.7637 full=N ties=[SP1] neg=-0.014917(01111,11111)
+2111q2  eta=0.20 rho=0.75 whole=0.007012 top=0.716357 ratio= 102.1662 full=N ties=[SP1] neg=-0.077143(01111,11111)
+2111q2  eta=0.20 rho=1.00 whole=0.000000 top=1.600000 ratio=        - full=N ties=[SP1] neg=-0.135940(01111,11111)
+2111q2  eta=0.40 rho=0.00 whole=0.010792 top=0.051852 ratio=   4.8046 full=N ties=[SP1]
+2111q2  eta=0.40 rho=0.25 whole=0.007988 top=0.190821 ratio=  23.8898 full=N ties=[SP1] neg=-0.008051(01111,11111)
+2111q2  eta=0.40 rho=0.50 whole=0.005271 top=0.229556 ratio=  43.5521 full=N ties=[SP1] neg=-0.029027(01111,11111)
+2111q2  eta=0.40 rho=0.75 whole=0.002614 top=0.274233 ratio= 104.9059 full=N ties=[SP1] neg=-0.115655(01111,11111)
+2111q2  eta=0.40 rho=1.00 whole=0.000000 top=0.325028 ratio=        - full=N ties=[SP1]
+2111q3  eta=0.10 rho=0.00 whole=0.006615 top=0.165167 ratio=  24.9670 full=N ties=[SP1]
+2111q3  eta=0.10 rho=0.25 whole=0.004939 top=0.122119 ratio=  24.7239 full=N ties=[SP1]
+2111q3  eta=0.10 rho=0.50 whole=0.003278 top=0.080243 ratio=  24.4817 full=N ties=[SP1]
+2111q3  eta=0.10 rho=0.75 whole=0.001631 top=0.039537 ratio=  24.2404 full=N ties=[SP1]
+2111q3  eta=0.10 rho=1.00 whole=0.000000 top=0.000000 ratio=        - full=N ties=[-]
+2111q3  eta=0.20 rho=0.00 whole=0.008897 top=0.226478 ratio=  25.4566 full=N ties=[SP1]
+2111q3  eta=0.20 rho=0.25 whole=0.006630 top=0.166339 ratio=  25.0890 full=N ties=[SP1]
+2111q3  eta=0.20 rho=0.50 whole=0.004391 top=0.108550 ratio=  24.7239 full=N ties=[SP1]
+2111q3  eta=0.20 rho=0.75 whole=0.002180 top=0.053106 ratio=  24.3609 full=N ties=[SP1]
+2111q3  eta=0.20 rho=1.00 whole=0.000000 top=0.000000 ratio=        - full=N ties=[-]
+2111q3  eta=0.40 rho=0.00 whole=0.004410 top=0.110111 ratio=  24.9670 full=N ties=[SP1]
+2111q3  eta=0.40 rho=0.25 whole=0.003293 top=0.081413 ratio=  24.7239 full=N ties=[SP1]
+2111q3  eta=0.40 rho=0.50 whole=0.002185 top=0.053495 ratio=  24.4817 full=N ties=[SP1]
+2111q3  eta=0.40 rho=0.75 whole=0.001087 top=0.026358 ratio=  24.2404 full=N ties=[SP1]
+2111q3  eta=0.40 rho=1.00 whole=0.000000 top=0.000000 ratio=        - full=N ties=[-]
+2211q2  eta=0.10 rho=0.00 whole=0.015905 top=1.360017 ratio=  85.5108 full=N ties=[SP1P2]
+2211q2  eta=0.10 rho=0.25 whole=0.011861 top=1.464939 ratio= 123.5081 full=N ties=[SP1P2] neg=-0.009776(01111,11111)
+2211q2  eta=0.10 rho=0.50 whole=0.007866 top=1.561169 ratio= 198.4789 full=N ties=[SP1P2] neg=-0.019268(01111,11111)
+2211q2  eta=0.10 rho=0.75 whole=0.003913 top=1.654788 ratio= 422.8508 full=N ties=[SP1P2] neg=-0.053691(01111,11111)
+2211q2  eta=0.10 rho=1.00 whole=0.000000 top=1.800000 ratio=        - full=N ties=[SP1,SP2] neg=-0.087175(01111,11111)
+2211q2  eta=0.20 rho=0.00 whole=0.022686 top=0.833215 ratio=  36.7281 full=N ties=[SP1P2]
+2211q2  eta=0.20 rho=0.25 whole=0.014161 top=1.006121 ratio=  71.0500 full=N ties=[SP1P2] neg=-0.012637(01111,11111)
+2211q2  eta=0.20 rho=0.50 whole=0.009361 top=1.160244 ratio= 123.9457 full=N ties=[SP1P2] neg=-0.045637(01111,11111)
+2211q2  eta=0.20 rho=0.75 whole=0.004646 top=1.308770 ratio= 281.6811 full=N ties=[SP1P2] neg=-0.108435(01111,11111)
+2211q2  eta=0.20 rho=1.00 whole=0.000000 top=1.600000 ratio=        - full=N ties=[SP1,SP2] neg=-0.017894(01111,11111)
+2211q2  eta=0.40 rho=0.00 whole=0.007095 top=0.037470 ratio=   5.2810 full=N ties=[SP1,SP2,SP1P2] neg=-0.153450(00000,10000)
+2211q2  eta=0.40 rho=0.25 whole=0.005615 top=0.328805 ratio=  58.5573 full=N ties=[SP1P2] neg=-0.038048(01111,11111)
+2211q2  eta=0.40 rho=0.50 whole=0.003490 top=0.484112 ratio= 138.6983 full=N ties=[SP1P2] neg=-0.088199(01111,11111)
+2211q2  eta=0.40 rho=0.75 whole=0.001737 top=0.647159 ratio= 372.5320 full=N ties=[SP1P2] neg=-0.003450(01111,11111)
+2211q2  eta=0.40 rho=1.00 whole=0.000000 top=0.809790 ratio=        - full=N ties=[SP1P2]
+2211q3  eta=0.10 rho=0.00 whole=0.025613 top=0.153678 ratio=   6.0000 full=N ties=[SP1,SP2,SP1P2,SP3P4]
+2211q3  eta=0.10 rho=0.25 whole=0.018949 top=0.113694 ratio=   6.0000 full=N ties=[SP1,SP2,SP1P2,SP3P4]
+2211q3  eta=0.10 rho=0.50 whole=0.012460 top=0.074761 ratio=   6.0000 full=N ties=[SP1,SP2,SP1P2,SP3P4]
+2211q3  eta=0.10 rho=0.75 whole=0.006144 top=0.036867 ratio=   6.0000 full=N ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4] neg=-0.004249(01111,11111)
+2211q3  eta=0.10 rho=1.00 whole=0.000000 top=0.000000 ratio=        - full=N ties=[-]
+2211q3  eta=0.20 rho=0.00 whole=0.032470 top=0.194822 ratio=   6.0000 full=N ties=[SP1,SP2]
+2211q3  eta=0.20 rho=0.25 whole=0.023873 top=0.143237 ratio=   6.0000 full=N ties=[SP1,SP2,SP1P2,SP3P4]
+2211q3  eta=0.20 rho=0.50 whole=0.015604 top=0.093623 ratio=   6.0000 full=N ties=[SP1,SP2,SP1P2,SP3P4]
+2211q3  eta=0.20 rho=0.75 whole=0.012509 top=0.045901 ratio=   3.6693 full=N ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4] neg=-0.018895(01111,11111)
+2211q3  eta=0.20 rho=1.00 whole=0.000000 top=0.000000 ratio=        - full=N ties=[-]
+2211q3  eta=0.40 rho=0.00 whole=0.013370 top=0.080218 ratio=   6.0000 full=N ties=[SP1,SP2]
+2211q3  eta=0.40 rho=0.25 whole=0.009882 top=0.059293 ratio=   6.0000 full=N ties=[SP1,SP2,SP1P2,SP3P4]
+2211q3  eta=0.40 rho=0.50 whole=0.022607 top=0.039003 ratio=   1.7253 full=N ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4] neg=-0.026194(01111,11111)
+2211q3  eta=0.40 rho=0.75 whole=0.019262 top=0.019262 ratio=   1.0000 full=Y ties=[SP1,SP2,SP1P2,SP3P4,SP1P3P4,SP2P3P4,SP1P2P3P4] neg=-0.048069(01111,11111)
+2211q3  eta=0.40 rho=1.00 whole=0.000000 top=0.000000 ratio=        - full=N ties=[-] neg=-0.035336(01111,11111)
+3111q3  eta=0.10 rho=0.00 whole=0.009996 top=0.762434 ratio=  76.2764 full=N ties=[SP1]
+3111q3  eta=0.10 rho=0.25 whole=0.006915 top=0.769021 ratio= 111.2185 full=N ties=[SP1]
+3111q3  eta=0.10 rho=0.50 whole=0.006141 top=0.775024 ratio= 126.1961 full=N ties=[SP1]
+3111q3  eta=0.10 rho=0.75 whole=0.001299 top=0.781181 ratio= 601.3364 full=N ties=[SP1] neg=-0.014920(01111,11111)
+3111q3  eta=0.10 rho=1.00 whole=0.000000 top=0.787469 ratio=        - full=N ties=[SP1] neg=-0.017910(01111,11111)
+3111q3  eta=0.20 rho=0.00 whole=0.012972 top=0.538118 ratio=  41.4837 full=N ties=[SP1]
+3111q3  eta=0.20 rho=0.25 whole=0.008559 top=0.549495 ratio=  64.2016 full=N ties=[SP1]
+3111q3  eta=0.20 rho=0.50 whole=0.012693 top=0.557010 ratio=  43.8848 full=N ties=[SP1]
+3111q3  eta=0.20 rho=0.75 whole=0.003468 top=0.564915 ratio= 162.9086 full=N ties=[SP1] neg=-0.054150(01111,11111)
+3111q3  eta=0.20 rho=1.00 whole=0.000000 top=0.573121 ratio=        - full=N ties=[SP1] neg=-0.035515(01111,11111)
+3111q3  eta=0.40 rho=0.00 whole=0.005995 top=0.147720 ratio=  24.6393 full=N ties=[SP1]
+3111q3  eta=0.40 rho=0.25 whole=0.011663 top=0.160544 ratio=  13.7649 full=N ties=[SP1]
+3111q3  eta=0.40 rho=0.50 whole=0.006954 top=0.163605 ratio=  23.5277 full=N ties=[SP1] neg=-0.009759(01111,11111)
+3111q3  eta=0.40 rho=0.75 whole=0.003470 top=0.166931 ratio=  48.1135 full=N ties=[SP1] neg=-0.040064(01111,11111)
+3111q3  eta=0.40 rho=1.00 whole=0.000000 top=0.170443 ratio=        - full=N ties=[SP1] neg=-0.069286(01111,11111)
+3211q3  eta=0.10 rho=0.00 whole=0.014974 top=0.748696 ratio=  50.0000 full=N ties=[SP1]
+3211q3  eta=0.10 rho=0.25 whole=0.011146 top=0.785201 ratio=  70.4472 full=N ties=[SP1]
+3211q3  eta=0.10 rho=0.50 whole=0.007376 top=0.820208 ratio= 111.2005 full=N ties=[SP1] neg=-0.004609(01111,11111)
+3211q3  eta=0.10 rho=0.75 whole=0.003661 top=0.848317 ratio= 231.6916 full=N ties=[SP1] neg=-0.021786(01111,11111)
+3211q3  eta=0.10 rho=1.00 whole=0.000000 top=0.875984 ratio=        - full=N ties=[SP1] neg=-0.053004(01111,11111)
+3211q3  eta=0.20 rho=0.00 whole=0.018807 top=0.503401 ratio=  26.7670 full=N ties=[SP1]
+3211q3  eta=0.20 rho=0.25 whole=0.013939 top=0.572454 ratio=  41.0679 full=N ties=[SP1]
+3211q3  eta=0.20 rho=0.50 whole=0.009190 top=0.621588 ratio=  67.6405 full=N ties=[SP1] neg=-0.021741(01111,11111)
+3211q3  eta=0.20 rho=0.75 whole=0.004547 top=0.660477 ratio= 145.2715 full=N ties=[SP1] neg=-0.051683(01111,11111)
+3211q3  eta=0.20 rho=1.00 whole=0.000000 top=0.698093 ratio=        - full=N ties=[SP1] neg=-0.103426(01111,11111)
+3211q3  eta=0.40 rho=0.00 whole=0.007852 top=0.117419 ratio=  14.9540 full=N ties=[SP1]
+3211q3  eta=0.40 rho=0.25 whole=0.005833 top=0.175937 ratio=  30.1622 full=N ties=[SP1] neg=-0.018311(01111,11111)
+3211q3  eta=0.40 rho=0.50 whole=0.003858 top=0.194263 ratio=  50.3586 full=N ties=[SP1] neg=-0.068600(01111,11111)
+3211q3  eta=0.40 rho=0.75 whole=0.001916 top=0.212073 ratio= 110.7062 full=N ties=[SP1] neg=-0.052053(01111,11111)
+3211q3  eta=0.40 rho=1.00 whole=0.000000 top=0.228741 ratio=        - full=N ties=[SP1]
+3221q4  eta=0.10 rho=0.00 whole=0.006792 top=0.159415 ratio=  23.4696 full=N ties=[SP1]
+3221q4  eta=0.10 rho=0.25 whole=0.005074 top=0.117902 ratio=  23.2388 full=N ties=[SP1]
+3221q4  eta=0.10 rho=0.50 whole=0.003368 top=0.077500 ratio=  23.0095 full=N ties=[SP1]
+3221q4  eta=0.10 rho=0.75 whole=0.006157 top=0.038201 ratio=   6.2043 full=N ties=[SP1]
+3221q4  eta=0.10 rho=1.00 whole=0.000000 top=0.000000 ratio=        - full=N ties=[-]
+3221q4  eta=0.20 rho=0.00 whole=0.008094 top=0.210613 ratio=  26.0206 full=N ties=[SP1]
+3221q4  eta=0.20 rho=0.25 whole=0.006038 top=0.154762 ratio=  25.6304 full=N ties=[SP1]
+3221q4  eta=0.20 rho=0.50 whole=0.004003 top=0.101072 ratio=  25.2472 full=N ties=[SP1]
+3221q4  eta=0.20 rho=0.75 whole=0.014539 top=0.049499 ratio=   3.4046 full=N ties=[SP1] neg=-0.013770(01111,11111)
+3221q4  eta=0.20 rho=1.00 whole=0.000000 top=0.000000 ratio=        - full=N ties=[-]
+3221q4  eta=0.40 rho=0.00 whole=0.003005 top=0.095146 ratio=  31.6665 full=N ties=[SP1]
+3221q4  eta=0.40 rho=0.25 whole=0.002246 top=0.070332 ratio=  31.3090 full=N ties=[SP1]
+3221q4  eta=0.40 rho=0.50 whole=0.029431 top=0.046235 ratio=   1.5709 full=N ties=[SP1] neg=-0.024493(01111,11111)
+3221q4  eta=0.40 rho=0.75 whole=0.005209 top=0.022805 ratio=   4.3777 full=N ties=[SP1] neg=-0.080818(01111,11111)
+3221q4  eta=0.40 rho=1.00 whole=0.000000 top=0.000000 ratio=        - full=N ties=[-] neg=-0.035336(01111,11111)
+
+C2 rho=0 TPM identity: PASS
+C2 PR #1570 anchors: PASS
+C3 self-dual rho=1 commit identity: PASS
+H1: SUPPORTED
+H2: REFUTED
+H3: REFUTED
+H4: SUPPORTED
+H5: REFUTED
+H6: REFUTED
+Elapsed: 518.01s (180 cases, jobs=2)
