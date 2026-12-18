@@ -17493,6 +17493,19 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/heterogeneous_gate_rules_n4/FINDINGS.md"
+    },
+    {
+      "name": "regulatory-sandbox-shadow-mode-n4-quick",
+      "cmd": "python -m org_frontier.studies.regulatory_sandbox_shadow_mode_n4.study --quick --jobs 2",
+      "expect": [
+        "C1_QUICK: PASS | C3_PYPHI_SHA256 (77 files): PASS",
+        "RULE AND: (0,0) UH=16/16 A=0.0000 | (1,0) A=1.0000 R=0.0000 | (0,1) A=0.2727 R=0.4545 | (1,1) Phi4=0.055981 uniq4=0.1111",
+        "RULE XOR: (0,0) UH=16/16 A=0.0000 | (1,0) A=1.0000 R=0.0000 | (0,1) A=1.0000 R=1.0000 | (1,1) Phi4=0.754232 uniq4=0.0000",
+        "RULE MAJ: (0,0) UH=16/16 A=0.0000 | (1,0) A=1.0000 R=0.0000 | (0,1) A=0.5385 R=0.6154 | (1,1) Phi4=0.081539 uniq4=0.0769",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/regulatory_sandbox_shadow_mode_n4/FINDINGS.md"
     }
   ]
 }
