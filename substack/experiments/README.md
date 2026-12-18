@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Auditing PyPhi 4.0's mathematical primitives: eight real bugs hiding below sia()](2026-12-18-pyphi-tpm-repertoire-cut-math-audit.md) | [`org_frontier/studies/pyphi_tpm_repertoire_cut_math_audit/`](../../org_frontier/studies/pyphi_tpm_repertoire_cut_math_audit/) |
 | 2026-12-18 | [Reader subscriptions bring the reader back under majority and unanimity ad rules, but not under parity](2026-12-18-algorithmic-ad-auction-publisher.md) | [`org_frontier/studies/algorithmic_ad_auction_publisher_n4/`](../../org_frontier/studies/algorithmic_ad_auction_publisher_n4/) |
 | 2026-12-18 | [Does adversarial evasion lock creators, classifiers and audiences into an arms race?](2026-12-18-content-moderation-appeals-triad-n4.md) | [`org_frontier/studies/content_moderation_appeals_triad_n4/`](../../org_frontier/studies/content_moderation_appeals_triad_n4/) |
 | 2026-12-18 | [Adding an oversight board to automated content moderation restores the human moderator—not always the creator](2026-12-18-content-moderation-appeals-n4.md) | [`org_frontier/studies/algorithmic_social_content_moderation_appeals_n4/`](../../org_frontier/studies/algorithmic_social_content_moderation_appeals_n4/) |
