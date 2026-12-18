@@ -16360,6 +16360,23 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "algorithmic-decentralized-energy-microgrid-n5-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_decentralized_energy_microgrid_n5.study --quick --jobs 2",
+      "expect": [
+        "STUDY: algorithmic_decentralized_energy_microgrid_n5 (QUICK)",
+        "PYPHI_INTACT: True (77 files, sha256=cefe174c4b2a)",
+        "SCALE: 8 systems, 1824 exact sia calls,",
+        "CONTROLS: C1=PASS C2=PASS C3=PASS",
+        "H1: SUPPORTED",
+        "ANCHOR XOR(0.0,0.0) mean_phi5=0.104449 inc_U=0.00%",
+        "ANCHOR AND(1.0,0.0) unique_ms=100.00% inc_P1=0.00%",
+        "ANCHOR MAJ(1.0,1.0) p1p2_win_or_tie=100.00% inc_U=0.00%",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_decentralized_energy_microgrid_n5/FINDINGS.md"
     }
   ]
 }
