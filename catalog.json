@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9466,6 +9466,17 @@
    "path": "org_frontier/studies/algo_transparency",
    "reproduce": [
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_precision_agriculture_irrigation_n4",
+   "title": "algorithmic precision agriculture irrigation n4",
+   "finding": "We modeled a four-node precision agriculture coordination system — Farmer (`F`), Agronomist (`G`), Autonomous Sensor/Irrigation AI (`A`), and Water Cooperative (`W`) — using exact Integrated Information Theory (IIT 4.0) `pyphi.new_big_phi.sia()` across **90 unique sweep networks** (**100** including controls) and **15,088 exact sweep `sia()` calls** (**16,848** total)",
+   "path": "org_frontier/studies/algorithmic_precision_agriculture_irrigation_n4",
+   "reproduce": [
+    "python org_frontier/studies/algorithmic_precision_agriculture_irrigation_n4/run.py --quick --jobs 2"
    ],
    "runtime": "fast"
   },
