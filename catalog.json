@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9466,6 +9466,17 @@
    "path": "org_frontier/studies/algo_transparency",
    "reproduce": [
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_maritime_port_customs_inspection_n4",
+   "title": "algorithmic maritime port customs inspection n4",
+   "finding": "We modeled a four-actor maritime port customs clearance and physical inspection system—Shipper/Broker (`B`), Customs Officer (`O`), Risk-Targeting Scanner AI (`A`), and Port Authority (`P`)—across **135 unique 4-node networks** (**22,972 exact `pyphi.new_big_phi.sia()` calls**, runtime **84.56 s** with `--jobs 2`)",
+   "path": "org_frontier/studies/algorithmic_maritime_port_customs_inspection_n4",
+   "reproduce": [
+    "python org_frontier/studies/algorithmic_maritime_port_customs_inspection_n4/run.py --quick"
    ],
    "runtime": "fast"
   },
