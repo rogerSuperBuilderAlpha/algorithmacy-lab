@@ -544,6 +544,7 @@ every number in it.
 | 2026-11-28 | [Why swapping two parties changes nothing](2026-11-28-why-swaps-are-invisible.md) | [`org_frontier/studies/state_pattern_shapes/`](../../org_frontier/studies/state_pattern_shapes/) |
 | 2026-11-28 | [Flip every yes and no, and PyPhi's default can change its answer: the reason is the order of ties](2026-11-28-flip-the-tie-order.md) | [`org_frontier/studies/flip_default_pick/`](../../org_frontier/studies/flip_default_pick/) |
 | 2026-11-28 | [The tie-order explanation holds for all 62 five-voter rules, not just the 24 we tried first](2026-11-28-the-other-thirty-eight.md) | [`org_frontier/studies/flip_default_rest/`](../../org_frontier/studies/flip_default_rest/) |
+| 2026-12-18 | [Auditing PyPhi 4.0: Eight Reproduced Bugs, Six In-Memory Fixes, and Zero Files Touched on Disk](2026-12-18-pyphi-validation-partition-audit.md) | [`org_frontier/studies/pyphi_validation_partition_audit/`](../../org_frontier/studies/pyphi_validation_partition_audit/) |
 
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
