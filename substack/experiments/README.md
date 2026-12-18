@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Auditing PyPhi 4.0's Actual Causation, Cut Models, Validators, and Utilities: 12 Reproducible Defects and Reversible Fixes](2026-12-18-pyphi-actual-causation-cuts-audit.md) | [`studies/pyphi_actual_causation_big_phi_cut_audit/`](../../studies/pyphi_actual_causation_big_phi_cut_audit/) |
 | 2026-12-18 | [Does Reversible Logic Keep Humans and Algorithms More Integrated?](2026-12-18-reversible-vs-irreversible-gates-n4.md) | [`org_frontier/studies/reversible_vs_irreversible_gates_n4/`](../../org_frontier/studies/reversible_vs_irreversible_gates_n4/) |
 | 2026-12-18 | [XOR ignores devil's advocates, AND and majority do not](2026-12-18-inhibitory-vs-excitatory-coupling-n4.md) | [`org_frontier/studies/inhibitory_vs_excitatory_coupling_n4/`](../../org_frontier/studies/inhibitory_vs_excitatory_coupling_n4/) |
 | 2026-12-18 | [Closing the Loop: Why a Pipeline Only Becomes One Integrated System When the Outcome Feeds Back](2026-12-18-feedforward-vs-recurrent-loop-n4.md) | [`org_frontier/studies/feedforward_vs_recurrent_loop_n4/`](../../org_frontier/studies/feedforward_vs_recurrent_loop_n4/) |

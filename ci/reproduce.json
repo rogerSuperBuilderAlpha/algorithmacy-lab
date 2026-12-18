@@ -17562,6 +17562,20 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/hierarchical_two_tier_governance_n5/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-actual-causation-cuts-audit",
+      "expect": [
+        "PYPHI_AUDIT_SUMMARY: 12/12 defects reproduced, 48/48 baseline probes failed",
+        "PATCH_EFFICACY: individual=48/48, combined=48/48",
+        "CONTROL_C1: 0/77 pyphi files modified (PASS=True)",
+        "CONTROL_C2: 12/12 individual + combined=True clean teardowns (PASS=True)",
+        "CONTROL_C3: 46 canonical sia() pairs, mismatches=0, max_delta_phi=0.000000 bits (PASS=True)",
+        "HYPOTHESES: H1=S H2=S H3=S H4=S H5=S H6=S"
+      ],
+      "timeout": 120,
+      "source": "studies/pyphi_actual_causation_big_phi_cut_audit/FINDINGS.md",
+      "cmd": "python studies/pyphi_actual_causation_big_phi_cut_audit/audit.py"
     }
   ]
 }
