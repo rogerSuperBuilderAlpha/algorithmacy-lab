@@ -1,0 +1,151 @@
+{
+  "pyphi_integrity": {
+    "pyphi_dir": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+    "py_file_count": 77,
+    "record_checked": true,
+    "modified_count": 0,
+    "modified_files": [],
+    "tree_sha256": "bf01c367f135c821b236469cf8b38c6c735f7b9868be579729b7a662509cf395",
+    "graphillion_stub_present": true,
+    "graphillion_stub_path": "/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py"
+  },
+  "defects_tested": 9,
+  "defects_reproduced": 8,
+  "defects": [
+    {
+      "id": "negative_raw_sia_phi",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:297-335",
+      "summary": "pyphi.new_big_phi.sia() returns strictly negative raw sia.phi values instead of clamping at 0.0.",
+      "evidence": {
+        "negative_raw_count": 675,
+        "min_raw_phi": -2.2600602266344056
+      }
+    },
+    {
+      "id": "node_relabeling_asymmetry",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:297-335 (tie-breaking / partition enumeration order)",
+      "summary": "Permuting node labels changes sia.phi across isomorphic networks.",
+      "evidence": {
+        "raw_asym_cases": 509,
+        "clamped_asym_cases": 0,
+        "max_raw_asymmetry": 0.6912708972431164,
+        "max_clamped_asymmetry": 6.661338147750939e-16,
+        "worst_raw_detail": {
+          "rule": "AND",
+          "perm": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "base_state": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "base_raw": -0.9260495205091456,
+          "perm_raw": -0.2347786232660292,
+          "diff": 0.6912708972431164
+        },
+        "worst_clamped_detail": {
+          "rule": "AND",
+          "perm": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "base_state": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "base_clamped": 0.4881372808957109,
+          "perm_clamped": 0.48813728089571023,
+          "diff": 6.661338147750939e-16
+        }
+      }
+    },
+    {
+      "id": "infer_cm_1e9_ghost_edge",
+      "reproduced": true,
+      "location": "pyphi/tpm.py:478-488 (infer_cm -> infer_edge exact inequality)",
+      "summary": "ExplicitTPM.infer_cm() infers a causal edge from a 1e-9 floating-point perturbation on an otherwise null TPM.",
+      "evidence": {
+        "perturbation": 1e-09,
+        "inferred_edge_0_3": 1,
+        "inferred_cm_sum": 4
+      }
+    },
+    {
+      "id": "null_phi_structure_missing_node_indices",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:519-526 and 578-582",
+      "summary": "maximal_complex() returns NullPhiStructure on irreducible-free networks, which lacks .node_indices (AttributeError) unlike SystemIrreducibilityAnalysis.",
+      "evidence": {
+        "returned_type": "NullPhiStructure",
+        "error": "'NullPhiStructure' object has no attribute 'node_indices'"
+      }
+    },
+    {
+      "id": "maximal_complex_singleton_winner",
+      "reproduced": false,
+      "location": "pyphi/new_big_phi/__init__.py:578-582",
+      "summary": "maximal_complex() can select a 1-node singleton as the winning complex on a 4-node connected hourglass network.",
+      "evidence": {
+        "tested_network": "AND, f=1.0, b=0.0, eps=0.05",
+        "singleton_winning_states_of_16": 0,
+        "examples": []
+      }
+    },
+    {
+      "id": "conditionally_independent_2d_tpm_crash",
+      "reproduced": true,
+      "location": "pyphi/tpm.py:329-347",
+      "summary": "ExplicitTPM.conditionally_independent() crashes with ValueError broadcast mismatch when initialized with a 2D state-by-node TPM.",
+      "evidence": {
+        "tpm_shape": [
+          16,
+          4
+        ],
+        "error": "operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      }
+    },
+    {
+      "id": "state_unreachable_error_pickle_doubling",
+      "reproduced": true,
+      "location": "pyphi/exceptions.py:13-19",
+      "summary": "StateUnreachableError.__init__ formats its message without custom __reduce__, doubling the error string on pickle round-trip.",
+      "evidence": {
+        "live_sweep_doublings": 721,
+        "original_str": "The state (0, 1, 0, 1) cannot be reached in the given TPM.",
+        "unpickled_str": "The state The state (0, 1, 0, 1) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      }
+    },
+    {
+      "id": "cut_matrices_symmetric_asymmetry",
+      "reproduced": true,
+      "location": "pyphi/partition.py:721-747",
+      "summary": "_cut_matrices(4, symmetric=True) assigns identical flat arrays to triu_indices and tril_indices (row-major mismatch), producing non-symmetric matrices.",
+      "evidence": {
+        "total_matrices": 63,
+        "asymmetric_matrices": 32
+      }
+    },
+    {
+      "id": "validate_state_reachable_subset_error",
+      "reproduced": true,
+      "location": "pyphi/validate.py:121-132 (called from pyphi/subsystem.py:110-111)",
+      "summary": "Deterministic eps=0.0 hourglass TPMs trigger StateUnreachableError in validate.state_reachable() on conditioned subsets.",
+      "evidence": {
+        "eps0_networks": 6,
+        "unreachable_whole_states": 50,
+        "unreachable_subset_states": 721
+      }
+    }
+  ]
+}
