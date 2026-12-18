@@ -548,3 +548,4 @@ every number in it.
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
 The noisy-majorities post reached main in #913 (contrib copy in #911).
+| 2026-12-18 | [Who Remembers Their Last Move Decides Who Belongs to the System](2026-12-18-self-loop-inertia-n4.md) | [`org_frontier/studies/self_loop_inertia_stickiness_n4/`](../../org_frontier/studies/self_loop_inertia_stickiness_n4/) |
