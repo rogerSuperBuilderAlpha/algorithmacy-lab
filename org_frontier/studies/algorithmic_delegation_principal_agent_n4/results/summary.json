@@ -1,0 +1,360 @@
+{
+  "study": "algorithmic_delegation_principal_agent_n4",
+  "run_mode": "full",
+  "elapsed_s": 284.09,
+  "unique_networks": 304,
+  "total_cells": 515,
+  "total_sia_calls": 53504,
+  "controls": {
+    "C1_decoupled_monitor_m0": {
+      "pass": true,
+      "unique_m0_networks": 18,
+      "mo_subset_calls_checked": 2016,
+      "positive_mo_calls": 0
+    },
+    "C2_pure_noise_floor_eps050": {
+      "pass": true,
+      "networks": 12,
+      "sia_calls_checked": 2112,
+      "positive_calls": 0
+    },
+    "C3_bit_flip_duality_MAJ": {
+      "pass": true,
+      "unique_networks": 21,
+      "pairs_checked": 1848,
+      "max_tpm_duality_err": 1.1102230246251565e-16,
+      "pos_phi_breaks": 0,
+      "max_pos_phi_diff": 1.1102230246251565e-15,
+      "nonpos_phi_breaks": 22,
+      "max_nonpos_phi_diff": 0.45445175320230075
+    },
+    "C4_pr_ag_swap_symmetry": {
+      "pass": true,
+      "unique_networks": 7,
+      "pairs_checked": 756,
+      "max_tpm_sym_err": 0.0,
+      "pos_phi_breaks": 0,
+      "max_pos_phi_diff": 4.440892098500626e-16,
+      "nonpos_phi_breaks": 18,
+      "max_nonpos_phi_diff": 0.7723050454845339
+    }
+  },
+  "hypotheses": {
+    "H1_passive_audit_exclusion": {
+      "verdict": "SUPPORTED",
+      "n_cells": 54,
+      "pooled_mo_inclusion_rate": 0.0,
+      "pooled_mean_phi_pos_WHOLE_4": 0.0
+    },
+    "H2_aligned_delegation_triad": {
+      "verdict": "REFUTED",
+      "mean_phi_pos_PrAgAl_by_rule": {
+        "AND": 0.12896985006001993,
+        "MAJ": 0.07738340173260425,
+        "XOR": 0.12660456129717404
+      },
+      "xor_vs_and_ratio": 0.9816601417948061,
+      "xor_vs_maj_ratio": 1.6360686977118408,
+      "xor_d1_PrAgAl_win_rate": 1.0
+    },
+    "H3_gaming_capture_principal_exclusion": {
+      "verdict": "REFUTED",
+      "aligned_pr_inclusion": 0.647365520282187,
+      "gaming_pr_inclusion": 0.5298371381704715,
+      "pr_inclusion_drop_pp": 11.752838211171547,
+      "aligned_ag_al_capture": 0.23027150318816986,
+      "gaming_ag_al_capture": 0.33898578273578267,
+      "n_aligned_cells": 54,
+      "n_gaming_cells": 54
+    },
+    "H4_principal_mediated_vs_twoway_sanction": {
+      "verdict": "REFUTED",
+      "pm_mean_phi_pos_WHOLE_4": 0.11498550008262647,
+      "tw_mean_phi_pos_WHOLE_4": 0.08543487690563303,
+      "pm_win_rate_WHOLE_4": 0.09155092592592592,
+      "tw_win_rate_WHOLE_4": 0.022569444444444444,
+      "pm_win_rate_AgAlMo": 0.0,
+      "tw_win_rate_AgAlMo": 0.06463675213675213,
+      "tw_minus_pm_AgAlMo_pp": 6.463675213675213,
+      "pm_win_rate_PrAlMo": 0.08390151515151516,
+      "tw_win_rate_PrAlMo": 0.006944444444444444
+    },
+    "H5_misaligned_fractures_whole_integration": {
+      "verdict": "REFUTED",
+      "aligned_mean_phi_pos_WHOLE_4": 0.11835509303308624,
+      "misaligned_mean_phi_pos_WHOLE_4": 0.06365164526647522,
+      "relative_drop_pct": 46.21976660634167,
+      "aligned_dyad_win_rate": 0.7926835317460318,
+      "misaligned_dyad_win_rate": 0.7904513888888888
+    },
+    "H6_monotonic_noise_decay": {
+      "verdict": "REFUTED",
+      "monotonic_series": 12,
+      "total_series": 12,
+      "mean_drop_002_to_020_pct": 50.91872111430234,
+      "min_drop_002_to_020_pct": 39.386712890342544,
+      "max_drop_002_to_020_pct": 64.57947074026245,
+      "series": [
+        {
+          "series": "Aligned|Principal_Mediated_Audit|AND",
+          "eps_levels": [
+            0.0,
+            0.02,
+            0.05,
+            0.1,
+            0.2,
+            0.5
+          ],
+          "mean_top_phis": [
+            0.197155,
+            0.171459,
+            0.159318,
+            0.13963,
+            0.099736,
+            0.0
+          ],
+          "monotonic": true,
+          "drop_002_to_020_pct": 41.83
+        },
+        {
+          "series": "Aligned|Principal_Mediated_Audit|XOR",
+          "eps_levels": [
+            0.0,
+            0.02,
+            0.05,
+            0.1,
+            0.2,
+            0.5
+          ],
+          "mean_top_phis": [
+            0.158814,
+            0.144354,
+            0.124478,
+            0.096018,
+            0.059565,
+            0.0
+          ],
+          "monotonic": true,
+          "drop_002_to_020_pct": 58.74
+        },
+        {
+          "series": "Aligned|TwoWay_Sanction_Audit|AND",
+          "eps_levels": [
+            0.0,
+            0.02,
+            0.05,
+            0.1,
+            0.2,
+            0.5
+          ],
+          "mean_top_phis": [
+            0.140555,
+            0.13416,
+            0.12413,
+            0.111935,
+            0.07683,
+            0.0
+          ],
+          "monotonic": true,
+          "drop_002_to_020_pct": 42.73
+        },
+        {
+          "series": "Aligned|TwoWay_Sanction_Audit|XOR",
+          "eps_levels": [
+            0.0,
+            0.02,
+            0.05,
+            0.1,
+            0.2,
+            0.5
+          ],
+          "mean_top_phis": [
+            0.154506,
+            0.141132,
+            0.124845,
+            0.10179,
+            0.066547,
+            0.0
+          ],
+          "monotonic": true,
+          "drop_002_to_020_pct": 52.85
+        },
+        {
+          "series": "Gaming|Principal_Mediated_Audit|AND",
+          "eps_levels": [
+            0.0,
+            0.02,
+            0.05,
+            0.1,
+            0.2,
+            0.5
+          ],
+          "mean_top_phis": [
+            0.124744,
+            0.118382,
+            0.109076,
+            0.094135,
+            0.053232,
+            0.0
+          ],
+          "monotonic": true,
+          "drop_002_to_020_pct": 55.03
+        },
+        {
+          "series": "Gaming|Principal_Mediated_Audit|XOR",
+          "eps_levels": [
+            0.0,
+            0.02,
+            0.05,
+            0.1,
+            0.2,
+            0.5
+          ],
+          "mean_top_phis": [
+            0.092877,
+            0.082767,
+            0.070372,
+            0.059771,
+            0.044437,
+            0.0
+          ],
+          "monotonic": true,
+          "drop_002_to_020_pct": 46.31
+        },
+        {
+          "series": "Gaming|TwoWay_Sanction_Audit|AND",
+          "eps_levels": [
+            0.0,
+            0.02,
+            0.05,
+            0.1,
+            0.2,
+            0.5
+          ],
+          "mean_top_phis": [
+            0.121035,
+            0.105672,
+            0.097005,
+            0.083408,
+            0.05798,
+            0.0
+          ],
+          "monotonic": true,
+          "drop_002_to_020_pct": 45.13
+        },
+        {
+          "series": "Gaming|TwoWay_Sanction_Audit|XOR",
+          "eps_levels": [
+            0.0,
+            0.02,
+            0.05,
+            0.1,
+            0.2,
+            0.5
+          ],
+          "mean_top_phis": [
+            0.139649,
+            0.127506,
+            0.11136,
+            0.076113,
+            0.045163,
+            0.0
+          ],
+          "monotonic": true,
+          "drop_002_to_020_pct": 64.58
+        },
+        {
+          "series": "Misaligned|Principal_Mediated_Audit|AND",
+          "eps_levels": [
+            0.0,
+            0.02,
+            0.05,
+            0.1,
+            0.2,
+            0.5
+          ],
+          "mean_top_phis": [
+            0.186289,
+            0.177218,
+            0.163647,
+            0.144337,
+            0.101485,
+            0.0
+          ],
+          "monotonic": true,
+          "drop_002_to_020_pct": 42.73
+        },
+        {
+          "series": "Misaligned|Principal_Mediated_Audit|XOR",
+          "eps_levels": [
+            0.0,
+            0.02,
+            0.05,
+            0.1,
+            0.2,
+            0.5
+          ],
+          "mean_top_phis": [
+            0.120076,
+            0.109196,
+            0.094803,
+            0.073877,
+            0.04362,
+            0.0
+          ],
+          "monotonic": true,
+          "drop_002_to_020_pct": 60.05
+        },
+        {
+          "series": "Misaligned|TwoWay_Sanction_Audit|AND",
+          "eps_levels": [
+            0.0,
+            0.02,
+            0.05,
+            0.1,
+            0.2,
+            0.5
+          ],
+          "mean_top_phis": [
+            0.192929,
+            0.148679,
+            0.137728,
+            0.125637,
+            0.090119,
+            0.0
+          ],
+          "monotonic": true,
+          "drop_002_to_020_pct": 39.39
+        },
+        {
+          "series": "Misaligned|TwoWay_Sanction_Audit|XOR",
+          "eps_levels": [
+            0.0,
+            0.02,
+            0.05,
+            0.1,
+            0.2,
+            0.5
+          ],
+          "mean_top_phis": [
+            0.169058,
+            0.154329,
+            0.133948,
+            0.097242,
+            0.059192,
+            0.0
+          ],
+          "monotonic": true,
+          "drop_002_to_020_pct": 61.65
+        }
+      ]
+    }
+  },
+  "pyphi_audit_headline": {
+    "neg_phi_calls": 4969,
+    "ss_tie_calls": 3199,
+    "exact_max_tie_states": 40,
+    "spurious_infer_cm_edges": 0,
+    "cm_none_max_slowdown_x": 21.74
+  }
+}
