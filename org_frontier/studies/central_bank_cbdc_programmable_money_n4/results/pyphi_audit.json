@@ -1,0 +1,516 @@
+{
+  "pyphi_precision": 13,
+  "pyphi_path": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+  "graphillion": "stub graphillion (setset unavailable; not used by sia)",
+  "num_issues": 10,
+  "issues": [
+    {
+      "id": "PYPHI-CBDC-01",
+      "title": "Negative sia.phi values; node-relabeling non-invariance on negative (and tied) states",
+      "source_location": "pyphi/new_big_phi/__init__.py:297-413 (sia)",
+      "severity": "high",
+      "metrics": {
+        "neg_sia_calls": 4977,
+        "total_sia_calls": 25128,
+        "neg_rate": 0.198066,
+        "worst_neg_phi": -4.158638757,
+        "relabel_pos_untied_checked": 3,
+        "relabel_pos_untied_max_diff": 0.0,
+        "relabel_pos_tied_checked": 2,
+        "relabel_pos_tied_broken": 0,
+        "relabel_pos_tied_max_diff": 0.0,
+        "relabel_neg_checked": 30,
+        "relabel_neg_broken": 29,
+        "relabel_neg_max_diff": 0.818483584,
+        "relabel_sign_flips": 0
+      },
+      "examples": [
+        {
+          "rule": "AND",
+          "state": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "phi_orig": 0.0,
+          "phi_perm": -0.078947148,
+          "abs_diff": 0.078947148,
+          "tied": false
+        },
+        {
+          "rule": "AND",
+          "state": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "phi_orig": -0.175373057,
+          "phi_perm": -0.068083897,
+          "abs_diff": 0.10728916,
+          "tied": true
+        },
+        {
+          "rule": "AND",
+          "state": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "phi_orig": -0.545239068,
+          "phi_perm": -1.019012258,
+          "abs_diff": 0.47377319,
+          "tied": false
+        },
+        {
+          "rule": "AND",
+          "state": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "phi_orig": -0.134079569,
+          "phi_perm": -0.152102443,
+          "abs_diff": 0.018022874,
+          "tied": false
+        },
+        {
+          "rule": "AND",
+          "state": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "phi_orig": 0.0,
+          "phi_perm": -0.204943245,
+          "abs_diff": 0.204943245,
+          "tied": false
+        },
+        {
+          "rule": "AND",
+          "state": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "phi_orig": -0.155194112,
+          "phi_perm": -0.045252726,
+          "abs_diff": 0.109941386,
+          "tied": false
+        }
+      ],
+      "reproducer": "Build (d=0.5, c=0.5, eps=0.05) network, relabel (H,B,L,C)->(C,L,B,H), compare pyphi.new_big_phi.sia on the 4-node subsystem."
+    },
+    {
+      "id": "PYPHI-CBDC-02",
+      "title": "Network(tpm, cm=None) silently defaults to an all-ones CM, ignoring decoupled nodes (slowdown and possibly changed sia.phi)",
+      "source_location": "pyphi/network.py:94-106 (Network._build_cm)",
+      "severity": "medium",
+      "metrics": {
+        "mean_slowdown_x": 20.08,
+        "spurious_neg_states_total": 20,
+        "spurious_pos_states_total": 0,
+        "per_rule": [
+          {
+            "rule": "AND",
+            "exact_cm_edges": 8,
+            "dt_explicit_cm_s": 0.00918,
+            "dt_cm_none_s": 0.16283,
+            "slowdown_x": 17.73,
+            "states_changed": 4,
+            "spurious_neg_states": 4,
+            "spurious_pos_states": 0
+          },
+          {
+            "rule": "XOR",
+            "exact_cm_edges": 8,
+            "dt_explicit_cm_s": 0.00912,
+            "dt_cm_none_s": 0.19914,
+            "slowdown_x": 21.83,
+            "states_changed": 8,
+            "spurious_neg_states": 8,
+            "spurious_pos_states": 0
+          },
+          {
+            "rule": "MAJ",
+            "exact_cm_edges": 8,
+            "dt_explicit_cm_s": 0.0095,
+            "dt_cm_none_s": 0.19629,
+            "slowdown_x": 20.67,
+            "states_changed": 8,
+            "spurious_neg_states": 8,
+            "spurious_pos_states": 0
+          }
+        ]
+      },
+      "reproducer": "At (d=1, c=0, eps=0.05) B has no edges to H, L, C; compare sia on Network(tpm, cm=exact_cm) vs Network(tpm, cm=None)."
+    },
+    {
+      "id": "PYPHI-CBDC-03",
+      "title": "maximal_complex() returns a single arbitrary winner on tied maximal complexes and an object without .node_indices on reducible states",
+      "source_location": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex)",
+      "severity": "medium",
+      "metrics": {
+        "probe_cells": "5 corners (d, c) x 3 rules",
+        "direct_calls": 240,
+        "returns_without_node_indices": 17,
+        "null_rate": 0.070833,
+        "return_types_without_node_indices": {
+          "NullPhiStructure": 17
+        },
+        "positive_states": 106,
+        "tied_positive_states_collapsed": 4,
+        "tie_rate_among_positive": 0.037736
+      },
+      "reproducer": "Call pyphi.new_big_phi.maximal_complex(net, state) at the 5 corner (d, c) cells, eps=0.05; check hasattr(mc, 'node_indices') and compare with exhaustive tied winners."
+    },
+    {
+      "id": "PYPHI-CBDC-04",
+      "title": "ExplicitTPM.infer_edge() exact != treats a c=1e-6 ghost bank-coupling edge (at d=0.5) as a real edge (slowdown); PRECISION=6 drift on the ghost-edge network",
+      "source_location": "pyphi/tpm.py:446-488 (infer_edge, infer_cm); pyphi/new_big_phi/__init__.py:297-413 (sia)",
+      "severity": "medium",
+      "metrics": {
+        "mean_ghost_slowdown_x": 37.01,
+        "prec6_partition_flips": 1,
+        "prec6_max_abs_err": 0.513707267,
+        "prec6_false_pos_gt_1e4": 0,
+        "per_rule": [
+          {
+            "rule": "AND",
+            "cm_edges_c0": 11,
+            "cm_edges_ghost": 14,
+            "dt_c0_s": 0.00934,
+            "dt_ghost_s": 0.34261,
+            "slowdown_x": 36.69,
+            "max_abs_phi4_change_ghost_vs_c0": 0.513707113,
+            "max_pos_phi4_ghost": 8.35e-07
+          },
+          {
+            "rule": "XOR",
+            "cm_edges_c0": 10,
+            "cm_edges_ghost": 13,
+            "dt_c0_s": 0.00974,
+            "dt_ghost_s": 0.53209,
+            "slowdown_x": 54.63,
+            "max_abs_phi4_change_ghost_vs_c0": 0.120946936,
+            "max_pos_phi4_ghost": 3.74e-07
+          },
+          {
+            "rule": "MAJ",
+            "cm_edges_c0": 11,
+            "cm_edges_ghost": 14,
+            "dt_c0_s": 0.00959,
+            "dt_ghost_s": 0.1891,
+            "slowdown_x": 19.72,
+            "max_abs_phi4_change_ghost_vs_c0": 0.38937422,
+            "max_pos_phi4_ghost": 0.0
+          }
+        ]
+      },
+      "reproducer": "Compare (d=0.5, c=0) vs (d=0.5, c=1e-6) at eps=0.05 with ExplicitTPM(tpm).infer_cm(); then PRECISION=6 vs 13 on the ghost network."
+    },
+    {
+      "id": "PYPHI-CBDC-05",
+      "title": "Silent cause/effect system_state ties (arbitrary tie-break) in system_intrinsic_information()",
+      "source_location": "pyphi/new_big_phi/__init__.py:32-62, 369-370 (system_intrinsic_information)",
+      "severity": "low",
+      "metrics": {
+        "system_state_tie_calls": 3075,
+        "total_sia_calls": 25128,
+        "tie_rate": 0.122373,
+        "complex_tie_states_in_grid": 31
+      },
+      "reproducer": "Inspect len(sia(sub).system_state.cause.ties) / effect.ties across the CBDC grid."
+    },
+    {
+      "id": "PYPHI-CBDC-08",
+      "title": "ExplicitTPM.conditionally_independent() crashes on a valid 2D state-by-node TPM (round-trip returns multidimensional shape)",
+      "source_location": "pyphi/tpm.py:329-345 (conditionally_independent); pyphi/convert.py:218-300 (state_by_state2state_by_node, state_by_node2state_by_state)",
+      "severity": "medium",
+      "metrics": {
+        "error": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      },
+      "reproducer": "from pyphi.tpm import ExplicitTPM; ExplicitTPM(tpm_16x4).conditionally_independent()"
+    },
+    {
+      "id": "PYPHI-CBDC-09",
+      "title": "convert.sbn2sbs -> convert.sbs2sbn round-trip of a clean 16x4 TPM introduces ~1e-16 float drift and sbs2sbn returns multidimensional (2,2,2,2,4) rather than (16,4); ExplicitTPM.infer_cm() (exact !=) then adds spurious edges",
+      "source_location": "pyphi/convert.py:218-300 (state_by_state2state_by_node, state_by_node2state_by_state); pyphi/tpm.py:473-488 (infer_edge exact !=, infer_cm)",
+      "severity": "high",
+      "metrics": {
+        "networks_checked": 75,
+        "returned_shape": [
+          2,
+          2,
+          2,
+          2,
+          4
+        ],
+        "max_abs_drift": 1.1102230246251565e-16,
+        "networks_cm_changed": 73,
+        "spurious_edges_added": 227,
+        "example": {
+          "rule": "AND",
+          "d": 0.0,
+          "c": 0.0,
+          "cm_before": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "cm_after": [
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ]
+          ]
+        }
+      },
+      "reproducer": "tp = build_tpm(rule, d, c, 0.05); rt = convert.sbs2sbn(convert.sbn2sbs(tp)); compare rt.shape and ExplicitTPM(tp).infer_cm() vs ExplicitTPM(convert.to_2dimensional(rt)).infer_cm()."
+    },
+    {
+      "id": "PYPHI-CBDC-06",
+      "title": "StateUnreachableError double-wraps its message when unpickled (ProcessPoolExecutor workers)",
+      "source_location": "pyphi/exceptions.py:16-18 (StateUnreachableError.__init__)",
+      "severity": "low",
+      "metrics": {
+        "original_str": "The state (1, 0, 0, 0) cannot be reached in the given TPM.",
+        "unpickled_str": "The state The state (1, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      },
+      "reproducer": "import pickle; e = StateUnreachableError((1,0,0,0)); print(pickle.loads(pickle.dumps(e)))"
+    },
+    {
+      "id": "PYPHI-CBDC-07",
+      "title": "Dead code: the partitions == 'GENERAL' branch nested inside 'if partitions is None:' is unreachable",
+      "source_location": "pyphi/new_big_phi/__init__.py:350,352 (sia)",
+      "severity": "low",
+      "metrics": {
+        "general_line": 352,
+        "none_line": 350
+      },
+      "reproducer": "Inspect pyphi/new_big_phi/__init__.py around the 'partitions is None' check; partitions == 'GENERAL' can never hold there."
+    },
+    {
+      "id": "PYPHI-CBDC-10",
+      "title": "Subsystem.intrinsic_information() collects tied purview states with exact float '==' (next to '# TODO(ties): use resolve_ties here'); states equal up to ~1e-16 ULP drift are dropped from the tie set",
+      "source_location": "pyphi/subsystem.py:1038-1052 (intrinsic_information)",
+      "severity": "medium",
+      "metrics": {
+        "specifications_checked": 540000,
+        "specifications_with_multiple_ties": 199809,
+        "specifications_with_near_ties_dropped_by_exact_eq": 39635,
+        "subset": "all d, c x 3 rules"
+      },
+      "examples": [
+        {
+          "rule": "AND",
+          "d": 0.0,
+          "c": 0.0,
+          "state": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "direction": "CAUSE",
+          "mechanism": [
+            0,
+            1
+          ],
+          "purview": [
+            0,
+            1
+          ],
+          "values": {
+            "(0, 0)": "0.12774110082765985",
+            "(1, 0)": "0.12774110082765985",
+            "(0, 1)": "-0.06651691370909603",
+            "(1, 1)": "0.12774110082765902"
+          },
+          "returned_ties": 2
+        },
+        {
+          "rule": "AND",
+          "d": 0.0,
+          "c": 0.0,
+          "state": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "direction": "CAUSE",
+          "mechanism": [
+            0,
+            1
+          ],
+          "purview": [
+            0,
+            1,
+            2
+          ],
+          "values": {
+            "(0, 0, 0)": "0.06387055041382993",
+            "(1, 0, 0)": "0.06387055041382993",
+            "(0, 0, 1)": "0.06387055041382993",
+            "(1, 0, 1)": "0.06387055041382993",
+            "(0, 1, 0)": "-0.033258456854548014",
+            "(0, 1, 1)": "-0.033258456854548014",
+            "(1, 1, 0)": "0.06387055041382951",
+            "(1, 1, 1)": "0.06387055041382951"
+          },
+          "returned_ties": 4
+        },
+        {
+          "rule": "AND",
+          "d": 0.0,
+          "c": 0.0,
+          "state": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "direction": "CAUSE",
+          "mechanism": [
+            0,
+            1
+          ],
+          "purview": [
+            0,
+            1,
+            3
+          ],
+          "values": {
+            "(0, 0, 0)": "0.06387055041382993",
+            "(1, 0, 0)": "0.06387055041382993",
+            "(0, 0, 1)": "0.06387055041382993",
+            "(1, 0, 1)": "0.06387055041382993",
+            "(0, 1, 0)": "-0.033258456854548014",
+            "(0, 1, 1)": "-0.033258456854548014",
+            "(1, 1, 0)": "0.06387055041382951",
+            "(1, 1, 1)": "0.06387055041382951"
+          },
+          "returned_ties": 4
+        },
+        {
+          "rule": "AND",
+          "d": 0.0,
+          "c": 0.0,
+          "state": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "direction": "CAUSE",
+          "mechanism": [
+            0,
+            1
+          ],
+          "purview": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "values": {
+            "(0, 0, 0, 0)": "0.03193527520691496",
+            "(1, 0, 0, 0)": "0.03193527520691496",
+            "(0, 0, 1, 0)": "0.03193527520691496",
+            "(1, 0, 1, 0)": "0.03193527520691496",
+            "(0, 0, 0, 1)": "0.03193527520691496",
+            "(1, 0, 0, 1)": "0.03193527520691496",
+            "(0, 0, 1, 1)": "0.03193527520691496",
+            "(1, 0, 1, 1)": "0.03193527520691496",
+            "(0, 1, 0, 0)": "-0.016629228427274007",
+            "(0, 1, 0, 1)": "-0.016629228427274007",
+            "(0, 1, 1, 0)": "-0.016629228427274007",
+            "(0, 1, 1, 1)": "-0.016629228427274007",
+            "(1, 1, 0, 0)": "0.031935275206914755",
+            "(1, 1, 0, 1)": "0.031935275206914755",
+            "(1, 1, 1, 0)": "0.031935275206914755",
+            "(1, 1, 1, 1)": "0.031935275206914755"
+          },
+          "returned_ties": 8
+        },
+        {
+          "rule": "AND",
+          "d": 0.0,
+          "c": 0.0,
+          "state": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "direction": "CAUSE",
+          "mechanism": [
+            0,
+            1,
+            2
+          ],
+          "purview": [
+            0,
+            1
+          ],
+          "values": {
+            "(0, 0)": "0.12774110082765985",
+            "(1, 0)": "0.12774110082765985",
+            "(0, 1)": "-0.06651691370909603",
+            "(1, 1)": "0.12774110082765902"
+          },
+          "returned_ties": 2
+        }
+      ],
+      "reproducer": "sub = pyphi.Subsystem(net, state, (0,1,2,3)); compare len(sub.intrinsic_information(direction, mech, purview).ties) with the number of purview states whose ii is within 1e-12 of the max, recomputed per state via states=[pst]."
+    }
+  ],
+  "warnings_observed_parent_process": {}
+}

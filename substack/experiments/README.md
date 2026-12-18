@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Programmable money leaves the commercial bank out, but rarely pulls everyone into one system](2026-12-18-central-bank-cbdc-programmable-money.md) | [`org_frontier/studies/central_bank_cbdc_programmable_money_n4/`](../../org_frontier/studies/central_bank_cbdc_programmable_money_n4/) |
 | 2026-12-18 | [Opaque delivery dispatch cuts the kitchen out early — and letting kitchen, rider and customer coordinate directly only reunites all four under one rule](2026-12-18-gig-dispatch-rider-restaurant.md) | [`org_frontier/studies/gig_dispatch_rider_restaurant_n4/`](../../org_frontier/studies/gig_dispatch_rider_restaurant_n4/) |
 | 2026-12-18 | [When the ER fills up, the bed board and the triage algorithm become the system](2026-12-18-hospital-triage-bed-allocation-ai.md) | [`org_frontier/studies/hospital_triage_bed_allocation_ai_n4/`](../../org_frontier/studies/hospital_triage_bed_allocation_ai_n4/) |
 | 2026-12-18 | [When a robotaxi fleet routes on its own plan, sharing city traffic signals does not bring the driver and the city back into one system](2026-12-18-autonomous-vehicle-traffic-coordination.md) | [`org_frontier/studies/autonomous_vehicle_traffic_coordination_n4/`](../../org_frontier/studies/autonomous_vehicle_traffic_coordination_n4/) |
