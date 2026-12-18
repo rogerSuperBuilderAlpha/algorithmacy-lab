@@ -9475,8 +9475,10 @@
    "title": "algorithmic music royalty streaming n4",
    "finding": "Under pro-rata clearinghouse payouts (`u = 0.0`), recording artist `R` is not merely expelled at `p = 1.0` (where `R` loses all outgoing edges analytically); `R` inclusion already drops to **`0.0%` at `p = 0.75`** across all three rules:",
    "path": "org_frontier/studies/algorithmic_music_royalty_streaming_n4",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_music_royalty_streaming_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
