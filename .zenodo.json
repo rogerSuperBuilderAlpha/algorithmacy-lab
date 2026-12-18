@@ -2,6 +2,7 @@
   "title": "algorithmacy-lab: exact IIT-4.0 Φ applied to organizational coordination, with an AI-assisted research protocol",
   "upload_type": "software",
   "license": "MIT",
+  "version": "0.2.0",
   "creators": [
     {
       "name": "Hunt, Roger",

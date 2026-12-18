@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "algorithmacy-lab: exact IIT-4.0 Φ applied to organizational coordination, with an AI-assisted research protocol",
+  "description": "An open computational lab applying exact IIT-4.0 Φ, computed with PyPhi, to organizational coordination theory, with an AI-assisted research protocol that takes a question to a finished quantitative paper. The lab (org_frontier) classifies a coordination form as dyadic when its cause-effect structure factors across the worker–system–counterpart partition and triadic when it stays irreducible, and runs a 134-experiment hypothesis-testing program over the construct, including a worked question run end to end through the automated pipeline. A foundations arc validates the exact-Φ instrument first: on systems small enough to compute exact Φ, it tests what tracks integrated information — empirical proxies and theoretical candidate measures against exact Φ, scalar Φ versus the full cause-effect structure, a learned surrogate, causal emergence versus Φ, and the data-style ΦID estimation gap. Results are in-silico; a validation gap separates them from claims about real organizations.",
+  "version": "0.2.0",
+  "softwareVersion": "0.2.0",
+  "identifier": "https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab",
+  "url": "https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab",
+  "codeRepository": "https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab",
+  "license": "https://spdx.org/licenses/MIT",
+  "dateCreated": "2026-05-30",
+  "datePublished": "2026-06-05",
+  "isAccessibleForFree": true,
+  "developmentStatus": "https://www.repostatus.org/#active",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0000-7262-1779",
+      "givenName": "Roger",
+      "familyName": "Hunt",
+      "email": "topanga@algorithmacy.org"
+    }
+  ],
+  "maintainer": {
+    "@type": "Person",
+    "@id": "https://orcid.org/0009-0000-7262-1779",
+    "givenName": "Roger",
+    "familyName": "Hunt",
+    "email": "topanga@algorithmacy.org"
+  },
+  "copyrightHolder": {
+    "@type": "Person",
+    "@id": "https://orcid.org/0009-0000-7262-1779",
+    "givenName": "Roger",
+    "familyName": "Hunt",
+    "email": "topanga@algorithmacy.org"
+  },
+  "copyrightYear": 2026,
+  "programmingLanguage": [
+    {
+      "@type": "ComputerLanguage",
+      "name": "Python",
+      "version": "3.10-3.12"
+    },
+    {
+      "@type": "ComputerLanguage",
+      "name": "Lean"
+    }
+  ],
+  "runtimePlatform": "CPython 3.10, 3.11, and 3.12",
+  "keywords": [
+    "integrated information theory",
+    "IIT",
+    "PyPhi",
+    "organization theory",
+    "coordination",
+    "algorithmacy",
+    "Phi",
+    "cause-effect structure",
+    "effective information",
+    "causal emergence",
+    "integrated information decomposition",
+    "AI-assisted research",
+    "computational social science"
+  ],
+  "softwareRequirements": "https://raw.githubusercontent.com/rogerSuperBuilderAlpha/algorithmacy-lab/main/requirements.txt",
+  "readme": "https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/blob/main/README.md",
+  "issueTracker": "https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/issues",
+  "continuousIntegration": "https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/actions",
+  "relatedLink": [
+    "https://github.com/wmayner/pyphi"
+  ],
+  "citation": [
+    "https://doi.org/10.1371/journal.pcbi.1006343",
+    "https://doi.org/10.1371/journal.pcbi.1011465"
+  ]
+}

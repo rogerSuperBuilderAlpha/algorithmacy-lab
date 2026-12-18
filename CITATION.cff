@@ -5,6 +5,12 @@ authors:
   - family-names: Hunt
     given-names: Roger
     orcid: "https://orcid.org/0009-0000-7262-1779"
+    email: topanga@algorithmacy.org
+contact:
+  - family-names: Hunt
+    given-names: Roger
+    orcid: "https://orcid.org/0009-0000-7262-1779"
+    email: topanga@algorithmacy.org
 version: 0.2.0
 date-released: "2026-06-05"
 license: MIT
