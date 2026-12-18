@@ -17764,6 +17764,20 @@
       ],
       "timeout": 120,
       "source": "studies/broadcast_vs_gossip_consensus_n4/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-tpm-conversion-direction-audit",
+      "cmd": "python studies/pyphi_tpm_conversion_direction_audit/audit.py --quick",
+      "expect": [
+        "PROBES REPRODUCED: 11/11 (D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11)",
+        "PROBES FIXED IN MEMORY: 11/11 (D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11)",
+        "UNPATCH RESTORED CLEAN: True",
+        "C1 (n=3 sia parity): evals=24 max_abs_delta_phi=0.0 cut_mismatches=0 PASS=True",
+        "C2 (n=4 sia parity): evals=12 max_abs_delta_phi=0.0 cut_mismatches=0 PASS=True",
+        "C3 (disk integrity): modified=0/77 PASS=True"
+      ],
+      "timeout": 60,
+      "source": "studies/pyphi_tpm_conversion_direction_audit/FINDINGS.md"
     }
   ]
 }

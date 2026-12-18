@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Auditing PyPhi's Foundation Layer: 11 Confirmed Bugs Across TPM Conversion, Direction, Connectivity, and Utilities](pyphi-tpm-conversion-direction-audit.md) | [`studies/pyphi_tpm_conversion_direction_audit/`](../../studies/pyphi_tpm_conversion_direction_audit/) |
 | 2026-12-18 | [Centralized Broadcasting Reaches 100% Consensus While Destroying Whole-System Integration](broadcast-vs-gossip-consensus-n4.md) | [`studies/broadcast_vs_gossip_consensus_n4/`](../../studies/broadcast_vs_gossip_consensus_n4/) |
 | 2026-12-18 | [Auditing PyPhi 4.0: Eight Reproduced Bugs, Six In-Memory Fixes, and Zero Files Touched on Disk](2026-12-18-pyphi-validation-partition-audit.md) | [`org_frontier/studies/pyphi_validation_partition_audit/`](../../org_frontier/studies/pyphi_validation_partition_audit/) |
 | 2026-12-18 | [When Horizontal Coordination Helps — and When It Erases — a Two-Tier Hierarchy](2026-12-18-hierarchical-two-tier-org-n5.md) | [`org_frontier/studies/hierarchical_two_tier_org_n5/`](../../org_frontier/studies/hierarchical_two_tier_org_n5/) |
