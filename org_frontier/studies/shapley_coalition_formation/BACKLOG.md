@@ -8,3 +8,4 @@
    parsimonious tie-breaking.
 3. File upstream PyPhi issue/PR for the `partitions == "GENERAL"` dead-code bug at
    `pyphi/new_big_phi/__init__.py:350-352` and tie-reporting in `maximal_complex`.
+
