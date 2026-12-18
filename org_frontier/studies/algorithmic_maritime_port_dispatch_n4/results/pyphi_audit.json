@@ -1,0 +1,155 @@
+{
+  "pyphi_pinned_commit": "b78d0e342",
+  "graphillion_stub_disclosed": true,
+  "pyphi_files_count_before": 77,
+  "pyphi_tree_sha256_before": "cefe174c4b2a5828138a52d5a1f3d8bd39575ba248944625003c5bbd7a970b52",
+  "pyphi_files_count_after": 77,
+  "pyphi_tree_sha256_after": "cefe174c4b2a5828138a52d5a1f3d8bd39575ba248944625003c5bbd7a970b52",
+  "pyphi_unmodified": true,
+  "issues_tested": 8,
+  "issues_reproduced": 6,
+  "issues": [
+    {
+      "id": "PYPHI-PORT-01",
+      "severity": "medium",
+      "reproduced": false,
+      "title": "new_big_phi.maximal_complex() searches singleton subsets and returns 1-node complexes",
+      "file_line": "pyphi/new_big_phi/__init__.py:565-582",
+      "observed": {
+        "singleton_wins": 0,
+        "positive_states_tested": 48,
+        "example": null
+      },
+      "reproducer": "new_big_phi.maximal_complex(pyphi.Network(tpm, cm=cm), state) returns len(mc.node_indices)==1 on positive states because all_complexes() iterates powerset(nonempty=True) including singletons."
+    },
+    {
+      "id": "PYPHI-PORT-02",
+      "severity": "high",
+      "reproduced": true,
+      "title": "maximal_complex() tie-breaking is node-order dependent and flips winners under relabeling",
+      "file_line": "pyphi/new_big_phi/__init__.py:578-582",
+      "observed": {
+        "flips": 2,
+        "positive_states_tested": 46,
+        "example": {
+          "cell": {
+            "a": 1.0,
+            "f": 0.0,
+            "rule": "AND",
+            "eps": 0.05
+          },
+          "state": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "orig_nodes": [
+            "T",
+            "D"
+          ],
+          "relabeled_mapped_nodes": [
+            "V",
+            "T"
+          ],
+          "phi_orig": 0.2322565469593811,
+          "phi_relabeled": 0.2322565469593811
+        }
+      },
+      "reproducer": "Compare maximal_complex(net, state) vs maximal_complex(permuted_net, permuted_state) with perm=(3,2,1,0) at (a=1, f=0, eps=0.05)."
+    },
+    {
+      "id": "PYPHI-PORT-03",
+      "severity": "high",
+      "reproduced": true,
+      "title": "new_big_phi.sia() returns negative phi values (and negative phi is asymmetric under node relabeling)",
+      "file_line": "pyphi/new_big_phi/__init__.py:297-413",
+      "observed": {
+        "n_negative_sia_calls_main": 2555,
+        "min_phi_main": -0.8755357912558127,
+        "c2_negative_asymmetric_pairs": 62,
+        "c2_max_neg_asymmetry": 0.43523821113188754
+      },
+      "reproducer": "Call pyphi.new_big_phi.sia(Subsystem(net, state, nodes)) across the port-dispatch grid; sia.phi < 0 occurs and differs across relabeled copies when early-stopping hits different negative cuts."
+    },
+    {
+      "id": "PYPHI-PORT-04",
+      "severity": "high",
+      "reproduced": true,
+      "title": "sbn2sbs -> sbs2sbn round-trip adds ~1e-16 drift that causes ExplicitTPM.infer_cm() to inject false edges",
+      "file_line": "pyphi/tpm.py:478-488; pyphi/convert.py:218-391",
+      "observed": {
+        "networks_tested": 75,
+        "networks_mutated": 74,
+        "total_false_edges": 306,
+        "max_roundtrip_drift": 2.220446049250313e-16
+      },
+      "reproducer": "rt = convert.state_by_state2state_by_node(convert.state_by_node2state_by_state(tpm)); compare ExplicitTPM(tpm).infer_cm() vs ExplicitTPM(rt).infer_cm()."
+    },
+    {
+      "id": "PYPHI-PORT-05",
+      "severity": "medium",
+      "reproduced": true,
+      "title": "Ghost edges (cm=all-ones or cm=None default) cause severe sia() slowdown on sparse 4-node port networks",
+      "file_line": "pyphi/network.py:58-75; pyphi/new_big_phi/__init__.py:297-413",
+      "observed": {
+        "cell": {
+          "a": 1.0,
+          "f": 0.0,
+          "rule": "XOR",
+          "eps": 0.05
+        },
+        "states_benchmarked": 8,
+        "exact_cm_edges": 7,
+        "time_exact_s": 0.0053,
+        "time_dense_cm_s": 0.1339,
+        "time_cm_none_s": 0.1285,
+        "dense_slowdown_x": 25.45,
+        "cm_none_slowdown_x": 24.43
+      },
+      "reproducer": "Benchmark new_big_phi.sia on Subsystem((0,1,2,3)) at (a=1, f=0, XOR, eps=0.05) with exact cm (7 edges) vs cm=np.ones((4,4)) and cm=None."
+    },
+    {
+      "id": "PYPHI-PORT-06",
+      "severity": "medium",
+      "reproduced": false,
+      "title": "Default PRECISION=6 vs PRECISION=13 causes numerical drift or sign flips in sia.phi",
+      "file_line": "pyphi/conf.py; pyphi/new_big_phi/__init__.py:297-413",
+      "observed": {
+        "states_tested": 24,
+        "max_abs_diff": 0.0,
+        "sign_flips": 0
+      },
+      "reproducer": "Compare new_big_phi.sia(Subsystem(net, st, (0,1,2,3))).phi under config.PRECISION=6 vs config.PRECISION=13 on hybrid port cells."
+    },
+    {
+      "id": "PYPHI-PORT-07",
+      "severity": "medium",
+      "reproduced": true,
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on valid 2D state-by-node TPMs",
+      "file_line": "pyphi/tpm.py:329-347",
+      "observed": {
+        "exception": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      },
+      "reproducer": "ExplicitTPM(tpm_2d_16x4).conditionally_independent() raises ValueError because it passes a 2D array to a function expecting multidimensional state-by-node shape."
+    },
+    {
+      "id": "PYPHI-PORT-08",
+      "severity": "medium",
+      "reproduced": true,
+      "title": "pyphi.jsonify.dumps()/loads() on SystemIrreducibilityAnalysis is lossy and drops tie metadata",
+      "file_line": "pyphi/jsonify.py:131,186-188,267",
+      "observed": {
+        "jsonify_error": null,
+        "pickle_roundtrip_error": null,
+        "lossy_tie_warnings_count": 11,
+        "sample_warnings": [
+          "Serializing ties in SystemIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+          "Serializing ties in RepertoireIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+          "Serializing ties in StateSpecification is not currently supported; tie information will be lost."
+        ]
+      },
+      "reproducer": "sia_res = new_big_phi.sia(Subsystem(net, (0,0,0,0), (0,1,2,3))); pyphi.jsonify.loads(pyphi.jsonify.dumps(sia_res)) emits PyPhiWarning that tie information is lost."
+    }
+  ]
+}
