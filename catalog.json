@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -13920,6 +13920,15 @@
     "python -m org_frontier.studies.output_noise_onset_equation.study --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "oversight_hitl_triad_capture",
+   "title": "oversight_hitl_triad_capture",
+   "finding": "Adding an explicit human oversight / auditor node `O` to an irreducibly triadic mediated arrangement `{W, S, C}` (`AND`, `OR`, `XOR`, and matched-sign asymmetric `VETO`) partitions the design space into four sharp, formally distinct regimes:",
+   "path": "org_frontier/studies/oversight_hitl_triad_capture",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
