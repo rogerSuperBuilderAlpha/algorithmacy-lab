@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14672,6 +14672,17 @@
    "path": "org_frontier/studies/replication_audit",
    "reproduce": [
     "python org_frontier/studies/replication_audit/audit.py V2 exact"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "reputation_scoring_feedback_n4",
+   "title": "reputation scoring feedback n4",
+   "finding": "We tested whether sticky algorithmic reputation (`λ → 1`) and heavy rating-gated matching (`w_R → 1`) cause a two-sided platform `(Worker W, Customer C, Platform Matcher P, Reputation Score R)` to collapse into a `C`-excluding \"reputation lock-in\" complex `{W, P, R}` under exact IIT 4.0",
+   "path": "org_frontier/studies/reputation_scoring_feedback_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.reputation_scoring_feedback_n4.study --quick"
    ],
    "runtime": "fast"
   },
