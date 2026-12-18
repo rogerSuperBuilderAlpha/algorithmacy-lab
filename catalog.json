@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -11983,6 +11983,15 @@
     "python -m org_frontier.studies.heavy_light_switch_bisect.run"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "heterogeneous_rule_mismatch_n4",
+   "title": "heterogeneous rule mismatch n4",
+   "finding": "We tested whether **mechanism-rule mismatch** between human nodes `{H1, H2}` and algorithmic/outcome nodes `{A, O}` fragments whole-system integration in an `n = 4` recurrent ring-plus-chords network (`d_in = (2, 3, 3, 2)`, `d_out = (2, 2, 3, 3)`, no self-loops, `10` directed edges)",
+   "path": "org_frontier/studies/heterogeneous_rule_mismatch_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
