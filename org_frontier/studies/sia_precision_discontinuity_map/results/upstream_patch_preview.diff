@@ -1,0 +1,71 @@
+--- a/pyphi/new_big_phi/__init__.py
++++ b/pyphi/new_big_phi/__init__.py
+@@ -291,7 +291,37 @@
+     """Return a sorting key that minimizes the normalized phi value.
+ 
+     Ties are broken by maximizing the phi value."""
+-    return (sia.normalized_phi, -sia.phi)
++    return (float(sia.normalized_phi), -float(sia.phi))
++
++
++DEFAULT_SIA_NORMALIZED_PHI_TOL = 1e-12
++
++
++def select_mip_sia(
++    sias,
++    default_sia,
++    tol=DEFAULT_SIA_NORMALIZED_PHI_TOL,
++):
++    """Select the minimum information partition in two order-invariant passes.
++
++    Decouples normalized_phi tie-breaking from config.PRECISION so that
++    changing display/comparison precision cannot induce 1.0-bit jump
++    discontinuities or partition-iteration-order sensitivity when cuts tie at
++    the deterministic boundary and separate under noise.
++    """
++    candidates = list(sias)
++    if not candidates:
++        default_sia.set_ties([default_sia])
++        return default_sia
++
++    min_norm = min(float(s.normalized_phi) for s in candidates)
++    near_min = [s for s in candidates if (float(s.normalized_phi) - min_norm) <= tol]
++    max_phi = max(float(s.phi) for s in near_min)
++    ties = [s for s in near_min if (max_phi - float(s.phi)) <= tol]
++    mip_sia = max(ties, key=lambda s: float(s.phi))
++    for tied_mip in ties:
++        tied_mip.set_ties(ties)
++    return mip_sia
+ 
+ 
+ def sia(
+@@ -386,26 +416,13 @@
+             repertoire_distance=repertoire_distance,
+             directions=directions,
+         ),
+-        shortcircuit_func=utils.is_falsy,
++        shortcircuit_func=lambda _: False,
+         desc="Evaluating partitions",
+         **parallel_kwargs,
+     ).run()
+ 
+-    # Find MIP in one pass, keeping track of ties
+-    # TODO(ties) refactor into resolve_ties module
+-    mip_sia = default_sia
+-    mip_key = (float("inf"), float("-inf"))
+-    ties = [default_sia]
+-    for candidate_mip_sia in sias:
+-        candidate_key = sia_minimization_key(candidate_mip_sia)
+-        if candidate_key < mip_key:
+-            mip_sia = candidate_mip_sia
+-            mip_key = candidate_key
+-            ties = [mip_sia]
+-        elif candidate_key == mip_key:
+-            ties.append(candidate_mip_sia)
+-    for tied_mip in ties:
+-        tied_mip.set_ties(ties)
++    # Two-pass, PRECISION-decoupled, partition-order-invariant MIP selection
++    mip_sia = select_mip_sia(sias, default_sia)
+ 
+     if config.CLEAR_SUBSYSTEM_CACHES_AFTER_COMPUTING_SIA:
+         subsystem.clear_caches()
