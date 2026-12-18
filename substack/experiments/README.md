@@ -6,6 +6,7 @@ every number in it.
 | date | post | study |
 |---|---|---|
 | 2026-12-18 | [AI newsrooms that rewrite the wire leave the witness out, and fact-checking brings it back only sometimes as the whole newsroom](2026-12-18-ai-newsroom-wire-factcheck.md) | [`org_frontier/studies/ai_newsroom_wire_factcheck_n4/`](../../org_frontier/studies/ai_newsroom_wire_factcheck_n4/) |
+| 2026-12-17 | [An exact zero-PyPhi screen that scales to six-party coordination forms](2026-12-17-dircut-exact-screen-n6.md) | [`org_frontier/studies/dircut_exact_screen_n6/`](../../org_frontier/studies/dircut_exact_screen_n6/) |
 | 2026-12-17 | [Tiny execution noise breaks every 3-node vs 2-node major-complex tie in IIT 4.0—in favor of the triad—while leaving all 288 non-binding forms at zero](2026-12-17-iit3-vs-iit4-stochastic-mc.md) | [`org_frontier/studies/iit3_vs_iit4_stochastic_mc/`](../../org_frontier/studies/iit3_vs_iit4_stochastic_mc/) |
 | 2026-12-17 | [Splitting the platform into two coupled algorithms lets the algorithms capture the core](2026-12-17-o03-n4-nondirective-boundary.md) | [`org_frontier/studies/o03_n4_nondirective_boundary/`](../../org_frontier/studies/o03_n4_nondirective_boundary/) |
 | 2026-12-17 | [Why a node with a negative Shapley value can still sit inside the core](2026-12-17-shapley-coalition-formation.md) | [`org_frontier/studies/shapley_coalition_formation/`](../../org_frontier/studies/shapley_coalition_formation/) |

@@ -1,0 +1,163 @@
+{
+  "controls": {
+    "C1": {
+      "pass": true,
+      "max_phi": 2.0,
+      "triadic": 1,
+      "tv_det": 0.5,
+      "tv_exact": 0.5
+    },
+    "C2": {
+      "pass": true,
+      "max_phi": 0.0,
+      "triadic": 0,
+      "tv_det": 0.0,
+      "tv_exact": 0.0
+    },
+    "C3": {
+      "pass": true,
+      "max_abs_diff_A1": 0.0,
+      "max_abs_diff_P6": 0.0
+    }
+  },
+  "panel_summaries": {
+    "A1_adv_det_n345": {
+      "n_total": 92,
+      "n_tv_zero": 81,
+      "n_tv_zero_triadic_fn": 0,
+      "n_tv_pos": 11,
+      "n_tv_pos_triadic": 11
+    },
+    "A2_noisy_n34": {
+      "n_total": 80,
+      "n_det_formula_zero": 0,
+      "n_exact_zero": 44,
+      "n_exact_zero_triadic_fn": 0,
+      "n_det_zero_woke_up_under_noise": 0,
+      "woke_up_examples": [],
+      "n_positive_ctrl_triadic": 16
+    },
+    "P6_n6_k2": {
+      "n_total": 80,
+      "n_sc": 10,
+      "n_tv_zero": 73,
+      "frac_tv_zero": 0.9125,
+      "n_tv_zero_triadic_fn": 0,
+      "n_tv_pos": 7,
+      "n_triadic": 6,
+      "single_feature_tv_auc": 0.9955,
+      "total_pyphi_sec": 164.8961,
+      "saved_pyphi_sec": 38.4467,
+      "frac_pyphi_sec_saved": 0.2332,
+      "n_sc_reducible": 4,
+      "sc_reducible_sec": 47.7707,
+      "sc_reducible_zero_tv_sec": 37.5074,
+      "frac_sc_reducible_sec_saved": 0.7852
+    }
+  },
+  "transfer_to_n6": {
+    "n4_to_n6_BASE": {
+      "auc": 0.9831,
+      "miss": 0.05,
+      "fn": 0,
+      "fp": 4,
+      "fn_given_tri": 0.0,
+      "cascade_10_miss": 0.05,
+      "cascade_10_fn": 0,
+      "cascade_10_fp": 4
+    },
+    "n4_to_n6_BASE_CUT": {
+      "auc": 0.9932,
+      "miss": 0.025,
+      "fn": 1,
+      "fp": 1,
+      "fn_given_tri": 0.1667,
+      "cascade_10_miss": 0.0,
+      "cascade_10_fn": 0,
+      "cascade_10_fp": 0
+    },
+    "n4_to_n6_HYBRID": {
+      "auc": 0.9932,
+      "miss": 0.025,
+      "fn": 1,
+      "fp": 1,
+      "fn_given_tri": 0.1667,
+      "cascade_10_miss": 0.0,
+      "cascade_10_fn": 0,
+      "cascade_10_fp": 0
+    },
+    "n4_to_n6_delta_auc": 0.0101,
+    "n45_to_n6_BASE": {
+      "auc": 0.9786,
+      "miss": 0.05,
+      "fn": 0,
+      "fp": 4,
+      "fn_given_tri": 0.0,
+      "cascade_10_miss": 0.0125,
+      "cascade_10_fn": 0,
+      "cascade_10_fp": 1
+    },
+    "n45_to_n6_BASE_CUT": {
+      "auc": 0.991,
+      "miss": 0.025,
+      "fn": 1,
+      "fp": 1,
+      "fn_given_tri": 0.1667,
+      "cascade_10_miss": 0.0,
+      "cascade_10_fn": 0,
+      "cascade_10_fp": 0
+    },
+    "n45_to_n6_HYBRID": {
+      "auc": 0.991,
+      "miss": 0.025,
+      "fn": 1,
+      "fp": 1,
+      "fn_given_tri": 0.1667,
+      "cascade_10_miss": 0.0,
+      "cascade_10_fn": 0,
+      "cascade_10_fp": 0
+    },
+    "n45_to_n6_delta_auc": 0.0124
+  },
+  "hypotheses": {
+    "H1": {
+      "verdict": "SUPPORTED",
+      "n_screened": 154,
+      "n_fn": 0
+    },
+    "H2": {
+      "verdict": "REFUTED",
+      "H2a": true,
+      "H2b": true,
+      "H2c": false
+    },
+    "H3": {
+      "verdict": "SUPPORTED",
+      "auc": 0.9955,
+      "frac_screened": 0.9125
+    },
+    "H4": {
+      "verdict": "REFUTED",
+      "delta_auc": 0.0101,
+      "base_casc10": 0.05,
+      "cut_casc10": 0.0
+    },
+    "H5": {
+      "verdict": "SUPPORTED",
+      "auc": 0.991,
+      "miss": 0.025,
+      "casc10": 0.0
+    },
+    "H6": {
+      "verdict": "REFUTED",
+      "frac_total_saved": 0.2332,
+      "frac_sc_red_saved": 0.7852
+    }
+  },
+  "pyphi_audit_summary": {
+    "n6_partitions": 7896,
+    "warnings_count": 0,
+    "n6_general_bug_silent_zero": true,
+    "n6_sc_zero_eval_before_shortcircuit": 3
+  }
+}
