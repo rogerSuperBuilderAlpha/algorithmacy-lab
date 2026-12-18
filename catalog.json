@@ -14404,8 +14404,10 @@
    "title": "PyPhi 4.0 (`b78d0e342`) Invariant, Correctness, and Performance Audit",
    "finding": "Inside `if partitions is None:`, line 352 checks `if partitions == \"GENERAL\":` instead of `if partition_scheme == \"GENERAL\":`. That branch can never execute. As a result, `is_disconnecting_partition` is never passed to `system_partitions()`, leaking **17** non-disconnecting partitions on a 3-node clique, **1,605** on a 4-node clique, **565,080** on a 5-node clique (OEIS A003030), and **4,096** on…",
    "path": "org_frontier/studies/pyphi_4_0_invariant_audit",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/pyphi_4_0_invariant_audit/study.py --quick --jobs 2 --no-write"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
