@@ -6,6 +6,7 @@ every number in it.
 | date | post | study |
 |---|---|---|
 | 2026-12-18 | [AI newsrooms that rewrite the wire leave the witness out, and fact-checking brings it back only sometimes as the whole newsroom](2026-12-18-ai-newsroom-wire-factcheck.md) | [`org_frontier/studies/ai_newsroom_wire_factcheck_n4/`](../../org_frontier/studies/ai_newsroom_wire_factcheck_n4/) |
+| 2026-12-17 | [When human oversight stays a rubber stamp, breaks the triad, or gets captured](2026-12-17-oversight-hitl-triad-capture.md) | [`org_frontier/studies/oversight_hitl_triad_capture/`](../../org_frontier/studies/oversight_hitl_triad_capture/) |
 | 2026-12-17 | [When a direct channel kicks the platform out of the core](2026-12-17-disintermediation-bypass-threshold.md) | [`org_frontier/studies/disintermediation_bypass_threshold/`](../../org_frontier/studies/disintermediation_bypass_threshold/) |
 | 2026-12-17 | [Eight bugs and bottlenecks we found by running PyPhi 4.0 at scale](2026-12-17-pyphi-4-0-invariant-audit.md) | [`org_frontier/studies/pyphi_4_0_invariant_audit/`](../../org_frontier/studies/pyphi_4_0_invariant_audit/) |
 | 2026-12-17 | [Shared reading errors can collapse a weighted quorum — or, at one sweet spot, bind the whole group](2026-12-17-weighted-quorum-correlated-noise.md) | [`org_frontier/studies/weighted_quorum_correlated_noise/`](../../org_frontier/studies/weighted_quorum_correlated_noise/) |

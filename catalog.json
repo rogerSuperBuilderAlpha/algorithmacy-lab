@@ -13983,6 +13983,15 @@
   },
   {
    "kind": "study",
+   "id": "oversight_hitl_triad_capture",
+   "title": "oversight_hitl_triad_capture",
+   "finding": "Adding an explicit human oversight / auditor node `O` to an irreducibly triadic mediated arrangement `{W, S, C}` (`AND`, `OR`, `XOR`, and matched-sign asymmetric `VETO`) partitions the design space into four sharp, formally distinct regimes:",
+   "path": "org_frontier/studies/oversight_hitl_triad_capture",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "pair_error_jump",
    "title": "Why does any shared error make the OR hub's Φ drop by two-thirds?",
    "finding": "tie-break.** At ρ = 0, PyPhi reports the 4-part partition {S}{P1}{P2}{P3} as the minimum-information",
