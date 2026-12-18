@@ -1,0 +1,144 @@
+{
+  "pyphi_version": "unknown",
+  "pyphi_sha256_check": {
+    "pyphi_dir": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+    "file_count": 77,
+    "sha256": "7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011"
+  },
+  "defects": [
+    {
+      "id": "PYPHI-AG-01",
+      "title": "Negative raw sia.phi values returned by exact IIT 4.0 sia()",
+      "location": "pyphi/new_big_phi/__init__.py:297-413",
+      "reproduced": true,
+      "metrics": {
+        "total_sia_calls": 15088,
+        "negative_raw_calls": 2549,
+        "min_raw_phi": -3.376189107918163
+      }
+    },
+    {
+      "id": "PYPHI-AG-02",
+      "title": "Node-relabeling asymmetry in sia.phi under exact TPM isomorphism (C2)",
+      "location": "pyphi/new_big_phi/__init__.py:297-413",
+      "reproduced": true,
+      "metrics": {
+        "pairs_tested": 1584,
+        "max_tpm_isomorphism_err": 0.0,
+        "raw_asymmetries": 56,
+        "max_raw_diff": 0.5841150094263582,
+        "worst_raw": {
+          "anchor": [
+            0.0,
+            0.0
+          ],
+          "rule": "MAJ",
+          "state": "0001",
+          "subsystem": "FGW",
+          "orig_raw": 0.0,
+          "rev_raw": -0.5841150094263582,
+          "diff": 0.5841150094263582
+        },
+        "clamped_asymmetries": 0,
+        "max_clamped_diff": 0.0,
+        "worst_clamped": null
+      }
+    },
+    {
+      "id": "PYPHI-AG-03",
+      "title": "sbn2sbs -> sbs2sbn float64 round-trip drift (~2.22e-16) mutates ExplicitTPM.infer_cm()",
+      "location": "pyphi/convert.py:218-275; pyphi/tpm.py:478-488",
+      "reproduced": true,
+      "metrics": {
+        "networks_tested": 75,
+        "mutated_networks": 75,
+        "total_false_edges": 264,
+        "max_roundtrip_drift": 2.220446049250313e-16,
+        "sample": {
+          "cell": "a=0.00_o=0.00_R=AND",
+          "drift": 2.220446049250313e-16,
+          "false_edges": 6
+        }
+      }
+    },
+    {
+      "id": "PYPHI-AG-04",
+      "title": "Network(tpm, cm=None) defaults to dense all-ones CM, causing severe slowdown and raw sia.phi drift",
+      "location": "pyphi/network.py:58-75",
+      "reproduced": true,
+      "metrics": {
+        "explicit_cm_sec": 0.0124,
+        "cm_none_sec": 0.1816,
+        "slowdown_factor": 14.67,
+        "max_raw_phi_diff": 0.7495100264089616
+      }
+    },
+    {
+      "id": "PYPHI-AG-05",
+      "title": "1e-9 ghost-edge perturbation triggers infer_cm() false edge and severe sia() slowdown",
+      "location": "pyphi/tpm.py:478-488",
+      "reproduced": false,
+      "metrics": {
+        "orig_edges": 4,
+        "ghost_edges": 5,
+        "explicit_cm_sec": 0.0124,
+        "ghost_cm_sec": 0.0096,
+        "slowdown_factor": 0.78
+      }
+    },
+    {
+      "id": "PYPHI-AG-06",
+      "title": "NullPhiStructure lacks .node_indices attribute expected on PhiStructure",
+      "location": "pyphi/new_big_phi/__init__.py:519-526",
+      "reproduced": true,
+      "metrics": {
+        "has_node_indices": false
+      }
+    },
+    {
+      "id": "PYPHI-AG-07",
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on valid 2D state-by-node TPM",
+      "location": "pyphi/tpm.py:329-347",
+      "reproduced": true,
+      "metrics": {
+        "error": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      }
+    },
+    {
+      "id": "PYPHI-AG-08",
+      "title": "StateUnreachableError duplicates its message on pickle/unpickle (and across ProcessPoolExecutor)",
+      "location": "pyphi/exceptions.py:13-19",
+      "reproduced": true,
+      "metrics": {
+        "direct_len_before": 58,
+        "direct_len_after": 104,
+        "live_pool_doubled": true,
+        "live_pool_len": 104
+      }
+    },
+    {
+      "id": "PYPHI-AG-09",
+      "title": "_cut_matrices(4, symmetric=True) returns asymmetric cut matrices",
+      "location": "pyphi/partition.py:721-745",
+      "reproduced": true,
+      "metrics": {
+        "total_matrices": 63,
+        "asymmetric_matrices": 32
+      }
+    },
+    {
+      "id": "PYPHI-AG-10",
+      "title": "maximal_complex() returns NullPhiStructure/1-node singletons and flips winners under node relabeling",
+      "location": "pyphi/new_big_phi/__init__.py:578-582",
+      "reproduced": true,
+      "metrics": {
+        "states_tested": 16,
+        "null_phi_structures": 5,
+        "singleton_winners": 0,
+        "relabeling_flips": 4
+      }
+    }
+  ],
+  "reproduced_count": 9,
+  "total_probes": 10
+}
