@@ -1,0 +1,351 @@
+{
+  "pyphi_path": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/__init__.py",
+  "python_version": "3.13.5",
+  "graphillion_stub": true,
+  "pyphi_config": {
+    "PRECISION": 13,
+    "SHORTCIRCUIT_SIA": true,
+    "VALIDATE_SUBSYSTEM_STATES": true,
+    "PARALLEL": false
+  },
+  "aggregate_stats": {
+    "n_unique_systems": 294,
+    "total_sia_calls": 51744,
+    "total_neg_phi_calls": 13120,
+    "neg_phi_rate": 0.253556,
+    "worst_neg_phi": -1.589799617682983,
+    "worst_neg_system": "u=0.000|x=0.940|e=0.000|r=AND|eps=0.050|m=interop_only",
+    "worst_neg_example": {
+      "state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "subset": "BPA",
+      "phi": -1.589799617682983
+    },
+    "total_unreachable_errors": 0,
+    "total_raw_infer_cm_spurious_edges": 0,
+    "systems_with_spurious_edges": 0,
+    "total_pos_states": 3337,
+    "total_tied_pos_states": 42,
+    "ub_sym_systems_checked": 69,
+    "ub_sym_breaks_pos": 12,
+    "ub_sym_breaks_nonpos": 82,
+    "max_ub_sym_diff_pos": 0.8817128601756292,
+    "max_ub_sym_diff_nonpos": 0.5364503468615449
+  },
+  "issues": [
+    {
+      "id": "PYPHI-ENSH-01",
+      "title": "maximal_complex() silently drops exact disjoint {U,B} vs {P,A} ties and flips winner under node relabeling",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "578-582",
+      "severity": "high",
+      "evidence": [
+        {
+          "rule": "AND",
+          "exact_UB_PA_ties": 1,
+          "relabeling_winner_flips": 1,
+          "sample": {
+            "state": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "phi_UB": 1.6714289504939832,
+            "phi_PA": 1.6714289504939832,
+            "mc_orig_labels": [
+              "A",
+              "P"
+            ],
+            "mc_relabelled_labels": [
+              "B",
+              "U"
+            ]
+          }
+        },
+        {
+          "rule": "MAJ",
+          "exact_UB_PA_ties": 5,
+          "relabeling_winner_flips": 5,
+          "sample": {
+            "state": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "phi_UB": 0.5009633206835618,
+            "phi_PA": 0.5009633206835618,
+            "mc_orig_labels": [
+              "A",
+              "P"
+            ],
+            "mc_relabelled_labels": [
+              "B",
+              "U"
+            ]
+          }
+        },
+        {
+          "rule": "XOR",
+          "exact_UB_PA_ties": 4,
+          "relabeling_winner_flips": 4,
+          "sample": {
+            "state": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "phi_UB": 0.923441409112698,
+            "phi_PA": 0.923441409112698,
+            "mc_orig_labels": [
+              "A",
+              "P"
+            ],
+            "mc_relabelled_labels": [
+              "B",
+              "U"
+            ]
+          }
+        }
+      ],
+      "total_tied_pos_states_across_study": 42
+    },
+    {
+      "id": "PYPHI-ENSH-02",
+      "title": "SHORTCIRCUIT_SIA emits negative sia.phi values and breaks exact U<->B permutation symmetry on Phi <= 0",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "297-413",
+      "severity": "medium",
+      "evidence": {
+        "total_neg_phi_calls": 13120,
+        "neg_phi_rate": 0.253556,
+        "worst_neg_phi": -1.589799617682983,
+        "worst_neg_system": "u=0.000|x=0.940|e=0.000|r=AND|eps=0.050|m=interop_only",
+        "ub_sym_breaks_pos": 12,
+        "ub_sym_breaks_nonpos": 82,
+        "max_ub_sym_diff_pos": 0.8817128601756292,
+        "max_ub_sym_diff_nonpos": 0.5364503468615449
+      }
+    },
+    {
+      "id": "PYPHI-ENSH-03",
+      "title": "Default cm=None (all-ones CM) causes large wall-time slowdown on decoupled Stage-1/Stage-3/Interop-exit TPMs",
+      "file": "pyphi/network.py",
+      "lines": "93-105",
+      "severity": "medium",
+      "evidence": [
+        {
+          "case": "Stage1_XOR",
+          "sparse_edges": 6,
+          "sparse_ms": 6.203,
+          "cm_none_ms": 111.526,
+          "slowdown_x": 17.98
+        },
+        {
+          "case": "Stage3_XOR",
+          "sparse_edges": 8,
+          "sparse_ms": 2.366,
+          "cm_none_ms": 37.366,
+          "slowdown_x": 15.79
+        },
+        {
+          "case": "InteropExit_AND",
+          "sparse_edges": 9,
+          "sparse_ms": 2.427,
+          "cm_none_ms": 41.353,
+          "slowdown_x": 17.04
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-ENSH-04",
+      "title": "pyphi.tpm.infer_cm() exact-equality check emits spurious edges on floating-point convex-mixture TPMs",
+      "file": "pyphi/tpm.py",
+      "lines": "478-488",
+      "severity": "medium",
+      "evidence": {
+        "total_spurious_edges": 0,
+        "systems_with_spurious_edges": 0,
+        "n_unique_systems": 294
+      }
+    },
+    {
+      "id": "PYPHI-ENSH-05",
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on valid 2D state-by-node TPMs",
+      "file": "pyphi/tpm.py",
+      "lines": "329-347",
+      "severity": "low",
+      "evidence": {
+        "error": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      }
+    },
+    {
+      "id": "PYPHI-ENSH-07",
+      "title": "Arbitrary system_state tie-breaking causes sia.phi spread across tied (cause, effect) pairs",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "35-65, 369-370",
+      "severity": "high",
+      "evidence": [
+        {
+          "case": "Stage1_AND",
+          "tied_sub_states": 44,
+          "spread_gt_1e9": 2,
+          "max_spread": 0.288177,
+          "irreducibility_sign_flips": 0,
+          "sample": {
+            "state": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "subset": "UBP",
+            "n_cause_ties": 2,
+            "n_effect_ties": 1,
+            "min_phi": -0.4772146760597142,
+            "max_phi": -0.18903727080213056,
+            "spread": 0.2881774052575836
+          }
+        },
+        {
+          "case": "Stage1_MAJ",
+          "tied_sub_states": 42,
+          "spread_gt_1e9": 10,
+          "max_spread": 0.043511,
+          "irreducibility_sign_flips": 0,
+          "sample": {
+            "state": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "subset": "UBP",
+            "n_cause_ties": 3,
+            "n_effect_ties": 2,
+            "min_phi": -0.04351130496175131,
+            "max_phi": 0.0,
+            "spread": 0.04351130496175131
+          }
+        },
+        {
+          "case": "Stage1_XOR",
+          "tied_sub_states": 64,
+          "spread_gt_1e9": 0,
+          "max_spread": 0.0,
+          "irreducibility_sign_flips": 0,
+          "sample": null
+        },
+        {
+          "case": "Stage2_AND",
+          "tied_sub_states": 45,
+          "spread_gt_1e9": 4,
+          "max_spread": 0.196741,
+          "irreducibility_sign_flips": 0,
+          "sample": {
+            "state": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "subset": "PA",
+            "n_cause_ties": 2,
+            "n_effect_ties": 1,
+            "min_phi": -0.19674098452757532,
+            "max_phi": 0.0,
+            "spread": 0.19674098452757532
+          }
+        },
+        {
+          "case": "Stage2_XOR",
+          "tied_sub_states": 41,
+          "spread_gt_1e9": 7,
+          "max_spread": 0.065316,
+          "irreducibility_sign_flips": 0,
+          "sample": {
+            "state": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "subset": "BP",
+            "n_cause_ties": 2,
+            "n_effect_ties": 1,
+            "min_phi": -0.1275106312739639,
+            "max_phi": -0.06219496076451041,
+            "spread": 0.06531567050945349
+          }
+        },
+        {
+          "case": "Stage3_AND",
+          "tied_sub_states": 60,
+          "spread_gt_1e9": 0,
+          "max_spread": 0.0,
+          "irreducibility_sign_flips": 0,
+          "sample": null
+        },
+        {
+          "case": "Stage3_XOR",
+          "tied_sub_states": 64,
+          "spread_gt_1e9": 0,
+          "max_spread": 0.0,
+          "irreducibility_sign_flips": 0,
+          "sample": null
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-ENSH-06",
+      "title": "PRECISION=6 vs PRECISION=13 boundary sensitivity check near x=0.001 and x=0.999",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "291-295, 345-395",
+      "severity": "low",
+      "evidence": [
+        {
+          "x": 0.001,
+          "rule": "AND",
+          "max_abs_diff_prec6_vs_13": 0.0,
+          "false_positive_prec6": 0
+        },
+        {
+          "x": 0.001,
+          "rule": "MAJ",
+          "max_abs_diff_prec6_vs_13": 0.0,
+          "false_positive_prec6": 0
+        },
+        {
+          "x": 0.001,
+          "rule": "XOR",
+          "max_abs_diff_prec6_vs_13": 0.0,
+          "false_positive_prec6": 0
+        },
+        {
+          "x": 0.999,
+          "rule": "AND",
+          "max_abs_diff_prec6_vs_13": 0.0,
+          "false_positive_prec6": 0
+        },
+        {
+          "x": 0.999,
+          "rule": "MAJ",
+          "max_abs_diff_prec6_vs_13": 0.0,
+          "false_positive_prec6": 0
+        },
+        {
+          "x": 0.999,
+          "rule": "XOR",
+          "max_abs_diff_prec6_vs_13": 0.0,
+          "false_positive_prec6": 0
+        }
+      ]
+    }
+  ]
+}
