@@ -855,6 +855,7 @@ Multi-experiment batteries on one theme.
 - **[Shared-mediator k-lift (V3 #6)](org_frontier/studies/shared_mediator_k/README.md)** — merge under AND with **Φ = 2k** (k=1,2,3 → Φ=2,4,6; full cores). OR
 - **[Shared-mediator ternary (beyond-binary)](org_frontier/studies/shared_mediator_ternary/README.md)** — {0,1}^5 cube. Exact **IIT-4.0** on this lab's PyPhi pin **cannot** ingest a
 - **[Shared-error share sweep and tie enumeration](org_frontier/studies/shared_share_ties/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Backlog items 2 and 4 of `quorum_correlated_noise/`
+- **[shock resilience perturbation n4](org_frontier/studies/shock_resilience_perturbation_n4)** — Note that `Mediated_Star + MAJ` has `whole_phi = global_phi = 0.0` at `q = 0`: in a 3-input deterministic majority gate `P' = maj(W, C, B)`, every binary state has…
 - **[sign_aware_edges](org_frontier/studies/sign_aware_edges/README.md)** — Exact IIT 4.0 whole-system Φ (`new_big_phi.sia`, state 0…0) and, for every point, every partition of `system_partitions(…, "SET_UNI/BI")` through…
 - **[Which wirings of an always-off unit lower φ?](org_frontier/studies/silent_gates/README.md)** — PyPhi pin `b78d0e342`; subgroup {S, P1, P2}, "and", (2,1), r = 0.1, state 0,0,0,0,1,0 (S,P1,P2,P3,L,Z). Hypotheses committed in
 - **[Does an always-off unit change PyPhi's verdict about the other units?](org_frontier/studies/silent_unit/README.md)** — PyPhi pin `b78d0e342`; subgroup {S, P1, P2}, "and", (2,1), r = 0.1; hypotheses committed in `7442dd90`, amended in `a4986b77` before any

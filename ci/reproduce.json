@@ -16658,6 +16658,24 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/hierarchical_federation_n5/FINDINGS.md"
+    },
+    {
+      "name": "shock-resilience-perturbation-n4-quick",
+      "cmd": "python -m org_frontier.studies.shock_resilience_perturbation_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 q=0 baseline identity (max_diff=0.0e+00): PASS",
+        "C2 q=1 whole-system collapse (max_phi=0.0e+00): PASS",
+        "C3 structural symmetry invariance (max_diff=0.0e+00): PASS",
+        "C4 unreachable-state accounting (freeze8=True, noise_sym=True): PASS",
+        "H1 Mediated_Star P vs W: P_collapse=4/4, W_survive=1/4, q50_P<q50_W=3/4 -> R",
+        "H2 Peer_Backup_Ring vs Mediated_Star (shock P): collapse_red=75.00%, delta_phi=+1.200000 -> S",
+        "H3 Dual_Hub shock P resilience: collapses=3/4, retained=0.0674 (Star=0.0000, Ring=0.6750, Tree=0.7500) -> R",
+        "H4 freeze0 vs noise subcore at q=1: freeze0_wins=0/17 (0.00%), noise_wins=10, ties=7 -> R",
+        "H5 XOR vs AND shock P at q=1: XOR=1.000000, AND=0.217049, AND_freeze0_collapsed=3/3 -> S",
+        "TALLY: H1 R, H2 S, H3 R, H4 R, H5 S, H6 S"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/shock_resilience_perturbation_n4/FINDINGS.md"
     }
   ]
 }
