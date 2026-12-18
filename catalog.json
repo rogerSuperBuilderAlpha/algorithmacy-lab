@@ -15457,6 +15457,17 @@
   },
   {
    "kind": "study",
+   "id": "smart_grid_prosumer_vpp_triad_n4",
+   "title": "smart grid prosumer vpp triad n4",
+   "finding": "Maximal complexes are determined by an explicit scan over the 11 subsets with `|S| ≥ 2` (ties within `1e-9`). A state is *positive* if some such subset has `Φ > 1e-12`. \"Inclusion\" of a node is the share of positive states in which the node belongs to at least one maximal complex",
+   "path": "org_frontier/studies/smart_grid_prosumer_vpp_triad_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.smart_grid_prosumer_vpp_triad_n4.study --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "spanning_mediator_multihub",
    "title": "Spanning mediator atop multi-hub (agenda #20)",
    "finding": "raise Φ beyond the pool ceiling. Under recurrent hub-span it **recreates the",
