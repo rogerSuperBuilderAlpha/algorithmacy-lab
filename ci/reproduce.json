@@ -16360,6 +16360,19 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "asymmetric-noise-channel-n4-quick",
+      "cmd": "python -m org_frontier.studies.asymmetric_noise_channel_triad_n4.study --quick --jobs 2",
+      "expect": [
+        "C1_QUICK: PASS | C3_PYPHI_SHA256 (77 files): PASS",
+        "RULE AND: (0.01,0.01) Phi4=0.146765 uniq4=0.0000 | (0.30,0.01) AO=0.2727 H1=0.4545 | (0.01,0.50) HHO=0.0000 A=0.0000 | (0.50,0.50) Phimax=0.000000",
+        "RULE XOR: (0.01,0.01) Phi4=0.853571 uniq4=0.0000 | (0.30,0.01) AO=0.0000 H1=1.0000 | (0.01,0.50) HHO=1.0000 A=0.0000 | (0.50,0.50) Phimax=0.000000",
+        "RULE MAJ: (0.01,0.01) Phi4=0.276582 uniq4=0.0000 | (0.30,0.01) AO=0.5714 H1=0.4286 | (0.01,0.50) HHO=0.0000 A=0.0000 | (0.50,0.50) Phimax=0.000000",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/asymmetric_noise_channel_triad_n4/FINDINGS.md"
     }
   ]
 }
