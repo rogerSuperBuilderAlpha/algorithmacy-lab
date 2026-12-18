@@ -16615,6 +16615,27 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/shadow_work_informal_channels_n4/FINDINGS.md"
+    },
+    {
+      "name": "coalition-sabotage-free-riding-n4-quick",
+      "cmd": "python -m org_frontier.studies.coalition_sabotage_free_riding_n4.study --quick --jobs 2",
+      "expect": [
+        "Quorum-2of3: whole(s=-1)=0.000000 whole(s=0)=0.000000 whole(s=+1)=0.000000 | PAB(s=0)=0.077687 PAB(const0)=0.077687 PAB(const1)=0.077687",
+        "Unanimous-AND: whole(s=-1)=0.000000 whole(s=0)=0.000000 whole(s=+1)=2.709829 | PAB(s=0)=1.895420 PAB(const0)=1.895420 PAB(const1)=1.895420",
+        "Division-of-Labor-XOR: whole(s=-1)=0.243911 whole(s=0)=0.000000 whole(s=+1)=0.243911 | PAB(s=0)=0.000000 PAB(const0)=0.000000 PAB(const1)=0.000000",
+        "Quarantine AND_AB (s_C=-1): whole=0.000000 PAB=1.898808 C_in_top=0/16",
+        "Quarantine OR_AB (s_C=-1): whole=0.000000 PAB=1.898808 C_in_top=0/16",
+        "Quarantine XOR_AB (s_C=-1): whole=0.000000 PAB=0.487773 C_in_top=0/16",
+        "C2 all-free-rider null: PASS",
+        "H1: R",
+        "H2: R",
+        "H3: S",
+        "H5: R",
+        "H6b_quarantine: R",
+        "QUICK OK"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/coalition_sabotage_free_riding_n4/FINDINGS.md"
     }
   ]
 }

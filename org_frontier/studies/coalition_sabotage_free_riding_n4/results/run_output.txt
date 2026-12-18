@@ -1,0 +1,18 @@
+coalition_sabotage_free_riding_n4 (FULL): 81 cells in 47.59s (jobs=2)
+  Quorum-2of3: whole(s=-1)=0.000000 whole(s=0)=0.000000 whole(s=+1)=0.000000 | PAB(s=0)=0.077687 PAB(const0)=0.077687 PAB(const1)=0.077687
+  Unanimous-AND: whole(s=-1)=0.000000 whole(s=0)=0.000000 whole(s=+1)=2.709829 | PAB(s=0)=1.895420 PAB(const0)=1.895420 PAB(const1)=1.895420
+  Division-of-Labor-XOR: whole(s=-1)=0.243911 whole(s=0)=0.000000 whole(s=+1)=0.243911 | PAB(s=0)=0.000000 PAB(const0)=0.000000 PAB(const1)=0.000000
+  Quarantine AND_AB (s_C=-1): whole=0.000000 PAB=1.898808 C_in_top=0/16
+  Quarantine OR_AB (s_C=-1): whole=0.000000 PAB=1.898808 C_in_top=0/16
+  Quarantine XOR_AB (s_C=-1): whole=0.000000 PAB=0.487773 C_in_top=0/16
+C1: PASS ({'pass': True, 'pos_max_diff': 0.0, 'raw_max_diff': 3.593949582608})
+C2: PASS ({'pass': True})
+C3: FAIL ({'pass': False, 'zero_at_s0_3of3': True, 'sab_whole_max_phi': {'Quorum-2of3': 0.0, 'Unanimous-AND': 0.0, 'Division-of-Labor-XOR': 0.190537935065}})
+H1: R | {"c_expelled_3of3": true, "pab_and": 1.895420412839, "pab_quorum": 0.077686836928, "pab_xor": 0.0, "supported": false, "whole_zero_3of3": true}
+H2: R | {"pabc_in_top_ties_states": {"Division-of-Labor-XOR": 4, "Quorum-2of3": 0, "Unanimous-AND": 0}, "supported": false, "whole_max_phi_s_minus1": {"Division-of-Labor-XOR": 0.243911105123, "Quorum-2of3": 0.0, "Unanimous-AND": 0.0}}
+H3: S | {"monotone_shifts": {"Quorum-2of3": {"rel_shift": null, "s_minus1": 0.0, "s_plus1": 0.0}, "Unanimous-AND": {"rel_shift": 1.0, "s_minus1": 0.0, "s_plus1": 2.709829097658}}, "supported": true, "xor_max_diff": 0.0, "xor_mean_diff": 0.0}
+H4: R | {"details": {"Division-of-Labor-XOR": {"mono_neg": true, "mono_pos": true, "strict_min_at_0": true, "vals_neg": [0.0, 0.078241230131, 0.243902838643, 0.243907555471, 0.243911105123], "vals_pos": [0.0, 0.078241230131, 0.243902838643, 0.243907555471, 0.243911105123]}, "Quorum-2of3": {"mono_neg": true, "mono_pos": true, "strict_min_at_0": false, "vals_neg": [0.0, 0.0, 0.0, 0.0, 0.0], "vals_pos": [0.0, 0.0, 0.0, 0.0, 0.0]}, "Unanimous-AND": {"mono_neg": true, "mono_pos": true, "strict_min_at_0": false, "vals_neg": [0.0, 0.0, 0.0, 0.0, 0.0], "vals_pos": [0.0, 0.190955546257, 0.415877609469, 0.669124679257, 2.709829097658]}}, "mono_rules_count": 3, "strict_min_all": false, "supported": false}
+H5: R | {"const_whole_zero_6of6": true, "pab_and_const0": 1.895420412839, "pab_and_const1": 1.895420412839, "pab_quorum_const0": 0.077686836928, "pab_quorum_const1": 0.077686836928, "pab_xor_const0": 0.0, "pab_xor_const1": 0.0, "supported": false}
+H6: R | {"h6a_two_defectors_ok": false, "h6b_quarantine_ok": false, "quarantine_pab_max_phi": {"AND_AB": 1.898808462217, "OR_AB": 1.898808462217, "XOR_AB": 0.48777294533}, "supported": false, "two_freeriders_whole_max_phi": {"Division-of-Labor-XOR": 0.0, "Quorum-2of3": 0.0, "Unanimous-AND": 0.0}, "two_saboteurs_whole_max_phi": {"Division-of-Labor-XOR": 0.243911105123, "Quorum-2of3": 0.0, "Unanimous-AND": 0.0}}
+tally: H1 R, H2 R, H3 S, H4 R, H5 R, H6 R
+pyphi_audit: {"b1_negative_phi_by_regime": {"coop_s>0": 315, "freerider_s=0": 40, "sabotage_s<0": 313}, "cells_evaluated": 81, "cells_with_negative_phi": 65, "mc_attr_errors": 0, "mc_null_on_unreach": 96, "mc_silent_tie_drops": 166, "min_raw_phi_cell": "C1_Unanimous-AND_s-1.00_rev_e0.01", "min_raw_phi_detail": {"phi": -4.307221207411702, "state": "1000", "subset": "PABC"}, "min_raw_phi_overall": -4.307221207412, "total_negative_phi_events": 1411, "total_unreachable_state_events": 1196, "whole_cause_tie_states": 1031, "whole_effect_tie_states": 360}
