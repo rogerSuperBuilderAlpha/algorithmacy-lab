@@ -1,0 +1,21 @@
+# Opaque surge pricing never integrates a two-sided market — and price transparency flips which dispatch rule wins
+
+*Algorithmacy lab, experiment notes — December 18, 2026*
+
+Platform marketplaces sit between drivers, riders, and demand shocks, using surge pricing to balance supply and demand. A basic question is whether an algorithmic pricing hub actually pulls drivers, riders, the algorithm, and demand into one integrated four-part market, or whether it leaves the market split into smaller asymmetric control loops.
+
+We modeled a four-node marketplace — Driver (`W`), Rider (`B`), Surge Pricing Algorithm (`S`), and Demand Shock (`D`) — across 150 settings: five surge sensitivities (`kappa` from `0.0` to `1.0`), five worker refusal elasticities (`rho` from `0.0` to `1.0`), three dispatch rules (`AND`, `XOR`, `MAJ`), and two pricing regimes (`opaque`, where drivers and riders only meet through the algorithm, vs. `transparent`, where they also see each other directly). That took 17,088 exact IIT 4.0 `sia` evaluations, plus 12 exogenous-demand controls and 12 node-relabeling checks.
+
+## What we found
+
+- **Opaque surge pricing fails to integrate the four-node market.** Even at maximum surge sensitivity (`kappa = 1.0`) with fully compliant drivers (`rho = 0.0`), the full four-node market `{W, B, S, D}` is the unique winning complex on only **6.25%** of states under `XOR` and `MAJ`, and **0.00%** under `AND` (refuting H1). Across the interior of the opaque grid, two-node algorithmic loops (`{W, S}`, `{B, S}`, `{S, D}`) beat the four-node whole in all three dispatch rules: `13.19%` vs. `0.00%` in `AND`, `15.28%` vs. `2.78%` in `XOR`, and `13.89%` vs. `0.00%` in `MAJ` (supporting H5).
+- **Worker refusal expels drivers under opaque pricing, but transparency keeps them in.** At full algorithmic refusal (`rho = 1.0`), driver inclusion in the winning complex drops to **0.0%** under opaque pricing in all three rules. Adding a direct transparent `W <-> B` link rescues driver inclusion to **87.5%** (`AND`) and **68.75%** (`XOR`, `MAJ`). In `MAJ`, opaque integration is non-monotone in refusal, peaking at mid-refusal (`rho = 0.5`, `0.040248` bits) before collapsing to zero (refuting H2).
+- **Transparency reverses which dispatch rule wins.** Under opaque pricing, parity (`XOR`) leads both mean 4-node integration (`0.019397` vs. `MAJ` `0.010817`, `AND` `0.000000`) and unique 4-node wins (`2.19%` vs. `1.56%`, `0.00%`). Once drivers and riders can see each other directly, **majority (`MAJ`) overtakes `XOR` by 92.2%** (`0.034176` vs. `0.017786` bits; unique 4-node wins `3.125%` vs. `2.1875%`), while transparency slightly lowers `XOR` under worker refusal (`0.015630 -> 0.015165`, refuting H3 and H4).
+- **Six upstream PyPhi 4.0 issues documented.** Most notably, we caught a concrete case where PyPhi's arbitrary tie-break among equal-`II` cause states (`pyphi/new_big_phi/__init__.py:32-61`) breaks node-relabeling invariance and **flips `Phi_4` across zero** — turning `-0.067524` bits into `+0.027602` bits on the exact same network under cyclic relabeling (`XOR`, transparent, `kappa = 0.5, rho = 0.5`, state `(0,1,1,0)`), and `-0.042188` into `+0.029835` at `(kappa = 1.0, rho = 0.25)`. Five additional upstream issues (all-ones `cm=None` `16x–30x` slowdown, `23.46%` negative `sia.phi` breaking relabeling invariance on `96/139` negative pairs, `maximal_complex()` silent tie-dropping, `infer_edge()` `27x–81x` ghost-edge slowdown at `1e-6`, and `18` `PRECISION=6` false-positive sign flips) are logged in `results/pyphi_audit.json` (supporting H6).
+
+## A caution
+
+This is a minimal four-node binary model with symmetric channel noise (`eps = 0.05`), not a calibrated ride-hail simulator. Four of our six pre-registered predictions were refuted (H1–H4), which is the point of pre-registration: opaque surge pricing fragmented far more strongly than expected, and transparency favored majority consensus over parity.
+
+*Method details, code and every number:* [`org_frontier/studies/dynamic_pricing_surge_coordination_n4/`](../../org_frontier/studies/dynamic_pricing_surge_coordination_n4/).  
+The calculation uses exact IIT 4.0 PyPhi (`1.2.1.dev1470+gb78d0e342`, `PRECISION = 13`); one unused helper library (`graphillion`) is replaced by a stub, disclosed in the study.

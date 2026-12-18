@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Opaque surge pricing never integrates a two-sided market — and price transparency flips which dispatch rule wins](2026-12-18-dynamic-pricing-surge-coordination-n4.md) | [`org_frontier/studies/dynamic_pricing_surge_coordination_n4/`](../../org_frontier/studies/dynamic_pricing_surge_coordination_n4/) |
 | 2026-12-18 | [Why Giving a Data Trust Full Veto Power Can Expel the Contributors](2026-12-18-data-commons-cooperative-governance-n4.md) | [`org_frontier/studies/data_commons_cooperative_governance_n4/`](../../org_frontier/studies/data_commons_cooperative_governance_n4/) |
 | 2026-12-18 | [Physician override cannot save bedside care once AI alerts saturate the chart](2026-12-18-clinical-ai-diagnostic-triad-n4.md) | [`org_frontier/studies/clinical_ai_diagnostic_triad_n4/`](../../org_frontier/studies/clinical_ai_diagnostic_triad_n4/) |
 | 2026-12-18 | [Five real bugs hiding in PyPhi 4.0 that only show up when you run real experiments](2026-12-18-pyphi-macro-coarse-graining-audit.md) | [`org_frontier/studies/pyphi_macro_coarse_graining_audit/`](../../org_frontier/studies/pyphi_macro_coarse_graining_audit/) |

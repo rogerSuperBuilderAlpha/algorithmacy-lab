@@ -1,0 +1,192 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "precision": 13,
+  "graphillion_stub_disclosed": true,
+  "n_issues_logged": 6,
+  "n_reproducible": 6,
+  "issues": [
+    {
+      "id": "PYPHI-SURGE-01",
+      "title": "Network(tpm, cm=None) defaults to all-ones CM, bypassing is_strong() on decoupled market boundaries",
+      "location": "pyphi/network.py:94-106 (_build_cm)",
+      "reproducible": true,
+      "evidence": [
+        {
+          "case": "static_price_kappa0",
+          "rule": "XOR",
+          "t_explicit_cm_s": 0.009333,
+          "t_cm_none_s": 0.182958,
+          "slowdown_x": 19.6,
+          "spurious_neg_states": 0,
+          "worst_neg_phi": 0.0,
+          "explicit_cm_all_zero": true
+        },
+        {
+          "case": "worker_exit_rho1",
+          "rule": "AND",
+          "t_explicit_cm_s": 0.009108,
+          "t_cm_none_s": 0.146266,
+          "slowdown_x": 16.06,
+          "spurious_neg_states": 0,
+          "worst_neg_phi": 0.0,
+          "explicit_cm_all_zero": true
+        },
+        {
+          "case": "exogenous_D",
+          "rule": "MAJ",
+          "t_explicit_cm_s": 0.008933,
+          "t_cm_none_s": 0.270242,
+          "slowdown_x": 30.25,
+          "spurious_neg_states": 0,
+          "worst_neg_phi": 0.0,
+          "explicit_cm_all_zero": true
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-SURGE-02",
+      "title": "Negative sia.phi from first-falsy partition short-circuit breaks node-relabeling invariance",
+      "location": "pyphi/new_big_phi/__init__.py:381-410 (sia MapReduce shortcircuit_func=utils.is_falsy)",
+      "reproducible": true,
+      "evidence": {
+        "total_grid_sia_calls": 17088,
+        "total_neg_sia_calls": 4008,
+        "neg_sia_rate": 0.234551,
+        "worst_neg_sia": -0.686562,
+        "c3_pos_pairs": 32,
+        "c3_pos_max_diff": 5.828670879282072e-16,
+        "c3_neg_pairs": 139,
+        "c3_neg_breaks": 96,
+        "c3_neg_max_diff": 0.603465
+      }
+    },
+    {
+      "id": "PYPHI-SURGE-03",
+      "title": "maximal_complex() silently drops tied complexes via Python max() and returns NullPhiStructure without .node_indices",
+      "location": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex)",
+      "reproducible": true,
+      "evidence": {
+        "states_tested": 48,
+        "null_without_node_indices": 0,
+        "silent_tie_drops": 3,
+        "grid_tied_max_states": 86
+      }
+    },
+    {
+      "id": "PYPHI-SURGE-04",
+      "title": "ExplicitTPM.infer_edge() uses exact != so a kappa=1e-6 ghost edge triggers full 4-node MIP search",
+      "location": "pyphi/tpm.py:446-476 (ExplicitTPM.infer_edge)",
+      "reproducible": true,
+      "evidence": [
+        {
+          "rule": "AND",
+          "cm_edges_kappa0": 5,
+          "cm_edges_kappa1e6": 8,
+          "t_kappa0_s": 0.00947,
+          "t_kappa1e6_s": 0.254653,
+          "slowdown_x": 26.89,
+          "max_pos_phi_kappa1e6": 0.0,
+          "all_zero_kappa0": true
+        },
+        {
+          "rule": "XOR",
+          "cm_edges_kappa0": 5,
+          "cm_edges_kappa1e6": 8,
+          "t_kappa0_s": 0.009096,
+          "t_kappa1e6_s": 0.734239,
+          "slowdown_x": 80.72,
+          "max_pos_phi_kappa1e6": 2.0669016302878632e-07,
+          "all_zero_kappa0": true
+        },
+        {
+          "rule": "MAJ",
+          "cm_edges_kappa0": 5,
+          "cm_edges_kappa1e6": 8,
+          "t_kappa0_s": 0.00963,
+          "t_kappa1e6_s": 0.481902,
+          "slowdown_x": 50.04,
+          "max_pos_phi_kappa1e6": 2.783094314456054e-07,
+          "all_zero_kappa0": true
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-SURGE-05",
+      "title": "PRECISION=6 rounding diverges from PRECISION=13 at weak surge coupling (kappa=1e-6)",
+      "location": "pyphi/new_big_phi/__init__.py:290-295 & pyphi/conf.py (PRECISION)",
+      "reproducible": true,
+      "evidence": [
+        {
+          "rule": "AND",
+          "max_abs_diff": 4.893438992041002e-07,
+          "sign_flips_pos_nonpos": 3,
+          "n_pos_p13": 0,
+          "n_pos_p6": 3
+        },
+        {
+          "rule": "XOR",
+          "max_abs_diff": 8.022878821110613e-07,
+          "sign_flips_pos_nonpos": 10,
+          "n_pos_p13": 2,
+          "n_pos_p6": 12
+        },
+        {
+          "rule": "MAJ",
+          "max_abs_diff": 7.012979518512739e-07,
+          "sign_flips_pos_nonpos": 5,
+          "n_pos_p13": 1,
+          "n_pos_p6": 6
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-SURGE-06",
+      "title": "system_intrinsic_information() arbitrary tie-break breaks node-relabeling invariance and flips Phi_4 across zero",
+      "location": "pyphi/new_big_phi/__init__.py:32-61 (system_intrinsic_information)",
+      "reproducible": true,
+      "evidence": {
+        "untied_pos_pairs": 30,
+        "untied_pos_max_diff": 5.828670879282072e-16,
+        "tied_pos_breaks_count": 2,
+        "breaks": [
+          {
+            "rule": "XOR",
+            "mode": "transparent",
+            "kappa": 0.5,
+            "rho": 0.5,
+            "state": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "phi_orig": -0.06752419,
+            "phi_perm": 0.02760184,
+            "diff": 0.09512602,
+            "cause_ties": 2,
+            "effect_ties": 1,
+            "sign_flip_across_zero": true
+          },
+          {
+            "rule": "XOR",
+            "mode": "transparent",
+            "kappa": 1.0,
+            "rho": 0.25,
+            "state": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "phi_orig": -0.04218759,
+            "phi_perm": 0.02983462,
+            "diff": 0.0720222,
+            "cause_ties": 2,
+            "effect_ties": 1,
+            "sign_flip_across_zero": true
+          }
+        ]
+      }
+    }
+  ]
+}
