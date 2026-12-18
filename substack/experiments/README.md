@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Reader subscriptions bring the reader back under majority and unanimity ad rules, but not under parity](2026-12-18-algorithmic-ad-auction-publisher.md) | [`org_frontier/studies/algorithmic_ad_auction_publisher_n4/`](../../org_frontier/studies/algorithmic_ad_auction_publisher_n4/) |
 | 2026-12-18 | [Does adversarial evasion lock creators, classifiers and audiences into an arms race?](2026-12-18-content-moderation-appeals-triad-n4.md) | [`org_frontier/studies/content_moderation_appeals_triad_n4/`](../../org_frontier/studies/content_moderation_appeals_triad_n4/) |
 | 2026-12-18 | [Adding an oversight board to automated content moderation restores the human moderator—not always the creator](2026-12-18-content-moderation-appeals-n4.md) | [`org_frontier/studies/algorithmic_social_content_moderation_appeals_n4/`](../../org_frontier/studies/algorithmic_social_content_moderation_appeals_n4/) |
 | 2026-12-18 | [An AI pull-request flood pushes human contributors out of open-source review — and requiring human review does not put the whole project back together](2026-12-18-oss-maintainer-ai-agent-ci.md) | [`org_frontier/studies/oss_maintainer_ai_agent_ci_n4/`](../../org_frontier/studies/oss_maintainer_ai_agent_ci_n4/) |

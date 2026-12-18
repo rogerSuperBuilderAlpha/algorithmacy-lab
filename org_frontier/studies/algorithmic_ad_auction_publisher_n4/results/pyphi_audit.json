@@ -1,0 +1,357 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "precision": 13,
+  "graphillion_stub_disclosed": true,
+  "n_issues_logged": 7,
+  "n_reproducible": 6,
+  "issues": [
+    {
+      "id": "PYPHI-ADPUB-01",
+      "title": "Network(tpm, cm=None) silently assumes an all-to-all connectivity matrix, so decoupled reader/exchange regimes run the full partition search",
+      "location": "pyphi/network.py:94-106 (Network._build_cm)",
+      "reproducible": true,
+      "evidence": [
+        {
+          "case": "u_decoupled_x1_s0",
+          "rule": "AND",
+          "cm_edges": 5,
+          "t_explicit_cm_s": 0.009229,
+          "t_cm_none_s": 0.143474,
+          "slowdown_x": 15.55,
+          "neg_states_explicit": 0,
+          "neg_states_cm_none": 0,
+          "worst_phi_cm_none": 0.0,
+          "max_abs_phi_diff": 0.0
+        },
+        {
+          "case": "x_ad0_reader_publisher",
+          "rule": "XOR",
+          "cm_edges": 2,
+          "t_explicit_cm_s": 0.008974,
+          "t_cm_none_s": 0.203308,
+          "slowdown_x": 22.66,
+          "neg_states_explicit": 0,
+          "neg_states_cm_none": 0,
+          "worst_phi_cm_none": 0.0,
+          "max_abs_phi_diff": 0.0
+        },
+        {
+          "case": "full_mediation_x1_s0",
+          "rule": "MAJ",
+          "cm_edges": 6,
+          "t_explicit_cm_s": 0.009347,
+          "t_cm_none_s": 0.257444,
+          "slowdown_x": 27.54,
+          "neg_states_explicit": 0,
+          "neg_states_cm_none": 1,
+          "worst_phi_cm_none": -0.533459,
+          "max_abs_phi_diff": 0.533459
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-ADPUB-02",
+      "title": "sia() returns negative Phi (first-falsy partition short-circuit); negative values are not relabeling invariant",
+      "location": "pyphi/new_big_phi/__init__.py:297-413 (sia; shortcircuit on utils.is_falsy)",
+      "reproducible": true,
+      "evidence": {
+        "total_sia_calls": 7584,
+        "negative_sia_calls": 2579,
+        "negative_rate": 0.340058,
+        "worst_negative_phi": -4.350728,
+        "c2_neg_pairs": 109,
+        "c2_neg_breaks": 91,
+        "c2_neg_max_diff": 0.944638
+      }
+    },
+    {
+      "id": "PYPHI-ADPUB-03",
+      "title": "maximal_complex() picks one complex via max() when complexes tie and returns NullPhiStructure lacking .node_indices",
+      "location": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex)",
+      "reproducible": true,
+      "evidence": {
+        "states_tested": 96,
+        "null_without_node_indices": 16,
+        "tied_states": 7,
+        "grid_tied_max_states": 6,
+        "examples": [
+          {
+            "rule": "AND",
+            "x_ad": 1.0,
+            "s_pat": 0.0,
+            "state": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "tied": [
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "returned": [
+              2,
+              3
+            ],
+            "phi": 1.671429
+          },
+          {
+            "rule": "AND",
+            "x_ad": 0.5,
+            "s_pat": 0.0,
+            "state": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "tied": [
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "returned": [
+              2,
+              3
+            ],
+            "phi": 0.431248
+          },
+          {
+            "rule": "AND",
+            "x_ad": 0.5,
+            "s_pat": 0.0,
+            "state": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "tied": [
+              [
+                2,
+                3
+              ],
+              [
+                3
+              ]
+            ],
+            "returned": [
+              2,
+              3
+            ],
+            "phi": 0.431248
+          },
+          {
+            "rule": "XOR",
+            "x_ad": 0.5,
+            "s_pat": 0.0,
+            "state": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "tied": [
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "returned": [
+              2,
+              3
+            ],
+            "phi": 0.431248
+          },
+          {
+            "rule": "XOR",
+            "x_ad": 0.5,
+            "s_pat": 0.0,
+            "state": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "tied": [
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3
+              ]
+            ],
+            "returned": [
+              2,
+              3
+            ],
+            "phi": 0.431248
+          },
+          {
+            "rule": "XOR",
+            "x_ad": 0.5,
+            "s_pat": 0.0,
+            "state": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "tied": [
+              [
+                2,
+                3
+              ],
+              [
+                3
+              ]
+            ],
+            "returned": [
+              2,
+              3
+            ],
+            "phi": 0.431248
+          }
+        ]
+      }
+    },
+    {
+      "id": "PYPHI-ADPUB-04",
+      "title": "ExplicitTPM.infer_edge() uses exact !=, so x_ad=1e-6 ghost edges are inferred as real and trigger the full search",
+      "location": "pyphi/tpm.py:446-476 (ExplicitTPM.infer_edge)",
+      "reproducible": true,
+      "evidence": [
+        {
+          "rule": "AND",
+          "cm_edges_x0": 2,
+          "cm_edges_x1e6": 7,
+          "t_x0_s": 0.009237,
+          "t_x1e6_s": 0.275463,
+          "slowdown_x": 29.82,
+          "max_abs_phi_x1e6": 1.11e-06
+        },
+        {
+          "rule": "XOR",
+          "cm_edges_x0": 2,
+          "cm_edges_x1e6": 7,
+          "t_x0_s": 0.009016,
+          "t_x1e6_s": 0.588708,
+          "slowdown_x": 65.3,
+          "max_abs_phi_x1e6": 1.11e-06
+        },
+        {
+          "rule": "MAJ",
+          "cm_edges_x0": 2,
+          "cm_edges_x1e6": 7,
+          "t_x0_s": 0.00913,
+          "t_x1e6_s": 0.241752,
+          "slowdown_x": 26.48,
+          "max_abs_phi_x1e6": 1.11e-06
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-ADPUB-05",
+      "title": "Default-precision rounding (PRECISION=6) changes Phi_4 relative to PRECISION=13 near boundary couplings",
+      "location": "pyphi/conf/__init__.py (PRECISION) as consumed in pyphi/new_big_phi/__init__.py",
+      "reproducible": true,
+      "evidence": [
+        {
+          "rule": "AND",
+          "x_ad": 1e-06,
+          "s_pat": 0.0,
+          "max_abs_diff": 1.2674283034137315e-06,
+          "sign_flips": 8,
+          "n_pos_p13": 0,
+          "n_pos_p6": 8
+        },
+        {
+          "rule": "AND",
+          "x_ad": 0.999999,
+          "s_pat": 0.0,
+          "max_abs_diff": 1.024798821785157,
+          "sign_flips": 11,
+          "n_pos_p13": 1,
+          "n_pos_p6": 12
+        },
+        {
+          "rule": "XOR",
+          "x_ad": 1e-06,
+          "s_pat": 0.0,
+          "max_abs_diff": 1.2674275748707905e-06,
+          "sign_flips": 4,
+          "n_pos_p13": 2,
+          "n_pos_p6": 6
+        },
+        {
+          "rule": "XOR",
+          "x_ad": 0.999999,
+          "s_pat": 0.0,
+          "max_abs_diff": 0.5405835576013327,
+          "sign_flips": 9,
+          "n_pos_p13": 4,
+          "n_pos_p6": 13
+        },
+        {
+          "rule": "MAJ",
+          "x_ad": 1e-06,
+          "s_pat": 0.0,
+          "max_abs_diff": 1.113237067147231e-06,
+          "sign_flips": 7,
+          "n_pos_p13": 0,
+          "n_pos_p6": 7
+        },
+        {
+          "rule": "MAJ",
+          "x_ad": 0.999999,
+          "s_pat": 0.0,
+          "max_abs_diff": 0.5334587557890303,
+          "sign_flips": 12,
+          "n_pos_p13": 2,
+          "n_pos_p6": 14
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-ADPUB-06",
+      "title": "system_intrinsic_information() breaks state ties arbitrarily, which can break relabeling invariance on tied positive states",
+      "location": "pyphi/new_big_phi/__init__.py:32-61 (system_intrinsic_information)",
+      "reproducible": false,
+      "evidence": {
+        "tied_pos_pairs": 0,
+        "tied_pos_breaks": 0,
+        "untied_pos_pairs": 21,
+        "breaks": []
+      }
+    },
+    {
+      "id": "PYPHI-ADPUB-07",
+      "title": "ExplicitTPM.conditionally_independent() raises on a valid 2-D state-by-node TPM",
+      "location": "pyphi/tpm.py (ExplicitTPM.conditionally_independent)",
+      "reproducible": true,
+      "evidence": {
+        "error": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      }
+    }
+  ]
+}
