@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When an insurer automates prior authorization, peer-to-peer appeals bring doctors back in—but still leave the AI outside the core](2026-12-18-pharma-prior-auth-pbm-n4.md) | [`studies/algorithmic_pharmaceutical_formulary_pbm_n4/`](../../studies/algorithmic_pharmaceutical_formulary_pbm_n4/) |
 | 2026-12-18 | [When surge pricing takes over public transit, fare caps alone don't bring commuters back](2026-12-18-transit-surge-pricing-n4.md) | [`org_frontier/studies/algorithmic_dynamic_surge_pricing_transit_n4/`](../../org_frontier/studies/algorithmic_dynamic_surge_pricing_transit_n4/) |
 | 2026-12-18 | [When an AI Prior-Art Screener Enters Patent Examination, an Appeal Board Is Not Enough to Keep Everyone in the Room](2026-12-18-patent-examination-ai-n4.md) | [`studies/algorithmic_patent_examination_prior_art_n4/`](../../studies/algorithmic_patent_examination_prior_art_n4/) |
 | 2026-12-18 | [Auditing PyPhi 4.0's Models, Metrics, Serialization, and Compute Layer: 11 Reproducible Bugs and Zero-Drift Patches](2026-12-18-pyphi-models-metrics-serialization-audit.md) | [`studies/pyphi_models_metrics_distance_serialization_audit/`](../../studies/pyphi_models_metrics_distance_serialization_audit/) |
