@@ -1,0 +1,407 @@
+{
+  "pyphi_version_commit": "b78d0e342",
+  "graphillion_stub": true,
+  "n_issues_logged": 5,
+  "issues": [
+    {
+      "id": "PYPHI-SHOCK-01",
+      "severity": "high",
+      "title": "Network(tpm, cm=None) defaults to all-ones CM, defeating connectivity.is_strong() on decoupled outage nodes (q=1.0)",
+      "file": "pyphi/network.py",
+      "lines": "58-75, 93-105",
+      "mean_slowdown_x": 32.04,
+      "benchmarks": [
+        {
+          "topology": "Mediated_Star",
+          "rule": "AND",
+          "mode": "freeze0",
+          "ms_cm_none": 38.287,
+          "ms_exact_cm": 0.827,
+          "slowdown_x": 46.3,
+          "phi_cm_none": 0.0,
+          "phi_exact_cm": 0.0
+        },
+        {
+          "topology": "Mediated_Star",
+          "rule": "XOR",
+          "mode": "freeze0",
+          "ms_cm_none": 18.623,
+          "ms_exact_cm": 0.706,
+          "slowdown_x": 26.38,
+          "phi_cm_none": 0.0,
+          "phi_exact_cm": 0.0
+        },
+        {
+          "topology": "Peer_Backup_Ring",
+          "rule": "XOR",
+          "mode": "noise",
+          "ms_cm_none": 22.532,
+          "ms_exact_cm": 0.727,
+          "slowdown_x": 30.97,
+          "phi_cm_none": 0.0,
+          "phi_exact_cm": 0.0
+        },
+        {
+          "topology": "Dual_Hub",
+          "rule": "AND",
+          "mode": "freeze0",
+          "ms_cm_none": 17.26,
+          "ms_exact_cm": 0.704,
+          "slowdown_x": 24.51,
+          "phi_cm_none": 0.0,
+          "phi_exact_cm": 0.0
+        }
+      ],
+      "minimal_reproducer": "import numpy as np, pyphi; from pyphi import new_big_phi; tpm = np.zeros((16,4)); tpm[:,1:]=0.0; # Build Mediated_Star XOR with P frozen to 0 (q=1.0): net_none = pyphi.Network(tpm, cm=None); net_cm = pyphi.Network(tpm, cm=pyphi.tpm.ExplicitTPM(tpm).infer_cm()); # sia(Subsystem(net_none, (0,0,0,0), (0,1,2,3))) wastes ~35-70x time vs net_cm"
+    },
+    {
+      "id": "PYPHI-SHOCK-02",
+      "severity": "high",
+      "title": "Negative sia.phi from partition-order early exit breaks exact node-relabeling symmetry on shocked networks",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "297-413",
+      "total_negative_sia_calls": 5602,
+      "worst_negative_sia": -2.321928,
+      "raw_symmetry_breaks_count": 42,
+      "positive_symmetry_breaks_count": 0,
+      "max_raw_symmetry_break": 0.446299,
+      "examples": [
+        {
+          "topology": "Dual_Hub",
+          "pair": "P_vs_B",
+          "rule": "AND",
+          "mode": "freeze0",
+          "q": 0.1,
+          "raw_mean_A": 0.276845,
+          "raw_mean_B": 0.6,
+          "abs_diff": 0.323155
+        },
+        {
+          "topology": "Dual_Hub",
+          "pair": "P_vs_B",
+          "rule": "AND",
+          "mode": "freeze0",
+          "q": 0.2,
+          "raw_mean_A": 0.422222,
+          "raw_mean_B": 0.533333,
+          "abs_diff": 0.111111
+        },
+        {
+          "topology": "Dual_Hub",
+          "pair": "P_vs_B",
+          "rule": "AND",
+          "mode": "freeze0",
+          "q": 0.35,
+          "raw_mean_A": 0.153615,
+          "raw_mean_B": 0.433333,
+          "abs_diff": 0.279719
+        },
+        {
+          "topology": "Dual_Hub",
+          "pair": "P_vs_B",
+          "rule": "AND",
+          "mode": "freeze0",
+          "q": 0.5,
+          "raw_mean_A": -0.313971,
+          "raw_mean_B": -0.06728,
+          "abs_diff": 0.246692
+        },
+        {
+          "topology": "Dual_Hub",
+          "pair": "P_vs_B",
+          "rule": "AND",
+          "mode": "freeze0",
+          "q": 0.65,
+          "raw_mean_A": -0.214786,
+          "raw_mean_B": -0.053017,
+          "abs_diff": 0.161769
+        },
+        {
+          "topology": "Hierarchical_Tree",
+          "pair": "P_vs_W",
+          "rule": "AND",
+          "mode": "freeze0",
+          "q": 0.65,
+          "raw_mean_A": -0.106033,
+          "raw_mean_B": -0.085027,
+          "abs_diff": 0.021007
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-SHOCK-03",
+      "severity": "high",
+      "title": "Near-frozen outage (q=0.9999) triggers PRECISION=6 quantization/MIP distortion and ~100x+ slowdown vs exact q=1.0",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "291-295, 345-395",
+      "n_probes": 12,
+      "n_precision_mismatches": 3,
+      "probes": [
+        {
+          "topology": "Mediated_Star",
+          "rule": "AND",
+          "state": "0000",
+          "unreach_q09999": 12,
+          "phi_prec6": 2.2542532684762448e-06,
+          "phi_prec9": 0.0,
+          "phi_prec12": 0.0,
+          "abs_err_6_vs_12": 2.2542532684762448e-06,
+          "rel_err_6_vs_12": 0.0,
+          "mip_changed": true,
+          "ms_q09999": 26.295,
+          "ms_q10000": 3.098
+        },
+        {
+          "topology": "Mediated_Star",
+          "rule": "AND",
+          "state": "1111",
+          "unreach_q09999": 12,
+          "phi_prec6": -0.00012623029303067458,
+          "phi_prec9": -0.00012623029303067458,
+          "phi_prec12": -0.00012623029303067458,
+          "abs_err_6_vs_12": 0.0,
+          "rel_err_6_vs_12": 0.0,
+          "mip_changed": false,
+          "ms_q09999": 15.996,
+          "ms_q10000": null
+        },
+        {
+          "topology": "Mediated_Star",
+          "rule": "XOR",
+          "state": "0000",
+          "unreach_q09999": 12,
+          "phi_prec6": 9.017520310203153e-06,
+          "phi_prec9": 9.017520310203153e-06,
+          "phi_prec12": 9.017520310203153e-06,
+          "abs_err_6_vs_12": 0.0,
+          "rel_err_6_vs_12": 0.0,
+          "mip_changed": true,
+          "ms_q09999": 287.064,
+          "ms_q10000": 0.913
+        },
+        {
+          "topology": "Mediated_Star",
+          "rule": "XOR",
+          "state": "1111",
+          "unreach_q09999": 12,
+          "phi_prec6": -7.213294855539136e-05,
+          "phi_prec9": -7.213294855539136e-05,
+          "phi_prec12": -7.213294855539136e-05,
+          "abs_err_6_vs_12": 0.0,
+          "rel_err_6_vs_12": 0.0,
+          "mip_changed": false,
+          "ms_q09999": 7.688,
+          "ms_q10000": null
+        },
+        {
+          "topology": "Peer_Backup_Ring",
+          "rule": "XOR",
+          "state": "0000",
+          "unreach_q09999": 0,
+          "phi_prec6": 3.607008124081261e-05,
+          "phi_prec9": 3.607008124081261e-05,
+          "phi_prec12": 3.607008124081261e-05,
+          "abs_err_6_vs_12": 0.0,
+          "rel_err_6_vs_12": 0.0,
+          "mip_changed": false,
+          "ms_q09999": 382.187,
+          "ms_q10000": 0.9
+        },
+        {
+          "topology": "Peer_Backup_Ring",
+          "rule": "XOR",
+          "state": "1111",
+          "unreach_q09999": 0,
+          "phi_prec6": -7.213294855539136e-05,
+          "phi_prec9": -7.213294855539136e-05,
+          "phi_prec12": -7.213294855539136e-05,
+          "abs_err_6_vs_12": 0.0,
+          "rel_err_6_vs_12": 0.0,
+          "mip_changed": false,
+          "ms_q09999": 15.669,
+          "ms_q10000": null
+        },
+        {
+          "topology": "Dual_Hub",
+          "rule": "AND",
+          "state": "0000",
+          "unreach_q09999": 10,
+          "phi_prec6": 4.007536319090044e-06,
+          "phi_prec9": 0.0,
+          "phi_prec12": 0.0,
+          "abs_err_6_vs_12": 4.007536319090044e-06,
+          "rel_err_6_vs_12": 0.0,
+          "mip_changed": true,
+          "ms_q09999": 17.247,
+          "ms_q10000": 0.829
+        },
+        {
+          "topology": "Dual_Hub",
+          "rule": "AND",
+          "state": "1111",
+          "unreach_q09999": 10,
+          "phi_prec6": -0.00010819807028407544,
+          "phi_prec9": -0.00010819807028407544,
+          "phi_prec12": -0.00010819807028407544,
+          "abs_err_6_vs_12": 0.0,
+          "rel_err_6_vs_12": 0.0,
+          "mip_changed": false,
+          "ms_q09999": 15.586,
+          "ms_q10000": null
+        },
+        {
+          "topology": "Dual_Hub",
+          "rule": "XOR",
+          "state": "0000",
+          "unreach_q09999": 10,
+          "phi_prec6": 1.8034138868375285e-05,
+          "phi_prec9": 1.8034138868375285e-05,
+          "phi_prec12": 1.8034138868375285e-05,
+          "abs_err_6_vs_12": 0.0,
+          "rel_err_6_vs_12": 0.0,
+          "mip_changed": false,
+          "ms_q09999": 251.59,
+          "ms_q10000": 0.898
+        },
+        {
+          "topology": "Dual_Hub",
+          "rule": "XOR",
+          "state": "1111",
+          "unreach_q09999": 10,
+          "phi_prec6": 7.213655547350114e-05,
+          "phi_prec9": 7.213655547350114e-05,
+          "phi_prec12": 7.213655547350114e-05,
+          "abs_err_6_vs_12": 0.0,
+          "rel_err_6_vs_12": 0.0,
+          "mip_changed": false,
+          "ms_q09999": 392.419,
+          "ms_q10000": null
+        },
+        {
+          "topology": "Hierarchical_Tree",
+          "rule": "XOR",
+          "state": "0000",
+          "unreach_q09999": 0,
+          "phi_prec6": 3.607008124081261e-05,
+          "phi_prec9": 3.607008124081261e-05,
+          "phi_prec12": 3.607008124081261e-05,
+          "abs_err_6_vs_12": 0.0,
+          "rel_err_6_vs_12": 0.0,
+          "mip_changed": false,
+          "ms_q09999": 202.797,
+          "ms_q10000": 0.898
+        },
+        {
+          "topology": "Hierarchical_Tree",
+          "rule": "XOR",
+          "state": "1111",
+          "unreach_q09999": 0,
+          "phi_prec6": 7.213655547350114e-05,
+          "phi_prec9": 7.213655547350114e-05,
+          "phi_prec12": 7.213655547350114e-05,
+          "abs_err_6_vs_12": 0.0,
+          "rel_err_6_vs_12": 0.0,
+          "mip_changed": false,
+          "ms_q09999": 202.948,
+          "ms_q10000": null
+        }
+      ],
+      "mismatches": [
+        {
+          "topology": "Mediated_Star",
+          "rule": "AND",
+          "state": "0000",
+          "unreach_q09999": 12,
+          "phi_prec6": 2.2542532684762448e-06,
+          "phi_prec9": 0.0,
+          "phi_prec12": 0.0,
+          "abs_err_6_vs_12": 2.2542532684762448e-06,
+          "rel_err_6_vs_12": 0.0,
+          "mip_changed": true,
+          "ms_q09999": 26.295,
+          "ms_q10000": 3.098
+        },
+        {
+          "topology": "Mediated_Star",
+          "rule": "XOR",
+          "state": "0000",
+          "unreach_q09999": 12,
+          "phi_prec6": 9.017520310203153e-06,
+          "phi_prec9": 9.017520310203153e-06,
+          "phi_prec12": 9.017520310203153e-06,
+          "abs_err_6_vs_12": 0.0,
+          "rel_err_6_vs_12": 0.0,
+          "mip_changed": true,
+          "ms_q09999": 287.064,
+          "ms_q10000": 0.913
+        },
+        {
+          "topology": "Dual_Hub",
+          "rule": "AND",
+          "state": "0000",
+          "unreach_q09999": 10,
+          "phi_prec6": 4.007536319090044e-06,
+          "phi_prec9": 0.0,
+          "phi_prec12": 0.0,
+          "abs_err_6_vs_12": 4.007536319090044e-06,
+          "rel_err_6_vs_12": 0.0,
+          "mip_changed": true,
+          "ms_q09999": 17.247,
+          "ms_q10000": 0.829
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-SHOCK-04",
+      "severity": "medium",
+      "title": "VALIDATE_SUBSYSTEM_STATES=False silently computes non-zero subcore Phi on impossible frozen-node background states (target=1 at q=1.0)",
+      "file": "pyphi/tpm.py",
+      "lines": "675-710",
+      "total_subset_unreachable_on_reachable_whole": 16920,
+      "findings": [
+        {
+          "topology": "Mediated_Star",
+          "rule": "XOR",
+          "state": "1111",
+          "whole_raises_despite_validate_false": true,
+          "whole_exception": "The state (1, 1, 1, 1) cannot be reached in the given TPM.",
+          "whole_phi_unreachable": null,
+          "subcore_WCB_raises": true,
+          "subcore_WCB_phi_on_impossible_background": null,
+          "warnings_emitted": []
+        },
+        {
+          "topology": "Dual_Hub",
+          "rule": "AND",
+          "state": "1111",
+          "whole_raises_despite_validate_false": true,
+          "whole_exception": "The state (1, 1, 1, 1) cannot be reached in the given TPM.",
+          "whole_phi_unreachable": null,
+          "subcore_WCB_raises": true,
+          "subcore_WCB_phi_on_impossible_background": null,
+          "warnings_emitted": []
+        },
+        {
+          "topology": "Dual_Hub",
+          "rule": "XOR",
+          "state": "1111",
+          "whole_raises_despite_validate_false": true,
+          "whole_exception": "The state (1, 1, 1, 1) cannot be reached in the given TPM.",
+          "whole_phi_unreachable": null,
+          "subcore_WCB_raises": true,
+          "subcore_WCB_phi_on_impossible_background": null,
+          "warnings_emitted": []
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-SHOCK-05",
+      "severity": "medium",
+      "title": "maximal_complex() silently drops multi-way subcore ties and returns empty/null object on collapsed outage states",
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "578-582",
+      "total_tied_network_states": 1484,
+      "collapsed_state_maximal_complex_check": "returned NullPhiStructure with phi=0.0"
+    }
+  ]
+}
