@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9611,6 +9611,15 @@
     "python org_frontier/studies/asymmetric_large_hub/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "asymmetric_noise_channel_triad_n4",
+   "title": "asymmetric noise channel triad n4",
+   "finding": "At `(eps_H = 0.30, eps_A = 0.01)`:",
+   "path": "org_frontier/studies/asymmetric_noise_channel_triad_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
