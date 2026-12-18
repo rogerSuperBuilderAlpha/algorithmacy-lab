@@ -1,0 +1,223 @@
+{
+  "study": "algorithmic_sports_officiating_var_n4",
+  "n_nodes": 4,
+  "node_labels": [
+    "P",
+    "R",
+    "A",
+    "L"
+  ],
+  "unique_cells": 123,
+  "main_grid_cells": 75,
+  "noise_sweep_cells": 45,
+  "det_anchor_cells": 12,
+  "total_sia_calls_grid": 21648,
+  "runtime_seconds": 129.75,
+  "controls": {
+    "C1": {
+      "passed": true,
+      "cells_checked": 123,
+      "cm_exact_matches": 123,
+      "bounds_ok": true,
+      "det_binary_ok": true,
+      "eps05_uniform_ok": true
+    },
+    "C2": {
+      "passed": true,
+      "permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "state_pairs_checked": 144,
+      "max_clamped_phi4_diff": 4.440892098500626e-16,
+      "neg_sia_relabeling_asymmetries": 21,
+      "max_neg_sia_relabeling_diff": 0.324687
+    },
+    "C3": {
+      "passed": true,
+      "eps05_max_phi_any_subsystem": 0.0,
+      "decoupled_2plus2_max_phi4": 0.0,
+      "decoupled_2plus2_min_pair_phi": 1.671429,
+      "decoupled_2plus2_max_pair_diff": 1.7763568394002505e-15
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "supported": true,
+      "details": {
+        "AND": {
+          "n_positive_states": 16,
+          "unique_AL_rate": 1.0,
+          "p_incl_any": 0.0,
+          "r_incl_any": 0.0,
+          "ok": true
+        },
+        "XOR": {
+          "n_positive_states": 16,
+          "unique_AL_rate": 1.0,
+          "p_incl_any": 0.0,
+          "r_incl_any": 0.0,
+          "ok": true
+        },
+        "MAJ": {
+          "n_positive_states": 16,
+          "unique_AL_rate": 1.0,
+          "p_incl_any": 0.0,
+          "r_incl_any": 0.0,
+          "ok": true
+        }
+      }
+    },
+    "H2": {
+      "supported": true,
+      "details": {
+        "AND": {
+          "n_positive_states": 4,
+          "p_incl_any": 1.0,
+          "r_incl_any": 0.5,
+          "unique_4node_rate": 0.25,
+          "mean_phi4_clamped": 0.05565,
+          "ok": true
+        },
+        "XOR": {
+          "n_positive_states": 16,
+          "p_incl_any": 1.0,
+          "r_incl_any": 1.0,
+          "unique_4node_rate": 1.0,
+          "mean_phi4_clamped": 1.508465,
+          "ok": true
+        },
+        "MAJ": {
+          "n_positive_states": 12,
+          "p_incl_any": 1.0,
+          "r_incl_any": 0.6666666666666666,
+          "unique_4node_rate": 0.16666666666666666,
+          "mean_phi4_clamped": 0.079403,
+          "ok": true
+        }
+      }
+    },
+    "H3": {
+      "supported": true,
+      "cells_checked": 15,
+      "cells_passed": 15
+    },
+    "H4": {
+      "supported": true,
+      "main_grid_mean_phi4": {
+        "AND": 0.017399,
+        "XOR": 0.11174,
+        "MAJ": 0.015085
+      },
+      "order_ok": true,
+      "c0_r_inclusion_curves": {
+        "AND": [
+          1.0,
+          1.0,
+          0.5,
+          0.0,
+          0.0
+        ],
+        "XOR": [
+          1.0,
+          1.0,
+          0.5,
+          0.0,
+          0.0
+        ],
+        "MAJ": [
+          1.0,
+          1.0,
+          0.5,
+          0.0,
+          0.0
+        ]
+      },
+      "mono_ok": true
+    },
+    "H5": {
+      "supported": true,
+      "curves": {
+        "AND_a1.0_c0.0": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "XOR_a1.0_c0.0": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "MAJ_a1.0_c0.0": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "AND_a1.0_c1.0": [
+          0.070389,
+          0.05565,
+          0.029257,
+          0.008617,
+          0.0
+        ],
+        "XOR_a1.0_c1.0": [
+          1.893336,
+          1.508465,
+          0.799228,
+          0.233102,
+          0.0
+        ],
+        "MAJ_a1.0_c1.0": [
+          0.098506,
+          0.079403,
+          0.043402,
+          0.013349,
+          0.0
+        ],
+        "AND_a0.5_c0.5": [
+          0.015911,
+          0.014167,
+          0.009875,
+          0.004164,
+          0.0
+        ],
+        "XOR_a0.5_c0.5": [
+          0.021811,
+          0.019334,
+          0.013334,
+          0.005555,
+          0.0
+        ],
+        "MAJ_a0.5_c0.5": [
+          0.009059,
+          0.00815,
+          0.005845,
+          0.002591,
+          0.0
+        ]
+      },
+      "violations": []
+    },
+    "H6": {
+      "supported": true,
+      "issues_reproduced": 6,
+      "issues_probed": 8,
+      "pyphi_unmodified": true
+    }
+  },
+  "pyphi_audit_summary": {
+    "issues_probed": 8,
+    "issues_reproduced": 6,
+    "pyphi_sha256_before": "7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011",
+    "pyphi_sha256_after": "7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011",
+    "pyphi_unmodified": true
+  }
+}
