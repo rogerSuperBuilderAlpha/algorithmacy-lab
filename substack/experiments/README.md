@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When an Appraisal Waiver Cuts Out the Local Appraiser—and When a Formal Appeal Can't Put Them Back](2026-12-18-housing-appraisal-avm-n4.md) | [`org_frontier/studies/algorithmic_zoning_housing_appraisal_n4/`](../../org_frontier/studies/algorithmic_zoning_housing_appraisal_n4/) |
 | 2026-12-18 | [Statutory Fair Hearings Restore Claimant Standing Without Re-Integrating an Automated Welfare Bureaucracy](2026-12-18-welfare-benefits-eligibility-n4.md) | [`org_frontier/studies/algorithmic_welfare_benefits_eligibility_n4/`](../../org_frontier/studies/algorithmic_welfare_benefits_eligibility_n4/) |
 | 2026-12-18 | [Nine hidden bugs in PyPhi 4.0's core graph, partition, subsystem, and label modules—and verified fixes for all nine](2026-12-18-pyphi-graph-partition-subsystems-audit.md) | [`org_frontier/studies/pyphi_graph_partition_subsystems_audit/`](../../org_frontier/studies/pyphi_graph_partition_subsystems_audit/) |
 | 2026-12-18 | [When the judge rubber-stamps the risk score, the defendant and defense counsel still hold the core](2026-12-18-algorithmic-bail-pretrial-judicial.md) | [`org_frontier/studies/algorithmic_bail_pretrial_judicial_n4/`](../../org_frontier/studies/algorithmic_bail_pretrial_judicial_n4/) |
