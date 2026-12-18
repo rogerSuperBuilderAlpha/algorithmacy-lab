@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9556,6 +9556,15 @@
     "python org_frontier/studies/and_readers/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "asymmetric_agency_automation_n4",
+   "title": "asymmetric agency automation n4",
+   "finding": "We mapped exact IIT 4.0 integrated information (`Φ_4`) across all 16 states and all 11 non-trivial subsets (`|S| ≥ 2`) of a 4-node human-AI service organization `(Human H, AI A, Platform P, Client C)` over a 7 × 7 phase grid of delegation share `d ∈ [0, 1]` and human vigilance `v ∈ [0, 1]` across three task-decision rules (`AND`, `XOR`, `MAJ`)",
+   "path": "org_frontier/studies/asymmetric_agency_automation_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
