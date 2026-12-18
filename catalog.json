@@ -9618,8 +9618,10 @@
    "title": "asymmetric noise channel triad n4",
    "finding": "At `(eps_H = 0.30, eps_A = 0.01)`:",
    "path": "org_frontier/studies/asymmetric_noise_channel_triad_n4",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python -m org_frontier.studies.asymmetric_noise_channel_triad_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
