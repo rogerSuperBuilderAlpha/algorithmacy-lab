@@ -17401,6 +17401,22 @@
       ],
       "timeout": 45,
       "source": "studies/pyphi_macro_dynamics_labels_ties_audit/FINDINGS.md"
+    },
+    {
+      "name": "precision-agriculture-irrigation-n4-quick",
+      "cmd": "python org_frontier/studies/algorithmic_precision_agriculture_irrigation_n4/run.py --quick --jobs 2",
+      "expect": [
+        "anchor (0.00,0.00) XOR eps=0.05: phi4=0.000000 max_phi=0.688776 pos=8/16 F=1.0000 G=1.0000 A=0.0000 W=1.0000 wins={'FGW': 8}",
+        "anchor (1.00,0.00) XOR eps=0.05: phi4=0.000000 max_phi=1.671429 pos=16/16 F=0.0000 G=0.0000 A=1.0000 W=1.0000 wins={'AW': 16}",
+        "anchor (1.00,1.00) XOR eps=0.05: phi4=3.016929 max_phi=3.016929 pos=16/16 F=1.0000 G=1.0000 A=1.0000 W=1.0000 wins={'FGAW': 16}",
+        "anchor (1.00,1.00) AND eps=0.05: phi4=0.518736 max_phi=0.684892 pos=11/16 F=0.5455 G=0.5455 A=0.5455 W=0.5455",
+        "anchor (1.00,1.00) MAJ eps=0.05: phi4=0.476421 max_phi=0.772237 pos=14/16 F=0.5000 G=0.5000 A=0.5000 W=0.5000 wins={}",
+        "C1_null max_phi=0.000000 sia_calls=176",
+        "C3_eps050 max_phi=0.000000",
+        "pyphi_audit quick reproduced=7/8 sha_ok=True"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_precision_agriculture_irrigation_n4/FINDINGS.md"
     }
   ]
 }
