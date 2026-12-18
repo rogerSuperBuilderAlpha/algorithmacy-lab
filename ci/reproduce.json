@@ -16360,6 +16360,20 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "stateful-mediator-memory-sweep-quick",
+      "cmd": "python -m org_frontier.studies.stateful_mediator_memory_sweep.study --quick --jobs 2",
+      "expect": [
+        "C1 inert-memory (16): max_whole=0.0e+00 max_peak_diff=0.0e+00 core_matches=16/16 PASS=True",
+        "C2 party-symmetry (6 pairs): max_whole_diff=0.0e+00 max_peak_diff=0.0e+00 core_matches=6/6 raw_mc_breaks=20 PASS=True",
+        "B0          n=64 whole>0=24/64 ( 37.5%) pos=56 full_in=24 ( 42.9%) focus_in= 0 (  0.0%) focus_strict= 0 (  0.0%) mean_whole=0.5625",
+        "TALLY (QUICK): H1:S H2:R H3:R H4a:S H4b:R H5:R H6:R",
+        "PYPHI AUDIT: null_attr_err_states=151 tied_states=206 c2_raw_mc_breaks=20 general_bug=True",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/stateful_mediator_memory_sweep/FINDINGS.md"
     }
   ]
 }
