@@ -16360,6 +16360,21 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "university-admissions-ai-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_university_admissions_holistic_n4.study --quick --jobs 2",
+      "expect": [
+        "PYPHI_INTEGRITY files=77 unchanged=True",
+        "C1_PASS=True C2_PASS=True C3_PASS=True",
+        "ANCHOR rule=AND (1,0):OA=100.00% (0,1):A=0.00% SOF=14.29% (1,1):S=68.18% F=81.82% SOAF=0.00% phi4=0.047140",
+        "ANCHOR rule=XOR (1,0):OA=100.00% (0,1):A=0.00% SOF=100.00% (1,1):S=100.00% F=100.00% SOAF=50.00% phi4=0.416703",
+        "ANCHOR rule=MAJ (1,0):OA=100.00% (0,1):A=0.00% SOF=0.00% (1,1):S=60.00% F=80.00% SOAF=0.00% phi4=0.094279",
+        "PYPHI_AUDIT reproduced=9/9",
+        "QUICK_OK"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/algorithmic_university_admissions_holistic_n4/FINDINGS.md"
     }
   ]
 }
