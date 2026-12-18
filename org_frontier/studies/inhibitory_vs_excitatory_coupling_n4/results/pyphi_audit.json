@@ -1,0 +1,137 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "pyphi_files_count_before": 77,
+  "pyphi_sha256_before": "54e4f3f404e52b9604cb7c08afd6eacc8c8d975a79bbe2c038d7089e5716d471",
+  "pyphi_files_count_after": 77,
+  "pyphi_sha256_after": "54e4f3f404e52b9604cb7c08afd6eacc8c8d975a79bbe2c038d7089e5716d471",
+  "disk_unchanged": true,
+  "reproduced_count": 8,
+  "total_probes": 10,
+  "defects": {
+    "1_negative_raw_sia_phi": {
+      "reproduced": true,
+      "source_ref": "pyphi/new_big_phi/__init__.py:297 (sia)",
+      "neg_count": 1271,
+      "total_sia_calls": 18480,
+      "min_raw_phi": -2.521344240901117,
+      "example": {
+        "k": 1,
+        "inh": 1.0,
+        "rule": "AND",
+        "eps": 0.01,
+        "subset": "H1H2AO",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "raw_phi": -2.521344240901117
+      }
+    },
+    "2_relabeling_asymmetry": {
+      "reproduced": true,
+      "source_ref": "pyphi/new_big_phi/__init__.py:290-330 (sia_minimization_key / sia); tie order & shortcircuit at :389",
+      "total_checks": 3168,
+      "raw_asym_count": 228,
+      "max_raw_diff": 0.6671670180543212,
+      "clamped_asym_count": 0,
+      "max_clamped_diff": 0.0,
+      "worst_raw_example": {
+        "perm": "reversal",
+        "k": 1,
+        "inh": 1.0,
+        "rule": "AND",
+        "subset": "H1H2AO",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "raw_orig": -0.4376451101343435,
+        "raw_perm": -1.1048121281886647,
+        "diff": 0.6671670180543212
+      },
+      "worst_clamped_example": null
+    },
+    "3_infer_cm_false_edges": {
+      "reproduced": false,
+      "source_ref": "pyphi/tpm.py:478 (ExplicitTPM.infer_cm)",
+      "mutated_networks": 0,
+      "total_networks_tested": 45,
+      "total_false_edges": 0,
+      "total_missing_edges": 0,
+      "examples": []
+    },
+    "4_cm_none_slowdown_and_drift": {
+      "reproduced": false,
+      "source_ref": "pyphi/network.py:98 (Network.__init__ cm is None)",
+      "probe_network": "(k=1, inh=1.0, XOR, eps=0.05)",
+      "dt_explicit_cm_s": 1.611055,
+      "dt_cm_none_s": 1.918453,
+      "slowdown_factor": 1.191,
+      "max_raw_phi_drift": 0.0
+    },
+    "5_ghost_edge_1e9": {
+      "reproduced": true,
+      "source_ref": "pyphi/tpm.py:478 (ExplicitTPM.infer_cm zero-tolerance equality)",
+      "ghost_edge": "H1 -> O (+1e-9)",
+      "ghost_false_edges_vs_cm": 1,
+      "inferred_clean_edges": 8,
+      "inferred_ghost_edges": 9,
+      "dt_explicit_cm_s": 1.611055,
+      "dt_ghost_s": 1.749712,
+      "slowdown_factor": 1.086
+    },
+    "6_maximal_complex_and_null_phi_structure": {
+      "reproduced": true,
+      "source_ref": "pyphi/new_big_phi/__init__.py:519 (NullPhiStructure) & :578 (maximal_complex)",
+      "states_tested": 192,
+      "singleton_winners": 0,
+      "null_phi_structure_returns": 66,
+      "null_phi_structure_attr_errors": 66,
+      "relabeling_flips": 23
+    },
+    "7_state_unreachable_pickle_doubling": {
+      "reproduced": true,
+      "live_unreachable_observed": true,
+      "source_ref": "pyphi/exceptions.py:13-16 (StateUnreachableError.__init__)",
+      "live_unreachable_count": 863,
+      "orig_msg": "The state (1, 0, 1, 0) cannot be reached in the given TPM.",
+      "unpickled_msg": "The state The state (1, 0, 1, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "pool_msg": "The state The state (1, 0, 1, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "pickle_doubled": true,
+      "pool_doubled": true
+    },
+    "8_conditionally_independent_2d_tpm": {
+      "reproduced": true,
+      "source_ref": "pyphi/tpm.py:329 (ExplicitTPM.conditionally_independent)",
+      "detail": "raised ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+    },
+    "9_cut_matrices_symmetric_asymmetry": {
+      "reproduced": true,
+      "source_ref": "pyphi/partition.py:721 (_cut_matrices)",
+      "total_matrices": 63,
+      "asymmetric_matrices": 32
+    },
+    "10_jsonify_dumps_sia_warnings_or_ties": {
+      "reproduced": true,
+      "source_ref": "pyphi/jsonify.py:186 (dumps)",
+      "warning_count": 7,
+      "sample_warnings": [
+        "PyPhiWarning: Serializing ties in SystemIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+        "PyPhiWarning: Serializing ties in RepertoireIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+        "PyPhiWarning: Serializing ties in StateSpecification is not currently supported; tie information will be lost.",
+        "PyPhiWarning: Serializing ties in RepertoireIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+        "PyPhiWarning: Serializing ties in StateSpecification is not currently supported; tie information will be lost."
+      ],
+      "has_ties_attr": true,
+      "ties_serialized": false
+    }
+  },
+  "ergonomics_notes": [
+    "pyphi exposes no top-level pyphi.__version__; version must be read via importlib.metadata.version('pyphi').",
+    "The run environment ships an unused graphillion.py stub; this study never imports it."
+  ]
+}
