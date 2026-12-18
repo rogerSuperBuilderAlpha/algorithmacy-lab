@@ -17528,6 +17528,25 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/ring_vs_hub_algorithmic_topology_n4/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-subsystem-partitions-repertoire-audit",
+      "cmd": "python -m studies.pyphi_subsystem_partitions_repertoire_audit.audit",
+      "expect": [
+        "DEFECTS baseline=11/11 individual=11/11 all_patches=11/11",
+        "PROBES baseline_reproduced=48/48 individual_fixed=48/48 all_patches_fixed=48/48",
+        "C1 files=77 modified=0 sha256=b64a37068ed114d0 PASS=True",
+        "C2 teardown_restored_ind=48/48 teardown_restored_all=48/48 mismatches=0 PASS=True",
+        "C3 cases=42 identical_phi=42/42 identical_cuts=42/42 max_abs_delta_phi=0.000000 PASS=True",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: SUPPORTED",
+        "H4: SUPPORTED",
+        "H5: SUPPORTED",
+        "H6: SUPPORTED"
+      ],
+      "timeout": 45,
+      "source": "studies/pyphi_subsystem_partitions_repertoire_audit/FINDINGS.md"
     }
   ]
 }
