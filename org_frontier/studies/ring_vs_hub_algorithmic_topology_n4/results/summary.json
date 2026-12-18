@@ -1,0 +1,6949 @@
+{
+  "study": "ring_vs_hub_algorithmic_topology_n4",
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "runtime_s": 147.85,
+  "unique_networks": 105,
+  "total_sia_calls": 18480,
+  "controls": {
+    "C1": {
+      "passed": true,
+      "shape_ok": true,
+      "bounds_ok": true,
+      "cm_ok": true,
+      "max_analytic_err": 0.0,
+      "eps05_cells_checked": 12,
+      "max_phi_at_eps05": 0.0
+    },
+    "C2": {
+      "total_checks": 3168,
+      "raw_asym_count": 251,
+      "max_raw_diff": 1.6633274079914266,
+      "worst_raw_example": {
+        "perm": "peer_swap",
+        "w": 1.0,
+        "r": 1.0,
+        "rule": "AND",
+        "subset": "H1H2H3A",
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "raw_orig": 0.0,
+        "raw_perm": -1.6633274079914266,
+        "diff": 1.6633274079914266
+      },
+      "clamped_asym_count": 0,
+      "max_clamped_diff": 0.0,
+      "worst_clamped_example": null,
+      "clamped_invariant": true
+    },
+    "C3": {
+      "passed": true,
+      "pyphi_files": 77,
+      "sha256": "54e4f3f404e52b9604cb7c08afd6eacc8c8d975a79bbe2c038d7089e5716d471"
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "verdict": "REFUTED",
+      "detail": {
+        "r=0.0,AND": {
+          "pos_states": 14,
+          "unique_ring_rate_pos": 0.142857,
+          "A_inclusion": 0.0,
+          "mean_phi_4": 0.0,
+          "mean_phi_ring": 0.575029
+        },
+        "r=0.0,XOR": {
+          "pos_states": 8,
+          "unique_ring_rate_pos": 1.0,
+          "A_inclusion": 0.0,
+          "mean_phi_4": 0.0,
+          "mean_phi_ring": 0.688776
+        },
+        "r=0.0,MAJ": {
+          "pos_states": 16,
+          "unique_ring_rate_pos": 0.25,
+          "A_inclusion": 0.0,
+          "mean_phi_4": 0.0,
+          "mean_phi_ring": 0.103991
+        },
+        "r=0.5,AND": {
+          "pos_states": 14,
+          "unique_ring_rate_pos": 0.142857,
+          "A_inclusion": 0.0,
+          "mean_phi_4": 0.0,
+          "mean_phi_ring": 0.575029
+        },
+        "r=0.5,XOR": {
+          "pos_states": 16,
+          "unique_ring_rate_pos": 0.5,
+          "A_inclusion": 0.0,
+          "mean_phi_4": 0.0,
+          "mean_phi_ring": 0.688776
+        },
+        "r=0.5,MAJ": {
+          "pos_states": 16,
+          "unique_ring_rate_pos": 0.25,
+          "A_inclusion": 0.0,
+          "mean_phi_4": 0.0,
+          "mean_phi_ring": 0.103991
+        },
+        "r=1.0,AND": {
+          "pos_states": 14,
+          "unique_ring_rate_pos": 0.142857,
+          "A_inclusion": 0.0,
+          "mean_phi_4": 0.0,
+          "mean_phi_ring": 0.575029
+        },
+        "r=1.0,XOR": {
+          "pos_states": 16,
+          "unique_ring_rate_pos": 0.5,
+          "A_inclusion": 0.0,
+          "mean_phi_4": 0.0,
+          "mean_phi_ring": 0.688776
+        },
+        "r=1.0,MAJ": {
+          "pos_states": 16,
+          "unique_ring_rate_pos": 0.125,
+          "A_inclusion": 0.0,
+          "mean_phi_4": 0.0,
+          "mean_phi_ring": 0.103991
+        }
+      }
+    },
+    "H2": {
+      "verdict": "SUPPORTED",
+      "detail": {
+        "AND": {
+          "pos_states": 0,
+          "mean_phi_4": 0.0,
+          "mean_winner_phi": 0.0
+        },
+        "XOR": {
+          "pos_states": 0,
+          "mean_phi_4": 0.0,
+          "mean_winner_phi": 0.0
+        },
+        "MAJ": {
+          "pos_states": 0,
+          "mean_phi_4": 0.0,
+          "mean_winner_phi": 0.0
+        }
+      }
+    },
+    "H3": {
+      "verdict": "REFUTED",
+      "detail": {
+        "star_XOR_unique_4_rate_pos": 1.0,
+        "star_XOR_mean_phi_4": 0.054973,
+        "star_AND_unique_4_rate_pos": 0.125,
+        "star_AND_mean_phi_4": 0.116335,
+        "star_MAJ_unique_4_rate_pos": 0.0,
+        "star_MAJ_mean_phi_4": 0.0,
+        "ring_XOR_mean_phi_ring": 0.688776,
+        "star_XOR_gt_ring_XOR": false
+      }
+    },
+    "H4": {
+      "verdict": "REFUTED",
+      "detail": {
+        "main_grid_mean_phi_4": {
+          "AND": 0.030926,
+          "XOR": 0.020573,
+          "MAJ": 0.005199
+        },
+        "order_XOR_gt_AND_gt_MAJ": false,
+        "all_peaks_at_w1": false,
+        "r1_curves": {
+          "AND": {
+            "peak_w": 0.75,
+            "peak_phi_4": 0.168199,
+            "curve": {
+              "0.0": 0.0,
+              "0.25": 0.023302,
+              "0.5": 0.059553,
+              "0.75": 0.168199,
+              "1.0": 0.116335
+            }
+          },
+          "XOR": {
+            "peak_w": 0.75,
+            "peak_phi_4": 0.062988,
+            "curve": {
+              "0.0": 0.0,
+              "0.25": 0.033454,
+              "0.5": 0.062811,
+              "0.75": 0.062988,
+              "1.0": 0.054973
+            }
+          },
+          "MAJ": {
+            "peak_w": 0.25,
+            "peak_phi_4": 0.022038,
+            "curve": {
+              "0.0": 0.0,
+              "0.25": 0.022038,
+              "0.5": 0.01475,
+              "0.75": 0.006292,
+              "1.0": 0.0
+            }
+          }
+        }
+      }
+    },
+    "H5": {
+      "verdict": "REFUTED",
+      "detail": {
+        "monotonic_curves": 5,
+        "total_curves": 12,
+        "non_monotonic": [
+          "w=0.0,r=0.0,AND",
+          "w=0.0,r=1.0,AND",
+          "w=0.0,r=1.0,XOR",
+          "w=0.0,r=1.0,MAJ",
+          "w=0.5,r=1.0,AND",
+          "w=1.0,r=1.0,AND",
+          "w=1.0,r=1.0,MAJ"
+        ],
+        "curves": {
+          "w=0.0,r=0.0,AND": {
+            "monotonic": false,
+            "values": [
+              0.75,
+              0.870388,
+              0.711553,
+              0.417703,
+              0.166145,
+              0.0
+            ]
+          },
+          "w=0.0,r=0.0,XOR": {
+            "monotonic": true,
+            "values": [
+              0.75,
+              0.738899,
+              0.688776,
+              0.525094,
+              0.234729,
+              0.0
+            ]
+          },
+          "w=0.0,r=0.0,MAJ": {
+            "monotonic": true,
+            "values": [
+              0.395274,
+              0.389765,
+              0.366019,
+              0.296888,
+              0.164043,
+              0.0
+            ]
+          },
+          "w=0.0,r=1.0,AND": {
+            "monotonic": false,
+            "values": [
+              0.375,
+              0.940473,
+              0.764411,
+              0.44055,
+              0.169889,
+              0.0
+            ]
+          },
+          "w=0.0,r=1.0,XOR": {
+            "monotonic": false,
+            "values": [
+              1.0,
+              1.106962,
+              0.827145,
+              0.595299,
+              0.250445,
+              0.0
+            ]
+          },
+          "w=0.0,r=1.0,MAJ": {
+            "monotonic": false,
+            "values": [
+              0.335983,
+              0.39425,
+              0.373062,
+              0.301788,
+              0.164415,
+              0.0
+            ]
+          },
+          "w=0.5,r=1.0,AND": {
+            "monotonic": false,
+            "values": [
+              0.247421,
+              0.268876,
+              0.225994,
+              0.155069,
+              0.08596,
+              0.0
+            ]
+          },
+          "w=0.5,r=1.0,XOR": {
+            "monotonic": true,
+            "values": [
+              0.409187,
+              0.38988,
+              0.369959,
+              0.183032,
+              0.066954,
+              0.0
+            ]
+          },
+          "w=0.5,r=1.0,MAJ": {
+            "monotonic": true,
+            "values": [
+              0.241171,
+              0.234758,
+              0.210319,
+              0.155321,
+              0.084639,
+              0.0
+            ]
+          },
+          "w=1.0,r=1.0,AND": {
+            "monotonic": false,
+            "values": [
+              0.191098,
+              0.364428,
+              0.281042,
+              0.140932,
+              0.041889,
+              0.0
+            ]
+          },
+          "w=1.0,r=1.0,XOR": {
+            "monotonic": true,
+            "values": [
+              0.0625,
+              0.060978,
+              0.054973,
+              0.040447,
+              0.019688,
+              0.0
+            ]
+          },
+          "w=1.0,r=1.0,MAJ": {
+            "monotonic": false,
+            "values": [
+              0.0,
+              0.20386,
+              0.18854,
+              0.145952,
+              0.076257,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "H6": {
+      "verdict": "SUPPORTED",
+      "detail": {
+        "reproduced_count": 8,
+        "total_probes": 10,
+        "disk_unchanged": true
+      }
+    }
+  },
+  "cells": [
+    {
+      "w": 0.0,
+      "r": 0.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 6,
+      "min_raw_phi": -0.6242754819340177,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 0.0,
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -0.6242754819340177
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.5750293754285781,
+      "mean_winner_phi": 0.7115533415998782,
+      "pos_states": 14,
+      "tie_states": 6,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.14285714285714285,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.8571428571428571,
+        "H2": 0.8571428571428571,
+        "H3": 0.8571428571428571,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.42857142857142855,
+        "H2": 0.42857142857142855,
+        "H3": 0.42857142857142855,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.29756494958784846,
+        "H1H3": 0.29756494958784846,
+        "H1A": 0.0,
+        "H2H3": 0.29756494958784846,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.5750293754285781,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.24476220574573146,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 0.0,
+        "rule": "XOR",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.24476220574573146
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.6887756664123554,
+      "mean_winner_phi": 0.6887756664123554,
+      "pos_states": 8,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 8,
+      "unique_ring_rate_pos": 1.0,
+      "unique_ring_rate_all": 0.5,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3": 8
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.6887756664123554,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 9,
+      "min_raw_phi": -0.04351130496175137,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 0.0,
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.04351130496175137
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.10399079195682488,
+      "mean_winner_phi": 0.3660185571127348,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 4,
+      "unique_ring_rate_pos": 0.25,
+      "unique_ring_rate_all": 0.25,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 4,
+        "H1H3": 4,
+        "H2H3": 4,
+        "H1H2H3": 4
+      },
+      "subset_means": {
+        "H1H2": 0.2767904053830734,
+        "H1H3": 0.2767904053830734,
+        "H1A": 0.0,
+        "H2H3": 0.2767904053830734,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.10399079195682488,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.5,
+      "rule": "AND",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 6,
+      "min_raw_phi": -0.4772146760597136,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 0.5,
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "raw_phi": -0.4772146760597136
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.5750293754285781,
+      "mean_winner_phi": 0.7216245986013905,
+      "pos_states": 14,
+      "tie_states": 6,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.14285714285714285,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.8571428571428571,
+        "H2": 0.8571428571428571,
+        "H3": 0.8571428571428571,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.42857142857142855,
+        "H2": 0.42857142857142855,
+        "H3": 0.42857142857142855,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.3041707171683493,
+        "H1H3": 0.30417071716834937,
+        "H1A": 0.0,
+        "H2H3": 0.30417071716834937,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.5750293754285781,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.5,
+      "rule": "XOR",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.24476220574573182,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 0.5,
+        "rule": "XOR",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.24476220574573182
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.6887756664123554,
+      "mean_winner_phi": 0.7473574335064019,
+      "pos_states": 16,
+      "tie_states": 8,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 8,
+      "unique_ring_rate_pos": 0.5,
+      "unique_ring_rate_all": 0.5,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3": 8
+      },
+      "subset_means": {
+        "H1H2": 0.2969052563675505,
+        "H1H3": 0.2969052563675505,
+        "H1A": 0.0,
+        "H2H3": 0.2969052563675505,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.6887756664123554,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.5,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 7,
+      "min_raw_phi": -0.04351130496175131,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 0.5,
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "raw_phi": -0.04351130496175131
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.1039907919568249,
+      "mean_winner_phi": 0.3666317941016684,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 4,
+      "unique_ring_rate_pos": 0.25,
+      "unique_ring_rate_all": 0.25,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 4,
+        "H1H3": 4,
+        "H2H3": 4,
+        "H1H2H3": 4
+      },
+      "subset_means": {
+        "H1H2": 0.2775265817830645,
+        "H1H3": 0.2775265817830645,
+        "H1A": 0.0,
+        "H2H3": 0.2775265817830645,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.1039907919568249,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 6,
+      "min_raw_phi": -0.6242754819340176,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 1.0,
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -0.6242754819340176
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.5750293754285781,
+      "mean_winner_phi": 0.7644114502421483,
+      "pos_states": 14,
+      "tie_states": 6,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.14285714285714285,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.8571428571428571,
+        "H2": 0.8571428571428571,
+        "H3": 0.8571428571428571,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.42857142857142855,
+        "H2": 0.42857142857142855,
+        "H3": 0.42857142857142855,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.33106239156570394,
+        "H1H3": 0.33106239156570394,
+        "H1A": 0.0,
+        "H2H3": 0.33106239156570394,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.5750293754285781,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.24476220574573182,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 1.0,
+        "rule": "XOR",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "raw_phi": -0.24476220574573182
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.6887756664123554,
+      "mean_winner_phi": 0.8271452360821432,
+      "pos_states": 16,
+      "tie_states": 8,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 8,
+      "unique_ring_rate_pos": 0.5,
+      "unique_ring_rate_all": 0.5,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3": 8
+      },
+      "subset_means": {
+        "H1H2": 0.8268000722741473,
+        "H1H3": 0.8268000722741473,
+        "H1A": 0.0,
+        "H2H3": 0.8268000722741473,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.6887756664123554,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 9,
+      "min_raw_phi": -0.04351130496175132,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 1.0,
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.04351130496175132
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.1039907919568249,
+      "mean_winner_phi": 0.3730616152143422,
+      "pos_states": 16,
+      "tie_states": 2,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.125,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.625,
+        "H2": 0.625,
+        "H3": 0.625,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 4,
+        "H1H3": 4,
+        "H2H3": 4,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.28510573911510484,
+        "H1H3": 0.28510573911510484,
+        "H1A": 0.0,
+        "H2H3": 0.28510573911510484,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.1039907919568249,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.25,
+      "r": 0.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 6,
+      "min_raw_phi": -0.8194089834911616,
+      "min_raw_example": {
+        "w": 0.25,
+        "r": 0.0,
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -0.8194089834911616
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.2780819111319978,
+      "mean_winner_phi": 0.37978797001734105,
+      "pos_states": 14,
+      "tie_states": 6,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.14285714285714285,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.8571428571428571,
+        "H2": 0.8571428571428571,
+        "H3": 0.8571428571428571,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.42857142857142855,
+        "H2": 0.42857142857142855,
+        "H3": 0.42857142857142855,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.16505459080340637,
+        "H1H3": 0.16505459080340637,
+        "H1A": 0.0,
+        "H2H3": 0.16505459080340637,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.2780819111319978,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.25,
+      "r": 0.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.357028367153595,
+      "min_raw_example": {
+        "w": 0.25,
+        "r": 0.0,
+        "rule": "XOR",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "raw_phi": -0.357028367153595
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.276488381774904,
+      "mean_winner_phi": 0.276488381774904,
+      "pos_states": 8,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 8,
+      "unique_ring_rate_pos": 1.0,
+      "unique_ring_rate_all": 0.5,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3": 8
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.276488381774904,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.25,
+      "r": 0.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 3,
+      "min_raw_phi": -0.05397771180611542,
+      "min_raw_example": {
+        "w": 0.25,
+        "r": 0.0,
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.05397771180611542
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.06344636397988415,
+      "mean_winner_phi": 0.2565555322120895,
+      "pos_states": 16,
+      "tie_states": 4,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 4,
+        "H1H3": 4,
+        "H2H3": 4
+      },
+      "subset_means": {
+        "H1H2": 0.20211453172839122,
+        "H1H3": 0.20211453172839122,
+        "H1A": 0.0,
+        "H2H3": 0.20211453172839122,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.06344636397988415,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.25,
+      "r": 0.5,
+      "rule": "AND",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 80,
+      "min_raw_phi": -0.7173366036463975,
+      "min_raw_example": {
+        "w": 0.25,
+        "r": 0.5,
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "H1H2H3A",
+        "state": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -0.7173366036463975
+      },
+      "mean_phi_4": 0.024049793801395637,
+      "max_phi_4": 0.3847967008223302,
+      "mean_phi_ring": 0.29519911417099537,
+      "mean_winner_phi": 0.3867400512484387,
+      "pos_states": 14,
+      "tie_states": 6,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.14285714285714285,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.8571428571428571,
+        "H2": 0.8571428571428571,
+        "H3": 0.8571428571428571,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.42857142857142855,
+        "H2": 0.42857142857142855,
+        "H3": 0.42857142857142855,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.16303494636992866,
+        "H1H3": 0.16303494636992866,
+        "H1A": 0.00623922506928942,
+        "H2H3": 0.16303494636992863,
+        "H2A": 0.00623922506928942,
+        "H3A": 0.00623922506928942,
+        "H1H2H3": 0.29519911417099537,
+        "H1H2A": 0.014518839893531109,
+        "H1H3A": 0.014518839893531109,
+        "H2H3A": 0.014518839893531109,
+        "H1H2H3A": 0.024049793801395637
+      }
+    },
+    {
+      "w": 0.25,
+      "r": 0.5,
+      "rule": "XOR",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 95,
+      "min_raw_phi": -0.2502682730148168,
+      "min_raw_example": {
+        "w": 0.25,
+        "r": 0.5,
+        "rule": "XOR",
+        "eps": 0.05,
+        "subset": "H2H3A",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.2502682730148168
+      },
+      "mean_phi_4": 0.020768824424363695,
+      "max_phi_4": 0.17961561799934234,
+      "mean_phi_ring": 0.28454523256982855,
+      "mean_winner_phi": 0.34032098194843063,
+      "pos_states": 16,
+      "tie_states": 2,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 5,
+      "unique_ring_rate_pos": 0.3125,
+      "unique_ring_rate_all": 0.3125,
+      "node_inclusion_pos": {
+        "H1": 0.8125,
+        "H2": 0.8125,
+        "H3": 0.8125,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.6875,
+        "H2": 0.6875,
+        "H3": 0.6875,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 3,
+        "H1H3": 3,
+        "H2H3": 3,
+        "H1H2H3": 5
+      },
+      "subset_means": {
+        "H1H2": 0.12949478962449837,
+        "H1H3": 0.1294947896244984,
+        "H1A": 0.02700155971416919,
+        "H2H3": 0.12949478962449837,
+        "H2A": 0.027001559714169194,
+        "H3A": 0.02700155971416921,
+        "H1H2H3": 0.28454523256982855,
+        "H1H2A": 0.002534507162171555,
+        "H1H3A": 0.002534507162171555,
+        "H2H3A": 0.002534507162171561,
+        "H1H2H3A": 0.020768824424363695
+      }
+    },
+    {
+      "w": 0.25,
+      "r": 0.5,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 88,
+      "min_raw_phi": -0.3471846773954843,
+      "min_raw_example": {
+        "w": 0.25,
+        "r": 0.5,
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "H1H2H3A",
+        "state": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "raw_phi": -0.3471846773954843
+      },
+      "mean_phi_4": 0.016891777555705825,
+      "max_phi_4": 0.13513422044564663,
+      "mean_phi_ring": 0.06544717070170651,
+      "mean_winner_phi": 0.26082738660349547,
+      "pos_states": 16,
+      "tie_states": 4,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 4,
+        "H1H3": 4,
+        "H2H3": 4
+      },
+      "subset_means": {
+        "H1H2": 0.2035844325805012,
+        "H1H3": 0.2035844325805012,
+        "H1A": 0.021432997038652167,
+        "H2H3": 0.20358443258050118,
+        "H2A": 0.021432997038652167,
+        "H3A": 0.021432997038652167,
+        "H1H2H3": 0.06544717070170651,
+        "H1H2A": 0.021789466076911214,
+        "H1H3A": 0.021789466076911214,
+        "H2H3A": 0.021789466076911214,
+        "H1H2H3A": 0.016891777555705825
+      }
+    },
+    {
+      "w": 0.25,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 49,
+      "min_raw_phi": -0.8217475359706673,
+      "min_raw_example": {
+        "w": 0.25,
+        "r": 1.0,
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "H1H2H3A",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "raw_phi": -0.8217475359706673
+      },
+      "mean_phi_4": 0.02330188798160235,
+      "max_phi_4": 0.3728302077056376,
+      "mean_phi_ring": 0.3000602624007161,
+      "mean_winner_phi": 0.44528609738988756,
+      "pos_states": 14,
+      "tie_states": 6,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.14285714285714285,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.8571428571428571,
+        "H2": 0.8571428571428571,
+        "H3": 0.8571428571428571,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.42857142857142855,
+        "H2": 0.42857142857142855,
+        "H3": 0.42857142857142855,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.1744149644668092,
+        "H1H3": 0.1744149644668092,
+        "H1A": 0.016428454829670976,
+        "H2H3": 0.17441496446680918,
+        "H2A": 0.016428454829670976,
+        "H3A": 0.016428454829670976,
+        "H1H2H3": 0.3000602624007161,
+        "H1H2A": 0.014559000744931794,
+        "H1H3A": 0.014559000744931794,
+        "H2H3A": 0.014559000744931794,
+        "H1H2H3A": 0.02330188798160235
+      }
+    },
+    {
+      "w": 0.25,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 83,
+      "min_raw_phi": -0.26225495764327167,
+      "min_raw_example": {
+        "w": 0.25,
+        "r": 1.0,
+        "rule": "XOR",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.26225495764327167
+      },
+      "mean_phi_4": 0.033453561392057546,
+      "max_phi_4": 0.3044529887455538,
+      "mean_phi_ring": 0.2899783435094483,
+      "mean_winner_phi": 0.48718623077500034,
+      "pos_states": 16,
+      "tie_states": 2,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.125,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.625,
+        "H2": 0.625,
+        "H3": 0.625,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 4,
+        "H1H3": 4,
+        "H2H3": 4,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.31112541573370933,
+        "H1H3": 0.31112541573370933,
+        "H1A": 0.04768662497092276,
+        "H2H3": 0.31112541573370933,
+        "H2A": 0.04768662497092276,
+        "H3A": 0.04768662497092277,
+        "H1H2H3": 0.2899783435094483,
+        "H1H2A": 0.026720693535646402,
+        "H1H3A": 0.026720693535646454,
+        "H2H3A": 0.026720693535646434,
+        "H1H2H3A": 0.033453561392057546
+      }
+    },
+    {
+      "w": 0.25,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 50,
+      "min_raw_phi": -0.08583449016008013,
+      "min_raw_example": {
+        "w": 0.25,
+        "r": 1.0,
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "H1H2H3A",
+        "state": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "raw_phi": -0.08583449016008013
+      },
+      "mean_phi_4": 0.022038427802367443,
+      "max_phi_4": 0.17630742241893957,
+      "mean_phi_ring": 0.05954070279501895,
+      "mean_winner_phi": 0.2642308113418511,
+      "pos_states": 16,
+      "tie_states": 4,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 4,
+        "H1H3": 4,
+        "H2H3": 4
+      },
+      "subset_means": {
+        "H1H2": 0.20416435460975046,
+        "H1H3": 0.20416435460975046,
+        "H1A": 0.06076697229701074,
+        "H2H3": 0.20416435460975046,
+        "H2A": 0.060766972297010724,
+        "H3A": 0.06076697229701075,
+        "H1H2H3": 0.05954070279501895,
+        "H1H2A": 0.03173768801476724,
+        "H1H3A": 0.03173768801476723,
+        "H2H3A": 0.03173768801476723,
+        "H1H2H3A": 0.022038427802367443
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 0.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 6,
+      "min_raw_phi": -0.32924795772150794,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 0.0,
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "raw_phi": -0.32924795772150794
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.08737625282232273,
+      "mean_winner_phi": 0.15422151905826245,
+      "pos_states": 14,
+      "tie_states": 6,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.14285714285714285,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.8571428571428571,
+        "H2": 0.8571428571428571,
+        "H3": 0.8571428571428571,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.42857142857142855,
+        "H2": 0.42857142857142855,
+        "H3": 0.42857142857142855,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.07815151522804825,
+        "H1H3": 0.07815151522804825,
+        "H1A": 0.0,
+        "H2H3": 0.07815151522804828,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.08737625282232273,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 0.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.16166349399394792,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 0.0,
+        "rule": "XOR",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "raw_phi": -0.16166349399394792
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.11069881873269141,
+      "mean_winner_phi": 0.11069881873269141,
+      "pos_states": 8,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 8,
+      "unique_ring_rate_pos": 1.0,
+      "unique_ring_rate_all": 0.5,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3": 8
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.11069881873269141,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 0.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 4,
+      "min_raw_phi": -0.13922592042479134,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 0.0,
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "raw_phi": -0.13922592042479134
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.02345640086662771,
+      "mean_winner_phi": 0.13233806913508472,
+      "pos_states": 16,
+      "tie_states": 4,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 4,
+        "H1H3": 4,
+        "H2H3": 4
+      },
+      "subset_means": {
+        "H1H2": 0.10435125460272746,
+        "H1H3": 0.10435125460272746,
+        "H1A": 0.0,
+        "H2H3": 0.10435125460272747,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.02345640086662771,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 0.5,
+      "rule": "AND",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 41,
+      "min_raw_phi": -0.2076907306267014,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 0.5,
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "H1A",
+        "state": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "raw_phi": -0.2076907306267014
+      },
+      "mean_phi_4": 0.026498574135395723,
+      "max_phi_4": 0.42397718616633157,
+      "mean_phi_ring": 0.08977841769102449,
+      "mean_winner_phi": 0.15584450235568822,
+      "pos_states": 14,
+      "tie_states": 6,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.14285714285714285,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.8571428571428571,
+        "H2": 0.8571428571428571,
+        "H3": 0.8571428571428571,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.42857142857142855,
+        "H2": 0.42857142857142855,
+        "H3": 0.42857142857142855,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.06463880355518115,
+        "H1H3": 0.06463880355518115,
+        "H1A": 0.016226597350495253,
+        "H2H3": 0.06463880355518115,
+        "H2A": 0.016226597350495253,
+        "H3A": 0.016226597350495253,
+        "H1H2H3": 0.08977841769102449,
+        "H1H2A": 0.0175373293352643,
+        "H1H3A": 0.0175373293352643,
+        "H2H3A": 0.0175373293352643,
+        "H1H2H3A": 0.026498574135395723
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 0.5,
+      "rule": "XOR",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 44,
+      "min_raw_phi": -0.18525753583304713,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 0.5,
+        "rule": "XOR",
+        "eps": 0.05,
+        "subset": "H1A",
+        "state": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -0.18525753583304713
+      },
+      "mean_phi_4": 0.008457502012673247,
+      "max_phi_4": 0.13532003220277194,
+      "mean_phi_ring": 0.1130345347980432,
+      "mean_winner_phi": 0.1810592393139411,
+      "pos_states": 16,
+      "tie_states": 4,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 5,
+      "unique_ring_rate_pos": 0.3125,
+      "unique_ring_rate_all": 0.3125,
+      "node_inclusion_pos": {
+        "H1": 0.6875,
+        "H2": 0.8125,
+        "H3": 0.8125,
+        "A": 0.3125
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5625,
+        "H3": 0.625,
+        "A": 0.125
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 1,
+        "H1H3": 2,
+        "H2H3": 2,
+        "H2A": 1,
+        "H3A": 1,
+        "H1H2H3": 5
+      },
+      "subset_means": {
+        "H1H2": 0.056749729248476585,
+        "H1H3": 0.05674972924847657,
+        "H1A": 0.06487278762139159,
+        "H2H3": 0.0567497292484766,
+        "H2A": 0.09006255740575972,
+        "H3A": 0.0647465336373137,
+        "H1H2H3": 0.1130345347980432,
+        "H1H2A": 0.010137261039743179,
+        "H1H3A": 0.010137261039743183,
+        "H2H3A": 0.010137261039743193,
+        "H1H2H3A": 0.008457502012673247
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 0.5,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 49,
+      "min_raw_phi": -0.11951069377045066,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 0.5,
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "H1H2A",
+        "state": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "raw_phi": -0.11951069377045066
+      },
+      "mean_phi_4": 0.013157491163415504,
+      "max_phi_4": 0.10525992930732408,
+      "mean_phi_ring": 0.023867547310463012,
+      "mean_winner_phi": 0.1647604949310407,
+      "pos_states": 16,
+      "tie_states": 10,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.375
+      },
+      "node_inclusion_unique": {
+        "H1": 0.25,
+        "H2": 0.25,
+        "H3": 0.25,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.10357149094386131,
+        "H1H3": 0.10357149094386131,
+        "H1A": 0.07245615400589164,
+        "H2H3": 0.10357149094386131,
+        "H2A": 0.07245615400589163,
+        "H3A": 0.07245615400589164,
+        "H1H2H3": 0.023867547310463012,
+        "H1H2A": 0.041245340870279784,
+        "H1H3A": 0.04124534087027979,
+        "H2H3A": 0.0412453408702798,
+        "H1H2H3A": 0.013157491163415504
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 31,
+      "min_raw_phi": -0.26265959556996366,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 1.0,
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "raw_phi": -0.26265959556996366
+      },
+      "mean_phi_4": 0.05955260181264982,
+      "max_phi_4": 0.9528416290023971,
+      "mean_phi_ring": 0.09514639642994158,
+      "mean_winner_phi": 0.22599441695711472,
+      "pos_states": 14,
+      "tie_states": 3,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.07142857142857142,
+      "unique_4_rate_all": 0.0625,
+      "unique_ring_wins": 1,
+      "unique_ring_rate_pos": 0.07142857142857142,
+      "unique_ring_rate_all": 0.0625,
+      "node_inclusion_pos": {
+        "H1": 0.7142857142857143,
+        "H2": 0.7142857142857143,
+        "H3": 0.7142857142857143,
+        "A": 0.2857142857142857
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.2857142857142857
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H1A": 1,
+        "H2H3": 2,
+        "H2A": 1,
+        "H3A": 1,
+        "H1H2H3": 1,
+        "H1H2H3A": 1
+      },
+      "subset_means": {
+        "H1H2": 0.08217987281659456,
+        "H1H3": 0.08217987281659456,
+        "H1A": 0.042597260715038596,
+        "H2H3": 0.08217987281659456,
+        "H2A": 0.042597260715038596,
+        "H3A": 0.042597260715038596,
+        "H1H2H3": 0.09514639642994158,
+        "H1H2A": 0.037669411732463104,
+        "H1H3A": 0.037669411732463104,
+        "H2H3A": 0.037669411732463104,
+        "H1H2H3A": 0.05955260181264982
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 26,
+      "min_raw_phi": -0.12234410673928359,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 1.0,
+        "rule": "XOR",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.12234410673928359
+      },
+      "mean_phi_4": 0.06281087434369,
+      "max_phi_4": 1.00497398949904,
+      "mean_phi_ring": 0.11876535882990352,
+      "mean_winner_phi": 0.36995940765928537,
+      "pos_states": 16,
+      "tie_states": 2,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.0625,
+      "unique_4_rate_all": 0.0625,
+      "unique_ring_wins": 1,
+      "unique_ring_rate_pos": 0.0625,
+      "unique_ring_rate_all": 0.0625,
+      "node_inclusion_pos": {
+        "H1": 0.625,
+        "H2": 0.625,
+        "H3": 0.625,
+        "A": 0.75
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.625
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 1,
+        "H1H3": 1,
+        "H1A": 2,
+        "H2H3": 1,
+        "H2A": 2,
+        "H3A": 2,
+        "H1H2H3": 1,
+        "H1H2A": 1,
+        "H1H3A": 1,
+        "H2H3A": 1,
+        "H1H2H3A": 1
+      },
+      "subset_means": {
+        "H1H2": 0.11133424461867272,
+        "H1H3": 0.11133424461867272,
+        "H1A": 0.18413759735548946,
+        "H2H3": 0.11133424461867271,
+        "H2A": 0.1841375973554895,
+        "H3A": 0.18413759735548946,
+        "H1H2H3": 0.11876535882990352,
+        "H1H2A": 0.07431429331288417,
+        "H1H3A": 0.07431429331288417,
+        "H2H3A": 0.07431429331288417,
+        "H1H2H3A": 0.06281087434369
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 48,
+      "min_raw_phi": -0.19258362005421534,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 1.0,
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "H1H2H3A",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "raw_phi": -0.19258362005421534
+      },
+      "mean_phi_4": 0.014749505549940523,
+      "max_phi_4": 0.11799604439952424,
+      "mean_phi_ring": 0.024414574340774747,
+      "mean_winner_phi": 0.21031945541403207,
+      "pos_states": 16,
+      "tie_states": 10,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.375
+      },
+      "node_inclusion_unique": {
+        "H1": 0.25,
+        "H2": 0.25,
+        "H3": 0.25,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.10462967299499615,
+        "H1H3": 0.10462967299499615,
+        "H1A": 0.11219840411756453,
+        "H2H3": 0.10462967299499616,
+        "H2A": 0.11219840411756452,
+        "H3A": 0.11219840411756452,
+        "H1H2H3": 0.024414574340774747,
+        "H1H2A": 0.03449214293119501,
+        "H1H3A": 0.034492142931195,
+        "H2H3A": 0.034492142931195,
+        "H1H2H3A": 0.014749505549940523
+      }
+    },
+    {
+      "w": 0.75,
+      "r": 0.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 9,
+      "min_raw_phi": -0.08887789051571586,
+      "min_raw_example": {
+        "w": 0.75,
+        "r": 0.0,
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.08887789051571586
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.011695227033897785,
+      "mean_winner_phi": 0.05232557081547684,
+      "pos_states": 14,
+      "tie_states": 7,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 1,
+      "unique_ring_rate_pos": 0.07142857142857142,
+      "unique_ring_rate_all": 0.0625,
+      "node_inclusion_pos": {
+        "H1": 0.8571428571428571,
+        "H2": 0.8571428571428571,
+        "H3": 0.8571428571428571,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.35714285714285715,
+        "H2": 0.35714285714285715,
+        "H3": 0.35714285714285715,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2,
+        "H1H2H3": 1
+      },
+      "subset_means": {
+        "H1H2": 0.0255764939926363,
+        "H1H3": 0.0255764939926363,
+        "H1A": 0.0,
+        "H2H3": 0.025576493992636277,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.011695227033897785,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.75,
+      "r": 0.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 12,
+      "min_raw_phi": -0.05092375165346117,
+      "min_raw_example": {
+        "w": 0.75,
+        "r": 0.0,
+        "rule": "XOR",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "raw_phi": -0.05092375165346117
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.023132323086153615,
+      "mean_winner_phi": 0.023132323086153615,
+      "pos_states": 4,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 4,
+      "unique_ring_rate_pos": 1.0,
+      "unique_ring_rate_all": 0.25,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3": 4
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.023132323086153615,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.75,
+      "r": 0.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 12,
+      "min_raw_phi": -0.049998829571665994,
+      "min_raw_example": {
+        "w": 0.75,
+        "r": 0.0,
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "H1H2H3",
+        "state": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -0.049998829571665994
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.003964711730695434,
+      "mean_winner_phi": 0.04153383214109321,
+      "pos_states": 16,
+      "tie_states": 10,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.875,
+        "H2": 0.875,
+        "H3": 0.875,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.25,
+        "H2": 0.25,
+        "H3": 0.25,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.02870087439760534,
+        "H1H3": 0.028700874397605332,
+        "H1A": 0.0,
+        "H2H3": 0.028700874397605332,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.003964711730695434,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.75,
+      "r": 0.5,
+      "rule": "AND",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 45,
+      "min_raw_phi": -0.39143444639501496,
+      "min_raw_example": {
+        "w": 0.75,
+        "r": 0.5,
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "H2A",
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "raw_phi": -0.39143444639501496
+      },
+      "mean_phi_4": 0.035649840667789374,
+      "max_phi_4": 0.5643251993962176,
+      "mean_phi_ring": 0.011755052286572618,
+      "mean_winner_phi": 0.07348287948675415,
+      "pos_states": 14,
+      "tie_states": 7,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.07142857142857142,
+      "unique_4_rate_all": 0.0625,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.8571428571428571,
+        "H2": 0.8571428571428571,
+        "H3": 0.8571428571428571,
+        "A": 0.14285714285714285
+      },
+      "node_inclusion_unique": {
+        "H1": 0.35714285714285715,
+        "H2": 0.35714285714285715,
+        "H3": 0.35714285714285715,
+        "A": 0.07142857142857142
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2,
+        "H1H2H3A": 1
+      },
+      "subset_means": {
+        "H1H2": 0.023335070876351047,
+        "H1H3": 0.023335070876351057,
+        "H1A": 0.012380869146324634,
+        "H2H3": 0.023335070876351068,
+        "H2A": 0.012380869146324634,
+        "H3A": 0.012380869146324634,
+        "H1H2H3": 0.011755052286572618,
+        "H1H2A": 0.021479790385923025,
+        "H1H3A": 0.02147979038592303,
+        "H2H3A": 0.02147979038592303,
+        "H1H2H3A": 0.035649840667789374
+      }
+    },
+    {
+      "w": 0.75,
+      "r": 0.5,
+      "rule": "XOR",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 55,
+      "min_raw_phi": -0.29596990985698934,
+      "min_raw_example": {
+        "w": 0.75,
+        "r": 0.5,
+        "rule": "XOR",
+        "eps": 0.05,
+        "subset": "H2H3A",
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "raw_phi": -0.29596990985698934
+      },
+      "mean_phi_4": 0.032669717105268156,
+      "max_phi_4": 0.2550593810280398,
+      "mean_phi_ring": 0.023152738515423946,
+      "mean_winner_phi": 0.19208945117225865,
+      "pos_states": 16,
+      "tie_states": 5,
+      "unique_4_wins": 2,
+      "unique_4_rate_pos": 0.125,
+      "unique_4_rate_all": 0.125,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.625,
+        "H2": 0.625,
+        "H3": 0.625,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.375,
+        "H2": 0.375,
+        "H3": 0.375,
+        "A": 0.6875
+      },
+      "unique_wins_by_subset": {
+        "H1A": 2,
+        "H2A": 2,
+        "H3A": 2,
+        "H1H2A": 1,
+        "H1H3A": 1,
+        "H2H3A": 1,
+        "H1H2H3A": 2
+      },
+      "subset_means": {
+        "H1H2": 0.015495945205310883,
+        "H1H3": 0.015495945205310894,
+        "H1A": 0.10225887839730645,
+        "H2H3": 0.015495945205310894,
+        "H2A": 0.10225887839730645,
+        "H3A": 0.10225887839730646,
+        "H1H2H3": 0.023152738515423946,
+        "H1H2A": 0.01642563974122782,
+        "H1H3A": 0.016425639741227828,
+        "H2H3A": 0.016425639741227828,
+        "H1H2H3A": 0.032669717105268156
+      }
+    },
+    {
+      "w": 0.75,
+      "r": 0.5,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 54,
+      "min_raw_phi": -0.2293299679099871,
+      "min_raw_example": {
+        "w": 0.75,
+        "r": 0.5,
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "H1H3A",
+        "state": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "raw_phi": -0.2293299679099871
+      },
+      "mean_phi_4": 0.004861372601046407,
+      "max_phi_4": 0.038890980808371264,
+      "mean_phi_ring": 0.003985838375969403,
+      "mean_winner_phi": 0.13976316359827276,
+      "pos_states": 16,
+      "tie_states": 16,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.875
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.029209018278487237,
+        "H1H3": 0.02920901827848724,
+        "H1A": 0.0827227640259912,
+        "H2H3": 0.02920901827848724,
+        "H2A": 0.0827227640259912,
+        "H3A": 0.08272276402599124,
+        "H1H2H3": 0.003985838375969403,
+        "H1H2A": 0.031135375923949153,
+        "H1H3A": 0.031135375923949146,
+        "H2H3A": 0.03113537592394914,
+        "H1H2H3A": 0.004861372601046407
+      }
+    },
+    {
+      "w": 0.75,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 42,
+      "min_raw_phi": -0.2709912859020246,
+      "min_raw_example": {
+        "w": 0.75,
+        "r": 1.0,
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "H2H3A",
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "raw_phi": -0.2709912859020246
+      },
+      "mean_phi_4": 0.16819941670337574,
+      "max_phi_4": 2.683424383472097,
+      "mean_phi_ring": 0.011983987393198755,
+      "mean_winner_phi": 0.30799428964213627,
+      "pos_states": 14,
+      "tie_states": 4,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.07142857142857142,
+      "unique_4_rate_all": 0.0625,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.7142857142857143,
+        "H2": 0.7142857142857143,
+        "H3": 0.7142857142857143,
+        "A": 0.35714285714285715
+      },
+      "node_inclusion_unique": {
+        "H1": 0.42857142857142855,
+        "H2": 0.42857142857142855,
+        "H3": 0.42857142857142855,
+        "A": 0.2857142857142857
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H1A": 1,
+        "H2H3": 2,
+        "H2A": 1,
+        "H3A": 1,
+        "H1H2H3A": 1
+      },
+      "subset_means": {
+        "H1H2": 0.027382742726015628,
+        "H1H3": 0.027382742726015638,
+        "H1A": 0.07078045535973337,
+        "H2H3": 0.027382742726015638,
+        "H2A": 0.07078045535973337,
+        "H3A": 0.07078045535973337,
+        "H1H2H3": 0.011983987393198755,
+        "H1H2A": 0.09972650068535,
+        "H1H3A": 0.09972650068534998,
+        "H2H3A": 0.09972650068534997,
+        "H1H2H3A": 0.16819941670337574
+      }
+    },
+    {
+      "w": 0.75,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 48,
+      "min_raw_phi": -0.365905685493498,
+      "min_raw_example": {
+        "w": 0.75,
+        "r": 1.0,
+        "rule": "XOR",
+        "eps": 0.05,
+        "subset": "H1H2H3A",
+        "state": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.365905685493498
+      },
+      "mean_phi_4": 0.06298804794594354,
+      "max_phi_4": 0.5039629101962905,
+      "mean_phi_ring": 0.023191526267884614,
+      "mean_winner_phi": 0.3444690690371735,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 4,
+      "unique_4_rate_pos": 0.25,
+      "unique_4_rate_all": 0.25,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 1.0
+      },
+      "unique_wins_by_subset": {
+        "H1A": 4,
+        "H2A": 4,
+        "H3A": 4,
+        "H1H2H3A": 4
+      },
+      "subset_means": {
+        "H1H2": 0.02639251372238893,
+        "H1H3": 0.02639251372238894,
+        "H1A": 0.17921221318632463,
+        "H2H3": 0.02639251372238894,
+        "H2A": 0.17921221318632466,
+        "H3A": 0.17921221318632458,
+        "H1H2H3": 0.023191526267884614,
+        "H1H2A": 0.07315792515922834,
+        "H1H3A": 0.07315792515922835,
+        "H2H3A": 0.07315792515922835,
+        "H1H2H3A": 0.06298804794594354
+      }
+    },
+    {
+      "w": 0.75,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 54,
+      "min_raw_phi": -0.2735554836224765,
+      "min_raw_example": {
+        "w": 0.75,
+        "r": 1.0,
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "H2H3A",
+        "state": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "raw_phi": -0.2735554836224765
+      },
+      "mean_phi_4": 0.006292417874891281,
+      "max_phi_4": 0.05033934299913025,
+      "mean_phi_ring": 0.004019852079636274,
+      "mean_winner_phi": 0.18775574426355968,
+      "pos_states": 16,
+      "tie_states": 16,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.875
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.030318413539646136,
+        "H1H3": 0.03031841353964613,
+        "H1A": 0.11471781780284918,
+        "H2H3": 0.03031841353964613,
+        "H2A": 0.11471781780284918,
+        "H3A": 0.11471781780284912,
+        "H1H2H3": 0.004019852079636274,
+        "H1H2A": 0.02801763060256443,
+        "H1H3A": 0.028017630602564396,
+        "H2H3A": 0.028017630602564403,
+        "H1H2H3A": 0.006292417874891281
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 0.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 0.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 0.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 0.5,
+      "rule": "AND",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 16,
+      "min_raw_phi": -1.1342039017987542,
+      "min_raw_example": {
+        "w": 1.0,
+        "r": 0.5,
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "H1H2H3A",
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "raw_phi": -1.1342039017987542
+      },
+      "mean_phi_4": 0.010302864464487657,
+      "max_phi_4": 0.1648458314318025,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.09556552102357138,
+      "pos_states": 8,
+      "tie_states": 1,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.125,
+      "unique_4_rate_all": 0.0625,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.375,
+        "H2": 0.375,
+        "H3": 0.375,
+        "A": 0.875
+      },
+      "unique_wins_by_subset": {
+        "H1A": 2,
+        "H2A": 2,
+        "H3A": 2,
+        "H1H2H3A": 1
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.03658769196514165,
+        "H2H3": 0.0,
+        "H2A": 0.03658769196514165,
+        "H3A": 0.03658769196514165,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.008564654866458308,
+        "H1H3A": 0.008564654866458308,
+        "H2H3A": 0.008564654866458308,
+        "H1H2H3A": 0.010302864464487657
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 0.5,
+      "rule": "XOR",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 24,
+      "min_raw_phi": -0.6020994671983351,
+      "min_raw_example": {
+        "w": 1.0,
+        "r": 0.5,
+        "rule": "XOR",
+        "eps": 0.05,
+        "subset": "H1H2A",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.6020994671983351
+      },
+      "mean_phi_4": 0.032476703722572366,
+      "max_phi_4": 0.19594661128405627,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.032476703722572366,
+      "pos_states": 4,
+      "tie_states": 0,
+      "unique_4_wins": 4,
+      "unique_4_rate_pos": 1.0,
+      "unique_4_rate_all": 0.25,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 1.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3A": 4
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 9.814768703303045e-18,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.032476703722572366
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 0.5,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 26,
+      "min_raw_phi": -0.7268732015665876,
+      "min_raw_example": {
+        "w": 1.0,
+        "r": 0.5,
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "H1H2A",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.7268732015665876
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.1282090486211373,
+      "pos_states": 12,
+      "tie_states": 12,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.6666666666666666,
+        "H2": 0.6666666666666666,
+        "H3": 0.6666666666666666,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.08547269908075819,
+        "H2H3": 0.0,
+        "H2A": 0.08547269908075819,
+        "H3A": 0.08547269908075819,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.016660696161230067,
+        "H1H3A": 0.016660696161230067,
+        "H2H3A": 0.016660696161230067,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 19,
+      "min_raw_phi": -1.6633274079914266,
+      "min_raw_example": {
+        "w": 1.0,
+        "r": 1.0,
+        "rule": "AND",
+        "eps": 0.05,
+        "subset": "H1H2H3A",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "raw_phi": -1.6633274079914266
+      },
+      "mean_phi_4": 0.11633464515993502,
+      "max_phi_4": 1.8613543225589604,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.2810416998473707,
+      "pos_states": 8,
+      "tie_states": 1,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.125,
+      "unique_4_rate_all": 0.0625,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.375,
+        "H2": 0.375,
+        "H3": 0.375,
+        "A": 0.875
+      },
+      "unique_wins_by_subset": {
+        "H1A": 2,
+        "H2A": 2,
+        "H3A": 2,
+        "H1H2H3A": 1
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.10755181710768319,
+        "H2H3": 0.0,
+        "H2A": 0.10755181710768319,
+        "H3A": 0.10755181710768319,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.09233707980388063,
+        "H1H3A": 0.09233707980388063,
+        "H2H3A": 0.09233707980388063,
+        "H1H2H3A": 0.11633464515993502
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 12,
+      "min_raw_phi": -0.5405814075972137,
+      "min_raw_example": {
+        "w": 1.0,
+        "r": 1.0,
+        "rule": "XOR",
+        "eps": 0.05,
+        "subset": "H1H2H3A",
+        "state": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -0.5405814075972137
+      },
+      "mean_phi_4": 0.05497320072233307,
+      "max_phi_4": 0.21989280288933236,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.054973200722333075,
+      "pos_states": 4,
+      "tie_states": 0,
+      "unique_4_wins": 4,
+      "unique_4_rate_pos": 1.0,
+      "unique_4_rate_all": 0.25,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 1.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3A": 4
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 9.510172433200535e-18,
+        "H2H3": 0.0,
+        "H2A": 9.510172433200535e-18,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 4.991526967701939e-18,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.05497320072233307
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 30,
+      "min_raw_phi": -0.7495100264089616,
+      "min_raw_example": {
+        "w": 1.0,
+        "r": 1.0,
+        "rule": "MAJ",
+        "eps": 0.05,
+        "subset": "H1H2H3A",
+        "state": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -0.7495100264089616
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.18853992428132127,
+      "pos_states": 12,
+      "tie_states": 12,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.6666666666666666,
+        "H2": 0.6666666666666666,
+        "H3": 0.6666666666666666,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.1256932828542142,
+        "H2H3": 0.0,
+        "H2A": 0.1256932828542142,
+        "H3A": 0.1256932828542142,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.01982882401506864,
+        "H1H3A": 0.01982882401506864,
+        "H2H3A": 0.01982882401506864,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.0,
+      "rule": "AND",
+      "eps": 0.0,
+      "sia_calls": 176,
+      "unreachable_count": 96,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.75,
+      "mean_winner_phi": 0.75,
+      "pos_states": 2,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 1.0,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.25,
+        "H1H3": 0.25,
+        "H1A": 0.0,
+        "H2H3": 0.25,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.75,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.0,
+      "rule": "AND",
+      "eps": 0.01,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 6,
+      "min_raw_phi": -1.3971909810138796,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 0.0,
+        "rule": "AND",
+        "eps": 0.01,
+        "subset": "H1H2H3",
+        "state": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -1.3971909810138796
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.7120531733313843,
+      "mean_winner_phi": 0.8703878112081158,
+      "pos_states": 14,
+      "tie_states": 6,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.14285714285714285,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.8571428571428571,
+        "H2": 0.8571428571428571,
+        "H3": 0.8571428571428571,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.42857142857142855,
+        "H2": 0.42857142857142855,
+        "H3": 0.42857142857142855,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.3465759397463262,
+        "H1H3": 0.3465759397463262,
+        "H1A": 0.0,
+        "H2H3": 0.3465759397463262,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.7120531733313843,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.0,
+      "rule": "AND",
+      "eps": 0.15,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 6,
+      "min_raw_phi": -0.25994769908808635,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 0.0,
+        "rule": "AND",
+        "eps": 0.15,
+        "subset": "H1H2H3",
+        "state": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -0.25994769908808635
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.31942709080479986,
+      "mean_winner_phi": 0.4177026833126976,
+      "pos_states": 14,
+      "tie_states": 6,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.14285714285714285,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.8571428571428571,
+        "H2": 0.8571428571428571,
+        "H3": 0.8571428571428571,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.42857142857142855,
+        "H2": 0.42857142857142855,
+        "H3": 0.42857142857142855,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.1943563908733677,
+        "H1H3": 0.1943563908733677,
+        "H1A": 0.0,
+        "H2H3": 0.1943563908733677,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.31942709080479986,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.0,
+      "rule": "AND",
+      "eps": 0.3,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 6,
+      "min_raw_phi": -0.08473682276943063,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 0.0,
+        "rule": "AND",
+        "eps": 0.3,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "raw_phi": -0.08473682276943063
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.10384602684965927,
+      "mean_winner_phi": 0.16614456775539513,
+      "pos_states": 14,
+      "tie_states": 6,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.14285714285714285,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.8571428571428571,
+        "H2": 0.8571428571428571,
+        "H3": 0.8571428571428571,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.42857142857142855,
+        "H2": 0.42857142857142855,
+        "H3": 0.42857142857142855,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.07937758471658676,
+        "H1H3": 0.07937758471658676,
+        "H1A": 0.0,
+        "H2H3": 0.07937758471658678,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.10384602684965927,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.0,
+      "rule": "AND",
+      "eps": 0.5,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.0,
+      "rule": "XOR",
+      "eps": 0.0,
+      "sia_calls": 176,
+      "unreachable_count": 88,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.75,
+      "mean_winner_phi": 0.75,
+      "pos_states": 8,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 8,
+      "unique_ring_rate_pos": 1.0,
+      "unique_ring_rate_all": 0.5,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3": 8
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.75,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.0,
+      "rule": "XOR",
+      "eps": 0.01,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.6121217365179222,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 0.0,
+        "rule": "XOR",
+        "eps": 0.01,
+        "subset": "H1H2H3",
+        "state": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.6121217365179222
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.738899152189273,
+      "mean_winner_phi": 0.738899152189273,
+      "pos_states": 8,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 8,
+      "unique_ring_rate_pos": 1.0,
+      "unique_ring_rate_all": 0.5,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3": 8
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.738899152189273,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.0,
+      "rule": "XOR",
+      "eps": 0.15,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.03396345508917406,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 0.0,
+        "rule": "XOR",
+        "eps": 0.15,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -0.03396345508917406
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.5250938489689092,
+      "mean_winner_phi": 0.5250938489689092,
+      "pos_states": 8,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 8,
+      "unique_ring_rate_pos": 1.0,
+      "unique_ring_rate_all": 0.5,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3": 8
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.5250938489689092,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.0,
+      "rule": "XOR",
+      "eps": 0.3,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.1157413913914875,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 0.0,
+        "rule": "XOR",
+        "eps": 0.3,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.1157413913914875
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.23472941971718925,
+      "mean_winner_phi": 0.23472941971718925,
+      "pos_states": 8,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 8,
+      "unique_ring_rate_pos": 1.0,
+      "unique_ring_rate_all": 0.5,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3": 8
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.23472941971718925,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.0,
+      "rule": "XOR",
+      "eps": 0.5,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.0,
+      "rule": "MAJ",
+      "eps": 0.0,
+      "sia_calls": 176,
+      "unreachable_count": 12,
+      "neg_raw_count": 6,
+      "min_raw_phi": -0.056641667147437486,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 0.0,
+        "rule": "MAJ",
+        "eps": 0.0,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.056641667147437486
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.1185821426510982,
+      "mean_winner_phi": 0.39527380883699403,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 4,
+      "unique_ring_rate_pos": 0.25,
+      "unique_ring_rate_all": 0.25,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 4,
+        "H1H3": 4,
+        "H2H3": 4,
+        "H1H2H3": 4
+      },
+      "subset_means": {
+        "H1H2": 0.30191037702093565,
+        "H1H3": 0.30191037702093565,
+        "H1A": 0.0,
+        "H2H3": 0.3019103770209356,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.1185821426510982,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.0,
+      "rule": "MAJ",
+      "eps": 0.01,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 6,
+      "min_raw_phi": -0.05378108591896596,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 0.0,
+        "rule": "MAJ",
+        "eps": 0.01,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.05378108591896596
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.11567898124475678,
+      "mean_winner_phi": 0.3897654871481292,
+      "pos_states": 16,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 4,
+      "unique_ring_rate_pos": 0.25,
+      "unique_ring_rate_all": 0.25,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 4,
+        "H1H3": 4,
+        "H2H3": 4,
+        "H1H2H3": 4
+      },
+      "subset_means": {
+        "H1H2": 0.29703466324199457,
+        "H1H3": 0.29703466324199457,
+        "H1A": 0.0,
+        "H2H3": 0.29703466324199457,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.11567898124475678,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.0,
+      "rule": "MAJ",
+      "eps": 0.15,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.0243095321825784,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 0.0,
+        "rule": "MAJ",
+        "eps": 0.15,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.0243095321825784
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.07467745159660863,
+      "mean_winner_phi": 0.2968884007116392,
+      "pos_states": 16,
+      "tie_states": 4,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 4,
+        "H1H3": 4,
+        "H2H3": 4
+      },
+      "subset_means": {
+        "H1H2": 0.22090791119844347,
+        "H1H3": 0.2209079111984435,
+        "H1A": 0.0,
+        "H2H3": 0.22090791119844347,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.07467745159660863,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.0,
+      "rule": "MAJ",
+      "eps": 0.3,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 10,
+      "min_raw_phi": -0.007408695090662109,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 0.0,
+        "rule": "MAJ",
+        "eps": 0.3,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "raw_phi": -0.007408695090662109
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.03405383951714355,
+      "mean_winner_phi": 0.1640429842234764,
+      "pos_states": 16,
+      "tie_states": 4,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 4,
+        "H1H3": 4,
+        "H2H3": 4
+      },
+      "subset_means": {
+        "H1H2": 0.12247963423551424,
+        "H1H3": 0.12247963423551424,
+        "H1A": 0.0,
+        "H2H3": 0.12247963423551425,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.03405383951714355,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 0.0,
+      "rule": "MAJ",
+      "eps": 0.5,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.0,
+      "sia_calls": 176,
+      "unreachable_count": 136,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.375,
+      "mean_winner_phi": 0.375,
+      "pos_states": 1,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 1,
+      "unique_ring_rate_pos": 1.0,
+      "unique_ring_rate_all": 0.0625,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3": 1
+      },
+      "subset_means": {
+        "H1H2": 0.125,
+        "H1H3": 0.125,
+        "H1A": 0.0,
+        "H2H3": 0.125,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.375,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.01,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 6,
+      "min_raw_phi": -1.3971909810138745,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 1.0,
+        "rule": "AND",
+        "eps": 0.01,
+        "subset": "H1H2H3",
+        "state": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -1.3971909810138745
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.7120531733313843,
+      "mean_winner_phi": 0.9404731224158711,
+      "pos_states": 14,
+      "tie_states": 6,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.14285714285714285,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.8571428571428571,
+        "H2": 0.8571428571428571,
+        "H3": 0.8571428571428571,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.42857142857142855,
+        "H2": 0.42857142857142855,
+        "H3": 0.42857142857142855,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.3930422937941697,
+        "H1H3": 0.3930422937941697,
+        "H1A": 0.0,
+        "H2H3": 0.3930422937941697,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.7120531733313843,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.15,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 6,
+      "min_raw_phi": -0.25994769908808635,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 1.0,
+        "rule": "AND",
+        "eps": 0.15,
+        "subset": "H1H2H3",
+        "state": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -0.25994769908808635
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.31942709080479986,
+      "mean_winner_phi": 0.44054988358037606,
+      "pos_states": 14,
+      "tie_states": 6,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.14285714285714285,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.8571428571428571,
+        "H2": 0.8571428571428571,
+        "H3": 0.8571428571428571,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.42857142857142855,
+        "H2": 0.42857142857142855,
+        "H3": 0.42857142857142855,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.2048281360304381,
+        "H1H3": 0.20482813603043815,
+        "H1A": 0.0,
+        "H2H3": 0.20482813603043815,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.31942709080479986,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.3,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 6,
+      "min_raw_phi": -0.08473682276943066,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 1.0,
+        "rule": "AND",
+        "eps": 0.3,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "raw_phi": -0.08473682276943066
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.10384602684965927,
+      "mean_winner_phi": 0.16988943492637548,
+      "pos_states": 14,
+      "tie_states": 6,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.14285714285714285,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.8571428571428571,
+        "H2": 0.8571428571428571,
+        "H3": 0.8571428571428571,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.42857142857142855,
+        "H2": 0.42857142857142855,
+        "H3": 0.42857142857142855,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.08106686186498802,
+        "H1H3": 0.08106686186498799,
+        "H1A": 0.0,
+        "H2H3": 0.08106686186498799,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.10384602684965927,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.5,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.0,
+      "sia_calls": 176,
+      "unreachable_count": 100,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.75,
+      "mean_winner_phi": 1.0,
+      "pos_states": 8,
+      "tie_states": 8,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 1.0,
+        "H1H3": 1.0,
+        "H1A": 0.0,
+        "H2H3": 1.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.75,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.01,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.6121217365179266,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 1.0,
+        "rule": "XOR",
+        "eps": 0.01,
+        "subset": "H1H2H3",
+        "state": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "raw_phi": -0.6121217365179266
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.738899152189273,
+      "mean_winner_phi": 1.1069621889017183,
+      "pos_states": 16,
+      "tie_states": 16,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 1.106962188901718,
+        "H1H3": 1.1069621889017178,
+        "H1A": 0.0,
+        "H2H3": 1.106962188901718,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.738899152189273,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.15,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.033963455089174026,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 1.0,
+        "rule": "XOR",
+        "eps": 0.15,
+        "subset": "H1H2H3",
+        "state": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "raw_phi": -0.033963455089174026
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.5250938489689092,
+      "mean_winner_phi": 0.595298862839106,
+      "pos_states": 16,
+      "tie_states": 8,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 8,
+      "unique_ring_rate_pos": 0.5,
+      "unique_ring_rate_all": 0.5,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3": 8
+      },
+      "subset_means": {
+        "H1H2": 0.3377121967301596,
+        "H1H3": 0.3377121967301596,
+        "H1A": 0.0,
+        "H2H3": 0.3377121967301596,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.5250938489689092,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.3,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 8,
+      "min_raw_phi": -0.11574139139148751,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 1.0,
+        "rule": "XOR",
+        "eps": 0.3,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "raw_phi": -0.11574139139148751
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.23472941971718925,
+      "mean_winner_phi": 0.25044508646259506,
+      "pos_states": 16,
+      "tie_states": 8,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 8,
+      "unique_ring_rate_pos": 0.5,
+      "unique_ring_rate_all": 0.5,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3": 8
+      },
+      "subset_means": {
+        "H1H2": 0.04999505577875033,
+        "H1H3": 0.04999505577875031,
+        "H1A": 0.0,
+        "H2H3": 0.04999505577875031,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.23472941971718925,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.5,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.0,
+      "sia_calls": 176,
+      "unreachable_count": 40,
+      "neg_raw_count": 6,
+      "min_raw_phi": -0.056641667147437486,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 1.0,
+        "rule": "MAJ",
+        "eps": 0.0,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.056641667147437486
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0592910713255491,
+      "mean_winner_phi": 0.3359827375114449,
+      "pos_states": 14,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.14285714285714285,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.7142857142857143,
+        "H2": 0.7142857142857143,
+        "H3": 0.7142857142857143,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.7142857142857143,
+        "H2": 0.7142857142857143,
+        "H3": 0.7142857142857143,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 4,
+        "H1H3": 4,
+        "H2H3": 4,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.24895015361797257,
+        "H1H3": 0.24895015361797257,
+        "H1A": 0.0,
+        "H2H3": 0.24895015361797257,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0592910713255491,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.01,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 5,
+      "min_raw_phi": -0.05378108591896596,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 1.0,
+        "rule": "MAJ",
+        "eps": 0.01,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "raw_phi": -0.05378108591896596
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.11567898124475674,
+      "mean_winner_phi": 0.3942496274927466,
+      "pos_states": 16,
+      "tie_states": 2,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.125,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.625,
+        "H2": 0.625,
+        "H3": 0.625,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 4,
+        "H1H3": 4,
+        "H2H3": 4,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.3067512063282637,
+        "H1H3": 0.3067512063282637,
+        "H1A": 0.0,
+        "H2H3": 0.3067512063282637,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.11567898124475674,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.15,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 6,
+      "min_raw_phi": -0.0243095321825784,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 1.0,
+        "rule": "MAJ",
+        "eps": 0.15,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.0243095321825784
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0746774515966086,
+      "mean_winner_phi": 0.30178767030682063,
+      "pos_states": 16,
+      "tie_states": 4,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 4,
+        "H1H3": 4,
+        "H2H3": 4
+      },
+      "subset_means": {
+        "H1H2": 0.22476230154653937,
+        "H1H3": 0.22476230154653937,
+        "H1A": 0.0,
+        "H2H3": 0.22476230154653937,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0746774515966086,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.3,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 10,
+      "min_raw_phi": -0.007408695090662076,
+      "min_raw_example": {
+        "w": 0.0,
+        "r": 1.0,
+        "rule": "MAJ",
+        "eps": 0.3,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "raw_phi": -0.007408695090662076
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.03405383951714355,
+      "mean_winner_phi": 0.1644153409740157,
+      "pos_states": 16,
+      "tie_states": 4,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 4,
+        "H1H3": 4,
+        "H2H3": 4
+      },
+      "subset_means": {
+        "H1H2": 0.12285199098605354,
+        "H1H3": 0.12285199098605354,
+        "H1A": 0.0,
+        "H2H3": 0.12285199098605354,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.03405383951714355,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.0,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.5,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.0,
+      "sia_calls": 176,
+      "unreachable_count": 39,
+      "neg_raw_count": 23,
+      "min_raw_phi": -0.8073549220576042,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 1.0,
+        "rule": "AND",
+        "eps": 0.0,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "raw_phi": -0.8073549220576042
+      },
+      "mean_phi_4": 0.06917291654647396,
+      "max_phi_4": 1.1067666647435834,
+      "mean_phi_ring": 0.0657588986621199,
+      "mean_winner_phi": 0.24742065426501614,
+      "pos_states": 14,
+      "tie_states": 4,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.07142857142857142,
+      "unique_4_rate_all": 0.0625,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.7142857142857143,
+        "H2": 0.7142857142857143,
+        "H3": 0.7142857142857143,
+        "A": 0.2857142857142857
+      },
+      "node_inclusion_unique": {
+        "H1": 0.42857142857142855,
+        "H2": 0.42857142857142855,
+        "H3": 0.42857142857142855,
+        "A": 0.2857142857142857
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H1A": 1,
+        "H2H3": 2,
+        "H2A": 1,
+        "H3A": 1,
+        "H1H2H3A": 1
+      },
+      "subset_means": {
+        "H1H2": 0.09765701478438822,
+        "H1H3": 0.09765701478438822,
+        "H1A": 0.04775697443217271,
+        "H2H3": 0.09765701478438822,
+        "H2A": 0.04775697443217271,
+        "H3A": 0.04775697443217271,
+        "H1H2H3": 0.0657588986621199,
+        "H1H2A": 0.04200061950054074,
+        "H1H3A": 0.04200061950054074,
+        "H2H3A": 0.04200061950054074,
+        "H1H2H3A": 0.06917291654647396
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.01,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 34,
+      "min_raw_phi": -0.5048200470812801,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 1.0,
+        "rule": "AND",
+        "eps": 0.01,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "raw_phi": -0.5048200470812801
+      },
+      "mean_phi_4": 0.06736100134925474,
+      "max_phi_4": 1.0777760215880758,
+      "mean_phi_ring": 0.10894600432912444,
+      "mean_winner_phi": 0.2688757250962871,
+      "pos_states": 14,
+      "tie_states": 3,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.07142857142857142,
+      "unique_4_rate_all": 0.0625,
+      "unique_ring_wins": 1,
+      "unique_ring_rate_pos": 0.07142857142857142,
+      "unique_ring_rate_all": 0.0625,
+      "node_inclusion_pos": {
+        "H1": 0.7142857142857143,
+        "H2": 0.7142857142857143,
+        "H3": 0.7142857142857143,
+        "A": 0.2857142857142857
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.2857142857142857
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H1A": 1,
+        "H2H3": 2,
+        "H2A": 1,
+        "H3A": 1,
+        "H1H2H3": 1,
+        "H1H2H3A": 1
+      },
+      "subset_means": {
+        "H1H2": 0.09387153684137026,
+        "H1H3": 0.09387153684137026,
+        "H1A": 0.0467233690075986,
+        "H2H3": 0.09387153684137026,
+        "H2A": 0.0467233690075986,
+        "H3A": 0.0467233690075986,
+        "H1H2H3": 0.10894600432912444,
+        "H1H2A": 0.0411916170835895,
+        "H1H3A": 0.0411916170835895,
+        "H2H3A": 0.0411916170835895,
+        "H1H2H3A": 0.06736100134925474
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.15,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 30,
+      "min_raw_phi": -0.06591505483600826,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 1.0,
+        "rule": "AND",
+        "eps": 0.15,
+        "subset": "H1H2H3A",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "raw_phi": -0.06591505483600826
+      },
+      "mean_phi_4": 0.03255120104985296,
+      "max_phi_4": 0.5208192167976473,
+      "mean_phi_ring": 0.06550159929841551,
+      "mean_winner_phi": 0.1550685516322836,
+      "pos_states": 14,
+      "tie_states": 3,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 2,
+      "unique_ring_rate_pos": 0.14285714285714285,
+      "unique_ring_rate_all": 0.125,
+      "node_inclusion_pos": {
+        "H1": 0.7142857142857143,
+        "H2": 0.7142857142857143,
+        "H3": 0.7142857142857143,
+        "A": 0.21428571428571427
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.21428571428571427
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H1A": 1,
+        "H2H3": 2,
+        "H2A": 1,
+        "H3A": 1,
+        "H1H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.0601667236955635,
+        "H1H3": 0.06016672369556349,
+        "H1A": 0.032029555215762166,
+        "H2H3": 0.0601667236955635,
+        "H2A": 0.03202955521576215,
+        "H3A": 0.03202955521576215,
+        "H1H2H3": 0.06550159929841551,
+        "H1H2A": 0.026661080152790666,
+        "H1H3A": 0.02666108015279067,
+        "H2H3A": 0.02666108015279067,
+        "H1H2H3A": 0.03255120104985296
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.3,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 31,
+      "min_raw_phi": -0.14513366489285628,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 1.0,
+        "rule": "AND",
+        "eps": 0.3,
+        "subset": "H1H2H3A",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "raw_phi": -0.14513366489285628
+      },
+      "mean_phi_4": 0.028696298238699645,
+      "max_phi_4": 0.4591407718191943,
+      "mean_phi_ring": 0.030647564937666544,
+      "mean_winner_phi": 0.08596001779444709,
+      "pos_states": 14,
+      "tie_states": 3,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.07142857142857142,
+      "unique_4_rate_all": 0.0625,
+      "unique_ring_wins": 1,
+      "unique_ring_rate_pos": 0.07142857142857142,
+      "unique_ring_rate_all": 0.0625,
+      "node_inclusion_pos": {
+        "H1": 0.7142857142857143,
+        "H2": 0.7142857142857143,
+        "H3": 0.7142857142857143,
+        "A": 0.2857142857142857
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.2857142857142857
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H1A": 1,
+        "H2H3": 2,
+        "H2A": 1,
+        "H3A": 1,
+        "H1H2H3": 1,
+        "H1H2H3A": 1
+      },
+      "subset_means": {
+        "H1H2": 0.030714094085710467,
+        "H1H3": 0.030714094085710467,
+        "H1A": 0.015480793858577438,
+        "H2H3": 0.030714094085710467,
+        "H2A": 0.015480793858577433,
+        "H3A": 0.015480793858577433,
+        "H1H2H3": 0.030647564937666544,
+        "H1H2A": 0.01944575753677353,
+        "H1H3A": 0.019445757536773536,
+        "H2H3A": 0.019445757536773522,
+        "H1H2H3A": 0.028696298238699645
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.5,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.0,
+      "sia_calls": 176,
+      "unreachable_count": 1,
+      "neg_raw_count": 25,
+      "min_raw_phi": -0.14300092544279389,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 1.0,
+        "rule": "XOR",
+        "eps": 0.0,
+        "subset": "H1H2H3",
+        "state": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.14300092544279389
+      },
+      "mean_phi_4": 0.07483708326121771,
+      "max_phi_4": 1.1973933321794834,
+      "mean_phi_ring": 0.13536179387902514,
+      "mean_winner_phi": 0.40918723562580517,
+      "pos_states": 16,
+      "tie_states": 2,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.0625,
+      "unique_4_rate_all": 0.0625,
+      "unique_ring_wins": 1,
+      "unique_ring_rate_pos": 0.0625,
+      "unique_ring_rate_all": 0.0625,
+      "node_inclusion_pos": {
+        "H1": 0.625,
+        "H2": 0.625,
+        "H3": 0.625,
+        "A": 0.75
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.625
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 1,
+        "H1H3": 1,
+        "H1A": 2,
+        "H2H3": 1,
+        "H2A": 2,
+        "H3A": 2,
+        "H1H2H3": 1,
+        "H1H2A": 1,
+        "H1H3A": 1,
+        "H2H3A": 1,
+        "H1H2H3A": 1
+      },
+      "subset_means": {
+        "H1H2": 0.1684556566806113,
+        "H1H3": 0.1684556566806113,
+        "H1A": 0.2104427025368923,
+        "H2H3": 0.1684556566806113,
+        "H2A": 0.2104427025368923,
+        "H3A": 0.21044270253689232,
+        "H1H2H3": 0.13536179387902514,
+        "H1H2A": 0.07171819462732097,
+        "H1H3A": 0.07171819462732096,
+        "H2H3A": 0.07171819462732096,
+        "H1H2H3A": 0.07483708326121771
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.01,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 26,
+      "min_raw_phi": -0.1385425708110858,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 1.0,
+        "rule": "XOR",
+        "eps": 0.01,
+        "subset": "H1H2H3",
+        "state": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.1385425708110858
+      },
+      "mean_phi_4": 0.07238853392865383,
+      "max_phi_4": 1.1582165428584605,
+      "mean_phi_ring": 0.13199295600126146,
+      "mean_winner_phi": 0.3898804186551267,
+      "pos_states": 16,
+      "tie_states": 2,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.0625,
+      "unique_4_rate_all": 0.0625,
+      "unique_ring_wins": 1,
+      "unique_ring_rate_pos": 0.0625,
+      "unique_ring_rate_all": 0.0625,
+      "node_inclusion_pos": {
+        "H1": 0.625,
+        "H2": 0.625,
+        "H3": 0.625,
+        "A": 0.75
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.625
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 1,
+        "H1H3": 1,
+        "H1A": 2,
+        "H2H3": 1,
+        "H2A": 2,
+        "H3A": 2,
+        "H1H2H3": 1,
+        "H1H2A": 1,
+        "H1H3A": 1,
+        "H2H3A": 1,
+        "H1H2H3A": 1
+      },
+      "subset_means": {
+        "H1H2": 0.1551052200039672,
+        "H1H3": 0.1551052200039672,
+        "H1A": 0.2053429922735924,
+        "H2H3": 0.15510522000396718,
+        "H2A": 0.20534299227359243,
+        "H3A": 0.20534299227359237,
+        "H1H2H3": 0.13199295600126146,
+        "H1H2A": 0.06842118680860361,
+        "H1H3A": 0.06842118680860362,
+        "H2H3A": 0.0684211868086036,
+        "H1H2H3A": 0.07238853392865383
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.15,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 26,
+      "min_raw_phi": -0.07569197889108394,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 1.0,
+        "rule": "XOR",
+        "eps": 0.15,
+        "subset": "H1H2A",
+        "state": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "raw_phi": -0.07569197889108394
+      },
+      "mean_phi_4": 0.04078849326381663,
+      "max_phi_4": 0.6526158922210661,
+      "mean_phi_ring": 0.08726790224542982,
+      "mean_winner_phi": 0.18303170362373328,
+      "pos_states": 16,
+      "tie_states": 2,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.0625,
+      "unique_4_rate_all": 0.0625,
+      "unique_ring_wins": 4,
+      "unique_ring_rate_pos": 0.25,
+      "unique_ring_rate_all": 0.25,
+      "node_inclusion_pos": {
+        "H1": 0.625,
+        "H2": 0.625,
+        "H3": 0.625,
+        "A": 0.75
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.625
+      },
+      "unique_wins_by_subset": {
+        "H1A": 3,
+        "H2A": 3,
+        "H3A": 3,
+        "H1H2H3": 4,
+        "H1H2H3A": 1
+      },
+      "subset_means": {
+        "H1H2": 0.046579229198265605,
+        "H1H3": 0.046579229198265605,
+        "H1A": 0.12249880917159257,
+        "H2H3": 0.046579229198265605,
+        "H2A": 0.12249880917159259,
+        "H3A": 0.12249880917159257,
+        "H1H2H3": 0.08726790224542982,
+        "H1H2A": 0.0243979460179717,
+        "H1H3A": 0.02439794601797169,
+        "H2H3A": 0.024397946017971676,
+        "H1H2H3A": 0.04078849326381663
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.3,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 27,
+      "min_raw_phi": -0.041180136946042896,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 1.0,
+        "rule": "XOR",
+        "eps": 0.3,
+        "subset": "H1H2H3",
+        "state": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "raw_phi": -0.041180136946042896
+      },
+      "mean_phi_4": 0.015333568389418127,
+      "max_phi_4": 0.24533709423069003,
+      "mean_phi_ring": 0.044304738506254854,
+      "mean_winner_phi": 0.066953868654953,
+      "pos_states": 16,
+      "tie_states": 2,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.0625,
+      "unique_4_rate_all": 0.0625,
+      "unique_ring_wins": 4,
+      "unique_ring_rate_pos": 0.25,
+      "unique_ring_rate_all": 0.25,
+      "node_inclusion_pos": {
+        "H1": 0.625,
+        "H2": 0.625,
+        "H3": 0.625,
+        "A": 0.75
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.625
+      },
+      "unique_wins_by_subset": {
+        "H1A": 3,
+        "H2A": 3,
+        "H3A": 3,
+        "H1H2H3": 4,
+        "H1H2H3A": 1
+      },
+      "subset_means": {
+        "H1H2": 0.008383548782306932,
+        "H1H3": 0.008383548782306929,
+        "H1A": 0.035838282303758795,
+        "H2H3": 0.008383548782306929,
+        "H2A": 0.0358382823037588,
+        "H3A": 0.035838282303758795,
+        "H1H2H3": 0.044304738506254854,
+        "H1H2A": 0.003128002502163858,
+        "H1H3A": 0.003128002502163858,
+        "H2H3A": 0.003128002502163858,
+        "H1H2H3A": 0.015333568389418127
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.5,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.0,
+      "sia_calls": 176,
+      "unreachable_count": 12,
+      "neg_raw_count": 51,
+      "min_raw_phi": -0.2608695652173913,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 1.0,
+        "rule": "MAJ",
+        "eps": 0.0,
+        "subset": "H1H2H3A",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.2608695652173913
+      },
+      "mean_phi_4": 0.016571619607948028,
+      "max_phi_4": 0.13257295686358422,
+      "mean_phi_ring": 0.027127796053486038,
+      "mean_winner_phi": 0.24117070232456095,
+      "pos_states": 16,
+      "tie_states": 10,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.375
+      },
+      "node_inclusion_unique": {
+        "H1": 0.25,
+        "H2": 0.25,
+        "H3": 0.25,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.09890773953053583,
+        "H1H3": 0.09890773953053583,
+        "H1A": 0.1269957461300264,
+        "H2H3": 0.09890773953053583,
+        "H2A": 0.1269957461300264,
+        "H3A": 0.1269957461300264,
+        "H1H2H3": 0.027127796053486038,
+        "H1H2A": 0.03623813214221753,
+        "H1H3A": 0.03623813214221753,
+        "H2H3A": 0.03623813214221753,
+        "H1H2H3A": 0.016571619607948028
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.01,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 54,
+      "min_raw_phi": -0.2450194689814681,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 1.0,
+        "rule": "MAJ",
+        "eps": 0.01,
+        "subset": "H1H2H3A",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.2450194689814681
+      },
+      "mean_phi_4": 0.016214300256760825,
+      "max_phi_4": 0.1297144020540867,
+      "mean_phi_ring": 0.026586145125082825,
+      "mean_winner_phi": 0.2347583096460359,
+      "pos_states": 16,
+      "tie_states": 10,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.375
+      },
+      "node_inclusion_unique": {
+        "H1": 0.25,
+        "H2": 0.25,
+        "H3": 0.25,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.09713791468693905,
+        "H1H3": 0.09713791468693905,
+        "H1A": 0.12403002989100718,
+        "H2H3": 0.09713791468693905,
+        "H2A": 0.12403002989100718,
+        "H3A": 0.1240300298910072,
+        "H1H2H3": 0.026586145125082825,
+        "H1H2A": 0.0359456674619807,
+        "H1H3A": 0.03594566746198068,
+        "H2H3A": 0.035945667461980677,
+        "H1H2H3A": 0.016214300256760825
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.15,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 47,
+      "min_raw_phi": -0.10743807699700557,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 1.0,
+        "rule": "MAJ",
+        "eps": 0.15,
+        "subset": "H1H2H3A",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.10743807699700557
+      },
+      "mean_phi_4": 0.010882705716328343,
+      "max_phi_4": 0.08706164573062676,
+      "mean_phi_ring": 0.018932722394676055,
+      "mean_winner_phi": 0.15532084155265646,
+      "pos_states": 16,
+      "tie_states": 10,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.375
+      },
+      "node_inclusion_unique": {
+        "H1": 0.25,
+        "H2": 0.25,
+        "H3": 0.25,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2": 2,
+        "H1H3": 2,
+        "H2H3": 2
+      },
+      "subset_means": {
+        "H1H2": 0.0852250839930753,
+        "H1H3": 0.0852250839930753,
+        "H1A": 0.08364193685729567,
+        "H2H3": 0.0852250839930753,
+        "H2A": 0.08364193685729567,
+        "H3A": 0.08364193685729568,
+        "H1H2H3": 0.018932722394676055,
+        "H1H2A": 0.028084577110444986,
+        "H1H3A": 0.028084577110444993,
+        "H2H3A": 0.028084577110444972,
+        "H1H2H3A": 0.010882705716328343
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.3,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 53,
+      "min_raw_phi": -0.038458699673662965,
+      "min_raw_example": {
+        "w": 0.5,
+        "r": 1.0,
+        "rule": "MAJ",
+        "eps": 0.3,
+        "subset": "H1H2H3A",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.038458699673662965
+      },
+      "mean_phi_4": 0.0050310325455382755,
+      "max_phi_4": 0.04024826036430621,
+      "mean_phi_ring": 0.010536747166117143,
+      "mean_winner_phi": 0.08463857202955563,
+      "pos_states": 16,
+      "tie_states": 16,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.75,
+        "H2": 0.75,
+        "H3": 0.75,
+        "A": 0.75
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.05244988815148542,
+        "H1H3": 0.052449888151485435,
+        "H1A": 0.04426395070705014,
+        "H2H3": 0.052449888151485435,
+        "H2A": 0.04426395070705014,
+        "H3A": 0.04426395070705014,
+        "H1H2H3": 0.010536747166117143,
+        "H1H2A": 0.014872740589541265,
+        "H1H3A": 0.014872740589541286,
+        "H2H3A": 0.014872740589541286,
+        "H1H2H3A": 0.0050310325455382755
+      }
+    },
+    {
+      "w": 0.5,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.5,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.0,
+      "sia_calls": 176,
+      "unreachable_count": 146,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.1875,
+      "max_phi_4": 3.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.19109810782411338,
+      "pos_states": 2,
+      "tie_states": 1,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.5,
+      "unique_4_rate_all": 0.0625,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 0.5
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3A": 1
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.12859810782411338,
+        "H2H3": 0.0,
+        "H2A": 0.12859810782411338,
+        "H3A": 0.12859810782411338,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.125,
+        "H1H3A": 0.125,
+        "H2H3A": 0.125,
+        "H1H2H3A": 0.1875
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.01,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 16,
+      "min_raw_phi": -4.307221207411701,
+      "min_raw_example": {
+        "w": 1.0,
+        "r": 1.0,
+        "rule": "AND",
+        "eps": 0.01,
+        "subset": "H1H2H3A",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "raw_phi": -4.307221207411701
+      },
+      "mean_phi_4": 0.16936431860360995,
+      "max_phi_4": 2.7098290976577593,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.36442783620532476,
+      "pos_states": 8,
+      "tie_states": 1,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.125,
+      "unique_4_rate_all": 0.0625,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.375,
+        "H2": 0.375,
+        "H3": 0.375,
+        "A": 0.875
+      },
+      "unique_wins_by_subset": {
+        "H1A": 2,
+        "H2A": 2,
+        "H3A": 2,
+        "H1H2H3A": 1
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.12767167797635132,
+        "H2H3": 0.0,
+        "H2A": 0.12767167797635132,
+        "H3A": 0.12767167797635126,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.11846377580241316,
+        "H1H3A": 0.11846377580241316,
+        "H2H3A": 0.11846377580241316,
+        "H1H2H3A": 0.16936431860360995
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.15,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 19,
+      "min_raw_phi": -0.36939936186201766,
+      "min_raw_example": {
+        "w": 1.0,
+        "r": 1.0,
+        "rule": "AND",
+        "eps": 0.15,
+        "subset": "H1H2H3A",
+        "state": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "raw_phi": -0.36939936186201766
+      },
+      "mean_phi_4": 0.051153256883173036,
+      "max_phi_4": 0.8184521101307686,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.14093209213211458,
+      "pos_states": 8,
+      "tie_states": 1,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.125,
+      "unique_4_rate_all": 0.0625,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.375,
+        "H2": 0.375,
+        "H3": 0.375,
+        "A": 0.875
+      },
+      "unique_wins_by_subset": {
+        "H1A": 2,
+        "H2A": 2,
+        "H3A": 2,
+        "H1H2H3A": 1
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.05793780915596328,
+        "H2H3": 0.0,
+        "H2A": 0.05793780915596328,
+        "H3A": 0.05793780915596327,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.04315477233441317,
+        "H1H3A": 0.04315477233441317,
+        "H2H3A": 0.04315477233441317,
+        "H1H2H3A": 0.051153256883173036
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.3,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 12,
+      "min_raw_phi": -0.09862333686635992,
+      "min_raw_example": {
+        "w": 1.0,
+        "r": 1.0,
+        "rule": "AND",
+        "eps": 0.3,
+        "subset": "H1H2A",
+        "state": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "raw_phi": -0.09862333686635992
+      },
+      "mean_phi_4": 0.014484797297297295,
+      "max_phi_4": 0.23175675675675672,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.04188865522978145,
+      "pos_states": 8,
+      "tie_states": 1,
+      "unique_4_wins": 1,
+      "unique_4_rate_pos": 0.125,
+      "unique_4_rate_all": 0.0625,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.5,
+        "H2": 0.5,
+        "H3": 0.5,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.375,
+        "H2": 0.375,
+        "H3": 0.375,
+        "A": 0.875
+      },
+      "unique_wins_by_subset": {
+        "H1A": 2,
+        "H2A": 2,
+        "H3A": 2,
+        "H1H2H3A": 1
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.01701113452617807,
+        "H2H3": 0.0,
+        "H2A": 0.01701113452617807,
+        "H3A": 0.01701113452617807,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.011049867239479634,
+        "H1H3A": 0.011049867239479634,
+        "H2H3A": 0.011049867239479634,
+        "H1H2H3A": 0.014484797297297295
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 1.0,
+      "rule": "AND",
+      "eps": 0.5,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.0,
+      "sia_calls": 176,
+      "unreachable_count": 140,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0625,
+      "max_phi_4": 0.25,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.0625,
+      "pos_states": 4,
+      "tie_states": 0,
+      "unique_4_wins": 4,
+      "unique_4_rate_pos": 1.0,
+      "unique_4_rate_all": 0.25,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 1.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3A": 4
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0625
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.01,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 12,
+      "min_raw_phi": -1.1414136199640972,
+      "min_raw_example": {
+        "w": 1.0,
+        "r": 1.0,
+        "rule": "XOR",
+        "eps": 0.01,
+        "subset": "H1H2H3A",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -1.1414136199640972
+      },
+      "mean_phi_4": 0.060977776280799464,
+      "max_phi_4": 0.24391110512319786,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.060977776280799464,
+      "pos_states": 4,
+      "tie_states": 0,
+      "unique_4_wins": 4,
+      "unique_4_rate_pos": 1.0,
+      "unique_4_rate_all": 0.25,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 1.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3A": 4
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.060977776280799464
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.15,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 12,
+      "min_raw_phi": -0.17546469688445826,
+      "min_raw_example": {
+        "w": 1.0,
+        "r": 1.0,
+        "rule": "XOR",
+        "eps": 0.15,
+        "subset": "H1H2H3A",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.17546469688445826
+      },
+      "mean_phi_4": 0.04044675325846547,
+      "max_phi_4": 0.16178701303386192,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.04044675325846548,
+      "pos_states": 4,
+      "tie_states": 0,
+      "unique_4_wins": 4,
+      "unique_4_rate_pos": 1.0,
+      "unique_4_rate_all": 0.25,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 1.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3A": 4
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 1.701820330151675e-17,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.04044675325846547
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.3,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 12,
+      "min_raw_phi": -0.030813498957005667,
+      "min_raw_example": {
+        "w": 1.0,
+        "r": 1.0,
+        "rule": "XOR",
+        "eps": 0.3,
+        "subset": "H1H2H3A",
+        "state": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "raw_phi": -0.030813498957005667
+      },
+      "mean_phi_4": 0.01968766574384713,
+      "max_phi_4": 0.07875066297538852,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.01968766574384713,
+      "pos_states": 4,
+      "tie_states": 0,
+      "unique_4_wins": 4,
+      "unique_4_rate_pos": 1.0,
+      "unique_4_rate_all": 0.25,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 1.0,
+        "H2": 1.0,
+        "H3": 1.0,
+        "A": 1.0
+      },
+      "unique_wins_by_subset": {
+        "H1H2H3A": 4
+      },
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.01968766574384713
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 1.0,
+      "rule": "XOR",
+      "eps": 0.5,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.0,
+      "sia_calls": 176,
+      "unreachable_count": 146,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.01,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 26,
+      "min_raw_phi": -1.3828858628995517,
+      "min_raw_example": {
+        "w": 1.0,
+        "r": 1.0,
+        "rule": "MAJ",
+        "eps": 0.01,
+        "subset": "H1H2H3A",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -1.3828858628995517
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.20386042918373265,
+      "pos_states": 12,
+      "tie_states": 12,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.6666666666666666,
+        "H2": 0.6666666666666666,
+        "H3": 0.6666666666666666,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.1359069527891551,
+        "H2H3": 0.0,
+        "H2A": 0.1359069527891551,
+        "H3A": 0.1359069527891551,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.019421709232098516,
+        "H1H3A": 0.019421709232098523,
+        "H2H3A": 0.019421709232098523,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.15,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 26,
+      "min_raw_phi": -0.31373941044627096,
+      "min_raw_example": {
+        "w": 1.0,
+        "r": 1.0,
+        "rule": "MAJ",
+        "eps": 0.15,
+        "subset": "H1H2H3A",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.31373941044627096
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.14595166617783767,
+      "pos_states": 12,
+      "tie_states": 12,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.6666666666666666,
+        "H2": 0.6666666666666666,
+        "H3": 0.6666666666666666,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0973011107852251,
+        "H2H3": 0.0,
+        "H2A": 0.0973011107852251,
+        "H3A": 0.0973011107852251,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.019026309822825438,
+        "H1H3A": 0.01902630982282543,
+        "H2H3A": 0.01902630982282543,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.3,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 23,
+      "min_raw_phi": -0.09454692820328858,
+      "min_raw_example": {
+        "w": 1.0,
+        "r": 1.0,
+        "rule": "MAJ",
+        "eps": 0.3,
+        "subset": "H1H2A",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -0.09454692820328858
+      },
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.07625722154914308,
+      "pos_states": 12,
+      "tie_states": 12,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.6666666666666666,
+        "H2": 0.6666666666666666,
+        "H3": 0.6666666666666666,
+        "A": 1.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.050838147699428717,
+        "H2H3": 0.0,
+        "H2A": 0.050838147699428717,
+        "H3A": 0.05083814769942872,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.012445030742172007,
+        "H1H3A": 0.012445030742172014,
+        "H2H3A": 0.012445030742172014,
+        "H1H2H3A": 0.0
+      }
+    },
+    {
+      "w": 1.0,
+      "r": 1.0,
+      "rule": "MAJ",
+      "eps": 0.5,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "neg_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "min_raw_example": null,
+      "mean_phi_4": 0.0,
+      "max_phi_4": 0.0,
+      "mean_phi_ring": 0.0,
+      "mean_winner_phi": 0.0,
+      "pos_states": 0,
+      "tie_states": 0,
+      "unique_4_wins": 0,
+      "unique_4_rate_pos": 0.0,
+      "unique_4_rate_all": 0.0,
+      "unique_ring_wins": 0,
+      "unique_ring_rate_pos": 0.0,
+      "unique_ring_rate_all": 0.0,
+      "node_inclusion_pos": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "node_inclusion_unique": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "A": 0.0
+      },
+      "unique_wins_by_subset": {},
+      "subset_means": {
+        "H1H2": 0.0,
+        "H1H3": 0.0,
+        "H1A": 0.0,
+        "H2H3": 0.0,
+        "H2A": 0.0,
+        "H3A": 0.0,
+        "H1H2H3": 0.0,
+        "H1H2A": 0.0,
+        "H1H3A": 0.0,
+        "H2H3A": 0.0,
+        "H1H2H3A": 0.0
+      }
+    }
+  ]
+}
