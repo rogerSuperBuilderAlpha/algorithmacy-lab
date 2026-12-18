@@ -1,0 +1,11 @@
+MODE: FULL (jobs=2, elapsed=200.36s)
+C1 algebraic & period-invariance + k=1 sbs==sbn: PASS
+C2 CONST_0 null & strict_mediation:AND k=2 decoupling: PASS
+H1 det collapse: k=2 45/81 (0.5556), any k>1 58/81 (0.7160) -> SUPPORTED
+H2 hubs & cycles: hubs k=2 collapse 11/11, pure_c3=True, pure_c4=False -> REFUTED
+H3 det macro-emergence: 1/51 dyads emerged (noisy: 15/46) -> REFUTED
+H4 noise dampening & decay: det k=2 0.5556 vs noisy 0.3714 (diff +18.41 pp), n=3 medians [0.336772, 0.0, 0.013976, 0.001207] -> REFUTED
+H5 MC shrinkage & drift: lost full_core 35/60 (0.5833), drift 21/36 (0.5833) -> SUPPORTED
+H6 CI violation (eps=0.05, k=2): 126/132 (0.9545), silent sbn=126, median TV=0.129008 -> SUPPORTED
+H7 PyPhi tpm bugs: 2D CI crash 14/14, spurious infer_cm edges=934 across 184 rows -> SUPPORTED
+TALLY: H1 S, H2 R, H3 R, H4 R, H5 S, H6 S, H7 S
