@@ -1,0 +1,139 @@
+{
+  "pyphi_version": "unknown",
+  "total_probes": 10,
+  "reproduced_count": 9,
+  "issues": [
+    {
+      "id": "PYPHI-ATFM-01",
+      "title": "new_big_phi.sia() returns negative raw phi values",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:297",
+      "metrics": {
+        "main_grid_negative_calls": 2904,
+        "min_raw_phi": -1.6878105522357405,
+        "worst_cell": {
+          "a": 1.0,
+          "v": 1.0,
+          "rule": "AND",
+          "eps": 0.05,
+          "example": {
+            "state": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "subset": "PCAD",
+            "raw_phi": -1.6878105522357405
+          }
+        }
+      }
+    },
+    {
+      "id": "PYPHI-ATFM-02",
+      "title": "sbn2sbs -> sbs2sbn round-trip drift corrupts infer_cm() with false edges",
+      "reproduced": true,
+      "location": "pyphi/convert.py:278 ; pyphi/tpm.py:478",
+      "metrics": {
+        "networks_tested": 75,
+        "mutated_networks": 59,
+        "total_false_edges": 201,
+        "max_roundtrip_abs_diff": 2.220446049250313e-16
+      }
+    },
+    {
+      "id": "PYPHI-ATFM-03",
+      "title": "Network(..., cm=None) defaults to full connectivity causing slowdown and raw sia.phi drift",
+      "reproduced": true,
+      "location": "pyphi/network.py:58",
+      "metrics": {
+        "cell": "(a=1.0, v=0.0, XOR, eps=0.05)",
+        "explicit_cm_edges": 6,
+        "default_cm_edges": 16,
+        "dt_explicit_cm_s": 0.0131,
+        "dt_cm_none_s": 0.2176,
+        "slowdown_factor": 16.56,
+        "max_raw_phi_drift": 0.4140939372425202
+      }
+    },
+    {
+      "id": "PYPHI-ATFM-04",
+      "title": "1e-9 TPM perturbation injects false edges via infer_cm() causing severe slowdown",
+      "reproduced": true,
+      "location": "pyphi/tpm.py:478",
+      "metrics": {
+        "clean_cm_edges": 6,
+        "ghost_cm_edges": 8,
+        "injected_edges": 2,
+        "dt_clean_s": 0.0131,
+        "dt_ghost_s": 0.2857,
+        "slowdown_factor": 21.74
+      }
+    },
+    {
+      "id": "PYPHI-ATFM-05",
+      "title": "NullPhiStructure lacks .node_indices attribute present on PhiStructure",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:519",
+      "metrics": {
+        "states_tested": 16,
+        "missing_node_indices_states": 16
+      }
+    },
+    {
+      "id": "PYPHI-ATFM-06",
+      "title": "pyphi.tpm.conditionally_independent() raises ValueError on valid 2D state-by-node TPM",
+      "reproduced": true,
+      "location": "pyphi/tpm.py:329",
+      "metrics": {
+        "error": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      }
+    },
+    {
+      "id": "PYPHI-ATFM-07",
+      "title": "StateUnreachableError pickle round-trip doubles error message",
+      "reproduced": true,
+      "location": "pyphi/exceptions.py:13",
+      "metrics": {
+        "orig_len": 58,
+        "unpickled_len": 104,
+        "orig_msg": "The state (0, 0, 0, 0) cannot be reached in the given TPM.",
+        "unpickled_msg": "The state The state (0, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      }
+    },
+    {
+      "id": "PYPHI-ATFM-08",
+      "title": "maximal_complex() returns 1-node singletons and/or flips winners under node relabeling",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:578",
+      "metrics": {
+        "states_checked": 96,
+        "singleton_states": 50,
+        "relabel_flip_states": 8
+      }
+    },
+    {
+      "id": "PYPHI-ATFM-09",
+      "title": "system_cuts._cut_matrices(4, symmetric=True) yields asymmetric cut matrices",
+      "reproduced": false,
+      "location": "error: cannot import name 'system_cuts' from 'pyphi.new_big_phi' (/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/new_big_phi/__init__.py)",
+      "metrics": {
+        "total_matrices": 0,
+        "asymmetric_matrices": 0
+      }
+    },
+    {
+      "id": "PYPHI-ATFM-10",
+      "title": "new_big_phi.sia() raw phi breaks node-relabeling invariance on anchor cells",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:297",
+      "metrics": {
+        "states_tested": 96,
+        "raw_asym_states": 41,
+        "max_raw_diff": 1.2301541774564193,
+        "clamped_asym_states": 0,
+        "max_clamped_diff": 4.440892098500626e-16
+      }
+    }
+  ]
+}
