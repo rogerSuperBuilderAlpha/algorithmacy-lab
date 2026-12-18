@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When an AI Prior-Art Screener Enters Patent Examination, an Appeal Board Is Not Enough to Keep Everyone in the Room](2026-12-18-patent-examination-ai-n4.md) | [`studies/algorithmic_patent_examination_prior_art_n4/`](../../studies/algorithmic_patent_examination_prior_art_n4/) |
 | 2026-12-18 | [Auditing PyPhi 4.0's Models, Metrics, Serialization, and Compute Layer: 11 Reproducible Bugs and Zero-Drift Patches](2026-12-18-pyphi-models-metrics-serialization-audit.md) | [`studies/pyphi_models_metrics_distance_serialization_audit/`](../../studies/pyphi_models_metrics_distance_serialization_audit/) |
 | 2026-12-18 | [When autonomous cyber containment locks out the analyst—and when a human veto actually works](2026-12-18-cyber-soc-containment-n4.md) | [`org_frontier/studies/algorithmic_cyber_soc_incident_response_n4/`](../../org_frontier/studies/algorithmic_cyber_soc_incident_response_n4/) |
 | 2026-12-18 | [When video review sidelines the referee — and when an override brings the whole field back in](2026-12-18-sports-var-officiating-n4.md) | [`studies/algorithmic_sports_officiating_var_n4/`](../../studies/algorithmic_sports_officiating_var_n4/) |
