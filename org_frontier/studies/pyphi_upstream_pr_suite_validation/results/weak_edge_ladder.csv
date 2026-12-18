@@ -1,0 +1,7 @@
+edge_strength,baseline_detected,patched_atol_1e12_detected,expected_ge_1e6
+0.01,1,1,1
+0.0001,1,1,1
+1e-06,1,1,1
+1e-09,1,1,0
+1e-12,1,0,0
+1e-15,1,0,0

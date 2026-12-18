@@ -1,0 +1,8 @@
+pr,metric,baseline,patched,max_abs_diff,verdict
+PR-1_apply_cut_hoist,median_speedup_n45,1.0,1.1502,0.0,REFUTED
+PR-2_StateUnreachableError_reduce,pool_corrupted_count,22,0,0.0,SUPPORTED
+PR-3_backward_tpm_guard,unreachable_crashes,17,0,0.0,SUPPORTED
+PR-4_infer_cm_atol,spurious_edges,46,0,0.0,SUPPORTED
+PR-5_clamped_sia_canonical_mc,neg_and_mc_relabel_failures,30,0,0.0,SUPPORTED
+PR-6_critical_bundle,col06_breaks_plus_shock03_fp_plus_erg01_err,43,0,1.3183898417423734e-16,SUPPORTED
+COMBINED_STACK_DEFAULT,overall_speedup_default,1.0,1.5269,0.0,SUPPORTED
