@@ -11990,8 +11990,10 @@
    "title": "hierarchical federation n5",
    "finding": "We tested how four canonical 5-node two-tier organizational architectures—**`Tree`** (`A1 <-> L1 <-> P <-> L2 <-> A2`), **`Bridged-Managers`** (`Tree + L1 <-> L2`), **`Bridged-Workers`** (`Tree + A1 <-> A2`), and **`Ring-with-Hub`** (`Tree + L1 <-> L2 + A1 <-> A2`)—integrate under exact IIT 4.0 across four coordination rules (`COPY_MAJ`, `AND`, `XOR`, `NOISY_OR`), three cross-tier coupling…",
    "path": "org_frontier/studies/hierarchical_federation_n5",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python -m org_frontier.studies.hierarchical_federation_n5.study --quick --jobs 2 --no-write"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
