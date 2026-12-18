@@ -1,0 +1,199 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "pyphi_files_count_before": 77,
+  "pyphi_sha256_before": "54e4f3f404e52b9604cb7c08afd6eacc8c8d975a79bbe2c038d7089e5716d471",
+  "pyphi_files_count_after": 77,
+  "pyphi_sha256_after": "54e4f3f404e52b9604cb7c08afd6eacc8c8d975a79bbe2c038d7089e5716d471",
+  "disk_unchanged": true,
+  "reproduced_count": 8,
+  "total_probes": 10,
+  "defects": {
+    "1_negative_raw_sia_phi": {
+      "reproduced": true,
+      "source_ref": "pyphi/new_big_phi/__init__.py:297 (sia)",
+      "neg_count": 1766,
+      "total_sia_calls": 13728,
+      "min_raw_phi": -3.8830571746410056,
+      "example": {
+        "topo": "K4P",
+        "kH": 1,
+        "kA": 1,
+        "c": 1.0,
+        "eps": 0.01,
+        "subset": "H1H2O",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_phi": -3.8830571746410056
+      }
+    },
+    "2_relabeling_asymmetry": {
+      "reproduced": true,
+      "source_ref": "pyphi/new_big_phi/__init__.py:290-330 (sia_minimization_key / sia)",
+      "total_checks": 5104,
+      "raw_asym_count": 346,
+      "max_raw_diff": 1.6326030272578043,
+      "clamped_asym_count": 0,
+      "max_clamped_diff": 0.0,
+      "worst_raw_example": {
+        "check": "K4P:(3,1):swap_humans",
+        "subset": "H1H2AO",
+        "state": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "orig": -1.6326030272578043,
+        "perm": 0.0,
+        "diff": 1.6326030272578043
+      },
+      "worst_clamped_example": null
+    },
+    "2b_bitflip_duality_asymmetry": {
+      "reproduced": true,
+      "source_ref": "pyphi/new_big_phi/__init__.py:297 (sia); De Morgan dual networks",
+      "raw_mismatches": 368,
+      "clamped_mismatches": 66,
+      "pairs": {
+        "predicted K4 (1,1) vs (3,3) c=0.5": {
+          "raw_mismatches": 2,
+          "clamped_mismatches": 0,
+          "max_raw_diff": 0.039255756434924134,
+          "max_clamped_diff": 4.996003610813204e-16
+        },
+        "predicted K4P (1,1) vs (4,4) c=0.5": {
+          "raw_mismatches": 8,
+          "clamped_mismatches": 0,
+          "max_raw_diff": 0.031977222059182873,
+          "max_clamped_diff": 8.881784197001252e-16
+        },
+        "predicted K4P (2,2) vs (3,3) c=0.5": {
+          "raw_mismatches": 55,
+          "clamped_mismatches": 0,
+          "max_raw_diff": 0.14713564989805383,
+          "max_clamped_diff": 9.71445146547012e-17
+        },
+        "non-dual K4P (1,1) vs (3,3) c=0.5": {
+          "raw_mismatches": 102,
+          "clamped_mismatches": 33,
+          "max_raw_diff": 1.2488599206107973,
+          "max_clamped_diff": 1.2488599206107973
+        },
+        "predicted K4 (1,3) vs (3,1) [bit-flip maps (1,3) to (3,1)] c=0.5": {
+          "raw_mismatches": 5,
+          "clamped_mismatches": 0,
+          "max_raw_diff": 0.05417445081902203,
+          "max_clamped_diff": 9.020562075079397e-17
+        },
+        "predicted K4 (1,1) vs (3,3) c=1.0": {
+          "raw_mismatches": 2,
+          "clamped_mismatches": 0,
+          "max_raw_diff": 0.2637305818346737,
+          "max_clamped_diff": 8.881784197001252e-16
+        },
+        "predicted K4P (1,1) vs (4,4) c=1.0": {
+          "raw_mismatches": 3,
+          "clamped_mismatches": 0,
+          "max_raw_diff": 0.09797719018772993,
+          "max_clamped_diff": 8.881784197001252e-16
+        },
+        "predicted K4P (2,2) vs (3,3) c=1.0": {
+          "raw_mismatches": 79,
+          "clamped_mismatches": 0,
+          "max_raw_diff": 0.5522342347447078,
+          "max_clamped_diff": 4.996003610813204e-16
+        },
+        "non-dual K4P (1,1) vs (3,3) c=1.0": {
+          "raw_mismatches": 105,
+          "clamped_mismatches": 33,
+          "max_raw_diff": 8.299778924290408,
+          "max_clamped_diff": 8.299778924290408
+        },
+        "predicted K4 (1,3) vs (3,1) [bit-flip maps (1,3) to (3,1)] c=1.0": {
+          "raw_mismatches": 7,
+          "clamped_mismatches": 0,
+          "max_raw_diff": 0.7597261611991769,
+          "max_clamped_diff": 1.3322676295501878e-15
+        }
+      },
+      "counted_in_total": false
+    },
+    "3_infer_cm_false_edges": {
+      "reproduced": false,
+      "source_ref": "pyphi/tpm.py:478 (ExplicitTPM.infer_cm)",
+      "mutated_networks": 0,
+      "total_networks_tested": 38,
+      "total_false_edges": 0,
+      "total_missing_edges": 0,
+      "mutated": []
+    },
+    "4_cm_none_slowdown_and_drift": {
+      "reproduced": false,
+      "source_ref": "pyphi/network.py:98 (Network.__init__ cm is None)",
+      "probe": "K4 (2,2) c=1.0 eps=0.05, full system, 16 states",
+      "dt_explicit_cm_s": 2.79734,
+      "dt_cm_none_s": 2.900319,
+      "slowdown_factor": 1.037,
+      "max_raw_phi_drift": 0.0,
+      "cm_none_equals_inferred": false
+    },
+    "5_ghost_edge_1e9": {
+      "reproduced": true,
+      "source_ref": "pyphi/tpm.py:478 (ExplicitTPM.infer_cm zero-tolerance equality)",
+      "probe": "K4 (2,2) c=1.0 eps=0.05 + 1e-9 on absent self-loop H1->H1",
+      "ghost_false_edges_vs_cm": 1,
+      "dt_explicit_cm_s": 2.017197,
+      "dt_ghost_s": 2.762497,
+      "slowdown_factor": 1.369,
+      "max_raw_phi_drift": 0.6352277533369256
+    },
+    "6_maximal_complex_and_null_phi_structure": {
+      "reproduced": true,
+      "source_ref": "pyphi/new_big_phi/__init__.py:519 (NullPhiStructure) & :578 (maximal_complex)",
+      "states_tested": 288,
+      "singleton_winners": 62,
+      "null_phi_structure_attr_errors": 102,
+      "relabeling_flips": 60
+    },
+    "7_state_unreachable_pickle_doubling": {
+      "reproduced": true,
+      "source_ref": "pyphi/exceptions.py:13-16 (StateUnreachableError.__init__)",
+      "live_unreachable_count": 1084,
+      "orig_msg": "The state (1, 0, 1, 0) cannot be reached in the given TPM.",
+      "unpickled_msg": "The state The state (1, 0, 1, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "pool_msg": "The state The state (1, 0, 1, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "pickle_doubled": true,
+      "pool_doubled": true,
+      "latent_defect_present": true
+    },
+    "8_conditionally_independent_2d_tpm": {
+      "reproduced": true,
+      "source_ref": "pyphi/tpm.py:329 (ExplicitTPM.conditionally_independent)",
+      "detail": "raised ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+    },
+    "9_cut_matrices_symmetric_asymmetry": {
+      "reproduced": true,
+      "source_ref": "pyphi/partition.py:721 (_cut_matrices)",
+      "total_matrices": 63,
+      "asymmetric_matrices": 32
+    },
+    "10_jsonify_dumps_sia_warnings_or_ties": {
+      "reproduced": true,
+      "source_ref": "pyphi/jsonify.py:186 (dumps)",
+      "warning_count": 7,
+      "sample_warnings": [
+        "PyPhiWarning: Serializing ties in SystemIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+        "PyPhiWarning: Serializing ties in RepertoireIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+        "PyPhiWarning: Serializing ties in StateSpecification is not currently supported; tie information will be lost.",
+        "PyPhiWarning: Serializing ties in RepertoireIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+        "PyPhiWarning: Serializing ties in StateSpecification is not currently supported; tie information will be lost."
+      ],
+      "has_ties_attr": true,
+      "ties_serialized": false
+    }
+  }
+}
