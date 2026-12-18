@@ -1,0 +1,30 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+quick recompute: 3/3 rows match (first triadic row of seed 71, seed 89, seed 107)
+counts: seed71 877, seed89 2110, seed107 1800 triadic forms; attractor count and basin entropy recomputed from spec equal the CSV for all 4787; count - cycles = fixed points: PASS
+control #1494 seed units: forms [671, 1840, 1566], rho(F4,F6) [-0.1436, -0.0457, -0.0112]: PASS
+seed 71 rho(F4,F6) = -0.1436 [-0.2135, -0.0682]; others (seeds 89+107, 3406 forms) = -0.0296 [-0.0615, +0.0063]; G = others - seed 71 = +0.1141 [+0.0311, +0.1915]
+seed 71 F4 levels: [5.25, 5.5, 5.75, 6.0, 6.25, 6.5, 6.75, 7.0]; fixed-point counts present in seed 71: [0, 1, 2, 3, 4]
+  level F4=5.25: n seed71 58, n others 249; mean F6 seed71 1.069, others 1.084, diff -0.015; influence seed71 +0.0006 [-0.0310, +0.0325]; influence others +0.0101; share of gap -0.4660 [-8.0834, +4.6606]
+  level F4=5.50: n seed71 84, n others 337; mean F6 seed71 1.119, others 0.967, diff +0.152; influence seed71 +0.0129 [-0.0201, +0.0469]; influence others -0.0090; share of gap +1.0680 [-4.6635, +10.0625]
+  level F4=5.75: n seed71 89, n others 456; mean F6 seed71 1.090, others 1.024, diff +0.066; influence seed71 +0.0000 [-0.0255, +0.0253]; influence others -0.0027; share of gap +0.1321 [-4.0610, +4.2106]
+  level F4=6.00: n seed71 120, n others 469; mean F6 seed71 0.992, others 1.058, diff -0.066; influence seed71 -0.0117 [-0.0282, +0.0036]; influence others -0.0006; share of gap -0.5421 [-6.6874, +3.8286]
+  level F4=6.25: n seed71 104, n others 441; mean F6 seed71 0.933, others 1.011, diff -0.079; influence seed71 -0.0096 [-0.0294, +0.0109]; influence others -0.0009; share of gap -0.4241 [-5.8776, +3.4608]
+  level F4=6.50: n seed71 84, n others 410; mean F6 seed71 0.952, others 0.983, diff -0.031; influence seed71 -0.0085 [-0.0387, +0.0190]; influence others +0.0018; share of gap -0.5023 [-9.1084, +4.5891]
+  level F4=6.75: n seed71 72, n others 364; mean F6 seed71 0.847, others 1.066, diff -0.219; influence seed71 +0.0053 [-0.0302, +0.0422]; influence others -0.0066; share of gap +0.5784 [-5.5120, +9.6617]
+  level F4=7.00: n seed71 60, n others 246; mean F6 seed71 0.750, others 0.980, diff -0.230; influence seed71 +0.0285 [-0.0153, +0.0702]; influence others +0.0048; share of gap +1.1561 [-6.7098, +14.1144]
+(1) leave-one-level-out: largest share at F4=7.00: +1.1561 [-6.7098, +14.1144]; largest share over levels (bootstrap of the max) +1.1561 [+0.6813, +24.7794]; levels with share >= 0.25: 3 of 8 -> CONCENTRATED
+  fixed points F6=0: n seed71 214, n others 997; influence seed71 +0.1853; influence others +0.0646; share of gap +1.8666 [+0.8358, +4.6472]
+  fixed points F6=1: n seed71 284, n others 1524; influence seed71 -0.0233; influence others +0.0083; share of gap -0.4899 [-2.4049, +0.0509]
+  fixed points F6=2: n seed71 150, n others 733; influence seed71 -0.0228; influence others +0.0038; share of gap -0.4123 [-2.9400, +1.0137]
+  fixed points F6=3: n seed71 21, n others 134; influence seed71 -0.0215; influence others -0.0212; share of gap -0.0040 [-0.4368, +1.0218]
+  fixed points F6=4: n seed71 2, n others 16; influence seed71 -0.0041; influence others -0.0067; share of gap +0.0396 [-0.1206, +0.3228]
+(2) leave-one-fixed-point-count-out: largest share at F6=0: +1.8666 [+0.8358, +4.6472]; counts with share >= 0.25: 1 of 5 -> CONCENTRATED
+(3) level mean-F6 difference (seed 71 - others), by level: [-0.015, 0.152, 0.066, -0.066, -0.079, -0.031, -0.219, -0.23]; sign changes 2
+(4) permutation of the seed-71 / others label within F4 level (2000 shuffles): observed G +0.1141; p = 0.0055
+H1: FALSE (level decomposition SPREAD or MIXED)
+H2: FALSE (fixed-point-count decomposition SPREAD or MIXED)
+H3: TRUE (G positive with lower bound > 0)
+H4: TRUE (largest level share interval includes values below 0.50)
+H5: TRUE (sign of level mean-F6 difference changes at least once)
+H6: TRUE (permutation p < 0.05)
+summary: level CONCENTRATED; fixed-point count CONCENTRATED; 4/6 hypotheses true; prediction (all six true) matched on 4/6

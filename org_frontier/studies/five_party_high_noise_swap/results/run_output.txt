@@ -1,0 +1,59 @@
+C3 #1452 q2 eta=0.10 000000: phi=0.026631750 near_ties=4 singles=[2, 3, 4, 5] PASS
+q2 eta=0.25 state=000000 phi=0.024628223 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q2 eta=0.25 state=100000 phi=0.000471730 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q2 eta=0.25 state=011111 phi=0.012736713 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q2 eta=0.25 state=111111 phi=0.000471730 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q2 eta=0.30 state=000000 phi=0.019141038 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q2 eta=0.30 state=100000 phi=0.000609484 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q2 eta=0.30 state=011111 phi=0.016456058 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q2 eta=0.30 state=111111 phi=0.000609484 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q2 eta=0.35 state=000000 phi=0.013281697 near_ties=4 cut=single singles=[3, 4, 5, 2] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q2 eta=0.35 state=100000 phi=0.000674537 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q2 eta=0.35 state=011111 phi=0.013281697 near_ties=4 cut=single singles=[3, 4, 5, 2] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q2 eta=0.35 state=111111 phi=0.000674537 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q2 eta=0.40 state=000000 phi=-0.170938178 near_ties=1 cut=joint singles=[None] joint_four=False c1=True cuts=['2 parts: {S,P1P2P3P4P5}']
+q2 eta=0.40 state=100000 phi=-0.170938178 near_ties=1 cut=joint singles=[None] joint_four=False c1=True cuts=['2 parts: {S,P1P2P3P4P5}']
+q2 eta=0.40 state=011111 phi=0.007841001 near_ties=4 cut=single singles=[3, 2, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q2 eta=0.40 state=111111 phi=0.000619401 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q3 eta=0.25 state=000000 phi=0.006561189 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q3 eta=0.25 state=100000 phi=0.002147265 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q3 eta=0.25 state=011111 phi=0.006561189 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q3 eta=0.25 state=111111 phi=0.002147265 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q3 eta=0.30 state=000000 phi=0.005850428 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q3 eta=0.30 state=100000 phi=0.002219282 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q3 eta=0.30 state=011111 phi=0.005850428 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q3 eta=0.30 state=111111 phi=0.002219282 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q3 eta=0.35 state=000000 phi=0.004674724 near_ties=4 cut=single singles=[2, 5, 3, 4] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q3 eta=0.35 state=100000 phi=0.002014823 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q3 eta=0.35 state=011111 phi=0.004674724 near_ties=4 cut=single singles=[2, 5, 3, 4] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q3 eta=0.35 state=111111 phi=0.002014823 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q3 eta=0.40 state=000000 phi=0.003192860 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q3 eta=0.40 state=100000 phi=0.001544637 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q3 eta=0.40 state=011111 phi=0.003192860 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q3 eta=0.40 state=111111 phi=0.001544637 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q5 eta=0.30 state=111111 phi=0.019141038 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q5 eta=0.30 state=011111 phi=0.000609484 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q4 eta=0.30 state=111111 phi=0.005850428 near_ties=4 cut=single singles=[2, 5, 3, 4] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+q4 eta=0.30 state=011111 phi=0.002219282 near_ties=4 cut=single singles=[2, 3, 4, 5] joint_four=False c1=True cuts=['2 parts: {P2,SP1P3P4P5}', '2 parts: {P3,SP1P2P4P5}', '2 parts: {P4,SP1P2P3P5}', '2 parts: {SP1P2P3P4,P5}']
+C1 reported partition recomputes to reported phi: PASS
+C2 mirror duality q2<->q5, q3<->q4 at eta 0.30: PASS
+
+== q2: Phi by state (000000 / 100000 / 011111 / 111111), max state ==
+  eta=0.25 0.024628223 / 0.000471730 / 0.012736713 / 0.000471730 max=000000 gap_to_2nd=0.011891510  cut types single/single/single/single
+  eta=0.30 0.019141038 / 0.000609484 / 0.016456058 / 0.000609484 max=000000 gap_to_2nd=0.002684980  cut types single/single/single/single
+  eta=0.35 0.013281697 / 0.000674537 / 0.013281697 / 0.000674537 max=000000 gap_to_2nd=0.000000000  cut types single/single/single/single
+  eta=0.40 -0.170938178 / -0.170938178 / 0.007841001 / 0.000619401 max=011111 gap_to_2nd=0.007221600  cut types joint/joint/single/single
+
+== q3: Phi by state (000000 / 100000 / 011111 / 111111), max state ==
+  eta=0.25 0.006561189 / 0.002147265 / 0.006561189 / 0.002147265 max=000000 gap_to_2nd=0.000000000  cut types single/single/single/single
+  eta=0.30 0.005850428 / 0.002219282 / 0.005850428 / 0.002219282 max=000000 gap_to_2nd=0.000000000  cut types single/single/single/single
+  eta=0.35 0.004674724 / 0.002014823 / 0.004674724 / 0.002014823 max=000000 gap_to_2nd=0.000000000  cut types single/single/single/single
+  eta=0.40 0.003192860 / 0.001544637 / 0.003192860 / 0.001544637 max=000000 gap_to_2nd=0.000000000  cut types single/single/single/single
+
+max states: {'q2 0.25': '000000', 'q2 0.30': '000000', 'q2 0.35': '000000', 'q2 0.40': '011111', 'q3 0.25': '000000', 'q3 0.30': '000000', 'q3 0.35': '000000', 'q3 0.40': '000000'}
+states with a joint four-light near-tie cut: []
+H1: REFUTED
+H2: REFUTED
+H3: REFUTED
+H4: REFUTED
+H5: REFUTED

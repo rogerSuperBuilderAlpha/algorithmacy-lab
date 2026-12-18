@@ -1,0 +1,41 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+quick recompute: 3/3 rows match (first triadic row of seed 71, seed 89, seed 107)
+counts: seed71 877, seed89 2110, seed107 1800 triadic forms; attractor count and basin entropy recomputed from spec equal the CSV for all 4787; count - cycles = fixed points: PASS
+control #1494/#1497: seed units [671, 1840, 1566], rho(F4,F6) [-0.1436, -0.0457, -0.0112], others -0.0296, G +0.1141, F6=0 counts 214 / 997: PASS
+weighted Spearman with equal weights equals the plain Spearman for seed 71: PASS
+seed 71 rho(F4,F6) = -0.1436 [-0.2135, -0.0682]; others (3406 forms) = -0.0296 [-0.0615, +0.0063]; G = others - seed 71 = +0.1141 [+0.0311, +0.1915]
+(1) share of F6 = 0 forms: seed 71 0.3189, others 0.2927; seed 71 - others = +0.0262 [-0.0123, +0.0645]
+    F4=5.25: n seed71 58, n others 249; share F6=0 seed71 0.1724, others 0.2289; diff -0.0565 [-0.1635, +0.0565]
+    F4=5.50: n seed71 84, n others 337; share F6=0 seed71 0.1786, others 0.2789; diff -0.1004 [-0.1967, +0.0036]
+    F4=5.75: n seed71 89, n others 456; share F6=0 seed71 0.2809, others 0.2873; diff -0.0064 [-0.1048, +0.0988]
+    F4=6.00: n seed71 120, n others 469; share F6=0 seed71 0.3083, others 0.2687; diff +0.0397 [-0.0519, +0.1332]
+    F4=6.25: n seed71 104, n others 441; share F6=0 seed71 0.3942, others 0.2948; diff +0.0994 [-0.0025, +0.2115]
+    F4=6.50: n seed71 84, n others 410; share F6=0 seed71 0.3452, others 0.2902; diff +0.0550 [-0.0519, +0.1634]
+    F4=6.75: n seed71 72, n others 364; share F6=0 seed71 0.3750, others 0.3022; diff +0.0728 [-0.0465, +0.1975]
+    F4=7.00: n seed71 60, n others 246; share F6=0 seed71 0.5000, others 0.3496; diff +0.1504 [+0.0008, +0.2858]
+(2) mean F4 of the F6 = 0 forms: seed 71 6.2512, others 6.2412; seed 71 - others = +0.0099 [-0.0709, +0.0876]
+(2) mean F4 of the F6 > 0 forms: seed 71 6.0449, others 6.1622; seed 71 - others = -0.1173 [-0.1715, -0.0656]
+(3) C1 prevalence within level: seed 71 rho reweighted = -0.0260 [-0.0774, +0.0265]; explained share of G = +1.0312 [+0.6377, +1.9652] -> EXPLAINS
+(3) C2 F4 profile of the F6 = 0 forms: seed 71 rho reweighted = -0.0687 [-0.1282, -0.0097]; explained share of G = +0.6565 [+0.2217, +1.3908] -> PARTIAL
+(3) C3 F4 profile of the F6 > 0 forms: seed 71 rho reweighted = -0.1055 [-0.1716, -0.0336]; explained share of G = +0.3343 [-0.0050, +0.9364] -> PARTIAL
+(3) C4 all three: seed 71 rho reweighted = +0.0918 [-0.0066, +0.2136]; explained share of G = +2.0639 [+1.2720, +4.0540] -> EXPLAINS
+    counterfactual fallbacks (a level/group missing in a unit, weight left at 1): 0 (observed + bootstrap)
+(4) exact level decomposition: sum of level contributions = rho: seed 71 -0.143613 vs -0.143613, others -0.029563 vs -0.029563: PASS
+    F4=5.25: seed 71 L -0.0210 (F6=0 part +0.0299, F6>0 part -0.0509); others L -0.0118 (F6=0 part +0.0321, F6>0 part -0.0438); others - seed 71 +0.0092
+    F4=5.50: seed 71 L -0.0317 (F6=0 part +0.0345, F6>0 part -0.0662); others L +0.0044 (F6=0 part +0.0420, F6>0 part -0.0376); others - seed 71 +0.0361
+    F4=5.75: seed 71 L -0.0151 (F6=0 part +0.0364, F6>0 part -0.0514); others L -0.0025 (F6=0 part +0.0381, F6>0 part -0.0406); others - seed 71 +0.0126
+    F4=6.00: seed 71 L -0.0013 (F6=0 part +0.0161, F6>0 part -0.0173); others L -0.0017 (F6=0 part +0.0138, F6>0 part -0.0155); others - seed 71 -0.0005
+    F4=6.25: seed 71 L -0.0045 (F6=0 part -0.0270, F6>0 part +0.0225); others L -0.0001 (F6=0 part -0.0091, F6>0 part +0.0089); others - seed 71 +0.0044
+    F4=6.50: seed 71 L -0.0065 (F6=0 part -0.0457, F6>0 part +0.0393); others L -0.0031 (F6=0 part -0.0282, F6>0 part +0.0251); others - seed 71 +0.0033
+    F4=6.75: seed 71 L -0.0195 (F6=0 part -0.0631, F6>0 part +0.0436); others L +0.0027 (F6=0 part -0.0428, F6>0 part +0.0456); others - seed 71 +0.0222
+    F4=7.00: seed 71 L -0.0441 (F6=0 part -0.0895, F6>0 part +0.0454); others L -0.0061 (F6=0 part -0.0438, F6>0 part +0.0377); others - seed 71 +0.0380
+    others - seed 71 summed over levels: F6=0 part +0.1105 (share of G +0.9689); F6>0 part +0.0149 (share +0.1306); leading level by |difference| F4=7.00 (+0.0380)
+H1: FALSE (overall share of F6=0 higher in seed 71, lower bound > 0)
+H2: TRUE (share of F6=0 higher in seed 71 at the two highest levels)
+H3: TRUE (C1 EXPLAINS)
+H4: TRUE (C2 not EXPLAINS)
+H5: TRUE (C4 explained share >= 0.50)
+H6: TRUE (mean F4 of F6=0 forms higher in seed 71)
+H7: TRUE (F6=0 part of level contributions >= half of G)
+H8: TRUE (G positive with lower bound > 0)
+summary: C1 EXPLAINS; C2 PARTIAL; C3 PARTIAL; C4 EXPLAINS; 7/8 hypotheses true; prediction (all eight true) matched on 7/8

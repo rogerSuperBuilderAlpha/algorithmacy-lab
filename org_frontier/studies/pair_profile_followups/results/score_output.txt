@@ -1,0 +1,46 @@
+PART R: triad-reachable cells 840; cells with triad and all three held pairs accepted (the #1430 set) 320; triad-reachable but a held pair rejected 520
+  random-background pairs rejected by PyPhi (counted as 0), in the 320 cells: 0 cells
+RC fM ignores B: 64 cells, random-B pair AM differs from held-B pair AM in 0 -> PASS
+R1 XOR/XNOR cells 16; with a random-background pair > 0: 0 -> SUPPORTED
+R2 tie cells 8; best random-background pair < 2.0 in 8/8 -> SUPPORTED
+   tie-cell random-background pairs (n state rAM rMB rAB): 31 010 1.000000 1.000000 0.000000; 46 110 1.000000 1.000000 0.000000; 75 011 1.000000 1.000000 0.000000; 127 101 1.000000 1.000000 0.000000; 138 111 1.000000 1.000000 0.000000; 190 001 1.000000 1.000000 0.000000; 219 100 1.000000 1.000000 0.000000; 234 000 1.000000 1.000000 0.000000
+R3 random-background phi_AB != 0: 0/320 -> SUPPORTED
+R4 random-background profiles shared by cells with different triad phi: 1 -> SUPPORTED
+   profile rAM=0.000000 rMB=0.000000 rAB=0.000000: 168 cells, triad values [0.0, 0.5]
+D1 distinct random-background profiles 9; distinct random pair values [0.0, 0.276692, 1.0, 2.0]
+D2 cells where a random-background pair beats the triad: 144
+D3 cells with triad phi > 0: 24; with a random-background pair > 0: 152
+D4 triad-reachable cells where PyPhi rejected a held pair: 520; of these triad phi > 0: 24, rejected pairs by name AM/MB/AB: 168/168/360; distinct triad values [0.0, 0.5, 2.0]
+D5 triad-positive cells among the rejected-pair cells with the accepted pairs all 0: 16/24
+D6 triad-reachable cells 840; with triad phi > 0: 48 (0.5: 32, 2.0: 16); with triad phi > 0 and every accepted pair 0: 32
+
+PART N:
+NC copy/AND/copy (138) at 111: e=0.05 1.533412, e=0.10 1.155438, e=0.20 0.610634 -> PASS
+   e=0.10 cells 2048; pair subsystems rejected as unreachable (counted as 0): 0; triad rejected: 0
+N1 e=0.10 XOR/XNOR cells 64; triad > best pair in 32 -> REFUTED
+N2 e=0.10 tie cells 8; triad > best pair in 8 -> SUPPORTED
+N3 e=0.10 phi_AB != 0: 0/2048 -> SUPPORTED
+N4 e=0.10 triad phi > 0 cells 48; outside the predicted rules 0 -> SUPPORTED
+N5 e=0.10 pair profiles shared by cells with different triad phi: 9 -> SUPPORTED
+   profile AM=0.000000 MB=0.000000 AB=0.000000: 1344 cells, 6 distinct triad values
+   profile AM=0.000000 MB=1.373755 AB=0.000000: 128 cells, 2 distinct triad values
+   profile AM=1.373755 MB=0.000000 AB=0.000000: 128 cells, 3 distinct triad values
+   profile AM=0.133384 MB=0.000000 AB=0.000000: 96 cells, 3 distinct triad values
+   profile AM=0.655332 MB=0.000000 AB=0.000000: 96 cells, 2 distinct triad values
+   e=0.05 XOR/XNOR cells 64; triad > best pair in 32
+   e=0.20 XOR/XNOR cells 64; triad > best pair in 32
+N6 gap at e=0.05 and e=0.20 -> REFUTED
+
+DESCRIPTIVE:
+e=0.05: XOR/XNOR triad phi range -0.569033..0.438635, best pair range 0.000000..0.000000; tie cells triad/best-pair ratio 1.857..1.857; cells where a pair beats the triad (all rows): 72/128; negative triad values: 56
+e=0.10: XOR/XNOR triad phi range -0.331635..0.376945, best pair range 0.000000..0.000000; tie cells triad/best-pair ratio 1.763..1.763; cells where a pair beats the triad (all rows): 737/2048; negative triad values: 166
+e=0.20: XOR/XNOR triad phi range -0.128771..0.255274, best pair range 0.000000..0.000000; tie cells triad/best-pair ratio 1.673..1.673; cells where a pair beats the triad (all rows): 72/128; negative triad values: 51
+e=0.05 XOR/XNOR cells: triad > 0 in 32 (values [0.438635]), triad < 0 in 32 (values [-0.569033]), triad > best pair in 32; positive-state cells with every pair 0: 32/32
+e=0.05 tie cells (n state triad AM MB): 31 010 1.533412 0.825703 0.825703; 46 110 1.533412 0.825703 0.825703; 75 011 1.533412 0.825703 0.825703; 127 101 1.533412 0.825703 0.825703; 138 111 1.533412 0.825703 0.825703; 190 001 1.533412 0.825703 0.825703; 219 100 1.533412 0.825703 0.825703; 234 000 1.533412 0.825703 0.825703
+e=0.05 all cells with triad < 0: 56 of 128; min -1.034606
+e=0.10 XOR/XNOR cells: triad > 0 in 32 (values [0.376945]), triad < 0 in 32 (values [-0.331635]), triad > best pair in 32; positive-state cells with every pair 0: 32/32
+e=0.10 tie cells (n state triad AM MB): 31 010 1.155438 0.655332 0.655332; 46 110 1.155438 0.655332 0.655332; 75 011 1.155438 0.655332 0.655332; 127 101 1.155438 0.655332 0.655332; 138 111 1.155438 0.655332 0.655332; 190 001 1.155438 0.655332 0.655332; 219 100 1.155438 0.655332 0.655332; 234 000 1.155438 0.655332 0.655332
+e=0.10 all cells with triad < 0: 166 of 2048; min -0.552724
+e=0.20 XOR/XNOR cells: triad > 0 in 32 (values [0.255274]), triad < 0 in 32 (values [-0.128771]), triad > best pair in 32; positive-state cells with every pair 0: 32/32
+e=0.20 tie cells (n state triad AM MB): 31 010 0.610634 0.365018 0.365018; 46 110 0.610634 0.365018 0.365018; 75 011 0.610634 0.365018 0.365018; 127 101 0.610634 0.365018 0.365018; 138 111 0.610634 0.365018 0.365018; 190 001 0.610634 0.365018 0.365018; 219 100 0.610634 0.365018 0.365018; 234 000 0.610634 0.365018 0.365018
+e=0.20 all cells with triad < 0: 51 of 128; min -0.203374

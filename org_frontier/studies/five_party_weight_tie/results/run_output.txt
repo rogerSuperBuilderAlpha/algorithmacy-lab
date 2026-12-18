@@ -1,0 +1,82 @@
+P2 w=(2,1,1) q2 eta=0.02 state=0000 phi_s=0.004546157 near_ties=2 ratio=1.000000 raw_min=0.004546157 singles=[2, 3] cut=single best=2 parts: {P2,SP1P3}
+   fixed 0000: phi_s=0.004546157 cut=single near_ties=2
+   fixed 1000: phi_s=0.004128988 cut=joint near_ties=1
+P2 w=(2,1,1) q2 eta=0.05 state=0000 phi_s=0.010396906 near_ties=2 ratio=1.000000 raw_min=0.010396906 singles=[2, 3] cut=single best=2 parts: {P2,SP1P3}
+   fixed 0000: phi_s=0.010396906 cut=single near_ties=2
+   fixed 1000: phi_s=0.009571354 cut=joint near_ties=1
+P2 w=(2,1,1) q2 eta=0.10 state=0000 phi_s=0.017671800 near_ties=2 ratio=1.000000 raw_min=0.017671800 singles=[2, 3] cut=single best=2 parts: {P2,SP1P3}
+   fixed 0000: phi_s=0.017671800 cut=single near_ties=2
+   fixed 1000: phi_s=0.016637715 cut=joint near_ties=1
+P2 w=(2,1,1) q2 eta=0.15 state=0000 phi_s=0.022057886 near_ties=2 ratio=1.000000 raw_min=0.022057886 singles=[2, 3] cut=single best=2 parts: {P2,SP1P3}
+   fixed 0000: phi_s=0.022057886 cut=single near_ties=2
+   fixed 1000: phi_s=0.021245862 cut=joint near_ties=1
+P2 w=(2,1,1) q2 eta=0.20 state=0000 phi_s=0.023836008 near_ties=2 ratio=1.000000 raw_min=0.023836008 singles=[2, 3] cut=single best=2 parts: {P2,SP1P3}
+   fixed 0000: phi_s=0.023836008 cut=single near_ties=2
+   fixed 1000: phi_s=0.023508461 cut=joint near_ties=1
+P2 w=(2,1,1) q2 eta=0.25 state=1000 phi_s=0.023592709 near_ties=1 ratio=1.000000 raw_min=0.023592709 singles=[None] cut=joint best=3 parts: {SP1,P2,P3}
+   fixed 0000: phi_s=0.023328673 cut=single near_ties=2
+   fixed 1000: phi_s=0.023592709 cut=joint near_ties=1
+P2 w=(2,1,1) q2 eta=0.30 state=1000 phi_s=0.021711263 near_ties=1 ratio=1.000000 raw_min=0.021711263 singles=[None] cut=joint best=3 parts: {SP1,P2,P3}
+   fixed 0000: phi_s=0.020894386 cut=single near_ties=2
+   fixed 1000: phi_s=0.021711263 cut=joint near_ties=1
+P2 w=(2,1,1) q2 eta=0.35 state=1000 phi_s=0.018114905 near_ties=1 ratio=1.000000 raw_min=0.018114905 singles=[None] cut=joint best=3 parts: {SP1,P2,P3}
+   fixed 0000: phi_s=0.016922077 cut=single near_ties=2
+   fixed 1000: phi_s=0.018114905 cut=joint near_ties=1
+P2 w=(2,1,1) q2 eta=0.40 state=1000 phi_s=0.013086618 near_ties=1 ratio=1.000000 raw_min=0.013086618 singles=[None] cut=joint best=3 parts: {SP1,P2,P3}
+   fixed 0000: phi_s=0.011825407 cut=single near_ties=2
+   fixed 1000: phi_s=0.013086618 cut=joint near_ties=1
+P2 w=(2,1,1) q3 eta=0.02 state=1000 phi_s=0.004546157 near_ties=2 ratio=1.000000 raw_min=0.004546157 singles=[2, 3] cut=single best=2 parts: {P2,SP1P3}
+   fixed 0000: phi_s=0.004128988 cut=joint near_ties=1
+   fixed 1000: phi_s=0.004546157 cut=single near_ties=2
+P2 w=(2,1,1) q3 eta=0.05 state=1000 phi_s=0.010396906 near_ties=2 ratio=1.000000 raw_min=0.010396906 singles=[2, 3] cut=single best=2 parts: {P2,SP1P3}
+   fixed 0000: phi_s=0.009571354 cut=joint near_ties=1
+   fixed 1000: phi_s=0.010396906 cut=single near_ties=2
+P2 w=(2,1,1) q3 eta=0.10 state=1000 phi_s=0.017671800 near_ties=2 ratio=1.000000 raw_min=0.017671800 singles=[2, 3] cut=single best=2 parts: {P2,SP1P3}
+   fixed 0000: phi_s=0.016637715 cut=joint near_ties=1
+   fixed 1000: phi_s=0.017671800 cut=single near_ties=2
+P2 w=(2,1,1) q3 eta=0.15 state=1000 phi_s=0.022057886 near_ties=2 ratio=1.000000 raw_min=0.022057886 singles=[2, 3] cut=single best=2 parts: {P2,SP1P3}
+   fixed 0000: phi_s=0.021245862 cut=joint near_ties=1
+   fixed 1000: phi_s=0.022057886 cut=single near_ties=2
+P2 w=(2,1,1) q3 eta=0.20 state=1000 phi_s=0.023836008 near_ties=2 ratio=1.000000 raw_min=0.023836008 singles=[2, 3] cut=single best=2 parts: {P2,SP1P3}
+   fixed 0000: phi_s=0.023508461 cut=joint near_ties=1
+   fixed 1000: phi_s=0.023836008 cut=single near_ties=2
+P2 w=(2,1,1) q3 eta=0.25 state=0000 phi_s=0.023592709 near_ties=1 ratio=1.000000 raw_min=0.023592709 singles=[None] cut=joint best=3 parts: {SP1,P2,P3}
+   fixed 0000: phi_s=0.023592709 cut=joint near_ties=1
+   fixed 1000: phi_s=0.023328673 cut=single near_ties=2
+P2 w=(2,1,1) q3 eta=0.30 state=0000 phi_s=0.021711263 near_ties=1 ratio=1.000000 raw_min=0.021711263 singles=[None] cut=joint best=3 parts: {SP1,P2,P3}
+   fixed 0000: phi_s=0.021711263 cut=joint near_ties=1
+   fixed 1000: phi_s=0.020894386 cut=single near_ties=2
+P2 w=(2,1,1) q3 eta=0.35 state=0000 phi_s=0.018114905 near_ties=1 ratio=1.000000 raw_min=0.018114905 singles=[None] cut=joint best=3 parts: {SP1,P2,P3}
+   fixed 0000: phi_s=0.018114905 cut=joint near_ties=1
+   fixed 1000: phi_s=0.016922077 cut=single near_ties=2
+P2 w=(2,1,1) q3 eta=0.40 state=0000 phi_s=0.013086618 near_ties=1 ratio=1.000000 raw_min=0.013086618 singles=[None] cut=joint best=3 parts: {SP1,P2,P3}
+   fixed 0000: phi_s=0.013086618 cut=joint near_ties=1
+   fixed 1000: phi_s=0.011825407 cut=single near_ties=2
+C3 #1422 (2,1,1) values: PASS
+P2 switch q2 state: (0.227930, 0.228027]
+P2 switch q2 cut: (0.227930, 0.228027]
+P2 switch q3 state: (0.227930, 0.228027]
+P2 switch q3 cut: (0.227930, 0.228027]
+P1 w=(2,1,1,1,1) q1 eta=0.20 state=000000 phi_s=1.110953009 near_ties=31 ratio=5.000000 raw_min=0.222190602 singles=... cut=joint best=2 parts: {P3,SP1P2P4P5}
+P1 w=(2,1,1,1,1) q6 eta=0.20 state=111111 phi_s=1.110953009 near_ties=31 ratio=5.000000 raw_min=0.222190602 singles=... cut=joint best=5 parts: {P1,P2,P3,P4,SP5}
+P1 w=(2,1,1,1,1) q2 eta=0.10 state=000000 phi_s=0.026631750 near_ties=4 ratio=1.000000 raw_min=0.026631750 singles=[2, 3, 4, 5] cut=single best=2 parts: {P2,SP1P3P4P5}
+P1 w=(2,1,1,1,1) q5 eta=0.10 state=111111 phi_s=0.026631750 near_ties=4 ratio=1.000000 raw_min=0.026631750 singles=[2, 3, 4, 5] cut=single best=2 parts: {P2,SP1P3P4P5}
+P1 w=(2,1,1,1,1) q3 eta=0.10 state=000000 phi_s=0.004771386 near_ties=4 ratio=1.000000 raw_min=0.004771386 singles=[2, 3, 4, 5] cut=single best=2 parts: {P2,SP1P3P4P5}
+P1 w=(2,1,1,1,1) q4 eta=0.10 state=100000 phi_s=0.004771386 near_ties=4 ratio=1.000000 raw_min=0.004771386 singles=[2, 3, 4, 5] cut=single best=2 parts: {P2,SP1P3P4P5}
+P1 w=(2,1,1,1,1) q2 eta=0.20 state=000000 phi_s=0.028657620 near_ties=4 ratio=1.000000 raw_min=0.028657620 singles=[5, 2, 3, 4] cut=single best=2 parts: {SP1P2P3P4,P5}
+P1 w=(2,1,1,1,1) q5 eta=0.20 state=111111 phi_s=0.028657620 near_ties=4 ratio=1.000000 raw_min=0.028657620 singles=[2, 3, 4, 5] cut=single best=2 parts: {P2,SP1P3P4P5}
+P1 w=(2,1,1,1,1) q3 eta=0.20 state=000000 phi_s=0.006674082 near_ties=4 ratio=1.000000 raw_min=0.006674082 singles=[2, 3, 4, 5] cut=single best=2 parts: {P2,SP1P3P4P5}
+P1 w=(2,1,1,1,1) q4 eta=0.20 state=100000 phi_s=0.006674082 near_ties=4 ratio=1.000000 raw_min=0.006674082 singles=[3, 4, 5, 2] cut=single best=2 parts: {P3,SP1P2P4P5}
+P1 w=(2,1,1,1,1) q1 eta=0.10 state=000000 phi_s=2.503668467 near_ties=31 ratio=5.000000 raw_min=0.500733693 singles=... cut=joint best=4 parts: {P2,SP1P3,P4,P5}
+P1 w=(2,1,1,1,1) q6 eta=0.10 state=111111 phi_s=2.503668467 near_ties=31 ratio=5.000000 raw_min=0.500733693 singles=... cut=joint best=2 parts: {P1,SP2P3P4P5}
+C1 reported partition recomputes to reported phi: PASS
+C2 five-party OR eta 0.2: PASS
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: SUPPORTED
+H5: SUPPORTED
+H6: SUPPORTED
+H7: SUPPORTED
+H8: SUPPORTED
+H9: SUPPORTED

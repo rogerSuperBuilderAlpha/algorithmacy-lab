@@ -1,0 +1,60 @@
+C1 (2, 1, 1) q3 eta=0.1: Phi=0.016637715 cut=3 parts: {SP1,P2,P3} PASS
+C2 (2, 2, 1, 1, 1) q3 eta=0.1: Phi=0.018781457 cut=3 parts: {SP1P2P3,P4,P5} PASS
+C3 (2, 1, 1, 1, 1) q3 eta=0.2: Phi=0.006674082 cut=2 parts: {P2,SP1P3P4P5} PASS
+C4 closed form vs 96 committed #1445 rows: 0 mismatches PASS
+24 out-of-sample rules; P_v1 flags 5, P_v2 flags 5, leading-order ties 4
+eta=0.1 (4,3,3,2,2) q7 v1=0 v2=0 Phi=0.001344462 naive=0.001344462 ratio=1.000 cf_err=2.3e-17 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.1 (4,3,3,2,2) q8 v1=0 v2=0 Phi=0.001045578 naive=0.001045578 ratio=1.000 cf_err=6.5e-19 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.1 (4,3,3,2,1) q6 v1=0 v2=0 Phi=0.000781690 naive=0.000781690 ratio=1.000 cf_err=2.2e-19 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.1 (4,3,3,2,1) q8 v1=0 v2=0 tie Phi=0.000468962 naive=0.000468962 ratio=1.000 cf_err=2.7e-19 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.1 (4,3,3,1,1) q6 v1=0 v2=0 Phi=0.000312143 naive=0.000312143 ratio=1.000 cf_err=1.6e-19 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.1 (4,3,3,1,1) q7 v1=1 v2=1 Phi=0.000428821 naive=0.000275417 ratio=1.557 cf_err=2.2e-19 FAIL cut=3 parts: {SP1P2P3,P4,P5}
+eta=0.1 (4,3,2,2,1) q4 v1=0 v2=0 Phi=0.006113183 naive=0.006113183 ratio=1.000 cf_err=0.0e+00 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.1 (4,3,2,2,1) q5 v1=0 v2=0 Phi=0.004756104 naive=0.004756104 ratio=1.000 cf_err=8.7e-19 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.1 (4,3,2,2,1) q6 v1=0 v2=0 Phi=0.000670001 naive=0.000670001 ratio=1.000 cf_err=3.3e-19 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.1 (4,3,2,2,1) q7 v1=0 v2=0 Phi=0.000521083 naive=0.000521083 ratio=1.000 cf_err=2.2e-19 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.1 (4,3,2,2,1) q8 v1=0 v2=0 Phi=0.000236505 naive=0.000236505 ratio=1.000 cf_err=1.9e-19 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.1 (4,3,2,2,1) q9 v1=0 v2=0 Phi=0.000020779 naive=0.000020779 ratio=1.000 cf_err=1.4e-20 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.1 (4,3,2,1,1) q5 v1=0 v2=0 tie Phi=0.003962829 naive=0.003962829 ratio=1.000 cf_err=2.6e-17 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.1 (4,3,2,1,1) q7 v1=0 v2=0 tie Phi=0.000260159 naive=0.000260159 ratio=1.000 cf_err=1.6e-19 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.1 (4,3,1,1,1) q4 v1=1 v2=1 Phi=0.008996111 naive=0.004753938 ratio=1.892 cf_err=6.1e-17 FAIL cut=4 parts: {SP1P2,P3,P4,P5}
+eta=0.1 (4,3,1,1,1) q7 v1=0 v2=0 Phi=0.000022585 naive=0.000022585 ratio=1.000 cf_err=1.4e-20 match cut=2 parts: {P3,SP1P2P4P5}
+eta=0.1 (4,2,2,1,1) q4 v1=0 v2=0 Phi=0.000938289 naive=0.000938289 ratio=1.000 cf_err=3.3e-19 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.1 (4,2,2,1,1) q5 v1=1 v2=1 Phi=0.005334412 naive=0.003396213 ratio=1.571 cf_err=2.6e-18 FAIL cut=3 parts: {SP1P2P3,P4,P5}
+eta=0.1 (4,2,2,1,1) q6 v1=0 v2=0 Phi=0.000289070 naive=0.000289070 ratio=1.000 cf_err=5.4e-20 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.1 (4,2,2,1,1) q7 v1=1 v2=1 Phi=0.000664386 naive=0.000426328 ratio=1.558 cf_err=4.3e-19 FAIL cut=3 parts: {SP1P2P3,P4,P5}
+eta=0.1 (4,2,1,1,1) q4 v1=0 v2=0 Phi=0.000781881 naive=0.000781881 ratio=1.000 cf_err=2.2e-19 match cut=2 parts: {P3,SP1P2P4P5}
+eta=0.1 (4,2,1,1,1) q6 v1=0 v2=0 Phi=0.000468974 naive=0.000468974 ratio=1.000 cf_err=2.7e-19 match cut=2 parts: {P3,SP1P2P4P5}
+eta=0.1 (4,1,1,1,1) q4 v1=0 v2=0 tie Phi=0.000034632 naive=0.000034632 ratio=1.000 cf_err=1.4e-20 match cut=2 parts: {P2,SP1P3P4P5}
+eta=0.1 (4,1,1,1,1) q5 v1=1 v2=1 Phi=0.005199045 naive=0.002512781 ratio=2.069 cf_err=1.9e-17 FAIL cut=5 parts: {SP1,P2,P3,P4,P5}
+eta=0.2 (4,3,3,2,2) q7 v1=0 v2=0 Phi=0.003220904 naive=0.003220904 ratio=1.000 cf_err=2.0e-17 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.2 (4,3,3,2,2) q8 v1=0 v2=0 Phi=0.002502788 naive=0.002502788 ratio=1.000 cf_err=1.7e-17 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.2 (4,3,3,2,1) q6 v1=0 v2=0 Phi=0.001863337 naive=0.001863337 ratio=1.000 cf_err=0.0e+00 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.2 (4,3,3,2,1) q8 v1=0 v2=0 tie Phi=0.001116925 naive=0.001116925 ratio=1.000 cf_err=4.3e-19 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.2 (4,3,3,1,1) q6 v1=0 v2=0 Phi=0.000741862 naive=0.000741862 ratio=1.000 cf_err=2.2e-19 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.2 (4,3,3,1,1) q7 v1=1 v2=1 Phi=0.001066385 naive=0.000654505 ratio=1.629 cf_err=1.7e-17 FAIL cut=3 parts: {SP1P2P3,P4,P5}
+eta=0.2 (4,3,2,2,1) q4 v1=0 v2=0 Phi=0.006475281 naive=0.006475281 ratio=1.000 cf_err=3.5e-17 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.2 (4,3,2,2,1) q5 v1=0 v2=0 Phi=0.005673997 naive=0.005673997 ratio=1.000 cf_err=8.7e-19 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.2 (4,3,2,2,1) q6 v1=0 v2=0 Phi=0.001596727 naive=0.001596727 ratio=1.000 cf_err=0.0e+00 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.2 (4,3,2,2,1) q7 v1=0 v2=0 Phi=0.001241302 naive=0.001241302 ratio=1.000 cf_err=4.3e-19 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.2 (4,3,2,2,1) q8 v1=0 v2=0 Phi=0.000632667 naive=0.000632667 ratio=1.000 cf_err=4.3e-19 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.2 (4,3,2,2,1) q9 v1=0 v2=0 Phi=0.000110907 naive=0.000110907 ratio=1.000 cf_err=8.1e-20 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.2 (4,3,2,1,1) q5 v1=0 v2=0 tie Phi=0.004724839 naive=0.004724839 ratio=1.000 cf_err=0.0e+00 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.2 (4,3,2,1,1) q7 v1=0 v2=0 tie Phi=0.000696027 naive=0.000696027 ratio=1.000 cf_err=1.5e-17 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.2 (4,3,1,1,1) q4 v1=1 v2=1 Phi=0.010377435 naive=0.005032244 ratio=2.062 cf_err=5.2e-18 FAIL cut=4 parts: {SP1P2,P3,P4,P5}
+eta=0.2 (4,3,1,1,1) q7 v1=0 v2=0 Phi=0.000120554 naive=0.000120554 ratio=1.000 cf_err=8.1e-20 match cut=2 parts: {P3,SP1P2P4P5}
+eta=0.2 (4,2,2,1,1) q4 v1=0 v2=0 Phi=0.002238747 naive=0.002238747 ratio=1.000 cf_err=2.4e-17 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.2 (4,2,2,1,1) q5 v1=1 v2=1 Phi=0.006672441 naive=0.004047051 ratio=1.649 cf_err=0.0e+00 FAIL cut=3 parts: {SP1P2P3,P4,P5}
+eta=0.2 (4,2,2,1,1) q6 v1=0 v2=0 Phi=0.000773473 naive=0.000773473 ratio=1.000 cf_err=3.3e-19 match cut=2 parts: {SP1P2P3P4,P5}
+eta=0.2 (4,2,2,1,1) q7 v1=1 v2=1 Phi=0.001658254 naive=0.001015332 ratio=1.633 cf_err=1.1e-18 FAIL cut=3 parts: {SP1P2P3,P4,P5}
+eta=0.2 (4,2,1,1,1) q4 v1=0 v2=0 Phi=0.001864994 naive=0.001864994 ratio=1.000 cf_err=6.5e-19 match cut=2 parts: {P3,SP1P2P4P5}
+eta=0.2 (4,2,1,1,1) q6 v1=0 v2=0 Phi=0.001117109 naive=0.001117109 ratio=1.000 cf_err=4.3e-19 match cut=2 parts: {P3,SP1P2P4P5}
+eta=0.2 (4,1,1,1,1) q4 v1=0 v2=0 tie Phi=0.000184887 naive=0.000184887 ratio=1.000 cf_err=1.7e-17 match cut=2 parts: {P2,SP1P3P4P5}
+eta=0.2 (4,1,1,1,1) q5 v1=1 v2=1 Phi=0.006136087 naive=0.002653523 ratio=2.312 cf_err=8.7e-19 FAIL cut=5 parts: {SP1,P2,P3,P4,P5}
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: SUPPORTED
+H5: SUPPORTED
+H6: SUPPORTED
+{"0.1": {"failures": 5, "v1": {"fn": 0, "fp": 0, "precision": "5/5", "recall": "5/5", "tp": 5}, "v2": {"fn": 0, "fp": 0, "precision": "5/5", "recall": "5/5", "tp": 5}}, "0.2": {"failures": 5, "v1": {"fn": 0, "fp": 0, "precision": "5/5", "recall": "5/5", "tp": 5}, "v2": {"fn": 0, "fp": 0, "precision": "5/5", "recall": "5/5", "tp": 5}}}

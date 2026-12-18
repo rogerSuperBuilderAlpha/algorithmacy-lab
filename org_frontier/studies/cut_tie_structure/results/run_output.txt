@@ -1,0 +1,80 @@
+list order:
+  N=3: derived ordered list equals PyPhi's as a sequence (22 cuts): True
+  N=4: derived ordered list equals PyPhi's as a sequence (150 cuts): True
+  N=5: derived ordered list equals PyPhi's as a sequence (1061 cuts): True
+  N=6: derived ordered list equals PyPhi's as a sequence (7896 cuts): True
+  1of2      onset-1e-6 eta=0.409061235 predicted ties 3 (derived list 3, PyPhi 1) masks [1, 2, 3] same set: True PyPhi cut among predicted: True first in list order: False (rank 2) specified 0..0: True
+  1of2      0.15       eta=0.150000000 predicted ties 3 (derived list 3, PyPhi 1) masks [1, 2, 3] same set: True PyPhi cut among predicted: True first in list order: False (rank 2) specified 0..0: True
+  1of2      0.25       eta=0.250000000 predicted ties 3 (derived list 3, PyPhi 1) masks [1, 2, 3] same set: True PyPhi cut among predicted: True first in list order: False (rank 2) specified 0..0: True
+  1of3      onset-1e-6 eta=0.357988281 predicted ties 7 (derived list 7, PyPhi 1) masks [1, 2, 3, 4, 5, 6, 7] same set: True PyPhi cut among predicted: True first in list order: False (rank 6) specified 0..0: True
+  1of3      0.15       eta=0.150000000 predicted ties 7 (derived list 7, PyPhi 1) masks [1, 2, 3, 4, 5, 6, 7] same set: True PyPhi cut among predicted: True first in list order: False (rank 6) specified 0..0: True
+  1of3      0.25       eta=0.250000000 predicted ties 7 (derived list 7, PyPhi 1) masks [1, 2, 3, 4, 5, 6, 7] same set: True PyPhi cut among predicted: True first in list order: False (rank 6) specified 0..0: True
+  1of4      onset-1e-6 eta=0.320829270 predicted ties 15 (derived list 15, PyPhi 1) masks [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] same set: True PyPhi cut among predicted: True first in list order: False (rank 14) specified 0..0: True
+  1of4      0.15       eta=0.150000000 predicted ties 15 (derived list 15, PyPhi 1) masks [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] same set: True PyPhi cut among predicted: True first in list order: False (rank 14) specified 0..0: True
+  1of4      0.25       eta=0.250000000 predicted ties 15 (derived list 15, PyPhi 1) masks [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] same set: True PyPhi cut among predicted: True first in list order: False (rank 14) specified 0..0: True
+  2of4      onset-1e-6 eta=0.451807471 predicted ties 4 (derived list 4, PyPhi 4) masks [1, 2, 4, 8] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  2of4      0.15       eta=0.150000000 predicted ties 4 (derived list 4, PyPhi 4) masks [1, 2, 4, 8] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  2of4      0.25       eta=0.250000000 predicted ties 4 (derived list 4, PyPhi 4) masks [1, 2, 4, 8] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w211q2    onset-1e-6 eta=0.459928629 predicted ties 2 (derived list 2, PyPhi 2) masks [2, 4] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w211q2    0.15       eta=0.150000000 predicted ties 2 (derived list 2, PyPhi 2) masks [2, 4] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w211q2    0.25       eta=0.250000000 predicted ties 2 (derived list 2, PyPhi 2) masks [2, 4] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w2111q2   onset-1e-6 eta=0.426716458 predicted ties 3 (derived list 3, PyPhi 3) masks [2, 4, 8] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w2111q2   0.15       eta=0.150000000 predicted ties 3 (derived list 3, PyPhi 3) masks [2, 4, 8] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w2111q2   0.25       eta=0.250000000 predicted ties 3 (derived list 3, PyPhi 3) masks [2, 4, 8] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w3211q2   onset-1e-6 eta=0.395244001 predicted ties 2 (derived list 2, PyPhi 1) masks [4, 8] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w3211q2   0.15       eta=0.150000000 predicted ties 2 (derived list 2, PyPhi 2) masks [4, 8] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w3211q2   0.25       eta=0.250000000 predicted ties 2 (derived list 2, PyPhi 2) masks [4, 8] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w3211q3   onset-1e-6 eta=0.442092477 predicted ties 1 (derived list 1, PyPhi 1) masks [12] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w3211q3   0.15       eta=0.150000000 predicted ties 1 (derived list 1, PyPhi 1) masks [12] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w3211q3   0.25       eta=0.250000000 predicted ties 1 (derived list 1, PyPhi 1) masks [12] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  1of5      onset-1e-6 eta=0.291646825 predicted ties 31 (derived list 31, PyPhi 1) masks [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31] same set: True PyPhi cut among predicted: True first in list order: False (rank 30) specified 0..0: True
+  1of5      0.15       eta=0.150000000 predicted ties 31 (derived list 31, PyPhi 1) masks [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31] same set: True PyPhi cut among predicted: True first in list order: False (rank 30) specified 0..0: True
+  1of5      0.25       eta=0.250000000 predicted ties 31 (derived list 31, PyPhi 1) masks [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31] same set: True PyPhi cut among predicted: True first in list order: False (rank 30) specified 0..0: True
+  2of5      onset-1e-6 eta=0.416771830 predicted ties 5 (derived list 5, PyPhi 5) masks [1, 2, 4, 8, 16] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  2of5      0.15       eta=0.150000000 predicted ties 5 (derived list 5, PyPhi 5) masks [1, 2, 4, 8, 16] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  2of5      0.25       eta=0.250000000 predicted ties 5 (derived list 5, PyPhi 5) masks [1, 2, 4, 8, 16] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w21111q2  onset-1e-6 eta=0.398632733 predicted ties 4 (derived list 4, PyPhi 2) masks [2, 4, 8, 16] same set: True PyPhi cut among predicted: True first in list order: False (rank 2) specified 0..0: True
+  w21111q2  0.15       eta=0.150000000 predicted ties 4 (derived list 4, PyPhi 4) masks [2, 4, 8, 16] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w21111q2  0.25       eta=0.250000000 predicted ties 4 (derived list 4, PyPhi 4) masks [2, 4, 8, 16] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w21111q3  onset-1e-6 eta=0.469248350 predicted ties 4 (derived list 4, PyPhi 4) masks [2, 4, 8, 16] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w21111q3  0.15       eta=0.150000000 predicted ties 4 (derived list 4, PyPhi 4) masks [2, 4, 8, 16] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w21111q3  0.25       eta=0.250000000 predicted ties 4 (derived list 4, PyPhi 4) masks [2, 4, 8, 16] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w22111q2  onset-1e-6 eta=0.376717620 predicted ties 3 (derived list 3, PyPhi 3) masks [4, 8, 16] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w22111q2  0.15       eta=0.150000000 predicted ties 3 (derived list 3, PyPhi 1) masks [4, 8, 16] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w22111q2  0.25       eta=0.250000000 predicted ties 3 (derived list 3, PyPhi 3) masks [4, 8, 16] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w3111q3   onset-1e-6 eta=0.479556807 predicted ties 3 (derived list 3, PyPhi 3) masks [2, 4, 8] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w3111q3   0.15       eta=0.150000000 predicted ties 3 (derived list 3, PyPhi 3) masks [2, 4, 8] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w3111q3   0.25       eta=0.250000000 predicted ties 3 (derived list 3, PyPhi 3) masks [2, 4, 8] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w2211q3   onset-1e-6 eta=0.466799115 predicted ties 1 (derived list 1, PyPhi 1) masks [12] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w2211q3   0.15       eta=0.150000000 predicted ties 1 (derived list 1, PyPhi 1) masks [12] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w2211q3   0.25       eta=0.250000000 predicted ties 1 (derived list 1, PyPhi 1) masks [12] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w22111q3  onset-1e-6 eta=0.442858999 predicted ties 3 (derived list 3, PyPhi 3) masks [12, 20, 24] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w22111q3  0.15       eta=0.150000000 predicted ties 3 (derived list 3, PyPhi 3) masks [12, 20, 24] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w22111q3  0.25       eta=0.250000000 predicted ties 3 (derived list 3, PyPhi 3) masks [12, 20, 24] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w32111q3  onset-1e-6 eta=0.426716458 predicted ties 3 (derived list 3, PyPhi 3) masks [4, 8, 16] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w32111q3  0.15       eta=0.150000000 predicted ties 3 (derived list 3, PyPhi 3) masks [4, 8, 16] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w32111q3  0.25       eta=0.250000000 predicted ties 3 (derived list 3, PyPhi 3) masks [4, 8, 16] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w32111q4  onset-1e-6 eta=0.475786368 predicted ties 1 (derived list 1, PyPhi 1) masks [28] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w32111q4  0.15       eta=0.150000000 predicted ties 1 (derived list 1, PyPhi 1) masks [28] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w32111q4  0.25       eta=0.250000000 predicted ties 1 (derived list 1, PyPhi 1) masks [28] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w4211q4   onset-1e-6 eta=0.479556807 predicted ties 3 (derived list 3, PyPhi 3) masks [2, 4, 8] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w4211q4   0.15       eta=0.150000000 predicted ties 3 (derived list 3, PyPhi 3) masks [2, 4, 8] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+  w4211q4   0.25       eta=0.250000000 predicted ties 3 (derived list 3, PyPhi 3) masks [2, 4, 8] same set: True PyPhi cut among predicted: True first in list order: True (rank 0) specified 0..0: True
+C1 derived Phi equals PyPhi at all 57 points: PASS
+H0 specified cause/effect states are 0..0 at all points: True
+H1 predicted tie set equals the derived list's tied set at all points: True
+H2 tie sizes at the onset: [3, 7, 15, 4, 2, 3, 2, 1, 31, 5, 4, 4, 3]: True
+H3 tie sets are invariant under permutations of equal-weight voters: True
+H4 tied cuts have |M|(n-1) voter-voter connections; group cuts exceed them by n/(N-|M|): True
+H5 ordered list equals PyPhi's: True
+H6 PyPhi tie count equals the predicted size at the onset (7 of 13 rules): False
+H7 PyPhi returns the first predicted-tied cut in list order (44 of 57 points): False
+H7b same, restricted to points where PyPhi's tie count equals the prediction (42 of 42): True
+H0: SUPPORTED
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: SUPPORTED
+H5: SUPPORTED
+H6: REFUTED
+H7: REFUTED

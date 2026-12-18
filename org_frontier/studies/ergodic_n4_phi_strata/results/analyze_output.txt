@@ -1,0 +1,99 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+quick recompute: 2/2 rows match (first triadic row of seed 71 and seed 89)
+counts: seed71 877, seed89 2110, pooled triadic 2987; attractor count and basin entropy recomputed from spec equal the CSV for all 2987: PASS; fixed points + cycles = attractor count for all: PASS
+control #1464/#1463 unstratified: rho(F4,C1)=0.2197 rho(phi,C1)=0.1556 rho(F4,K)=0.1356 rho(phi,K)=0.1486 rho(F4,C3)=0.0091 rho(phi,C3)=0.0775 rho(phi,F4)=0.5130 (C3 on 2382 cycle-bearing forms): PASS
+phi levels: 43 distinct, 8 with >= 100 forms covering 2543; F4 levels: 22 distinct, 10 with >= 100
+(A) F4 within Phi strata, C1 n_cycles: strata=8 (levels with >= 100), forms used 2543 of 2543; unstratified rho on those forms=+0.2025
+(A) F4 within Phi strata, C1 n_cycles stratum phi=0.192645 n=434: rho_s=+0.2241 [+0.1352, +0.3121]
+(A) F4 within Phi strata, C1 n_cycles stratum phi=0.415037 n=568: rho_s=+0.1104 [+0.0278, +0.1901]
+(A) F4 within Phi strata, C1 n_cycles stratum phi=0.678072 n=167: rho_s=+0.2965 [+0.1644, +0.4151]
+(A) F4 within Phi strata, C1 n_cycles stratum phi=0.830075 n=551: rho_s=+0.1994 [+0.1190, +0.2778]
+(A) F4 within Phi strata, C1 n_cycles stratum phi=1.093109 n=332: rho_s=+0.1618 [+0.0487, +0.2670]
+(A) F4 within Phi strata, C1 n_cycles stratum phi=1.356144 n=175: rho_s=+0.1123 [-0.0315, +0.2537]
+(A) F4 within Phi strata, C1 n_cycles stratum phi=1.415037 n=183: rho_s=+0.1085 [-0.0401, +0.2448]
+(A) F4 within Phi strata, C1 n_cycles stratum phi=1.678072 n=133: rho_s=+0.0243 [-0.1430, +0.2016]
+(A) F4 within Phi strata, C1 n_cycles pooled within-stratum rho=+0.1652 [+0.1202, +0.2100]; survival ratio=0.8160
+(A) F4 within Phi strata, C1 n_cycles strata with the pooled sign=8/8; strata with own interval excluding 0=5/8; Cochran Q=10.3534 df=7 p=0.1694
+(B) Phi within F4 strata, C1 n_cycles: strata=10 (levels with >= 100), forms used 2646 of 2646; unstratified rho on those forms=+0.1106
+(B) Phi within F4 strata, C1 n_cycles stratum F4=5.000 n=146: rho_s=+0.0881 [-0.0819, +0.2379]
+(B) Phi within F4 strata, C1 n_cycles stratum F4=5.250 n=231: rho_s=+0.0778 [-0.0568, +0.1987]
+(B) Phi within F4 strata, C1 n_cycles stratum F4=5.500 n=288: rho_s=+0.0023 [-0.1107, +0.1152]
+(B) Phi within F4 strata, C1 n_cycles stratum F4=5.750 n=352: rho_s=+0.0006 [-0.1097, +0.1092]
+(B) Phi within F4 strata, C1 n_cycles stratum F4=6.000 n=376: rho_s=+0.0750 [-0.0224, +0.1737]
+(B) Phi within F4 strata, C1 n_cycles stratum F4=6.250 n=349: rho_s=+0.0240 [-0.0782, +0.1258]
+(B) Phi within F4 strata, C1 n_cycles stratum F4=6.500 n=334: rho_s=-0.0080 [-0.1047, +0.0899]
+(B) Phi within F4 strata, C1 n_cycles stratum F4=6.750 n=274: rho_s=+0.1529 [+0.0316, +0.2649]
+(B) Phi within F4 strata, C1 n_cycles stratum F4=7.000 n=193: rho_s=+0.0322 [-0.1205, +0.1757]
+(B) Phi within F4 strata, C1 n_cycles stratum F4=7.250 n=103: rho_s=-0.1561 [-0.3400, +0.0412]
+(B) Phi within F4 strata, C1 n_cycles pooled within-stratum rho=+0.0380 [-0.0022, +0.0810]; survival ratio=0.3440
+(B) Phi within F4 strata, C1 n_cycles strata with the pooled sign=8/10; strata with own interval excluding 0=1/10; Cochran Q=9.7465 df=9 p=0.3714
+(A) F4 within Phi strata, K attractor count: strata=8 (levels with >= 100), forms used 2543 of 2543; unstratified rho on those forms=+0.1203
+(A) F4 within Phi strata, K attractor count stratum phi=0.192645 n=434: rho_s=+0.0898 [-0.0048, +0.1810]
+(A) F4 within Phi strata, K attractor count stratum phi=0.415037 n=568: rho_s=+0.0326 [-0.0482, +0.1110]
+(A) F4 within Phi strata, K attractor count stratum phi=0.678072 n=167: rho_s=+0.0838 [-0.0600, +0.2257]
+(A) F4 within Phi strata, K attractor count stratum phi=0.830075 n=551: rho_s=+0.1056 [+0.0190, +0.1927]
+(A) F4 within Phi strata, K attractor count stratum phi=1.093109 n=332: rho_s=+0.0724 [-0.0368, +0.1787]
+(A) F4 within Phi strata, K attractor count stratum phi=1.356144 n=175: rho_s=+0.0433 [-0.0956, +0.1928]
+(A) F4 within Phi strata, K attractor count stratum phi=1.415037 n=183: rho_s=+0.0335 [-0.1030, +0.1711]
+(A) F4 within Phi strata, K attractor count stratum phi=1.678072 n=133: rho_s=-0.0332 [-0.1961, +0.1431]
+(A) F4 within Phi strata, K attractor count pooled within-stratum rho=+0.0706 [+0.0246, +0.1172]; survival ratio=0.5874
+(A) F4 within Phi strata, K attractor count strata with the pooled sign=7/8; strata with own interval excluding 0=1/8; Cochran Q=3.1829 df=7 p=0.8676
+(B) Phi within F4 strata, K attractor count: strata=10 (levels with >= 100), forms used 2646 of 2646; unstratified rho on those forms=+0.1245
+(B) Phi within F4 strata, K attractor count stratum F4=5.000 n=146: rho_s=+0.1483 [-0.0186, +0.3081]
+(B) Phi within F4 strata, K attractor count stratum F4=5.250 n=231: rho_s=-0.0547 [-0.1840, +0.0715]
+(B) Phi within F4 strata, K attractor count stratum F4=5.500 n=288: rho_s=+0.1332 [+0.0173, +0.2462]
+(B) Phi within F4 strata, K attractor count stratum F4=5.750 n=352: rho_s=+0.0436 [-0.0620, +0.1400]
+(B) Phi within F4 strata, K attractor count stratum F4=6.000 n=376: rho_s=+0.1689 [+0.0774, +0.2625]
+(B) Phi within F4 strata, K attractor count stratum F4=6.250 n=349: rho_s=+0.1429 [+0.0375, +0.2451]
+(B) Phi within F4 strata, K attractor count stratum F4=6.500 n=334: rho_s=+0.0157 [-0.0905, +0.1211]
+(B) Phi within F4 strata, K attractor count stratum F4=6.750 n=274: rho_s=+0.1896 [+0.0700, +0.3088]
+(B) Phi within F4 strata, K attractor count stratum F4=7.000 n=193: rho_s=+0.0236 [-0.1203, +0.1572]
+(B) Phi within F4 strata, K attractor count stratum F4=7.250 n=103: rho_s=-0.0846 [-0.2884, +0.1161]
+(B) Phi within F4 strata, K attractor count pooled within-stratum rho=+0.1003 [+0.0607, +0.1404]; survival ratio=0.8062
+(B) Phi within F4 strata, K attractor count strata with the pooled sign=8/10; strata with own interval excluding 0=4/10; Cochran Q=17.4785 df=9 p=0.0417
+(A) F4 within Phi strata, C3 mean cycle length: strata=8 (levels with >= 50), forms used 2011 of 2011; unstratified rho on those forms=+0.0101
+(A) F4 within Phi strata, C3 mean cycle length stratum phi=0.192645 n=305: rho_s=-0.0048 [-0.1166, +0.1087]
+(A) F4 within Phi strata, C3 mean cycle length stratum phi=0.415037 n=444: rho_s=+0.0348 [-0.0518, +0.1294]
+(A) F4 within Phi strata, C3 mean cycle length stratum phi=0.678072 n=140: rho_s=+0.0018 [-0.1611, +0.1642]
+(A) F4 within Phi strata, C3 mean cycle length stratum phi=0.830075 n=435: rho_s=-0.0401 [-0.1376, +0.0555]
+(A) F4 within Phi strata, C3 mean cycle length stratum phi=1.093109 n=264: rho_s=-0.0388 [-0.1592, +0.0825]
+(A) F4 within Phi strata, C3 mean cycle length stratum phi=1.356144 n=151: rho_s=-0.2047 [-0.3499, -0.0475]
+(A) F4 within Phi strata, C3 mean cycle length stratum phi=1.415037 n=153: rho_s=+0.0159 [-0.1438, +0.1764]
+(A) F4 within Phi strata, C3 mean cycle length stratum phi=1.678072 n=119: rho_s=-0.0628 [-0.2355, +0.1056]
+(A) F4 within Phi strata, C3 mean cycle length pooled within-stratum rho=-0.0083 [-0.0596, +0.0441]; survival ratio=-0.8182
+(A) F4 within Phi strata, C3 mean cycle length strata with the pooled sign=5/8; strata with own interval excluding 0=1/8; Cochran Q=6.8879 df=7 p=0.4406
+(B) Phi within F4 strata, C3 mean cycle length: strata=10 (levels with >= 50), forms used 2125 of 2125; unstratified rho on those forms=+0.0737
+(B) Phi within F4 strata, C3 mean cycle length stratum F4=5.000 n=102: rho_s=+0.0397 [-0.1727, +0.2567]
+(B) Phi within F4 strata, C3 mean cycle length stratum F4=5.250 n=163: rho_s=+0.1863 [+0.0378, +0.3278]
+(B) Phi within F4 strata, C3 mean cycle length stratum F4=5.500 n=220: rho_s=+0.0827 [-0.0412, +0.2022]
+(B) Phi within F4 strata, C3 mean cycle length stratum F4=5.750 n=278: rho_s=+0.0474 [-0.0608, +0.1713]
+(B) Phi within F4 strata, C3 mean cycle length stratum F4=6.000 n=308: rho_s=+0.0809 [-0.0332, +0.1930]
+(B) Phi within F4 strata, C3 mean cycle length stratum F4=6.250 n=277: rho_s=+0.0718 [-0.0431, +0.1944]
+(B) Phi within F4 strata, C3 mean cycle length stratum F4=6.500 n=284: rho_s=+0.0513 [-0.0719, +0.1709]
+(B) Phi within F4 strata, C3 mean cycle length stratum F4=6.750 n=232: rho_s=-0.0280 [-0.1569, +0.1044]
+(B) Phi within F4 strata, C3 mean cycle length stratum F4=7.000 n=166: rho_s=+0.2073 [+0.0615, +0.3420]
+(B) Phi within F4 strata, C3 mean cycle length stratum F4=7.250 n=95: rho_s=+0.0753 [-0.1325, +0.2777]
+(B) Phi within F4 strata, C3 mean cycle length pooled within-stratum rho=+0.0658 [+0.0210, +0.1114]; survival ratio=0.8919
+(B) Phi within F4 strata, C3 mean cycle length strata with the pooled sign=9/10; strata with own interval excluding 0=2/10; Cochran Q=7.5409 df=9 p=0.5810
+supplement (A) F9 within Phi strata, C3 mean cycle length: strata=8 (levels with >= 50), forms used 2011 of 2011; unstratified rho on those forms=+0.1824
+supplement (A) F9 within Phi strata, C3 mean cycle length stratum phi=0.192645 n=305: rho_s=+0.2374 [+0.1293, +0.3434]
+supplement (A) F9 within Phi strata, C3 mean cycle length stratum phi=0.415037 n=444: rho_s=+0.2375 [+0.1567, +0.3202]
+supplement (A) F9 within Phi strata, C3 mean cycle length stratum phi=0.678072 n=140: rho_s=+0.3422 [+0.1851, +0.4892]
+supplement (A) F9 within Phi strata, C3 mean cycle length stratum phi=0.830075 n=435: rho_s=+0.1734 [+0.0838, +0.2650]
+supplement (A) F9 within Phi strata, C3 mean cycle length stratum phi=1.093109 n=264: rho_s=+0.1310 [+0.0172, +0.2396]
+supplement (A) F9 within Phi strata, C3 mean cycle length stratum phi=1.356144 n=151: rho_s=+0.2889 [+0.1414, +0.4341]
+supplement (A) F9 within Phi strata, C3 mean cycle length stratum phi=1.415037 n=153: rho_s=+0.0009 [-0.1521, +0.1604]
+supplement (A) F9 within Phi strata, C3 mean cycle length stratum phi=1.678072 n=119: rho_s=+0.0956 [-0.0807, +0.2681]
+supplement (A) F9 within Phi strata, C3 mean cycle length pooled within-stratum rho=+0.2033 [+0.1555, +0.2516]; survival ratio=1.1148
+supplement (A) F9 within Phi strata, C3 mean cycle length strata with the pooled sign=8/8; strata with own interval excluding 0=6/8; Cochran Q=13.9210 df=7 p=0.0526
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: SUPPORTED
+H5: SUPPORTED
+H6: SUPPORTED
+H7: REFUTED
+H8: SUPPORTED
+H9: SUPPORTED
+H10: SUPPORTED
+verdict: (A) F4 within Phi strata: C1 SURVIVES; K SURVIVES; C3 ABSORBED; (B) Phi within F4 strata: C1 ABSORBED; K SURVIVES; C3 SURVIVES

@@ -1,0 +1,10 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+predictions equal the hypotheses.md table (1960 points): PASS
+  exact scan, all 80 labelled three-voter tables with f < 1/2, eta = k/100 (k = 1..49): a flat cause-side voter set at xs occurs for exactly the tables 00011000, 00100100, 01000010, 10000001 (every eta: True); the largest signed gain is exactly 0 for exactly 00011000 (sigma = 0), 00100100 (sigma = 0), 01000010 (sigma = 0) (every eta: True)
+  all-or-none tables: flat cause-side voter set at every eta for n = 3: True, for n = 5: True, for n = 4 at no eta: True; ones in xs: n = 3 [1], n = 4 [2], n = 5 [2]
+  table 00011000: the push of voters 0 and 1 at the all-eta corner is exactly 0 at every eta: True; voter 2's push is nonzero at some eta: True
+  formula checks H5 and H6 PASS
+  quick UNAN3 10000001 p=0.05 q=0.3 eta=0.09 sigma 1  predicted zero  sets with zero effect gain 0  flat cause sets 2  all-cuts min +0.000000e+00  sia +0.000000e+00
+  quick 00011000 p=0.05 q=0.3 eta=0.15 sigma 0  predicted zero  sets with zero effect gain 2  flat cause sets 2  all-cuts min +0.000000e+00  sia +0.000000e+00
+  quick UNAN4 p=0.2 q=0.12 eta=0.25 sigma 1  predicted pos  sets with zero effect gain 0  flat cause sets 0  all-cuts min +1.764778e-03  sia +1.764778e-03
+QUICK OK

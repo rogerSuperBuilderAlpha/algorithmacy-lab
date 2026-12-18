@@ -1,0 +1,66 @@
+C1 the TPM builder equals input_tpm at eps = 0 and the voter columns are eps_j or 1 - eps_j by the hub bit, the hub column the derived P(x; eta) (8 rules): PASS
+C2 derived ordered partition list equals PyPhi's as a sequence (N = 3, 4, 5): PASS
+fresh vectors n = 2: near (0.18,0.001); near (0.001,0.18); near (0.2,0.002); near (0.002,0.2); near (0.23,0.0001); near (0.0001,0.23); near (0.26,0.003); near (0.003,0.26); near (0.33,0.008); near (0.008,0.33); random (0.018443,0.035542); random (0.040976,0.07671); random (0.045359,0.329505); random (0.142168,0.219841); random (0.049188,0.004817); random (0.012646,0.010651)
+fresh vectors n = 3: near (0.18,0.001,0.002); near (0.001,0.18,0.002); near (0.001,0.002,0.18); near (0.18,0.005,0.03); near (0.005,0.18,0.03); near (0.005,0.03,0.18); near (0.2,0.001,0.002); near (0.001,0.2,0.002); near (0.001,0.002,0.2); near (0.2,0.005,0.03); near (0.005,0.2,0.03); near (0.005,0.03,0.2); near (0.21,0.001,0.002); near (0.001,0.21,0.002); near (0.001,0.002,0.21); near (0.21,0.005,0.03); near (0.005,0.21,0.03); near (0.005,0.03,0.21); near (0.23,0.001,0.002); near (0.001,0.23,0.002); near (0.001,0.002,0.23); near (0.23,0.005,0.03); near (0.005,0.23,0.03); near (0.005,0.03,0.23); two (0.2,0.21,0.001); two (0.19,0.002,0.24); random (0.018443,0.035542,0.040976); random (0.07671,0.045359,0.329505); random (0.142168,0.219841,0.049188); random (0.004817,0.012646,0.010651); random (0.049845,0.005233,0.044385); random (0.18183,0.024451,0.034896); random (0.478337,0.029475,0.141483); random (0.004145,0.004064,0.424035)
+fresh vectors n = 4: near (0.18,0.01,0.01,0.005); near (0.01,0.18,0.01,0.005); near (0.01,0.01,0.18,0.005); near (0.01,0.01,0.005,0.18); near (0.18,0.001,0.002,0.003); near (0.001,0.18,0.002,0.003); near (0.001,0.002,0.18,0.003); near (0.001,0.002,0.003,0.18); near (0.2,0.01,0.01,0.005); near (0.01,0.2,0.01,0.005); near (0.01,0.01,0.2,0.005); near (0.01,0.01,0.005,0.2); near (0.2,0.001,0.002,0.003); near (0.001,0.2,0.002,0.003); near (0.001,0.002,0.2,0.003); near (0.001,0.002,0.003,0.2); near (0.21,0.01,0.01,0.005); near (0.01,0.21,0.01,0.005); near (0.01,0.01,0.21,0.005); near (0.01,0.01,0.005,0.21); near (0.21,0.001,0.002,0.003); near (0.001,0.21,0.002,0.003); near (0.001,0.002,0.21,0.003); near (0.001,0.002,0.003,0.21); near (0.23,0.01,0.01,0.005); near (0.01,0.23,0.01,0.005); near (0.01,0.01,0.23,0.005); near (0.01,0.01,0.005,0.23); near (0.23,0.001,0.002,0.003); near (0.001,0.23,0.002,0.003); near (0.001,0.002,0.23,0.003); near (0.001,0.002,0.003,0.23); random (0.018443,0.035542,0.040976,0.07671); random (0.045359,0.329505,0.142168,0.219841); random (0.049188,0.004817,0.012646,0.010651); random (0.049845,0.005233,0.044385,0.18183); random (0.024451,0.034896,0.478337,0.029475)
+C3 (replay, not in the tally) roots of A - K equal #1518's crossing e* at 32 families (max difference 1.1e-16); #1518's counterexample 2of4 hub 1 voters 0010 eps=(0.01,0.01,0.22,0.005): eta 0.15: A - K = +0.024664, necessary bound 0.2055, sufficient bound 0.4003; eta 0.25: A - K = +0.009570, necessary bound 0.2142, sufficient bound 0.4045
+H1a effect state and ii_e, cause state (reliability-weighted majority) and ii_c equal the formulas, p(s | c) > 0 and Subsystem accepted with no patch, at 12120 of 12120 cheap points: True
+H2a (derived) kappa = beta*/pi_y is the same for all fresh vectors within each of 840 (rule, hub value, voters, eta, a) groups: True (0 mismatches)
+H3a derived list (no PyPhi): the sign of A - K gives the winner, Phi and tie set of the minimum at 30300 of 30300 (state, vector, eta, c0) combinations: True; A wins 30167, B wins 133, tie 0
+H4 bounds: eps_D above the sufficient bound at 38 combinations, B wins at 38 of them; B wins with eps_D above the necessary bound at 133 of 133; combinations between the bounds: 95: True
+H6 branch B wins at 16 derived combinations with eps_D <= 0.21; smallest eps_D at a B win 0.2: True
+  H6 2of4 hub 1 voters 0001 eta 0.15 eps=(0.001,0.002,0.003,0.2) eps_D 0.2
+  H6 2of4 hub 1 voters 0010 eta 0.15 eps=(0.001,0.002,0.2,0.003) eps_D 0.2
+  H6 2of4 hub 1 voters 0100 eta 0.15 eps=(0.001,0.2,0.002,0.003) eps_D 0.2
+  H6 2of4 hub 1 voters 1000 eta 0.15 eps=(0.2,0.001,0.002,0.003) eps_D 0.2
+  H6 2of4 hub 1 voters 0001 eta 0.15 eps=(0.01,0.01,0.005,0.21) eps_D 0.21
+  H6 2of4 hub 1 voters 0001 eta 0.15 eps=(0.001,0.002,0.003,0.21) eps_D 0.21
+family roots found (formulas only): 26 (24 e-families, 2 s-families)
+cut points: 1676 (1546 on fresh vectors, 130 family points), every partition evaluated by PyPhi: 911144 partitions
+  1of2    near   points  40 sign of A - K: A  40 B   0 tie 0 match  40 max |Phi true - implied| 4.4e-16
+  1of2    random points  24 sign of A - K: A  24 B   0 tie 0 match  24 max |Phi true - implied| 3.2e-15
+  1of3    near   points 288 sign of A - K: A 288 B   0 tie 0 match 288 max |Phi true - implied| 1.2e-13
+  1of3    two    points  24 sign of A - K: A  24 B   0 tie 0 match  24 max |Phi true - implied| 2.0e-15
+  1of3    random points  96 sign of A - K: A  92 B   4 tie 0 match  96 max |Phi true - implied| 6.5e-14
+  w211q2  near   points 288 sign of A - K: A 288 B   0 tie 0 match 288 max |Phi true - implied| 3.3e-14
+  w211q2  two    points  24 sign of A - K: A  24 B   0 tie 0 match  24 max |Phi true - implied| 8.9e-16
+  w211q2  random points  96 sign of A - K: A  92 B   4 tie 0 match  96 max |Phi true - implied| 1.5e-14
+  1of4    near   points 192 sign of A - K: A 192 B   0 tie 0 match 192 max |Phi true - implied| 9.3e-15
+  1of4    random points  30 sign of A - K: A  30 B   0 tie 0 match  30 max |Phi true - implied| 8.7e-15
+  2of4    near   points 192 sign of A - K: A 180 B  12 tie 0 match 192 max |Phi true - implied| 4.4e-15
+  2of4    random points  30 sign of A - K: A  30 B   0 tie 0 match  30 max |Phi true - implied| 8.2e-15
+  w3211q3 near   points 192 sign of A - K: A 192 B   0 tie 0 match 192 max |Phi true - implied| 4.7e-15
+  w3211q3 random points  30 sign of A - K: A  30 B   0 tie 0 match  30 max |Phi true - implied| 7.5e-15
+H1b PyPhi's cause phi and effect phi equal the derived phi_c and phi_e for every partition, at 1676 of 1676 cut points (max abs error 1.2e-13): True
+H2b PyPhi's phi of out(M*) divided by V0 pi_y is the same across the vectors of 100 groups (max spread 1.1e-14): True
+H3b PyPhi's true weakest-cut set and Phi follow the sign of A - K at 1676 of 1676 cut points: True; sign gives A 1578, B 72, tie 26
+H3 (main): derived 30300 of 30300, PyPhi 1676 of 1676: True
+  e-family 1of2 hub 0 x=01 e*=0.472551204 others (0.0002): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.045811293 -> -0.045809490, jump +0.000002 predicted +0.000002: True
+  e-family 1of2 hub 0 x=10 e*=0.472551204 others (0.0002): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.045811293 -> -0.045809490, jump +0.000002 predicted +0.000002: True
+  e-family 1of2 hub 1 x=01 e*=0.449695301 others (0.0002): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.047795642 -> -0.047794553, jump +0.000001 predicted +0.000001: True
+  e-family 1of2 hub 1 x=10 e*=0.449695301 others (0.0002): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.047795642 -> -0.047794553, jump +0.000001 predicted +0.000001: True
+  e-family 1of3 hub 0 x=011 e*=0.490788493 others (0.002,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.011318647 -> -0.011317385, jump +0.000001 predicted +0.000001: True
+  e-family 1of3 hub 0 x=100 e*=0.465930676 others (0.002,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.042953176 -> -0.057269052, jump -0.014316 predicted -0.014316: True
+  e-family 1of3 hub 1 x=011 e*=0.471893640 others (0.002,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.011737782 -> -0.011737330, jump +0.000000 predicted +0.000000: True
+  e-family 1of3 hub 1 x=100 e*=0.393080590 others (0.002,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.048811264 -> -0.065080891, jump -0.016270 predicted -0.016270: True
+  e-family w211q2 hub 0 x=011 e*=0.383643720 others (0.002,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.089568697 -> -0.089567670, jump +0.000001 predicted +0.000001: True
+  e-family w211q2 hub 0 x=100 e*=0.462587491 others (0.002,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.026297791 -> -0.035062682, jump -0.008765 predicted -0.008765: True
+  e-family w211q2 hub 1 x=011 e*=0.345285459 others (0.002,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.095142715 -> -0.095141826, jump +0.000001 predicted +0.000001: True
+  e-family w211q2 hub 1 x=100 e*=0.450310930 others (0.002,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.026898357 -> -0.035863650, jump -0.008965 predicted -0.008965: True
+  e-family 1of4 hub 0 x=0111 e*=0.496938026 others (0.002,0.003,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.002804959 -> -0.002804035, jump +0.000001 predicted +0.000001: True
+  e-family 1of4 hub 0 x=1000 e*=0.461477017 others (0.002,0.003,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.036599477 -> -0.054897629, jump -0.018298 predicted -0.018298: True
+  e-family 1of4 hub 1 x=0111 e*=0.485247673 others (0.002,0.003,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.002869399 -> -0.002869196, jump +0.000000 predicted +0.000000: True
+  e-family 1of4 hub 1 x=1000 e*=0.305499180 others (0.002,0.003,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.047199190 -> -0.070798212, jump -0.023599 predicted -0.023599: True
+  e-family 2of4 hub 0 x=0111 e*=0.439153867 others (0.002,0.003,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.027641968 -> -0.027641434, jump +0.000001 predicted +0.000001: True
+  e-family 2of4 hub 0 x=1000 e*=0.323034389 others (0.002,0.003,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.093059579 -> -0.093058783, jump +0.000001 predicted +0.000001: True
+  e-family 2of4 hub 1 x=0111 e*=0.393230950 others (0.002,0.003,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.029905126 -> -0.029904760, jump +0.000000 predicted +0.000000: True
+  e-family 2of4 hub 1 x=1000 e*=0.208690727 others (0.002,0.003,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.108777741 -> -0.108777007, jump +0.000001 predicted +0.000001: True
+  s-family 2of4 hub 1 x=1000 eps_1=0.22 s*=0.018802551: B below, A above, PyPhi at the root ['A', 'B']; Phi true -0.102204854 -> -0.102204542, jump +0.000000 predicted +0.000000: True
+  s-family 2of4 hub 1 x=1000 eps_1=0.24 s*=0.046658989: B below, A above, PyPhi at the root ['A', 'B']; Phi true -0.091341081 -> -0.091340792, jump +0.000000 predicted +0.000000: True
+  e-family w3211q3 hub 0 x=0111 e*=0.356451984 others (0.002,0.003,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.065223724 -> -0.065223082, jump +0.000001 predicted +0.000001: True
+  e-family w3211q3 hub 0 x=1000 e*=0.415944864 others (0.002,0.003,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.035474384 -> -0.053210790, jump -0.017736 predicted -0.017736: True
+  e-family w3211q3 hub 1 x=0111 e*=0.272402898 others (0.002,0.003,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.073741951 -> -0.073741404, jump +0.000001 predicted +0.000001: True
+  e-family w3211q3 hub 1 x=1000 e*=0.363693674 others (0.002,0.003,0.004): A below, B above, PyPhi at the root ['A', 'B']; Phi true -0.038647850 -> -0.057971183, jump -0.019323 predicted -0.019323: True
+H5 the boundary: PyPhi's weakest cut switches branch at the roots of A - K, with both branches at the root and the predicted jump (largest difference 2.8e-16), at 26 roots: True
+H7 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 1676 of 1676 points; sia equals the true minimum at 32 of 1676 points; sia - true minimum ranges over [-0.019324, +1.568256]: True
+tally: H1 S, H2 S, H3 S, H4 S, H5 S, H6 S, H7 S

@@ -1,0 +1,59 @@
+C1 float TPM equals input_tpm (13 rules): PASS
+C2 float derived Phi equals exact-polynomial Hub.big_phi: PASS
+partition list and normalization:
+  N=3: derived 22 cuts, PyPhi 22, same set of cut matrices: True, max |1/#severed - PyPhi norm| = 0.0e+00
+  N=4: derived 150 cuts, PyPhi 150, same set of cut matrices: True, max |1/#severed - PyPhi norm| = 0.0e+00
+  N=5: derived 1061 cuts, PyPhi 1061, same set of cut matrices: True, max |1/#severed - PyPhi norm| = 0.0e+00
+  N=6: derived 7896 cuts, PyPhi 7896, same set of cut matrices: True, max |1/#severed - PyPhi norm| = 0.0e+00
+  factor of voters->S-only cut for n=4: 0.25 (=1/n); both directions: 0.125 (=1/2n)
+  1of2      above eta=0.409063235 derived Phi -0.133211115407 PyPhi -0.133211115407 cut: voters->S only (2 severed of 22 cuts), same matrix as PyPhi: True, PyPhi's cut among the 1 tied minimizers: True, next norm. value -0.037246 vs -0.066606
+  1of3      above eta=0.357990281 derived Phi -0.184429768833 PyPhi -0.184429768833 cut: voters->S only (3 severed of 150 cuts), same matrix as PyPhi: True, PyPhi's cut among the 1 tied minimizers: True, next norm. value -0.035121 vs -0.061477
+  1of4      above eta=0.320831270 derived Phi -0.198408520051 PyPhi -0.198408520051 cut: voters->S only (4 severed of 1061 cuts), same matrix as PyPhi: True, PyPhi's cut among the 1 tied minimizers: True, next norm. value -0.028491 vs -0.049602
+  2of4      above eta=0.451809471 derived Phi -0.102748095203 PyPhi -0.102748095203 cut: voters->S only (4 severed of 1061 cuts), same matrix as PyPhi: True, PyPhi's cut among the 1 tied minimizers: True, next norm. value -0.013205 vs -0.025687
+  w211q2    above eta=0.459930629 derived Phi -0.070259518315 PyPhi -0.070259518315 cut: voters->S only (3 severed of 150 cuts), same matrix as PyPhi: True, PyPhi's cut among the 1 tied minimizers: True, next norm. value -0.014790 vs -0.023420
+  w2111q2   above eta=0.426718458 derived Phi -0.133210782740 PyPhi -0.133210782740 cut: voters->S only (4 severed of 1061 cuts), same matrix as PyPhi: True, PyPhi's cut among the 1 tied minimizers: True, next norm. value -0.018332 vs -0.033303
+  w3211q2   above eta=0.395246001 derived Phi -0.160982919664 PyPhi -0.160982919664 cut: voters->S only (4 severed of 1061 cuts), same matrix as PyPhi: True, PyPhi's cut among the 1 tied minimizers: True, next norm. value -0.024129 vs -0.040246
+  w3211q3   above eta=0.442094477 derived Phi -0.102748444905 PyPhi -0.102748444905 cut: voters->S only (4 severed of 1061 cuts), same matrix as PyPhi: True, PyPhi's cut among the 1 tied minimizers: True, next norm. value -0.015567 vs -0.025687
+  1of5      above eta=0.291648825 derived Phi -0.195209535387 PyPhi -0.195209535387 cut: voters->S only (5 severed of 7896 cuts), same matrix as PyPhi: True, PyPhi's cut among the 1 tied minimizers: True, next norm. value -0.022396 vs -0.039042
+  2of5      above eta=0.416773830 derived Phi -0.160982503497 PyPhi -0.160982503497 cut: voters->S only (5 severed of 7896 cuts), same matrix as PyPhi: True, PyPhi's cut among the 1 tied minimizers: True, next norm. value -0.016888 vs -0.032197
+  w21111q2  above eta=0.398634733 derived Phi -0.173423231386 PyPhi -0.173423231386 cut: voters->S only (5 severed of 7896 cuts), same matrix as PyPhi: True, PyPhi's cut among the 1 tied minimizers: True, next norm. value -0.018749 vs -0.034685
+  w21111q3  above eta=0.469250350 derived Phi -0.070259000068 PyPhi -0.070259000068 cut: voters->S only (5 severed of 7896 cuts), same matrix as PyPhi: True, PyPhi's cut among the 1 tied minimizers: True, next norm. value -0.007501 vs -0.014052
+  w22111q2  above eta=0.376719620 derived Phi -0.184429578263 PyPhi -0.184429578263 cut: voters->S only (5 severed of 7896 cuts), same matrix as PyPhi: True, PyPhi's cut among the 1 tied minimizers: True, next norm. value -0.020697 vs -0.036886
+  1of2      below eta=0.409061235 derived Phi 0.168374811989 PyPhi 0.168374811989 cut: other (4 severed of 22 cuts), same matrix as PyPhi: True, PyPhi's cut among the 3 tied minimizers: True, next norm. value 0.042094 vs 0.042094
+  1of3      below eta=0.357988281 derived Phi 0.286326794934 PyPhi 0.286326794934 cut: other (9 severed of 150 cuts), same matrix as PyPhi: True, PyPhi's cut among the 7 tied minimizers: True, next norm. value 0.031814 vs 0.031814
+  1of4      below eta=0.320829270 derived Phi 0.376051175686 PyPhi 0.376051175686 cut: other (16 severed of 1061 cuts), same matrix as PyPhi: True, PyPhi's cut among the 15 tied minimizers: True, next norm. value 0.023503 vs 0.023503
+  2of4      below eta=0.451807471 derived Phi 0.005812315054 PyPhi 0.005812315054 cut: other (4 severed of 1061 cuts), same matrix as PyPhi: False, PyPhi's cut among the 4 tied minimizers: True, next norm. value 0.001453 vs 0.001453
+  w211q2    below eta=0.459928629 derived Phi 0.004843451164 PyPhi 0.004843451164 cut: other (3 severed of 150 cuts), same matrix as PyPhi: True, PyPhi's cut among the 2 tied minimizers: True, next norm. value 0.001614 vs 0.001614
+  w2111q2   below eta=0.426716458 derived Phi 0.007640748751 PyPhi 0.007640748751 cut: other (4 severed of 1061 cuts), same matrix as PyPhi: False, PyPhi's cut among the 3 tied minimizers: True, next norm. value 0.001910 vs 0.001910
+  w3211q2   below eta=0.395244001 derived Phi 0.007466854785 PyPhi 0.007466854785 cut: other (4 severed of 1061 cuts), same matrix as PyPhi: True, PyPhi's cut among the 2 tied minimizers: True, next norm. value 0.001867 vs 0.001867
+  w3211q3   below eta=0.442092477 derived Phi 0.004446913260 PyPhi 0.004446913260 cut: other (8 severed of 1061 cuts), same matrix as PyPhi: True, PyPhi's cut among the 1 tied minimizers: True, next norm. value 0.000581 vs 0.000556
+  1of5      below eta=0.291646825 derived Phi 0.448116065213 PyPhi 0.448116065213 cut: other (25 severed of 7896 cuts), same matrix as PyPhi: True, PyPhi's cut among the 31 tied minimizers: True, next norm. value 0.017925 vs 0.017925
+  2of5      below eta=0.416771830 derived Phi 0.006932620407 PyPhi 0.006932620407 cut: other (5 severed of 7896 cuts), same matrix as PyPhi: False, PyPhi's cut among the 5 tied minimizers: True, next norm. value 0.001387 vs 0.001387
+  w21111q2  below eta=0.398632733 derived Phi 0.007979160284 PyPhi 0.007979160284 cut: other (5 severed of 7896 cuts), same matrix as PyPhi: False, PyPhi's cut among the 4 tied minimizers: True, next norm. value 0.001596 vs 0.001596
+  w21111q3  below eta=0.469248350 derived Phi 0.000956228861 PyPhi 0.000956228861 cut: other (5 severed of 7896 cuts), same matrix as PyPhi: False, PyPhi's cut among the 4 tied minimizers: True, next norm. value 0.000191 vs 0.000191
+  w22111q2  below eta=0.376717620 derived Phi 0.008477358993 PyPhi 0.008477358993 cut: other (5 severed of 7896 cuts), same matrix as PyPhi: False, PyPhi's cut among the 3 tied minimizers: True, next norm. value 0.001695 vs 0.001695
+  sign change 1of2      derived whole-system Phi turns negative in (0.4090622349, 0.4090622350]; onset eta* = 0.4090622349: match
+  sign change 1of3      derived whole-system Phi turns negative in (0.3579892810, 0.3579892810]; onset eta* = 0.3579892810: match
+  sign change 1of4      derived whole-system Phi turns negative in (0.3208302698, 0.3208302698]; onset eta* = 0.3208302698: match
+  sign change 2of4      derived whole-system Phi turns negative in (0.4518084710, 0.4518084711]; onset eta* = 0.4518084711: match
+  sign change w211q2    derived whole-system Phi turns negative in (0.4599296292, 0.4599296293]; onset eta* = 0.4599296292: match
+  sign change w2111q2   derived whole-system Phi turns negative in (0.4267174575, 0.4267174575]; onset eta* = 0.4267174575: match
+  sign change w3211q2   derived whole-system Phi turns negative in (0.3952450006, 0.3952450006]; onset eta* = 0.3952450006: match
+  sign change w3211q3   derived whole-system Phi turns negative in (0.4420934769, 0.4420934770]; onset eta* = 0.4420934769: match
+  sign change 1of5      derived whole-system Phi turns negative in (0.2916478250, 0.2916478251]; onset eta* = 0.2916478251: match
+  sign change 2of5      derived whole-system Phi turns negative in (0.4167728299, 0.4167728300]; onset eta* = 0.4167728299: match
+  sign change w21111q2  derived whole-system Phi turns negative in (0.3986337328, 0.3986337329]; onset eta* = 0.3986337329: match
+  sign change w21111q3  derived whole-system Phi turns negative in (0.4692493495, 0.4692493496]; onset eta* = 0.4692493496: match
+  sign change w22111q2  derived whole-system Phi turns negative in (0.3767186201, 0.3767186202]; onset eta* = 0.3767186202: match
+H1 partition list equals PyPhi's (N=3..6): True
+H2 normalization = 1/#severed for every cut: True
+H3 weakest cut at eta*+1e-6 is the voters->S cut, unique, derived = formula = PyPhi (13 rules): True
+H4 below the onset derived cut and Phi equal PyPhi's, Phi > 0 (13 rules): False
+A4 (Amendment 1) below the onset PyPhi's cut is among the derived tied minimizers, Phi equal, > 0: True
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: REFUTED
+A4: SUPPORTED
+H5: SUPPORTED
+total 53 s

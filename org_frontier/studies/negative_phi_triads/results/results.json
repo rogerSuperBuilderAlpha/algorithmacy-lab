@@ -1,0 +1,8896 @@
+{
+ "hypotheses": {
+  "H1": "REFUTED",
+  "H2": "REFUTED",
+  "H3": "REFUTED",
+  "H4": "REFUTED",
+  "H5": "SUPPORTED",
+  "H6": "SUPPORTED"
+ },
+ "control_negatives": [
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    2,
+    2,
+    6
+   ],
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.569033060628646,
+   "cause_phi": -0.569033060628646,
+   "effect_phi": 1.5878575029692834,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.045125,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.2375000000000002,
+   "cause_formula": -0.569033060628646,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.2375,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.5878575029692834
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    2,
+    2,
+    6
+   ],
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.5690330606286459,
+   "cause_phi": -0.5690330606286459,
+   "effect_phi": 1.587857502969284,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.045125000000000005,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.23750000000000016,
+   "cause_formula": -0.5690330606286459,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.8573750000000001,
+   "effect_p_cut": 0.23750000000000002,
+   "effect_sel": 0.8573750000000001,
+   "effect_formula": 1.587857502969284
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    2,
+    2,
+    6
+   ],
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.569033060628646,
+   "cause_phi": -0.569033060628646,
+   "effect_phi": 1.5878575029692834,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.045125,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.2375000000000002,
+   "cause_formula": -0.569033060628646,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.2375,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.5878575029692834
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    2,
+    2,
+    6
+   ],
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.5690330606286459,
+   "cause_phi": -0.5690330606286459,
+   "effect_phi": 1.587857502969284,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.045125,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.23750000000000013,
+   "cause_formula": -0.5690330606286459,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.8573750000000001,
+   "effect_p_cut": 0.23750000000000002,
+   "effect_sel": 0.8573750000000001,
+   "effect_formula": 1.587857502969284
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    2,
+    3,
+    6
+   ],
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.569033060628646,
+   "cause_phi": -0.569033060628646,
+   "effect_phi": 1.5878575029692839,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.045124999999999936,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.23750000000000002,
+   "cause_formula": -0.569033060628646,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.857375,
+   "effect_p_cut": 0.2375,
+   "effect_sel": 0.857375,
+   "effect_formula": 1.5878575029692839
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    2,
+    3,
+    6
+   ],
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.569033060628646,
+   "cause_phi": -0.569033060628646,
+   "effect_phi": 1.5878575029692832,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.045124999999999936,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.23750000000000002,
+   "cause_formula": -0.569033060628646,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.23750000000000002,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.5878575029692832
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    2,
+    3,
+    6
+   ],
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.5690330606286457,
+   "cause_phi": -0.5690330606286457,
+   "effect_phi": 1.5878575029692836,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000001,
+   "cause_p_cut": 0.23750000000000002,
+   "cause_sel": 0.23750000000000007,
+   "cause_formula": -0.5690330606286457,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.857375,
+   "effect_p_cut": 0.23750000000000002,
+   "effect_sel": 0.857375,
+   "effect_formula": 1.5878575029692836
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    2,
+    3,
+    6
+   ],
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.5690330606286456,
+   "cause_phi": -0.5690330606286456,
+   "effect_phi": 1.5878575029692834,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000001,
+   "cause_p_cut": 0.23750000000000002,
+   "cause_sel": 0.2375,
+   "cause_formula": -0.5690330606286456,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.2375,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.5878575029692834
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    3,
+    2,
+    6
+   ],
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.569033060628646,
+   "cause_phi": -0.569033060628646,
+   "effect_phi": 1.5878575029692832,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.045124999999999936,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.23750000000000002,
+   "cause_formula": -0.569033060628646,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.23750000000000002,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.5878575029692832
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    3,
+    2,
+    6
+   ],
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.569033060628646,
+   "cause_phi": -0.569033060628646,
+   "effect_phi": 1.5878575029692836,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.045124999999999936,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.23750000000000002,
+   "cause_formula": -0.569033060628646,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.857375,
+   "effect_p_cut": 0.23750000000000002,
+   "effect_sel": 0.857375,
+   "effect_formula": 1.5878575029692836
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    3,
+    2,
+    6
+   ],
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.5690330606286457,
+   "cause_phi": -0.5690330606286457,
+   "effect_phi": 1.5878575029692834,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000001,
+   "cause_p_cut": 0.23750000000000002,
+   "cause_sel": 0.23750000000000007,
+   "cause_formula": -0.5690330606286457,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.2375,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.5878575029692834
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    3,
+    2,
+    6
+   ],
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.5690330606286456,
+   "cause_phi": -0.5690330606286456,
+   "effect_phi": 1.5878575029692836,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000001,
+   "cause_p_cut": 0.23750000000000002,
+   "cause_sel": 0.2375,
+   "cause_formula": -0.5690330606286456,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.857375,
+   "effect_p_cut": 0.23750000000000002,
+   "effect_sel": 0.857375,
+   "effect_formula": 1.5878575029692836
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    3,
+    3,
+    6
+   ],
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.569033060628646,
+   "cause_phi": -0.569033060628646,
+   "effect_phi": 1.587857502969284,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.045125,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.2375000000000002,
+   "cause_formula": -0.569033060628646,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.8573750000000001,
+   "effect_p_cut": 0.23750000000000002,
+   "effect_sel": 0.8573750000000001,
+   "effect_formula": 1.587857502969284
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    3,
+    3,
+    6
+   ],
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.5690330606286459,
+   "cause_phi": -0.5690330606286459,
+   "effect_phi": 1.5878575029692834,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.045125000000000005,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.23750000000000016,
+   "cause_formula": -0.5690330606286459,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.2375,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.5878575029692834
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    3,
+    3,
+    6
+   ],
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.569033060628646,
+   "cause_phi": -0.569033060628646,
+   "effect_phi": 1.587857502969284,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.045125,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.2375000000000002,
+   "cause_formula": -0.569033060628646,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.8573750000000001,
+   "effect_p_cut": 0.23750000000000002,
+   "effect_sel": 0.8573750000000001,
+   "effect_formula": 1.587857502969284
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    3,
+    3,
+    6
+   ],
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.5690330606286459,
+   "cause_phi": -0.5690330606286459,
+   "effect_phi": 1.5878575029692834,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.045125,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.23750000000000013,
+   "cause_formula": -0.5690330606286459,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.2375,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.5878575029692834
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    2,
+    2,
+    9
+   ],
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.569033060628646,
+   "cause_phi": -0.569033060628646,
+   "effect_phi": 1.5878575029692834,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.045125,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.2375000000000002,
+   "cause_formula": -0.569033060628646,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.2375,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.5878575029692834
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    2,
+    2,
+    9
+   ],
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.5690330606286459,
+   "cause_phi": -0.5690330606286459,
+   "effect_phi": 1.5878575029692836,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.045125000000000005,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.23750000000000016,
+   "cause_formula": -0.5690330606286459,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.857375,
+   "effect_p_cut": 0.23750000000000002,
+   "effect_sel": 0.857375,
+   "effect_formula": 1.5878575029692836
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    2,
+    2,
+    9
+   ],
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.569033060628646,
+   "cause_phi": -0.569033060628646,
+   "effect_phi": 1.5878575029692834,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.045125,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.2375000000000002,
+   "cause_formula": -0.569033060628646,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.2375,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.5878575029692834
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    2,
+    2,
+    9
+   ],
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.5690330606286459,
+   "cause_phi": -0.5690330606286459,
+   "effect_phi": 1.5878575029692836,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.045125,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.23750000000000013,
+   "cause_formula": -0.5690330606286459,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.857375,
+   "effect_p_cut": 0.23750000000000002,
+   "effect_sel": 0.857375,
+   "effect_formula": 1.5878575029692836
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    2,
+    3,
+    9
+   ],
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.569033060628646,
+   "cause_phi": -0.569033060628646,
+   "effect_phi": 1.5878575029692839,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.045124999999999936,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.23750000000000002,
+   "cause_formula": -0.569033060628646,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.857375,
+   "effect_p_cut": 0.2375,
+   "effect_sel": 0.857375,
+   "effect_formula": 1.5878575029692839
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    2,
+    3,
+    9
+   ],
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.569033060628646,
+   "cause_phi": -0.569033060628646,
+   "effect_phi": 1.5878575029692836,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.045124999999999936,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.23750000000000002,
+   "cause_formula": -0.569033060628646,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.857375,
+   "effect_p_cut": 0.23750000000000002,
+   "effect_sel": 0.857375,
+   "effect_formula": 1.5878575029692836
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    2,
+    3,
+    9
+   ],
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.5690330606286457,
+   "cause_phi": -0.5690330606286457,
+   "effect_phi": 1.5878575029692836,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000001,
+   "cause_p_cut": 0.23750000000000002,
+   "cause_sel": 0.23750000000000007,
+   "cause_formula": -0.5690330606286457,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.857375,
+   "effect_p_cut": 0.23750000000000002,
+   "effect_sel": 0.857375,
+   "effect_formula": 1.5878575029692836
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    2,
+    3,
+    9
+   ],
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.5690330606286456,
+   "cause_phi": -0.5690330606286456,
+   "effect_phi": 1.5878575029692839,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000001,
+   "cause_p_cut": 0.23750000000000002,
+   "cause_sel": 0.2375,
+   "cause_formula": -0.5690330606286456,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.857375,
+   "effect_p_cut": 0.2375,
+   "effect_sel": 0.857375,
+   "effect_formula": 1.5878575029692839
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    3,
+    2,
+    9
+   ],
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.569033060628646,
+   "cause_phi": -0.569033060628646,
+   "effect_phi": 1.5878575029692836,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.045124999999999936,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.23750000000000002,
+   "cause_formula": -0.569033060628646,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.857375,
+   "effect_p_cut": 0.23750000000000002,
+   "effect_sel": 0.857375,
+   "effect_formula": 1.5878575029692836
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    3,
+    2,
+    9
+   ],
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.569033060628646,
+   "cause_phi": -0.569033060628646,
+   "effect_phi": 1.5878575029692836,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.045124999999999936,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.23750000000000002,
+   "cause_formula": -0.569033060628646,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.857375,
+   "effect_p_cut": 0.23750000000000002,
+   "effect_sel": 0.857375,
+   "effect_formula": 1.5878575029692836
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    3,
+    2,
+    9
+   ],
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.5690330606286457,
+   "cause_phi": -0.5690330606286457,
+   "effect_phi": 1.5878575029692839,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000001,
+   "cause_p_cut": 0.23750000000000002,
+   "cause_sel": 0.23750000000000007,
+   "cause_formula": -0.5690330606286457,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.857375,
+   "effect_p_cut": 0.2375,
+   "effect_sel": 0.857375,
+   "effect_formula": 1.5878575029692839
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    3,
+    2,
+    9
+   ],
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.5690330606286456,
+   "cause_phi": -0.5690330606286456,
+   "effect_phi": 1.5878575029692836,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000001,
+   "cause_p_cut": 0.23750000000000002,
+   "cause_sel": 0.2375,
+   "cause_formula": -0.5690330606286456,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.857375,
+   "effect_p_cut": 0.23750000000000002,
+   "effect_sel": 0.857375,
+   "effect_formula": 1.5878575029692836
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    3,
+    3,
+    9
+   ],
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.569033060628646,
+   "cause_phi": -0.569033060628646,
+   "effect_phi": 1.5878575029692836,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.045125,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.2375000000000002,
+   "cause_formula": -0.569033060628646,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.857375,
+   "effect_p_cut": 0.23750000000000002,
+   "effect_sel": 0.857375,
+   "effect_formula": 1.5878575029692836
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    3,
+    3,
+    9
+   ],
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.5690330606286459,
+   "cause_phi": -0.5690330606286459,
+   "effect_phi": 1.5878575029692834,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.045125000000000005,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.23750000000000016,
+   "cause_formula": -0.5690330606286459,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.2375,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.5878575029692834
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    3,
+    3,
+    9
+   ],
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.569033060628646,
+   "cause_phi": -0.569033060628646,
+   "effect_phi": 1.5878575029692836,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.045125,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.2375000000000002,
+   "cause_formula": -0.569033060628646,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.857375,
+   "effect_p_cut": 0.23750000000000002,
+   "effect_sel": 0.857375,
+   "effect_formula": 1.5878575029692836
+  },
+  {
+   "case": "C1",
+   "e": 0.05,
+   "net": [
+    3,
+    3,
+    9
+   ],
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.5690330606286459,
+   "cause_phi": -0.5690330606286459,
+   "effect_phi": 1.5878575029692834,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.045125,
+   "cause_p_cut": 0.2375,
+   "cause_sel": 0.23750000000000013,
+   "cause_formula": -0.5690330606286459,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.2375,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.5878575029692834
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    2,
+    2,
+    6
+   ],
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3316345173747928,
+   "cause_phi": -0.3316345173747928,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747928,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    2,
+    2,
+    6
+   ],
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3316345173747928,
+   "cause_phi": -0.3316345173747928,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747928,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    2,
+    2,
+    6
+   ],
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.3316345173747928,
+   "cause_phi": -0.3316345173747928,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747928,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    2,
+    2,
+    6
+   ],
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.3316345173747928,
+   "cause_phi": -0.3316345173747928,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747928,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    2,
+    3,
+    6
+   ],
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3316345173747929,
+   "cause_phi": -0.3316345173747929,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08099999999999999,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747929,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    2,
+    3,
+    6
+   ],
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3316345173747929,
+   "cause_phi": -0.3316345173747929,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08099999999999999,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747929,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    2,
+    3,
+    6
+   ],
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.33163451737479277,
+   "cause_phi": -0.33163451737479277,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.33163451737479277,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    2,
+    3,
+    6
+   ],
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.3316345173747928,
+   "cause_phi": -0.3316345173747928,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000003,
+   "cause_p_cut": 0.22500000000000014,
+   "cause_sel": 0.22499999999999998,
+   "cause_formula": -0.3316345173747928,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    3,
+    2,
+    6
+   ],
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3316345173747929,
+   "cause_phi": -0.3316345173747929,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08099999999999999,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747929,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    3,
+    2,
+    6
+   ],
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3316345173747929,
+   "cause_phi": -0.3316345173747929,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08099999999999999,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747929,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    3,
+    2,
+    6
+   ],
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.33163451737479277,
+   "cause_phi": -0.33163451737479277,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.33163451737479277,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    3,
+    2,
+    6
+   ],
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.33163451737479277,
+   "cause_phi": -0.33163451737479277,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000003,
+   "cause_p_cut": 0.2250000000000001,
+   "cause_sel": 0.22499999999999998,
+   "cause_formula": -0.33163451737479277,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    3,
+    3,
+    6
+   ],
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3316345173747928,
+   "cause_phi": -0.3316345173747928,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747928,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    3,
+    3,
+    6
+   ],
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3316345173747928,
+   "cause_phi": -0.3316345173747928,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747928,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    3,
+    3,
+    6
+   ],
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.3316345173747928,
+   "cause_phi": -0.3316345173747928,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747928,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    3,
+    3,
+    6
+   ],
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.3316345173747928,
+   "cause_phi": -0.3316345173747928,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747928,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    2,
+    2,
+    9
+   ],
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3316345173747928,
+   "cause_phi": -0.3316345173747928,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747928,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    2,
+    2,
+    9
+   ],
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3316345173747928,
+   "cause_phi": -0.3316345173747928,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747928,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    2,
+    2,
+    9
+   ],
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.3316345173747928,
+   "cause_phi": -0.3316345173747928,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747928,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    2,
+    2,
+    9
+   ],
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.3316345173747928,
+   "cause_phi": -0.3316345173747928,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747928,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    2,
+    3,
+    9
+   ],
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3316345173747929,
+   "cause_phi": -0.3316345173747929,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08099999999999999,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747929,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    2,
+    3,
+    9
+   ],
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3316345173747929,
+   "cause_phi": -0.3316345173747929,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08099999999999999,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747929,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    2,
+    3,
+    9
+   ],
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.33163451737479277,
+   "cause_phi": -0.33163451737479277,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.33163451737479277,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    2,
+    3,
+    9
+   ],
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.3316345173747928,
+   "cause_phi": -0.3316345173747928,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000003,
+   "cause_p_cut": 0.22500000000000014,
+   "cause_sel": 0.22499999999999998,
+   "cause_formula": -0.3316345173747928,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    3,
+    2,
+    9
+   ],
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3316345173747929,
+   "cause_phi": -0.3316345173747929,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08099999999999999,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747929,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    3,
+    2,
+    9
+   ],
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3316345173747929,
+   "cause_phi": -0.3316345173747929,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08099999999999999,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747929,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    3,
+    2,
+    9
+   ],
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.33163451737479277,
+   "cause_phi": -0.33163451737479277,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.33163451737479277,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    3,
+    2,
+    9
+   ],
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.33163451737479277,
+   "cause_phi": -0.33163451737479277,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000003,
+   "cause_p_cut": 0.2250000000000001,
+   "cause_sel": 0.22499999999999998,
+   "cause_formula": -0.33163451737479277,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    3,
+    3,
+    9
+   ],
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3316345173747928,
+   "cause_phi": -0.3316345173747928,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747928,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    3,
+    3,
+    9
+   ],
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3316345173747928,
+   "cause_phi": -0.3316345173747928,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747928,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    3,
+    3,
+    9
+   ],
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.3316345173747928,
+   "cause_phi": -0.3316345173747928,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747928,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.1,
+   "net": [
+    3,
+    3,
+    9
+   ],
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.3316345173747928,
+   "cause_phi": -0.3316345173747928,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3316345173747928,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    2,
+    2,
+    6
+   ],
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.1287712379549449,
+   "cause_phi": -0.1287712379549449,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.20000000000000004,
+   "cause_formula": -0.1287712379549449,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    2,
+    2,
+    6
+   ],
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.12877123795494488,
+   "cause_phi": -0.12877123795494488,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.2,
+   "cause_formula": -0.12877123795494488,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    2,
+    2,
+    6
+   ],
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.1287712379549449,
+   "cause_phi": -0.1287712379549449,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.20000000000000004,
+   "cause_formula": -0.1287712379549449,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    2,
+    2,
+    6
+   ],
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.1287712379549449,
+   "cause_phi": -0.1287712379549449,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.20000000000000004,
+   "cause_formula": -0.1287712379549449,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    2,
+    3,
+    6
+   ],
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.12877123795494483,
+   "cause_phi": -0.12877123795494483,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000006,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.19999999999999998,
+   "cause_formula": -0.12877123795494483,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    2,
+    3,
+    6
+   ],
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.1287712379549448,
+   "cause_phi": -0.1287712379549448,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000006,
+   "cause_p_cut": 0.19999999999999998,
+   "cause_sel": 0.2,
+   "cause_formula": -0.1287712379549448,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    2,
+    3,
+    6
+   ],
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.12877123795494488,
+   "cause_phi": -0.12877123795494488,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.2,
+   "cause_formula": -0.12877123795494488,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    2,
+    3,
+    6
+   ],
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.12877123795494488,
+   "cause_phi": -0.12877123795494488,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.2,
+   "cause_formula": -0.12877123795494488,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    3,
+    2,
+    6
+   ],
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.12877123795494483,
+   "cause_phi": -0.12877123795494483,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000006,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.19999999999999998,
+   "cause_formula": -0.12877123795494483,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    3,
+    2,
+    6
+   ],
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.1287712379549448,
+   "cause_phi": -0.1287712379549448,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000006,
+   "cause_p_cut": 0.19999999999999998,
+   "cause_sel": 0.2,
+   "cause_formula": -0.1287712379549448,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    3,
+    2,
+    6
+   ],
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.12877123795494488,
+   "cause_phi": -0.12877123795494488,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.2,
+   "cause_formula": -0.12877123795494488,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    3,
+    2,
+    6
+   ],
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.12877123795494488,
+   "cause_phi": -0.12877123795494488,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.2,
+   "cause_formula": -0.12877123795494488,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    3,
+    3,
+    6
+   ],
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.1287712379549449,
+   "cause_phi": -0.1287712379549449,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.20000000000000004,
+   "cause_formula": -0.1287712379549449,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    3,
+    3,
+    6
+   ],
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.12877123795494488,
+   "cause_phi": -0.12877123795494488,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.2,
+   "cause_formula": -0.12877123795494488,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    3,
+    3,
+    6
+   ],
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.1287712379549449,
+   "cause_phi": -0.1287712379549449,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.20000000000000004,
+   "cause_formula": -0.1287712379549449,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    3,
+    3,
+    6
+   ],
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.1287712379549449,
+   "cause_phi": -0.1287712379549449,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.20000000000000004,
+   "cause_formula": -0.1287712379549449,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    2,
+    2,
+    9
+   ],
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.1287712379549449,
+   "cause_phi": -0.1287712379549449,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.20000000000000004,
+   "cause_formula": -0.1287712379549449,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    2,
+    2,
+    9
+   ],
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.12877123795494488,
+   "cause_phi": -0.12877123795494488,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.2,
+   "cause_formula": -0.12877123795494488,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    2,
+    2,
+    9
+   ],
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.1287712379549449,
+   "cause_phi": -0.1287712379549449,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.20000000000000004,
+   "cause_formula": -0.1287712379549449,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    2,
+    2,
+    9
+   ],
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.1287712379549449,
+   "cause_phi": -0.1287712379549449,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.20000000000000004,
+   "cause_formula": -0.1287712379549449,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    2,
+    3,
+    9
+   ],
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.12877123795494483,
+   "cause_phi": -0.12877123795494483,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000006,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.19999999999999998,
+   "cause_formula": -0.12877123795494483,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    2,
+    3,
+    9
+   ],
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.1287712379549448,
+   "cause_phi": -0.1287712379549448,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000006,
+   "cause_p_cut": 0.19999999999999998,
+   "cause_sel": 0.2,
+   "cause_formula": -0.1287712379549448,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    2,
+    3,
+    9
+   ],
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.12877123795494488,
+   "cause_phi": -0.12877123795494488,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.2,
+   "cause_formula": -0.12877123795494488,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    2,
+    3,
+    9
+   ],
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.12877123795494488,
+   "cause_phi": -0.12877123795494488,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.2,
+   "cause_formula": -0.12877123795494488,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    3,
+    2,
+    9
+   ],
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.12877123795494483,
+   "cause_phi": -0.12877123795494483,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000006,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.19999999999999998,
+   "cause_formula": -0.12877123795494483,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    3,
+    2,
+    9
+   ],
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.1287712379549448,
+   "cause_phi": -0.1287712379549448,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000006,
+   "cause_p_cut": 0.19999999999999998,
+   "cause_sel": 0.2,
+   "cause_formula": -0.1287712379549448,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    3,
+    2,
+    9
+   ],
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.12877123795494488,
+   "cause_phi": -0.12877123795494488,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.2,
+   "cause_formula": -0.12877123795494488,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    3,
+    2,
+    9
+   ],
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.12877123795494488,
+   "cause_phi": -0.12877123795494488,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.2,
+   "cause_formula": -0.12877123795494488,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    3,
+    3,
+    9
+   ],
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.1287712379549449,
+   "cause_phi": -0.1287712379549449,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.20000000000000004,
+   "cause_formula": -0.1287712379549449,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    3,
+    3,
+    9
+   ],
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.12877123795494488,
+   "cause_phi": -0.12877123795494488,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.2,
+   "cause_formula": -0.12877123795494488,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    3,
+    3,
+    9
+   ],
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.1287712379549449,
+   "cause_phi": -0.1287712379549449,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.20000000000000004,
+   "cause_formula": -0.1287712379549449,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C1",
+   "e": 0.2,
+   "net": [
+    3,
+    3,
+    9
+   ],
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.1287712379549449,
+   "cause_phi": -0.1287712379549449,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.20000000000000004,
+   "cause_formula": -0.1287712379549449,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "case": "C2",
+   "e": 0.1,
+   "net": "S+I AND",
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.17861160679516672,
+   "cause_phi": -0.17861160679516672,
+   "effect_phi": 1.5006930776285696,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.175,
+   "cause_sel": 0.16071428571428575,
+   "cause_formula": -0.17861160679516672,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.175,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.5006930776285696
+  },
+  {
+   "case": "C2",
+   "e": 0.1,
+   "net": "S+I AND",
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.5527241956246547,
+   "cause_phi": -0.5527241956246547,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.37500000000000006,
+   "cause_formula": -0.5527241956246547,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C2",
+   "e": 0.1,
+   "net": "S+I AND",
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.17861160679516672,
+   "cause_phi": -0.17861160679516672,
+   "effect_phi": 1.5006930776285696,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.175,
+   "cause_sel": 0.16071428571428575,
+   "cause_formula": -0.17861160679516672,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.175,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.5006930776285696
+  },
+  {
+   "case": "C2",
+   "e": 0.1,
+   "net": "S+I AND",
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.5527241956246547,
+   "cause_phi": -0.5527241956246547,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.37500000000000006,
+   "cause_formula": -0.5527241956246547,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "case": "C2",
+   "e": 0.1,
+   "net": "K_OR AND",
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.4862953127212639,
+   "cause_phi": -0.4862953127212639,
+   "effect_phi": 0.2643135878714524,
+   "partition": "2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.24300000000000002,
+   "cause_sel": 0.3068181818181819,
+   "cause_formula": -0.4862953127212639,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.5670000000000001,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 0.2643135878714524
+  },
+  {
+   "case": "C2",
+   "e": 0.1,
+   "net": "K_OR AND",
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.2123119099640661,
+   "cause_phi": -0.2123119099640661,
+   "effect_phi": 1.5006930776285696,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.175,
+   "cause_sel": 0.19103773584905664,
+   "cause_formula": -0.2123119099640661,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.175,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.5006930776285696
+  },
+  {
+   "case": "C2",
+   "e": 0.1,
+   "net": "K_XOR AND",
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.37320337953027233,
+   "cause_phi": -0.37320337953027233,
+   "effect_phi": 0.2643135878714524,
+   "partition": "2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.24300000000000002,
+   "cause_sel": 0.23546511627906982,
+   "cause_formula": -0.37320337953027233,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.5670000000000001,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 0.2643135878714524
+  },
+  {
+   "case": "C2",
+   "e": 0.1,
+   "net": "K_XOR AND",
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.37320337953027233,
+   "cause_phi": -0.37320337953027233,
+   "effect_phi": 1.1554376630257228,
+   "partition": "2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.24300000000000002,
+   "cause_sel": 0.2354651162790698,
+   "cause_formula": -0.37320337953027233,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.24300000000000002,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.1554376630257228
+  }
+ ],
+ "census_negatives": [
+  {
+   "kind": "sym",
+   "form": "AND",
+   "monotone": true,
+   "e": 0.01,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.8884785685176602,
+   "cause_phi": -0.8884785685176602,
+   "effect_phi": 1.3542351848951093,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.009801000000000008,
+   "cause_p_cut": 0.06375,
+   "cause_sel": 0.3288926174496646,
+   "cause_formula": -0.8884785685176602,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.368775,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 1.3542351848951093
+  },
+  {
+   "kind": "sym",
+   "form": "AND",
+   "monotone": true,
+   "e": 0.01,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.8884785685176605,
+   "cause_phi": -0.8884785685176605,
+   "effect_phi": 1.3542351848951093,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.06375,
+   "cause_sel": 0.3288926174496647,
+   "cause_formula": -0.8884785685176605,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.368775,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 1.3542351848951093
+  },
+  {
+   "kind": "sym",
+   "form": "AND",
+   "monotone": true,
+   "e": 0.01,
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -1.3971909810138694,
+   "cause_phi": -1.3971909810138694,
+   "effect_phi": 3.8112686262658233,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.18625,
+   "cause_sel": 0.3288926174496647,
+   "cause_formula": -1.3971909810138694,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.06375,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 3.8112686262658233
+  },
+  {
+   "kind": "sym",
+   "form": "AND",
+   "monotone": true,
+   "e": 0.05,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.18903727080213006,
+   "cause_phi": -0.18903727080213006,
+   "effect_phi": 1.1282591476258335,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.06875,
+   "cause_sel": 0.31120689655172434,
+   "cause_formula": -0.18903727080213006,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.344375,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.1282591476258335
+  },
+  {
+   "kind": "sym",
+   "form": "AND",
+   "monotone": true,
+   "e": 0.05,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.18903727080213006,
+   "cause_phi": -0.18903727080213006,
+   "effect_phi": 1.1282591476258335,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.06875,
+   "cause_sel": 0.31120689655172434,
+   "cause_formula": -0.18903727080213006,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.344375,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.1282591476258335
+  },
+  {
+   "kind": "sym",
+   "form": "AND",
+   "monotone": true,
+   "e": 0.05,
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.6242754819340176,
+   "cause_phi": -0.6242754819340176,
+   "effect_phi": 3.1212691707788247,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.18125,
+   "cause_sel": 0.31120689655172434,
+   "cause_formula": -0.6242754819340176,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.06875,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 3.1212691707788247
+  },
+  {
+   "kind": "sym",
+   "form": "AND",
+   "monotone": true,
+   "e": 0.1,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.2131936183123668,
+   "cause_phi": -0.2131936183123668,
+   "effect_phi": 0.882503332750011,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    1
+   ],
+   "cause_p_uncut": 0.08100000000000003,
+   "cause_p_cut": 0.13500000000000004,
+   "cause_sel": 0.28928571428571437,
+   "cause_formula": -0.2131936183123668,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.315,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 0.882503332750011
+  },
+  {
+   "kind": "sym",
+   "form": "AND",
+   "monotone": true,
+   "e": 0.1,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.2131936183123669,
+   "cause_phi": -0.2131936183123669,
+   "effect_phi": 0.882503332750011,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.13500000000000006,
+   "cause_sel": 0.28928571428571437,
+   "cause_formula": -0.2131936183123669,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.315,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 0.882503332750011
+  },
+  {
+   "kind": "sym",
+   "form": "AND",
+   "monotone": true,
+   "e": 0.1,
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.4263872366247336,
+   "cause_phi": -0.4263872366247336,
+   "effect_phi": 0.6181897448785587,
+   "partition": "2 parts: {n0n1,n2} [[0 0 0]  [0 0 0]  [1 1 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.22499999999999998,
+   "cause_sel": 0.28928571428571437,
+   "cause_formula": -0.4263872366247336,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.405,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 0.6181897448785587
+  },
+  {
+   "kind": "sym",
+   "form": "AND",
+   "monotone": true,
+   "e": 0.2,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.031823511863376244,
+   "cause_phi": -0.031823511863376244,
+   "effect_phi": 0.5005476797294316,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    1
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.13999999999999999,
+   "cause_sel": 0.2461538461538462,
+   "cause_formula": -0.031823511863376244,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.26,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.5005476797294316
+  },
+  {
+   "kind": "sym",
+   "form": "AND",
+   "monotone": true,
+   "e": 0.2,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.031823511863376244,
+   "cause_phi": -0.031823511863376244,
+   "effect_phi": 0.5005476797294316,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.13999999999999999,
+   "cause_sel": 0.2461538461538462,
+   "cause_formula": -0.031823511863376244,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.26,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.5005476797294316
+  },
+  {
+   "kind": "sym",
+   "form": "AND",
+   "monotone": true,
+   "e": 0.2,
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.1584876774830091,
+   "cause_phi": -0.1584876774830091,
+   "effect_phi": 0.3471728154176706,
+   "partition": "2 parts: {n0n1,n2} [[0 0 0]  [0 0 0]  [1 1 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.2461538461538462,
+   "cause_formula": -0.1584876774830091,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.32000000000000006,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.3471728154176706
+  },
+  {
+   "kind": "sym",
+   "form": "OR",
+   "monotone": true,
+   "e": 0.01,
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.8884785685176602,
+   "cause_phi": -0.8884785685176602,
+   "effect_phi": 1.3542351848951093,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    0,
+    1
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.06375,
+   "cause_sel": 0.3288926174496646,
+   "cause_formula": -0.8884785685176602,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.368775,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 1.3542351848951093
+  },
+  {
+   "kind": "sym",
+   "form": "OR",
+   "monotone": true,
+   "e": 0.01,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -1.2126023845384044,
+   "cause_phi": -1.2126023845384044,
+   "effect_phi": 1.3542351848951093,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    1
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.126225,
+   "cause_sel": 0.3288926174496646,
+   "cause_formula": -1.2126023845384044,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.368775,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 1.3542351848951093
+  },
+  {
+   "kind": "sym",
+   "form": "OR",
+   "monotone": true,
+   "e": 0.01,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.88847856851766,
+   "cause_phi": -0.88847856851766,
+   "effect_phi": 1.3542351848951093,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.06375,
+   "cause_sel": 0.3288926174496645,
+   "cause_formula": -0.88847856851766,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.368775,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 1.3542351848951093
+  },
+  {
+   "kind": "sym",
+   "form": "OR",
+   "monotone": true,
+   "e": 0.05,
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.4772146760597132,
+   "cause_phi": -0.4772146760597132,
+   "effect_phi": 1.1282591476258335,
+   "partition": "2 parts: {n0n1,n2} [[0 0 1]  [0 0 1]  [1 1 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.130625,
+   "cause_sel": 0.3112068965517242,
+   "cause_formula": -0.4772146760597132,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.344375,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.1282591476258335
+  },
+  {
+   "kind": "sym",
+   "form": "OR",
+   "monotone": true,
+   "e": 0.05,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.18903727080212998,
+   "cause_phi": -0.18903727080212998,
+   "effect_phi": 1.1282591476258335,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.06875,
+   "cause_sel": 0.3112068965517242,
+   "cause_formula": -0.18903727080212998,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.344375,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.1282591476258335
+  },
+  {
+   "kind": "sym",
+   "form": "OR",
+   "monotone": true,
+   "e": 0.05,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.18903727080213,
+   "cause_phi": -0.18903727080213,
+   "effect_phi": 1.1282591476258335,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.06875,
+   "cause_sel": 0.31120689655172423,
+   "cause_formula": -0.18903727080213,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.344375,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.1282591476258335
+  },
+  {
+   "kind": "sym",
+   "form": "OR",
+   "monotone": true,
+   "e": 0.1,
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3215008922313004,
+   "cause_phi": -0.3215008922313004,
+   "effect_phi": 2.3918171527828407,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.175,
+   "cause_sel": 0.28928571428571465,
+   "cause_formula": -0.3215008922313004,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.07500000000000001,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 2.3918171527828407
+  },
+  {
+   "kind": "sym",
+   "form": "OR",
+   "monotone": true,
+   "e": 0.1,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.426387236624734,
+   "cause_phi": -0.426387236624734,
+   "effect_phi": 0.6181897448785587,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.2892857142857146,
+   "cause_formula": -0.426387236624734,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.405,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 0.6181897448785587
+  },
+  {
+   "kind": "sym",
+   "form": "OR",
+   "monotone": true,
+   "e": 0.1,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.426387236624734,
+   "cause_phi": -0.426387236624734,
+   "effect_phi": 0.6181897448785587,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.2892857142857146,
+   "cause_formula": -0.426387236624734,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.405,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 0.6181897448785587
+  },
+  {
+   "kind": "sym",
+   "form": "OR",
+   "monotone": true,
+   "e": 0.2,
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.08474976194850875,
+   "cause_phi": -0.08474976194850875,
+   "effect_phi": 1.304979910741848,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.1625,
+   "cause_sel": 0.24615384615384625,
+   "cause_formula": -0.08474976194850875,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.0875,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 1.304979910741848
+  },
+  {
+   "kind": "sym",
+   "form": "OR",
+   "monotone": true,
+   "e": 0.2,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.15848767748300913,
+   "cause_phi": -0.15848767748300913,
+   "effect_phi": 0.3471728154176706,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.24615384615384625,
+   "cause_formula": -0.15848767748300913,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.32000000000000006,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.3471728154176706
+  },
+  {
+   "kind": "sym",
+   "form": "OR",
+   "monotone": true,
+   "e": 0.2,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.1584876774830091,
+   "cause_phi": -0.1584876774830091,
+   "effect_phi": 0.3471728154176706,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.2461538461538462,
+   "cause_formula": -0.1584876774830091,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.32000000000000006,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.3471728154176706
+  },
+  {
+   "kind": "sym",
+   "form": "MAJ",
+   "monotone": true,
+   "e": 0.01,
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -1.156425272137945,
+   "cause_phi": -1.156425272137945,
+   "effect_phi": 1.8988084622170245,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.009801,
+   "cause_p_cut": 0.2499255,
+   "cause_sel": 0.2475,
+   "cause_formula": -1.156425272137945,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.2499255,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 1.8988084622170245
+  },
+  {
+   "kind": "sym",
+   "form": "MAJ",
+   "monotone": true,
+   "e": 0.01,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -1.0514214958134667,
+   "cause_phi": -1.0514214958134667,
+   "effect_phi": 2.310465266919509,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.009801000000000008,
+   "cause_p_cut": 0.18625,
+   "cause_sel": 0.2475,
+   "cause_formula": -1.0514214958134667,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.18625,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.310465266919509
+  },
+  {
+   "kind": "sym",
+   "form": "MAJ",
+   "monotone": true,
+   "e": 0.01,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -1.0514214958134664,
+   "cause_phi": -1.0514214958134664,
+   "effect_phi": 2.310465266919509,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.18625,
+   "cause_sel": 0.2475,
+   "cause_formula": -1.0514214958134664,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.18625,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.310465266919509
+  },
+  {
+   "kind": "sym",
+   "form": "MAJ",
+   "monotone": true,
+   "e": 0.01,
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.6686025591370268,
+   "cause_phi": -0.6686025591370268,
+   "effect_phi": 1.8988084622170245,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.06375,
+   "cause_sel": 0.2475,
+   "cause_formula": -0.6686025591370268,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.2499255,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 1.8988084622170245
+  },
+  {
+   "kind": "sym",
+   "form": "MAJ",
+   "monotone": true,
+   "e": 0.05,
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.584115009426358,
+   "cause_phi": -0.584115009426358,
+   "effect_phi": 1.5334116678095413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.045125000000000005,
+   "cause_p_cut": 0.24818749999999998,
+   "cause_sel": 0.2375,
+   "cause_formula": -0.584115009426358,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.24818749999999998,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.5334116678095413
+  },
+  {
+   "kind": "sym",
+   "form": "MAJ",
+   "monotone": true,
+   "e": 0.05,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.47642076252859206,
+   "cause_phi": -0.47642076252859206,
+   "effect_phi": 1.922187899110475,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.18125,
+   "cause_sel": 0.2375,
+   "cause_formula": -0.47642076252859206,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.18125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.922187899110475
+  },
+  {
+   "kind": "sym",
+   "form": "MAJ",
+   "monotone": true,
+   "e": 0.05,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.47642076252859206,
+   "cause_phi": -0.47642076252859206,
+   "effect_phi": 1.922187899110475,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.18125,
+   "cause_sel": 0.2375,
+   "cause_formula": -0.47642076252859206,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.18125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.922187899110475
+  },
+  {
+   "kind": "sym",
+   "form": "MAJ",
+   "monotone": true,
+   "e": 0.05,
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.1442652856121518,
+   "cause_phi": -0.1442652856121518,
+   "effect_phi": 1.5334116678095413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.06875,
+   "cause_sel": 0.2375,
+   "cause_formula": -0.1442652856121518,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.24818749999999998,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.5334116678095413
+  },
+  {
+   "kind": "sym",
+   "form": "MAJ",
+   "monotone": true,
+   "e": 0.1,
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.35661656266226016,
+   "cause_phi": -0.35661656266226016,
+   "effect_phi": 1.1554376630257228,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.24300000000000008,
+   "cause_sel": 0.225,
+   "cause_formula": -0.35661656266226016,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.24300000000000008,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.1554376630257228
+  },
+  {
+   "kind": "sym",
+   "form": "MAJ",
+   "monotone": true,
+   "e": 0.1,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.25005624951323346,
+   "cause_phi": -0.25005624951323346,
+   "effect_phi": 1.5006930776285696,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.08099999999999999,
+   "cause_p_cut": 0.175,
+   "cause_sel": 0.225,
+   "cause_formula": -0.25005624951323346,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.175,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.5006930776285696
+  },
+  {
+   "kind": "sym",
+   "form": "MAJ",
+   "monotone": true,
+   "e": 0.1,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.25005624951323346,
+   "cause_phi": -0.25005624951323346,
+   "effect_phi": 1.5006930776285696,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.08099999999999999,
+   "cause_p_cut": 0.175,
+   "cause_sel": 0.225,
+   "cause_formula": -0.25005624951323346,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.175,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.5006930776285696
+  },
+  {
+   "kind": "sym",
+   "form": "MAJ",
+   "monotone": true,
+   "e": 0.1,
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.3566165626622603,
+   "cause_phi": -0.3566165626622603,
+   "effect_phi": 1.1554376630257228,
+   "partition": "2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.08099999999999999,
+   "cause_p_cut": 0.24300000000000008,
+   "cause_sel": 0.225,
+   "cause_formula": -0.3566165626622603,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.24300000000000008,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.1554376630257228
+  },
+  {
+   "kind": "sym",
+   "form": "MAJ",
+   "monotone": true,
+   "e": 0.2,
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.1614709844115208,
+   "cause_phi": -0.1614709844115208,
+   "effect_phi": 0.610634279906507,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.22400000000000003,
+   "cause_sel": 0.2,
+   "cause_formula": -0.1614709844115208,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.22399999999999998,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.610634279906507
+  },
+  {
+   "kind": "sym",
+   "form": "MAJ",
+   "monotone": true,
+   "e": 0.2,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.06885918158316336,
+   "cause_phi": -0.06885918158316336,
+   "effect_phi": 0.8477204951471021,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.128,
+   "cause_p_cut": 0.1625,
+   "cause_sel": 0.19999999999999996,
+   "cause_formula": -0.06885918158316336,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.1625,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.8477204951471021
+  },
+  {
+   "kind": "sym",
+   "form": "MAJ",
+   "monotone": true,
+   "e": 0.2,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.06885918158316329,
+   "cause_phi": -0.06885918158316329,
+   "effect_phi": 0.8477204951471021,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.128,
+   "cause_p_cut": 0.16249999999999995,
+   "cause_sel": 0.2,
+   "cause_formula": -0.06885918158316329,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.1625,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.8477204951471021
+  },
+  {
+   "kind": "sym",
+   "form": "MAJ",
+   "monotone": true,
+   "e": 0.2,
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.16147098441152086,
+   "cause_phi": -0.16147098441152086,
+   "effect_phi": 0.6106342799065069,
+   "partition": "2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.128,
+   "cause_p_cut": 0.224,
+   "cause_sel": 0.2,
+   "cause_formula": -0.16147098441152086,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.22400000000000003,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6106342799065069
+  },
+  {
+   "kind": "sym",
+   "form": "XOR",
+   "monotone": false,
+   "e": 0.01,
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.612121736517918,
+   "cause_phi": -0.612121736517918,
+   "effect_phi": 2.8686902460731982,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.16666099850360502,
+   "cause_formula": -0.612121736517918,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.8686902460731982
+  },
+  {
+   "kind": "sym",
+   "form": "XOR",
+   "monotone": false,
+   "e": 0.01,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.612121736517918,
+   "cause_phi": -0.612121736517918,
+   "effect_phi": 2.8686902460731982,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.16666099850360502,
+   "cause_formula": -0.612121736517918,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.8686902460731982
+  },
+  {
+   "kind": "sym",
+   "form": "XOR",
+   "monotone": false,
+   "e": 0.01,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.6121217365179179,
+   "cause_phi": -0.6121217365179179,
+   "effect_phi": 2.8686902460731982,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.166660998503605,
+   "cause_formula": -0.6121217365179179,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.8686902460731982
+  },
+  {
+   "kind": "sym",
+   "form": "XOR",
+   "monotone": false,
+   "e": 0.01,
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.612121736517918,
+   "cause_phi": -0.612121736517918,
+   "effect_phi": 2.8686902460731982,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.009801,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.16666099850360497,
+   "cause_formula": -0.612121736517918,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.8686902460731982
+  },
+  {
+   "kind": "sym",
+   "form": "XOR",
+   "monotone": false,
+   "e": 0.05,
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.24476220574573085,
+   "cause_phi": -0.24476220574573085,
+   "effect_phi": 2.381786254453925,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.16651291512915137,
+   "cause_formula": -0.24476220574573085,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 2.381786254453925
+  },
+  {
+   "kind": "sym",
+   "form": "XOR",
+   "monotone": false,
+   "e": 0.05,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.24476220574573085,
+   "cause_phi": -0.24476220574573085,
+   "effect_phi": 2.381786254453925,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.16651291512915137,
+   "cause_formula": -0.24476220574573085,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 2.381786254453925
+  },
+  {
+   "kind": "sym",
+   "form": "XOR",
+   "monotone": false,
+   "e": 0.05,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.24476220574573085,
+   "cause_phi": -0.24476220574573085,
+   "effect_phi": 2.381786254453925,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.16651291512915137,
+   "cause_formula": -0.24476220574573085,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 2.381786254453925
+  },
+  {
+   "kind": "sym",
+   "form": "XOR",
+   "monotone": false,
+   "e": 0.05,
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.24476220574573096,
+   "cause_phi": -0.24476220574573096,
+   "effect_phi": 2.381786254453925,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.045125,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.16651291512915128,
+   "cause_formula": -0.24476220574573096,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 2.381786254453925
+  },
+  {
+   "kind": "sym",
+   "form": "XOR",
+   "monotone": false,
+   "e": 0.1,
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.10389482955732467,
+   "cause_phi": -0.10389482955732467,
+   "effect_phi": 1.8545692346356761,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.1659836065573771,
+   "cause_formula": -0.10389482955732467,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.8545692346356761
+  },
+  {
+   "kind": "sym",
+   "form": "XOR",
+   "monotone": false,
+   "e": 0.1,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.10389482955732467,
+   "cause_phi": -0.10389482955732467,
+   "effect_phi": 1.8545692346356761,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.1659836065573771,
+   "cause_formula": -0.10389482955732467,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.8545692346356761
+  },
+  {
+   "kind": "sym",
+   "form": "XOR",
+   "monotone": false,
+   "e": 0.1,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.10389482955732467,
+   "cause_phi": -0.10389482955732467,
+   "effect_phi": 1.8545692346356761,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.1659836065573771,
+   "cause_formula": -0.10389482955732467,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.8545692346356761
+  },
+  {
+   "kind": "sym",
+   "form": "XOR",
+   "monotone": false,
+   "e": 0.1,
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.10389482955732464,
+   "cause_phi": -0.10389482955732464,
+   "effect_phi": 1.8545692346356761,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.16598360655737704,
+   "cause_formula": -0.10389482955732464,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.8545692346356761
+  },
+  {
+   "kind": "sym",
+   "form": "XOR",
+   "monotone": false,
+   "e": 0.2,
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.21582499508365102,
+   "cause_phi": -0.21582499508365102,
+   "effect_phi": 0.3471728154176706,
+   "partition": "2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.32000000000000006,
+   "cause_sel": 0.16326530612244902,
+   "cause_formula": -0.21582499508365102,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.32000000000000006,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.3471728154176706
+  },
+  {
+   "kind": "sym",
+   "form": "XOR",
+   "monotone": false,
+   "e": 0.2,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.105119377922404,
+   "cause_phi": -0.105119377922404,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.16326530612244902,
+   "cause_formula": -0.105119377922404,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "kind": "sym",
+   "form": "XOR",
+   "monotone": false,
+   "e": 0.2,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.105119377922404,
+   "cause_phi": -0.105119377922404,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.16326530612244902,
+   "cause_formula": -0.105119377922404,
+   "effect_state": [
+    1,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "kind": "sym",
+   "form": "XOR",
+   "monotone": false,
+   "e": 0.2,
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.21582499508365094,
+   "cause_phi": -0.21582499508365094,
+   "effect_phi": 0.3471728154176706,
+   "partition": "2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.32000000000000006,
+   "cause_sel": 0.16326530612244897,
+   "cause_formula": -0.21582499508365094,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.32000000000000006,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.3471728154176706
+  },
+  {
+   "kind": "sym",
+   "form": "XNOR",
+   "monotone": false,
+   "e": 0.01,
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.6121217365179205,
+   "cause_phi": -0.6121217365179205,
+   "effect_phi": 2.8686902460731982,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.0098009999999999,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.16666099850360494,
+   "cause_formula": -0.6121217365179205,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.8686902460731982
+  },
+  {
+   "kind": "sym",
+   "form": "XNOR",
+   "monotone": false,
+   "e": 0.01,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.6121217365179182,
+   "cause_phi": -0.6121217365179182,
+   "effect_phi": 2.8686902460731982,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.009801000000000008,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.16666099850360505,
+   "cause_formula": -0.6121217365179182,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.8686902460731982
+  },
+  {
+   "kind": "sym",
+   "form": "XNOR",
+   "monotone": false,
+   "e": 0.01,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.6121217365179182,
+   "cause_phi": -0.6121217365179182,
+   "effect_phi": 2.8686902460731982,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.16666099850360508,
+   "cause_formula": -0.6121217365179182,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.8686902460731982
+  },
+  {
+   "kind": "sym",
+   "form": "XNOR",
+   "monotone": false,
+   "e": 0.01,
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.6121217365179182,
+   "cause_phi": -0.6121217365179182,
+   "effect_phi": 2.8686902460731982,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.16666099850360508,
+   "cause_formula": -0.6121217365179182,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.8686902460731982
+  },
+  {
+   "kind": "sym",
+   "form": "XNOR",
+   "monotone": false,
+   "e": 0.05,
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.24476220574573132,
+   "cause_phi": -0.24476220574573132,
+   "effect_phi": 2.381786254453925,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.045124999999999936,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.1665129151291513,
+   "cause_formula": -0.24476220574573132,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 2.381786254453925
+  },
+  {
+   "kind": "sym",
+   "form": "XNOR",
+   "monotone": false,
+   "e": 0.05,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.24476220574573088,
+   "cause_phi": -0.24476220574573088,
+   "effect_phi": 2.381786254453925,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.1665129151291514,
+   "cause_formula": -0.24476220574573088,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 2.381786254453925
+  },
+  {
+   "kind": "sym",
+   "form": "XNOR",
+   "monotone": false,
+   "e": 0.05,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.24476220574573088,
+   "cause_phi": -0.24476220574573088,
+   "effect_phi": 2.381786254453925,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.1665129151291514,
+   "cause_formula": -0.24476220574573088,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 2.381786254453925
+  },
+  {
+   "kind": "sym",
+   "form": "XNOR",
+   "monotone": false,
+   "e": 0.05,
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.24476220574573088,
+   "cause_phi": -0.24476220574573088,
+   "effect_phi": 2.381786254453925,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.1665129151291514,
+   "cause_formula": -0.24476220574573088,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 2.381786254453925
+  },
+  {
+   "kind": "sym",
+   "form": "XNOR",
+   "monotone": false,
+   "e": 0.1,
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.10389482955732447,
+   "cause_phi": -0.10389482955732447,
+   "effect_phi": 1.8545692346356761,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000007,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.16598360655737704,
+   "cause_formula": -0.10389482955732447,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.8545692346356761
+  },
+  {
+   "kind": "sym",
+   "form": "XNOR",
+   "monotone": false,
+   "e": 0.1,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.10389482955732465,
+   "cause_phi": -0.10389482955732465,
+   "effect_phi": 1.8545692346356761,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.16598360655737707,
+   "cause_formula": -0.10389482955732465,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.8545692346356761
+  },
+  {
+   "kind": "sym",
+   "form": "XNOR",
+   "monotone": false,
+   "e": 0.1,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.10389482955732465,
+   "cause_phi": -0.10389482955732465,
+   "effect_phi": 1.8545692346356761,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.16598360655737707,
+   "cause_formula": -0.10389482955732465,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.8545692346356761
+  },
+  {
+   "kind": "sym",
+   "form": "XNOR",
+   "monotone": false,
+   "e": 0.1,
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.10389482955732465,
+   "cause_phi": -0.10389482955732465,
+   "effect_phi": 1.8545692346356761,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.16598360655737707,
+   "cause_formula": -0.10389482955732465,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.8545692346356761
+  },
+  {
+   "kind": "sym",
+   "form": "XNOR",
+   "monotone": false,
+   "e": 0.2,
+   "state": [
+    0,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.10511937792240404,
+   "cause_phi": -0.10511937792240404,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.128,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.163265306122449,
+   "cause_formula": -0.10511937792240404,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "kind": "sym",
+   "form": "XNOR",
+   "monotone": false,
+   "e": 0.2,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.10511937792240406,
+   "cause_phi": -0.10511937792240406,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.20000000000000004,
+   "cause_sel": 0.16326530612244902,
+   "cause_formula": -0.10511937792240406,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "kind": "sym",
+   "form": "XNOR",
+   "monotone": false,
+   "e": 0.2,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.105119377922404,
+   "cause_phi": -0.105119377922404,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.16326530612244902,
+   "cause_formula": -0.105119377922404,
+   "effect_state": [
+    0,
+    1,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "kind": "sym",
+   "form": "XNOR",
+   "monotone": false,
+   "e": 0.2,
+   "state": [
+    0,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.105119377922404,
+   "cause_phi": -0.105119377922404,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.16326530612244902,
+   "cause_formula": -0.105119377922404,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "kind": "plat",
+   "form": "S+I AND",
+   "monotone": true,
+   "e": 0.01,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.7056520106130653,
+   "cause_phi": -0.7056520106130653,
+   "effect_phi": 2.310465266919509,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.009801000000000008,
+   "cause_p_cut": 0.18625,
+   "cause_sel": 0.16610738255033564,
+   "cause_formula": -0.7056520106130653,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.18625,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.310465266919509
+  },
+  {
+   "kind": "plat",
+   "form": "S+I AND",
+   "monotone": true,
+   "e": 0.01,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -1.310985410072602,
+   "cause_phi": -1.310985410072602,
+   "effect_phi": 2.310465266919509,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.009801000000000008,
+   "cause_p_cut": 0.06375,
+   "cause_sel": 0.485294117647059,
+   "cause_formula": -1.310985410072602,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.18625,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.310465266919509
+  },
+  {
+   "kind": "plat",
+   "form": "S+I AND",
+   "monotone": true,
+   "e": 0.01,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.705652010613065,
+   "cause_phi": -0.705652010613065,
+   "effect_phi": 2.310465266919509,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.18625,
+   "cause_sel": 0.16610738255033564,
+   "cause_formula": -0.705652010613065,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.18625,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.310465266919509
+  },
+  {
+   "kind": "plat",
+   "form": "S+I AND",
+   "monotone": true,
+   "e": 0.01,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -1.310985410072602,
+   "cause_phi": -1.310985410072602,
+   "effect_phi": 2.310465266919509,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.06375,
+   "cause_sel": 0.485294117647059,
+   "cause_formula": -1.310985410072602,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.18625,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.310465266919509
+  },
+  {
+   "kind": "plat",
+   "form": "S+I AND",
+   "monotone": true,
+   "e": 0.05,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.32856604312316695,
+   "cause_phi": -0.32856604312316695,
+   "effect_phi": 1.922187899110475,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000013,
+   "cause_p_cut": 0.18125,
+   "cause_sel": 0.16379310344827608,
+   "cause_formula": -0.32856604312316695,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.18125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.922187899110475
+  },
+  {
+   "kind": "plat",
+   "form": "S+I AND",
+   "monotone": true,
+   "e": 0.05,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.26230051929482157,
+   "cause_phi": -0.26230051929482157,
+   "effect_phi": 1.922187899110475,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.06875,
+   "cause_sel": 0.431818181818182,
+   "cause_formula": -0.26230051929482157,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.18125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.922187899110475
+  },
+  {
+   "kind": "plat",
+   "form": "S+I AND",
+   "monotone": true,
+   "e": 0.05,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.32856604312316695,
+   "cause_phi": -0.32856604312316695,
+   "effect_phi": 1.922187899110475,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000013,
+   "cause_p_cut": 0.18125,
+   "cause_sel": 0.16379310344827608,
+   "cause_formula": -0.32856604312316695,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.18125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.922187899110475
+  },
+  {
+   "kind": "plat",
+   "form": "S+I AND",
+   "monotone": true,
+   "e": 0.05,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.26230051929482157,
+   "cause_phi": -0.26230051929482157,
+   "effect_phi": 1.922187899110475,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.06875,
+   "cause_sel": 0.431818181818182,
+   "cause_formula": -0.26230051929482157,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.18125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.922187899110475
+  },
+  {
+   "kind": "plat",
+   "form": "S+I AND",
+   "monotone": true,
+   "e": 0.1,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.17861160679516672,
+   "cause_phi": -0.17861160679516672,
+   "effect_phi": 1.5006930776285696,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.175,
+   "cause_sel": 0.16071428571428575,
+   "cause_formula": -0.17861160679516672,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.175,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.5006930776285696
+  },
+  {
+   "kind": "plat",
+   "form": "S+I AND",
+   "monotone": true,
+   "e": 0.1,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.5527241956246547,
+   "cause_phi": -0.5527241956246547,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.37500000000000006,
+   "cause_formula": -0.5527241956246547,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "kind": "plat",
+   "form": "S+I AND",
+   "monotone": true,
+   "e": 0.1,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.17861160679516672,
+   "cause_phi": -0.17861160679516672,
+   "effect_phi": 1.5006930776285696,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.175,
+   "cause_sel": 0.16071428571428575,
+   "cause_formula": -0.17861160679516672,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.175,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.5006930776285696
+  },
+  {
+   "kind": "plat",
+   "form": "S+I AND",
+   "monotone": true,
+   "e": 0.1,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.5527241956246547,
+   "cause_phi": -0.5527241956246547,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.37500000000000006,
+   "cause_formula": -0.5527241956246547,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "kind": "plat",
+   "form": "S+I AND",
+   "monotone": true,
+   "e": 0.2,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.05296860121781796,
+   "cause_phi": -0.05296860121781796,
+   "effect_phi": 0.8477204951471021,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.1625,
+   "cause_sel": 0.15384615384615388,
+   "cause_formula": -0.05296860121781796,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.1625,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.8477204951471021
+  },
+  {
+   "kind": "plat",
+   "form": "S+I AND",
+   "monotone": true,
+   "e": 0.2,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.18395891136420697,
+   "cause_phi": -0.18395891136420697,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.28571428571428575,
+   "cause_formula": -0.18395891136420697,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "kind": "plat",
+   "form": "S+I AND",
+   "monotone": true,
+   "e": 0.2,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.05296860121781796,
+   "cause_phi": -0.05296860121781796,
+   "effect_phi": 0.8477204951471021,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.1625,
+   "cause_sel": 0.15384615384615388,
+   "cause_formula": -0.05296860121781796,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.1625,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.8477204951471021
+  },
+  {
+   "kind": "plat",
+   "form": "S+I AND",
+   "monotone": true,
+   "e": 0.2,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.18395891136420697,
+   "cause_phi": -0.18395891136420697,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.28571428571428575,
+   "cause_formula": -0.18395891136420697,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "kind": "plat",
+   "form": "S+I XOR",
+   "monotone": false,
+   "e": 0.01,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.9090316939683264,
+   "cause_phi": -0.9090316939683264,
+   "effect_phi": 2.8686902460731982,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.009801000000000008,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.24750000000000008,
+   "cause_formula": -0.9090316939683264,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.8686902460731982
+  },
+  {
+   "kind": "plat",
+   "form": "S+I XOR",
+   "monotone": false,
+   "e": 0.01,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.9090316939683264,
+   "cause_phi": -0.9090316939683264,
+   "effect_phi": 2.8686902460731982,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.009801000000000008,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.24750000000000008,
+   "cause_formula": -0.9090316939683264,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.8686902460731982
+  },
+  {
+   "kind": "plat",
+   "form": "S+I XOR",
+   "monotone": false,
+   "e": 0.01,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.9090316939683263,
+   "cause_phi": -0.9090316939683263,
+   "effect_phi": 2.8686902460731982,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.24750000000000008,
+   "cause_formula": -0.9090316939683263,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.8686902460731982
+  },
+  {
+   "kind": "plat",
+   "form": "S+I XOR",
+   "monotone": false,
+   "e": 0.01,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.9090316939683263,
+   "cause_phi": -0.9090316939683263,
+   "effect_phi": 2.8686902460731982,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.24750000000000008,
+   "cause_formula": -0.9090316939683263,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.8686902460731982
+  },
+  {
+   "kind": "plat",
+   "form": "S+I XOR",
+   "monotone": false,
+   "e": 0.05,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3491081987215424,
+   "cause_phi": -0.3491081987215424,
+   "effect_phi": 2.381786254453925,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.2375000000000001,
+   "cause_formula": -0.3491081987215424,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 2.381786254453925
+  },
+  {
+   "kind": "plat",
+   "form": "S+I XOR",
+   "monotone": false,
+   "e": 0.05,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.3491081987215424,
+   "cause_phi": -0.3491081987215424,
+   "effect_phi": 2.381786254453925,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.2375000000000001,
+   "cause_formula": -0.3491081987215424,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 2.381786254453925
+  },
+  {
+   "kind": "plat",
+   "form": "S+I XOR",
+   "monotone": false,
+   "e": 0.05,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.3491081987215424,
+   "cause_phi": -0.3491081987215424,
+   "effect_phi": 2.381786254453925,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.2375000000000001,
+   "cause_formula": -0.3491081987215424,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 2.381786254453925
+  },
+  {
+   "kind": "plat",
+   "form": "S+I XOR",
+   "monotone": false,
+   "e": 0.05,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.3491081987215424,
+   "cause_phi": -0.3491081987215424,
+   "effect_phi": 2.381786254453925,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.2375000000000001,
+   "cause_formula": -0.3491081987215424,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 2.381786254453925
+  },
+  {
+   "kind": "plat",
+   "form": "S+I XOR",
+   "monotone": false,
+   "e": 0.1,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.14083521339992902,
+   "cause_phi": -0.14083521339992902,
+   "effect_phi": 1.8545692346356761,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.225,
+   "cause_formula": -0.14083521339992902,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.8545692346356761
+  },
+  {
+   "kind": "plat",
+   "form": "S+I XOR",
+   "monotone": false,
+   "e": 0.1,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.14083521339992902,
+   "cause_phi": -0.14083521339992902,
+   "effect_phi": 1.8545692346356761,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.225,
+   "cause_formula": -0.14083521339992902,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.8545692346356761
+  },
+  {
+   "kind": "plat",
+   "form": "S+I XOR",
+   "monotone": false,
+   "e": 0.1,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.14083521339992902,
+   "cause_phi": -0.14083521339992902,
+   "effect_phi": 1.8545692346356761,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.225,
+   "cause_formula": -0.14083521339992902,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.8545692346356761
+  },
+  {
+   "kind": "plat",
+   "form": "S+I XOR",
+   "monotone": false,
+   "e": 0.1,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.14083521339992902,
+   "cause_phi": -0.14083521339992902,
+   "effect_phi": 1.8545692346356761,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.225,
+   "cause_formula": -0.14083521339992902,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.8545692346356761
+  },
+  {
+   "kind": "plat",
+   "form": "S+I XOR",
+   "monotone": false,
+   "e": 0.2,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.1287712379549449,
+   "cause_phi": -0.1287712379549449,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.20000000000000004,
+   "cause_formula": -0.1287712379549449,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "kind": "plat",
+   "form": "S+I XOR",
+   "monotone": false,
+   "e": 0.2,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.12877123795494488,
+   "cause_phi": -0.12877123795494488,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.2,
+   "cause_formula": -0.12877123795494488,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "kind": "plat",
+   "form": "S+I XOR",
+   "monotone": false,
+   "e": 0.2,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.1287712379549449,
+   "cause_phi": -0.1287712379549449,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.20000000000000004,
+   "cause_formula": -0.1287712379549449,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "kind": "plat",
+   "form": "S+I XOR",
+   "monotone": false,
+   "e": 0.2,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.1287712379549449,
+   "cause_phi": -0.1287712379549449,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.20000000000000004,
+   "cause_formula": -0.1287712379549449,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "kind": "plat",
+   "form": "K_AND AND",
+   "monotone": true,
+   "e": 0.01,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -1.0514214958134673,
+   "cause_phi": -1.0514214958134673,
+   "effect_phi": 2.310465266919509,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.009801000000000008,
+   "cause_p_cut": 0.18625,
+   "cause_sel": 0.24750000000000014,
+   "cause_formula": -1.0514214958134673,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.18625,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.310465266919509
+  },
+  {
+   "kind": "plat",
+   "form": "K_AND AND",
+   "monotone": true,
+   "e": 0.01,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -1.3238330670913205,
+   "cause_phi": -1.3238330670913205,
+   "effect_phi": 2.310465266919509,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.009801,
+   "cause_p_cut": 0.06375,
+   "cause_sel": 0.4900500000000025,
+   "cause_formula": -1.3238330670913205,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.18625,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.310465266919509
+  },
+  {
+   "kind": "plat",
+   "form": "K_AND AND",
+   "monotone": true,
+   "e": 0.01,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.6686025591370273,
+   "cause_phi": -0.6686025591370273,
+   "effect_phi": 1.3542351848951093,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.06375,
+   "cause_sel": 0.24750000000000016,
+   "cause_formula": -0.6686025591370273,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.368775,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 1.3542351848951093
+  },
+  {
+   "kind": "plat",
+   "form": "K_AND AND",
+   "monotone": true,
+   "e": 0.05,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.47642076252859245,
+   "cause_phi": -0.47642076252859245,
+   "effect_phi": 1.922187899110475,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.18125,
+   "cause_sel": 0.23750000000000018,
+   "cause_formula": -0.47642076252859245,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.18125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.922187899110475
+  },
+  {
+   "kind": "plat",
+   "form": "K_AND AND",
+   "monotone": true,
+   "e": 0.05,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.2741040426630886,
+   "cause_phi": -0.2741040426630886,
+   "effect_phi": 1.922187899110475,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.06875,
+   "cause_sel": 0.4512500000000002,
+   "cause_formula": -0.2741040426630886,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.18125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.922187899110475
+  },
+  {
+   "kind": "plat",
+   "form": "K_AND AND",
+   "monotone": true,
+   "e": 0.05,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.14426528561215188,
+   "cause_phi": -0.14426528561215188,
+   "effect_phi": 1.1282591476258335,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.06875,
+   "cause_sel": 0.23750000000000013,
+   "cause_formula": -0.14426528561215188,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.344375,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.1282591476258335
+  },
+  {
+   "kind": "plat",
+   "form": "K_AND AND",
+   "monotone": true,
+   "e": 0.1,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.5969421312746269,
+   "cause_phi": -0.5969421312746269,
+   "effect_phi": 1.2363794897571174,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.08100000000000003,
+   "cause_p_cut": 0.225,
+   "cause_sel": 0.4050000000000001,
+   "cause_formula": -0.5969421312746269,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.225,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.2363794897571174
+  },
+  {
+   "kind": "plat",
+   "form": "K_AND AND",
+   "monotone": true,
+   "e": 0.1,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.16581725868739636,
+   "cause_phi": -0.16581725868739636,
+   "effect_phi": 0.882503332750011,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.135,
+   "cause_sel": 0.225,
+   "cause_formula": -0.16581725868739636,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.315,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 0.882503332750011
+  },
+  {
+   "kind": "plat",
+   "form": "K_AND AND",
+   "monotone": true,
+   "e": 0.2,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.20603398072791201,
+   "cause_phi": -0.20603398072791201,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.20000000000000004,
+   "cause_sel": 0.3200000000000002,
+   "cause_formula": -0.20603398072791201,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "kind": "plat",
+   "form": "K_AND AND",
+   "monotone": true,
+   "e": 0.2,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.025856603388993194,
+   "cause_phi": -0.025856603388993194,
+   "effect_phi": 0.5005476797294316,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.13999999999999999,
+   "cause_sel": 0.2,
+   "cause_formula": -0.025856603388993194,
+   "effect_state": [
+    0,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.26,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.5005476797294316
+  },
+  {
+   "kind": "plat",
+   "form": "K_AND XOR",
+   "monotone": false,
+   "e": 0.01,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -1.207975002723011,
+   "cause_phi": -1.207975002723011,
+   "effect_phi": 2.8686902460731982,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.009801000000000008,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.3288926174496646,
+   "cause_formula": -1.207975002723011,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.8686902460731982
+  },
+  {
+   "kind": "plat",
+   "form": "K_AND XOR",
+   "monotone": false,
+   "e": 0.01,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -1.207975002723011,
+   "cause_phi": -1.207975002723011,
+   "effect_phi": 2.8686902460731982,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.009801000000000008,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.3288926174496646,
+   "cause_formula": -1.207975002723011,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.8686902460731982
+  },
+  {
+   "kind": "plat",
+   "form": "K_AND XOR",
+   "monotone": false,
+   "e": 0.05,
+   "state": [
+    0,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.45745212246271083,
+   "cause_phi": -0.45745212246271083,
+   "effect_phi": 2.381786254453925,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.31120689655172434,
+   "cause_formula": -0.45745212246271083,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 2.381786254453925
+  },
+  {
+   "kind": "plat",
+   "form": "K_AND XOR",
+   "monotone": false,
+   "e": 0.05,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.45745212246271083,
+   "cause_phi": -0.45745212246271083,
+   "effect_phi": 2.381786254453925,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.31120689655172434,
+   "cause_formula": -0.45745212246271083,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 2.381786254453925
+  },
+  {
+   "kind": "plat",
+   "form": "K_AND XOR",
+   "monotone": false,
+   "e": 0.1,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.18107384579990873,
+   "cause_phi": -0.18107384579990873,
+   "effect_phi": 1.8545692346356761,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000003,
+   "cause_p_cut": 0.12500000000000003,
+   "cause_sel": 0.2892857142857144,
+   "cause_formula": -0.18107384579990873,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.8545692346356761
+  },
+  {
+   "kind": "plat",
+   "form": "K_AND XOR",
+   "monotone": false,
+   "e": 0.2,
+   "state": [
+    1,
+    1,
+    0
+   ],
+   "reach": false,
+   "phi": -0.1584876774830091,
+   "cause_phi": -0.1584876774830091,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.2461538461538462,
+   "cause_formula": -0.1584876774830091,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "kind": "plat",
+   "form": "K_OR AND",
+   "monotone": true,
+   "e": 0.01,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.8461972854689312,
+   "cause_phi": -0.8461972854689312,
+   "effect_phi": 2.310465266919509,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.18625,
+   "cause_sel": 0.1991911226729535,
+   "cause_formula": -0.8461972854689312,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.18625,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.310465266919509
+  },
+  {
+   "kind": "plat",
+   "form": "K_OR AND",
+   "monotone": true,
+   "e": 0.05,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.3927112576157593,
+   "cause_phi": -0.3927112576157593,
+   "effect_phi": 1.922187899110475,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.18125,
+   "cause_sel": 0.19577006507592198,
+   "cause_formula": -0.3927112576157593,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.18125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.922187899110475
+  },
+  {
+   "kind": "plat",
+   "form": "K_OR AND",
+   "monotone": true,
+   "e": 0.1,
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.4862953127212639,
+   "cause_phi": -0.4862953127212639,
+   "effect_phi": 0.2643135878714524,
+   "partition": "2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.24300000000000002,
+   "cause_sel": 0.3068181818181819,
+   "cause_formula": -0.4862953127212639,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.5670000000000001,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 0.2643135878714524
+  },
+  {
+   "kind": "plat",
+   "form": "K_OR AND",
+   "monotone": true,
+   "e": 0.1,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.2123119099640661,
+   "cause_phi": -0.2123119099640661,
+   "effect_phi": 1.5006930776285696,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.175,
+   "cause_sel": 0.19103773584905664,
+   "cause_formula": -0.2123119099640661,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.175,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.5006930776285696
+  },
+  {
+   "kind": "plat",
+   "form": "K_OR AND",
+   "monotone": true,
+   "e": 0.2,
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.21894370767663832,
+   "cause_phi": -0.21894370767663832,
+   "effect_phi": 0.15337486431176103,
+   "partition": "2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.22399999999999998,
+   "cause_sel": 0.27118644067796616,
+   "cause_formula": -0.21894370767663832,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.41600000000000004,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.15337486431176103
+  },
+  {
+   "kind": "plat",
+   "form": "K_OR AND",
+   "monotone": true,
+   "e": 0.2,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.061895893557899644,
+   "cause_phi": -0.061895893557899644,
+   "effect_phi": 0.8477204951471021,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.1625,
+   "cause_sel": 0.17977528089887646,
+   "cause_formula": -0.061895893557899644,
+   "effect_state": [
+    0,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.1625,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.8477204951471021
+  },
+  {
+   "kind": "plat",
+   "form": "K_OR XOR",
+   "monotone": false,
+   "e": 0.01,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -1.2079750027230107,
+   "cause_phi": -1.2079750027230107,
+   "effect_phi": 2.8686902460731982,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.00980100000000001,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.3288926174496645,
+   "cause_formula": -1.2079750027230107,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.8686902460731982
+  },
+  {
+   "kind": "plat",
+   "form": "K_OR XOR",
+   "monotone": false,
+   "e": 0.05,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.45745212246271066,
+   "cause_phi": -0.45745212246271066,
+   "effect_phi": 2.381786254453925,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.125,
+   "cause_sel": 0.31120689655172423,
+   "cause_formula": -0.45745212246271066,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 2.381786254453925
+  },
+  {
+   "kind": "plat",
+   "form": "K_OR XOR",
+   "monotone": false,
+   "e": 0.1,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.1810738457999088,
+   "cause_phi": -0.1810738457999088,
+   "effect_phi": 1.8545692346356761,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.12499999999999997,
+   "cause_sel": 0.2892857142857146,
+   "cause_formula": -0.1810738457999088,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.8545692346356761
+  },
+  {
+   "kind": "plat",
+   "form": "K_OR XOR",
+   "monotone": false,
+   "e": 0.1,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.18107384579990884,
+   "cause_phi": -0.18107384579990884,
+   "effect_phi": 1.8545692346356761,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    1
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.12500000000000003,
+   "cause_sel": 0.2892857142857145,
+   "cause_formula": -0.18107384579990884,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.125,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.8545692346356761
+  },
+  {
+   "kind": "plat",
+   "form": "K_OR XOR",
+   "monotone": false,
+   "e": 0.2,
+   "state": [
+    0,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.1584876774830091,
+   "cause_phi": -0.1584876774830091,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.2461538461538462,
+   "cause_formula": -0.1584876774830091,
+   "effect_state": [
+    1,
+    0,
+    0
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "kind": "plat",
+   "form": "K_OR XOR",
+   "monotone": false,
+   "e": 0.2,
+   "state": [
+    1,
+    0,
+    1
+   ],
+   "reach": false,
+   "phi": -0.1584876774830091,
+   "cause_phi": -0.1584876774830091,
+   "effect_phi": 0.6943456308353413,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [0 0 0]  [0 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    1
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.2,
+   "cause_sel": 0.2461538461538462,
+   "cause_formula": -0.1584876774830091,
+   "effect_state": [
+    1,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.2,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.6943456308353413
+  },
+  {
+   "kind": "plat",
+   "form": "K_XOR AND",
+   "monotone": false,
+   "e": 0.01,
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.6719282646895344,
+   "cause_phi": -0.6719282646895344,
+   "effect_phi": 2.310465266919509,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.009801,
+   "cause_p_cut": 0.06375,
+   "cause_sel": 0.2487310932900226,
+   "cause_formula": -0.6719282646895344,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.18625,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 2.310465266919509
+  },
+  {
+   "kind": "plat",
+   "form": "K_XOR AND",
+   "monotone": false,
+   "e": 0.01,
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.6719282646895309,
+   "cause_phi": -0.6719282646895309,
+   "effect_phi": 3.8112686262658233,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.009801,
+   "cause_p_cut": 0.06375,
+   "cause_sel": 0.24873109329002133,
+   "cause_formula": -0.6719282646895309,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.9702989999999999,
+   "effect_p_cut": 0.06375,
+   "effect_sel": 0.9702989999999999,
+   "effect_formula": 3.8112686262658233
+  },
+  {
+   "kind": "plat",
+   "form": "K_XOR AND",
+   "monotone": false,
+   "e": 0.05,
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.1477649825677027,
+   "cause_phi": -0.1477649825677027,
+   "effect_phi": 1.922187899110475,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    1,
+    1
+   ],
+   "cause_p_uncut": 0.04512500000000004,
+   "cause_p_cut": 0.06875,
+   "cause_sel": 0.24326145552560657,
+   "cause_formula": -0.1477649825677027,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.18125,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 1.922187899110475
+  },
+  {
+   "kind": "plat",
+   "form": "K_XOR AND",
+   "monotone": false,
+   "e": 0.05,
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.147764982567703,
+   "cause_phi": -0.147764982567703,
+   "effect_phi": 3.1212691707788247,
+   "partition": "2 parts: {n0,n1n2} [[0 1 1]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.045125,
+   "cause_p_cut": 0.06875,
+   "cause_sel": 0.24326145552560646,
+   "cause_formula": -0.147764982567703,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.8573749999999999,
+   "effect_p_cut": 0.06875,
+   "effect_sel": 0.8573749999999999,
+   "effect_formula": 3.1212691707788247
+  },
+  {
+   "kind": "plat",
+   "form": "K_XOR AND",
+   "monotone": false,
+   "e": 0.1,
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.37320337953027233,
+   "cause_phi": -0.37320337953027233,
+   "effect_phi": 0.2643135878714524,
+   "partition": "2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.08100000000000002,
+   "cause_p_cut": 0.24300000000000002,
+   "cause_sel": 0.23546511627906982,
+   "cause_formula": -0.37320337953027233,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.5670000000000001,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 0.2643135878714524
+  },
+  {
+   "kind": "plat",
+   "form": "K_XOR AND",
+   "monotone": false,
+   "e": 0.1,
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.37320337953027233,
+   "cause_phi": -0.37320337953027233,
+   "effect_phi": 1.1554376630257228,
+   "partition": "2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.081,
+   "cause_p_cut": 0.24300000000000002,
+   "cause_sel": 0.2354651162790698,
+   "cause_formula": -0.37320337953027233,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.7290000000000001,
+   "effect_p_cut": 0.24300000000000002,
+   "effect_sel": 0.7290000000000001,
+   "effect_formula": 1.1554376630257228
+  },
+  {
+   "kind": "plat",
+   "form": "K_XOR AND",
+   "monotone": false,
+   "e": 0.2,
+   "state": [
+    1,
+    0,
+    0
+   ],
+   "reach": false,
+   "phi": -0.17456322639083321,
+   "cause_phi": -0.17456322639083321,
+   "effect_phi": 0.15337486431176103,
+   "partition": "2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    0,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.22399999999999998,
+   "cause_sel": 0.21621621621621623,
+   "cause_formula": -0.17456322639083321,
+   "effect_state": [
+    0,
+    1,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.41600000000000004,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.15337486431176103
+  },
+  {
+   "kind": "plat",
+   "form": "K_XOR AND",
+   "monotone": false,
+   "e": 0.2,
+   "state": [
+    1,
+    1,
+    1
+   ],
+   "reach": false,
+   "phi": -0.17456322639083321,
+   "cause_phi": -0.17456322639083321,
+   "effect_phi": 0.610634279906507,
+   "partition": "2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]]",
+   "cause_state": [
+    1,
+    0,
+    0
+   ],
+   "cause_p_uncut": 0.12800000000000003,
+   "cause_p_cut": 0.22399999999999998,
+   "cause_sel": 0.21621621621621623,
+   "cause_formula": -0.17456322639083321,
+   "effect_state": [
+    1,
+    0,
+    1
+   ],
+   "effect_p_uncut": 0.5120000000000001,
+   "effect_p_cut": 0.22399999999999998,
+   "effect_sel": 0.5120000000000001,
+   "effect_formula": 0.610634279906507
+  }
+ ],
+ "clamp": {
+  "nr": 0,
+  "ce": 140,
+  "ef": 0,
+  "mo": 0,
+  "chg_max": [],
+  "chg_core": [],
+  "chg_mean": [
+   [
+    "AND",
+    0.01,
+    0.315285,
+    0.712053
+   ],
+   [
+    "OR",
+    0.01,
+    0.338358,
+    0.712053
+   ],
+   [
+    "MAJ",
+    0.01,
+    -0.490984,
+    0.0
+   ],
+   [
+    "XOR",
+    0.01,
+    0.432838,
+    0.738899
+   ],
+   [
+    "XNOR",
+    0.01,
+    0.432838,
+    0.738899
+   ],
+   [
+    "S+I AND",
+    0.01,
+    -0.266808,
+    0.237351
+   ],
+   [
+    "S+I XOR",
+    0.01,
+    -0.210629,
+    0.243886
+   ],
+   [
+    "K_AND AND",
+    0.01,
+    -0.143131,
+    0.237351
+   ],
+   [
+    "K_AND XOR",
+    0.01,
+    -0.062936,
+    0.239058
+   ],
+   [
+    "K_OR AND",
+    0.01,
+    -0.105775,
+    0.0
+   ],
+   [
+    "K_OR XOR",
+    0.01,
+    0.088061,
+    0.239058
+   ],
+   [
+    "K_XOR AND",
+    0.01,
+    -0.167982,
+    0.0
+   ],
+   [
+    "AND",
+    0.05,
+    0.449736,
+    0.575029
+   ],
+   [
+    "OR",
+    0.05,
+    0.468118,
+    0.575029
+   ],
+   [
+    "MAJ",
+    0.05,
+    -0.210153,
+    0.0
+   ],
+   [
+    "XOR",
+    0.05,
+    0.566395,
+    0.688776
+   ],
+   [
+    "XNOR",
+    0.05,
+    0.566395,
+    0.688776
+   ],
+   [
+    "S+I AND",
+    0.05,
+    0.04396,
+    0.191676
+   ],
+   [
+    "S+I XOR",
+    0.05,
+    0.044763,
+    0.219317
+   ],
+   [
+    "K_AND AND",
+    0.05,
+    0.079828,
+    0.191676
+   ],
+   [
+    "K_AND XOR",
+    0.05,
+    0.084119,
+    0.198482
+   ],
+   [
+    "K_OR AND",
+    0.05,
+    -0.049089,
+    0.0
+   ],
+   [
+    "K_OR XOR",
+    0.05,
+    0.141301,
+    0.198482
+   ],
+   [
+    "K_XOR AND",
+    0.05,
+    -0.036941,
+    0.0
+   ],
+   [
+    "AND",
+    0.1,
+    0.326692,
+    0.433289
+   ],
+   [
+    "OR",
+    0.1,
+    0.286505,
+    0.433289
+   ],
+   [
+    "MAJ",
+    0.1,
+    -0.151668,
+    0.0
+   ],
+   [
+    "XOR",
+    0.1,
+    0.561336,
+    0.613283
+   ],
+   [
+    "XNOR",
+    0.1,
+    0.561336,
+    0.613283
+   ],
+   [
+    "S+I AND",
+    0.1,
+    -0.038404,
+    0.14443
+   ],
+   [
+    "S+I XOR",
+    0.1,
+    0.118055,
+    0.188472
+   ],
+   [
+    "K_AND AND",
+    0.1,
+    0.049085,
+    0.14443
+   ],
+   [
+    "K_AND XOR",
+    0.1,
+    0.131913,
+    0.154547
+   ],
+   [
+    "K_OR AND",
+    0.1,
+    -0.087326,
+    0.0
+   ],
+   [
+    "K_OR XOR",
+    0.1,
+    0.109279,
+    0.154547
+   ],
+   [
+    "K_XOR AND",
+    0.1,
+    -0.093301,
+    0.0
+   ],
+   [
+    "AND",
+    0.2,
+    0.201221,
+    0.228988
+   ],
+   [
+    "OR",
+    0.2,
+    0.178772,
+    0.228988
+   ],
+   [
+    "MAJ",
+    0.2,
+    -0.057583,
+    0.0
+   ],
+   [
+    "XOR",
+    0.2,
+    0.34802,
+    0.428256
+   ],
+   [
+    "XNOR",
+    0.2,
+    0.375696,
+    0.428256
+   ],
+   [
+    "S+I AND",
+    0.2,
+    0.017097,
+    0.076329
+   ],
+   [
+    "S+I XOR",
+    0.2,
+    0.063251,
+    0.127637
+   ],
+   [
+    "K_AND AND",
+    0.2,
+    0.047343,
+    0.076329
+   ],
+   [
+    "K_AND XOR",
+    0.2,
+    0.066982,
+    0.086793
+   ],
+   [
+    "K_OR AND",
+    0.2,
+    -0.035105,
+    0.0
+   ],
+   [
+    "K_OR XOR",
+    0.2,
+    0.047171,
+    0.086793
+   ],
+   [
+    "K_XOR AND",
+    0.2,
+    -0.043641,
+    0.0
+   ]
+  ],
+  "rank_max": true,
+  "rank_mean": false
+ },
+ "counts_by_noise": {
+  "0.01": 35,
+  "0.05": 35,
+  "0.1": 35,
+  "0.2": 35
+ }
+}

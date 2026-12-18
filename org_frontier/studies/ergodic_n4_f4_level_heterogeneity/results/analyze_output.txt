@@ -1,0 +1,61 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+quick recompute: 3/3 rows match (first triadic row of seed 71, seed 89, seed 107)
+counts: seed71 877, seed89 2110, seed107 1800 triadic forms; attractor count and basin entropy recomputed from spec equal the CSV for all 4787; count - cycles = fixed points; sorted node sensitivities sum to 8*F4: PASS
+control #1469 (OLD): common set 2629 forms, 13 F4 units with the #1469 sizes and rho_u (3 dp): PASS; none +0.0406 F4-alone +0.0877 Cochran Q 13.5235 df 12 p 0.3322: PASS
+control #1471 (FRESH): common set 1566 forms, 12 F4 units; none +0.0701 F4-alone +0.0722: PASS
+units: 25 (OLD 13, FRESH 12), 4195 forms; units dropped for constant Φ or F6: 0
+  unit OLD   F4=4.75 n= 31 rho_u=-0.0179 sdphi=0.215 cyc=0.677 f9=1.000 third=1.024 sdF6=0.647
+  unit OLD   F4=5.00 n=108 rho_u=+0.1468 sdphi=0.382 cyc=0.657 f9=1.000 third=1.111 sdF6=0.763
+  unit OLD   F4=5.25 n=204 rho_u=-0.0643 sdphi=0.394 cyc=0.681 f9=0.735 third=1.174 sdF6=0.726
+  unit OLD   F4=5.50 n=260 rho_u=+0.1811 sdphi=0.472 cyc=0.758 f9=0.700 third=1.245 sdF6=0.736
+  unit OLD   F4=5.75 n=344 rho_u=+0.0554 sdphi=0.430 cyc=0.785 f9=0.608 third=1.313 sdF6=0.818
+  unit OLD   F4=6.00 n=364 rho_u=+0.1297 sdphi=0.499 cyc=0.816 f9=0.552 third=1.376 sdF6=0.841
+  unit OLD   F4=6.25 n=347 rho_u=+0.1320 sdphi=0.485 cyc=0.793 f9=0.510 third=1.442 sdF6=0.859
+  unit OLD   F4=6.50 n=313 rho_u=-0.0034 sdphi=0.541 cyc=0.850 f9=0.377 third=1.510 sdF6=0.822
+  unit OLD   F4=6.75 n=266 rho_u=+0.0983 sdphi=0.517 cyc=0.842 f9=0.320 third=1.549 sdF6=0.880
+  unit OLD   F4=7.00 n=191 rho_u=+0.0366 sdphi=0.507 cyc=0.859 f9=0.230 third=1.619 sdF6=0.909
+  unit OLD   F4=7.25 n= 82 rho_u=+0.0393 sdphi=0.551 cyc=0.915 f9=0.000 third=1.713 sdF6=0.869
+  unit OLD   F4=7.50 n= 73 rho_u=-0.0758 sdphi=0.565 cyc=0.849 f9=0.000 third=1.750 sdF6=0.958
+  unit OLD   F4=7.75 n= 46 rho_u=+0.0043 sdphi=0.511 cyc=0.957 f9=0.000 third=1.793 sdF6=0.999
+  unit FRESH F4=5.00 n= 68 rho_u=+0.1754 sdphi=0.369 cyc=0.735 f9=1.000 third=1.118 sdF6=0.784
+  unit FRESH F4=5.25 n=103 rho_u=+0.0498 sdphi=0.370 cyc=0.699 f9=0.660 third=1.167 sdF6=0.797
+  unit FRESH F4=5.50 n=161 rho_u=+0.0855 sdphi=0.452 cyc=0.758 f9=0.702 third=1.258 sdF6=0.780
+  unit FRESH F4=5.75 n=201 rho_u=+0.0329 sdphi=0.435 cyc=0.806 f9=0.597 third=1.311 sdF6=0.822
+  unit FRESH F4=6.00 n=225 rho_u=-0.0429 sdphi=0.428 cyc=0.813 f9=0.529 third=1.366 sdF6=0.846
+  unit FRESH F4=6.25 n=198 rho_u=+0.2277 sdphi=0.552 cyc=0.843 f9=0.439 third=1.463 sdF6=0.853
+  unit FRESH F4=6.50 n=181 rho_u=+0.0256 sdphi=0.501 cyc=0.867 f9=0.420 third=1.494 sdF6=0.857
+  unit FRESH F4=6.75 n=170 rho_u=+0.1783 sdphi=0.515 cyc=0.871 f9=0.259 third=1.565 sdF6=0.975
+  unit FRESH F4=7.00 n=115 rho_u=+0.1348 sdphi=0.455 cyc=0.765 f9=0.296 third=1.615 sdF6=0.888
+  unit FRESH F4=7.25 n= 60 rho_u=+0.0148 sdphi=0.490 cyc=0.950 f9=0.000 third=1.696 sdF6=0.943
+  unit FRESH F4=7.50 n= 50 rho_u=+0.1880 sdphi=0.467 cyc=0.880 f9=0.000 third=1.735 sdF6=0.796
+  unit FRESH F4=7.75 n= 34 rho_u=+0.0699 sdphi=0.534 cyc=0.912 f9=0.000 third=1.772 sdF6=0.984
+heterogeneity all: Cochran Q 25.2819 df 24 p 0.3906; I2 0.051; tau2 0.00035
+heterogeneity OLD: Cochran Q 13.5235 df 12 p 0.3322; I2 0.113; tau2 0.00070
+heterogeneity FRESH: Cochran Q 11.5800 df 11 p 0.3960; I2 0.050; tau2 0.00045
+permutation check: across-unit SD of rho_u 0.0844 vs shuffled mean 0.0997; p 0.8056
+M1 SD of phi (predicted +; across-unit SD 0.0777): pooled slope +0.0242 [-0.0218, +0.0657]; OLD +0.0028 [-0.0509, +0.0621]; FRESH +0.0685 [-0.0246, +0.1367]; weighted R2 0.046; residual Q 24.1233 df 23 p 0.3970 -> NOT_SUPPORTED
+M2 cycle share (predicted -; across-unit SD 0.0830): pooled slope -0.0009 [-0.0411, +0.0423]; OLD -0.0085 [-0.0600, +0.0447]; FRESH +0.0103 [-0.0677, +0.0811]; weighted R2 0.000; residual Q 25.2803 df 23 p 0.3360 -> NOT_SUPPORTED
+M3 F9 share (predicted +; across-unit SD 0.3272): pooled slope +0.0128 [-0.0313, +0.0578]; OLD +0.0341 [-0.0225, +0.0917]; FRESH -0.0232 [-0.0945, +0.0494]; weighted R2 0.012; residual Q 24.9757 df 23 p 0.3515 -> NOT_SUPPORTED
+M4 mean third-largest node sensitivity (predicted +; across-unit SD 0.2327): pooled slope -0.0026 [-0.0448, +0.0396]; OLD -0.0231 [-0.0751, +0.0313]; FRESH +0.0330 [-0.0367, +0.1037]; weighted R2 0.001; residual Q 25.2681 df 23 p 0.3366 -> NOT_SUPPORTED
+M5 SD of F6 (predicted +; across-unit SD 0.0859): pooled slope +0.0059 [-0.0364, +0.0469]; OLD -0.0073 [-0.0539, +0.0521]; FRESH +0.0265 [-0.0695, +0.0866]; weighted R2 0.003; residual Q 25.2091 df 23 p 0.3396 -> NOT_SUPPORTED
+M6 F4 level (predicted -; across-unit SD 0.9222): pooled slope -0.0048 [-0.0465, +0.0387]; OLD -0.0240 [-0.0775, +0.0310]; FRESH +0.0269 [-0.0400, +0.0955]; weighted R2 0.002; residual Q 25.2351 df 23 p 0.3383 -> NOT_SUPPORTED
+sample difference: weighted mean z, FRESH - OLD = +0.0140 [-0.0489, +0.0779]
+secondary seed-level units: 38 units (seed 71: 11, seed 89: 14, seed 107: 13), 4593 forms, 0 dropped; Cochran Q 37.6833 df 37 p 0.4378
+S M1 SD of phi: pooled slope +0.0316 [-0.0152, +0.0675]; seeds 71+89 +0.0258 [-0.0224, +0.0713]; seed 107 +0.0539 [-0.0415, +0.1289] -> NOT_SUPPORTED
+S M2 cycle share: pooled slope -0.0004 [-0.0419, +0.0424]; seeds 71+89 +0.0001 [-0.0520, +0.0528]; seed 107 -0.0040 [-0.0697, +0.0690] -> NOT_SUPPORTED
+S M3 F9 share: pooled slope -0.0058 [-0.0443, +0.0326]; seeds 71+89 +0.0070 [-0.0408, +0.0552]; seed 107 -0.0256 [-0.0892, +0.0397] -> NOT_SUPPORTED
+S M4 mean third-largest node sensitivity: pooled slope +0.0070 [-0.0327, +0.0462]; seeds 71+89 -0.0069 [-0.0573, +0.0399]; seed 107 +0.0289 [-0.0365, +0.0953] -> NOT_SUPPORTED
+S M5 SD of F6: pooled slope +0.0121 [-0.0313, +0.0501]; seeds 71+89 +0.0082 [-0.0407, +0.0563]; seed 107 +0.0178 [-0.0731, +0.0922] -> NOT_SUPPORTED
+S M6 F4 level: pooled slope +0.0071 [-0.0325, +0.0471]; seeds 71+89 -0.0052 [-0.0549, +0.0415]; seed 107 +0.0259 [-0.0382, +0.0918] -> NOT_SUPPORTED
+H1: TRUE (Q over all pooled units p >= 0.05)
+H2: TRUE (permutation check p >= 0.05)
+H3: FALSE (M1 SD of phi SUPPORTED)
+H4: FALSE (M2 cycle share SUPPORTED)
+H5: FALSE (M3 F9 share SUPPORTED)
+H6: FALSE (M4 mean third-largest node sensitivity SUPPORTED)
+H7: FALSE (M5 SD of F6 SUPPORTED)
+H8: FALSE (M6 F4 level SUPPORTED)
+H9: TRUE (fresh - old interval includes 0)
+H10: TRUE (seed-level: no moderator excludes 0 in its predicted direction)
+H11: TRUE (fewer than two of M1-M5 SUPPORTED)
+summary: M1 NOT_SUPPORTED, M2 NOT_SUPPORTED, M3 NOT_SUPPORTED, M4 NOT_SUPPORTED, M5 NOT_SUPPORTED, M6 NOT_SUPPORTED; 5/11 hypotheses true; prediction matched on 11/11

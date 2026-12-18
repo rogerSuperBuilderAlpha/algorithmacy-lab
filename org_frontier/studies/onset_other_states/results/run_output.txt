@@ -1,0 +1,368 @@
+C1 derived TPM equals input_tpm (13 rules): PASS
+C2a derived eta*(O) equals #1480's published value within 1e-9 (13 rules): True
+predicted weakest cuts (formula only; out/s/g = out(M)/s(M)/group(M), M = the voters whose input to S is severed, as a bitmask; s is the pre-registered family, g the amended one):
+  1of2     A onset-5e-6 eta=0.409057235 predicted Phi +0.018301743 cuts [out1 out2]
+  1of2     A onset+5e-6 eta=0.409067235 predicted Phi +0.018300146 cuts [out1 out2]
+  1of2     A 0.15       eta=0.150000000 predicted Phi +0.025950454 cuts [out1 out2]
+  1of2     A 0.25       eta=0.250000000 predicted Phi +0.031104898 cuts [out1 out2]
+  1of2     A 0.45       eta=0.450000000 predicted Phi +0.010975782 cuts [out1 out2]
+  1of2     B onset-5e-6 eta=0.409057235 predicted Phi +0.018301743 cuts [out1 out2]
+  1of2     B onset+5e-6 eta=0.409067235 predicted Phi -0.074488892 cuts [s1 s2] | amended family: Phi -0.133205263 cuts [g3]
+  1of2     B 0.15       eta=0.150000000 predicted Phi +0.025950454 cuts [out1 out2]
+  1of2     B 0.25       eta=0.250000000 predicted Phi +0.031104898 cuts [out1 out2]
+  1of2     B 0.45       eta=0.450000000 predicted Phi -0.038911975 cuts [s1 s2] | amended family: Phi -0.073026422 cuts [g3]
+  1of2     C onset-5e-6 eta=0.409057235 predicted Phi +0.054905230 cuts [out1 out2]
+  1of2     C onset+5e-6 eta=0.409067235 predicted Phi +0.054900439 cuts [out1 out2]
+  1of2     C 0.15       eta=0.150000000 predicted Phi +0.077851362 cuts [out1 out2]
+  1of2     C 0.25       eta=0.250000000 predicted Phi +0.093314694 cuts [out1 out2]
+  1of2     C 0.45       eta=0.450000000 predicted Phi +0.032927346 cuts [out1 out2]
+  1of3     A onset-5e-6 eta=0.357984281 predicted Phi +0.003787182 cuts [out1 out2 out4]
+  1of3     A onset+5e-6 eta=0.357994281 predicted Phi +0.003787126 cuts [out1 out2 out4]
+  1of3     A 0.15       eta=0.150000000 predicted Phi +0.001629478 cuts [out1 out2 out4]
+  1of3     A 0.25       eta=0.250000000 predicted Phi +0.003246133 cuts [out1 out2 out4]
+  1of3     A 0.45       eta=0.450000000 predicted Phi +0.002098466 cuts [out1 out2 out4]
+  1of3     B onset-5e-6 eta=0.357984281 predicted Phi +0.003787182 cuts [out1 out2 out4]
+  1of3     B onset+5e-6 eta=0.357994281 predicted Phi -0.081249782 cuts [s1 s2 s4] | amended family: Phi -0.184423874 cuts [g7]
+  1of3     B 0.15       eta=0.150000000 predicted Phi +0.001629478 cuts [out1 out2 out4]
+  1of3     B 0.25       eta=0.250000000 predicted Phi +0.003246133 cuts [out1 out2 out4]
+  1of3     B 0.45       eta=0.450000000 predicted Phi -0.021625171 cuts [s1 s2 s4] | amended family: Phi -0.058257444 cuts [g7]
+  1of3     C onset-5e-6 eta=0.357984281 predicted Phi +0.026510274 cuts [out1 out2 out4]
+  1of3     C onset+5e-6 eta=0.357994281 predicted Phi +0.026509885 cuts [out1 out2 out4]
+  1of3     C 0.15       eta=0.150000000 predicted Phi +0.011406348 cuts [out1 out2 out4]
+  1of3     C 0.25       eta=0.250000000 predicted Phi +0.022722932 cuts [out1 out2 out4]
+  1of3     C 0.45       eta=0.450000000 predicted Phi +0.014689260 cuts [out1 out2 out4]
+  1of4     A onset-5e-6 eta=0.320825270 predicted Phi +0.000570778 cuts [out1 out2 out4 out8]
+  1of4     A onset+5e-6 eta=0.320835270 predicted Phi +0.000570800 cuts [out1 out2 out4 out8]
+  1of4     A 0.15       eta=0.150000000 predicted Phi +0.000113679 cuts [out1 out2 out4 out8]
+  1of4     A 0.25       eta=0.250000000 predicted Phi +0.000376440 cuts [out1 out2 out4 out8]
+  1of4     A 0.45       eta=0.450000000 predicted Phi +0.000439263 cuts [out1 out2 out4 out8]
+  1of4     B onset-5e-6 eta=0.320825270 predicted Phi +0.000570778 cuts [out1 out2 out4 out8]
+  1of4     B onset+5e-6 eta=0.320835270 predicted Phi -0.078218878 cuts [s1 s2 s4 s8] | amended family: Phi -0.198402552 cuts [g15]
+  1of4     B 0.15       eta=0.150000000 predicted Phi +0.000113679 cuts [out1 out2 out4 out8]
+  1of4     B 0.25       eta=0.250000000 predicted Phi +0.000376440 cuts [out1 out2 out4 out8]
+  1of4     B 0.45       eta=0.450000000 predicted Phi -0.011946806 cuts [s1 s2 s4 s8] | amended family: Phi -0.041193015 cuts [g15]
+  1of4     C onset-5e-6 eta=0.320825270 predicted Phi +0.008561676 cuts [out1 out2 out4 out8]
+  1of4     C onset+5e-6 eta=0.320835270 predicted Phi +0.008562000 cuts [out1 out2 out4 out8]
+  1of4     C 0.15       eta=0.150000000 predicted Phi +0.001705191 cuts [out1 out2 out4 out8]
+  1of4     C 0.25       eta=0.250000000 predicted Phi +0.005646607 cuts [out1 out2 out4 out8]
+  1of4     C 0.45       eta=0.450000000 predicted Phi +0.006588944 cuts [out1 out2 out4 out8]
+  2of4     A onset-5e-6 eta=0.451803471 predicted Phi +0.002145077 cuts [out1 out2 out4 out8]
+  2of4     A onset+5e-6 eta=0.451813471 predicted Phi +0.002144684 cuts [out1 out2 out4 out8]
+  2of4     A 0.15       eta=0.150000000 predicted Phi +0.002660872 cuts [out1 out2 out4 out8]
+  2of4     A 0.25       eta=0.250000000 predicted Phi +0.004698442 cuts [out1 out2 out4 out8]
+  2of4     A 0.45       eta=0.450000000 predicted Phi +0.002215583 cuts [out1 out2 out4 out8]
+  2of4     B onset-5e-6 eta=0.451803471 predicted Phi +0.002145077 cuts [out1 out2 out4 out8]
+  2of4     B onset+5e-6 eta=0.451813471 predicted Phi -0.027871752 cuts [s1 s2 s4 s8] | amended family: Phi -0.102739787 cuts [g15]
+  2of4     B 0.15       eta=0.150000000 predicted Phi +0.002660872 cuts [out1 out2 out4 out8]
+  2of4     B 0.25       eta=0.250000000 predicted Phi +0.004698442 cuts [out1 out2 out4 out8]
+  2of4     B 0.45       eta=0.450000000 predicted Phi +0.002215583 cuts [out1 out2 out4 out8]
+  2of4     C onset-5e-6 eta=0.451803471 predicted Phi +0.005812842 cuts [out1 out2 out4 out8]
+  2of4     C onset+5e-6 eta=0.451813471 predicted Phi +0.005811525 cuts [out1 out2 out4 out8]
+  2of4     C 0.15       eta=0.150000000 predicted Phi +0.029269587 cuts [out1 out2 out4 out8]
+  2of4     C 0.25       eta=0.250000000 predicted Phi +0.032837631 cuts [out1 out2 out4 out8]
+  2of4     C 0.45       eta=0.450000000 predicted Phi +0.006051024 cuts [out1 out2 out4 out8]
+  w211q2   A onset-5e-6 eta=0.459924629 predicted Phi +0.005611541 cuts [out6]
+  w211q2   A onset+5e-6 eta=0.459934629 predicted Phi +0.005610191 cuts [out6]
+  w211q2   A 0.15       eta=0.150000000 predicted Phi +0.021245862 cuts [out6]
+  w211q2   A 0.25       eta=0.250000000 predicted Phi +0.023592709 cuts [out6]
+  w211q2   A 0.45       eta=0.450000000 predicted Phi +0.006936858 cuts [out6]
+  w211q2   B onset-5e-6 eta=0.459924629 predicted Phi +0.005611541 cuts [out6]
+  w211q2   B onset+5e-6 eta=0.459934629 predicted Phi -0.044365125 cuts [s1] | amended family: Phi -0.070252730 cuts [g7]
+  w211q2   B 0.15       eta=0.150000000 predicted Phi +0.021245862 cuts [out6]
+  w211q2   B 0.25       eta=0.250000000 predicted Phi +0.023592709 cuts [out6]
+  w211q2   B 0.45       eta=0.450000000 predicted Phi +0.006936858 cuts [out6]
+  w211q2   C onset-5e-6 eta=0.459924629 predicted Phi +0.004843933 cuts [out2 out4]
+  w211q2   C onset+5e-6 eta=0.459934629 predicted Phi +0.004842728 cuts [out2 out4]
+  w211q2   C 0.15       eta=0.150000000 predicted Phi +0.022057886 cuts [out2 out4]
+  w211q2   C 0.25       eta=0.250000000 predicted Phi +0.023328673 cuts [out2 out4]
+  w211q2   C 0.45       eta=0.450000000 predicted Phi +0.006036680 cuts [out2 out4]
+  w2111q2  A onset-5e-6 eta=0.426712458 predicted Phi +0.001856585 cuts [out2 out4 out8]
+  w2111q2  A onset+5e-6 eta=0.426722458 predicted Phi +0.001856385 cuts [out2 out4 out8]
+  w2111q2  A 0.15       eta=0.150000000 predicted Phi +0.001620478 cuts [out2 out4 out8]
+  w2111q2  A 0.25       eta=0.250000000 predicted Phi +0.002852696 cuts [out2 out4 out8]
+  w2111q2  A 0.45       eta=0.450000000 predicted Phi +0.001348308 cuts [out2 out4 out8]
+  w2111q2  B onset-5e-6 eta=0.426712458 predicted Phi +0.001856585 cuts [out2 out4 out8]
+  w2111q2  B onset+5e-6 eta=0.426722458 predicted Phi -0.062283167 cuts [s1] | amended family: Phi -0.133203599 cuts [g15]
+  w2111q2  B 0.15       eta=0.150000000 predicted Phi +0.001620478 cuts [out2 out4 out8]
+  w2111q2  B 0.25       eta=0.250000000 predicted Phi +0.002852696 cuts [out2 out4 out8]
+  w2111q2  B 0.45       eta=0.450000000 predicted Phi -0.040612027 cuts [s1] | amended family: Phi -0.091047020 cuts [g15]
+  w2111q2  C onset-5e-6 eta=0.426712458 predicted Phi +0.007641211 cuts [out2 out4 out8]
+  w2111q2  C onset+5e-6 eta=0.426722458 predicted Phi +0.007640056 cuts [out2 out4 out8]
+  w2111q2  C 0.15       eta=0.150000000 predicted Phi +0.019445740 cuts [out2 out4 out8]
+  w2111q2  C 0.25       eta=0.250000000 predicted Phi +0.026882666 cuts [out2 out4 out8]
+  w2111q2  C 0.45       eta=0.450000000 predicted Phi +0.005018518 cuts [out2 out4 out8]
+  w3211q2  A onset-5e-6 eta=0.395240001 predicted Phi +0.002026800 cuts [out12]
+  w3211q2  A onset+5e-6 eta=0.395250001 predicted Phi +0.002026690 cuts [out12]
+  w3211q2  A 0.15       eta=0.150000000 predicted Phi +0.001186176 cuts [out12]
+  w3211q2  A 0.25       eta=0.250000000 predicted Phi +0.002189569 cuts [out12]
+  w3211q2  A 0.45       eta=0.450000000 predicted Phi +0.001187183 cuts [out12]
+  w3211q2  B onset-5e-6 eta=0.395240001 predicted Phi +0.002026800 cuts [out12]
+  w3211q2  B onset+5e-6 eta=0.395250001 predicted Phi -0.074278340 cuts [s1 s2] | amended family: Phi -0.160976582 cuts [g15]
+  w3211q2  B 0.15       eta=0.150000000 predicted Phi +0.001186176 cuts [out12]
+  w3211q2  B 0.25       eta=0.250000000 predicted Phi +0.002189569 cuts [out12]
+  w3211q2  B 0.45       eta=0.450000000 predicted Phi -0.031191464 cuts [s1 s2] | amended family: Phi -0.074913005 cuts [g15]
+  w3211q2  C onset-5e-6 eta=0.395240001 predicted Phi +0.007467168 cuts [out4 out8]
+  w3211q2  C onset+5e-6 eta=0.395250001 predicted Phi +0.007466385 cuts [out4 out8]
+  w3211q2  C 0.15       eta=0.150000000 predicted Phi +0.015420283 cuts [out12]
+  w3211q2  C 0.25       eta=0.250000000 predicted Phi +0.028464391 cuts [out12]
+  w3211q2  C 0.45       eta=0.450000000 predicted Phi +0.003320174 cuts [out4 out8]
+  w3211q3  A onset-5e-6 eta=0.442088477 predicted Phi +0.000831668 cuts [out4 out8]
+  w3211q3  A onset+5e-6 eta=0.442098477 predicted Phi +0.000831546 cuts [out4 out8]
+  w3211q3  A 0.15       eta=0.150000000 predicted Phi +0.000880941 cuts [out4 out8]
+  w3211q3  A 0.25       eta=0.250000000 predicted Phi +0.001546773 cuts [out4 out8]
+  w3211q3  A 0.45       eta=0.450000000 predicted Phi +0.000733099 cuts [out4 out8]
+  w3211q3  B onset-5e-6 eta=0.442088477 predicted Phi +0.000831668 cuts [out4 out8]
+  w3211q3  B onset+5e-6 eta=0.442098477 predicted Phi -0.056266954 cuts [s1] | amended family: Phi -0.102741536 cuts [g15]
+  w3211q3  B 0.15       eta=0.150000000 predicted Phi +0.000880941 cuts [out4 out8]
+  w3211q3  B 0.25       eta=0.250000000 predicted Phi +0.001546773 cuts [out4 out8]
+  w3211q3  B 0.45       eta=0.450000000 predicted Phi -0.048178044 cuts [s1] | amended family: Phi -0.089024891 cuts [g15]
+  w3211q3  C onset-5e-6 eta=0.442088477 predicted Phi +0.004447234 cuts [out12]
+  w3211q3  C onset+5e-6 eta=0.442098477 predicted Phi +0.004446432 cuts [out12]
+  w3211q3  C 0.15       eta=0.150000000 predicted Phi +0.018058983 cuts [out12]
+  w3211q3  C 0.25       eta=0.250000000 predicted Phi +0.017694532 cuts [out12]
+  w3211q3  C 0.45       eta=0.450000000 predicted Phi +0.003815272 cuts [out12]
+PyPhi:
+  1of2     A onset-5e-6 eta=0.409057235 effect 111 cause 111 derived effect a*=1 states match True | Phi PyPhi +0.018301743 predicted +0.018301743 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of2     A onset+5e-6 eta=0.409067235 effect 111 cause 111 derived effect a*=1 states match True | Phi PyPhi +0.018300146 predicted +0.018300146 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of2     A 0.15       eta=0.150000000 effect 111 cause 111 derived effect a*=1 states match True | Phi PyPhi +0.025950454 predicted +0.025950454 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of2     A 0.25       eta=0.250000000 effect 111 cause 111 derived effect a*=1 states match True | Phi PyPhi +0.031104898 predicted +0.031104898 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of2     A 0.45       eta=0.450000000 effect 111 cause 111 derived effect a*=1 states match True | Phi PyPhi +0.010975782 predicted +0.010975782 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of2     B onset-5e-6 eta=0.409057235 effect 011 cause 011 derived effect a*=0 states match True | Phi PyPhi +0.018301743 predicted +0.018301743 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of2     B onset+5e-6 eta=0.409067235 effect 111 cause 011 derived effect a*=1 states match True | Phi PyPhi -0.133205263 predicted -0.074488892 ties predicted 2 (list 1) same set False PyPhi cut in set False | amended family: same set True PyPhi cut in set True
+  1of2     B 0.15       eta=0.150000000 effect 011 cause 011 derived effect a*=0 states match True | Phi PyPhi +0.025950454 predicted +0.025950454 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of2     B 0.25       eta=0.250000000 effect 011 cause 011 derived effect a*=0 states match True | Phi PyPhi +0.031104898 predicted +0.031104898 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of2     B 0.45       eta=0.450000000 effect 111 cause 011 derived effect a*=1 states match True | Phi PyPhi -0.073026422 predicted -0.038911975 ties predicted 2 (list 1) same set False PyPhi cut in set False | amended family: same set True PyPhi cut in set True
+  1of2     C onset-5e-6 eta=0.409057235 effect 100 cause 100 derived effect a*=1 states match True | Phi PyPhi +0.054905230 predicted +0.054905230 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of2     C onset+5e-6 eta=0.409067235 effect 100 cause 100 derived effect a*=1 states match True | Phi PyPhi +0.054900439 predicted +0.054900439 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of2     C 0.15       eta=0.150000000 effect 100 cause 100 derived effect a*=1 states match True | Phi PyPhi +0.077851362 predicted +0.077851362 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of2     C 0.25       eta=0.250000000 effect 100 cause 100 derived effect a*=1 states match True | Phi PyPhi +0.093314694 predicted +0.093314694 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of2     C 0.45       eta=0.450000000 effect 100 cause 100 derived effect a*=1 states match True | Phi PyPhi +0.032927346 predicted +0.032927346 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of2     O onset-5e-6 eta=0.409057235 effect 000 cause 000 derived effect a*=0 states match True
+  1of2     O onset+5e-6 eta=0.409067235 effect 100 cause 000 derived effect a*=1 states match True
+  1of3     A onset-5e-6 eta=0.357984281 effect 1111 cause 1111 derived effect a*=1 states match True | Phi PyPhi +0.003787182 predicted +0.003787182 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of3     A onset+5e-6 eta=0.357994281 effect 1111 cause 1111 derived effect a*=1 states match True | Phi PyPhi +0.003787126 predicted +0.003787126 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of3     A 0.15       eta=0.150000000 effect 1111 cause 1111 derived effect a*=1 states match True | Phi PyPhi +0.001629478 predicted +0.001629478 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of3     A 0.25       eta=0.250000000 effect 1111 cause 1111 derived effect a*=1 states match True | Phi PyPhi +0.003246133 predicted +0.003246133 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of3     A 0.45       eta=0.450000000 effect 1111 cause 1111 derived effect a*=1 states match True | Phi PyPhi +0.002098466 predicted +0.002098466 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of3     B onset-5e-6 eta=0.357984281 effect 0111 cause 0111 derived effect a*=0 states match True | Phi PyPhi +0.003787182 predicted +0.003787182 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of3     B onset+5e-6 eta=0.357994281 effect 1111 cause 0111 derived effect a*=1 states match True | Phi PyPhi -0.184423874 predicted -0.081249782 ties predicted 3 (list 1) same set False PyPhi cut in set False | amended family: same set True PyPhi cut in set True
+  1of3     B 0.15       eta=0.150000000 effect 0111 cause 0111 derived effect a*=0 states match True | Phi PyPhi +0.001629478 predicted +0.001629478 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of3     B 0.25       eta=0.250000000 effect 0111 cause 0111 derived effect a*=0 states match True | Phi PyPhi +0.003246133 predicted +0.003246133 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of3     B 0.45       eta=0.450000000 effect 1111 cause 0111 derived effect a*=1 states match True | Phi PyPhi -0.058257444 predicted -0.021625171 ties predicted 3 (list 1) same set False PyPhi cut in set False | amended family: same set True PyPhi cut in set True
+  1of3     C onset-5e-6 eta=0.357984281 effect 1000 cause 1000 derived effect a*=1 states match True | Phi PyPhi +0.026510274 predicted +0.026510274 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of3     C onset+5e-6 eta=0.357994281 effect 1000 cause 1000 derived effect a*=1 states match True | Phi PyPhi +0.026509885 predicted +0.026509885 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of3     C 0.15       eta=0.150000000 effect 1000 cause 1000 derived effect a*=1 states match True | Phi PyPhi +0.011406348 predicted +0.011406348 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of3     C 0.25       eta=0.250000000 effect 1000 cause 1000 derived effect a*=1 states match True | Phi PyPhi +0.022722932 predicted +0.022722932 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of3     C 0.45       eta=0.450000000 effect 1000 cause 1000 derived effect a*=1 states match True | Phi PyPhi +0.014689260 predicted +0.014689260 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of3     O onset-5e-6 eta=0.357984281 effect 0000 cause 0000 derived effect a*=0 states match True
+  1of3     O onset+5e-6 eta=0.357994281 effect 1000 cause 0000 derived effect a*=1 states match True
+  1of4     A onset-5e-6 eta=0.320825270 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.000570778 predicted +0.000570778 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of4     A onset+5e-6 eta=0.320835270 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.000570800 predicted +0.000570800 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of4     A 0.15       eta=0.150000000 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.000113679 predicted +0.000113679 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of4     A 0.25       eta=0.250000000 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.000376440 predicted +0.000376440 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of4     A 0.45       eta=0.450000000 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.000439263 predicted +0.000439263 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of4     B onset-5e-6 eta=0.320825270 effect 01111 cause 01111 derived effect a*=0 states match True | Phi PyPhi +0.000570778 predicted +0.000570778 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of4     B onset+5e-6 eta=0.320835270 effect 11111 cause 01111 derived effect a*=1 states match True | Phi PyPhi -0.198402552 predicted -0.078218878 ties predicted 4 (list 1) same set False PyPhi cut in set False | amended family: same set True PyPhi cut in set True
+  1of4     B 0.15       eta=0.150000000 effect 01111 cause 01111 derived effect a*=0 states match True | Phi PyPhi +0.000113679 predicted +0.000113679 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of4     B 0.25       eta=0.250000000 effect 01111 cause 01111 derived effect a*=0 states match True | Phi PyPhi +0.000376440 predicted +0.000376440 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of4     B 0.45       eta=0.450000000 effect 11111 cause 01111 derived effect a*=1 states match True | Phi PyPhi -0.041193015 predicted -0.011946806 ties predicted 4 (list 1) same set False PyPhi cut in set False | amended family: same set True PyPhi cut in set True
+  1of4     C onset-5e-6 eta=0.320825270 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.008561676 predicted +0.008561676 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of4     C onset+5e-6 eta=0.320835270 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.008562000 predicted +0.008562000 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of4     C 0.15       eta=0.150000000 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.001705191 predicted +0.001705191 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of4     C 0.25       eta=0.250000000 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.005646607 predicted +0.005646607 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of4     C 0.45       eta=0.450000000 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.006588944 predicted +0.006588944 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  1of4     O onset-5e-6 eta=0.320825270 effect 00000 cause 00000 derived effect a*=0 states match True
+  1of4     O onset+5e-6 eta=0.320835270 effect 10000 cause 00000 derived effect a*=1 states match True
+  2of4     A onset-5e-6 eta=0.451803471 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.002145077 predicted +0.002145077 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  2of4     A onset+5e-6 eta=0.451813471 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.002144684 predicted +0.002144684 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  2of4     A 0.15       eta=0.150000000 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.002660872 predicted +0.002660872 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  2of4     A 0.25       eta=0.250000000 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.004698442 predicted +0.004698442 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  2of4     A 0.45       eta=0.450000000 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.002215583 predicted +0.002215583 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  2of4     B onset-5e-6 eta=0.451803471 effect 01111 cause 01111 derived effect a*=0 states match True | Phi PyPhi +0.002145077 predicted +0.002145077 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  2of4     B onset+5e-6 eta=0.451813471 effect 11111 cause 01111 derived effect a*=1 states match True | Phi PyPhi -0.102739787 predicted -0.027871752 ties predicted 4 (list 1) same set False PyPhi cut in set False | amended family: same set True PyPhi cut in set True
+  2of4     B 0.15       eta=0.150000000 effect 01111 cause 01111 derived effect a*=0 states match True | Phi PyPhi +0.002660872 predicted +0.002660872 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  2of4     B 0.25       eta=0.250000000 effect 01111 cause 01111 derived effect a*=0 states match True | Phi PyPhi +0.004698442 predicted +0.004698442 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  2of4     B 0.45       eta=0.450000000 effect 01111 cause 01111 derived effect a*=0 states match True | Phi PyPhi +0.002215583 predicted +0.002215583 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  2of4     C onset-5e-6 eta=0.451803471 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.005812842 predicted +0.005812842 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  2of4     C onset+5e-6 eta=0.451813471 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.005811525 predicted +0.005811525 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  2of4     C 0.15       eta=0.150000000 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.029269587 predicted +0.029269587 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  2of4     C 0.25       eta=0.250000000 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.032837631 predicted +0.032837631 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  2of4     C 0.45       eta=0.450000000 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.006051024 predicted +0.006051024 ties predicted 4 (list 4) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  2of4     O onset-5e-6 eta=0.451803471 effect 00000 cause 00000 derived effect a*=0 states match True
+  2of4     O onset+5e-6 eta=0.451813471 effect 10000 cause 00000 derived effect a*=1 states match True
+  w211q2   A onset-5e-6 eta=0.459924629 effect 1111 cause 1111 derived effect a*=1 states match True | Phi PyPhi +0.005611541 predicted +0.005611541 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w211q2   A onset+5e-6 eta=0.459934629 effect 1111 cause 1111 derived effect a*=1 states match True | Phi PyPhi +0.005610191 predicted +0.005610191 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w211q2   A 0.15       eta=0.150000000 effect 1111 cause 1111 derived effect a*=1 states match True | Phi PyPhi +0.021245862 predicted +0.021245862 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w211q2   A 0.25       eta=0.250000000 effect 1111 cause 1111 derived effect a*=1 states match True | Phi PyPhi +0.023592709 predicted +0.023592709 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w211q2   A 0.45       eta=0.450000000 effect 1111 cause 1111 derived effect a*=1 states match True | Phi PyPhi +0.006936858 predicted +0.006936858 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w211q2   B onset-5e-6 eta=0.459924629 effect 0111 cause 0111 derived effect a*=0 states match True | Phi PyPhi +0.005611541 predicted +0.005611541 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w211q2   B onset+5e-6 eta=0.459934629 effect 1111 cause 0111 derived effect a*=1 states match True | Phi PyPhi -0.070252730 predicted -0.044365125 ties predicted 1 (list 1) same set False PyPhi cut in set False | amended family: same set True PyPhi cut in set True
+  w211q2   B 0.15       eta=0.150000000 effect 0111 cause 0111 derived effect a*=0 states match True | Phi PyPhi +0.021245862 predicted +0.021245862 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w211q2   B 0.25       eta=0.250000000 effect 0111 cause 0111 derived effect a*=0 states match True | Phi PyPhi +0.023592709 predicted +0.023592709 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w211q2   B 0.45       eta=0.450000000 effect 0111 cause 0111 derived effect a*=0 states match True | Phi PyPhi +0.006936858 predicted +0.006936858 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w211q2   C onset-5e-6 eta=0.459924629 effect 1000 cause 1000 derived effect a*=1 states match True | Phi PyPhi +0.004843933 predicted +0.004843933 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w211q2   C onset+5e-6 eta=0.459934629 effect 1000 cause 1000 derived effect a*=1 states match True | Phi PyPhi +0.004842728 predicted +0.004842728 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w211q2   C 0.15       eta=0.150000000 effect 1000 cause 1000 derived effect a*=1 states match True | Phi PyPhi +0.022057886 predicted +0.022057886 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w211q2   C 0.25       eta=0.250000000 effect 1000 cause 1000 derived effect a*=1 states match True | Phi PyPhi +0.023328673 predicted +0.023328673 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w211q2   C 0.45       eta=0.450000000 effect 1000 cause 1000 derived effect a*=1 states match True | Phi PyPhi +0.006036680 predicted +0.006036680 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w211q2   O onset-5e-6 eta=0.459924629 effect 0000 cause 0000 derived effect a*=0 states match True
+  w211q2   O onset+5e-6 eta=0.459934629 effect 1000 cause 0000 derived effect a*=1 states match True
+  w2111q2  A onset-5e-6 eta=0.426712458 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.001856585 predicted +0.001856585 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w2111q2  A onset+5e-6 eta=0.426722458 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.001856385 predicted +0.001856385 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w2111q2  A 0.15       eta=0.150000000 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.001620478 predicted +0.001620478 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w2111q2  A 0.25       eta=0.250000000 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.002852696 predicted +0.002852696 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w2111q2  A 0.45       eta=0.450000000 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.001348308 predicted +0.001348308 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w2111q2  B onset-5e-6 eta=0.426712458 effect 01111 cause 01111 derived effect a*=0 states match True | Phi PyPhi +0.001856585 predicted +0.001856585 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w2111q2  B onset+5e-6 eta=0.426722458 effect 11111 cause 01111 derived effect a*=1 states match True | Phi PyPhi -0.133203599 predicted -0.062283167 ties predicted 1 (list 1) same set False PyPhi cut in set False | amended family: same set True PyPhi cut in set True
+  w2111q2  B 0.15       eta=0.150000000 effect 01111 cause 01111 derived effect a*=0 states match True | Phi PyPhi +0.001620478 predicted +0.001620478 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w2111q2  B 0.25       eta=0.250000000 effect 01111 cause 01111 derived effect a*=0 states match True | Phi PyPhi +0.002852696 predicted +0.002852696 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w2111q2  B 0.45       eta=0.450000000 effect 11111 cause 01111 derived effect a*=1 states match True | Phi PyPhi -0.091047020 predicted -0.040612027 ties predicted 1 (list 1) same set False PyPhi cut in set False | amended family: same set True PyPhi cut in set True
+  w2111q2  C onset-5e-6 eta=0.426712458 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.007641211 predicted +0.007641211 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w2111q2  C onset+5e-6 eta=0.426722458 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.007640056 predicted +0.007640056 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w2111q2  C 0.15       eta=0.150000000 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.019445740 predicted +0.019445740 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w2111q2  C 0.25       eta=0.250000000 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.026882666 predicted +0.026882666 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w2111q2  C 0.45       eta=0.450000000 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.005018518 predicted +0.005018518 ties predicted 3 (list 3) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w2111q2  O onset-5e-6 eta=0.426712458 effect 00000 cause 00000 derived effect a*=0 states match True
+  w2111q2  O onset+5e-6 eta=0.426722458 effect 10000 cause 00000 derived effect a*=1 states match True
+  w3211q2  A onset-5e-6 eta=0.395240001 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.002026800 predicted +0.002026800 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q2  A onset+5e-6 eta=0.395250001 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.002026690 predicted +0.002026690 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q2  A 0.15       eta=0.150000000 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.001186176 predicted +0.001186176 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q2  A 0.25       eta=0.250000000 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.002189569 predicted +0.002189569 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q2  A 0.45       eta=0.450000000 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.001187183 predicted +0.001187183 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q2  B onset-5e-6 eta=0.395240001 effect 01111 cause 01111 derived effect a*=0 states match True | Phi PyPhi +0.002026800 predicted +0.002026800 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q2  B onset+5e-6 eta=0.395250001 effect 11111 cause 01111 derived effect a*=1 states match True | Phi PyPhi -0.160976582 predicted -0.074278340 ties predicted 2 (list 1) same set False PyPhi cut in set False | amended family: same set True PyPhi cut in set True
+  w3211q2  B 0.15       eta=0.150000000 effect 01111 cause 01111 derived effect a*=0 states match True | Phi PyPhi +0.001186176 predicted +0.001186176 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q2  B 0.25       eta=0.250000000 effect 01111 cause 01111 derived effect a*=0 states match True | Phi PyPhi +0.002189569 predicted +0.002189569 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q2  B 0.45       eta=0.450000000 effect 11111 cause 01111 derived effect a*=1 states match True | Phi PyPhi -0.074913005 predicted -0.031191464 ties predicted 2 (list 1) same set False PyPhi cut in set False | amended family: same set True PyPhi cut in set True
+  w3211q2  C onset-5e-6 eta=0.395240001 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.007467168 predicted +0.007467168 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q2  C onset+5e-6 eta=0.395250001 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.007466385 predicted +0.007466385 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q2  C 0.15       eta=0.150000000 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.015420283 predicted +0.015420283 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q2  C 0.25       eta=0.250000000 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.028464391 predicted +0.028464391 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q2  C 0.45       eta=0.450000000 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.003320174 predicted +0.003320174 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q2  O onset-5e-6 eta=0.395240001 effect 00000 cause 00000 derived effect a*=0 states match True
+  w3211q2  O onset+5e-6 eta=0.395250001 effect 10000 cause 00000 derived effect a*=1 states match True
+  w3211q3  A onset-5e-6 eta=0.442088477 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.000831668 predicted +0.000831668 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q3  A onset+5e-6 eta=0.442098477 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.000831546 predicted +0.000831546 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q3  A 0.15       eta=0.150000000 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.000880941 predicted +0.000880941 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q3  A 0.25       eta=0.250000000 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.001546773 predicted +0.001546773 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q3  A 0.45       eta=0.450000000 effect 11111 cause 11111 derived effect a*=1 states match True | Phi PyPhi +0.000733099 predicted +0.000733099 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q3  B onset-5e-6 eta=0.442088477 effect 01111 cause 01111 derived effect a*=0 states match True | Phi PyPhi +0.000831668 predicted +0.000831668 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q3  B onset+5e-6 eta=0.442098477 effect 11111 cause 01111 derived effect a*=1 states match True | Phi PyPhi -0.102741536 predicted -0.056266954 ties predicted 1 (list 1) same set False PyPhi cut in set False | amended family: same set True PyPhi cut in set True
+  w3211q3  B 0.15       eta=0.150000000 effect 01111 cause 01111 derived effect a*=0 states match True | Phi PyPhi +0.000880941 predicted +0.000880941 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q3  B 0.25       eta=0.250000000 effect 01111 cause 01111 derived effect a*=0 states match True | Phi PyPhi +0.001546773 predicted +0.001546773 ties predicted 2 (list 2) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q3  B 0.45       eta=0.450000000 effect 11111 cause 01111 derived effect a*=1 states match True | Phi PyPhi -0.089024891 predicted -0.048178044 ties predicted 1 (list 1) same set False PyPhi cut in set False | amended family: same set True PyPhi cut in set True
+  w3211q3  C onset-5e-6 eta=0.442088477 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.004447234 predicted +0.004447234 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q3  C onset+5e-6 eta=0.442098477 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.004446432 predicted +0.004446432 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q3  C 0.15       eta=0.150000000 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.018058983 predicted +0.018058983 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q3  C 0.25       eta=0.250000000 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.017694532 predicted +0.017694532 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q3  C 0.45       eta=0.450000000 effect 10000 cause 10000 derived effect a*=1 states match True | Phi PyPhi +0.003815272 predicted +0.003815272 ties predicted 1 (list 1) same set True PyPhi cut in set True | amended family: same set True PyPhi cut in set True
+  w3211q3  O onset-5e-6 eta=0.442088477 effect 00000 cause 00000 derived effect a*=0 states match True
+  w3211q3  O onset+5e-6 eta=0.442098477 effect 10000 cause 00000 derived effect a*=1 states match True
+  1of5     A onset-5e-6 eta=0.291642825 effect 111111 cause 111111 derived effect a*=1 states match True
+  1of5     A onset+5e-6 eta=0.291652825 effect 111111 cause 111111 derived effect a*=1 states match True
+  1of5     A 0.15       eta=0.150000000 effect 111111 cause 111111 derived effect a*=1 states match True
+  1of5     A 0.25       eta=0.250000000 effect 111111 cause 111111 derived effect a*=1 states match True
+  1of5     A 0.45       eta=0.450000000 effect 111111 cause 111111 derived effect a*=1 states match True
+  1of5     B onset-5e-6 eta=0.291642825 effect 011111 cause 011111 derived effect a*=0 states match True
+  1of5     B onset+5e-6 eta=0.291652825 effect 111111 cause 011111 derived effect a*=1 states match True
+  1of5     B 0.15       eta=0.150000000 effect 011111 cause 011111 derived effect a*=0 states match True
+  1of5     B 0.25       eta=0.250000000 effect 011111 cause 011111 derived effect a*=0 states match True
+  1of5     B 0.45       eta=0.450000000 effect 111111 cause 011111 derived effect a*=1 states match True
+  1of5     C onset-5e-6 eta=0.291642825 effect 100000 cause 100000 derived effect a*=1 states match True
+  1of5     C onset+5e-6 eta=0.291652825 effect 100000 cause 100000 derived effect a*=1 states match True
+  1of5     C 0.15       eta=0.150000000 effect 100000 cause 100000 derived effect a*=1 states match True
+  1of5     C 0.25       eta=0.250000000 effect 100000 cause 100000 derived effect a*=1 states match True
+  1of5     C 0.45       eta=0.450000000 effect 100000 cause 100000 derived effect a*=1 states match True
+  1of5     O onset-5e-6 eta=0.291642825 effect 000000 cause 000000 derived effect a*=0 states match True
+  1of5     O onset+5e-6 eta=0.291652825 effect 100000 cause 000000 derived effect a*=1 states match True
+  2of5     A onset-5e-6 eta=0.416767830 effect 111111 cause 111111 derived effect a*=1 states match True
+  2of5     A onset+5e-6 eta=0.416777830 effect 111111 cause 111111 derived effect a*=1 states match True
+  2of5     A 0.15       eta=0.150000000 effect 111111 cause 111111 derived effect a*=1 states match True
+  2of5     A 0.25       eta=0.250000000 effect 111111 cause 111111 derived effect a*=1 states match True
+  2of5     A 0.45       eta=0.450000000 effect 111111 cause 111111 derived effect a*=1 states match True
+  2of5     B onset-5e-6 eta=0.416767830 effect 011111 cause 011111 derived effect a*=0 states match True
+  2of5     B onset+5e-6 eta=0.416777830 effect 111111 cause 011111 derived effect a*=1 states match True
+  2of5     B 0.15       eta=0.150000000 effect 011111 cause 011111 derived effect a*=0 states match True
+  2of5     B 0.25       eta=0.250000000 effect 011111 cause 011111 derived effect a*=0 states match True
+  2of5     B 0.45       eta=0.450000000 effect 111111 cause 011111 derived effect a*=1 states match True
+  2of5     C onset-5e-6 eta=0.416767830 effect 100000 cause 100000 derived effect a*=1 states match True
+  2of5     C onset+5e-6 eta=0.416777830 effect 100000 cause 100000 derived effect a*=1 states match True
+  2of5     C 0.15       eta=0.150000000 effect 100000 cause 100000 derived effect a*=1 states match True
+  2of5     C 0.25       eta=0.250000000 effect 100000 cause 100000 derived effect a*=1 states match True
+  2of5     C 0.45       eta=0.450000000 effect 100000 cause 100000 derived effect a*=1 states match True
+  2of5     O onset-5e-6 eta=0.416767830 effect 000000 cause 000000 derived effect a*=0 states match True
+  2of5     O onset+5e-6 eta=0.416777830 effect 100000 cause 000000 derived effect a*=1 states match True
+  w21111q2 A onset-5e-6 eta=0.398628733 effect 111111 cause 111111 derived effect a*=1 states match True
+  w21111q2 A onset+5e-6 eta=0.398638733 effect 111111 cause 111111 derived effect a*=1 states match True
+  w21111q2 A 0.15       eta=0.150000000 effect 111111 cause 111111 derived effect a*=1 states match True
+  w21111q2 A 0.25       eta=0.250000000 effect 111111 cause 111111 derived effect a*=1 states match True
+  w21111q2 A 0.45       eta=0.450000000 effect 111111 cause 111111 derived effect a*=1 states match True
+  w21111q2 B onset-5e-6 eta=0.398628733 effect 011111 cause 011111 derived effect a*=0 states match True
+  w21111q2 B onset+5e-6 eta=0.398638733 effect 111111 cause 011111 derived effect a*=1 states match True
+  w21111q2 B 0.15       eta=0.150000000 effect 011111 cause 011111 derived effect a*=0 states match True
+  w21111q2 B 0.25       eta=0.250000000 effect 011111 cause 011111 derived effect a*=0 states match True
+  w21111q2 B 0.45       eta=0.450000000 effect 111111 cause 011111 derived effect a*=1 states match True
+  w21111q2 C onset-5e-6 eta=0.398628733 effect 100000 cause 100000 derived effect a*=1 states match True
+  w21111q2 C onset+5e-6 eta=0.398638733 effect 100000 cause 100000 derived effect a*=1 states match True
+  w21111q2 C 0.15       eta=0.150000000 effect 100000 cause 100000 derived effect a*=1 states match True
+  w21111q2 C 0.25       eta=0.250000000 effect 100000 cause 100000 derived effect a*=1 states match True
+  w21111q2 C 0.45       eta=0.450000000 effect 100000 cause 100000 derived effect a*=1 states match True
+  w21111q2 O onset-5e-6 eta=0.398628733 effect 000000 cause 000000 derived effect a*=0 states match True
+  w21111q2 O onset+5e-6 eta=0.398638733 effect 100000 cause 000000 derived effect a*=1 states match True
+  w21111q3 A onset-5e-6 eta=0.469244350 effect 111111 cause 111111 derived effect a*=1 states match True
+  w21111q3 A onset+5e-6 eta=0.469254350 effect 111111 cause 111111 derived effect a*=1 states match True
+  w21111q3 A 0.15       eta=0.150000000 effect 111111 cause 111111 derived effect a*=1 states match True
+  w21111q3 A 0.25       eta=0.250000000 effect 111111 cause 111111 derived effect a*=1 states match True
+  w21111q3 A 0.45       eta=0.450000000 effect 111111 cause 111111 derived effect a*=1 states match True
+  w21111q3 B onset-5e-6 eta=0.469244350 effect 011111 cause 011111 derived effect a*=0 states match True
+  w21111q3 B onset+5e-6 eta=0.469254350 effect 111111 cause 011111 derived effect a*=1 states match True
+  w21111q3 B 0.15       eta=0.150000000 effect 011111 cause 011111 derived effect a*=0 states match True
+  w21111q3 B 0.25       eta=0.250000000 effect 011111 cause 011111 derived effect a*=0 states match True
+  w21111q3 B 0.45       eta=0.450000000 effect 011111 cause 011111 derived effect a*=0 states match True
+  w21111q3 C onset-5e-6 eta=0.469244350 effect 100000 cause 100000 derived effect a*=1 states match True
+  w21111q3 C onset+5e-6 eta=0.469254350 effect 100000 cause 100000 derived effect a*=1 states match True
+  w21111q3 C 0.15       eta=0.150000000 effect 100000 cause 100000 derived effect a*=1 states match True
+  w21111q3 C 0.25       eta=0.250000000 effect 100000 cause 100000 derived effect a*=1 states match True
+  w21111q3 C 0.45       eta=0.450000000 effect 100000 cause 100000 derived effect a*=1 states match True
+  w21111q3 O onset-5e-6 eta=0.469244350 effect 000000 cause 000000 derived effect a*=0 states match True
+  w21111q3 O onset+5e-6 eta=0.469254350 effect 100000 cause 000000 derived effect a*=1 states match True
+  w22111q2 A onset-5e-6 eta=0.376713620 effect 111111 cause 111111 derived effect a*=1 states match True
+  w22111q2 A onset+5e-6 eta=0.376723620 effect 111111 cause 111111 derived effect a*=1 states match True
+  w22111q2 A 0.15       eta=0.150000000 effect 111111 cause 111111 derived effect a*=1 states match True
+  w22111q2 A 0.25       eta=0.250000000 effect 111111 cause 111111 derived effect a*=1 states match True
+  w22111q2 A 0.45       eta=0.450000000 effect 111111 cause 111111 derived effect a*=1 states match True
+  w22111q2 B onset-5e-6 eta=0.376713620 effect 011111 cause 011111 derived effect a*=0 states match True
+  w22111q2 B onset+5e-6 eta=0.376723620 effect 111111 cause 011111 derived effect a*=1 states match True
+  w22111q2 B 0.15       eta=0.150000000 effect 011111 cause 011111 derived effect a*=0 states match True
+  w22111q2 B 0.25       eta=0.250000000 effect 011111 cause 011111 derived effect a*=0 states match True
+  w22111q2 B 0.45       eta=0.450000000 effect 111111 cause 011111 derived effect a*=1 states match True
+  w22111q2 C onset-5e-6 eta=0.376713620 effect 100000 cause 100000 derived effect a*=1 states match True
+  w22111q2 C onset+5e-6 eta=0.376723620 effect 100000 cause 100000 derived effect a*=1 states match True
+  w22111q2 C 0.15       eta=0.150000000 effect 100000 cause 100000 derived effect a*=1 states match True
+  w22111q2 C 0.25       eta=0.250000000 effect 100000 cause 100000 derived effect a*=1 states match True
+  w22111q2 C 0.45       eta=0.450000000 effect 100000 cause 100000 derived effect a*=1 states match True
+  w22111q2 O onset-5e-6 eta=0.376713620 effect 000000 cause 000000 derived effect a*=0 states match True
+  w22111q2 O onset+5e-6 eta=0.376723620 effect 100000 cause 000000 derived effect a*=1 states match True
+C2 state O (#1480) re-run: derived eta*, effect and cause states and ii equal PyPhi at 26 points: PASS
+H1 PyPhi's specified cause and effect states equal the derived ones at 195 points: True
+H2 PyPhi's cause ii and effect ii equal the derived ii within 1e-12 at 195 points: True
+H3a G(P(1..1)) > 0 on the 499-point grid and no switch of the A and C effect state (13 rules): True
+H3b B switches from effect 0 1..1 to 1 1..1 across eta*(O) and eta*(B) = eta*(O) = published (13 rules): True
+H4 sign of Phi: A and C positive, B positive below and negative above eta*(O) (120 points): True
+H5 B above the onset: PyPhi's cut is voter->S only and Phi = p1 log2(p1/f) (14 points): True
+H6 predicted tie set equals the derived list's tied set and Phi (106 of 120 points): False
+H7 PyPhi's cut is in the predicted set and its Phi equals the predicted Phi (106 of 120 points): False
+H6a (Amendment 1: out(M) and group(M)) predicted tie set equals the derived list's tied set and Phi (120 of 120 points): True
+H7a (Amendment 1) PyPhi's cut is in the predicted set and its Phi equals the predicted Phi (120 of 120 points): True
+H8 state A is cause-bound (40 of 40 points): True
+H1: SUPPORTED
+H2: SUPPORTED
+H3a: SUPPORTED
+H3b: SUPPORTED
+H4: SUPPORTED
+H5: SUPPORTED
+H6: REFUTED
+H7: REFUTED
+H6a: SUPPORTED
+H7a: SUPPORTED
+H8: SUPPORTED

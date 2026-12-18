@@ -1,0 +1,12 @@
+Part A: forms=1024 binding=106; positive cells by value: 1.155438: 62, 0.61819: 70, 0.408856: 8, 0.376945: 8, 0.373303: 8, 0.359413: 13
+  largest Phi 1.155438 at A f=NOR h1=NOT_X h2=NOT_X_OR_Y state 010
+  largest predecessor count among positive cells: 2 of 8 states
+  binding forms by number of positive states: 1: 81, 2: 16, 4: 4, 8: 5
+  binding forms by f: NOR: 3, NOT_X_AND_Y: 6, X_AND_NOT_Y: 13, XOR: 29, NAND: 8, AND: 9, XNOR: 15, NOT_X_OR_Y: 8, X_OR_NOT_Y: 6, OR: 9
+  first binders: A f=NOR h1=NOT_X h2=NOT_X_OR_Y -> ['010']; A f=NOR h1=XNOR h2=NOT_X -> ['010']; A f=NOR h1=X h2=X_AND_NOT_Y -> ['010']
+Part B: forms=512 binding=95; positive cells by value: 1.218911: 11, 0.593547: 4, 0.328591: 46, 0.317563: 20, 0.190538: 27, 0.10953: 12
+  largest Phi 1.218911 at B g=1 pol=000 state 0100
+  largest predecessor count among positive cells: 5 of 16 states
+  binding forms by number of positive states: 1: 76, 2: 16, 4: 3
+  binding forms by g (top 6): 22: 4, 73: 4, 151: 4, 20: 3, 97: 3, 107: 3
+  first binders: B g=1 pol=000 -> ['0100']; B g=2 pol=001 -> ['0101']; B g=4 pol=010 -> ['0110']

@@ -1,0 +1,53 @@
+C2 (2,1,1,1,1) q2: Phi(000000) eta 0.35 = 0.013281697, eta 0.40 = -0.170938178, Phi(100000) eta 0.40 = -0.170938178 PASS
+C1a 1of3 000 0: Phi 0.35 = 0.311846, 0.36 = -0.181471 PASS
+grid tasks: 166 (cached results are reused)
+  20/166 done (83s)
+  40/166 done (152s)
+  60/166 done (219s)
+  80/166 done (332s)
+  100/166 done (426s)
+  120/166 done (537s)
+  140/166 done (693s)
+  160/166 done (785s)
+grid: 166 states scored (824.3s)
+C3 duality (1of5 vs 5of5, 3of5 vs its flip; all 4 states, eta (0.3, 0.4, 0.45)): max |diff| = 8.99e-15 PASS
+C4 eta=0.50: 8 states, max |phi| = 0.00e+00 PASS
+onset intervals to bisect: 14; negative already at the lowest grid rate: []
+  onset      1of2 state 000: eta in (0.409053, 0.409062] phi 0.168394 -> -0.133212; cause 0.168394 -> 0.168372; effect 0.168394 -> -0.133212; side at hi effect; S-alone cut at hi True [2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]]]
+  onset      1of3 state 0000: eta in (0.357988, 0.357998] phi 0.286327 -> -0.184418; cause 0.286327 -> 0.286296; effect 0.286327 -> -0.184418; side at hi effect; S-alone cut at hi True [2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]]
+  onset    w211q2 state 0000: eta in (0.459922, 0.459932] phi 0.004844 -> -0.070258; cause 0.004844 -> 0.026027; effect 0.014533 -> -0.070258; side at hi effect; S-alone cut at hi True [2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]]
+  onset      1of4 state 00000: eta in (0.320830, 0.320840] phi 0.376048 -> -0.198396; cause 0.376048 -> 0.376009; effect 0.376048 -> -0.198396; side at hi effect; S-alone cut at hi True [2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]]
+  onset      2of4 state 00000: eta in (0.451807, 0.451816] phi 0.005812 -> -0.102734; cause 0.005812 -> 0.024233; effect 0.029062 -> -0.102734; side at hi effect; S-alone cut at hi True [2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]]
+  onset   w2111q2 state 00000: eta in (0.426709, 0.426719] phi 0.007642 -> -0.133210; cause 0.007642 -> 0.042092; effect 0.030566 -> -0.133210; side at hi effect; S-alone cut at hi True [2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]]
+  onset      1of5 state 000000: eta in (0.291641, 0.291650] phi 0.448147 -> -0.195207; cause 0.448147 -> 0.448098; effect 0.448147 -> -0.195207; side at hi effect; S-alone cut at hi True [2 parts: {n0,n1n2n3n4n5} [[0 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]]]
+  onset      1of5 state 100000: eta in (0.291641, 0.291650] phi 0.000070 -> -0.195207; cause 0.000070 -> 0.001376; effect 0.089629 -> -0.195207; side at hi effect; S-alone cut at hi True [2 parts: {n0,n1n2n3n4n5} [[0 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]]]
+  onset      2of5 state 000000: eta in (0.416768, 0.416777] phi 0.006933 -> -0.160975; cause 0.006933 -> 0.036968; effect 0.041598 -> -0.160975; side at hi effect; S-alone cut at hi True [2 parts: {n0,n1n2n3n4n5} [[0 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]]]
+  onset      2of5 state 100000: eta in (0.416768, 0.416777] phi 0.000786 -> -0.160975; cause 0.000786 -> 0.005073; effect 0.041598 -> -0.160975; side at hi effect; S-alone cut at hi True [2 parts: {n0,n1n2n3n4n5} [[0 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]]]
+  onset  w21111q2 state 000000: eta in (0.398633, 0.398643] phi 0.007979 -> -0.173409; cause 0.007979 -> 0.050433; effect 0.039896 -> -0.173409; side at hi effect; S-alone cut at hi True [2 parts: {n0,n1n2n3n4n5} [[0 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]]]
+  onset  w21111q2 state 100000: eta in (0.398633, 0.398643] phi 0.000623 -> -0.173409; cause 0.000623 -> 0.004789; effect 0.039896 -> -0.173409; side at hi effect; S-alone cut at hi True [2 parts: {n0,n1n2n3n4n5} [[0 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]]]
+  onset  w21111q3 state 000000: eta in (0.469248, 0.469258] phi 0.000956 -> -0.070242; cause 0.000956 -> 0.006505; effect 0.011475 -> -0.070242; side at hi effect; S-alone cut at hi True [2 parts: {n0,n1n2n3n4n5} [[0 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]]]
+  onset  w21111q3 state 100000: eta in (0.469248, 0.469258] phi 0.000537 -> -0.070242; cause 0.000537 -> 0.003664; effect 0.011475 -> -0.070242; side at hi effect; S-alone cut at hi True [2 parts: {n0,n1n2n3n4n5} [[0 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]  [1 0 0 0 0 0]]]
+C1 1of3 0..0: (0.357988, 0.357998] vs published (0.357988, 0.357998] PASS
+C1 1of4 0..0: (0.320830, 0.320840] vs published (0.320830, 0.320840] PASS
+C1 2of4 0..0: (0.451807, 0.451816] vs published (0.451807, 0.451816] PASS
+C1 w211q2 0..0: (0.459922, 0.459932] vs published (0.459922, 0.459932] PASS
+C1 w2111q2 0..0: (0.426709, 0.426719] vs published (0.426709, 0.426719] PASS
+C1 1of2 0..0: (0.409053, 0.409062] vs published (0.409053, 0.409062] PASS
+C2 #1465 values (quick check above): PASS
+H1/H2 check: 000000 onset (0.398633, 0.398643]; 100000 onset (0.398633, 0.398643]
+H3 check: 1-of-n onsets n=2..5 [0.409062, 0.357998, 0.32084, 0.29165]; steps 3->4 0.037158, 4->5 0.029189
+H4 check: onsets effect-side with cause>=0 and S-alone cut: 14/14; all 56 evaluated negatives effect-side: True
+H5 check: self-dual ('3of5', 'w31111q4', 'w22111q4'): 30 states below 0.50, negatives 0; min phi 0.000113
+H6 check: 2of5 first onset 0.41677734375; 2of4 onset (0.451807, 0.451816)
+H7 check: (2,1,1,1,1) q3 negatives 4; first onset 0.4692578125; states ['000000', '100000']
+H8 check: 1of3 0.35799804687500003 vs w211q2 0.459931640625; 1of4 0.3208398437500001 vs w2111q2 0.42671875000000004; 1of5 0.291650390625 vs w21111q2 0.39864257812500004
+scaling (2,1,..,1) q2, state 0..0 onset upper bound: 3 voters 0.459932, 4 voters 0.426719, 5 voters 0.398643; steps 0.033213, 0.028076
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: SUPPORTED
+H5: SUPPORTED
+H6: SUPPORTED
+H7: SUPPORTED
+H8: SUPPORTED
+total compute 1349.1s with --jobs 2 (this invocation; cached cells from earlier invocations reused)

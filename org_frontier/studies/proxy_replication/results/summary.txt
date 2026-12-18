@@ -1,0 +1,22 @@
+setting seed n_networks n_phi>0 | rho_TC(mean) rho_TC(max) | AUC: total_co stochast lz_compl mean_abs n_edges | best_AUC_proxy
+S0 1 270 72 | -0.355 -0.348 | 0.278 0.575 0.569 0.446 0.638 | n_edges
+S0 2 270 69 | -0.185 -0.172 | 0.413 0.562 0.479 0.451 0.631 | n_edges
+S0 3 270 73 | -0.224 -0.211 | 0.351 0.546 0.465 0.382 0.619 | n_edges
+S0 4 270 66 | -0.239 -0.237 | 0.358 0.601 0.486 0.546 0.672 | n_edges
+S0 5 270 89 | -0.294 -0.282 | 0.337 0.626 0.532 0.481 0.646 | n_edges
+S1 1 270 72 | -0.324 -0.309 | 0.278 0.575 0.569 0.446 0.638 | n_edges
+S1 2 270 69 | -0.140 -0.116 | 0.413 0.562 0.479 0.451 0.631 | n_edges
+S1 3 270 73 | -0.206 -0.184 | 0.351 0.546 0.465 0.382 0.619 | n_edges
+S1 4 270 66 | -0.194 -0.190 | 0.358 0.601 0.486 0.546 0.672 | n_edges
+S1 5 270 89 | -0.257 -0.236 | 0.337 0.626 0.532 0.481 0.646 | n_edges
+
+H1 seed1 S0: rho_TC=-0.355 (published -0.355), edge AUC=0.638 (published 0.638)
+H2 new seeds S0 rho_TC: [-0.185, -0.224, -0.239, -0.294] mean -0.235 all negative: True
+H3 S1 (DIRECTED_BI) rho_TC: [-0.324, -0.14, -0.206, -0.194, -0.257] all negative: True
+H4 S0 phi_max rho_TC: [-0.348, -0.172, -0.211, -0.237, -0.282] all negative: True
+H5 edge count has best detection AUC on 5 of 5 seeds (S0); best proxy per seed: ['n_edges', 'n_edges', 'n_edges', 'n_edges', 'n_edges']
+H6 pooled S0 n=1350, Phi>0 n=369: rho_TC among Phi>0 = +0.038; all networks = -0.260
+H7 pooled S0 rho_TC by noise level: 0.0: -0.295, 0.05: -0.394, 0.2: -0.321; all negative: True
+   share with Phi>0 by noise: 0.0: 0.271, 0.05: 0.293, 0.2: 0.256
+   mean TC by noise: 0.0: 1.094, 0.05: 0.340, 0.2: 0.060
+   pooled rho for all proxies (S0): total_corr -0.260, stochastic +0.141, lz_complex +0.041, mean_abs_c -0.060, n_edges +0.277

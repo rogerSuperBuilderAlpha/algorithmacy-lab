@@ -1,0 +1,22 @@
+Part A: cells=8192 positive=169 binding forms=106 binder cells=848
+  binder cells by predecessors (positive/total): 0: 0/266, 1: 132/382, 2: 37/144, 3: 0/46, 4: 0/10
+  all cells by predecessors (positive/total): 0: 0/3401, 1: 132/2601, 2: 37/1362, 3: 0/552, 4: 0/200, 5: 0/47, 6: 0/28, 8: 0/1
+  unreachable cells=3401, of which positive=0
+  positive with cause a predecessor=169/169
+  one-predecessor binder cells positive=132/382; two=37/144; three or more=0/56
+  positive cells with 4 or more predecessors=0
+  specified effect = noiseless next state in 8184/8192 cells (99.90%)
+Part B: cells=8192 positive=120 binding forms=95 binder cells=1520
+  binder cells by predecessors (positive/total): 0: 0/1140, 1: 11/22, 2: 24/44, 3: 46/92, 4: 27/64, 5: 12/92, 6: 0/44, 7: 0/22
+  all cells by predecessors (positive/total): 0: 0/6150, 1: 11/80, 2: 24/220, 3: 46/452, 4: 27/532, 5: 12/452, 6: 0/220, 7: 0/80, 8: 0/6
+  unreachable cells=6150, of which positive=0
+  positive with cause a predecessor=120/120
+  one-predecessor binder cells positive=11/22; two=24/44; three or more=85/314
+  positive cells with 4 or more predecessors=39
+  specified effect = noiseless next state in 8192/8192 cells (100.00%)
+H1: SUPPORTED (A holds, B holds)
+H2: SUPPORTED (A holds, B holds)
+H3: SUPPORTED (A holds, B holds)
+H4: REFUTED (A holds, B fails)
+H5: REFUTED (A fails, B holds)
+H6: SUPPORTED (A holds, B holds)

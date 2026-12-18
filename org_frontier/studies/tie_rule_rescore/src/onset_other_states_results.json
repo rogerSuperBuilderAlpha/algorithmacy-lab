@@ -1,0 +1,9407 @@
+{
+  "hypotheses": {
+    "H1": "SUPPORTED",
+    "H2": "SUPPORTED",
+    "H3a": "SUPPORTED",
+    "H3b": "SUPPORTED",
+    "H4": "SUPPORTED",
+    "H5": "SUPPORTED",
+    "H6": "REFUTED",
+    "H7": "REFUTED",
+    "H6a": "SUPPORTED",
+    "H7a": "SUPPORTED",
+    "H8": "SUPPORTED"
+  },
+  "eta_star": {
+    "1of2": 0.4090622349273637,
+    "1of3": 0.3579892810227573,
+    "1of4": 0.32083026977332696,
+    "2of4": 0.4518084710529297,
+    "w211q2": 0.45992962920239566,
+    "w2111q2": 0.42671745754529167,
+    "w3211q2": 0.3952450006391146,
+    "w3211q3": 0.44209347692711637,
+    "1of5": 0.2916478250704929,
+    "2of5": 0.4167728299194239,
+    "w21111q2": 0.3986337328657731,
+    "w21111q3": 0.4692493495748601,
+    "w22111q2": 0.37671862015614654
+  },
+  "points": [
+    {
+      "rule": "1of2",
+      "state": "A",
+      "tag": "onset-5e-6",
+      "eta": 0.40905723492736373,
+      "n": 2,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 0.0,
+      "eff_state": "111",
+      "cause_state": "111",
+      "a_derived": 1,
+      "phi": 0.018301743473247797,
+      "pred_phi": 0.018301743473247884,
+      "derived_phi": 0.018301743473247888,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ]
+      ],
+      "pa_phi": 0.018301743473247884,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.13321989438697976,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of2",
+      "state": "A",
+      "tag": "onset+5e-6",
+      "eta": 0.4090672349273637,
+      "n": 2,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 1.1102230246251565e-16,
+      "eff_state": "111",
+      "cause_state": "111",
+      "a_derived": 1,
+      "phi": 0.018300146248322557,
+      "pred_phi": 0.01830014624832256,
+      "derived_phi": 0.018300146248322557,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ]
+      ],
+      "pa_phi": 0.01830014624832256,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.1332052627419358,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of2",
+      "state": "A",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 2,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 1.6653345369377348e-16,
+      "eff_state": "111",
+      "cause_state": "111",
+      "a_derived": 1,
+      "phi": 0.02595045390441396,
+      "pred_phi": 0.025950453904413952,
+      "derived_phi": 0.02595045390441396,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ]
+      ],
+      "pa_phi": 0.025950453904413952,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.3980467837004525,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of2",
+      "state": "A",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 2,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "111",
+      "cause_state": "111",
+      "a_derived": 1,
+      "phi": 0.03110489798466074,
+      "pred_phi": 0.03110489798466074,
+      "derived_phi": 0.03110489798466074,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ]
+      ],
+      "pa_phi": 0.03110489798466074,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.340203315665304,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of2",
+      "state": "A",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 2,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 3.3306690738754696e-16,
+      "ii_c_err": 1.6653345369377348e-16,
+      "eff_state": "111",
+      "cause_state": "111",
+      "a_derived": 1,
+      "phi": 0.010975782090426298,
+      "pred_phi": 0.0109757820904263,
+      "derived_phi": 0.010975782090426298,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ]
+      ],
+      "pa_phi": 0.0109757820904263,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.07302642162001853,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of2",
+      "state": "B",
+      "tag": "onset-5e-6",
+      "eta": 0.40905723492736373,
+      "n": 2,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 0.0,
+      "eff_state": "011",
+      "cause_state": "011",
+      "a_derived": 0,
+      "phi": 0.018301743473247797,
+      "pred_phi": 0.018301743473247884,
+      "derived_phi": 0.018301743473247888,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ]
+      ],
+      "pa_phi": 0.018301743473247884,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.13321989438697976,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of2",
+      "state": "B",
+      "tag": "onset+5e-6",
+      "eta": 0.4090672349273637,
+      "n": 2,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 1.1102230246251565e-16,
+      "eff_state": "111",
+      "cause_state": "011",
+      "a_derived": 1,
+      "phi": -0.13320526274193592,
+      "pred_phi": -0.07448889224966967,
+      "derived_phi": -0.1332052627419358,
+      "pred_labels": [
+        [
+          "s",
+          1
+        ],
+        [
+          "s",
+          2
+        ]
+      ],
+      "pa_phi": -0.1332052627419358,
+      "pa_labels": [
+        [
+          "g",
+          3
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 1,
+      "h6_set": false,
+      "h6_phi": false,
+      "h7_in": false,
+      "h7_phi": false,
+      "pyphi_is_scut_all": true,
+      "p1_formula": -0.1332052627419358,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of2",
+      "state": "B",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 2,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 1.6653345369377348e-16,
+      "eff_state": "011",
+      "cause_state": "011",
+      "a_derived": 0,
+      "phi": 0.02595045390441396,
+      "pred_phi": 0.025950453904413952,
+      "derived_phi": 0.02595045390441396,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ]
+      ],
+      "pa_phi": 0.025950453904413952,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.3980467837004525,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of2",
+      "state": "B",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 2,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "011",
+      "cause_state": "011",
+      "a_derived": 0,
+      "phi": 0.03110489798466074,
+      "pred_phi": 0.03110489798466074,
+      "derived_phi": 0.03110489798466074,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ]
+      ],
+      "pa_phi": 0.03110489798466074,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.340203315665304,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of2",
+      "state": "B",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 2,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 1.6653345369377348e-16,
+      "eff_state": "111",
+      "cause_state": "011",
+      "a_derived": 1,
+      "phi": -0.07302642162001877,
+      "pred_phi": -0.03891197528455854,
+      "derived_phi": -0.07302642162001889,
+      "pred_labels": [
+        [
+          "s",
+          1
+        ],
+        [
+          "s",
+          2
+        ]
+      ],
+      "pa_phi": -0.07302642162001889,
+      "pa_labels": [
+        [
+          "g",
+          3
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 1,
+      "h6_set": false,
+      "h6_phi": false,
+      "h7_in": false,
+      "h7_phi": false,
+      "pyphi_is_scut_all": true,
+      "p1_formula": -0.07302642162001853,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of2",
+      "state": "C",
+      "tag": "onset-5e-6",
+      "eta": 0.40905723492736373,
+      "n": 2,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 5.551115123125783e-16,
+      "eff_state": "100",
+      "cause_state": "100",
+      "a_derived": 1,
+      "phi": 0.05490523041974365,
+      "pred_phi": 0.05490523041974365,
+      "derived_phi": 0.05490523041974365,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ]
+      ],
+      "pa_phi": 0.05490523041974365,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.13321989438697976,
+      "above": false,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of2",
+      "state": "C",
+      "tag": "onset+5e-6",
+      "eta": 0.4090672349273637,
+      "n": 2,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 4.440892098500626e-16,
+      "eff_state": "100",
+      "cause_state": "100",
+      "a_derived": 1,
+      "phi": 0.05490043874496768,
+      "pred_phi": 0.05490043874496768,
+      "derived_phi": 0.05490043874496768,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ]
+      ],
+      "pa_phi": 0.05490043874496768,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.1332052627419358,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of2",
+      "state": "C",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 2,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 1.3322676295501878e-15,
+      "eff_state": "100",
+      "cause_state": "100",
+      "a_derived": 1,
+      "phi": 0.07785136171324186,
+      "pred_phi": 0.07785136171324186,
+      "derived_phi": 0.07785136171324186,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ]
+      ],
+      "pa_phi": 0.07785136171324186,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.3980467837004525,
+      "above": false,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of2",
+      "state": "C",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 2,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "100",
+      "cause_state": "100",
+      "a_derived": 1,
+      "phi": 0.09331469395398223,
+      "pred_phi": 0.09331469395398223,
+      "derived_phi": 0.09331469395398223,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ]
+      ],
+      "pa_phi": 0.09331469395398223,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.340203315665304,
+      "above": false,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of2",
+      "state": "C",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 2,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 3.3306690738754696e-16,
+      "ii_c_err": 2.7755575615628914e-16,
+      "eff_state": "100",
+      "cause_state": "100",
+      "a_derived": 1,
+      "phi": 0.032927346271278905,
+      "pred_phi": 0.032927346271278905,
+      "derived_phi": 0.032927346271278905,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ]
+      ],
+      "pa_phi": 0.032927346271278905,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.07302642162001853,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of2",
+      "state": "O",
+      "tag": "onset-5e-6",
+      "eta": 0.40905723492736373,
+      "n": 2,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 5.551115123125783e-16,
+      "eff_state": "000",
+      "cause_state": "000",
+      "a_derived": 0
+    },
+    {
+      "rule": "1of2",
+      "state": "O",
+      "tag": "onset+5e-6",
+      "eta": 0.4090672349273637,
+      "n": 2,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 4.440892098500626e-16,
+      "eff_state": "100",
+      "cause_state": "000",
+      "a_derived": 1
+    },
+    {
+      "rule": "1of3",
+      "state": "A",
+      "tag": "onset-5e-6",
+      "eta": 0.3579842810227573,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 5.551115123125783e-17,
+      "eff_state": "1111",
+      "cause_state": "1111",
+      "a_derived": 1,
+      "phi": 0.0037871819524904165,
+      "pred_phi": 0.0037871819524904157,
+      "derived_phi": 0.0037871819524904165,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ]
+      ],
+      "pa_phi": 0.0037871819524904157,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.18443861177423024,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of3",
+      "state": "A",
+      "tag": "onset+5e-6",
+      "eta": 0.35799428102275727,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "1111",
+      "cause_state": "1111",
+      "a_derived": 1,
+      "phi": 0.003787126464692113,
+      "pred_phi": 0.003787126464692113,
+      "derived_phi": 0.003787126464692113,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ]
+      ],
+      "pa_phi": 0.003787126464692113,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.1844238735713299,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of3",
+      "state": "A",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 1.1102230246251565e-16,
+      "eff_state": "1111",
+      "cause_state": "1111",
+      "a_derived": 1,
+      "phi": 0.0016294782309918664,
+      "pred_phi": 0.0016294782309918658,
+      "derived_phi": 0.0016294782309918662,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ]
+      ],
+      "pa_phi": 0.0016294782309918658,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.4557760398144746,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of3",
+      "state": "A",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "1111",
+      "cause_state": "1111",
+      "a_derived": 1,
+      "phi": 0.0032461330940214248,
+      "pred_phi": 0.0032461330940214248,
+      "derived_phi": 0.0032461330940214248,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ]
+      ],
+      "pa_phi": 0.0032461330940214248,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.3456618373103158,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of3",
+      "state": "A",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-16,
+      "ii_c_err": 5.551115123125783e-17,
+      "eff_state": "1111",
+      "cause_state": "1111",
+      "a_derived": 1,
+      "phi": 0.002098465758108383,
+      "pred_phi": 0.0020984657581083832,
+      "derived_phi": 0.002098465758108383,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ]
+      ],
+      "pa_phi": 0.0020984657581083832,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.05825744378090414,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of3",
+      "state": "B",
+      "tag": "onset-5e-6",
+      "eta": 0.3579842810227573,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 6.661338147750939e-16,
+      "ii_c_err": 5.551115123125783e-17,
+      "eff_state": "0111",
+      "cause_state": "0111",
+      "a_derived": 0,
+      "phi": 0.0037871819524904165,
+      "pred_phi": 0.0037871819524904157,
+      "derived_phi": 0.0037871819524904165,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ]
+      ],
+      "pa_phi": 0.0037871819524904157,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.18443861177423024,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of3",
+      "state": "B",
+      "tag": "onset+5e-6",
+      "eta": 0.35799428102275727,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 3.3306690738754696e-16,
+      "ii_c_err": 0.0,
+      "eff_state": "1111",
+      "cause_state": "0111",
+      "a_derived": 1,
+      "phi": -0.18442387357133017,
+      "pred_phi": -0.08124978196506788,
+      "derived_phi": -0.18442387357133003,
+      "pred_labels": [
+        [
+          "s",
+          1
+        ],
+        [
+          "s",
+          2
+        ],
+        [
+          "s",
+          4
+        ]
+      ],
+      "pa_phi": -0.18442387357133003,
+      "pa_labels": [
+        [
+          "g",
+          7
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 1,
+      "h6_set": false,
+      "h6_phi": false,
+      "h7_in": false,
+      "h7_phi": false,
+      "pyphi_is_scut_all": true,
+      "p1_formula": -0.1844238735713299,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of3",
+      "state": "B",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.3322676295501878e-15,
+      "ii_c_err": 1.1102230246251565e-16,
+      "eff_state": "0111",
+      "cause_state": "0111",
+      "a_derived": 0,
+      "phi": 0.0016294782309918664,
+      "pred_phi": 0.0016294782309918658,
+      "derived_phi": 0.0016294782309918662,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ]
+      ],
+      "pa_phi": 0.0016294782309918658,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.4557760398144746,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of3",
+      "state": "B",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "0111",
+      "cause_state": "0111",
+      "a_derived": 0,
+      "phi": 0.0032461330940214248,
+      "pred_phi": 0.0032461330940214248,
+      "derived_phi": 0.0032461330940214248,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ]
+      ],
+      "pa_phi": 0.0032461330940214248,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.3456618373103158,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of3",
+      "state": "B",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 5.551115123125783e-17,
+      "eff_state": "1111",
+      "cause_state": "0111",
+      "a_derived": 1,
+      "phi": -0.05825744378090442,
+      "pred_phi": -0.02162517064819366,
+      "derived_phi": -0.05825744378090442,
+      "pred_labels": [
+        [
+          "s",
+          1
+        ],
+        [
+          "s",
+          2
+        ],
+        [
+          "s",
+          4
+        ]
+      ],
+      "pa_phi": -0.05825744378090442,
+      "pa_labels": [
+        [
+          "g",
+          7
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 1,
+      "h6_set": false,
+      "h6_phi": false,
+      "h7_in": false,
+      "h7_phi": false,
+      "pyphi_is_scut_all": true,
+      "p1_formula": -0.05825744378090414,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of3",
+      "state": "C",
+      "tag": "onset-5e-6",
+      "eta": 0.3579842810227573,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 1.2212453270876722e-15,
+      "eff_state": "1000",
+      "cause_state": "1000",
+      "a_derived": 1,
+      "phi": 0.026510273667432912,
+      "pred_phi": 0.026510273667432912,
+      "derived_phi": 0.026510273667432912,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ]
+      ],
+      "pa_phi": 0.026510273667432912,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.18443861177423024,
+      "above": false,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of3",
+      "state": "C",
+      "tag": "onset+5e-6",
+      "eta": 0.35799428102275727,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 8.881784197001252e-16,
+      "eff_state": "1000",
+      "cause_state": "1000",
+      "a_derived": 1,
+      "phi": 0.026509885252844794,
+      "pred_phi": 0.026509885252844794,
+      "derived_phi": 0.026509885252844794,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ]
+      ],
+      "pa_phi": 0.026509885252844794,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.1844238735713299,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of3",
+      "state": "C",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 3.552713678800501e-15,
+      "eff_state": "1000",
+      "cause_state": "1000",
+      "a_derived": 1,
+      "phi": 0.011406347616943062,
+      "pred_phi": 0.011406347616943062,
+      "derived_phi": 0.011406347616943062,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ]
+      ],
+      "pa_phi": 0.011406347616943062,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.4557760398144746,
+      "above": false,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of3",
+      "state": "C",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "1000",
+      "cause_state": "1000",
+      "a_derived": 1,
+      "phi": 0.022722931658149974,
+      "pred_phi": 0.022722931658149974,
+      "derived_phi": 0.022722931658149974,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ]
+      ],
+      "pa_phi": 0.022722931658149974,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.3456618373103158,
+      "above": false,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of3",
+      "state": "C",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-16,
+      "ii_c_err": 6.938893903907228e-16,
+      "eff_state": "1000",
+      "cause_state": "1000",
+      "a_derived": 1,
+      "phi": 0.014689260306758684,
+      "pred_phi": 0.014689260306758684,
+      "derived_phi": 0.014689260306758684,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ]
+      ],
+      "pa_phi": 0.014689260306758684,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.05825744378090414,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of3",
+      "state": "O",
+      "tag": "onset-5e-6",
+      "eta": 0.3579842810227573,
+      "n": 3,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 6.661338147750939e-16,
+      "ii_c_err": 1.2212453270876722e-15,
+      "eff_state": "0000",
+      "cause_state": "0000",
+      "a_derived": 0
+    },
+    {
+      "rule": "1of3",
+      "state": "O",
+      "tag": "onset+5e-6",
+      "eta": 0.35799428102275727,
+      "n": 3,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 3.3306690738754696e-16,
+      "ii_c_err": 8.881784197001252e-16,
+      "eff_state": "1000",
+      "cause_state": "0000",
+      "a_derived": 1
+    },
+    {
+      "rule": "1of4",
+      "state": "A",
+      "tag": "onset-5e-6",
+      "eta": 0.320825269773327,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.0005707784291809319,
+      "pred_phi": 0.0005707784291809529,
+      "derived_phi": 0.0005707784291809528,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0005707784291809529,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.19841747237444918,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of4",
+      "state": "A",
+      "tag": "onset+5e-6",
+      "eta": 0.32083526977332694,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 6.661338147750939e-16,
+      "ii_c_err": 6.938893903907228e-17,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.0005708000116770262,
+      "pred_phi": 0.000570800011677005,
+      "derived_phi": 0.0005708000116770052,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.000570800011677005,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.1984025519101331,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of4",
+      "state": "A",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.000113679423627166,
+      "pred_phi": 0.0001136794236271873,
+      "derived_phi": 0.00011367942362718732,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0001136794236271873,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.46452720153915633,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of4",
+      "state": "A",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.0003764404354443955,
+      "pred_phi": 0.0003764404354443955,
+      "derived_phi": 0.0003764404354443955,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0003764404354443955,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.31149964711262973,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of4",
+      "state": "A",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 6.661338147750939e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.00043926293220400127,
+      "pred_phi": 0.0004392629322040014,
+      "derived_phi": 0.00043926293220400127,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0004392629322040014,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.041193015416040465,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of4",
+      "state": "B",
+      "tag": "onset-5e-6",
+      "eta": 0.320825269773327,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 9.992007221626409e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "01111",
+      "cause_state": "01111",
+      "a_derived": 0,
+      "phi": 0.0005707784291809319,
+      "pred_phi": 0.0005707784291809529,
+      "derived_phi": 0.0005707784291809528,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0005707784291809529,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.19841747237444918,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of4",
+      "state": "B",
+      "tag": "onset+5e-6",
+      "eta": 0.32083526977332694,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 5.551115123125783e-16,
+      "ii_c_err": 6.938893903907228e-17,
+      "eff_state": "11111",
+      "cause_state": "01111",
+      "a_derived": 1,
+      "phi": -0.1984025519101327,
+      "pred_phi": -0.07821887835166981,
+      "derived_phi": -0.19840255191013248,
+      "pred_labels": [
+        [
+          "s",
+          1
+        ],
+        [
+          "s",
+          2
+        ],
+        [
+          "s",
+          4
+        ],
+        [
+          "s",
+          8
+        ]
+      ],
+      "pa_phi": -0.19840255191013248,
+      "pa_labels": [
+        [
+          "g",
+          15
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 1,
+      "h6_set": false,
+      "h6_phi": false,
+      "h7_in": false,
+      "h7_phi": false,
+      "pyphi_is_scut_all": true,
+      "p1_formula": -0.1984025519101331,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of4",
+      "state": "B",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.6645352591003757e-15,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "01111",
+      "cause_state": "01111",
+      "a_derived": 0,
+      "phi": 0.000113679423627166,
+      "pred_phi": 0.0001136794236271873,
+      "derived_phi": 0.00011367942362718732,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0001136794236271873,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.46452720153915633,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of4",
+      "state": "B",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "01111",
+      "cause_state": "01111",
+      "a_derived": 0,
+      "phi": 0.0003764404354443955,
+      "pred_phi": 0.0003764404354443955,
+      "derived_phi": 0.0003764404354443955,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0003764404354443955,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.31149964711262973,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "1of4",
+      "state": "B",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 5.551115123125783e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "11111",
+      "cause_state": "01111",
+      "a_derived": 1,
+      "phi": -0.04119301541604077,
+      "pred_phi": -0.011946806163612402,
+      "derived_phi": -0.04119301541604107,
+      "pred_labels": [
+        [
+          "s",
+          1
+        ],
+        [
+          "s",
+          2
+        ],
+        [
+          "s",
+          4
+        ],
+        [
+          "s",
+          8
+        ]
+      ],
+      "pa_phi": -0.04119301541604107,
+      "pa_labels": [
+        [
+          "g",
+          15
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 1,
+      "h6_set": false,
+      "h6_phi": false,
+      "h7_in": false,
+      "h7_phi": false,
+      "pyphi_is_scut_all": true,
+      "p1_formula": -0.041193015416040465,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of4",
+      "state": "C",
+      "tag": "onset-5e-6",
+      "eta": 0.320825269773327,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 2.6645352591003757e-15,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.00856167643771398,
+      "pred_phi": 0.008561676437714294,
+      "derived_phi": 0.008561676437714294,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.008561676437714294,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.19841747237444918,
+      "above": false,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of4",
+      "state": "C",
+      "tag": "onset+5e-6",
+      "eta": 0.32083526977332694,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 6.661338147750939e-16,
+      "ii_c_err": 3.885780586188048e-15,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.00856200017515539,
+      "pred_phi": 0.008562000175155075,
+      "derived_phi": 0.008562000175155075,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.008562000175155075,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.1984025519101331,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of4",
+      "state": "C",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 9.325873406851315e-15,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.0017051913544078095,
+      "pred_phi": 0.0017051913544078095,
+      "derived_phi": 0.0017051913544078095,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0017051913544078095,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.46452720153915633,
+      "above": false,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of4",
+      "state": "C",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.005646606531665933,
+      "pred_phi": 0.005646606531665933,
+      "derived_phi": 0.005646606531665933,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.005646606531665933,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.31149964711262973,
+      "above": false,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of4",
+      "state": "C",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 6.661338147750939e-16,
+      "ii_c_err": 9.71445146547012e-16,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.006588943983060021,
+      "pred_phi": 0.006588943983060021,
+      "derived_phi": 0.006588943983060021,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.006588943983060021,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.041193015416040465,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "1of4",
+      "state": "O",
+      "tag": "onset-5e-6",
+      "eta": 0.320825269773327,
+      "n": 4,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 9.992007221626409e-16,
+      "ii_c_err": 2.6645352591003757e-15,
+      "eff_state": "00000",
+      "cause_state": "00000",
+      "a_derived": 0
+    },
+    {
+      "rule": "1of4",
+      "state": "O",
+      "tag": "onset+5e-6",
+      "eta": 0.32083526977332694,
+      "n": 4,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 5.551115123125783e-16,
+      "ii_c_err": 3.885780586188048e-15,
+      "eff_state": "10000",
+      "cause_state": "00000",
+      "a_derived": 1
+    },
+    {
+      "rule": "2of4",
+      "state": "A",
+      "tag": "onset-5e-6",
+      "eta": 0.45180347105292973,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.002145077380298085,
+      "pred_phi": 0.0021450773802980856,
+      "derived_phi": 0.0021450773802980856,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0021450773802980856,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.1027605572727805,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "2of4",
+      "state": "A",
+      "tag": "onset+5e-6",
+      "eta": 0.4518134710529297,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 3.3306690738754696e-16,
+      "ii_c_err": 0.0,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.0021446843008003516,
+      "pred_phi": 0.0021446843008003516,
+      "derived_phi": 0.0021446843008003516,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0021446843008003516,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.10273978709046468,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "2of4",
+      "state": "A",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 5.551115123125783e-17,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.0026608715008265165,
+      "pred_phi": 0.002660871500826516,
+      "derived_phi": 0.0026608715008265165,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.002660871500826516,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.2902446010779187,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "2of4",
+      "state": "A",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.004698441589999109,
+      "pred_phi": 0.004698441589999109,
+      "derived_phi": 0.004698441589999109,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.004698441589999109,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.36466383862511,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "2of4",
+      "state": "A",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-16,
+      "ii_c_err": 8.326672684688674e-17,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.002215582577224561,
+      "pred_phi": 0.0022155825772245618,
+      "derived_phi": 0.0022155825772245613,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0022155825772245618,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.106500977358789,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "2of4",
+      "state": "B",
+      "tag": "onset-5e-6",
+      "eta": 0.45180347105292973,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 3.3306690738754696e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "01111",
+      "cause_state": "01111",
+      "a_derived": 0,
+      "phi": 0.002145077380298085,
+      "pred_phi": 0.0021450773802980856,
+      "derived_phi": 0.0021450773802980856,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0021450773802980856,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.1027605572727805,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "2of4",
+      "state": "B",
+      "tag": "onset+5e-6",
+      "eta": 0.4518134710529297,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-16,
+      "ii_c_err": 0.0,
+      "eff_state": "11111",
+      "cause_state": "01111",
+      "a_derived": 1,
+      "phi": -0.10273978709046468,
+      "pred_phi": -0.027871752482220957,
+      "derived_phi": -0.10273978709046468,
+      "pred_labels": [
+        [
+          "s",
+          1
+        ],
+        [
+          "s",
+          2
+        ],
+        [
+          "s",
+          4
+        ],
+        [
+          "s",
+          8
+        ]
+      ],
+      "pa_phi": -0.10273978709046468,
+      "pa_labels": [
+        [
+          "g",
+          15
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 1,
+      "h6_set": false,
+      "h6_phi": false,
+      "h7_in": false,
+      "h7_phi": false,
+      "pyphi_is_scut_all": true,
+      "p1_formula": -0.10273978709046468,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "2of4",
+      "state": "B",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 5.551115123125783e-17,
+      "eff_state": "01111",
+      "cause_state": "01111",
+      "a_derived": 0,
+      "phi": 0.0026608715008265165,
+      "pred_phi": 0.002660871500826516,
+      "derived_phi": 0.0026608715008265165,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.002660871500826516,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.2902446010779187,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "2of4",
+      "state": "B",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "01111",
+      "cause_state": "01111",
+      "a_derived": 0,
+      "phi": 0.004698441589999109,
+      "pred_phi": 0.004698441589999109,
+      "derived_phi": 0.004698441589999109,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.004698441589999109,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.36466383862511,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "2of4",
+      "state": "B",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 3.3306690738754696e-16,
+      "ii_c_err": 8.326672684688674e-17,
+      "eff_state": "01111",
+      "cause_state": "01111",
+      "a_derived": 0,
+      "phi": 0.002215582577224561,
+      "pred_phi": 0.0022155825772245618,
+      "derived_phi": 0.0022155825772245613,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0022155825772245618,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.106500977358789,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "2of4",
+      "state": "C",
+      "tag": "onset-5e-6",
+      "eta": 0.45180347105292973,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 1.249000902703301e-16,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.005812841889471565,
+      "pred_phi": 0.005812841889471568,
+      "derived_phi": 0.005812841889471567,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.005812841889471568,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.1027605572727805,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "2of4",
+      "state": "C",
+      "tag": "onset+5e-6",
+      "eta": 0.4518134710529297,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 3.3306690738754696e-16,
+      "ii_c_err": 0.0,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.005811524812972504,
+      "pred_phi": 0.005811524812972504,
+      "derived_phi": 0.005811524812972504,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.005811524812972504,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.10273978709046468,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "2of4",
+      "state": "C",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 2.7755575615628914e-16,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.029269586509091675,
+      "pred_phi": 0.02926958650909168,
+      "derived_phi": 0.02926958650909168,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.02926958650909168,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.2902446010779187,
+      "above": false,
+      "cause_bound": false
+    },
+    {
+      "rule": "2of4",
+      "state": "C",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.0328376309629599,
+      "pred_phi": 0.0328376309629599,
+      "derived_phi": 0.0328376309629599,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0328376309629599,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.36466383862511,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "2of4",
+      "state": "C",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-16,
+      "ii_c_err": 1.1102230246251565e-16,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.0060510237641344744,
+      "pred_phi": 0.006051023764134471,
+      "derived_phi": 0.0060510237641344744,
+      "pred_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.006051023764134471,
+      "pa_labels": [
+        [
+          "out",
+          1
+        ],
+        [
+          "g",
+          1
+        ],
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 4,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 4,
+      "n_derived": 4,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.106500977358789,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "2of4",
+      "state": "O",
+      "tag": "onset-5e-6",
+      "eta": 0.45180347105292973,
+      "n": 4,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 3.3306690738754696e-16,
+      "ii_c_err": 1.249000902703301e-16,
+      "eff_state": "00000",
+      "cause_state": "00000",
+      "a_derived": 0
+    },
+    {
+      "rule": "2of4",
+      "state": "O",
+      "tag": "onset+5e-6",
+      "eta": 0.4518134710529297,
+      "n": 4,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-16,
+      "ii_c_err": 0.0,
+      "eff_state": "10000",
+      "cause_state": "00000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w211q2",
+      "state": "A",
+      "tag": "onset-5e-6",
+      "eta": 0.4599246292023957,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 8.326672684688674e-17,
+      "eff_state": "1111",
+      "cause_state": "1111",
+      "a_derived": 1,
+      "phi": 0.0056115409172615175,
+      "pred_phi": 0.005611540917261558,
+      "derived_phi": 0.005611540917261559,
+      "pred_labels": [
+        [
+          "out",
+          6
+        ]
+      ],
+      "pa_phi": 0.005611540917261558,
+      "pa_labels": [
+        [
+          "out",
+          6
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.07026969999661282,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w211q2",
+      "state": "A",
+      "tag": "onset+5e-6",
+      "eta": 0.45993462920239564,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-16,
+      "ii_c_err": 1.6653345369377348e-16,
+      "eff_state": "1111",
+      "cause_state": "1111",
+      "a_derived": 1,
+      "phi": 0.0056101907738332615,
+      "pred_phi": 0.005610190773833264,
+      "derived_phi": 0.005610190773833263,
+      "pred_labels": [
+        [
+          "out",
+          6
+        ]
+      ],
+      "pa_phi": 0.005610190773833264,
+      "pa_labels": [
+        [
+          "out",
+          6
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.07025273046423067,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "w211q2",
+      "state": "A",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 5.551115123125783e-17,
+      "eff_state": "1111",
+      "cause_state": "1111",
+      "a_derived": 1,
+      "phi": 0.021245861778003673,
+      "pred_phi": 0.02124586177800367,
+      "derived_phi": 0.021245861778003677,
+      "pred_labels": [
+        [
+          "out",
+          6
+        ]
+      ],
+      "pa_phi": 0.02124586177800367,
+      "pa_labels": [
+        [
+          "out",
+          6
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.31893021797376875,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w211q2",
+      "state": "A",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "1111",
+      "cause_state": "1111",
+      "a_derived": 1,
+      "phi": 0.023592708979212597,
+      "pred_phi": 0.023592708979212597,
+      "derived_phi": 0.023592708979212597,
+      "pred_labels": [
+        [
+          "out",
+          6
+        ]
+      ],
+      "pa_phi": 0.023592708979212597,
+      "pa_labels": [
+        [
+          "out",
+          6
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.31884392261612127,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w211q2",
+      "state": "A",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 5.551115123125783e-17,
+      "eff_state": "1111",
+      "cause_state": "1111",
+      "a_derived": 1,
+      "phi": 0.006936858180637115,
+      "pred_phi": 0.006936858180637117,
+      "derived_phi": 0.006936858180637115,
+      "pred_labels": [
+        [
+          "out",
+          6
+        ]
+      ],
+      "pa_phi": 0.006936858180637117,
+      "pa_labels": [
+        [
+          "out",
+          6
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.08695214438868934,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w211q2",
+      "state": "B",
+      "tag": "onset-5e-6",
+      "eta": 0.4599246292023957,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-16,
+      "ii_c_err": 8.326672684688674e-17,
+      "eff_state": "0111",
+      "cause_state": "0111",
+      "a_derived": 0,
+      "phi": 0.0056115409172615175,
+      "pred_phi": 0.005611540917261558,
+      "derived_phi": 0.005611540917261559,
+      "pred_labels": [
+        [
+          "out",
+          6
+        ]
+      ],
+      "pa_phi": 0.005611540917261558,
+      "pa_labels": [
+        [
+          "out",
+          6
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.07026969999661282,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w211q2",
+      "state": "B",
+      "tag": "onset+5e-6",
+      "eta": 0.45993462920239564,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 1.6653345369377348e-16,
+      "eff_state": "1111",
+      "cause_state": "0111",
+      "a_derived": 1,
+      "phi": -0.07025273046423079,
+      "pred_phi": -0.0443651251017271,
+      "derived_phi": -0.07025273046423078,
+      "pred_labels": [
+        [
+          "s",
+          1
+        ]
+      ],
+      "pa_phi": -0.07025273046423078,
+      "pa_labels": [
+        [
+          "g",
+          7
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": false,
+      "h6_phi": false,
+      "h7_in": false,
+      "h7_phi": false,
+      "pyphi_is_scut_all": true,
+      "p1_formula": -0.07025273046423067,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "w211q2",
+      "state": "B",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 5.551115123125783e-17,
+      "eff_state": "0111",
+      "cause_state": "0111",
+      "a_derived": 0,
+      "phi": 0.021245861778003673,
+      "pred_phi": 0.02124586177800367,
+      "derived_phi": 0.021245861778003677,
+      "pred_labels": [
+        [
+          "out",
+          6
+        ]
+      ],
+      "pa_phi": 0.02124586177800367,
+      "pa_labels": [
+        [
+          "out",
+          6
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.31893021797376875,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w211q2",
+      "state": "B",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "0111",
+      "cause_state": "0111",
+      "a_derived": 0,
+      "phi": 0.023592708979212597,
+      "pred_phi": 0.023592708979212597,
+      "derived_phi": 0.023592708979212597,
+      "pred_labels": [
+        [
+          "out",
+          6
+        ]
+      ],
+      "pa_phi": 0.023592708979212597,
+      "pa_labels": [
+        [
+          "out",
+          6
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.31884392261612127,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w211q2",
+      "state": "B",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 3.3306690738754696e-16,
+      "ii_c_err": 5.551115123125783e-17,
+      "eff_state": "0111",
+      "cause_state": "0111",
+      "a_derived": 0,
+      "phi": 0.006936858180637115,
+      "pred_phi": 0.006936858180637117,
+      "derived_phi": 0.006936858180637115,
+      "pred_labels": [
+        [
+          "out",
+          6
+        ]
+      ],
+      "pa_phi": 0.006936858180637117,
+      "pa_labels": [
+        [
+          "out",
+          6
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.08695214438868934,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w211q2",
+      "state": "C",
+      "tag": "onset-5e-6",
+      "eta": 0.4599246292023957,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 8.326672684688674e-17,
+      "eff_state": "1000",
+      "cause_state": "1000",
+      "a_derived": 1,
+      "phi": 0.004843933387083165,
+      "pred_phi": 0.004843933387083166,
+      "derived_phi": 0.004843933387083119,
+      "pred_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ]
+      ],
+      "pa_phi": 0.004843933387083166,
+      "pa_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.07026969999661282,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w211q2",
+      "state": "C",
+      "tag": "onset+5e-6",
+      "eta": 0.45993462920239564,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-16,
+      "ii_c_err": 0.0,
+      "eff_state": "1000",
+      "cause_state": "1000",
+      "a_derived": 1,
+      "phi": 0.004842727828658305,
+      "pred_phi": 0.004842727828658305,
+      "derived_phi": 0.004842727828658307,
+      "pred_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ]
+      ],
+      "pa_phi": 0.004842727828658305,
+      "pa_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.07025273046423067,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "w211q2",
+      "state": "C",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 2.220446049250313e-16,
+      "eff_state": "1000",
+      "cause_state": "1000",
+      "a_derived": 1,
+      "phi": 0.02205788581875186,
+      "pred_phi": 0.022057885818751864,
+      "derived_phi": 0.02205788581875186,
+      "pred_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ]
+      ],
+      "pa_phi": 0.022057885818751864,
+      "pa_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.31893021797376875,
+      "above": false,
+      "cause_bound": false
+    },
+    {
+      "rule": "w211q2",
+      "state": "C",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "1000",
+      "cause_state": "1000",
+      "a_derived": 1,
+      "phi": 0.023328673488495558,
+      "pred_phi": 0.023328673488495558,
+      "derived_phi": 0.023328673488495558,
+      "pred_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ]
+      ],
+      "pa_phi": 0.023328673488495558,
+      "pa_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.31884392261612127,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w211q2",
+      "state": "C",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 3,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 2.220446049250313e-16,
+      "eff_state": "1000",
+      "cause_state": "1000",
+      "a_derived": 1,
+      "phi": 0.006036680149734467,
+      "pred_phi": 0.0060366801497344635,
+      "derived_phi": 0.006036680149734465,
+      "pred_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ]
+      ],
+      "pa_phi": 0.0060366801497344635,
+      "pa_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.08695214438868934,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w211q2",
+      "state": "O",
+      "tag": "onset-5e-6",
+      "eta": 0.4599246292023957,
+      "n": 3,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-16,
+      "ii_c_err": 8.326672684688674e-17,
+      "eff_state": "0000",
+      "cause_state": "0000",
+      "a_derived": 0
+    },
+    {
+      "rule": "w211q2",
+      "state": "O",
+      "tag": "onset+5e-6",
+      "eta": 0.45993462920239564,
+      "n": 3,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 0.0,
+      "eff_state": "1000",
+      "cause_state": "0000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w2111q2",
+      "state": "A",
+      "tag": "onset-5e-6",
+      "eta": 0.4267124575452917,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.0018565854187283716,
+      "pred_phi": 0.0018565854187283716,
+      "derived_phi": 0.0018565854187283716,
+      "pred_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0018565854187283716,
+      "pa_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.13322155770853036,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w2111q2",
+      "state": "A",
+      "tag": "onset+5e-6",
+      "eta": 0.42672245754529164,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 8.881784197001252e-16,
+      "ii_c_err": 6.938893903907228e-17,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.0018563850737696173,
+      "pred_phi": 0.0018563850737695728,
+      "derived_phi": 0.0018563850737695728,
+      "pred_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0018563850737695728,
+      "pa_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.13320359939445323,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "w2111q2",
+      "state": "A",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 4.163336342344337e-17,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.0016204783023022063,
+      "pred_phi": 0.0016204783023022061,
+      "derived_phi": 0.0016204783023022063,
+      "pred_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0016204783023022061,
+      "pa_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.3821285945004075,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w2111q2",
+      "state": "A",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.0028526958964054105,
+      "pred_phi": 0.0028526958964054105,
+      "derived_phi": 0.0028526958964054105,
+      "pred_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0028526958964054105,
+      "pa_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.3783403242581671,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w2111q2",
+      "state": "A",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 5.551115123125783e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.0013483080338396395,
+      "pred_phi": 0.0013483080338396397,
+      "derived_phi": 0.001348308033839639,
+      "pred_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0013483080338396397,
+      "pa_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.09104702025881933,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "w2111q2",
+      "state": "B",
+      "tag": "onset-5e-6",
+      "eta": 0.4267124575452917,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "01111",
+      "cause_state": "01111",
+      "a_derived": 0,
+      "phi": 0.0018565854187283716,
+      "pred_phi": 0.0018565854187283716,
+      "derived_phi": 0.0018565854187283716,
+      "pred_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0018565854187283716,
+      "pa_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.13322155770853036,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w2111q2",
+      "state": "B",
+      "tag": "onset+5e-6",
+      "eta": 0.42672245754529164,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 6.938893903907228e-17,
+      "eff_state": "11111",
+      "cause_state": "01111",
+      "a_derived": 1,
+      "phi": -0.13320359939445275,
+      "pred_phi": -0.06228316718536306,
+      "derived_phi": -0.13320359939445287,
+      "pred_labels": [
+        [
+          "s",
+          1
+        ]
+      ],
+      "pa_phi": -0.13320359939445287,
+      "pa_labels": [
+        [
+          "g",
+          15
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": false,
+      "h6_phi": false,
+      "h7_in": false,
+      "h7_phi": false,
+      "pyphi_is_scut_all": true,
+      "p1_formula": -0.13320359939445323,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "w2111q2",
+      "state": "B",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.3322676295501878e-15,
+      "ii_c_err": 4.163336342344337e-17,
+      "eff_state": "01111",
+      "cause_state": "01111",
+      "a_derived": 0,
+      "phi": 0.0016204783023022063,
+      "pred_phi": 0.0016204783023022061,
+      "derived_phi": 0.0016204783023022063,
+      "pred_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0016204783023022061,
+      "pa_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.3821285945004075,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w2111q2",
+      "state": "B",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "01111",
+      "cause_state": "01111",
+      "a_derived": 0,
+      "phi": 0.0028526958964054105,
+      "pred_phi": 0.0028526958964054105,
+      "derived_phi": 0.0028526958964054105,
+      "pred_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0028526958964054105,
+      "pa_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.3783403242581671,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w2111q2",
+      "state": "B",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 5.551115123125783e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "11111",
+      "cause_state": "01111",
+      "a_derived": 1,
+      "phi": -0.0910470202588197,
+      "pred_phi": -0.040612027365360896,
+      "derived_phi": -0.0910470202588197,
+      "pred_labels": [
+        [
+          "s",
+          1
+        ]
+      ],
+      "pa_phi": -0.0910470202588197,
+      "pa_labels": [
+        [
+          "g",
+          15
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": false,
+      "h6_phi": false,
+      "h7_in": false,
+      "h7_phi": false,
+      "pyphi_is_scut_all": true,
+      "p1_formula": -0.09104702025881933,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "w2111q2",
+      "state": "C",
+      "tag": "onset-5e-6",
+      "eta": 0.4267124575452917,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 5.551115123125783e-17,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.007641210867947893,
+      "pred_phi": 0.007641210867947891,
+      "derived_phi": 0.007641210867947893,
+      "pred_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.007641210867947891,
+      "pa_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.13322155770853036,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w2111q2",
+      "state": "C",
+      "tag": "onset+5e-6",
+      "eta": 0.42672245754529164,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 8.881784197001252e-16,
+      "ii_c_err": 1.942890293094024e-16,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.007640055581781126,
+      "pred_phi": 0.0076400555817811855,
+      "derived_phi": 0.00764005558178118,
+      "pred_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0076400555817811855,
+      "pa_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.13320359939445323,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "w2111q2",
+      "state": "C",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 5.551115123125783e-16,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.019445739627626468,
+      "pred_phi": 0.01944573962762647,
+      "derived_phi": 0.01944573962762647,
+      "pred_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.01944573962762647,
+      "pa_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.3821285945004075,
+      "above": false,
+      "cause_bound": false
+    },
+    {
+      "rule": "w2111q2",
+      "state": "C",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.026882666243803324,
+      "pred_phi": 0.026882666243803324,
+      "derived_phi": 0.026882666243803324,
+      "pred_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.026882666243803324,
+      "pa_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.3783403242581671,
+      "above": false,
+      "cause_bound": false
+    },
+    {
+      "rule": "w2111q2",
+      "state": "C",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 5.551115123125783e-16,
+      "ii_c_err": 1.5265566588595902e-16,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.0050185184624388654,
+      "pred_phi": 0.005018518462438862,
+      "derived_phi": 0.0050185184624388654,
+      "pred_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.005018518462438862,
+      "pa_labels": [
+        [
+          "out",
+          2
+        ],
+        [
+          "g",
+          2
+        ],
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 3,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 3,
+      "n_derived": 3,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.09104702025881933,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "w2111q2",
+      "state": "O",
+      "tag": "onset-5e-6",
+      "eta": 0.4267124575452917,
+      "n": 4,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 5.551115123125783e-17,
+      "eff_state": "00000",
+      "cause_state": "00000",
+      "a_derived": 0
+    },
+    {
+      "rule": "w2111q2",
+      "state": "O",
+      "tag": "onset+5e-6",
+      "eta": 0.42672245754529164,
+      "n": 4,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 1.942890293094024e-16,
+      "eff_state": "10000",
+      "cause_state": "00000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w3211q2",
+      "state": "A",
+      "tag": "onset-5e-6",
+      "eta": 0.39524000063911463,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 8.881784197001252e-16,
+      "ii_c_err": 8.326672684688674e-17,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.002026800237474276,
+      "pred_phi": 0.002026800237474277,
+      "derived_phi": 0.0020268002374742764,
+      "pred_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "pa_phi": 0.002026800237474277,
+      "pa_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.1609924267301895,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q2",
+      "state": "A",
+      "tag": "onset+5e-6",
+      "eta": 0.3952500006391146,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.0020266900169168462,
+      "pred_phi": 0.002026690016916824,
+      "derived_phi": 0.0020266900169168245,
+      "pred_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "pa_phi": 0.002026690016916824,
+      "pa_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.16097658161757505,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q2",
+      "state": "A",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.001186175612442967,
+      "pred_phi": 0.0011861756124429425,
+      "derived_phi": 0.0011861756124429427,
+      "pred_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "pa_phi": 0.0011861756124429425,
+      "pa_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.4311602265753822,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q2",
+      "state": "A",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 0.0,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.002189568519168708,
+      "pred_phi": 0.002189568519168708,
+      "derived_phi": 0.002189568519168708,
+      "pred_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "pa_phi": 0.002189568519168708,
+      "pa_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.3694170085345555,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q2",
+      "state": "A",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 4.163336342344337e-17,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.0011871831733801222,
+      "pred_phi": 0.0011871831733801224,
+      "derived_phi": 0.0011871831733801222,
+      "pred_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "pa_phi": 0.0011871831733801224,
+      "pa_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.07491300452349503,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q2",
+      "state": "B",
+      "tag": "onset-5e-6",
+      "eta": 0.39524000063911463,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 9.992007221626409e-16,
+      "ii_c_err": 8.326672684688674e-17,
+      "eff_state": "01111",
+      "cause_state": "01111",
+      "a_derived": 0,
+      "phi": 0.002026800237474276,
+      "pred_phi": 0.002026800237474277,
+      "derived_phi": 0.0020268002374742764,
+      "pred_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "pa_phi": 0.002026800237474277,
+      "pa_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.1609924267301895,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q2",
+      "state": "B",
+      "tag": "onset+5e-6",
+      "eta": 0.3952500006391146,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "11111",
+      "cause_state": "01111",
+      "a_derived": 1,
+      "phi": -0.16097658161757478,
+      "pred_phi": -0.0742783403259071,
+      "derived_phi": -0.16097658161757505,
+      "pred_labels": [
+        [
+          "s",
+          1
+        ],
+        [
+          "s",
+          2
+        ]
+      ],
+      "pa_phi": -0.16097658161757505,
+      "pa_labels": [
+        [
+          "g",
+          15
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 1,
+      "h6_set": false,
+      "h6_phi": false,
+      "h7_in": false,
+      "h7_phi": false,
+      "pyphi_is_scut_all": true,
+      "p1_formula": -0.16097658161757505,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "w3211q2",
+      "state": "B",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 8.881784197001252e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "01111",
+      "cause_state": "01111",
+      "a_derived": 0,
+      "phi": 0.001186175612442967,
+      "pred_phi": 0.0011861756124429425,
+      "derived_phi": 0.0011861756124429427,
+      "pred_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "pa_phi": 0.0011861756124429425,
+      "pa_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.4311602265753822,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q2",
+      "state": "B",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "01111",
+      "cause_state": "01111",
+      "a_derived": 0,
+      "phi": 0.002189568519168708,
+      "pred_phi": 0.002189568519168708,
+      "derived_phi": 0.002189568519168708,
+      "pred_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "pa_phi": 0.002189568519168708,
+      "pa_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.3694170085345555,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q2",
+      "state": "B",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 3.3306690738754696e-16,
+      "ii_c_err": 4.163336342344337e-17,
+      "eff_state": "11111",
+      "cause_state": "01111",
+      "a_derived": 1,
+      "phi": -0.07491300452349542,
+      "pred_phi": -0.031191464064944906,
+      "derived_phi": -0.07491300452349542,
+      "pred_labels": [
+        [
+          "s",
+          1
+        ],
+        [
+          "s",
+          2
+        ]
+      ],
+      "pa_phi": -0.07491300452349542,
+      "pa_labels": [
+        [
+          "g",
+          15
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 1,
+      "h6_set": false,
+      "h6_phi": false,
+      "h7_in": false,
+      "h7_phi": false,
+      "pyphi_is_scut_all": true,
+      "p1_formula": -0.07491300452349503,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "w3211q2",
+      "state": "C",
+      "tag": "onset-5e-6",
+      "eta": 0.39524000063911463,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 8.881784197001252e-16,
+      "ii_c_err": 4.996003610813204e-16,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.007467167752867565,
+      "pred_phi": 0.007467167752867492,
+      "derived_phi": 0.007467167752867529,
+      "pred_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.007467167752867492,
+      "pa_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.1609924267301895,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q2",
+      "state": "C",
+      "tag": "onset+5e-6",
+      "eta": 0.3952500006391146,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 4.440892098500626e-16,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.007466385334463808,
+      "pred_phi": 0.007466385334463786,
+      "derived_phi": 0.007466385334463808,
+      "pred_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.007466385334463786,
+      "pa_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.16097658161757505,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q2",
+      "state": "C",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 6.661338147750939e-16,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.015420282961758567,
+      "pred_phi": 0.015420282961758253,
+      "derived_phi": 0.015420282961758253,
+      "pred_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "pa_phi": 0.015420282961758253,
+      "pa_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.4311602265753822,
+      "above": false,
+      "cause_bound": false
+    },
+    {
+      "rule": "w3211q2",
+      "state": "C",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 0.0,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.028464390749193203,
+      "pred_phi": 0.028464390749193203,
+      "derived_phi": 0.028464390749193203,
+      "pred_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "pa_phi": 0.028464390749193203,
+      "pa_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.3694170085345555,
+      "above": false,
+      "cause_bound": false
+    },
+    {
+      "rule": "w3211q2",
+      "state": "C",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 1.942890293094024e-16,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.0033201740823539565,
+      "pred_phi": 0.003320174082353954,
+      "derived_phi": 0.0033201740823539574,
+      "pred_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.003320174082353954,
+      "pa_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.07491300452349503,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q2",
+      "state": "O",
+      "tag": "onset-5e-6",
+      "eta": 0.39524000063911463,
+      "n": 4,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 9.992007221626409e-16,
+      "ii_c_err": 4.996003610813204e-16,
+      "eff_state": "00000",
+      "cause_state": "00000",
+      "a_derived": 0
+    },
+    {
+      "rule": "w3211q2",
+      "state": "O",
+      "tag": "onset+5e-6",
+      "eta": 0.3952500006391146,
+      "n": 4,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-16,
+      "ii_c_err": 4.440892098500626e-16,
+      "eff_state": "10000",
+      "cause_state": "00000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w3211q3",
+      "state": "A",
+      "tag": "onset-5e-6",
+      "eta": 0.4420884769271164,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-16,
+      "ii_c_err": 4.163336342344337e-17,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.0008316676733669666,
+      "pred_phi": 0.0008316676733669667,
+      "derived_phi": 0.0008316676733669667,
+      "pred_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0008316676733669667,
+      "pa_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.10275880877694105,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q3",
+      "state": "A",
+      "tag": "onset+5e-6",
+      "eta": 0.44209847692711635,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 6.938893903907228e-17,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.000831546320680074,
+      "pred_phi": 0.0008315463206800961,
+      "derived_phi": 0.0008315463206800961,
+      "pred_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0008315463206800961,
+      "pa_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.10274153561143383,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q3",
+      "state": "A",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 5.551115123125783e-17,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.0008809413403086368,
+      "pred_phi": 0.0008809413403086085,
+      "derived_phi": 0.0008809413403086087,
+      "pred_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0008809413403086085,
+      "pa_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.35053080244946927,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q3",
+      "state": "A",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.001546772531115242,
+      "pred_phi": 0.001546772531115242,
+      "derived_phi": 0.001546772531115242,
+      "pred_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.001546772531115242,
+      "pa_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.34864632036119375,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q3",
+      "state": "A",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 8.326672684688674e-17,
+      "eff_state": "11111",
+      "cause_state": "11111",
+      "a_derived": 1,
+      "phi": 0.0007330989349238582,
+      "pred_phi": 0.0007330989349238586,
+      "derived_phi": 0.0007330989349238584,
+      "pred_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0007330989349238586,
+      "pa_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.08902489061067047,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q3",
+      "state": "B",
+      "tag": "onset-5e-6",
+      "eta": 0.4420884769271164,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 4.163336342344337e-17,
+      "eff_state": "01111",
+      "cause_state": "01111",
+      "a_derived": 0,
+      "phi": 0.0008316676733669666,
+      "pred_phi": 0.0008316676733669667,
+      "derived_phi": 0.0008316676733669667,
+      "pred_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0008316676733669667,
+      "pa_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.10275880877694105,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q3",
+      "state": "B",
+      "tag": "onset+5e-6",
+      "eta": 0.44209847692711635,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 6.938893903907228e-17,
+      "eff_state": "11111",
+      "cause_state": "01111",
+      "a_derived": 1,
+      "phi": -0.10274153561143383,
+      "pred_phi": -0.056266954145170904,
+      "derived_phi": -0.10274153561143383,
+      "pred_labels": [
+        [
+          "s",
+          1
+        ]
+      ],
+      "pa_phi": -0.10274153561143383,
+      "pa_labels": [
+        [
+          "g",
+          15
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": false,
+      "h6_phi": false,
+      "h7_in": false,
+      "h7_phi": false,
+      "pyphi_is_scut_all": true,
+      "p1_formula": -0.10274153561143383,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "w3211q3",
+      "state": "B",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 5.551115123125783e-17,
+      "eff_state": "01111",
+      "cause_state": "01111",
+      "a_derived": 0,
+      "phi": 0.0008809413403086368,
+      "pred_phi": 0.0008809413403086085,
+      "derived_phi": 0.0008809413403086087,
+      "pred_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.0008809413403086085,
+      "pa_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.35053080244946927,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q3",
+      "state": "B",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "01111",
+      "cause_state": "01111",
+      "a_derived": 0,
+      "phi": 0.001546772531115242,
+      "pred_phi": 0.001546772531115242,
+      "derived_phi": 0.001546772531115242,
+      "pred_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "out",
+          8
+        ]
+      ],
+      "pa_phi": 0.001546772531115242,
+      "pa_labels": [
+        [
+          "out",
+          4
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "out",
+          8
+        ],
+        [
+          "g",
+          8
+        ]
+      ],
+      "n_pa": 2,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 2,
+      "n_derived": 2,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.34864632036119375,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q3",
+      "state": "B",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 8.326672684688674e-17,
+      "eff_state": "11111",
+      "cause_state": "01111",
+      "a_derived": 1,
+      "phi": -0.0890248906106707,
+      "pred_phi": -0.04817804400446862,
+      "derived_phi": -0.08902489061067059,
+      "pred_labels": [
+        [
+          "s",
+          1
+        ]
+      ],
+      "pa_phi": -0.08902489061067059,
+      "pa_labels": [
+        [
+          "g",
+          15
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": false,
+      "h6_phi": false,
+      "h7_in": false,
+      "h7_phi": false,
+      "pyphi_is_scut_all": true,
+      "p1_formula": -0.08902489061067047,
+      "above": true,
+      "cause_bound": false
+    },
+    {
+      "rule": "w3211q3",
+      "state": "C",
+      "tag": "onset-5e-6",
+      "eta": 0.4420884769271164,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.004447233997272556,
+      "pred_phi": 0.004447233997272533,
+      "derived_phi": 0.004447233997272508,
+      "pred_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "pa_phi": 0.004447233997272533,
+      "pa_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.10275880877694105,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q3",
+      "state": "C",
+      "tag": "onset+5e-6",
+      "eta": 0.44209847692711635,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 0.0,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.004446432155237555,
+      "pred_phi": 0.004446432155237579,
+      "derived_phi": 0.004446432155237579,
+      "pred_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "pa_phi": 0.004446432155237579,
+      "pa_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.10274153561143383,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q3",
+      "state": "C",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 1.6653345369377348e-16,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.018058982511303064,
+      "pred_phi": 0.01805898251130312,
+      "derived_phi": 0.018058982511303064,
+      "pred_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "pa_phi": 0.01805898251130312,
+      "pa_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.35053080244946927,
+      "above": false,
+      "cause_bound": false
+    },
+    {
+      "rule": "w3211q3",
+      "state": "C",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.01769453173440945,
+      "pred_phi": 0.01769453173440945,
+      "derived_phi": 0.01769453173440945,
+      "pred_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "pa_phi": 0.01769453173440945,
+      "pa_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.34864632036119375,
+      "above": false,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q3",
+      "state": "C",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 4,
+      "do_sia": true,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 1.3877787807814457e-16,
+      "eff_state": "10000",
+      "cause_state": "10000",
+      "a_derived": 1,
+      "phi": 0.0038152719993504148,
+      "pred_phi": 0.003815271999350412,
+      "derived_phi": 0.003815271999350414,
+      "pred_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "pa_phi": 0.003815271999350412,
+      "pa_labels": [
+        [
+          "out",
+          12
+        ]
+      ],
+      "n_pa": 1,
+      "h6a_set": true,
+      "h6a_phi": true,
+      "h7a_in": true,
+      "h7a_phi": true,
+      "n_pred": 1,
+      "n_derived": 1,
+      "h6_set": true,
+      "h6_phi": true,
+      "h7_in": true,
+      "h7_phi": true,
+      "pyphi_is_scut_all": false,
+      "p1_formula": -0.08902489061067047,
+      "above": true,
+      "cause_bound": true
+    },
+    {
+      "rule": "w3211q3",
+      "state": "O",
+      "tag": "onset-5e-6",
+      "eta": 0.4420884769271164,
+      "n": 4,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "00000",
+      "cause_state": "00000",
+      "a_derived": 0
+    },
+    {
+      "rule": "w3211q3",
+      "state": "O",
+      "tag": "onset+5e-6",
+      "eta": 0.44209847692711635,
+      "n": 4,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "10000",
+      "cause_state": "00000",
+      "a_derived": 1
+    },
+    {
+      "rule": "1of5",
+      "state": "A",
+      "tag": "onset-5e-6",
+      "eta": 0.29164282507049294,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 2.0816681711721685e-17,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "1of5",
+      "state": "A",
+      "tag": "onset+5e-6",
+      "eta": 0.2916528250704929,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 8.881784197001252e-16,
+      "ii_c_err": 2.0816681711721685e-17,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "1of5",
+      "state": "A",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 8.881784197001252e-16,
+      "ii_c_err": 2.0816681711721685e-17,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "1of5",
+      "state": "A",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "1of5",
+      "state": "A",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 1.3877787807814457e-17,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "1of5",
+      "state": "B",
+      "tag": "onset-5e-6",
+      "eta": 0.29164282507049294,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.4424906541753444e-15,
+      "ii_c_err": 2.0816681711721685e-17,
+      "eff_state": "011111",
+      "cause_state": "011111",
+      "a_derived": 0
+    },
+    {
+      "rule": "1of5",
+      "state": "B",
+      "tag": "onset+5e-6",
+      "eta": 0.2916528250704929,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.2212453270876722e-15,
+      "ii_c_err": 2.0816681711721685e-17,
+      "eff_state": "111111",
+      "cause_state": "011111",
+      "a_derived": 1
+    },
+    {
+      "rule": "1of5",
+      "state": "B",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-15,
+      "ii_c_err": 2.0816681711721685e-17,
+      "eff_state": "011111",
+      "cause_state": "011111",
+      "a_derived": 0
+    },
+    {
+      "rule": "1of5",
+      "state": "B",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "011111",
+      "cause_state": "011111",
+      "a_derived": 0
+    },
+    {
+      "rule": "1of5",
+      "state": "B",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 3.3306690738754696e-16,
+      "ii_c_err": 1.3877787807814457e-17,
+      "eff_state": "111111",
+      "cause_state": "011111",
+      "a_derived": 1
+    },
+    {
+      "rule": "1of5",
+      "state": "C",
+      "tag": "onset-5e-6",
+      "eta": 0.29164282507049294,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 8.43769498715119e-15,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "1of5",
+      "state": "C",
+      "tag": "onset+5e-6",
+      "eta": 0.2916528250704929,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 8.881784197001252e-16,
+      "ii_c_err": 1.0103029524088925e-14,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "1of5",
+      "state": "C",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 8.881784197001252e-16,
+      "ii_c_err": 1.1546319456101628e-14,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "1of5",
+      "state": "C",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "1of5",
+      "state": "C",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 1.2351231148954867e-15,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "1of5",
+      "state": "O",
+      "tag": "onset-5e-6",
+      "eta": 0.29164282507049294,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.4424906541753444e-15,
+      "ii_c_err": 8.43769498715119e-15,
+      "eff_state": "000000",
+      "cause_state": "000000",
+      "a_derived": 0
+    },
+    {
+      "rule": "1of5",
+      "state": "O",
+      "tag": "onset+5e-6",
+      "eta": 0.2916528250704929,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.2212453270876722e-15,
+      "ii_c_err": 1.0103029524088925e-14,
+      "eff_state": "100000",
+      "cause_state": "000000",
+      "a_derived": 1
+    },
+    {
+      "rule": "2of5",
+      "state": "A",
+      "tag": "onset-5e-6",
+      "eta": 0.4167678299194239,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-15,
+      "ii_c_err": 5.551115123125783e-17,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "2of5",
+      "state": "A",
+      "tag": "onset+5e-6",
+      "eta": 0.41677782991942386,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "2of5",
+      "state": "A",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 4.85722573273506e-17,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "2of5",
+      "state": "A",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "2of5",
+      "state": "A",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 3.469446951953614e-17,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "2of5",
+      "state": "B",
+      "tag": "onset-5e-6",
+      "eta": 0.4167678299194239,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.3322676295501878e-15,
+      "ii_c_err": 5.551115123125783e-17,
+      "eff_state": "011111",
+      "cause_state": "011111",
+      "a_derived": 0
+    },
+    {
+      "rule": "2of5",
+      "state": "B",
+      "tag": "onset+5e-6",
+      "eta": 0.41677782991942386,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 0.0,
+      "eff_state": "111111",
+      "cause_state": "011111",
+      "a_derived": 1
+    },
+    {
+      "rule": "2of5",
+      "state": "B",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.7763568394002505e-15,
+      "ii_c_err": 4.85722573273506e-17,
+      "eff_state": "011111",
+      "cause_state": "011111",
+      "a_derived": 0
+    },
+    {
+      "rule": "2of5",
+      "state": "B",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 0.0,
+      "eff_state": "011111",
+      "cause_state": "011111",
+      "a_derived": 0
+    },
+    {
+      "rule": "2of5",
+      "state": "B",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 3.469446951953614e-17,
+      "eff_state": "111111",
+      "cause_state": "011111",
+      "a_derived": 1
+    },
+    {
+      "rule": "2of5",
+      "state": "C",
+      "tag": "onset-5e-6",
+      "eta": 0.4167678299194239,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-15,
+      "ii_c_err": 2.498001805406602e-16,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "2of5",
+      "state": "C",
+      "tag": "onset+5e-6",
+      "eta": 0.41677782991942386,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 1.942890293094024e-16,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "2of5",
+      "state": "C",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 4.996003610813204e-16,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "2of5",
+      "state": "C",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "2of5",
+      "state": "C",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 5.551115123125783e-17,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "2of5",
+      "state": "O",
+      "tag": "onset-5e-6",
+      "eta": 0.4167678299194239,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.3322676295501878e-15,
+      "ii_c_err": 2.498001805406602e-16,
+      "eff_state": "000000",
+      "cause_state": "000000",
+      "a_derived": 0
+    },
+    {
+      "rule": "2of5",
+      "state": "O",
+      "tag": "onset+5e-6",
+      "eta": 0.41677782991942386,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 1.942890293094024e-16,
+      "eff_state": "100000",
+      "cause_state": "000000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q2",
+      "state": "A",
+      "tag": "onset-5e-6",
+      "eta": 0.3986287328657731,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-15,
+      "ii_c_err": 4.163336342344337e-17,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q2",
+      "state": "A",
+      "tag": "onset+5e-6",
+      "eta": 0.39863873286577306,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 2.0816681711721685e-17,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q2",
+      "state": "A",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 4.163336342344337e-17,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q2",
+      "state": "A",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q2",
+      "state": "A",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 3.3306690738754696e-16,
+      "ii_c_err": 1.3877787807814457e-17,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q2",
+      "state": "B",
+      "tag": "onset-5e-6",
+      "eta": 0.3986287328657731,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-15,
+      "ii_c_err": 4.163336342344337e-17,
+      "eff_state": "011111",
+      "cause_state": "011111",
+      "a_derived": 0
+    },
+    {
+      "rule": "w21111q2",
+      "state": "B",
+      "tag": "onset+5e-6",
+      "eta": 0.39863873286577306,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 2.0816681711721685e-17,
+      "eff_state": "111111",
+      "cause_state": "011111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q2",
+      "state": "B",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.3322676295501878e-15,
+      "ii_c_err": 4.163336342344337e-17,
+      "eff_state": "011111",
+      "cause_state": "011111",
+      "a_derived": 0
+    },
+    {
+      "rule": "w21111q2",
+      "state": "B",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 0.0,
+      "eff_state": "011111",
+      "cause_state": "011111",
+      "a_derived": 0
+    },
+    {
+      "rule": "w21111q2",
+      "state": "B",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-16,
+      "ii_c_err": 1.3877787807814457e-17,
+      "eff_state": "111111",
+      "cause_state": "011111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q2",
+      "state": "C",
+      "tag": "onset-5e-6",
+      "eta": 0.3986287328657731,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-15,
+      "ii_c_err": 3.885780586188048e-16,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q2",
+      "state": "C",
+      "tag": "onset+5e-6",
+      "eta": 0.39863873286577306,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 1.942890293094024e-16,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q2",
+      "state": "C",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 3.885780586188048e-16,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q2",
+      "state": "C",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q2",
+      "state": "C",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 3.3306690738754696e-16,
+      "ii_c_err": 1.249000902703301e-16,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q2",
+      "state": "O",
+      "tag": "onset-5e-6",
+      "eta": 0.3986287328657731,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-15,
+      "ii_c_err": 3.885780586188048e-16,
+      "eff_state": "000000",
+      "cause_state": "000000",
+      "a_derived": 0
+    },
+    {
+      "rule": "w21111q2",
+      "state": "O",
+      "tag": "onset+5e-6",
+      "eta": 0.39863873286577306,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 1.942890293094024e-16,
+      "eff_state": "100000",
+      "cause_state": "000000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q3",
+      "state": "A",
+      "tag": "onset-5e-6",
+      "eta": 0.4692443495748601,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q3",
+      "state": "A",
+      "tag": "onset+5e-6",
+      "eta": 0.46925434957486006,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 5.551115123125783e-16,
+      "ii_c_err": 4.85722573273506e-17,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q3",
+      "state": "A",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 6.661338147750939e-16,
+      "ii_c_err": 6.938893903907228e-17,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q3",
+      "state": "A",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q3",
+      "state": "A",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 6.661338147750939e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q3",
+      "state": "B",
+      "tag": "onset-5e-6",
+      "eta": 0.4692443495748601,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 5.551115123125783e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "011111",
+      "cause_state": "011111",
+      "a_derived": 0
+    },
+    {
+      "rule": "w21111q3",
+      "state": "B",
+      "tag": "onset+5e-6",
+      "eta": 0.46925434957486006,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 4.85722573273506e-17,
+      "eff_state": "111111",
+      "cause_state": "011111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q3",
+      "state": "B",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 8.881784197001252e-16,
+      "ii_c_err": 6.938893903907228e-17,
+      "eff_state": "011111",
+      "cause_state": "011111",
+      "a_derived": 0
+    },
+    {
+      "rule": "w21111q3",
+      "state": "B",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "011111",
+      "cause_state": "011111",
+      "a_derived": 0
+    },
+    {
+      "rule": "w21111q3",
+      "state": "B",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 6.661338147750939e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "011111",
+      "cause_state": "011111",
+      "a_derived": 0
+    },
+    {
+      "rule": "w21111q3",
+      "state": "C",
+      "tag": "onset-5e-6",
+      "eta": 0.4692443495748601,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q3",
+      "state": "C",
+      "tag": "onset+5e-6",
+      "eta": 0.46925434957486006,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 5.551115123125783e-16,
+      "ii_c_err": 4.85722573273506e-17,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q3",
+      "state": "C",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 6.661338147750939e-16,
+      "ii_c_err": 5.551115123125783e-17,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q3",
+      "state": "C",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q3",
+      "state": "C",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 6.661338147750939e-16,
+      "ii_c_err": 6.245004513516506e-17,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w21111q3",
+      "state": "O",
+      "tag": "onset-5e-6",
+      "eta": 0.4692443495748601,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 5.551115123125783e-16,
+      "ii_c_err": 2.7755575615628914e-17,
+      "eff_state": "000000",
+      "cause_state": "000000",
+      "a_derived": 0
+    },
+    {
+      "rule": "w21111q3",
+      "state": "O",
+      "tag": "onset+5e-6",
+      "eta": 0.46925434957486006,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 2.220446049250313e-16,
+      "ii_c_err": 4.85722573273506e-17,
+      "eff_state": "100000",
+      "cause_state": "000000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w22111q2",
+      "state": "A",
+      "tag": "onset-5e-6",
+      "eta": 0.37671362015614657,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w22111q2",
+      "state": "A",
+      "tag": "onset+5e-6",
+      "eta": 0.3767236201561465,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 1.3877787807814457e-17,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w22111q2",
+      "state": "A",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 8.881784197001252e-16,
+      "ii_c_err": 3.469446951953614e-17,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w22111q2",
+      "state": "A",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w22111q2",
+      "state": "A",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 2.0816681711721685e-17,
+      "eff_state": "111111",
+      "cause_state": "111111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w22111q2",
+      "state": "B",
+      "tag": "onset-5e-6",
+      "eta": 0.37671362015614657,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 6.661338147750939e-16,
+      "ii_c_err": 0.0,
+      "eff_state": "011111",
+      "cause_state": "011111",
+      "a_derived": 0
+    },
+    {
+      "rule": "w22111q2",
+      "state": "B",
+      "tag": "onset+5e-6",
+      "eta": 0.3767236201561465,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-16,
+      "ii_c_err": 1.3877787807814457e-17,
+      "eff_state": "111111",
+      "cause_state": "011111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w22111q2",
+      "state": "B",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 4.440892098500626e-16,
+      "ii_c_err": 3.469446951953614e-17,
+      "eff_state": "011111",
+      "cause_state": "011111",
+      "a_derived": 0
+    },
+    {
+      "rule": "w22111q2",
+      "state": "B",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "011111",
+      "cause_state": "011111",
+      "a_derived": 0
+    },
+    {
+      "rule": "w22111q2",
+      "state": "B",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-16,
+      "ii_c_err": 2.0816681711721685e-17,
+      "eff_state": "111111",
+      "cause_state": "011111",
+      "a_derived": 1
+    },
+    {
+      "rule": "w22111q2",
+      "state": "C",
+      "tag": "onset-5e-6",
+      "eta": 0.37671362015614657,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 3.0531133177191805e-16,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w22111q2",
+      "state": "C",
+      "tag": "onset+5e-6",
+      "eta": 0.3767236201561465,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 3.0531133177191805e-16,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w22111q2",
+      "state": "C",
+      "tag": "0.15",
+      "eta": 0.15,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 8.881784197001252e-16,
+      "ii_c_err": 5.551115123125783e-16,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w22111q2",
+      "state": "C",
+      "tag": "0.25",
+      "eta": 0.25,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 0.0,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w22111q2",
+      "state": "C",
+      "tag": "0.45",
+      "eta": 0.45,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 0.0,
+      "ii_c_err": 2.220446049250313e-16,
+      "eff_state": "100000",
+      "cause_state": "100000",
+      "a_derived": 1
+    },
+    {
+      "rule": "w22111q2",
+      "state": "O",
+      "tag": "onset-5e-6",
+      "eta": 0.37671362015614657,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 6.661338147750939e-16,
+      "ii_c_err": 3.0531133177191805e-16,
+      "eff_state": "000000",
+      "cause_state": "000000",
+      "a_derived": 0
+    },
+    {
+      "rule": "w22111q2",
+      "state": "O",
+      "tag": "onset+5e-6",
+      "eta": 0.3767236201561465,
+      "n": 5,
+      "do_sia": false,
+      "eff_ok": true,
+      "cause_ok": true,
+      "ii_e_err": 1.1102230246251565e-16,
+      "ii_c_err": 3.0531133177191805e-16,
+      "eff_state": "100000",
+      "cause_state": "000000",
+      "a_derived": 1
+    }
+  ]
+}

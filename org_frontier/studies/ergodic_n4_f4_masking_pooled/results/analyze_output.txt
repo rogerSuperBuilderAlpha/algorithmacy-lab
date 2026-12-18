@@ -1,0 +1,24 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+quick recompute: 3/3 rows match (first triadic row of seed 71, seed 89, seed 107)
+counts: seed71 877, seed89 2110, seed107 1800 triadic forms; attractor count and basin entropy recomputed from spec equal the CSV for all 4787; count - cycles = fixed points: PASS
+control #1469 (OLD): common set 2629 forms, 13 F4 levels, none +0.0406 F4-alone +0.0877 F4-alone - none +0.0471: PASS
+control #1471 (FRESH): common set 1566 forms, 12 F4 levels, none +0.0701 F4-alone +0.0722 F4-alone - none +0.0021: PASS
+bootstrap controls: Δ_FRESH interval +0.0021 [-0.0340, +0.0405] vs #1471 [-0.0340, +0.0405]: PASS; Δ_OLD interval +0.0471 [+0.0209, +0.0745] vs #1469 [+0.0209, +0.0745]: reproduced
+Δ_OLD (F4-alone - none) = +0.0471 [+0.0209, +0.0745]   Δ_FRESH = +0.0021 [-0.0340, +0.0405]
+(1) D = Δ_OLD - Δ_FRESH = +0.0450 [-0.0015, +0.0907] -> NOT_DISTINGUISHABLE
+    none_FRESH - none_OLD = +0.0295 [-0.0332, +0.0900]; F4-alone_FRESH - F4-alone_OLD = -0.0156 [-0.0873, +0.0561]
+(2) pooled with sample term, 4195 forms: within-sample none +0.0457, within-(sample, F4 level) +0.0850; Δ_pooled = +0.0393 [+0.0162, +0.0627] -> MASKING
+(3) permutation (sample label shuffled within F4 level, 2000 times): observed D +0.0450; p = 0.0375
+(4) rho(F4, Φ): OLD +0.4615 [+0.4300, +0.4918], FRESH +0.4486 [+0.4055, +0.4907], OLD - FRESH +0.0129 [-0.0365, +0.0647]
+    rho(F4, F6): OLD -0.0558 [-0.0942, -0.0177], FRESH -0.0112 [-0.0629, +0.0387], OLD - FRESH -0.0447 [-0.1096, +0.0199]
+(5) seed-term variant: 4077 forms (seed 71 671, seed 89 1840, seed 107 1566); within-seed none +0.0597, within-(seed, F4 level) +0.0901; Δ_seed-term = +0.0304 [+0.0062, +0.0543] -> MASKING
+    Δ per seed (descriptive): seed 71 +0.0646 [+0.0168, +0.1152]; seed 89 +0.0470 [+0.0145, +0.0796]; seed 107 +0.0021 [-0.0346, +0.0379]
+H1: TRUE (Δ_pooled MASKING)
+H2: TRUE (D NOT_DISTINGUISHABLE)
+H3: FALSE (permutation p >= 0.05)
+H4: TRUE (none_FRESH - none_OLD includes 0)
+H5: TRUE (F4-alone_FRESH - F4-alone_OLD includes 0)
+H6: TRUE (rho(F4,Φ) OLD - FRESH includes 0)
+H7: TRUE (rho(F4,F6) OLD - FRESH includes 0)
+H8: TRUE (Δ_seed-term MASKING)
+summary: D NOT_DISTINGUISHABLE; Δ_pooled MASKING; Δ_seed-term MASKING; 7/8 hypotheses true; prediction (all eight true) matched on 7/8

@@ -1,0 +1,28 @@
+eta=0.0 XOR  both parties read S: n=144 values {0.0: 44, 0.333333: 4, 0.5: 32, 1.0: 64}
+eta=0.0 XNOR both parties read S: n=144 values {0.0: 44, 0.333333: 4, 0.5: 32, 1.0: 64}
+eta=0.0 AND  both parties read S: n=144 values {0.0: 112, 2.0: 32}
+eta=0.1 XOR  both parties read S: n=144 values {0.0: 44, 0.260181: 4, 0.359413: 12, 0.373303: 12, 0.376945: 4, 0.408856: 4, 0.61819: 64}
+eta=0.1 XNOR both parties read S: n=144 values {0.0: 44, 0.260181: 4, 0.359413: 12, 0.373303: 12, 0.376945: 4, 0.408856: 4, 0.61819: 64}
+eta=0.1 AND  both parties read S: n=144 values {0.0: 112, 1.06985: 2, 1.155438: 30}
+det XOR forms above 0.5: 64; (core size, core phi) {(2, 2.0): 64}
+det XOR forms above 0.5 by party kinds: {'memory-gate/memory-gate': 24, 'copy/memory-gate': 8, 'memory-gate/toggle': 8, 'memory-gate/untoggle': 8, 'invert/memory-gate': 8, 'copy/toggle': 2, 'copy/untoggle': 2, 'invert/toggle': 2, 'invert/untoggle': 2}
+det XOR forms at 0.333333: [('memory-gate:1000', 'memory-gate:1000', 'C', 1.0), ('memory-gate:0100', 'memory-gate:0100', 'C', 1.0), ('memory-gate:1110', 'memory-gate:0100', 'C', 1.0), ('memory-gate:1101', 'memory-gate:1000', 'C', 1.0)]
+det XOR, simple party rules (whole / core / core phi):
+  copy     copy     0.500000 W+S+C 0.500000
+  copy     toggle   1.000000 S+C 2.000000
+  copy     untoggle 1.000000 S+C 2.000000
+  copy     invert   0.500000 W+S+C 0.500000
+  toggle   copy     1.000000 S+C 2.000000
+  toggle   toggle   0.500000 W+S+C 0.500000
+  toggle   untoggle 0.500000 W+S+C 0.500000
+  toggle   invert   1.000000 S+C 2.000000
+  untoggle copy     1.000000 S+C 2.000000
+  untoggle toggle   0.500000 W+S+C 0.500000
+  untoggle untoggle 0.500000 W+S+C 0.500000
+  untoggle invert   1.000000 S+C 2.000000
+  invert   copy     0.500000 W+S+C 0.500000
+  invert   toggle   1.000000 S+C 2.000000
+  invert   untoggle 1.000000 S+C 2.000000
+  invert   invert   0.500000 W+S+C 0.500000
+det XOR forms whose core is the whole triad: 8, whole phi values {0.5: 8}
+eta=0.1 XOR of the det-1.0 forms: {0.61819: 64}

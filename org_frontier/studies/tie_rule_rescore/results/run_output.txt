@@ -1,0 +1,9 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+H1 S0 (#1510 stored): PyPhi-key all-cuts minimum = sia in 198 of 198; plain differs from PyPhi-key in 7, all below onset and 1-of-n: True; ties on minimum normalized phi: below 38 of 66, above 0 of 132: SUPPORTED
+H2 D (dummy tables): 96 systems, PyPhi key = plain in 96; pairs 48: min_T = min(0, min_R) with PyPhi key in 48, with plain in 48; sia > 0 in 10, PyPhi key = sia in 10: SUPPORTED
+H3 O (other states #1495): 120 points, stored sia reproduced in 120; sia > 0 in 106, PyPhi key = sia in 106; tie issue in 0 (all with PyPhi-key minimum > 0: True): SUPPORTED
+H4 N (noisy-voter states #1506): 302 points, PyPhi key = stored phi_true in 302; tie issue (plain != PyPhi key) in 0: SUPPORTED
+H5 D: 96 systems, true minimum over all cuts (PyPhi key) differs from sia in 34
+H5 O: 120 systems, true minimum over all cuts (PyPhi key) differs from sia in 0
+H5 N: 302 systems, true minimum over all cuts (PyPhi key) differs from sia in 246
+SCORES H1 SUPPORTED, H2 SUPPORTED, H3 SUPPORTED, H4 SUPPORTED

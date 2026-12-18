@@ -1,0 +1,28 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+H1: 89 evaluations, max |Phi - predicted| 0.0909: REFUTED
+H2: 18 predicted-negative evaluations, attaining cut = all voters -> S in 18: SUPPORTED
+H3: 71 predicted-zero evaluations, Phi = 0 with no existing connection severed in 47: REFUTED
+H4: 48 (table, state) pairs at eta 0.45, max |Phi(T) - min(0, Phi(R))| 0.00396: REFUTED
+H5: predicted-negative cells 18, measured-negative 38, sign mismatches 20: REFUTED
+set F: 8 of 8 run
+  MISS rt3_ae_d3 eta 0.3: Phi -0.058402434, predicted 0.000000000
+  MISS rt3_ae_d3 eta 0.4: Phi -0.033744265, predicted 0.000000000
+  MISS rt3_3e_d3 eta 0.45: Phi -0.021563397, predicted 0.000000000
+  MISS rt3_3e_d3 eta 0.49: Phi -0.003744691, predicted 0.000000000
+  MISS rt3_1a_d1 eta 0.3: Phi -0.045054216, predicted 0.000000000
+  MISS rt3_1a_d1 eta 0.4: Phi -0.012890317, predicted 0.000000000
+  MISS rt3_1a_d1 eta 0.45: Phi -0.012356989, predicted 0.000000000
+  MISS rt3_1a_d1 eta 0.49: Phi -0.003382514, predicted 0.000000000
+  MISS rt3_02_d3 eta 0.3: Phi -0.031336896, predicted 0.000000000
+  MISS rt3_02_d3 eta 0.4: Phi -0.027111421, predicted 0.000000000
+  MISS rt3_02_d3 eta 0.45: Phi -0.015947515, predicted 0.000000000
+  MISS rt3_02_d3 eta 0.49: Phi -0.003528211, predicted 0.000000000
+  MISS rt3_86_d3 eta 0.3: Phi -0.090869790, predicted 0.000000000
+  MISS rt3_86_d3 eta 0.4: Phi -0.002880946, predicted 0.000000000
+  MISS rt3_86_d3 eta 0.45: Phi -0.001261491, predicted 0.000000000
+  MISS rt3_86_d3 eta 0.49: Phi -0.000067804, predicted 0.000000000
+  MISS rt3_8a_d1 eta 0.3: Phi -0.017177612, predicted 0.000000000
+  MISS rt3_8a_d1 eta 0.4: Phi -0.005754261, predicted 0.000000000
+  MISS rt3_8a_d1 eta 0.45: Phi -0.001621653, predicted 0.000000000
+  MISS rt3_8a_d1 eta 0.49: Phi -0.000070689, predicted 0.000000000
+SCORES H1 REFUTED, H2 SUPPORTED, H3 REFUTED, H4 REFUTED, H5 REFUTED
