@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9853,6 +9853,15 @@
     "python -m org_frontier.studies.competency_unequal_noise.study --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "competing_platforms_multihoming_n5",
+   "title": "Competing Platforms and Multi-Homing at n = 5",
+   "finding": "Across **180** exact IIT-4.0 `n = 5` competing-platform ecosystems (`P1, P2, P3` parties; `S1, S2` platforms; 1,606 total reachable states; wall time `613.26 s` at `--jobs 2`):",
+   "path": "org_frontier/studies/competing_platforms_multihoming_n5",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
