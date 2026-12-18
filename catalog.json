@@ -14404,8 +14404,10 @@
    "title": "pyphi validation partition audit",
    "finding": "We audited four core PyPhi 4.0 modules—`validate.py`, `partition.py`, `subsystem.py` / `exceptions.py`, and `new_big_phi/__init__.py`—and verified reversible, in-memory candidate fixes via an `all_patches()` context manager with **zero on-disk edits** to PyPhi (`0/77` `.py` files modified, verified by SHA-256)",
    "path": "org_frontier/studies/pyphi_validation_partition_audit",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python -m org_frontier.studies.pyphi_validation_partition_audit.run_audit --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
