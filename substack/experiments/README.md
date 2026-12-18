@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Physician override cannot save bedside care once AI alerts saturate the chart](2026-12-18-clinical-ai-diagnostic-triad-n4.md) | [`org_frontier/studies/clinical_ai_diagnostic_triad_n4/`](../../org_frontier/studies/clinical_ai_diagnostic_triad_n4/) |
 | 2026-12-18 | [Five real bugs hiding in PyPhi 4.0 that only show up when you run real experiments](2026-12-18-pyphi-macro-coarse-graining-audit.md) | [`org_frontier/studies/pyphi_macro_coarse_graining_audit/`](../../org_frontier/studies/pyphi_macro_coarse_graining_audit/) |
 | 2026-12-18 | [Why stacking brokers breaks a chain—and why skipping one broker makes it worse](2026-12-18-intermediation-chain-depth-n5.md) | [`org_frontier/studies/intermediation_chain_depth_n5/`](../../org_frontier/studies/intermediation_chain_depth_n5/) |
 | 2026-12-18 | [Gating the orchestrator keeps the human in the loop better than watching the tool directly](2026-12-18-multi-agent-llm-tool-orchestrator-n4.md) | [`org_frontier/studies/multi_agent_llm_tool_orchestrator_n4/`](../../org_frontier/studies/multi_agent_llm_tool_orchestrator_n4/) |
