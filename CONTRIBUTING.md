@@ -126,6 +126,12 @@ four index `--check`s (`build_index.py`, `build_map.py`, `build_catalog.py`, `bu
 and lets CI run the control. The study stands on `directory-current`: once `python tools/build_index.py` indexes it, the gate
 confirms it is listed.
 
+## Test & Reproducibility Policy
+
+- **CI must pass.** Every pull request must pass the required continuous-integration checks before merge: `reproduce` ([`reproduce.yml`](.github/workflows/reproduce.yml), which reruns the core instrument controls and the registered checks for the studies a pull request changes), `ruff check` ([`lint.yml`](.github/workflows/lint.yml)), and `Analyze (python)` (CodeQL, [`codeql.yml`](.github/workflows/codeql.yml)). A pull request must also keep the repository [REUSE 3.3 compliant](https://api.reuse.software/info/github.com/rogerSuperBuilderAlpha/algorithmacy-lab) (`reuse lint`).
+- **New modules and studies ship checks.** A new module, probe, or study that reports a number registers an automated, reproducible verification check in [`ci/reproduce.json`](ci/reproduce.json), as described under [Register your numbers for CI](#register-your-numbers-for-ci), so CI can rerun it.
+- **Bug fixes add regression checks where feasible.** A fix for a result that did not reproduce, or for a defect in shared code, should add or extend a registered check that fails before the fix and passes after it, where the check can run deterministically and within the per-PR time budget.
+
 ## Prose
 
 All prose follows the house style in [`CLAUDE.md`](CLAUDE.md), its current rules: claim-first paragraphs,
