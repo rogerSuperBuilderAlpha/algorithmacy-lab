@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -10570,6 +10570,15 @@
     "python org_frontier/studies/endogenous_coalition/analyze_coalition.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "epistemic_echo_chamber_polarization_n5",
+   "title": "epistemic echo chamber polarization n5",
+   "finding": "We modeled a symmetric 5-node public sphere—two Left-bloc users (`L1, L2`), two Right-bloc users (`R1, R2`), and an algorithmic feed (`F`)—across homophily `h ∈ {0.0, 0.25, 0.50, 0.75, 1.0}`, feed mediation weight `f ∈ {0.0, 0.25, 0.50, 0.75, 1.0}`, and four symmetric feed rules (`Engagement_Amplifier`, `Consensus_Bridge`, `Majority_Feed`, `Contrarian_XOR_Feed`)",
+   "path": "org_frontier/studies/epistemic_echo_chamber_polarization_n5",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",

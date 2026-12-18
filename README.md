@@ -427,6 +427,7 @@ Multi-experiment batteries on one theme.
 - **[n=5 encoding ladder — HMC / literacy → algorithmacy](org_frontier/studies/encoding_ladder_n5/README.md)** — complex **2 → 3 → 4** while wholes stay dyadic. Core Φ can reach 3 on the
 - **[n=6 encoding ladder — does Φ track n−1?](org_frontier/studies/encoding_ladder_n6/README.md)** — as n=5: assist grows the core **2 → 3 → 4 → 5** with dyadic wholes; the
 - **[Endogenous coalition (#30)](org_frontier/studies/endogenous_coalition/README.md)** — maximize own major-complex membership, pure Nash are **all-out** and
+- **[epistemic echo chamber polarization n5](org_frontier/studies/epistemic_echo_chamber_polarization_n5)** — We modeled a symmetric 5-node public sphere—two Left-bloc users (`L1, L2`), two Right-bloc users (`R1, R2`), and an algorithmic feed (`F`)—across homophily `h ∈…
 - **[ergodic_absorbing_ejection (Strand D4)](org_frontier/studies/ergodic_absorbing_ejection/README.md)** — absorbing inactive attractor (cycle `000`, basin **7**, exit rate **0**,
 - **[ergodic_backcoupling_twins (Strand A4)](org_frontier/studies/ergodic_backcoupling_twins/README.md)** — vs accumulating split on all three twin pairs (**H1 SUPPORTED**). At
 - **[Does having a complex, not the mediator's place in it, track attractor count?](org_frontier/studies/ergodic_complex_presence/README.md)** — taken from this morning's two studies did not survive as a whole. One part held: the mediator's
