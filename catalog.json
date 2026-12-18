@@ -9733,6 +9733,15 @@
   },
   {
    "kind": "study",
+   "id": "autonomous_vehicle_traffic_coordination_n4",
+   "title": "autonomous vehicle traffic coordination n4",
+   "finding": "Reproduce: `PYPHI_WELCOME_OFF=1 python -m org_frontier.studies.autonomous_vehicle_traffic_coordination_n4.run_study --jobs 2` (full) or add `--quick` (CI; main grid restricted to the 12 corner cells `a, m in {0.0, 1.0}`, noise sweep at `(0.5, 0.5)` only, C2 on 3 networks, AV-03 skipped in the audit; H2 and H4 are reported `N`)",
+   "path": "org_frontier/studies/autonomous_vehicle_traffic_coordination_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "branch_b_condition",
    "title": "branch_b_condition",
    "finding": "Exact IIT 4.0, PyPhi pin `b78d0e342` (`1.2.1.dev1470+gb78d0e342`, built with a **stub `graphillion` module**; the `SET_UNI/BI` partitions and every quantity used here do not call it)",
