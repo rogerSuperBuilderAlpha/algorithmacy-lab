@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Giving the ombudsman full veto power can expel the applicant from the system](2026-12-18-algorithmic-recourse-contestability-n4.md) | [`org_frontier/studies/algorithmic_recourse_contestability_n4/`](../../org_frontier/studies/algorithmic_recourse_contestability_n4/) |
 | 2026-12-18 | [Why even a bridge-building feed cannot hold a polarized public sphere together](2026-12-18-algorithmic-polarization-echo-chambers.md) | [`org_frontier/studies/epistemic_echo_chamber_polarization_n5/`](../../org_frontier/studies/epistemic_echo_chamber_polarization_n5/) |
 | 2026-12-18 | [A union without a bargaining table isolates workers; only customer solidarity binds the whole five-party system](2026-12-18-collective-bargaining-algorithmic-management.md) | [`org_frontier/studies/collective_bargaining_union_triad_n5/`](../../org_frontier/studies/collective_bargaining_union_triad_n5/) |
 | 2026-12-18 | [When a platform enshittifies, exit doesn't heal it—users and businesses leave it behind](2026-12-18-platform-enshittification-phase-transition.md) | [`org_frontier/studies/platform_enshittification_phase_transition_n4/`](../../org_frontier/studies/platform_enshittification_phase_transition_n4/) |
