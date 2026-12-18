@@ -8,7 +8,7 @@ This guide collects the persistent identifiers, verification commands, and compl
 | --- | --- |
 | Zenodo concept DOI (all versions) | [10.5281/zenodo.25382526](https://doi.org/10.5281/zenodo.25382526) |
 | Zenodo version DOI (v0.2.0) | [10.5281/zenodo.25382527](https://doi.org/10.5281/zenodo.25382527) |
-| Software Heritage snapshot | `swh:1:snp:a23cd3d84037967475006e78c509d995b062c3c0` |
+| Software Heritage snapshot | `swh:1:snp:997993dc3e4c98c219a63b7659af8dddb7aea15a` |
 | Author ORCID | [0009-0000-7262-1779](https://orcid.org/0009-0000-7262-1779) |
 
 Citation and packaging metadata live in the repository root:
