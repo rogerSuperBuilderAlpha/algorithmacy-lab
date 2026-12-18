@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14308,6 +14308,15 @@
     "python -m org_frontier.studies.platform_competency_triad.run"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "platform_enshittification_phase_transition_n4",
+   "title": "platform enshittification phase transition n4",
+   "finding": "We formalized Cory Doctorow's three-stage *enshittification* lifecycle in an exact 4-node IIT 4.0 model `(U, B, P, A)`—Users `U`, Business Suppliers `B`, Platform Core `P`, and Ad/Extraction Engine `A`—across a 2D `(u, x)` phase diagram, a 21-point 1D lifecycle trajectory `τ ∈ [0, 1]`, an interoperability/exit elasticity sweep `e ∈ [0, 1]` under two governance mechanisms (`interop_only` vs…",
+   "path": "org_frontier/studies/platform_enshittification_phase_transition_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
