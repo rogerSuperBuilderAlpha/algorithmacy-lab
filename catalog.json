@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14597,6 +14597,15 @@
     "python org_frontier/studies/regulator_capture/analyze_capture.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "regulatory_sandbox_compliance_trap_n4",
+   "title": "regulatory sandbox compliance trap n4",
+   "finding": "We tested four institutional architectures for regulating an algorithmic platform `P` mediating between a worker `W` and a customer `C`:",
+   "path": "org_frontier/studies/regulatory_sandbox_compliance_trap_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
