@@ -444,6 +444,7 @@ Multi-experiment batteries on one theme.
 - **[n=6 encoding ladder — does Φ track n−1?](org_frontier/studies/encoding_ladder_n6/README.md)** — as n=5: assist grows the core **2 → 3 → 4 → 5** with dyadic wholes; the
 - **[Endogenous coalition (#30)](org_frontier/studies/endogenous_coalition/README.md)** — maximize own major-complex membership, pure Nash are **all-out** and
 - **[ergodic_absorbing_ejection (Strand D4)](org_frontier/studies/ergodic_absorbing_ejection/README.md)** — absorbing inactive attractor (cycle `000`, basin **7**, exit rate **0**,
+- **[ergodic attractor phi landscape n4](org_frontier/studies/ergodic_attractor_phi_landscape_n4)** — Uniform state averaging ($E_U[\Phi_4]$) and long-run stationary averaging ($E_\pi[\Phi_4]$) disagree dramatically — and in **opposite directions** for monotone vs
 - **[ergodic_backcoupling_twins (Strand A4)](org_frontier/studies/ergodic_backcoupling_twins/README.md)** — vs accumulating split on all three twin pairs (**H1 SUPPORTED**). At
 - **[Does having a complex, not the mediator's place in it, track attractor count?](org_frontier/studies/ergodic_complex_presence/README.md)** — taken from this morning's two studies did not survive as a whole. One part held: the mediator's
 - **[Does a bigger complex mean more ways to settle, or only having one?](org_frontier/studies/ergodic_complex_size/README.md)** — forms, seed 41), forms whose major complex is a pair of nodes settle into 0.8581 more attractors than

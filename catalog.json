@@ -10690,6 +10690,15 @@
   },
   {
    "kind": "study",
+   "id": "ergodic_attractor_phi_landscape_n4",
+   "title": "ergodic attractor phi landscape n4",
+   "finding": "Uniform state averaging ($E_U[\\Phi_4]$) and long-run stationary averaging ($E_\\pi[\\Phi_4]$) disagree dramatically — and in **opposite directions** for monotone vs. non-monotone organizational rules:",
+   "path": "org_frontier/studies/ergodic_attractor_phi_landscape_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "ergodic_backcoupling_twins",
    "title": "ergodic_backcoupling_twins (Strand A4)",
    "finding": "vs accumulating split on all three twin pairs (**H1 SUPPORTED**). At",
