@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14395,6 +14395,17 @@
    "path": "org_frontier/studies/proxy_replication",
    "reproduce": [
     "python org_frontier/studies/proxy_replication/analyze.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi_graph_partition_subsystems_audit",
+   "title": "pyphi graph partition subsystems audit",
+   "finding": "We audited six hitherto-unaudited core PyPhi 4.0 modules—`pyphi/partition.py`, `pyphi/subsystem.py`, `pyphi/connectivity.py`, `pyphi/labels.py`, `pyphi/registry.py`, and `pyphi/direction.py` (plus `pyphi/validate.py` where `NodeLabels` delegates)—running **128 targeted probes** and **36 exact IIT 4.0 `sia()` calls** (1.334 s full run; 1.705 s `--quick`)",
+   "path": "org_frontier/studies/pyphi_graph_partition_subsystems_audit",
+   "reproduce": [
+    "python -m org_frontier.studies.pyphi_graph_partition_subsystems_audit.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
