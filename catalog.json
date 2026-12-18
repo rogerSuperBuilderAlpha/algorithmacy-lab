@@ -10258,8 +10258,10 @@
    "title": "delegated proxy chain n5",
    "finding": "1. **Closing the 5-hop audit loop integrates the full chain only under sensitive (XOR) coordination:** With `bp = 0.0`, adding bottom-up audit feedback `O → P` (`fb = 0.5` or `1.0`) makes `{P, M, A1, A2, O}` the sole winning complex whenever `Φ > 0`. Under `XOR`, `16/32` states integrate cleanly (`0.450503` bits at `fb = 1.0`)",
    "path": "org_frontier/studies/delegated_proxy_chain_n5",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python -m org_frontier.studies.delegated_proxy_chain_n5.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
