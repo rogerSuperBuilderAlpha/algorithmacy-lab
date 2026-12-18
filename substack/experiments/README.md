@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Hyper-personalized insurance pushes high-risk members out fast, but the pool left behind is a low-risk pair, not an underwriter's pick](2026-12-18-algorithmic-insurance-risk-pooling.md) | [`org_frontier/studies/algorithmic_insurance_risk_pooling_n4/`](../../org_frontier/studies/algorithmic_insurance_risk_pooling_n4/) |
 | 2026-12-18 | [When the Resume Screener and the Resume Coach Lock Each Other In](2026-12-18-algorithmic-hiring-ats-decoupling.md) | [`org_frontier/studies/algorithmic_hiring_ats_decoupling_n4/`](../../org_frontier/studies/algorithmic_hiring_ats_decoupling_n4/) |
 | 2026-12-18 | [Does Connecting Two Platforms Actually Connect Their Users?](2026-12-18-protocol-vs-platform-federation-n5.md) | [`org_frontier/studies/protocol_vs_platform_federation_n5/`](../../org_frontier/studies/protocol_vs_platform_federation_n5/) |
 | 2026-12-18 | [Quadratic Voting Stops the Whale, but It Doesn't Bring Everyone Back Together](2026-12-18-dao-token-vs-quadratic-governance.md) | [`org_frontier/studies/dao_token_vs_quadratic_governance_n4/`](../../org_frontier/studies/dao_token_vs_quadratic_governance_n4/) |
