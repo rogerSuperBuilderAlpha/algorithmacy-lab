@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -10425,6 +10425,17 @@
    "path": "org_frontier/studies/dummy_voter_reducible",
    "reproduce": [
     "python -m org_frontier.studies.dummy_voter_reducible.study --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "dynamic_pricing_surge_coordination_n4",
+   "title": "dynamic pricing surge coordination n4",
+   "finding": "Algorithmic surge pricing under **opaque** intermediation (no direct `W <-> B` link) fails to integrate drivers, riders, the surge algorithm, and demand shocks into a dominant 4-node market. Even at maximum surge sensitivity (`kappa = 1.0`) with fully compliant drivers (`rho = 0.0`), the 4-node market `{W, B, S, D}` is the unique maximal complex on only **6.25%** of states in `XOR` and `MAJ` (and…",
+   "path": "org_frontier/studies/dynamic_pricing_surge_coordination_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.dynamic_pricing_surge_coordination_n4.run_study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
