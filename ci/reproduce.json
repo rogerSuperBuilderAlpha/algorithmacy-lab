@@ -16360,6 +16360,19 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "cyber-soc-containment-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_cyber_soc_incident_response_n4.study --quick",
+      "expect": [
+        "CONTROLS: C1=True C2=True C3=True",
+        "ANCHOR_AUTO_NO_VETO: AND_ac=1.0000 XOR_ac=1.0000 MAJ_ac=1.0000",
+        "ANCHOR_FULL_VETO: XOR_4n=1.0000 XOR_phi4=0.436225 AND_4n=0.0000 AND_phi4=0.086841 MAJ_4n=0.0000 MAJ_phi4=0.000000",
+        "PYPHI_AUDIT: reproduced=8/8 sha256_unchanged=True",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_cyber_soc_incident_response_n4/FINDINGS.md"
     }
   ]
 }
