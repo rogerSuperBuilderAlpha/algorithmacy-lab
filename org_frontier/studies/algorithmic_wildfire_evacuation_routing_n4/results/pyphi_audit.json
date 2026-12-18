@@ -1,0 +1,134 @@
+{
+  "probes_total": 10,
+  "probes_reproduced": 8,
+  "issues": [
+    {
+      "id": "PYPHI-WILDFIRE-01",
+      "title": "pyphi.new_big_phi.sia() returns negative phi values instead of clamping to 0",
+      "reproduced": true,
+      "file_line": "pyphi/new_big_phi/__init__.py:297-413",
+      "metrics": {
+        "negative_calls": 3804,
+        "total_sweep_calls": 22704,
+        "min_raw_phi": -0.7782368051965813,
+        "raw_relabeling_asymmetries": 201,
+        "max_raw_relabeling_diff": 0.8891365539720598
+      },
+      "minimal_reproducer": "net = pyphi.Network(tpm, cm=cm); nbp.sia(pyphi.Subsystem(net, state, nodes=sub)).phi < 0"
+    },
+    {
+      "id": "PYPHI-WILDFIRE-02",
+      "title": "sbn2sbs -> sbs2sbn floating-point round-trip drift injects false edges into ExplicitTPM.infer_cm()",
+      "reproduced": true,
+      "file_line": "pyphi/convert.py:278-391; pyphi/convert.py:218-275; pyphi/tpm.py:478-488",
+      "metrics": {
+        "networks_tested": 75,
+        "networks_mutated": 60,
+        "total_false_edges": 221,
+        "max_roundtrip_drift": 2.220446049250313e-16
+      },
+      "minimal_reproducer": "sbn_rt = pyphi.convert.sbs2sbn(pyphi.convert.sbn2sbs(tpm)); ExplicitTPM(sbn_rt).infer_cm() != ExplicitTPM(tpm).infer_cm()"
+    },
+    {
+      "id": "PYPHI-WILDFIRE-03",
+      "title": "Network(..., cm=None) defaults to all-ones CM, causing large slowdown and raw sia.phi drift",
+      "reproduced": true,
+      "file_line": "pyphi/network.py:58-75",
+      "metrics": {
+        "anchor": "(a=1.0, v=0.0, rule=XOR, eps=0.05)",
+        "dt_explicit_cm_s": 0.009843,
+        "dt_cm_none_s": 0.19072,
+        "slowdown_ratio": 19.38,
+        "max_raw_phi_drift": 0.0,
+        "max_clamped_phi_drift": 0.0
+      },
+      "minimal_reproducer": "net_none = pyphi.Network(tpm, cm=None) vs pyphi.Network(tpm, cm=explicit_cm)"
+    },
+    {
+      "id": "PYPHI-WILDFIRE-04",
+      "title": "1e-9 floating-point ghost perturbation inflates ExplicitTPM.infer_cm() and causes severe slowdown",
+      "reproduced": false,
+      "file_line": "pyphi/tpm.py:478-488",
+      "metrics": {
+        "true_cm_edges": 5,
+        "ghost_cm_edges": 9,
+        "added_ghost_edges": 4,
+        "dt_explicit_cm_s": 0.009843,
+        "dt_ghost_cm_s": 0.008875,
+        "slowdown_ratio": 0.9
+      },
+      "minimal_reproducer": "tpm_ghost = tpm.copy(); tpm_ghost[0, 1] += 1e-9; ExplicitTPM(tpm_ghost).infer_cm()"
+    },
+    {
+      "id": "PYPHI-WILDFIRE-05",
+      "title": "pyphi.new_big_phi.maximal_complex() returns 1-node singletons and/or flips winners under node relabeling",
+      "reproduced": false,
+      "file_line": "pyphi/new_big_phi/__init__.py:578-582",
+      "metrics": {
+        "states_tested": 96,
+        "singleton_returns": 0,
+        "relabeling_winner_flips": 0
+      },
+      "minimal_reproducer": "mc = pyphi.new_big_phi.maximal_complex(net, state); len(mc.subsystem.node_indices) == 1"
+    },
+    {
+      "id": "PYPHI-WILDFIRE-06",
+      "title": "NullPhiStructure lacks .node_indices attribute and maximal_complex() on zero-Phi states returns NullSIA with node_indices=None",
+      "reproduced": true,
+      "file_line": "pyphi/new_big_phi/__init__.py:519-526",
+      "metrics": {
+        "null_phi_structure_has_node_indices": false,
+        "zero_phi_states_tested": 16,
+        "null_mc_node_indices_none_count": 16
+      },
+      "minimal_reproducer": "hasattr(pyphi.new_big_phi.NullPhiStructure(), 'node_indices')  # False"
+    },
+    {
+      "id": "PYPHI-WILDFIRE-07",
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on valid 2D state-by-node TPM",
+      "reproduced": true,
+      "file_line": "pyphi/tpm.py:329-347",
+      "metrics": {
+        "exception": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      },
+      "minimal_reproducer": "pyphi.tpm.ExplicitTPM(tpm_16x4).conditionally_independent()"
+    },
+    {
+      "id": "PYPHI-WILDFIRE-08",
+      "title": "StateUnreachableError duplicates its error message upon pickle round-trip",
+      "reproduced": true,
+      "file_line": "pyphi/exceptions.py:13-19",
+      "metrics": {
+        "orig_len": 58,
+        "unpickled_len": 104,
+        "orig_str": "The state (0, 0, 0, 0) cannot be reached in the given TPM.",
+        "unpickled_str": "The state The state (0, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      },
+      "minimal_reproducer": "e = StateUnreachableError((0,0,0,0)); str(pickle.loads(pickle.dumps(e)))"
+    },
+    {
+      "id": "PYPHI-WILDFIRE-09",
+      "title": "pyphi.partition._cut_matrices(4, symmetric=True) yields asymmetric cut matrices",
+      "reproduced": true,
+      "file_line": "pyphi/partition.py:721-745",
+      "metrics": {
+        "total_matrices": 63,
+        "asymmetric_matrices": 32
+      },
+      "minimal_reproducer": "sum(not np.array_equal(m, m.T) for m in pyphi.partition._cut_matrices(4, symmetric=True))"
+    },
+    {
+      "id": "PYPHI-WILDFIRE-10",
+      "title": "pyphi.new_big_phi.sia() flips clamped phi from 0.0 to 0.876872 bits under exact node-relabeling isomorphism (index-order tie-breaker)",
+      "reproduced": true,
+      "file_line": "pyphi/new_big_phi/__init__.py:297-413",
+      "metrics": {
+        "clamped_asymmetry_count": 8,
+        "max_clamped_asymmetry": 0.8768723942391746,
+        "exact_tpm_isomorphism_error": 0.0,
+        "example": "MAJ (a=1.0, v=1.0, eps=0.05): RI (0,1) @ (1,0,1,0) -> -0.012264 (clamped 0.0) vs permuted AD (2,3) @ (0,1,0,1) -> +0.876872 bits"
+      },
+      "minimal_reproducer": "Reversing nodes (0,1,2,3)->(3,2,1,0) on MAJ (1.0,1.0,eps=0.05) flips RI (0,1)@(1,0,1,0) clamped phi by 0.876872 bits"
+    }
+  ]
+}
