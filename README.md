@@ -573,6 +573,7 @@ Multi-experiment batteries on one theme.
 - **[gatekeeper attention bottleneck n5](org_frontier/studies/gatekeeper_attention_bottleneck_n5)** — We evaluated exact IIT-4.0 integrated information (`Φ_4`, `pyphi.new_big_phi.sia`) across a 5-node creator–feed–user ecosystem `(C1, C2, C3, F, U)` under four…
 - **[A backward-looking formula that holds at every quota](org_frontier/studies/general_hub_cause/README.md)** — Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, e = 1 and e = 2
 - **[Genuine bistability (agenda #13)](org_frontier/studies/genuine_bistability/README.md)** — triadic and dyadic attractors — beyond #109's sticky-mediator activity
+- **[gig dispatch rider restaurant n4](org_frontier/studies/gig_dispatch_rider_restaurant_n4)** — At `b = 1.0, h = 0.0`:
 - **[Gig substitution (#35)](org_frontier/studies/gig_substitution/README.md)** — individual worker drops from the major complex at the **first positive
 - **[Graded party channel vs Φ (V4 #11)](org_frontier/studies/graded_channel_exact_phi/README.md)** — channel? The mediating system reads each party through a lossy channel —
 - **[Graded commit verdict (agenda #2)](org_frontier/studies/graded_commit_verdict/README.md)** — (`S'=min(W,C)`, ternary) keeps **discrete** structure labels

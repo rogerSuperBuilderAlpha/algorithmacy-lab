@@ -12102,6 +12102,15 @@
   },
   {
    "kind": "study",
+   "id": "gig_dispatch_rider_restaurant_n4",
+   "title": "gig dispatch rider restaurant n4",
+   "finding": "At `b = 1.0, h = 0.0`:",
+   "path": "org_frontier/studies/gig_dispatch_rider_restaurant_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "gig_substitution",
    "title": "Gig substitution (#35)",
    "finding": "individual worker drops from the major complex at the **first positive",
