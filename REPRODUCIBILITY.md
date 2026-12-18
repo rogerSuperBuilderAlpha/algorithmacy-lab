@@ -8,7 +8,7 @@ This guide collects the persistent identifiers, verification commands, and compl
 | --- | --- |
 | Zenodo concept DOI (all versions) | [10.5281/zenodo.25382526](https://doi.org/10.5281/zenodo.25382526) |
 | Zenodo version DOI (v0.2.0) | [10.5281/zenodo.25382527](https://doi.org/10.5281/zenodo.25382527) |
-| Software Heritage snapshot | `swh:1:snp:c2004ab6094ca30146bd13b7235e85d31fae2979` |
+| Software Heritage snapshot | `swh:1:snp:a23cd3d84037967475006e78c509d995b062c3c0` |
 | Author ORCID | [0009-0000-7262-1779](https://orcid.org/0009-0000-7262-1779) |
 
 Citation and packaging metadata live in the repository root:
@@ -33,6 +33,35 @@ python3 ci/reproduce.py
 The environment is pinned. [`requirements.txt`](requirements.txt) pins PyPhi to the IIT-4.0 line at an exact commit and supports Python 3.10 to 3.12 ([`CONTRIBUTING.md`](CONTRIBUTING.md) gives the setup commands). CI installs Python dependencies from [`ci/requirements-ci-hashed.txt`](ci/requirements-ci-hashed.txt) with `pip install --require-hashes`, so every installed file must match a recorded SHA-256 hash, and checks out `pyphi` and `phyid` at exact commits.
 
 Two formalizations in Lean 4 (`leanprover/lean4:v4.36.0`) are built in CI: [`foundations/tractatus/`](foundations/tractatus/) and [`foundations/mind_and_world/`](foundations/mind_and_world/).
+
+## Public Interfaces
+
+The repository's public interfaces are its command-line entry points and its machine-readable metadata files. Commands run from the repository root unless noted.
+
+**Command-line and package entry points**
+
+| Interface | Command | Purpose |
+| --- | --- | --- |
+| Reproduction runner | `python3 ci/reproduce.py [NAME ...]` | Reruns every registered check in [`ci/reproduce.json`](ci/reproduce.json), or only the named checks. `--changed-file F` runs the core instrument controls plus the checks for studies whose files are listed in `F`. Exits nonzero if any check fails. |
+| Environment setup | `python3 tools/start.py` | Creates the environment and validates the instrument ([`CONTRIBUTING.md`](CONTRIBUTING.md#setup)). |
+| `irreducibility-pipeline` instrument controls | `python -m irreducibility.validate` | Runs the dyadic and triadic controls; must end `Instrument validated.` |
+| `irreducibility-pipeline` encoding check | `python -m irreducibility.encode_check ENCODINGS.json` | Checks that every rule in an encodings file cites evidence found verbatim in its source. |
+| `irreducibility-pipeline` analysis | `python -m irreducibility.analyze ENCODINGS.json [--json REPORT.json]` | Computes the exact irreducibility analysis; `--json` also writes the full report to a file. |
+| `irreducibility-pipeline` reproduction | `python reproduce.py [--fast] [NAME ...]` (from `irreducibility-pipeline/`) | Reruns the pipeline's 17 registered checks in [`irreducibility-pipeline/reproduce.json`](irreducibility-pipeline/reproduce.json). |
+| `irreducibility-pipeline` tests | `pytest -q irreducibility-pipeline/tests` | Runs the pipeline's pytest suite. |
+
+The three `python -m irreducibility.*` commands run from `irreducibility-pipeline/`, which is packaged by [`irreducibility-pipeline/pyproject.toml`](irreducibility-pipeline/pyproject.toml). [`irreducibility-pipeline/README.md`](irreducibility-pipeline/README.md) documents installation and a worked example.
+
+**Machine-readable metadata interfaces**
+
+| File | Format | Read by |
+| --- | --- | --- |
+| [`CITATION.cff`](CITATION.cff) | Citation File Format 1.2.0 | GitHub "Cite this repository", Zenodo, and citation tools |
+| [`codemeta.json`](codemeta.json) | CodeMeta (JSON-LD) | Software registries and indexers |
+| [`ro-crate-metadata.json`](ro-crate-metadata.json) | RO-Crate 1.1 (JSON-LD) | Research-object tools and FAIR metadata harvesters |
+| [`.zenodo.json`](.zenodo.json) | Zenodo deposit metadata | Zenodo, when a release is archived |
+| [`REUSE.toml`](REUSE.toml) | REUSE 3.3 annotations | `reuse lint` and the REUSE API |
+| [`ci/reproduce.json`](ci/reproduce.json) | JSON check manifest | `ci/reproduce.py` and the CI workflows |
 
 ## Cryptographic provenance and release verification
 
