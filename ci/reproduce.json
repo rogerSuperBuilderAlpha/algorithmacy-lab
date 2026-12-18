@@ -16360,6 +16360,22 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "sports-var-officiating-n4-quick",
+      "cmd": "python -m studies.algorithmic_sports_officiating_var_n4.study --quick",
+      "expect": [
+        "C1 cm_exact_matches=123/123: PASS",
+        "C2 relabeling max_diff=4.44e-16: PASS",
+        "C3 eps05_null max_phi=0.00e+00: PASS",
+        "H1 (a=1,c=0) unique_AL=100% P=0% R=0% across AND/XOR/MAJ: PASS",
+        "H2 (a=1,c=1) XOR_4node=1.0000 XOR_phi4=1.508465 AND_4node=0.2500 MAJ_4node=0.1667",
+        "PYPHI_AUDIT reproduced=6/8 sha_unmodified=True",
+        "VERDICTS H1:S H2:S H3:S H4:S H5:S H6:S",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "studies/algorithmic_sports_officiating_var_n4/FINDINGS.md"
     }
   ]
 }
