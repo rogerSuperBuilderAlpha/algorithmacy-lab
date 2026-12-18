@@ -1,0 +1,354 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "python_version": "3.13.5",
+  "graphillion_stub": true,
+  "total_exact_sia_calls": 5489,
+  "warnings_count": 0,
+  "warnings_sample": [],
+  "system_state_ties_on_stochastic_tpms": {
+    "n=4": 703,
+    "n=5": 684,
+    "n=6": 179
+  },
+  "partition_count_probe": {
+    "n4": {
+      "total_partitions": 150,
+      "n_zero_states_probed": 0,
+      "n_pos_states_probed": 0,
+      "zero_states_median_evals_default": null,
+      "zero_states_median_evals_ordered": null,
+      "zero_states_mean_evals_default": null,
+      "zero_states_mean_evals_ordered": null,
+      "pos_states_evals_default": null,
+      "pos_states_evals_ordered": null
+    },
+    "n5": {
+      "total_partitions": 1061,
+      "n_zero_states_probed": 4,
+      "n_pos_states_probed": 0,
+      "zero_states_median_evals_default": 4.0,
+      "zero_states_median_evals_ordered": 1.0,
+      "zero_states_mean_evals_default": 4.0,
+      "zero_states_mean_evals_ordered": 1.0,
+      "pos_states_evals_default": null,
+      "pos_states_evals_ordered": null
+    }
+  },
+  "issues": [
+    {
+      "id": "PYPHI-AUDIT-01",
+      "severity": "high",
+      "title": "Negative-Phi short-circuiting makes new_big_phi.sia() partition-order dependent",
+      "location": "pyphi/new_big_phi/__init__.py:385-395 (MapReduce(..., shortcircuit_func=utils.is_falsy))",
+      "empirical_rate": 0.853372,
+      "mismatches_over_neg_states": "291/341",
+      "max_abs_diff": 7.94409237,
+      "minimal_reproducers": [
+        {
+          "form_id": 40,
+          "n_nodes": 4,
+          "family": "logistic",
+          "eps": 0.001,
+          "state": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "state_min_dircut_tv": 1.72e-05,
+          "phi_default": -0.00253455,
+          "phi_ordered": -2.473e-05,
+          "abs_phi_diff": 0.00250982,
+          "part_default": "2 parts: {n0n1,n2n3}",
+          "part_ordered": "2 parts: {[0, 1],[2, 3]}",
+          "tpm_first8": [
+            [
+              0.998249,
+              0.989177,
+              5.1e-05,
+              0.999991
+            ],
+            [
+              0.998249,
+              0.001449,
+              5.1e-05,
+              0.999991
+            ],
+            [
+              0.00897,
+              0.989177,
+              1.7e-05,
+              0.999991
+            ],
+            [
+              0.00897,
+              0.001449,
+              1.7e-05,
+              0.999991
+            ],
+            [
+              0.994732,
+              0.989177,
+              5.1e-05,
+              0.006801
+            ],
+            [
+              0.994732,
+              0.001449,
+              5.1e-05,
+              0.006801
+            ],
+            [
+              0.002989,
+              0.989177,
+              1.7e-05,
+              0.006801
+            ],
+            [
+              0.002989,
+              0.001449,
+              1.7e-05,
+              0.006801
+            ]
+          ],
+          "cm": [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "form_id": 40,
+          "n_nodes": 4,
+          "family": "logistic",
+          "eps": 0.001,
+          "state": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "state_min_dircut_tv": 1.72e-05,
+          "phi_default": -0.00427731,
+          "phi_ordered": -2.467e-05,
+          "abs_phi_diff": 0.00425264,
+          "part_default": "2 parts: {n0n1,n2n3}",
+          "part_ordered": "2 parts: {[0, 1],[2, 3]}",
+          "tpm_first8": [
+            [
+              0.998249,
+              0.989177,
+              5.1e-05,
+              0.999991
+            ],
+            [
+              0.998249,
+              0.001449,
+              5.1e-05,
+              0.999991
+            ],
+            [
+              0.00897,
+              0.989177,
+              1.7e-05,
+              0.999991
+            ],
+            [
+              0.00897,
+              0.001449,
+              1.7e-05,
+              0.999991
+            ],
+            [
+              0.994732,
+              0.989177,
+              5.1e-05,
+              0.006801
+            ],
+            [
+              0.994732,
+              0.001449,
+              5.1e-05,
+              0.006801
+            ],
+            [
+              0.002989,
+              0.989177,
+              1.7e-05,
+              0.006801
+            ],
+            [
+              0.002989,
+              0.001449,
+              1.7e-05,
+              0.006801
+            ]
+          ],
+          "cm": [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "form_id": 48,
+          "n_nodes": 4,
+          "family": "logistic",
+          "eps": 0.01,
+          "state": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "state_min_dircut_tv": 0.000877,
+          "phi_default": -0.005032,
+          "phi_ordered": -0.00117293,
+          "abs_phi_diff": 0.00385907,
+          "part_default": "2 parts: {n0n1,n2n3}",
+          "part_ordered": "2 parts: {[0, 1],[2, 3]}",
+          "tpm_first8": [
+            [
+              0.936498,
+              0.003375,
+              0.005668,
+              0.00402
+            ],
+            [
+              0.936498,
+              0.995228,
+              0.005668,
+              0.00402
+            ],
+            [
+              0.009367,
+              0.003375,
+              0.01175,
+              0.00402
+            ],
+            [
+              0.009367,
+              0.995228,
+              0.01175,
+              0.00402
+            ],
+            [
+              0.936498,
+              0.003375,
+              0.005668,
+              0.995993
+            ],
+            [
+              0.936498,
+              0.995228,
+              0.005668,
+              0.995993
+            ],
+            [
+              0.009367,
+              0.003375,
+              0.01175,
+              0.995993
+            ],
+            [
+              0.009367,
+              0.995228,
+              0.01175,
+              0.995993
+            ]
+          ],
+          "cm": [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-AUDIT-02",
+      "severity": "medium",
+      "title": "PYPHI-PR-07 ascending-TV partition pre-ordering on stochastic TPMs: speeds up Phi<=0 states only",
+      "location": "pyphi/new_big_phi/__init__.py:345-395 & pyphi/partition.py",
+      "n4_zero_median_speedup": 1.1378,
+      "n5_zero_median_speedup": 0.992,
+      "n4_pos_median_speedup": 1.0417,
+      "n5_pos_median_speedup": 1.0399,
+      "positive_state_mismatches": 0
+    },
+    {
+      "id": "PYPHI-AUDIT-03",
+      "severity": "low",
+      "title": "System intrinsic-information state ties persist even on continuous stochastic TPMs",
+      "location": "pyphi/new_big_phi/__init__.py:52-63 (system_intrinsic_information)",
+      "tied_states_by_n": {
+        "n=4": 703,
+        "n=5": 684,
+        "n=6": 179
+      }
+    }
+  ]
+}
