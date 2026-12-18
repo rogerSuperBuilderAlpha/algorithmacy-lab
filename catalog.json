@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9787,6 +9787,15 @@
     "python org_frontier/studies/cause_subset_cuts/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "collective_bargaining_union_triad_n5",
+   "title": "collective bargaining union triad n5",
+   "finding": "1. **Solidarity without a bargaining table isolates workers (`H1` supported):** In `Worker_Solidarity_Only`, `WHOLE_5` wins exclusion on only **1.04%** of positive states; worker-union coalitions win **10.84%**, while the platform-customer dyad `{P, C}` captures **55.20%** of positive states (up from **20.83%** in `Atomized`, and reaching **90.63%** under `XOR`)",
+   "path": "org_frontier/studies/collective_bargaining_union_triad_n5",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
