@@ -1,0 +1,135 @@
+{
+  "study": "pyphi_network_validate_convert_timescale_audit",
+  "date": "2026-12-18",
+  "pyphi_commit": "b78d0e342",
+  "pyphi_file_count": 77,
+  "pyphi_files_modified": 0,
+  "graphillion_stub_disclosed": "/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py",
+  "graphillion_used": false,
+  "runtime_seconds": 2.398,
+  "defects_registered": 11,
+  "defects_reproduced": 11,
+  "total_probes": 117,
+  "baseline_failures": 117,
+  "individual_patch_passes": 117,
+  "all_patches_passes": 117,
+  "patched_targets_count": 42,
+  "teardown_mismatches": [],
+  "canonical_sia_calls": 45,
+  "canonical_sia_max_abs_delta_phi": 0.0,
+  "canonical_sia_cut_matches": 45,
+  "controls": {
+    "C1_disk_immutability": true,
+    "C2_reversible_teardown": true,
+    "C3_canonical_sia_invariance": true
+  },
+  "hypotheses": {
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": true,
+    "H5": true,
+    "H6": true
+  },
+  "defects": [
+    {
+      "defect_id": "PYPHI-NVCT-01",
+      "module": "pyphi/timescale.py",
+      "severity": "Critical",
+      "total_probes": 15,
+      "baseline_failures": 15,
+      "individual_patch_passes": 15,
+      "all_patches_passes": 15
+    },
+    {
+      "defect_id": "PYPHI-NVCT-02",
+      "module": "pyphi/network.py",
+      "severity": "High",
+      "total_probes": 13,
+      "baseline_failures": 13,
+      "individual_patch_passes": 13,
+      "all_patches_passes": 13
+    },
+    {
+      "defect_id": "PYPHI-NVCT-03",
+      "module": "pyphi/network.py",
+      "severity": "High",
+      "total_probes": 4,
+      "baseline_failures": 4,
+      "individual_patch_passes": 4,
+      "all_patches_passes": 4
+    },
+    {
+      "defect_id": "PYPHI-NVCT-04",
+      "module": "pyphi/node.py",
+      "severity": "High",
+      "total_probes": 11,
+      "baseline_failures": 11,
+      "individual_patch_passes": 11,
+      "all_patches_passes": 11
+    },
+    {
+      "defect_id": "PYPHI-NVCT-05",
+      "module": "pyphi/connectivity.py",
+      "severity": "High",
+      "total_probes": 13,
+      "baseline_failures": 13,
+      "individual_patch_passes": 13,
+      "all_patches_passes": 13
+    },
+    {
+      "defect_id": "PYPHI-NVCT-06",
+      "module": "pyphi/convert.py",
+      "severity": "High",
+      "total_probes": 13,
+      "baseline_failures": 13,
+      "individual_patch_passes": 13,
+      "all_patches_passes": 13
+    },
+    {
+      "defect_id": "PYPHI-NVCT-07",
+      "module": "pyphi/convert.py",
+      "severity": "High",
+      "total_probes": 8,
+      "baseline_failures": 8,
+      "individual_patch_passes": 8,
+      "all_patches_passes": 8
+    },
+    {
+      "defect_id": "PYPHI-NVCT-08",
+      "module": "pyphi/validate.py",
+      "severity": "High",
+      "total_probes": 10,
+      "baseline_failures": 10,
+      "individual_patch_passes": 10,
+      "all_patches_passes": 10
+    },
+    {
+      "defect_id": "PYPHI-NVCT-09",
+      "module": "pyphi/validate.py",
+      "severity": "High",
+      "total_probes": 6,
+      "baseline_failures": 6,
+      "individual_patch_passes": 6,
+      "all_patches_passes": 6
+    },
+    {
+      "defect_id": "PYPHI-NVCT-10",
+      "module": "pyphi/utils.py",
+      "severity": "Medium",
+      "total_probes": 9,
+      "baseline_failures": 9,
+      "individual_patch_passes": 9,
+      "all_patches_passes": 9
+    },
+    {
+      "defect_id": "PYPHI-NVCT-11",
+      "module": "pyphi/utils.py",
+      "severity": "Medium",
+      "total_probes": 15,
+      "baseline_failures": 15,
+      "individual_patch_passes": 15,
+      "all_patches_passes": 15
+    }
+  ]
+}

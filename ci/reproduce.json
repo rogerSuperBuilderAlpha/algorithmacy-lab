@@ -17155,6 +17155,17 @@
         "AUDIT_cut_matrices_n4 asym=32/63"
       ],
       "timeout": 45
+    },
+    {
+      "name": "pyphi-network-validate-convert-timescale-audit",
+      "cmd": "python -m studies.pyphi_network_validate_convert_timescale_audit.study --quick",
+      "expect": [
+        "AUDIT SUMMARY: defects=11/11 probes=117/117 baseline_fail indiv_patch=117/117 all_patches=117/117",
+        "CONTROLS: C1_disk=True (0/77 modified) C2_teardown=True (0/42 mismatches) C3_sia=True (calls=45 max_delta_phi=0.000000 cuts=45/45)",
+        "HYPOTHESES: H1=SUPPORTED H2=SUPPORTED H3=SUPPORTED H4=SUPPORTED H5=SUPPORTED H6=SUPPORTED"
+      ],
+      "timeout": 45,
+      "source": "studies/pyphi_network_validate_convert_timescale_audit/FINDINGS.md"
     }
   ]
 }
