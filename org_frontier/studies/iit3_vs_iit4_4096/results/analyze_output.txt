@@ -1,0 +1,75 @@
+O05 backlog — IIT 3.0 (PyPhi 1.2.0) vs IIT 4.0 (PyPhi b78d0e342) on all 4,096 wiring forms
+========================================================================================
+Mode: full (4,096 direct)   elapsed: 304.48s
+C1 IIT 4.0 baseline (2288/4096, 61/112 orbits, 24/256 strict, pop match): PASS (2288/4096, 61/112, 24/256)
+C2 IIT 3.0 strict-mediation baseline (40/256, max diff <= 1e-6): PASS (40/256, max_diff=0.00e+00)
+C3 Orbit invariance (0 mismatches in 3.0 and 4.0): PASS (3.0=0, 4.0=0)
+
+Whole-system verdict crosstab (4,096 forms):
+                      3.0 triadic   3.0 dyadic
+  4.0 triadic                2288            0
+  4.0 dyadic                  288         1520
+  3.0 triadic: 2576/4096 (68/112 orbits)   4.0 triadic: 2288/4096 (61/112 orbits)
+  H1 whole-system agreement >= 0.90: 3808/4096 = 0.9297 -> SUPPORTED
+  H2 one-sided (0 forms 4.0-only triadic): 4.0-only=0, 3.0-only=288 -> SUPPORTED
+  H3 strong connectivity iff 3.0 triadic (SC=2576): SC&3.0-no=0, nonSC&3.0-yes=0 -> SUPPORTED
+  H4 Spearman rho (max Φ, both triadic, n=2288): 0.3311 -> REFUTED
+
+Major-complex comparison — 40 all-links-live strict-mediation forms:
+  weak   (3-node tied-or-strict): both=16 3.0-only=0 4.0-only=8 neither=16 (agree 32/40)
+  strict (3-node unique winner):  both=0 3.0-only=16 4.0-only=8 neither=16 (agree 16/40)
+  H5 40-form weak major-complex agree >= 24 and 4.0-only == 0 -> REFUTED
+
+Major-complex comparison — all 4,096 wiring forms:
+  strict whole-system MC: 3.0=2264/4096  4.0=1200/4096
+    both=1080  3.0-only=1184  4.0-only=120  neither=1712  agree=2792/4096 (0.6816)
+  weak   whole-system MC: 3.0=2264/4096  4.0=1440/4096
+    both=1272  3.0-only=992  4.0-only=168  neither=1664  agree=2936/4096 (0.7168)
+  H6 strict MC reduces both counts and agree >= 0.85 -> REFUTED
+
+verdict: VERSION_ROBUST_MOSTLY
+========================================================================================
+
+Whole-system disagreeing orbits:
+  [3.0-only] orbit  41 (size=24, rep= 279, SC=1, edges=6, types=and+and+and): Φ3=0.263889 Φ4=0.000000 MC3=[2, 3] MC4=[0, 2]
+  [3.0-only] orbit  52 (size=48, rep= 295, SC=1, edges=6, types=and+and+and): Φ3=0.555556 Φ4=0.000000 MC3=[3] MC4=[0]
+  [3.0-only] orbit  62 (size=48, rep= 316, SC=1, edges=4, types=and+one-input+one-input): Φ3=0.437500 Φ4=0.000000 MC3=[2] MC4=[2]
+  [3.0-only] orbit  63 (size=48, rep= 317, SC=1, edges=5, types=and+and+one-input): Φ3=0.340278 Φ4=0.000000 MC3=[2, 3] MC4=[0, 2]
+  [3.0-only] orbit  64 (size=48, rep= 318, SC=1, edges=5, types=and+and+one-input): Φ3=0.375000 Φ4=0.000000 MC3=[2, 3] MC4=[0, 2]
+  [3.0-only] orbit  72 (size=48, rep= 333, SC=1, edges=6, types=and+and+and): Φ3=0.993055 Φ4=0.000000 MC3=[2, 3] MC4=[0, 2]
+  [3.0-only] orbit  88 (size=24, rep= 392, SC=1, edges=6, types=and+and+and): Φ3=0.383056 Φ4=0.000000 MC3=[2, 3] MC4=[0, 2]
+
+Strongly connected orbits where IIT 3.0 has Φ3 = 0:
+
+Strict major-complex disagreeing orbits (top 30):
+  total strict-MC disagreeing orbits: 34 (covering 1304 forms)
+  [3.0-only-MC] orbit  37 (size= 8, rep= 273, types=and+and+and): Φ3=1.2644(MC=1.2644,[2, 3]) Φ4=0.8301(MC=2.0000,[0, 2])
+  [3.0-only-MC] orbit  38 (size=48, rep= 274, types=and+and+and): Φ3=1.0139(MC=1.0139,[2, 3]) Φ4=0.8301(MC=2.0000,[2])
+  [3.0-only-MC] orbit  39 (size=48, rep= 275, types=and+and+one-input): Φ3=0.3750(MC=1.0000,[2, 3]) Φ4=0.4150(MC=2.0000,[0, 2])
+  [3.0-only-MC] orbit  41 (size=24, rep= 279, types=and+and+and): Φ3=0.2639(MC=1.0000,[2, 3]) Φ4=0.0000(MC=0.3689,[0, 2])
+  [3.0-only-MC] orbit  42 (size=24, rep= 280, types=and+and+and): Φ3=1.2861(MC=1.2861,[2, 3]) Φ4=0.8301(MC=2.0000,[0, 2])
+  [3.0-only-MC] orbit  45 (size=48, rep= 283, types=and+and+and): Φ3=1.0139(MC=1.0139,[2, 3]) Φ4=0.8301(MC=2.0000,[0, 2])
+  [3.0-only-MC] orbit  46 (size=24, rep= 286, types=and+and+and): Φ3=1.8831(MC=1.8831,[2, 3]) Φ4=0.8301(MC=2.0000,[2])
+  [3.0-only-MC] orbit  47 (size=24, rep= 290, types=and+and+and): Φ3=0.3831(MC=1.0000,[2, 3]) Φ4=0.8301(MC=2.0000,[0, 2])
+  [3.0-only-MC] orbit  48 (size=48, rep= 291, types=and+and+one-input): Φ3=0.3403(MC=1.0000,[2, 3]) Φ4=0.4150(MC=2.0000,[0, 2])
+  [3.0-only-MC] orbit  49 (size=48, rep= 292, types=and+and+and): Φ3=0.9931(MC=1.0000,[2, 3]) Φ4=0.8301(MC=2.0000,[0, 2])
+  [3.0-only-MC] orbit  52 (size=48, rep= 295, types=and+and+and): Φ3=0.5556(MC=0.5556,[3]) Φ4=0.0000(MC=0.0000,[0])
+  [3.0-only-MC] orbit  53 (size=24, rep= 307, types=and+one-input+one-input): Φ3=0.4375(MC=1.0000,[2, 3]) Φ4=2.0000(MC=2.0000,[0, 2, 3])
+  [3.0-only-MC] orbit  56 (size=48, rep= 310, types=and+one-input+xor): Φ3=1.0625(MC=1.0625,[2, 3]) Φ4=0.4150(MC=2.0000,[0, 2])
+  [3.0-only-MC] orbit  59 (size=48, rep= 313, types=and+one-input+xor): Φ3=2.1458(MC=2.1458,[2, 3]) Φ4=2.0000(MC=2.0000,[0, 2, 3])
+  [3.0-only-MC] orbit  61 (size=48, rep= 315, types=and+and+one-input): Φ3=0.3750(MC=1.0000,[2, 3]) Φ4=1.0000(MC=2.0000,[0, 2])
+  [3.0-only-MC] orbit  63 (size=48, rep= 317, types=and+and+one-input): Φ3=0.3403(MC=1.0000,[2, 3]) Φ4=0.0000(MC=0.2767,[0, 2])
+  [3.0-only-MC] orbit  64 (size=48, rep= 318, types=and+and+one-input): Φ3=0.3750(MC=1.0000,[2, 3]) Φ4=0.0000(MC=2.0000,[0, 2])
+  [3.0-only-MC] orbit  67 (size=48, rep= 328, types=and+and+and): Φ3=0.3831(MC=1.0000,[2, 3]) Φ4=0.8301(MC=2.0000,[0, 2])
+  [3.0-only-MC] orbit  69 (size=48, rep= 330, types=and+and+one-input): Φ3=0.3750(MC=1.0000,[2, 3]) Φ4=0.4150(MC=2.0000,[0, 2])
+  [3.0-only-MC] orbit  70 (size=24, rep= 331, types=and+and+and): Φ3=0.9931(MC=1.0000,[2, 3]) Φ4=0.8301(MC=2.0000,[0, 2])
+  [3.0-only-MC] orbit  71 (size=48, rep= 332, types=and+and+one-input): Φ3=0.3750(MC=1.0000,[2, 3]) Φ4=0.4150(MC=2.0000,[0, 2])
+  [3.0-only-MC] orbit  72 (size=48, rep= 333, types=and+and+and): Φ3=0.9931(MC=1.0000,[2, 3]) Φ4=0.0000(MC=0.3689,[0, 2])
+  [4.0-only-MC] orbit  74 (size=48, rep= 342, types=and+one-input+xor): Φ3=0.6875(MC=1.0000,[2]) Φ4=0.4150(MC=2.0000,[2, 3])
+  [4.0-only-MC] orbit  76 (size=48, rep= 345, types=and+one-input+xor): Φ3=0.6875(MC=1.0000,[2]) Φ4=0.4150(MC=2.0000,[2, 3])
+  [3.0-only-MC] orbit  78 (size=48, rep= 347, types=and+and+one-input): Φ3=0.3750(MC=1.0000,[2, 3]) Φ4=0.4150(MC=2.0000,[0, 2])
+  [3.0-only-MC] orbit  85 (size=24, rep= 363, types=and+and+xor): Φ3=2.0417(MC=2.0417,[2, 3]) Φ4=0.8301(MC=2.0000,[0, 2])
+  [3.0-only-MC] orbit  86 (size=48, rep= 364, types=and+one-input+xor): Φ3=2.1458(MC=2.1458,[2, 3]) Φ4=2.0000(MC=2.0000,[0, 2, 3])
+  [3.0-only-MC] orbit  88 (size=24, rep= 392, types=and+and+and): Φ3=0.3831(MC=1.0000,[2, 3]) Φ4=0.0000(MC=0.3689,[0, 2])
+  [3.0-only-MC] orbit  90 (size=48, rep= 396, types=and+and+one-input): Φ3=0.3403(MC=1.0000,[2, 3]) Φ4=0.4150(MC=2.0000,[0, 2])
+  [3.0-only-MC] orbit  95 (size=48, rep= 412, types=and+one-input+xor): Φ3=1.0625(MC=1.0625,[2, 3]) Φ4=0.4150(MC=2.0000,[0, 2])
