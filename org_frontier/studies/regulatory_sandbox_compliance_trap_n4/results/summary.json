@@ -1,0 +1,213 @@
+{
+  "study": "regulatory_sandbox_compliance_trap_n4",
+  "date": "2026-12-18",
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "graphillion_stub": true,
+  "elapsed_total_s": 252.55,
+  "n_unique_networks": 208,
+  "total_sia_calls": 36608,
+  "controls": {
+    "C1_zero_sanction_sink_exclusion": {
+      "pass": true,
+      "n_cells": 48,
+      "max_r_incl": 0.0
+    },
+    "C2_WC_permutation_symmetry_pos": {
+      "pass": true,
+      "breaks_pos": 0,
+      "max_diff_pos": 0.0,
+      "breaks_nonpos": 80,
+      "max_diff_nonpos": 0.784873
+    },
+    "C3_capture_k0_matches_whistleblower": {
+      "pass": true,
+      "max_tpm_diff": 0.0,
+      "max_phi_diff": 0.0
+    },
+    "C4_eps_050_null_boundary": {
+      "pass": true,
+      "n_cells": 4,
+      "max_phi": 0.0
+    }
+  },
+  "hypotheses": {
+    "H1_expost_transparency_exclusion": {
+      "verdict": "REFUTED",
+      "max_r_incl": 0.0,
+      "max_phi_deviation_across_r": 0.7133782572638012
+    },
+    "H2_bilateral_rulemaking_capture_dyad": {
+      "verdict": "REFUTED",
+      "pooled_win_RP_r_ge_075": 0.3611,
+      "pooled_wc_joint_incl_r_ge_075": 0.5783
+    },
+    "H3_whistleblower_restores_4node": {
+      "verdict": "REFUTED",
+      "wb_win_RPWC_mid": 0.0,
+      "bi_win_RPWC_mid": 0.0,
+      "win_RPWC_lift": 0.0,
+      "wb_beats_bi_whole_cells": "13/24",
+      "wb_beats_bi_whole_frac": 0.5417
+    },
+    "H4_revolving_door_capture_threshold": {
+      "verdict": "REFUTED",
+      "monotonic_rpwc_decay": false,
+      "k_star_RP_gt_RPWC": 0.0,
+      "curve_r075": [
+        {
+          "k": 0.0,
+          "win_RPWC": 0.0,
+          "win_RP": 0.2222222222222222,
+          "r_incl": 0.2222222222222222,
+          "wc_incl": 0.7222222222222222,
+          "mean_whole_phi": 0.15487233555750834
+        },
+        {
+          "k": 0.25,
+          "win_RPWC": 0.125,
+          "win_RP": 0.3541666666666667,
+          "r_incl": 0.4791666666666667,
+          "wc_incl": 0.6458333333333334,
+          "mean_whole_phi": 0.1607952794368818
+        },
+        {
+          "k": 0.5,
+          "win_RPWC": 0.0,
+          "win_RP": 0.3541666666666667,
+          "r_incl": 0.3541666666666667,
+          "wc_incl": 0.6458333333333334,
+          "mean_whole_phi": 0.051847508598314156
+        },
+        {
+          "k": 0.75,
+          "win_RPWC": 0.0,
+          "win_RP": 0.5833333333333334,
+          "r_incl": 0.5833333333333334,
+          "wc_incl": 0.4166666666666667,
+          "mean_whole_phi": 0.02330268911655246
+        },
+        {
+          "k": 1.0,
+          "win_RPWC": 0.0,
+          "win_RP": 0.5208333333333334,
+          "r_incl": 0.5208333333333334,
+          "wc_incl": 0.4791666666666667,
+          "mean_whole_phi": 0.017568836838726853
+        }
+      ]
+    },
+    "H5_rule_asymmetry_xor_vs_monotone": {
+      "verdict": "SUPPORTED",
+      "mean_whole_phi_interior": {
+        "AND": 0.030329,
+        "MAJ": 0.016301,
+        "XOR": 0.218518
+      },
+      "margin_xor_vs_and": 0.188189,
+      "margin_xor_vs_maj": 0.202217
+    },
+    "H6_noise_attenuation": {
+      "verdict": "REFUTED",
+      "monotonic_series": "12/12",
+      "min_drop_pct": 69.33,
+      "series": [
+        {
+          "arch": "ExPost_Transparency",
+          "rule": "AND",
+          "phi_0.02": 0.876894,
+          "phi_0.35": 0.115208,
+          "drop_pct": 86.86,
+          "monotonic": true
+        },
+        {
+          "arch": "ExPost_Transparency",
+          "rule": "MAJ",
+          "phi_0.02": 0.391363,
+          "phi_0.35": 0.12003,
+          "drop_pct": 69.33,
+          "monotonic": true
+        },
+        {
+          "arch": "ExPost_Transparency",
+          "rule": "XOR",
+          "phi_0.02": 1.018919,
+          "phi_0.35": 0.169161,
+          "drop_pct": 83.4,
+          "monotonic": true
+        },
+        {
+          "arch": "Bilateral_Rulemaking",
+          "rule": "AND",
+          "phi_0.02": 0.494948,
+          "phi_0.35": 0.063504,
+          "drop_pct": 87.17,
+          "monotonic": true
+        },
+        {
+          "arch": "Bilateral_Rulemaking",
+          "rule": "MAJ",
+          "phi_0.02": 0.322027,
+          "phi_0.35": 0.091696,
+          "drop_pct": 71.53,
+          "monotonic": true
+        },
+        {
+          "arch": "Bilateral_Rulemaking",
+          "rule": "XOR",
+          "phi_0.02": 0.842181,
+          "phi_0.35": 0.073626,
+          "drop_pct": 91.26,
+          "monotonic": true
+        },
+        {
+          "arch": "Whistleblower_Oversight",
+          "rule": "AND",
+          "phi_0.02": 0.478479,
+          "phi_0.35": 0.064818,
+          "drop_pct": 86.45,
+          "monotonic": true
+        },
+        {
+          "arch": "Whistleblower_Oversight",
+          "rule": "MAJ",
+          "phi_0.02": 0.346468,
+          "phi_0.35": 0.093547,
+          "drop_pct": 73.0,
+          "monotonic": true
+        },
+        {
+          "arch": "Whistleblower_Oversight",
+          "rule": "XOR",
+          "phi_0.02": 1.420225,
+          "phi_0.35": 0.027429,
+          "drop_pct": 98.07,
+          "monotonic": true
+        },
+        {
+          "arch": "Revolving_Door_Capture",
+          "rule": "AND",
+          "phi_0.02": 0.610076,
+          "phi_0.35": 0.090712,
+          "drop_pct": 85.13,
+          "monotonic": true
+        },
+        {
+          "arch": "Revolving_Door_Capture",
+          "rule": "MAJ",
+          "phi_0.02": 0.420508,
+          "phi_0.35": 0.096225,
+          "drop_pct": 77.12,
+          "monotonic": true
+        },
+        {
+          "arch": "Revolving_Door_Capture",
+          "rule": "XOR",
+          "phi_0.02": 0.86767,
+          "phi_0.35": 0.053168,
+          "drop_pct": 93.87,
+          "monotonic": true
+        }
+      ]
+    }
+  }
+}
