@@ -10314,6 +10314,17 @@
   },
   {
    "kind": "study",
+   "id": "data_commons_cooperative_governance_n4",
+   "title": "data commons cooperative governance n4",
+   "finding": "The experiment uncovered a striking **Platform–Trust Regulatory Capture Paradox**: giving a Collective Data Trust `T` direct, full-strength revocation/veto authority (`v = 1.0`) over Platform `P` does **not** unite the 4-node cooperative `{A, B, P, T}`. Instead, it closes a tight two-node feedback loop between Platform and Steward (`P <-> T`)",
+   "path": "org_frontier/studies/data_commons_cooperative_governance_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.data_commons_cooperative_governance_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "default_flag",
    "title": "default_flag: a one-run flag for \"does the default verdict depend on numbering?\"",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9. Hypotheses (`hypotheses.md`, first pushed as commit `c3a1a4a7` on",

@@ -1,0 +1,17 @@
+# Why Giving a Data Trust Full Veto Power Can Expel the Contributors
+
+*2026-12-18 · study: `org_frontier/studies/data_commons_cooperative_governance_n4/`*
+
+When people propose fixing extractive data platforms with a fiduciary data trust, the default instinct is to give the trust maximum power: full veto authority over the platform and full dividend feedback back to contributors. We tested that intuition using exact Integrated Information Theory (IIT 4.0) on a four-node governance system—two data contributors (`A, B`), a platform hub (`P`), and a collective data trust (`T`)—across 105 exact parameter cells (18,480 `sia` evaluations) and three voting/aggregation rules (`AND`, `XOR`, `MAJ`).
+
+## What we found
+
+- **Full veto creates Platform–Trust regulatory capture.** When we gave the trust full veto authority over the platform (`v = 1.0`) alongside full dividend feedback (`f = 1.0`), the 4-node cooperative `{A, B, P, T}` won **0.0%** of states across all three rules, and joint contributor `{A, B}` inclusion dropped to **0.0%**. Why? Giving `T` a direct `T -> P` veto link while `T` audits `P` (`P -> T`) closes a tight two-node loop `{P, T}`. That platform–steward dyad out-integrates the four-node cooperative and shuts both contributors out of the system's causal core.
+- **Routing feedback through contributors—without a direct `T -> P` shortcut—keeps the cooperative whole.** On `XOR`, pure dividend feedback with zero veto (`v = 0.0, f = 1.0`) achieved **50.0% unique 4-node survival**, **50.0% joint contributor inclusion**, and **0.0% splinter-dyad capture** (`mean max(0, Phi_4) = 0.4167` bits). Without the `T -> P` shortcut, `{P, T}` cannot close a loop on its own, so causal closure must travel through the contributors (`A, B -> P -> T -> A, B`).
+- **Majority voting only holds together at mixed feedback.** Under `MAJ`, 4-node integration collapsed to `0.0000` bits at all four extreme corners—including full cooperative governance `(1.0, 1.0)`—and survived *only* along the balanced feedback ridge `f = 0.5` (`0.1166–0.1196` bits, `12.5%` unique 4-node survival).
+- **Direct peer solidarity rescues contributors from capture, up to a point.** Adding direct `A <-> B` contributor coordination (`s = 0.5`) lifted joint contributor inclusion at the extractive hub from `12.5% -> 75.0%` in `AND` and `0.0% -> 37.5%` in `MAJ`, and rescued contributors from `{P, T}` capture at `(1.0, 1.0)` (`0% -> 75.0%` in `AND`, `0% -> 50.0%` in `MAJ`). At full peer solidarity (`s = 1.0`), contributors detach completely into an autonomous `{A, B}` dyad (`100%` of states, `Phi_4 = 0`).
+- **Five PyPhi 4.0 upstream issues documented.** Running this symmetric governance grid also exposed five concrete bugs and ergonomics issues in PyPhi 4.0—most notably that `maximal_complex()` silently breaks `A <-> B` contributor symmetry on 33/33 tied states (picking `B` over `A` 33–0) and returns `NullPhiStructure` (missing `.node_indices`) on 32.5% of calls.
+
+## Why it matters
+
+Stronger bilateral oversight between a regulator and a platform is not the same as keeping contributors inside the causal loop. If the steward and the platform can close their own feedback loop directly, the institutional core shrinks to `{P, T}` and leaves the people who generated the data on the outside. Keeping causal closure routed through contributor feedback—or backing it with horizontal contributor solidarity—is what keeps the cooperative irreducible.
