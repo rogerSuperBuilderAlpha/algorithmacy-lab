@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -11421,6 +11421,15 @@
     "python org_frontier/studies/family_ties_r_ge2/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "feedforward_vs_recurrent_loop_n4",
+   "title": "feedforward vs recurrent loop n4",
+   "finding": "We placed an Input Sensor `I`, an Algorithm `A`, a Human Reviewer `H`, and an Outcome `O` in a 4-stage feedforward pipeline `I → A → H → O` (with skip-forward links `I → H` and `A → O`), and swept a **global closing feedback edge `O → I`** (`fb`) against a **local internal feedback edge `H → A`** (`sc`)",
+   "path": "org_frontier/studies/feedforward_vs_recurrent_loop_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
