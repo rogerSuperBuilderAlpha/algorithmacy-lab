@@ -1,0 +1,115 @@
+{
+  "quick": false,
+  "base_phi_by_gate": {
+    "AND": 2.0,
+    "OR": 2.0,
+    "XOR": 0.5,
+    "VETO": 2.0
+  },
+  "controls": {
+    "C1": {
+      "pass": true,
+      "base_all_irreducible": true,
+      "all_tpms_valid": true,
+      "endpoint_max_abs_diff": 0.0
+    },
+    "C2": {
+      "pass": true,
+      "passive_wsc_max_abs_diff": 0.0,
+      "maximal_complex_phi_mismatches": 0
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "supported": true,
+      "outside_count": 16,
+      "total": 16
+    },
+    "H2": {
+      "supported": false,
+      "H2a_supported": true,
+      "H2a_openloop_zero": "4/4",
+      "H2b_supported": false,
+      "H2b_inhibit_thresh_ok": "3/3",
+      "H2b_approve_pos": "2/4"
+    },
+    "H3": {
+      "supported": false,
+      "H3a_supported": true,
+      "H3a_p0_outside": "12/12",
+      "H3b_supported": false,
+      "H3b_p01_pos": "4/8",
+      "H3c_supported": true,
+      "H3c_wsc_mean_p0": 1.625,
+      "H3c_wsc_mean_p1": 0.14224009217919287,
+      "H3c_wsc_drop_frac": 0.9124676355820351
+    },
+    "H4": {
+      "supported": true,
+      "H4a_supported": true,
+      "H4a_pos": "14/20",
+      "H4a_absorbed": "9/20",
+      "H4b_supported": true,
+      "H4b_xor_strict_rate": 0.75,
+      "H4b_and_strict_rate": 0.25
+    },
+    "H5": {
+      "supported": true,
+      "captured_subcore": 21,
+      "total_active_pos": 42,
+      "rate": 0.5
+    },
+    "H6": {
+      "supported": false,
+      "strict_unique_by_gate": {
+        "AND": {
+          "strict_unique": 7,
+          "total": 25,
+          "rate": 0.28
+        },
+        "OR": {
+          "strict_unique": 2,
+          "total": 25,
+          "rate": 0.08
+        },
+        "XOR": {
+          "strict_unique": 2,
+          "total": 25,
+          "rate": 0.08
+        },
+        "VETO": {
+          "strict_unique": 6,
+          "total": 25,
+          "rate": 0.24
+        }
+      }
+    }
+  },
+  "tally": "H1 S H2 R H3 R H4 S H5 S H6 R",
+  "regime_outcomes": {
+    "BASE": {
+      "BASE_TRIAD": 4
+    },
+    "R1_passive": {
+      "OUTSIDE": 16
+    },
+    "R2_veto": {
+      "OUTSIDE": 6,
+      "CAPTURED_SUBCORE": 5,
+      "ABSORBED_4CORE": 8,
+      "BREAKS_TRIAD": 1
+    },
+    "R3_sampled": {
+      "OUTSIDE": 27,
+      "BREAKS_TRIAD": 16,
+      "CAPTURED_SUBCORE": 25,
+      "ABSORBED_4CORE": 4
+    },
+    "R4_codet": {
+      "ABSORBED_4CORE": 9,
+      "CAPTURED_SUBCORE": 10,
+      "OUTSIDE": 1
+    }
+  },
+  "wall_seconds": 80.63201670401031
+}
