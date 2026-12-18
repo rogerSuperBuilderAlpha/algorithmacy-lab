@@ -17246,6 +17246,25 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/algorithmic_mortgage_underwriting_appraisal_n4/FINDINGS.md"
+    },
+    {
+      "name": "wildfire-evacuation-routing-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_wildfire_evacuation_routing_n4.study --quick --jobs 2",
+      "expect": [
+        "QUICK CELLS: 9 (1584 exact sia calls)",
+        "H1_EXPULSION_RI_0PCT: True",
+        "H3_BASELINE_AD_0PCT: True",
+        "OVERRIDE_1_1_AND: mean_phi4=0.182093 R=0.5556 I=0.5556 RIAD_unique=0.1111",
+        "OVERRIDE_1_1_XOR: mean_phi4=0.115111 R=1.0000 I=1.0000 RIAD_unique=1.0000",
+        "OVERRIDE_1_1_MAJ: mean_phi4=0.364185 R=0.6667 I=0.6667 RIAD_unique=0.3333",
+        "C1_NULL_PASS: True",
+        "C3_EPS050_PASS: True",
+        "PYPHI_AUDIT_REPRODUCED: 7/10",
+        "PYPHI_SHA256_UNCHANGED: True",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_wildfire_evacuation_routing_n4/FINDINGS.md"
     }
   ]
 }
