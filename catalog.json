@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -10260,6 +10260,17 @@
    "path": "org_frontier/studies/derangement_33_phi14",
    "reproduce": [
     "python org_frontier/studies/derangement_33_phi14/analyze_33.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "dircut_screen_stochastic_n5_n6",
+   "title": "Stochastic Directional-Cut Screen & Partition Pre-Ordering (n = 4, 5, 6)",
+   "finding": "Across 210 stochastic forms and **4,243** exact state evaluations (`S4`: 120 forms / 1,872 reachable states; `S5`: 60 forms / 1,891 reachable states; `S6`: 30 forms / 480 stratified states):",
+   "path": "org_frontier/studies/dircut_screen_stochastic_n5_n6",
+   "reproduce": [
+    "python org_frontier/studies/dircut_screen_stochastic_n5_n6/study.py --quick"
    ],
    "runtime": "fast"
   },
