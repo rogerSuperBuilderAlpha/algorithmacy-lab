@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9675,6 +9675,17 @@
    "path": "org_frontier/studies/asymmetric_sides",
    "reproduce": [
     "python org_frontier/studies/asymmetric_sides/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "asymmetric_veto_escalation_triad_n4",
+   "title": "asymmetric veto escalation triad n4",
+   "finding": "Unlike the standard `(a, o)` lock-in template, this study models an asymmetric 2-stage escalation hierarchy with an executive bypass channel across four distinct organizational roles `(P, M, A, E)`:",
+   "path": "org_frontier/studies/asymmetric_veto_escalation_triad_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.asymmetric_veto_escalation_triad_n4.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
