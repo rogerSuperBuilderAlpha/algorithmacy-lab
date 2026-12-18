@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-17 | [IIT 3.0 and IIT 4.0 agree on 93% of all 4,096 three-node wirings, but split sharply on the major complex](2026-12-17-iit3-vs-iit4-across-all-4096-wiring-forms.md) | [`org_frontier/studies/iit3_vs_iit4_4096/`](../../org_frontier/studies/iit3_vs_iit4_4096/) |
 | 2026-12-14 | [Where a group of voters can move the hub when no single voter can](2026-12-14-where-only-a-group-moves-the-hub.md) | [`org_frontier/studies/set_only_reach/`](../../org_frontier/studies/set_only_reach/) |
 | 2026-12-14 | [The 0.2581 limit is exact, and two voters never need a group](2026-12-14-the-limit-is-exact-and-two-voters-never-need-a-group.md) | [`org_frontier/studies/theta_two_voters/`](../../org_frontier/studies/theta_two_voters/) |
 | 2026-12-14 | [Which four-voter cases the hub's own reading allows](2026-12-14-which-four-voter-cases-the-hub-allows.md) | [`org_frontier/studies/four_voter_sigma_reach/`](../../org_frontier/studies/four_voter_sigma_reach/) |
