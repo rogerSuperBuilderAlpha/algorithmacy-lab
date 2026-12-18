@@ -16588,6 +16588,18 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/adversarial_gaming_goodhart_n4/FINDINGS.md"
+    },
+    {
+      "name": "pyphi-state-space-cache-benchmark",
+      "cmd": "python org_frontier/studies/pyphi_state_space_cache_benchmark/run_benchmark.py --mode quick --no-write",
+      "expect": [
+        "C1_PASS=True C2_PASS=True C2_FILES=77",
+        "PICKLE_CORRUPTED=20/20 FIXED=0/20 VALIDATE_BYPASS=20/20 GUARDED=0/20",
+        "TV_POS_MAX_DIFF=0.00e+00 CACHE_MAX_DIFF=0.00e+00 DEAD_CODE_GENERAL=True",
+        "HOIST_DIFF=0.00e+00"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/pyphi_state_space_cache_benchmark/FINDINGS.md"
     }
   ]
 }

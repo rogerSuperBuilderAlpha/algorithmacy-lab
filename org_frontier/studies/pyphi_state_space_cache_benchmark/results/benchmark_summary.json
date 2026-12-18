@@ -1,0 +1,675 @@
+{
+  "mode": "full",
+  "elapsed_sec": 132.7476500159828,
+  "pyphi_pin": "b78d0e342",
+  "graphillion_stub_disclosed": true,
+  "controls": {
+    "C1_exactness_and_null_pass": true,
+    "C1_null_false_positives": 0,
+    "C1_max_abs_diff_pos": 0.0,
+    "C2_site_packages_unchanged_pass": true,
+    "C2_files_hashed": 77,
+    "C2_modified_files": [],
+    "C3_negative_phi_order_dependence": {
+      "n_neg_states": 64,
+      "n_changed_by_reordering": 50,
+      "pct_changed": 78.125,
+      "max_abs_diff_neg": 3.428924475056391
+    }
+  },
+  "verdicts": {
+    "H1_hot_path_concentration": "SUPPORTED",
+    "H2_precision_sensitivity": "REFUTED",
+    "H3_tv_preordering_speedup": "REFUTED",
+    "H4_cache_retention_speedup": "REFUTED",
+    "H5_pickling_defect_and_fix": "SUPPORTED",
+    "H6_validate_flag_bypass": "SUPPORTED"
+  },
+  "experiment_1_hot_path": {
+    "n_calls_total": 231,
+    "by_n_full_sc": {
+      "n3": {
+        "n_calls_full": 50,
+        "n_calls_sc_all": 111,
+        "median_total_ms": 25.748339,
+        "pct_eval_partition_weighted": 86.705327548431,
+        "pct_apply_cut_weighted": 59.55212438348825,
+        "pct_repertoire_weighted": 16.96739926871112,
+        "pct_intrinsic_diff_weighted": 8.73462295838016,
+        "pct_system_state_weighted": 7.6801126936826885,
+        "pct_partition_registry_weighted": 4.3533404026246405,
+        "pct_is_strong_weighted": 1.0914237678174754,
+        "pct_mip_and_cache_weighted": 0.07995953526008226
+      },
+      "n4": {
+        "n_calls_full": 18,
+        "n_calls_sc_all": 56,
+        "median_total_ms": 203.06001250000003,
+        "pct_eval_partition_weighted": 93.14527882746452,
+        "pct_apply_cut_weighted": 65.4587656158398,
+        "pct_repertoire_weighted": 18.321666654742664,
+        "pct_intrinsic_diff_weighted": 8.125493388231911,
+        "pct_system_state_weighted": 3.327976561590782,
+        "pct_partition_registry_weighted": 3.297019016761514,
+        "pct_is_strong_weighted": 0.1605348210695536,
+        "pct_mip_and_cache_weighted": 0.05560585011136362
+      },
+      "n5": {
+        "n_calls_full": 8,
+        "n_calls_sc_all": 22,
+        "median_total_ms": 1694.8125335,
+        "pct_eval_partition_weighted": 95.21420641545167,
+        "pct_apply_cut_weighted": 67.29102723477217,
+        "pct_repertoire_weighted": 19.533957494668087,
+        "pct_intrinsic_diff_weighted": 7.289000818062634,
+        "pct_system_state_weighted": 1.7615316012777267,
+        "pct_partition_registry_weighted": 2.949818602559825,
+        "pct_is_strong_weighted": 0.021452823814676666,
+        "pct_mip_and_cache_weighted": 0.050902356716840354
+      }
+    },
+    "non_sc_count": 30,
+    "non_sc_shortcircuit_rate": 1.0,
+    "non_sc_median_ms": 0.162692,
+    "cprofile_top_functions": {
+      "n3": [
+        {
+          "file": "pyphi/utils.py",
+          "line": 75,
+          "func": "np_hash",
+          "ncalls": 586,
+          "tottime_ms": 0.855092,
+          "cumtime_ms": 1.9094250000000001
+        },
+        {
+          "file": "<frozen _collections_abc>",
+          "line": 835,
+          "func": "__eq__",
+          "ncalls": 318,
+          "tottime_ms": 0.8118060000000001,
+          "cumtime_ms": 2.508091
+        },
+        {
+          "file": "pyphi/tpm.py",
+          "line": 384,
+          "func": "marginalize_out",
+          "ncalls": 141,
+          "tottime_ms": 0.809019,
+          "cumtime_ms": 2.510445
+        },
+        {
+          "file": "<frozen _collections_abc>",
+          "line": 897,
+          "func": "__iter__",
+          "ncalls": 2856,
+          "tottime_ms": 0.8038580000000001,
+          "cumtime_ms": 1.285158
+        },
+        {
+          "file": "pyphi/tpm.py",
+          "line": 226,
+          "func": "__init__",
+          "ncalls": 570,
+          "tottime_ms": 0.771529,
+          "cumtime_ms": 3.3388280000000004
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "ncalls": 361,
+          "tottime_ms": 0.6266090000000001,
+          "cumtime_ms": 0.6266090000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<built-in method numpy.array>",
+          "ncalls": 825,
+          "tottime_ms": 0.544293,
+          "cumtime_ms": 0.552799
+        },
+        {
+          "file": "pyphi/tpm.py",
+          "line": 349,
+          "func": "condition_tpm",
+          "ncalls": 88,
+          "tottime_ms": 0.46863600000000005,
+          "cumtime_ms": 1.449005
+        },
+        {
+          "file": "pyphi/node.py",
+          "line": 41,
+          "func": "__init__",
+          "ncalls": 30,
+          "tottime_ms": 0.439437,
+          "cumtime_ms": 3.285306
+        },
+        {
+          "file": "pyphi/cache/__init__.py",
+          "line": 186,
+          "func": "wrapper",
+          "ncalls": 139,
+          "tottime_ms": 0.371257,
+          "cumtime_ms": 7.992177000000002
+        },
+        {
+          "file": "pyphi/subsystem.py",
+          "line": 388,
+          "func": "_single_node_effect_repertoire",
+          "ncalls": 78,
+          "tottime_ms": 0.364041,
+          "cumtime_ms": 3.8761020000000004
+        },
+        {
+          "file": "pyphi/utils.py",
+          "line": 69,
+          "func": "np_immutable",
+          "ncalls": 570,
+          "tottime_ms": 0.332284,
+          "cumtime_ms": 0.332284
+        },
+        {
+          "file": "pyphi/tpm.py",
+          "line": 217,
+          "func": "__getattr__",
+          "ncalls": 721,
+          "tottime_ms": 0.33024000000000003,
+          "cumtime_ms": 0.569477
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<method 'hexdigest' of '_hashlib.HASH' objects>",
+          "ncalls": 586,
+          "tottime_ms": 0.327708,
+          "cumtime_ms": 0.327708
+        },
+        {
+          "file": "numpy/_core/shape_base.py",
+          "line": 378,
+          "func": "stack",
+          "ncalls": 61,
+          "tottime_ms": 0.32185600000000003,
+          "cumtime_ms": 0.37650500000000003
+        }
+      ],
+      "n4": [
+        {
+          "file": "<frozen _collections_abc>",
+          "line": 835,
+          "func": "__eq__",
+          "ncalls": 2060,
+          "tottime_ms": 5.475867000000001,
+          "cumtime_ms": 17.09494
+        },
+        {
+          "file": "<frozen _collections_abc>",
+          "line": 897,
+          "func": "__iter__",
+          "ncalls": 21320,
+          "tottime_ms": 5.448271,
+          "cumtime_ms": 8.566668000000002
+        },
+        {
+          "file": "pyphi/data_structures/frozen_map.py",
+          "line": 18,
+          "func": "__getitem__",
+          "ncalls": 17056,
+          "tottime_ms": 1.618122,
+          "cumtime_ms": 1.618122
+        },
+        {
+          "file": "<frozen _collections_abc>",
+          "line": 827,
+          "func": "items",
+          "ncalls": 4264,
+          "tottime_ms": 1.4013130000000003,
+          "cumtime_ms": 1.8407900000000001
+        },
+        {
+          "file": "pyphi/tpm.py",
+          "line": 384,
+          "func": "marginalize_out",
+          "ncalls": 180,
+          "tottime_ms": 1.028389,
+          "cumtime_ms": 3.2196200000000004
+        },
+        {
+          "file": "pyphi/data_structures/frozen_map.py",
+          "line": 24,
+          "func": "__iter__",
+          "ncalls": 4408,
+          "tottime_ms": 1.027315,
+          "cumtime_ms": 1.561989
+        },
+        {
+          "file": "pyphi/utils.py",
+          "line": 75,
+          "func": "np_hash",
+          "ncalls": 608,
+          "tottime_ms": 0.904292,
+          "cumtime_ms": 1.9462160000000002
+        },
+        {
+          "file": "pyphi/tpm.py",
+          "line": 226,
+          "func": "__init__",
+          "ncalls": 604,
+          "tottime_ms": 0.8241320000000001,
+          "cumtime_ms": 3.4932700000000003
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<built-in method builtins.isinstance>",
+          "ncalls": 2619,
+          "tottime_ms": 0.823005,
+          "cumtime_ms": 1.779106
+        },
+        {
+          "file": "pyphi/tpm.py",
+          "line": 349,
+          "func": "condition_tpm",
+          "ncalls": 148,
+          "tottime_ms": 0.812876,
+          "cumtime_ms": 2.573945
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "ncalls": 394,
+          "tottime_ms": 0.6951039999999999,
+          "cumtime_ms": 0.6951039999999999
+        },
+        {
+          "file": "pyphi/subsystem.py",
+          "line": 388,
+          "func": "_single_node_effect_repertoire",
+          "ncalls": 144,
+          "tottime_ms": 0.657197,
+          "cumtime_ms": 7.292528000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<built-in method numpy.array>",
+          "ncalls": 846,
+          "tottime_ms": 0.571901,
+          "cumtime_ms": 0.5754630000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<built-in method builtins.iter>",
+          "ncalls": 4452,
+          "tottime_ms": 0.5431570000000001,
+          "cumtime_ms": 0.5431570000000001
+        },
+        {
+          "file": "<frozen abc>",
+          "line": 117,
+          "func": "__instancecheck__",
+          "ncalls": 2107,
+          "tottime_ms": 0.5391630000000001,
+          "cumtime_ms": 0.9561010000000001
+        }
+      ],
+      "n5": [
+        {
+          "file": "<frozen _collections_abc>",
+          "line": 897,
+          "func": "__iter__",
+          "ncalls": 136512,
+          "tottime_ms": 33.665536,
+          "cumtime_ms": 51.400536
+        },
+        {
+          "file": "<frozen _collections_abc>",
+          "line": 835,
+          "func": "__eq__",
+          "ncalls": 11206,
+          "tottime_ms": 32.424149,
+          "cumtime_ms": 100.754608
+        },
+        {
+          "file": "pyphi/data_structures/frozen_map.py",
+          "line": 18,
+          "func": "__getitem__",
+          "ncalls": 113760,
+          "tottime_ms": 10.28964,
+          "cumtime_ms": 10.28964
+        },
+        {
+          "file": "<frozen _collections_abc>",
+          "line": 827,
+          "func": "items",
+          "ncalls": 22752,
+          "tottime_ms": 7.316458000000001,
+          "cumtime_ms": 9.577751000000001
+        },
+        {
+          "file": "pyphi/data_structures/frozen_map.py",
+          "line": 24,
+          "func": "__iter__",
+          "ncalls": 23092,
+          "tottime_ms": 5.029081000000001,
+          "cumtime_ms": 7.580633000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<built-in method builtins.isinstance>",
+          "ncalls": 12186,
+          "tottime_ms": 3.8286160000000002,
+          "cumtime_ms": 8.624775000000001
+        },
+        {
+          "file": "<frozen abc>",
+          "line": 117,
+          "func": "__instancecheck__",
+          "ncalls": 11261,
+          "tottime_ms": 2.731837,
+          "cumtime_ms": 4.796159
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<built-in method builtins.iter>",
+          "ncalls": 23168,
+          "tottime_ms": 2.565364,
+          "cumtime_ms": 2.565364
+        },
+        {
+          "file": "pyphi/tpm.py",
+          "line": 384,
+          "func": "marginalize_out",
+          "ncalls": 385,
+          "tottime_ms": 2.4475900000000004,
+          "cumtime_ms": 7.4806230000000005
+        },
+        {
+          "file": "<frozen _collections_abc>",
+          "line": 850,
+          "func": "__init__",
+          "ncalls": 22752,
+          "tottime_ms": 2.261293,
+          "cumtime_ms": 2.261293
+        },
+        {
+          "file": "pyphi/tpm.py",
+          "line": 349,
+          "func": "condition_tpm",
+          "ncalls": 344,
+          "tottime_ms": 2.1384390000000004,
+          "cumtime_ms": 6.689621000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<built-in method _abc._abc_instancecheck>",
+          "ncalls": 11261,
+          "tottime_ms": 2.0643219999999998,
+          "cumtime_ms": 2.0643219999999998
+        },
+        {
+          "file": "pyphi/utils.py",
+          "line": 75,
+          "func": "np_hash",
+          "ncalls": 1230,
+          "tottime_ms": 1.8469030000000002,
+          "cumtime_ms": 4.035782
+        },
+        {
+          "file": "pyphi/tpm.py",
+          "line": 226,
+          "func": "__init__",
+          "ncalls": 1226,
+          "tottime_ms": 1.738239,
+          "cumtime_ms": 7.423479
+        },
+        {
+          "file": "pyphi/cache/__init__.py",
+          "line": 124,
+          "func": "get",
+          "ncalls": 430,
+          "tottime_ms": 1.7066100000000002,
+          "cumtime_ms": 52.004267
+        }
+      ]
+    }
+  },
+  "experiment_2_precision_sweep": {
+    "n_evaluations": 573,
+    "by_regime": {
+      "deterministic": {
+        "n_states": 31,
+        "material_flip_states": 0,
+        "material_flip_pct": 0.0,
+        "any_change_states": 0,
+        "partition_flip_states": 0,
+        "tie_count_change_states": 0,
+        "max_abs_diff": 0.0,
+        "worst_case": {
+          "form": "det_cycle_copy_n3",
+          "state": "000",
+          "precision": 4,
+          "phi_p": 2.0,
+          "phi_12": 2.0,
+          "abs_diff": 0.0
+        }
+      },
+      "near_deterministic": {
+        "n_states": 44,
+        "material_flip_states": 0,
+        "material_flip_pct": 0.0,
+        "any_change_states": 6,
+        "partition_flip_states": 4,
+        "tie_count_change_states": 0,
+        "max_abs_diff": 8.294809646536283e-05,
+        "worst_case": {
+          "form": "neardet_and_or_med_n3",
+          "state": "110",
+          "precision": 4,
+          "phi_p": 0.8297298421279186,
+          "phi_12": 0.8296468940314532,
+          "abs_diff": 8.294809646536283e-05
+        }
+      },
+      "near_identity_sticky": {
+        "n_states": 24,
+        "material_flip_states": 0,
+        "material_flip_pct": 0.0,
+        "any_change_states": 4,
+        "partition_flip_states": 0,
+        "tie_count_change_states": 0,
+        "max_abs_diff": 7.480095455461588e-05,
+        "worst_case": {
+          "form": "sticky_hub_n4",
+          "state": "0010",
+          "precision": 4,
+          "phi_p": -0.0008265869693168394,
+          "phi_12": -0.0009013879238714553,
+          "abs_diff": 7.480095455461588e-05
+        }
+      },
+      "sparse_modular": {
+        "n_states": 36,
+        "material_flip_states": 0,
+        "material_flip_pct": 0.0,
+        "any_change_states": 0,
+        "partition_flip_states": 0,
+        "tie_count_change_states": 0,
+        "max_abs_diff": 0.0,
+        "worst_case": {
+          "form": "sparse_feedforward_n3",
+          "state": "000",
+          "precision": 4,
+          "phi_p": 0.0,
+          "phi_12": 0.0,
+          "abs_diff": 0.0
+        }
+      },
+      "stochastic_logistic": {
+        "n_states": 24,
+        "material_flip_states": 0,
+        "material_flip_pct": 0.0,
+        "any_change_states": 0,
+        "partition_flip_states": 0,
+        "tie_count_change_states": 0,
+        "max_abs_diff": 0.0,
+        "worst_case": {
+          "form": "stoch_logistic_b15_n3",
+          "state": "000",
+          "precision": 4,
+          "phi_p": -0.06834532140576362,
+          "phi_12": -0.06834532140576362,
+          "abs_diff": 0.0
+        }
+      },
+      "symmetric_tied": {
+        "n_states": 32,
+        "material_flip_states": 0,
+        "material_flip_pct": 0.0,
+        "any_change_states": 0,
+        "partition_flip_states": 0,
+        "tie_count_change_states": 0,
+        "max_abs_diff": 0.0,
+        "worst_case": {
+          "form": "sym_xor_noisy_n3",
+          "state": "000",
+          "precision": 4,
+          "phi_p": 1.3775513328247109,
+          "phi_12": 1.3775513328247109,
+          "abs_diff": 0.0
+        }
+      }
+    },
+    "near_det_plus_sticky_flip_pct": 0.0,
+    "near_det_plus_sticky_max_jump": 8.294809646536283e-05,
+    "deterministic_flip_pct": 0.0
+  },
+  "experiment_3a_tv_preordering": {
+    "n_evaluations": 203,
+    "by_n": {
+      "n3": {
+        "sc_le0_count": 51,
+        "sc_le0_median_speedup": 0.7034259194239453,
+        "sc_le0_mean_speedup": 1.0091969291676883,
+        "sc_pos_count": 36,
+        "sc_pos_median_speedup": 0.9999499086631916,
+        "sc_pos_max_abs_diff": 0.0
+      },
+      "n4": {
+        "sc_le0_count": 50,
+        "sc_le0_median_speedup": 0.9582885017289096,
+        "sc_le0_mean_speedup": 1.1571118851201534,
+        "sc_pos_count": 18,
+        "sc_pos_median_speedup": 1.000583930469152,
+        "sc_pos_max_abs_diff": 0.0
+      },
+      "n5": {
+        "sc_le0_count": 14,
+        "sc_le0_median_speedup": 0.4325333375957148,
+        "sc_le0_mean_speedup": 0.7441119855318109,
+        "sc_pos_count": 8,
+        "sc_pos_median_speedup": 0.9915192687157964,
+        "sc_pos_max_abs_diff": 0.0
+      }
+    },
+    "all_pos_max_abs_diff": 0.0
+  },
+  "experiment_3b_pickling": {
+    "n_cases": 20,
+    "stock_pickle_corrupted": 20,
+    "fixed_pickle_corrupted": 0,
+    "stock_mp_corrupted": 20,
+    "fixed_mp_corrupted": 0,
+    "example_stock_before": "The state (1, 0, 0) cannot be reached in the given TPM.",
+    "example_stock_after": "The state The state (1, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+    "example_fixed_after": "The state (1, 0, 0) cannot be reached in the given TPM."
+  },
+  "experiment_3c_validate_bypass": {
+    "n_unreachable": 20,
+    "n_reachable": 20,
+    "stock_unreach_raised_despite_flag_false": 20,
+    "guarded_unreach_raised_with_flag_false": 0,
+    "reachable_cause_tpm_max_abs_diff": 0.0
+  },
+  "experiment_3d_cache_retention": {
+    "tied_state_workload": {
+      "n_cases": 25,
+      "median_speedup": 1.021976896904999,
+      "mean_speedup": 1.030363397636304,
+      "min_speedup": 0.9629287344176234,
+      "max_speedup": 1.4256850185278633,
+      "max_abs_diff": 0.0
+    },
+    "subset_reuse_workload": {
+      "n_cases": 10,
+      "median_speedup": 1.096111331289975,
+      "mean_speedup": 1.1102277291408211,
+      "max_abs_diff": 0.0
+    }
+  },
+  "experiment_3e_hoist_apply_cut": {
+    "n_cases": 38,
+    "overall_median_speedup": 1.3659642072766265,
+    "overall_max_abs_diff": 0.0,
+    "by_n": {
+      "n3": {
+        "n_cases": 16,
+        "median_speedup": 1.323506720812762,
+        "mean_speedup": 1.3592060137061992,
+        "max_abs_diff": 0.0
+      },
+      "n4": {
+        "n_cases": 16,
+        "median_speedup": 1.4053697997458596,
+        "mean_speedup": 1.3797856298750528,
+        "max_abs_diff": 0.0
+      },
+      "n5": {
+        "n_cases": 6,
+        "median_speedup": 1.1826092141192586,
+        "mean_speedup": 1.2042035645300397,
+        "max_abs_diff": 0.0
+      }
+    }
+  },
+  "additional_probes": {
+    "dead_code_general_partition": {
+      "present": true,
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "350-352",
+      "snippet": "350:     if partitions is None:\n351:         filter_func = None\n352:         if partitions == \"GENERAL\":\n353: \n354:             def is_disconnecting_partition(partition):\n355:                 # Special case for length 1 subsystems so complete partition is included"
+    },
+    "maximal_complex_null_return_type": {
+      "returned_type": "NullPhiStructure",
+      "has_node_indices": false,
+      "file": "pyphi/new_big_phi/__init__.py",
+      "lines": "579-583"
+    },
+    "maximal_complex_silent_tie_drop": {
+      "tied_subsystems": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "returned_subsystem": [
+        2,
+        3
+      ],
+      "n_dropped_ties": 1
+    },
+    "missing_dunder_version": {
+      "has_version_attr": false
+    }
+  }
+}
