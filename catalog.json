@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14914,6 +14914,17 @@
    "path": "org_frontier/studies/seven_chain_vs_parts",
    "reproduce": [
     "python org_frontier/studies/seven_chain_vs_parts/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "shadow_work_informal_channels_n4",
+   "title": "shadow work informal channels n4",
+   "finding": "When formal platform `P` and informal backchannel `B` run the **same** coordination rule (`f_P = f_B`):",
+   "path": "org_frontier/studies/shadow_work_informal_channels_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.shadow_work_informal_channels_n4.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
