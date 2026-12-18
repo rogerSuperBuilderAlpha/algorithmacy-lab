@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9466,6 +9466,17 @@
    "path": "org_frontier/studies/algo_transparency",
    "reproduce": [
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_collusion_pricing_n4",
+   "title": "algorithmic collusion pricing n4",
+   "finding": "All six pre-registered hypotheses (**H1–H6: REFUTED**) were overturned by a single, unified structural mechanism—**spoke-capture and hub-dilution**—plus a **Critical PyPhi 4.0 upstream bug** caught by Control **C2**:",
+   "path": "org_frontier/studies/algorithmic_collusion_pricing_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_collusion_pricing_n4.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
