@@ -1,0 +1,120 @@
+{
+  "pyphi_pin": "b78d0e342",
+  "graphillion_stub_disclosed": true,
+  "issues_tested": 8,
+  "issues_reproduced": 8,
+  "issues": [
+    {
+      "id": "PYPHI-SOC-01",
+      "title": "Exact IIT 4.0 sia() returns negative raw phi values",
+      "location": "pyphi/new_big_phi/__init__.py:297-413",
+      "reproduced": true,
+      "metrics": {
+        "negative_sia_calls": 3588,
+        "min_raw_phi": -1.4945932605326444,
+        "worst_example": {
+          "sweep": "noise_sweep",
+          "rule": "MAJ",
+          "a": 0.0,
+          "v": 0.0,
+          "eps": 0.01,
+          "state": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "subsystem": "OH",
+          "raw_phi": -1.4945932605326444
+        }
+      },
+      "minimal_reproducer": "net = pyphi.Network(tpm, cm=cm); pyphi.new_big_phi.sia(pyphi.Subsystem(net, state, nodes)).phi < 0"
+    },
+    {
+      "id": "PYPHI-SOC-02",
+      "title": "Network(tpm, cm=None) defaults to dense all-ones CM causing major slowdown",
+      "location": "pyphi/network.py:58-75",
+      "reproduced": true,
+      "metrics": {
+        "states_tested": 16,
+        "sparse_cm_edges": 6,
+        "sparse_cm_sec": 0.0094,
+        "cm_none_sec": 0.1918,
+        "slowdown_factor": 20.32,
+        "max_raw_phi_diff": 0.6615283432139106
+      },
+      "minimal_reproducer": "pyphi.Network(tpm, cm=None) vs pyphi.Network(tpm, cm=exact_cm) on (AND, a=1.0, v=0.0, eps=0.05)"
+    },
+    {
+      "id": "PYPHI-SOC-03",
+      "title": "Single 1e-9 floating-point perturbation injects ghost edge in infer_cm() and slows sia()",
+      "location": "pyphi/tpm.py:478-488",
+      "reproduced": true,
+      "metrics": {
+        "base_cm_edges": 6,
+        "ghost_cm_edges": 9,
+        "base_sec": 0.0094,
+        "ghost_sec": 0.1969,
+        "slowdown_factor": 20.87
+      },
+      "minimal_reproducer": "tpm[1, 3] += 1e-9; ExplicitTPM(tpm).infer_cm()"
+    },
+    {
+      "id": "PYPHI-SOC-04",
+      "title": "sbn2sbs -> sbs2sbn float round-trip drift injects false edges into ExplicitTPM.infer_cm()",
+      "location": "pyphi/convert.py:278-391 & pyphi/convert.py:218-275 -> pyphi/tpm.py:478-488",
+      "reproduced": true,
+      "metrics": {
+        "networks_tested": 75,
+        "mutated_networks": 73,
+        "false_edges_injected": 273,
+        "max_roundtrip_abs_diff": 2.220446049250313e-16
+      },
+      "minimal_reproducer": "rt = pyphi.convert.sbs2sbn(pyphi.convert.sbn2sbs(tpm)); ExplicitTPM(rt).infer_cm() != exact_cm"
+    },
+    {
+      "id": "PYPHI-SOC-05",
+      "title": "maximal_complex() returns 1-node singletons and flips tied winners under node relabeling",
+      "location": "pyphi/new_big_phi/__init__.py:578-582",
+      "reproduced": true,
+      "metrics": {
+        "states_checked": 96,
+        "singleton_returns": 21,
+        "relabel_winner_flips": 10
+      },
+      "minimal_reproducer": "pyphi.new_big_phi.maximal_complex(net, state) vs permuted node ordering"
+    },
+    {
+      "id": "PYPHI-SOC-06",
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on valid 2D state-by-node TPM",
+      "location": "pyphi/tpm.py:329-347",
+      "reproduced": true,
+      "metrics": {
+        "exception": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      },
+      "minimal_reproducer": "pyphi.tpm.ExplicitTPM(tpm_16x4).conditionally_independent()"
+    },
+    {
+      "id": "PYPHI-SOC-07",
+      "title": "NullPhiStructure returned by maximal_complex() on zero-Phi states lacks .node_indices attribute",
+      "location": "pyphi/new_big_phi/__init__.py:519-526",
+      "reproduced": true,
+      "metrics": {
+        "returned_type": "NullPhiStructure",
+        "has_node_indices": false
+      },
+      "minimal_reproducer": "mc = pyphi.new_big_phi.maximal_complex(zero_phi_net, (0,0,0,0)); mc.node_indices"
+    },
+    {
+      "id": "PYPHI-SOC-08",
+      "title": "StateUnreachableError doubles its error message when round-tripped through pickle",
+      "location": "pyphi/exceptions.py:13-19",
+      "reproduced": true,
+      "metrics": {
+        "original_message": "The state (0, 0, 0, 0) cannot be reached in the given TPM.",
+        "unpickled_message": "The state The state (0, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      },
+      "minimal_reproducer": "str(pickle.loads(pickle.dumps(pyphi.exceptions.StateUnreachableError((0,0,0,0)))))"
+    }
+  ]
+}
