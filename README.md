@@ -490,6 +490,7 @@ Multi-experiment batteries on one theme.
 - **[Is the Φ–richness link a ladder, or only the triadic/dyadic split?](org_frontier/studies/ergodic_phi_ladder/README.md)** — triadic/dyadic split and nothing more. Among triadic forms, a higher Φ does not go with more
 - **[Ergodic richness vs Φ on the complete three-node family (B5 widened)](org_frontier/studies/ergodic_richness_full_family/README.md)** — the other two), whole-form Φ_MIP rank-correlates with basin entropy (ρ = **0.3521**) and with
 - **[ergodic_settling_time (Strand G / T8 residual)](org_frontier/studies/ergodic_settling_time/README.md)** — length does not separate whole-form triadic from dyadic (median **0.875**
+- **[ergodic_shifted_cycle_remainder](org_frontier/studies/ergodic_shifted_cycle_remainder/README.md)** — 1. **Instrument controls & baseline replication pass cleanly (H0 SUPPORTED).** All four deterministic anchors match exact IIT-4.0 `whole_phi`…
 - **[Does having a complex track attractor count when no-complex forms are common?](org_frontier/studies/ergodic_sparse_presence/README.md)** — forms without any major complex are common (449 of 1,500), forms that have a complex settle into
 - **[ergodic_sticky_returns (Strand F4)](org_frontier/studies/ergodic_sticky_returns/README.md)** — sticky−memoryless = **0.0661** (≥ 0.05) remains (**H2 SUPPORTED**)
 - **[Why is the number of binding renamings always even?](org_frontier/studies/even_renamings/README.md)** — Analysis of the real PyPhi results stored by `numbering_anatomy` (pin `b78d0e342`), threshold 1e-9. Hypotheses
