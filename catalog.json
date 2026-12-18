@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9455,6 +9455,17 @@
    "path": "org_frontier/studies/ai_fidelity_displace",
    "reproduce": [
     "python org_frontier/studies/ai_fidelity_displace/analyze_fidelity.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ai_newsroom_wire_factcheck_n4",
+   "title": "ai newsroom wire factcheck n4",
+   "finding": "Study: `org_frontier/studies/ai_newsroom_wire_factcheck_n4/`. Pre-registration: `hypotheses.md` (commit 1 `94c5eeee0`, pushed before any run)",
+   "path": "org_frontier/studies/ai_newsroom_wire_factcheck_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.ai_newsroom_wire_factcheck_n4.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
