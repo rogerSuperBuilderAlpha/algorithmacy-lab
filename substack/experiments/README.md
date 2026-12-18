@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When prosumers trade around the algorithm: a five-node microgrid experiment](2026-12-18-community-microgrid-peer-n5.md) | [`org_frontier/studies/algorithmic_decentralized_energy_microgrid_n5/`](../../org_frontier/studies/algorithmic_decentralized_energy_microgrid_n5/) |
 | 2026-12-18 | [AI Desk-Screening Locks Authors and Reviewers Out, and Open Rebuttal Only Brings Everyone Back Under One Editorial Rule](2026-12-18-academic-peer-review-ai-screening.md) | [`org_frontier/studies/academic_peer_review_ai_screening_n4/`](../../org_frontier/studies/academic_peer_review_ai_screening_n4/) |
 | 2026-12-18 | [When the Tractor Listens Only to the Platform: Measuring Precision-Agriculture Lock-In](2026-12-18-precision-agriculture-lockin-n4.md) | [`org_frontier/studies/algorithmic_crop_precision_agriculture_n4/`](../../org_frontier/studies/algorithmic_crop_precision_agriculture_n4/) |
 | 2026-12-18 | [Full port automation pushes the dockworkers out, and a direct floor radio splits the terminal in two](2026-12-18-maritime-port-dispatch-n4.md) | [`org_frontier/studies/algorithmic_maritime_port_dispatch_n4/`](../../org_frontier/studies/algorithmic_maritime_port_dispatch_n4/) |
