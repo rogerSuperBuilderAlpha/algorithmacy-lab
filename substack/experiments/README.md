@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When the Valuation Engine Takes Over: Mortgage Underwriting, Manual Exceptions, and Causal Expulsion in IIT 4.0](2026-12-18-mortgage-underwriting-avm-n4.md) | [`org_frontier/studies/algorithmic_mortgage_underwriting_appraisal_n4/`](../../org_frontier/studies/algorithmic_mortgage_underwriting_appraisal_n4/) |
 | 2026-12-18 | [When an Algorithm Picks Who Gets Audited, Appeals Bring the Taxpayer Back — But Not Always the Whole System](2026-12-18-tax-audit-selection-n4.md) | [`org_frontier/studies/algorithmic_tax_audit_selection_n4/`](../../org_frontier/studies/algorithmic_tax_audit_selection_n4/) |
 | 2026-12-18 | [When AI screens patients for clinical trials, an appeal button rescues the doctor—but often by routing around the AI](2026-12-18-clinical-trial-matching-n4.md) | [`org_frontier/studies/algorithmic_clinical_trial_patient_matching_n4/`](../../org_frontier/studies/algorithmic_clinical_trial_patient_matching_n4/) |
 | 2026-12-18 | [When automated conflict resolution takes over the airspace—and what controller veto actually restores](2026-12-18-air-traffic-flow-n4.md) | [`org_frontier/studies/algorithmic_air_traffic_flow_management_n4/`](../../org_frontier/studies/algorithmic_air_traffic_flow_management_n4/) |
