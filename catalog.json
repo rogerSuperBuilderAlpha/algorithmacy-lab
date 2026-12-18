@@ -10324,8 +10324,10 @@
    "title": "Disintermediation Bypass Threshold",
    "finding": "1. **Moderate peer bypass amplifies parity-platform whole-system Φ before expelling the platform (refuting H2):**",
    "path": "org_frontier/studies/disintermediation_bypass_threshold",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/disintermediation_bypass_threshold/study.py --quick --jobs 2 --no-write"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
