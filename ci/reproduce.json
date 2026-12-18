@@ -16471,6 +16471,24 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/stateful_mediator_memory_sweep/FINDINGS.md"
+    },
+    {
+      "name": "institutional-memory-turnover-n4-quick",
+      "cmd": "python -m org_frontier.studies.institutional_memory_turnover_n4.study --quick --jobs 2",
+      "expect": [
+        "A1 AND J_only p=0.00: whole=0.000000 top=1.533412 ties=SJP SPM=0.000000 PM=0.000000",
+        "A2 AND J_only p=0.00: whole=1.508465 top=1.533412 ties=SJP,SJM SPM=0.793929 PM=0.000000",
+        "A2 XOR J_only p=0.00: whole=0.833406 top=0.833406 ties=SJPM SPM=0.000000 PM=0.000000",
+        "A3 AND J_only p=0.00: whole=1.861354 top=1.861354 ties=SJPM SPM=1.477393 PM=0.806345",
+        "A3 AND J_only p=0.35: whole=0.451496 top=1.477393 ties=SPM SPM=1.477393 PM=0.806345",
+        "A3 AND SJ_sym p=1.00: whole=0.000000 top=0.806345 ties=PM SPM=0.000000 PM=0.806345",
+        "A4 AND J_only p=0.00: whole=0.754232 top=4.600235 ties=SJP SPM=0.793929 PM=0.000000",
+        "A4 AND J_only p=1.00: whole=0.000000 top=0.834302 ties=SM SPM=0.793929 PM=0.000000",
+        "A4 XOR J_only p=0.00: whole=0.833406 top=0.833406 ties=SJPM SPM=0.000000 PM=0.000000",
+        "QUICK RUN COMPLETE"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/institutional_memory_turnover_n4/FINDINGS.md"
     }
   ]
 }

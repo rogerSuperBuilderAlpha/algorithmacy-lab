@@ -12334,6 +12334,17 @@
   },
   {
    "kind": "study",
+   "id": "institutional_memory_turnover_n4",
+   "title": "institutional_memory_turnover_n4",
+   "finding": "Hypotheses: `hypotheses.md` (commit `0c2bfab7`, pushed before `study.py` existed)",
+   "path": "org_frontier/studies/institutional_memory_turnover_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.institutional_memory_turnover_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "interior_atoms_n78",
    "title": "Interior atoms at n=7–8 (V3 #9)",
    "finding": "{6, 8, 9, 12}, while also recalling prior atoms 6 and 12. Discrete atoms",

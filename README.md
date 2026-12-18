@@ -593,6 +593,7 @@ Multi-experiment batteries on one theme.
 - **[Indirect loops: when the people a platform answers pass it on to the people it reads](org_frontier/studies/indirect_loops/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
 - **[input_noise_negative_onset (FS-36)](org_frontier/studies/input_noise_negative_onset/README.md)** — Exact IIT 4.0 whole-system Φ (`new_big_phi.sia` on all nodes), PyPhi `1.2.1.dev1470+gb78d0e342` (pin `b78d0e342`),
 - **[input_noise_onset_five_party (FS-39)](org_frontier/studies/input_noise_onset_five_party/README.md)** — Exact IIT 4.0 whole-system Φ (`new_big_phi.sia` on all nodes), PyPhi `1.2.1.dev1470+gb78d0e342` (pin `b78d0e342`), `--jobs 2`,
+- **[institutional_memory_turnover_n4](org_frontier/studies/institutional_memory_turnover_n4/README.md)** — Hypotheses: `hypotheses.md` (commit `0c2bfab7`, pushed before `study.py` existed)
 - **[Interior atoms at n=7–8 (V3 #9)](org_frontier/studies/interior_atoms_n78/README.md)** — {6, 8, 9, 12}, while also recalling prior atoms 6 and 12. Discrete atoms
 - **[Interior topology between ring and pool (agenda #19)](org_frontier/studies/interior_ring_pool/README.md)** — (Φ = 4) and the pool (Φ = n(n−1)) **exist**, but none in this designed census
 - **[Irreducibility catalog — necessary and contingent irreducible triads](org_frontier/studies/irreducibility_catalog/README.md)** — 54 entries classified by the bypass-counterfactual (q213): 41 real-world arrangements and 13
