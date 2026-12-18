@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9468,6 +9468,15 @@
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_delegation_principal_agent_n4",
+   "title": "algorithmic delegation principal agent n4",
+   "finding": "Across Slice A ($d \\ge 0.50, m \\ge 0.50$, $\\varepsilon = 0.05$):",
+   "path": "org_frontier/studies/algorithmic_delegation_principal_agent_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
