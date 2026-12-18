@@ -1,0 +1,17 @@
+C1 built-in classifier controls (factoring=dyadic, irreducible=triadic): PASS
+C2 discriminant.py baselines (directive AND phi=2.000000 core=['W', 'S', 'C']; CMC convey phi=0.000000 core=['W', 'C']): PASS
+D2 two-sided directive hubs: 6/16 triadic full-core ['AND', 'OR', 'NAND', 'NOR', 'XOR', 'XNOR']; 10/16 collapsed
+D1 one-sided binding: D1a 16/20 triadic full-core; D1b 20/100 triadic full-core (total 36/120)
+ND-Auto autonomous strict mediation (no W<->C edge): 36/100 triadic full-core (max_phi=2.000000)
+ND-Peer direct peer + co-determining third: 12/100 triadic full-core (max_phi=6.000000)
+ND-Cycle routed/blind-review cycles: pure 8/8 triadic full-core; joint-determination 8/10 triadic full-core
+Graded-Dir (eps=0.01): AND a=0:1.912460 -> a=1:1.898808; A_AND_NOT_B a=0:1.912460 -> a=1:0.000000 (exact: 2.000000 -> 0.000000); XOR a=0:1.477798 -> a=1:0.487773 (exact: 1.500000 -> 0.500000)
+H1 directive D2 split exact (4/16 AND,OR,NAND,NOR): False
+H2 one-sided D1 triadic exists (D1a=16/20, D1b=20/100): True
+H3 ND-Auto autonomous strict mediation >=20/100 (36/100): True
+H4 ND-Peer direct peer + third >50/100 (12/100): False
+H5 ND-Cycle pure=8/8 (8/8) & joint>=5/10 (8/10): True
+H6 Graded-Dir collapse for veto & XOR, preserved for AND: False
+H7 Construct boundary non-equivalence (non-dir triadic=56, dir collapsed=10): True
+tally: H1 R, H2 S, H3 S, H4 R, H5 S, H6 R, H7 S
+PyPhi audit: 0 warnings, 63 anomalies; elapsed=84.14s
