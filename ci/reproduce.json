@@ -16360,6 +16360,21 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "competing-algorithms-arbitration-n4-quick",
+      "cmd": "python -m org_frontier.studies.multi_agent_competing_algorithms_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 TPM/CM causal support (45/45) & max-noise bound: PASS",
+        "C3 PyPhi site-packages SHA-256 (77 files) immutable: PASS",
+        "H1 (1.0,0.0) XOR unique A1A2E=0/16 H_inc=0.00%",
+        "H2 (1.0,0.50) H_inc: AND=0.00% XOR=75.00% MAJ=0.00%",
+        "H3 (1.0,1.0) mean_phi4: XOR=3.016929 AND=0.518736 MAJ=0.476421 XOR_u4=100.00%",
+        "PyPhi audit (quick): 8/9 defects reproduced; _cut_matrices(4, symmetric=True) asymmetric=32/63",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/multi_agent_competing_algorithms_n4/FINDINGS.md"
     }
   ]
 }
