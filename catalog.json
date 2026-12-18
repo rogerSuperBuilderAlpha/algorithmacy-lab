@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9468,6 +9468,15 @@
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_credit_scoring_feedback_n4",
+   "title": "algorithmic credit scoring feedback n4",
+   "finding": "Study: `org_frontier/studies/algorithmic_credit_scoring_feedback_n4/`. Pre-registration: `hypotheses.md` (pushed first, before any run)",
+   "path": "org_frontier/studies/algorithmic_credit_scoring_feedback_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
