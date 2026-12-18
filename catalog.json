@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -12258,6 +12258,15 @@
     "python org_frontier/studies/indirect_loops/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "inhibitory_vs_excitatory_coupling_n4",
+   "title": "inhibitory vs excitatory coupling n4",
+   "finding": "Topology: nodes `(H1, H2, A, O)` on the 4-cycle `H1 -> H2 -> A -> O -> H1` plus always-excitatory cross-links `H1 <-> A` and `H2 <-> O`; the first $k$ cycle edges are inhibitory (NOT-inverted with strength $\\text{inh}$ before the target gate)",
+   "path": "org_frontier/studies/inhibitory_vs_excitatory_coupling_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
