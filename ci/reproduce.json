@@ -16948,6 +16948,26 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/pyphi_graph_partition_subsystems_audit/FINDINGS.md"
+    },
+    {
+      "name": "algorithmic-welfare-benefits-eligibility-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_welfare_benefits_eligibility_n4.study --quick --jobs 2",
+      "expect": [
+        "STUDY: algorithmic_welfare_benefits_eligibility_n4 (QUICK)",
+        "PYPHI_SHA256_UNCHANGED: True (77 files)",
+        "SCALE: 21 cells, 3696 exact sia calls",
+        "C1_DECOUPLED_C: PASS (max_incl_C=0.0%, max_phi4=0.000000)",
+        "C2_RELABELING: PASS (pairs=48, max_diff=2.50e-15, mismatches=0)",
+        "C3_EPS050_COLLAPSE: PASS (max_phi=0.000000)",
+        "H1_AUTOMATED_EXPULSION: SUPPORTED",
+        "H2_FAIR_HEARING_RESTORES_C: SUPPORTED",
+        "H3_FULL_4NODE_REINTEGRATION: REFUTED (0/3 rules >=25%)",
+        "H4_RULE_ORDERING: SUPPORTED (XOR=0.196137, AND=0.035001, MAJ=0.000000)",
+        "H6_PYPHI_AUDIT: SUPPORTED (8/9 reproduced)",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/algorithmic_welfare_benefits_eligibility_n4/FINDINGS.md"
     }
   ]
 }
