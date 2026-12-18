@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9466,6 +9466,17 @@
    "path": "org_frontier/studies/algo_transparency",
    "reproduce": [
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_zoning_housing_appraisal_n4",
+   "title": "algorithmic zoning housing appraisal n4",
+   "finding": "At `eps = 0.0`, `(1.0, 0.0)` still yields `100%` `{A, M}` capture across all three rules (8/8 positive states). At `(1.0, 1.0)`, `XOR` achieves `100%` unique 4-node wins (`mean Φ_4 = 0.500000`), `MAJ` achieves `100%` unique 4-node wins on its 2 positive states (`mean Φ_4 = 0.125000`), and `AND` collapses to a 7-way tie on its single positive state (`mean Φ_4 = 0.125000`)",
+   "path": "org_frontier/studies/algorithmic_zoning_housing_appraisal_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_zoning_housing_appraisal_n4.study --quick"
    ],
    "runtime": "fast"
   },
