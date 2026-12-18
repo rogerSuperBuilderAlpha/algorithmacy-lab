@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14916,6 +14916,15 @@
     "python org_frontier/studies/seven_chain_vs_parts/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "shapley_coalition_formation",
+   "title": "shapley_coalition_formation — coalition-formation account of Shapley membership at n = 4 and n = 5 (O02)",
+   "finding": "exact IIT-4.0 structured-topology forms ($n = 4$ and $n = 5$, 221 usable with $\\Phi > 0$, 995 usable node",
+   "path": "org_frontier/studies/shapley_coalition_formation",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
