@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -12060,6 +12060,15 @@
     "python org_frontier/studies/holistic_residual_n5_unconstrained/analyze_unconstrained_n5.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "hospital_triage_bed_allocation_ai_n4",
+   "title": "hospital triage bed allocation ai n4",
+   "finding": "Study: `org_frontier/studies/hospital_triage_bed_allocation_ai_n4/`. Pre-registration: `hypotheses.md` (Commit 1 `05a4e7a6d`, pushed alone before any run)",
+   "path": "org_frontier/studies/hospital_triage_bed_allocation_ai_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
