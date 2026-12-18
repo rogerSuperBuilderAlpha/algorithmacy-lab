@@ -1,0 +1,235 @@
+{
+  "probes": {
+    "pyphi_file": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/__init__.py",
+    "has_dunder_version": false,
+    "precision": 13,
+    "shortcircuit_sia": true,
+    "probe_cm_none_vs_effective_c1_tree": {
+      "phi_effective_cm": 0.0,
+      "phi_default_cm_none": 0.0,
+      "diff": 0.0,
+      "time_effective_cm_sec": 0.00544,
+      "time_default_cm_none_sec": 0.05293,
+      "speedup_ratio": 9.73
+    },
+    "probe_maximal_complex_vs_exact": [
+      {
+        "state": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exact_top_phi": 0.27214954,
+        "exact_ties": [
+          "A1+L1+P+L2",
+          "L1+P+L2+A2"
+        ],
+        "maximal_complex_nodes": "L1+P+L2+A2",
+        "maximal_complex_phi": 0.27214954,
+        "maximal_complex_error": null
+      },
+      {
+        "state": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "exact_top_phi": 0.34769305,
+        "exact_ties": [
+          "A1+L1"
+        ],
+        "maximal_complex_nodes": null,
+        "maximal_complex_phi": 0.34769305,
+        "maximal_complex_error": null
+      }
+    ],
+    "probe_state_unreachable_pickle": {
+      "original_str": "The state (0, 1, 0, 1, 0) cannot be reached in the given TPM.",
+      "unpickled_str": "The state The state (0, 1, 0, 1, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+      "message_doubled": true
+    },
+    "probe_bitflip_duality_break": {
+      "config": "Bridged-Managers, alpha_up=0.9, alpha_down=0.9, beta=0.8, eps=0.05",
+      "subset": [
+        1,
+        2,
+        3
+      ],
+      "and_state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "noisy_or_state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "and_phi": -0.21354656991565962,
+      "noisy_or_phi": -0.1513894863758947,
+      "abs_diff": 0.06215708353976493,
+      "and_cause_ties": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "noisy_or_cause_ties": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "and_partition": "2 parts: {L1,PL2}\n[[0 0 0]\n [1 0 0]\n [1 0 0]]",
+      "noisy_or_partition": "2 parts: {L1,PL2}\n[[0 1 1]\n [0 0 0]\n [0 0 0]]"
+    }
+  },
+  "live_and_noisy_or_duality_max_diff": 0.06215708353976493,
+  "run_totals": {
+    "total_configs": 125,
+    "live_configs": 111,
+    "dual_reconstructed_configs": 14,
+    "total_state_rows": 4000,
+    "live_subset_sia_calls": 54756,
+    "total_neg_phi_events_expanded": 24007,
+    "configs_with_neg_phi": 112,
+    "worst_neg_phi": -0.9457350551745682,
+    "worst_neg_example": {
+      "config_id": "main_Bridged-Managers_AND_Balanced_b0.8",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "subset": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "subset_name": "A1+L1+P+L2",
+      "phi": -0.9457350551745682
+    },
+    "total_unreachable_events": 3700,
+    "total_cause_tie_events_live": 2335,
+    "total_effect_tie_events_live": 483,
+    "max_cause_ties": 8,
+    "max_effect_ties": 6,
+    "total_mirror_pos_breaks_full32": 0,
+    "total_mirror_neg_breaks_full32": 313,
+    "max_mirror_pos_diff_full32": 0.0,
+    "max_mirror_neg_diff_full32": 0.8829002397543988,
+    "mirror_neg_break_example": {
+      "config_id": "main_Tree_XOR_Balanced_b0.0",
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "mirror_state": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "mirror_subset": [
+        2,
+        3,
+        4
+      ],
+      "phi": -0.02963127060042852,
+      "mirror_phi": -0.26367422800791707,
+      "diff": 0.23404295740748854
+    },
+    "mean_ms_per_live_sia_by_subset_size": {
+      "2": 2.061,
+      "3": 6.897,
+      "4": 52.434,
+      "5": 405.372
+    },
+    "total_sec_by_subset_size": {
+      "2": 43.412,
+      "3": 145.246,
+      "4": 552.132,
+      "5": 853.713
+    }
+  },
+  "upstream_issues": [
+    {
+      "id": "PYPHI-HF5-01",
+      "severity": "medium",
+      "title": "Exact 0 <-> 1 bit-flip duality breaks sia.phi on negative-Phi states even with identical node ordering",
+      "location": "pyphi/new_big_phi/__init__.py (sia short-circuit + system_state tie-selection)",
+      "observed_count": "2 / 832 subset-state pairs on Bridged-Managers AND vs NOISY_OR (max diff 0.062157 bits; 0 breaks on Phi > 0)",
+      "mechanism": "Under exact 0 <-> 1 bit-flip duality, tied maximal intrinsic-information cause/effect states reverse lexicographical order; combined with SHORTCIRCUIT_SIA stopping at the first non-positive partition, sia() returns different negative phi values (-0.213547 vs -0.151389).",
+      "reproducer": "build_tpm('Bridged-Managers','AND',0.9,0.9,0.8,0.05) at state (0,1,0,1,0) vs 'NOISY_OR' at (1,0,1,0,1) on subset (1,2,3)."
+    },
+    {
+      "id": "PYPHI-HF5-02",
+      "severity": "medium",
+      "title": "Left-right node-permutation symmetry breaks on negative-Phi states under SHORTCIRCUIT_SIA",
+      "location": "pyphi/new_big_phi/__init__.py (sia)",
+      "observed_count": "313 negative-Phi breaks across 6 full-32-state audited configs (max diff 0.882900 bits); 0 positive-Phi breaks",
+      "reproducer": "main_Tree_XOR_Balanced_b0.0, state (1,1,0,1,0) subset (0,1,2) phi=-0.029631 vs mirror state (0,1,0,1,1) subset (2,3,4) phi=-0.263674."
+    },
+    {
+      "id": "PYPHI-HF5-03",
+      "severity": "medium",
+      "title": "maximal_complex() silently drops exact ties among maximal subsets",
+      "location": "pyphi/new_big_phi/__init__.py (maximal_complex)",
+      "observed_count": "On Tree COPY_MAJ Balanced state (0,0,0,0,0), A1+L1+P+L2 and L1+P+L2+A2 tie at 0.27214954 bits; maximal_complex() silently returns only L1+P+L2+A2.",
+      "reproducer": "maximal_complex(Network(build_tpm('Tree','COPY_MAJ',0.9,0.9,0.0,0.05)), (0,0,0,0,0))"
+    },
+    {
+      "id": "PYPHI-HF5-04",
+      "severity": "low-medium",
+      "title": "Default Network(tpm, cm=None) all-ones connectivity matrix causes 9.73x slowdown on decoupled n=5 DAGs",
+      "location": "pyphi/network.py (Network.__init__ default cm)",
+      "observed_count": "On C1 decoupled Tree (alpha_up=0), sia(whole) takes 52.93 ms with cm=None vs 5.44 ms with exact TPM-inferred cm (9.73x speedup)."
+    },
+    {
+      "id": "PYPHI-HF5-05",
+      "severity": "low",
+      "title": "StateUnreachableError lacks __reduce__, doubling exception text across multiprocessing workers",
+      "location": "pyphi/exceptions.py:13-19 (StateUnreachableError)",
+      "observed_count": "Confirmed via pickle round-trip; 3,700 StateUnreachableError events across deterministic limit configs."
+    },
+    {
+      "id": "PYPHI-HF5-06",
+      "severity": "low",
+      "title": "Missing pyphi.__version__ attribute and n=5 system_partitions scaling bottleneck",
+      "location": "pyphi/__init__.py and pyphi/new_big_phi/__init__.py",
+      "observed_count": "hasattr(pyphi, '__version__') == False; n=5 has 1,061 system partitions taking 405.4 ms/call (53.5% of total sia CPU time across all 26 subsets)."
+    }
+  ]
+}
