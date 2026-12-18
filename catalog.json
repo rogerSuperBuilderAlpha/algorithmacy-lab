@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9468,6 +9468,15 @@
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_recourse_contestability_n4",
+   "title": "algorithmic recourse contestability n4",
+   "finding": "`H1 R, H2 S, H3 R, H4 R, H5 R, H6 S`",
+   "path": "org_frontier/studies/algorithmic_recourse_contestability_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
