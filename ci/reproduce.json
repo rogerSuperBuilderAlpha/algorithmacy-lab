@@ -16998,6 +16998,23 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/algorithmic_maritime_port_dispatch_n4/FINDINGS.md"
+    },
+    {
+      "name": "algorithmic-crop-precision-agriculture-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_crop_precision_agriculture_n4.study --quick --jobs 2",
+      "expect": [
+        "PYPHI_SHA256_UNCHANGED: True (77 files)",
+        "C1_DECOUPLED_F: PASS",
+        "C2_RELABELING: PASS",
+        "C3_EPS_050_COLLAPSE: PASS",
+        "H1: SUPPORTED",
+        "H2: REFUTED",
+        "H3: REFUTED",
+        "H6: SUPPORTED (",
+        "QUICK RUN COMPLETE: 12 cells, 2112 exact sia calls"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_crop_precision_agriculture_n4/FINDINGS.md"
     }
   ]
 }

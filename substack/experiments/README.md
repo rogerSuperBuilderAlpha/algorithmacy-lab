@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When the Tractor Listens Only to the Platform: Measuring Precision-Agriculture Lock-In](2026-12-18-precision-agriculture-lockin-n4.md) | [`org_frontier/studies/algorithmic_crop_precision_agriculture_n4/`](../../org_frontier/studies/algorithmic_crop_precision_agriculture_n4/) |
 | 2026-12-18 | [Full port automation pushes the dockworkers out, and a direct floor radio splits the terminal in two](2026-12-18-maritime-port-dispatch-n4.md) | [`org_frontier/studies/algorithmic_maritime_port_dispatch_n4/`](../../org_frontier/studies/algorithmic_maritime_port_dispatch_n4/) |
 | 2026-12-18 | [When an Appraisal Waiver Cuts Out the Local Appraiser—and When a Formal Appeal Can't Put Them Back](2026-12-18-housing-appraisal-avm-n4.md) | [`org_frontier/studies/algorithmic_zoning_housing_appraisal_n4/`](../../org_frontier/studies/algorithmic_zoning_housing_appraisal_n4/) |
 | 2026-12-18 | [Statutory Fair Hearings Restore Claimant Standing Without Re-Integrating an Automated Welfare Bureaucracy](2026-12-18-welfare-benefits-eligibility-n4.md) | [`org_frontier/studies/algorithmic_welfare_benefits_eligibility_n4/`](../../org_frontier/studies/algorithmic_welfare_benefits_eligibility_n4/) |

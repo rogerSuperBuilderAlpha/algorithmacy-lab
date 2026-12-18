@@ -1,0 +1,150 @@
+{
+  "pyphi_commit_pinned": "b78d0e342",
+  "graphillion_stub_disclosed": true,
+  "issues_logged": 10,
+  "issues_reproduced": 10,
+  "issues": [
+    {
+      "id": "PYPHI-AG-01",
+      "title": "new_big_phi.sia() returns negative raw phi values instead of clamping or documenting signed values",
+      "severity": "medium",
+      "location": "pyphi/new_big_phi/__init__.py:297",
+      "reproduced": true,
+      "evidence": {
+        "total_negative_sia_calls": 5584,
+        "cells_with_negative_sia": 108,
+        "min_raw_sia_phi": -3.408412657455982,
+        "example_cell": "AND p=0.0 o=0.0 eps=0.05"
+      },
+      "minimal_reproducer": "Build XOR or AND precision-ag network at (p=0.5, o=0.0, eps=0.05) and call pyphi.new_big_phi.sia(pyphi.Subsystem(net, state, nodes)) across all 11 subsystems; observe raw sia.phi < 0."
+    },
+    {
+      "id": "PYPHI-AG-02",
+      "title": "Passing cm=None defaults to all-ones CM instead of inferring from TPM, causing major slowdown",
+      "severity": "high",
+      "location": "pyphi/network.py:58",
+      "reproduced": true,
+      "evidence": {
+        "probe_cell": "XOR p=1.0 o=0.0 eps=0.05",
+        "n_states_probed": 8,
+        "exact_cm_edges": 7,
+        "none_cm_edges": 16,
+        "t_exact_s": 0.0159,
+        "t_none_s": 0.2042,
+        "slowdown_ratio": 12.81,
+        "max_abs_phi_drift": 0.0
+      },
+      "minimal_reproducer": "net_exact = pyphi.Network(tpm, cm=exact_cm); net_none = pyphi.Network(tpm, cm=None) on XOR (p=1.0, o=0.0, eps=0.05); time sia() on (0,1,2,3)."
+    },
+    {
+      "id": "PYPHI-AG-03",
+      "title": "Single 1e-9 ghost edge F->S defeats connectivity pruning and multiplies sia() runtime",
+      "severity": "medium",
+      "location": "pyphi/new_big_phi/__init__.py:297",
+      "reproduced": true,
+      "evidence": {
+        "probe_cell": "XOR p=1.0 o=0.0 eps=0.05 + 1e-9 ghost edge F->S",
+        "t_exact_s": 0.0017,
+        "t_ghost_s": 0.0047,
+        "slowdown_ratio": 2.78,
+        "max_abs_phi_drift": 0.0
+      },
+      "minimal_reproducer": "Add 1e-9 * F to S's TPM column and set cm[0,2]=1 on XOR (p=1.0, o=0.0, eps=0.05); compare sia() wall time against exact cm."
+    },
+    {
+      "id": "PYPHI-AG-04",
+      "title": "Default PRECISION=6 diverges from PRECISION=13 on near-zero-edge networks",
+      "severity": "high",
+      "location": "pyphi/utils.py:104",
+      "reproduced": true,
+      "evidence": {
+        "max_abs_phi_drift": 3.255082134730087e-07,
+        "n_positivity_flips": 4,
+        "worst_case": "XOR (near_zero_1e-7) p=1.0 o=0.0 state=(1, 0, 1, 0): p13=0.000000, p6=0.000000"
+      },
+      "minimal_reproducer": "Compare pyphi.config.PRECISION=6 vs PRECISION=13 on sia() for precision-ag networks with 1e-7 near-zero edge perturbation."
+    },
+    {
+      "id": "PYPHI-AG-05",
+      "title": "maximal_complex() returns 1-node singletons and flips tied winners under node relabeling",
+      "severity": "high",
+      "location": "pyphi/new_big_phi/__init__.py:578",
+      "reproduced": true,
+      "evidence": {
+        "singleton_wins": 48,
+        "singleton_example": "AND p=1.0 o=0.0 state=(0, 0, 1, 0) winner=(3,) phi=0.009389",
+        "relabel_states_checked": 112,
+        "relabel_winner_flips": 19
+      },
+      "minimal_reproducer": "Call pyphi.new_big_phi.maximal_complex(net, state) on MAJ/AND/XOR precision-ag networks and compare against cyclic node relabeling (1,2,3,0)."
+    },
+    {
+      "id": "PYPHI-AG-06",
+      "title": "sbn2sbs -> sbs2sbn round-trip adds ~1e-16 float drift that causes infer_cm() to inject false edges",
+      "severity": "high",
+      "location": "pyphi/tpm.py:478",
+      "reproduced": true,
+      "evidence": {
+        "networks_tested": 75,
+        "networks_with_mutated_cm": 46,
+        "total_false_edges_injected": 127,
+        "max_roundtrip_tpm_drift": 2.220446049250313e-16
+      },
+      "minimal_reproducer": "sbs = pyphi.convert.state_by_node2state_by_state(tpm); sbn_rt = pyphi.convert.state_by_state2state_by_node(sbs); compare pyphi.tpm.infer_cm(to_multidimensional(tpm)) vs to_multidimensional(sbn_rt)."
+    },
+    {
+      "id": "PYPHI-AG-07",
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on 2D state-by-node TPMs",
+      "severity": "medium",
+      "location": "pyphi/tpm.py:329",
+      "reproduced": true,
+      "evidence": {
+        "tpm_shape": [
+          16,
+          4
+        ],
+        "exception": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+      },
+      "minimal_reproducer": "pyphi.tpm.ExplicitTPM(tpm_16x4).conditionally_independent() raises ValueError on 2D SBN TPM."
+    },
+    {
+      "id": "PYPHI-AG-08",
+      "title": "SystemPartition inherits Cut.__eq__/__hash__ without comparing direction, collapsing CAUSE and EFFECT partitions",
+      "severity": "high",
+      "location": "pyphi/models/cuts.py:202",
+      "reproduced": true,
+      "evidence": {
+        "cause_eq_effect": true,
+        "set_len": 1,
+        "hash_equal": true
+      },
+      "minimal_reproducer": "sp_c = SystemPartition(Direction.CAUSE, (0,1), (2,3)); sp_e = SystemPartition(Direction.EFFECT, (0,1), (2,3)); assert sp_c == sp_e and len({sp_c, sp_e}) == 1"
+    },
+    {
+      "id": "PYPHI-AG-09",
+      "title": "StateUnreachableError duplicates its error message after pickle round-trip",
+      "severity": "low",
+      "location": "pyphi/exceptions.py:13",
+      "reproduced": true,
+      "evidence": {
+        "original_msg": "The state (0, 0, 0, 0) cannot be reached in the given TPM.",
+        "unpickled_msg": "The state The state (0, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+        "length_ratio": 1.79
+      },
+      "minimal_reproducer": "import pickle, pyphi; e = pyphi.exceptions.StateUnreachableError((0,0,0,0)); print(pickle.loads(pickle.dumps(e)))"
+    },
+    {
+      "id": "PYPHI-AG-10",
+      "title": "maximal_complex() returns NullPhiStructure lacking .node_indices, breaking polymorphic callers",
+      "severity": "medium",
+      "location": "pyphi/new_big_phi/__init__.py:519",
+      "reproduced": true,
+      "evidence": {
+        "null_phi_structure_returns": 32,
+        "example_state": "AND p=1.0 o=0.0 state=(0, 0, 0, 0) type=NullPhiStructure",
+        "exception": "AttributeError: 'NullPhiStructure' object has no attribute 'node_indices'"
+      },
+      "minimal_reproducer": "mc = pyphi.new_big_phi.maximal_complex(net, zero_phi_state); mc.node_indices  # AttributeError: 'NullPhiStructure' object has no attribute 'node_indices'"
+    }
+  ]
+}
