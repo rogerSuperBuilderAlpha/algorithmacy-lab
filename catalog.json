@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14586,6 +14586,15 @@
     "python org_frontier/studies/reader_mixes/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "recommender_exploration_cold_start_n4",
+   "title": "recommender exploration cold start n4",
+   "finding": "Reproduce: `PYPHI_WELCOME_OFF=1 python -m org_frontier.studies.recommender_exploration_cold_start_n4.run_study --jobs 2` (full) or `... --quick --jobs 2`",
+   "path": "org_frontier/studies/recommender_exploration_cold_start_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
