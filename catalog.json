@@ -9475,8 +9475,10 @@
    "title": "algorithmic welfare benefits eligibility n4",
    "finding": "The central institutional finding is the contrast between **H1/H2** and **H3**:",
    "path": "org_frontier/studies/algorithmic_welfare_benefits_eligibility_n4",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_welfare_benefits_eligibility_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
