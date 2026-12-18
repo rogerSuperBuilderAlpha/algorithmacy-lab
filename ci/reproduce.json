@@ -16360,6 +16360,25 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "disintermediation-bypass-threshold-quick",
+      "cmd": "python org_frontier/studies/disintermediation_bypass_threshold/study.py --quick --jobs 2 --no-write",
+      "expect": [
+        "C1 deterministic endpoints & duality: FAIL (base=True, end=True, max_dual_diff=1.30e+00)",
+        "C2 one-way bypass entrenchment (n=3): PASS (expelled=0/5, max_peer_phi=0.000000)",
+        "n=3 gate=AND  gamma*=0.6 interp=0.5522 whole_phi@star=0.463014 peer_phi@star=0.651586 peak_whole=1.898808@g=0.0 single=True",
+        "n=3 gate=ASYM gamma*=0.6 interp=0.5136 whole_phi@star=0.398005 peer_phi@star=0.651586 peak_whole=1.898808@g=0.0 single=True",
+        "n=3 gate=XOR  gamma*=0.6 interp=0.5341 whole_phi@star=0.413852 peer_phi@star=0.633989 peak_whole=1.051838@g=0.4 single=True",
+        "n=4 gate=AND  gamma*=0.8 interp=0.7729 whole_phi@star=0.294219 peer_phi@star=0.320531 peak_whole=2.792762@g=0.2 single=True",
+        "n=4 gate=ASYM gamma*=0.7 interp=0.6350 whole_phi@star=0.051296 peer_phi@star=0.294295 peak_whole=2.709829@g=0.0 single=True",
+        "n=4 gate=XOR  gamma*=0.8 interp=0.7556 whole_phi@star=0.255785 peer_phi@star=0.314046 peak_whole=1.362403@g=0.6 single=True",
+        "n=4 gate=XNOR gamma*=0.7 interp=0.6374 whole_phi@star=0.000000 peer_phi@star=0.232279",
+        "tally: H1 S, H2 R, H3 R, H4 S, H5 S, H6 R",
+        "pyphi_audit: neg_events=1992 wc_mirror_breaks=3 general_silent_zero=True mc_reducible_type=NullPhiStructure"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/disintermediation_bypass_threshold/FINDINGS.md"
     }
   ]
 }
