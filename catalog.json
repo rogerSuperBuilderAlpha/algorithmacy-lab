@@ -9475,8 +9475,10 @@
    "title": "algorithmic air traffic flow management n4",
    "finding": "As automation weight `a` rises from `0.0` to `1.0` without controller tactical veto (`v = 0.0`), human inclusion (`P` and `C`) drops monotonically to `0.0%` across all three rules while `mean Phi_4` stays identically `0.0` bits:",
    "path": "org_frontier/studies/algorithmic_air_traffic_flow_management_n4",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_air_traffic_flow_management_n4.study --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
