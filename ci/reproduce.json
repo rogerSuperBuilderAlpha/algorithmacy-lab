@@ -17856,6 +17856,27 @@
       ],
       "timeout": 120,
       "source": "studies/modular_two_community_bridge_n4/FINDINGS.md"
+    },
+    {
+      "name": "coupled-oscillator-alternation-n4-quick",
+      "cmd": "python studies/coupled_oscillator_alternation_n4/run_study.py --quick",
+      "expect": [
+        "ANCHOR NOT b=0.0 m=0.0 eps=0.05: phi4=1.508465 alt=1.508465 hom=1.508465",
+        "ANCHOR COPY b=0.0 m=0.0 eps=0.05: phi4=1.508465 alt=1.508465 hom=1.508465",
+        "ANCHOR NOT b=0.0 m=0.25 eps=0.05: phi4=0.584351 alt=0.623790 hom=0.499398",
+        "ANCHOR COPY b=0.0 m=0.25 eps=0.05: phi4=0.584351 alt=0.499398 hom=0.623790",
+        "ANCHOR XOR b=0.0 m=0.0 eps=0.05: phi4=0.455427 alt=0.910854 hom=0.910854",
+        "ANCHOR XOR b=1.0 m=0.0 eps=0.05: phi4=0.115111 alt=0.460445 hom=0.460445",
+        "ANCHOR MAJ b=1.0 m=0.0 eps=0.05: phi4=0.364185 alt=2.913482 hom=0.000000",
+        "ANCHOR AND b=1.0 m=0.0 eps=0.05: phi4=0.182093 alt=0.000000 hom=1.456741",
+        "PHISTRUCT NOT b=0.0 m=0.0 state=0101: phi_s=1.508465 D=4 R=2 big_phi=5.278197",
+        "PHISTRUCT MAJ b=0.5 m=0.0 state=0101: phi_s=0.772787 D=2 R=2 big_phi=0.971099",
+        "D9 GAUGE: NOT(0000)=0.000000 vs COPY(0101)=0.107812 diff=0.107812",
+        "C1 CHECK: indep_phi4=0.000000 PASS=True",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "studies/coupled_oscillator_alternation_n4/FINDINGS.md"
     }
   ]
 }

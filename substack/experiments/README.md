@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Turn-taking oscillators beat lockstep on system integration, lose on internal structure, and expose a new PyPhi symmetry bug](coupled-oscillator-alternation-n4.md) | [`studies/coupled_oscillator_alternation_n4/`](../../studies/coupled_oscillator_alternation_n4/) |
 | 2026-12-18 | [Weak Ties Break Silos Before They Build a Whole—and an Algorithmic Broker Breaks Both](modular-two-community-bridge-n4.md) | [`studies/modular_two_community_bridge_n4/`](../../studies/modular_two_community_bridge_n4/) |
 | 2026-12-18 | [Audit latency evicts the human governor—without the audit log taking over](feedback-delay-memory-register-n5.md) | [`studies/feedback_delay_memory_register_n5/`](../../studies/feedback_delay_memory_register_n5/) |
 | 2026-12-18 | [Asymmetric omniscience breaks organizational integration: exact IIT-4.0 results on partial observability](asymmetric-observability-mask-n4.md) | [`studies/asymmetric_observability_mask_n4/`](../../studies/asymmetric_observability_mask_n4/) |
