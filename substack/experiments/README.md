@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Relabeling Three Nodes Changes PyPhi 4.0's Headline Φ by 3.08 Bits — Inside Our Audit of `PhiStructure`, Distinctions, Relations, and Partitions](2026-12-18-pyphi-ces-relations-partitions-audit.md) | [`org_frontier/studies/pyphi_ces_relations_partitions_audit/`](../../org_frontier/studies/pyphi_ces_relations_partitions_audit/) |
 | 2026-12-18 | [Credit bureaus that score themselves leave the applicant out, and contesting rarely brings them back in](2026-12-18-algorithmic-credit-scoring-feedback.md) | [`org_frontier/studies/algorithmic_credit_scoring_feedback_n4/`](../../org_frontier/studies/algorithmic_credit_scoring_feedback_n4/) |
 | 2026-12-18 | [Hyper-personalized insurance pushes high-risk members out fast, but the pool left behind is a low-risk pair, not an underwriter's pick](2026-12-18-algorithmic-insurance-risk-pooling.md) | [`org_frontier/studies/algorithmic_insurance_risk_pooling_n4/`](../../org_frontier/studies/algorithmic_insurance_risk_pooling_n4/) |
 | 2026-12-18 | [When the Resume Screener and the Resume Coach Lock Each Other In](2026-12-18-algorithmic-hiring-ats-decoupling.md) | [`org_frontier/studies/algorithmic_hiring_ats_decoupling_n4/`](../../org_frontier/studies/algorithmic_hiring_ats_decoupling_n4/) |
