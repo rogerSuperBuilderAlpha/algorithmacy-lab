@@ -16360,6 +16360,22 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "psi-phiid-vs-phi-n4-boundary",
+      "cmd": "python -m org_frontier.studies.psi_phiid_vs_phi_n4_boundary.study --quick --jobs 2",
+      "expect": [
+        "QUICK_CONTROLS_PASS=True",
+        "ANCHOR n3:D2:AND phi=2.000000 dircut=0.500000 psi=0.188722 phi_r=0.500000",
+        "ANCHOR n4:D3:MAJ3 phi=0.000000 dircut=0.000000 psi=0.433834 phi_r=0.500000",
+        "PANEL: N=234 | triadic=185 | full_core=85 | sc_dyads=39",
+        "VERDICTS: H1=SUPPORTED H2=SUPPORTED H3=SUPPORTED H4=REFUTED H5=REFUTED H6=SUPPORTED",
+        "max_state_min_dircut_tv   AUC(Phi>0)=0.9580  rho=+0.7539  AUC(full_core)=0.8276",
+        "max_state_min_dircut_tv   FP=7/39 (17.9%)",
+        "max_state_min_dircut_tv   FN=0/185 (0.0%)"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/psi_phiid_vs_phi_n4_boundary/FINDINGS.md"
     }
   ]
 }
