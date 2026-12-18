@@ -1,0 +1,96 @@
+{
+  "D1_negative_raw_sia_phi": {
+    "reproduced": true,
+    "count_in_sweep": 7470,
+    "min_raw_phi": -3.228818690495881,
+    "source_ref": "pyphi/new_big_phi/__init__.py (sia returns unclamped negative phi when partition yields phi < 0)"
+  },
+  "D2_raw_relabeling_asymmetry": {
+    "reproduced": true,
+    "raw_asym_count": 128,
+    "state_checks": 256,
+    "max_raw_diff": 1.1738565159100007,
+    "clamped_asym_count": 0,
+    "examples": [
+      {
+        "rule": "MAJ",
+        "p_shadow": 0.5,
+        "v": 0.0,
+        "eps": 0.05,
+        "state": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "raw_orig": -0.07332545700033404,
+        "raw_perm": 0.0,
+        "abs_diff": 0.07332545700033404
+      },
+      {
+        "rule": "MAJ",
+        "p_shadow": 0.5,
+        "v": 0.0,
+        "eps": 0.05,
+        "state": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "raw_orig": -0.056503626494125055,
+        "raw_perm": -0.012461811740044376,
+        "abs_diff": 0.04404181475408068
+      },
+      {
+        "rule": "MAJ",
+        "p_shadow": 0.5,
+        "v": 0.0,
+        "eps": 0.05,
+        "state": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "raw_orig": -0.11133374108830416,
+        "raw_perm": 0.0,
+        "abs_diff": 0.11133374108830416
+      }
+    ]
+  },
+  "D3_state_unreachable_pickle_doubling": {
+    "reproduced": true,
+    "orig_args_len": 1,
+    "unpickled_args_len": 1,
+    "orig_str": "The state (0, 0, 1, 0) cannot be reached in the given TPM.",
+    "unpickled_str": "The state The state (0, 0, 1, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+    "live_unreachable_in_sweep": 6765
+  },
+  "D4_validate_subsystem_states_bypass": {
+    "reproduced": true,
+    "error": "The state (0, 0, 1, 0) cannot be reached in the given TPM."
+  },
+  "D5_cut_matrices_symmetric_flag_broken": {
+    "reproduced": true,
+    "total_matrices": 63,
+    "asymmetric_count": 32
+  },
+  "D6_null_sia_to_json_crash": {
+    "reproduced": true,
+    "error": "KeyError: '_ties'"
+  },
+  "D7_jsonify_sia_warning": {
+    "reproduced": true,
+    "warning_count": 7,
+    "sample_warning": "Serializing ties in SystemIrreducibilityAnalysis is not currently supported; tie information will be lost."
+  },
+  "D8_deepcopy_subsystem_strips_explicittpm": {
+    "reproduced": true,
+    "error": "AttributeError: 'numpy.ndarray' object has no attribute 'marginalize_out'"
+  },
+  "D9_graphillion_stub_disclosure": {
+    "path": "/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py",
+    "used_by_study": false
+  }
+}
