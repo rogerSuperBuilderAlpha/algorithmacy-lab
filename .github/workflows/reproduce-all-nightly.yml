@@ -23,12 +23,25 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-          cache-dependency-path: requirements.txt
+          cache-dependency-path: ci/requirements-ci-hashed.txt
 
+      # Hash-pinned install (OpenSSF Scorecard Pinned-Dependencies). PyPI packages come from the
+      # sha256-locked ci/requirements-ci-hashed.txt. pyphi and phyid are git sources, so each is
+      # checked out at an exact commit, built into a wheel with --no-deps, and installed from that
+      # wheel with --no-deps. Same commits and versions requirements.txt resolves to.
       - name: Install dependencies
         run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          set -euo pipefail
+          python -m pip install --require-hashes -r ci/requirements-ci-hashed.txt
+          git init -q /tmp/phyid
+          git -C /tmp/phyid fetch -q --depth 1 https://github.com/Imperial-MIND-lab/integrated-info-decomp 6c5f2e9d33c985efbdf875d45cb5a2a6a5cdbf44
+          git -C /tmp/phyid checkout -q FETCH_HEAD
+          git init -q /tmp/pyphi
+          git -C /tmp/pyphi fetch -q --depth 1 https://github.com/wmayner/pyphi b78d0e342d37175cbd55cf35a6d52ae035b4c50f
+          git -C /tmp/pyphi checkout -q FETCH_HEAD
+          python -m pip wheel --no-deps --no-build-isolation --wheel-dir /tmp/research-wheels /tmp/phyid /tmp/pyphi
+          python -m pip install --no-deps /tmp/research-wheels/*.whl
+          python -m pip check
 
       - name: Reproduce every registered number
         env:

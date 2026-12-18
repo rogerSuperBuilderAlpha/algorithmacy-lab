@@ -46,6 +46,38 @@ The fix follows [PUBLISHING.md](PUBLISHING.md): a pull request into `contrib`, t
 
 Wait until that advisory is published, or until 90 days after the acknowledgement, before you describe the vulnerability in public. When the assessment needs longer than 90 days, the acknowledgement names a date.
 
+## Verifying Releases
+
+Releases from `v0.2.0` onward carry a source archive, a checksum file, Sigstore keyless signature bundles, and a SLSA build provenance attestation, all produced by [`.github/workflows/release.yml`](.github/workflows/release.yml). Download every asset of a release before you verify it:
+
+```bash
+gh release download v0.2.0 --repo rogerSuperBuilderAlpha/algorithmacy-lab
+
+# 1. Checksums
+sha256sum -c SHA256SUMS.txt
+
+# 2. Sigstore keyless signatures (cosign)
+cosign verify-blob \
+  --bundle algorithmacy-lab-v0.2.0.tar.gz.sigstore.json \
+  --certificate-identity-regexp '^https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/' \
+  --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+  algorithmacy-lab-v0.2.0.tar.gz
+cosign verify-blob \
+  --bundle SHA256SUMS.txt.sigstore.json \
+  --certificate-identity-regexp '^https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/' \
+  --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+  SHA256SUMS.txt
+
+# 3. SLSA build provenance (GitHub CLI)
+gh attestation verify algorithmacy-lab-v0.2.0.tar.gz --repo rogerSuperBuilderAlpha/algorithmacy-lab
+```
+
+On macOS, `shasum -a 256 -c SHA256SUMS.txt` replaces `sha256sum -c SHA256SUMS.txt`. A passing `gh attestation verify` confirms that this repository's `release.yml` workflow on `main` built the archive. For another release, replace `v0.2.0` and the archive name with that release's tag. [REPRODUCIBILITY.md](REPRODUCIBILITY.md) describes the provenance in the wider reproducibility record.
+
+## Vulnerability Reporter Credit
+
+A reporter who discloses a vulnerability responsibly, through one of the private channels above and within the disclosure window, is credited by name in the published GitHub Security Advisory and in the release notes for the fix, unless the reporter asks to stay unnamed. The credit appears only with the reporter's permission.
+
 ## Scope
 
 In scope: code, GitHub Actions workflows, and scripts in this public repository that a contributor clones and runs, including dependency pins and CI configuration this repository controls.
