@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -10260,6 +10260,17 @@
    "path": "org_frontier/studies/derangement_33_phi14",
    "reproduce": [
     "python org_frontier/studies/derangement_33_phi14/analyze_33.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "dircut_exact_screen_n6",
+   "title": "O06 Follow-Up: Exact Directional-Cut Necessity Screen & Zero-Retraining Scaling to n = 6",
+   "finding": "In exact IIT-4.0 (`pyphi/new_big_phi/__init__.py:239-269`), `evaluate_partition` sets `phi = min(phi_cause, phi_effect)`. Every unidirectional bipartition cut `A -/-> B` is included in `SET_UNI/BI`. Under that cut, PyPhi marginalizes `A`'s inputs to `B` uniformly over `A`, giving `P_cut(S' | s) = P(A' | s) * P_cut(B' | s_B)`",
+   "path": "org_frontier/studies/dircut_exact_screen_n6",
+   "reproduce": [
+    "python -m org_frontier.studies.dircut_exact_screen_n6.study"
    ],
    "runtime": "fast"
   },
