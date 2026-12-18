@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9466,6 +9466,17 @@
    "path": "org_frontier/studies/algo_transparency",
    "reproduce": [
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_organ_transplant_allocation_n4",
+   "title": "algorithmic organ transplant allocation n4",
+   "finding": "`7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011`. Zero PyPhi files were modified on disk",
+   "path": "org_frontier/studies/algorithmic_organ_transplant_allocation_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_organ_transplant_allocation_n4.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
