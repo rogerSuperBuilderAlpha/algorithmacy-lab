@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -15235,6 +15235,15 @@
     "python org_frontier/studies/structure_aware_surrogate/analyze_surrogate.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "supply_chain_bullwhip_cascades_n5",
+   "title": "supply chain bullwhip cascades n5",
+   "finding": "We evaluated a 5-node supply chain `(C, R, D, M, F)` — Consumer `C`, Retailer `R`, Distributor `D`, Manufacturer `M`, and Shared Demand-Forecast Platform `F` — across 4 coordination topologies (`Serial_Chain`, `Platform_Broadcast`, `Closed_Loop_Platform`, `Bypass_Direct`), 5 forecast coupling strengths ($\\beta \\in \\{0.0, 0.25, 0.5, 0.75, 1.0\\}$), 3 bullwhip logic rules (`AND`, `XOR`, `MAJ`), and…",
+   "path": "org_frontier/studies/supply_chain_bullwhip_cascades_n5",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
