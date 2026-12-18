@@ -6,6 +6,7 @@ every number in it.
 | date | post | study |
 |---|---|---|
 | 2026-12-18 | [AI newsrooms that rewrite the wire leave the witness out, and fact-checking brings it back only sometimes as the whole newsroom](2026-12-18-ai-newsroom-wire-factcheck.md) | [`org_frontier/studies/ai_newsroom_wire_factcheck_n4/`](../../org_frontier/studies/ai_newsroom_wire_factcheck_n4/) |
+| 2026-12-17 | [When competing platforms couple, they hijack the ecosystem — even under full multi-homing](2026-12-17-competing-platforms-multihoming-n5.md) | [`org_frontier/studies/competing_platforms_multihoming_n5/`](../../org_frontier/studies/competing_platforms_multihoming_n5/) |
 | 2026-12-17 | [Does a fast directional-cut screen still bound exact Φ when coordination networks get noisy?](2026-12-17-dircut-screen-stochastic-n5-n6.md) | [`org_frontier/studies/dircut_screen_stochastic_n5_n6/`](../../org_frontier/studies/dircut_screen_stochastic_n5_n6/) |
 | 2026-12-17 | [Does a recommender system ever bind users and trends into one whole?](2026-12-17-algorithmic-herding-feedback-n4.md) | [`org_frontier/studies/algorithmic_herding_feedback_n4/`](../../org_frontier/studies/algorithmic_herding_feedback_n4/) |
 | 2026-12-17 | [When staff turn over, a shared playbook keeps the team intact—while platform-locked memory can take over](2026-12-17-institutional-memory-turnover-n4.md) | [`org_frontier/studies/institutional_memory_turnover_n4/`](../../org_frontier/studies/institutional_memory_turnover_n4/) |

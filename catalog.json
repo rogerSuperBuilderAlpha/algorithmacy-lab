@@ -9889,6 +9889,15 @@
   },
   {
    "kind": "study",
+   "id": "competing_platforms_multihoming_n5",
+   "title": "Competing Platforms and Multi-Homing at n = 5",
+   "finding": "Across **180** exact IIT-4.0 `n = 5` competing-platform ecosystems (`P1, P2, P3` parties; `S1, S2` platforms; 1,606 total reachable states; wall time `613.26 s` at `--jobs 2`):",
+   "path": "org_frontier/studies/competing_platforms_multihoming_n5",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "composed_topo_landmarks_n6",
    "title": "Composed-topology landmarks at n≥6 (agenda V4 #10)",
    "finding": "families remain **discrete** at n≥6 under a denser random-AND draw: all",
