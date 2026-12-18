@@ -17826,6 +17826,18 @@
       ],
       "timeout": 120,
       "source": "studies/asymmetric_observability_mask_n4/FINDINGS.md"
+    },
+    {
+      "name": "feedback-delay-memory-register-n5",
+      "cmd": "python studies/feedback_delay_memory_register_n5/run_study.py --quick",
+      "expect": [
+        "QUICK delay_0 AND c=1.0 eps=0.05 phi5=0.000000 phi_win=0.575029 full5=0/32 inc_H=1.0000 inc_reg=0.0000",
+        "QUICK delay_2 AND c=1.0 eps=0.05 phi5=0.076603 phi_win=0.208929 full5=0/32 inc_H=0.2500 inc_reg=0.0000",
+        "QUICK delay_2_leaky AND c=1.0 eps=0.05 phi5=0.029941 phi_win=0.208929 full5=0/32 inc_H=0.2500 inc_reg=0.0000",
+        "QUICK delay_2 XOR c=1.0 eps=0.05 spot4_mean_phi5=0.395868 spot4_max_phi5=0.791736",
+        "QUICK delay_2_leaky XOR c=1.0 eps=0.05 spot4_mean_phi5=0.102782 spot4_max_phi5=0.205564",
+        "QUICK C3_null passed=True max_phi=0.000000"
+      ]
     }
   ]
 }
