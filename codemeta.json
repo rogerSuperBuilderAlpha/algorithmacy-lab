@@ -5,7 +5,12 @@
   "description": "An open computational lab applying exact IIT-4.0 Φ, computed with PyPhi, to organizational coordination theory, with an AI-assisted research protocol that takes a question to a finished quantitative paper. The lab (org_frontier) classifies a coordination form as dyadic when its cause-effect structure factors across the worker–system–counterpart partition and triadic when it stays irreducible, and runs a 134-experiment hypothesis-testing program over the construct, including a worked question run end to end through the automated pipeline. A foundations arc validates the exact-Φ instrument first: on systems small enough to compute exact Φ, it tests what tracks integrated information — empirical proxies and theoretical candidate measures against exact Φ, scalar Φ versus the full cause-effect structure, a learned surrogate, causal emergence versus Φ, and the data-style ΦID estimation gap. Results are in-silico; a validation gap separates them from claims about real organizations.",
   "version": "0.2.0",
   "softwareVersion": "0.2.0",
-  "identifier": "https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab",
+  "identifier": [
+    "https://doi.org/10.5281/zenodo.25382526",
+    "https://doi.org/10.5281/zenodo.25382527",
+    "swh:1:snp:c2004ab6094ca30146bd13b7235e85d31fae2979",
+    "https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab"
+  ],
   "url": "https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab",
   "codeRepository": "https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab",
   "license": "https://spdx.org/licenses/MIT",

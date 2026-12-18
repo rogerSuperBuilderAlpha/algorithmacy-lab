@@ -1,0 +1,35 @@
+name: lint
+
+# OpenSSF Best Practices "warnings": Ruff reports fatal syntax errors, invalid
+# comparisons, and undefined names. The rule set lives in ruff.toml. The job
+# runs on pull requests and on pushes to the integration branches.
+
+on:
+  push:
+    branches: [main, contrib]
+  pull_request:
+    branches: [main, contrib]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lint-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ruff:
+    name: ruff check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install Ruff
+        run: pipx install ruff==0.17.8
+
+      - name: Run ruff check
+        run: ruff check .
