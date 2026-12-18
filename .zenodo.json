@@ -2,7 +2,6 @@
   "title": "algorithmacy-lab: exact IIT-4.0 Φ applied to organizational coordination, with an AI-assisted research protocol",
   "upload_type": "software",
   "license": "MIT",
-  "version": "0.2.0",
   "creators": [
     {
       "name": "Hunt, Roger",
@@ -40,6 +39,11 @@
       "identifier": "10.1371/journal.pcbi.1011465",
       "relation": "cites",
       "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab",
+      "relation": "isSupplementTo",
+      "scheme": "url"
     }
   ]
 }

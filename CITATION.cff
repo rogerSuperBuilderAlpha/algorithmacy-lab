@@ -23,7 +23,7 @@ identifiers:
   - type: swh
     value: "swh:1:snp:c2004ab6094ca30146bd13b7235e85d31fae2979"
     description: "Software Heritage snapshot identifier for this software."
-date-released: "2026-06-05"
+date-released: "2026-12-18"
 license: MIT
 repository-code: "https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab"
 url: "https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab"
