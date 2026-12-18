@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -15697,6 +15697,15 @@
     "python org_frontier/studies/threshold_majority_template/analyze_threshold_majority.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "threshold_quorum_spectrum_n4",
+   "title": "threshold quorum spectrum n4",
+   "finding": "Mean clamped whole-system $\\Phi_4$ at $\\varepsilon = 0.05$ (bits), rows = human threshold $k_H$, columns = algorithmic/outcome threshold $k_A$:",
+   "path": "org_frontier/studies/threshold_quorum_spectrum_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
