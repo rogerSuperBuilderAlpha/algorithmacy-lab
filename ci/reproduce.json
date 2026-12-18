@@ -17329,6 +17329,25 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/algorithmic_sovereign_debt_credit_rating_n4/FINDINGS.md"
+    },
+    {
+      "name": "journal-peer-review-triage-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_journal_peer_review_triage_n4.study --quick",
+      "expect": [
+        "C1 decoupled null: PASS (calls=176, max_clamped_phi=0.000000)",
+        "C3 max-noise probe (1.0,1.0,XOR,0.50): PASS (mean_max_phi=0.000000)",
+        "anchor AND (1.0,0.0): mean_phi4=0.000000 unique_4node=0/4 U=0.00% R=0.00%",
+        "anchor XOR (1.0,0.0): mean_phi4=0.000000 unique_4node=0/8 U=0.00% R=0.00%",
+        "anchor MAJ (1.0,0.0): mean_phi4=0.000000 unique_4node=0/4 U=0.00% R=0.00%",
+        "anchor AND (1.0,1.0): mean_phi4=0.188558 unique_4node=1/1 U=100.00% R=100.00%",
+        "anchor XOR (1.0,1.0): mean_phi4=2.262697 unique_4node=16/16 U=100.00% R=100.00%",
+        "anchor MAJ (1.0,1.0): mean_phi4=0.158807 unique_4node=2/6 U=83.33% R=83.33%",
+        "PyPhi audit probes: NullPhiStructure.node_indices=False, _cut_matrices_asym=32/63, saved_reproduced=9/9",
+        "Verdicts: H1=REFUTED H2=SUPPORTED H3=REFUTED H4=SUPPORTED H5=REFUTED H6=SUPPORTED",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_journal_peer_review_triage_n4/FINDINGS.md"
     }
   ]
 }

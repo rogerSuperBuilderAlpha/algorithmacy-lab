@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When Automated Desk-Reject Expels Both the Author and the Referee](2026-12-18-journal-peer-review-triage-n4.md) | [`org_frontier/studies/algorithmic_journal_peer_review_triage_n4/`](../../org_frontier/studies/algorithmic_journal_peer_review_triage_n4/) |
 | 2026-12-18 | [When quantitative models take over sovereign credit ratings, institutional inertia out-integrates parity](2026-12-18-sovereign-credit-rating-n4.md) | [`org_frontier/studies/algorithmic_sovereign_debt_credit_rating_n4/`](../../org_frontier/studies/algorithmic_sovereign_debt_credit_rating_n4/) |
 | 2026-12-18 | [When an Automated Screener Judges Asylum Credibility, Appellate Review Brings the Applicant Back — But Not Always the Whole System](2026-12-18-asylum-credibility-screening-n4.md) | [`org_frontier/studies/algorithmic_border_asylum_credibility_screening_n4/`](../../org_frontier/studies/algorithmic_border_asylum_credibility_screening_n4/) |
 | 2026-12-18 | [When AI Takes Over 911 Triage, Field Override Saves the Dispatcher—Not Always the Caller](2026-12-18-emergency-911-dispatch-n4.md) | [`org_frontier/studies/algorithmic_emergency_911_dispatch_triage_n4/`](../../org_frontier/studies/algorithmic_emergency_911_dispatch_triage_n4/) |
