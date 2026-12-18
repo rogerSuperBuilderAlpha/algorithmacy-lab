@@ -16360,6 +16360,24 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "data-commons-cooperative-governance-n4-quick",
+      "cmd": "python -m org_frontier.studies.data_commons_cooperative_governance_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 decoupled Trust (v=0, f=0): max_phi4=0.000000 max_incl_T=0.000000: PASS",
+        "C2 A<->B permutation invariance: max_pos_diff=0.00e+00 incl_eq=True: PASS",
+        "C3 cyclic relabeling invariance (pos states=6): max_pos_diff=2.22e-16: PASS",
+        "H1 (1,1) vs (0,0) mean_phi4: AND=0.102578 XOR=0.416703 MAJ=0.000000 verdict=R",
+        "H2 veto(1,0) vs div(0,1) mean_phi4: AND=0.102578/0.102561 XOR=0.416703/0.416703 MAJ=0.000000/0.000000 verdict=R",
+        "H3 mid-governance drop (0.5,0.5) vs (1,1): AND=8.1% XOR=88.3% MAJ=0.0% verdict=R",
+        "H5 peer solidarity s=0.5: ext_all_gain=False full_u4_drops=0/3 verdict=R",
+        "H6 PyPhi 4.0 upstream audit issues=5 verdict=S",
+        "tally: H1 R, H2 R, H3 R, H4 R, H5 R, H6 S",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/data_commons_cooperative_governance_n4/FINDINGS.md"
     }
   ]
 }
