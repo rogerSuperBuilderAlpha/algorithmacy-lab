@@ -1,0 +1,400 @@
+{
+  "study": "pyphi_upstream_pr_suite_validation",
+  "mode": "full",
+  "wall_time_s": 96.52326673601056,
+  "environment": {
+    "python": "3.13.5",
+    "pyphi_path": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/__init__.py",
+    "pyphi_commit_expected": "b78d0e342",
+    "graphillion": {
+      "present": true,
+      "file": "/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py",
+      "is_stub_disclosed": true
+    },
+    "pyphi_files_hashed": 77
+  },
+  "controls": {
+    "C1_site_packages_immutability": {
+      "n_files_before": 77,
+      "n_files_after": 77,
+      "n_modified": 0,
+      "n_added": 0,
+      "n_removed": 0,
+      "intact": true,
+      "modified_files": [],
+      "added_files": [],
+      "removed_files": []
+    },
+    "C2_patch_reversibility": {
+      "restored": true,
+      "mismatches": []
+    },
+    "C3_baseline_bugs_reproduced": {
+      "pr2": true,
+      "pr3": true,
+      "pr4": true,
+      "pr5": true,
+      "pr6": true,
+      "all_passed": true
+    },
+    "C4_null_disconnected_zero": {
+      "passed": true
+    },
+    "C5_determinism": {
+      "max_abs_diff": 0.0,
+      "passed": true
+    }
+  },
+  "verdicts": {
+    "H1_pr1_apply_cut_hoist": false,
+    "H2_pr2_state_unreachable_reduce": true,
+    "H3_pr3_backward_tpm_guard": true,
+    "H4_pr4_infer_cm_atol": true,
+    "H5_pr5_clamped_sia_canonical_mc": true,
+    "H6_pr6_critical_bundle": true,
+    "H7_combined_stack": true
+  },
+  "pr1_apply_cut_hoist": {
+    "n_calls": 70,
+    "n_nonpos_calls": 54,
+    "baseline_total_s": 9.415739249059698,
+    "patched_total_s": 6.649000122939469,
+    "overall_speedup": 1.4161135621843055,
+    "median_speedup_n45": 1.150154678977185,
+    "speedup_by_n": {
+      "n3": 1.3097242320061975,
+      "n4": 1.2367688503207102,
+      "n5": 1.5125059640710687
+    },
+    "max_abs_diff": 0.0,
+    "h1_supported": false
+  },
+  "pr2_state_unreachable_reduce": {
+    "baseline": {
+      "n_states": 22,
+      "pickle_corrupted": 22,
+      "pool_corrupted": 22,
+      "sample_expected": "The state (1, 0, 0) cannot be reached in the given TPM.",
+      "sample_corrupted": "The state The state (1, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+    },
+    "patched": {
+      "n_states": 22,
+      "pickle_corrupted": 0,
+      "pool_corrupted": 0,
+      "sample_expected": null,
+      "sample_corrupted": null
+    },
+    "bug_reproduced": true,
+    "h2_supported": true
+  },
+  "pr3_backward_tpm_guard": {
+    "n_unreachable_tested": 17,
+    "baseline_crashes": 17,
+    "patched_crashes": 0,
+    "n_reachable_tested": 7,
+    "max_reachable_abs_diff": 0.0,
+    "bug_reproduced": true,
+    "h3_supported": true
+  },
+  "pr4_infer_cm_atol": {
+    "baseline_spurious_edges": 46,
+    "patched_spurious_edges": 0,
+    "weak_edge_fn_ge_1e6": 0,
+    "per_form": [
+      {
+        "form": "macro_n3_P2",
+        "n": 3,
+        "true_edges": 4,
+        "baseline_spurious": 5,
+        "patched_spurious": 0,
+        "patched_false_negatives": 0
+      },
+      {
+        "form": "macro_n3_P3",
+        "n": 3,
+        "true_edges": 3,
+        "baseline_spurious": 4,
+        "patched_spurious": 0,
+        "patched_false_negatives": 0
+      },
+      {
+        "form": "macro_n4_P2",
+        "n": 4,
+        "true_edges": 6,
+        "baseline_spurious": 10,
+        "patched_spurious": 0,
+        "patched_false_negatives": 0
+      },
+      {
+        "form": "macro_n4_P3",
+        "n": 4,
+        "true_edges": 4,
+        "baseline_spurious": 12,
+        "patched_spurious": 0,
+        "patched_false_negatives": 0
+      },
+      {
+        "form": "sparse_mod_n5_P2",
+        "n": 5,
+        "true_edges": 10,
+        "baseline_spurious": 15,
+        "patched_spurious": 0,
+        "patched_false_negatives": 0
+      }
+    ],
+    "median_sia_speedup_n45": 39.62977962953701,
+    "overall_sia_speedup_n45": 26.678864995334763,
+    "baseline_sia_s": 0.42571990290889516,
+    "patched_sia_s": 0.01595719694159925,
+    "pos_phi_mismatches": 0,
+    "max_pos_phi_diff": 0.0,
+    "bug_reproduced": true,
+    "h4_supported": true
+  },
+  "pr5_clamped_sia_canonical_mc": {
+    "neg_pairs_tested": 71,
+    "baseline_neg_relabel_failures": 28,
+    "baseline_neg_max_diff": 0.34675571766002034,
+    "patched_neg_relabel_failures": 0,
+    "patched_neg_max_diff": 0.0,
+    "pos_states_tested": 9,
+    "pos_states_changed": 0,
+    "mc_states_tested": 24,
+    "baseline_mc_relabel_failures": 2,
+    "baseline_null_phi_structure_hits": 22,
+    "patched_mc_relabel_failures": 0,
+    "patched_null_phi_structure_hits": 0,
+    "baseline_sia_s": 6.845120006910292,
+    "patched_sia_s": 6.326099312107544,
+    "overhead_pct": -7.582346171853609,
+    "bug_reproduced": true,
+    "h5_supported": true
+  },
+  "pr6_critical_bundle": {
+    "col06": {
+      "max_tpm_sym_err": 0.0,
+      "baseline": {
+        "n_pairs_tested": 256,
+        "n_pos_breaks": 22,
+        "max_pos_sym_err": 0.8212853073774823,
+        "examples": [
+          {
+            "c": 0.0,
+            "e": 1.0,
+            "subset": [
+              0,
+              1
+            ],
+            "perm_subset": [
+              0,
+              1
+            ],
+            "state": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "perm_state": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "phi1": 0.40801858257870244,
+            "phi2": -0.41326672479877957,
+            "diff": 0.821285307377482
+          },
+          {
+            "c": 0.0,
+            "e": 1.0,
+            "subset": [
+              0,
+              1
+            ],
+            "perm_subset": [
+              0,
+              1
+            ],
+            "state": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "perm_state": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "phi1": -0.41326672479877957,
+            "phi2": 0.40801858257870244,
+            "diff": 0.821285307377482
+          },
+          {
+            "c": 0.0,
+            "e": 1.0,
+            "subset": [
+              0,
+              1
+            ],
+            "perm_subset": [
+              0,
+              1
+            ],
+            "state": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "perm_state": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "phi1": 0.40801858257870244,
+            "phi2": -0.41326672479877974,
+            "diff": 0.8212853073774822
+          },
+          {
+            "c": 0.0,
+            "e": 1.0,
+            "subset": [
+              0,
+              1
+            ],
+            "perm_subset": [
+              0,
+              1
+            ],
+            "state": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "perm_state": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "phi1": -0.41326672479877974,
+            "phi2": 0.40801858257870244,
+            "diff": 0.8212853073774822
+          },
+          {
+            "c": 0.0,
+            "e": 1.0,
+            "subset": [
+              0,
+              1
+            ],
+            "perm_subset": [
+              0,
+              1
+            ],
+            "state": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "perm_state": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "phi1": 0.40801858257870244,
+            "phi2": -0.41326672479877974,
+            "diff": 0.8212853073774822
+          },
+          {
+            "c": 0.0,
+            "e": 1.0,
+            "subset": [
+              0,
+              1
+            ],
+            "perm_subset": [
+              0,
+              1
+            ],
+            "state": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "perm_state": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "phi1": -0.41326672479877974,
+            "phi2": 0.40801858257870244,
+            "diff": 0.8212853073774822
+          }
+        ]
+      },
+      "patched": {
+        "n_pairs_tested": 256,
+        "n_pos_breaks": 0,
+        "max_pos_sym_err": 1.3183898417423734e-16,
+        "examples": []
+      }
+    },
+    "shock03": {
+      "states_tested": 48,
+      "baseline_p6_false_positives": 1,
+      "patched_p9_false_positives": 0,
+      "examples": [
+        {
+          "case": "Mediated_Star_AND_q0.9999",
+          "state": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "phi_p6": 2.028538533471291e-06,
+          "phi_p9": 0.0,
+          "phi_p12": 0.0
+        }
+      ]
+    },
+    "erg01": {
+      "n_tests": 20,
+      "baseline_typeerrors": 20,
+      "patched_errors": 0
+    },
+    "bug_reproduced": true,
+    "h6_supported": true
+  },
+  "combined_stack": {
+    "n_corpus_evaluations": 68,
+    "interaction_errors": 0,
+    "non_tied_pos_count": 4,
+    "non_tied_pos_max_abs_diff": 0.0,
+    "baseline_total_s": 6.828294526145328,
+    "combined_default_total_s": 4.472134229115909,
+    "combined_strict_total_s": 9.63858400794561,
+    "overall_speedup_default": 1.5268536623273952,
+    "overall_speedup_strict": 0.7084333674444703,
+    "sparse_macro_speedup": 115.55699210074904,
+    "coupled_n45_speedup_default": 1.4267262545804063,
+    "coupled_n45_speedup_strict": 0.6577492336695465,
+    "combined_pr2_ok": true,
+    "combined_pr3_ok": true,
+    "combined_erg01_ok": true,
+    "combined_col06_sym_breaks": 0,
+    "c4_null_control_pass": true,
+    "c5_determinism_max_diff": 0.0,
+    "h7_supported": true
+  }
+}
