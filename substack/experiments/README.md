@@ -545,6 +545,7 @@ every number in it.
 | 2026-11-28 | [Flip every yes and no, and PyPhi's default can change its answer: the reason is the order of ties](2026-11-28-flip-the-tie-order.md) | [`org_frontier/studies/flip_default_pick/`](../../org_frontier/studies/flip_default_pick/) |
 | 2026-11-28 | [The tie-order explanation holds for all 62 five-voter rules, not just the 24 we tried first](2026-11-28-the-other-thirty-eight.md) | [`org_frontier/studies/flip_default_rest/`](../../org_frontier/studies/flip_default_rest/) |
 
+| 2026-12-18 | [When Auto-Replenishment AI Takes Over a Supply Chain, Token Human Overrides Do Nothing](2026-12-18-supply-chain-bullwhip-n4.md) | [`org_frontier/studies/algorithmic_supply_chain_inventory_bullwhip_n4/`](../../org_frontier/studies/algorithmic_supply_chain_inventory_bullwhip_n4/) |
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
 The noisy-majorities post reached main in #913 (contrib copy in #911).
