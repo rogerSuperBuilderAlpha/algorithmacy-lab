@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When automated load-shedding takes over the grid, a manual override button isn't enough](2026-12-18-electric-grid-demand-response-n4.md) | [`org_frontier/studies/algorithmic_electric_grid_demand_response_n4/`](../../org_frontier/studies/algorithmic_electric_grid_demand_response_n4/) |
 | 2026-12-18 | [When Automated Desk-Reject Expels Both the Author and the Referee](2026-12-18-journal-peer-review-triage-n4.md) | [`org_frontier/studies/algorithmic_journal_peer_review_triage_n4/`](../../org_frontier/studies/algorithmic_journal_peer_review_triage_n4/) |
 | 2026-12-18 | [When quantitative models take over sovereign credit ratings, institutional inertia out-integrates parity](2026-12-18-sovereign-credit-rating-n4.md) | [`org_frontier/studies/algorithmic_sovereign_debt_credit_rating_n4/`](../../org_frontier/studies/algorithmic_sovereign_debt_credit_rating_n4/) |
 | 2026-12-18 | [When an Automated Screener Judges Asylum Credibility, Appellate Review Brings the Applicant Back — But Not Always the Whole System](2026-12-18-asylum-credibility-screening-n4.md) | [`org_frontier/studies/algorithmic_border_asylum_credibility_screening_n4/`](../../org_frontier/studies/algorithmic_border_asylum_credibility_screening_n4/) |
