@@ -1,0 +1,277 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "pyphi_dir": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+  "precision": 13,
+  "graphillion_stub_disclosed": true,
+  "site_packages_py_files": 77,
+  "site_packages_unchanged": true,
+  "n_issues_logged": 7,
+  "n_reproducible": 6,
+  "issues": [
+    {
+      "id": "PYPHI-OSS-01",
+      "title": "Network(tpm, cm=None) defaults to an all-ones CM, so decoupled nodes (switched-off AI agent, fully flaky CI) are treated as connected",
+      "location": "pyphi/network.py:93-105 (_build_cm)",
+      "reproducible": true,
+      "evidence": [
+        {
+          "case": "zero_AI_alpha0",
+          "rule": "AND",
+          "alpha": 0.0,
+          "rho": 0.5,
+          "eps": 0.05,
+          "inferred_cm_edges": 8,
+          "t_explicit_cm_s": 0.008832,
+          "t_cm_none_s": 0.311377,
+          "slowdown_x": 35.26,
+          "explicit_cm_max_abs_phi": 0.0,
+          "cm_none_neg_states": 8,
+          "cm_none_max_abs_phi": 0.35494173,
+          "max_abs_phi_diff": 0.35494173
+        },
+        {
+          "case": "flaky_eps050",
+          "rule": "XOR",
+          "alpha": 0.5,
+          "rho": 0.5,
+          "eps": 0.5,
+          "inferred_cm_edges": 0,
+          "t_explicit_cm_s": 0.008689,
+          "t_cm_none_s": 0.123252,
+          "slowdown_x": 14.18,
+          "explicit_cm_max_abs_phi": 0.0,
+          "cm_none_neg_states": 0,
+          "cm_none_max_abs_phi": 0.0,
+          "max_abs_phi_diff": 0.0
+        },
+        {
+          "case": "zero_AI_alpha0_MAJ",
+          "rule": "MAJ",
+          "alpha": 0.0,
+          "rho": 1.0,
+          "eps": 0.05,
+          "inferred_cm_edges": 7,
+          "t_explicit_cm_s": 0.008865,
+          "t_cm_none_s": 0.213101,
+          "slowdown_x": 24.04,
+          "explicit_cm_max_abs_phi": 0.0,
+          "cm_none_neg_states": 8,
+          "cm_none_max_abs_phi": 0.34817281,
+          "max_abs_phi_diff": 0.34817281
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-OSS-02",
+      "title": "sia returns negative phi (first falsy partition via shortcircuit_func=utils.is_falsy); negative values break node-relabeling invariance",
+      "location": "pyphi/new_big_phi/__init__.py:381-410 (sia MapReduce, shortcircuit_func=utils.is_falsy)",
+      "reproducible": true,
+      "evidence": {
+        "total_sia_calls": 10752,
+        "negative_sia_calls": 2669,
+        "negative_rate": 0.248233,
+        "worst_negative_phi": -2.56933,
+        "c2_neg_pairs": 73,
+        "c2_neg_breaks": 68,
+        "c2_neg_max_diff": 1.76285235
+      }
+    },
+    {
+      "id": "PYPHI-OSS-03",
+      "title": "maximal_complex() picks one winner with Python max() (silently dropping tied complexes), returns NullPhiStructure without .node_indices on reducible states, and can change its winner under node relabeling",
+      "location": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex); pyphi/new_big_phi/__init__.py:519 (NullPhiStructure)",
+      "reproducible": true,
+      "evidence": {
+        "states_tested": 144,
+        "null_without_node_indices": 48,
+        "null_type": "NullPhiStructure",
+        "positive_states": 96,
+        "silent_tie_drops": 3,
+        "relabel_winner_compared": 96,
+        "relabel_winner_changed": 0,
+        "grid_tied_max_states": 21
+      }
+    },
+    {
+      "id": "PYPHI-OSS-04",
+      "title": "ExplicitTPM.infer_edge() uses exact !=, so an alpha=1e-6 ghost AI edge is a real edge and triggers the full search",
+      "location": "pyphi/tpm.py:446-476 (ExplicitTPM.infer_edge; exact comparison at line 473)",
+      "reproducible": true,
+      "evidence": [
+        {
+          "rule": "AND",
+          "rho": 0.5,
+          "cm_edges_alpha0": 8,
+          "cm_edges_alpha1e6": 11,
+          "t_alpha0_s": 0.008961,
+          "t_alpha1e6_s": 0.38698,
+          "slowdown_x": 43.18,
+          "max_abs_phi_alpha1e6": 0.4222660488
+        },
+        {
+          "rule": "XOR",
+          "rho": 0.5,
+          "cm_edges_alpha0": 8,
+          "cm_edges_alpha1e6": 11,
+          "t_alpha0_s": 0.008947,
+          "t_alpha1e6_s": 0.534466,
+          "slowdown_x": 59.74,
+          "max_abs_phi_alpha1e6": 2.34e-07
+        },
+        {
+          "rule": "MAJ",
+          "rho": 0.5,
+          "cm_edges_alpha0": 8,
+          "cm_edges_alpha1e6": 11,
+          "t_alpha0_s": 0.009155,
+          "t_alpha1e6_s": 0.283878,
+          "slowdown_x": 31.01,
+          "max_abs_phi_alpha1e6": 0.0376983945
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-OSS-05",
+      "title": "Default-scale PRECISION=6 rounding changes Phi_4 relative to PRECISION=13 at ghost AI volume (alpha in {1e-6, 1e-4})",
+      "location": "pyphi/data_structures/pyphi_float.py:33; pyphi/metrics/distribution.py:282; pyphi/conf.py (PRECISION)",
+      "reproducible": true,
+      "evidence": [
+        {
+          "rule": "AND",
+          "alpha": 1e-06,
+          "rho": 0.0,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 1,
+          "n_pos_p6": 1
+        },
+        {
+          "rule": "AND",
+          "alpha": 1e-06,
+          "rho": 0.5,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 1,
+          "n_pos_p6": 1
+        },
+        {
+          "rule": "AND",
+          "alpha": 0.0001,
+          "rho": 0.0,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 1,
+          "n_pos_p6": 1
+        },
+        {
+          "rule": "AND",
+          "alpha": 0.0001,
+          "rho": 0.5,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 1,
+          "n_pos_p6": 1
+        },
+        {
+          "rule": "XOR",
+          "alpha": 1e-06,
+          "rho": 0.0,
+          "max_abs_diff": 5.9e-07,
+          "pos_nonpos_flips": 6,
+          "n_pos_p13": 2,
+          "n_pos_p6": 8
+        },
+        {
+          "rule": "XOR",
+          "alpha": 1e-06,
+          "rho": 0.5,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 2,
+          "n_pos_p6": 2
+        },
+        {
+          "rule": "XOR",
+          "alpha": 0.0001,
+          "rho": 0.0,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 2,
+          "n_pos_p6": 2
+        },
+        {
+          "rule": "XOR",
+          "alpha": 0.0001,
+          "rho": 0.5,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 2,
+          "n_pos_p6": 2
+        },
+        {
+          "rule": "MAJ",
+          "alpha": 1e-06,
+          "rho": 0.0,
+          "max_abs_diff": 6.1e-07,
+          "pos_nonpos_flips": 4,
+          "n_pos_p13": 0,
+          "n_pos_p6": 4
+        },
+        {
+          "rule": "MAJ",
+          "alpha": 1e-06,
+          "rho": 0.5,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 0,
+          "n_pos_p6": 0
+        },
+        {
+          "rule": "MAJ",
+          "alpha": 0.0001,
+          "rho": 0.0,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 0,
+          "n_pos_p6": 0
+        },
+        {
+          "rule": "MAJ",
+          "alpha": 0.0001,
+          "rho": 0.5,
+          "max_abs_diff": 0.0,
+          "pos_nonpos_flips": 0,
+          "n_pos_p13": 0,
+          "n_pos_p6": 0
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-OSS-06",
+      "title": "system_intrinsic_information() breaks cause/effect state ties arbitrarily; tied positive states can change Phi_4 under node relabeling",
+      "location": "pyphi/new_big_phi/__init__.py:32-61 (system_intrinsic_information, NOTE at lines 38-39)",
+      "reproducible": false,
+      "evidence": {
+        "tied_pos_pairs": 0,
+        "tied_pos_breaks": 0,
+        "breaks": []
+      }
+    },
+    {
+      "id": "PYPHI-OSS-07",
+      "title": "Dead code: 'if partitions == GENERAL' is nested inside 'if partitions is None:', so the GENERAL disconnecting-partition filter is never installed",
+      "location": "pyphi/new_big_phi/__init__.py:350-353 (sia)",
+      "reproducible": true,
+      "evidence": {
+        "static_inspection": true,
+        "lines": [
+          "    if partitions is None:",
+          "        filter_func = None",
+          "        if partitions == \"GENERAL\":",
+          ""
+        ]
+      }
+    }
+  ],
+  "notes": []
+}
