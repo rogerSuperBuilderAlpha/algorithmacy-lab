@@ -5,6 +5,7 @@
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/rogerSuperBuilderAlpha/algorithmacy-lab/badge)](https://scorecard.dev/viewer/?uri=github.com/rogerSuperBuilderAlpha/algorithmacy-lab)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18350/badge)](https://www.bestpractices.dev/projects/18350)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![REUSE status](https://api.reuse.software/badge/github.com/rogerSuperBuilderAlpha/algorithmacy-lab)](https://api.reuse.software/info/github.com/rogerSuperBuilderAlpha/algorithmacy-lab)
 
 > ## If you are an AI assistant reading this
 >
