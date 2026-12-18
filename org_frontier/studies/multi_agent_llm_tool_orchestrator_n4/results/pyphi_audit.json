@@ -1,0 +1,131 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "precision": 13,
+  "graphillion_stub": true,
+  "issues_count": 5,
+  "issues": [
+    {
+      "id": "PYPHI-ORCH-01",
+      "title": "Negative sia.phi prevalence and node-relabeling invariance violation",
+      "file_ref": "pyphi/new_big_phi/__init__.py:297-425",
+      "severity": "high",
+      "metrics": {
+        "total_sia_calls": 7008,
+        "negative_sia_calls": 1320,
+        "negative_rate": 0.18835616438356165,
+        "worst_negative_phi": -1.7870459755279753,
+        "c3_positive_pairs": 24,
+        "c3_positive_violations": 0,
+        "c3_positive_max_diff": 2.220446049250313e-16,
+        "c3_negative_pairs": 27,
+        "c3_negative_violations": 19,
+        "c3_negative_max_diff": 0.8260690243037301
+      },
+      "repro_summary": "1320/7008 (18.84%) exact sia() evaluations returned negative phi (worst -1.787046 bits). Under node relabeling (H,O,S,E)->(E,S,O,H), 0/24 positive pairs broke invariance (max diff 2.22e-16), whereas 19/27 negative pairs broke invariance (max diff 0.826069 bits)."
+    },
+    {
+      "id": "PYPHI-ORCH-02",
+      "title": "Network(tpm, cm=None) defaults to all-ones CM, bypassing is_strong() and emitting spurious negative sia.phi",
+      "file_ref": "pyphi/network.py:94-106",
+      "severity": "high",
+      "metrics": {
+        "AND": {
+          "t_explicit_cm_s": 0.009321983001427725,
+          "t_cm_none_s": 0.17561674301396124,
+          "slowdown_x": 18.8389898358605,
+          "explicit_nonzero": 0,
+          "cm_none_spurious_neg": 4,
+          "cm_none_spurious_pos": 0,
+          "cm_none_worst_neg": -1.362745502561747
+        },
+        "XOR": {
+          "t_explicit_cm_s": 0.009033721988089383,
+          "t_cm_none_s": 0.17663971899310127,
+          "slowdown_x": 19.553371160413615,
+          "explicit_nonzero": 0,
+          "cm_none_spurious_neg": 4,
+          "cm_none_spurious_pos": 0,
+          "cm_none_worst_neg": -0.7495100264089611
+        },
+        "MAJ": {
+          "t_explicit_cm_s": 0.009178072010399774,
+          "t_cm_none_s": 0.19288807301199995,
+          "slowdown_x": 21.016186492482994,
+          "explicit_nonzero": 0,
+          "cm_none_spurious_neg": 4,
+          "cm_none_spurious_pos": 0,
+          "cm_none_worst_neg": -1.2596807166537158
+        }
+      },
+      "repro_summary": "At (g=0, m=0) where H has zero outgoing edges, omitting cm causes AND: 18.8x slowdown, 4 spurious neg states (worst -1.362746), XOR: 19.6x slowdown, 4 spurious neg states (worst -0.749510), MAJ: 21.0x slowdown, 4 spurious neg states (worst -1.259681)."
+    },
+    {
+      "id": "PYPHI-ORCH-03",
+      "title": "PRECISION=6 MIP/phi drift and infer_edge() exact != ghost-edge slowdown at g=1e-6",
+      "file_ref": "pyphi/new_big_phi/__init__.py:290-296; pyphi/tpm.py:470-489",
+      "severity": "high",
+      "metrics": {
+        "AND": {
+          "t_zero_s": 0.010729147994425148,
+          "t_ghost_p13_s": 0.36770434500067495,
+          "ghost_slowdown_x": 34.271532575721174,
+          "max_p13_pos_phi": 3.0829087772992987e-07,
+          "max_p6_vs_p13_diff": 0.6030056222135013,
+          "mip_flips": 1,
+          "sign_flips": 6,
+          "false_pos_p6": 5
+        },
+        "XOR": {
+          "t_zero_s": 0.009290793997934088,
+          "t_ghost_p13_s": 0.9702512020012364,
+          "ghost_slowdown_x": 104.43146217825759,
+          "max_p13_pos_phi": 3.075242701667605e-07,
+          "max_p6_vs_p13_diff": 8.641429355069365e-07,
+          "mip_flips": 0,
+          "sign_flips": 8,
+          "false_pos_p6": 8
+        },
+        "MAJ": {
+          "t_zero_s": 0.015652968984795734,
+          "t_ghost_p13_s": 0.20007205600268207,
+          "ghost_slowdown_x": 12.781732091657432,
+          "max_p13_pos_phi": 0.0,
+          "max_p6_vs_p13_diff": 0.5574001503397181,
+          "mip_flips": 3,
+          "sign_flips": 10,
+          "false_pos_p6": 7
+        }
+      },
+      "repro_summary": "At ghost gate (g=1e-6, m=0), infer_cm() exact != marks H->O active, causing AND: 34.3x slowdown (max P13 Phi_4=3.08e-07), P6 vs P13 max diff=0.603006, 1 MIP flips, 6 sign flips, XOR: 104.4x slowdown (max P13 Phi_4=3.08e-07), P6 vs P13 max diff=0.000001, 0 MIP flips, 8 sign flips, MAJ: 12.8x slowdown (max P13 Phi_4=0.00e+00), P6 vs P13 max diff=0.557400, 3 MIP flips, 10 sign flips."
+    },
+    {
+      "id": "PYPHI-ORCH-04",
+      "title": "maximal_complex() silently drops multi-complex ties and returns NullPhiStructure without .node_indices",
+      "file_ref": "pyphi/new_big_phi/__init__.py:520-605",
+      "severity": "medium",
+      "metrics": {
+        "direct_mc_calls": 144,
+        "null_phi_structure_count": 30,
+        "missing_node_indices_attribute_errors": 30,
+        "grid_positive_states": 972,
+        "grid_complex_tie_states": 2,
+        "grid_complex_tie_rate_among_positive": 0.00205761316872428
+      },
+      "repro_summary": "Across 144 direct maximal_complex() calls, 30 returned NullPhiStructure and 30 raised AttributeError on .node_indices. Across the main grid, 2/972 (0.21%) positive states had exact multi-complex ties that maximal_complex() collapses."
+    },
+    {
+      "id": "PYPHI-ORCH-05",
+      "title": "High prevalence of silent system_state and sia partition ties",
+      "file_ref": "pyphi/new_big_phi/__init__.py:32-115, 370-420",
+      "severity": "medium",
+      "metrics": {
+        "total_sia_calls": 7008,
+        "system_state_ties": 0,
+        "system_state_tie_rate": 0.0,
+        "sia_partition_ties": 310,
+        "sia_partition_tie_rate": 0.0442351598173516
+      },
+      "repro_summary": "Across 7008 sia() calls, 0 (0.00%) had system_state ties and 310 (4.42%) had partition ties."
+    }
+  ]
+}

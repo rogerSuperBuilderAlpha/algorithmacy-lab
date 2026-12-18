@@ -13389,6 +13389,17 @@
   },
   {
    "kind": "study",
+   "id": "multi_agent_llm_tool_orchestrator_n4",
+   "title": "multi agent llm tool orchestrator n4",
+   "finding": "When human approval gating and direct environment intervention are both turned off (`g = 0, m = 0`), Human `H` has zero outgoing causal edges and becomes a strictly passive observer of `O`. Across all 3 tool-execution rules, `H` is excluded from every multi-node maximal complex (`0/48` states) and `Φ_4 = 0.000000`",
+   "path": "org_frontier/studies/multi_agent_llm_tool_orchestrator_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.multi_agent_llm_tool_orchestrator_n4.study --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "multihoming_platforms",
    "title": "Multi-homing platforms",
    "finding": "Hypotheses fixed in [hypotheses.md](org_frontier/studies/multihoming_platforms/hypotheses.md) before computing. All numbers from `run.py --write`",

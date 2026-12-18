@@ -16757,6 +16757,19 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/algorithmic_recourse_contestability_n4/FINDINGS.md"
+    },
+    {
+      "name": "multi-agent-llm-tool-orchestrator-n4-quick",
+      "cmd": "python -m org_frontier.studies.multi_agent_llm_tool_orchestrator_n4.study --quick",
+      "expect": [
+        "CONTROLS: C1=True C2=True C3=True (pos_viol=0/24, neg_viol=19/27)",
+        "RULE AND: (0,0) phiOSE=0.238474 hIncl=0.0000 | (1,0) phi4=0.047140 hIncl=0.4375 | (0,1) phi4=0.047140 hIncl=0.1875 | (0.5,0.5) phi4=0.034643 | (1,1) phi4=0.103174 hIncl=0.1250",
+        "RULE XOR: (0,0) phiOSE=1.587858 hIncl=0.0000 | (1,0) phi4=0.208351 hIncl=0.5000 | (0,1) phi4=0.208351 hIncl=0.0000 | (0.5,0.5) phi4=0.041674 | (1,1) phi4=1.508465 hIncl=1.0000",
+        "RULE MAJ: (0,0) phiOSE=0.083583 hIncl=0.0000 | (1,0) phi4=0.000000 hIncl=0.2500 | (0,1) phi4=0.000000 hIncl=0.3750 | (0.5,0.5) phi4=0.000000 | (1,1) phi4=0.125221 hIncl=0.3750",
+        "QUICK OK"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/multi_agent_llm_tool_orchestrator_n4/FINDINGS.md"
     }
   ]
 }
