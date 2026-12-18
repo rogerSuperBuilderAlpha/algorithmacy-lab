@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When humans and the algorithm demand opposite thresholds, the system splits in two](2026-12-18-threshold-quorum-spectrum-n4.md) | [`org_frontier/studies/threshold_quorum_spectrum_n4/`](../../org_frontier/studies/threshold_quorum_spectrum_n4/) |
 | 2026-12-18 | [When an Adversary Spoofs the Oversight Loop: Random Noise Breaks the Core, Deterministic Lies Build a New One](2026-12-18-adversarial-channel-spoofing-n4.md) | [`org_frontier/studies/adversarial_channel_spoofing_n4/`](../../org_frontier/studies/adversarial_channel_spoofing_n4/) |
 | 2026-12-18 | [Adding a bypass around a single algorithmic choke-point can double integration—or collapse it to zero](2026-12-18-causal-bottleneck-hourglass-n4.md) | [`org_frontier/studies/causal_bottleneck_hourglass_n4/`](../../org_frontier/studies/causal_bottleneck_hourglass_n4/) |
 | 2026-12-18 | [In a five-stage AI delegation chain, bypassing the middle expels Manager and Orchestrator and boosts the Principal–Worker–Outcome triad 3.5× under XOR](2026-12-18-delegated-proxy-chain-n5.md) | [`org_frontier/studies/delegated_proxy_chain_n5/`](../../org_frontier/studies/delegated_proxy_chain_n5/) |
