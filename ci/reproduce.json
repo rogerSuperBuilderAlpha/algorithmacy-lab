@@ -16360,6 +16360,23 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "algorithmic-music-royalty-streaming-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_music_royalty_streaming_n4.study --quick --jobs 2",
+      "expect": [
+        "PYPHI_INTEGRITY: PASS (77 files)",
+        "C1_R_DECOUPLED: PASS",
+        "C2_RELABEL_INVARIANCE: PASS (checked=44 max_dphi4=0.00e+00)",
+        "C3_EPS050_COLLAPSE: PASS",
+        "ANCHOR AND: (1,0) inc_R=0.0% top=PG | (1,1) inc_R=30.0% u4=3/10 top=LP | (0,1) inc_P=0.0% inc_G=0.0% top=RL",
+        "ANCHOR XOR: (1,0) inc_R=0.0% top=PG | (1,1) inc_R=100.0% u4=16/16 top=RLPG | (0,1) inc_P=0.0% inc_G=0.0% top=RL",
+        "ANCHOR MAJ: (1,0) inc_R=0.0% top=LP | (1,1) inc_R=0.0% u4=0/16 top=LP | (0,1) inc_P=0.0% inc_G=0.0% top=RL",
+        "PYPHI_AUDIT_ISSUES: 7",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_music_royalty_streaming_n4/FINDINGS.md"
     }
   ]
 }
