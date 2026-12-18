@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14397,6 +14397,15 @@
     "python org_frontier/studies/proxy_replication/analyze.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi_tpm_repertoire_cut_math_audit",
+   "title": "pyphi tpm repertoire cut math audit",
+   "finding": "1. **`PYPHI-MATH-01` [High] (`pyphi/tpm.py:329-341`)**: Calling `ExplicitTPM(tpm_2d_sbn).conditionally_independent()` on a valid `(8, 3)` 2D state-by-node TPM raises `ValueError: operands could not be broadcast together with shapes (8,3) (2,2,2,3)`, because `state_by_state2state_by_node(state_by_node2state_by_state(tpm))` returns a multidimensional array while `tpm` remains 2D",
+   "path": "org_frontier/studies/pyphi_tpm_repertoire_cut_math_audit",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
