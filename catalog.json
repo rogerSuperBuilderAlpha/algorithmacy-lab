@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9468,6 +9468,15 @@
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_child_welfare_screening_n4",
+   "title": "algorithmic child welfare screening n4",
+   "finding": "Handing intake screening fully to the risk-scoring algorithm (`a = 1.0`) with no override (`o = 0.0`) locks the winning causal core onto the **caseworker–algorithm dyad `{W, A}`** on **100% (16/16)** of positive-`Phi` states across all three rules (`AND`, `XOR`, `MAJ`). Both the family (`F = 0.0%`) and the court/supervisor (`J = 0.0%`) are excluded",
+   "path": "org_frontier/studies/algorithmic_child_welfare_screening_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
