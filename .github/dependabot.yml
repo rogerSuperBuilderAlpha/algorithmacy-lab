@@ -1,0 +1,49 @@
+# Weekly dependency updates. Pull requests land on contrib, the same integration
+# branch as every other change. Limits stay low so the queue does not fill up.
+# pyphi and phyid stay ignored: those lines are exact benchmark commits, and
+# moving them would change published results.
+
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    target-branch: contrib
+    open-pull-requests-limit: 5
+    groups:
+      github-actions:
+        patterns:
+          - "*"
+
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    target-branch: contrib
+    open-pull-requests-limit: 3
+    ignore:
+      - dependency-name: pyphi
+      - dependency-name: phyid
+    groups:
+      pip:
+        patterns:
+          - "*"
+
+  # Covers requirements.txt and pyproject.toml in this directory.
+  - package-ecosystem: pip
+    directory: /irreducibility-pipeline
+    schedule:
+      interval: weekly
+      day: monday
+    target-branch: contrib
+    open-pull-requests-limit: 3
+    ignore:
+      - dependency-name: pyphi
+      - dependency-name: phyid
+    groups:
+      pip:
+        patterns:
+          - "*"
