@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [What happens to organizational integration when workers adopt Shadow AI—and why read-only auditing backfires](shadow-ai-bypass-channel-n4.md) | [`studies/shadow_ai_bypass_channel_n4/`](../../studies/shadow_ai_bypass_channel_n4/) |
 | 2026-12-18 | [Auditing PyPhi's Foundation Layer: 11 Confirmed Bugs Across TPM Conversion, Direction, Connectivity, and Utilities](pyphi-tpm-conversion-direction-audit.md) | [`studies/pyphi_tpm_conversion_direction_audit/`](../../studies/pyphi_tpm_conversion_direction_audit/) |
 | 2026-12-18 | [Centralized Broadcasting Reaches 100% Consensus While Destroying Whole-System Integration](broadcast-vs-gossip-consensus-n4.md) | [`studies/broadcast_vs_gossip_consensus_n4/`](../../studies/broadcast_vs_gossip_consensus_n4/) |
 | 2026-12-18 | [Auditing PyPhi 4.0: Eight Reproduced Bugs, Six In-Memory Fixes, and Zero Files Touched on Disk](2026-12-18-pyphi-validation-partition-audit.md) | [`org_frontier/studies/pyphi_validation_partition_audit/`](../../org_frontier/studies/pyphi_validation_partition_audit/) |

@@ -17778,6 +17778,22 @@
       ],
       "timeout": 60,
       "source": "studies/pyphi_tpm_conversion_direction_audit/FINDINGS.md"
+    },
+    {
+      "name": "shadow-ai-bypass-channel-n4-quick",
+      "cmd": "python studies/shadow_ai_bypass_channel_n4/study.py --quick --jobs 2",
+      "expect": [
+        "C1 TPM/isomorphism/CM exactness: PASS (300 networks, cm_mismatches=0)",
+        "C2 node-relabeling clamped invariance: PASS (checks=64, clamped_asym=0, raw_asym=30)",
+        "C3 null independence & PyPhi integrity: PASS (null_max_phi=0.000000, pyphi_modified=0/77)",
+        "QUICK MAJ: phi_win(p=0,v=0)=0.366019 phi_win(p=0.5,v=0)=0.333160 phi_win(p=1,v=0)=0.380875 | phi4(p=0.5,v=0)=0.014509 phi4(p=0.5,v=1)=0.013217 | P_Aoff(p=0.5,v=0)=0.0000 P_Aoff(p=0.5,v=1)=0.0000 P_Aoff(p=1,v=1)=0.0000",
+        "QUICK OR: phi_win(p=0,v=0)=0.711553 phi_win(p=0.5,v=0)=0.300860 phi_win(p=1,v=0)=0.818347 | phi4(p=0.5,v=0)=0.025317 phi4(p=0.5,v=1)=0.030486 | P_Aoff(p=0.5,v=0)=0.4000 P_Aoff(p=0.5,v=1)=0.2667 P_Aoff(p=1,v=1)=0.0000",
+        "QUICK AND: phi_win(p=0,v=0)=0.711553 phi_win(p=0.5,v=0)=0.317392 phi_win(p=1,v=0)=0.818347 | phi4(p=0.5,v=0)=0.020896 phi4(p=0.5,v=1)=0.020896 | P_Aoff(p=0.5,v=0)=0.5333 P_Aoff(p=0.5,v=1)=0.3333 P_Aoff(p=1,v=1)=0.0000",
+        "QUICK XOR: phi_win(p=0,v=0)=0.688776 phi_win(p=0.5,v=0)=0.130789 phi_win(p=1,v=0)=0.688776 | phi4(p=0.5,v=0)=0.089660 phi4(p=0.5,v=1)=0.066115 | P_Aoff(p=0.5,v=0)=1.0000 P_Aoff(p=0.5,v=1)=0.6250 P_Aoff(p=1,v=1)=0.0000",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "studies/shadow_ai_bypass_channel_n4/FINDINGS.md"
     }
   ]
 }
