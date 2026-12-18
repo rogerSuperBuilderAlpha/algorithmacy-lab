@@ -327,6 +327,7 @@ Multi-experiment batteries on one theme.
 - **[Agent tool core (#38)](org_frontier/studies/agent_tool_core/README.md)** — same way an inference model does (#4, #9): unused / read-only stays
 - **[AI fidelity displace (#40)](org_frontier/studies/ai_fidelity_displace/README.md)** — the counterpart’s policy displaces C at **full** fidelity only
 - **[Algorithmic transparency (#34)](org_frontier/studies/algo_transparency/README.md)** — not channel transparency (#24). **Publish-unread** is theater: F stays
+- **[algorithmic bail pretrial judicial n4](org_frontier/studies/algorithmic_bail_pretrial_judicial_n4)** — Hypotheses were pre-registered in `hypotheses.md` and pushed (commit `b88bfc1`) before any experiment ran
 - **[all_away](org_frontier/studies/all_away/README.md)** — Exact IIT 4.0 whole-system Φ (`new_big_phi.sia`, state 0…0) and, for every point, every partition of `system_partitions(…, "SET_UNI/BI")` through…
 - **[all_off_f1_and_five](org_frontier/studies/all_off_f1_and_five/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), `noisy_tpm`, per-state Φ of the all-off state of (2,2,1,1), quota 4, and of (2,2,2,1,1), quota 4
 - **[all_on_mirror](org_frontier/studies/all_on_mirror/README.md)** — Exact IIT 4.0, PyPhi pin `b78d0e342`. Hypotheses were committed first (`2160196d`). Results:
