@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -16346,6 +16346,15 @@
     "python -m org_frontier.studies.weighted_hub_tie_split.run"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "weighted_quorum_correlated_noise",
+   "title": "weighted_quorum_correlated_noise",
+   "finding": "Hypotheses were pre-registered and pushed alone in Commit 1 (`802d13a2`) before `study.py` existed. Exact IIT 4.0 via PyPhi pinned at `b78d0e342` on Python 3.13.5 (with a one-file stub `graphillion.py`, disclosed below). 180 cases (`12 classes × 3 η × 5 ρ`), 518.01 s wall time (`--jobs 2`), zero runtime warnings",
+   "path": "org_frontier/studies/weighted_quorum_correlated_noise",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
