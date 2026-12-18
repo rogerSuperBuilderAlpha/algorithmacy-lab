@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Merging two redundant AI agents quadruples whole-system integration and brings the human back in](2026-12-18-coarse-graining-causal-emergence-n4.md) | [`org_frontier/studies/coarse_graining_causal_emergence_n4/`](../../org_frontier/studies/coarse_graining_causal_emergence_n4/) |
 | 2026-12-18 | [When humans and algorithms run different rules, the algorithm takes over the core](2026-12-18-heterogeneous-rule-mismatch-n4.md) | [`org_frontier/studies/heterogeneous_rule_mismatch_n4/`](../../org_frontier/studies/heterogeneous_rule_mismatch_n4/) |
 | 2026-12-18 | [Halfway decentralization is worse than a pure hub: exact IIT 4.0 on star-to-ring coordination](2026-12-18-hub-star-vs-ring-homotopy-n4.md) | [`org_frontier/studies/hub_star_vs_ring_homotopy_n4/`](../../org_frontier/studies/hub_star_vs_ring_homotopy_n4/) |
 | 2026-12-18 | [When humans and the algorithm demand opposite thresholds, the system splits in two](2026-12-18-threshold-quorum-spectrum-n4.md) | [`org_frontier/studies/threshold_quorum_spectrum_n4/`](../../org_frontier/studies/threshold_quorum_spectrum_n4/) |
