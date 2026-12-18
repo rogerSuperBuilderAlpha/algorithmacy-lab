@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Half an executive bypass collapses 98% of whole-hierarchy integration](2026-12-18-asymmetric-veto-escalation-n4.md) | [`org_frontier/studies/asymmetric_veto_escalation_triad_n4/`](../../org_frontier/studies/asymmetric_veto_escalation_triad_n4/) |
 | 2026-12-18 | [When an Audit Log Expands — or Quietly Splits — Human–Algorithm Coordination](2026-12-18-delayed-audit-memory-n4.md) | [`org_frontier/studies/delayed_feedback_audit_memory_n4/`](../../org_frontier/studies/delayed_feedback_audit_memory_n4/) |
 | 2026-12-18 | [Two competing algorithms can lock out both their human referee and their own environment](2026-12-18-competing-algorithms-arbitration-n4.md) | [`org_frontier/studies/multi_agent_competing_algorithms_n4/`](../../org_frontier/studies/multi_agent_competing_algorithms_n4/) |
 | 2026-12-18 | [When Satellites Police the Sea: What Five-Node Exact Φ Reveals About Algorithmic Fisheries Enforcement](2026-12-18-fisheries-quota-enforcement-n5.md) | [`org_frontier/studies/algorithmic_fisheries_quota_enforcement_n5/`](../../org_frontier/studies/algorithmic_fisheries_quota_enforcement_n5/) |
