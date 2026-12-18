@@ -16360,6 +16360,23 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "hub-star-vs-ring-homotopy-n4-quick",
+      "cmd": "python -m org_frontier.studies.hub_star_vs_ring_homotopy_n4.run --quick --jobs 2",
+      "expect": [
+        "C1_NULL_PASS=True (eps=0.50 max_phi4=0.000000)",
+        "C2_SAMPLE_CLAMPED_ASYM=0 RAW_ASYM=23 MAX_RAW_DIFF=0.235329",
+        "C3_PYPHI_INTEGRITY_PASS=True (0/77 modified)",
+        "QUICK_PHI4 star=0.057103 hybrid=0.034530 ring=0.152700",
+        "QUICK_FULL4_WIN star=0.104167 ring=0.187500",
+        "QUICK_HUB_SKEW star=0.263889 ring=0.000000",
+        "CELL alpha=0.00 rule=MAJ phi4=0.000000 win_phi=0.188540 f4_win=0.0000 skew=0.5000",
+        "CELL alpha=1.00 rule=MAJ phi4=0.160897 win_phi=0.361321 f4_win=0.2500 skew=0.0000",
+        "QUICK_OK elapsed="
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/hub_star_vs_ring_homotopy_n4/FINDINGS.md"
     }
   ]
 }
