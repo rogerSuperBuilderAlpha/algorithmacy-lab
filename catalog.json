@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -11289,6 +11289,15 @@
     "python org_frontier/studies/ergodic_sticky_returns/analyze_returns.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ergodic_transient_excess",
+   "title": "ergodic_transient_excess",
+   "finding": "1. **The basin-mode EoA gap is real out of sample (not a 42-form panel quirk).** On 100 fresh random `n = 3` Boolean forms (Panel B, seed `20261217`, disjoint from Panel A, classified fresh with exact IIT-4.0 PyPhi), `gap_party` at `T = 64` separates triadic (29) from dyadic (71) forms with **AUC = 0.7710** (95% bootstrap CI **[0.6763, 0.8560]**, two-sided permutation **p = 0.0000** over 2,000…",
+   "path": "org_frontier/studies/ergodic_transient_excess",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
