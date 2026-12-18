@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -12808,6 +12808,15 @@
     "python org_frontier/studies/m3_subset_fidelity_v4/analyze_fidelity.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "macro_timescale_phi_stability",
+   "title": "Macro-Timescale Φ Stability (`macro_timescale_phi_stability`)",
+   "finding": "Notice why H4b was refuted: even with 5% micro-step noise, bipartite strict-mediation hubs (`strict_mediation`, `star_hubs_n4`) and two-mediator stacks STILL collapse 100% at $k = 2$ and revive at $k = 3$. That parity oscillation lifts the $n = 3$ median $\\max_s \\Phi$ back up from `0.0` at $k = 2$ to `0.013976` at $k = 3$ (before dropping to `0.001207` at $k = 4$)",
+   "path": "org_frontier/studies/macro_timescale_phi_stability",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
