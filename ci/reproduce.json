@@ -16360,6 +16360,22 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "asymmetric-veto-escalation-n4-quick",
+      "cmd": "python -m org_frontier.studies.asymmetric_veto_escalation_triad_n4.study --quick --jobs 2",
+      "expect": [
+        "PYPHI_SHA256_UNCHANGED: True (77 files)",
+        "C1 decoupled null (max_phi=0.000000): PASS",
+        "C2 relabeling (176 pairs): raw_asym=30, clamped_asym=0, max_clamped_diff=0.000000",
+        "C3 eps=0.50 collapse (max_phi=0.000000): PASS",
+        "H1 executive bypass expels M: SUPPORTED (M_inc_11_XOR=0.00%, PAE_11_XOR=16/16)",
+        "H2 gate activates 4-node hierarchy: REFUTED (XOR_4node=100.00%, mean_phi4_XOR=2.262697, AND=0.103536, MAJ=0.017284)",
+        "H6 PyPhi 4.0 audit: SUPPORTED (7/9 defects reproduced, neg_raw=111/2816)",
+        "QUICK RUN COMPLETE"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/asymmetric_veto_escalation_triad_n4/FINDINGS.md"
     }
   ]
 }
