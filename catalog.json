@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9424,6 +9424,15 @@
     "python org_frontier/studies/adaptive_quota/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "adversarial_gaming_goodhart_n4",
+   "title": "adversarial gaming goodhart n4",
+   "finding": "Each cell reports peak `Φ_4` over all 16 states for `WMPO`, `WMP`, `WPO`, and the percentage of positive-`Φ` states where `O` appears in `top_ties` (`O%`)",
+   "path": "org_frontier/studies/adversarial_gaming_goodhart_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",

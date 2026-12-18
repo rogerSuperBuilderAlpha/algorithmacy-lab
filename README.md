@@ -323,6 +323,7 @@ Multi-experiment batteries on one theme.
 - **[Second prospective test of the abstention state rule](org_frontier/studies/abstention_state_rule/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), η = 0.2; each party shows "no" instead of copying S with probability a
 - **[Active label acquisition (agenda #25)](org_frontier/studies/active_label_acquisition/README.md)** — labels), no acquisition policy beats random by the pre-registered
 - **[Adaptive coordinator: the quota depends on S's last decision](org_frontier/studies/adaptive_quota/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
+- **[adversarial gaming goodhart n4](org_frontier/studies/adversarial_gaming_goodhart_n4)** — Each cell reports peak `Φ_4` over all 16 states for `WMPO`, `WMP`, `WPO`, and the percentage of positive-`Φ` states where `O` appears in `top_ties` (`O%`)
 - **[Agent protocol triad (#37)](org_frontier/studies/agent_protocol_triad/README.md)** — the same way the commit does (COMMIT_READ / probe #88): conveyors and
 - **[Agent tool core (#38)](org_frontier/studies/agent_tool_core/README.md)** — same way an inference model does (#4, #9): unused / read-only stays
 - **[AI fidelity displace (#40)](org_frontier/studies/ai_fidelity_displace/README.md)** — the counterpart’s policy displaces C at **full** fidelity only
