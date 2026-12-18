@@ -14404,8 +14404,10 @@
    "title": "pyphi macro coarse graining audit",
    "finding": "Testing all 5 high-level `pyphi.macro` entry points on canonical `n = 3` and `n = 4` networks reproduced **4/5 failures**:",
    "path": "org_frontier/studies/pyphi_macro_coarse_graining_audit",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python -m org_frontier.studies.pyphi_macro_coarse_graining_audit.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
