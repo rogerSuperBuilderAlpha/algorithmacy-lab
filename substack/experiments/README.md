@@ -6,6 +6,7 @@ every number in it.
 | date | post | study |
 |---|---|---|
 | 2026-12-18 | [AI newsrooms that rewrite the wire leave the witness out, and fact-checking brings it back only sometimes as the whole newsroom](2026-12-18-ai-newsroom-wire-factcheck.md) | [`org_frontier/studies/ai_newsroom_wire_factcheck_n4/`](../../org_frontier/studies/ai_newsroom_wire_factcheck_n4/) |
+| 2026-12-17 | [Splitting the platform into two coupled algorithms lets the algorithms capture the core](2026-12-17-o03-n4-nondirective-boundary.md) | [`org_frontier/studies/o03_n4_nondirective_boundary/`](../../org_frontier/studies/o03_n4_nondirective_boundary/) |
 | 2026-12-17 | [Why a node with a negative Shapley value can still sit inside the core](2026-12-17-shapley-coalition-formation.md) | [`org_frontier/studies/shapley_coalition_formation/`](../../org_frontier/studies/shapley_coalition_formation/) |
 | 2026-12-17 | [IIT 3.0 and IIT 4.0 agree on 93% of all 4,096 three-node wirings, but split sharply on the major complex](2026-12-17-iit3-vs-iit4-across-all-4096-wiring-forms.md) | [`org_frontier/studies/iit3_vs_iit4_4096/`](../../org_frontier/studies/iit3_vs_iit4_4096/) |
 | 2026-12-17 | [Every three- and four-voter weighted quorum under input noise: the heaviest voter takes the core, and the full group never binds](2026-12-17-complete-weighted-quorum-core-census.md) | [`org_frontier/studies/weighted_quorum_core_census/`](../../org_frontier/studies/weighted_quorum_core_census/) |

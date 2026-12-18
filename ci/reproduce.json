@@ -16375,6 +16375,20 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/ai_newsroom_wire_factcheck_n4/FINDINGS.md"
+    },
+    {
+      "name": "o03-n4-nondirective-boundary",
+      "cmd": "python -m org_frontier.studies.o03_n4_nondirective_boundary.study --quick --jobs 2",
+      "expect": [
+        "C1=PASS C2=PASS directive_AND_phi=2.000000 transparent_CMC_phi=0.000000",
+        "A-D3                 3     1       1       1     1       0       0  3.000000",
+        "A-ND-Auto            1     1       1       1     1       0       0  3.000000",
+        "B-Dir-Facing         2     1       1       0     0       0       0  2.000000",
+        "B-Dir-Broadcast      1     1       0       0     0       0       1  1.000000",
+        "PyPhi probes: general_bug=True (default=3.000000, general=0.000000) null_mc_bug=True tie_drops=0"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/o03_n4_nondirective_boundary/FINDINGS.md"
     }
   ]
 }
