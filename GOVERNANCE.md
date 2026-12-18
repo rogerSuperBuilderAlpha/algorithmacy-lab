@@ -20,6 +20,10 @@ algorithmacy-lab is an open research project. Anyone can publish an essay, a stu
 
 While the board has one maintainer, that maintainer merges as a repository admin, because GitHub does not let an author approve their own pull request. Contributor submissions still need that maintainer's review and approval. When a second maintainer is admitted, admin exemption is turned off, so every pull request, the owner's included, needs an approving review. The number of required approvals rises as the board grows.
 
+## Release Maintenance
+
+The latest release on `main` is the supported version and receives security and metadata updates. Older releases are unsupported and stay archived as published on [Zenodo](https://doi.org/10.5281/zenodo.25382526) and Software Heritage. The supported-versions table is in [SECURITY.md](SECURITY.md).
+
 ## The standard and the review
 
 Every submission owes the three commitments in [PUBLISHING.md](PUBLISHING.md):
