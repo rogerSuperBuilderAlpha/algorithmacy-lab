@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -13523,6 +13523,15 @@
     "python org_frontier/studies/numbering_anatomy/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "o03_construct_boundary",
+   "title": "O03 construct boundary: algorithmacy vs. directive algorithmic management",
+   "finding": "A pre-registered exact IIT-4.0 study testing the construct boundary between **algorithmacy**",
+   "path": "org_frontier/studies/o03_construct_boundary",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
