@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9468,6 +9468,15 @@
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_maritime_port_dispatch_n4",
+   "title": "algorithmic maritime port dispatch n4",
+   "finding": "1. **Full TOS automation expels the dockworker crew without building a coherent automated triad.** At $(a=1, f=0)$, `C` drops to `0.0%` inclusion across every rule, yet `{V, T, D}` rarely integrates as a 3-node complex (`0%–14.3%`). Under `XOR`, the Vessel and Drayage Dispatcher `{V, D}` lock into a `16/16` dyad that leaves out *both* the crane crew and the TOS AI",
+   "path": "org_frontier/studies/algorithmic_maritime_port_dispatch_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
