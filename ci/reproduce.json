@@ -16519,6 +16519,18 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/algorithmic_herding_feedback_n4/FINDINGS.md"
+    },
+    {
+      "name": "dircut-screen-stochastic-n5-n6",
+      "cmd": "python org_frontier/studies/dircut_screen_stochastic_n5_n6/study.py --quick",
+      "expect": [
+        "Quick reproduction PASS",
+        "H1_zero_tv_necessity: SUPPORTED",
+        "H4_weak_coupling_scaling: SUPPORTED",
+        "H6_negative_phi_order_dependence: SUPPORTED"
+      ],
+      "timeout": 60,
+      "source": "org_frontier/studies/dircut_screen_stochastic_n5_n6/FINDINGS.md"
     }
   ]
 }
