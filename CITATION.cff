@@ -21,7 +21,7 @@ identifiers:
     value: "10.5281/zenodo.25382527"
     description: "Zenodo DOI for version 0.2.0 of this software."
   - type: swh
-    value: "swh:1:snp:a23cd3d84037967475006e78c509d995b062c3c0"
+    value: "swh:1:snp:997993dc3e4c98c219a63b7659af8dddb7aea15a"
     description: "Software Heritage snapshot identifier for this software."
 date-released: "2026-12-18"
 license: MIT
