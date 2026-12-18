@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14375,6 +14375,15 @@
     "python -m org_frontier.studies.predict_sigma.study --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "predictive_policing_feedback_loop_n4",
+   "title": "predictive policing feedback loop n4",
+   "finding": "Main-grid tie states (exact ties among maximal complexes): 64 of 1,051 positive states, concentrated at `f_loop = 0` (e.g. `MAJ (0, 1)` is tied on all 16 states)",
+   "path": "org_frontier/studies/predictive_policing_feedback_loop_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
