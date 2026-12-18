@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [An AI pull-request flood pushes human contributors out of open-source review — and requiring human review does not put the whole project back together](2026-12-18-oss-maintainer-ai-agent-ci.md) | [`org_frontier/studies/oss_maintainer_ai_agent_ci_n4/`](../../org_frontier/studies/oss_maintainer_ai_agent_ci_n4/) |
 | 2026-12-14 | [Where a group of voters can move the hub when no single voter can](2026-12-14-where-only-a-group-moves-the-hub.md) | [`org_frontier/studies/set_only_reach/`](../../org_frontier/studies/set_only_reach/) |
 | 2026-12-14 | [The 0.2581 limit is exact, and two voters never need a group](2026-12-14-the-limit-is-exact-and-two-voters-never-need-a-group.md) | [`org_frontier/studies/theta_two_voters/`](../../org_frontier/studies/theta_two_voters/) |
 | 2026-12-14 | [Which four-voter cases the hub's own reading allows](2026-12-14-which-four-voter-cases-the-hub-allows.md) | [`org_frontier/studies/four_voter_sigma_reach/`](../../org_frontier/studies/four_voter_sigma_reach/) |
