@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14595,6 +14595,17 @@
    "path": "org_frontier/studies/regulator_capture",
    "reproduce": [
     "python org_frontier/studies/regulator_capture/analyze_capture.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "regulatory_sandbox_shadow_mode_n4",
+   "title": "regulatory sandbox shadow mode n4",
+   "finding": "Even at 25% live canary traffic (`p = 0.25, k = 0.0`), `{U, H}` still uniquely wins 16/16 states across all three rules (`A = 0.0%`). The canary algorithm only crosses into the majority of positive-`Phi` states at `p* = 0.75`",
+   "path": "org_frontier/studies/regulatory_sandbox_shadow_mode_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.regulatory_sandbox_shadow_mode_n4.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
