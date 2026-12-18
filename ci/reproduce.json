@@ -16360,6 +16360,20 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "dynamic-pricing-surge-coordination-n4-quick",
+      "cmd": "python -m org_frontier.studies.dynamic_pricing_surge_coordination_n4.run_study --quick --jobs 2",
+      "expect": [
+        "C1 exogenous_D: PASS (6 cells)",
+        "C2 static_price_kappa0: PASS (12 cells)",
+        "C3 relabeling_invariance: PASS (untied_pos=15, max_diff=5.83e-16, tied_pos_breaks=1, neg_breaks=44/68)",
+        "PYPHI_AUDIT: 6/6 reproducible issues",
+        "tally: H1 N, H2 R, H3 S, H4 R, H5 N, H6 S",
+        "QUICK RUN COMPLETE: controls pass; verdicts are the tally line"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/dynamic_pricing_surge_coordination_n4/FINDINGS.md"
     }
   ]
 }
