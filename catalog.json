@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -10031,6 +10031,15 @@
     "python -m org_frontier.studies.correlated_errors_n4.run"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "correlated_noise_quorum_boundary",
+   "title": "correlated_noise_quorum_boundary",
+   "finding": "Hypotheses were pre-registered and pushed alone in Commit 1 (`6cd65348`) before `study.py` existed. Exact IIT 4.0 via PyPhi pinned at `b78d0e342` on Python 3.13.5 (with a one-file stub `graphillion.py`, disclosed below)",
+   "path": "org_frontier/studies/correlated_noise_quorum_boundary",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
