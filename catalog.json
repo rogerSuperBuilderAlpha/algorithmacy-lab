@@ -12162,6 +12162,15 @@
   },
   {
    "kind": "study",
+   "id": "iit3_vs_iit4_4096",
+   "title": "IIT 3.0 versus IIT 4.0 across all 4,096 three-node wiring forms",
+   "finding": "Across all 4,096 deterministic three-node Boolean wiring forms (112 symmetry orbits under `S_3 × Z_2^3`), IIT 3.0 and IIT 4.0 agree on the whole-system triadic/dyadic verdict on **3,808 of 4,096 forms (92.97%)**",
+   "path": "org_frontier/studies/iit3_vs_iit4_4096",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "iit3_vs_iit4_verdict",
    "title": "iit3_vs_iit4_verdict — does the verdict depend on the IIT version? (O05)",
    "finding": "agree on 240 of 256 forms (93.75%). Every form that IIT 4.0 calls triadic, IIT 3.0 also calls triadic",

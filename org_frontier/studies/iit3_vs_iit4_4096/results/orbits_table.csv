@@ -1,0 +1,113 @@
+orbit_id,rep_code,size,strongly_connected,n_edges,node_types,iit3_whole_phi,iit3_whole_triadic,iit4_whole_phi,iit4_whole_triadic,iit3_mc_phi,iit3_mc_strict_whole,iit3_mc_weak_whole,iit3_mc_max_size,iit3_mc_sizes,iit4_mc_phi,iit4_mc_strict_whole,iit4_mc_weak_whole,iit4_mc_max_size,iit4_mc_sizes
+0,0,8,False,0,const+const+const,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+1,1,24,False,2,and+const+const,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+2,2,48,False,2,and+const+const,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+3,3,48,False,1,const+const+one-input,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+4,6,24,False,2,const+const+xor,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+5,7,24,False,2,and+const+const,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+6,17,24,False,4,and+and+const,0.0,False,0.0,False,1.0,False,False,2,[2],2.0,False,False,2,[2]
+7,18,48,False,4,and+and+const,0.0,False,0.0,False,1.0,False,False,2,[2],2.0,False,False,2,[2]
+8,19,48,False,3,and+const+one-input,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+9,20,48,False,4,and+and+const,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+10,21,48,False,3,and+const+one-input,0.0,False,0.0,False,1.0,False,False,2,[2],2.0,False,False,2,[2]
+11,22,48,False,4,and+const+xor,0.0,False,0.0,False,1.0,False,False,2,[2],2.0,False,False,2,[2]
+12,23,48,False,4,and+and+const,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+13,24,48,False,4,and+and+const,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+14,25,48,False,4,and+const+xor,0.0,False,0.0,False,1.0,False,False,2,[2],2.0,False,False,2,[2]
+15,26,48,False,3,and+const+one-input,0.0,False,0.0,False,1.0,False,False,2,[2],2.0,False,False,2,[2]
+16,27,48,False,4,and+and+const,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+17,28,48,False,3,and+const+one-input,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+18,29,24,False,4,and+and+const,0.0,False,0.0,False,1.0,False,False,2,[2],2.0,False,False,2,[2]
+19,51,24,False,2,const+one-input+one-input,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+20,52,48,False,3,and+const+one-input,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+21,53,48,False,2,const+one-input+one-input,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+22,54,48,False,3,const+one-input+xor,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+23,55,48,False,3,and+const+one-input,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+24,68,24,False,4,and+and+const,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+25,69,48,False,3,and+const+one-input,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+26,70,48,False,4,and+const+xor,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+27,71,24,False,4,and+and+const,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+28,72,48,False,4,and+and+const,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+29,73,48,False,4,and+const+xor,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+30,74,48,False,3,and+const+one-input,0.0,False,0.0,False,0.0,False,False,0,[0],0.0,False,False,0,[0]
+31,85,12,False,2,const+one-input+one-input,0.0,False,0.0,False,1.0,False,False,2,[2],2.0,False,False,2,[2]
+32,86,24,False,3,const+one-input+xor,0.0,False,0.0,False,1.0,False,False,2,[2],0.0,False,False,0,[0]
+33,89,24,False,3,const+one-input+xor,0.0,False,0.0,False,1.0,False,False,2,[2],0.0,False,False,0,[0]
+34,90,12,False,2,const+one-input+one-input,0.0,False,0.0,False,1.0,False,False,2,[2],2.0,False,False,2,[2]
+35,102,12,False,4,const+xor+xor,0.0,False,0.0,False,1.0,False,False,2,[2],0.0,False,False,0,[0]
+36,105,12,False,4,const+xor+xor,0.0,False,0.0,False,1.0,False,False,2,[2],0.0,False,False,0,[0]
+37,273,8,True,6,and+and+and,1.264445,True,0.830075,True,1.264445,True,True,3,"[2, 3]",2.0,False,False,2,"[0, 2]"
+38,274,48,True,6,and+and+and,1.013888,True,0.830075,True,1.013888,True,True,3,"[2, 3]",2.0,False,False,2,[2]
+39,275,48,True,5,and+and+one-input,0.375,True,0.415037,True,1.0,True,True,3,"[2, 3]",2.0,False,False,2,"[0, 2]"
+40,278,24,True,6,and+and+xor,1.883333,True,0.830075,True,1.883333,True,True,3,"[2, 3]",2.0,True,True,3,"[2, 3]"
+41,279,24,True,6,and+and+and,0.263889,True,0.0,False,1.0,True,True,3,"[2, 3]",0.368922,False,False,2,"[0, 2]"
+42,280,24,True,6,and+and+and,1.286111,True,0.830075,True,1.286111,True,True,3,"[2, 3]",2.0,False,False,2,"[0, 2]"
+43,281,24,True,6,and+and+xor,1.789999,True,0.415037,True,1.789999,True,True,3,"[2, 3]",2.0,True,True,3,"[0, 2, 3]"
+44,282,48,True,5,and+and+one-input,0.708333,True,0.415037,True,1.0,False,False,2,[2],2.0,False,False,2,[2]
+45,283,48,True,6,and+and+and,1.013888,True,0.830075,True,1.013888,True,True,3,"[2, 3]",2.0,False,False,2,"[0, 2]"
+46,286,24,True,6,and+and+and,1.883054,True,0.830075,True,1.883054,True,True,3,"[2, 3]",2.0,False,False,2,[2]
+47,290,24,True,6,and+and+and,0.383056,True,0.830075,True,1.0,True,True,3,"[2, 3]",2.0,False,False,2,"[0, 2]"
+48,291,48,True,5,and+and+one-input,0.340278,True,0.415037,True,1.0,True,True,3,"[2, 3]",2.0,False,False,2,"[0, 2]"
+49,292,48,True,6,and+and+and,0.993055,True,0.830075,True,1.0,True,True,3,"[2, 3]",2.0,False,False,2,"[0, 2]"
+50,293,48,True,5,and+and+one-input,0.743055,True,0.830075,True,1.0,True,True,3,"[2, 3]",2.0,True,True,3,"[0, 2, 3]"
+51,294,48,True,6,and+and+xor,1.916666,True,0.830075,True,1.916666,True,True,3,"[2, 3]",2.0,True,True,3,"[0, 2, 3]"
+52,295,48,True,6,and+and+and,0.555556,True,0.0,False,0.555556,True,True,3,[3],0.0,False,False,0,[0]
+53,307,24,True,4,and+one-input+one-input,0.4375,True,2.0,True,1.0,True,True,3,"[2, 3]",2.0,False,True,3,"[0, 2, 3]"
+54,308,48,True,5,and+and+one-input,0.708333,True,0.415037,True,1.0,False,False,2,[2],2.0,False,False,2,[2]
+55,309,48,True,4,and+one-input+one-input,0.4375,True,0.415037,True,1.0,True,True,3,"[2, 3]",0.415037,True,True,3,"[0, 2, 3]"
+56,310,48,True,5,and+one-input+xor,1.0625,True,0.415037,True,1.0625,True,True,3,"[2, 3]",2.0,False,False,2,"[0, 2]"
+57,311,48,True,5,and+and+one-input,0.340278,True,0.830075,True,1.0,True,True,3,"[2, 3]",0.830075,True,True,3,"[0, 2, 3]"
+58,312,48,True,5,and+and+one-input,0.743055,True,0.830075,True,1.0,True,True,3,"[2, 3]",2.0,True,True,3,"[0, 2, 3]"
+59,313,48,True,5,and+one-input+xor,2.145832,True,2.0,True,2.145832,True,True,3,"[2, 3]",2.0,False,True,3,"[0, 2, 3]"
+60,314,48,True,4,and+one-input+one-input,0.4375,True,2.0,True,1.0,True,True,3,"[2, 3]",2.0,True,True,3,"[0, 2, 3]"
+61,315,48,True,5,and+and+one-input,0.375,True,1.0,True,1.0,True,True,3,"[2, 3]",2.0,False,False,2,"[0, 2]"
+62,316,48,True,4,and+one-input+one-input,0.4375,True,0.0,False,1.0,False,False,2,[2],2.0,False,False,2,[2]
+63,317,48,True,5,and+and+one-input,0.340278,True,0.0,False,1.0,True,True,3,"[2, 3]",0.276692,False,False,2,"[0, 2]"
+64,318,48,True,5,and+and+one-input,0.375,True,0.0,False,1.0,True,True,3,"[2, 3]",2.0,False,False,2,"[0, 2]"
+65,326,48,True,6,and+and+xor,2.458332,True,0.830075,True,2.458332,True,True,3,"[2, 3]",2.0,True,True,3,"[2, 3]"
+66,327,48,True,6,and+and+and,0.993055,True,0.830075,True,1.0,True,True,3,"[2, 3]",2.0,True,True,3,"[0, 2, 3]"
+67,328,48,True,6,and+and+and,0.383056,True,0.830075,True,1.0,True,True,3,"[2, 3]",2.0,False,False,2,"[0, 2]"
+68,329,48,True,6,and+and+xor,1.375,True,0.830075,True,1.375,True,True,3,"[2, 3]",2.0,True,True,3,"[0, 2, 3]"
+69,330,48,True,5,and+and+one-input,0.375,True,0.415037,True,1.0,True,True,3,"[2, 3]",2.0,False,False,2,"[0, 2]"
+70,331,24,True,6,and+and+and,0.993055,True,0.830075,True,1.0,True,True,3,"[2, 3]",2.0,False,False,2,"[0, 2]"
+71,332,48,True,5,and+and+one-input,0.375,True,0.415037,True,1.0,True,True,3,"[2, 3]",2.0,False,False,2,"[0, 2]"
+72,333,48,True,6,and+and+and,0.993055,True,0.0,False,1.0,True,True,3,"[2, 3]",0.368922,False,False,2,"[0, 2]"
+73,341,24,False,4,and+one-input+one-input,0.0,False,0.0,False,1.0,False,False,2,[2],2.0,False,False,2,[2]
+74,342,48,True,5,and+one-input+xor,0.687499,True,0.415037,True,1.0,False,False,2,[2],2.0,True,True,3,"[2, 3]"
+75,344,48,True,5,and+and+one-input,0.340278,True,0.830075,True,1.0,True,True,3,"[2, 3]",0.830075,True,True,3,"[0, 2, 3]"
+76,345,48,True,5,and+one-input+xor,0.687499,True,0.415037,True,1.0,False,False,2,[2],2.0,True,True,3,"[2, 3]"
+77,346,48,False,4,and+one-input+one-input,0.0,False,0.0,False,1.0,False,False,2,[2],2.0,False,False,2,[2]
+78,347,48,True,5,and+and+one-input,0.375,True,0.415037,True,1.0,True,True,3,"[2, 3]",2.0,False,False,2,"[0, 2]"
+79,348,48,True,4,and+one-input+one-input,0.4375,True,0.415037,True,1.0,True,True,3,"[2, 3]",0.415037,True,True,3,"[0, 2, 3]"
+80,358,24,True,6,and+xor+xor,3.229166,True,2.0,True,3.229166,True,True,3,"[2, 3]",2.0,True,True,3,"[2, 3]"
+81,359,48,True,6,and+and+xor,1.375,True,0.830075,True,1.375,True,True,3,"[2, 3]",2.0,True,True,3,"[0, 2, 3]"
+82,360,48,True,6,and+and+xor,1.916666,True,0.415037,True,1.916666,True,True,3,"[2, 3]",2.0,True,True,3,"[0, 2, 3]"
+83,361,48,True,6,and+xor+xor,2.1875,True,0.415037,True,2.1875,True,True,3,"[2, 3]",2.0,True,True,3,"[2, 3]"
+84,362,48,True,5,and+one-input+xor,2.3125,True,2.0,True,2.3125,True,True,3,"[2, 3]",2.0,True,True,3,"[2, 3]"
+85,363,24,True,6,and+and+xor,2.041666,True,0.830075,True,2.041666,True,True,3,"[2, 3]",2.0,False,False,2,"[0, 2]"
+86,364,48,True,5,and+one-input+xor,2.145832,True,2.0,True,2.145832,True,True,3,"[2, 3]",2.0,False,True,3,"[0, 2, 3]"
+87,378,48,True,5,and+and+one-input,0.340278,True,0.830075,True,1.0,True,True,3,"[2, 3]",0.830075,True,True,3,"[0, 2, 3]"
+88,392,24,True,6,and+and+and,0.383056,True,0.0,False,1.0,True,True,3,"[2, 3]",0.368922,False,False,2,"[0, 2]"
+89,393,48,True,6,and+and+xor,1.816666,True,0.415037,True,1.816666,True,True,3,"[2, 3]",2.0,True,True,3,"[0, 2, 3]"
+90,396,48,True,5,and+and+one-input,0.340278,True,0.415037,True,1.0,True,True,3,"[2, 3]",2.0,False,False,2,"[0, 2]"
+91,397,16,True,6,and+and+and,0.243056,True,0.415037,True,0.243056,True,True,3,[3],0.415037,True,True,3,"[0, 3]"
+92,409,24,True,6,and+xor+xor,3.229166,True,2.0,True,3.229166,True,True,3,"[2, 3]",2.0,True,True,3,"[2, 3]"
+93,410,48,True,5,and+one-input+xor,2.3125,True,2.0,True,2.3125,True,True,3,"[2, 3]",2.0,True,True,3,"[2, 3]"
+94,411,24,True,6,and+and+xor,2.5,True,1.0,True,2.5,True,True,3,"[2, 3]",2.0,True,True,3,"[0, 2, 3]"
+95,412,48,True,5,and+one-input+xor,1.0625,True,0.415037,True,1.0625,True,True,3,"[2, 3]",2.0,False,False,2,"[0, 2]"
+96,426,24,False,4,and+one-input+one-input,0.0,False,0.0,False,1.0,False,False,2,[2],2.0,False,False,2,[2]
+97,428,48,True,4,and+one-input+one-input,0.4375,True,2.0,True,1.0,True,True,3,"[2, 3]",2.0,True,True,3,"[0, 2, 3]"
+98,443,8,True,6,and+and+and,0.5,True,6.0,True,1.0,True,True,3,"[2, 3]",6.0,True,True,3,"[0, 3]"
+99,460,24,True,4,and+one-input+one-input,0.4375,True,2.0,True,1.0,True,True,3,"[2, 3]",2.0,False,True,3,"[0, 2, 3]"
+100,819,24,False,3,one-input+one-input+one-input,0.0,False,0.0,False,1.0,False,False,2,[2],2.0,False,False,2,[2]
+101,822,12,False,4,one-input+one-input+xor,0.0,False,0.0,False,1.0,False,False,2,[2],2.0,False,False,2,[2]
+102,851,8,True,3,one-input+one-input+one-input,1.0,True,2.0,True,1.0,True,True,3,[3],2.0,True,True,3,[3]
+103,854,48,True,4,one-input+one-input+xor,0.5,True,2.0,True,1.0,False,False,2,[2],2.0,False,True,3,"[2, 3]"
+104,858,24,False,3,one-input+one-input+one-input,0.0,False,0.0,False,1.0,False,False,2,[2],2.0,False,False,2,[2]
+105,860,8,True,3,one-input+one-input+one-input,1.0,True,2.0,True,1.0,True,True,3,[3],2.0,True,True,3,[3]
+106,869,24,True,4,one-input+one-input+xor,0.25,True,0.5,True,1.0,False,False,2,[2],0.5,True,True,3,[3]
+107,870,24,True,5,one-input+xor+xor,2.25,True,2.0,True,2.25,True,True,3,[3],2.0,False,True,3,"[2, 3]"
+108,873,24,True,5,one-input+xor+xor,2.25,True,2.0,True,2.25,True,True,3,[3],2.0,False,True,3,"[2, 3]"
+109,966,12,False,4,one-input+one-input+xor,0.0,False,0.0,False,1.0,False,False,2,[2],2.0,False,False,2,[2]
+110,1638,2,True,6,xor+xor+xor,1.875,True,1.5,True,1.875,True,True,3,[3],1.5,True,True,3,[3]
+111,1641,6,True,6,xor+xor+xor,1.875,True,1.5,True,1.875,True,True,3,[3],1.5,True,True,3,[3]
