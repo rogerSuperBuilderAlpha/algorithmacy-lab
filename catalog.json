@@ -9744,6 +9744,15 @@
   },
   {
    "kind": "study",
+   "id": "carbon_market_mrv_verification_n4",
+   "title": "carbon market mrv verification n4",
+   "finding": "Study: `org_frontier/studies/carbon_market_mrv_verification_n4/`. Pre-registration: `hypotheses.md` (commit `3b60972da`, pushed first, before any run)",
+   "path": "org_frontier/studies/carbon_market_mrv_verification_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "cause_cut_repertoire",
    "title": "Cause cut repertoire",
    "finding": "Hypotheses and predictions were committed first (commit `798ace81`: `hypotheses.md`, `laws.py`, `predictions.json`). All 48 cells were then run with PyPhi pin `b78d0e342` (the cause value at each single-node cut and at Cut P, using the system state from `system_intrinsic_information`). Numbers are in `results/results.json`",
