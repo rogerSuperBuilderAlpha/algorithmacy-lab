@@ -16360,6 +16360,26 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "algorithmic-customs-border-screening-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_customs_border_screening_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 X-decoupled control: PASS",
+        "C2 node-relabeling invariance (n=11 pos states): PASS",
+        "C3 eps=0.50 collapse: PASS (max_abs_phi=0.00e+00)",
+        "CORNER AND (d=1,i=0): incl_O=0.0000 xra_unique=2/14 phi4=0.000000",
+        "CORNER AND (d=1,i=1): incl_O=0.8333 whole_unique=1/12 phi4=0.229232",
+        "CORNER XOR (d=1,i=0): incl_O=0.0000 xra_unique=0/16 phi4=0.000000",
+        "CORNER XOR (d=1,i=1): incl_O=1.0000 whole_unique=16/16 phi4=2.262697",
+        "CORNER MAJ (d=1,i=0): incl_O=0.0000 xra_unique=2/16 phi4=0.000000",
+        "CORNER MAJ (d=1,i=1): incl_O=0.7500 whole_unique=0/16 phi4=0.017284",
+        "PYPHI_AUDIT reproduced=7/9",
+        "PYPHI_INTEGRITY intact=True files=77",
+        "QUICK_COMPLETE systems=12 sia_calls=2376"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_customs_border_screening_n4/FINDINGS.md"
     }
   ]
 }
