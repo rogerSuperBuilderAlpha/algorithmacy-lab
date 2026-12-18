@@ -1,0 +1,8948 @@
+{
+  "study": "reversible_vs_irreversible_gates_n4",
+  "mode": "full",
+  "elapsed_s": 78.89,
+  "network_evaluations": 105,
+  "distinct_tpms": 60,
+  "total_sia_calls_sweep_plus_c2": 19888,
+  "controls": {
+    "C1": {
+      "pass": true,
+      "bijection": {
+        "f_rev_distinct_images": 16,
+        "f_rev_bijective": true,
+        "rev1_c1_eps0_is_permutation_matrix": true,
+        "rev1_c1_eps0_min_in_degree": 1,
+        "rev1_c1_eps0_max_in_degree": 1,
+        "irreversible_rev0_c1_eps0": {
+          "AND": {
+            "min_in_degree": 0,
+            "zero_in_degree_states": 9,
+            "distinct_images": 7
+          },
+          "OR": {
+            "min_in_degree": 0,
+            "zero_in_degree_states": 9,
+            "distinct_images": 7
+          },
+          "MAJ": {
+            "min_in_degree": 0,
+            "zero_in_degree_states": 8,
+            "distinct_images": 8
+          }
+        },
+        "permutation": {
+          "0000": "0000",
+          "1000": "1001",
+          "0100": "0100",
+          "1100": "0111",
+          "0010": "0010",
+          "1010": "1110",
+          "0110": "0011",
+          "1110": "0101",
+          "0001": "0001",
+          "1001": "1000",
+          "0101": "1101",
+          "1101": "1011",
+          "0011": "0110",
+          "1011": "1010",
+          "0111": "1111",
+          "1111": "1100"
+        }
+      },
+      "all_tpms_ok": true,
+      "null_networks": 12,
+      "max_null_clamped_phi": 0.0
+    },
+    "C2": {
+      "pass": false,
+      "total_pairs": 704,
+      "raw_asym_count": 86,
+      "max_raw_asym": 1.1118123415359855,
+      "clamped_asym_count": 4,
+      "max_clamped_asym": 0.8588463287014004
+    },
+    "C3": {
+      "pass": true,
+      "pyphi_file_count": 77,
+      "pyphi_sha256_before": "7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011",
+      "pyphi_sha256_after": "7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011",
+      "sha256_unchanged": true
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "verdict": "REFUTED",
+      "details": {
+        "rev1_c1_eps0_unreachable": 32,
+        "rev1_c1_eps0_min_in_degree": 1,
+        "irreversible_eps0": {
+          "AND": {
+            "unreachable": 131,
+            "zero_in_degree_states": 9,
+            "mean_phi4": 0.0625,
+            "mean_winning_phi": 0.375
+          },
+          "OR": {
+            "unreachable": 131,
+            "zero_in_degree_states": 9,
+            "mean_phi4": 0.0625,
+            "mean_winning_phi": 0.375
+          },
+          "MAJ": {
+            "unreachable": 104,
+            "zero_in_degree_states": 8,
+            "mean_phi4": 0.0,
+            "mean_winning_phi": 0.25
+          }
+        },
+        "rev1_eps0_mean_phi4": 0.05187968740985547,
+        "rev1_eps0_mean_winning_phi": 0.978759374819711,
+        "unreachable_by_eps_rev1": {
+          "0.0": 32,
+          "0.01": 0,
+          "0.05": 0,
+          "0.15": 0,
+          "0.3": 0,
+          "0.5": 0
+        }
+      }
+    },
+    "H2": {
+      "verdict": "REFUTED",
+      "details": {
+        "AND": {
+          "mean_phi4_by_rev": {
+            "0.0": 0.04713951961940063,
+            "0.25": 0.05508155531278643,
+            "0.5": 0.0,
+            "0.75": 0.008365133437626142,
+            "1.0": 0.03970173454176654
+          },
+          "nondecreasing": false,
+          "rev1_gt_rev0": false
+        },
+        "OR": {
+          "mean_phi4_by_rev": {
+            "0.0": 0.0471395196194006,
+            "0.25": 0.027847614432075136,
+            "0.5": 0.014056696835351415,
+            "0.75": 0.006487388173082637,
+            "1.0": 0.03970173454176654
+          },
+          "nondecreasing": false,
+          "rev1_gt_rev0": false
+        },
+        "MAJ": {
+          "mean_phi4_by_rev": {
+            "0.0": 0.0,
+            "0.25": 0.0034544696839210326,
+            "0.5": 0.002564204476479629,
+            "0.75": 0.011472689134192903,
+            "1.0": 0.03970173454176654
+          },
+          "nondecreasing": false,
+          "rev1_gt_rev0": true
+        }
+      }
+    },
+    "H3": {
+      "verdict": "REFUTED",
+      "details": {
+        "AND": {
+          "rev1_HAOB_unique_frac": 0.0,
+          "rev1_HAOB_unique_count": 0,
+          "rev1_positive_states": 12,
+          "rev0_HAOB_unique_frac": 0.0,
+          "rev0_HAOB_unique_count": 0,
+          "rev0_positive_states": 11,
+          "rev1_unique_winners": {
+            "AO": 1,
+            "HOB": 1,
+            "HB": 3,
+            "AB": 4,
+            "HA": 2,
+            "HAB": 1
+          },
+          "rev0_unique_winners": {
+            "HO": 8,
+            "AB": 2,
+            "HA": 1
+          },
+          "rev1_tie_states": 0,
+          "rev0_tie_states": 0,
+          "pass": false
+        },
+        "OR": {
+          "rev1_HAOB_unique_frac": 0.0,
+          "rev1_HAOB_unique_count": 0,
+          "rev1_positive_states": 12,
+          "rev0_HAOB_unique_frac": 0.0,
+          "rev0_HAOB_unique_count": 0,
+          "rev0_positive_states": 11,
+          "rev1_unique_winners": {
+            "AO": 1,
+            "HOB": 1,
+            "HB": 3,
+            "AB": 4,
+            "HA": 2,
+            "HAB": 1
+          },
+          "rev0_unique_winners": {
+            "HO": 8,
+            "AB": 2,
+            "HA": 1
+          },
+          "rev1_tie_states": 0,
+          "rev0_tie_states": 0,
+          "pass": false
+        },
+        "MAJ": {
+          "rev1_HAOB_unique_frac": 0.0,
+          "rev1_HAOB_unique_count": 0,
+          "rev1_positive_states": 12,
+          "rev0_HAOB_unique_frac": 0.0,
+          "rev0_HAOB_unique_count": 0,
+          "rev0_positive_states": 8,
+          "rev1_unique_winners": {
+            "AO": 1,
+            "HOB": 1,
+            "HB": 3,
+            "AB": 4,
+            "HA": 2,
+            "HAB": 1
+          },
+          "rev0_unique_winners": {
+            "HO": 2,
+            "HA": 2,
+            "AB": 2,
+            "HAB": 2
+          },
+          "rev1_tie_states": 0,
+          "rev0_tie_states": 0,
+          "pass": false
+        }
+      }
+    },
+    "H4": {
+      "verdict": "REFUTED",
+      "details": {
+        "AND": {
+          "H_inclusion_rev1": 0.5833333333333334,
+          "H_inclusion_rev0": 0.8181818181818182,
+          "rev1_gt_rev0": false,
+          "rev1_inclusion": {
+            "H": 0.5833333333333334,
+            "A": 0.6666666666666666,
+            "O": 0.16666666666666666,
+            "B": 0.75
+          },
+          "rev0_inclusion": {
+            "H": 0.8181818181818182,
+            "A": 0.2727272727272727,
+            "O": 0.7272727272727273,
+            "B": 0.18181818181818182
+          }
+        },
+        "OR": {
+          "H_inclusion_rev1": 0.5833333333333334,
+          "H_inclusion_rev0": 0.8181818181818182,
+          "rev1_gt_rev0": false,
+          "rev1_inclusion": {
+            "H": 0.5833333333333334,
+            "A": 0.6666666666666666,
+            "O": 0.16666666666666666,
+            "B": 0.75
+          },
+          "rev0_inclusion": {
+            "H": 0.8181818181818182,
+            "A": 0.2727272727272727,
+            "O": 0.7272727272727273,
+            "B": 0.18181818181818182
+          }
+        },
+        "MAJ": {
+          "H_inclusion_rev1": 0.5833333333333334,
+          "H_inclusion_rev0": 0.75,
+          "rev1_gt_rev0": false,
+          "rev1_inclusion": {
+            "H": 0.5833333333333334,
+            "A": 0.6666666666666666,
+            "O": 0.16666666666666666,
+            "B": 0.75
+          },
+          "rev0_inclusion": {
+            "H": 0.75,
+            "A": 0.75,
+            "O": 0.25,
+            "B": 0.5
+          }
+        },
+        "rev0_main_grid_mean_phi4_by_rule": {
+          "AND": 0.0203820018510977,
+          "OR": 0.02038200185109769,
+          "MAJ": 0.0
+        },
+        "main_grid_mean_phi4_by_rule_all_rev": {
+          "AND": 0.01255952859671472,
+          "OR": 0.011245442963106022,
+          "MAJ": 0.0038128731890906737
+        },
+        "main_grid_mean_phi4_by_rev": {
+          "0.0": 0.013588001234065129,
+          "0.25": 0.013352613705238608,
+          "0.5": 0.002552042377707204,
+          "0.75": 0.0033031724172525707,
+          "1.0": 0.013233911513922178
+        },
+        "main_grid_mean_phi4_by_c": {
+          "0.0": 0.0,
+          "0.5": 0.004770245125603668,
+          "1.0": 0.022847599623307742
+        }
+      }
+    },
+    "H5": {
+      "verdict": "REFUTED",
+      "details": {
+        "monotonic_winning_curves": 9,
+        "monotonic_phi4_curves": 12,
+        "non_monotonic_curves": [
+          "rev=0.0_c=1.0_AND",
+          "rev=0.0_c=1.0_OR",
+          "rev=0.0_c=1.0_MAJ"
+        ],
+        "rev1_curves_no_upward_jump_0_to_001": true,
+        "curves": {
+          "rev=0.0_c=1.0_AND": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.375,
+              0.4929648970527982,
+              0.4067150133870031,
+              0.24529468495275453,
+              0.09641737109183116,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.0625,
+              0.05916673632525971,
+              0.04713951961940063,
+              0.024975870137102417,
+              0.007284436325223437,
+              0.0
+            ],
+            "unreachable": [
+              131,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": false,
+            "monotonic_phi4": true
+          },
+          "rev=0.0_c=1.0_OR": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.375,
+              0.4929648970527982,
+              0.40671501338700333,
+              0.24529468495275467,
+              0.09641737109183114,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.0625,
+              0.05916673632525971,
+              0.0471395196194006,
+              0.024975870137102427,
+              0.007284436325223437,
+              0.0
+            ],
+            "unreachable": [
+              131,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": false,
+            "monotonic_phi4": true
+          },
+          "rev=0.0_c=1.0_MAJ": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.25,
+              0.5222254409074083,
+              0.4182811350684793,
+              0.22460555765269316,
+              0.08489570554141879,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "unreachable": [
+              104,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": false,
+            "monotonic_phi4": true
+          },
+          "rev=1.0_c=1.0_AND": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.978759374819711,
+              0.5902907622373776,
+              0.40504478179043824,
+              0.17501642065780498,
+              0.05927755743883409,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.05187968740985547,
+              0.04925313148025037,
+              0.03970173454176654,
+              0.021700800699901972,
+              0.006674552545360129,
+              0.0
+            ],
+            "unreachable": [
+              32,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          },
+          "rev=1.0_c=1.0_OR": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.978759374819711,
+              0.5902907622373776,
+              0.40504478179043824,
+              0.17501642065780498,
+              0.05927755743883409,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.05187968740985547,
+              0.04925313148025037,
+              0.03970173454176654,
+              0.021700800699901972,
+              0.006674552545360129,
+              0.0
+            ],
+            "unreachable": [
+              32,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          },
+          "rev=1.0_c=1.0_MAJ": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.978759374819711,
+              0.5902907622373776,
+              0.40504478179043824,
+              0.17501642065780498,
+              0.05927755743883409,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.05187968740985547,
+              0.04925313148025037,
+              0.03970173454176654,
+              0.021700800699901972,
+              0.006674552545360129,
+              0.0
+            ],
+            "unreachable": [
+              32,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          },
+          "rev=0.5_c=0.5_AND": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.05896399195006834,
+              0.056795904431813926,
+              0.0487339833101796,
+              0.03199802389809024,
+              0.012543862047474524,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.0,
+              0.0,
+              0.0,
+              1.5883040823631074e-17,
+              0.0,
+              0.0
+            ],
+            "unreachable": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          },
+          "rev=0.5_c=0.5_OR": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.0772863255208269,
+              0.07454543094449562,
+              0.05892514846697093,
+              0.03810345877046879,
+              0.015323741946573998,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.007373974275307017,
+              0.007169820736411938,
+              0.006347480087533789,
+              0.004299615820600703,
+              0.0016043962787721559,
+              0.0
+            ],
+            "unreachable": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          },
+          "rev=0.5_c=0.5_MAJ": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.08015643577832277,
+              0.07657303451319009,
+              0.06337751985717305,
+              0.03824099220535569,
+              0.013401927601594843,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "unreachable": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          },
+          "rev=0.0_c=0.0_AND": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "unreachable": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          },
+          "rev=0.0_c=0.0_OR": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "unreachable": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          },
+          "rev=0.0_c=0.0_MAJ": {
+            "eps": [
+              0.0,
+              0.01,
+              0.05,
+              0.15,
+              0.3,
+              0.5
+            ],
+            "mean_winning_phi": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean_phi4_clamped": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "unreachable": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "monotonic_winning": true,
+            "monotonic_phi4": true
+          }
+        }
+      }
+    },
+    "H6": {
+      "verdict": "SUPPORTED",
+      "details": {
+        "reproduced_count": 9,
+        "total_probes": 11,
+        "pyphi_sha256_unchanged": true
+      }
+    }
+  },
+  "records": [
+    {
+      "rev": 0.0,
+      "c": 0.0,
+      "rule": "AND",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "7b528f589d63ef26",
+      "min_in_degree": 1,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.0,
+      "rule": "AND",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "63f820d641663ea0",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "911c46ab23453aa7",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.0,
+      "rule": "AND",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "d6ae0a173144450e",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.0,
+      "rule": "AND",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "5e0e72fc8c88954d",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.0,
+      "rule": "AND",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "e9c6aa0ac51a2070",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.0,
+      "rule": "MAJ",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "7b528f589d63ef26",
+      "min_in_degree": 1,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.0,
+      "rule": "MAJ",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "63f820d641663ea0",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "911c46ab23453aa7",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.0,
+      "rule": "MAJ",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "d6ae0a173144450e",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.0,
+      "rule": "MAJ",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "5e0e72fc8c88954d",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.0,
+      "rule": "MAJ",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "e9c6aa0ac51a2070",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.0,
+      "rule": "OR",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "7b528f589d63ef26",
+      "min_in_degree": 1,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.0,
+      "rule": "OR",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "63f820d641663ea0",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.0,
+      "rule": "OR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "911c46ab23453aa7",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.0,
+      "rule": "OR",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "d6ae0a173144450e",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.0,
+      "rule": "OR",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "5e0e72fc8c88954d",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.0,
+      "rule": "OR",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "e9c6aa0ac51a2070",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.5,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "e17955e2c6c35eee",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 64,
+      "min_raw_phi": -0.372556352737642,
+      "max_clamped_phi": 0.4853052687052285,
+      "mean_phi4_clamped": 0.014006485933892466,
+      "mean_phi4_raw": -0.07033330037325744,
+      "mean_winning_phi": 0.1219470016854258,
+      "positive_phi_states": 6,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HO": 4,
+        "AB": 1,
+        "HA": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.16666666666666666,
+        "HA": 0.16666666666666666,
+        "HO": 0.6666666666666666
+      },
+      "node_inclusion": {
+        "H": 0.8333333333333334,
+        "A": 0.3333333333333333,
+        "O": 0.6666666666666666,
+        "B": 0.16666666666666666
+      },
+      "subset_mean_clamped": {
+        "HA": 0.024871333547539523,
+        "HO": 0.09920685341415725,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.02571172436345005,
+        "OB": 0.0,
+        "HAO": 0.013254229409237785,
+        "HAB": 0.021651854651783646,
+        "HOB": 0.0,
+        "AOB": 0.02581788698885534,
+        "HAOB": 0.014006485933892466
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.5,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "4359e5fb6e2aa588",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 70,
+      "min_raw_phi": -0.7835487319828761,
+      "max_clamped_phi": 0.5533551998384664,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.1968259849197302,
+      "mean_winning_phi": 0.15127711825781076,
+      "positive_phi_states": 6,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HO": 4,
+        "HA": 2
+      },
+      "unique_winner_frac": {
+        "HA": 0.3333333333333333,
+        "HO": 0.6666666666666666
+      },
+      "node_inclusion": {
+        "H": 1.0,
+        "A": 0.3333333333333333,
+        "O": 0.6666666666666666,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.031933502253346624,
+        "HO": 0.11934361600446414,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.03687215166625912,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 0.5,
+      "rule": "OR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "468a6d79c5477860",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 65,
+      "min_raw_phi": -0.47106215054964323,
+      "max_clamped_phi": 0.4853052687052284,
+      "mean_phi4_clamped": 0.014006485933892466,
+      "mean_phi4_raw": -0.08810774245652121,
+      "mean_winning_phi": 0.12194700168542583,
+      "positive_phi_states": 6,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HO": 4,
+        "HA": 1,
+        "AB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.16666666666666666,
+        "HA": 0.16666666666666666,
+        "HO": 0.6666666666666666
+      },
+      "node_inclusion": {
+        "H": 0.8333333333333334,
+        "A": 0.3333333333333333,
+        "O": 0.6666666666666666,
+        "B": 0.16666666666666666
+      },
+      "subset_mean_clamped": {
+        "HA": 0.024871333547539523,
+        "HO": 0.09920685341415725,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.025711724363450088,
+        "OB": 0.0,
+        "HAO": 0.01325422940923779,
+        "HAB": 0.02165185465178364,
+        "HOB": 0.0,
+        "AOB": 0.02581788698885532,
+        "HAOB": 0.014006485933892466
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 1.0,
+      "rule": "AND",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "07c365af69a0de51",
+      "min_in_degree": 0,
+      "zero_in_degree_states": 9,
+      "sia_calls": 176,
+      "unreachable_count": 131,
+      "unreachable_pickle_doubled": 131,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 2.0,
+      "mean_phi4_clamped": 0.0625,
+      "mean_phi4_raw": 0.0625,
+      "mean_winning_phi": 0.375,
+      "positive_phi_states": 3,
+      "tie_states": 1,
+      "unique_winner_counts": {
+        "HO": 1,
+        "AB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.3333333333333333,
+        "HO": 0.3333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.5333333333333333,
+        "A": 0.6,
+        "O": 0.4666666666666666,
+        "B": 0.5333333333333333
+      },
+      "subset_mean_clamped": {
+        "HA": 0.125,
+        "HO": 0.25,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.25,
+        "OB": 0.0,
+        "HAO": 0.0625,
+        "HAB": 0.125,
+        "HOB": 0.0,
+        "AOB": 0.125,
+        "HAOB": 0.0625
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 1.0,
+      "rule": "AND",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "bd785205cf81320c",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 15,
+      "min_raw_phi": -2.080982168843128,
+      "max_clamped_phi": 1.9317778042613951,
+      "mean_phi4_clamped": 0.05916673632525971,
+      "mean_phi4_raw": -0.4289516049866974,
+      "mean_winning_phi": 0.4929648970527982,
+      "positive_phi_states": 11,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HO": 8,
+        "AB": 2,
+        "HA": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.18181818181818182,
+        "HA": 0.09090909090909091,
+        "HO": 0.7272727272727273
+      },
+      "node_inclusion": {
+        "H": 0.8181818181818182,
+        "A": 0.2727272727272727,
+        "O": 0.7272727272727273,
+        "B": 0.18181818181818182
+      },
+      "subset_mean_clamped": {
+        "HA": 0.07808852748572742,
+        "HO": 0.4186951012734742,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.15106671086684345,
+        "OB": 0.0,
+        "HAO": 0.08463962347600364,
+        "HAB": 0.11867552888856403,
+        "HOB": 0.0,
+        "AOB": 0.14416237810530916,
+        "HAOB": 0.05916673632525971
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 1.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "dcba470a9b440173",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 14,
+      "min_raw_phi": -0.8962370780240846,
+      "max_clamped_phi": 1.6713393228522757,
+      "mean_phi4_clamped": 0.04713951961940063,
+      "mean_phi4_raw": -0.12549592936183634,
+      "mean_winning_phi": 0.4067150133870031,
+      "positive_phi_states": 11,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HO": 8,
+        "AB": 2,
+        "HA": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.18181818181818182,
+        "HA": 0.09090909090909091,
+        "HO": 0.7272727272727273
+      },
+      "node_inclusion": {
+        "H": 0.8181818181818182,
+        "A": 0.2727272727272727,
+        "O": 0.7272727272727273,
+        "B": 0.18181818181818182
+      },
+      "subset_mean_clamped": {
+        "HA": 0.07084341252381175,
+        "HO": 0.34927054733382035,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.12293438546412938,
+        "OB": 0.0,
+        "HAO": 0.07050795939679544,
+        "HAB": 0.09583822923809635,
+        "HOB": 0.0,
+        "AOB": 0.11921027948068821,
+        "HAOB": 0.04713951961940063
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 1.0,
+      "rule": "AND",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "2dd8c0161c7683eb",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 16,
+      "min_raw_phi": -0.36969371081922175,
+      "max_clamped_phi": 1.099250534471406,
+      "mean_phi4_clamped": 0.024975870137102417,
+      "mean_phi4_raw": -0.07572644946168564,
+      "mean_winning_phi": 0.24529468495275453,
+      "positive_phi_states": 11,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HO": 8,
+        "AB": 2,
+        "HA": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.18181818181818182,
+        "HA": 0.09090909090909091,
+        "HO": 0.7272727272727273
+      },
+      "node_inclusion": {
+        "H": 0.8181818181818182,
+        "A": 0.2727272727272727,
+        "O": 0.7272727272727273,
+        "B": 0.18181818181818182
+      },
+      "subset_mean_clamped": {
+        "HA": 0.05093471860883032,
+        "HO": 0.21170860958042048,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.07459672750550989,
+        "OB": 0.0,
+        "HAO": 0.04201595343310202,
+        "HAB": 0.05323784846746665,
+        "HOB": 0.0,
+        "AOB": 0.0700046835431125,
+        "HAOB": 0.024975870137102417
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 1.0,
+      "rule": "AND",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "1215603dd165c6e4",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 15,
+      "min_raw_phi": -0.09814019114560779,
+      "max_clamped_phi": 0.41520159443844434,
+      "mean_phi4_clamped": 0.007284436325223437,
+      "mean_phi4_raw": -0.013744355104445143,
+      "mean_winning_phi": 0.09641737109183116,
+      "positive_phi_states": 11,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HO": 8,
+        "AB": 2,
+        "HA": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.18181818181818182,
+        "HA": 0.09090909090909091,
+        "HO": 0.7272727272727273
+      },
+      "node_inclusion": {
+        "H": 0.8181818181818182,
+        "A": 0.2727272727272727,
+        "O": 0.7272727272727273,
+        "B": 0.18181818181818182
+      },
+      "subset_mean_clamped": {
+        "HA": 0.023209045045222802,
+        "HO": 0.08137412785913067,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.028800772320229324,
+        "OB": 0.0,
+        "HAO": 0.01483121643310573,
+        "HAB": 0.01730767114160988,
+        "HOB": 0.0,
+        "AOB": 0.022853197545057515,
+        "HAOB": 0.007284436325223437
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 1.0,
+      "rule": "AND",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "e9c6aa0ac51a2070",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 1.0,
+      "rule": "MAJ",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "a9fc1c56a0f3a634",
+      "min_in_degree": 0,
+      "zero_in_degree_states": 8,
+      "sia_calls": 176,
+      "unreachable_count": 104,
+      "unreachable_pickle_doubled": 104,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 2.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.25,
+      "positive_phi_states": 2,
+      "tie_states": 2,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.5,
+        "A": 0.5,
+        "O": 0.5,
+        "B": 0.5
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.25,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.25,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 1.0,
+      "rule": "MAJ",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "c69de13e45a89e6e",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 42,
+      "min_raw_phi": -2.467063339343581,
+      "max_clamped_phi": 1.9317779434836353,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.578071494953715,
+      "mean_winning_phi": 0.5222254409074083,
+      "positive_phi_states": 8,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HO": 2,
+        "HA": 2,
+        "AB": 2,
+        "HAB": 2
+      },
+      "unique_winner_frac": {
+        "AB": 0.25,
+        "HA": 0.25,
+        "HAB": 0.25,
+        "HO": 0.25
+      },
+      "node_inclusion": {
+        "H": 0.75,
+        "A": 0.75,
+        "O": 0.25,
+        "B": 0.5
+      },
+      "subset_mean_clamped": {
+        "HA": 0.07909541349747419,
+        "HO": 0.23999122353954538,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.3023879172424064,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.2302287927946995,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 1.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "e22964a704bd9577",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 41,
+      "min_raw_phi": -1.1118123415359853,
+      "max_clamped_phi": 1.659652708467655,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.23727157499839382,
+      "mean_winning_phi": 0.4182811350684793,
+      "positive_phi_states": 8,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HO": 2,
+        "HA": 2,
+        "AB": 2,
+        "HAB": 2
+      },
+      "unique_winner_frac": {
+        "AB": 0.25,
+        "HA": 0.25,
+        "HAB": 0.25,
+        "HO": 0.25
+      },
+      "node_inclusion": {
+        "H": 0.75,
+        "A": 0.75,
+        "O": 0.25,
+        "B": 0.5
+      },
+      "subset_mean_clamped": {
+        "HA": 0.06553445304156655,
+        "HO": 0.19488320402824,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.26113448410229434,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.16421035713880933,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 1.0,
+      "rule": "MAJ",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "6b5dfd47e0630935",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 42,
+      "min_raw_phi": -0.33606318118197825,
+      "max_clamped_phi": 0.9077672993146273,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.07209691485007501,
+      "mean_winning_phi": 0.22460555765269316,
+      "positive_phi_states": 8,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HO": 2,
+        "HA": 2,
+        "AB": 2,
+        "HAB": 2
+      },
+      "unique_winner_frac": {
+        "AB": 0.25,
+        "HA": 0.25,
+        "HAB": 0.25,
+        "HO": 0.25
+      },
+      "node_inclusion": {
+        "H": 0.75,
+        "A": 0.75,
+        "O": 0.25,
+        "B": 0.5
+      },
+      "subset_mean_clamped": {
+        "HA": 0.041762496473850066,
+        "HO": 0.09915993134033299,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.14763095141722066,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.07151120684320178,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 1.0,
+      "rule": "MAJ",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "f951bfb7cad80b54",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 41,
+      "min_raw_phi": -0.14863432573187715,
+      "max_clamped_phi": 0.2818987128507144,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.018898847048011348,
+      "mean_winning_phi": 0.08489570554141879,
+      "positive_phi_states": 8,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HO": 2,
+        "HA": 2,
+        "AB": 3,
+        "HAB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.375,
+        "HA": 0.25,
+        "HAB": 0.125,
+        "HO": 0.25
+      },
+      "node_inclusion": {
+        "H": 0.625,
+        "A": 0.75,
+        "O": 0.25,
+        "B": 0.5
+      },
+      "subset_mean_clamped": {
+        "HA": 0.018816364045648896,
+        "HO": 0.04112534057664229,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.04860220521473878,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.01966098823829627,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 1.0,
+      "rule": "MAJ",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "e9c6aa0ac51a2070",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 1.0,
+      "rule": "OR",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "3b33d8a90221a7e7",
+      "min_in_degree": 0,
+      "zero_in_degree_states": 9,
+      "sia_calls": 176,
+      "unreachable_count": 131,
+      "unreachable_pickle_doubled": 131,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 2.0,
+      "mean_phi4_clamped": 0.0625,
+      "mean_phi4_raw": 0.0625,
+      "mean_winning_phi": 0.375,
+      "positive_phi_states": 3,
+      "tie_states": 1,
+      "unique_winner_counts": {
+        "AB": 1,
+        "HO": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.3333333333333333,
+        "HO": 0.3333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.5333333333333333,
+        "A": 0.6,
+        "O": 0.4666666666666666,
+        "B": 0.5333333333333333
+      },
+      "subset_mean_clamped": {
+        "HA": 0.125,
+        "HO": 0.25,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.25,
+        "OB": 0.0,
+        "HAO": 0.0625,
+        "HAB": 0.125,
+        "HOB": 0.0,
+        "AOB": 0.125,
+        "HAOB": 0.0625
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 1.0,
+      "rule": "OR",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "134c18b4b4263ea4",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 17,
+      "min_raw_phi": -2.4670633393435826,
+      "max_clamped_phi": 1.9317778042613944,
+      "mean_phi4_clamped": 0.05916673632525971,
+      "mean_phi4_raw": -0.6356171961850943,
+      "mean_winning_phi": 0.4929648970527982,
+      "positive_phi_states": 11,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HO": 8,
+        "AB": 2,
+        "HA": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.18181818181818182,
+        "HA": 0.09090909090909091,
+        "HO": 0.7272727272727273
+      },
+      "node_inclusion": {
+        "H": 0.8181818181818182,
+        "A": 0.2727272727272727,
+        "O": 0.7272727272727273,
+        "B": 0.18181818181818182
+      },
+      "subset_mean_clamped": {
+        "HA": 0.07808852748572741,
+        "HO": 0.4186951012734742,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.1510667108668434,
+        "OB": 0.0,
+        "HAO": 0.08463962347600362,
+        "HAB": 0.11867552888856403,
+        "HOB": 0.0,
+        "AOB": 0.14416237810530916,
+        "HAOB": 0.05916673632525971
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 1.0,
+      "rule": "OR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "0e020a6d5f6bfb7e",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 15,
+      "min_raw_phi": -1.1118123415359855,
+      "max_clamped_phi": 1.671339322852275,
+      "mean_phi4_clamped": 0.0471395196194006,
+      "mean_phi4_raw": -0.22926706697620225,
+      "mean_winning_phi": 0.40671501338700333,
+      "positive_phi_states": 11,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HO": 8,
+        "AB": 2,
+        "HA": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.18181818181818182,
+        "HA": 0.09090909090909091,
+        "HO": 0.7272727272727273
+      },
+      "node_inclusion": {
+        "H": 0.8181818181818182,
+        "A": 0.2727272727272727,
+        "O": 0.7272727272727273,
+        "B": 0.18181818181818182
+      },
+      "subset_mean_clamped": {
+        "HA": 0.07084341252381174,
+        "HO": 0.34927054733382046,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.1229343854641295,
+        "OB": 0.0,
+        "HAO": 0.07050795939679541,
+        "HAB": 0.09583822923809633,
+        "HOB": 0.0,
+        "AOB": 0.11921027948068819,
+        "HAOB": 0.0471395196194006
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 1.0,
+      "rule": "OR",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "39391b5d1b394db8",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 17,
+      "min_raw_phi": -0.36969371081922175,
+      "max_clamped_phi": 1.0992505344714065,
+      "mean_phi4_clamped": 0.024975870137102427,
+      "mean_phi4_raw": -0.07403256877733312,
+      "mean_winning_phi": 0.24529468495275467,
+      "positive_phi_states": 11,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HO": 8,
+        "AB": 2,
+        "HA": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.18181818181818182,
+        "HA": 0.09090909090909091,
+        "HO": 0.7272727272727273
+      },
+      "node_inclusion": {
+        "H": 0.8181818181818182,
+        "A": 0.2727272727272727,
+        "O": 0.7272727272727273,
+        "B": 0.18181818181818182
+      },
+      "subset_mean_clamped": {
+        "HA": 0.05093471860883032,
+        "HO": 0.2117086095804206,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.07459672750550991,
+        "OB": 0.0,
+        "HAO": 0.04201595343310201,
+        "HAB": 0.05323784846746665,
+        "HOB": 0.0,
+        "AOB": 0.07000468354311251,
+        "HAOB": 0.024975870137102427
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 1.0,
+      "rule": "OR",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "e989a046ed5b4ed0",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 17,
+      "min_raw_phi": -0.09814019114560789,
+      "max_clamped_phi": 0.4152015944384441,
+      "mean_phi4_clamped": 0.007284436325223437,
+      "mean_phi4_raw": -0.014059852103991476,
+      "mean_winning_phi": 0.09641737109183114,
+      "positive_phi_states": 11,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HO": 8,
+        "AB": 2,
+        "HA": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.18181818181818182,
+        "HA": 0.09090909090909091,
+        "HO": 0.7272727272727273
+      },
+      "node_inclusion": {
+        "H": 0.8181818181818182,
+        "A": 0.2727272727272727,
+        "O": 0.7272727272727273,
+        "B": 0.18181818181818182
+      },
+      "subset_mean_clamped": {
+        "HA": 0.023209045045222802,
+        "HO": 0.08137412785913067,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.028800772320229318,
+        "OB": 0.0,
+        "HAO": 0.014831216433105716,
+        "HAB": 0.01730767114160988,
+        "HOB": 0.0,
+        "AOB": 0.02285319754505751,
+        "HAOB": 0.007284436325223437
+      }
+    },
+    {
+      "rev": 0.0,
+      "c": 1.0,
+      "rule": "OR",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "e9c6aa0ac51a2070",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.25,
+      "c": 0.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "911c46ab23453aa7",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.25,
+      "c": 0.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "911c46ab23453aa7",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.25,
+      "c": 0.0,
+      "rule": "OR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "911c46ab23453aa7",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.25,
+      "c": 0.5,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "02352990af244052",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 104,
+      "min_raw_phi": -0.37732554201318197,
+      "max_clamped_phi": 0.38557600168397727,
+      "mean_phi4_clamped": 0.024098500105248593,
+      "mean_phi4_raw": -0.08213440663346111,
+      "mean_winning_phi": 0.0839445163692491,
+      "positive_phi_states": 11,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HO": 3,
+        "AB": 4,
+        "HA": 2,
+        "HAOB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.36363636363636365,
+        "AO": 0.09090909090909091,
+        "HA": 0.18181818181818182,
+        "HAOB": 0.09090909090909091,
+        "HO": 0.2727272727272727
+      },
+      "node_inclusion": {
+        "H": 0.5454545454545454,
+        "A": 0.7272727272727273,
+        "O": 0.45454545454545453,
+        "B": 0.45454545454545453
+      },
+      "subset_mean_clamped": {
+        "HA": 0.02923665408322451,
+        "HO": 0.031586140656750084,
+        "HB": 0.0022587914071728055,
+        "AO": 0.004502105496825939,
+        "AB": 0.030911211784272113,
+        "OB": 0.0,
+        "HAO": 0.013852059111934458,
+        "HAB": 0.010659907560273033,
+        "HOB": 0.004317323194049266,
+        "AOB": 0.005600273042647983,
+        "HAOB": 0.024098500105248593
+      }
+    },
+    {
+      "rev": 0.25,
+      "c": 0.5,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "3077e8c8bdb1d504",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 117,
+      "min_raw_phi": -0.4939571081265637,
+      "max_clamped_phi": 0.2237036751550923,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.13447249480095963,
+      "mean_winning_phi": 0.07997013651521162,
+      "positive_phi_states": 10,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HO": 4,
+        "HA": 4,
+        "AB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.1,
+        "AO": 0.1,
+        "HA": 0.4,
+        "HO": 0.4
+      },
+      "node_inclusion": {
+        "H": 0.8,
+        "A": 0.6,
+        "O": 0.5,
+        "B": 0.1
+      },
+      "subset_mean_clamped": {
+        "HA": 0.027235276589692888,
+        "HO": 0.04527369215375864,
+        "HB": 0.003311891728564183,
+        "AO": 0.0033588686504686482,
+        "AB": 0.031090998054878145,
+        "OB": 0.0,
+        "HAO": 0.0027182113683664297,
+        "HAB": 0.003273820028717635,
+        "HOB": 0.0032436580615452827,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.25,
+      "c": 0.5,
+      "rule": "OR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "57cad82c84ea3e57",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 123,
+      "min_raw_phi": -0.4397155680731631,
+      "max_clamped_phi": 0.3033472492153382,
+      "mean_phi4_clamped": 0.009691383813116268,
+      "mean_phi4_raw": -0.07198039422028413,
+      "mean_winning_phi": 0.07378693248060503,
+      "positive_phi_states": 10,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HAB": 1,
+        "AO": 1,
+        "HB": 1,
+        "HA": 1,
+        "AB": 3,
+        "HO": 3
+      },
+      "unique_winner_frac": {
+        "AB": 0.3,
+        "AO": 0.1,
+        "HA": 0.1,
+        "HAB": 0.1,
+        "HB": 0.1,
+        "HO": 0.3
+      },
+      "node_inclusion": {
+        "H": 0.6,
+        "A": 0.6,
+        "O": 0.4,
+        "B": 0.5
+      },
+      "subset_mean_clamped": {
+        "HA": 0.01618847795403678,
+        "HO": 0.03700214179294867,
+        "HB": 0.00150082559624944,
+        "AO": 0.005293419982977046,
+        "AB": 0.030024023642352182,
+        "OB": 0.0,
+        "HAO": 0.01374177076774447,
+        "HAB": 0.020469784137031682,
+        "HOB": 0.0013934997684864035,
+        "AOB": 0.009058211479219806,
+        "HAOB": 0.009691383813116268
+      }
+    },
+    {
+      "rev": 0.25,
+      "c": 1.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "52edc214db3e9dc6",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 54,
+      "min_raw_phi": -0.24134159973279798,
+      "max_clamped_phi": 0.8813048850045829,
+      "mean_phi4_clamped": 0.05508155531278643,
+      "mean_phi4_raw": -0.002479910630766531,
+      "mean_winning_phi": 0.21407367015399592,
+      "positive_phi_states": 15,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HO": 6,
+        "HB": 1,
+        "AB": 4,
+        "HA": 2,
+        "HAOB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.26666666666666666,
+        "AO": 0.06666666666666667,
+        "HA": 0.13333333333333333,
+        "HAOB": 0.06666666666666667,
+        "HB": 0.06666666666666667,
+        "HO": 0.4
+      },
+      "node_inclusion": {
+        "H": 0.6666666666666666,
+        "A": 0.5333333333333333,
+        "O": 0.5333333333333333,
+        "B": 0.4
+      },
+      "subset_mean_clamped": {
+        "HA": 0.07013349497829427,
+        "HO": 0.10860542846403543,
+        "HB": 0.010785092447222852,
+        "AO": 0.009769510370367135,
+        "AB": 0.1041964233636849,
+        "OB": 0.0,
+        "HAO": 0.04770095709939723,
+        "HAB": 0.016478818516157262,
+        "HOB": 0.0005990105432839071,
+        "AOB": 0.016893264794731598,
+        "HAOB": 0.05508155531278643
+      }
+    },
+    {
+      "rev": 0.25,
+      "c": 1.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "4362f8eefd65e866",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 97,
+      "min_raw_phi": -0.763888413695125,
+      "max_clamped_phi": 0.5138785470385983,
+      "mean_phi4_clamped": 0.0034544696839210326,
+      "mean_phi4_raw": -0.09614940036659109,
+      "mean_winning_phi": 0.1620606274316581,
+      "positive_phi_states": 12,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HO": 3,
+        "AOB": 2,
+        "HA": 3,
+        "AB": 3
+      },
+      "unique_winner_frac": {
+        "AB": 0.25,
+        "AO": 0.08333333333333333,
+        "AOB": 0.16666666666666666,
+        "HA": 0.25,
+        "HO": 0.25
+      },
+      "node_inclusion": {
+        "H": 0.5,
+        "A": 0.75,
+        "O": 0.5,
+        "B": 0.4166666666666667
+      },
+      "subset_mean_clamped": {
+        "HA": 0.033278747995612916,
+        "HO": 0.06812922040092789,
+        "HB": 0.0014779779745873385,
+        "AO": 0.005109300261727239,
+        "AB": 0.09708052441979148,
+        "OB": 0.0,
+        "HAO": 0.0033122081428847345,
+        "HAB": 0.02041467306655407,
+        "HOB": 0.0012940133240140364,
+        "AOB": 0.016868251000063953,
+        "HAOB": 0.0034544696839210326
+      }
+    },
+    {
+      "rev": 0.25,
+      "c": 1.0,
+      "rule": "OR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "da77565020d6fbe4",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 73,
+      "min_raw_phi": -0.2996311269088206,
+      "max_clamped_phi": 0.49884860949358645,
+      "mean_phi4_clamped": 0.027847614432075136,
+      "mean_phi4_raw": -0.02137599037890081,
+      "mean_winning_phi": 0.20493618852316706,
+      "positive_phi_states": 15,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HAO": 2,
+        "HO": 5,
+        "AB": 4,
+        "HA": 1,
+        "AOB": 2,
+        "HB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.26666666666666666,
+        "AOB": 0.13333333333333333,
+        "HA": 0.06666666666666667,
+        "HAO": 0.13333333333333333,
+        "HB": 0.06666666666666667,
+        "HO": 0.3333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.6,
+        "A": 0.6,
+        "O": 0.6,
+        "B": 0.4666666666666667
+      },
+      "subset_mean_clamped": {
+        "HA": 0.052616399436050634,
+        "HO": 0.13791828494099145,
+        "HB": 0.0025156172698643856,
+        "AO": 0.005221828612633148,
+        "AB": 0.09520714023859442,
+        "OB": 0.0,
+        "HAO": 0.050500187620750224,
+        "HAB": 0.024307509465456477,
+        "HOB": 0.0015338916609747425,
+        "AOB": 0.0393850122522363,
+        "HAOB": 0.027847614432075136
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "911c46ab23453aa7",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "911c46ab23453aa7",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.0,
+      "rule": "OR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "911c46ab23453aa7",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.5,
+      "rule": "AND",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "49adbd42f88b1b17",
+      "min_in_degree": 6,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 96,
+      "min_raw_phi": -0.3756765407200609,
+      "max_clamped_phi": 0.16290653339995406,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.09171507830207856,
+      "mean_winning_phi": 0.05896399195006834,
+      "positive_phi_states": 7,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HO": 2,
+        "HAB": 1,
+        "HAO": 1,
+        "AB": 2
+      },
+      "unique_winner_frac": {
+        "AB": 0.2857142857142857,
+        "AO": 0.14285714285714285,
+        "HAB": 0.14285714285714285,
+        "HAO": 0.14285714285714285,
+        "HO": 0.2857142857142857
+      },
+      "node_inclusion": {
+        "H": 0.5714285714285714,
+        "A": 0.7142857142857143,
+        "O": 0.5714285714285714,
+        "B": 0.42857142857142855
+      },
+      "subset_mean_clamped": {
+        "HA": 0.017913874949902504,
+        "HO": 0.017508784268030743,
+        "HB": 0.006806221351948154,
+        "AO": 0.00617160857273708,
+        "AB": 0.02154384119853626,
+        "OB": 0.0,
+        "HAO": 0.010181658337497129,
+        "HAB": 0.009898387080576868,
+        "HOB": 0.007118484028896908,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.5,
+      "rule": "AND",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "7191da9f1e39f2b0",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 96,
+      "min_raw_phi": -0.35666214893193393,
+      "max_clamped_phi": 0.1563377648586409,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.08726432251994506,
+      "mean_winning_phi": 0.056795904431813926,
+      "positive_phi_states": 7,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HO": 2,
+        "HAB": 1,
+        "HAO": 1,
+        "AB": 2
+      },
+      "unique_winner_frac": {
+        "AB": 0.2857142857142857,
+        "AO": 0.14285714285714285,
+        "HAB": 0.14285714285714285,
+        "HAO": 0.14285714285714285,
+        "HO": 0.2857142857142857
+      },
+      "node_inclusion": {
+        "H": 0.5714285714285714,
+        "A": 0.7142857142857143,
+        "O": 0.5714285714285714,
+        "B": 0.42857142857142855
+      },
+      "subset_mean_clamped": {
+        "HA": 0.017281538964952332,
+        "HO": 0.016707967038850524,
+        "HB": 0.006622215012832349,
+        "AO": 0.005917141019563788,
+        "AB": 0.02088263916420294,
+        "OB": 0.0,
+        "HAO": 0.009771110303665056,
+        "HAB": 0.009635589726962103,
+        "HOB": 0.006775901120200684,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.5,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "abd5f4973d674aef",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 96,
+      "min_raw_phi": -0.29085631415234897,
+      "max_clamped_phi": 0.13751982945628108,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.0714701905399869,
+      "mean_winning_phi": 0.0487339833101796,
+      "positive_phi_states": 7,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HO": 2,
+        "HAB": 1,
+        "HAO": 1,
+        "AB": 2
+      },
+      "unique_winner_frac": {
+        "AB": 0.2857142857142857,
+        "AO": 0.14285714285714285,
+        "HAB": 0.14285714285714285,
+        "HAO": 0.14285714285714285,
+        "HO": 0.2857142857142857
+      },
+      "node_inclusion": {
+        "H": 0.5714285714285714,
+        "A": 0.7142857142857143,
+        "O": 0.5714285714285714,
+        "B": 0.42857142857142855
+      },
+      "subset_mean_clamped": {
+        "HA": 0.014883732498161923,
+        "HO": 0.013858660493209173,
+        "HB": 0.005685606630830409,
+        "AO": 0.0049923130027887805,
+        "AB": 0.018321435226002922,
+        "OB": 0.0,
+        "HAO": 0.008244039897180259,
+        "HAB": 0.008594989341017567,
+        "HOB": 0.0055200838858445525,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.5,
+      "rule": "AND",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "b2e4f3186bd4f135",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 96,
+      "min_raw_phi": -0.20547311940298935,
+      "max_clamped_phi": 0.09747742223569555,
+      "mean_phi4_clamped": 1.5883040823631074e-17,
+      "mean_phi4_raw": -0.04187423736298686,
+      "mean_winning_phi": 0.03199802389809024,
+      "positive_phi_states": 7,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HO": 2,
+        "HAB": 1,
+        "HAO": 1,
+        "AB": 2
+      },
+      "unique_winner_frac": {
+        "AB": 0.2857142857142857,
+        "AO": 0.14285714285714285,
+        "HAB": 0.14285714285714285,
+        "HAO": 0.14285714285714285,
+        "HO": 0.2857142857142857
+      },
+      "node_inclusion": {
+        "H": 0.5714285714285714,
+        "A": 0.7142857142857143,
+        "O": 0.5714285714285714,
+        "B": 0.42857142857142855
+      },
+      "subset_mean_clamped": {
+        "HA": 0.009735022439693378,
+        "HO": 0.008529040196024703,
+        "HB": 0.0036196840675384143,
+        "AO": 0.003209357123838141,
+        "AB": 0.012502207234389204,
+        "OB": 0.0,
+        "HAO": 0.005152164725260668,
+        "HAB": 0.006092338889730972,
+        "HOB": 0.003129315376694696,
+        "AOB": 0.0,
+        "HAOB": 1.5883040823631074e-17
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.5,
+      "rule": "AND",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "540b393aff4cdfc2",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 96,
+      "min_raw_phi": -0.11355348697611897,
+      "max_clamped_phi": 0.033035357114561945,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.016185481768984968,
+      "mean_winning_phi": 0.012543862047474524,
+      "positive_phi_states": 7,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HO": 2,
+        "AB": 3,
+        "HAO": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.42857142857142855,
+        "AO": 0.14285714285714285,
+        "HAO": 0.14285714285714285,
+        "HO": 0.2857142857142857
+      },
+      "node_inclusion": {
+        "H": 0.42857142857142855,
+        "A": 0.7142857142857143,
+        "O": 0.5714285714285714,
+        "B": 0.42857142857142855
+      },
+      "subset_mean_clamped": {
+        "HA": 0.00404115236878687,
+        "HO": 0.003512140420074317,
+        "HB": 0.001547157611494938,
+        "AO": 0.0014576992085829517,
+        "AB": 0.005509312599157134,
+        "OB": 0.0,
+        "HAO": 0.0020647098196601215,
+        "HAB": 0.0011492082830202178,
+        "HOB": 0.0010978682278271808,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.5,
+      "rule": "AND",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "e9c6aa0ac51a2070",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.5,
+      "rule": "MAJ",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "a8bf46ca068a1884",
+      "min_in_degree": 2,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 115,
+      "min_raw_phi": -0.5345006892789911,
+      "max_clamped_phi": 0.21786202317011485,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.1535153174377576,
+      "mean_winning_phi": 0.08015643577832277,
+      "positive_phi_states": 8,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HOB": 1,
+        "HAB": 1,
+        "HO": 3,
+        "HAO": 1,
+        "AB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.125,
+        "AO": 0.125,
+        "HAB": 0.125,
+        "HAO": 0.125,
+        "HO": 0.375,
+        "HOB": 0.125
+      },
+      "node_inclusion": {
+        "H": 0.75,
+        "A": 0.5,
+        "O": 0.75,
+        "B": 0.375
+      },
+      "subset_mean_clamped": {
+        "HA": 0.016498782988289988,
+        "HO": 0.03727058528132499,
+        "HB": 0.009591218326268854,
+        "AO": 0.008220319354615663,
+        "AB": 0.026048498169287455,
+        "OB": 0.0,
+        "HAO": 0.012824363435017947,
+        "HAB": 0.013616376448132178,
+        "HOB": 0.009961729282377303,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.5,
+      "rule": "MAJ",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "c6bc000aa23808b0",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 117,
+      "min_raw_phi": -0.4980781714428276,
+      "max_clamped_phi": 0.21038418112707813,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.14439904678179344,
+      "mean_winning_phi": 0.07657303451319009,
+      "positive_phi_states": 8,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HOB": 1,
+        "HAB": 1,
+        "HO": 3,
+        "HAO": 1,
+        "AB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.125,
+        "AO": 0.125,
+        "HAB": 0.125,
+        "HAO": 0.125,
+        "HO": 0.375,
+        "HOB": 0.125
+      },
+      "node_inclusion": {
+        "H": 0.75,
+        "A": 0.5,
+        "O": 0.75,
+        "B": 0.375
+      },
+      "subset_mean_clamped": {
+        "HA": 0.015785566970288545,
+        "HO": 0.035442663758477336,
+        "HB": 0.009142134168349199,
+        "AO": 0.00776908161023531,
+        "AB": 0.025138992623985244,
+        "OB": 0.0,
+        "HAO": 0.0122605444872302,
+        "HAB": 0.013149011320442383,
+        "HOB": 0.00941410606132931,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.5,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "d31d2e56903bb276",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 117,
+      "min_raw_phi": -0.38333476065178756,
+      "max_clamped_phi": 0.18207917519572134,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.11335727340289545,
+      "mean_winning_phi": 0.06337751985717305,
+      "positive_phi_states": 8,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HB": 1,
+        "HAB": 1,
+        "HO": 3,
+        "HAO": 1,
+        "AB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.125,
+        "AO": 0.125,
+        "HAB": 0.125,
+        "HAO": 0.125,
+        "HB": 0.125,
+        "HO": 0.375
+      },
+      "node_inclusion": {
+        "H": 0.75,
+        "A": 0.5,
+        "O": 0.625,
+        "B": 0.375
+      },
+      "subset_mean_clamped": {
+        "HA": 0.01319779387777583,
+        "HO": 0.02858250480921362,
+        "HB": 0.007507265692393397,
+        "AO": 0.0062398883987628585,
+        "AB": 0.02172967081110295,
+        "OB": 0.0,
+        "HAO": 0.010203009529038222,
+        "HAB": 0.011379948449732584,
+        "HOB": 0.00745155163907331,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.5,
+      "rule": "MAJ",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "6e37038641bf2c87",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 118,
+      "min_raw_phi": -0.21647970363805316,
+      "max_clamped_phi": 0.12094644991163603,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.06107305864208787,
+      "mean_winning_phi": 0.03824099220535569,
+      "positive_phi_states": 8,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HO": 4,
+        "HAB": 1,
+        "HAO": 1,
+        "AB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.125,
+        "AO": 0.125,
+        "HAB": 0.125,
+        "HAO": 0.125,
+        "HO": 0.5
+      },
+      "node_inclusion": {
+        "H": 0.75,
+        "A": 0.5,
+        "O": 0.75,
+        "B": 0.25
+      },
+      "subset_mean_clamped": {
+        "HA": 0.008213392566489196,
+        "HO": 0.01550920213761897,
+        "HB": 0.004432153810913625,
+        "AO": 0.0036860450106377942,
+        "AB": 0.014537322377682134,
+        "OB": 0.0,
+        "HAO": 0.006193699359345379,
+        "HAB": 0.007559153119477252,
+        "HOB": 0.003954196988262009,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.5,
+      "rule": "MAJ",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "824ff3228755464c",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 118,
+      "min_raw_phi": -0.13151720291689692,
+      "max_clamped_phi": 0.04125359205319946,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.020225619876554076,
+      "mean_winning_phi": 0.013401927601594843,
+      "positive_phi_states": 8,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HO": 4,
+        "AB": 2,
+        "HAO": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.25,
+        "AO": 0.125,
+        "HAO": 0.125,
+        "HO": 0.5
+      },
+      "node_inclusion": {
+        "H": 0.625,
+        "A": 0.5,
+        "O": 0.75,
+        "B": 0.25
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0034290924478661564,
+        "HO": 0.005195984342389218,
+        "HB": 0.0017399843474320198,
+        "AO": 0.0015517029724804086,
+        "AB": 0.006328159580727423,
+        "OB": 0.0,
+        "HAO": 0.002356344049847194,
+        "HAB": 0.00132744237626989,
+        "HOB": 0.001276635055420372,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.5,
+      "rule": "MAJ",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "e9c6aa0ac51a2070",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.5,
+      "rule": "OR",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "81e4b7d0ec0b32c1",
+      "min_in_degree": 5,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 119,
+      "min_raw_phi": -0.4560452184367666,
+      "max_clamped_phi": 0.2219352799222635,
+      "mean_phi4_clamped": 0.007373974275307017,
+      "mean_phi4_raw": -0.10707141315986932,
+      "mean_winning_phi": 0.0772863255208269,
+      "positive_phi_states": 9,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HAO": 1,
+        "AO": 2,
+        "HOB": 1,
+        "AB": 3,
+        "HO": 2
+      },
+      "unique_winner_frac": {
+        "AB": 0.3333333333333333,
+        "AO": 0.2222222222222222,
+        "HAO": 0.1111111111111111,
+        "HO": 0.2222222222222222,
+        "HOB": 0.1111111111111111
+      },
+      "node_inclusion": {
+        "H": 0.4444444444444444,
+        "A": 0.6666666666666666,
+        "O": 0.6666666666666666,
+        "B": 0.4444444444444444
+      },
+      "subset_mean_clamped": {
+        "HA": 0.008327687600205426,
+        "HO": 0.02953304897078042,
+        "HB": 0.008544941923020868,
+        "AO": 0.015807890417683254,
+        "AB": 0.033867980406602494,
+        "OB": 0.0,
+        "HAO": 0.015634488041024904,
+        "HAB": 0.012988010602614924,
+        "HOB": 0.013870954995141469,
+        "AOB": 0.007054486205531206,
+        "HAOB": 0.007373974275307017
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.5,
+      "rule": "OR",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "633cccdcc6b3abb8",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 120,
+      "min_raw_phi": -0.42977352040631656,
+      "max_clamped_phi": 0.21432746422790247,
+      "mean_phi4_clamped": 0.007169820736411938,
+      "mean_phi4_raw": -0.10060908718687885,
+      "mean_winning_phi": 0.07454543094449562,
+      "positive_phi_states": 9,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HAO": 1,
+        "AO": 2,
+        "HOB": 1,
+        "AB": 3,
+        "HO": 2
+      },
+      "unique_winner_frac": {
+        "AB": 0.3333333333333333,
+        "AO": 0.2222222222222222,
+        "HAO": 0.1111111111111111,
+        "HO": 0.2222222222222222,
+        "HOB": 0.1111111111111111
+      },
+      "node_inclusion": {
+        "H": 0.4444444444444444,
+        "A": 0.6666666666666666,
+        "O": 0.6666666666666666,
+        "B": 0.4444444444444444
+      },
+      "subset_mean_clamped": {
+        "HA": 0.008135357938848512,
+        "HO": 0.028405258774954315,
+        "HB": 0.007989764652988094,
+        "AO": 0.015135574307357808,
+        "AB": 0.0330219496807002,
+        "OB": 0.0,
+        "HAO": 0.015187137027427144,
+        "HAB": 0.012643839743811884,
+        "HOB": 0.013395466514243904,
+        "AOB": 0.0068491133216538914,
+        "HAOB": 0.007169820736411938
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.5,
+      "rule": "OR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "0738c2834ac7a44f",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 119,
+      "min_raw_phi": -0.33988351002357503,
+      "max_clamped_phi": 0.14966694557444926,
+      "mean_phi4_clamped": 0.006347480087533789,
+      "mean_phi4_raw": -0.07860615507674043,
+      "mean_winning_phi": 0.05892514846697093,
+      "positive_phi_states": 9,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HAO": 1,
+        "AO": 2,
+        "HB": 1,
+        "AB": 3,
+        "HO": 2
+      },
+      "unique_winner_frac": {
+        "AB": 0.3333333333333333,
+        "AO": 0.2222222222222222,
+        "HAO": 0.1111111111111111,
+        "HB": 0.1111111111111111,
+        "HO": 0.2222222222222222
+      },
+      "node_inclusion": {
+        "H": 0.4444444444444444,
+        "A": 0.6666666666666666,
+        "O": 0.5555555555555556,
+        "B": 0.4444444444444444
+      },
+      "subset_mean_clamped": {
+        "HA": 0.007354209908737902,
+        "HO": 0.02412509695506607,
+        "HB": 0.006232191230642254,
+        "AO": 0.012742827389068217,
+        "AB": 0.029661459248194424,
+        "OB": 0.0,
+        "HAO": 0.013436310145601801,
+        "HAB": 0.011289491494002232,
+        "HOB": 0.0057841761849340605,
+        "AOB": 0.0060248588968658005,
+        "HAOB": 0.006347480087533789
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.5,
+      "rule": "OR",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "2f75e1e225778b69",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 120,
+      "min_raw_phi": -0.20547311940298935,
+      "max_clamped_phi": 0.1070531354638212,
+      "mean_phi4_clamped": 0.004299615820600703,
+      "mean_phi4_raw": -0.04203680877972332,
+      "mean_winning_phi": 0.03810345877046879,
+      "positive_phi_states": 9,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HAO": 1,
+        "AO": 1,
+        "HB": 1,
+        "AB": 3,
+        "HO": 3
+      },
+      "unique_winner_frac": {
+        "AB": 0.3333333333333333,
+        "AO": 0.1111111111111111,
+        "HAO": 0.1111111111111111,
+        "HB": 0.1111111111111111,
+        "HO": 0.3333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.5555555555555556,
+        "A": 0.5555555555555556,
+        "O": 0.5555555555555556,
+        "B": 0.4444444444444444
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0053348177195357335,
+        "HO": 0.015003092320293945,
+        "HB": 0.0036362574669203574,
+        "AO": 0.0073607849500319745,
+        "AB": 0.02140777962787223,
+        "OB": 0.0,
+        "HAO": 0.008962296010555476,
+        "HAB": 0.008063709848327535,
+        "HOB": 0.003090873133393306,
+        "AOB": 0.004000082933586858,
+        "HAOB": 0.004299615820600703
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.5,
+      "rule": "OR",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "9e1040370b657323",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 120,
+      "min_raw_phi": -0.11355348697611893,
+      "max_clamped_phi": 0.04177767413184651,
+      "mean_phi4_clamped": 0.0016043962787721559,
+      "mean_phi4_raw": -0.014307266828967578,
+      "mean_winning_phi": 0.015323741946573998,
+      "positive_phi_states": 9,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AB": 4,
+        "AO": 1,
+        "HB": 1,
+        "HO": 3
+      },
+      "unique_winner_frac": {
+        "AB": 0.4444444444444444,
+        "AO": 0.1111111111111111,
+        "HB": 0.1111111111111111,
+        "HO": 0.3333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.4444444444444444,
+        "A": 0.5555555555555556,
+        "O": 0.4444444444444444,
+        "B": 0.5555555555555556
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0023878271074555964,
+        "HO": 0.005485504998927177,
+        "HB": 0.001574761058596608,
+        "AO": 0.0030967352570143622,
+        "AB": 0.009135372904998823,
+        "OB": 0.0,
+        "HAO": 0.0034202296921638613,
+        "HAB": 0.0032590532624204843,
+        "HOB": 0.001126635677156835,
+        "AOB": 0.001486476265930217,
+        "HAOB": 0.0016043962787721559
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 0.5,
+      "rule": "OR",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "e9c6aa0ac51a2070",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 1.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "9066c7dcc00493c3",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 41,
+      "min_raw_phi": -0.19684822924866324,
+      "max_clamped_phi": 0.25134505893316933,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.025220893610524334,
+      "mean_winning_phi": 0.11196634691134491,
+      "positive_phi_states": 12,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HO": 2,
+        "HB": 2,
+        "AB": 6,
+        "HA": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.5,
+        "AO": 0.08333333333333333,
+        "HA": 0.08333333333333333,
+        "HB": 0.16666666666666666,
+        "HO": 0.16666666666666666
+      },
+      "node_inclusion": {
+        "H": 0.4166666666666667,
+        "A": 0.6666666666666666,
+        "O": 0.25,
+        "B": 0.6666666666666666
+      },
+      "subset_mean_clamped": {
+        "HA": 0.02889207668929412,
+        "HO": 0.018861011888130205,
+        "HB": 0.0304666999492264,
+        "AO": 0.008146134825073911,
+        "AB": 0.06388761786989436,
+        "OB": 0.0,
+        "HAO": 0.004128566967216428,
+        "HAB": 0.006177537426392886,
+        "HOB": 0.0036326798622624834,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 1.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "75e7d35f410ac3ba",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 91,
+      "min_raw_phi": -0.44367420520608286,
+      "max_clamped_phi": 0.4312482381250326,
+      "mean_phi4_clamped": 0.002564204476479629,
+      "mean_phi4_raw": -0.1243689634798556,
+      "mean_winning_phi": 0.16768225408417797,
+      "positive_phi_states": 12,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HO": 3,
+        "HAB": 3,
+        "AB": 2,
+        "HOB": 1,
+        "HAO": 1,
+        "HB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.16666666666666666,
+        "AO": 0.08333333333333333,
+        "HAB": 0.25,
+        "HAO": 0.08333333333333333,
+        "HB": 0.08333333333333333,
+        "HO": 0.25,
+        "HOB": 0.08333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.75,
+        "A": 0.5833333333333334,
+        "O": 0.5,
+        "B": 0.5833333333333334
+      },
+      "subset_mean_clamped": {
+        "HA": 0.020878574820880128,
+        "HO": 0.04583973728173286,
+        "HB": 0.012586863349350108,
+        "AO": 0.00985121872015039,
+        "AB": 0.0830721566550643,
+        "OB": 0.0,
+        "HAO": 0.01710304434476517,
+        "HAB": 0.04295542237241372,
+        "HOB": 0.011755052327732034,
+        "AOB": 0.001099224303302059,
+        "HAOB": 0.002564204476479629
+      }
+    },
+    {
+      "rev": 0.5,
+      "c": 1.0,
+      "rule": "OR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "037974158efa3ab6",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 60,
+      "min_raw_phi": -0.3429134519507631,
+      "max_clamped_phi": 0.4312482381250326,
+      "mean_phi4_clamped": 0.014056696835351415,
+      "mean_phi4_raw": 0.004996669545355672,
+      "mean_winning_phi": 0.16341669127126918,
+      "positive_phi_states": 15,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HAO": 3,
+        "AO": 1,
+        "HB": 2,
+        "HO": 2,
+        "AB": 3,
+        "HAB": 4
+      },
+      "unique_winner_frac": {
+        "AB": 0.2,
+        "AO": 0.06666666666666667,
+        "HAB": 0.26666666666666666,
+        "HAO": 0.2,
+        "HB": 0.13333333333333333,
+        "HO": 0.13333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.7333333333333333,
+        "A": 0.7333333333333333,
+        "O": 0.4,
+        "B": 0.6
+      },
+      "subset_mean_clamped": {
+        "HA": 0.022419989836750618,
+        "HO": 0.06885089670277762,
+        "HB": 0.01689964729995469,
+        "AO": 0.021341257768245952,
+        "AB": 0.10216071409861179,
+        "OB": 0.0,
+        "HAO": 0.051181941059878416,
+        "HAB": 0.06254993339835678,
+        "HOB": 0.002805756660108104,
+        "AOB": 0.012584037240335584,
+        "HAOB": 0.014056696835351415
+      }
+    },
+    {
+      "rev": 0.75,
+      "c": 0.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "911c46ab23453aa7",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.75,
+      "c": 0.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "911c46ab23453aa7",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.75,
+      "c": 0.0,
+      "rule": "OR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "911c46ab23453aa7",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.75,
+      "c": 0.5,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "1f6f71d9c1a10e3a",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 119,
+      "min_raw_phi": -0.3453497175351172,
+      "max_clamped_phi": 0.18150293792146774,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.08342843205625372,
+      "mean_winning_phi": 0.04816996812144841,
+      "positive_phi_states": 7,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HB": 1,
+        "HAB": 1,
+        "HA": 1,
+        "HO": 1,
+        "AB": 2
+      },
+      "unique_winner_frac": {
+        "AB": 0.2857142857142857,
+        "AO": 0.14285714285714285,
+        "HA": 0.14285714285714285,
+        "HAB": 0.14285714285714285,
+        "HB": 0.14285714285714285,
+        "HO": 0.14285714285714285
+      },
+      "node_inclusion": {
+        "H": 0.5714285714285714,
+        "A": 0.7142857142857143,
+        "O": 0.2857142857142857,
+        "B": 0.5714285714285714
+      },
+      "subset_mean_clamped": {
+        "HA": 0.008482818923128242,
+        "HO": 0.007736899294907692,
+        "HB": 0.010586810741142271,
+        "AO": 0.007271728921123884,
+        "AB": 0.019367183463054754,
+        "OB": 0.0,
+        "HAO": 0.0031071721169608256,
+        "HAB": 0.011343933620091734,
+        "HOB": 0.010386790895426016,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.75,
+      "c": 0.5,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "bc9b6ca0d2af4bcd",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 124,
+      "min_raw_phi": -0.4085163325474178,
+      "max_clamped_phi": 0.208874541516279,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.10702150992243717,
+      "mean_winning_phi": 0.055320530617659694,
+      "positive_phi_states": 7,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HB": 1,
+        "HAB": 1,
+        "HO": 2,
+        "HAO": 1,
+        "AB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.14285714285714285,
+        "AO": 0.14285714285714285,
+        "HAB": 0.14285714285714285,
+        "HAO": 0.14285714285714285,
+        "HB": 0.14285714285714285,
+        "HO": 0.2857142857142857
+      },
+      "node_inclusion": {
+        "H": 0.7142857142857143,
+        "A": 0.5714285714285714,
+        "O": 0.5714285714285714,
+        "B": 0.42857142857142855
+      },
+      "subset_mean_clamped": {
+        "HA": 0.008373456434594534,
+        "HO": 0.01193268001751906,
+        "HB": 0.012137744897721906,
+        "AO": 0.008108498129945331,
+        "AB": 0.023166996035751303,
+        "OB": 0.0,
+        "HAO": 0.0035411092391384145,
+        "HAB": 0.013054658844767437,
+        "HOB": 0.012047144054417057,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 0.75,
+      "c": 0.5,
+      "rule": "OR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "5f27b4d20b43f4b5",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 125,
+      "min_raw_phi": -0.3704312500966519,
+      "max_clamped_phi": 0.19824123860540707,
+      "mean_phi4_clamped": 0.0034033410103714505,
+      "mean_phi4_raw": -0.10635547652415828,
+      "mean_winning_phi": 0.056118570926965136,
+      "positive_phi_states": 9,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AB": 4,
+        "AO": 2,
+        "HB": 1,
+        "HO": 1,
+        "HAO": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.4444444444444444,
+        "AO": 0.2222222222222222,
+        "HAO": 0.1111111111111111,
+        "HB": 0.1111111111111111,
+        "HO": 0.1111111111111111
+      },
+      "node_inclusion": {
+        "H": 0.3333333333333333,
+        "A": 0.7777777777777778,
+        "O": 0.4444444444444444,
+        "B": 0.5555555555555556
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0044971043098443325,
+        "HO": 0.010631689713091133,
+        "HB": 0.012390077412837942,
+        "AO": 0.011872168199617448,
+        "AB": 0.028610361525078964,
+        "OB": 0.0,
+        "HAO": 0.009303477759297678,
+        "HAB": 0.010890486033242162,
+        "HOB": 0.011916919154608319,
+        "AOB": 0.0032665263894958276,
+        "HAOB": 0.0034033410103714505
+      }
+    },
+    {
+      "rev": 0.75,
+      "c": 1.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "3f325883300e4165",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 70,
+      "min_raw_phi": -0.2078350533238295,
+      "max_clamped_phi": 0.38654167394476197,
+      "mean_phi4_clamped": 0.008365133437626142,
+      "mean_phi4_raw": 0.004733761341810747,
+      "mean_winning_phi": 0.17158644884128993,
+      "positive_phi_states": 13,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 2,
+        "HOB": 1,
+        "HB": 3,
+        "HAB": 2,
+        "AB": 3,
+        "HA": 2
+      },
+      "unique_winner_frac": {
+        "AB": 0.23076923076923078,
+        "AO": 0.15384615384615385,
+        "HA": 0.15384615384615385,
+        "HAB": 0.15384615384615385,
+        "HB": 0.23076923076923078,
+        "HOB": 0.07692307692307693
+      },
+      "node_inclusion": {
+        "H": 0.6153846153846154,
+        "A": 0.6923076923076923,
+        "O": 0.23076923076923078,
+        "B": 0.6923076923076923
+      },
+      "subset_mean_clamped": {
+        "HA": 0.03909461878443832,
+        "HO": 0.018301163701733996,
+        "HB": 0.06446638201924455,
+        "AO": 0.03010760622658043,
+        "AB": 0.06574006222468967,
+        "OB": 0.0,
+        "HAO": 0.011664406828000129,
+        "HAB": 0.05838996361088346,
+        "HOB": 0.023513766660693686,
+        "AOB": 0.00725746510764045,
+        "HAOB": 0.008365133437626142
+      }
+    },
+    {
+      "rev": 0.75,
+      "c": 1.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "15a5554d5c2d2fd9",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 77,
+      "min_raw_phi": -0.2821590491344094,
+      "max_clamped_phi": 0.9501036498336576,
+      "mean_phi4_clamped": 0.011472689134192903,
+      "mean_phi4_raw": -0.01698309488810267,
+      "mean_winning_phi": 0.24336068946963252,
+      "positive_phi_states": 13,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HOB": 2,
+        "HB": 2,
+        "HAB": 3,
+        "HO": 1,
+        "AB": 2,
+        "HAOB": 1,
+        "HA": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.15384615384615385,
+        "AO": 0.07692307692307693,
+        "HA": 0.07692307692307693,
+        "HAB": 0.23076923076923078,
+        "HAOB": 0.07692307692307693,
+        "HB": 0.15384615384615385,
+        "HO": 0.07692307692307693,
+        "HOB": 0.15384615384615385
+      },
+      "node_inclusion": {
+        "H": 0.7692307692307693,
+        "A": 0.6153846153846154,
+        "O": 0.38461538461538464,
+        "B": 0.7692307692307693
+      },
+      "subset_mean_clamped": {
+        "HA": 0.045243522320742594,
+        "HO": 0.012119911187516881,
+        "HB": 0.06299690149294801,
+        "AO": 0.008277839733354745,
+        "AB": 0.12671530653512347,
+        "OB": 0.0,
+        "HAO": 0.005902395058360082,
+        "HAB": 0.08166302554722421,
+        "HOB": 0.04320467261845686,
+        "AOB": 0.0019006683558247175,
+        "HAOB": 0.011472689134192903
+      }
+    },
+    {
+      "rev": 0.75,
+      "c": 1.0,
+      "rule": "OR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "4be82889de6a7e65",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 67,
+      "min_raw_phi": -0.3818531332665229,
+      "max_clamped_phi": 0.4370433874104073,
+      "mean_phi4_clamped": 0.006487388173082637,
+      "mean_phi4_raw": -0.03502725070368849,
+      "mean_winning_phi": 0.1960133280514198,
+      "positive_phi_states": 14,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "HAO": 1,
+        "AO": 2,
+        "HB": 4,
+        "AB": 3,
+        "HAB": 4
+      },
+      "unique_winner_frac": {
+        "AB": 0.21428571428571427,
+        "AO": 0.14285714285714285,
+        "HAB": 0.2857142857142857,
+        "HAO": 0.07142857142857142,
+        "HB": 0.2857142857142857
+      },
+      "node_inclusion": {
+        "H": 0.6428571428571429,
+        "A": 0.7142857142857143,
+        "O": 0.21428571428571427,
+        "B": 0.7857142857142857
+      },
+      "subset_mean_clamped": {
+        "HA": 0.03629000177018966,
+        "HO": 0.019223619699036788,
+        "HB": 0.05443609042982593,
+        "AO": 0.01681707501289021,
+        "AB": 0.11309532825456645,
+        "OB": 0.0,
+        "HAO": 0.017180169992413494,
+        "HAB": 0.12394017916612884,
+        "HOB": 0.014625981445805621,
+        "AOB": 0.00591822470970323,
+        "HAOB": 0.006487388173082637
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 0.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "911c46ab23453aa7",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 0.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "911c46ab23453aa7",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 0.0,
+      "rule": "OR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "911c46ab23453aa7",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 0.5,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "4e48bb456bf3f5ec",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 101,
+      "min_raw_phi": -0.467048028196462,
+      "max_clamped_phi": 0.5380147356263909,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.09321626888788467,
+      "mean_winning_phi": 0.06573557008649256,
+      "positive_phi_states": 4,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HOB": 1,
+        "AB": 2
+      },
+      "unique_winner_frac": {
+        "AB": 0.5,
+        "AO": 0.25,
+        "HOB": 0.25
+      },
+      "node_inclusion": {
+        "H": 0.25,
+        "A": 0.75,
+        "O": 0.5,
+        "B": 0.75
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.016655417937424963,
+        "AO": 0.008673252610828712,
+        "AB": 0.023436396499014404,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.006984821254416326,
+        "HOB": 0.03362592097664943,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 0.5,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "4e48bb456bf3f5ec",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 101,
+      "min_raw_phi": -0.467048028196462,
+      "max_clamped_phi": 0.5380147356263909,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.09321626888788467,
+      "mean_winning_phi": 0.06573557008649256,
+      "positive_phi_states": 4,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HOB": 1,
+        "AB": 2
+      },
+      "unique_winner_frac": {
+        "AB": 0.5,
+        "AO": 0.25,
+        "HOB": 0.25
+      },
+      "node_inclusion": {
+        "H": 0.25,
+        "A": 0.75,
+        "O": 0.5,
+        "B": 0.75
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.016655417937424963,
+        "AO": 0.008673252610828712,
+        "AB": 0.023436396499014404,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.006984821254416326,
+        "HOB": 0.03362592097664943,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 0.5,
+      "rule": "OR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "4e48bb456bf3f5ec",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 101,
+      "min_raw_phi": -0.467048028196462,
+      "max_clamped_phi": 0.5380147356263909,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": -0.09321626888788467,
+      "mean_winning_phi": 0.06573557008649256,
+      "positive_phi_states": 4,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HOB": 1,
+        "AB": 2
+      },
+      "unique_winner_frac": {
+        "AB": 0.5,
+        "AO": 0.25,
+        "HOB": 0.25
+      },
+      "node_inclusion": {
+        "H": 0.25,
+        "A": 0.75,
+        "O": 0.5,
+        "B": 0.75
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.016655417937424963,
+        "AO": 0.008673252610828712,
+        "AB": 0.023436396499014404,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.006984821254416326,
+        "HOB": 0.03362592097664943,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 1.0,
+      "rule": "AND",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "22164df2f07939ee",
+      "min_in_degree": 1,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 32,
+      "unreachable_pickle_doubled": 32,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 2.0,
+      "mean_phi4_clamped": 0.05187968740985547,
+      "mean_phi4_raw": 0.05187968740985547,
+      "mean_winning_phi": 0.978759374819711,
+      "positive_phi_states": 9,
+      "tie_states": 1,
+      "unique_winner_counts": {
+        "AB": 3,
+        "HA": 1,
+        "HAB": 2,
+        "HB": 2
+      },
+      "unique_winner_frac": {
+        "AB": 0.3333333333333333,
+        "HA": 0.1111111111111111,
+        "HAB": 0.2222222222222222,
+        "HB": 0.2222222222222222
+      },
+      "node_inclusion": {
+        "H": 0.6666666666666666,
+        "A": 0.6666666666666666,
+        "O": 0.05555555555555555,
+        "B": 0.8888888888888888
+      },
+      "subset_mean_clamped": {
+        "HA": 0.125,
+        "HO": 0.0,
+        "HB": 0.375,
+        "AO": 0.0,
+        "AB": 0.375,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.2723683589017412,
+        "HOB": 0.13796992185246387,
+        "AOB": 0.0,
+        "HAOB": 0.05187968740985547
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 1.0,
+      "rule": "AND",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "e8745b09416477bd",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 31,
+      "min_raw_phi": -0.026924371800514074,
+      "max_clamped_phi": 1.843002646445721,
+      "mean_phi4_clamped": 0.04925313148025037,
+      "mean_phi4_raw": 0.04925313148025037,
+      "mean_winning_phi": 0.5902907622373776,
+      "positive_phi_states": 12,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HOB": 1,
+        "HB": 3,
+        "AB": 4,
+        "HA": 2,
+        "HAB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.3333333333333333,
+        "AO": 0.08333333333333333,
+        "HA": 0.16666666666666666,
+        "HAB": 0.08333333333333333,
+        "HB": 0.25,
+        "HOB": 0.08333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.5833333333333334,
+        "A": 0.6666666666666666,
+        "O": 0.16666666666666666,
+        "B": 0.75
+      },
+      "subset_mean_clamped": {
+        "HA": 0.11063472075101038,
+        "HO": 0.0,
+        "HB": 0.22760548362138386,
+        "AO": 0.001083000591460674,
+        "AB": 0.17439949571489208,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.19424484516678278,
+        "HOB": 0.12802113343009677,
+        "AOB": 0.0,
+        "HAOB": 0.04925313148025037
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 1.0,
+      "rule": "AND",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "98be648d30770809",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 31,
+      "min_raw_phi": -0.10138666064276285,
+      "max_clamped_phi": 1.3573838524560244,
+      "mean_phi4_clamped": 0.03970173454176654,
+      "mean_phi4_raw": 0.03970173454176654,
+      "mean_winning_phi": 0.40504478179043824,
+      "positive_phi_states": 12,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HOB": 1,
+        "HB": 3,
+        "AB": 4,
+        "HA": 2,
+        "HAB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.3333333333333333,
+        "AO": 0.08333333333333333,
+        "HA": 0.16666666666666666,
+        "HAB": 0.08333333333333333,
+        "HB": 0.25,
+        "HOB": 0.08333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.5833333333333334,
+        "A": 0.6666666666666666,
+        "O": 0.16666666666666666,
+        "B": 0.75
+      },
+      "subset_mean_clamped": {
+        "HA": 0.06750839119245297,
+        "HO": 0.0,
+        "HB": 0.16018975776432917,
+        "AO": 0.004650411119014299,
+        "AB": 0.1291199524753558,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.13366786404184117,
+        "HOB": 0.09671376494662917,
+        "AOB": 0.0,
+        "HAOB": 0.03970173454176654
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 1.0,
+      "rule": "AND",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "4bff125b77ce8116",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 33,
+      "min_raw_phi": -0.15189391157747345,
+      "max_clamped_phi": 0.6511233978551266,
+      "mean_phi4_clamped": 0.021700800699901972,
+      "mean_phi4_raw": 0.021700800699901972,
+      "mean_winning_phi": 0.17501642065780498,
+      "positive_phi_states": 12,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HOB": 1,
+        "HB": 3,
+        "AB": 4,
+        "HAB": 3
+      },
+      "unique_winner_frac": {
+        "AB": 0.3333333333333333,
+        "AO": 0.08333333333333333,
+        "HAB": 0.25,
+        "HB": 0.25,
+        "HOB": 0.08333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.5833333333333334,
+        "A": 0.6666666666666666,
+        "O": 0.16666666666666666,
+        "B": 0.9166666666666666
+      },
+      "subset_mean_clamped": {
+        "HA": 0.022735758900588966,
+        "HO": 0.0,
+        "HB": 0.0725276321137353,
+        "AO": 0.009480078905787111,
+        "AB": 0.057925411487555235,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.08002380564508042,
+        "HOB": 0.049021334588172705,
+        "AOB": 0.0,
+        "HAOB": 0.021700800699901972
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 1.0,
+      "rule": "AND",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "0a51fda9c0bc5f4e",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 34,
+      "min_raw_phi": -0.09168893624618345,
+      "max_clamped_phi": 0.18115123127524768,
+      "mean_phi4_clamped": 0.006674552545360129,
+      "mean_phi4_raw": 0.006674552545360129,
+      "mean_winning_phi": 0.05927755743883409,
+      "positive_phi_states": 12,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 2,
+        "HOB": 1,
+        "HB": 2,
+        "HAB": 5,
+        "HAOB": 2
+      },
+      "unique_winner_frac": {
+        "AO": 0.16666666666666666,
+        "HAB": 0.4166666666666667,
+        "HAOB": 0.16666666666666666,
+        "HB": 0.16666666666666666,
+        "HOB": 0.08333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.8333333333333334,
+        "A": 0.75,
+        "O": 0.4166666666666667,
+        "B": 0.8333333333333334
+      },
+      "subset_mean_clamped": {
+        "HA": 0.00544554299647511,
+        "HO": 0.0,
+        "HB": 0.024087618015105144,
+        "AO": 0.009700883763058634,
+        "AB": 0.010613053390328347,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.02763176633970421,
+        "HOB": 0.01486976916615367,
+        "AOB": 0.0,
+        "HAOB": 0.006674552545360129
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 1.0,
+      "rule": "AND",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "e9c6aa0ac51a2070",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 1.0,
+      "rule": "MAJ",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "22164df2f07939ee",
+      "min_in_degree": 1,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 32,
+      "unreachable_pickle_doubled": 32,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 2.0,
+      "mean_phi4_clamped": 0.05187968740985547,
+      "mean_phi4_raw": 0.05187968740985547,
+      "mean_winning_phi": 0.978759374819711,
+      "positive_phi_states": 9,
+      "tie_states": 1,
+      "unique_winner_counts": {
+        "AB": 3,
+        "HA": 1,
+        "HAB": 2,
+        "HB": 2
+      },
+      "unique_winner_frac": {
+        "AB": 0.3333333333333333,
+        "HA": 0.1111111111111111,
+        "HAB": 0.2222222222222222,
+        "HB": 0.2222222222222222
+      },
+      "node_inclusion": {
+        "H": 0.6666666666666666,
+        "A": 0.6666666666666666,
+        "O": 0.05555555555555555,
+        "B": 0.8888888888888888
+      },
+      "subset_mean_clamped": {
+        "HA": 0.125,
+        "HO": 0.0,
+        "HB": 0.375,
+        "AO": 0.0,
+        "AB": 0.375,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.2723683589017412,
+        "HOB": 0.13796992185246387,
+        "AOB": 0.0,
+        "HAOB": 0.05187968740985547
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 1.0,
+      "rule": "MAJ",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "e8745b09416477bd",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 31,
+      "min_raw_phi": -0.026924371800514074,
+      "max_clamped_phi": 1.843002646445721,
+      "mean_phi4_clamped": 0.04925313148025037,
+      "mean_phi4_raw": 0.04925313148025037,
+      "mean_winning_phi": 0.5902907622373776,
+      "positive_phi_states": 12,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HOB": 1,
+        "HB": 3,
+        "AB": 4,
+        "HA": 2,
+        "HAB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.3333333333333333,
+        "AO": 0.08333333333333333,
+        "HA": 0.16666666666666666,
+        "HAB": 0.08333333333333333,
+        "HB": 0.25,
+        "HOB": 0.08333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.5833333333333334,
+        "A": 0.6666666666666666,
+        "O": 0.16666666666666666,
+        "B": 0.75
+      },
+      "subset_mean_clamped": {
+        "HA": 0.11063472075101038,
+        "HO": 0.0,
+        "HB": 0.22760548362138386,
+        "AO": 0.001083000591460674,
+        "AB": 0.17439949571489208,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.19424484516678278,
+        "HOB": 0.12802113343009677,
+        "AOB": 0.0,
+        "HAOB": 0.04925313148025037
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 1.0,
+      "rule": "MAJ",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "98be648d30770809",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 31,
+      "min_raw_phi": -0.10138666064276285,
+      "max_clamped_phi": 1.3573838524560244,
+      "mean_phi4_clamped": 0.03970173454176654,
+      "mean_phi4_raw": 0.03970173454176654,
+      "mean_winning_phi": 0.40504478179043824,
+      "positive_phi_states": 12,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HOB": 1,
+        "HB": 3,
+        "AB": 4,
+        "HA": 2,
+        "HAB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.3333333333333333,
+        "AO": 0.08333333333333333,
+        "HA": 0.16666666666666666,
+        "HAB": 0.08333333333333333,
+        "HB": 0.25,
+        "HOB": 0.08333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.5833333333333334,
+        "A": 0.6666666666666666,
+        "O": 0.16666666666666666,
+        "B": 0.75
+      },
+      "subset_mean_clamped": {
+        "HA": 0.06750839119245297,
+        "HO": 0.0,
+        "HB": 0.16018975776432917,
+        "AO": 0.004650411119014299,
+        "AB": 0.1291199524753558,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.13366786404184117,
+        "HOB": 0.09671376494662917,
+        "AOB": 0.0,
+        "HAOB": 0.03970173454176654
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 1.0,
+      "rule": "MAJ",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "4bff125b77ce8116",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 33,
+      "min_raw_phi": -0.15189391157747345,
+      "max_clamped_phi": 0.6511233978551266,
+      "mean_phi4_clamped": 0.021700800699901972,
+      "mean_phi4_raw": 0.021700800699901972,
+      "mean_winning_phi": 0.17501642065780498,
+      "positive_phi_states": 12,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HOB": 1,
+        "HB": 3,
+        "AB": 4,
+        "HAB": 3
+      },
+      "unique_winner_frac": {
+        "AB": 0.3333333333333333,
+        "AO": 0.08333333333333333,
+        "HAB": 0.25,
+        "HB": 0.25,
+        "HOB": 0.08333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.5833333333333334,
+        "A": 0.6666666666666666,
+        "O": 0.16666666666666666,
+        "B": 0.9166666666666666
+      },
+      "subset_mean_clamped": {
+        "HA": 0.022735758900588966,
+        "HO": 0.0,
+        "HB": 0.0725276321137353,
+        "AO": 0.009480078905787111,
+        "AB": 0.057925411487555235,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.08002380564508042,
+        "HOB": 0.049021334588172705,
+        "AOB": 0.0,
+        "HAOB": 0.021700800699901972
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 1.0,
+      "rule": "MAJ",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "0a51fda9c0bc5f4e",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 34,
+      "min_raw_phi": -0.09168893624618345,
+      "max_clamped_phi": 0.18115123127524768,
+      "mean_phi4_clamped": 0.006674552545360129,
+      "mean_phi4_raw": 0.006674552545360129,
+      "mean_winning_phi": 0.05927755743883409,
+      "positive_phi_states": 12,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 2,
+        "HOB": 1,
+        "HB": 2,
+        "HAB": 5,
+        "HAOB": 2
+      },
+      "unique_winner_frac": {
+        "AO": 0.16666666666666666,
+        "HAB": 0.4166666666666667,
+        "HAOB": 0.16666666666666666,
+        "HB": 0.16666666666666666,
+        "HOB": 0.08333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.8333333333333334,
+        "A": 0.75,
+        "O": 0.4166666666666667,
+        "B": 0.8333333333333334
+      },
+      "subset_mean_clamped": {
+        "HA": 0.00544554299647511,
+        "HO": 0.0,
+        "HB": 0.024087618015105144,
+        "AO": 0.009700883763058634,
+        "AB": 0.010613053390328347,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.02763176633970421,
+        "HOB": 0.01486976916615367,
+        "AOB": 0.0,
+        "HAOB": 0.006674552545360129
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 1.0,
+      "rule": "MAJ",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "e9c6aa0ac51a2070",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 1.0,
+      "rule": "OR",
+      "eps": 0.0,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "22164df2f07939ee",
+      "min_in_degree": 1,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 32,
+      "unreachable_pickle_doubled": 32,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 2.0,
+      "mean_phi4_clamped": 0.05187968740985547,
+      "mean_phi4_raw": 0.05187968740985547,
+      "mean_winning_phi": 0.978759374819711,
+      "positive_phi_states": 9,
+      "tie_states": 1,
+      "unique_winner_counts": {
+        "AB": 3,
+        "HA": 1,
+        "HAB": 2,
+        "HB": 2
+      },
+      "unique_winner_frac": {
+        "AB": 0.3333333333333333,
+        "HA": 0.1111111111111111,
+        "HAB": 0.2222222222222222,
+        "HB": 0.2222222222222222
+      },
+      "node_inclusion": {
+        "H": 0.6666666666666666,
+        "A": 0.6666666666666666,
+        "O": 0.05555555555555555,
+        "B": 0.8888888888888888
+      },
+      "subset_mean_clamped": {
+        "HA": 0.125,
+        "HO": 0.0,
+        "HB": 0.375,
+        "AO": 0.0,
+        "AB": 0.375,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.2723683589017412,
+        "HOB": 0.13796992185246387,
+        "AOB": 0.0,
+        "HAOB": 0.05187968740985547
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 1.0,
+      "rule": "OR",
+      "eps": 0.01,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "e8745b09416477bd",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 31,
+      "min_raw_phi": -0.026924371800514074,
+      "max_clamped_phi": 1.843002646445721,
+      "mean_phi4_clamped": 0.04925313148025037,
+      "mean_phi4_raw": 0.04925313148025037,
+      "mean_winning_phi": 0.5902907622373776,
+      "positive_phi_states": 12,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HOB": 1,
+        "HB": 3,
+        "AB": 4,
+        "HA": 2,
+        "HAB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.3333333333333333,
+        "AO": 0.08333333333333333,
+        "HA": 0.16666666666666666,
+        "HAB": 0.08333333333333333,
+        "HB": 0.25,
+        "HOB": 0.08333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.5833333333333334,
+        "A": 0.6666666666666666,
+        "O": 0.16666666666666666,
+        "B": 0.75
+      },
+      "subset_mean_clamped": {
+        "HA": 0.11063472075101038,
+        "HO": 0.0,
+        "HB": 0.22760548362138386,
+        "AO": 0.001083000591460674,
+        "AB": 0.17439949571489208,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.19424484516678278,
+        "HOB": 0.12802113343009677,
+        "AOB": 0.0,
+        "HAOB": 0.04925313148025037
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 1.0,
+      "rule": "OR",
+      "eps": 0.05,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "98be648d30770809",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 31,
+      "min_raw_phi": -0.10138666064276285,
+      "max_clamped_phi": 1.3573838524560244,
+      "mean_phi4_clamped": 0.03970173454176654,
+      "mean_phi4_raw": 0.03970173454176654,
+      "mean_winning_phi": 0.40504478179043824,
+      "positive_phi_states": 12,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HOB": 1,
+        "HB": 3,
+        "AB": 4,
+        "HA": 2,
+        "HAB": 1
+      },
+      "unique_winner_frac": {
+        "AB": 0.3333333333333333,
+        "AO": 0.08333333333333333,
+        "HA": 0.16666666666666666,
+        "HAB": 0.08333333333333333,
+        "HB": 0.25,
+        "HOB": 0.08333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.5833333333333334,
+        "A": 0.6666666666666666,
+        "O": 0.16666666666666666,
+        "B": 0.75
+      },
+      "subset_mean_clamped": {
+        "HA": 0.06750839119245297,
+        "HO": 0.0,
+        "HB": 0.16018975776432917,
+        "AO": 0.004650411119014299,
+        "AB": 0.1291199524753558,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.13366786404184117,
+        "HOB": 0.09671376494662917,
+        "AOB": 0.0,
+        "HAOB": 0.03970173454176654
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 1.0,
+      "rule": "OR",
+      "eps": 0.15,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "4bff125b77ce8116",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 33,
+      "min_raw_phi": -0.15189391157747345,
+      "max_clamped_phi": 0.6511233978551266,
+      "mean_phi4_clamped": 0.021700800699901972,
+      "mean_phi4_raw": 0.021700800699901972,
+      "mean_winning_phi": 0.17501642065780498,
+      "positive_phi_states": 12,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 1,
+        "HOB": 1,
+        "HB": 3,
+        "AB": 4,
+        "HAB": 3
+      },
+      "unique_winner_frac": {
+        "AB": 0.3333333333333333,
+        "AO": 0.08333333333333333,
+        "HAB": 0.25,
+        "HB": 0.25,
+        "HOB": 0.08333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.5833333333333334,
+        "A": 0.6666666666666666,
+        "O": 0.16666666666666666,
+        "B": 0.9166666666666666
+      },
+      "subset_mean_clamped": {
+        "HA": 0.022735758900588966,
+        "HO": 0.0,
+        "HB": 0.0725276321137353,
+        "AO": 0.009480078905787111,
+        "AB": 0.057925411487555235,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.08002380564508042,
+        "HOB": 0.049021334588172705,
+        "AOB": 0.0,
+        "HAOB": 0.021700800699901972
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 1.0,
+      "rule": "OR",
+      "eps": 0.3,
+      "tpm_ok": true,
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "tpm_sha256": "0a51fda9c0bc5f4e",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 34,
+      "min_raw_phi": -0.09168893624618345,
+      "max_clamped_phi": 0.18115123127524768,
+      "mean_phi4_clamped": 0.006674552545360129,
+      "mean_phi4_raw": 0.006674552545360129,
+      "mean_winning_phi": 0.05927755743883409,
+      "positive_phi_states": 12,
+      "tie_states": 0,
+      "unique_winner_counts": {
+        "AO": 2,
+        "HOB": 1,
+        "HB": 2,
+        "HAB": 5,
+        "HAOB": 2
+      },
+      "unique_winner_frac": {
+        "AO": 0.16666666666666666,
+        "HAB": 0.4166666666666667,
+        "HAOB": 0.16666666666666666,
+        "HB": 0.16666666666666666,
+        "HOB": 0.08333333333333333
+      },
+      "node_inclusion": {
+        "H": 0.8333333333333334,
+        "A": 0.75,
+        "O": 0.4166666666666667,
+        "B": 0.8333333333333334
+      },
+      "subset_mean_clamped": {
+        "HA": 0.00544554299647511,
+        "HO": 0.0,
+        "HB": 0.024087618015105144,
+        "AO": 0.009700883763058634,
+        "AB": 0.010613053390328347,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.02763176633970421,
+        "HOB": 0.01486976916615367,
+        "AOB": 0.0,
+        "HAOB": 0.006674552545360129
+      }
+    },
+    {
+      "rev": 1.0,
+      "c": 1.0,
+      "rule": "OR",
+      "eps": 0.5,
+      "tpm_ok": true,
+      "cm": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "tpm_sha256": "e9c6aa0ac51a2070",
+      "min_in_degree": 16,
+      "zero_in_degree_states": 0,
+      "sia_calls": 176,
+      "unreachable_count": 0,
+      "unreachable_pickle_doubled": 0,
+      "other_errors": [],
+      "negative_raw_count": 0,
+      "min_raw_phi": 0.0,
+      "max_clamped_phi": 0.0,
+      "mean_phi4_clamped": 0.0,
+      "mean_phi4_raw": 0.0,
+      "mean_winning_phi": 0.0,
+      "positive_phi_states": 0,
+      "tie_states": 0,
+      "unique_winner_counts": {},
+      "unique_winner_frac": {},
+      "node_inclusion": {
+        "H": 0.0,
+        "A": 0.0,
+        "O": 0.0,
+        "B": 0.0
+      },
+      "subset_mean_clamped": {
+        "HA": 0.0,
+        "HO": 0.0,
+        "HB": 0.0,
+        "AO": 0.0,
+        "AB": 0.0,
+        "OB": 0.0,
+        "HAO": 0.0,
+        "HAB": 0.0,
+        "HOB": 0.0,
+        "AOB": 0.0,
+        "HAOB": 0.0
+      }
+    }
+  ],
+  "c2_relabeling": {
+    "networks_tested": [
+      [
+        1.0,
+        1.0,
+        "AND",
+        0.05
+      ],
+      [
+        0.0,
+        1.0,
+        "AND",
+        0.05
+      ],
+      [
+        0.0,
+        1.0,
+        "OR",
+        0.05
+      ],
+      [
+        0.0,
+        1.0,
+        "MAJ",
+        0.05
+      ]
+    ],
+    "permutation": "(H, A, O, B) -> (B, O, A, H)",
+    "total_pairs": 704,
+    "sia_calls": 1408,
+    "unreachable_count": 0,
+    "raw_asym_count": 86,
+    "max_raw_asym": 1.1118123415359855,
+    "clamped_asym_count": 4,
+    "max_clamped_asym": 0.8588463287014004,
+    "raw_examples": [
+      {
+        "cell": [
+          1.0,
+          1.0,
+          "AND",
+          0.05
+        ],
+        "state": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "subset": "AOB",
+        "orig": -0.05605276538222677,
+        "relabeled": 0.0
+      },
+      {
+        "cell": [
+          1.0,
+          1.0,
+          "AND",
+          0.05
+        ],
+        "state": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "subset": "HAO",
+        "orig": 0.0,
+        "relabeled": -0.031907561889366144
+      },
+      {
+        "cell": [
+          1.0,
+          1.0,
+          "AND",
+          0.05
+        ],
+        "state": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "subset": "AOB",
+        "orig": -0.002098899695104301,
+        "relabeled": 0.0
+      },
+      {
+        "cell": [
+          1.0,
+          1.0,
+          "AND",
+          0.05
+        ],
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "subset": "AB",
+        "orig": -0.004626088958036667,
+        "relabeled": 0.0
+      },
+      {
+        "cell": [
+          1.0,
+          1.0,
+          "AND",
+          0.05
+        ],
+        "state": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "subset": "HAO",
+        "orig": -0.031907561889366144,
+        "relabeled": 0.0
+      },
+      {
+        "cell": [
+          1.0,
+          1.0,
+          "AND",
+          0.05
+        ],
+        "state": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "subset": "AOB",
+        "orig": 0.0,
+        "relabeled": -0.06766868975728234
+      }
+    ],
+    "clamped_examples": [
+      {
+        "cell": [
+          0.0,
+          1.0,
+          "MAJ",
+          0.05
+        ],
+        "state": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "subset": "HA",
+        "orig": 0.38744731874132565,
+        "relabeled": -0.28176854218424224
+      },
+      {
+        "cell": [
+          0.0,
+          1.0,
+          "MAJ",
+          0.05
+        ],
+        "state": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "subset": "AB",
+        "orig": -0.08544463922014865,
+        "relabeled": 0.8588463287014
+      },
+      {
+        "cell": [
+          0.0,
+          1.0,
+          "MAJ",
+          0.05
+        ],
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "subset": "HA",
+        "orig": -0.2817685421842427,
+        "relabeled": 0.3874473187413257
+      },
+      {
+        "cell": [
+          0.0,
+          1.0,
+          "MAJ",
+          0.05
+        ],
+        "state": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "subset": "AB",
+        "orig": 0.8588463287014004,
+        "relabeled": -0.08544463922014865
+      }
+    ]
+  }
+}
