@@ -11991,6 +11991,17 @@
   },
   {
    "kind": "study",
+   "id": "gatekeeper_attention_bottleneck_n5",
+   "title": "gatekeeper attention bottleneck n5",
+   "finding": "We evaluated exact IIT-4.0 integrated information (`Φ_4`, `pyphi.new_big_phi.sia`) across a 5-node creator–feed–user ecosystem `(C1, C2, C3, F, U)` under four algorithmic curation regimes (`WinnerTakeAll_Top1`, `Trending_Majority`, `Diversity_Parity`, and `Softmax_Exploration`), two creator-feedback modes (`user_only` vs",
+   "path": "org_frontier/studies/gatekeeper_attention_bottleneck_n5",
+   "reproduce": [
+    "python -m org_frontier.studies.gatekeeper_attention_bottleneck_n5.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "general_hub_cause",
    "title": "A backward-looking formula that holds at every quota",
    "finding": "Official grid: 224 networks, eight fresh 4-tuples, m = 2, 3, 4, and 5, every quota k from 1 through m, both the all-on and all-off states, e = 1 and e = 2. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered at ae0e1f5cc9ab6f6edd7bb9fdc8bab1b442527154. All bars held; no predictions refuted. Misses: none",
