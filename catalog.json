@@ -9475,8 +9475,10 @@
    "title": "algorithmic water basin allocation n5",
    "finding": "1. **Why H2 was refuted (Steward-vs-User Split):** Under full algorithmic allocation + full compact/steward veto `(1.0, 1.0)`, the Environmental Trust `E` is robustly pulled back into the winning complex across every rule (`66.7%`–`100.0%`) because `E` directly gates both `A` and `B`",
    "path": "org_frontier/studies/algorithmic_water_basin_allocation_n5",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/algorithmic_water_basin_allocation_n5/run.py --quick"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
