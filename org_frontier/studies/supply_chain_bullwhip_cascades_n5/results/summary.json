@@ -1,0 +1,348 @@
+{
+  "study": "supply_chain_bullwhip_cascades_n5",
+  "mode": "full",
+  "jobs": 2,
+  "elapsed_s": 375.65,
+  "unique_grid_networks": 96,
+  "grid_state_rows": 768,
+  "reference_networks": 12,
+  "reference_state_rows": 384,
+  "reference_subset_sia_calls": 9984,
+  "controls": {
+    "C1_decoupled_F": {
+      "pass": true,
+      "states_checked": 96,
+      "max_abs_phi5": 0.0
+    },
+    "C2_open_serial_DAG": {
+      "pass": true,
+      "subset_state_checks": 2496,
+      "max_abs_phi": 0.0
+    },
+    "C3_relabeling_invariance": {
+      "pass": true,
+      "positive_states_checked": 27,
+      "positive_max_abs_diff": 9.43689570931383e-16,
+      "negative_states_checked": 29,
+      "negative_states_broken": 26,
+      "negative_max_abs_diff": 1.0001644301835444,
+      "negative_examples": [
+        {
+          "topology": "Closed_Loop_Platform",
+          "beta": 0.5,
+          "rule": "AND",
+          "state": "11001",
+          "phi_orig": 0.0,
+          "phi_perm": -1.000164,
+          "abs_diff": 1.000164
+        },
+        {
+          "topology": "Closed_Loop_Platform",
+          "beta": 1.0,
+          "rule": "AND",
+          "state": "00110",
+          "phi_orig": -0.469015,
+          "phi_perm": 0.0,
+          "abs_diff": 0.469015
+        },
+        {
+          "topology": "Closed_Loop_Platform",
+          "beta": 1.0,
+          "rule": "AND",
+          "state": "10101",
+          "phi_orig": 0.0,
+          "phi_perm": -0.468934,
+          "abs_diff": 0.468934
+        },
+        {
+          "topology": "Closed_Loop_Platform",
+          "beta": 1.0,
+          "rule": "XOR",
+          "state": "01010",
+          "phi_orig": -0.081741,
+          "phi_perm": -0.499212,
+          "abs_diff": 0.417472
+        },
+        {
+          "topology": "Closed_Loop_Platform",
+          "beta": 0.5,
+          "rule": "MAJ",
+          "state": "11001",
+          "phi_orig": -0.406718,
+          "phi_perm": 0.0,
+          "abs_diff": 0.406718
+        }
+      ]
+    }
+  },
+  "verdicts": {
+    "H1": {
+      "verdict": "R",
+      "passed_pairs": 6,
+      "total_pairs": 9,
+      "details": {
+        "Platform_Broadcast|AND": {
+          "curve": [
+            0.0,
+            0.044088,
+            0.089565,
+            0.089565,
+            0.089565
+          ],
+          "monotonic": true,
+          "max_at_beta1": true,
+          "pass": true
+        },
+        "Platform_Broadcast|XOR": {
+          "curve": [
+            0.0,
+            0.257087,
+            0.279843,
+            0.392227,
+            0.414413
+          ],
+          "monotonic": true,
+          "max_at_beta1": true,
+          "pass": true
+        },
+        "Platform_Broadcast|MAJ": {
+          "curve": [
+            0.0,
+            0.015481,
+            0.03798,
+            0.053099,
+            0.0
+          ],
+          "monotonic": false,
+          "max_at_beta1": false,
+          "pass": false
+        },
+        "Closed_Loop_Platform|AND": {
+          "curve": [
+            0.0,
+            0.067427,
+            0.325699,
+            0.416531,
+            0.484819
+          ],
+          "monotonic": true,
+          "max_at_beta1": true,
+          "pass": true
+        },
+        "Closed_Loop_Platform|XOR": {
+          "curve": [
+            0.0,
+            0.246121,
+            0.262558,
+            0.342057,
+            0.414413
+          ],
+          "monotonic": true,
+          "max_at_beta1": true,
+          "pass": true
+        },
+        "Closed_Loop_Platform|MAJ": {
+          "curve": [
+            0.0,
+            0.020089,
+            0.020027,
+            0.008309,
+            0.037717
+          ],
+          "monotonic": false,
+          "max_at_beta1": true,
+          "pass": false
+        },
+        "Bypass_Direct|AND": {
+          "curve": [
+            0.0,
+            0.046607,
+            0.089565,
+            0.089565,
+            0.089565
+          ],
+          "monotonic": true,
+          "max_at_beta1": true,
+          "pass": true
+        },
+        "Bypass_Direct|XOR": {
+          "curve": [
+            0.0,
+            0.042503,
+            0.167564,
+            0.454913,
+            0.593802
+          ],
+          "monotonic": true,
+          "max_at_beta1": true,
+          "pass": true
+        },
+        "Bypass_Direct|MAJ": {
+          "curve": [
+            0.0,
+            0.0,
+            0.0,
+            0.006101,
+            0.0
+          ],
+          "monotonic": false,
+          "max_at_beta1": false,
+          "pass": false
+        }
+      }
+    },
+    "H2": {
+      "verdict": "R",
+      "details": {
+        "AND": {
+          "stats": {
+            "Serial_Chain": {
+              "mean_phi5_pos": 0.0,
+              "unique_5_rate": 0.0,
+              "pos_5_rate": 0.0,
+              "f_in_all_rate": 0.0
+            },
+            "Platform_Broadcast": {
+              "mean_phi5_pos": 0.026788,
+              "unique_5_rate": 0.0,
+              "pos_5_rate": 0.0625,
+              "f_in_all_rate": 0.09375
+            },
+            "Closed_Loop_Platform": {
+              "mean_phi5_pos": 0.121205,
+              "unique_5_rate": 0.0,
+              "pos_5_rate": 0.03125,
+              "f_in_all_rate": 0.1875
+            },
+            "Bypass_Direct": {
+              "mean_phi5_pos": 0.022391,
+              "unique_5_rate": 0.0,
+              "pos_5_rate": 0.03125,
+              "f_in_all_rate": 0.0
+            }
+          },
+          "beats_phi": true,
+          "beats_u5": false,
+          "pass": false
+        },
+        "XOR": {
+          "stats": {
+            "Serial_Chain": {
+              "mean_phi5_pos": 0.0,
+              "unique_5_rate": 0.0,
+              "pos_5_rate": 0.0,
+              "f_in_all_rate": 0.0
+            },
+            "Platform_Broadcast": {
+              "mean_phi5_pos": 0.414413,
+              "unique_5_rate": 0.5,
+              "pos_5_rate": 0.5,
+              "f_in_all_rate": 0.5
+            },
+            "Closed_Loop_Platform": {
+              "mean_phi5_pos": 0.414413,
+              "unique_5_rate": 0.5,
+              "pos_5_rate": 0.5,
+              "f_in_all_rate": 1.0
+            },
+            "Bypass_Direct": {
+              "mean_phi5_pos": 0.395868,
+              "unique_5_rate": 0.5,
+              "pos_5_rate": 0.5,
+              "f_in_all_rate": 0.5
+            }
+          },
+          "beats_phi": false,
+          "beats_u5": false,
+          "pass": false
+        },
+        "MAJ": {
+          "stats": {
+            "Serial_Chain": {
+              "mean_phi5_pos": 0.0,
+              "unique_5_rate": 0.0,
+              "pos_5_rate": 0.0,
+              "f_in_all_rate": 0.0
+            },
+            "Platform_Broadcast": {
+              "mean_phi5_pos": 0.0,
+              "unique_5_rate": 0.0,
+              "pos_5_rate": 0.0,
+              "f_in_all_rate": 0.3125
+            },
+            "Closed_Loop_Platform": {
+              "mean_phi5_pos": 0.045852,
+              "unique_5_rate": 0.0,
+              "pos_5_rate": 0.125,
+              "f_in_all_rate": 0.4375
+            },
+            "Bypass_Direct": {
+              "mean_phi5_pos": 0.0,
+              "unique_5_rate": 0.0,
+              "pos_5_rate": 0.0,
+              "f_in_all_rate": 0.1875
+            }
+          },
+          "beats_phi": true,
+          "beats_u5": false,
+          "pass": false
+        }
+      }
+    },
+    "H3": {
+      "verdict": "R",
+      "details": {
+        "pb_mean_phi5_pos": 0.147067,
+        "bd_mean_phi5_pos": 0.13942,
+        "phi_rel_gain_pct": -5.2,
+        "pb_sub5_count": 55,
+        "bd_sub5_count": 29,
+        "pb_rd_in_sub5_rate": 1.0,
+        "bd_rd_in_sub5_rate": 0.8276,
+        "pb_cm_in_sub5_rate": 0.0,
+        "bd_cm_in_sub5_rate": 0.4138
+      }
+    },
+    "H4": {
+      "verdict": "R",
+      "rule_means": {
+        "AND": 0.117201,
+        "XOR": 0.254383,
+        "MAJ": 0.013173
+      },
+      "rule_pos_rates": {
+        "AND": 0.125,
+        "XOR": 0.4375,
+        "MAJ": 0.145833
+      }
+    },
+    "H5": {
+      "verdict": "R",
+      "overall_eps05": 0.166357,
+      "overall_eps15": 0.090147,
+      "overall_drop_pct": 45.81,
+      "rule_drops": {
+        "AND": {
+          "eps05": 0.160213,
+          "eps15": 0.074189,
+          "drop_pct": 53.69
+        },
+        "XOR": {
+          "eps05": 0.322292,
+          "eps15": 0.186473,
+          "drop_pct": 42.14
+        },
+        "MAJ": {
+          "eps05": 0.016567,
+          "eps15": 0.009779,
+          "drop_pct": 40.97
+        }
+      }
+    },
+    "H6": {
+      "verdict": "S",
+      "confirmed_core_issues": 4
+    },
+    "tally": "H1 R, H2 R, H3 R, H4 R, H5 R, H6 S"
+  }
+}
