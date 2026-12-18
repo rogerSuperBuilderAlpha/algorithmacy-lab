@@ -1,0 +1,90 @@
+[
+  {
+    "rank": 1,
+    "id": "PYPHI-PR-01",
+    "severity": "critical-bug",
+    "title": "Fix dead-code if partitions == 'GENERAL' causing 100% false zeros under partition_scheme='GENERAL'",
+    "file": "pyphi/new_big_phi/__init__.py",
+    "lines": "350-360",
+    "empirical_impact": "23/23 (100.0%) false zeros on truly irreducible n=3,4 states; 0 NaN normalized_phi values; leaks 17 (n=3), 1605 (n=4), 565080 (n=5) non-disconnecting partitions.",
+    "minimal_reproducer": "import numpy as np, pyphi\nfrom pyphi import new_big_phi\ntpm = np.array([[0,0,0],[0,0,0],[1,0,1],[1,0,1],[0,0,0],[0,1,0],[1,0,1],[1,1,1]], float)\nnet = pyphi.Network(tpm)\nsub = pyphi.Subsystem(net, (1, 1, 1))\nsia = new_big_phi.sia(sub, partition_scheme='GENERAL')\nprint('buggy phi:', float(sia.phi), 'norm:', float(sia.normalized_phi))  # 0.0, nan (true phi=2.0)\n",
+    "proposed_diff": "--- a/pyphi/new_big_phi/__init__.py\n+++ b/pyphi/new_big_phi/__init__.py\n@@ -349,7 +349,7 @@ def sia(\n     if partitions is None:\n         filter_func = None\n-        if partitions == \"GENERAL\":\n+        if partition_scheme == \"GENERAL\":\n \n             def is_disconnecting_partition(partition):\n"
+  },
+  {
+    "rank": 2,
+    "id": "PYPHI-PR-02",
+    "severity": "high-bug",
+    "title": "Fix maximal_complex() returning NullPhiStructure() instead of NullSystemIrreducibilityAnalysis()",
+    "file": "pyphi/new_big_phi/__init__.py",
+    "lines": "578-582",
+    "empirical_impact": "293/293 (100.0%) reducible states raise AttributeError on .node_indices; plus silent tie-breaking flips physical complex identity on 33/72 forms (45.8%) and flips complex cardinality on 11/72 forms.",
+    "minimal_reproducer": "import numpy as np, pyphi\nfrom pyphi import new_big_phi\ntpm = np.zeros((8, 3), float)\nnet = pyphi.Network(tpm)\nmc = new_big_phi.maximal_complex(net, (0, 0, 0))\nprint(type(mc).__name__)  # NullPhiStructure instead of NullSystemIrreducibilityAnalysis\nmc.node_indices  # AttributeError!\n",
+    "proposed_diff": "--- a/pyphi/new_big_phi/__init__.py\n+++ b/pyphi/new_big_phi/__init__.py\n@@ -577,6 +577,6 @@ def irreducible_complexes(network, state, **kwargs):\n def maximal_complex(network, state, **kwargs):\n     # TODO(4.0) parallelize\n     return max(\n-        irreducible_complexes(network, state, **kwargs), default=NullPhiStructure()\n+        irreducible_complexes(network, state, **kwargs),\n+        default=NullSystemIrreducibilityAnalysis(),\n     )\n"
+  },
+  {
+    "rank": 3,
+    "id": "PYPHI-PR-03",
+    "severity": "high-bug",
+    "title": "Fix NullSystemIrreducibilityAnalysis._repr_columns() crashes on node_labels=None and system_state is not None",
+    "file": "pyphi/new_big_phi/__init__.py",
+    "lines": "179-191",
+    "empirical_impact": "4/4 (100%) crash with AttributeError when node_labels is None; 1/1 (100%) NO_CAUSE/NO_EFFECT null SIAs crash with ValueError on repr().",
+    "minimal_reproducer": "import numpy as np, pyphi\nfrom pyphi import new_big_phi\nrepr(new_big_phi.NullSystemIrreducibilityAnalysis())  # AttributeError: NoneType\nnet = pyphi.Network(np.zeros((8, 3), float), cm=np.ones((3, 3), int))\nrepr(new_big_phi.sia(pyphi.Subsystem(net, (0, 0, 0))))  # ValueError in fmt.align_columns\n",
+    "proposed_diff": "--- a/pyphi/new_big_phi/__init__.py\n+++ b/pyphi/new_big_phi/__init__.py\n@@ -179,13 +179,19 @@ class NullSystemIrreducibilityAnalysis(SystemIrreducibilityAnalysis):\n     def _repr_columns(self):\n+        if self.node_labels is not None and self.node_indices is not None:\n+            subsystem_label = \",\".join(\n+                self.node_labels.coerce_to_labels(self.node_indices)\n+            )\n+        elif self.node_indices is not None:\n+            subsystem_label = \",\".join(map(str, self.node_indices))\n+        else:\n+            subsystem_label = None\n         columns = [\n-            (\n-                \"Subsystem\",\n-                \",\".join(self.node_labels.coerce_to_labels(self.node_indices)),\n-            ),\n+            (\"Subsystem\", subsystem_label),\n             (f\"           {fmt.BIG_PHI}\", self.phi),\n         ]\n         if self.system_state is not None:\n-            columns.append(self.system_state._repr_columns())\n+            columns.extend(self.system_state._repr_columns())\n         if self.reasons:\n             columns.append((\"Reasons\", \", \".join([r.name for r in self.reasons])))\n         return columns\n"
+  },
+  {
+    "rank": 4,
+    "id": "PYPHI-PR-04",
+    "severity": "high-bug",
+    "title": "Fix node-permutation symmetry breaking of negative sia.phi from shortcircuit_func=utils.is_falsy",
+    "file": "pyphi/new_big_phi/__init__.py",
+    "lines": "381-394",
+    "empirical_impact": "105/116 (90.5%) negative-phi (form, state) pairs violate node-permutation invariance (max spread 2.260673 bits); disabling falsy short-circuiting reduces violations to 21/116.",
+    "minimal_reproducer": "import numpy as np, pyphi\nfrom pyphi import new_big_phi\ntpm = np.zeros((8, 3))\nfor i in range(8):\n    w, s, c = i&1, (i>>1)&1, (i>>2)&1\n    tpm[i] = [0.25*s+0.75*c, w&c, 0.25*s+0.75*w]\ntpm = 0.99*tpm + 0.01*(1-tpm)\nnet = pyphi.Network(tpm)\nprint(float(new_big_phi.sia(pyphi.Subsystem(net,(1,1,0))).phi),\n      float(new_big_phi.sia(pyphi.Subsystem(net,(0,1,1))).phi))  # unequal!\n",
+    "proposed_diff": "--- a/pyphi/new_big_phi/__init__.py\n+++ b/pyphi/new_big_phi/__init__.py\n@@ -387,7 +387,7 @@ def sia(\n             repertoire_distance=repertoire_distance,\n             directions=directions,\n         ),\n-        shortcircuit_func=utils.is_falsy,\n+        shortcircuit_func=utils.is_falsy if config.SHORTCIRCUIT_SIA else None,\n         desc=\"Evaluating partitions\",\n         **parallel_kwargs,\n     ).run()\n"
+  },
+  {
+    "rank": 5,
+    "id": "PYPHI-PR-05",
+    "severity": "medium-correctness",
+    "title": "Surface or warn on silent state-tie Phi ambiguity in system_intrinsic_information() / sia()",
+    "file": "pyphi/new_big_phi/__init__.py",
+    "lines": "48-61, 369-370",
+    "empirical_impact": "66/72 (91.7%) forms have tied maximal intrinsic-information states; 16/72 (22.2%) yield different Phi across ties (max spread 0.830075); 11/72 (15.3%) flip binary irreducibility (Phi>0 vs Phi<=0) with 0 warnings.",
+    "minimal_reproducer": "import itertools, numpy as np, pyphi\nfrom pyphi import new_big_phi\nfrom pyphi.models.subsystem import SystemStateSpecification\nrng = np.random.default_rng(20261217)\ntpms = [rng.integers(0, 2, (8, 3)).astype(float) for _ in range(60)]\n# Evaluate all (cause, effect) ties on flipping forms in Suite B1:\n# Different tied states give Phi > 0 vs Phi == 0 with zero warnings.\n",
+    "proposed_diff": "--- a/pyphi/new_big_phi/__init__.py\n+++ b/pyphi/new_big_phi/__init__.py\n@@ -367,6 +367,12 @@ def sia(\n     if system_state is None:\n         system_state = system_intrinsic_information(subsystem, directions=directions)\n+        if len(system_state.cause.ties) > 1 or len(system_state.effect.ties) > 1:\n+            warnings.warn(\n+                f'Tied maximal intrinsic-information states ({len(system_state.cause.ties)} cause, '\n+                f'{len(system_state.effect.ties)} effect); sia() evaluates only ties[0].',\n+                PyPhiWarning,\n+            )\n"
+  },
+  {
+    "rank": 6,
+    "id": "PYPHI-PR-06",
+    "severity": "medium-packaging",
+    "title": "Make from graphillion import setset lazy/optional so PyPhi 4.0 runs on Python 3.13 without graphillion",
+    "file": "pyphi/combinatorics.py, pyphi/relations.py",
+    "lines": "combinatorics.py:9, relations.py:9",
+    "empirical_impact": "Only 2 files import graphillion (pyphi/combinatorics.py, pyphi/relations.py); 11 sia() and 9 maximal_complex() calls across n=3..5 ran with 0 runtime invocations of graphillion.setset.",
+    "minimal_reproducer": "# On Python 3.13 without graphillion installed:\nimport pyphi  # ModuleNotFoundError: No module named 'graphillion'\n# Even though pyphi.new_big_phi.sia() never calls graphillion.setset.\n",
+    "proposed_diff": "--- a/pyphi/combinatorics.py\n+++ b/pyphi/combinatorics.py\n@@ -6,7 +6,10 @@ from itertools import chain, combinations\n \n import numpy as np\n-from graphillion import setset\n+try:\n+    from graphillion import setset\n+except ImportError:\n+    setset = None\n"
+  },
+  {
+    "rank": 7,
+    "id": "PYPHI-PR-07",
+    "severity": "medium-perf",
+    "title": "Evaluate zero-TV directional cuts first on strongly-connected subsystems & avoid redundant cache clears",
+    "file": "pyphi/new_big_phi/__init__.py",
+    "lines": "372-392, 410-411",
+    "empirical_impact": "Zero-TV directional-cut ordering gives 113.0x speedup on n=5 strongly-connected dyad (0.252542s -> 0.002235s) with 0/9 false zeros; avoiding redundant cache clearing gives 1.087x speedup on tied-state sweeps (max |dPhi| = 0.0).",
+    "minimal_reproducer": "import time, numpy as np, pyphi\nfrom pyphi import new_big_phi\ntpm = np.array([[((i>>((j-1)%4))&1) if j<4 else (i&1) for j in range(5)] for i in range(32)], float)\nsub = pyphi.Subsystem(pyphi.Network(tpm, cm=np.ones((5,5), int)), (1,1,1,1,1))\nt0 = time.perf_counter(); s = new_big_phi.sia(sub); print(float(s.phi), time.perf_counter()-t0)\n",
+    "proposed_diff": "--- a/pyphi/new_big_phi/__init__.py\n+++ b/pyphi/new_big_phi/__init__.py\n@@ -407,7 +407,7 @@ def sia(\n     for tied_mip in ties:\n         tied_mip.set_ties(ties)\n \n-    if config.CLEAR_SUBSYSTEM_CACHES_AFTER_COMPUTING_SIA:\n+    if config.CLEAR_SUBSYSTEM_CACHES_AFTER_COMPUTING_SIA and system_state is None:\n         subsystem.clear_caches()\n"
+  },
+  {
+    "rank": 8,
+    "id": "PYPHI-PR-08",
+    "severity": "low-ergonomics",
+    "title": "Default n=None in GeneralKCut.cut_matrix(self, n=None) using self.node_indices",
+    "file": "pyphi/models/cuts.py",
+    "lines": "301-305",
+    "empirical_impact": "20/20 instances raise TypeError on .cut_matrix(); 20/20 raise IndexError on n <= max(node_indices); defaulting n=None is 20/20 backward-compatible.",
+    "minimal_reproducer": "from pyphi.partition import system_partitions\ncut = next(p for p in system_partitions((0, 1, 2), partition_scheme='SET_UNI/BI'))\ncut.cut_matrix()  # TypeError: missing 1 required positional argument: 'n'\n",
+    "proposed_diff": "--- a/pyphi/models/cuts.py\n+++ b/pyphi/models/cuts.py\n@@ -298,8 +298,10 @@ class GeneralKCut(_CutBase):\n     def indices(self):\n         return self.node_indices\n \n-    def cut_matrix(self, n):\n+    def cut_matrix(self, n=None):\n         \"\"\"The matrix of connections that are severed by this cut.\"\"\"\n+        if n is None:\n+            n = (max(self.node_indices) + 1) if len(self.node_indices) else 0\n         cm = np.zeros([n, n])\n         cm[np.ix_(self.node_indices, self.node_indices)] = self._cut_matrix\n         return cm\n"
+  }
+]
