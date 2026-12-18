@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When an algorithm allocates a river basin, giving the environmental trust a veto still leaves farmers and cities outside the core](2026-12-18-water-basin-allocation-n5.md) | [`org_frontier/studies/algorithmic_water_basin_allocation_n5/`](../../org_frontier/studies/algorithmic_water_basin_allocation_n5/) |
 | 2026-12-18 | [When automated wildfire routing locks out the field — and when majority override beats parity](2026-12-18-wildfire-evacuation-routing-n4.md) | [`org_frontier/studies/algorithmic_wildfire_evacuation_routing_n4/`](../../org_frontier/studies/algorithmic_wildfire_evacuation_routing_n4/) |
 | 2026-12-18 | [When the Valuation Engine Takes Over: Mortgage Underwriting, Manual Exceptions, and Causal Expulsion in IIT 4.0](2026-12-18-mortgage-underwriting-avm-n4.md) | [`org_frontier/studies/algorithmic_mortgage_underwriting_appraisal_n4/`](../../org_frontier/studies/algorithmic_mortgage_underwriting_appraisal_n4/) |
 | 2026-12-18 | [When an Algorithm Picks Who Gets Audited, Appeals Bring the Taxpayer Back — But Not Always the Whole System](2026-12-18-tax-audit-selection-n4.md) | [`org_frontier/studies/algorithmic_tax_audit_selection_n4/`](../../org_frontier/studies/algorithmic_tax_audit_selection_n4/) |

@@ -17265,6 +17265,21 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/algorithmic_wildfire_evacuation_routing_n4/FINDINGS.md"
+    },
+    {
+      "name": "water-basin-allocation-n5-quick",
+      "cmd": "python org_frontier/studies/algorithmic_water_basin_allocation_n5/run.py --quick",
+      "expect": [
+        "g=1.00 f=0.00 rule=XOR eps=0.05 phi5=0.000000 u5=0.0000 uAB=1.0000 U=0.0000 D=0.0000 A=1.0000 B=1.0000 E=0.0000",
+        "g=1.00 f=0.00 rule=AND eps=0.05 phi5=0.000000 u5=0.0000 uAB=1.0000 U=0.0000 D=0.0000 A=1.0000 B=1.0000 E=0.0000",
+        "g=1.00 f=0.00 rule=MAJ eps=0.05 phi5=0.000000 u5=0.0000 uAB=1.0000 U=0.0000 D=0.0000 A=1.0000 B=1.0000 E=0.0000",
+        "g=0.00 f=0.00 rule=XOR eps=0.05 phi5=0.000000 u5=0.0000 uAB=0.0000 U=1.0000 D=1.0000 A=0.0000 B=1.0000 E=1.0000",
+        "g=1.00 f=1.00 rule=XOR eps=0.50 phi5=0.000000 u5=0.0000 uAB=0.0000 U=0.0000 D=0.0000 A=0.0000 B=0.0000 E=0.0000",
+        "g=1.00 f=1.00 rule=XOR eps=0.05 whole_system_phi5=0.172119 pos_states=8/32",
+        "audit cut_matrices_n5_asym=992/1023"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_water_basin_allocation_n5/FINDINGS.md"
     }
   ]
 }
