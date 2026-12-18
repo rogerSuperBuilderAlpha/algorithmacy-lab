@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9466,6 +9466,17 @@
    "path": "org_frontier/studies/algo_transparency",
    "reproduce": [
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_customs_border_screening_n4",
+   "title": "algorithmic customs border screening n4",
+   "finding": "We ran **102 systems** and **18,107 exact `pyphi.new_big_phi.sia` calls** (wall time `144.99 s`) modeling a 4-node customs border-screening architecture: Importer/Broker (`X`), Human Customs Officer (`O`), Automated Risk-Scoring Engine (`R`), and Post-Clearance Audit Authority (`A`). All three controls passed (`C1 PASS`, `C2 PASS`, `C3 PASS`)",
+   "path": "org_frontier/studies/algorithmic_customs_border_screening_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_customs_border_screening_n4.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
