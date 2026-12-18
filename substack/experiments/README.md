@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Auditing PyPhi 4.0's Models, Metrics, Serialization, and Compute Layer: 11 Reproducible Bugs and Zero-Drift Patches](2026-12-18-pyphi-models-metrics-serialization-audit.md) | [`studies/pyphi_models_metrics_distance_serialization_audit/`](../../studies/pyphi_models_metrics_distance_serialization_audit/) |
 | 2026-12-18 | [When autonomous cyber containment locks out the analyst—and when a human veto actually works](2026-12-18-cyber-soc-containment-n4.md) | [`org_frontier/studies/algorithmic_cyber_soc_incident_response_n4/`](../../org_frontier/studies/algorithmic_cyber_soc_incident_response_n4/) |
 | 2026-12-18 | [When video review sidelines the referee — and when an override brings the whole field back in](2026-12-18-sports-var-officiating-n4.md) | [`studies/algorithmic_sports_officiating_var_n4/`](../../studies/algorithmic_sports_officiating_var_n4/) |
 | 2026-12-18 | [When Automated Gatekeepers Run a Data Commons, Peer Federation Alone Cannot Bring Back the Human Steward](2026-12-18-data-commons-governance-n5.md) | [`studies/algorithmic_open_data_commons_governance_n5/`](../../studies/algorithmic_open_data_commons_governance_n5/) |
