@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -12135,6 +12135,17 @@
    "path": "org_frontier/studies/hub_placements",
    "reproduce": [
     "python org_frontier/studies/hub_placements/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "hub_star_vs_ring_homotopy_n4",
+   "title": "hub star vs ring homotopy n4",
+   "finding": "Notice an additional non-monotonicity: at `alpha = 0.50`, `Phi_4` actually peaks at `c = 0.75` (`0.037876`) and dips slightly at `c = 1.00` (`0.034530`), whereas both pure endpoints grow smoothly with coupling `c`",
+   "path": "org_frontier/studies/hub_star_vs_ring_homotopy_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.hub_star_vs_ring_homotopy_n4.run --quick --jobs 2"
    ],
    "runtime": "fast"
   },
