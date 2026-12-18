@@ -665,6 +665,7 @@ Multi-experiment batteries on one theme.
 - **[mixed_noise_onset](org_frontier/studies/mixed_noise_onset/README.md)** — Exact IIT 4.0 whole-system Φ (`new_big_phi.sia`, state 0…0), PyPhi `1.2.1.dev1470+gb78d0e342` (pin `b78d0e342`), 2 workers, every PyPhi value cached on disk
 - **[Mixed-radix mediator (agenda #3)](org_frontier/studies/mixed_radix_mediator/README.md)** — mediator (`S'=W+C`, alphabets `(2,3,2)`), the extra mid level goes into
 - **[Mixed reads at three parties](org_frontier/studies/mixed_reads/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9. Hypotheses pushed in
+- **[multi agent llm tool orchestrator n4](org_frontier/studies/multi_agent_llm_tool_orchestrator_n4)** — When human approval gating and direct environment intervention are both turned off (`g = 0, m = 0`), Human `H` has zero outgoing causal edges and becomes a strictly…
 - **[Multi-homing platforms](org_frontier/studies/multihoming_platforms/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/multihoming_platforms/hypotheses.md) before computing. All numbers from `run.py --write`
 - **[pyphi_iit4_mv M1 overlay](org_frontier/studies/multivalued_iit4_port/README.md)** — `third_party/pyphi_iit4_mv`. Binary regression matches stock pin Φ=2
 - **[The mutual-read core](org_frontier/studies/mutual_core/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/mutual_core/hypotheses.md) before computing. All numbers from `run.py --write`
