@@ -1,0 +1,484 @@
+{
+  "study": "pyphi_tpm_conversion_direction_audit",
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "numpy_version": "2.5.5",
+  "quick": false,
+  "elapsed_s": 20.749,
+  "probes_total": 11,
+  "probes_reproduced": 11,
+  "reproduced_ids": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7",
+    "D8",
+    "D9",
+    "D10",
+    "D11"
+  ],
+  "probes_fixed_in_memory": 11,
+  "fixed_ids": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7",
+    "D8",
+    "D9",
+    "D10",
+    "D11"
+  ],
+  "unpatch_restored_clean": true,
+  "controls": {
+    "C1": {
+      "n": 3,
+      "rules": [
+        "XOR",
+        "AND",
+        "MAJ"
+      ],
+      "states_per_rule": 8,
+      "total_evals": 24,
+      "max_abs_delta_phi": 0.0,
+      "cut_mismatches": 0,
+      "pass": true
+    },
+    "C2": {
+      "n": 4,
+      "rules": [
+        "XOR",
+        "AND",
+        "MAJ"
+      ],
+      "states_per_rule": 16,
+      "total_evals": 48,
+      "max_abs_delta_phi": 0.0,
+      "cut_mismatches": 0,
+      "pass": true
+    },
+    "C3": {
+      "pyphi_py_files": 77,
+      "modified_files": 0,
+      "changed_list": [],
+      "pass": true
+    }
+  },
+  "unpatched": {
+    "D1": {
+      "rect_nprev_lt_nnext": {
+        "status": "error",
+        "exc": "IndexError: index 2 is out of bounds for axis 0 with size 2"
+      },
+      "rect_nprev_gt_nnext": {
+        "status": "truncated",
+        "shape": [
+          2,
+          1
+        ]
+      },
+      "be2le_rect_4x2": {
+        "status": "error",
+        "exc": "IndexError: index 2 is out of bounds for axis 1 with size 2"
+      },
+      "reverse_bits_overflow": {
+        "status": "silent_overflow",
+        "returned": 1
+      },
+      "reverse_bits_negative": {
+        "status": "raised_ValueError",
+        "exc": "invalid literal for int() with base 2: '1b'"
+      },
+      "empty_state_index": {
+        "status": "error",
+        "exc": "ValueError: invalid literal for int() with base 2: ''"
+      },
+      "reproduced": true,
+      "defect_count": 5
+    },
+    "D2": {
+      "singleton_preserved": false,
+      "input_shape": [
+        2,
+        1,
+        2,
+        3
+      ],
+      "output_shape": [
+        2,
+        2,
+        3
+      ],
+      "sbn_roundtrip_max_err": 1.3877787807814457e-17,
+      "cond_dep_roundtrip_max_err": 0.25,
+      "reproduced": true
+    },
+    "D3": {
+      "validate_prob_1_plus_9e_6": "silently_accepted",
+      "is_sbs_on_3x3": true,
+      "num_units_on_3x3": 1,
+      "validate_3x3": "ValueError: operands could not be broadcast together with shapes (3,3) (2,2) ",
+      "reproduced": true
+    },
+    "D4": {
+      "default_precision": 13,
+      "drift_5e_9_at_prec12": "false_positive_accepted",
+      "drift_5e_8_at_prec6": "false_negative_rejected",
+      "singleton_ci": "IndexError: index 4 is out of bounds for axis 0 with size 4",
+      "reproduced": true
+    },
+    "D5": {
+      "marginalize_empty": {
+        "status": "ok",
+        "shape": [
+          2,
+          2,
+          2
+        ]
+      },
+      "condition_2d_sbn": {
+        "status": "error",
+        "exc": "IndexError: list assignment index out of range"
+      },
+      "condition_negative_state": {
+        "status": "silently_accepted",
+        "shape": [
+          1,
+          2,
+          2
+        ]
+      },
+      "expand_2d_sbn": {
+        "status": "error",
+        "exc": "ValueError: operands could not be broadcast together with shapes (4,2) (2,2) "
+      },
+      "reproduced": true
+    },
+    "D6": {
+      "np_copy": {
+        "status": "error",
+        "exc": "TypeError: no implementation found for 'numpy.copy' on types that implement __array_function__: [<class 'pyphi.tpm.ExplicitTPM'>]",
+        "preserves_type": false
+      },
+      "copy_preserves_type": true,
+      "deepcopy_preserves_type": false,
+      "np_copy_preserves_type": false,
+      "ufunc_preserves_type": true,
+      "copy_type": "ExplicitTPM",
+      "deepcopy_type": "ndarray",
+      "np_array_copy_kwarg": {
+        "status": "ok",
+        "shape": [
+          2,
+          2,
+          2
+        ]
+      },
+      "phantom_edges_1e_16": 2,
+      "reproduced": true
+    },
+    "D7": {
+      "bidirectional_flip": {
+        "status": "silent_return",
+        "returned": "CAUSE"
+      },
+      "format_specs": {
+        "status": "error",
+        "exc": "TypeError: unsupported format string passed to Direction.__format__"
+      },
+      "bidirectional_order": "raised_ValueError: `direction` must be one of `Direction.{CAUSE, EFFECT}`; got <enum 'Direction'> `BIDIRECTIONAL`",
+      "jsonify_roundtrip_ok": true,
+      "jsonify_payload": "{\"direction\":\"CAUSE\",\"__class__\":\"Direction\",\"__version__\":\"1.2.1.dev1470+gb78d0e342\",\"__id__\":0}",
+      "int_hash_collision": true,
+      "reproduced": true
+    },
+    "D8": {
+      "list_arraylike": {
+        "subadjacency": "TypeError: list indices must be integers or slices, not tuple",
+        "apply_boundary_conditions_to_cm": "TypeError: list indices must be integers or slices, not tuple",
+        "get_inputs_from_cm": "AttributeError: 'list' object has no attribute 'shape'",
+        "get_outputs_from_cm": "AttributeError: 'list' object has no attribute 'shape'",
+        "causally_significant_nodes": "AttributeError: 'list' object has no attribute 'sum'"
+      },
+      "rect_get_outputs": {
+        "status": "truncated",
+        "returned": [
+          1
+        ]
+      },
+      "reproduced": true
+    },
+    "D9": {
+      "block_cm_1x2_ones": true,
+      "block_cm_2x1_ones": true,
+      "block_cm_1x1_one": true,
+      "block_cm_float_stochastic_2x2": true,
+      "is_strong_empty_0x0": true,
+      "is_weak_empty_0x0": true,
+      "causally_sig_signed": [],
+      "is_full_signed": false,
+      "reproduced": true
+    },
+    "D10": {
+      "neg0_eq_pos0": true,
+      "neg0_hash_eq_pos0_hash": false,
+      "shape_collision_2x2_vs_4": true,
+      "dtype_collision_f64_vs_i32": true,
+      "x_tiny": 1e-14,
+      "is_positive_xtiny": false,
+      "is_nonpositive_xtiny": false,
+      "pos_nonpos_complementary": false,
+      "combs_r0_shape": [
+        0
+      ],
+      "combs_r0_dtype": "float64",
+      "comb_indices_k0": {
+        "status": "error",
+        "exc": "ValueError: cannot reshape array of size 0 into shape (0)"
+      },
+      "all_states_0": [],
+      "reproduced": true
+    },
+    "D11": {
+      "powerset_reverse_first": [
+        3,
+        2,
+        1
+      ],
+      "powerset_reverse_preserves_order": false,
+      "powerset_neg_min_size": "raised_ValueError: r must be non-negative",
+      "all_same_list": {
+        "status": "error",
+        "exc": "TypeError: 'list' object is not an iterator"
+      },
+      "all_maxima_list": {
+        "status": "error",
+        "exc": "TypeError: 'list' object is not an iterator"
+      },
+      "reproduced": true
+    }
+  },
+  "patched": {
+    "D1": {
+      "rect_nprev_lt_nnext": {
+        "status": "ok",
+        "shape": [
+          2,
+          2
+        ]
+      },
+      "rect_nprev_gt_nnext": {
+        "status": "ok",
+        "shape": [
+          2,
+          2,
+          1
+        ]
+      },
+      "be2le_rect_4x2": {
+        "status": "ok",
+        "shape": [
+          4,
+          2
+        ]
+      },
+      "reverse_bits_overflow": {
+        "status": "raised_ValueError",
+        "exc": "i=4 overflows n=2 bits (max 3)"
+      },
+      "reverse_bits_negative": {
+        "status": "raised_ValueError",
+        "exc": "reverse_bits requires i >= 0 and n >= 0, got i=-1, n=2"
+      },
+      "empty_state_index": {
+        "status": "ok",
+        "le": 0,
+        "be": 0
+      },
+      "reproduced": false,
+      "defect_count": 0
+    },
+    "D2": {
+      "singleton_preserved": true,
+      "input_shape": [
+        2,
+        1,
+        2,
+        3
+      ],
+      "output_shape": [
+        2,
+        1,
+        2,
+        3
+      ],
+      "sbn_roundtrip_max_err": 1.1102230246251565e-16,
+      "cond_dep_roundtrip_max_err": 0.25,
+      "reproduced": false
+    },
+    "D3": {
+      "validate_prob_1_plus_9e_6": "rejected: Invalid TPM: probabilities must sum to 1.",
+      "is_sbs_on_3x3": false,
+      "num_units_on_3x3": 3,
+      "validate_3x3": "ValueError: Invalid shape for 2-D TPM: (3, 3) (must be (2^N, N) SBN or (2^N, 2^N) SBS).",
+      "reproduced": false
+    },
+    "D4": {
+      "default_precision": 13,
+      "drift_5e_9_at_prec12": "rejected",
+      "drift_5e_8_at_prec6": "accepted",
+      "singleton_ci": "ok",
+      "reproduced": false
+    },
+    "D5": {
+      "marginalize_empty": {
+        "status": "ok",
+        "shape": [
+          2,
+          2,
+          2
+        ]
+      },
+      "condition_2d_sbn": {
+        "status": "ok",
+        "shape": [
+          2,
+          1,
+          2
+        ]
+      },
+      "condition_negative_state": {
+        "status": "rejected",
+        "exc": "Condition state for node 0 must be 0 or 1, got -1"
+      },
+      "expand_2d_sbn": {
+        "status": "ok",
+        "shape": [
+          2,
+          2,
+          2
+        ]
+      },
+      "reproduced": false
+    },
+    "D6": {
+      "np_copy": {
+        "status": "ok",
+        "type": "ExplicitTPM",
+        "preserves_type": true
+      },
+      "copy_preserves_type": true,
+      "deepcopy_preserves_type": true,
+      "np_copy_preserves_type": true,
+      "ufunc_preserves_type": true,
+      "copy_type": "ExplicitTPM",
+      "deepcopy_type": "ExplicitTPM",
+      "np_array_copy_kwarg": {
+        "status": "ok",
+        "shape": [
+          2,
+          2,
+          2
+        ]
+      },
+      "phantom_edges_1e_16": 0,
+      "reproduced": false
+    },
+    "D7": {
+      "bidirectional_flip": {
+        "status": "raised_ValueError",
+        "exc": "Cannot flip direction BIDIRECTIONAL; expected CAUSE or EFFECT."
+      },
+      "format_specs": {
+        "status": "ok",
+        "d": "0",
+        "s": "   CAUSE"
+      },
+      "bidirectional_order": "raised_ValueError: `direction` must be one of `Direction.{CAUSE, EFFECT}`; got <enum 'Direction'> `BIDIRECTIONAL`",
+      "jsonify_roundtrip_ok": true,
+      "jsonify_payload": "{\"direction\":\"CAUSE\",\"__class__\":\"Direction\",\"__version__\":\"1.2.1.dev1470+gb78d0e342\",\"__id__\":0}",
+      "int_hash_collision": true,
+      "reproduced": false
+    },
+    "D8": {
+      "list_arraylike": {
+        "subadjacency": "ok",
+        "apply_boundary_conditions_to_cm": "ok",
+        "get_inputs_from_cm": "ok",
+        "get_outputs_from_cm": "ok",
+        "causally_significant_nodes": "ok"
+      },
+      "rect_get_outputs": {
+        "status": "ok",
+        "returned": [
+          1,
+          2
+        ]
+      },
+      "reproduced": false
+    },
+    "D9": {
+      "block_cm_1x2_ones": false,
+      "block_cm_2x1_ones": false,
+      "block_cm_1x1_one": false,
+      "block_cm_float_stochastic_2x2": false,
+      "is_strong_empty_0x0": false,
+      "is_weak_empty_0x0": false,
+      "causally_sig_signed": [
+        0,
+        1
+      ],
+      "is_full_signed": true,
+      "reproduced": false
+    },
+    "D10": {
+      "neg0_eq_pos0": true,
+      "neg0_hash_eq_pos0_hash": true,
+      "shape_collision_2x2_vs_4": false,
+      "dtype_collision_f64_vs_i32": false,
+      "x_tiny": 1e-14,
+      "is_positive_xtiny": false,
+      "is_nonpositive_xtiny": true,
+      "pos_nonpos_complementary": true,
+      "combs_r0_shape": [
+        1,
+        0
+      ],
+      "combs_r0_dtype": "int64",
+      "comb_indices_k0": {
+        "status": "ok",
+        "shape": [
+          1,
+          0
+        ]
+      },
+      "all_states_0": [],
+      "reproduced": false
+    },
+    "D11": {
+      "powerset_reverse_first": [
+        1,
+        2,
+        3
+      ],
+      "powerset_reverse_preserves_order": true,
+      "powerset_neg_min_size": "raised_ValueError: min_size must be non-negative, got -1",
+      "all_same_list": {
+        "status": "ok",
+        "returned": true
+      },
+      "all_maxima_list": {
+        "status": "ok",
+        "returned": [
+          3,
+          3
+        ]
+      },
+      "reproduced": false
+    }
+  }
+}

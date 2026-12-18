@@ -1,0 +1,12 @@
+defect_id,module,reproduced_unpatched,fixed_in_memory,restored_on_exit
+D1,pyphi/convert.py,True,True,True
+D2,pyphi/convert.py,True,True,True
+D3,pyphi/tpm.py,True,True,True
+D4,pyphi/tpm.py,True,True,True
+D5,pyphi/tpm.py,True,True,True
+D6,pyphi/tpm.py + data_structures/array_like.py,True,True,True
+D7,pyphi/direction.py,True,True,True
+D8,pyphi/connectivity.py,True,True,True
+D9,pyphi/connectivity.py,True,True,True
+D10,pyphi/utils.py,True,True,True
+D11,pyphi/utils.py,True,True,True
