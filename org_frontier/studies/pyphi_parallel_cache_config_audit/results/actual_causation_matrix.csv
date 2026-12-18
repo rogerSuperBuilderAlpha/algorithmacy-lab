@@ -1,0 +1,19 @@
+network,entry_point,ok,result_type,error
+n2_xor,find_actual_cause,True,CausalLink,
+n2_xor,find_actual_effect,True,CausalLink,
+n2_xor,directed_account_CAUSE,False,,IndexError: invalid index to scalar variable.
+n2_xor,directed_account_EFFECT,False,,IndexError: invalid index to scalar variable.
+n2_xor,account,False,,IndexError: invalid index to scalar variable.
+n2_xor,sia,False,,IndexError: invalid index to scalar variable.
+n3_xor,find_actual_cause,True,CausalLink,
+n3_xor,find_actual_effect,True,CausalLink,
+n3_xor,directed_account_CAUSE,False,,IndexError: invalid index to scalar variable.
+n3_xor,directed_account_EFFECT,False,,IndexError: invalid index to scalar variable.
+n3_xor,account,False,,IndexError: invalid index to scalar variable.
+n3_xor,sia,False,,IndexError: invalid index to scalar variable.
+n3_maj,find_actual_cause,True,CausalLink,
+n3_maj,find_actual_effect,True,CausalLink,
+n3_maj,directed_account_CAUSE,False,,IndexError: invalid index to scalar variable.
+n3_maj,directed_account_EFFECT,False,,IndexError: invalid index to scalar variable.
+n3_maj,account,False,,IndexError: invalid index to scalar variable.
+n3_maj,sia,False,,IndexError: invalid index to scalar variable.

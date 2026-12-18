@@ -1,0 +1,4 @@
+n,n_states,workers,t_seq_s,t_par_s,overhead_ratio,max_phi_diff,partitions_equal
+2,4,2,0.0686,0.6016,8.766,0.0,True
+3,8,2,0.2552,1.3522,5.298,0.0,True
+4,8,2,1.4185,2.0451,1.442,0.0,True
