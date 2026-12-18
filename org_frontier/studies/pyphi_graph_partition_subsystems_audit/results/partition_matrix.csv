@@ -1,0 +1,55 @@
+probe,module,expected,observed,passed
+cut_matrices_symmetric_n2,pyphi/partition.py,0 asymmetric matrices,0/1 asymmetric,True
+cut_matrices_symmetric_n3,pyphi/partition.py,0 asymmetric matrices,0/7 asymmetric,True
+cut_matrices_symmetric_n4,pyphi/partition.py,0 asymmetric matrices,32/63 asymmetric,False
+cut_matrices_symmetric_n5,pyphi/partition.py,0 asymmetric matrices,992/1023 asymmetric,False
+k_partitions_n0_k0,pyphi/partition.py,"count=0, has_empty=False","count=0, has_empty=False",True
+k_partitions_n0_k1,pyphi/partition.py,"count=0, has_empty=False","count=0, has_empty=False",True
+k_partitions_n0_k2,pyphi/partition.py,"count=0, has_empty=False","count=0, has_empty=False",True
+k_partitions_n0_k3,pyphi/partition.py,"count=0, has_empty=False","count=0, has_empty=False",True
+k_partitions_n0_k4,pyphi/partition.py,"count=0, has_empty=False","count=0, has_empty=False",True
+k_partitions_n0_k5,pyphi/partition.py,"count=0, has_empty=False","count=0, has_empty=False",True
+k_partitions_n0_k6,pyphi/partition.py,"count=0, has_empty=False","count=0, has_empty=False",True
+k_partitions_n1_k0,pyphi/partition.py,"count=0, has_empty=False","count=0, has_empty=False",True
+k_partitions_n1_k1,pyphi/partition.py,"count=1, has_empty=False","count=1, has_empty=False",True
+k_partitions_n1_k2,pyphi/partition.py,"count=0, has_empty=False","count=1, has_empty=True",False
+k_partitions_n1_k3,pyphi/partition.py,"count=0, has_empty=False","count=1, has_empty=True",False
+k_partitions_n1_k4,pyphi/partition.py,"count=0, has_empty=False","count=1, has_empty=True",False
+k_partitions_n1_k5,pyphi/partition.py,"count=0, has_empty=False",EXC IndexError: list assignment index out of range,False
+k_partitions_n1_k6,pyphi/partition.py,"count=0, has_empty=False",EXC IndexError: list assignment index out of range,False
+k_partitions_n2_k0,pyphi/partition.py,"count=0, has_empty=False","count=0, has_empty=False",True
+k_partitions_n2_k1,pyphi/partition.py,"count=1, has_empty=False","count=1, has_empty=False",True
+k_partitions_n2_k2,pyphi/partition.py,"count=1, has_empty=False","count=1, has_empty=False",True
+k_partitions_n2_k3,pyphi/partition.py,"count=0, has_empty=False","count=1, has_empty=True",False
+k_partitions_n2_k4,pyphi/partition.py,"count=0, has_empty=False","count=1, has_empty=True",False
+k_partitions_n2_k5,pyphi/partition.py,"count=0, has_empty=False","count=1, has_empty=True",False
+k_partitions_n2_k6,pyphi/partition.py,"count=0, has_empty=False","count=1, has_empty=True",False
+k_partitions_n3_k0,pyphi/partition.py,"count=0, has_empty=False","count=0, has_empty=False",True
+k_partitions_n3_k1,pyphi/partition.py,"count=1, has_empty=False","count=1, has_empty=False",True
+k_partitions_n3_k2,pyphi/partition.py,"count=3, has_empty=False","count=3, has_empty=False",True
+k_partitions_n3_k3,pyphi/partition.py,"count=1, has_empty=False","count=1, has_empty=False",True
+k_partitions_n3_k4,pyphi/partition.py,"count=0, has_empty=False","count=1, has_empty=True",False
+k_partitions_n3_k5,pyphi/partition.py,"count=0, has_empty=False","count=1, has_empty=True",False
+k_partitions_n3_k6,pyphi/partition.py,"count=0, has_empty=False","count=1, has_empty=True",False
+k_partitions_n4_k0,pyphi/partition.py,"count=0, has_empty=False","count=0, has_empty=False",True
+k_partitions_n4_k1,pyphi/partition.py,"count=1, has_empty=False","count=1, has_empty=False",True
+k_partitions_n4_k2,pyphi/partition.py,"count=7, has_empty=False","count=7, has_empty=False",True
+k_partitions_n4_k3,pyphi/partition.py,"count=6, has_empty=False","count=6, has_empty=False",True
+k_partitions_n4_k4,pyphi/partition.py,"count=1, has_empty=False","count=1, has_empty=False",True
+k_partitions_n4_k5,pyphi/partition.py,"count=0, has_empty=False","count=1, has_empty=True",False
+k_partitions_n4_k6,pyphi/partition.py,"count=0, has_empty=False","count=1, has_empty=True",False
+directed_bipartition_of_one_n0,pyphi/partition.py,unique==total (0),"total=0, unique=0",True
+directed_bipartition_of_one_n1,pyphi/partition.py,unique==total (2),"total=2, unique=2",True
+directed_bipartition_of_one_n2,pyphi/partition.py,unique==total (2),"total=4, unique=2",False
+directed_bipartition_of_one_n3,pyphi/partition.py,unique==total (6),"total=6, unique=6",True
+directed_bipartition_of_one_n4,pyphi/partition.py,unique==total (8),"total=8, unique=8",True
+directed_bipartition_of_one_n5,pyphi/partition.py,unique==total (10),"total=10, unique=10",True
+complete_partition_m0_p0,pyphi/partition.py,CompletePartition without StopIteration,EXC StopIteration: ,False
+complete_partition_m1_p0,pyphi/partition.py,CompletePartition without StopIteration,EXC StopIteration: ,False
+complete_partition_m0_p1,pyphi/partition.py,CompletePartition without StopIteration,EXC StopIteration: ,False
+complete_partition_m1_p1,pyphi/partition.py,CompletePartition without StopIteration,OK len=2,True
+complete_partition_m2_p2,pyphi/partition.py,CompletePartition without StopIteration,OK len=2,True
+bipartition_indices_mutable_cache_alias,pyphi/partition.py,immutable or fresh copy,same mutable list object: True,False
+general_partition_count_n1,pyphi/partition.py,1,1,True
+general_partition_count_n2,pyphi/partition.py,4,4,True
+general_partition_count_n3,pyphi/partition.py,64,64,True

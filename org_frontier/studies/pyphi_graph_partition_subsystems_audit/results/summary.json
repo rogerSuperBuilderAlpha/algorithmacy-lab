@@ -1,0 +1,212 @@
+{
+  "study": "pyphi_graph_partition_subsystems_audit",
+  "mode": "full",
+  "elapsed_s": 1.028,
+  "pyphi_file_count": 77,
+  "graphillion_stub_disclosed": true,
+  "controls": {
+    "C1_sha256_77_files_unchanged": true,
+    "C2_baseline_sia_deterministic": true,
+    "C2_max_delta_phi": 0.0,
+    "C2_sia_calls_per_pass": 12,
+    "C3_clean_teardown": true,
+    "C3_mismatches": []
+  },
+  "verdicts": {
+    "H1": "SUPPORTED",
+    "H2": "SUPPORTED",
+    "H3": "SUPPORTED",
+    "H4": "SUPPORTED",
+    "H5": "SUPPORTED",
+    "H6": "SUPPORTED"
+  },
+  "probe_counts": {
+    "partition": 54,
+    "subsystem": 28,
+    "connectivity": 21,
+    "labels_direction_registry": 16,
+    "patches": 9,
+    "total_probes": 128,
+    "total_exact_sia_calls": 36
+  },
+  "pillars": {
+    "partition": {
+      "symmetric_cut_matrices": {
+        "n2": {
+          "total": 1,
+          "asymmetric": 0,
+          "asymmetric_frac": 0.0
+        },
+        "n3": {
+          "total": 7,
+          "asymmetric": 0,
+          "asymmetric_frac": 0.0
+        },
+        "n4": {
+          "total": 63,
+          "asymmetric": 32,
+          "asymmetric_frac": 0.507937
+        },
+        "n5": {
+          "total": 1023,
+          "asymmetric": 992,
+          "asymmetric_frac": 0.969697
+        }
+      },
+      "k_partitions_total": 35,
+      "k_partitions_violations": 14,
+      "k_partitions_violation_examples": [
+        {
+          "n": 1,
+          "k": 2,
+          "expected": 0,
+          "observed": "count=1, has_empty=True"
+        },
+        {
+          "n": 1,
+          "k": 3,
+          "expected": 0,
+          "observed": "count=1, has_empty=True"
+        },
+        {
+          "n": 1,
+          "k": 4,
+          "expected": 0,
+          "observed": "count=1, has_empty=True"
+        },
+        {
+          "n": 1,
+          "k": 5,
+          "expected": 0,
+          "observed": "EXC IndexError: list assignment index out of range"
+        },
+        {
+          "n": 1,
+          "k": 6,
+          "expected": 0,
+          "observed": "EXC IndexError: list assignment index out of range"
+        },
+        {
+          "n": 2,
+          "k": 3,
+          "expected": 0,
+          "observed": "count=1, has_empty=True"
+        }
+      ],
+      "directed_bipartition_of_one": {
+        "n0": {
+          "total": 0,
+          "unique": 0,
+          "duplicates": 0
+        },
+        "n1": {
+          "total": 2,
+          "unique": 2,
+          "duplicates": 0
+        },
+        "n2": {
+          "total": 4,
+          "unique": 2,
+          "duplicates": 2
+        },
+        "n3": {
+          "total": 6,
+          "unique": 6,
+          "duplicates": 0
+        },
+        "n4": {
+          "total": 8,
+          "unique": 8,
+          "duplicates": 0
+        },
+        "n5": {
+          "total": 10,
+          "unique": 10,
+          "duplicates": 0
+        }
+      },
+      "complete_partition_crashes": 3,
+      "bipartition_indices_mutable_alias": true
+    },
+    "subsystem": {
+      "empty_mech_shape_checks": 22,
+      "empty_mech_shape_mismatches": 20,
+      "partitioned_repertoire_pr_shape": [
+        2,
+        1,
+        2
+      ],
+      "partitioned_repertoire_ur_shape": [
+        2,
+        2,
+        1
+      ],
+      "partitioned_repertoire_broadcast_diff_shape": [
+        2,
+        2,
+        2
+      ],
+      "int_generator_node_indices": [
+        1
+      ],
+      "str_generator_node_indices": [],
+      "clear_caches_fwd_before": [
+        0,
+        1
+      ],
+      "clear_caches_fwd_after": [
+        0,
+        1
+      ],
+      "cache_info_keys": [
+        "single_node_repertoire",
+        "repertoire"
+      ],
+      "order_antisymmetry_violated": true
+    },
+    "connectivity": {
+      "block_cm_cases": 12,
+      "block_cm_false_positives": 5,
+      "block_cm_false_negatives": 0,
+      "arraylike_list_crashes": 6,
+      "is_full_return_type": "numpy.bool",
+      "is_full_native_bool": false,
+      "causally_significant_nodes_elem_types": [
+        "int64",
+        "int64"
+      ],
+      "is_strong_0x0": true,
+      "is_weak_0x0": true
+    },
+    "labels_direction_registry": {
+      "coerce_to_labels_None": [
+        0,
+        1,
+        2
+      ],
+      "label_string_None_crashed": true,
+      "np_integer_coercion_failures": 4,
+      "generator_results": {
+        "c2i_int": [
+          1
+        ],
+        "c2i_str": [],
+        "c2l_int": [],
+        "c2l_str": [
+          "B"
+        ]
+      },
+      "duplicate_node_indices_accepted": true,
+      "bidirectional_flip_observed": "returned CAUSE (flip().flip()=EFFECT, involution=False)",
+      "registry_silent_overwrite": true
+    },
+    "patches": {
+      "patches_total": 9,
+      "patches_verified": 9,
+      "patches_clean_teardown": 9,
+      "baseline_sia_max_delta_phi_under_all_patches": 0.0,
+      "baseline_sia_partition_exact_match": true,
+      "all_patches_passed": true
+    }
+  }
+}
