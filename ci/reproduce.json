@@ -16600,6 +16600,21 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/pyphi_state_space_cache_benchmark/FINDINGS.md"
+    },
+    {
+      "name": "shadow-work-informal-channels-n4-quick",
+      "cmd": "python -m org_frontier.studies.shadow_work_informal_channels_n4.study --quick --jobs 2",
+      "expect": [
+        "GRID: 39 cells (6864 exact IIT-4.0 sia calls), quick=True",
+        "C1 beta=0 formal-only boundary: PASS (whole_zero=96/96, B_in_top=0, formal_pos=6/6)",
+        "C2 beta=1 shadow-only boundary: PASS (whole_zero=96/96, P_in_top=0, shadow_pos=6/6)",
+        "C3 W1<->W2 positive-Phi symmetry: PASS",
+        "C4 P<->B beta=0.5 positive-Phi symmetry: PASS",
+        "TALLY: H1 R, H2 R, H3 R, H4 R, H5 S, H6 S",
+        "PYPHI_AUDIT: beta05_pb_ties=4, silent_drops=4, relabel_flips=4, neg_cells=35/39, neg_evals=651, worst_neg=-1.034606, w_neg_breaks=486, pb_neg_breaks=28, sys_tie_frac=0.2021"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/shadow_work_informal_channels_n4/FINDINGS.md"
     }
   ]
 }
