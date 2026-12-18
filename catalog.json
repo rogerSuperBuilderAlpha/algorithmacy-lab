@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -12148,6 +12148,15 @@
     "python org_frontier/studies/hybrid_ff_recurrent_seam/analyze_hybrid_seam.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "iit3_vs_iit4_stochastic_mc",
+   "title": "IIT 3.0 vs IIT 4.0 Major-Complex & Non-Binding Disagreements Under Execution Noise",
+   "finding": "Follow-up to `org_frontier/studies/iit3_vs_iit4_4096` (PR #1571). Pre-registered hypotheses were locked in `hypotheses.md` (commit `a7750227`) before any study script was written or executed",
+   "path": "org_frontier/studies/iit3_vs_iit4_stochastic_mc",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
