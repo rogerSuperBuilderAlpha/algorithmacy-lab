@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -10317,6 +10317,15 @@
     "python org_frontier/studies/discriminant_scale_blur/analyze_blur.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "disintermediation_bypass_threshold",
+   "title": "Disintermediation Bypass Threshold",
+   "finding": "1. **Moderate peer bypass amplifies parity-platform whole-system Φ before expelling the platform (refuting H2):**",
+   "path": "org_frontier/studies/disintermediation_bypass_threshold",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
