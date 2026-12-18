@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14397,6 +14397,15 @@
     "python org_frontier/studies/proxy_replication/analyze.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi_macro_coarse_graining_audit",
+   "title": "pyphi macro coarse graining audit",
+   "finding": "Testing all 5 high-level `pyphi.macro` entry points on canonical `n = 3` and `n = 4` networks reproduced **4/5 failures**:",
+   "path": "org_frontier/studies/pyphi_macro_coarse_graining_audit",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
