@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9457,6 +9457,15 @@
     "python org_frontier/studies/ai_fidelity_displace/analyze_fidelity.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ai_tutor_student_teacher_curriculum_n4",
+   "title": "ai tutor student teacher curriculum n4",
+   "finding": "Main-grid tie states: 102 of 1,079 positive states",
+   "path": "org_frontier/studies/ai_tutor_student_teacher_curriculum_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
