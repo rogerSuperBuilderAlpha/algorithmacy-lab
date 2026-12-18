@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -15200,6 +15200,17 @@
    "path": "org_frontier/studies/state_pattern_shapes",
    "reproduce": [
     "python org_frontier/studies/state_pattern_shapes/score.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "stateful_mediator_memory_sweep",
+   "title": "stateful_mediator_memory_sweep",
+   "finding": "Adding an explicit 1-bit memory register (`n = 4`) to a 2-party + 1-platform strict star (`B0`, `n = 3`) produces three crisp structural laws:",
+   "path": "org_frontier/studies/stateful_mediator_memory_sweep",
+   "reproduce": [
+    "python -m org_frontier.studies.stateful_mediator_memory_sweep.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
