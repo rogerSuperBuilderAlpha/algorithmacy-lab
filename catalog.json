@@ -9475,8 +9475,10 @@
    "title": "Algorithmic Herding vs. Personalization in a 4-Node Recommender System (`algorithmic_herding_feedback_n4`)",
    "finding": "We tested whether a 4-node recommender-mediated social system `{U1, U2, R, C}` (two users, a recommender `R`, and a shared popularity/trend feed `C`) exhibits a mixed-curation sweet spot between pure personalization (`p → 1, h → 0`) and extreme herding (`h → 1`), and whether exploration noise `ε ∈ {0.0, 0.05, 0.15, 0.30}` rescues or degrades whole-system integration",
    "path": "org_frontier/studies/algorithmic_herding_feedback_n4",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/algorithmic_herding_feedback_n4/study.py --quick --jobs 2 --no-write"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
