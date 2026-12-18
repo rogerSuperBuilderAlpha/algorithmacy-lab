@@ -548,3 +548,4 @@ every number in it.
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
 The noisy-majorities post reached main in #913 (contrib copy in #911).
+| 2026-12-17 | [Goodhart's Law creates an "integrated mirage": metric gaming inflates causal integration even as the real outcome dies](2026-12-17-goodhart-metric-gaming-mirage.md) | [`org_frontier/studies/adversarial_gaming_goodhart_n4/`](../../org_frontier/studies/adversarial_gaming_goodhart_n4/) |
