@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9466,6 +9466,17 @@
    "path": "org_frontier/studies/algo_transparency",
    "reproduce": [
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_wildfire_evacuation_routing_n4",
+   "title": "algorithmic wildfire evacuation routing n4",
+   "finding": "At `eps = 0.0`, PyPhi's reachability validator excludes unreachable states (4–16 reachable states per corner):",
+   "path": "org_frontier/studies/algorithmic_wildfire_evacuation_routing_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_wildfire_evacuation_routing_n4.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
