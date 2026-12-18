@@ -1,0 +1,169 @@
+{
+  "pyphi_pinned_commit": "b78d0e342",
+  "reproduced_count": 8,
+  "total_checks": 9,
+  "issues": [
+    {
+      "id": "PYPHI-WEL-01",
+      "title": "new_big_phi.sia() returns negative phi values on valid non-degenerate subsystems",
+      "severity": "medium",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:297",
+      "metrics": {
+        "negative_sia_calls_in_grid": 5199,
+        "min_raw_phi": -1.5045597184803405,
+        "worst_cell": {
+          "rule": "AND",
+          "d": 0.25,
+          "h": 1.0,
+          "eps": 0.05
+        }
+      },
+      "minimal_reproducer": "build_tpm_and_cm(d=0.25, h=1.0, rule='AND', eps=0.05); new_big_phi.sia(Subsystem(net, state, subset)).phi < 0"
+    },
+    {
+      "id": "PYPHI-WEL-02",
+      "title": "Default PRECISION=6 induces measurable Phi drift and/or sign flips vs PRECISION=13",
+      "severity": "low",
+      "reproduced": false,
+      "location": "unknown",
+      "metrics": {
+        "states_checked": 96,
+        "max_abs_drift": 0.0,
+        "sign_flips": 0,
+        "worst_example": null
+      },
+      "minimal_reproducer": "Compare new_big_phi.sia(Subsystem(net, st)).phi under config.PRECISION=6 vs config.PRECISION=13 on (rule, d, h, eps=0.05)"
+    },
+    {
+      "id": "PYPHI-WEL-03",
+      "title": "Network(..., cm=None) defaults to fully-connected CM instead of inferring causal support, causing major slowdown",
+      "severity": "high",
+      "reproduced": true,
+      "location": "pyphi/network.py:58",
+      "metrics": {
+        "explicit_cm_edges": 8,
+        "cm_none_edges": 16,
+        "t_explicit_s": 0.00501,
+        "t_cm_none_s": 0.10132,
+        "slowdown_ratio": 20.211,
+        "max_abs_phi_drift": 0.0
+      },
+      "minimal_reproducer": "tpm, cm = build_tpm_and_cm(1.0, 0.0, 'XOR', 0.05); Network(tpm, cm=None).cm.sum() == 16 vs exact causal support 8"
+    },
+    {
+      "id": "PYPHI-WEL-04",
+      "title": "Ghost edges in connectivity matrix trigger severe partition-evaluation slowdown without changing TPM",
+      "severity": "medium",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:297",
+      "metrics": {
+        "exact_cm_edges": 8,
+        "ghost_cm_edges": 16,
+        "t_exact_s": 0.00593,
+        "t_ghost_s": 0.09149,
+        "slowdown_ratio": 15.432
+      },
+      "minimal_reproducer": "tpm, cm = build_tpm_and_cm(1.0, 0.0, 'MAJ', 0.05); compare sia() wall time with exact cm (8 edges) vs np.ones((4,4))"
+    },
+    {
+      "id": "PYPHI-WEL-05",
+      "title": "new_big_phi.maximal_complex() returns 1-node singletons and exhibits node-order tie-breaking bias under relabeling",
+      "severity": "high",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:578",
+      "metrics": {
+        "states_checked": 64,
+        "singleton_wins": 31,
+        "relabel_winner_flips": 2,
+        "singleton_example": {
+          "rule": "MAJ",
+          "d": 1.0,
+          "h": 0.0,
+          "state": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "singleton_node": [
+            "E"
+          ],
+          "phi": 0.2554822016553191
+        },
+        "relabel_flip_example": {
+          "rule": "MAJ",
+          "d": 1.0,
+          "h": 0.0,
+          "state": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "orig_winner": [
+            "B"
+          ],
+          "orig_phi": 0.08716671560834517,
+          "perm_winner": [
+            "W"
+          ],
+          "perm_phi": 0.08716671560834534
+        }
+      },
+      "minimal_reproducer": "Compare new_big_phi.maximal_complex(net, st) against permuted node order (E, C, B, W) on (MAJ, d=1.0, h=0.0, eps=0.05)"
+    },
+    {
+      "id": "PYPHI-WEL-06",
+      "title": "state_by_node2state_by_state -> state_by_state2state_by_node round-trip drift causes infer_cm() to inject false edges",
+      "severity": "high",
+      "reproduced": true,
+      "location": "pyphi/convert.py:218 & pyphi/tpm.py:478",
+      "metrics": {
+        "networks_checked": 75,
+        "max_roundtrip_drift": 2.220446049250313e-16,
+        "networks_with_mutated_cm": 45,
+        "total_false_edges_injected": 122
+      },
+      "minimal_reproducer": "tpm, _ = build_tpm_and_cm(1.0, 0.0, 'XOR', 0.05); sbn_rt = convert.state_by_state2state_by_node(convert.state_by_node2state_by_state(tpm)); ExplicitTPM(...).infer_cm()(sbn_rt) != ExplicitTPM(...).infer_cm()(tpm)"
+    },
+    {
+      "id": "PYPHI-WEL-07",
+      "title": "ExplicitTPM(2d_sbn).conditionally_independent() raises ValueError instead of accepting 2D state-by-node TPMs",
+      "severity": "medium",
+      "reproduced": true,
+      "location": "pyphi/tpm.py:329",
+      "metrics": {
+        "error": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) ",
+        "tpm_shape": [
+          16,
+          4
+        ]
+      },
+      "minimal_reproducer": "tpm, _ = build_tpm_and_cm(0.5, 0.5, 'XOR', 0.05); pyphi.tpm.ExplicitTPM(tpm).conditionally_independent()"
+    },
+    {
+      "id": "PYPHI-WEL-08",
+      "title": "StateUnreachableError doubles its error message after pickle round-trip (affecting multiprocessing workers)",
+      "severity": "low",
+      "reproduced": true,
+      "location": "pyphi/exceptions.py:13",
+      "metrics": {
+        "msg_before": "The state (0, 0, 0, 0) cannot be reached in the given TPM.",
+        "msg_after": "The state The state (0, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM."
+      },
+      "minimal_reproducer": "e = pyphi.exceptions.StateUnreachableError((0,0,0,0)); str(pickle.loads(pickle.dumps(e))) != str(e)"
+    },
+    {
+      "id": "PYPHI-WEL-09",
+      "title": "NullPhiStructure returned by maximal_complex() lacks .node_indices, breaking duck-typing with SystemIrreducibilityAnalysis",
+      "severity": "medium",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:519",
+      "metrics": {
+        "error": "AttributeError: 'NullPhiStructure' object has no attribute 'node_indices'"
+      },
+      "minimal_reproducer": "pyphi.new_big_phi.NullPhiStructure().node_indices  # raises AttributeError"
+    }
+  ]
+}
