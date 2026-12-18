@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9787,6 +9787,15 @@
     "python org_frontier/studies/cause_subset_cuts/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "central_bank_cbdc_programmable_money_n4",
+   "title": "central bank cbdc programmable money n4",
+   "finding": "Study: `org_frontier/studies/central_bank_cbdc_programmable_money_n4/`. Pre-registration: `hypotheses.md` (Commit 1 on `study/dec18-cbdc-programmable-n4`, pushed before any run)",
+   "path": "org_frontier/studies/central_bank_cbdc_programmable_money_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
