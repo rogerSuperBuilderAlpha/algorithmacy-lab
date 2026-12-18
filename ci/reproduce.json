@@ -17589,6 +17589,20 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/asymmetric_noise_channel_triad_n4/FINDINGS.md"
+    },
+    {
+      "name": "delegated-proxy-chain-n5-quick",
+      "cmd": "python -m org_frontier.studies.delegated_proxy_chain_n5.study --quick --jobs 2",
+      "expect": [
+        "C1 open-chain & eps=0.50 null max_phi == 0.0: PASS",
+        "C3 analytic CM exact match (5/5) & PyPhi immutability (77 files): PASS",
+        "loop (1.0,0.0,XOR,0.05) [stride 4]: mean_phi5=0.450503, mean_win_phi=0.450503, unique_5node=4/8",
+        "bypass (0.0,1.0,XOR,0.05) [stride 4]: mean_win_phi=0.461721, unique_PA2=4/8, M_incl=0.00%, A1_incl=0.00%",
+        "bypass+audit (1.0,1.0,XOR,0.05) [stride 4]: mean_win_phi=1.587858, unique_PA2O=8/8, M_incl=0.00%, A1_incl=0.00%",
+        "QUICK RUN COMPLETE"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/delegated_proxy_chain_n5/FINDINGS.md"
     }
   ]
 }
