@@ -1,0 +1,179 @@
+{
+  "reproduced_count": 9,
+  "total_probes": 10,
+  "defects": [
+    {
+      "id": "PYPHI-01",
+      "name": "Negative raw sia.phi values in exact IIT 4.0",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:297",
+      "details": {
+        "neg_raw_calls": 1539,
+        "total_sia_calls": 20592,
+        "min_raw_phi": -4.51940504268836,
+        "example": {
+          "g": 1.0,
+          "r": 1.0,
+          "rule": "AND",
+          "eps": 0.01,
+          "reversed": false,
+          "subset": "PAT",
+          "state": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "raw_phi": -4.51940504268836
+        }
+      }
+    },
+    {
+      "id": "PYPHI-02",
+      "name": "Node-relabeling (permutation) asymmetry in sia.phi",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:297",
+      "details": {
+        "checked_pairs": 2112,
+        "raw_asym_count": 124,
+        "max_raw_diff": 1.7335736764696528,
+        "clamped_asym_count": 14,
+        "max_clamped_diff": 0.8789012443249169,
+        "worst_clamped_example": {
+          "g": 1.0,
+          "r": 0.0,
+          "rule": "MAJ",
+          "orig_subset": "UP",
+          "rev_subset": "PU",
+          "state": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "orig_clamped": 0.8789012443249169,
+          "rev_clamped": 0.0,
+          "diff": 0.8789012443249169
+        },
+        "worst_raw_example": {
+          "g": 1.0,
+          "r": 1.0,
+          "rule": "AND",
+          "orig_subset": "PAT",
+          "rev_subset": "TAP",
+          "state": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "orig_raw": -1.7335736764696528,
+          "rev_raw": 0.0,
+          "diff": 1.7335736764696528
+        }
+      }
+    },
+    {
+      "id": "PYPHI-03",
+      "name": "pyphi.tpm.infer_cm() round-trip edge mutations on noisy/mixture TPMs",
+      "reproduced": false,
+      "location": "pyphi/tpm.py:478",
+      "details": {
+        "mutated_networks": 0,
+        "total_main_networks": 45,
+        "total_edge_mismatches": 0
+      }
+    },
+    {
+      "id": "PYPHI-04",
+      "name": "Network(tpm, cm=None) defaults to complete CM causing slowdown and phi drift",
+      "reproduced": true,
+      "location": "pyphi/network.py:58",
+      "details": {
+        "probe_cell": {
+          "g": 1.0,
+          "r": 0.0,
+          "rule": "MAJ",
+          "eps": 0.05
+        },
+        "time_explicit_cm_s": 0.02743138000369072,
+        "time_cm_none_s": 0.8683390870282892,
+        "slowdown_factor": 31.65495454153089,
+        "max_raw_phi_drift": 1.1118123415359855
+      }
+    },
+    {
+      "id": "PYPHI-05",
+      "name": "1e-9 floating-point ghost edge triggers full infer_cm() edge creation and sia() slowdown",
+      "reproduced": true,
+      "location": "pyphi/tpm.py:478",
+      "details": {
+        "added_ghost_edges": 3,
+        "time_clean_s": 0.02743138000369072,
+        "time_ghost_s": 1.0673763120139483,
+        "ghost_slowdown_factor": 38.910777068829184
+      }
+    },
+    {
+      "id": "PYPHI-06",
+      "name": "maximal_complex() returns 1-node singletons, flips under relabeling, and exposes NullPhiStructure AttributeError",
+      "reproduced": true,
+      "location": "pyphi/new_big_phi/__init__.py:578",
+      "details": {
+        "states_checked": 48,
+        "singletons": 19,
+        "null_phi_structures": 13,
+        "null_node_indices_attribute_error": true,
+        "relabeling_flips": 8
+      }
+    },
+    {
+      "id": "PYPHI-07",
+      "name": "StateUnreachableError doubles error message on pickle/unpickle in multiprocessing",
+      "reproduced": true,
+      "location": "pyphi/exceptions.py:13",
+      "details": {
+        "live_unreachable_events": 1265,
+        "pickle_doubled_events": 1265
+      }
+    },
+    {
+      "id": "PYPHI-08",
+      "name": "ExplicitTPM.conditionally_independent() rejects or misclassifies valid state-by-node TPM",
+      "reproduced": true,
+      "location": "pyphi/tpm.py:329",
+      "details": {
+        "sbn_result": null,
+        "sbn_error": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) ",
+        "sbs_result": true,
+        "sbs_error": null
+      }
+    },
+    {
+      "id": "PYPHI-09",
+      "name": "_cut_matrices(4, symmetric=True) emits asymmetric cut matrices",
+      "reproduced": true,
+      "location": "pyphi/partition.py:721",
+      "details": {
+        "total_cut_matrices": 63,
+        "asymmetric_cut_matrices": 32
+      }
+    },
+    {
+      "id": "PYPHI-10",
+      "name": "jsonify.dumps(sia) emits PyPhiWarning / serialization anomalies",
+      "reproduced": true,
+      "location": "pyphi/jsonify.py:186",
+      "details": {
+        "warning_count": 7,
+        "warnings_sample": [
+          "PyPhiWarning: Serializing ties in SystemIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+          "PyPhiWarning: Serializing ties in RepertoireIrreducibilityAnalysis is not currently supported; tie information will be lost.",
+          "PyPhiWarning: Serializing ties in StateSpecification is not currently supported; tie information will be lost."
+        ],
+        "error": null,
+        "json_length": 7959
+      }
+    }
+  ]
+}

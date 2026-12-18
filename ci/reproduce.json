@@ -17464,6 +17464,21 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/asymmetric_veto_escalation_triad_n4/FINDINGS.md"
+    },
+    {
+      "name": "adversarial-metric-gaming-n4-quick",
+      "cmd": "python -m org_frontier.studies.adversarial_metric_gaming_n4.study --quick --jobs 2",
+      "expect": [
+        "CELL g=0.00 r=0.00 rule=XOR phi4=0.455427 win_phi=0.455427 T_inc=100.00% u4=100.00% uUPA=0.00%",
+        "CELL g=1.00 r=0.00 rule=AND phi4=0.000000 win_phi=0.208929 T_inc=0.00% u4=0.00% uUPA=0.00%",
+        "CELL g=1.00 r=0.00 rule=XOR phi4=0.000000 win_phi=0.438635 T_inc=0.00% u4=0.00% uUPA=100.00%",
+        "CELL g=1.00 r=0.00 rule=MAJ phi4=0.000000 win_phi=0.357364 T_inc=0.00% u4=0.00% uUPA=0.00%",
+        "CELL g=1.00 r=1.00 rule=AND phi4=0.000000 win_phi=0.104464 T_inc=100.00% u4=0.00% uUPA=0.00%",
+        "CELL g=1.00 r=1.00 rule=XOR phi4=0.416703 win_phi=0.416703 T_inc=100.00% u4=100.00% uUPA=0.00%",
+        "CELL g=1.00 r=1.00 rule=MAJ phi4=0.000000 win_phi=0.447833 T_inc=42.86% u4=0.00% uUPA=0.00%"
+      ],
+      "timeout": 45,
+      "source": "org_frontier/studies/adversarial_metric_gaming_n4/FINDINGS.md"
     }
   ]
 }
