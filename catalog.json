@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -15147,6 +15147,15 @@
     "python org_frontier/studies/spare_voter_rule/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "sparse_vs_dense_clique_n4",
+   "title": "sparse vs dense clique n4",
+   "finding": "Mean clamped whole-system $\\Phi_4$ at $\\varepsilon = 0.05$ (bits), topologies ordered by edge count:",
+   "path": "org_frontier/studies/sparse_vs_dense_clique_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
