@@ -1,0 +1,118 @@
+{
+  "total_probes": 11,
+  "reproduced_count": 9,
+  "defects": {
+    "PYPHI-01_negative_raw_sia_phi": {
+      "location": "new_big_phi/__init__.py:297-413",
+      "reproduced": true,
+      "negative_count": 770,
+      "sweep_sia_calls": 11792,
+      "min_raw_phi": -4.118730797395578
+    },
+    "PYPHI-02_relabeling_asymmetry": {
+      "location": "new_big_phi/__init__.py:297-413 (root causes: subsystem.py:1039-1056 ties[0]; new_big_phi/__init__.py:369-409 shortcircuit)",
+      "reproduced": true,
+      "total_pairs": 704,
+      "raw_asym_count": 67,
+      "max_raw_asym": 0.9259960304076188,
+      "clamped_asym_count": 0,
+      "max_clamped_asym": 1.3322676295501878e-15
+    },
+    "PYPHI-03_infer_cm_mutations": {
+      "location": "tpm.py:478",
+      "reproduced": false,
+      "networks_tested": 60,
+      "mutated_networks": 0,
+      "false_edges": 0,
+      "missing_edges": 0,
+      "examples": []
+    },
+    "PYPHI-04_cm_none_slowdown_and_drift": {
+      "location": "network.py:58-75",
+      "reproduced": false,
+      "t_with_cm_s": 3.0644,
+      "t_cm_none_s": 3.5832,
+      "slowdown_x": 1.169,
+      "drift_count": 0,
+      "max_clamped_drift": 2.220446049250313e-16,
+      "evaluations": 48
+    },
+    "PYPHI-05_ghost_edge_1e9_sensitivity": {
+      "location": "tpm.py:478",
+      "reproduced": true,
+      "probes": [
+        {
+          "perturbed": [
+            0,
+            0
+          ],
+          "added_edges": 2
+        },
+        {
+          "perturbed": [
+            1,
+            1
+          ],
+          "added_edges": 1
+        },
+        {
+          "perturbed": [
+            4,
+            3
+          ],
+          "added_edges": 2
+        }
+      ]
+    },
+    "PYPHI-06_maximal_complex_defects": {
+      "location": "new_big_phi/__init__.py:578",
+      "reproduced": true,
+      "states_tested": 48,
+      "singleton_count": 0,
+      "null_phi_structure_count": 13,
+      "relabeling_flip_count": 0,
+      "flip_examples": []
+    },
+    "PYPHI-07_null_phi_structure_attr_error": {
+      "location": "new_big_phi/__init__.py:519-526",
+      "reproduced": true,
+      "null_occurrences_in_mc": 13,
+      "direct_node_indices_attr_error": true
+    },
+    "PYPHI-08_conditionally_independent_2d_sbn": {
+      "location": "tpm.py:329",
+      "reproduced": true,
+      "detail": "raised ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) "
+    },
+    "PYPHI-09_state_unreachable_pickle_doubling": {
+      "location": "exceptions.py:13-19",
+      "reproduced": true,
+      "live_unreachable_count": 568,
+      "live_pickle_doubled_count": 568,
+      "direct_pickle_len_before": 58,
+      "direct_pickle_len_after": 104
+    },
+    "PYPHI-10_cut_matrices_symmetric_asymmetry": {
+      "location": "partition.py:721",
+      "reproduced": true,
+      "total_matrices": 4095,
+      "asymmetric_count": 4032
+    },
+    "PYPHI-11_subsystem_reachability_eps0": {
+      "location": "validate.py:121-132 (called from subsystem.py:110-111)",
+      "reproduced": true,
+      "cell": [
+        "XOR",
+        "XOR",
+        1.0,
+        0.0
+      ],
+      "full_system_reachable_states": 8,
+      "flagged_with_validation": 92,
+      "flagged_on_reachable_full_states": 4,
+      "flagged_without_validation": 88,
+      "mean_winning_phi_with_validation": 0.75,
+      "mean_winning_phi_without_validation": 0.75
+    }
+  }
+}

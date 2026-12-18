@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When humans and algorithms run different rules, the algorithm takes over the core](2026-12-18-heterogeneous-rule-mismatch-n4.md) | [`org_frontier/studies/heterogeneous_rule_mismatch_n4/`](../../org_frontier/studies/heterogeneous_rule_mismatch_n4/) |
 | 2026-12-18 | [Halfway decentralization is worse than a pure hub: exact IIT 4.0 on star-to-ring coordination](2026-12-18-hub-star-vs-ring-homotopy-n4.md) | [`org_frontier/studies/hub_star_vs_ring_homotopy_n4/`](../../org_frontier/studies/hub_star_vs_ring_homotopy_n4/) |
 | 2026-12-18 | [When humans and the algorithm demand opposite thresholds, the system splits in two](2026-12-18-threshold-quorum-spectrum-n4.md) | [`org_frontier/studies/threshold_quorum_spectrum_n4/`](../../org_frontier/studies/threshold_quorum_spectrum_n4/) |
 | 2026-12-18 | [When an Adversary Spoofs the Oversight Loop: Random Noise Breaks the Core, Deterministic Lies Build a New One](2026-12-18-adversarial-channel-spoofing-n4.md) | [`org_frontier/studies/adversarial_channel_spoofing_n4/`](../../org_frontier/studies/adversarial_channel_spoofing_n4/) |
