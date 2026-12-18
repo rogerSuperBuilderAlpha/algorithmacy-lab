@@ -11292,6 +11292,15 @@
   },
   {
    "kind": "study",
+   "id": "ergodic_shifted_cycle_remainder",
+   "title": "ergodic_shifted_cycle_remainder",
+   "finding": "1. **Instrument controls & baseline replication pass cleanly (H0 SUPPORTED).** All four deterministic anchors match exact IIT-4.0 `whole_phi` (`ctrl_conjunctive_triad = 2.000000`, `ctrl_xor_triad = 0.500000`, `ctrl_pure_cycle_3 = 2.000000`, `ctrl_dyadic_chain_3 = 0.000000`)",
+   "path": "org_frontier/studies/ergodic_shifted_cycle_remainder",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "ergodic_sparse_presence",
    "title": "Does having a complex track attractor count when no-complex forms are common?",
    "finding": "forms without any major complex are common (449 of 1,500), forms that have a complex settle into",
