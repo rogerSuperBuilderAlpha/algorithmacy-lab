@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -15004,6 +15004,15 @@
     "python org_frontier/studies/shared_share_ties/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "shock_resilience_perturbation_n4",
+   "title": "shock resilience perturbation n4",
+   "finding": "Note that `Mediated_Star + MAJ` has `whole_phi = global_phi = 0.0` at `q = 0`: in a 3-input deterministic majority gate `P' = maj(W, C, B)`, every binary state has at least one spoke whose severing leaves `P'` unchanged, yielding zero-effect directional cuts",
+   "path": "org_frontier/studies/shock_resilience_perturbation_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
