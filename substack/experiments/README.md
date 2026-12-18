@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When Automated Gatekeepers Run a Data Commons, Peer Federation Alone Cannot Bring Back the Human Steward](2026-12-18-data-commons-governance-n5.md) | [`studies/algorithmic_open_data_commons_governance_n5/`](../../studies/algorithmic_open_data_commons_governance_n5/) |
 | 2026-12-18 | [Does user-centric streaming payout bring the artist back into the loop?](2026-12-18-streaming-music-royalty-n4.md) | [`org_frontier/studies/algorithmic_music_royalty_streaming_n4/`](../../org_frontier/studies/algorithmic_music_royalty_streaming_n4/) |
 | 2026-12-18 | [When Automated Customs Screening Expels the Officer, Restoring Feedback Either Unifies the Port or Bypasses the Algorithm](2026-12-18-customs-risk-screening-n4.md) | [`org_frontier/studies/algorithmic_customs_border_screening_n4/`](../../org_frontier/studies/algorithmic_customs_border_screening_n4/) |
 | 2026-12-18 | [When prosumers trade around the algorithm: a five-node microgrid experiment](2026-12-18-community-microgrid-peer-n5.md) | [`org_frontier/studies/algorithmic_decentralized_energy_microgrid_n5/`](../../org_frontier/studies/algorithmic_decentralized_energy_microgrid_n5/) |

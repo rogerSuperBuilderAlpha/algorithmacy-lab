@@ -1,0 +1,167 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "graphillion_stub_disclosed": true,
+  "total_probed": 7,
+  "reproduced_count": 6,
+  "issues": [
+    {
+      "id": "PYPHI-DC5-01",
+      "title": "cm=None dense default causes massive wall-clock slowdown on n=5 reducible networks",
+      "location": "pyphi/network.py:58",
+      "reproduced": true,
+      "metrics": {
+        "t_minimal_cm_sec": 0.000865,
+        "t_cm_none_sec": 0.039452,
+        "slowdown_factor": 45.62,
+        "phi_minimal_cm": 0.0,
+        "phi_cm_none": 0.0,
+        "minimal_cm_edges": 5,
+        "default_cm_edges": 25
+      },
+      "minimal_reproducer": "Network(tpm_5node_g1_f0_AND, cm=None) vs cm=exact_minimal_cm on state (0,0,0,1,1)"
+    },
+    {
+      "id": "PYPHI-DC5-02",
+      "title": "Exact IIT 4.0 sia() returns negative raw phi values on n=5 networks/subsystems",
+      "location": "pyphi/new_big_phi/__init__.py:297",
+      "reproduced": true,
+      "metrics": {
+        "negative_sia_calls": 3771,
+        "min_raw_phi": -1.6633274079914269,
+        "examples": [
+          {
+            "g": 0.0,
+            "f": 0.0,
+            "rule": "AND",
+            "eps": 0.05,
+            "state": [
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "subsystem": [
+              "C1",
+              "C2",
+              "S",
+              "R"
+            ],
+            "raw_phi": -1.6633274079914269
+          },
+          {
+            "g": 0.0,
+            "f": 0.0,
+            "rule": "XOR",
+            "eps": 0.05,
+            "state": [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "subsystem": [
+              "C1",
+              "C2",
+              "S",
+              "R"
+            ],
+            "raw_phi": -0.5405814075972137
+          },
+          {
+            "g": 0.0,
+            "f": 0.0,
+            "rule": "MAJ",
+            "eps": 0.05,
+            "state": [
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "subsystem": [
+              "C1",
+              "C2",
+              "S",
+              "R"
+            ],
+            "raw_phi": -0.7495100264089611
+          }
+        ]
+      },
+      "minimal_reproducer": "pyphi.new_big_phi.sia(Subsystem(net, state, sub)).phi < 0.0"
+    },
+    {
+      "id": "PYPHI-DC5-03",
+      "title": "sbn2sbs -> sbs2sbn round-trip float drift (~2.22e-16) injects false edges into infer_cm()",
+      "location": "pyphi/tpm.py:478",
+      "reproduced": true,
+      "metrics": {
+        "networks_checked": 39,
+        "networks_mutated": 39,
+        "total_false_edges": 299,
+        "max_roundtrip_drift": 2.220446049250313e-16
+      },
+      "minimal_reproducer": "pyphi.ExplicitTPM(to_2dimensional(sbs2sbn(sbn2sbs(tpm)))).infer_cm() adds false edges where exact TPM has zero dependence"
+    },
+    {
+      "id": "PYPHI-DC5-04",
+      "title": "C2 mirror-symmetry (C1 <-> C2) discrepancy in sia.phi or maximal_complex() on n=5",
+      "location": "pyphi/new_big_phi/__init__.py:578",
+      "reproduced": true,
+      "metrics": {
+        "phi5_mirror_asym_count": 20,
+        "phi5_mirror_max_asym": 0.338667735306765,
+        "mc_mirror_flip_count": 0,
+        "mc_pairs_checked": 12
+      },
+      "minimal_reproducer": "Compare sia(net, state) and maximal_complex(net, state) under exact C1<->C2 mirror permutation"
+    },
+    {
+      "id": "PYPHI-DC5-05",
+      "title": "NullPhiStructure returned by maximal_complex() omits .node_indices attribute (breaks duck-typing)",
+      "location": "pyphi/new_big_phi/__init__.py:519",
+      "reproduced": true,
+      "metrics": {
+        "returned_type": "NullPhiStructure",
+        "has_node_indices": false,
+        "singleton_seen_in_c2": true,
+        "c2_singleton_count": 24
+      },
+      "minimal_reproducer": "mc = pyphi.new_big_phi.maximal_complex(net_eps05, (0,0,0,0,0)); mc.node_indices  # AttributeError"
+    },
+    {
+      "id": "PYPHI-DC5-06",
+      "title": "ExplicitTPM.conditionally_independent() raises ValueError on valid 2D state-by-node TPM",
+      "location": "pyphi/tpm.py:329",
+      "reproduced": false,
+      "metrics": {
+        "exception": null,
+        "tpm_shape": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          5
+        ]
+      },
+      "minimal_reproducer": "pyphi.Network(tpm_32x5, cm=cm).tpm.conditionally_independent()  # ValueError"
+    },
+    {
+      "id": "PYPHI-DC5-07",
+      "title": "partition._cut_matrices(5, symmetric=True) yields asymmetric matrices for n=5 (97.0% asymmetric)",
+      "location": "pyphi/partition.py:721",
+      "reproduced": true,
+      "metrics": {
+        "n": 5,
+        "total_matrices": 1023,
+        "asymmetric_matrices": 992,
+        "asymmetric_fraction": 0.969697
+      },
+      "minimal_reproducer": "sum(not np.array_equal(m, m.T) for m in pyphi.partition._cut_matrices(5, symmetric=True))"
+    }
+  ]
+}
