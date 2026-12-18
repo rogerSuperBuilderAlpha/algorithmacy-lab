@@ -12489,6 +12489,17 @@
   },
   {
    "kind": "study",
+   "id": "intermediation_chain_depth_n5",
+   "title": "intermediation chain depth n5",
+   "finding": "Adding intermediary layers between endpoints `A` and `B` rapidly dilutes whole-chain integration and hands the global maximal complex to local 2- and 3-node subchains:",
+   "path": "org_frontier/studies/intermediation_chain_depth_n5",
+   "reproduce": [
+    "python -m org_frontier.studies.intermediation_chain_depth_n5.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "irreducibility_catalog",
    "title": "Irreducibility catalog — necessary and contingent irreducible triads",
    "finding": "54 entries classified by the bypass-counterfactual (q213): 41 real-world arrangements and 13",

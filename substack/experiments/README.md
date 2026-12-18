@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Why stacking brokers breaks a chain—and why skipping one broker makes it worse](2026-12-18-intermediation-chain-depth-n5.md) | [`org_frontier/studies/intermediation_chain_depth_n5/`](../../org_frontier/studies/intermediation_chain_depth_n5/) |
 | 2026-12-18 | [Gating the orchestrator keeps the human in the loop better than watching the tool directly](2026-12-18-multi-agent-llm-tool-orchestrator-n4.md) | [`org_frontier/studies/multi_agent_llm_tool_orchestrator_n4/`](../../org_frontier/studies/multi_agent_llm_tool_orchestrator_n4/) |
 | 2026-12-18 | [Gating the orchestrator keeps the human in the loop better than watching the tool directly](2026-12-18-multi-agent-llm-tool-orchestrator-n4.md) | [`org_frontier/studies/multi_agent_llm_tool_orchestrator_n4/`](../../org_frontier/studies/multi_agent_llm_tool_orchestrator_n4/) |
 | 2026-12-18 | [Giving the ombudsman full veto power can expel the applicant from the system](2026-12-18-algorithmic-recourse-contestability-n4.md) | [`org_frontier/studies/algorithmic_recourse_contestability_n4/`](../../org_frontier/studies/algorithmic_recourse_contestability_n4/) |

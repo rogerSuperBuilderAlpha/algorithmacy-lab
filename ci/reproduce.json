@@ -16770,6 +16770,22 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/multi_agent_llm_tool_orchestrator_n4/FINDINGS.md"
+    },
+    {
+      "name": "intermediation-chain-depth-n5-quick",
+      "cmd": "python -m org_frontier.studies.intermediation_chain_depth_n5.study --quick --jobs 2",
+      "expect": [
+        "C1 broken M2 decoupled (4 systems): PASS",
+        "C2 A<->B reversal symmetry on Phi>0 (5 checked, 0 mismatches, max_diff=0.00e+00): PASS",
+        "H1 [S]: lin5_unique_mc_rate=0.0000 (0/103), L2->L5_declining_rules=4/4",
+        "H2 [S]: beta0_zero=4/4, beta01_unique_cells=0, monotone_ge_080=4/4",
+        "H3 [S]: end_wins=3/4 (mid=1, ties=0), thresh_end_le_mid=4/4",
+        "H4 [R]: mid1_excl=1.0000 (114/114), end1_excl=0.6733 (68/101)",
+        "TALLY: H1 S, H2 S, H3 S, H4 R, H5 N, H6 S",
+        "QUICK RUN COMPLETE"
+      ],
+      "timeout": 600,
+      "source": "org_frontier/studies/intermediation_chain_depth_n5/FINDINGS.md"
     }
   ]
 }
