@@ -16376,6 +16376,23 @@
       ],
       "timeout": 300,
       "source": "org_frontier/studies/content_moderation_appeals_triad_n4/FINDINGS.md"
+    },
+    {
+      "name": "content-moderation-appeals-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_social_content_moderation_appeals_n4.study --quick",
+      "expect": [
+        "PYPHI_INTEGRITY: files=77 sha256_unchanged=True",
+        "C1 decoupled null (176 evals, max|Phi|=0.000000): PASS",
+        "C2 relabeling invariance (48 states, clamped_mismatches=0, raw_mismatches=20): PASS",
+        "C3 eps=0.50 collapse (528 evals, max|Phi|=0.000000): PASS",
+        "CORNER AND: (0,0)_CM=16/16 (1,0)_AB=16/16 (1,1)_CMAB=0/13 phi4=0.086841 C=0.3846 M=0.8462",
+        "CORNER XOR: (0,0)_CM=16/16 (1,0)_AB=16/16 (1,1)_CMAB=8/8 phi4=0.436225 C=1.0000 M=1.0000",
+        "CORNER MAJ: (0,0)_CM=16/16 (1,0)_AB=16/16 (1,1)_CMAB=0/16 phi4=0.018955 C=0.2500 M=0.7500",
+        "PYPHI_AUDIT_SMOKE: neg_sia=19 ci_value_error=True null_missing_node_indices=True pickle_doubled=True",
+        "QUICK_COMPLETE:"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_social_content_moderation_appeals_n4/FINDINGS.md"
     }
   ]
 }
