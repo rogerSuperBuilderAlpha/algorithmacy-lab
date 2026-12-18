@@ -1,0 +1,14 @@
+CONTROL C1 conjunctive_triad: pass=True max_phi=2.000000 tv=0.500000
+CONTROL C2 factorized_dyad: pass=True max_phi=0.000000 tv=0.000000
+CONTROL C3 tv_formula_equiv: pass=True max_diff_A1=0.00e+00 max_diff_P6=0.00e+00
+A1_adv_det_n345: total=92 tv_zero=81 fn=0
+A2_noisy_n34: total=80 det_zero=0 exact_zero=44 exact_fn=0 woke_up=0
+P6_n6_k2: total=80 sc=10 tv_zero=73 (0.9125) fn=0 triadic=6 tv_auc=0.9955
+P6_runtime: total=164.90s saved=38.45s (0.2332) sc_red_saved=0.7852
+TRANSFER n4_to_n6_BASE: auc=0.9831 miss=0.0500 fn_tri=0.0000 casc10=0.0500
+TRANSFER n4_to_n6_BASE_CUT: auc=0.9932 miss=0.0250 fn_tri=0.1667 casc10=0.0000
+TRANSFER n4_to_n6_HYBRID: auc=0.9932 miss=0.0250 fn_tri=0.1667 casc10=0.0000
+TRANSFER n45_to_n6_BASE: auc=0.9786 miss=0.0500 fn_tri=0.0000 casc10=0.0125
+TRANSFER n45_to_n6_BASE_CUT: auc=0.9910 miss=0.0250 fn_tri=0.1667 casc10=0.0000
+TRANSFER n45_to_n6_HYBRID: auc=0.9910 miss=0.0250 fn_tri=0.1667 casc10=0.0000
+VERDICTS: H1=S H2=R H3=S H4=R H5=S H6=R
