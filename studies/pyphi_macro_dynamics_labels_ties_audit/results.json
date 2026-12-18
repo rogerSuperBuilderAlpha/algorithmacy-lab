@@ -1,0 +1,1391 @@
+{
+  "defects_total": 11,
+  "probes_total": 76,
+  "baseline_reproduced": 76,
+  "individual_passed": 76,
+  "combined_passed": 76,
+  "post_teardown_reproduced": 76,
+  "c1_disk_immutability": {
+    "files_hashed": 77,
+    "files_changed": 0,
+    "passed": true
+  },
+  "c2_teardown": {
+    "targets_verified": 39,
+    "teardown_mismatches": 0,
+    "post_teardown_reproduced": 76,
+    "passed": true
+  },
+  "c3_sia_invariance": {
+    "networks_tested": 9,
+    "reachable_states_tested": 49,
+    "max_abs_delta_phi": 0.0,
+    "cut_matches": 49,
+    "mismatches": [],
+    "passed": true
+  },
+  "hypotheses": {
+    "H1": "SUPPORTED",
+    "H2": "SUPPORTED",
+    "H3": "SUPPORTED",
+    "H4": "SUPPORTED",
+    "H5": "SUPPORTED",
+    "H6": "SUPPORTED"
+  },
+  "baseline_details": {
+    "PYPHI-MDLT-01": {
+      "total": 9,
+      "reproduced": 9,
+      "probes": [
+        {
+          "probe": "all_macro_systems_nonempty",
+          "reproduced": true,
+          "detail": "ValueError: need at least one array to stack"
+        },
+        {
+          "probe": "all_macro_systems_default_args",
+          "reproduced": true,
+          "detail": "ValueError: need at least one array to stack"
+        },
+        {
+          "probe": "all_macro_systems_timescale_no_bb",
+          "reproduced": true,
+          "detail": "ValueError: need at least one array to stack"
+        },
+        {
+          "probe": "system_attrs_empty_labels",
+          "reproduced": true,
+          "detail": "IndexError: list index out of range"
+        },
+        {
+          "probe": "partitions_list_neg1",
+          "reproduced": true,
+          "detail": "silently returned 21146 partitions for N=-1"
+        },
+        {
+          "probe": "partitions_list_neg3",
+          "reproduced": true,
+          "detail": "silently returned 876 partitions for N=-3"
+        },
+        {
+          "probe": "partitions_list_bool",
+          "reproduced": true,
+          "detail": "accepted bool True -> [array([0])]"
+        },
+        {
+          "probe": "run_tpm_steps_zero",
+          "reproduced": true,
+          "detail": "LinAlgError: Singular matrix"
+        },
+        {
+          "probe": "run_tpm_steps_negative",
+          "reproduced": true,
+          "detail": "LinAlgError: Singular matrix"
+        }
+      ]
+    },
+    "PYPHI-MDLT-02": {
+      "total": 7,
+      "reproduced": 7,
+      "probes": [
+        {
+          "probe": "pandas_initial_state_none",
+          "reproduced": true,
+          "detail": "AttributeError: 'DataFrame' object has no attribute 'number_of_units'"
+        },
+        {
+          "probe": "pandas_seeded_determinism",
+          "reproduced": true,
+          "detail": "equal=False"
+        },
+        {
+          "probe": "pandas_step_uses_rng",
+          "reproduced": true,
+          "detail": "step_equal=False"
+        },
+        {
+          "probe": "clamp_generator",
+          "reproduced": true,
+          "detail": "TypeError: 'generator' object is not subscriptable"
+        },
+        {
+          "probe": "clamp_iterator",
+          "reproduced": true,
+          "detail": "TypeError: 'list_iterator' object is not subscriptable"
+        },
+        {
+          "probe": "timesteps_zero",
+          "reproduced": true,
+          "detail": "IndexError: list index out of range"
+        },
+        {
+          "probe": "empty_clamp_list",
+          "reproduced": true,
+          "detail": "IndexError: list index out of range"
+        }
+      ]
+    },
+    "PYPHI-MDLT-03": {
+      "total": 8,
+      "reproduced": 8,
+      "probes": [
+        {
+          "probe": "empty_init_node_labels",
+          "reproduced": true,
+          "detail": "AttributeError: 'CompositionalState' object has no attribute 'node_labels'"
+        },
+        {
+          "probe": "empty_mechanisms",
+          "reproduced": true,
+          "detail": "TypeError: unbound method set.union() needs an argument"
+        },
+        {
+          "probe": "mechanism_has_conflicts_unconflicted",
+          "reproduced": true,
+          "detail": "has_conflicts((2,))=True"
+        },
+        {
+          "probe": "conflicted_mechanisms_exact",
+          "reproduced": true,
+          "detail": "conflicted_mechanisms={(0,), (1,), (2,)}"
+        },
+        {
+          "probe": "resolve_conflicts_preserves_unconflicted",
+          "reproduced": true,
+          "detail": "kept={(1,)}"
+        },
+        {
+          "probe": "resolve_conflicts_uses_updated_counts",
+          "reproduced": true,
+          "detail": "kept={(4,)}, has_conflicts=False"
+        },
+        {
+          "probe": "conflicts_with_missing_direction",
+          "reproduced": true,
+          "detail": "KeyError: EFFECT"
+        },
+        {
+          "probe": "nonconflicting_consistent_empty",
+          "reproduced": true,
+          "detail": "IndexError: list index out of range"
+        }
+      ]
+    },
+    "PYPHI-MDLT-04": {
+      "total": 9,
+      "reproduced": 9,
+      "probes": [
+        {
+          "probe": "coerce_to_labels_none",
+          "reproduced": true,
+          "detail": "got (0, 1, 2)"
+        },
+        {
+          "probe": "label_string_none",
+          "reproduced": true,
+          "detail": "AttributeError: 'int' object has no attribute 'upper'"
+        },
+        {
+          "probe": "coerce_to_labels_np_int32",
+          "reproduced": true,
+          "detail": "got (np.int32(0), np.int32(2))"
+        },
+        {
+          "probe": "coerce_to_labels_np_uint8",
+          "reproduced": true,
+          "detail": "got (np.uint8(1), np.uint8(2))"
+        },
+        {
+          "probe": "label_string_np_int32",
+          "reproduced": true,
+          "detail": "AttributeError: 'numpy.int32' object has no attribute 'upper'"
+        },
+        {
+          "probe": "coerce_to_indices_str_generator",
+          "reproduced": true,
+          "detail": "got ()"
+        },
+        {
+          "probe": "coerce_to_indices_int_generator",
+          "reproduced": true,
+          "detail": "got (0,)"
+        },
+        {
+          "probe": "coerce_to_labels_int_generator",
+          "reproduced": true,
+          "detail": "got ()"
+        },
+        {
+          "probe": "coerce_to_labels_str_generator",
+          "reproduced": true,
+          "detail": "got ('A',)"
+        }
+      ]
+    },
+    "PYPHI-MDLT-05": {
+      "total": 7,
+      "reproduced": 7,
+      "probes": [
+        {
+          "probe": "strategy_list_none",
+          "reproduced": true,
+          "detail": "NotImplementedError: tie resolution strategy \"NONE\" should never be called; it must be special-cased in the resolve() function"
+        },
+        {
+          "probe": "strategy_tuple_none",
+          "reproduced": true,
+          "detail": "NotImplementedError: tie resolution strategy \"NONE\" should never be called; it must be special-cased in the resolve() function"
+        },
+        {
+          "probe": "states_list_none",
+          "reproduced": true,
+          "detail": "NotImplementedError: tie resolution strategy \"NONE\" should never be called; it must be special-cased in the resolve() function"
+        },
+        {
+          "probe": "negative_phi_preserves_precision",
+          "reproduced": true,
+          "detail": "tied_count=1 (expected 2)"
+        },
+        {
+          "probe": "negative_normalized_phi_preserves_precision",
+          "reproduced": true,
+          "detail": "tied_count=1 (expected 2)"
+        },
+        {
+          "probe": "negative_phi_key_is_pyphifloat",
+          "reproduced": true,
+          "detail": "type=float"
+        },
+        {
+          "probe": "negative_norm_phi_key_is_pyphifloat",
+          "reproduced": true,
+          "detail": "type=float"
+        }
+      ]
+    },
+    "PYPHI-MDLT-06": {
+      "total": 7,
+      "reproduced": 7,
+      "probes": [
+        {
+          "probe": "build_tpm_str_ising",
+          "reproduced": true,
+          "detail": "ValueError: Number of unit functions must match number of nodes in weight matrix"
+        },
+        {
+          "probe": "build_tpm_str_or",
+          "reproduced": true,
+          "detail": "ValueError: Number of unit functions must match number of nodes in weight matrix"
+        },
+        {
+          "probe": "build_tpm_str_len_matches_n5",
+          "reproduced": true,
+          "detail": "KeyError: 'i'"
+        },
+        {
+          "probe": "build_network_str_and",
+          "reproduced": true,
+          "detail": "ValueError: Number of unit functions must match number of nodes in weight matrix"
+        },
+        {
+          "probe": "build_tpm_list_weights",
+          "reproduced": true,
+          "detail": "AttributeError: 'list' object has no attribute 'ndim'"
+        },
+        {
+          "probe": "build_network_list_weights",
+          "reproduced": true,
+          "detail": "AttributeError: 'list' object has no attribute 'shape'"
+        },
+        {
+          "probe": "build_network_list_str_and_list_weights",
+          "reproduced": true,
+          "detail": "AttributeError: 'list' object has no attribute 'shape'"
+        }
+      ]
+    },
+    "PYPHI-MDLT-07": {
+      "total": 5,
+      "reproduced": 5,
+      "probes": [
+        {
+          "probe": "boolean_default_empty_on_inputs",
+          "reproduced": true,
+          "detail": "ValueError: on_inputs must all be the same length"
+        },
+        {
+          "probe": "boolean_explicit_empty_on_inputs",
+          "reproduced": true,
+          "detail": "ValueError: on_inputs must all be the same length"
+        },
+        {
+          "probe": "boolean_build_tpm_empty_on_inputs",
+          "reproduced": true,
+          "detail": "ValueError: on_inputs must all be the same length"
+        },
+        {
+          "probe": "to_topological_ordering_different_layers",
+          "reproduced": true,
+          "detail": "wrong exception TypeError: 'NotImplementedType' object is not callable"
+        },
+        {
+          "probe": "to_topological_ordering_three_unequal_layers",
+          "reproduced": true,
+          "detail": "wrong exception TypeError: 'NotImplementedType' object is not callable"
+        }
+      ]
+    },
+    "PYPHI-MDLT-08": {
+      "total": 4,
+      "reproduced": 4,
+      "probes": [
+        {
+          "probe": "basic_network_cm_true_gives_sparse_cm",
+          "reproduced": true,
+          "detail": "cm_sum=9.0"
+        },
+        {
+          "probe": "basic_network_cm_false_gives_all_ones",
+          "reproduced": true,
+          "detail": "cm_sum=5"
+        },
+        {
+          "probe": "basic_network_custom_cm_preserved",
+          "reproduced": true,
+          "detail": "cm_sum=9.0"
+        },
+        {
+          "probe": "examples_registry_basic_cm_true",
+          "reproduced": true,
+          "detail": "cm_sum=9.0"
+        }
+      ]
+    },
+    "PYPHI-MDLT-09": {
+      "total": 5,
+      "reproduced": 5,
+      "probes": [
+        {
+          "probe": "eq_list_matches_docstring",
+          "reproduced": true,
+          "detail": "oset == [1, 3, 2] -> False"
+        },
+        {
+          "probe": "eq_rejects_hash_collision_dummy",
+          "reproduced": true,
+          "detail": "oset == FakeCollider() -> True"
+        },
+        {
+          "probe": "eq_rejects_same_hash_obj",
+          "reproduced": true,
+          "detail": "oset == SameHashObj() -> True"
+        },
+        {
+          "probe": "eq_docstring_order_pair",
+          "reproduced": true,
+          "detail": "eq_same=False, eq_reordered=False"
+        },
+        {
+          "probe": "eq_plain_set",
+          "reproduced": true,
+          "detail": "oset == {1, 2} -> False"
+        }
+      ]
+    },
+    "PYPHI-MDLT-10": {
+      "total": 9,
+      "reproduced": 9,
+      "probes": [
+        {
+          "probe": "eq_none",
+          "reproduced": true,
+          "detail": "TypeError: must be real number, not NoneType"
+        },
+        {
+          "probe": "eq_str",
+          "reproduced": true,
+          "detail": "TypeError: must be real number, not str"
+        },
+        {
+          "probe": "ne_none",
+          "reproduced": true,
+          "detail": "TypeError: must be real number, not NoneType"
+        },
+        {
+          "probe": "in_mixed_list",
+          "reproduced": true,
+          "detail": "TypeError: must be real number, not NoneType"
+        },
+        {
+          "probe": "neg_returns_pyphifloat",
+          "reproduced": true,
+          "detail": "type=float"
+        },
+        {
+          "probe": "abs_returns_pyphifloat",
+          "reproduced": true,
+          "detail": "type=float"
+        },
+        {
+          "probe": "pos_returns_pyphifloat",
+          "reproduced": true,
+          "detail": "type=float"
+        },
+        {
+          "probe": "hash_eq_midpoint_invariant",
+          "reproduced": true,
+          "detail": "eq=True, hash_eq=False"
+        },
+        {
+          "probe": "dict_lookup_across_midpoint",
+          "reproduced": true,
+          "detail": "b in d -> False"
+        }
+      ]
+    },
+    "PYPHI-MDLT-11": {
+      "total": 6,
+      "reproduced": 6,
+      "probes": [
+        {
+          "probe": "array_like_concatenate",
+          "reproduced": true,
+          "detail": "RecursionError: maximum recursion depth exceeded"
+        },
+        {
+          "probe": "array_like_stack",
+          "reproduced": true,
+          "detail": "RecursionError: maximum recursion depth exceeded"
+        },
+        {
+          "probe": "array_like_np_array_copy_true",
+          "reproduced": true,
+          "detail": "TypeError: ArrayLike.__array__() got an unexpected keyword argument 'copy'"
+        },
+        {
+          "probe": "array_like_np_array_copy_false",
+          "reproduced": true,
+          "detail": "TypeError: ArrayLike.__array__() got an unexpected keyword argument 'copy'"
+        },
+        {
+          "probe": "deepchainmap_to_dict_mapping_over_scalar",
+          "reproduced": true,
+          "detail": "TypeError: 'int' object does not support item assignment"
+        },
+        {
+          "probe": "deepchainmap_getitem_mapping_over_scalar",
+          "reproduced": true,
+          "detail": "TypeError: argument of type 'int' is not iterable"
+        }
+      ]
+    }
+  },
+  "individual_details": {
+    "PYPHI-MDLT-01": {
+      "total": 9,
+      "passed": 9,
+      "teardown_mismatches": 0,
+      "probes": [
+        {
+          "probe": "all_macro_systems_nonempty",
+          "passed": true,
+          "detail": "yielded 3 non-empty macro systems"
+        },
+        {
+          "probe": "all_macro_systems_default_args",
+          "passed": true,
+          "detail": "yielded 3 non-empty default macro systems"
+        },
+        {
+          "probe": "all_macro_systems_timescale_no_bb",
+          "passed": true,
+          "detail": "handled time_scales=[2] without blackbox (0 systems)"
+        },
+        {
+          "probe": "system_attrs_empty_labels",
+          "passed": true,
+          "detail": "returned NodeLabels(())"
+        },
+        {
+          "probe": "partitions_list_neg1",
+          "passed": true,
+          "detail": "raised ValueError for N=-1"
+        },
+        {
+          "probe": "partitions_list_neg3",
+          "passed": true,
+          "detail": "raised ValueError for N=-3"
+        },
+        {
+          "probe": "partitions_list_bool",
+          "passed": true,
+          "detail": "rejected bool True with ValueError"
+        },
+        {
+          "probe": "run_tpm_steps_zero",
+          "passed": true,
+          "detail": "ValueError: steps must be a positive integer >= 1, got 0"
+        },
+        {
+          "probe": "run_tpm_steps_negative",
+          "passed": true,
+          "detail": "ValueError: steps must be a positive integer >= 1, got -2"
+        }
+      ]
+    },
+    "PYPHI-MDLT-02": {
+      "total": 7,
+      "passed": 7,
+      "teardown_mismatches": 0,
+      "probes": [
+        {
+          "probe": "pandas_initial_state_none",
+          "passed": true,
+          "detail": "len=5"
+        },
+        {
+          "probe": "pandas_seeded_determinism",
+          "passed": true,
+          "detail": "equal=True"
+        },
+        {
+          "probe": "pandas_step_uses_rng",
+          "passed": true,
+          "detail": "step_equal=True"
+        },
+        {
+          "probe": "clamp_generator",
+          "passed": true,
+          "detail": "traj=[(1, 0), (1, np.int64(0)), (1, np.int64(1)), (1, np.int64(1))]"
+        },
+        {
+          "probe": "clamp_iterator",
+          "passed": true,
+          "detail": "traj=[(0, 0), (np.int64(0), 1), (np.int64(1), 0)]"
+        },
+        {
+          "probe": "timesteps_zero",
+          "passed": true,
+          "detail": "traj=[]"
+        },
+        {
+          "probe": "empty_clamp_list",
+          "passed": true,
+          "detail": "traj=[]"
+        }
+      ]
+    },
+    "PYPHI-MDLT-03": {
+      "total": 8,
+      "passed": 8,
+      "teardown_mismatches": 0,
+      "probes": [
+        {
+          "probe": "empty_init_node_labels",
+          "passed": true,
+          "detail": "repr='{}'"
+        },
+        {
+          "probe": "empty_mechanisms",
+          "passed": true,
+          "detail": "mechanisms=set()"
+        },
+        {
+          "probe": "mechanism_has_conflicts_unconflicted",
+          "passed": true,
+          "detail": "has_conflicts((2,))=False"
+        },
+        {
+          "probe": "conflicted_mechanisms_exact",
+          "passed": true,
+          "detail": "conflicted_mechanisms={(0,), (1,)}"
+        },
+        {
+          "probe": "resolve_conflicts_preserves_unconflicted",
+          "passed": true,
+          "detail": "kept={(1,), (2,)}"
+        },
+        {
+          "probe": "resolve_conflicts_uses_updated_counts",
+          "passed": true,
+          "detail": "kept={(1,), (2,), (4,)}, has_conflicts=False"
+        },
+        {
+          "probe": "conflicts_with_missing_direction",
+          "passed": true,
+          "detail": "conflicts_with=False"
+        },
+        {
+          "probe": "nonconflicting_consistent_empty",
+          "passed": true,
+          "detail": "res=[]"
+        }
+      ]
+    },
+    "PYPHI-MDLT-04": {
+      "total": 9,
+      "passed": 9,
+      "teardown_mismatches": 0,
+      "probes": [
+        {
+          "probe": "coerce_to_labels_none",
+          "passed": true,
+          "detail": "got ('A', 'B', 'C')"
+        },
+        {
+          "probe": "label_string_none",
+          "passed": true,
+          "detail": "got 'AbC'"
+        },
+        {
+          "probe": "coerce_to_labels_np_int32",
+          "passed": true,
+          "detail": "got ('A', 'C')"
+        },
+        {
+          "probe": "coerce_to_labels_np_uint8",
+          "passed": true,
+          "detail": "got ('B', 'C')"
+        },
+        {
+          "probe": "label_string_np_int32",
+          "passed": true,
+          "detail": "got 'Ab'"
+        },
+        {
+          "probe": "coerce_to_indices_str_generator",
+          "passed": true,
+          "detail": "got (0, 2)"
+        },
+        {
+          "probe": "coerce_to_indices_int_generator",
+          "passed": true,
+          "detail": "got (0, 2)"
+        },
+        {
+          "probe": "coerce_to_labels_int_generator",
+          "passed": true,
+          "detail": "got ('A', 'C')"
+        },
+        {
+          "probe": "coerce_to_labels_str_generator",
+          "passed": true,
+          "detail": "got ('B', 'A')"
+        }
+      ]
+    },
+    "PYPHI-MDLT-05": {
+      "total": 7,
+      "passed": 7,
+      "teardown_mismatches": 0,
+      "probes": [
+        {
+          "probe": "strategy_list_none",
+          "passed": true,
+          "detail": "len=2"
+        },
+        {
+          "probe": "strategy_tuple_none",
+          "passed": true,
+          "detail": "len=2"
+        },
+        {
+          "probe": "states_list_none",
+          "passed": true,
+          "detail": "len=2"
+        },
+        {
+          "probe": "negative_phi_preserves_precision",
+          "passed": true,
+          "detail": "tied_count=2 (expected 2)"
+        },
+        {
+          "probe": "negative_normalized_phi_preserves_precision",
+          "passed": true,
+          "detail": "tied_count=2 (expected 2)"
+        },
+        {
+          "probe": "negative_phi_key_is_pyphifloat",
+          "passed": true,
+          "detail": "type=PyPhiFloat"
+        },
+        {
+          "probe": "negative_norm_phi_key_is_pyphifloat",
+          "passed": true,
+          "detail": "type=PyPhiFloat"
+        }
+      ]
+    },
+    "PYPHI-MDLT-06": {
+      "total": 7,
+      "passed": 7,
+      "teardown_mismatches": 0,
+      "probes": [
+        {
+          "probe": "build_tpm_str_ising",
+          "passed": true,
+          "detail": "shape=(2, 2, 2)"
+        },
+        {
+          "probe": "build_tpm_str_or",
+          "passed": true,
+          "detail": "shape=(2, 2, 2, 3)"
+        },
+        {
+          "probe": "build_tpm_str_len_matches_n5",
+          "passed": true,
+          "detail": "shape=(2, 2, 2, 2, 2, 5)"
+        },
+        {
+          "probe": "build_network_str_and",
+          "passed": true,
+          "detail": "size=2"
+        },
+        {
+          "probe": "build_tpm_list_weights",
+          "passed": true,
+          "detail": "shape=(2, 2, 2)"
+        },
+        {
+          "probe": "build_network_list_weights",
+          "passed": true,
+          "detail": "size=2"
+        },
+        {
+          "probe": "build_network_list_str_and_list_weights",
+          "passed": true,
+          "detail": "size=2"
+        }
+      ]
+    },
+    "PYPHI-MDLT-07": {
+      "total": 5,
+      "passed": 5,
+      "teardown_mismatches": 0,
+      "probes": [
+        {
+          "probe": "boolean_default_empty_on_inputs",
+          "passed": true,
+          "detail": "returned False"
+        },
+        {
+          "probe": "boolean_explicit_empty_on_inputs",
+          "passed": true,
+          "detail": "returned False"
+        },
+        {
+          "probe": "boolean_build_tpm_empty_on_inputs",
+          "passed": true,
+          "detail": "max=0.0"
+        },
+        {
+          "probe": "to_topological_ordering_different_layers",
+          "passed": true,
+          "detail": "raised NotImplementedError"
+        },
+        {
+          "probe": "to_topological_ordering_three_unequal_layers",
+          "passed": true,
+          "detail": "raised NotImplementedError"
+        }
+      ]
+    },
+    "PYPHI-MDLT-08": {
+      "total": 4,
+      "passed": 4,
+      "teardown_mismatches": 0,
+      "probes": [
+        {
+          "probe": "basic_network_cm_true_gives_sparse_cm",
+          "passed": true,
+          "detail": "cm_sum=5"
+        },
+        {
+          "probe": "basic_network_cm_false_gives_all_ones",
+          "passed": true,
+          "detail": "cm_sum=9.0"
+        },
+        {
+          "probe": "basic_network_custom_cm_preserved",
+          "passed": true,
+          "detail": "cm_sum=3"
+        },
+        {
+          "probe": "examples_registry_basic_cm_true",
+          "passed": true,
+          "detail": "cm_sum=5"
+        }
+      ]
+    },
+    "PYPHI-MDLT-09": {
+      "total": 5,
+      "passed": 5,
+      "teardown_mismatches": 0,
+      "probes": [
+        {
+          "probe": "eq_list_matches_docstring",
+          "passed": true,
+          "detail": "oset == [1, 3, 2] -> True"
+        },
+        {
+          "probe": "eq_rejects_hash_collision_dummy",
+          "passed": true,
+          "detail": "oset == FakeCollider() -> False"
+        },
+        {
+          "probe": "eq_rejects_same_hash_obj",
+          "passed": true,
+          "detail": "oset == SameHashObj() -> False"
+        },
+        {
+          "probe": "eq_docstring_order_pair",
+          "passed": true,
+          "detail": "eq_same=True, eq_reordered=False"
+        },
+        {
+          "probe": "eq_plain_set",
+          "passed": true,
+          "detail": "oset == {1, 2} -> True"
+        }
+      ]
+    },
+    "PYPHI-MDLT-10": {
+      "total": 9,
+      "passed": 9,
+      "teardown_mismatches": 0,
+      "probes": [
+        {
+          "probe": "eq_none",
+          "passed": true,
+          "detail": "res=False"
+        },
+        {
+          "probe": "eq_str",
+          "passed": true,
+          "detail": "res=False"
+        },
+        {
+          "probe": "ne_none",
+          "passed": true,
+          "detail": "res=True"
+        },
+        {
+          "probe": "in_mixed_list",
+          "passed": true,
+          "detail": "res=True"
+        },
+        {
+          "probe": "neg_returns_pyphifloat",
+          "passed": true,
+          "detail": "type=PyPhiFloat"
+        },
+        {
+          "probe": "abs_returns_pyphifloat",
+          "passed": true,
+          "detail": "type=PyPhiFloat"
+        },
+        {
+          "probe": "pos_returns_pyphifloat",
+          "passed": true,
+          "detail": "type=PyPhiFloat"
+        },
+        {
+          "probe": "hash_eq_midpoint_invariant",
+          "passed": true,
+          "detail": "eq=True, hash_eq=True"
+        },
+        {
+          "probe": "dict_lookup_across_midpoint",
+          "passed": true,
+          "detail": "b in d -> True"
+        }
+      ]
+    },
+    "PYPHI-MDLT-11": {
+      "total": 6,
+      "passed": 6,
+      "teardown_mismatches": 0,
+      "probes": [
+        {
+          "probe": "array_like_concatenate",
+          "passed": true,
+          "detail": "type=_DummyArray, shape=(4,)"
+        },
+        {
+          "probe": "array_like_stack",
+          "passed": true,
+          "detail": "type=_DummyArray, shape=(2, 2)"
+        },
+        {
+          "probe": "array_like_np_array_copy_true",
+          "passed": true,
+          "detail": "shape=(4, 2)"
+        },
+        {
+          "probe": "array_like_np_array_copy_false",
+          "passed": true,
+          "detail": "shape=(2, 2)"
+        },
+        {
+          "probe": "deepchainmap_to_dict_mapping_over_scalar",
+          "passed": true,
+          "detail": "got {'k': {'nested': 2}}"
+        },
+        {
+          "probe": "deepchainmap_getitem_mapping_over_scalar",
+          "passed": true,
+          "detail": "got {'nested': 2}"
+        }
+      ]
+    }
+  },
+  "combined_details": {
+    "PYPHI-MDLT-01": {
+      "total": 9,
+      "passed": 9,
+      "probes": [
+        {
+          "probe": "all_macro_systems_nonempty",
+          "passed": true,
+          "detail": "yielded 3 non-empty macro systems"
+        },
+        {
+          "probe": "all_macro_systems_default_args",
+          "passed": true,
+          "detail": "yielded 3 non-empty default macro systems"
+        },
+        {
+          "probe": "all_macro_systems_timescale_no_bb",
+          "passed": true,
+          "detail": "handled time_scales=[2] without blackbox (0 systems)"
+        },
+        {
+          "probe": "system_attrs_empty_labels",
+          "passed": true,
+          "detail": "returned NodeLabels(())"
+        },
+        {
+          "probe": "partitions_list_neg1",
+          "passed": true,
+          "detail": "raised ValueError for N=-1"
+        },
+        {
+          "probe": "partitions_list_neg3",
+          "passed": true,
+          "detail": "raised ValueError for N=-3"
+        },
+        {
+          "probe": "partitions_list_bool",
+          "passed": true,
+          "detail": "rejected bool True with ValueError"
+        },
+        {
+          "probe": "run_tpm_steps_zero",
+          "passed": true,
+          "detail": "ValueError: steps must be a positive integer >= 1, got 0"
+        },
+        {
+          "probe": "run_tpm_steps_negative",
+          "passed": true,
+          "detail": "ValueError: steps must be a positive integer >= 1, got -2"
+        }
+      ]
+    },
+    "PYPHI-MDLT-02": {
+      "total": 7,
+      "passed": 7,
+      "probes": [
+        {
+          "probe": "pandas_initial_state_none",
+          "passed": true,
+          "detail": "len=5"
+        },
+        {
+          "probe": "pandas_seeded_determinism",
+          "passed": true,
+          "detail": "equal=True"
+        },
+        {
+          "probe": "pandas_step_uses_rng",
+          "passed": true,
+          "detail": "step_equal=True"
+        },
+        {
+          "probe": "clamp_generator",
+          "passed": true,
+          "detail": "traj=[(1, 0), (1, np.int64(0)), (1, np.int64(1)), (1, np.int64(1))]"
+        },
+        {
+          "probe": "clamp_iterator",
+          "passed": true,
+          "detail": "traj=[(0, 0), (np.int64(0), 1), (np.int64(1), 0)]"
+        },
+        {
+          "probe": "timesteps_zero",
+          "passed": true,
+          "detail": "traj=[]"
+        },
+        {
+          "probe": "empty_clamp_list",
+          "passed": true,
+          "detail": "traj=[]"
+        }
+      ]
+    },
+    "PYPHI-MDLT-03": {
+      "total": 8,
+      "passed": 8,
+      "probes": [
+        {
+          "probe": "empty_init_node_labels",
+          "passed": true,
+          "detail": "repr='{}'"
+        },
+        {
+          "probe": "empty_mechanisms",
+          "passed": true,
+          "detail": "mechanisms=set()"
+        },
+        {
+          "probe": "mechanism_has_conflicts_unconflicted",
+          "passed": true,
+          "detail": "has_conflicts((2,))=False"
+        },
+        {
+          "probe": "conflicted_mechanisms_exact",
+          "passed": true,
+          "detail": "conflicted_mechanisms={(0,), (1,)}"
+        },
+        {
+          "probe": "resolve_conflicts_preserves_unconflicted",
+          "passed": true,
+          "detail": "kept={(1,), (2,)}"
+        },
+        {
+          "probe": "resolve_conflicts_uses_updated_counts",
+          "passed": true,
+          "detail": "kept={(1,), (2,), (4,)}, has_conflicts=False"
+        },
+        {
+          "probe": "conflicts_with_missing_direction",
+          "passed": true,
+          "detail": "conflicts_with=False"
+        },
+        {
+          "probe": "nonconflicting_consistent_empty",
+          "passed": true,
+          "detail": "res=[]"
+        }
+      ]
+    },
+    "PYPHI-MDLT-04": {
+      "total": 9,
+      "passed": 9,
+      "probes": [
+        {
+          "probe": "coerce_to_labels_none",
+          "passed": true,
+          "detail": "got ('A', 'B', 'C')"
+        },
+        {
+          "probe": "label_string_none",
+          "passed": true,
+          "detail": "got 'AbC'"
+        },
+        {
+          "probe": "coerce_to_labels_np_int32",
+          "passed": true,
+          "detail": "got ('A', 'C')"
+        },
+        {
+          "probe": "coerce_to_labels_np_uint8",
+          "passed": true,
+          "detail": "got ('B', 'C')"
+        },
+        {
+          "probe": "label_string_np_int32",
+          "passed": true,
+          "detail": "got 'Ab'"
+        },
+        {
+          "probe": "coerce_to_indices_str_generator",
+          "passed": true,
+          "detail": "got (0, 2)"
+        },
+        {
+          "probe": "coerce_to_indices_int_generator",
+          "passed": true,
+          "detail": "got (0, 2)"
+        },
+        {
+          "probe": "coerce_to_labels_int_generator",
+          "passed": true,
+          "detail": "got ('A', 'C')"
+        },
+        {
+          "probe": "coerce_to_labels_str_generator",
+          "passed": true,
+          "detail": "got ('B', 'A')"
+        }
+      ]
+    },
+    "PYPHI-MDLT-05": {
+      "total": 7,
+      "passed": 7,
+      "probes": [
+        {
+          "probe": "strategy_list_none",
+          "passed": true,
+          "detail": "len=2"
+        },
+        {
+          "probe": "strategy_tuple_none",
+          "passed": true,
+          "detail": "len=2"
+        },
+        {
+          "probe": "states_list_none",
+          "passed": true,
+          "detail": "len=2"
+        },
+        {
+          "probe": "negative_phi_preserves_precision",
+          "passed": true,
+          "detail": "tied_count=2 (expected 2)"
+        },
+        {
+          "probe": "negative_normalized_phi_preserves_precision",
+          "passed": true,
+          "detail": "tied_count=2 (expected 2)"
+        },
+        {
+          "probe": "negative_phi_key_is_pyphifloat",
+          "passed": true,
+          "detail": "type=PyPhiFloat"
+        },
+        {
+          "probe": "negative_norm_phi_key_is_pyphifloat",
+          "passed": true,
+          "detail": "type=PyPhiFloat"
+        }
+      ]
+    },
+    "PYPHI-MDLT-06": {
+      "total": 7,
+      "passed": 7,
+      "probes": [
+        {
+          "probe": "build_tpm_str_ising",
+          "passed": true,
+          "detail": "shape=(2, 2, 2)"
+        },
+        {
+          "probe": "build_tpm_str_or",
+          "passed": true,
+          "detail": "shape=(2, 2, 2, 3)"
+        },
+        {
+          "probe": "build_tpm_str_len_matches_n5",
+          "passed": true,
+          "detail": "shape=(2, 2, 2, 2, 2, 5)"
+        },
+        {
+          "probe": "build_network_str_and",
+          "passed": true,
+          "detail": "size=2"
+        },
+        {
+          "probe": "build_tpm_list_weights",
+          "passed": true,
+          "detail": "shape=(2, 2, 2)"
+        },
+        {
+          "probe": "build_network_list_weights",
+          "passed": true,
+          "detail": "size=2"
+        },
+        {
+          "probe": "build_network_list_str_and_list_weights",
+          "passed": true,
+          "detail": "size=2"
+        }
+      ]
+    },
+    "PYPHI-MDLT-07": {
+      "total": 5,
+      "passed": 5,
+      "probes": [
+        {
+          "probe": "boolean_default_empty_on_inputs",
+          "passed": true,
+          "detail": "returned False"
+        },
+        {
+          "probe": "boolean_explicit_empty_on_inputs",
+          "passed": true,
+          "detail": "returned False"
+        },
+        {
+          "probe": "boolean_build_tpm_empty_on_inputs",
+          "passed": true,
+          "detail": "max=0.0"
+        },
+        {
+          "probe": "to_topological_ordering_different_layers",
+          "passed": true,
+          "detail": "raised NotImplementedError"
+        },
+        {
+          "probe": "to_topological_ordering_three_unequal_layers",
+          "passed": true,
+          "detail": "raised NotImplementedError"
+        }
+      ]
+    },
+    "PYPHI-MDLT-08": {
+      "total": 4,
+      "passed": 4,
+      "probes": [
+        {
+          "probe": "basic_network_cm_true_gives_sparse_cm",
+          "passed": true,
+          "detail": "cm_sum=5"
+        },
+        {
+          "probe": "basic_network_cm_false_gives_all_ones",
+          "passed": true,
+          "detail": "cm_sum=9.0"
+        },
+        {
+          "probe": "basic_network_custom_cm_preserved",
+          "passed": true,
+          "detail": "cm_sum=3"
+        },
+        {
+          "probe": "examples_registry_basic_cm_true",
+          "passed": true,
+          "detail": "cm_sum=5"
+        }
+      ]
+    },
+    "PYPHI-MDLT-09": {
+      "total": 5,
+      "passed": 5,
+      "probes": [
+        {
+          "probe": "eq_list_matches_docstring",
+          "passed": true,
+          "detail": "oset == [1, 3, 2] -> True"
+        },
+        {
+          "probe": "eq_rejects_hash_collision_dummy",
+          "passed": true,
+          "detail": "oset == FakeCollider() -> False"
+        },
+        {
+          "probe": "eq_rejects_same_hash_obj",
+          "passed": true,
+          "detail": "oset == SameHashObj() -> False"
+        },
+        {
+          "probe": "eq_docstring_order_pair",
+          "passed": true,
+          "detail": "eq_same=True, eq_reordered=False"
+        },
+        {
+          "probe": "eq_plain_set",
+          "passed": true,
+          "detail": "oset == {1, 2} -> True"
+        }
+      ]
+    },
+    "PYPHI-MDLT-10": {
+      "total": 9,
+      "passed": 9,
+      "probes": [
+        {
+          "probe": "eq_none",
+          "passed": true,
+          "detail": "res=False"
+        },
+        {
+          "probe": "eq_str",
+          "passed": true,
+          "detail": "res=False"
+        },
+        {
+          "probe": "ne_none",
+          "passed": true,
+          "detail": "res=True"
+        },
+        {
+          "probe": "in_mixed_list",
+          "passed": true,
+          "detail": "res=True"
+        },
+        {
+          "probe": "neg_returns_pyphifloat",
+          "passed": true,
+          "detail": "type=PyPhiFloat"
+        },
+        {
+          "probe": "abs_returns_pyphifloat",
+          "passed": true,
+          "detail": "type=PyPhiFloat"
+        },
+        {
+          "probe": "pos_returns_pyphifloat",
+          "passed": true,
+          "detail": "type=PyPhiFloat"
+        },
+        {
+          "probe": "hash_eq_midpoint_invariant",
+          "passed": true,
+          "detail": "eq=True, hash_eq=True"
+        },
+        {
+          "probe": "dict_lookup_across_midpoint",
+          "passed": true,
+          "detail": "b in d -> True"
+        }
+      ]
+    },
+    "PYPHI-MDLT-11": {
+      "total": 6,
+      "passed": 6,
+      "probes": [
+        {
+          "probe": "array_like_concatenate",
+          "passed": true,
+          "detail": "type=_DummyArray, shape=(4,)"
+        },
+        {
+          "probe": "array_like_stack",
+          "passed": true,
+          "detail": "type=_DummyArray, shape=(2, 2)"
+        },
+        {
+          "probe": "array_like_np_array_copy_true",
+          "passed": true,
+          "detail": "shape=(4, 2)"
+        },
+        {
+          "probe": "array_like_np_array_copy_false",
+          "passed": true,
+          "detail": "shape=(2, 2)"
+        },
+        {
+          "probe": "deepchainmap_to_dict_mapping_over_scalar",
+          "passed": true,
+          "detail": "got {'k': {'nested': 2}}"
+        },
+        {
+          "probe": "deepchainmap_getitem_mapping_over_scalar",
+          "passed": true,
+          "detail": "got {'nested': 2}"
+        }
+      ]
+    }
+  },
+  "elapsed_sec": 1.289
+}
