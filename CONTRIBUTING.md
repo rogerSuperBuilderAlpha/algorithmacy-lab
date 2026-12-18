@@ -155,3 +155,13 @@ Remote visibility is mandatory, and it starts before the first edit. The full co
 
 Open an issue with the probe or experiment name, the exact command, and the output. A result that does not
 reproduce from the committed script is a bug worth filing.
+
+## Developer Certificate of Origin (DCO)
+
+By contributing, you certify that you wrote the contribution or otherwise have the right to submit it under this project's [MIT License](LICENSE), as set out in the [Developer Certificate of Origin 1.1](https://developercertificate.org/). Sign off each commit to record that certification:
+
+```bash
+git commit -s
+```
+
+The sign-off adds a `Signed-off-by: Your Name <your.email@example.com>` line to the commit message, using the name and email from your git configuration.
