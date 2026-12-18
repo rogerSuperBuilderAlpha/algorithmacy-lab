@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14793,6 +14793,17 @@
    "path": "org_frontier/studies/ring_ties",
    "reproduce": [
     "python org_frontier/studies/ring_ties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "ring_vs_hub_algorithmic_topology_n4",
+   "title": "ring vs hub algorithmic topology n4",
+   "finding": "Even when the algorithmic hub is **fully reciprocal** ($r = 1.0$), moving from a pure peer-to-peer ring ($w = 0.0$) to a pure hub-and-spoke star ($w = 1.0$) slashes integrated information:",
+   "path": "org_frontier/studies/ring_vs_hub_algorithmic_topology_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.ring_vs_hub_algorithmic_topology_n4.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },

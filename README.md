@@ -810,6 +810,7 @@ Multi-experiment batteries on one theme.
 - **[The ring's 13 cut matrices at k = 7](org_frontier/studies/ring_matrices_k7/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_matrices_k7/hypotheses.md) and committed (888b18e0, branch `study/nov28-topo-batch12`) before any k =…
 - **[Ring-of-hubs with private leaves (V3 #5)](org_frontier/studies/ring_of_hubs/README.md)** — panel every ring-of-hubs cell either **factors** (incomplete core — often
 - **[Which cuts tie in the ring?](org_frontier/studies/ring_ties/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/ring_ties/hypotheses.md) and committed (6a613a51, branch `study/nov28-topo-batch5`) before any per-cut
+- **[ring vs hub algorithmic topology n4](org_frontier/studies/ring_vs_hub_algorithmic_topology_n4)** — Even when the algorithmic hub is **fully reciprocal** ($r = 1.0$), moving from a pure peer-to-peer ring ($w = 0.0$) to a pure hub-and-spoke star ($w = 1.0$) slashes…
 - **[Rival platforms (#32)](org_frontier/studies/rival_platforms/README.md)** — a single winner rule. Substitutable `W'=S1∨S2` / XOR → **equal-Φ
 - **[Does the two-ends rule still predict which count profiles bind, at three and six parties?](org_frontier/studies/rule_r_beyond_five/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), threshold 1e-9 for binding, equality tolerance 1e-6. Hypotheses
 - **[Same-indeg Φ=8 vs 9 band at n=6](org_frontier/studies/same_indeg_band_n6/README.md)** — n=6 fixed_k=4, **Φ=9 iff cycles ∈ {(5,), (2,3)}**; otherwise **Φ=8**. All six
