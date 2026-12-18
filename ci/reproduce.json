@@ -16360,6 +16360,26 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "dao-token-vs-quadratic-governance-n4-quick",
+      "cmd": "python -m org_frontier.studies.dao_token_vs_quadratic_governance_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 S-decoupled whale monopoly (w=1, q=0): pass=True: PASS",
+        "C2 W<->S symmetry at (w=0, q=0): max_pos_diff=0.00e+00: PASS",
+        "C3 cyclic relabeling invariance (pos states=4): max_pos_diff=1.67e-16: PASS",
+        "C4 high-apathy collapse (eps=0.50, cells=9): nonzero_sia=0: PASS",
+        "H1 plutocratic (1,0) incl_S/u4/wv_share_pos: AND=0.0000/0.0000/1.0000 XOR=0.0000/0.0000/1.0000 MAJ=0.0000/0.0000/1.0000 verdict=S",
+        "H2 w*: AND=0.5(mono=True) XOR=0.0(mono=False) MAJ=0.5(mono=False) verdict=R",
+        "H3 w=1 u4 q0->q1 / split q1: AND=0.0000->0.0000/0.2500 XOR=0.0000->0.0000/1.0000 MAJ=0.0000->0.0000/0.3750 verdict=R",
+        "H4 rule means phi4/u4: AND=0.025127/0.0000 XOR=0.093021/0.0179 MAJ=0.002029/0.0000 verdict=R",
+        "H5 apathy decay: retain_rules=0/3 verdict=R",
+        "H6 PyPhi 4.0 upstream audit issues=5 site_packages_untouched=True verdict=S",
+        "tally: H1 S, H2 R, H3 R, H4 R, H5 R, H6 S",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/dao_token_vs_quadratic_governance_n4/FINDINGS.md"
     }
   ]
 }
