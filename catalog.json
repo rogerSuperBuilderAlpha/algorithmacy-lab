@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9468,6 +9468,15 @@
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_mortgage_underwriting_appraisal_n4",
+   "title": "algorithmic mortgage underwriting appraisal n4",
+   "finding": "With zero manual underwriting exception authority (`m = 0.0`), human origination `{B, L}` holds `100.0%` (`16/16`) at `a = 0.0` and `a = 0.25`, then undergoes a sharp phase transition at `a = 0.50`: from `a = 0.50` through `a = 1.0`, the automated-GSE dyad `{A, G}` uniquely wins `16/16` (`100.0%`) across all three rules (`AND`, `XOR`, `MAJ`), driving both Homebuyer `B` and Loan Officer `L` to…",
+   "path": "org_frontier/studies/algorithmic_mortgage_underwriting_appraisal_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
