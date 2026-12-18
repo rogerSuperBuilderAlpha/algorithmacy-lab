@@ -1,0 +1,115 @@
+probe_id,area,issue_id,patch_id,description,control,baseline_ok,baseline_detail,patched_ok,patched_detail
+DIST-UNFLATTEN-01,distribution,PYPHI-MMS-03,PATCH-03,"unflatten(purview=(0, 1), N=2, be=False, none=False)",False,False,TypeError: argument of type 'int' is not iterable,True,ok
+DIST-UNFLATTEN-02,distribution,PYPHI-MMS-03,PATCH-03,"unflatten(purview=(0, 2), N=3, be=False, none=False)",False,False,TypeError: argument of type 'int' is not iterable,True,ok
+DIST-UNFLATTEN-03,distribution,PYPHI-MMS-03,PATCH-03,"unflatten(purview=(0, 2), N=3, be=True, none=False)",False,False,TypeError: argument of type 'int' is not iterable,True,ok
+DIST-UNFLATTEN-04,distribution,PYPHI-MMS-03,PATCH-03,"unflatten(purview=(1,), N=3, be=False, none=False)",False,False,TypeError: argument of type 'int' is not iterable,True,ok
+DIST-UNFLATTEN-05,distribution,PYPHI-MMS-03,PATCH-03,"unflatten(purview=(2,), N=4, be=False, none=False)",False,False,TypeError: argument of type 'int' is not iterable,True,ok
+DIST-UNFLATTEN-06,distribution,PYPHI-MMS-03,PATCH-03,"unflatten(purview=(0, 1, 2), N=3, be=False, none=False)",False,False,TypeError: argument of type 'int' is not iterable,True,ok
+DIST-UNFLATTEN-07,distribution,PYPHI-MMS-03,PATCH-03,"unflatten(purview=(0, 1, 2), N=4, be=True, none=False)",False,False,TypeError: argument of type 'int' is not iterable,True,ok
+DIST-UNFLATTEN-08,distribution,PYPHI-MMS-03,PATCH-03,"unflatten(purview=(), N=3, be=False, none=False)",False,False,"AssertionError: shape () != (1, 1, 1)",True,ok
+DIST-UNFLATTEN-09,distribution,PYPHI-MMS-03,PATCH-03,"unflatten(purview=(0, 1), N=3, be=False, none=True)",False,False,AttributeError: 'NoneType' object has no attribute 'reshape',True,ok
+DIST-INDEP-FP-01,distribution,PYPHI-MMS-03,PATCH-03,"independent(outer([0.3, 0.7], [0.2, 0.8]))",False,False,AssertionError: false negative on exact outer product,True,ok
+DIST-INDEP-FP-02,distribution,PYPHI-MMS-03,PATCH-03,"independent(outer([0.1, 0.9], [0.3, 0.7]))",False,False,AssertionError: false negative on exact outer product,True,ok
+DIST-INDEP-FP-03,distribution,PYPHI-MMS-03,PATCH-03,"independent(outer([0.15, 0.85], [0.35, 0.65]))",False,True,ok,True,ok
+DIST-INDEP-FP-04,distribution,PYPHI-MMS-03,PATCH-03,"independent(outer([0.2, 0.8], [0.6, 0.4]))",False,True,ok,True,ok
+DIST-INDEP-FP-05,distribution,PYPHI-MMS-03,PATCH-03,"independent(outer([0.3333333333333333, 0.6666666666666666], [0.3, 0.7]))",False,True,ok,True,ok
+DIST-INDEP-FP-06,distribution,PYPHI-MMS-03,PATCH-03,"independent(outer([0.1, 0.9], [0.7, 0.3]))",False,False,AssertionError: false negative on exact outer product,True,ok
+DIST-INDEP-0D,distribution,PYPHI-MMS-03,PATCH-03,independent(0-d scalar array),False,False,IndexError: list index out of range,True,ok
+CTRL-DIST-01,distribution,CONTROL-C2,NONE,baseline valid normalize_valid,True,True,ok,True,control
+CTRL-DIST-02,distribution,CONTROL-C2,NONE,baseline valid uniform_3,True,True,ok,True,control
+CTRL-DIST-03,distribution,CONTROL-C2,NONE,baseline valid max_ent_shape,True,True,ok,True,control
+CTRL-DIST-04,distribution,CONTROL-C2,NONE,baseline valid flatten_valid,True,True,ok,True,control
+CTRL-DIST-05,distribution,CONTROL-C2,NONE,baseline valid marginal_zero_valid,True,True,ok,True,control
+METRIC-PSQ2-ND-01,metrics.distribution,PYPHI-MMS-04,PATCH-04,"psq2 n-D shape (2, 2) == flattened 1D",False,False,AssertionError: nd=0.056068196598695386 != 1d=0.10606819659869543,True,ok
+METRIC-MP2Q-ND-01,metrics.distribution,PYPHI-MMS-04,PATCH-04,"mp2q n-D shape (2, 2) == flattened 1D",False,False,AssertionError: nd=0.21213639319739072 != 1d=0.10606819659869536,True,ok
+METRIC-PSQ2-ND-02,metrics.distribution,PYPHI-MMS-04,PATCH-04,"psq2 n-D shape (2, 2) == flattened 1D",False,False,AssertionError: nd=0.04447625113960152 != 1d=0.08447625113960155,True,ok
+METRIC-MP2Q-ND-02,metrics.distribution,PYPHI-MMS-04,PATCH-04,"mp2q n-D shape (2, 2) == flattened 1D",False,False,AssertionError: nd=0.46620302093549704 != 1d=0.23310151046774852,True,ok
+METRIC-PSQ2-ND-03,metrics.distribution,PYPHI-MMS-04,PATCH-04,"psq2 n-D shape (2, 2, 2) == flattened 1D",False,False,AssertionError: nd=0.0030340982993476984 != 1d=0.05303409829934774,True,ok
+METRIC-MP2Q-ND-03,metrics.distribution,PYPHI-MMS-04,PATCH-04,"mp2q n-D shape (2, 2, 2) == flattened 1D",False,False,AssertionError: nd=0.3830300096171728 != 1d=0.0957575024042932,True,ok
+METRIC-MP2Q-ZERO-01,metrics.distribution,PYPHI-MMS-04,PATCH-04,mp2q finite (not NaN) on shared zeros case 1,False,False,AssertionError: got nan,True,ok
+METRIC-MP2Q-ZERO-02,metrics.distribution,PYPHI-MMS-04,PATCH-04,mp2q finite (not NaN) on shared zeros case 2,False,False,AssertionError: got nan,True,ok
+METRIC-MP2Q-ZERO-03,metrics.distribution,PYPHI-MMS-04,PATCH-04,mp2q finite (not NaN) on shared zeros case 3,False,False,AssertionError: got nan,True,ok
+METRIC-MP2Q-ZERO-04,metrics.distribution,PYPHI-MMS-04,PATCH-04,mp2q finite (not NaN) on shared zeros case 4,False,False,AssertionError: got nan,True,ok
+METRIC-PMIVEC-ZERO-01,metrics.distribution,PYPHI-MMS-04,PATCH-04,pointwise_mutual_information_vector avoids +-1.8e308 sentinel (case 1),False,False,AssertionError: huge sentinel [-1.79769313e+308  1.00000000e+000],True,ok
+METRIC-APMI-ZERO-01,metrics.distribution,PYPHI-MMS-04,PATCH-04,APMI avoids 1.8e308 sentinel on zero support (case 1),False,False,AssertionError: got 1.7976931348623157e+308,True,ok
+METRIC-PMIVEC-ZERO-02,metrics.distribution,PYPHI-MMS-04,PATCH-04,pointwise_mutual_information_vector avoids +-1.8e308 sentinel (case 2),False,False,AssertionError: huge sentinel [ 1.00000000e+000 -1.79769313e+308],True,ok
+METRIC-APMI-ZERO-02,metrics.distribution,PYPHI-MMS-04,PATCH-04,APMI avoids 1.8e308 sentinel on zero support (case 2),False,False,AssertionError: got 1.7976931348623157e+308,True,ok
+METRIC-PMIVEC-ZERO-03,metrics.distribution,PYPHI-MMS-04,PATCH-04,pointwise_mutual_information_vector avoids +-1.8e308 sentinel (case 3),False,False,AssertionError: huge sentinel [ 1.79769313e+308 -1.00000000e+000],True,ok
+METRIC-APMI-ZERO-03,metrics.distribution,PYPHI-MMS-04,PATCH-04,APMI avoids 1.8e308 sentinel on zero support (case 3),False,False,AssertionError: got 1.7976931348623157e+308,True,ok
+METRIC-GID-POISON-01,metrics.distribution,PYPHI-MMS-04,PATCH-04,GID avoids +-8.99e307 overflow poisoning (case 1),False,False,AssertionError: GID poisoned with [-8.98846567e+307  5.00000000e-001],True,ok
+METRIC-GID-POISON-02,metrics.distribution,PYPHI-MMS-04,PATCH-04,GID avoids +-8.99e307 overflow poisoning (case 2),False,False,AssertionError: GID poisoned with [ 8.98846567e+307 -5.00000000e-001],True,ok
+METRIC-ID-QZERO-01,metrics.distribution,PYPHI-MMS-04,PATCH-04,intrinsic_difference finite on q_i=0 support mismatch (case 1),False,False,AssertionError: returned inf (contradicts docstring 0 when q_i=0),True,ok
+METRIC-ID-QZERO-02,metrics.distribution,PYPHI-MMS-04,PATCH-04,intrinsic_difference finite on q_i=0 support mismatch (case 2),False,False,AssertionError: returned inf (contradicts docstring 0 when q_i=0),True,ok
+METRIC-ID-QZERO-03,metrics.distribution,PYPHI-MMS-04,PATCH-04,intrinsic_difference finite on q_i=0 support mismatch (case 3),False,False,AssertionError: returned inf (contradicts docstring 0 when q_i=0),True,ok
+METRIC-L1-LIST-01,metrics.distribution,PYPHI-MMS-04,PATCH-04,l1 accepts Python list ArrayLike (case 1),False,False,TypeError: unsupported operand type(s) for -: 'list' and 'list',True,ok
+METRIC-L1-LIST-02,metrics.distribution,PYPHI-MMS-04,PATCH-04,l1 accepts Python list ArrayLike (case 2),False,False,TypeError: unsupported operand type(s) for -: 'list' and 'list',True,ok
+METRIC-L1-LIST-03,metrics.distribution,PYPHI-MMS-04,PATCH-04,l1 accepts Python list ArrayLike (case 3),False,False,TypeError: unsupported operand type(s) for -: 'list' and 'list',True,ok
+CES-EMD-TYPO-01,metrics.ces,PYPHI-MMS-02,PATCH-02,"ces.emd dispatches to _emd(unique_C1, unique_C2), not distribution.EMD.compute",False,False,"TypeError: pyemd.emd expects 3 args (d1, d2, dist_matrix), got 2",True,ok
+CES-EMD-NEGMASS-01,metrics.ces,PYPHI-MMS-02,PATCH-02,ces._emd non-negative signatures when sum(C2.phis) > sum(C1.phis),False,False,AttributeError: 'Concept' object has no attribute 'expand_cause_repertoire',True,ok
+CTRL-METRIC-01,metrics.distribution,CONTROL-C2,NONE,baseline metric axiom L1_identity,True,True,ok,True,control
+CTRL-METRIC-02,metrics.distribution,CONTROL-C2,NONE,baseline metric axiom L1_symmetry,True,True,ok,True,control
+CTRL-METRIC-03,metrics.distribution,CONTROL-C2,NONE,baseline metric axiom L1_triangle,True,True,ok,True,control
+CTRL-METRIC-04,metrics.distribution,CONTROL-C2,NONE,baseline metric axiom KLD_identity,True,True,ok,True,control
+CTRL-METRIC-05,metrics.distribution,CONTROL-C2,NONE,baseline metric axiom KLD_nonneg,True,True,ok,True,control
+CTRL-METRIC-06,metrics.distribution,CONTROL-C2,NONE,baseline metric axiom ENTROPY_DIFF_sym,True,True,ok,True,control
+CTRL-METRIC-07,metrics.distribution,CONTROL-C2,NONE,baseline metric axiom ID_identity,True,True,ok,True,control
+CTRL-METRIC-08,metrics.distribution,CONTROL-C2,NONE,baseline metric axiom AID_identity,True,True,ok,True,control
+CTRL-METRIC-09,metrics.distribution,CONTROL-C2,NONE,baseline metric axiom PMI_scalar_zero,True,True,ok,True,control
+CTRL-METRIC-10,metrics.distribution,CONTROL-C2,NONE,baseline metric axiom WPMI_scalar_zero,True,True,ok,True,control
+MODEL-SYSPART-DIR-01,models.cuts,PYPHI-MMS-07,PATCH-07,SystemPartition distinguishes CAUSE vs EFFECT,False,False,"AssertionError: SystemPartition [0] ◀━━/ /━━ [1,2] == SystemPartition [0] ━━/ /━━▶ [1,2] despite different directions",True,ok
+MODEL-SYSPART-DIR-02,models.cuts,PYPHI-MMS-07,PATCH-07,SystemPartition distinguishes CAUSE vs EFFECT,False,False,"AssertionError: SystemPartition [0,1] ◀━━/ /━━ [2] == SystemPartition [0,1] ━━/ /━━▶ [2] despite different directions",True,ok
+MODEL-SYSPART-DIR-03,models.cuts,PYPHI-MMS-07,PATCH-07,SystemPartition distinguishes CAUSE vs BIDIRECTIONAL,False,False,KeyError: BIDIRECTIONAL,True,ok
+MODEL-SYSPART-DIR-04,models.cuts,PYPHI-MMS-07,PATCH-07,SystemPartition distinguishes EFFECT vs BIDIRECTIONAL,False,False,KeyError: BIDIRECTIONAL,True,ok
+MODEL-CUT-FMT-01,models.cuts,PYPHI-MMS-07,PATCH-07,Cut.format() succeeds (case 1),False,False,AttributeError: 'Cut' object has no attribute 'mechanism',True,ok
+MODEL-CUT-FMT-02,models.cuts,PYPHI-MMS-07,PATCH-07,Cut.format() succeeds (case 2),False,False,AttributeError: 'Cut' object has no attribute 'mechanism',True,ok
+MODEL-ORDERABLE-01,models.cmp,PYPHI-MMS-08,PATCH-08,Orderable total preorder RIA_le_totality,False,False,AssertionError: neither x<=y nor y<=x,True,ok
+MODEL-ORDERABLE-02,models.cmp,PYPHI-MMS-08,PATCH-08,Orderable total preorder RIA_ge_totality,False,False,AssertionError: neither x>=y nor y>=x,True,ok
+MODEL-ORDERABLE-03,models.cmp,PYPHI-MMS-08,PATCH-08,Orderable total preorder SIA3_le_totality,False,False,AssertionError: neither x<=y nor y<=x,True,ok
+MODEL-ORDERABLE-04,models.cmp,PYPHI-MMS-08,PATCH-08,Orderable total preorder SIA3_ge_totality,False,False,AssertionError: neither x>=y nor y>=x,True,ok
+MODEL-NPEQ-01,models.cmp,PYPHI-MMS-08,PATCH-08,numpy_aware_eq dict_diff_values,False,False,AssertionError: ,True,ok
+MODEL-NPEQ-02,models.cmp,PYPHI-MMS-08,PATCH-08,numpy_aware_eq dict_nested_ndarray,False,False,AssertionError: ,True,ok
+MODEL-NPEQ-03,models.cmp,PYPHI-MMS-08,PATCH-08,numpy_aware_eq set_eq_diff_order,False,False,AssertionError: ,True,ok
+MODEL-NPEQ-04,models.cmp,PYPHI-MMS-08,PATCH-08,numpy_aware_eq generator_iter,False,False,TypeError: object of type 'generator' has no len(),True,ok
+MODEL-HASH-01,models.hash,PYPHI-MMS-09,PATCH-09,hash contract a==b => hash(a)==hash(b) for RIA_permuted_mechanism,False,False,AssertionError: a == b but hash(a) != hash(b),True,ok
+MODEL-HASH-02,models.hash,PYPHI-MMS-09,PATCH-09,hash contract a==b => hash(a)==hash(b) for RIA_diff_specified_state,False,False,AssertionError: a == b but hash(a) != hash(b),True,ok
+MODEL-HASH-03,models.hash,PYPHI-MMS-09,PATCH-09,hash contract a==b => hash(a)==hash(b) for SIA3_precision_phi,False,False,AssertionError: a == b but hash(a) != hash(b),True,ok
+MODEL-SIA3-BOOL-01,models.subsystem,PYPHI-MMS-09,PATCH-09,SIA3.__bool__ is False for negative phi=-0.5,False,False,AssertionError: bool(SIA(phi=-0.5)) returned True,True,ok
+MODEL-SIA3-BOOL-02,models.subsystem,PYPHI-MMS-09,PATCH-09,SIA3.__bool__ is False for negative phi=-1e-06,False,False,AssertionError: bool(SIA(phi=-1e-06)) returned True,True,ok
+MODEL-CES-REPR-01,models.subsystem,PYPHI-MMS-10,PATCH-10,CauseEffectStructure.__repr__ succeeds at REPR_VERBOSITY=0,False,False,AttributeError: 'CauseEffectStructure' object has no attribute 'subsystem',True,ok
+MODEL-FMTNUM-01,models.fmt,PYPHI-MMS-10,PATCH-10,fmt_number(nan) does not crash with PRINT_FRACTIONS=True,False,False,ValueError: cannot convert NaN to integer ratio,True,ok
+MODEL-FMTNUM-02,models.fmt,PYPHI-MMS-10,PATCH-10,fmt_number(inf) does not crash with PRINT_FRACTIONS=True,False,False,OverflowError: cannot convert Infinity to integer ratio,True,ok
+MODEL-FMTNUM-03,models.fmt,PYPHI-MMS-10,PATCH-10,fmt_number(-inf) does not crash with PRINT_FRACTIONS=True,False,False,OverflowError: cannot convert Infinity to integer ratio,True,ok
+MODEL-FMTSIA4-01,models.fmt,PYPHI-MMS-10,PATCH-10,fmt_sia_4 succeeds on real IIT 4.0 SystemIrreducibilityAnalysis,False,False,AttributeError: 'SystemIrreducibilityAnalysis' object has no attribute 'phi_structure',True,ok
+JSON-REG-01,jsonify,PYPHI-MMS-05,PATCH-05,_loadable_models() registers SystemPartition,False,False,AssertionError: SystemPartition missing from _loadable_models(),True,ok
+JSON-REG-02,jsonify,PYPHI-MMS-05,PATCH-05,_loadable_models() registers NullPhiStructure,False,False,AssertionError: NullPhiStructure missing from _loadable_models(),True,ok
+JSON-REG-03,jsonify,PYPHI-MMS-05,PATCH-05,_loadable_models() registers NullSystemIrreducibilityAnalysis,False,False,AssertionError: NullSystemIrreducibilityAnalysis missing from _loadable_models(),True,ok
+JSON-REG-04,jsonify,PYPHI-MMS-05,PATCH-05,_loadable_models() registers CompleteSystemPartition,False,False,AssertionError: CompleteSystemPartition missing from _loadable_models(),True,ok
+JSON-REG-05,jsonify,PYPHI-MMS-05,PATCH-05,_loadable_models() registers CompleteGeneralKCut,False,False,AssertionError: CompleteGeneralKCut missing from _loadable_models(),True,ok
+JSON-REG-06,jsonify,PYPHI-MMS-05,PATCH-05,_loadable_models() registers CompleteGeneralSetPartition,False,False,AssertionError: CompleteGeneralSetPartition missing from _loadable_models(),True,ok
+JSON-SIA-COLLISION-01,jsonify,PYPHI-MMS-05,PATCH-05,_loadable_models() preserves both IIT 3.0 and IIT 4.0 SystemIrreducibilityAnalysis,False,False,AssertionError: IIT 3.0 SIA overwritten by IIT 4.0 SIA,True,ok
+JSON-SCALAR-01,jsonify,PYPHI-MMS-05,PATCH-05,jsonify.dumps/loads handles np.int8,False,False,TypeError: Object of type int8 is not JSON serializable,True,ok
+JSON-SCALAR-02,jsonify,PYPHI-MMS-05,PATCH-05,jsonify.dumps/loads handles np.int16,False,False,TypeError: Object of type int16 is not JSON serializable,True,ok
+JSON-SCALAR-03,jsonify,PYPHI-MMS-05,PATCH-05,jsonify.dumps/loads handles np.uint8,False,False,TypeError: Object of type uint8 is not JSON serializable,True,ok
+JSON-SCALAR-04,jsonify,PYPHI-MMS-05,PATCH-05,jsonify.dumps/loads handles np.float32,False,False,TypeError: Object of type float32 is not JSON serializable,True,ok
+JSON-SCALAR-05,jsonify,PYPHI-MMS-05,PATCH-05,jsonify.dumps/loads handles np.bool_,False,False,TypeError: Object of type bool is not JSON serializable,True,ok
+JSON-RT-01,jsonify,PYPHI-MMS-06,PATCH-05+06,jsonify round-trip fidelity for SystemPartition,False,False,KeyError: 'SystemPartition',True,ok
+JSON-RT-02,jsonify,PYPHI-MMS-06,PATCH-05+06,jsonify round-trip fidelity for NullSystemIrreducibilityAnalysis,False,False,KeyError: '_ties',True,ok
+JSON-RT-03,jsonify,PYPHI-MMS-06,PATCH-05+06,jsonify round-trip fidelity for NullPhiStructure,False,False,KeyError: '_ties',True,ok
+JSON-RT-04,jsonify,PYPHI-MMS-06,PATCH-05+06,jsonify round-trip fidelity for PhiStructure_Analytical,False,False,TypeError: 'AnalyticalRelations' object is not iterable,True,ok
+JSON-RT-05,jsonify,PYPHI-MMS-06,PATCH-05+06,jsonify round-trip fidelity for SIA3_null,False,False,AttributeError: 'SystemIrreducibilityAnalysis' object has no attribute 'small_phi_time',True,ok
+JSON-RT-06,jsonify,PYPHI-MMS-06,PATCH-05+06,jsonify round-trip fidelity for GeneralKCut_ndarray,False,False,AssertionError: roundtrip predicate failed: type=GeneralKCut,True,ok
+CTRL-JSON-01,jsonify,CONTROL-C2,NONE,baseline jsonify round-trip Network (warnings=0),True,True,ok,True,control
+CTRL-JSON-02,jsonify,CONTROL-C2,NONE,baseline jsonify round-trip Subsystem (warnings=0),True,True,ok,True,control
+CTRL-JSON-03,jsonify,CONTROL-C2,NONE,baseline jsonify round-trip Cut (warnings=0),True,True,ok,True,control
+CTRL-JSON-04,jsonify,CONTROL-C2,NONE,baseline jsonify round-trip SIA4 (warnings=11),True,True,ok,True,control
+CTRL-JSON-05,jsonify,CONTROL-C2,NONE,baseline jsonify round-trip RIA (warnings=4),True,True,ok,True,control
+COMP-SERIAL-01,compute,PYPHI-MMS-01,PATCH-01,serial csub_sia_serial succeeds without pyphi[parallel],False,False,MissingOptionalDependenciesError: Please re-install PyPhi with `pyphi[parallel]` to use this feature.,True,ok
+COMP-SERIAL-02,compute,PYPHI-MMS-01,PATCH-01,serial cnet_major_complex_serial succeeds without pyphi[parallel],False,False,MissingOptionalDependenciesError: Please re-install PyPhi with `pyphi[parallel]` to use this feature.,True,ok
+COMP-SERIAL-03,compute,PYPHI-MMS-01,PATCH-01,serial cnet_all_complexes_serial succeeds without pyphi[parallel],False,False,MissingOptionalDependenciesError: Please re-install PyPhi with `pyphi[parallel]` to use this feature.,True,ok
+COMP-SERIAL-04,compute,PYPHI-MMS-01,PATCH-01,serial cnet_condensed_serial succeeds without pyphi[parallel],False,False,MissingOptionalDependenciesError: Please re-install PyPhi with `pyphi[parallel]` to use this feature.,True,ok
+COMP-CONCEPTSTYLE-01,compute.subsystem,PYPHI-MMS-01,PATCH-01,compute.subsystem.sia CONCEPT_STYLE_no_kwargs,False,False,MissingOptionalDependenciesError: Please re-install PyPhi with `pyphi[parallel]` to use this feature.,True,ok
+COMP-CONCEPTSTYLE-02,compute.subsystem,PYPHI-MMS-01,PATCH-01,compute.subsystem.sia CONCEPT_STYLE_with_kwargs,False,False,TypeError: sia_concept_style() got an unexpected keyword argument 'parallel',True,ok
+COMP-TOTAL-01,compute.network,PYPHI-MMS-11,PATCH-11,compute.network.all_complexes uses causally_significant_nodes total=3 (not 7),False,False,AssertionError: total=[7] != expected 3,True,ok
+COMP-TOTAL-02,compute.network,PYPHI-MMS-11,PATCH-11,compute.network.major_complex uses causally_significant_nodes total=3 (not 7),False,False,AssertionError: total=[7] != expected 3,True,ok
+COMP-FRICTION-01,compute.subsystem,PYPHI-MMS-11-FRICTION,DOCUMENTED,compute.subsystem.sia_partitions raises ValueError under IIT 4.0 scheme SET_UNI/BI,False,False,"ValueError: IIT 3.0 calculations must use one of the following system partition schemes: ['DIRECTED_BI', 'DIRECTED_BI_CUT_ONE']; got SET_UNI/BI",,documented legacy 3.0 vs 4.0 API boundary
+COMP-FRICTION-02,compute.subsystem,PYPHI-MMS-11-FRICTION,DOCUMENTED,compute.subsystem.sia_partitions raises ValueError under IIT 4.0 scheme GENERAL,False,False,"ValueError: IIT 3.0 calculations must use one of the following system partition schemes: ['DIRECTED_BI', 'DIRECTED_BI_CUT_ONE']; got GENERAL",,documented legacy 3.0 vs 4.0 API boundary
