@@ -1,0 +1,93 @@
+name: metadata-compliance
+
+# Continuous checks for open-source and research metadata:
+#   1. REUSE 3.3 / SPDX license compliance (fsfe/reuse-action, pinned by commit SHA).
+#   2. JSON syntax and required keys of codemeta.json, ro-crate-metadata.json, and .zenodo.json,
+#      plus presence of non-empty CITATION.cff and AUTHORS.
+# Uses only GitHub-hosted actions pinned to full commit SHAs and the Python standard library.
+
+on:
+  push:
+    branches: [main, contrib]
+  pull_request:
+    branches: [main, contrib]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: metadata-compliance-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  metadata-compliance:
+    name: metadata-compliance
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+
+      - name: REUSE 3.3 SPDX compliance
+        uses: fsfe/reuse-action@676e2d560c9a403aa252096d99fcab3e1132b0f5 # v6.0.0
+
+      - name: Validate citation and software metadata
+        run: |
+          python3 - <<'PY'
+          import json
+          import sys
+          from pathlib import Path
+
+          errors = []
+
+          def load(path):
+              p = Path(path)
+              if not p.is_file():
+                  errors.append(f"{path}: missing")
+                  return None
+              try:
+                  return json.loads(p.read_text(encoding="utf-8"))
+              except (json.JSONDecodeError, UnicodeDecodeError) as exc:
+                  errors.append(f"{path}: invalid JSON ({exc})")
+                  return None
+
+          def require(path, data, keys):
+              if data is None:
+                  return
+              if not isinstance(data, dict):
+                  errors.append(f"{path}: top level must be a JSON object")
+                  return
+              for key in keys:
+                  if key not in data or data[key] in (None, "", [], {}):
+                      errors.append(f"{path}: missing or empty required key '{key}'")
+
+          codemeta = load("codemeta.json")
+          require("codemeta.json", codemeta, ["@context", "@type", "name", "license", "author", "codeRepository"])
+
+          crate = load("ro-crate-metadata.json")
+          require("ro-crate-metadata.json", crate, ["@context", "@graph"])
+          if isinstance(crate, dict) and isinstance(crate.get("@graph"), list):
+              ids = {e.get("@id") for e in crate["@graph"] if isinstance(e, dict)}
+              for needed in ("ro-crate-metadata.json", "./"):
+                  if needed not in ids:
+                      errors.append(f"ro-crate-metadata.json: @graph has no entity with @id '{needed}'")
+
+          zenodo = load(".zenodo.json")
+          require(".zenodo.json", zenodo, ["title", "upload_type", "license", "creators"])
+
+          for path in ("CITATION.cff", "AUTHORS"):
+              p = Path(path)
+              if not p.is_file():
+                  errors.append(f"{path}: missing")
+              elif not p.read_text(encoding="utf-8").strip():
+                  errors.append(f"{path}: empty")
+
+          if errors:
+              print("Metadata compliance failed:")
+              for e in errors:
+                  print(f"  - {e}")
+              sys.exit(1)
+          print("Metadata compliance passed: codemeta.json, ro-crate-metadata.json, .zenodo.json, CITATION.cff, AUTHORS.")
+          PY
