@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -10216,6 +10216,17 @@
    "path": "org_frontier/studies/cut_ties",
    "reproduce": [
     "python org_frontier/studies/cut_ties/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "dao_token_vs_quadratic_governance_n4",
+   "title": "dao token vs quadratic governance n4",
+   "finding": "Main-grid tie states (exact ties among maximal complexes): 18 of 1,151 positive states",
+   "path": "org_frontier/studies/dao_token_vs_quadratic_governance_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.dao_token_vs_quadratic_governance_n4.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
