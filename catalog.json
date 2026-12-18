@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9422,6 +9422,17 @@
    "path": "org_frontier/studies/adaptive_quota",
    "reproduce": [
     "python org_frontier/studies/adaptive_quota/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "adversarial_metric_gaming_n4",
+   "title": "adversarial metric gaming n4",
+   "finding": "We tested Goodhart's Law (\"when a measure becomes a target, it ceases to be a good measure\") and direct auditor recalibration in an exact 4-node discrete-time Markov model with nodes `(U, P, A, T)` = Strategic Agent, Proxy Metric, Scoring Algorithm, and True Outcome",
+   "path": "org_frontier/studies/adversarial_metric_gaming_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.adversarial_metric_gaming_n4.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
