@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9466,6 +9466,17 @@
    "path": "org_frontier/studies/algo_transparency",
    "reproduce": [
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_emergency_911_dispatch_triage_n4",
+   "title": "algorithmic emergency 911 dispatch triage n4",
+   "finding": "Automating 911 voice and priority triage without a live responder field-override loop expels both the Caller (`C`) and the Human Dispatcher (`D`) from the system's causal core. At full automation and zero field override (`a = 1.0, o = 0.0, eps = 0.05`), the automated AI–Responder loop `{A, R}` uniquely wins the maximal complex in 16/16 states (`100.0%`) across all three rules (`AND`, `XOR`…",
+   "path": "org_frontier/studies/algorithmic_emergency_911_dispatch_triage_n4",
+   "reproduce": [
+    "python org_frontier/studies/algorithmic_emergency_911_dispatch_triage_n4/run.py --quick"
    ],
    "runtime": "fast"
   },
