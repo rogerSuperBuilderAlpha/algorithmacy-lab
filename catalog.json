@@ -16369,6 +16369,15 @@
   },
   {
    "kind": "study",
+   "id": "weighted_quorum_core_census",
+   "title": "Complete weighted-quorum core census (n = 3, 4; O01)",
+   "finding": "Exact IIT 4.0 Φ and all-subset core membership (`new_big_phi.sia`), PyPhi `1.2.1.dev1470+gb78d0e342`",
+   "path": "org_frontier/studies/weighted_quorum_core_census",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "weighted_ratio_law",
    "title": "Weighted ratio law: does the counting law survive one heavy voter?",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state, probe 464",
