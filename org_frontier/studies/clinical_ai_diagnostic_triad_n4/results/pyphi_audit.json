@@ -1,0 +1,76 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "precision": 13,
+  "graphillion_stub_disclosed": true,
+  "issue_count": 4,
+  "issues": [
+    {
+      "id": "PYPHI-CLIN-01",
+      "title": "Network(tpm, cm=None) defaults to all-ones CM, bypassing is_strong() short-circuit",
+      "source_ref": "pyphi/network.py:94-106 (_build_cm)",
+      "severity": "high",
+      "metrics": {
+        "t_explicit_cm_s": 0.02666,
+        "t_cm_none_s": 0.5506,
+        "slowdown_factor": 20.65,
+        "spurious_neg_states": 0,
+        "worst_spurious_neg_phi": 0.0
+      },
+      "reproducer": "build_tpm(rule, f_alert=1.0, omega=0.0, eps=0.05) with Network(tpm, cm=None) vs cm=ExplicitTPM(tpm).infer_cm()"
+    },
+    {
+      "id": "PYPHI-CLIN-02",
+      "title": "Negative sia.phi evaluations break node-relabeling invariance while positive states stay invariant",
+      "source_ref": "pyphi/new_big_phi/__init__.py:380-413 (sia MIP minimization & tie resolution)",
+      "severity": "high",
+      "metrics": {
+        "total_sia_calls": 13200,
+        "neg_sia_count": 959,
+        "neg_sia_pct": 7.265,
+        "worst_neg_phi": -0.832821,
+        "sys_state_tie_calls": 718,
+        "c3_pos_checked": 6,
+        "c3_pos_max_diff": 3.0531133177191805e-16,
+        "c3_neg_checked": 35,
+        "c3_neg_breaks": 19,
+        "c3_neg_max_diff": 0.588444
+      },
+      "reproducer": "C3 permutation (3,2,1,0) at (f_alert=0.5, omega=0.5) across AND/XOR/MAJ"
+    },
+    {
+      "id": "PYPHI-CLIN-03",
+      "title": "maximal_complex() uses Python max() which silently drops tied complexes and returns NullPhiStructure lacking .node_indices",
+      "source_ref": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex)",
+      "severity": "medium",
+      "metrics": {
+        "direct_mc_calls": 96,
+        "null_phi_structure_returns": 18,
+        "missing_node_indices_attr": 18,
+        "silent_tie_drops": 0,
+        "grid_tie_states": 0,
+        "grid_pos_states": 1075
+      },
+      "reproducer": "new_big_phi.maximal_complex(net, state) at (f_alert=0.0, omega=1.0) and (1.0, 1.0) across AND/XOR/MAJ"
+    },
+    {
+      "id": "PYPHI-CLIN-04",
+      "title": "Exact != in ExplicitTPM.infer_edge() triggers ghost-edge slowdown at f_alert=1-1e-6; PRECISION=6 induces numerical drift",
+      "source_ref": "pyphi/tpm.py:446-488 (infer_edge/infer_cm) & pyphi/new_big_phi/__init__.py:350-352 (dead GENERAL filter branch)",
+      "severity": "medium",
+      "metrics": {
+        "ghost_f_alert": 0.999999,
+        "ghost_slowdowns_by_rule": {
+          "AND": 40.04,
+          "XOR": 145.14,
+          "MAJ": 46.51
+        },
+        "ghost_max_phi4_p13": 8.35e-07,
+        "p6_vs_p13_max_abs_err": 0.540583,
+        "p6_false_pos_gt_1e5": 0,
+        "p6_sign_flips": 8,
+        "dead_code_bug_verified": "pyphi/new_big_phi/__init__.py:350-352 checks if partitions == GENERAL inside if partitions is None (always False)"
+      },
+      "reproducer": "build_tpm(rule, f_alert=1.0-1e-6, omega=1.0, eps=0.05) under PRECISION=13 vs PRECISION=6"
+    }
+  ]
+}
