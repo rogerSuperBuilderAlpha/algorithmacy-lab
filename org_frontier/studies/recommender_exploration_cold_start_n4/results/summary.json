@@ -1,0 +1,462 @@
+{
+  "study": "recommender_exploration_cold_start_n4",
+  "mode": "full",
+  "date": "2026-12-18",
+  "n_main_cells": 75,
+  "n_noise_cells_including_overlap": 90,
+  "n_unique_systems": 147,
+  "total_sia_calls_cells": 9888,
+  "grid_runtime_s": 69.71,
+  "runtime_s": 104.92,
+  "jobs": 2,
+  "graphillion_stub_disclosed": true,
+  "controls": {
+    "C1_C_decoupled_cold_start": {
+      "passed": true,
+      "n_cells": 15
+    },
+    "C2_relabeling_invariance_untied_pos": {
+      "passed": true,
+      "n_networks": 9,
+      "untied_pos_pairs": 15,
+      "untied_pos_max_diff": 1.942890293094024e-16,
+      "tied_pos_breaks": 0,
+      "neg_breaks": 40,
+      "neg_pairs": 97
+    },
+    "C3_high_noise_collapse": {
+      "passed": true,
+      "n_cells": 18
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "verdict": "R",
+      "detail": {
+        "AND": {
+          "C_inclusion": 0.0,
+          "URP_RP_pos_share": 0.25,
+          "URP_states": 2,
+          "RP_states": 0,
+          "n_pos": 8,
+          "unique_winners": {
+            "{U,R}": 6,
+            "{U,R,P}": 2
+          },
+          "tied_states": 0,
+          "mean_pos": {
+            "{U,C}": 0.0,
+            "{U,R}": 0.269466,
+            "{U,P}": 0.0,
+            "{C,R}": 0.0,
+            "{C,P}": 0.0,
+            "{R,P}": 0.0,
+            "{U,C,R}": 0.0,
+            "{U,C,P}": 0.0,
+            "{U,R,P}": 0.198482,
+            "{C,R,P}": 0.0,
+            "{U,C,R,P}": 0.0
+          }
+        },
+        "XOR": {
+          "C_inclusion": 0.0,
+          "URP_RP_pos_share": 1.0,
+          "URP_states": 8,
+          "RP_states": 0,
+          "n_pos": 8,
+          "unique_winners": {
+            "{U,R,P}": 8
+          },
+          "tied_states": 0,
+          "mean_pos": {
+            "{U,C}": 0.0,
+            "{U,R}": 0.0,
+            "{U,P}": 0.0,
+            "{C,R}": 0.0,
+            "{C,P}": 0.0,
+            "{R,P}": 0.0,
+            "{U,C,R}": 0.0,
+            "{U,C,P}": 0.0,
+            "{U,R,P}": 0.438635,
+            "{C,R,P}": 0.0,
+            "{U,C,R,P}": 0.0
+          }
+        },
+        "MAJ": {
+          "C_inclusion": 0.0,
+          "URP_RP_pos_share": 0.25,
+          "URP_states": 4,
+          "RP_states": 0,
+          "n_pos": 16,
+          "unique_winners": {
+            "{U,R}": 12,
+            "{U,R,P}": 4
+          },
+          "tied_states": 0,
+          "mean_pos": {
+            "{U,C}": 0.0,
+            "{U,R}": 0.318793,
+            "{U,P}": 0.0,
+            "{C,R}": 0.0,
+            "{C,P}": 0.0,
+            "{R,P}": 0.0,
+            "{U,C,R}": 0.0,
+            "{U,C,P}": 0.0,
+            "{U,R,P}": 0.118979,
+            "{C,R,P}": 0.0,
+            "{U,C,R,P}": 0.0
+          }
+        }
+      }
+    },
+    "H2": {
+      "verdict": "S",
+      "detail": {
+        "AND": {
+          "phi4_seq_e": [
+            0.0,
+            0.005261,
+            0.011561,
+            0.005261,
+            0.0
+          ],
+          "argmax_e": 0.5,
+          "interior_peak": true,
+          "C_incl_seq": [
+            0.0,
+            0.25,
+            0.125,
+            0.375,
+            0.5
+          ],
+          "P_incl_seq": [
+            0.125,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "unique4_seq": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "XOR": {
+          "phi4_seq_e": [
+            0.0,
+            0.014458,
+            0.038458,
+            0.020032,
+            0.0
+          ],
+          "argmax_e": 0.5,
+          "interior_peak": true,
+          "C_incl_seq": [
+            0.0,
+            0.5,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "P_incl_seq": [
+            0.5,
+            0.5,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "unique4_seq": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "MAJ": {
+          "phi4_seq_e": [
+            0.0,
+            0.003437,
+            0.007015,
+            0.003233,
+            0.0
+          ],
+          "argmax_e": 0.5,
+          "interior_peak": true,
+          "C_incl_seq": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5
+          ],
+          "P_incl_seq": [
+            0.25,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "unique4_seq": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "H3": {
+      "verdict": "R",
+      "detail": {
+        "AND": {
+          "C_incl_d0": 0.0,
+          "C_incl_d1": 0.4375,
+          "C_incl_seq_d": [
+            0.0,
+            0.25,
+            0.25,
+            0.375,
+            0.4375
+          ],
+          "UC_any_share_d1": 0.4375,
+          "four_any_share_d1": 0.0,
+          "UC_pos_share_d1": 0.7,
+          "n_pos_d1": 10,
+          "unique_winners_d1": {
+            "{U,C}": 7,
+            "{U,R}": 2,
+            "{U,R,P}": 1
+          },
+          "R_incl_d1": 0.1875,
+          "P_incl_d1": 0.0625,
+          "ok": false
+        },
+        "XOR": {
+          "C_incl_d0": 0.0,
+          "C_incl_d1": 0.5,
+          "C_incl_seq_d": [
+            0.0,
+            0.5,
+            0.75,
+            1.0,
+            0.5
+          ],
+          "UC_any_share_d1": 0.0,
+          "four_any_share_d1": 0.0,
+          "UC_pos_share_d1": 0.0,
+          "n_pos_d1": 8,
+          "unique_winners_d1": {
+            "{U,C,R}": 8
+          },
+          "R_incl_d1": 0.5,
+          "P_incl_d1": 0.0,
+          "ok": false
+        },
+        "MAJ": {
+          "C_incl_d0": 0.0,
+          "C_incl_d1": 0.75,
+          "C_incl_seq_d": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.75
+          ],
+          "UC_any_share_d1": 0.75,
+          "four_any_share_d1": 0.0,
+          "UC_pos_share_d1": 0.75,
+          "n_pos_d1": 16,
+          "unique_winners_d1": {
+            "{U,C}": 12,
+            "{U,R,P}": 4
+          },
+          "R_incl_d1": 0.25,
+          "P_incl_d1": 0.25,
+          "ok": true
+        }
+      }
+    },
+    "H4": {
+      "verdict": "S",
+      "detail": {
+        "AND": {
+          "n_cells": 24,
+          "grand_mean_pos_phi4": 0.011822,
+          "mean_unique4_win_rate": 0.0,
+          "mean_C_inclusion": 0.388021
+        },
+        "XOR": {
+          "n_cells": 24,
+          "grand_mean_pos_phi4": 0.04226,
+          "mean_unique4_win_rate": 0.010417,
+          "mean_C_inclusion": 0.763021
+        },
+        "MAJ": {
+          "n_cells": 24,
+          "grand_mean_pos_phi4": 0.005926,
+          "mean_unique4_win_rate": 0.0,
+          "mean_C_inclusion": 0.239583
+        }
+      }
+    },
+    "H5": {
+      "verdict": "S",
+      "detail": {
+        "0.01": {
+          "a_cold_start_C_expelled": true,
+          "b_mid_explore_peak": true,
+          "mean_phi4_00": 0.0,
+          "mean_phi4_050": 0.022271,
+          "mean_phi4_10": 0.0,
+          "c_UC_beats_4_at_01": true,
+          "c_rules_winning": {
+            "AND": true,
+            "XOR": false,
+            "MAJ": true
+          },
+          "UC_vs_4_at_01": {
+            "AND": [
+              0.4375,
+              0.0
+            ],
+            "XOR": [
+              0.0,
+              0.0
+            ],
+            "MAJ": [
+              0.75,
+              0.0
+            ]
+          }
+        },
+        "0.05": {
+          "a_cold_start_C_expelled": true,
+          "b_mid_explore_peak": true,
+          "mean_phi4_00": 0.0,
+          "mean_phi4_050": 0.019011,
+          "mean_phi4_10": 0.0,
+          "c_UC_beats_4_at_01": true,
+          "c_rules_winning": {
+            "AND": true,
+            "XOR": false,
+            "MAJ": true
+          },
+          "UC_vs_4_at_01": {
+            "AND": [
+              0.4375,
+              0.0
+            ],
+            "XOR": [
+              0.0,
+              0.0
+            ],
+            "MAJ": [
+              0.75,
+              0.0
+            ]
+          }
+        },
+        "0.15": {
+          "a_cold_start_C_expelled": true,
+          "b_mid_explore_peak": true,
+          "mean_phi4_00": 0.0,
+          "mean_phi4_050": 0.01204,
+          "mean_phi4_10": 0.0,
+          "c_UC_beats_4_at_01": true,
+          "c_rules_winning": {
+            "AND": true,
+            "XOR": false,
+            "MAJ": true
+          },
+          "UC_vs_4_at_01": {
+            "AND": [
+              0.4375,
+              0.0
+            ],
+            "XOR": [
+              0.0,
+              0.0
+            ],
+            "MAJ": [
+              0.625,
+              0.0
+            ]
+          }
+        },
+        "0.3": {
+          "a_cold_start_C_expelled": true,
+          "b_mid_explore_peak": true,
+          "mean_phi4_00": 0.0,
+          "mean_phi4_050": 0.004674,
+          "mean_phi4_10": 0.0,
+          "c_UC_beats_4_at_01": true,
+          "c_rules_winning": {
+            "AND": true,
+            "XOR": false,
+            "MAJ": true
+          },
+          "UC_vs_4_at_01": {
+            "AND": [
+              0.4375,
+              0.0
+            ],
+            "XOR": [
+              0.0,
+              0.5
+            ],
+            "MAJ": [
+              0.5,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "H6": {
+      "verdict": "S",
+      "detail": {
+        "n_reproducible": 6,
+        "n_logged": 7,
+        "reproducible_ids": [
+          "PYPHI-REC9-01",
+          "PYPHI-REC9-02",
+          "PYPHI-REC9-03",
+          "PYPHI-REC9-05",
+          "PYPHI-REC9-06",
+          "PYPHI-REC9-07"
+        ]
+      }
+    }
+  },
+  "tally": {
+    "H1": "R",
+    "H2": "S",
+    "H3": "R",
+    "H4": "S",
+    "H5": "S",
+    "H6": "S"
+  },
+  "c2_detail": {
+    "passed": true,
+    "perm": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "n_networks": 9,
+    "n_sia_calls": 288,
+    "pos_pairs": 15,
+    "untied_pos_pairs": 15,
+    "untied_pos_max_diff": 1.942890293094024e-16,
+    "tied_pos_breaks": [],
+    "neg_pairs": 97,
+    "neg_breaks": 40,
+    "neg_max_diff": 0.4308079994213355
+  }
+}

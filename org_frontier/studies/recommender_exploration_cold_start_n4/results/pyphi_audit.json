@@ -1,0 +1,221 @@
+{
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "pyphi_commit_pinned": "b78d0e342",
+  "precision": 13,
+  "graphillion_stub_disclosed": true,
+  "site_packages_modified": false,
+  "n_issues_logged": 7,
+  "n_reproducible": 6,
+  "issues": [
+    {
+      "id": "PYPHI-REC9-01",
+      "title": "Network(tpm, cm=None) defaults to an all-ones connectivity matrix, bypassing the is_strong() reducibility short-circuit on decoupled cold-start / full-exploration boundaries",
+      "location": "pyphi/network.py:94-106 (Network._build_cm)",
+      "reproducible": true,
+      "evidence": [
+        {
+          "case": "cold_start",
+          "rule": "XOR",
+          "e_exp": 0.0,
+          "d": 0.0,
+          "cm_edges": 5,
+          "t_explicit_cm_s": 0.00934,
+          "t_cm_none_s": 0.20446,
+          "slowdown_x": 21.89,
+          "neg_states_cm_none": 8,
+          "neg_states_explicit_cm": 0,
+          "worst_phi_cm_none": -0.174554,
+          "max_abs_diff": 0.0
+        },
+        {
+          "case": "full_explore_d0",
+          "rule": "AND",
+          "e_exp": 1.0,
+          "d": 0.0,
+          "cm_edges": 5,
+          "t_explicit_cm_s": 0.00923,
+          "t_cm_none_s": 0.29756,
+          "slowdown_x": 32.25,
+          "neg_states_cm_none": 4,
+          "neg_states_explicit_cm": 0,
+          "worst_phi_cm_none": -0.284517,
+          "max_abs_diff": 0.0
+        },
+        {
+          "case": "sub_only",
+          "rule": "MAJ",
+          "e_exp": 0.0,
+          "d": 1.0,
+          "cm_edges": 7,
+          "t_explicit_cm_s": 0.66534,
+          "t_cm_none_s": 0.67685,
+          "slowdown_x": 1.02,
+          "neg_states_cm_none": 9,
+          "neg_states_explicit_cm": 9,
+          "worst_phi_cm_none": -0.406544,
+          "max_abs_diff": 0.0
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-REC9-02",
+      "title": "Negative sia.phi values (first-falsy partition short-circuit) occur frequently and break node-relabeling invariance on negative states",
+      "location": "pyphi/new_big_phi/__init__.py:381-410 (sia)",
+      "reproducible": true,
+      "evidence": {
+        "total_sia_calls_study_cells": 9888,
+        "negative_sia_calls": 2133,
+        "negative_rate": 0.215716,
+        "worst_negative_phi": -1.632313,
+        "c2_neg_pairs": 97,
+        "c2_neg_breaks": 40,
+        "c2_neg_max_diff": 0.430808,
+        "unreachable_errors_caught": 0
+      }
+    },
+    {
+      "id": "PYPHI-REC9-03",
+      "title": "maximal_complex() returns a single arbitrary winner among exactly tied maximal complexes and returns NullPhiStructure without .node_indices on reducible states",
+      "location": "pyphi/new_big_phi/__init__.py:578-582 (maximal_complex)",
+      "reproducible": true,
+      "evidence": {
+        "states_tested": 80,
+        "null_without_node_indices": 5,
+        "null_example": {
+          "rule": "AND",
+          "e_exp": 0.0,
+          "d": 1.0,
+          "state": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "type": "NullPhiStructure",
+          "attrs_missing": "node_indices"
+        },
+        "tied_positive_states": 0,
+        "tied_winner_flips_under_relabeling": 0,
+        "flip_examples": [],
+        "study_cells_tied_states": 0
+      }
+    },
+    {
+      "id": "PYPHI-REC9-04",
+      "title": "system_intrinsic_information() resolves tied specified states arbitrarily, so tied positive-Phi states can change Phi_4 under node relabeling",
+      "location": "pyphi/new_big_phi/__init__.py:32-61 (system_intrinsic_information)",
+      "reproducible": false,
+      "evidence": {
+        "c2_pos_pairs": 15,
+        "untied_pos_pairs": 15,
+        "untied_pos_max_diff": 1.942890293094024e-16,
+        "tied_pos_breaks": 0,
+        "sign_flips": 0,
+        "examples": []
+      }
+    },
+    {
+      "id": "PYPHI-REC9-05",
+      "title": "Exact comparison in connectivity inference treats a 1e-6 exploration weight as a real edge, forcing a full 4-node search whose result is numerically ~0",
+      "location": "pyphi/tpm.py:446-476 (ExplicitTPM.infer_edge); pyphi/connectivity.py is_strong",
+      "reproducible": true,
+      "evidence": [
+        {
+          "rule": "AND",
+          "cm_edges_e0": 5,
+          "cm_edges_e1e6": 8,
+          "raw_infer_cm_edges_e0": 5,
+          "raw_infer_cm_edges_e1e6": 8,
+          "t_e0_s": 0.00922,
+          "t_e1e6_s": 0.39144,
+          "slowdown_x": 42.45,
+          "max_pos_phi4_e1e6": 2.93e-07,
+          "all_zero_e0": true
+        },
+        {
+          "rule": "XOR",
+          "cm_edges_e0": 5,
+          "cm_edges_e1e6": 8,
+          "raw_infer_cm_edges_e0": 5,
+          "raw_infer_cm_edges_e1e6": 8,
+          "t_e0_s": 0.00903,
+          "t_e1e6_s": 0.93292,
+          "slowdown_x": 103.35,
+          "max_pos_phi4_e1e6": 1.62e-07,
+          "all_zero_e0": true
+        },
+        {
+          "rule": "MAJ",
+          "cm_edges_e0": 5,
+          "cm_edges_e1e6": 8,
+          "raw_infer_cm_edges_e0": 5,
+          "raw_infer_cm_edges_e1e6": 8,
+          "t_e0_s": 0.00913,
+          "t_e1e6_s": 0.66695,
+          "slowdown_x": 73.08,
+          "max_pos_phi4_e1e6": 1.04e-07,
+          "all_zero_e0": true
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-REC9-06",
+      "title": "PRECISION = 6 vs default 13 changes Phi_4 at a 1e-6 exploration ghost edge",
+      "location": "pyphi/new_big_phi/__init__.py:290-295; pyphi/conf.py (PRECISION)",
+      "reproducible": true,
+      "evidence": [
+        {
+          "rule": "AND",
+          "max_abs_diff": 1.62e-06,
+          "pos_nonpos_flips": 8,
+          "n_pos_p13": 1,
+          "n_pos_p6": 9
+        },
+        {
+          "rule": "XOR",
+          "max_abs_diff": 7.6e-07,
+          "pos_nonpos_flips": 4,
+          "n_pos_p13": 4,
+          "n_pos_p6": 8
+        },
+        {
+          "rule": "MAJ",
+          "max_abs_diff": 0.21397091,
+          "pos_nonpos_flips": 12,
+          "n_pos_p13": 2,
+          "n_pos_p6": 14
+        }
+      ]
+    },
+    {
+      "id": "PYPHI-REC9-07",
+      "title": "ExplicitTPM.infer_cm() exact comparison vs tolerance-based inference, and TPM format round-trip shape/precision check",
+      "location": "pyphi/tpm.py:478-488 (ExplicitTPM.infer_cm); pyphi/convert.py sbn2sbs/sbs2sbn",
+      "reproducible": true,
+      "evidence": {
+        "cells_with_raw_infer_cm_disagreement": 0,
+        "cells_total": 147,
+        "spurious_edges_total": 0,
+        "missing_edges_total": 0,
+        "roundtrip": {
+          "sbs_shape": [
+            16,
+            16
+          ],
+          "back_shape": [
+            2,
+            2,
+            2,
+            2,
+            4
+          ],
+          "input_shape": [
+            16,
+            4
+          ],
+          "shape_mismatch": true
+        }
+      }
+    }
+  ]
+}
