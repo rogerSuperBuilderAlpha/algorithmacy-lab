@@ -16360,6 +16360,23 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "clinical-trial-matching-n4-quick",
+      "cmd": "python -m org_frontier.studies.algorithmic_clinical_trial_patient_matching_n4.study --quick --jobs 2",
+      "expect": [
+        "PYPHI_SHA256_UNCHANGED: True (77 files)",
+        "C1_NULL_CONTROL: PASS (sia_calls=176, max_phi=0.000000)",
+        "C2_RELABEL_CONTROL: PASS (states=48, clamped_asym=0, max_clamped_diff=0.000000)",
+        "C3_EPS05_COLLAPSE: PASS (networks=3)",
+        "ANCHOR_AND: (0,0)_PD=16/16 (1,0)_AS=16/16 (1,1)_PDAS=0/16 (1,1)_phi4=0.067970 (1,1)_incP=0.7500 (1,1)_incD=0.7500",
+        "ANCHOR_XOR: (0,0)_PD=16/16 (1,0)_AS=16/16 (1,1)_PDAS=16/16 (1,1)_phi4=1.508465 (1,1)_incP=1.0000 (1,1)_incD=1.0000",
+        "ANCHOR_MAJ: (0,0)_PD=16/16 (1,0)_AS=16/16 (1,1)_PDAS=0/16 (1,1)_phi4=0.020984 (1,1)_incP=0.6250 (1,1)_incD=0.6250",
+        "AUDIT_PROBES_REPRODUCED: 7/8",
+        "QUICK_OK"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_clinical_trial_patient_matching_n4/FINDINGS.md"
     }
   ]
 }
