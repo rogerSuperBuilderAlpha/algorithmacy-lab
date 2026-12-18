@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14883,6 +14883,15 @@
     "python org_frontier/studies/second_parity_holdout/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "self_loop_inertia_stickiness_n4",
+   "title": "self loop inertia stickiness n4",
+   "finding": "Pre-registration: `hypotheses.md` was pushed alone as Commit 1 (`64789c0c4`) before any PyPhi computation",
+   "path": "org_frontier/studies/self_loop_inertia_stickiness_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
