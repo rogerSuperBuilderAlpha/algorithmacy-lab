@@ -16360,6 +16360,18 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "asymmetric-observability-mask-n4",
+      "cmd": "python studies/asymmetric_observability_mask_n4/run_study.py --quick --jobs 2",
+      "expect": [
+        "C1_PASS=True max_mask_diff=0.000000",
+        "C2_PASS=True clamped_asym=0/64 raw_asym=12/64",
+        "C3_PASS=True duality_clamped_breaks=0/112 null_max_phi=0.000000",
+        "EPS05_PHI4 sym_k3=1.132706 sym_k2=0.160048 asym_k2=0.149790 asym_k1_O=0.155465 asym_k1_A=0.155465 asym_H_masked_R_full=0.241904"
+      ],
+      "timeout": 120,
+      "source": "studies/asymmetric_observability_mask_n4/FINDINGS.md"
     }
   ]
 }
