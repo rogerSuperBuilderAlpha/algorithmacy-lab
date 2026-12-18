@@ -17794,6 +17794,26 @@
       ],
       "timeout": 120,
       "source": "studies/shadow_ai_bypass_channel_n4/FINDINGS.md"
+    },
+    {
+      "name": "veto-cascade-chain-n4",
+      "cmd": "python studies/veto_cascade_chain_n4/study.py --quick",
+      "expect": [
+        "serial_ff rule=AND eps=0.05: phi4=0.000000 win_phi=0.000000 inc=(H1:0.0000,A:0.0000,H2:0.0000,O:0.0000) c3=True",
+        "serial_mid rule=AND eps=0.05: phi4=0.094279 win_phi=0.094279 inc=(H1:1.0000,A:1.0000,H2:1.0000,O:1.0000) c3=True",
+        "parallel rule=AND eps=0.05: phi4=0.129684 win_phi=0.129684 inc=(H1:1.0000,A:1.0000,H2:1.0000,O:1.0000) c3=True",
+        "override_mid_a0.50 rule=AND eps=0.05: phi4=0.019851 win_phi=0.149682 inc=(H1:1.0000,A:0.0000,H2:1.0000,O:1.0000) c3=True",
+        "override_mid_a1.00 rule=AND eps=0.05: phi4=0.000000 win_phi=0.198482 inc=(H1:1.0000,A:0.0000,H2:1.0000,O:1.0000) c3=True",
+        "serial_up rule=MIXED eps=0.05: phi4=0.377116 win_phi=0.377116 inc=(H1:1.0000,A:1.0000,H2:1.0000,O:1.0000) c3=True",
+        "serial_mid rule=MIXED eps=0.05: phi4=0.377116 win_phi=0.377116 inc=(H1:1.0000,A:1.0000,H2:1.0000,O:1.0000) c3=True",
+        "serial_down rule=MIXED eps=0.05: phi4=0.377116 win_phi=0.377116 inc=(H1:1.0000,A:1.0000,H2:1.0000,O:1.0000) c3=True",
+        "parallel rule=MIXED eps=0.05: phi4=0.000000 win_phi=0.191347 inc=(H1:0.6667,A:0.0000,H2:0.5000,O:1.0000) c3=True",
+        "override_mid_a0.50 rule=MIXED eps=0.05: phi4=0.039702 win_phi=0.991057 inc=(H1:1.0000,A:0.0000,H2:1.0000,O:1.0000) c3=True",
+        "override_mid_a1.00 rule=MIXED eps=0.05: phi4=0.000000 win_phi=1.587858 inc=(H1:1.0000,A:0.0000,H2:1.0000,O:1.0000) c3=True",
+        "QUICK OK"
+      ],
+      "timeout": 120,
+      "source": "studies/veto_cascade_chain_n4/FINDINGS.md"
     }
   ]
 }
