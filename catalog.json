@@ -9427,6 +9427,17 @@
   },
   {
    "kind": "study",
+   "id": "adversarial_gaming_goodhart_n4",
+   "title": "adversarial gaming goodhart n4",
+   "finding": "Each cell reports peak `Φ_4` over all 16 states for `WMPO`, `WMP`, `WPO`, and the percentage of positive-`Φ` states where `O` appears in `top_ties` (`O%`)",
+   "path": "org_frontier/studies/adversarial_gaming_goodhart_n4",
+   "reproduce": [
+    "python org_frontier/studies/adversarial_gaming_goodhart_n4/study.py --mode quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "agent_protocol_triad",
    "title": "Agent protocol triad (#37)",
    "finding": "the same way the commit does (COMMIT_READ / probe #88): conveyors and",

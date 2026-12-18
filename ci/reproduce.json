@@ -16575,6 +16575,19 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/asymmetric_observability_opacity_n4/FINDINGS.md"
+    },
+    {
+      "name": "adversarial-gaming-goodhart-n4-quick",
+      "cmd": "python org_frontier/studies/adversarial_gaming_goodhart_n4/study.py --mode quick --jobs 2",
+      "expect": [
+        "QUICK_OK cells=14",
+        "F1_copy_cycle: g0_wmpo=1.893336 g1_wmpo=0.000000 g1_wmp=1.912460 g1_gam1_wpo=0.000000 null_wmpo=0.000000",
+        "F2_inverted_gaming: g0_wmpo=1.893336 g1_wmpo=0.000000 g1_wmp=1.912460 g1_gam1_wpo=1.912460 null_wmpo=0.000000",
+        "F3_synergy_gate: g0_wmpo=0.859493 g1_wmpo=0.000000 g1_wmp=1.788255 g1_gam1_wpo=0.000000 null_wmpo=0.000000",
+        "F1_k05_wmp=0.420078 F1_g075_gam05_o_inc=0.250000"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/adversarial_gaming_goodhart_n4/FINDINGS.md"
     }
   ]
 }

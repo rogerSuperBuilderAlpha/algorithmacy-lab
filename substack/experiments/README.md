@@ -6,6 +6,7 @@ every number in it.
 | date | post | study |
 |---|---|---|
 | 2026-12-18 | [AI newsrooms that rewrite the wire leave the witness out, and fact-checking brings it back only sometimes as the whole newsroom](2026-12-18-ai-newsroom-wire-factcheck.md) | [`org_frontier/studies/ai_newsroom_wire_factcheck_n4/`](../../org_frontier/studies/ai_newsroom_wire_factcheck_n4/) |
+| 2026-12-17 | [Goodhart's Law creates an "integrated mirage": metric gaming inflates causal integration even as the real outcome dies](2026-12-17-goodhart-metric-gaming-mirage.md) | [`org_frontier/studies/adversarial_gaming_goodhart_n4/`](../../org_frontier/studies/adversarial_gaming_goodhart_n4/) |
 | 2026-12-17 | [Transparency without recourse leaves platform capture intact](2026-12-17-transparency-without-recourse-leaves-platform-capture-intact.md) | [`org_frontier/studies/asymmetric_observability_opacity_n4/`](../../org_frontier/studies/asymmetric_observability_opacity_n4/) |
 | 2026-12-17 | [One-sided ratings don't cut out the customer — platform shadow scores do](2026-12-17-reputation-lockin-shadow-scoring.md) | [`org_frontier/studies/reputation_scoring_feedback_n4/`](../../org_frontier/studies/reputation_scoring_feedback_n4/) |
 | 2026-12-17 | [Mapping where shared reading errors bind a whole committee — and where a unique heavy voter loses control](2026-12-17-correlated-noise-quorum-boundary.md) | [`org_frontier/studies/correlated_noise_quorum_boundary/`](../../org_frontier/studies/correlated_noise_quorum_boundary/) |
