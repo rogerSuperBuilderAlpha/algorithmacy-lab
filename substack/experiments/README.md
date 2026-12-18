@@ -6,6 +6,7 @@ every number in it.
 | date | post | study |
 |---|---|---|
 | 2026-12-18 | [AI newsrooms that rewrite the wire leave the witness out, and fact-checking brings it back only sometimes as the whole newsroom](2026-12-18-ai-newsroom-wire-factcheck.md) | [`org_frontier/studies/ai_newsroom_wire_factcheck_n4/`](../../org_frontier/studies/ai_newsroom_wire_factcheck_n4/) |
+| 2026-12-17 | [A simple cut check beats both causal emergence and ΦID at spotting real integration](2026-12-17-psi-phiid-vs-phi-n4-boundary.md) | [`org_frontier/studies/psi_phiid_vs_phi_n4_boundary/`](../../org_frontier/studies/psi_phiid_vs_phi_n4_boundary/) |
 | 2026-12-17 | [When human oversight stays a rubber stamp, breaks the triad, or gets captured](2026-12-17-oversight-hitl-triad-capture.md) | [`org_frontier/studies/oversight_hitl_triad_capture/`](../../org_frontier/studies/oversight_hitl_triad_capture/) |
 | 2026-12-17 | [When a direct channel kicks the platform out of the core](2026-12-17-disintermediation-bypass-threshold.md) | [`org_frontier/studies/disintermediation_bypass_threshold/`](../../org_frontier/studies/disintermediation_bypass_threshold/) |
 | 2026-12-17 | [Eight bugs and bottlenecks we found by running PyPhi 4.0 at scale](2026-12-17-pyphi-4-0-invariant-audit.md) | [`org_frontier/studies/pyphi_4_0_invariant_audit/`](../../org_frontier/studies/pyphi_4_0_invariant_audit/) |
