@@ -17015,6 +17015,25 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/algorithmic_crop_precision_agriculture_n4/FINDINGS.md"
+    },
+    {
+      "name": "academic-peer-review-ai-screening-n4-quick",
+      "cmd": "python -m org_frontier.studies.academic_peer_review_ai_screening_n4.study --quick --jobs 2",
+      "expect": [
+        "C1 A-decoupled desk-reject (s_ai=1, r_open=0): pass=True: PASS",
+        "C2 cyclic relabeling invariance (pos states=5): max_pos_diff=0.00e+00: PASS",
+        "C3 high-noise collapse (eps=0.50, cells=15): nonzero_sia=0: PASS",
+        "H1 desk-screen (1,0) incl_A/incl_R/u4/es_share_pos: AND=0.0000/0.0000/0.0000/1.0000 XOR=0.0000/0.0000/0.0000/1.0000 MAJ=0.0000/0.0000/0.0000/1.0000 verdict=S",
+        "H2 s_ai*: AND=0.5(mono=True) XOR=0.5(mono=True) MAJ=0.5(mono=True) verdict=S",
+        "H3 s_ai=1 u4 r0->r1 / human ARE r1: AND=0.0000->0.0000/0.0625 XOR=0.0000->0.5000/0.0000 MAJ=0.0000->0.0000/0.0000 verdict=R",
+        "H4 rule means phi4/u4: AND=0.049155/0.0000 XOR=0.143604/0.1000 MAJ=0.012737/0.0000 verdict=R",
+        "H5 noise decay: retain_rules=1/3 verdict=R",
+        "H6 PyPhi 4.0 upstream audit issues=5 site_packages_untouched=True verdict=S",
+        "tally: H1 S, H2 S, H3 R, H4 R, H5 R, H6 S",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/academic_peer_review_ai_screening_n4/FINDINGS.md"
     }
   ]
 }
