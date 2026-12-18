@@ -14404,8 +14404,10 @@
    "title": "pyphi state space cache benchmark",
    "finding": "We profiled and benchmarked PyPhi 4.0 (`b78d0e342`) across **6 real organizational TPM regimes** (`deterministic`, `near_deterministic` `ε = 1e-4`, `stochastic_logistic`, `sparse_modular`, `near_identity_sticky` `λ = 0.95`, and `symmetric_tied`) for `n = 3, 4, 5` (231 instrumented `sia()` calls, 573 `PRECISION` sweep evaluations, 203 TV pre-ordering comparisons, 38 `apply_cut`-hoisting…",
    "path": "org_frontier/studies/pyphi_state_space_cache_benchmark",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python org_frontier/studies/pyphi_state_space_cache_benchmark/run_benchmark.py --mode quick --no-write"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
