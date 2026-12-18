@@ -665,6 +665,7 @@ Multi-experiment batteries on one theme.
 - **[mixed_noise_onset](org_frontier/studies/mixed_noise_onset/README.md)** — Exact IIT 4.0 whole-system Φ (`new_big_phi.sia`, state 0…0), PyPhi `1.2.1.dev1470+gb78d0e342` (pin `b78d0e342`), 2 workers, every PyPhi value cached on disk
 - **[Mixed-radix mediator (agenda #3)](org_frontier/studies/mixed_radix_mediator/README.md)** — mediator (`S'=W+C`, alphabets `(2,3,2)`), the extra mid level goes into
 - **[Mixed reads at three parties](org_frontier/studies/mixed_reads/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), max over reachable states, threshold 1e-9. Hypotheses pushed in
+- **[multi agent competing algorithms n4](org_frontier/studies/multi_agent_competing_algorithms_n4)** — We modeled **dual-algorithmic contention** as a 4-node binary Markov system `(H, A1, A2, E)`—a Human Principal `H`, two symmetrically competing algorithms `A1` and…
 - **[Multi-homing platforms](org_frontier/studies/multihoming_platforms/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/multihoming_platforms/hypotheses.md) before computing. All numbers from `run.py --write`
 - **[pyphi_iit4_mv M1 overlay](org_frontier/studies/multivalued_iit4_port/README.md)** — `third_party/pyphi_iit4_mv`. Binary regression matches stock pin Φ=2
 - **[The mutual-read core](org_frontier/studies/mutual_core/README.md)** — Hypotheses fixed in [hypotheses.md](org_frontier/studies/mutual_core/hypotheses.md) before computing. All numbers from `run.py --write`

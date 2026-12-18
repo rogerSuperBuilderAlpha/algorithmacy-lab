@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -13193,6 +13193,15 @@
     "python org_frontier/studies/mixed_reads/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "multi_agent_competing_algorithms_n4",
+   "title": "multi agent competing algorithms n4",
+   "finding": "We modeled **dual-algorithmic contention** as a 4-node binary Markov system `(H, A1, A2, E)`—a Human Principal `H`, two symmetrically competing algorithms `A1` and `A2` coupled directly with weight `c ∈ {0.0, 0.25, 0.50, 0.75, 1.0}`, and a Shared Environment/Outcome `E`—where `H` exercises passive, nominal, or full tie-break authority `h ∈ {0.0, 0.50, 1.0}` under `rule ∈ {AND, XOR, MAJ}`",
+   "path": "org_frontier/studies/multi_agent_competing_algorithms_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
