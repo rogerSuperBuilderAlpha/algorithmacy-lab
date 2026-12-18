@@ -1,0 +1,16 @@
+gate: memoryless triadic Φ=2.000000 core=WSC; sticky dyadic Φ=0.000000  PASS
+computed sparse: 1500 forms in 132.99s with 2 jobs
+computed dense: 1500 forms in 560.98s with 2 jobs
+sparse forms=1500 distinct_specs=1240 has_complex=1051 no_complex=449 s_in=477 s_out_with_complex=574 triadic=102
+H1 attractors has=1.7479 none=1.0267 diff=0.7211 mw_p=1.561e-83
+H2 attractors S_in=1.7883 (n=477) S_out=1.7143 (n=574) diff=0.0740
+H3 sparse rho(phi,count)=0.1510 p=0.0005
+dense forms=1500 no_complex=9 triadic=847
+H4 dense seed31 rho(phi,count)=0.1761 p=0.0005
+H5 sparse triadic-only rho(phi,count)=0.0966 (n=102)
+H1: SUPPORTED
+H2: SUPPORTED
+H3: REFUTED
+H4: REFUTED
+H5: SUPPORTED
+verdict: COMPLEX_PRESENCE_NOT_MEDIATOR

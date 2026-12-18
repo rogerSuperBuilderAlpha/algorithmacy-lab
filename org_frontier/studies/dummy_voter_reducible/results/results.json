@@ -1,0 +1,6854 @@
+{
+ "pyphi": "1.2.1.dev1470+gb78d0e342",
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "REFUTED",
+  "H6": "SUPPORTED",
+  "H7": "SUPPORTED",
+  "H8": "SUPPORTED"
+ },
+ "H3": [
+  {
+   "kind": "H3",
+   "name": "n4_w1224q4",
+   "eta": 0.1,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q4",
+   "eta": 0.1,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q4",
+   "eta": 0.1,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q4",
+   "eta": 0.1,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q4",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q4",
+   "eta": 0.3,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q4",
+   "eta": 0.3,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q4",
+   "eta": 0.3,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q4",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q4",
+   "eta": 0.45,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q4",
+   "eta": 0.45,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q4",
+   "eta": 0.45,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q4",
+   "eta": 0.49,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q4",
+   "eta": 0.49,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q4",
+   "eta": 0.49,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q4",
+   "eta": 0.49,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q3",
+   "eta": 0.1,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q3",
+   "eta": 0.1,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q3",
+   "eta": 0.1,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q3",
+   "eta": 0.1,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q3",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q3",
+   "eta": 0.3,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q3",
+   "eta": 0.3,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q3",
+   "eta": 0.3,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q3",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q3",
+   "eta": 0.45,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q3",
+   "eta": 0.45,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q3",
+   "eta": 0.45,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q3",
+   "eta": 0.49,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q3",
+   "eta": 0.49,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q3",
+   "eta": 0.49,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q3",
+   "eta": 0.49,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q2",
+   "eta": 0.1,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q2",
+   "eta": 0.1,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q2",
+   "eta": 0.1,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q2",
+   "eta": 0.1,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q2",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q2",
+   "eta": 0.3,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q2",
+   "eta": 0.3,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q2",
+   "eta": 0.3,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q2",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q2",
+   "eta": 0.45,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q2",
+   "eta": 0.45,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q2",
+   "eta": 0.45,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q2",
+   "eta": 0.49,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q2",
+   "eta": 0.49,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q2",
+   "eta": 0.49,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q2",
+   "eta": 0.49,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q6",
+   "eta": 0.1,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q6",
+   "eta": 0.1,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q6",
+   "eta": 0.1,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q6",
+   "eta": 0.1,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q6",
+   "eta": 0.3,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q6",
+   "eta": 0.3,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q6",
+   "eta": 0.3,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q6",
+   "eta": 0.3,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q6",
+   "eta": 0.45,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q6",
+   "eta": 0.45,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q6",
+   "eta": 0.45,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q6",
+   "eta": 0.45,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q6",
+   "eta": 0.49,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q6",
+   "eta": 0.49,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q6",
+   "eta": 0.49,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q6",
+   "eta": 0.49,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q4",
+   "eta": 0.1,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q4",
+   "eta": 0.1,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q4",
+   "eta": 0.1,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q4",
+   "eta": 0.1,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q4",
+   "eta": 0.3,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q4",
+   "eta": 0.3,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q4",
+   "eta": 0.3,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q4",
+   "eta": 0.3,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q4",
+   "eta": 0.45,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q4",
+   "eta": 0.45,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q4",
+   "eta": 0.45,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q4",
+   "eta": 0.45,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q4",
+   "eta": 0.49,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q4",
+   "eta": 0.49,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q4",
+   "eta": 0.49,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q4",
+   "eta": 0.49,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q4",
+   "eta": 0.1,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q4",
+   "eta": 0.1,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q4",
+   "eta": 0.1,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q4",
+   "eta": 0.1,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q4",
+   "eta": 0.3,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q4",
+   "eta": 0.3,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q4",
+   "eta": 0.3,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q4",
+   "eta": 0.3,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q4",
+   "eta": 0.45,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q4",
+   "eta": 0.45,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q4",
+   "eta": 0.45,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q4",
+   "eta": 0.45,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q4",
+   "eta": 0.49,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q4",
+   "eta": 0.49,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q4",
+   "eta": 0.49,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q4",
+   "eta": 0.49,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q4",
+   "eta": 0.1,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q4",
+   "eta": 0.1,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q4",
+   "eta": 0.1,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q4",
+   "eta": 0.1,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q4",
+   "eta": 0.3,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q4",
+   "eta": 0.3,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q4",
+   "eta": 0.3,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q4",
+   "eta": 0.3,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q4",
+   "eta": 0.45,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q4",
+   "eta": 0.45,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q4",
+   "eta": 0.45,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q4",
+   "eta": 0.45,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q4",
+   "eta": 0.49,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q4",
+   "eta": 0.49,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q4",
+   "eta": 0.49,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q4",
+   "eta": 0.49,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q4",
+   "eta": 0.1,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q4",
+   "eta": 0.1,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q4",
+   "eta": 0.1,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q4",
+   "eta": 0.1,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q4",
+   "eta": 0.3,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q4",
+   "eta": 0.3,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q4",
+   "eta": 0.3,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q4",
+   "eta": 0.3,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q4",
+   "eta": 0.45,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q4",
+   "eta": 0.45,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q4",
+   "eta": 0.45,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q4",
+   "eta": 0.45,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q4",
+   "eta": 0.49,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q4",
+   "eta": 0.49,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q4",
+   "eta": 0.49,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q4",
+   "eta": 0.49,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q3",
+   "eta": 0.1,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q3",
+   "eta": 0.1,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q3",
+   "eta": 0.1,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q3",
+   "eta": 0.1,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q3",
+   "eta": 0.3,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q3",
+   "eta": 0.3,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q3",
+   "eta": 0.3,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q3",
+   "eta": 0.3,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q3",
+   "eta": 0.45,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q3",
+   "eta": 0.45,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q3",
+   "eta": 0.45,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q3",
+   "eta": 0.45,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q3",
+   "eta": 0.49,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q3",
+   "eta": 0.49,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q3",
+   "eta": 0.49,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q3",
+   "eta": 0.49,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q2",
+   "eta": 0.1,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q2",
+   "eta": 0.1,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q2",
+   "eta": 0.1,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q2",
+   "eta": 0.1,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q2",
+   "eta": 0.3,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q2",
+   "eta": 0.3,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q2",
+   "eta": 0.3,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q2",
+   "eta": 0.3,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q2",
+   "eta": 0.45,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q2",
+   "eta": 0.45,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q2",
+   "eta": 0.45,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q2",
+   "eta": 0.45,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q2",
+   "eta": 0.49,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q2",
+   "eta": 0.49,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q2",
+   "eta": 0.49,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q2",
+   "eta": 0.49,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w113q3",
+   "eta": 0.1,
+   "state": "0000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w113q3",
+   "eta": 0.1,
+   "state": "1000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w113q3",
+   "eta": 0.1,
+   "state": "0111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w113q3",
+   "eta": 0.1,
+   "state": "1111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w113q3",
+   "eta": 0.3,
+   "state": "0000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w113q3",
+   "eta": 0.3,
+   "state": "1000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w113q3",
+   "eta": 0.3,
+   "state": "0111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w113q3",
+   "eta": 0.3,
+   "state": "1111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w113q3",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w113q3",
+   "eta": 0.45,
+   "state": "1000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w113q3",
+   "eta": 0.45,
+   "state": "0111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w113q3",
+   "eta": 0.45,
+   "state": "1111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w113q3",
+   "eta": 0.49,
+   "state": "0000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w113q3",
+   "eta": 0.49,
+   "state": "1000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w113q3",
+   "eta": 0.49,
+   "state": "0111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w113q3",
+   "eta": 0.49,
+   "state": "1111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q2",
+   "eta": 0.1,
+   "state": "0000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q2",
+   "eta": 0.1,
+   "state": "1000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q2",
+   "eta": 0.1,
+   "state": "0111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q2",
+   "eta": 0.1,
+   "state": "1111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q2",
+   "eta": 0.3,
+   "state": "0000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q2",
+   "eta": 0.3,
+   "state": "1000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q2",
+   "eta": 0.3,
+   "state": "0111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q2",
+   "eta": 0.3,
+   "state": "1111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q2",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q2",
+   "eta": 0.45,
+   "state": "1000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q2",
+   "eta": 0.45,
+   "state": "0111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q2",
+   "eta": 0.45,
+   "state": "1111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q2",
+   "eta": 0.49,
+   "state": "0000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q2",
+   "eta": 0.49,
+   "state": "1000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q2",
+   "eta": 0.49,
+   "state": "0111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q2",
+   "eta": 0.49,
+   "state": "1111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q4",
+   "eta": 0.1,
+   "state": "0000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q4",
+   "eta": 0.1,
+   "state": "1000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q4",
+   "eta": 0.1,
+   "state": "0111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q4",
+   "eta": 0.1,
+   "state": "1111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q4",
+   "eta": 0.3,
+   "state": "0000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q4",
+   "eta": 0.3,
+   "state": "1000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q4",
+   "eta": 0.3,
+   "state": "0111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q4",
+   "eta": 0.3,
+   "state": "1111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q4",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q4",
+   "eta": 0.45,
+   "state": "1000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q4",
+   "eta": 0.45,
+   "state": "0111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q4",
+   "eta": 0.45,
+   "state": "1111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q4",
+   "eta": 0.49,
+   "state": "0000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q4",
+   "eta": 0.49,
+   "state": "1000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q4",
+   "eta": 0.49,
+   "state": "0111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n3_w122q4",
+   "eta": 0.49,
+   "state": "1111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1114q4",
+   "eta": 0.1,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1114q4",
+   "eta": 0.1,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1114q4",
+   "eta": 0.1,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1114q4",
+   "eta": 0.1,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1114q4",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1114q4",
+   "eta": 0.3,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1114q4",
+   "eta": 0.3,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1114q4",
+   "eta": 0.3,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1114q4",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1114q4",
+   "eta": 0.45,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1114q4",
+   "eta": 0.45,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1114q4",
+   "eta": 0.45,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1114q4",
+   "eta": 0.49,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1114q4",
+   "eta": 0.49,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1114q4",
+   "eta": 0.49,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1114q4",
+   "eta": 0.49,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q6",
+   "eta": 0.1,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q6",
+   "eta": 0.1,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q6",
+   "eta": 0.1,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q6",
+   "eta": 0.1,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q6",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q6",
+   "eta": 0.3,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q6",
+   "eta": 0.3,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q6",
+   "eta": 0.3,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q6",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q6",
+   "eta": 0.45,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q6",
+   "eta": 0.45,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q6",
+   "eta": 0.45,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q6",
+   "eta": 0.49,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q6",
+   "eta": 0.49,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q6",
+   "eta": 0.49,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1133q6",
+   "eta": 0.49,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q4",
+   "eta": 0.1,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q4",
+   "eta": 0.1,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q4",
+   "eta": 0.1,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q4",
+   "eta": 0.1,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q4",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q4",
+   "eta": 0.3,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q4",
+   "eta": 0.3,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q4",
+   "eta": 0.3,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q4",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q4",
+   "eta": 0.45,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q4",
+   "eta": 0.45,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q4",
+   "eta": 0.45,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q4",
+   "eta": 0.49,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q4",
+   "eta": 0.49,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q4",
+   "eta": 0.49,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q4",
+   "eta": 0.49,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q6",
+   "eta": 0.1,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q6",
+   "eta": 0.1,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q6",
+   "eta": 0.1,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q6",
+   "eta": 0.1,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q6",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q6",
+   "eta": 0.3,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q6",
+   "eta": 0.3,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q6",
+   "eta": 0.3,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q6",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q6",
+   "eta": 0.45,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q6",
+   "eta": 0.45,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q6",
+   "eta": 0.45,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q6",
+   "eta": 0.49,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q6",
+   "eta": 0.49,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q6",
+   "eta": 0.49,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1222q6",
+   "eta": 0.49,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q6",
+   "eta": 0.1,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q6",
+   "eta": 0.1,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q6",
+   "eta": 0.1,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q6",
+   "eta": 0.1,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q6",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q6",
+   "eta": 0.3,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q6",
+   "eta": 0.3,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q6",
+   "eta": 0.3,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q6",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q6",
+   "eta": 0.45,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q6",
+   "eta": 0.45,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q6",
+   "eta": 0.45,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q6",
+   "eta": 0.49,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q6",
+   "eta": 0.49,
+   "state": "10000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q6",
+   "eta": 0.49,
+   "state": "01111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n4_w1224q6",
+   "eta": 0.49,
+   "state": "11111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11115q5",
+   "eta": 0.1,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11115q5",
+   "eta": 0.1,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11115q5",
+   "eta": 0.1,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11115q5",
+   "eta": 0.1,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11115q5",
+   "eta": 0.3,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11115q5",
+   "eta": 0.3,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11115q5",
+   "eta": 0.3,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11115q5",
+   "eta": 0.3,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11115q5",
+   "eta": 0.45,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11115q5",
+   "eta": 0.45,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11115q5",
+   "eta": 0.45,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11115q5",
+   "eta": 0.45,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11115q5",
+   "eta": 0.49,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11115q5",
+   "eta": 0.49,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11115q5",
+   "eta": 0.49,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11115q5",
+   "eta": 0.49,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q8",
+   "eta": 0.1,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q8",
+   "eta": 0.1,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q8",
+   "eta": 0.1,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q8",
+   "eta": 0.1,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q8",
+   "eta": 0.3,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q8",
+   "eta": 0.3,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q8",
+   "eta": 0.3,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q8",
+   "eta": 0.3,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q8",
+   "eta": 0.45,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q8",
+   "eta": 0.45,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q8",
+   "eta": 0.45,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q8",
+   "eta": 0.45,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q8",
+   "eta": 0.49,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q8",
+   "eta": 0.49,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q8",
+   "eta": 0.49,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11144q8",
+   "eta": 0.49,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q6",
+   "eta": 0.1,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q6",
+   "eta": 0.1,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q6",
+   "eta": 0.1,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q6",
+   "eta": 0.1,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q6",
+   "eta": 0.3,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q6",
+   "eta": 0.3,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q6",
+   "eta": 0.3,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q6",
+   "eta": 0.3,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q6",
+   "eta": 0.45,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q6",
+   "eta": 0.45,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q6",
+   "eta": 0.45,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q6",
+   "eta": 0.45,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q6",
+   "eta": 0.49,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q6",
+   "eta": 0.49,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q6",
+   "eta": 0.49,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q6",
+   "eta": 0.49,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q9",
+   "eta": 0.1,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q9",
+   "eta": 0.1,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q9",
+   "eta": 0.1,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q9",
+   "eta": 0.1,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q9",
+   "eta": 0.3,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q9",
+   "eta": 0.3,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q9",
+   "eta": 0.3,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q9",
+   "eta": 0.3,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q9",
+   "eta": 0.45,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q9",
+   "eta": 0.45,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q9",
+   "eta": 0.45,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q9",
+   "eta": 0.45,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q9",
+   "eta": 0.49,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q9",
+   "eta": 0.49,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q9",
+   "eta": 0.49,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w11333q9",
+   "eta": 0.49,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q6",
+   "eta": 0.1,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q6",
+   "eta": 0.1,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q6",
+   "eta": 0.1,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q6",
+   "eta": 0.1,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q6",
+   "eta": 0.3,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q6",
+   "eta": 0.3,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q6",
+   "eta": 0.3,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q6",
+   "eta": 0.3,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q6",
+   "eta": 0.45,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q6",
+   "eta": 0.45,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q6",
+   "eta": 0.45,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q6",
+   "eta": 0.45,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q6",
+   "eta": 0.49,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q6",
+   "eta": 0.49,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q6",
+   "eta": 0.49,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q6",
+   "eta": 0.49,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q8",
+   "eta": 0.1,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q8",
+   "eta": 0.1,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q8",
+   "eta": 0.1,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q8",
+   "eta": 0.1,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q8",
+   "eta": 0.3,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q8",
+   "eta": 0.3,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q8",
+   "eta": 0.3,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q8",
+   "eta": 0.3,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q8",
+   "eta": 0.45,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q8",
+   "eta": 0.45,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q8",
+   "eta": 0.45,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q8",
+   "eta": 0.45,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q8",
+   "eta": 0.49,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q8",
+   "eta": 0.49,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q8",
+   "eta": 0.49,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12222q8",
+   "eta": 0.49,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q6",
+   "eta": 0.1,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q6",
+   "eta": 0.1,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q6",
+   "eta": 0.1,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q6",
+   "eta": 0.1,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q6",
+   "eta": 0.3,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q6",
+   "eta": 0.3,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q6",
+   "eta": 0.3,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q6",
+   "eta": 0.3,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q6",
+   "eta": 0.45,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q6",
+   "eta": 0.45,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q6",
+   "eta": 0.45,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q6",
+   "eta": 0.45,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q6",
+   "eta": 0.49,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q6",
+   "eta": 0.49,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q6",
+   "eta": 0.49,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q6",
+   "eta": 0.49,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q8",
+   "eta": 0.1,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q8",
+   "eta": 0.1,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q8",
+   "eta": 0.1,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q8",
+   "eta": 0.1,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q8",
+   "eta": 0.3,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q8",
+   "eta": 0.3,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q8",
+   "eta": 0.3,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q8",
+   "eta": 0.3,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q8",
+   "eta": 0.45,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q8",
+   "eta": 0.45,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q8",
+   "eta": 0.45,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q8",
+   "eta": 0.45,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q8",
+   "eta": 0.49,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q8",
+   "eta": 0.49,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q8",
+   "eta": 0.49,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12224q8",
+   "eta": 0.49,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q10",
+   "eta": 0.1,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q10",
+   "eta": 0.1,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q10",
+   "eta": 0.1,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q10",
+   "eta": 0.1,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q10",
+   "eta": 0.3,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q10",
+   "eta": 0.3,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q10",
+   "eta": 0.3,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q10",
+   "eta": 0.3,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q10",
+   "eta": 0.45,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q10",
+   "eta": 0.45,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q10",
+   "eta": 0.45,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q10",
+   "eta": 0.45,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q10",
+   "eta": 0.49,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q10",
+   "eta": 0.49,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q10",
+   "eta": 0.49,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q10",
+   "eta": 0.49,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q8",
+   "eta": 0.1,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q8",
+   "eta": 0.1,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q8",
+   "eta": 0.1,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q8",
+   "eta": 0.1,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q8",
+   "eta": 0.3,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q8",
+   "eta": 0.3,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q8",
+   "eta": 0.3,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q8",
+   "eta": 0.3,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q8",
+   "eta": 0.45,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q8",
+   "eta": 0.45,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q8",
+   "eta": 0.45,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q8",
+   "eta": 0.45,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q8",
+   "eta": 0.49,
+   "state": "000000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q8",
+   "eta": 0.49,
+   "state": "100000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q8",
+   "eta": 0.49,
+   "state": "011111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H3",
+   "name": "n5_w12244q8",
+   "eta": 0.49,
+   "state": "111111",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  }
+ ],
+ "H4": [
+  {
+   "kind": "H4",
+   "name": "n3_w111q1",
+   "eta": 0.3,
+   "state": "0000",
+   "phi": 0.49950420515817795,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "4 parts: {n0,n1,n2,n3} [[0 0 0 0]  [1 0 1 1]  [1 1 0 1]  [1 1 1 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n3_w111q1",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": -0.05825744378090442,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n3_w111q2",
+   "eta": 0.3,
+   "state": "0000",
+   "phi": 0.032045751527444384,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n3_w111q2",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": 0.009124579022616071,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n3_w111q3",
+   "eta": 0.3,
+   "state": "0000",
+   "phi": 0.003744530988262086,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n3_w111q3",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": 0.002098465758108383,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n3_w112q2",
+   "eta": 0.3,
+   "state": "0000",
+   "phi": 0.02089438649561782,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n3_w112q2",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": 0.006036680149734467,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n3_w112q3",
+   "eta": 0.3,
+   "state": "0000",
+   "phi": 0.021711262663499393,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "3 parts: {n1,n2,n0n3} [[0 0 0 0]  [1 0 1 1]  [1 1 0 1]  [0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n3_w112q3",
+   "eta": 0.45,
+   "state": "0000",
+   "phi": 0.006936858180637074,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "3 parts: {n1,n2,n0n3} [[0 0 0 0]  [1 0 1 1]  [1 1 0 1]  [0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1111q1",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.4662039248143,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "5 parts: {n0,n1,n2,n3,n4} [[0 0 0 0 0]  [1 0 1 1 1]  [1 1 0 1 1]  [1 1 1 0 1]  [1 1 1 1 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1111q1",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": -0.04119301541604077,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1111q2",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.027344339403135187,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1111q2",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.0060510237641344744,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1111q3",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.005062785167821947,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1111q3",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.002215582577224561,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1111q4",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.0005207891177898274,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1111q4",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.0004392629322039808,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1112q2",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.022432026069211033,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1112q2",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": -0.0910470202588197,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1112q3",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.00778457781445168,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1112q3",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.002256044560027169,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1112q4",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.0030712267699051416,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1112q4",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.001348308033839639,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1113q3",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.0026211716917834294,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1113q3",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.0011541561669596108,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1113q4",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.01093525392281603,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "4 parts: {n1,n2,n3,n0n4} [[0 0 0 0 0]  [1 0 1 1 1]  [1 1 0 1 1]  [1 1 1 0 1]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1113q4",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.0030299434263659276,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "4 parts: {n1,n2,n3,n0n4} [[0 0 0 0 0]  [1 0 1 1 1]  [1 1 0 1 1]  [1 1 1 0 1]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1122q2",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.01462607054693247,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1122q2",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": -0.07491300452349542,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1122q3",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.026183303121966487,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "3 parts: {n1,n2,n0n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [1 1 0 1 1]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1122q3",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.00643539937113646,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "3 parts: {n1,n2,n0n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [1 1 0 1 1]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1122q4",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.003689146159587563,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1122q4",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.0016197727808328665,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1122q5",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.0024246439694171683,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "3 parts: {n1,n2,n0n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [1 1 0 1 1]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1122q5",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.0011871831733801222,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "3 parts: {n1,n2,n0n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [1 1 0 1 1]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1123q3",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.015197883864449577,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "3 parts: {n1,n2,n0n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [1 1 0 1 1]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1123q3",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": -0.0890248906106707,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1123q5",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.001664336233348951,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1123q5",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.0007330989349238364,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1223q4",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.006182990132082277,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1223q4",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.0014121429427785368,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1223q5",
+   "eta": 0.3,
+   "state": "00000",
+   "phi": 0.0020352967085271742,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H4",
+   "name": "n4_w1223q5",
+   "eta": 0.45,
+   "state": "00000",
+   "phi": 0.0008965985331350696,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  }
+ ],
+ "H5": [
+  {
+   "kind": "H5",
+   "name": "n4_w1224q4",
+   "eta": 0.3,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n4_w1224q4",
+   "eta": 0.45,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n4_w1133q3",
+   "eta": 0.3,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n4_w1133q3",
+   "eta": 0.45,
+   "phi": -0.07302642162001866,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n4_w1222q2",
+   "eta": 0.3,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n4_w1222q2",
+   "eta": 0.45,
+   "phi": -0.058257443780904285,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n3_w113q3",
+   "eta": 0.3,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n3_w113q3",
+   "eta": 0.45,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n3_w122q2",
+   "eta": 0.3,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n3_w122q2",
+   "eta": 0.45,
+   "phi": -0.07302642162001854,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n3_w122q4",
+   "eta": 0.3,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n3_w122q4",
+   "eta": 0.45,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3} [[0 0 0 0]  [1 0 1 1]  [0 0 0 0]  [0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n4_w1114q4",
+   "eta": 0.3,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n4_w1114q4",
+   "eta": 0.45,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n4_w1133q6",
+   "eta": 0.3,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n4_w1133q6",
+   "eta": 0.45,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n4_w1222q4",
+   "eta": 0.3,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n4_w1222q4",
+   "eta": 0.45,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n4_w1222q6",
+   "eta": 0.3,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n4_w1222q6",
+   "eta": 0.45,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n4_w1224q6",
+   "eta": 0.3,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H5",
+   "name": "n4_w1224q6",
+   "eta": 0.45,
+   "phi": 0.0,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  }
+ ],
+ "H6": [
+  {
+   "kind": "H6",
+   "name": "n4_w1224q4",
+   "eta": 0.3,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.31850000000000006,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n4_w1224q4",
+   "eta": 0.45,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.28068750000000003,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n4_w1133q3",
+   "eta": 0.3,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.38249999999999984,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n4_w1133q3",
+   "eta": 0.45,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.5231250000000001,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n4_w1222q2",
+   "eta": 0.3,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.3285,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n4_w1222q2",
+   "eta": 0.45,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.4168125000000001,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n3_w113q3",
+   "eta": 0.3,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.525,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n3_w113q3",
+   "eta": 0.45,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.4125,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n3_w122q2",
+   "eta": 0.3,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.255,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n3_w122q2",
+   "eta": 0.45,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.34875000000000006,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n3_w122q4",
+   "eta": 0.3,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.455,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n3_w122q4",
+   "eta": 0.45,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.39875,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n4_w1114q4",
+   "eta": 0.3,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.6125,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n4_w1114q4",
+   "eta": 0.45,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.48124999999999996,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n4_w1133q6",
+   "eta": 0.3,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.6825,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n4_w1133q6",
+   "eta": 0.45,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.598125,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n4_w1222q4",
+   "eta": 0.3,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.392,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n4_w1222q4",
+   "eta": 0.45,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.28737499999999994,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n4_w1222q6",
+   "eta": 0.3,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.4865,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n4_w1222q6",
+   "eta": 0.45,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.4544375,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n4_w1224q6",
+   "eta": 0.3,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.4235,
+   "rest_to_d_cause_diff": 0.0
+  },
+  {
+   "kind": "H6",
+   "name": "n4_w1224q6",
+   "eta": 0.45,
+   "d_to_rest_effect_diff": 0.0,
+   "d_to_rest_cause_diff": 0.0,
+   "rest_to_d_effect_diff": 0.34306249999999994,
+   "rest_to_d_cause_diff": 0.0
+  }
+ ],
+ "H7": [
+  {
+   "kind": "H7",
+   "name": "n3_w111q1",
+   "eta": 0.5,
+   "state": "0000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n3_w111q2",
+   "eta": 0.5,
+   "state": "0000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n3_w111q3",
+   "eta": 0.5,
+   "state": "0000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n3_w112q2",
+   "eta": 0.5,
+   "state": "0000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n3_w112q3",
+   "eta": 0.5,
+   "state": "0000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n4_w1111q1",
+   "eta": 0.5,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n4_w1111q2",
+   "eta": 0.5,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n4_w1111q3",
+   "eta": 0.5,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n4_w1111q4",
+   "eta": 0.5,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n4_w1112q2",
+   "eta": 0.5,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n4_w1112q3",
+   "eta": 0.5,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n4_w1112q4",
+   "eta": 0.5,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n4_w1113q3",
+   "eta": 0.5,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n4_w1113q4",
+   "eta": 0.5,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n4_w1122q2",
+   "eta": 0.5,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n4_w1122q3",
+   "eta": 0.5,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n4_w1122q4",
+   "eta": 0.5,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n4_w1122q5",
+   "eta": 0.5,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n4_w1123q3",
+   "eta": 0.5,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n4_w1123q5",
+   "eta": 0.5,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n4_w1223q4",
+   "eta": 0.5,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  },
+  {
+   "kind": "H7",
+   "name": "n4_w1223q5",
+   "eta": 0.5,
+   "state": "00000",
+   "phi": 0.0,
+   "sia_class": "NullSystemIrreducibilityAnalysis",
+   "reasons": [
+    "ShortCircuitConditions.NO_STRONG_CONNECTIVITY"
+   ],
+   "partition": "None"
+  }
+ ],
+ "H8": [
+  {
+   "kind": "H8",
+   "name": "r3_f5o8_1",
+   "side": "lo",
+   "eta": 0.4599246292023957,
+   "phi": 0.004843933387083165,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n2,n0n1n3} [[0 0 0 0]  [0 0 0 0]  [1 1 0 1]  [0 0 0 0]]"
+  },
+  {
+   "kind": "H8",
+   "name": "r3_f5o8_1",
+   "side": "hi",
+   "eta": 0.45993462920239564,
+   "phi": -0.07025273046423079,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "kind": "H8",
+   "name": "r2_f3o4_2",
+   "side": "lo",
+   "eta": 0.40905723492736373,
+   "phi": 0.16838391184243715,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "3 parts: {n0,n1,n2} [[0 0 0]  [1 0 1]  [1 1 0]]"
+  },
+  {
+   "kind": "H8",
+   "name": "r2_f3o4_2",
+   "side": "hi",
+   "eta": 0.4090672349273637,
+   "phi": -0.13320526274193592,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n0,n1n2} [[0 0 0]  [1 0 0]  [1 0 0]]"
+  },
+  {
+   "kind": "H8",
+   "name": "r3_f7o8_3",
+   "side": "lo",
+   "eta": 0.3579842810227573,
+   "phi": 0.2863392826670569,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "4 parts: {n0,n1,n2,n3} [[0 0 0 0]  [1 0 1 1]  [1 1 0 1]  [1 1 1 0]]"
+  },
+  {
+   "kind": "H8",
+   "name": "r3_f7o8_3",
+   "side": "hi",
+   "eta": 0.35799428102275727,
+   "phi": -0.18442387357133017,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n0,n1n2n3} [[0 0 0 0]  [1 0 0 0]  [1 0 0 0]  [1 0 0 0]]"
+  },
+  {
+   "kind": "H8",
+   "name": "r4_f5o8_4",
+   "side": "lo",
+   "eta": 0.46679511475991836,
+   "phi": 0.0041910221338220645,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "3 parts: {n1,n2,n0n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [1 1 0 1 1]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H8",
+   "name": "r4_f5o8_4",
+   "side": "hi",
+   "eta": 0.4668051147599183,
+   "phi": -0.07025092002159995,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "kind": "H8",
+   "name": "r4_f11o16_5",
+   "side": "lo",
+   "eta": 0.45180347105292973,
+   "phi": 0.005812841889471565,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n3,n0n1n2n4} [[0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]  [1 1 1 0 1]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H8",
+   "name": "r4_f11o16_5",
+   "side": "hi",
+   "eta": 0.4518134710529297,
+   "phi": -0.10273978709046468,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "kind": "H8",
+   "name": "r4_f3o4_6",
+   "side": "lo",
+   "eta": 0.4267124575452917,
+   "phi": 0.007641210867947891,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H8",
+   "name": "r4_f3o4_6",
+   "side": "hi",
+   "eta": 0.42672245754529164,
+   "phi": -0.13320359939445287,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "kind": "H8",
+   "name": "r4_f13o16_7",
+   "side": "lo",
+   "eta": 0.39524000063911463,
+   "phi": 0.0074671677528675645,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n1,n0n2n3n4} [[0 0 0 0 0]  [1 0 1 1 1]  [0 0 0 0 0]  [0 0 0 0 0]  [0 0 0 0 0]]"
+  },
+  {
+   "kind": "H8",
+   "name": "r4_f13o16_7",
+   "side": "hi",
+   "eta": 0.3952500006391146,
+   "phi": -0.16097658161757478,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  },
+  {
+   "kind": "H8",
+   "name": "r4_f15o16_8",
+   "side": "lo",
+   "eta": 0.320825269773327,
+   "phi": 0.3760672665303053,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "5 parts: {n0,n1,n2,n3,n4} [[0 0 0 0 0]  [1 0 1 1 1]  [1 1 0 1 1]  [1 1 1 0 1]  [1 1 1 1 0]]"
+  },
+  {
+   "kind": "H8",
+   "name": "r4_f15o16_8",
+   "side": "hi",
+   "eta": 0.32083526977332694,
+   "phi": -0.1984025519101327,
+   "sia_class": "SystemIrreducibilityAnalysis",
+   "reasons": [],
+   "partition": "2 parts: {n0,n1n2n3n4} [[0 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]  [1 0 0 0 0]]"
+  }
+ ],
+ "reduced": [
+  {
+   "n": 3,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "f": "5/8",
+   "from": [
+    "n4_w1224q4"
+   ],
+   "name": "r3_f5o8_1",
+   "eta_star": 0.45992962920239566
+  },
+  {
+   "n": 2,
+   "table": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "f": "3/4",
+   "from": [
+    "n4_w1133q3",
+    "n5_w11144q4",
+    "n3_w122q2"
+   ],
+   "name": "r2_f3o4_2",
+   "eta_star": 0.4090622349273637
+  },
+  {
+   "n": 3,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "f": "7/8",
+   "from": [
+    "n4_w1222q2",
+    "n5_w11333q3"
+   ],
+   "name": "r3_f7o8_3",
+   "eta_star": 0.3579892810227573
+  },
+  {
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "f": "5/8",
+   "from": [
+    "n5_w12244q6"
+   ],
+   "name": "r4_f5o8_4",
+   "eta_star": 0.46680011475991834
+  },
+  {
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "f": "11/16",
+   "from": [
+    "n5_w12222q4"
+   ],
+   "name": "r4_f11o16_5",
+   "eta_star": 0.4518084710529297
+  },
+  {
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "f": "3/4",
+   "from": [
+    "n5_w12224q4"
+   ],
+   "name": "r4_f3o4_6",
+   "eta_star": 0.42671745754529167
+  },
+  {
+   "n": 4,
+   "table": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "f": "13/16",
+   "from": [
+    "n5_w12244q4"
+   ],
+   "name": "r4_f13o16_7",
+   "eta_star": 0.3952450006391146
+  },
+  {
+   "n": 4,
+   "table": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "f": "15/16",
+   "from": [
+    "n5_w12222q2"
+   ],
+   "name": "r4_f15o16_8",
+   "eta_star": 0.32083026977332696
+  }
+ ]
+}

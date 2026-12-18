@@ -1,0 +1,27 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+H1 R (dummy tables): 66 systems, PyPhi key = plain in 61; pairs 33: min_T = min(0, min_R) with PyPhi key in 33, with plain in 33: REFUTED
+H2 F (dummy tables): 16 systems, PyPhi key = plain in 16; pairs 8: min_T = min(0, min_R) with PyPhi key in 8, with plain in 8: SUPPORTED
+H3 O5 (five-voter other states): 75 systems, tie issue in 0 (all with PyPhi-key minimum > 0: True); sia > 0 in 66, PyPhi key = sia in 66: SUPPORTED
+H4 positive minimum with more than one tied cut: 88 systems; every tied cut is a single-voter cut in 83; all tied cuts have the same phi in 83; either in 83: REFUTED
+  H4 R: 19 systems, hold in 14
+  H4 F: 3 systems, hold in 3
+  H4 O5: 66 systems, hold in 66
+H5 negative minimum: 21 systems; tie set has exactly one cut and it is voters -> S in 21: SUPPORTED
+  H5 R: 10 systems, hold in 10
+  H5 F: 2 systems, hold in 2
+  H5 O5: 9 systems, hold in 9
+  H4 MISS R_n4_w1133q3_Rd_0.35: key 0.319842322, tied 3, shapes {'single_voter': 2, 'other': 1}, phi range 0.159921161..0.319842322
+  H4 MISS R_n4_w1133q3_Rd_0.4: key 0.189384772, tied 3, shapes {'single_voter': 2, 'other': 1}, phi range 0.094692386..0.189384772
+  H4 MISS R_n4_w1222q2_Rd_0.35: key 0.311846264, tied 7, shapes {'single_voter': 3, 'other': 4}, phi range 0.103948755..0.311846264
+  H4 MISS R_n3_w122q2_Rd_0.35: key 0.319842322, tied 3, shapes {'single_voter': 2, 'other': 1}, phi range 0.159921161..0.319842322
+  H4 MISS R_n3_w122q2_Rd_0.4: key 0.189384772, tied 3, shapes {'single_voter': 2, 'other': 1}, phi range 0.094692386..0.189384772
+  TIE ISSUE R_n4_w1133q3_Rd_0.35: plain 0.159921161, PyPhi key 0.319842322, sia 0.319842322, tied 3
+  TIE ISSUE R_n4_w1133q3_Rd_0.4: plain 0.094692386, PyPhi key 0.189384772, sia 0.189384772, tied 3
+  TIE ISSUE R_n4_w1222q2_Rd_0.35: plain 0.103948755, PyPhi key 0.311846264, sia 0.311846264, tied 7
+  TIE ISSUE R_n3_w122q2_Rd_0.35: plain 0.159921161, PyPhi key 0.319842322, sia 0.319842322, tied 3
+  TIE ISSUE R_n3_w122q2_Rd_0.4: plain 0.094692386, PyPhi key 0.189384772, sia 0.189384772, tied 3
+systems with PyPhi-key minimum = 0: 35
+H6 R: 66 systems, true minimum over all cuts (PyPhi key) differs from sia in 0
+H6 F: 16 systems, true minimum over all cuts (PyPhi key) differs from sia in 0
+H6 O5: 75 systems, true minimum over all cuts (PyPhi key) differs from sia in 0
+SCORES H1 REFUTED, H2 SUPPORTED, H3 SUPPORTED, H4 REFUTED, H5 SUPPORTED

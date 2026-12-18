@@ -64,8 +64,8 @@ This study pins one PyPhi commit and one IIT-4.0 config. The invariance grid is 
 the separate legacy computation and is untested here. The invariance shown is of the binary verdict, not the
 Φ magnitude. Determinism is not external correctness; that rests on PyPhi's own validation.
 
-A check of upstream PyPhi 2.0 (`wmayner/pyphi` `main` at `799c4e67a3a2b468611e5aa2d47e1ed5b6fb694f`,
-version `2.0.0rc5.dev78`, Python 3.13; figures unchanged from `134a8f31`, tag `v2.0.0rc4`, version line
+A check of upstream PyPhi 2.0 (`wmayner/pyphi` `main` at `e2085e6e55164bd0f7b5b32418e44abd7961a7ea`,
+version `2.0.0rc5.dev170`, Python 3.13; figures unchanged from `134a8f31`, tag `v2.0.0rc4`, version line
 `2.0.0rc5.dev0`) sits outside that grid. Under `pyphi.iit4_2026`, φ_s = min{φ_c, φ_e, ii(s)}.
 A strictly deterministic transition has one forward effect state, so effect differentiation is 0, ii(s) = 0,
 and φ_s = 0 unless the run uses positive transition noise or `pyphi.iit4_2023`. On the binary conjunctive

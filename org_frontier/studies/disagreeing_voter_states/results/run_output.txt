@@ -1,0 +1,267 @@
+C1 derived TPM equals input_tpm (8 rules): PASS
+C3 derived ordered cut list equals PyPhi's as a sequence (N = 3, 4, 5): PASS
+C2 control states O, A, B, C: Subsystem accepted, PyPhi states and ii equal #1495's closed forms (8 rules): PASS
+states tested: 168 disagreeing states of 8 rules, 564 points, 232 with the cut check
+cut check (PyPhi with the short-circuit off):
+  1of2     hub 0 voters 01 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.073550209 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of2     hub 0 voters 01 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.086868603 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of2     hub 0 voters 01 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.031984808 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of2     hub 1 voters 01 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.073550209 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of2     hub 1 voters 01 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.086868603 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of2     hub 1 voters 01 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.031984808 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of2     hub 0 voters 10 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.073550209 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of2     hub 0 voters 10 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.086868603 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of2     hub 0 voters 10 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.031984808 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of2     hub 1 voters 10 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.073550209 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of2     hub 1 voters 10 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.086868603 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of2     hub 1 voters 10 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.031984808 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 0 voters 001 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.098390348 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 0 voters 001 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.107878102 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 0 voters 001 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.033625942 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 1 voters 001 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.098390348 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 1 voters 001 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.107878102 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 1 voters 001 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.033625942 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 0 voters 010 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.098390348 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 0 voters 010 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.107878102 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 0 voters 010 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.033625942 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 1 voters 010 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.098390348 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 1 voters 010 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.107878102 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 1 voters 010 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.033625942 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 0 voters 011 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.011315859 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 0 voters 011 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.022359333 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 0 voters 011 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.014524696 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 1 voters 011 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.011315859 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 1 voters 011 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.022359333 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 1 voters 011 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.014524696 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 0 voters 100 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.098390348 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 0 voters 100 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.107878102 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 0 voters 100 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.033625942 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 1 voters 100 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.098390348 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 1 voters 100 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.107878102 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 1 voters 100 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.033625942 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 0 voters 101 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.011315859 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 0 voters 101 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.022359333 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 0 voters 101 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.014524696 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 1 voters 101 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.011315859 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 1 voters 101 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.022359333 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 1 voters 101 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.014524696 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 0 voters 110 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.011315859 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 0 voters 110 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.022359333 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 0 voters 110 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.014524696 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 1 voters 110 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.011315859 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 1 voters 110 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.022359333 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of3     hub 1 voters 110 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.014524696 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 0 voters 0001 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.101789051 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 0 voters 0001 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.102864405 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 0 voters 0001 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.026594453 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 1 voters 0001 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.101789051 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 1 voters 0001 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.102864405 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 1 voters 0001 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.026594453 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 0 voters 0111 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.001703175 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 0 voters 0111 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.005624419 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 0 voters 0111 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.006557565 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 1 voters 0111 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.001703175 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 1 voters 0111 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.005624419 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 1 voters 0111 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.006557565 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 0 voters 1000 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.101789051 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 0 voters 1000 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.102864405 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 0 voters 1000 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.026594453 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 1 voters 1000 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.101789051 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 1 voters 1000 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.102864405 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 1 voters 1000 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.026594453 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 0 voters 1100 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.015255367 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 0 voters 1100 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.027896230 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 0 voters 1100 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.015251453 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 1 voters 1100 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.015255367 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 1 voters 1100 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.027896230 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  1of4     hub 1 voters 1100 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.015251453 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 0 voters 0001 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.151508740 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 0 voters 0001 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.138709550 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 0 voters 0001 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.052793729 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 0 voters 0001 onset-5e-6 eta=0.400966649 Phi PyPhi +0.000000000 predicted -0.058505434 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 0 voters 0001 onset+5e-6 eta=0.400976649 Phi PyPhi +0.000000000 predicted -0.102745130 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 1 voters 0001 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.151508740 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 1 voters 0001 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.138709550 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 1 voters 0001 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.052793729 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 1 voters 0001 onset-5e-6 eta=0.400966649 Phi PyPhi +0.000000000 predicted -0.058505434 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 1 voters 0001 onset+5e-6 eta=0.400976649 Phi PyPhi +0.000000000 predicted -0.102745130 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 0 voters 0111 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.028668496 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 0 voters 0111 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.049731617 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 0 voters 0111 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.023828564 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 1 voters 0111 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.028668496 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 1 voters 0111 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.049731617 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 1 voters 0111 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.023828564 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 0 voters 1000 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.151508740 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 0 voters 1000 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.138709550 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 0 voters 1000 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.052793729 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 0 voters 1000 onset-5e-6 eta=0.400966649 Phi PyPhi +0.000000000 predicted -0.058505434 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 0 voters 1000 onset+5e-6 eta=0.400976649 Phi PyPhi +0.000000000 predicted -0.102745130 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 1 voters 1000 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.151508740 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 1 voters 1000 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.138709550 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 1 voters 1000 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.052793729 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 1 voters 1000 onset-5e-6 eta=0.400966649 Phi PyPhi +0.000000000 predicted -0.058505434 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 1 voters 1000 onset+5e-6 eta=0.400976649 Phi PyPhi +0.000000000 predicted -0.102745130 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 0 voters 1100 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.168227119 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 0 voters 1100 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.171269541 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 0 voters 1100 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.050085244 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 1 voters 1100 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.168227119 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 1 voters 1100 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.171269541 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  2of4     hub 1 voters 1100 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.050085244 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 001 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.062517678 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 001 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.065151452 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 001 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.054303201 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 001 onset-5e-6 eta=0.435370486 Phi PyPhi +0.000000000 predicted -0.022503475 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 001 onset+5e-6 eta=0.435380486 Phi PyPhi +0.000000000 predicted -0.070255755 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 001 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.062517678 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 001 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.065151452 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 001 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.054303201 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 001 onset-5e-6 eta=0.435370486 Phi PyPhi +0.000000000 predicted -0.022503475 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 001 onset+5e-6 eta=0.435380486 Phi PyPhi +0.000000000 predicted -0.070255755 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 010 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.062517678 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 010 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.065151452 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 010 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.054303201 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 010 onset-5e-6 eta=0.435370486 Phi PyPhi +0.000000000 predicted -0.022503475 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 010 onset+5e-6 eta=0.435380486 Phi PyPhi +0.000000000 predicted -0.070255755 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 010 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.062517678 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 010 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.065151452 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 010 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.054303201 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 010 onset-5e-6 eta=0.435370486 Phi PyPhi +0.000000000 predicted -0.022503475 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 010 onset+5e-6 eta=0.435380486 Phi PyPhi +0.000000000 predicted -0.070255755 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 011 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.131905868 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 011 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.146194245 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 011 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.048942098 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 011 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.131905868 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 011 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.146194245 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 011 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.048942098 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 100 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.048273096 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 100 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.065636935 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 100 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.030334694 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 100 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.048273096 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 100 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.065636935 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 100 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.030334694 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 101 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.062781954 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 101 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.065712034 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 101 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.017688379 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 101 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.062781954 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 101 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.065712034 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 101 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.017688379 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 110 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.062781954 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 110 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.065712034 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 0 voters 110 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.017688379 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 110 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.062781954 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 110 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.065712034 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w211q2   hub 1 voters 110 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.017688379 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 0 voters 0001 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.103488132 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 0 voters 0001 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.094817499 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 0 voters 0001 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.054622528 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 0 voters 0001 onset-5e-6 eta=0.380140951 Phi PyPhi +0.000000000 predicted -0.048138483 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 0 voters 0001 onset+5e-6 eta=0.380150951 Phi PyPhi +0.000000000 predicted -0.133206842 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 1 voters 0001 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.103488132 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 1 voters 0001 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.094817499 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 1 voters 0001 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.054622528 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 1 voters 0001 onset-5e-6 eta=0.380140951 Phi PyPhi +0.000000000 predicted -0.048138483 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 1 voters 0001 onset+5e-6 eta=0.380150951 Phi PyPhi +0.000000000 predicted -0.133206842 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 0 voters 0111 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.030336485 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 0 voters 0111 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.055144077 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 0 voters 0111 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.030257342 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 1 voters 0111 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.030336485 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 1 voters 0111 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.055144077 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 1 voters 0111 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.030257342 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 0 voters 1000 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.091586807 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 0 voters 1000 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.117683495 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 0 voters 1000 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.047459928 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 1 voters 1000 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.091586807 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 1 voters 1000 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.117683495 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 1 voters 1000 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.047459928 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 0 voters 1100 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.090981575 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 0 voters 1100 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.097398429 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 0 voters 1100 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.032149262 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 1 voters 1100 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.090981575 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 1 voters 1100 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.097398429 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w2111q2  hub 1 voters 1100 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.032149262 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 0 voters 0001 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.053140026 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 0 voters 0001 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.048863589 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 0 voters 0001 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.056443178 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 0 voters 0001 onset-5e-6 eta=0.366077791 Phi PyPhi +0.000000000 predicted -0.027552737 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 0 voters 0001 onset+5e-6 eta=0.366087791 Phi PyPhi +0.000000000 predicted -0.160977963 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 1 voters 0001 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.053140026 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 1 voters 0001 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.048863589 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 1 voters 0001 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.056443178 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 1 voters 0001 onset-5e-6 eta=0.366077791 Phi PyPhi +0.000000000 predicted -0.027552737 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 1 voters 0001 onset+5e-6 eta=0.366087791 Phi PyPhi +0.000000000 predicted -0.160977963 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 0 voters 0111 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.020861123 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 0 voters 0111 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.038872572 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 0 voters 0111 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.022429240 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 1 voters 0111 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.020861123 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 1 voters 0111 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.038872572 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 1 voters 0111 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.022429240 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 0 voters 1000 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.071948334 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 0 voters 1000 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.081663407 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 0 voters 1000 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.040586485 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 1 voters 1000 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.071948334 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 1 voters 1000 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.081663407 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 1 voters 1000 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.040586485 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 0 voters 1100 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.007365537 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 0 voters 1100 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.016802220 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 0 voters 1100 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.013797933 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 1 voters 1100 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.007365537 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 1 voters 1100 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.016802220 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q2  hub 1 voters 1100 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.013797933 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 0 voters 0001 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.053364661 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 0 voters 0001 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.049284025 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 0 voters 0001 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.071119412 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 0 voters 0001 onset-5e-6 eta=0.427145765 Phi PyPhi +0.000000000 predicted -0.014542551 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 0 voters 0001 onset+5e-6 eta=0.427155765 Phi PyPhi +0.000000000 predicted -0.102743324 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 1 voters 0001 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.053364661 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 1 voters 0001 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.049284025 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 1 voters 0001 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.071119412 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 1 voters 0001 onset-5e-6 eta=0.427145765 Phi PyPhi +0.000000000 predicted -0.014542551 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 1 voters 0001 onset+5e-6 eta=0.427155765 Phi PyPhi +0.000000000 predicted -0.102743324 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 0 voters 0111 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.082576010 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 0 voters 0111 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.102267114 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 0 voters 0111 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.039694081 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 1 voters 0111 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.082576010 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 1 voters 0111 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.102267114 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 1 voters 0111 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.039694081 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 0 voters 1000 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.070115692 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 0 voters 1000 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.091930912 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 0 voters 1000 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.038913926 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 1 voters 1000 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.070115692 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 1 voters 1000 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.091930912 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 1 voters 1000 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.038913926 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 0 voters 1100 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.084084087 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 0 voters 1100 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.081689156 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 0 voters 1100 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.018579475 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 1 voters 1100 0.15       eta=0.150000000 Phi PyPhi +0.000000000 predicted -0.084084087 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 1 voters 1100 0.25       eta=0.250000000 Phi PyPhi +0.000000000 predicted -0.081689156 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+  w3211q3  hub 1 voters 1100 0.45       eta=0.450000000 Phi PyPhi +0.000000000 predicted -0.018579475 negative predicted True (list True) ties predicted 1 (list 1) PyPhi cut ok False first-zero rule ok True
+H1 p(s|c) is exactly 0 for all previous states at 564 points; the reachable states are the 4 uniform-voter states (8 rules): True
+H2 Subsystem raises StateUnreachableError at 564 of 564 points: True
+H2b the derivation's claim that a Subsystem is built with validation off holds at 0 of 564 points (PyPhi raises StateUnreachableError at 564): False
+counterfactual (the zero-backward-TPM patch of Amendment 1; not PyPhi's behaviour):
+H3p effect state and ii_e equal the derived ones at 564 of 564 points: True
+H4a the scan of G(P(x)) changes sign iff t(x) = 0 (all voter patterns): True
+H4bp effect state 0 below and 1 above eta*(x) at 60 onset probes: True
+H4cp effect state 1 at 414 points of states without an onset: True
+H5p cause repertoire all zero and cause ii = 0 at 564 of 564 points: True
+H6p default sia is a null analysis, Phi 0, no partition, reasons [NO_CAUSE] at 564 of 564 points: True
+H7ap Phi <= 0 and negative exactly where predicted (0 of 232 points; 232 predicted negative): False
+H7bp predicted tie set equals the derived list's tied set and Phi (232 of 232 negative points): True
+H7cp PyPhi's cut and Phi match the prediction (0 of 232 points): False
+H7d (Amendment 2) PyPhi's phi of every partition equals min(0, phi_e) of the derived list (92 of 92 points, n <= 3): True
+H7e (Amendment 2) PyPhi's sia equals the first-zero-stop rule on the derived ordered list (232 of 232 points): True
+H1: SUPPORTED
+H2: SUPPORTED
+H2b: REFUTED
+H4a: SUPPORTED
+H3p: SUPPORTED
+H4bp: SUPPORTED
+H4cp: SUPPORTED
+H5p: SUPPORTED
+H6p: SUPPORTED
+H7ap: REFUTED
+H7bp: SUPPORTED
+H7cp: REFUTED
+H7d: SUPPORTED
+H7e: SUPPORTED
+H3, H4b, H4c, H5, H6, H7 as pre-registered: PyPhi raises before returning anything (H2b): REFUTED

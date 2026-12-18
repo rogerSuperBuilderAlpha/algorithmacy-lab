@@ -39,6 +39,11 @@
       "identifier": "10.1371/journal.pcbi.1011465",
       "relation": "cites",
       "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab",
+      "relation": "isSupplementTo",
+      "scheme": "url"
     }
   ]
 }

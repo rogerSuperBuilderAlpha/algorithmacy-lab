@@ -4,8 +4,11 @@ The lab's instrument calls ``pyphi.Network``, ``pyphi.Subsystem``, and
 ``pyphi.new_big_phi.sia(...).phi``. PyPhi 2.0 removed those names. ``install()``
 puts them back, and ``sia().phi`` is system φ under ``pyphi.iit4_2023``
 (``formalism="IIT_4_0_2023"``). That is the preset that reproduces the legacy
-pin. The 2026 default caps deterministic gates at φ_s = 0, so the shim does
-not use it.
+pin's non-negative controls. The 2026 default caps deterministic gates at
+φ_s = 0, so the shim does not use it. PyPhi 2.0 also clamps a negative
+system φ to 0 on ``phi`` and keeps the signed value on ``signed_phi``. The
+2-of-4 hub at η = 0.47 is −0.064486657 on the legacy pin and 0.0 on
+``sia().phi`` here.
 
 ``install()`` does nothing when ``pyphi.Network`` is already present. The
 multivalued overlay and study scripts that read cause/effect repertoires,

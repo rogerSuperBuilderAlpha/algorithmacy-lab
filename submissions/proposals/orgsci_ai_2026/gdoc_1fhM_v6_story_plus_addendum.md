@@ -301,7 +301,7 @@ Table 5: Worked examples and logged AI runs in irreducibility-pipeline/
 
 ### B.2. Custom Multi-Valued IIT 4.0 Engine (`third_party/pyphi_iit4_mv`) & CI Gate
 
-* **Milestone 1 (SBS `ExplicitTPM`) & Milestone 2 (Multi-Valued IIT 4.0 Solver):** Extends the binary-only `wmayner/pyphi` commit `b78d0e342` baseline to mixed-radix state spaces (*O*₁ × *O*₂ × … × *O*ₙ) without binary dummy-node inflation, yielding φₛ \= 3.169925 (2 log₂ 3 bits) on its 2-node ternary control in `smoke_m2.py`—the same 2 log₂ 3 value that upstream PyPhi 2.0 (commit `799c4e67`, version `2.0.0rc5.dev78`; unchanged from `134a8f31`) returns on the ternary conjunctive triad at (2, 2, 2\) under `pyphi.iit4_2023` at ε \= 0\.  
+* **Milestone 1 (SBS `ExplicitTPM`) & Milestone 2 (Multi-Valued IIT 4.0 Solver):** Extends the binary-only `wmayner/pyphi` commit `b78d0e342` baseline to mixed-radix state spaces (*O*₁ × *O*₂ × … × *O*ₙ) without binary dummy-node inflation, yielding φₛ \= 3.169925 (2 log₂ 3 bits) on its 2-node ternary control in `smoke_m2.py`—the same 2 log₂ 3 value that upstream PyPhi 2.0 (commit `e2085e6e`, version `2.0.0rc5.dev170`; unchanged from `134a8f31`) returns on the ternary conjunctive triad at (2, 2, 2\) under `pyphi.iit4_2023` at ε \= 0\.  
 * **Continuous Integration Harness (`reproduce-the-numbers`):** Verifies all 542 automated checks in `ci/reproduce.json` across 127 studies in `org_frontier/studies/`, 135 probes, and 9 `foundations/` studies, alongside the 19 test gates and 17 reference results in the irreducibility-pipeline/ directory of algorithmacy-lab (lab tag orgsci-stage1).
 
 ## Appendix C: Stage 2 Empirical Validation & Strategic Model Specifications

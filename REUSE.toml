@@ -1,0 +1,28 @@
+version = 1
+
+# Repository license is MIT (root LICENSE: Copyright (c) 2026 Roger Hunt).
+# precedence = "override" keeps incidental copyright lines inside study notes
+# from being read as the file's SPDX copyright. License texts live in LICENSES/.
+
+[[annotations]]
+path = "**"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Roger Hunt <topanga@algorithmacy.org>"
+SPDX-License-Identifier = "MIT"
+
+# Vendored derivative of PyPhi. At pin b78d0e342d37175cbd55cf35a6d52ae035b4c50f
+# (wmayner/pyphi feature/iit-4.0), pyproject.toml says
+# "GNU General Public License v3 or later (GPLv3+)" and LICENSE.md closes with
+# "Copyright 2014-2024 William GP Mayner". The overlay subclasses pyphi.Network
+# and mirrors new_big_phi.sia, so the directory is GPL-3.0-or-later.
+# The last matching table in this file is the one that applies (REUSE spec 3.3).
+
+[[annotations]]
+path = "third_party/pyphi_iit4_mv/**"
+precedence = "override"
+SPDX-FileCopyrightText = [
+  "2014-2024 William GP Mayner <wmayner@gmail.com>",
+  "2026 Roger Hunt <topanga@algorithmacy.org>",
+]
+SPDX-License-Identifier = "GPL-3.0-or-later"
+SPDX-FileComment = "Derivative of PyPhi (wmayner/pyphi feature/iit-4.0 at b78d0e342d37175cbd55cf35a6d52ae035b4c50f). Upstream license is GPL-3.0-or-later; lab modifications are copyright 2026 Roger Hunt."

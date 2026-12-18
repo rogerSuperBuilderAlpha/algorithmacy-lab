@@ -1,0 +1,61 @@
+name: Bug report
+description: A result that does not reproduce, or a defect in the code, the instrument, or CI.
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. Include the probe or experiment name, the exact command, and the output, as CONTRIBUTING.md asks under "Reporting a problem."
+
+        A security vulnerability belongs in a private report. Follow SECURITY.md. Leave secrets, credentials, and tokens out of this form.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened
+      description: Name the probe, experiment, or file, and describe the failure.
+      placeholder: probe_control prints a different verdict than PROBES.md records.
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Exact command
+      description: The command you ran from the repo root.
+      placeholder: python -m org_frontier.probes.probe_control
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: Paste the output. Redact any secret before you submit.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: The verdict, number, or behavior the committed docs or script led you to expect.
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Commit and Python version
+      description: The commit you ran, the branch, and the Python version.
+      placeholder: abc1234 on contrib, Python 3.12.3
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before filing
+      options:
+        - label: I searched open issues and open pull requests.
+          required: true
+        - label: This report contains no secrets, credentials, or tokens.
+          required: true
+        - label: I agree to the Code of Conduct (CODE_OF_CONDUCT.md).
+          required: true

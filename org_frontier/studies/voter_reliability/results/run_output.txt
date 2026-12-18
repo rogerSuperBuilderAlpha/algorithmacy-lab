@@ -1,0 +1,278 @@
+C1 the TPM builder equals input_tpm at eps = 0 and the voter columns are eps_j or 1 - eps_j by the hub bit, the hub column the derived P(x; eta) (8 rules): PASS
+C2 derived ordered partition list equals PyPhi's as a sequence (N = 3, 4, 5): PASS
+f > 1/2 for all 8 rules: True
+vectors n = 2: hom (0.05,0.05); hom (0.25,0.25); graded (0.02,0.2); graded (0.2,0.02); graded (0.1,0.4); graded (0.4,0.1); graded (0.01,0.45); graded (0.3,0.05); random (0.017925,0.018112); random (0.05306,0.041438); random (0.167811,0.253286); random (0.072229,0.008568); random (0.023536,0.012827); random (0.169222,0.008384)
+vectors n = 3: hom (0.05,0.05,0.05); hom (0.25,0.25,0.25); graded (0.02,0.1,0.4); graded (0.02,0.4,0.1); graded (0.1,0.02,0.4); graded (0.1,0.4,0.02); graded (0.4,0.02,0.1); graded (0.4,0.1,0.02); graded (0.01,0.2,0.2); graded (0.2,0.2,0.01); graded (1e-06,0.2,0.4); graded (0.45,0.45,0.02); cswitch[-0.0001] (0.1550724,0.3,0.3); cswitch[-1e-06] (0.1551714,0.3,0.3); cswitch[+1e-06] (0.1551734,0.3,0.3); cswitch[+0.0001] (0.1552724,0.3,0.3); kswitch[-0.0001] (0.2559,0.4,0.01); kswitch[-1e-06] (0.255999,0.4,0.01); kswitch[+0] (0.256,0.4,0.01); kswitch[+1e-06] (0.256001,0.4,0.01); kswitch[+0.0001] (0.2561,0.4,0.01); random (0.017925,0.018112,0.05306); random (0.041438,0.167811,0.253286); random (0.072229,0.008568,0.023536); random (0.012827,0.169222,0.008384); random (0.005204,0.006454,0.007937); random (0.113785,0.256748,0.012869); random (0.303383,0.00588,0.16263); random (0.006789,0.005261,0.20323); random (0.181656,0.032549,0.02314); random (0.013991,0.005349,0.011803); random (0.012808,0.008383,0.389594); random (0.005426,0.006612,0.388229)
+vectors n = 4: hom (0.05,0.05,0.05,0.05); hom (0.25,0.25,0.25,0.25); graded (0.02,0.05,0.2,0.4); graded (0.4,0.2,0.05,0.02); graded (0.2,0.02,0.4,0.05); graded (0.05,0.4,0.02,0.2); graded (0.01,0.01,0.3,0.3); graded (0.3,0.3,0.01,0.01); graded (1e-06,0.1,0.3,0.45); cswitch[-0.0001] (0.07287297,0.3,0.3,0.3); cswitch[-1e-06] (0.07297197,0.3,0.3,0.3); cswitch[+1e-06] (0.07297397,0.3,0.3,0.3); cswitch[+0.0001] (0.07307297,0.3,0.3,0.3); kswitch[-0.0001] (0.2047,0.4,0.4,0.01); kswitch[-1e-06] (0.204799,0.4,0.4,0.01); kswitch[+0] (0.2048,0.4,0.4,0.01); kswitch[+1e-06] (0.204801,0.4,0.4,0.01); kswitch[+0.0001] (0.2049,0.4,0.4,0.01); random (0.017925,0.018112,0.05306,0.041438); random (0.167811,0.253286,0.072229,0.008568); random (0.023536,0.012827,0.169222,0.008384); random (0.005204,0.006454,0.007937,0.113785); random (0.256748,0.012869,0.303383,0.00588); random (0.16263,0.006789,0.005261,0.20323)
+H3 the derived scan of the effect hub value over eta changes sign exactly for the patterns with t(x) = 0, at 2104 of 2104 (rule, pattern, vector) combinations: True
+onset eta*(x; eps) for the homogeneous controls and one graded vector (the full table is in results.json when written):
+  2of4     x=0001 (0.05,0.05,0.05,0.05):0.400972272 (0.25,0.25,0.25,0.25):0.401975703 (0.02,0.05,0.2,0.4):0.400986185
+  2of4     x=0010 (0.05,0.05,0.05,0.05):0.400972272 (0.25,0.25,0.25,0.25):0.401975703 (0.02,0.05,0.2,0.4):0.400986185
+  2of4     x=0100 (0.05,0.05,0.05,0.05):0.400972272 (0.25,0.25,0.25,0.25):0.401975703 (0.02,0.05,0.2,0.4):0.400986185
+  2of4     x=1000 (0.05,0.05,0.05,0.05):0.400972272 (0.25,0.25,0.25,0.25):0.401975703 (0.02,0.05,0.2,0.4):0.400986185
+  w211q2   x=001 (0.05,0.05,0.05):0.435383113 (0.25,0.25,0.25):0.437322539 (0.02,0.1,0.4):0.435454579
+  w211q2   x=010 (0.05,0.05,0.05):0.435383113 (0.25,0.25,0.25):0.437322539 (0.02,0.1,0.4):0.435454579
+  w2111q2  x=0001 (0.05,0.05,0.05,0.05):0.380146649 (0.25,0.25,0.25,0.25):0.381271097 (0.02,0.05,0.2,0.4):0.380162231
+  w2111q2  x=0010 (0.05,0.05,0.05,0.05):0.380146649 (0.25,0.25,0.25,0.25):0.381271097 (0.02,0.05,0.2,0.4):0.380162231
+  w2111q2  x=0100 (0.05,0.05,0.05,0.05):0.380146649 (0.25,0.25,0.25,0.25):0.381271097 (0.02,0.05,0.2,0.4):0.380162231
+  w3211q2  x=0001 (0.05,0.05,0.05,0.05):0.366083521 (0.25,0.25,0.25,0.25):0.367259628 (0.02,0.05,0.2,0.4):0.366099815
+  w3211q2  x=0010 (0.05,0.05,0.05,0.05):0.366083521 (0.25,0.25,0.25,0.25):0.367259628 (0.02,0.05,0.2,0.4):0.366099815
+  w3211q3  x=0001 (0.05,0.05,0.05,0.05):0.427151223 (0.25,0.25,0.25,0.25):0.427889874 (0.02,0.05,0.2,0.4):0.427161467
+  w3211q3  x=0010 (0.05,0.05,0.05,0.05):0.427151223 (0.25,0.25,0.25,0.25):0.427889874 (0.02,0.05,0.2,0.4):0.427161467
+  w3211q3  x=0011 (0.05,0.05,0.05,0.05):0.410771196 (0.25,0.25,0.25,0.25):0.411607599 (0.02,0.05,0.2,0.4):0.410782788
+  w3211q3  x=0100 (0.05,0.05,0.05,0.05):0.373534704 (0.25,0.25,0.25,0.25):0.374622857 (0.02,0.05,0.2,0.4):0.373549771
+H4a eta*(x; eps) equals the onset of the homogeneous vector with the same product of theta_j (|diff| < 1e-11) at 378 of 378 (pattern, vector) pairs; and the full-definition effect argmax (no shortcut, all 2^N next states) is (0, s0^n) at eta* - 1e-7 and (1, s0^n) at eta* + 1e-7 at 756 of 756 (pattern, vector, hub value) triples: True
+states: 168 (rule, hub value, voters) disagreeing states of 8 rules; 14136 cheap points
+H1 every previous state has p(s | c) > 0 and Subsystem accepts the state, with no patch, at 14136 of 14136 points: True
+H2 PyPhi's effect state and ii_e equal (a*, s0^n) and V0 P_a [log2(P_a/f_a) + 1 - log2(1 + prod theta_j)] at 14136 of 14136 points: True
+H4b effect state (0, s0^n) at eta* - 5e-6 and (1, s0^n) at eta* + 5e-6 at 1512 onset probes: True; H4c (1, s0^n) at 10356 points of patterns without an onset: True
+H5 PyPhi's cause state is (c0*, y*) with c0* the reliability-weighted majority and ii_c = pi* log2(2^N pi*) at 14136 of 14136 points (632 with an exact tie); points where the weighted and plain majority differ: 1104, PyPhi follows the weighted one at 1104: True
+H10 weighted-majority switch: c0* is voter 1's value for eps_1 below b and the opposite above, at 352 of 352 points (n = 3 and 4, both hub values, three eta, both rules, deltas -1e-4, -1e-6, +1e-6, +1e-4): True
+  delta -0.0001: n=3 x=011: c0 [0], n=3 x=100: c0 [1], n=4 x=0111: c0 [0], n=4 x=1000: c0 [1]
+  delta -1e-06: n=3 x=011: c0 [0], n=3 x=100: c0 [1], n=4 x=0111: c0 [0], n=4 x=1000: c0 [1]
+  delta +1e-06: n=3 x=011: c0 [1], n=3 x=100: c0 [0], n=4 x=0111: c0 [1], n=4 x=1000: c0 [0]
+  delta +0.0001: n=3 x=011: c0 [1], n=3 x=100: c0 [0], n=4 x=0111: c0 [1], n=4 x=1000: c0 [0]
+H8a derived list (no PyPhi): minimum equals the closed form, Phi and tie set, at 8748 of 8832 (state, vector, eta, c0) combinations: False; Phi negative at 8832 of 8832
+  H8a miss: ('1of3', 1, '010', 0.15, '(0.45,0.45,0.02)', 0, -0.029167818721377716, -0.0212086116206542, 1, 1)
+  H8a miss: ('1of3', 1, '100', 0.15, '(0.45,0.45,0.02)', 0, -0.029167818721377668, -0.0212086116206542, 1, 1)
+  H8a miss: ('1of4', 1, '0001', 0.15, '(0.02,0.05,0.2,0.4)', 0, -0.04548749119048265, -0.021442371088828314, 1, 1)
+  H8a miss: ('1of4', 1, '0001', 0.15, '(1e-06,0.1,0.3,0.45)', 0, -0.03526987096331575, -0.010128408869114853, 1, 1)
+  H8a miss: ('1of4', 1, '0010', 0.15, '(0.2,0.02,0.4,0.05)', 0, -0.04548749119048264, -0.021442371088828314, 1, 1)
+  H8a miss: ('1of4', 1, '0100', 0.15, '(0.05,0.4,0.02,0.2)', 0, -0.04548749119048259, -0.021442371088828314, 1, 1)
+  H8a miss: ('1of4', 1, '1000', 0.15, '(0.4,0.2,0.05,0.02)', 0, -0.045487491190482586, -0.021442371088828314, 1, 1)
+  H8a miss: ('2of4', 0, '0001', 0.15, '(0.02,0.05,0.2,0.4)', 0, -0.06770622550970747, -0.05731110197580636, 1, 1)
+  H8a miss: ('2of4', 0, '0001', 0.15, '(1e-06,0.1,0.3,0.45)', 0, -0.05249772574048177, -0.02707117935539012, 1, 1)
+  H8a miss: ('2of4', 0, '0001', 0.45, '(1e-06,0.1,0.3,0.45)', 0, -0.018293008884529418, -0.011886071204019872, 1, 1)
+  H8a miss: ('2of4', 1, '0001', 0.15, '(0.02,0.05,0.2,0.4)', 0, -0.06770622550970747, -0.028903902619183172, 1, 1)
+  H8a miss: ('2of4', 1, '0001', 0.45, '(0.02,0.05,0.2,0.4)', 0, -0.02359246171747905, -0.022190016216619937, 1, 1)
+  H8a miss: ('2of4', 1, '0001', 0.15, '(0.01,0.01,0.3,0.3)', 0, -0.07276192063822837, -0.06618741279338115, 1, 1)
+  H8a miss: ('2of4', 0, '0010', 0.15, '(0.2,0.02,0.4,0.05)', 0, -0.0677062255097074, -0.05731110197580636, 1, 1)
+  H8a miss: ('2of4', 1, '0010', 0.15, '(0.2,0.02,0.4,0.05)', 0, -0.0677062255097074, -0.028903902619183172, 1, 1)
+  H8a miss: ('2of4', 1, '0010', 0.45, '(0.2,0.02,0.4,0.05)', 0, -0.02359246171747905, -0.022190016216619937, 1, 1)
+  H8a miss: ('2of4', 1, '0010', 0.15, '(0.01,0.01,0.3,0.3)', 0, -0.0727619206382283, -0.06618741279338115, 1, 1)
+  H8a miss: ('2of4', 0, '0100', 0.15, '(0.05,0.4,0.02,0.2)', 0, -0.06770622550970741, -0.05731110197580636, 1, 1)
+  H8a miss: ('2of4', 1, '0100', 0.15, '(0.05,0.4,0.02,0.2)', 0, -0.06770622550970741, -0.028903902619183172, 1, 1)
+  H8a miss: ('2of4', 1, '0100', 0.45, '(0.05,0.4,0.02,0.2)', 0, -0.02359246171747905, -0.022190016216619937, 1, 1)
+  H8a miss: ('2of4', 1, '0100', 0.15, '(0.3,0.3,0.01,0.01)', 0, -0.0727619206382283, -0.06618741279338115, 1, 1)
+  H8a miss: ('2of4', 0, '1000', 0.15, '(0.4,0.2,0.05,0.02)', 0, -0.0677062255097074, -0.05731110197580636, 1, 1)
+  H8a miss: ('2of4', 1, '1000', 0.15, '(0.4,0.2,0.05,0.02)', 0, -0.0677062255097074, -0.028903902619183172, 1, 1)
+  H8a miss: ('2of4', 1, '1000', 0.45, '(0.4,0.2,0.05,0.02)', 0, -0.023592461717479005, -0.022190016216619937, 1, 1)
+  H8a miss: ('2of4', 1, '1000', 0.15, '(0.3,0.3,0.01,0.01)', 0, -0.0727619206382283, -0.06618741279338115, 1, 1)
+  H8a miss: ('w211q2', 1, '011', 0.15, '(0.4,0.02,0.1)', 1, -0.06980458514379463, -0.0614963961719842, 1, 1)
+  H8a miss: ('w211q2', 1, '011', 0.15, '(0.4,0.1,0.02)', 1, -0.06980458514379463, -0.0614963961719842, 1, 1)
+  H8a miss: ('w211q2', 1, '011', 0.15, '(0.45,0.45,0.02)', 1, -0.03910349445555163, -0.028552489077358346, 1, 1)
+  H8a miss: ('w2111q2', 0, '0001', 0.15, '(1e-06,0.1,0.3,0.45)', 0, -0.035858601964163794, -0.030338390656902716, 1, 1)
+  H8a miss: ('w2111q2', 0, '0001', 0.45, '(1e-06,0.1,0.3,0.45)', 0, -0.018926686856458607, -0.012012518770020082, 1, 1)
+  H8a miss: ('w2111q2', 1, '0001', 0.15, '(0.02,0.05,0.2,0.4)', 0, -0.04624677653752838, -0.026572174015947286, 1, 1)
+  H8a miss: ('w2111q2', 1, '0001', 0.45, '(0.02,0.05,0.2,0.4)', 0, -0.024409715094893227, -0.021684859649375516, 1, 1)
+  H8a miss: ('w2111q2', 1, '0001', 0.15, '(1e-06,0.1,0.3,0.45)', 0, -0.035858601964163794, -0.012551496374158224, 1, 1)
+  H8a miss: ('w2111q2', 1, '0010', 0.15, '(0.2,0.02,0.4,0.05)', 0, -0.04624677653752843, -0.026572174015947286, 1, 1)
+  H8a miss: ('w2111q2', 1, '0010', 0.45, '(0.2,0.02,0.4,0.05)', 0, -0.024409715094893224, -0.021684859649375516, 1, 1)
+  H8a miss: ('w2111q2', 1, '0010', 0.15, '(0.2047,0.4,0.4,0.01)', 0, -0.029333185365059123, -0.026513944280019797, 1, 1)
+  H8a miss: ('w2111q2', 1, '0100', 0.15, '(0.05,0.4,0.02,0.2)', 0, -0.04624677653752844, -0.026572174015947286, 1, 1)
+  H8a miss: ('w2111q2', 1, '0100', 0.45, '(0.05,0.4,0.02,0.2)', 0, -0.024409715094893227, -0.021684859649375516, 1, 1)
+  H8a miss: ('w2111q2', 1, '0100', 0.15, '(0.2047,0.4,0.4,0.01)', 0, -0.029333185365059123, -0.026513944280019797, 1, 1)
+  H8a miss: ('w2111q2', 1, '1000', 0.15, '(0.4,0.2,0.05,0.02)', 0, -0.040928312257602906, -0.026572174015947286, 1, 1)
+  H8a miss: ('w3211q2', 0, '0001', 0.45, '(1e-06,0.1,0.3,0.45)', 0, -0.019557541664715482, -0.012223264713353763, 1, 1)
+  H8a miss: ('w3211q2', 1, '0001', 0.45, '(0.02,0.05,0.2,0.4)', 0, -0.02522332744303323, -0.02125741947709177, 1, 1)
+  H8a miss: ('w3211q2', 1, '0001', 0.15, '(1e-06,0.1,0.3,0.45)', 0, -0.018413000705137093, -0.011619539641449234, 1, 1)
+  H8a miss: ('w3211q2', 1, '0001', 0.45, '(1e-06,0.1,0.3,0.45)', 0, -0.019557541664715482, -0.010041046070620733, 1, 1)
+  H8a miss: ('w3211q2', 1, '0010', 0.45, '(0.2,0.02,0.4,0.05)', 0, -0.02522332744303322, -0.02125741947709177, 1, 1)
+  H8a miss: ('w3211q2', 1, '0100', 0.15, '(0.05,0.4,0.02,0.2)', 0, -0.032152271616746976, -0.02459917289013229, 1, 1)
+  H8a miss: ('w3211q2', 1, '1000', 0.15, '(0.4,0.2,0.05,0.02)', 0, -0.03215227161674691, -0.02459917289013229, 1, 1)
+  H8a miss: ('w3211q3', 0, '0001', 0.45, '(0.02,0.05,0.2,0.4)', 0, -0.03178184274471101, -0.02428733778923764, 1, 1)
+  H8a miss: ('w3211q3', 0, '0001', 0.45, '(1e-06,0.1,0.3,0.45)', 0, -0.02464285154545707, -0.011472242806200997, 1, 1)
+  H8a miss: ('w3211q3', 1, '0001', 0.45, '(0.02,0.05,0.2,0.4)', 0, -0.03178184274471101, -0.021864195258848484, 1, 1)
+  H8a miss: ('w3211q3', 1, '0001', 0.15, '(1e-06,0.1,0.3,0.45)', 0, -0.018490836553389546, -0.013467905122354323, 1, 1)
+  H8a miss: ('w3211q3', 1, '0001', 0.45, '(1e-06,0.1,0.3,0.45)', 0, -0.02464285154545707, -0.010327659579175799, 1, 1)
+  H8a miss: ('w3211q3', 0, '0010', 0.45, '(0.2,0.02,0.4,0.05)', 0, -0.031781842744711006, -0.02428733778923764, 1, 1)
+  H8a miss: ('w3211q3', 1, '0010', 0.45, '(0.2,0.02,0.4,0.05)', 0, -0.031781842744711006, -0.021864195258848484, 1, 1)
+  H8a miss: ('w3211q3', 1, '0100', 0.15, '(0.05,0.4,0.02,0.2)', 0, -0.05010418000321255, -0.028512259245700316, 1, 1)
+  H8a miss: ('w3211q3', 1, '0100', 0.15, '(0.2047,0.4,0.4,0.01)', 0, -0.03177984088049628, -0.02844977804542003, 1, 1)
+  H8a miss: ('w3211q3', 1, '0100', 0.15, '(0.204799,0.4,0.4,0.01)', 0, -0.031775884883706175, -0.028449733176806106, 1, 1)
+  H8a miss: ('w3211q3', 1, '0111', 0.15, '(0.4,0.2,0.05,0.02)', 1, -0.03690156724520669, -0.028512259245700316, 1, 1)
+  H8a miss: ('w3211q3', 1, '1011', 0.15, '(0.05,0.4,0.02,0.2)', 1, -0.03214879364120151, -0.028512259245700316, 1, 1)
+P3 (post hoc) the smallest eps of the most reliable disagreeing voter over the 207 misses is 0.3; among the 6700 combinations with that eps at least as large, 207 miss; among the 15380 combinations with a smaller one, 0 miss: True
+P1 (post hoc, not pre-registered) derived list at eta = 0.05, 0.15, 0.25, 0.35, 0.45: the closed form of H8 misses the minimum at 207 of 22080 (state, vector, eta, c0) combinations; the minimum over the union of the cuts with M empty and the cuts with J empty equals the true minimum at 22080 of 22080
+H13 for the homogeneous vectors the closed form equals #1506's (Phi and tie count) at 928 of 928 combinations: True
+cut points: 956, every partition evaluated by PyPhi: 365804 partitions
+  1of2    eps=(0.05,0.05)                        points  4 Phi true in [-0.934292, -0.519051] max |closed - PyPhi| 1.1e-16 J sets seen [(1,), (2,)] ties [1]
+  1of2    eps=(0.25,0.25)                        points  4 Phi true in [-0.281250, -0.156250] max |closed - PyPhi| 0.0e+00 J sets seen [(1,), (2,)] ties [1]
+  1of2    eps=(0.02,0.2)                         points  4 Phi true in [-0.687465, -0.381925] max |closed - PyPhi| 1.1e-16 J sets seen [(2,)] ties [1]
+  1of2    eps=(0.2,0.02)                         points  4 Phi true in [-0.687465, -0.381925] max |closed - PyPhi| 1.7e-16 J sets seen [(1,)] ties [1]
+  1of2    eps=(0.1,0.4)                          points  4 Phi true in [-0.155215, -0.086231] max |closed - PyPhi| 1.4e-16 J sets seen [(2,)] ties [1]
+  1of2    eps=(0.4,0.1)                          points  4 Phi true in [-0.155215, -0.086231] max |closed - PyPhi| 1.4e-16 J sets seen [(1,)] ties [1]
+  1of2    eps=(0.01,0.45)                        points  4 Phi true in [-0.084459, -0.047300] max |closed - PyPhi| 3.8e-04 J sets seen [(), (2,)] ties [1]
+  1of2    eps=(0.3,0.05)                         points  4 Phi true in [-0.369202, -0.205112] max |closed - PyPhi| 1.1e-16 J sets seen [(1,)] ties [1]
+  1of2    eps=(0.017925,0.018112)                points  4 Phi true in [-1.353433, -0.751907] max |closed - PyPhi| 3.1e-15 J sets seen [(2,)] ties [1]
+  1of2    eps=(0.05306,0.041438)                 points  4 Phi true in [-1.027595, -0.570886] max |closed - PyPhi| 4.4e-16 J sets seen [(1,)] ties [1]
+  1of2    eps=(0.167811,0.253286)                points  4 Phi true in [-0.346132, -0.192296] max |closed - PyPhi| 1.1e-16 J sets seen [(2,)] ties [1]
+  1of2    eps=(0.072229,0.008568)                points  4 Phi true in [-1.413218, -0.785121] max |closed - PyPhi| 1.6e-15 J sets seen [(1,)] ties [1]
+  1of2    eps=(0.023536,0.012827)                points  4 Phi true in [-1.611385, -0.895214] max |closed - PyPhi| 1.6e-15 J sets seen [(1,)] ties [1]
+  1of2    eps=(0.169222,0.008384)                points  4 Phi true in [-0.844154, -0.468975] max |closed - PyPhi| 5.6e-16 J sets seen [(1,)] ties [1]
+  1of3    eps=(0.05,0.05,0.05)                   points 12 Phi true in [-1.331366, -0.443789] max |closed - PyPhi| 6.7e-16 J sets seen [(1,), (2,), (3,)] ties [1]
+  1of3    eps=(0.25,0.25,0.25)                   points 12 Phi true in [-0.316406, -0.105469] max |closed - PyPhi| 0.0e+00 J sets seen [(1,), (2,), (3,)] ties [1]
+  1of3    eps=(0.02,0.1,0.4)                     points 12 Phi true in [-0.872702, -0.045118] max |closed - PyPhi| 2.1e-15 J sets seen [(2,), (3,)] ties [1]
+  1of3    eps=(0.02,0.4,0.1)                     points 12 Phi true in [-0.872702, -0.045118] max |closed - PyPhi| 2.1e-15 J sets seen [(2,), (3,)] ties [1]
+  1of3    eps=(0.1,0.02,0.4)                     points 12 Phi true in [-0.872702, -0.045118] max |closed - PyPhi| 2.0e-15 J sets seen [(1,), (3,)] ties [1]
+  1of3    eps=(0.1,0.4,0.02)                     points 12 Phi true in [-0.872702, -0.045118] max |closed - PyPhi| 2.1e-15 J sets seen [(1,), (2,)] ties [1]
+  1of3    eps=(0.4,0.02,0.1)                     points 12 Phi true in [-0.872702, -0.045118] max |closed - PyPhi| 2.0e-15 J sets seen [(1,), (3,)] ties [1]
+  1of3    eps=(0.4,0.1,0.02)                     points 12 Phi true in [-0.872702, -0.045118] max |closed - PyPhi| 2.0e-15 J sets seen [(1,), (2,)] ties [1]
+  1of3    eps=(0.01,0.2,0.2)                     points 12 Phi true in [-0.960194, -0.184037] max |closed - PyPhi| 1.7e-15 J sets seen [(2,), (2, 3), (3,)] ties [1]
+  1of3    eps=(0.2,0.2,0.01)                     points 12 Phi true in [-0.960194, -0.184037] max |closed - PyPhi| 1.7e-15 J sets seen [(1,), (1, 2), (2,)] ties [1]
+  1of3    eps=(1e-06,0.2,0.4)                    points 12 Phi true in [-0.557687, -0.045271] max |closed - PyPhi| 1.1e-16 J sets seen [(2,), (3,)] ties [1]
+  1of3    eps=(0.45,0.45,0.02)                   points 12 Phi true in [-0.124458, -0.020948] max |closed - PyPhi| 1.1e-02 J sets seen [(), (1,), (1, 2), (2,)] ties [1]
+  1of3    eps=(0.1550724,0.3,0.3)                points  4 Phi true in [-0.311026, -0.103675] max |closed - PyPhi| 1.1e-16 J sets seen [(2, 3)] ties [1]
+  1of3    eps=(0.1551714,0.3,0.3)                points  4 Phi true in [-0.310909, -0.103636] max |closed - PyPhi| 1.7e-16 J sets seen [(2, 3)] ties [1]
+  1of3    eps=(0.1551734,0.3,0.3)                points  4 Phi true in [-0.356074, -0.118691] max |closed - PyPhi| 5.6e-17 J sets seen [(1,)] ties [1]
+  1of3    eps=(0.1552724,0.3,0.3)                points  4 Phi true in [-0.356014, -0.118671] max |closed - PyPhi| 1.7e-16 J sets seen [(1,)] ties [1]
+  1of3    eps=(0.2559,0.4,0.01)                  points  4 Phi true in [-0.390475, -0.130158] max |closed - PyPhi| 2.2e-16 J sets seen [(1,)] ties [1]
+  1of3    eps=(0.255999,0.4,0.01)                points  4 Phi true in [-0.390258, -0.130086] max |closed - PyPhi| 1.1e-16 J sets seen [(1,)] ties [1]
+  1of3    eps=(0.256,0.4,0.01)                   points  4 Phi true in [-0.390256, -0.130085] max |closed - PyPhi| 1.7e-16 J sets seen [(1,), (1, 2)] ties [2]
+  1of3    eps=(0.256001,0.4,0.01)                points  4 Phi true in [-0.520339, -0.173446] max |closed - PyPhi| 5.6e-16 J sets seen [(1, 2)] ties [1]
+  1of3    eps=(0.2561,0.4,0.01)                  points  4 Phi true in [-0.520125, -0.173375] max |closed - PyPhi| 3.3e-16 J sets seen [(1, 2)] ties [1]
+  1of3    eps=(0.017925,0.018112,0.05306)        points 12 Phi true in [-1.917225, -0.452377] max |closed - PyPhi| 5.1e-15 J sets seen [(1,), (2,), (3,)] ties [1]
+  1of3    eps=(0.041438,0.167811,0.253286)       points 12 Phi true in [-0.660792, -0.134519] max |closed - PyPhi| 6.7e-16 J sets seen [(2,), (2, 3), (3,)] ties [1]
+  1of3    eps=(0.072229,0.008568,0.023536)       points 12 Phi true in [-2.033518, -0.391476] max |closed - PyPhi| 3.6e-15 J sets seen [(1,), (2,), (3,)] ties [1]
+  1of3    eps=(0.012827,0.169222,0.008384)       points 12 Phi true in [-1.968558, -0.219680] max |closed - PyPhi| 7.3e-15 J sets seen [(1,), (2,), (3,)] ties [1]
+  1of3    eps=(0.005204,0.006454,0.007937)       points 12 Phi true in [-2.751205, -0.836987] max |closed - PyPhi| 3.6e-15 J sets seen [(1,), (2,), (3,)] ties [1]
+  1of3    eps=(0.113785,0.256748,0.012869)       points 12 Phi true in [-1.009809, -0.134569] max |closed - PyPhi| 2.2e-15 J sets seen [(1,), (1, 2), (2,)] ties [1]
+  1of3    eps=(0.303383,0.00588,0.16263)         points 12 Phi true in [-0.923109, -0.101094] max |closed - PyPhi| 1.1e-15 J sets seen [(1,), (1, 3), (3,)] ties [1]
+  1of3    eps=(0.006789,0.005261,0.20323)        points 12 Phi true in [-2.185412, -0.182620] max |closed - PyPhi| 2.2e-14 J sets seen [(1,), (2,), (3,)] ties [1]
+  1of3    eps=(0.181656,0.032549,0.02314)        points 12 Phi true in [-1.437969, -0.204679] max |closed - PyPhi| 3.1e-15 J sets seen [(1,), (2,), (3,)] ties [1]
+  1of3    eps=(0.013991,0.005349,0.011803)       points 12 Phi true in [-2.677432, -0.722265] max |closed - PyPhi| 1.2e-14 J sets seen [(1,), (2,), (3,)] ties [1]
+  1of3    eps=(0.012808,0.008383,0.389594)       points 12 Phi true in [-1.575255, -0.050610] max |closed - PyPhi| 6.4e-15 J sets seen [(1,), (2,), (3,)] ties [1]
+  1of3    eps=(0.005426,0.006612,0.388229)       points 12 Phi true in [-1.731932, -0.051328] max |closed - PyPhi| 1.7e-14 J sets seen [(1,), (2,), (3,)] ties [1]
+  w211q2  eps=(0.05,0.05,0.05)                   points 12 Phi true in [-0.739648, -0.562133] max |closed - PyPhi| 4.4e-16 J sets seen [(1,), (2,), (3,)] ties [1]
+  w211q2  eps=(0.25,0.25,0.25)                   points 12 Phi true in [-0.175781, -0.133594] max |closed - PyPhi| 0.0e+00 J sets seen [(1,), (2,), (3,)] ties [1]
+  w211q2  eps=(0.02,0.1,0.4)                     points 12 Phi true in [-0.484834, -0.057149] max |closed - PyPhi| 1.1e-15 J sets seen [(2,), (3,)] ties [1]
+  w211q2  eps=(0.02,0.4,0.1)                     points 12 Phi true in [-0.484834, -0.057149] max |closed - PyPhi| 1.1e-15 J sets seen [(2,), (3,)] ties [1]
+  w211q2  eps=(0.1,0.02,0.4)                     points 12 Phi true in [-0.484834, -0.057149] max |closed - PyPhi| 1.1e-15 J sets seen [(1,), (3,)] ties [1]
+  w211q2  eps=(0.1,0.4,0.02)                     points 12 Phi true in [-0.484834, -0.057149] max |closed - PyPhi| 1.0e-15 J sets seen [(1,), (2,)] ties [1]
+  w211q2  eps=(0.4,0.02,0.1)                     points 12 Phi true in [-0.484834, -0.057149] max |closed - PyPhi| 2.0e-02 J sets seen [(), (1,), (3,)] ties [1]
+  w211q2  eps=(0.4,0.1,0.02)                     points 12 Phi true in [-0.484834, -0.057149] max |closed - PyPhi| 2.0e-02 J sets seen [(), (1,), (2,)] ties [1]
+  w211q2  eps=(0.01,0.2,0.2)                     points 12 Phi true in [-0.533441, -0.233114] max |closed - PyPhi| 7.8e-16 J sets seen [(2,), (2, 3), (3,)] ties [1]
+  w211q2  eps=(0.2,0.2,0.01)                     points 12 Phi true in [-0.533441, -0.233114] max |closed - PyPhi| 8.9e-16 J sets seen [(1,), (1, 2), (2,)] ties [1]
+  w211q2  eps=(1e-06,0.2,0.4)                    points 12 Phi true in [-0.309826, -0.057343] max |closed - PyPhi| 8.3e-17 J sets seen [(2,), (3,)] ties [1]
+  w211q2  eps=(0.45,0.45,0.02)                   points 12 Phi true in [-0.069144, -0.026534] max |closed - PyPhi| 1.7e-02 J sets seen [(), (1,), (1, 2), (2,)] ties [1]
+  w211q2  eps=(0.1550724,0.3,0.3)                points  4 Phi true in [-0.172792, -0.131322] max |closed - PyPhi| 5.6e-17 J sets seen [(2, 3)] ties [1]
+  w211q2  eps=(0.1551714,0.3,0.3)                points  4 Phi true in [-0.172727, -0.131272] max |closed - PyPhi| 8.3e-17 J sets seen [(2, 3)] ties [1]
+  w211q2  eps=(0.1551734,0.3,0.3)                points  4 Phi true in [-0.197819, -0.150342] max |closed - PyPhi| 8.3e-17 J sets seen [(1,)] ties [1]
+  w211q2  eps=(0.1552724,0.3,0.3)                points  4 Phi true in [-0.197786, -0.150317] max |closed - PyPhi| 1.1e-16 J sets seen [(1,)] ties [1]
+  w211q2  eps=(0.2559,0.4,0.01)                  points  4 Phi true in [-0.216930, -0.164867] max |closed - PyPhi| 1.1e-16 J sets seen [(1,)] ties [1]
+  w211q2  eps=(0.255999,0.4,0.01)                points  4 Phi true in [-0.216810, -0.164776] max |closed - PyPhi| 1.4e-16 J sets seen [(1,)] ties [1]
+  w211q2  eps=(0.256,0.4,0.01)                   points  4 Phi true in [-0.216809, -0.164775] max |closed - PyPhi| 1.1e-16 J sets seen [(1,), (1, 2)] ties [2]
+  w211q2  eps=(0.256001,0.4,0.01)                points  4 Phi true in [-0.289077, -0.219699] max |closed - PyPhi| 2.8e-16 J sets seen [(1, 2)] ties [1]
+  w211q2  eps=(0.2561,0.4,0.01)                  points  4 Phi true in [-0.288958, -0.219608] max |closed - PyPhi| 1.4e-16 J sets seen [(1, 2)] ties [1]
+  w211q2  eps=(0.017925,0.018112,0.05306)        points 12 Phi true in [-1.065125, -0.573011] max |closed - PyPhi| 1.8e-15 J sets seen [(1,), (2,), (3,)] ties [1]
+  w211q2  eps=(0.041438,0.167811,0.253286)       points 12 Phi true in [-0.367107, -0.170390] max |closed - PyPhi| 3.3e-16 J sets seen [(2,), (2, 3), (3,)] ties [1]
+  w211q2  eps=(0.072229,0.008568,0.023536)       points 12 Phi true in [-1.129732, -0.495870] max |closed - PyPhi| 1.3e-15 J sets seen [(1,), (2,), (3,)] ties [1]
+  w211q2  eps=(0.012827,0.169222,0.008384)       points 12 Phi true in [-1.093643, -0.278261] max |closed - PyPhi| 4.2e-15 J sets seen [(1,), (2,), (3,)] ties [1]
+  w211q2  eps=(0.005204,0.006454,0.007937)       points 12 Phi true in [-1.528447, -1.060184] max |closed - PyPhi| 2.4e-15 J sets seen [(1,), (2,), (3,)] ties [1]
+  w211q2  eps=(0.113785,0.256748,0.012869)       points 12 Phi true in [-0.561005, -0.170455] max |closed - PyPhi| 1.3e-15 J sets seen [(1,), (1, 2), (2,)] ties [1]
+  w211q2  eps=(0.303383,0.00588,0.16263)         points 12 Phi true in [-0.512838, -0.128053] max |closed - PyPhi| 8.9e-16 J sets seen [(1,), (1, 3), (3,)] ties [1]
+  w211q2  eps=(0.006789,0.005261,0.20323)        points 12 Phi true in [-1.214118, -0.231319] max |closed - PyPhi| 6.2e-15 J sets seen [(1,), (2,), (3,)] ties [1]
+  w211q2  eps=(0.181656,0.032549,0.02314)        points 12 Phi true in [-0.798872, -0.259260] max |closed - PyPhi| 1.2e-15 J sets seen [(1,), (2,), (3,)] ties [1]
+  w211q2  eps=(0.013991,0.005349,0.011803)       points 12 Phi true in [-1.487462, -0.914869] max |closed - PyPhi| 6.7e-15 J sets seen [(1,), (2,), (3,)] ties [1]
+  w211q2  eps=(0.012808,0.008383,0.389594)       points 12 Phi true in [-0.875141, -0.064106] max |closed - PyPhi| 4.2e-15 J sets seen [(1,), (2,), (3,)] ties [1]
+  w211q2  eps=(0.005426,0.006612,0.388229)       points 12 Phi true in [-0.962184, -0.065016] max |closed - PyPhi| 1.6e-14 J sets seen [(1,), (2,), (3,)] ties [1]
+  1of4    eps=(0.05,0.05,0.05,0.05)              points  6 Phi true in [-1.048175, -0.159105] max |closed - PyPhi| 2.4e-15 J sets seen [(1,), (1, 2, 3, 4)] ties [1]
+  1of4    eps=(0.25,0.25,0.25,0.25)              points  6 Phi true in [-0.316406, -0.059766] max |closed - PyPhi| 5.6e-17 J sets seen [(1,), (1, 2)] ties [1]
+  1of4    eps=(0.02,0.05,0.2,0.4)                points  6 Phi true in [-1.027640, -0.087222] max |closed - PyPhi| 2.2e-15 J sets seen [(1,), (3,)] ties [1]
+  1of4    eps=(0.4,0.2,0.05,0.02)                points  6 Phi true in [-0.415588, -0.021369] max |closed - PyPhi| 2.5e-02 J sets seen [(), (1,), (2,)] ties [1]
+  1of4    eps=(0.2,0.02,0.4,0.05)                points  6 Phi true in [-0.917646, -0.087534] max |closed - PyPhi| 2.4e-15 J sets seen [(1,), (4,)] ties [1]
+  1of4    eps=(0.05,0.4,0.02,0.2)                points  6 Phi true in [-0.987275, -0.192592] max |closed - PyPhi| 1.8e-15 J sets seen [(1,)] ties [1]
+  1of4    eps=(0.01,0.01,0.3,0.3)                points  6 Phi true in [-1.508652, -0.097824] max |closed - PyPhi| 2.0e-15 J sets seen [(1,), (3, 4)] ties [1]
+  1of4    eps=(0.3,0.3,0.01,0.01)                points  6 Phi true in [-0.466102, -0.048934] max |closed - PyPhi| 2.2e-16 J sets seen [(1,), (1, 2)] ties [1]
+  1of4    eps=(1e-06,0.1,0.3,0.45)               points  6 Phi true in [-0.734654, -0.048939] max |closed - PyPhi| 5.9e-15 J sets seen [(2,), (3,)] ties [1]
+  1of4    eps=(0.07287297,0.3,0.3,0.3)           points  4 Phi true in [-0.350029, -0.073463] max |closed - PyPhi| 5.0e-16 J sets seen [(2, 3, 4)] ties [1]
+  1of4    eps=(0.07297197,0.3,0.3,0.3)           points  4 Phi true in [-0.349773, -0.073409] max |closed - PyPhi| 1.0e-15 J sets seen [(2, 3, 4)] ties [1]
+  1of4    eps=(0.07297397,0.3,0.3,0.3)           points  4 Phi true in [-0.439250, -0.092188] max |closed - PyPhi| 6.1e-16 J sets seen [(1,)] ties [1]
+  1of4    eps=(0.07307297,0.3,0.3,0.3)           points  4 Phi true in [-0.439262, -0.092191] max |closed - PyPhi| 3.9e-16 J sets seen [(1,)] ties [1]
+  1of4    eps=(0.2047,0.4,0.4,0.01)              points  4 Phi true in [-0.374587, -0.078617] max |closed - PyPhi| 5.6e-16 J sets seen [(1,)] ties [1]
+  1of4    eps=(0.204799,0.4,0.4,0.01)            points  4 Phi true in [-0.374403, -0.078578] max |closed - PyPhi| 6.7e-16 J sets seen [(1,)] ties [1]
+  1of4    eps=(0.2048,0.4,0.4,0.01)              points  4 Phi true in [-0.374401, -0.078578] max |closed - PyPhi| 8.9e-16 J sets seen [(1,), (1, 2, 3)] ties [2]
+  1of4    eps=(0.204801,0.4,0.4,0.01)            points  4 Phi true in [-0.561600, -0.117867] max |closed - PyPhi| 6.7e-16 J sets seen [(1, 2, 3)] ties [1]
+  1of4    eps=(0.2049,0.4,0.4,0.01)              points  4 Phi true in [-0.561425, -0.117830] max |closed - PyPhi| 6.7e-16 J sets seen [(1, 2, 3)] ties [1]
+  1of4    eps=(0.017925,0.018112,0.05306,0.041438) points  6 Phi true in [-1.515636, -0.284610] max |closed - PyPhi| 4.0e-15 J sets seen [(1,), (1, 2, 3, 4)] ties [1]
+  1of4    eps=(0.167811,0.253286,0.072229,0.008568) points  6 Phi true in [-0.800936, -0.104478] max |closed - PyPhi| 7.2e-16 J sets seen [(1,), (1, 2)] ties [1]
+  1of4    eps=(0.023536,0.012827,0.169222,0.008384) points  6 Phi true in [-1.579050, -0.292513] max |closed - PyPhi| 6.0e-15 J sets seen [(1,), (4,)] ties [1]
+  1of4    eps=(0.005204,0.006454,0.007937,0.113785) points  6 Phi true in [-2.081248, -0.394014] max |closed - PyPhi| 3.8e-14 J sets seen [(1,), (1, 2, 3, 4)] ties [1]
+  1of4    eps=(0.256748,0.012869,0.303383,0.00588) points  6 Phi true in [-1.062731, -0.063848] max |closed - PyPhi| 1.5e-14 J sets seen [(1,), (2,)] ties [1]
+  1of4    eps=(0.16263,0.006789,0.005261,0.20323) points  6 Phi true in [-1.047802, -0.107595] max |closed - PyPhi| 2.1e-14 J sets seen [(1,), (3,)] ties [1]
+  w3211q3 eps=(0.05,0.05,0.05,0.05)              points  6 Phi true in [-0.442563, -0.201646] max |closed - PyPhi| 9.4e-16 J sets seen [(1,), (1, 2, 3, 4)] ties [1]
+  w3211q3 eps=(0.25,0.25,0.25,0.25)              points  6 Phi true in [-0.133594, -0.075746] max |closed - PyPhi| 0.0e+00 J sets seen [(1,), (1, 2)] ties [1]
+  w3211q3 eps=(0.02,0.05,0.2,0.4)                points  6 Phi true in [-0.433893, -0.110544] max |closed - PyPhi| 7.2e-16 J sets seen [(1,), (3,)] ties [1]
+  w3211q3 eps=(0.4,0.2,0.05,0.02)                points  6 Phi true in [-0.175470, -0.041082] max |closed - PyPhi| 1.9e-02 J sets seen [(), (1,), (2,)] ties [1]
+  w3211q3 eps=(0.2,0.02,0.4,0.05)                points  6 Phi true in [-0.387450, -0.110938] max |closed - PyPhi| 5.6e-16 J sets seen [(1,), (4,)] ties [1]
+  w3211q3 eps=(0.05,0.4,0.02,0.2)                points  6 Phi true in [-0.416850, -0.244088] max |closed - PyPhi| 8.3e-16 J sets seen [(1,)] ties [1]
+  w3211q3 eps=(0.01,0.01,0.3,0.3)                points  6 Phi true in [-0.636986, -0.123980] max |closed - PyPhi| 7.2e-16 J sets seen [(1,), (3, 4)] ties [1]
+  w3211q3 eps=(0.3,0.3,0.01,0.01)                points  6 Phi true in [-0.196799, -0.062018] max |closed - PyPhi| 8.3e-17 J sets seen [(1,), (1, 2)] ties [1]
+  w3211q3 eps=(1e-06,0.1,0.3,0.45)               points  6 Phi true in [-0.310187, -0.062024] max |closed - PyPhi| 4.7e-15 J sets seen [(2,), (3,)] ties [1]
+  w3211q3 eps=(0.07287297,0.3,0.3,0.3)           points  4 Phi true in [-0.147790, -0.093105] max |closed - PyPhi| 1.1e-16 J sets seen [(2, 3, 4)] ties [1]
+  w3211q3 eps=(0.07297197,0.3,0.3,0.3)           points  4 Phi true in [-0.147682, -0.093037] max |closed - PyPhi| 3.1e-16 J sets seen [(2, 3, 4)] ties [1]
+  w3211q3 eps=(0.07297397,0.3,0.3,0.3)           points  4 Phi true in [-0.185461, -0.116838] max |closed - PyPhi| 2.5e-16 J sets seen [(1,)] ties [1]
+  w3211q3 eps=(0.07307297,0.3,0.3,0.3)           points  4 Phi true in [-0.185466, -0.116841] max |closed - PyPhi| 1.4e-16 J sets seen [(1,)] ties [1]
+  w3211q3 eps=(0.2047,0.4,0.4,0.01)              points  4 Phi true in [-0.158159, -0.099638] max |closed - PyPhi| 2.5e-16 J sets seen [(1,)] ties [1]
+  w3211q3 eps=(0.204799,0.4,0.4,0.01)            points  4 Phi true in [-0.158081, -0.099589] max |closed - PyPhi| 1.4e-16 J sets seen [(1,)] ties [1]
+  w3211q3 eps=(0.2048,0.4,0.4,0.01)              points  4 Phi true in [-0.158080, -0.099588] max |closed - PyPhi| 2.5e-16 J sets seen [(1,), (1, 2, 3)] ties [2]
+  w3211q3 eps=(0.204801,0.4,0.4,0.01)            points  4 Phi true in [-0.237120, -0.149382] max |closed - PyPhi| 5.6e-17 J sets seen [(1, 2, 3)] ties [1]
+  w3211q3 eps=(0.2049,0.4,0.4,0.01)              points  4 Phi true in [-0.237046, -0.149335] max |closed - PyPhi| 2.2e-16 J sets seen [(1, 2, 3)] ties [1]
+  w3211q3 eps=(0.017925,0.018112,0.05306,0.041438) points  6 Phi true in [-0.639935, -0.360708] max |closed - PyPhi| 7.8e-16 J sets seen [(1,), (1, 2, 3, 4)] ties [1]
+  w3211q3 eps=(0.167811,0.253286,0.072229,0.008568) points  6 Phi true in [-0.338173, -0.132413] max |closed - PyPhi| 3.1e-16 J sets seen [(1,), (1, 2)] ties [1]
+  w3211q3 eps=(0.023536,0.012827,0.169222,0.008384) points  6 Phi true in [-0.666710, -0.370725] max |closed - PyPhi| 2.2e-15 J sets seen [(1,), (4,)] ties [1]
+  w3211q3 eps=(0.005204,0.006454,0.007937,0.113785) points  6 Phi true in [-0.878749, -0.499366] max |closed - PyPhi| 1.6e-14 J sets seen [(1,), (1, 2, 3, 4)] ties [1]
+  w3211q3 eps=(0.256748,0.012869,0.303383,0.00588) points  6 Phi true in [-0.448709, -0.080920] max |closed - PyPhi| 6.3e-15 J sets seen [(1,), (2,)] ties [1]
+  w3211q3 eps=(0.16263,0.006789,0.005261,0.20323) points  6 Phi true in [-0.442405, -0.136364] max |closed - PyPhi| 9.1e-15 J sets seen [(1,), (3,)] ties [1]
+H6 PyPhi's cause phi and effect phi equal the derived phi_c and phi_e for every partition, at 956 of 956 points (max abs error 3.9e-14): True
+H7 the true minimum over all cuts is negative at 956 of 956 points: True
+H8b PyPhi's true minimum equals the closed form (Phi and tie set) at 942 of 956 points: False
+  H8b miss: 1of2 hub 1 voters 01 eps=(0.01,0.45) Phi true -0.047299954 closed -0.046921687 J [()] vs [(1,)] weakest (M-mask, J-mask, phi_c, phi_e) [(1, 0, 0.030726, -0.0473)]
+  H8b miss: 1of2 hub 1 voters 10 eps=(0.01,0.45) Phi true -0.047299954 closed -0.046921687 J [()] vs [(1,)] weakest (M-mask, J-mask, phi_c, phi_e) [(2, 0, 0.030726, -0.0473)]
+  H8b miss: 1of3 hub 1 voters 010 eps=(0.45,0.45,0.02) Phi true -0.031980463 closed -0.020947926 J [()] vs [(1,)] weakest (M-mask, J-mask, phi_c, phi_e) [(5, 0, 0.009701, -0.03198)]
+  H8b miss: 1of3 hub 1 voters 100 eps=(0.45,0.45,0.02) Phi true -0.031980463 closed -0.020947926 J [()] vs [(0,)] weakest (M-mask, J-mask, phi_c, phi_e) [(6, 0, 0.009701, -0.03198)]
+  H8b miss: w211q2 hub 0 voters 011 eps=(0.4,0.02,0.1) Phi true -0.077365995 closed -0.075196128 J [()] vs [(0,)] weakest (M-mask, J-mask, phi_c, phi_e) [(1, 0, 0.136636, -0.077366)]
+  H8b miss: w211q2 hub 1 voters 011 eps=(0.4,0.02,0.1) Phi true -0.077365995 closed -0.057149057 J [()] vs [(0,)] weakest (M-mask, J-mask, phi_c, phi_e) [(1, 0, 0.033558, -0.077366)]
+  H8b miss: w211q2 hub 0 voters 011 eps=(0.4,0.1,0.02) Phi true -0.077365995 closed -0.075196128 J [()] vs [(0,)] weakest (M-mask, J-mask, phi_c, phi_e) [(1, 0, 0.136636, -0.077366)]
+  H8b miss: w211q2 hub 1 voters 011 eps=(0.4,0.1,0.02) Phi true -0.077365995 closed -0.057149057 J [()] vs [(0,)] weakest (M-mask, J-mask, phi_c, phi_e) [(1, 0, 0.033558, -0.077366)]
+  H8b miss: w211q2 hub 0 voters 011 eps=(0.45,0.45,0.02) Phi true -0.043339284 closed -0.034913211 J [()] vs [(0,)] weakest (M-mask, J-mask, phi_c, phi_e) [(1, 0, 0.134359, -0.043339)]
+  H8b miss: w211q2 hub 1 voters 011 eps=(0.45,0.45,0.02) Phi true -0.043339284 closed -0.026534040 J [()] vs [(0,)] weakest (M-mask, J-mask, phi_c, phi_e) [(1, 0, 0.032998, -0.043339)]
+  H8b miss: 1of4 hub 1 voters 1000 eps=(0.4,0.2,0.05,0.02) Phi true -0.045968045 closed -0.021369430 J [()] vs [(0,)] weakest (M-mask, J-mask, phi_c, phi_e) [(14, 0, 0.002666, -0.045968)]
+  H8b miss: w3211q3 hub 1 voters 1000 eps=(0.4,0.2,0.05,0.02) Phi true -0.041082086 closed -0.027083181 J [()] vs [(0,)] weakest (M-mask, J-mask, phi_c, phi_e) [(14, 0, 0.011261, -0.041082)]
+  H8b miss: w3211q3 hub 0 voters 0111 eps=(0.4,0.2,0.05,0.02) Phi true -0.045701128 closed -0.042990265 J [()] vs [(0,)] weakest (M-mask, J-mask, phi_c, phi_e) [(1, 0, 0.078116, -0.045701)]
+  H8b miss: w3211q3 hub 1 voters 0111 eps=(0.4,0.2,0.05,0.02) Phi true -0.045701128 closed -0.027083181 J [()] vs [(0,)] weakest (M-mask, J-mask, phi_c, phi_e) [(1, 0, 0.010142, -0.045701)]
+P2 (post hoc) at the 14 cut points where H8b fails: the weakest cut has M non-empty and J empty with phi_e < 0 and phi_c > 0 at 14; at all 956 cut points the minimum over the union of the M-empty and J-empty cuts equals the true minimum at 956
+H9 targeting: (T1), (T2), (T3) hold and no cut with M non-empty is weakest at 942 of 956 points; J is a proper subset of the disagreeing voters at 158 points (non-trivial targeting), all of them satisfying (T1)-(T3): False: False
+  H9 miss: 1of2 hub 1 voters 01 eps=(0.01,0.45) J [()] D [1] T [(False, True, True)] m0 False
+  H9 miss: 1of2 hub 1 voters 10 eps=(0.01,0.45) J [()] D [1] T [(False, True, True)] m0 False
+  H9 miss: 1of3 hub 1 voters 010 eps=(0.45,0.45,0.02) J [()] D [1] T [(False, True, True)] m0 False
+  H9 miss: 1of3 hub 1 voters 100 eps=(0.45,0.45,0.02) J [()] D [0] T [(False, True, True)] m0 False
+  H9 miss: w211q2 hub 0 voters 011 eps=(0.4,0.02,0.1) J [()] D [0] T [(False, True, True)] m0 False
+  H9 miss: w211q2 hub 1 voters 011 eps=(0.4,0.02,0.1) J [()] D [0] T [(False, True, True)] m0 False
+  H9 miss: w211q2 hub 0 voters 011 eps=(0.4,0.1,0.02) J [()] D [0] T [(False, True, True)] m0 False
+  H9 miss: w211q2 hub 1 voters 011 eps=(0.4,0.1,0.02) J [()] D [0] T [(False, True, True)] m0 False
+  H9 miss: w211q2 hub 0 voters 011 eps=(0.45,0.45,0.02) J [()] D [0] T [(False, True, True)] m0 False
+  H9 miss: w211q2 hub 1 voters 011 eps=(0.45,0.45,0.02) J [()] D [0] T [(False, True, True)] m0 False
+  H9 miss: 1of4 hub 1 voters 1000 eps=(0.4,0.2,0.05,0.02) J [()] D [0] T [(False, True, True)] m0 False
+  H9 miss: w3211q3 hub 1 voters 1000 eps=(0.4,0.2,0.05,0.02) J [()] D [0] T [(False, True, True)] m0 False
+  H9 miss: w3211q3 hub 0 voters 0111 eps=(0.4,0.2,0.05,0.02) J [()] D [0] T [(False, True, True)] m0 False
+  H9 miss: w3211q3 hub 1 voters 0111 eps=(0.4,0.2,0.05,0.02) J [()] D [0] T [(False, True, True)] m0 False
+  k* switch 1of3 hub 0 voters 001 (n = 3): J below [(1,)], at [(1,), (1, 2)], above [(1, 2)]; Phi true -0.390257881 -> -0.520338759, jump -0.130081 predicted -0.130085
+  k* switch 1of3 hub 1 voters 001 (n = 3): J below [(1,)], at [(1,), (1, 2)], above [(1, 2)]; Phi true -0.130085960 -> -0.173446253, jump -0.043360 predicted -0.043362
+  k* switch 1of3 hub 0 voters 110 (n = 3): J below [(1,)], at [(1,), (1, 2)], above [(1, 2)]; Phi true -0.390257881 -> -0.520338759, jump -0.130081 predicted -0.130085
+  k* switch 1of3 hub 1 voters 110 (n = 3): J below [(1,)], at [(1,), (1, 2)], above [(1, 2)]; Phi true -0.130085960 -> -0.173446253, jump -0.043360 predicted -0.043362
+  k* switch w211q2 hub 0 voters 001 (n = 3): J below [(1,)], at [(1,), (1, 2)], above [(1, 2)]; Phi true -0.216809934 -> -0.289077088, jump -0.072267 predicted -0.072270
+  k* switch w211q2 hub 1 voters 001 (n = 3): J below [(1,)], at [(1,), (1, 2)], above [(1, 2)]; Phi true -0.164775550 -> -0.219698587, jump -0.054923 predicted -0.054925
+  k* switch w211q2 hub 0 voters 110 (n = 3): J below [(1,)], at [(1,), (1, 2)], above [(1, 2)]; Phi true -0.216809934 -> -0.289077088, jump -0.072267 predicted -0.072270
+  k* switch w211q2 hub 1 voters 110 (n = 3): J below [(1,)], at [(1,), (1, 2)], above [(1, 2)]; Phi true -0.164775550 -> -0.219698587, jump -0.054923 predicted -0.054925
+  k* switch 1of4 hub 0 voters 0001 (n = 4): J below [(1,)], at [(1,), (1, 2, 3)], above [(1, 2, 3)]; Phi true -0.374402818 -> -0.561599666, jump -0.187197 predicted -0.187201
+  k* switch 1of4 hub 1 voters 0001 (n = 4): J below [(1,)], at [(1,), (1, 2, 3)], above [(1, 2, 3)]; Phi true -0.078578369 -> -0.117866597, jump -0.039288 predicted -0.039289
+  k* switch 1of4 hub 0 voters 1110 (n = 4): J below [(1,)], at [(1,), (1, 2, 3)], above [(1, 2, 3)]; Phi true -0.374402818 -> -0.561599666, jump -0.187197 predicted -0.187201
+  k* switch 1of4 hub 1 voters 1110 (n = 4): J below [(1,)], at [(1,), (1, 2, 3)], above [(1, 2, 3)]; Phi true -0.078578369 -> -0.117866597, jump -0.039288 predicted -0.039289
+  k* switch w3211q3 hub 0 voters 0001 (n = 4): J below [(1,)], at [(1,), (1, 2, 3)], above [(1, 2, 3)]; Phi true -0.158081190 -> -0.237119859, jump -0.079039 predicted -0.079040
+  k* switch w3211q3 hub 1 voters 0001 (n = 4): J below [(1,)], at [(1,), (1, 2, 3)], above [(1, 2, 3)]; Phi true -0.099588628 -> -0.149381729, jump -0.049793 predicted -0.049794
+  k* switch w3211q3 hub 0 voters 1110 (n = 4): J below [(1,)], at [(1,), (1, 2, 3)], above [(1, 2, 3)]; Phi true -0.158081190 -> -0.237119859, jump -0.079039 predicted -0.079040
+  k* switch w3211q3 hub 1 voters 1110 (n = 4): J below [(1,)], at [(1,), (1, 2, 3)], above [(1, 2, 3)]; Phi true -0.099588628 -> -0.149381729, jump -0.049793 predicted -0.049794
+H11 k* switch: J = {1} below, the larger J above, a 2-cut tie at the switch value and the predicted fall of Phi, at 80 points; points with a tie set larger than 1 elsewhere: 0: True
+H12 PyPhi's sia equals the list-order scan that stops at the first non-positive partition at 956 of 956 points; sia equals the true minimum at 10 of 956 points; sia - true minimum ranges over [+0.000000, +1.625754]: True
+tally: H1 S, H2 S, H3 S, H4 S, H5 S, H6 S, H7 S, H8 R, H9 R, H10 S, H11 S, H12 S, H13 S

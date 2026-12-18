@@ -1,0 +1,36 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+quick recompute: 5/5 rows match (first triadic row of seed 71, seed 89, seed 107, seed 131, seed 137)
+counts: seed71 877, seed89 2110, seed107 1800, seed131 1500, seed137 1500 triadic forms; attractor count and basin entropy recomputed from spec equal the CSV for all 7787; count - cycles = fixed points: PASS; counts as #1519: PASS
+specs across seeds 23, 37, 53, 71, 89, 107, 131 and 137: 9709 rows, duplicates 0: PASS
+control #1519: fixed seed units [671, 1840, 1566, 1173, 1142] (expected [671, 1840, 1566, 1173, 1142]): PASS
+control: rebuilt unit rule on all five seeds gives the fixed seed units [671, 1840, 1566, 1173, 1142]: PASS
+control #1519 five seeds, rebuilt null: A p 0.0020, B p 0.0089 (expected 0.0020, 0.0089); skipped 0: PASS
+leave out seed 71: set [89, 107, 131, 137]; rebuilt units [1815, 1566, 1173, 1142]; A values [0.3111, 0.3082, 0.3153, 0.2813], T_A = 0.0298 (largest |delta| seed 137); B values [-0.0447, -0.0112, -0.0736, 0.0015], T_B = 0.0521 (largest |delta| seed 131)
+leave out seed 71 (rebuilt): 10000 splits of 6910 triadic forms into [2110, 1800, 1500, 1500]; skipped 0; completed 10000; A p = 0.4244 (4243 with T >= T_A; null T median 0.0273, 95th percentile 0.0510) -> NO_OUTLIER; B p = 0.3541 (3540 with T >= T_B; null T median 0.0441, 95th percentile 0.0825) -> NO_OUTLIER
+leave out seed 71 (rebuilt) unit sizes: pseudo-seed 1 = seed 89 (real 1815) median 1807, min 1688, max 1876; pseudo-seed 2 = seed 107 (real 1566) median 1490, min 1333, max 1596; pseudo-seed 3 = seed 131 (real 1173) median 1156, min 1017, max 1282; pseudo-seed 4 = seed 137 (real 1142) median 1156, min 1029, max 1303
+leave out seed 71: rebuilt - fixed primary (#1527): A +0.0897, B +0.0535
+leave out seed 89: set [71, 107, 131, 137]; rebuilt units [511, 1566, 1173, 1142]; A values [0.3815, 0.3082, 0.3153, 0.2813], T_A = 0.0791 (largest |delta| seed 71); B values [-0.1671, -0.0112, -0.0736, 0.0015], T_B = 0.1409 (largest |delta| seed 71)
+leave out seed 89 (rebuilt): 10000 splits of 5677 triadic forms into [877, 1800, 1500, 1500]; skipped 0; completed 10000; A p = 0.0067 (66 with T >= T_A; null T median 0.0319, 95th percentile 0.0619) -> OUTLIER; B p = 0.0026 (25 with T >= T_B; null T median 0.0524, 95th percentile 0.0996) -> OUTLIER
+leave out seed 89 (rebuilt) unit sizes: pseudo-seed 1 = seed 71 (real 511) median 507, min 364, max 626; pseudo-seed 2 = seed 107 (real 1566) median 1484, min 1357, max 1591; pseudo-seed 3 = seed 131 (real 1173) median 1152, min 1008, max 1282; pseudo-seed 4 = seed 137 (real 1142) median 1153, min 1007, max 1289
+leave out seed 89: rebuilt - fixed primary (#1527): A +0.0054, B -0.0043
+leave out seed 107: set [71, 89, 131, 137]; rebuilt units [671, 1840, 1173, 1142]; A values [0.3969, 0.3166, 0.3153, 0.2813], T_A = 0.0903 (largest |delta| seed 71); B values [-0.1436, -0.0457, -0.0736, 0.0015], T_B = 0.1027 (largest |delta| seed 71)
+leave out seed 107 (rebuilt): 10000 splits of 5987 triadic forms into [877, 2110, 1500, 1500]; skipped 0; completed 10000; A p = 0.0016 (15 with T >= T_A; null T median 0.0329, 95th percentile 0.0617) -> OUTLIER; B p = 0.0220 (219 with T >= T_B; null T median 0.0486, 95th percentile 0.0910) -> OUTLIER
+leave out seed 107 (rebuilt) unit sizes: pseudo-seed 1 = seed 71 (real 671) median 705, min 633, max 782; pseudo-seed 2 = seed 89 (real 1840) median 1834, min 1750, max 1914; pseudo-seed 3 = seed 131 (real 1173) median 1144, min 1003, max 1285; pseudo-seed 4 = seed 137 (real 1142) median 1145, min 1018, max 1291
+leave out seed 107: rebuilt - fixed primary (#1527): A +0.0007, B +0.0052
+leave out seed 131: set [71, 89, 107, 137]; rebuilt units [671, 1840, 1566, 1142]; A values [0.3969, 0.3166, 0.3082, 0.2813], T_A = 0.0920 (largest |delta| seed 71); B values [-0.1436, -0.0457, -0.0112, 0.0015], T_B = 0.1216 (largest |delta| seed 71)
+leave out seed 131 (rebuilt): 10000 splits of 6287 triadic forms into [877, 2110, 1800, 1500]; skipped 0; completed 10000; A p = 0.0012 (11 with T >= T_A; null T median 0.0312, 95th percentile 0.0586) -> OUTLIER; B p = 0.0029 (28 with T >= T_B; null T median 0.0460, 95th percentile 0.0878) -> OUTLIER
+leave out seed 131 (rebuilt) unit sizes: pseudo-seed 1 = seed 71 (real 671) median 705, min 639, max 783; pseudo-seed 2 = seed 89 (real 1840) median 1838, min 1755, max 1920; pseudo-seed 3 = seed 107 (real 1566) median 1479, min 1337, max 1583; pseudo-seed 4 = seed 137 (real 1142) median 1154, min 1036, max 1287
+leave out seed 131: rebuilt - fixed primary (#1527): A +0.0006, B +0.0001
+leave out seed 137: set [71, 89, 107, 131]; rebuilt units [671, 1840, 1566, 1173]; A values [0.3969, 0.3166, 0.3082, 0.3153], T_A = 0.0835 (largest |delta| seed 71); B values [-0.1436, -0.0457, -0.0112, -0.0736], T_B = 0.1030 (largest |delta| seed 71)
+leave out seed 137 (rebuilt): 10000 splits of 6287 triadic forms into [877, 2110, 1800, 1500]; skipped 0; completed 10000; A p = 0.0027 (26 with T >= T_A; null T median 0.0307, 95th percentile 0.0583) -> OUTLIER; B p = 0.0173 (172 with T >= T_B; null T median 0.0466, 95th percentile 0.0885) -> OUTLIER
+leave out seed 137 (rebuilt) unit sizes: pseudo-seed 1 = seed 71 (real 671) median 707, min 641, max 773; pseudo-seed 2 = seed 89 (real 1840) median 1842, min 1762, max 1917; pseudo-seed 3 = seed 107 (real 1566) median 1490, min 1351, max 1604; pseudo-seed 4 = seed 131 (real 1173) median 1149, min 1011, max 1274
+leave out seed 137: rebuilt - fixed primary (#1527): A -0.0002, B +0.0039
+H1: TRUE (A, leave out 71: rebuilt p >= 0.05)
+H2: TRUE (A, leave out 89/107/131/137: rebuilt p < 0.05 in all four)
+H3: TRUE (A: seed 71 largest |delta| in each rebuilt set that keeps it)
+H4: TRUE (B, leave out 71: rebuilt p >= 0.05)
+H5: TRUE (B, leave out 89/107/131/137: rebuilt p < 0.05 in all four)
+H6: TRUE (B: seed 71 largest |delta| in each rebuilt set that keeps it)
+H7: FALSE (A: rebuilt p within 0.05 of fixed primary for every left-out seed)
+H8: FALSE (B: rebuilt p within 0.05 of fixed primary for every left-out seed)
+summary: leave out 71: A p 0.4244 NO_OUTLIER, B p 0.3541 NO_OUTLIER; leave out 89: A p 0.0067 OUTLIER, B p 0.0026 OUTLIER; leave out 107: A p 0.0016 OUTLIER, B p 0.0220 OUTLIER; leave out 131: A p 0.0012 OUTLIER, B p 0.0029 OUTLIER; leave out 137: A p 0.0027 OUTLIER, B p 0.0173 OUTLIER; 6/8 hypotheses true

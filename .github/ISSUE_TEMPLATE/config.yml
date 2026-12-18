@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Support
+    url: https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/blob/main/SUPPORT.md
+    about: Start with START_HERE.md and GETTING_STARTED.md, or email topanga@algorithmacy.org.
+  - name: Security
+    url: https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/blob/main/SECURITY.md
+    about: Report a vulnerability in private. Do not open a public issue.

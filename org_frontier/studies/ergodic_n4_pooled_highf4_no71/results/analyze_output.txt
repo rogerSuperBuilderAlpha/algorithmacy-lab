@@ -1,0 +1,25 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+quick recompute: 5/5 rows match (first triadic row of seed 71, seed 89, seed 107, seed 131, seed 137)
+counts: seed71 877, seed89 2110, seed107 1800, seed131 1500, seed137 1500 triadic forms; attractor count and basin entropy recomputed from spec equal the CSV for all 7787; count - cycles = fixed points: PASS; counts as #1519: PASS
+specs across seeds 23, 37, 53, 71, 89, 107, 131 and 137: 9709 rows, duplicates 0: PASS
+control #1519: seed units [671, 1840, 1566, 1173, 1142] (expected [671, 1840, 1566, 1173, 1142]): PASS
+control #1519: high-F4 sets [320, 938, 808, 593, 583], shares [0.3969, 0.3166, 0.3082, 0.3153, 0.2813]: PASS
+control #1501: high-F4 sets seed 71 320, seeds 89 + 107 1746; Gap_hi +0.0842: PASS
+seed 71: unit 671 forms, high-F4 set 320 (127 with F6 = 0); share F6=0 +0.3969 [+0.3471, +0.4520]
+seed 89: unit 1840 forms, high-F4 set 938 (297 with F6 = 0); share F6=0 +0.3166 [+0.2862, +0.3466]
+seed 107: unit 1566 forms, high-F4 set 808 (249 with F6 = 0); share F6=0 +0.3082 [+0.2785, +0.3383]
+seed 131: unit 1173 forms, high-F4 set 593 (187 with F6 = 0); share F6=0 +0.3153 [+0.2803, +0.3542]
+seed 137: unit 1142 forms, high-F4 set 583 (164 with F6 = 0); share F6=0 +0.2813 [+0.2452, +0.3180]
+pooled ordinary share q_o (seeds 89, 107, 131, 137): 897 of 2922 high-F4 forms with F6 = 0; q_o +0.3070 [+0.2902, +0.3235]; interval width 0.0333
+unweighted ordinary share q_u +0.3054 [+0.2881, +0.3219]; |q_u - q_o| = 0.0016
+seed 71 share +0.3969 [+0.3471, +0.4520]; departure G = q_71 - q_o +0.0899 [+0.0382, +0.1455]; #1501 Gap_hi +0.0842
+heterogeneity among seeds 89, 107, 131, 137: Cochran Q = 2.5009, df 3, p_Q = 0.4751 -> HOMOGENEOUS
+H1: TRUE (q_o between 0.28 and 0.33)
+H2: TRUE (G > 0 and its interval excludes 0)
+H3: TRUE (G larger than #1501 Gap_hi +0.0842)
+H4: TRUE (four ordinary seeds HOMOGENEOUS)
+H5: TRUE (seed 71 above q_o interval and intervals do not overlap)
+H6: TRUE (q_u within 0.01 of q_o)
+H7: TRUE (each ordinary seed below seed 71)
+H8: TRUE (width of q_o interval below 0.05)
+summary: q_o 0.3070 [0.2902, 0.3235]; G +0.0899 [+0.0382, +0.1455]; ordinary seeds HOMOGENEOUS; 8/8 hypotheses true

@@ -1,0 +1,25 @@
+H1 census: scripts in src/ that pick the all-cuts minimum by the plain tuple: 1500_exploratory_allcuts.py, 1500_exploratory_prefix.py, 1510_study.py: SUPPORTED
+#1510: 198 evaluations; tie issue (plain != PyPhi key) in 7; all below the onset and 1-of-n: True
+  TIE ISSUE 1of2 below_0.8: sia 0.387548780, plain 0.193774390, PyPhi key 0.387548780, cuts tied on normalized phi 3
+  TIE ISSUE 1of2 below_5e-6: sia 0.168383912, plain 0.084191956, PyPhi key 0.168383912, cuts tied on normalized phi 3
+  TIE ISSUE 1of3 below_0.8: sia 0.559489825, plain 0.372993217, PyPhi key 0.559489825, cuts tied on normalized phi 7
+  TIE ISSUE 1of3 below_5e-6: sia 0.286339283, plain 0.095446428, PyPhi key 0.286339283, cuts tied on normalized phi 7
+  TIE ISSUE 1of4 below_0.8: sia 0.698652868, plain 0.174663217, PyPhi key 0.698652868, cuts tied on normalized phi 15
+  TIE ISSUE 1of4 below_5e-6: sia 0.376067267, plain 0.188033633, PyPhi key 0.376067267, cuts tied on normalized phi 15
+  TIE ISSUE 1of5 below_5e-6: sia 0.448135982, plain 0.358508786, PyPhi key 0.448135982, cuts tied on normalized phi 31
+#1510: plain and key pick different cuts with the same phi in 6: 2of5 below_5e-6, n5_w11224q4 below_5e-6, n5_w22334q7 below_5e-6, n5_w22345q8 below_5e-6, n5_w11334q6 below_5e-6, n5_w11124q4 below_5e-6
+#1510: sia = PyPhi-key all-cuts minimum in 198 of 198
+#1510 scored with plain: H1 59 of 66 REFUTED; H2 0 of 55 REFUTED (without the 'at most 3 cuts with phi <= 0' clause: 55 of 55); H3 agreement 77 of 77; H5 same sign 198 of 198; H6 divergent evaluations 7 -> REFUTED
+#1510 scored with key: H1 66 of 66 SUPPORTED; H2 0 of 55 REFUTED (without the 'at most 3 cuts with phi <= 0' clause: 55 of 55); H3 agreement 77 of 77; H5 same sign 198 of 198; H6 divergent evaluations 0 -> VACUOUS (no divergence)
+#1510 H4(a) replay reproduces sia: plain 191 of 198, PyPhi key 198 of 198 (reported as a number only; the early stop is not analysed)
+H2 #1510: (a) True; (b) H1 and H6 change as predicted: True; (c) H2, H3, H5 keep their scores: True; (d) 6 same-phi cut swaps: True: SUPPORTED
+#1500 set E: 48 (table, state) pairs, 96 systems; stored plain all-cuts minimum = #1513 plain = #1513 PyPhi key in 96; mismatches []
+#1500 set E: exploratory_prefix all-cuts value = #1513 plain in 48 of 48
+#1500 set E: min_T = min(0, min_R) with plain in 48 of 48, with PyPhi key in 48 of 48
+#1500 set E OR reduced table: rt3_fe_d3 00000: R key -0.058257444, tied cuts 1; rt3_fe_d3 10000: R key -0.058257444, tied cuts 1; rt3_fe_d3 01111: R key 0.014689260, tied cuts 3; rt3_fe_d3 11111: R key 0.002098466, tied cuts 3
+H3 #1500 set E: SUPPORTED
+#1500 set R (#1516 re-run): 66 systems, tie issue in 5 (R_n4_w1133q3_Rd_0.35, R_n4_w1133q3_Rd_0.4, R_n4_w1222q2_Rd_0.35, R_n3_w122q2_Rd_0.35, R_n3_w122q2_Rd_0.4); pairs 33: min_T = min(0, min_R) with PyPhi key in 33, with plain in 33
+#1500 set F (#1516 re-run): 16 systems, tie issue in 0 (none); pairs 8: min_T = min(0, min_R) with PyPhi key in 8, with plain in 8
+H4 #1500 sets R and F: SUPPORTED
+H5 published scores: only H1 and H6 of #1510 would change; no published number of #1500 changes: SUPPORTED
+SCORES H1 SUPPORTED, H2 SUPPORTED, H3 SUPPORTED, H4 SUPPORTED, H5 SUPPORTED

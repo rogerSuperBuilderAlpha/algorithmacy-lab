@@ -1,0 +1,46 @@
+C1 e=0.10 negative=32/64 values=[-0.331635] sides={'cause+formula': 32} unreachable=32 PASS
+C2 S+I AND (1,1,0) phi=-0.552724 side=cause preds=0 max=1.155438 PASS
+C3 W2 AND max S+I=1.218911 S+I+K=1.423688 PASS
+C4 input-noise OR3 e=0.30 {S,P1} 0000 phi=-0.131783 cause=0.339799 effect=-0.131783 side=effect PASS
+design: 18 unique hub tables; Part 1a direct=14 dual-filled=4 (3of4<-2of4, w2111q4<-w2111q2, w3211q6<-w3211q2, w3211q5<-w3211q3)
+C5 duality: 4/4 directly computed dual pairs, max |diff| = 4.44e-15 PASS
+alias names (same table): [['1of3', 'w211q1'], ['3of3', 'w211q4'], ['1of4', 'w2111q1', 'w3211q1'], ['4of4', 'w2111q5', 'w3211q7'], ['w2111q3', 'w3211q4']]
+[Part 1a hubs, output noise] states=1792 negative=1162 sides={'cause': 1162} cause-formula=1162/1162 noiseless-reachable=0 unreachable=1162 min=-1.020470
+  e=0.05 negative=376 min=-1.020470
+  e=0.10 negative=334 min=-0.552724
+  e=0.20 negative=226 min=-0.211508
+  e=0.30 negative=226 min=-0.090278
+[Part 1b hubs, input noise] states=288 negative=0 sides={} cause-formula=0/0 noiseless-reachable=0 unreachable=0 min=0.000000
+  e=0.05 negative=0 min=0.000000
+  e=0.10 negative=0 min=0.000000
+  e=0.20 negative=0 min=0.000000
+  e=0.30 negative=0 min=0.000000
+[Part 2 four-node] states=960 negative=373 sides={'cause': 373} cause-formula=373/373 noiseless-reachable=0 unreachable=373 min=-1.293923
+  e=0.05 negative=102 min=-1.293923
+  e=0.10 negative=99 min=-0.459986
+  e=0.20 negative=88 min=-0.757394
+  e=0.30 negative=84 min=-0.254394
+  [1a] negatives per form (e=0.05/0.10/0.20/0.30): 1of2 4/4/4/4; 1of3 12/12/7/7; 1of4 28/22/13/13; 2of2 4/4/4/4; 2of3 12/12/12/12; 2of4 28/28/18/18; 3of3 12/12/7/7; 3of4 28/28/18/18; 4of4 28/22/13/13; w2111q2 28/22/16/16; w2111q3 28/28/20/20; w2111q4 28/22/16/16; w211q2 12/12/9/9; w211q3 12/12/9/9; w3211q2 28/22/15/15; w3211q3 28/25/15/15; w3211q5 28/25/15/15; w3211q6 28/22/15/15
+  [2] negatives per form (e=0.05/0.10/0.20/0.30): AND 9/9/9/9; C2 S+I AND 12/12/7/7; C2 S+I XOR 12/12/12/12; C2 S+I+K AND 10/10/8/7; C2 S+I+K XOR 9/9/9/9; MAJ 7/4/4/6; OR 9/9/6/6; W2 S+I AND 12/12/7/7; W2 S+I XOR 12/12/12/12; W2 S+I+K AND 7/7/8/6; W2 S+I+K XOR 3/3/6/3
+[Part 1a] signature (sign class: count, preds=0, flips histogram, hub parties agree)
+  negative: n=1162 preds=0: 1162 flips={1: 634, 2: 528} hub parties-agree=0/1162
+      zero: n=606 preds=0: 342 flips={0: 264, 1: 342} hub parties-agree=264/606
+  positive: n=24 preds=0: 0 flips={0: 24} hub parties-agree=24/24
+[Part 2] signature (sign class: count, preds=0, flips histogram, hub parties agree)
+  negative: n=373 preds=0: 373 flips={1: 373} hub parties-agree=0/0
+      zero: n=299 preds=0: 107 flips={0: 192, 1: 107} hub parties-agree=0/0
+  positive: n=288 preds=0: 0 flips={0: 288} hub parties-agree=0/0
+[Part 1a] clamp: max changed=[] max-state changed=[] max-rank same=True mean-rank same=False mean changed in 72 form-noise cells, e.g. [('1of2', 0.05, 0.04396, 0.191676), ('1of3', 0.05, -0.331407, 0.116335)]
+[Part 2] clamp: max changed=[] max-state changed=[] max-rank same=True mean-rank same=False mean changed in 44 form-noise cells, e.g. [('AND', 0.05, 0.150721, 0.518736), ('C2 S+I AND', 0.05, -0.331407, 0.116335)]
+H1: SUPPORTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: REFUTED
+H5: SUPPORTED
+H6: REFUTED
+H7: SUPPORTED
+total compute 475.4s with --jobs 2
+
+real	7m56.809s
+user	7m11.178s
+sys	0m55.607s

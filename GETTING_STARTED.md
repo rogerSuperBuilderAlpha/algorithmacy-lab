@@ -45,19 +45,19 @@ two verdicts. On Python 3.13 or newer the install needs a C++ compiler, because 
 prebuilt wheel there; it fails with `x86_64-linux-gnu-g++: No such file or directory` without one. Python
 3.10 to 3.12 install from prebuilt wheels.
 
-`requirements.txt` pulls PyPhi's IIT-4.0 line and `phyid` from git, so the install needs network
-access and takes a few minutes. The PyPhi line resolves to `wmayner/pyphi` `feature/iit-4.0` at
-`b78d0e342d37175cbd55cf35a6d52ae035b4c50f` (`1.2.1.dev1470+gb78d0e342`, 26 December 2025). That pin
-is what the benchmark runs, through `pyphi.Network`, `pyphi.Subsystem`, and `pyphi.new_big_phi`.
-Ternary and mixed-radix forms use the overlay in `third_party/pyphi_iit4_mv`, packaged on
-`rogerSuperBuilderAlpha/pyphi@feat/multivalued-iit4-radix-k` (`3d96339a`, pull request #1). Upstream
-PyPhi 2.0 is `wmayner/pyphi` `main` at `799c4e67a3a2b468611e5aa2d47e1ed5b6fb694f` (version
-`2.0.0rc5.dev78`): `Substrate`, `System`, and `analyze()`, with `pyphi.iit4_2023()` reproducing the
-pinned controls and `pyphi.iit4_2026()` the Mayner, Marshall, and Tononi (2026) default. The control
-table is unchanged from `134a8f31` (16 October 2026; tag `v2.0.0rc4`). Install it from
-`requirements-pyphi2.txt` in a Python ≥ 3.13 environment, separate from this venv. Run the commands
-below from the repo root with this venv active. The PyPhi 2.0 block in the next section uses the
-other environment. `org_frontier.*` and `foundations.*` resolve from the repo root.
+New studies install PyPhi 2.0 from `requirements-pyphi2.txt` on Python ≥ 3.13, in its own
+environment. That file pins `wmayner/pyphi` `main` at `e2085e6e55164bd0f7b5b32418e44abd7961a7ea`
+(version `2.0.0rc5.dev170`): `Substrate`, `System`, and `analyze()`, with `pyphi.iit4_2023()`
+reproducing the published controls and `pyphi.iit4_2026()` the Mayner, Marshall, and Tononi (2026)
+default. The control table is unchanged from `799c4e67` and from `134a8f31` (16 October 2026; tag
+`v2.0.0rc4`). The archived corpus still installs from `requirements.txt`, which pulls PyPhi's
+IIT-4.0 line and `phyid` from git and needs network access. That line is `wmayner/pyphi`
+`feature/iit-4.0` at `b78d0e342d37175cbd55cf35a6d52ae035b4c50f` (`1.2.1.dev1470+gb78d0e342`,
+26 December 2025). `ci/reproduce.py` runs it through `pyphi.Network`, `pyphi.Subsystem`, and
+`pyphi.new_big_phi`. Ternary and mixed-radix forms in that corpus use `third_party/pyphi_iit4_mv`,
+packaged on `rogerSuperBuilderAlpha/pyphi@feat/multivalued-iit4-radix-k` (`3d96339a`, pull request
+#1). Do not install the two pins in one environment. Run the commands below from the repo root.
+`org_frontier.*` and `foundations.*` resolve from there.
 
 ## 2. Confirm the instrument before you trust anything
 
@@ -65,7 +65,7 @@ other environment. `org_frontier.*` and `foundations.*` resolve from the repo ro
 python -m org_frontier.classifier.validate
 ```
 
-On PyPhi 2.0 (`requirements-pyphi2.txt`, Python ≥ 3.13) the same gate is:
+On PyPhi 2.0 (`requirements-pyphi2.txt`, Python ≥ 3.13), the gate for a new study is:
 
 ```bash
 python -m org_frontier.pyphi2.run_instrument

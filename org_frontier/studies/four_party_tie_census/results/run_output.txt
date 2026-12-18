@@ -1,0 +1,73 @@
+C2 all-off (2,1,1,1) q2,q3 eta=0.1: 0.024282548 0.006615406 PASS
+classes=25 strict=17
+w=(1,1,1,1) q1 eta=0.10 state=00000 phi_s=2.225483082 near_ties=15 ratio=4.000000 raw_min=0.556370770 singles=... swings=[1, 1, 1, 1]
+w=(1,1,1,1) q2 eta=0.10 state=00000 phi_s=0.029590834 near_ties=4 ratio=1.000000 raw_min=0.029590834 singles=[1, 2, 3, 4] swings=[3, 3, 3, 3]
+w=(1,1,1,1) q3 eta=0.10 state=11111 phi_s=0.029590834 near_ties=4 ratio=1.000000 raw_min=0.029590834 singles=[1, 2, 3, 4] swings=[3, 3, 3, 3]
+w=(1,1,1,1) q4 eta=0.10 state=11111 phi_s=2.225483082 near_ties=15 ratio=4.000000 raw_min=0.556370770 singles=... swings=[1, 1, 1, 1]
+w=(2,1,1,1) q2 eta=0.10 state=00000 phi_s=0.024282548 near_ties=3 ratio=1.000000 raw_min=0.024282548 singles=[2, 3, 4] swings=[4, 2, 2, 2]
+w=(2,1,1,1) q3 eta=0.10 state=10000 phi_s=0.006615406 near_ties=3 ratio=1.000000 raw_min=0.006615406 singles=[2, 3, 4] swings=[6, 2, 2, 2]
+w=(2,1,1,1) q4 eta=0.10 state=11111 phi_s=0.024282548 near_ties=3 ratio=1.000000 raw_min=0.024282548 singles=[2, 3, 4] swings=[4, 2, 2, 2]
+w=(2,2,1,1) q2 eta=0.10 state=00000 phi_s=0.015904620 near_ties=2 ratio=1.000000 raw_min=0.015904620 singles=[3, 4] swings=[3, 3, 1, 1]
+w=(2,2,1,1) q3 eta=0.10 state=00000 phi_s=0.025612947 near_ties=1 ratio=1.000000 raw_min=0.025612947 singles=[None] swings=[4, 4, 2, 2]
+w=(2,2,1,1) q4 eta=0.10 state=11111 phi_s=0.025612947 near_ties=1 ratio=1.000000 raw_min=0.025612947 singles=[None] swings=[4, 4, 2, 2]
+w=(2,2,1,1) q5 eta=0.10 state=11111 phi_s=0.015904620 near_ties=2 ratio=1.000000 raw_min=0.015904620 singles=[3, 4] swings=[3, 3, 1, 1]
+w=(2,2,2,1) q2 eta=0.10 state=00000 phi_s=0.000000000 near_ties=1 ratio=nan raw_min=0.000000000 singles=[4] swings=[2, 2, 2, 0]
+w=(2,2,2,1) q4 eta=0.10 state=00000 phi_s=0.000000000 near_ties=1 ratio=nan raw_min=0.000000000 singles=[4] swings=[4, 4, 4, 0]
+w=(2,2,2,1) q6 eta=0.10 state=00000 phi_s=0.000000000 near_ties=1 ratio=nan raw_min=0.000000000 singles=[4] swings=[2, 2, 2, 0]
+w=(3,1,1,1) q3 eta=0.10 state=10000 phi_s=0.009995679 near_ties=1 ratio=1.000000 raw_min=0.009995679 singles=[None] swings=[7, 1, 1, 1]
+w=(3,1,1,1) q4 eta=0.10 state=00000 phi_s=0.009995679 near_ties=1 ratio=1.000000 raw_min=0.009995679 singles=[None] swings=[7, 1, 1, 1]
+w=(3,2,1,1) q3 eta=0.10 state=00000 phi_s=0.014973944 near_ties=1 ratio=1.000000 raw_min=0.014973944 singles=[None] swings=[5, 3, 1, 1]
+w=(3,2,1,1) q5 eta=0.10 state=11111 phi_s=0.014973944 near_ties=1 ratio=1.000000 raw_min=0.014973944 singles=[None] swings=[5, 3, 1, 1]
+w=(3,2,2,1) q4 eta=0.10 state=00000 phi_s=0.006792426 near_ties=1 ratio=1.000000 raw_min=0.006792426 singles=[4] swings=[5, 3, 3, 1]
+w=(3,2,2,1) q5 eta=0.10 state=11111 phi_s=0.006792426 near_ties=1 ratio=1.000000 raw_min=0.006792426 singles=[4] swings=[5, 3, 3, 1]
+w=(3,3,1,1) q3 eta=0.10 state=00000 phi_s=0.000000000 near_ties=4 ratio=nan raw_min=0.000000000 singles=[3, None, 4, None] swings=[4, 4, 0, 0]
+w=(3,3,1,1) q6 eta=0.10 state=00000 phi_s=0.000000000 near_ties=4 ratio=nan raw_min=0.000000000 singles=[3, None, 4, None] swings=[4, 4, 0, 0]
+w=(4,1,1,1) q4 eta=0.10 state=00000 phi_s=0.000000000 near_ties=14 ratio=nan raw_min=0.000000000 singles=... swings=[8, 0, 0, 0]
+w=(4,2,2,1) q4 eta=0.10 state=00000 phi_s=0.000000000 near_ties=1 ratio=nan raw_min=0.000000000 singles=[4] swings=[6, 2, 2, 0]
+w=(4,2,2,1) q6 eta=0.10 state=00000 phi_s=0.000000000 near_ties=1 ratio=nan raw_min=0.000000000 singles=[4] swings=[6, 2, 2, 0]
+w=(1,1,1,1) q1 eta=0.20 state=00000 phi_s=1.110953009 near_ties=15 ratio=4.000000 raw_min=0.277738252 singles=... swings=[1, 1, 1, 1]
+w=(1,1,1,1) q2 eta=0.20 state=00000 phi_s=0.035822025 near_ties=4 ratio=1.000000 raw_min=0.035822025 singles=[2, 3, 1, 4] swings=[3, 3, 3, 3]
+w=(1,1,1,1) q3 eta=0.20 state=10000 phi_s=0.035822025 near_ties=4 ratio=1.000000 raw_min=0.035822025 singles=[1, 2, 3, 4] swings=[3, 3, 3, 3]
+w=(1,1,1,1) q4 eta=0.20 state=11111 phi_s=1.110953009 near_ties=15 ratio=4.000000 raw_min=0.277738252 singles=... swings=[1, 1, 1, 1]
+w=(2,1,1,1) q2 eta=0.20 state=00000 phi_s=0.029298973 near_ties=3 ratio=1.000000 raw_min=0.029298973 singles=[2, 3, 4] swings=[4, 2, 2, 2]
+w=(2,1,1,1) q3 eta=0.20 state=00000 phi_s=0.008896660 near_ties=3 ratio=1.000000 raw_min=0.008896660 singles=[2, 3, 4] swings=[6, 2, 2, 2]
+w=(2,1,1,1) q4 eta=0.20 state=11111 phi_s=0.029298973 near_ties=3 ratio=1.000000 raw_min=0.029298973 singles=[2, 3, 4] swings=[4, 2, 2, 2]
+w=(2,2,1,1) q2 eta=0.20 state=01111 phi_s=0.022686057 near_ties=1 ratio=1.000000 raw_min=0.022686057 singles=[None] swings=[3, 3, 1, 1]
+w=(2,2,1,1) q3 eta=0.20 state=00000 phi_s=0.032470300 near_ties=1 ratio=1.000000 raw_min=0.032470300 singles=[None] swings=[4, 4, 2, 2]
+w=(2,2,1,1) q4 eta=0.20 state=10000 phi_s=0.032470300 near_ties=1 ratio=1.000000 raw_min=0.032470300 singles=[None] swings=[4, 4, 2, 2]
+w=(2,2,1,1) q5 eta=0.20 state=10000 phi_s=0.022686057 near_ties=1 ratio=1.000000 raw_min=0.022686057 singles=[None] swings=[3, 3, 1, 1]
+w=(2,2,2,1) q2 eta=0.20 state=00000 phi_s=0.000000000 near_ties=1 ratio=nan raw_min=0.000000000 singles=[4] swings=[2, 2, 2, 0]
+w=(2,2,2,1) q4 eta=0.20 state=00000 phi_s=0.000000000 near_ties=1 ratio=nan raw_min=0.000000000 singles=[4] swings=[4, 4, 4, 0]
+w=(2,2,2,1) q6 eta=0.20 state=00000 phi_s=0.000000000 near_ties=1 ratio=nan raw_min=0.000000000 singles=[4] swings=[2, 2, 2, 0]
+w=(3,1,1,1) q3 eta=0.20 state=10000 phi_s=0.012971794 near_ties=1 ratio=1.000000 raw_min=0.012971794 singles=[None] swings=[7, 1, 1, 1]
+w=(3,1,1,1) q4 eta=0.20 state=00000 phi_s=0.012971794 near_ties=1 ratio=1.000000 raw_min=0.012971794 singles=[None] swings=[7, 1, 1, 1]
+w=(3,2,1,1) q3 eta=0.20 state=00000 phi_s=0.018806768 near_ties=1 ratio=1.000000 raw_min=0.018806768 singles=[None] swings=[5, 3, 1, 1]
+w=(3,2,1,1) q5 eta=0.20 state=10000 phi_s=0.018806768 near_ties=1 ratio=1.000000 raw_min=0.018806768 singles=[None] swings=[5, 3, 1, 1]
+w=(3,2,2,1) q4 eta=0.20 state=00000 phi_s=0.008094102 near_ties=1 ratio=1.000000 raw_min=0.008094102 singles=[4] swings=[5, 3, 3, 1]
+w=(3,2,2,1) q5 eta=0.20 state=10000 phi_s=0.008094102 near_ties=1 ratio=1.000000 raw_min=0.008094102 singles=[4] swings=[5, 3, 3, 1]
+w=(3,3,1,1) q3 eta=0.20 state=00000 phi_s=0.000000000 near_ties=4 ratio=nan raw_min=0.000000000 singles=[3, None, 4, None] swings=[4, 4, 0, 0]
+w=(3,3,1,1) q6 eta=0.20 state=00000 phi_s=0.000000000 near_ties=4 ratio=nan raw_min=0.000000000 singles=[3, None, 4, None] swings=[4, 4, 0, 0]
+w=(4,1,1,1) q4 eta=0.20 state=00000 phi_s=0.000000000 near_ties=14 ratio=nan raw_min=0.000000000 singles=... swings=[8, 0, 0, 0]
+w=(4,2,2,1) q4 eta=0.20 state=00000 phi_s=0.000000000 near_ties=1 ratio=nan raw_min=0.000000000 singles=[4] swings=[6, 2, 2, 0]
+w=(4,2,2,1) q6 eta=0.20 state=00000 phi_s=0.000000000 near_ties=1 ratio=nan raw_min=0.000000000 singles=[4] swings=[6, 2, 2, 0]
+C1 reported partition recomputes to reported phi: PASS
+counts: OR/AND 4, other strict 30, irrelevant 16, mirror pairs 44
+   exception: w=(2, 2, 1, 1) q3 eta=0.10 weakest=[3, 4] near=1 ratio=1.000000
+   exception: w=(2, 2, 1, 1) q4 eta=0.10 weakest=[3, 4] near=1 ratio=1.000000
+   exception: w=(3, 1, 1, 1) q3 eta=0.10 weakest=[2, 3, 4] near=1 ratio=1.000000
+   exception: w=(3, 1, 1, 1) q4 eta=0.10 weakest=[2, 3, 4] near=1 ratio=1.000000
+   exception: w=(3, 2, 1, 1) q3 eta=0.10 weakest=[3, 4] near=1 ratio=1.000000
+   exception: w=(3, 2, 1, 1) q5 eta=0.10 weakest=[3, 4] near=1 ratio=1.000000
+   exception: w=(2, 2, 1, 1) q2 eta=0.20 weakest=[3, 4] near=1 ratio=1.000000
+   exception: w=(2, 2, 1, 1) q3 eta=0.20 weakest=[3, 4] near=1 ratio=1.000000
+   exception: w=(2, 2, 1, 1) q4 eta=0.20 weakest=[3, 4] near=1 ratio=1.000000
+   exception: w=(2, 2, 1, 1) q5 eta=0.20 weakest=[3, 4] near=1 ratio=1.000000
+   exception: w=(3, 1, 1, 1) q3 eta=0.20 weakest=[2, 3, 4] near=1 ratio=1.000000
+   exception: w=(3, 1, 1, 1) q4 eta=0.20 weakest=[2, 3, 4] near=1 ratio=1.000000
+   exception: w=(3, 2, 1, 1) q3 eta=0.20 weakest=[3, 4] near=1 ratio=1.000000
+   exception: w=(3, 2, 1, 1) q5 eta=0.20 weakest=[3, 4] near=1 ratio=1.000000
+H1: SUPPORTED
+H2: SUPPORTED
+H3: REFUTED
+H4: SUPPORTED
+H5: SUPPORTED

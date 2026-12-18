@@ -1,0 +1,10 @@
+  scored 120 triadic 109  77s
+  scored 240 triadic 214  312s
+  scored 360 triadic 326  656s
+  scored 480 triadic 434  1366s
+  scored 600 triadic 545  1454s
+  scored 720 triadic 656  1535s
+  scored 840 triadic 772  2008s
+  scored 960 triadic 881  2085s
+  scored 1080 triadic 993  2163s
+computed 1080 seed-131 forms (993 triadic; skipped 0 excluded/duplicate draws) in 2162.59s with 2 jobs; guard HIT

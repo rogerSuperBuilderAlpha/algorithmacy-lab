@@ -5,8 +5,25 @@ authors:
   - family-names: Hunt
     given-names: Roger
     orcid: "https://orcid.org/0009-0000-7262-1779"
+    email: topanga@algorithmacy.org
+contact:
+  - family-names: Hunt
+    given-names: Roger
+    orcid: "https://orcid.org/0009-0000-7262-1779"
+    email: topanga@algorithmacy.org
 version: 0.2.0
-date-released: "2026-06-05"
+doi: "10.5281/zenodo.25382526"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25382526"
+    description: "Zenodo Concept DOI for all versions of this software."
+  - type: doi
+    value: "10.5281/zenodo.25382527"
+    description: "Zenodo DOI for version 0.2.0 of this software."
+  - type: swh
+    value: "swh:1:snp:c2004ab6094ca30146bd13b7235e85d31fae2979"
+    description: "Software Heritage snapshot identifier for this software."
+date-released: "2026-12-18"
 license: MIT
 repository-code: "https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab"
 url: "https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab"

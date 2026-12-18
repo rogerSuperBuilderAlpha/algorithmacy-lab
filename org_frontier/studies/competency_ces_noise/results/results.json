@@ -1,0 +1,2002 @@
+{
+  "etas": [
+    0.01,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.4
+  ],
+  "hypotheses": {
+    "H1": "SUPPORTED",
+    "H2": "SUPPORTED",
+    "H3": "SUPPORTED",
+    "H4": "SUPPORTED",
+    "H5": "SUPPORTED",
+    "H6": "SUPPORTED",
+    "H7": "SUPPORTED",
+    "H8": "REFUTED"
+  },
+  "rows": [
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.951291,
+      "n_r": 2,
+      "sum_r": 1.951291,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "bare",
+      "gate": "AND",
+      "eta": 0.01,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.951291,
+      "n_r": 2,
+      "sum_r": 1.951291,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "bare",
+      "gate": "XOR",
+      "eta": 0.01,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 2.926936,
+      "n_r": 3,
+      "sum_r": 2.926936,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "K",
+      "gate": "AND",
+      "eta": 0.01,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 2.926936,
+      "n_r": 3,
+      "sum_r": 2.926936,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "K",
+      "gate": "XOR",
+      "eta": 0.01,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.951291,
+      "n_r": 2,
+      "sum_r": 1.463468,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "I",
+      "gate": "AND",
+      "eta": 0.01,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.951291,
+      "n_r": 2,
+      "sum_r": 1.463468,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "I",
+      "gate": "XOR",
+      "eta": 0.01,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 2.223832,
+      "n_r": 4,
+      "sum_r": 1.736009,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "I+K",
+      "gate": "AND",
+      "eta": 0.01,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 2.223832,
+      "n_r": 4,
+      "sum_r": 1.736009,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "I+K",
+      "gate": "XOR",
+      "eta": 0.01,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 0.678627,
+      "n_r": 1,
+      "sum_r": 0.406086,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "S",
+      "gate": "AND",
+      "eta": 0.01,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 1,
+      "sum_d": 0.487823,
+      "n_r": 1,
+      "sum_r": 0.243911,
+      "triadic": false,
+      "mechs": [
+        "A"
+      ],
+      "set": "S",
+      "gate": "XOR",
+      "eta": 0.01,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 1.654273,
+      "n_r": 4,
+      "sum_r": 1.436266,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "S+K",
+      "gate": "AND",
+      "eta": 0.01,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.463468,
+      "n_r": 3,
+      "sum_r": 1.463468,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P"
+      ],
+      "set": "S+K",
+      "gate": "XOR",
+      "eta": 0.01,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 1.898808,
+      "n_d": 4,
+      "sum_d": 4.808167,
+      "n_r": 8,
+      "sum_r": 6.751029,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C",
+        "PC"
+      ],
+      "set": "S+I",
+      "gate": "AND",
+      "eta": 0.01,
+      "state": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "phi": 0.487773,
+      "n_d": 2,
+      "sum_d": 1.463468,
+      "n_r": 2,
+      "sum_r": 1.463468,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "PC"
+      ],
+      "set": "S+I",
+      "gate": "XOR",
+      "eta": 0.01,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 1.898808,
+      "n_d": 6,
+      "sum_d": 5.825776,
+      "n_r": 39,
+      "sum_r": 17.216396,
+      "triadic": true,
+      "mechs": [
+        "A",
+        "P",
+        "C",
+        "AP",
+        "PC",
+        "APC"
+      ],
+      "set": "S+I+K",
+      "gate": "AND",
+      "eta": 0.01,
+      "state": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "phi": 0.95623,
+      "n_d": 2,
+      "sum_d": 1.463271,
+      "n_r": 1,
+      "sum_r": 0.121956,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "PC"
+      ],
+      "set": "S+I+K",
+      "gate": "XOR",
+      "eta": 0.01,
+      "state": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.759399,
+      "n_r": 2,
+      "sum_r": 1.759399,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "bare",
+      "gate": "AND",
+      "eta": 0.05,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.759399,
+      "n_r": 2,
+      "sum_r": 1.759399,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "bare",
+      "gate": "XOR",
+      "eta": 0.05,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 2.639098,
+      "n_r": 3,
+      "sum_r": 2.639098,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "K",
+      "gate": "AND",
+      "eta": 0.05,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 2.639098,
+      "n_r": 3,
+      "sum_r": 2.639098,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "K",
+      "gate": "XOR",
+      "eta": 0.05,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.759399,
+      "n_r": 2,
+      "sum_r": 1.319549,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "I",
+      "gate": "AND",
+      "eta": 0.05,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.759399,
+      "n_r": 2,
+      "sum_r": 1.319549,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "I",
+      "gate": "XOR",
+      "eta": 0.05,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 2.014881,
+      "n_r": 4,
+      "sum_r": 1.575031,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "I+K",
+      "gate": "AND",
+      "eta": 0.05,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 2.014881,
+      "n_r": 4,
+      "sum_r": 1.575031,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "I+K",
+      "gate": "XOR",
+      "eta": 0.05,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 0.625931,
+      "n_r": 1,
+      "sum_r": 0.370449,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "S",
+      "gate": "AND",
+      "eta": 0.05,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 1,
+      "sum_d": 0.43985,
+      "n_r": 1,
+      "sum_r": 0.219925,
+      "triadic": false,
+      "mechs": [
+        "A"
+      ],
+      "set": "S",
+      "gate": "XOR",
+      "eta": 0.05,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 1.505631,
+      "n_r": 4,
+      "sum_r": 1.308489,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "S+K",
+      "gate": "AND",
+      "eta": 0.05,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.319549,
+      "n_r": 3,
+      "sum_r": 1.319549,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P"
+      ],
+      "set": "S+K",
+      "gate": "XOR",
+      "eta": 0.05,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 1.533412,
+      "n_d": 4,
+      "sum_d": 4.106178,
+      "n_r": 8,
+      "sum_r": 5.831171,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C",
+        "PC"
+      ],
+      "set": "S+I",
+      "gate": "AND",
+      "eta": 0.05,
+      "state": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "phi": 0.438635,
+      "n_d": 2,
+      "sum_d": 1.319549,
+      "n_r": 2,
+      "sum_r": 1.319549,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "PC"
+      ],
+      "set": "S+I",
+      "gate": "XOR",
+      "eta": 0.05,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 1.533412,
+      "n_d": 6,
+      "sum_d": 5.152075,
+      "n_r": 39,
+      "sum_r": 15.165096,
+      "triadic": true,
+      "mechs": [
+        "A",
+        "P",
+        "C",
+        "AP",
+        "PC",
+        "APC"
+      ],
+      "set": "S+I+K",
+      "gate": "AND",
+      "eta": 0.05,
+      "state": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "phi": 0.793929,
+      "n_d": 2,
+      "sum_d": 1.314943,
+      "n_r": 1,
+      "sum_r": 0.109962,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "PC"
+      ],
+      "set": "S+I+K",
+      "gate": "XOR",
+      "eta": 0.05,
+      "state": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.526394,
+      "n_r": 2,
+      "sum_r": 1.526394,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "bare",
+      "gate": "AND",
+      "eta": 0.1,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.526394,
+      "n_r": 2,
+      "sum_r": 1.526394,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "bare",
+      "gate": "XOR",
+      "eta": 0.1,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 2.289592,
+      "n_r": 3,
+      "sum_r": 2.289592,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "K",
+      "gate": "AND",
+      "eta": 0.1,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 2.289592,
+      "n_r": 3,
+      "sum_r": 2.289592,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "K",
+      "gate": "XOR",
+      "eta": 0.1,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.526394,
+      "n_r": 2,
+      "sum_r": 1.144796,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "I",
+      "gate": "AND",
+      "eta": 0.1,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.526394,
+      "n_r": 2,
+      "sum_r": 1.144796,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "I",
+      "gate": "XOR",
+      "eta": 0.1,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 1.759475,
+      "n_r": 4,
+      "sum_r": 1.377877,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "I+K",
+      "gate": "AND",
+      "eta": 0.1,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 1.759475,
+      "n_r": 4,
+      "sum_r": 1.377877,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "I+K",
+      "gate": "XOR",
+      "eta": 0.1,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 0.559394,
+      "n_r": 1,
+      "sum_r": 0.326313,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "S",
+      "gate": "AND",
+      "eta": 0.1,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 1,
+      "sum_d": 0.381599,
+      "n_r": 1,
+      "sum_r": 0.190799,
+      "triadic": false,
+      "mechs": [
+        "A"
+      ],
+      "set": "S",
+      "gate": "XOR",
+      "eta": 0.1,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 1.322591,
+      "n_r": 4,
+      "sum_r": 1.150765,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "S+K",
+      "gate": "AND",
+      "eta": 0.1,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.144796,
+      "n_r": 3,
+      "sum_r": 1.144796,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P"
+      ],
+      "set": "S+K",
+      "gate": "XOR",
+      "eta": 0.1,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 1.155438,
+      "n_d": 4,
+      "sum_d": 3.352154,
+      "n_r": 8,
+      "sum_r": 4.826085,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C",
+        "PC"
+      ],
+      "set": "S+I",
+      "gate": "AND",
+      "eta": 0.1,
+      "state": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "phi": 0.376945,
+      "n_d": 2,
+      "sum_d": 1.144796,
+      "n_r": 2,
+      "sum_r": 1.144796,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "PC"
+      ],
+      "set": "S+I",
+      "gate": "XOR",
+      "eta": 0.1,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 1.155438,
+      "n_d": 6,
+      "sum_d": 4.350888,
+      "n_r": 39,
+      "sum_r": 12.769433,
+      "triadic": true,
+      "mechs": [
+        "A",
+        "P",
+        "C",
+        "AP",
+        "PC",
+        "APC"
+      ],
+      "set": "S+I+K",
+      "gate": "AND",
+      "eta": 0.1,
+      "state": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "phi": 0.61819,
+      "n_d": 2,
+      "sum_d": 1.128205,
+      "n_r": 1,
+      "sum_r": 0.0954,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "PC"
+      ],
+      "set": "S+I+K",
+      "gate": "XOR",
+      "eta": 0.1,
+      "state": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.084915,
+      "n_r": 2,
+      "sum_r": 1.084915,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "bare",
+      "gate": "AND",
+      "eta": 0.2,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.084915,
+      "n_r": 2,
+      "sum_r": 1.084915,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "bare",
+      "gate": "XOR",
+      "eta": 0.2,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 1.627373,
+      "n_r": 3,
+      "sum_r": 1.627373,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "K",
+      "gate": "AND",
+      "eta": 0.2,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 1.627373,
+      "n_r": 3,
+      "sum_r": 1.627373,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "K",
+      "gate": "XOR",
+      "eta": 0.2,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.084915,
+      "n_r": 2,
+      "sum_r": 0.813686,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "I",
+      "gate": "AND",
+      "eta": 0.2,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 1.084915,
+      "n_r": 2,
+      "sum_r": 0.813686,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "I",
+      "gate": "XOR",
+      "eta": 0.2,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 1.26926,
+      "n_r": 4,
+      "sum_r": 0.998031,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "I+K",
+      "gate": "AND",
+      "eta": 0.2,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 1.26926,
+      "n_r": 4,
+      "sum_r": 0.998031,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "I+K",
+      "gate": "XOR",
+      "eta": 0.2,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 0.423993,
+      "n_r": 1,
+      "sum_r": 0.239648,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "S",
+      "gate": "AND",
+      "eta": 0.2,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 1,
+      "sum_d": 0.271229,
+      "n_r": 1,
+      "sum_r": 0.135614,
+      "triadic": false,
+      "mechs": [
+        "A"
+      ],
+      "set": "S",
+      "gate": "XOR",
+      "eta": 0.2,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 0.966451,
+      "n_r": 4,
+      "sum_r": 0.842698,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "S+K",
+      "gate": "AND",
+      "eta": 0.2,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 0.813686,
+      "n_r": 3,
+      "sum_r": 0.813686,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P"
+      ],
+      "set": "S+K",
+      "gate": "XOR",
+      "eta": 0.2,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.610634,
+      "n_d": 4,
+      "sum_d": 2.150201,
+      "n_r": 8,
+      "sum_r": 3.179347,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C",
+        "PC"
+      ],
+      "set": "S+I",
+      "gate": "AND",
+      "eta": 0.2,
+      "state": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "phi": 0.255274,
+      "n_d": 2,
+      "sum_d": 0.813686,
+      "n_r": 2,
+      "sum_r": 0.813686,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "PC"
+      ],
+      "set": "S+I",
+      "gate": "XOR",
+      "eta": 0.2,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.610634,
+      "n_d": 6,
+      "sum_d": 2.871335,
+      "n_r": 39,
+      "sum_r": 8.482389,
+      "triadic": true,
+      "mechs": [
+        "A",
+        "P",
+        "C",
+        "AP",
+        "PC",
+        "APC"
+      ],
+      "set": "S+I+K",
+      "gate": "AND",
+      "eta": 0.2,
+      "state": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "phi": 0.347173,
+      "n_d": 2,
+      "sum_d": 0.764372,
+      "n_r": 1,
+      "sum_r": 0.067807,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "PC"
+      ],
+      "set": "S+I+K",
+      "gate": "XOR",
+      "eta": 0.2,
+      "state": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 0.679598,
+      "n_r": 2,
+      "sum_r": 0.679598,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "bare",
+      "gate": "AND",
+      "eta": 0.3,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 0.679598,
+      "n_r": 2,
+      "sum_r": 0.679598,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "bare",
+      "gate": "XOR",
+      "eta": 0.3,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 1.019396,
+      "n_r": 3,
+      "sum_r": 1.019396,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "K",
+      "gate": "AND",
+      "eta": 0.3,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 1.019396,
+      "n_r": 3,
+      "sum_r": 1.019396,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "K",
+      "gate": "XOR",
+      "eta": 0.3,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 0.679598,
+      "n_r": 2,
+      "sum_r": 0.509698,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "I",
+      "gate": "AND",
+      "eta": 0.3,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 0.679598,
+      "n_r": 2,
+      "sum_r": 0.509698,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "I",
+      "gate": "XOR",
+      "eta": 0.3,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 0.809326,
+      "n_r": 4,
+      "sum_r": 0.639427,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "I+K",
+      "gate": "AND",
+      "eta": 0.3,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 0.809326,
+      "n_r": 4,
+      "sum_r": 0.639427,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "I+K",
+      "gate": "XOR",
+      "eta": 0.3,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 0.285404,
+      "n_r": 1,
+      "sum_r": 0.155675,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "S",
+      "gate": "AND",
+      "eta": 0.3,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 1,
+      "sum_d": 0.169899,
+      "n_r": 1,
+      "sum_r": 0.08495,
+      "triadic": false,
+      "mechs": [
+        "A"
+      ],
+      "set": "S",
+      "gate": "XOR",
+      "eta": 0.3,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 0.625202,
+      "n_r": 4,
+      "sum_r": 0.546113,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "S+K",
+      "gate": "AND",
+      "eta": 0.3,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 0.509698,
+      "n_r": 3,
+      "sum_r": 0.509698,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P"
+      ],
+      "set": "S+K",
+      "gate": "XOR",
+      "eta": 0.3,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.276923,
+      "n_d": 4,
+      "sum_d": 1.240294,
+      "n_r": 8,
+      "sum_r": 1.884151,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C",
+        "PC"
+      ],
+      "set": "S+I",
+      "gate": "AND",
+      "eta": 0.3,
+      "state": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "phi": 0.143536,
+      "n_d": 2,
+      "sum_d": 0.509698,
+      "n_r": 2,
+      "sum_r": 0.509698,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "PC"
+      ],
+      "set": "S+I",
+      "gate": "XOR",
+      "eta": 0.3,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.276923,
+      "n_d": 6,
+      "sum_d": 1.624526,
+      "n_r": 39,
+      "sum_r": 4.360898,
+      "triadic": true,
+      "mechs": [
+        "A",
+        "P",
+        "C",
+        "AP",
+        "PC",
+        "APC"
+      ],
+      "set": "S+I+K",
+      "gate": "AND",
+      "eta": 0.3,
+      "state": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "phi": 0.166501,
+      "n_d": 2,
+      "sum_d": 0.440194,
+      "n_r": 1,
+      "sum_r": 0.042475,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "PC"
+      ],
+      "set": "S+I+K",
+      "gate": "XOR",
+      "eta": 0.3,
+      "state": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 0.315641,
+      "n_r": 2,
+      "sum_r": 0.315641,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "bare",
+      "gate": "AND",
+      "eta": 0.4,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 0.315641,
+      "n_r": 2,
+      "sum_r": 0.315641,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "bare",
+      "gate": "XOR",
+      "eta": 0.4,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 0.473462,
+      "n_r": 3,
+      "sum_r": 0.473462,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "K",
+      "gate": "AND",
+      "eta": 0.4,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 0.473462,
+      "n_r": 3,
+      "sum_r": 0.473462,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "K",
+      "gate": "XOR",
+      "eta": 0.4,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 0.315641,
+      "n_r": 2,
+      "sum_r": 0.236731,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "I",
+      "gate": "AND",
+      "eta": 0.4,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 0.315641,
+      "n_r": 2,
+      "sum_r": 0.236731,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "I",
+      "gate": "XOR",
+      "eta": 0.4,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 0.384113,
+      "n_r": 3,
+      "sum_r": 0.349877,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "I+K",
+      "gate": "AND",
+      "eta": 0.4,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 0.384113,
+      "n_r": 3,
+      "sum_r": 0.349877,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "I+K",
+      "gate": "XOR",
+      "eta": 0.4,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 0.14379,
+      "n_r": 1,
+      "sum_r": 0.075319,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "C"
+      ],
+      "set": "S",
+      "gate": "AND",
+      "eta": 0.4,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 1,
+      "sum_d": 0.07891,
+      "n_r": 1,
+      "sum_r": 0.039455,
+      "triadic": false,
+      "mechs": [
+        "A"
+      ],
+      "set": "S",
+      "gate": "XOR",
+      "eta": 0.4,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 3,
+      "sum_d": 0.301611,
+      "n_r": 3,
+      "sum_r": 0.267375,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C"
+      ],
+      "set": "S+K",
+      "gate": "AND",
+      "eta": 0.4,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.0,
+      "n_d": 2,
+      "sum_d": 0.236731,
+      "n_r": 3,
+      "sum_r": 0.236731,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P"
+      ],
+      "set": "S+K",
+      "gate": "XOR",
+      "eta": 0.4,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.089648,
+      "n_d": 4,
+      "sum_d": 0.539371,
+      "n_r": 8,
+      "sum_r": 0.843378,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "P",
+        "C",
+        "PC"
+      ],
+      "set": "S+I",
+      "gate": "AND",
+      "eta": 0.4,
+      "state": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "phi": 0.05463,
+      "n_d": 2,
+      "sum_d": 0.236731,
+      "n_r": 2,
+      "sum_r": 0.236731,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "PC"
+      ],
+      "set": "S+I",
+      "gate": "XOR",
+      "eta": 0.4,
+      "state": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phi": 0.089648,
+      "n_d": 6,
+      "sum_d": 0.646282,
+      "n_r": 39,
+      "sum_r": 1.638687,
+      "triadic": true,
+      "mechs": [
+        "A",
+        "P",
+        "C",
+        "AP",
+        "PC",
+        "APC"
+      ],
+      "set": "S+I+K",
+      "gate": "AND",
+      "eta": 0.4,
+      "state": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "phi": 0.056815,
+      "n_d": 2,
+      "sum_d": 0.181837,
+      "n_r": 1,
+      "sum_r": 0.026303,
+      "triadic": false,
+      "mechs": [
+        "A",
+        "PC"
+      ],
+      "set": "S+I+K",
+      "gate": "XOR",
+      "eta": 0.4,
+      "state": [
+        0,
+        1,
+        1
+      ]
+    }
+  ]
+}

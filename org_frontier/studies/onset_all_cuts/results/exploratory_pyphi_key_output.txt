@@ -1,0 +1,14 @@
+reported Phi equals the all-cuts minimum under PyPhi's own key in 198 of 198
+  below: 66 of 66
+  just_above: 55 of 55
+  above: 77 of 77
+early-stop replay with PyPhi's key reproduces reported Phi in 198 of 198
+evaluations where the plain-float all-cuts scan differed from reported: 7
+  1of2 below_0.8: reported 0.387548780, plain scan 0.193774390, PyPhi-key all-cuts 0.387548780, cuts tied on normalized phi 3, winners 1, smallest phi among the normalized ties 0.193774390, winner cut ones 4, reported cut ones 4
+  1of2 below_5e-6: reported 0.168383912, plain scan 0.084191956, PyPhi-key all-cuts 0.168383912, cuts tied on normalized phi 3, winners 1, smallest phi among the normalized ties 0.084191956, winner cut ones 4, reported cut ones 4
+  1of3 below_0.8: reported 0.559489825, plain scan 0.372993217, PyPhi-key all-cuts 0.559489825, cuts tied on normalized phi 7, winners 1, smallest phi among the normalized ties 0.186496608, winner cut ones 9, reported cut ones 9
+  1of3 below_5e-6: reported 0.286339283, plain scan 0.095446428, PyPhi-key all-cuts 0.286339283, cuts tied on normalized phi 7, winners 1, smallest phi among the normalized ties 0.095446428, winner cut ones 9, reported cut ones 9
+  1of4 below_0.8: reported 0.698652868, plain scan 0.174663217, PyPhi-key all-cuts 0.698652868, cuts tied on normalized phi 15, winners 1, smallest phi among the normalized ties 0.174663217, winner cut ones 16, reported cut ones 16
+  1of4 below_5e-6: reported 0.376067267, plain scan 0.188033633, PyPhi-key all-cuts 0.376067267, cuts tied on normalized phi 15, winners 1, smallest phi among the normalized ties 0.094016817, winner cut ones 16, reported cut ones 16
+  1of5 below_5e-6: reported 0.448135982, plain scan 0.358508786, PyPhi-key all-cuts 0.448135982, cuts tied on normalized phi 31, winners 1, smallest phi among the normalized ties 0.089627196, winner cut ones 25, reported cut ones 25
+evaluations with more than one cut tied on the minimum normalized phi (to 1e-13): 38; with tied winners of equal phi: 31

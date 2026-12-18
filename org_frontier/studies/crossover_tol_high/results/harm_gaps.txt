@@ -1,0 +1,6 @@
+44 hub 0 eta_c 0.3269 (delta_c 0.3462): true root 0.34550, nearest pole 3.20e-02 away; harmed at tau [0.1]
+44 hub 0 eta_c 0.3154 (delta_c 0.3693): true root 0.36839, nearest pole 3.31e-02 away; harmed at tau [0.1]
+55 hub 0 eta_c 0.3224 (delta_c 0.3553): true root 0.35528, nearest pole 4.38e-02 away; harmed at tau [0.1]
+55 hub 1 eta_c 0.2851 (delta_c 0.4298): true root 0.42858, nearest pole 1.70e-02 away; harmed at tau [0.03, 0.1]
+55 hub 0 eta_c 0.2566 (delta_c 0.4867): true root 0.48676, nearest pole 4.66e-02 away; harmed at tau [0.1]
+44 hub 0 eta_c 0.2802 (delta_c 0.4396): true root 0.43950, nearest pole 8.23e-02 away; harmed at tau [0.1]

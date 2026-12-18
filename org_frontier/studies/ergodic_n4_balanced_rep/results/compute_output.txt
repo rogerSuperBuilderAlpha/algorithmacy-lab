@@ -1,0 +1,45 @@
+gate: memoryless triadic Φ=2.000000; sticky dyadic Φ=0.000000  PASS
+  scored 120 dyadic 6  72s
+  scored 240 dyadic 15  143s
+  scored 360 dyadic 24  216s
+  scored 480 dyadic 38  290s
+  scored 600 dyadic 51  367s
+  scored 720 dyadic 61  441s
+  scored 840 dyadic 73  516s
+  scored 960 dyadic 82  594s
+  scored 1080 dyadic 90  669s
+  scored 1200 dyadic 100  750s
+  scored 1320 dyadic 108  827s
+  scored 1440 dyadic 119  895s
+  scored 1560 dyadic 128  975s
+  scored 1680 dyadic 140  1048s
+  scored 1800 dyadic 150  1121s
+  scored 1920 dyadic 166  1194s
+  scored 2040 dyadic 176  1272s
+  scored 2160 dyadic 185  1349s
+  scored 2280 dyadic 194  1430s
+  scored 2310 dyadic 200  1500s
+computed 2310 seed-89 forms (skipped 0 excluded/duplicate draws) in 1499.61s with 2 jobs
+control fresh71 (#1453): forms=200 triadic=100 dyadic=100
+control fresh71 (#1453) entropy: rho(phi)=0.2190 p=0.0020; rho(indicator)=0.1996; D=0.1996-0.80*0.2190=+0.0244; 95% stratified bootstrap [-0.0316, +0.0782]; triadic-only rho(phi)=0.1304 p=0.0965
+control fresh71 (#1453) count: rho(phi)=0.3138 p=0.0005; rho(indicator)=0.3007; D=0.3007-0.80*0.3138=+0.0497; 95% stratified bootstrap [-0.0068, +0.1022]; triadic-only rho(phi)=0.1334 p=0.0815
+control #1453 fresh200 reproduced: PASS
+seed89 stream: 2310 scored forms (last idx 2309), 2110 triadic, 200 dyadic; independence/integrity PASS
+sampling check: replication set 200+200, no duplicates, no overlap with seeds 23/37/53/71: PASS
+rep400: forms=400 triadic=200 dyadic=200
+rep400 entropy: rho(phi)=0.1878 p=0.0005; rho(indicator)=0.1618; D=0.1618-0.80*0.1878=+0.0115; 95% stratified bootstrap [-0.0284, +0.0490]; triadic-only rho(phi)=0.1395 p=0.0220
+rep400 count: rho(phi)=0.2412 p=0.0005; rho(indicator)=0.2051; D=0.2051-0.80*0.2412=+0.0121; 95% stratified bootstrap [-0.0267, +0.0528]; triadic-only rho(phi)=0.1922 p=0.0030
+H1: REFUTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: SUPPORTED
+H5: REFUTED
+H6: REFUTED
+H7: REFUTED
+H8: REFUTED
+H9: REFUTED
+verdict: N4_LINK_PARTIAL; entropy SPLIT_ONLY_N4 (MARGIN_UNRESOLVED); count SPLIT_ONLY_N4 (MARGIN_UNRESOLVED)
+descriptive combined fresh600 (fresh71+fresh89): forms=600 triadic=300 dyadic=300
+descriptive combined fresh600 (fresh71+fresh89) entropy: rho(phi)=0.1987 p=0.0005; rho(indicator)=0.1751; D=0.1751-0.80*0.1987=+0.0162; 95% stratified bootstrap [-0.0151, +0.0499]; triadic-only rho(phi)=0.1359 p=0.0080
+descriptive combined fresh600 (fresh71+fresh89) count: rho(phi)=0.2643 p=0.0005; rho(indicator)=0.2357; D=0.2357-0.80*0.2643=+0.0242; 95% stratified bootstrap [-0.0065, +0.0545]; triadic-only rho(phi)=0.1726 p=0.0020
+descriptive combined fresh600 calls: entropy SPLIT_ONLY_N4 (MARGIN_UNRESOLVED); count SPLIT_ONLY_N4 (MARGIN_UNRESOLVED)

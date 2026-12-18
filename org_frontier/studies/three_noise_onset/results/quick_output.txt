@@ -1,0 +1,13 @@
+pyphi 1.2.1.dev1470+gb78d0e342
+  1of2     base 0.409062235; (p=0.081679,q=0.1) cancel 0.409062231, (p=0.45,q=0.3) nocancel 0.420351034
+  1of3     base 0.357989281; (p=0.001845,q=0.1) cancel 0.357989294, (p=0.195511,q=0.3) cancel 0.357989283
+  1of4     base 0.320830270; (p=0.019387,q=0.3) cancel 0.320830275
+  2of4     base 0.451808471; (p=0.45,q=0.3) nocancel 0.452419925
+  w211q2   base 0.459929629; (p=0.043456,q=0.1) cancel 0.459929629, (p=0.45,q=0.3) nocancel 0.462355226
+  w2111q2  base 0.426717458; (p=0.366054,q=0.3) cancel 0.426717458
+formula table equals hypotheses.md for all 63 cells: PASS; p = q = 0 tpm equals input_tpm: PASS; hub column independent of q and voter columns independent of p: PASS; prediction at least 1e-7 from every depth-12 bisection grid point of its window: PASS; resolvable grid shifts 23 (pre-registered 23), additive-resolvable cells 7 (7), cancel cells 6 (6), no-cancel cells 3 (3): PASS
+  quick 1of2     p=0.05     q=0.3  predicted 0.422053866  bracket (0.422048935, 0.422054086]  INSIDE  widen 0  Phi(lo) +0.060217346  Phi(hi) -0.050566697  formula Phi(hi) -0.050566697  effect -0.050566697 cause +0.094377174 state 000->100
+  quick 1of3     p=0.195511 q=0.3  predicted 0.357989283  bracket (0.357984195, 0.357989615]  INSIDE  widen 0  Phi(lo) +0.048066478  Phi(hi) -0.039517634  formula Phi(hi) -0.039517634  effect -0.039517634 cause +0.059778421 state 0000->1000
+  quick 1of2     p=0.45     q=0.3  predicted 0.420351034  bracket (0.420344462, 0.420352323]  INSIDE  widen 0  Phi(lo) +0.005566481  Phi(hi) -0.006028853  formula Phi(hi) -0.006028853  effect -0.006028853 cause +0.005565886 state 000->100
+  quick 1of2     p=0        q=0    predicted 0.409062235  bracket (0.409058719, 0.409067118]  INSIDE  widen 0  Phi(lo) +0.168380535  Phi(hi) -0.133205434  formula Phi(hi) -0.133205434  effect -0.133205434 cause +0.168361429 state 000->100
+QUICK OK

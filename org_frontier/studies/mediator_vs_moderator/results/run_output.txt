@@ -1,0 +1,24 @@
+eta=0.0 F1 mediator                whole=2.000000 (state 111) core=W+S+C core_phi=2.000000 irr_states=1
+eta=0.0 F2 direct dyad             whole=0.000000 (state 000) core=W+C core_phi=2.000000 irr_states=0
+eta=0.0 F3 static moderator        whole=0.000000 (state 000) core=W+C core_phi=2.000000 irr_states=0
+eta=0.0 F4 responsive moderator    whole=6.000000 (state 111) core=W+S+C core_phi=6.000000 irr_states=1
+eta=0.0 F5 one-reader moderator    whole=1.000000 (state 111) core=W+C core_phi=2.000000 irr_states=2
+eta=0.0 F6 override moderator      whole=0.000000 (state 000) core=W+C core_phi=2.000000 irr_states=0
+eta=0.0 F7 one-sided moderator     whole=0.000000 (state 000) core=W+C core_phi=2.000000 irr_states=0
+eta=0.0 F8 mediator plus bypass    whole=6.000000 (state 111) core=W+S+C core_phi=6.000000 irr_states=1
+eta=0.1 F1 mediator                whole=1.155438 (state 111) core=W+S+C core_phi=1.155438 irr_states=1
+eta=0.1 F2 direct dyad             whole=0.000000 (state 000) core=W+C core_phi=1.373755 irr_states=0
+eta=0.1 F3 static moderator        whole=0.000000 (state 000) core=W+C core_phi=1.371749 irr_states=0
+eta=0.1 F4 responsive moderator    whole=3.466313 (state 111) core=W+S+C core_phi=3.466313 irr_states=1
+eta=0.1 F5 one-reader moderator    whole=0.618190 (state 111) core=W+C core_phi=1.362808 irr_states=2
+eta=0.1 F6 override moderator      whole=0.000000 (state 000) core=W+C core_phi=1.371749 irr_states=0
+eta=0.1 F7 one-sided moderator     whole=0.000000 (state 000) core=S core_phi=0.763197 irr_states=0
+eta=0.1 F8 mediator plus bypass    whole=3.466313 (state 111) core=W+S+C core_phi=3.466313 irr_states=1
+C1 mediator anchor (whole 2.0, core W+S+C): PASS
+F4 and F8 have identical rules: True
+H1: REFUTED
+H2: SUPPORTED
+H3: SUPPORTED
+H4: SUPPORTED
+H5: REFUTED
+H6: REFUTED
