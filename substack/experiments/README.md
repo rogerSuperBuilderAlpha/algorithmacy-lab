@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [A shared pricing algorithm only ties two firms together when it tracks price differences](2026-12-18-algorithmic-price-collusion-duopoly.md) | [`org_frontier/studies/algorithmic_price_collusion_duopoly_n4/`](../../org_frontier/studies/algorithmic_price_collusion_duopoly_n4/) |
 | 2026-12-18 | [Carbon registries that rubber-stamp the oracle leave the project and the buyer out, and audits mostly build a separate pair](2026-12-18-carbon-market-mrv-verification.md) | [`org_frontier/studies/carbon_market_mrv_verification_n4/`](../../org_frontier/studies/carbon_market_mrv_verification_n4/) |
 | 2026-12-18 | [Inside PyPhi 4.0's Plumbing: Actual Causation Crashes, Config Leaks, Cache Collisions, and Six Tested Fixes](2026-12-18-pyphi-parallel-cache-config-audit.md) | [`org_frontier/studies/pyphi_parallel_cache_config_audit/`](../../org_frontier/studies/pyphi_parallel_cache_config_audit/) |
 | 2026-12-18 | [Auditing PyPhi 4.0's mathematical primitives: eight real bugs hiding below sia()](2026-12-18-pyphi-tpm-repertoire-cut-math-audit.md) | [`org_frontier/studies/pyphi_tpm_repertoire_cut_math_audit/`](../../org_frontier/studies/pyphi_tpm_repertoire_cut_math_audit/) |
