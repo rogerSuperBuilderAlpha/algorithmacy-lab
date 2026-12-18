@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 670,
+  "study": 671,
   "foundations": 10,
   "open": 15
  },
@@ -9468,6 +9468,15 @@
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_social_content_moderation_appeals_n4",
+   "title": "algorithmic social content moderation appeals n4",
+   "finding": "When automated takedowns replace community moderation without oversight reversal (`a = 1.0, r = 0.0`), the automated classifier and oversight board (`{A, B}`) lock into a closed two-actor complex in `100.0%` (`16/16`) of states across `AND`, `XOR`, and `MAJ`, expelling both the Creator (`C = 0.0%`) and the Human Moderator (`M = 0.0%`)",
+   "path": "org_frontier/studies/algorithmic_social_content_moderation_appeals_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
