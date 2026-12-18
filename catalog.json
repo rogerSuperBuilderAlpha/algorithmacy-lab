@@ -12309,8 +12309,10 @@
    "title": "intermediation chain depth n5",
    "finding": "Adding intermediary layers between endpoints `A` and `B` rapidly dilutes whole-chain integration and hands the global maximal complex to local 2- and 3-node subchains:",
    "path": "org_frontier/studies/intermediation_chain_depth_n5",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python -m org_frontier.studies.intermediation_chain_depth_n5.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
