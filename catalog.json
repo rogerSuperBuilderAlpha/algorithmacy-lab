@@ -9658,6 +9658,17 @@
   },
   {
    "kind": "study",
+   "id": "asymmetric_observability_opacity_n4",
+   "title": "asymmetric observability opacity n4",
+   "finding": "We tested Roger Hunt's core theoretical claim that **algorithmacy is not legibility** in a 4-node mediated platform system `(U, P, C, T)`—User `U`, Algorithmic Platform `P`, Counterparty `C`, and Transparency/Audit Channel `T`—across three orthogonal axes: platform opacity `ω ∈ [0, 1]`, audit legibility `τ ∈ [0, 1]`, and actionable causal recourse `r_U, r_C ∈ [0, 1]`, over three platform rule…",
+   "path": "org_frontier/studies/asymmetric_observability_opacity_n4",
+   "reproduce": [
+    "python org_frontier/studies/asymmetric_observability_opacity_n4/run.py --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "asymmetric_party_memory",
    "title": "asymmetric_party_memory",
    "finding": "Hypotheses: [`hypotheses.md`](org_frontier/studies/asymmetric_party_memory/hypotheses.md), commit f6663a8c, fixed before `run.py` existed",

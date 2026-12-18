@@ -16561,6 +16561,20 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/reputation_scoring_feedback_n4/FINDINGS.md"
+    },
+    {
+      "name": "asymmetric-observability-opacity-n4-quick",
+      "cmd": "python org_frontier/studies/asymmetric_observability_opacity_n4/run.py --quick --jobs 2",
+      "expect": [
+        "A_AND_sym25_tau0: max_UPC=1.184503 max_UPCT=0.000000 max_any_T=0.000000 max_top=1.184503 n_pos=12 n_t_top=0 n_upct_uniq=0 n_u_excl=4",
+        "A_AND_sym25_tau1: max_UPC=1.184503 max_UPCT=0.000000 max_any_T=0.000000 max_top=1.184503 n_pos=12 n_t_top=0 n_upct_uniq=0 n_u_excl=4",
+        "B_AND_w0_r10: max_UPC=0.000000 max_UPCT=0.946668 max_any_T=1.911805 max_top=1.911805 n_pos=12 n_t_top=12 n_upct_uniq=0 n_u_excl=4",
+        "B_XOR_w0_r10: max_UPC=0.000000 max_UPCT=0.482895 max_any_T=0.482895 max_top=0.482895 n_pos=8 n_t_top=8 n_upct_uniq=8 n_u_excl=0",
+        "C1_XOR_tau0_r10: max_UPC=0.000000 max_UPCT=0.000000 max_any_T=0.000000 max_top=0.000000 n_pos=0 n_t_top=0 n_upct_uniq=0 n_u_excl=0",
+        "C2_AND_decoupled: max_UPC=0.000000 max_UPCT=0.000000 max_any_T=0.000000 max_top=0.000000 n_pos=0 n_t_top=0 n_upct_uniq=0 n_u_excl=0"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/asymmetric_observability_opacity_n4/FINDINGS.md"
     }
   ]
 }

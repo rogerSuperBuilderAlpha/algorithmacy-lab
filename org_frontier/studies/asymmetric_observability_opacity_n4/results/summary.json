@@ -1,0 +1,503 @@
+{
+  "study": "asymmetric_observability_opacity_n4",
+  "pyphi_version": "1.2.1.dev1470+gb78d0e342",
+  "graphillion_stub": true,
+  "eps": 0.01,
+  "n_cells": 153,
+  "total_elapsed_s": 108.84,
+  "verdicts": {
+    "H1": {
+      "verdict": "REFUTED",
+      "max_upc_phi_diff": 0.937486179,
+      "top_ties_mismatches": 0,
+      "t_positive_cells": 0,
+      "n_sweep_a_cells": 36
+    },
+    "H2": {
+      "verdict": "REFUTED",
+      "t_zero_cells": 6,
+      "upc_drop_cells": 4,
+      "details": [
+        {
+          "rule": "AND",
+          "r": 0.5,
+          "base_max_UPC": 1.1845029267535734,
+          "cell_max_UPC": 0.5083784428143523,
+          "max_any_T": 0.0,
+          "dropped": true
+        },
+        {
+          "rule": "AND",
+          "r": 1.0,
+          "base_max_UPC": 1.1845029267535734,
+          "cell_max_UPC": 0.0,
+          "max_any_T": 0.0,
+          "dropped": true
+        },
+        {
+          "rule": "ASYM",
+          "r": 0.5,
+          "base_max_UPC": 0.0,
+          "cell_max_UPC": 0.0,
+          "max_any_T": 0.0,
+          "dropped": false
+        },
+        {
+          "rule": "ASYM",
+          "r": 1.0,
+          "base_max_UPC": 0.0,
+          "cell_max_UPC": 0.0,
+          "max_any_T": 0.0,
+          "dropped": false
+        },
+        {
+          "rule": "XOR",
+          "r": 0.5,
+          "base_max_UPC": 0.4767018215660661,
+          "cell_max_UPC": 0.2592730058353198,
+          "max_any_T": 7.437955913545262e-17,
+          "dropped": true
+        },
+        {
+          "rule": "XOR",
+          "r": 1.0,
+          "base_max_UPC": 0.4767018215660661,
+          "cell_max_UPC": 0.0,
+          "max_any_T": 7.928480596941921e-17,
+          "dropped": true
+        }
+      ]
+    },
+    "H3": {
+      "verdict": "SUPPORTED",
+      "mono_pass": 9,
+      "zero_at_r1": 9,
+      "t_enters_by_08": 9,
+      "series": [
+        {
+          "rule": "AND",
+          "omega": 0.0,
+          "max_phi_UPC_by_r": [
+            1.898808,
+            1.411364,
+            0.986486,
+            0.515582,
+            0.185189,
+            0.0
+          ],
+          "max_phi_UPCT_by_r": [
+            0.0,
+            0.177604,
+            0.452135,
+            2.4556,
+            1.050182,
+            0.946668
+          ],
+          "n_t_in_top_by_r": [
+            0,
+            0,
+            0,
+            7,
+            12,
+            12
+          ],
+          "monotone_UPC_decline": true,
+          "UPC_zero_at_r1": true,
+          "r_star": 0.6
+        },
+        {
+          "rule": "AND",
+          "omega": 0.25,
+          "max_phi_UPC_by_r": [
+            1.184503,
+            0.908854,
+            0.660348,
+            0.361103,
+            0.133393,
+            0.0
+          ],
+          "max_phi_UPCT_by_r": [
+            0.0,
+            0.202425,
+            0.506537,
+            2.380874,
+            1.00476,
+            0.946668
+          ],
+          "n_t_in_top_by_r": [
+            0,
+            0,
+            0,
+            8,
+            12,
+            12
+          ],
+          "monotone_UPC_decline": true,
+          "UPC_zero_at_r1": true,
+          "r_star": 0.6
+        },
+        {
+          "rule": "AND",
+          "omega": 0.5,
+          "max_phi_UPC_by_r": [
+            0.632239,
+            0.510532,
+            0.388982,
+            0.221843,
+            0.085245,
+            0.0
+          ],
+          "max_phi_UPCT_by_r": [
+            0.0,
+            0.234862,
+            1.73619,
+            2.07102,
+            0.922233,
+            0.946668
+          ],
+          "n_t_in_top_by_r": [
+            0,
+            0,
+            1,
+            12,
+            12,
+            12
+          ],
+          "monotone_UPC_decline": true,
+          "UPC_zero_at_r1": true,
+          "r_star": 0.4
+        },
+        {
+          "rule": "ASYM",
+          "omega": 0.0,
+          "max_phi_UPC_by_r": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_phi_UPCT_by_r": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "n_t_in_top_by_r": [
+            0,
+            0,
+            0,
+            9,
+            12,
+            12
+          ],
+          "monotone_UPC_decline": true,
+          "UPC_zero_at_r1": true,
+          "r_star": 0.6
+        },
+        {
+          "rule": "ASYM",
+          "omega": 0.25,
+          "max_phi_UPC_by_r": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_phi_UPCT_by_r": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "n_t_in_top_by_r": [
+            0,
+            0,
+            0,
+            11,
+            12,
+            12
+          ],
+          "monotone_UPC_decline": true,
+          "UPC_zero_at_r1": true,
+          "r_star": 0.6
+        },
+        {
+          "rule": "ASYM",
+          "omega": 0.5,
+          "max_phi_UPC_by_r": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_phi_UPCT_by_r": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "n_t_in_top_by_r": [
+            0,
+            0,
+            3,
+            12,
+            12,
+            12
+          ],
+          "monotone_UPC_decline": true,
+          "UPC_zero_at_r1": true,
+          "r_star": 0.4
+        },
+        {
+          "rule": "XOR",
+          "omega": 0.0,
+          "max_phi_UPC_by_r": [
+            0.487773,
+            0.478238,
+            0.438377,
+            0.262947,
+            0.094446,
+            0.0
+          ],
+          "max_phi_UPCT_by_r": [
+            0.0,
+            0.090578,
+            0.356979,
+            0.417452,
+            0.796248,
+            0.482895
+          ],
+          "n_t_in_top_by_r": [
+            0,
+            0,
+            0,
+            6,
+            8,
+            8
+          ],
+          "monotone_UPC_decline": true,
+          "UPC_zero_at_r1": true,
+          "r_star": 0.6
+        },
+        {
+          "rule": "XOR",
+          "omega": 0.25,
+          "max_phi_UPC_by_r": [
+            0.476702,
+            0.452108,
+            0.368625,
+            0.184163,
+            0.06803,
+            0.0
+          ],
+          "max_phi_UPCT_by_r": [
+            0.0,
+            0.103237,
+            0.366697,
+            0.425845,
+            0.479985,
+            0.482895
+          ],
+          "n_t_in_top_by_r": [
+            0,
+            0,
+            0,
+            8,
+            8,
+            8
+          ],
+          "monotone_UPC_decline": true,
+          "UPC_zero_at_r1": true,
+          "r_star": 0.6
+        },
+        {
+          "rule": "XOR",
+          "omega": 0.5,
+          "max_phi_UPC_by_r": [
+            0.436664,
+            0.373272,
+            0.224862,
+            0.11314,
+            0.043475,
+            0.0
+          ],
+          "max_phi_UPCT_by_r": [
+            0.0,
+            0.119803,
+            0.377907,
+            0.453088,
+            0.479275,
+            0.482895
+          ],
+          "n_t_in_top_by_r": [
+            0,
+            0,
+            2,
+            8,
+            8,
+            8
+          ],
+          "monotone_UPC_decline": true,
+          "UPC_zero_at_r1": true,
+          "r_star": 0.4
+        }
+      ]
+    },
+    "H4": {
+      "verdict": "REFUTED",
+      "upct_unique_states": 8,
+      "total_pos_states": 32,
+      "fraction": 0.25,
+      "details": [
+        {
+          "rule": "AND",
+          "n_pos_states": 12,
+          "n_upct_unique": 0,
+          "max_phi_UPCT": 0.946668,
+          "max_top_phi": 1.911805,
+          "subset_max_phi": {
+            "UP": 0.0,
+            "UC": 0.0,
+            "UT": 0.0,
+            "PC": 0.0,
+            "PT": 0.0,
+            "CT": 0.0,
+            "UPC": 0.0,
+            "UPT": 1.911804684,
+            "UCT": 0.0,
+            "PCT": 1.911804684,
+            "UPCT": 0.946667781
+          }
+        },
+        {
+          "rule": "ASYM",
+          "n_pos_states": 12,
+          "n_upct_unique": 0,
+          "max_phi_UPCT": 0.0,
+          "max_top_phi": 1.911805,
+          "subset_max_phi": {
+            "UP": 0.0,
+            "UC": 0.0,
+            "UT": 0.0,
+            "PC": 0.0,
+            "PT": 0.0,
+            "CT": 0.0,
+            "UPC": 0.0,
+            "UPT": 1.911804684,
+            "UCT": 0.0,
+            "PCT": 1.911804684,
+            "UPCT": 0.0
+          }
+        },
+        {
+          "rule": "XOR",
+          "n_pos_states": 8,
+          "n_upct_unique": 8,
+          "max_phi_UPCT": 0.482895,
+          "max_top_phi": 0.482895,
+          "subset_max_phi": {
+            "UP": 0.0,
+            "UC": 0.0,
+            "UT": 0.0,
+            "PC": 0.0,
+            "PT": 0.0,
+            "CT": 0.0,
+            "UPC": 0.0,
+            "UPT": 0.0,
+            "UCT": 0.0,
+            "PCT": 0.0,
+            "UPCT": 0.482895216
+          }
+        }
+      ]
+    },
+    "H5": {
+      "verdict": "REFUTED",
+      "asym_pass_rules": 0,
+      "unilat_r1_upc_zero": 12,
+      "unilat_r1_top_pos": 12,
+      "n_unilat_r1": 12,
+      "asym_details": [
+        {
+          "rule": "AND",
+          "C_recourse_n_u_excluded": 7,
+          "U_recourse_n_u_excluded": 8,
+          "C_recourse_n_pos": 12,
+          "U_recourse_n_pos": 12,
+          "passed": false
+        },
+        {
+          "rule": "ASYM",
+          "C_recourse_n_u_excluded": 7,
+          "U_recourse_n_u_excluded": 7,
+          "C_recourse_n_pos": 12,
+          "U_recourse_n_pos": 12,
+          "passed": false
+        },
+        {
+          "rule": "XOR",
+          "C_recourse_n_u_excluded": 0,
+          "U_recourse_n_u_excluded": 0,
+          "C_recourse_n_pos": 10,
+          "U_recourse_n_pos": 10,
+          "passed": false
+        }
+      ]
+    },
+    "H6": {
+      "verdict": "SUPPORTED",
+      "no_raise_rules": 3,
+      "strict_lower_rules": 3,
+      "details": [
+        {
+          "rule": "AND",
+          "r_star_w0": 0.6,
+          "r_star_w025": 0.6,
+          "r_star_w050": 0.4
+        },
+        {
+          "rule": "ASYM",
+          "r_star_w0": 0.6,
+          "r_star_w025": 0.6,
+          "r_star_w050": 0.4
+        },
+        {
+          "rule": "XOR",
+          "r_star_w0": 0.6,
+          "r_star_w025": 0.6,
+          "r_star_w050": 0.4
+        }
+      ]
+    },
+    "C2_decoupled_P": {
+      "verdict": "PASS",
+      "n_cells": 6,
+      "max_top_phi": 0.0
+    }
+  },
+  "pyphi_audit_summary": {
+    "n_cells": 153,
+    "total_sia_evals": 26928,
+    "total_neg_phi_events": 3595,
+    "cells_with_neg_phi": 147,
+    "min_neg_phi": -2.337051796825219,
+    "total_mirror_symmetry_breaks": 1522,
+    "total_mirror_positive_phi_breaks": 0,
+    "max_mirror_diff": 2.337051796825219,
+    "total_maximal_complex_tie_drops": 138,
+    "cells_with_maximal_complex_ties": 50,
+    "total_maximal_complex_attr_errors": 0
+  }
+}
