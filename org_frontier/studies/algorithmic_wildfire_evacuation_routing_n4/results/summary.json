@@ -1,0 +1,719 @@
+{
+  "study_id": "algorithmic_wildfire_evacuation_routing_n4",
+  "elapsed_s": 84.34,
+  "unique_cells": 135,
+  "main_grid_cells": 75,
+  "total_sweep_sia_calls": 22704,
+  "total_neg_sia_calls": 3804,
+  "min_raw_sia_phi": -0.7782368051965813,
+  "pyphi_integrity": {
+    "py_file_count": 77,
+    "sha256_before": "7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011",
+    "sha256_after": "7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011",
+    "unchanged": true
+  },
+  "controls": {
+    "C1_decoupled_null": {
+      "pass": true,
+      "sia_calls": 176,
+      "positive_states": 0,
+      "max_clamped_phi": 0.0
+    },
+    "C2_node_relabeling": {
+      "pass": false,
+      "states_checked": 96,
+      "sia_calls": 2112,
+      "clamped_exact_matches": 96,
+      "winner_exact_matches": 96,
+      "clamped_asymmetry_count": 8,
+      "raw_asymmetry_count": 201,
+      "max_raw_asymmetry": 0.8891365539720598,
+      "max_clamped_asymmetry": 0.8768723942391746,
+      "sample_raw_asymmetries": [
+        {
+          "a": 1.0,
+          "v": 1.0,
+          "rule": "AND",
+          "state": "1000",
+          "sub": "RIA",
+          "raw_orig": 0.0,
+          "raw_perm": -0.14756599687864363,
+          "abs_diff": 0.14756599687864363
+        },
+        {
+          "a": 1.0,
+          "v": 1.0,
+          "rule": "AND",
+          "state": "1000",
+          "sub": "RIAD",
+          "raw_orig": 0.0,
+          "raw_perm": -0.1670109684140822,
+          "abs_diff": 0.1670109684140822
+        },
+        {
+          "a": 1.0,
+          "v": 1.0,
+          "rule": "AND",
+          "state": "0100",
+          "sub": "RID",
+          "raw_orig": 0.0,
+          "raw_perm": -0.1475659968786436,
+          "abs_diff": 0.1475659968786436
+        },
+        {
+          "a": 1.0,
+          "v": 1.0,
+          "rule": "AND",
+          "state": "0100",
+          "sub": "IAD",
+          "raw_orig": 0.0,
+          "raw_perm": -0.14756599687864363,
+          "abs_diff": 0.14756599687864363
+        },
+        {
+          "a": 1.0,
+          "v": 1.0,
+          "rule": "AND",
+          "state": "0100",
+          "sub": "RIAD",
+          "raw_orig": -0.16701096841408222,
+          "raw_perm": -0.3212018310057781,
+          "abs_diff": 0.15419086259169587
+        }
+      ],
+      "sample_clamped_asymmetries": [
+        {
+          "a": 1.0,
+          "v": 1.0,
+          "rule": "MAJ",
+          "state": "1010",
+          "sub": "RI",
+          "clamped_orig": 0.0,
+          "clamped_perm": 0.8768723942391746,
+          "abs_diff": 0.8768723942391746
+        },
+        {
+          "a": 1.0,
+          "v": 1.0,
+          "rule": "MAJ",
+          "state": "1010",
+          "sub": "RD",
+          "clamped_orig": 0.0,
+          "clamped_perm": 0.8768723942391746,
+          "abs_diff": 0.8768723942391746
+        },
+        {
+          "a": 1.0,
+          "v": 1.0,
+          "rule": "MAJ",
+          "state": "1010",
+          "sub": "IA",
+          "clamped_orig": 0.8768723942391743,
+          "clamped_perm": 0.0,
+          "abs_diff": 0.8768723942391743
+        },
+        {
+          "a": 1.0,
+          "v": 1.0,
+          "rule": "MAJ",
+          "state": "1010",
+          "sub": "AD",
+          "clamped_orig": 0.0,
+          "clamped_perm": 0.8768723942391746,
+          "abs_diff": 0.8768723942391746
+        },
+        {
+          "a": 1.0,
+          "v": 1.0,
+          "rule": "MAJ",
+          "state": "0101",
+          "sub": "RI",
+          "clamped_orig": 0.8768723942391746,
+          "clamped_perm": 0.0,
+          "abs_diff": 0.8768723942391746
+        }
+      ]
+    },
+    "C3_eps_050_collapse": {
+      "pass": true,
+      "networks_checked": 12,
+      "sia_calls": 2112,
+      "positive_states": 0,
+      "max_clamped_phi": 0.0
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "verdict": "REFUTED",
+      "details": {
+        "AND": {
+          "AD_unique": 4,
+          "R_incl": 0.0,
+          "I_incl": 0.0,
+          "mean_phi_4": 0.0,
+          "pass": false
+        },
+        "XOR": {
+          "AD_unique": 8,
+          "R_incl": 0.0,
+          "I_incl": 0.0,
+          "mean_phi_4": 0.0,
+          "pass": false
+        },
+        "MAJ": {
+          "AD_unique": 0,
+          "R_incl": 0.0,
+          "I_incl": 0.0,
+          "mean_phi_4": 0.0,
+          "pass": false
+        }
+      }
+    },
+    "H2": {
+      "verdict": "SUPPORTED",
+      "details": {
+        "AND": {
+          "R_incl": 0.5555555555555556,
+          "I_incl": 0.5555555555555556,
+          "RIAD_unique_rate": 0.1111111111111111,
+          "RIAD_unique_count": 1,
+          "mean_phi_4": 0.182092635552383,
+          "positive_states": 9,
+          "pass": true
+        },
+        "XOR": {
+          "R_incl": 1.0,
+          "I_incl": 1.0,
+          "RIAD_unique_rate": 1.0,
+          "RIAD_unique_count": 4,
+          "mean_phi_4": 0.11511130824920021,
+          "positive_states": 4,
+          "pass": true
+        },
+        "MAJ": {
+          "R_incl": 0.6666666666666666,
+          "I_incl": 0.6666666666666666,
+          "RIAD_unique_rate": 0.3333333333333333,
+          "RIAD_unique_count": 2,
+          "mean_phi_4": 0.36418527110476606,
+          "positive_states": 6,
+          "pass": true
+        }
+      }
+    },
+    "H3": {
+      "verdict": "REFUTED",
+      "pass_cells": 0,
+      "total_cells": 15
+    },
+    "H4": {
+      "verdict": "REFUTED",
+      "mean_phi4_by_rule": {
+        "AND": 0.019588553048459394,
+        "XOR": 0.02284875092944998,
+        "MAJ": 0.028763579381711434
+      }
+    },
+    "H5": {
+      "verdict": "SUPPORTED",
+      "pass_trajectories": 12,
+      "total_trajectories": 12,
+      "trajectories": [
+        {
+          "anchor": [
+            0.0,
+            0.0
+          ],
+          "rule": "AND",
+          "mean_phi_4": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_winning_phi": [
+            0.48294449,
+            0.41785724,
+            0.27654943,
+            0.11892957,
+            0.0
+          ],
+          "monotonic_phi_4": true,
+          "monotonic_winning_phi": true,
+          "zero_at_050": true,
+          "pass": true
+        },
+        {
+          "anchor": [
+            0.0,
+            0.0
+          ],
+          "rule": "XOR",
+          "mean_phi_4": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_winning_phi": [
+            0.49269994,
+            0.4617207,
+            0.37120728,
+            0.20505099,
+            0.0
+          ],
+          "monotonic_phi_4": true,
+          "monotonic_winning_phi": true,
+          "zero_at_050": true,
+          "pass": true
+        },
+        {
+          "anchor": [
+            0.0,
+            0.0
+          ],
+          "rule": "MAJ",
+          "mean_phi_4": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_winning_phi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "monotonic_phi_4": true,
+          "monotonic_winning_phi": true,
+          "zero_at_050": true,
+          "pass": true
+        },
+        {
+          "anchor": [
+            1.0,
+            0.0
+          ],
+          "rule": "AND",
+          "mean_phi_4": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_winning_phi": [
+            0.48294449,
+            0.41785724,
+            0.27654943,
+            0.11892957,
+            0.0
+          ],
+          "monotonic_phi_4": true,
+          "monotonic_winning_phi": true,
+          "zero_at_050": true,
+          "pass": true
+        },
+        {
+          "anchor": [
+            1.0,
+            0.0
+          ],
+          "rule": "XOR",
+          "mean_phi_4": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_winning_phi": [
+            0.49269994,
+            0.4617207,
+            0.37120728,
+            0.20505099,
+            0.0
+          ],
+          "monotonic_phi_4": true,
+          "monotonic_winning_phi": true,
+          "zero_at_050": true,
+          "pass": true
+        },
+        {
+          "anchor": [
+            1.0,
+            0.0
+          ],
+          "rule": "MAJ",
+          "mean_phi_4": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_winning_phi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "monotonic_phi_4": true,
+          "monotonic_winning_phi": true,
+          "zero_at_050": true,
+          "pass": true
+        },
+        {
+          "anchor": [
+            1.0,
+            1.0
+          ],
+          "rule": "AND",
+          "mean_phi_4": [
+            0.23497755,
+            0.18209264,
+            0.09050434,
+            0.02423074,
+            0.0
+          ],
+          "mean_winning_phi": [
+            0.3929735,
+            0.32644623,
+            0.20059758,
+            0.08375268,
+            0.0
+          ],
+          "monotonic_phi_4": true,
+          "monotonic_winning_phi": true,
+          "zero_at_050": true,
+          "pass": true
+        },
+        {
+          "anchor": [
+            1.0,
+            1.0
+          ],
+          "rule": "XOR",
+          "mean_phi_4": [
+            0.12316242,
+            0.11511131,
+            0.08999908,
+            0.04330818,
+            0.0
+          ],
+          "mean_winning_phi": [
+            0.12316242,
+            0.11511131,
+            0.08999908,
+            0.04330818,
+            0.0
+          ],
+          "monotonic_phi_4": true,
+          "monotonic_winning_phi": true,
+          "zero_at_050": true,
+          "pass": true
+        },
+        {
+          "anchor": [
+            1.0,
+            1.0
+          ],
+          "rule": "MAJ",
+          "mean_phi_4": [
+            0.46995509,
+            0.36418527,
+            0.18100868,
+            0.04846148,
+            0.0
+          ],
+          "mean_winning_phi": [
+            0.95289958,
+            0.78204251,
+            0.43618567,
+            0.12064965,
+            0.0
+          ],
+          "monotonic_phi_4": true,
+          "monotonic_winning_phi": true,
+          "zero_at_050": true,
+          "pass": true
+        },
+        {
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "rule": "AND",
+          "mean_phi_4": [
+            0.01896984,
+            0.01578402,
+            0.00944621,
+            0.00346801,
+            0.0
+          ],
+          "mean_winning_phi": [
+            0.15979723,
+            0.14522742,
+            0.10092096,
+            0.04605858,
+            0.0
+          ],
+          "monotonic_phi_4": true,
+          "monotonic_winning_phi": true,
+          "zero_at_050": true,
+          "pass": true
+        },
+        {
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "rule": "XOR",
+          "mean_phi_4": [
+            0.0155544,
+            0.01338349,
+            0.0086237,
+            0.00341339,
+            0.0
+          ],
+          "mean_winning_phi": [
+            0.08750996,
+            0.08338421,
+            0.0590981,
+            0.02893821,
+            0.0
+          ],
+          "monotonic_phi_4": true,
+          "monotonic_winning_phi": true,
+          "zero_at_050": true,
+          "pass": true
+        },
+        {
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "rule": "MAJ",
+          "mean_phi_4": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_winning_phi": [
+            0.04178383,
+            0.03608146,
+            0.02387704,
+            0.01045893,
+            0.0
+          ],
+          "monotonic_phi_4": true,
+          "monotonic_winning_phi": true,
+          "zero_at_050": true,
+          "pass": true
+        }
+      ]
+    },
+    "H6": {
+      "verdict": "SUPPORTED",
+      "probes_reproduced": 8,
+      "probes_total": 10,
+      "sha256_unchanged": true
+    }
+  },
+  "deterministic_corners": {
+    "a=0.0_v=0.0_AND": {
+      "mean_phi_4": 0.0,
+      "mean_winning_phi": 1.0,
+      "reachable_states": 8,
+      "unreachable_states": 8,
+      "positive_states": 4,
+      "unique_winner_counts": {
+        "RI": 4
+      },
+      "node_inclusion_rate": {
+        "R": 1.0,
+        "I": 1.0,
+        "A": 0.0,
+        "D": 0.0
+      }
+    },
+    "a=0.0_v=0.0_XOR": {
+      "mean_phi_4": 0.0,
+      "mean_winning_phi": 1.0,
+      "reachable_states": 8,
+      "unreachable_states": 8,
+      "positive_states": 8,
+      "unique_winner_counts": {
+        "RI": 8
+      },
+      "node_inclusion_rate": {
+        "R": 1.0,
+        "I": 1.0,
+        "A": 0.0,
+        "D": 0.0
+      }
+    },
+    "a=0.0_v=0.0_MAJ": {
+      "mean_phi_4": 0.0,
+      "mean_winning_phi": 0.0,
+      "reachable_states": 16,
+      "unreachable_states": 0,
+      "positive_states": 0,
+      "unique_winner_counts": {},
+      "node_inclusion_rate": {
+        "R": 0.0,
+        "I": 0.0,
+        "A": 0.0,
+        "D": 0.0
+      }
+    },
+    "a=1.0_v=0.0_AND": {
+      "mean_phi_4": 0.0,
+      "mean_winning_phi": 0.6666666666666666,
+      "reachable_states": 6,
+      "unreachable_states": 10,
+      "positive_states": 2,
+      "unique_winner_counts": {
+        "AD": 2
+      },
+      "node_inclusion_rate": {
+        "R": 0.0,
+        "I": 0.0,
+        "A": 1.0,
+        "D": 1.0
+      }
+    },
+    "a=1.0_v=0.0_XOR": {
+      "mean_phi_4": 0.0,
+      "mean_winning_phi": 1.0,
+      "reachable_states": 8,
+      "unreachable_states": 8,
+      "positive_states": 8,
+      "unique_winner_counts": {
+        "AD": 8
+      },
+      "node_inclusion_rate": {
+        "R": 0.0,
+        "I": 0.0,
+        "A": 1.0,
+        "D": 1.0
+      }
+    },
+    "a=1.0_v=0.0_MAJ": {
+      "mean_phi_4": 0.0,
+      "mean_winning_phi": 0.0,
+      "reachable_states": 8,
+      "unreachable_states": 8,
+      "positive_states": 0,
+      "unique_winner_counts": {},
+      "node_inclusion_rate": {
+        "R": 0.0,
+        "I": 0.0,
+        "A": 0.0,
+        "D": 0.0
+      }
+    },
+    "a=0.0_v=1.0_AND": {
+      "mean_phi_4": 0.0,
+      "mean_winning_phi": 1.0,
+      "reachable_states": 8,
+      "unreachable_states": 8,
+      "positive_states": 4,
+      "unique_winner_counts": {
+        "RI": 4
+      },
+      "node_inclusion_rate": {
+        "R": 1.0,
+        "I": 1.0,
+        "A": 0.0,
+        "D": 0.0
+      }
+    },
+    "a=0.0_v=1.0_XOR": {
+      "mean_phi_4": 0.0,
+      "mean_winning_phi": 1.0,
+      "reachable_states": 8,
+      "unreachable_states": 8,
+      "positive_states": 8,
+      "unique_winner_counts": {
+        "RI": 8
+      },
+      "node_inclusion_rate": {
+        "R": 1.0,
+        "I": 1.0,
+        "A": 0.0,
+        "D": 0.0
+      }
+    },
+    "a=0.0_v=1.0_MAJ": {
+      "mean_phi_4": 0.0,
+      "mean_winning_phi": 0.0,
+      "reachable_states": 16,
+      "unreachable_states": 0,
+      "positive_states": 0,
+      "unique_winner_counts": {},
+      "node_inclusion_rate": {
+        "R": 0.0,
+        "I": 0.0,
+        "A": 0.0,
+        "D": 0.0
+      }
+    },
+    "a=1.0_v=1.0_AND": {
+      "mean_phi_4": 1.0,
+      "mean_winning_phi": 1.0,
+      "reachable_states": 4,
+      "unreachable_states": 12,
+      "positive_states": 1,
+      "unique_winner_counts": {
+        "RIAD": 1
+      },
+      "node_inclusion_rate": {
+        "R": 1.0,
+        "I": 1.0,
+        "A": 1.0,
+        "D": 1.0
+      }
+    },
+    "a=1.0_v=1.0_XOR": {
+      "mean_phi_4": 0.5,
+      "mean_winning_phi": 0.5,
+      "reachable_states": 4,
+      "unreachable_states": 12,
+      "positive_states": 4,
+      "unique_winner_counts": {
+        "RIAD": 4
+      },
+      "node_inclusion_rate": {
+        "R": 1.0,
+        "I": 1.0,
+        "A": 1.0,
+        "D": 1.0
+      }
+    },
+    "a=1.0_v=1.0_MAJ": {
+      "mean_phi_4": 1.0,
+      "mean_winning_phi": 2.0,
+      "reachable_states": 8,
+      "unreachable_states": 8,
+      "positive_states": 6,
+      "unique_winner_counts": {
+        "RIAD": 2
+      },
+      "node_inclusion_rate": {
+        "R": 0.6666666666666666,
+        "I": 0.6666666666666666,
+        "A": 0.6666666666666666,
+        "D": 0.6666666666666666
+      }
+    }
+  }
+}
