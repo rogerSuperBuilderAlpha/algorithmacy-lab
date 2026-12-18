@@ -1,0 +1,97 @@
+{
+  "pyphi_file": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/__init__.py",
+  "pyphi_precision": 13,
+  "graphillion_stub": true,
+  "findings": [],
+  "negative_phi_summary": {
+    "networks_with_neg_phi": 160,
+    "total_neg_phi_events": 3354,
+    "min_raw_phi": -4.307221207411705,
+    "wc_mirror_symmetry_breaks": 3,
+    "max_mirror_diff": 0.5462339001544466,
+    "examples": [
+      {
+        "gate": "AND",
+        "gamma": 0.3,
+        "state_a": [
+          1,
+          0,
+          0
+        ],
+        "phi_a": -0.25733224778222413,
+        "state_b": [
+          0,
+          0,
+          1
+        ],
+        "phi_b": -0.18857706793430126,
+        "abs_diff": 0.06875517984792287
+      },
+      {
+        "gate": "AND",
+        "gamma": 0.7,
+        "state_a": [
+          1,
+          1,
+          0
+        ],
+        "phi_a": -0.09274518673911895,
+        "state_b": [
+          0,
+          1,
+          1
+        ],
+        "phi_b": -0.6389790868935655,
+        "abs_diff": 0.5462339001544466
+      },
+      {
+        "gate": "AND",
+        "gamma": 0.9,
+        "state_a": [
+          1,
+          1,
+          0
+        ],
+        "phi_a": -0.4041809529391061,
+        "state_b": [
+          0,
+          1,
+          1
+        ],
+        "phi_b": -0.18585168650686887,
+        "abs_diff": 0.21832926643223724
+      }
+    ]
+  },
+  "general_partition_scheme_bug": {
+    "file_line": "pyphi/new_big_phi/__init__.py:352",
+    "system": "n=3 AND gamma=0.0 eps=0.0 state=(1,1,1)",
+    "phi_default": 2.0,
+    "phi_general": 0.0,
+    "silent_zero_confirmed": true
+  },
+  "maximal_complex_bugs": {
+    "file_line": "pyphi/new_big_phi/__init__.py:578-582",
+    "reducible_return_type": "NullPhiStructure",
+    "reducible_has_node_indices": false,
+    "tied_state_default_pick": [
+      "W",
+      "S",
+      "C"
+    ],
+    "tied_state_permuted_pick": [
+      "C",
+      "S",
+      "W"
+    ],
+    "tied_phi": 2.0
+  },
+  "precision_and_repr_checks": {
+    "delta_gamma": 1e-07,
+    "raw_float_diff": 1.9916794946617244e-07,
+    "pyphi_float_equal_at_1e7_step": false,
+    "null_phi_structure_repr_error": "AttributeError: 'NoneType' object has no attribute 'coerce_to_labels'",
+    "total_per_state_ties_in_sweep": 265,
+    "total_unreachable_events": 1186
+  }
+}
