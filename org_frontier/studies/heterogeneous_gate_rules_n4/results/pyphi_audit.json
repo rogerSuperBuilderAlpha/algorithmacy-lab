@@ -1,0 +1,110 @@
+{
+  "defects_reproduced": 7,
+  "total_probes": 9,
+  "defect_flags": {
+    "D1_negative_raw_sia_phi": true,
+    "D2_c2_relabeling_asymmetry": true,
+    "D3_infer_cm_false_edges": false,
+    "D4_cm_none_slowdown_or_drift": false,
+    "D5_ghost_edge_1e9": true,
+    "D6_maximal_complex_and_null_phi_structure": true,
+    "D7_conditionally_independent_sbn_or_false_neg": true,
+    "D8_state_unreachable_pickle_doubling": true,
+    "D9_symmetric_cut_matrices_asymmetry": true
+  },
+  "D1_negative_raw_sia_phi": {
+    "neg_raw_count": 2552,
+    "total_sia_calls": 18765,
+    "min_raw_phi": -3.229849039975371,
+    "min_raw_example": {
+      "rules": [
+        "AND",
+        "AND",
+        "AND",
+        "AND"
+      ],
+      "eps": 0.01,
+      "state": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "subset": [
+        "H",
+        "A",
+        "C",
+        "I"
+      ],
+      "raw_phi": -3.229849039975371
+    },
+    "location": "pyphi/new_big_phi/__init__.py:297"
+  },
+  "D2_c2_relabeling_asymmetry": {
+    "paired_calls": 1056,
+    "raw_asym_count": 125,
+    "max_raw_diff": 1.2416288808174423,
+    "clamped_asym_count": 0,
+    "max_clamped_diff": 0.0,
+    "location": "pyphi/new_big_phi/__init__.py:297"
+  },
+  "D3_infer_cm_false_edges": {
+    "tested_networks": 81,
+    "mutated_networks": 0,
+    "total_false_edges": 0,
+    "total_missing_edges": 0,
+    "location": "pyphi/tpm.py:478"
+  },
+  "D4_cm_none_slowdown_or_drift": {
+    "dt_cm_sec": 0.47713907100842334,
+    "dt_none_sec": 0.5248742269759532,
+    "slowdown_ratio": 1.100044533906315,
+    "max_phi_drift": 0.0,
+    "location": "pyphi/network.py:58"
+  },
+  "D5_ghost_edge_1e9": {
+    "ghost_false_edges": 1,
+    "slowdown_ratio": 0.9410718222607418,
+    "location": "pyphi/tpm.py:478"
+  },
+  "D6_maximal_complex_and_null_phi_structure": {
+    "mc_singletons": 102,
+    "mc_relabel_flips": 9,
+    "mc_null_attr_errors": 46,
+    "null_phi_structure_missing_subsystem": true,
+    "location_mc": "pyphi/new_big_phi/__init__.py:578",
+    "location_null": "pyphi/new_big_phi/__init__.py:519"
+  },
+  "D7_conditionally_independent": {
+    "sbs_false_negatives": 0,
+    "sbn_direct_result": "ValueError: operands could not be broadcast together with shapes (16,4) (2,2,2,2,4) ",
+    "location": "pyphi/tpm.py:329"
+  },
+  "D8_state_unreachable_pickle_doubling": {
+    "live_unreachable_states": 76,
+    "live_pickle_doubled": 76,
+    "direct_pickle_doubled": true,
+    "direct_len_before": 58,
+    "direct_len_after": 104,
+    "location": "pyphi/exceptions.py:13"
+  },
+  "D9_symmetric_cut_matrices_asymmetry": {
+    "total_matrices": 63,
+    "asymmetric_matrices": 32,
+    "location": "pyphi/partition.py:721"
+  },
+  "site_packages_integrity": {
+    "before": {
+      "pyphi_dir": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+      "py_file_count": 77,
+      "combined_sha256": "7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011"
+    },
+    "after": {
+      "pyphi_dir": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi",
+      "py_file_count": 77,
+      "combined_sha256": "7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011"
+    },
+    "unchanged": true
+  },
+  "graphillion_stub_disclosed": true
+}

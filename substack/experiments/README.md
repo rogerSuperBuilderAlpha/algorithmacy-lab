@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [One Majority Gate on the Algorithm Can Collapse an Organization—While Two Majority Gates at the Edge Can Beat All-XOR](2026-12-18-heterogeneous-gate-rules-n4.md) | [`org_frontier/studies/heterogeneous_gate_rules_n4/`](../../org_frontier/studies/heterogeneous_gate_rules_n4/) |
 | 2026-12-18 | [When the Metric Becomes the Target, Ground Truth Leaves the System](2026-12-18-adversarial-metric-gaming-n4.md) | [`org_frontier/studies/adversarial_metric_gaming_n4/`](../../org_frontier/studies/adversarial_metric_gaming_n4/) |
 | 2026-12-18 | [Half an executive bypass collapses 98% of whole-hierarchy integration](2026-12-18-asymmetric-veto-escalation-n4.md) | [`org_frontier/studies/asymmetric_veto_escalation_triad_n4/`](../../org_frontier/studies/asymmetric_veto_escalation_triad_n4/) |
 | 2026-12-18 | [When an Audit Log Expands — or Quietly Splits — Human–Algorithm Coordination](2026-12-18-delayed-audit-memory-n4.md) | [`org_frontier/studies/delayed_feedback_audit_memory_n4/`](../../org_frontier/studies/delayed_feedback_audit_memory_n4/) |
