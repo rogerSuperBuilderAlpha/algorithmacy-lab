@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9424,6 +9424,15 @@
     "python org_frontier/studies/adaptive_quota/run.py --quick"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "adversarial_channel_spoofing_n4",
+   "title": "adversarial channel spoofing n4",
+   "finding": "We studied targeted adversarial channel spoofing in an exact 4-node AI-mediated oversight loop with binary nodes `(H, A, S, O)` = Human overseer, AI executor, Adversarial spoofer, and World outcome. `A` acts directly on `O` (`O(t+1) = A(t)` with noise `eps`), while `H` steers the system exclusively through the human-to-AI command channel `H -> A`",
+   "path": "org_frontier/studies/adversarial_channel_spoofing_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
