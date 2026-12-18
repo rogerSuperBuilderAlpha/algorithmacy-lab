@@ -15117,6 +15117,15 @@
   },
   {
    "kind": "study",
+   "id": "reversible_vs_irreversible_gates_n4",
+   "title": "reversible vs irreversible gates n4",
+   "finding": "We compared a genuinely **bijective reversible** 4-bit gate map `F_rev` (Toffoli → CNOT → Fredkin → Toffoli on `(H, A, O, B)`) with **dissipative irreversible** rules (`AND`, `OR`, `MAJ`), interpolating with reversibility weight `rev` and coupling `c`",
+   "path": "org_frontier/studies/reversible_vs_irreversible_gates_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "revised_exclusive_set",
    "title": "A single three-group clause for overlapping union lists",
    "finding": "No new PyPhi runs: the published union lists and unique minimal feature sets of `exclusive_set_one_sided` (171 in-scope states, 8 of them overlapping) are the data. Hypotheses (`hypotheses.md`, commit `5724e0d4` on `study/revised-exclusive-set`, with a short README) were fixed before any run of `score.py` or `run.py`",
