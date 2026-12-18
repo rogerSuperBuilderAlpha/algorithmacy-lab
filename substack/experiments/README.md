@@ -545,6 +545,8 @@ every number in it.
 | 2026-11-28 | [Flip every yes and no, and PyPhi's default can change its answer: the reason is the order of ties](2026-11-28-flip-the-tie-order.md) | [`org_frontier/studies/flip_default_pick/`](../../org_frontier/studies/flip_default_pick/) |
 | 2026-11-28 | [The tie-order explanation holds for all 62 five-voter rules, not just the 24 we tried first](2026-11-28-the-other-thirty-eight.md) | [`org_frontier/studies/flip_default_rest/`](../../org_frontier/studies/flip_default_rest/) |
 
+| 2026-12-18 | [Relabeling Three Nodes Changes PyPhi 4.0's Headline Φ by 3.08 Bits — Inside Our Audit of `PhiStructure`, Distinctions, Relations, and Partitions](2026-12-18-pyphi-ces-relations-partitions-audit.md) | [`org_frontier/studies/pyphi_ces_relations_partitions_audit/`](../../org_frontier/studies/pyphi_ces_relations_partitions_audit/) |
+
 Posts live in `substack/experiments/`; each experiment's backlog of next runs is in its study's `BACKLOG.md`.
 
 The noisy-majorities post reached main in #913 (contrib copy in #911).
