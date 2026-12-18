@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9468,6 +9468,15 @@
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_dynamic_surge_pricing_transit_n4",
+   "title": "algorithmic dynamic surge pricing transit n4",
+   "finding": "Delegating transit pricing and routing to a dynamic algorithm (`p = 1.0`) without a municipal cap (`r = 0.0`) locks the causal core onto the **operator–algorithm dyad `{O, A}`** on **100% (16/16)** of positive-`Phi` states across all three governance rules (`AND`, `XOR`, `MAJ`), completely excluding both commuters (`C = 0.0%`) and the municipal regulator (`R = 0.0%`)",
+   "path": "org_frontier/studies/algorithmic_dynamic_surge_pricing_transit_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
