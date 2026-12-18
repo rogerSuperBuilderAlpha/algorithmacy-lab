@@ -9794,8 +9794,10 @@
    "title": "coarse graining causal emergence n4",
    "finding": "Across **180 unique networks** (45 micro $n = 4$ networks and 135 exact coarse-grained $n = 3$ macro networks; **15,599 exact `sia()` calls** — 11,759 primary + 3,840 C2 relabeling checks, completed in 87.26 s), exact IIT 4.0 coarse-graining of twin AI mediators $(A_1, A_2) \\mapsto A_{\\text{macro}}$ reveals a sharp split between **full-system causal emergence** and **winning-complex causal…",
    "path": "org_frontier/studies/coarse_graining_causal_emergence_n4",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python -m org_frontier.studies.coarse_graining_causal_emergence_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
