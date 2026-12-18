@@ -16360,6 +16360,24 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "gatekeeper-attention-bottleneck-n5-quick",
+      "cmd": "python -m org_frontier.studies.gatekeeper_attention_bottleneck_n5.study --quick --jobs 2",
+      "expect": [
+        "C1_decoupled_user: PASS (max_full_phi=0.000000)",
+        "C2_permutation: PASS (pos_checked=4, max_pos_diff=1.39e-17)",
+        "C3_starvation: PASS (max_full_phi=0.000000)",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: REFUTED",
+        "H4: REFUTED",
+        "H5: REFUTED",
+        "H6: SUPPORTED",
+        "QUICK OK"
+      ],
+      "timeout": 300,
+      "source": "org_frontier/studies/gatekeeper_attention_bottleneck_n5/FINDINGS.md"
     }
   ]
 }
