@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Centralizing three human peers through one algorithmic hub destroys integration](2026-12-18-ring-vs-hub-topology-n4.md) | [`org_frontier/studies/ring_vs_hub_algorithmic_topology_n4/`](../../org_frontier/studies/ring_vs_hub_algorithmic_topology_n4/) |
 | 2026-12-18 | [When Shadow Mode Stops Being Shadow Mode: Exact IIT 4.0 Results on Canary Rollouts and Regulatory Kill-Switches](2026-12-18-regulatory-sandbox-shadow-mode-n4.md) | [`org_frontier/studies/regulatory_sandbox_shadow_mode_n4/`](../../org_frontier/studies/regulatory_sandbox_shadow_mode_n4/) |
 | 2026-12-18 | [One Majority Gate on the Algorithm Can Collapse an Organization—While Two Majority Gates at the Edge Can Beat All-XOR](2026-12-18-heterogeneous-gate-rules-n4.md) | [`org_frontier/studies/heterogeneous_gate_rules_n4/`](../../org_frontier/studies/heterogeneous_gate_rules_n4/) |
 | 2026-12-18 | [When the Metric Becomes the Target, Ground Truth Leaves the System](2026-12-18-adversarial-metric-gaming-n4.md) | [`org_frontier/studies/adversarial_metric_gaming_n4/`](../../org_frontier/studies/adversarial_metric_gaming_n4/) |
