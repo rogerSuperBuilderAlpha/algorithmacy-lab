@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -15211,6 +15211,17 @@
    "path": "org_frontier/studies/step_from_tables",
    "reproduce": [
     "python org_frontier/studies/step_from_tables/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "stochastic_link_dropout_n4",
+   "title": "stochastic link dropout n4",
+   "finding": "Three headline discoveries emerge from intermittent link dropout in a strongly integrated 4-node oversight network (`H` human, `A` AI, `R` regulator, `O` outcome):",
+   "path": "org_frontier/studies/stochastic_link_dropout_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.stochastic_link_dropout_n4.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
