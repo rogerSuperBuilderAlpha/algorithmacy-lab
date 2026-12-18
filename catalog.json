@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 670,
+  "study": 802,
   "foundations": 10,
   "open": 15
  },
@@ -9438,12 +9438,34 @@
   },
   {
    "kind": "study",
+   "id": "adversarial_channel_spoofing_n4",
+   "title": "adversarial channel spoofing n4",
+   "finding": "We studied targeted adversarial channel spoofing in an exact 4-node AI-mediated oversight loop with binary nodes `(H, A, S, O)` = Human overseer, AI executor, Adversarial spoofer, and World outcome. `A` acts directly on `O` (`O(t+1) = A(t)` with noise `eps`), while `H` steers the system exclusively through the human-to-AI command channel `H -> A`",
+   "path": "org_frontier/studies/adversarial_channel_spoofing_n4",
+   "reproduce": [
+    "python org_frontier/studies/adversarial_channel_spoofing_n4/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "adversarial_gaming_goodhart_n4",
    "title": "adversarial gaming goodhart n4",
    "finding": "Each cell reports peak `Φ_4` over all 16 states for `WMPO`, `WMP`, `WPO`, and the percentage of positive-`Φ` states where `O` appears in `top_ties` (`O%`)",
    "path": "org_frontier/studies/adversarial_gaming_goodhart_n4",
    "reproduce": [
     "python org_frontier/studies/adversarial_gaming_goodhart_n4/study.py --mode quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "adversarial_metric_gaming_n4",
+   "title": "adversarial metric gaming n4",
+   "finding": "We tested Goodhart's Law (\"when a measure becomes a target, it ceases to be a good measure\") and direct auditor recalibration in an exact 4-node discrete-time Markov model with nodes `(U, P, A, T)` = Strategic Agent, Proxy Metric, Scoring Algorithm, and True Outcome",
+   "path": "org_frontier/studies/adversarial_metric_gaming_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.adversarial_metric_gaming_n4.study --quick --jobs 2"
    ],
    "runtime": "fast"
   },
@@ -9493,6 +9515,15 @@
   },
   {
    "kind": "study",
+   "id": "ai_tutor_student_teacher_curriculum_n4",
+   "title": "ai tutor student teacher curriculum n4",
+   "finding": "Main-grid tie states: 102 of 1,079 positive states",
+   "path": "org_frontier/studies/ai_tutor_student_teacher_curriculum_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "algo_transparency",
    "title": "Algorithmic transparency (#34)",
    "finding": "not channel transparency (#24). **Publish-unread** is theater: F stays",
@@ -9504,12 +9535,397 @@
   },
   {
    "kind": "study",
+   "id": "algorithmic_ad_auction_publisher_n4",
+   "title": "algorithmic ad auction publisher n4",
+   "finding": "At `(x_ad = 1.0, s_pat = 0.0)`:",
+   "path": "org_frontier/studies/algorithmic_ad_auction_publisher_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_air_traffic_flow_management_n4",
+   "title": "algorithmic air traffic flow management n4",
+   "finding": "As automation weight `a` rises from `0.0` to `1.0` without controller tactical veto (`v = 0.0`), human inclusion (`P` and `C`) drops monotonically to `0.0%` across all three rules while `mean Phi_4` stays identically `0.0` bits:",
+   "path": "org_frontier/studies/algorithmic_air_traffic_flow_management_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_air_traffic_flow_management_n4.study --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_bail_pretrial_judicial_n4",
+   "title": "algorithmic bail pretrial judicial n4",
+   "finding": "Hypotheses were pre-registered in `hypotheses.md` and pushed (commit `b88bfc1`) before any experiment ran",
+   "path": "org_frontier/studies/algorithmic_bail_pretrial_judicial_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_border_asylum_credibility_screening_n4",
+   "title": "algorithmic border asylum credibility screening n4",
+   "finding": "At `(a = 1.0, r = 0.0, eps = 0.05)`, the Officer–Screener dyad `{O, A}` uniquely wins **100.0%** of positive-`Phi` states across all three rules, expelling Applicant `P` and Appellate Board `B` to **0.0%** inclusion with `mean clamped Phi_4 = 0.000000` bits:",
+   "path": "org_frontier/studies/algorithmic_border_asylum_credibility_screening_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_child_welfare_screening_n4",
+   "title": "algorithmic child welfare screening n4",
+   "finding": "Handing intake screening fully to the risk-scoring algorithm (`a = 1.0`) with no override (`o = 0.0`) locks the winning causal core onto the **caseworker–algorithm dyad `{W, A}`** on **100% (16/16)** of positive-`Phi` states across all three rules (`AND`, `XOR`, `MAJ`). Both the family (`F = 0.0%`) and the court/supervisor (`J = 0.0%`) are excluded",
+   "path": "org_frontier/studies/algorithmic_child_welfare_screening_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_clinical_trial_patient_matching_n4",
+   "title": "algorithmic clinical trial patient matching n4",
+   "finding": "`7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011`. Zero PyPhi files were modified on disk",
+   "path": "org_frontier/studies/algorithmic_clinical_trial_patient_matching_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_clinical_trial_patient_matching_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_collusion_pricing_n4",
+   "title": "algorithmic collusion pricing n4",
+   "finding": "All six pre-registered hypotheses (**H1–H6: REFUTED**) were overturned by a single, unified structural mechanism—**spoke-capture and hub-dilution**—plus a **Critical PyPhi 4.0 upstream bug** caught by Control **C2**:",
+   "path": "org_frontier/studies/algorithmic_collusion_pricing_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_collusion_pricing_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_credit_scoring_feedback_n4",
+   "title": "algorithmic credit scoring feedback n4",
+   "finding": "Study: `org_frontier/studies/algorithmic_credit_scoring_feedback_n4/`. Pre-registration: `hypotheses.md` (pushed first, before any run)",
+   "path": "org_frontier/studies/algorithmic_credit_scoring_feedback_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_crop_precision_agriculture_n4",
+   "title": "algorithmic crop precision agriculture n4",
+   "finding": "1. **`PYPHI-AG-01` (`pyphi/new_big_phi/__init__.py:297`)**: `5,584` negative raw `sia.phi` calls across `108/150` cells (min `-3.408413` bits)",
+   "path": "org_frontier/studies/algorithmic_crop_precision_agriculture_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_crop_precision_agriculture_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_customs_border_screening_n4",
+   "title": "algorithmic customs border screening n4",
+   "finding": "We ran **102 systems** and **18,107 exact `pyphi.new_big_phi.sia` calls** (wall time `144.99 s`) modeling a 4-node customs border-screening architecture: Importer/Broker (`X`), Human Customs Officer (`O`), Automated Risk-Scoring Engine (`R`), and Post-Clearance Audit Authority (`A`). All three controls passed (`C1 PASS`, `C2 PASS`, `C3 PASS`)",
+   "path": "org_frontier/studies/algorithmic_customs_border_screening_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_customs_border_screening_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_cyber_soc_incident_response_n4",
+   "title": "algorithmic cyber soc incident response n4",
+   "finding": "When a security operations center delegates endpoint containment to an autonomous SOAR/EDR engine (`A`) without a human-in-the-loop veto, the engine and the CISO / Incident Commander (`C`) rapidly lock into a closed two-party loop `{A, C}`",
+   "path": "org_frontier/studies/algorithmic_cyber_soc_incident_response_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_cyber_soc_incident_response_n4.study --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_decentralized_energy_microgrid_n5",
+   "title": "algorithmic decentralized energy microgrid n5",
+   "finding": "Note: Unique 5-node winning complexes were `0.0%` across all 27 main cells—even at `(m = 0.0, b = 0.0)`, smaller feedback cores (e.g., `{P1, P2, M, S}` under `XOR`) out-integrate the full 5-node consortium",
+   "path": "org_frontier/studies/algorithmic_decentralized_energy_microgrid_n5",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_decentralized_energy_microgrid_n5.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_delegation_principal_agent_n4",
+   "title": "algorithmic delegation principal agent n4",
+   "finding": "Across Slice A ($d \\ge 0.50, m \\ge 0.50$, $\\varepsilon = 0.05$):",
+   "path": "org_frontier/studies/algorithmic_delegation_principal_agent_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_dynamic_surge_pricing_transit_n4",
+   "title": "algorithmic dynamic surge pricing transit n4",
+   "finding": "Delegating transit pricing and routing to a dynamic algorithm (`p = 1.0`) without a municipal cap (`r = 0.0`) locks the causal core onto the **operator–algorithm dyad `{O, A}`** on **100% (16/16)** of positive-`Phi` states across all three governance rules (`AND`, `XOR`, `MAJ`), completely excluding both commuters (`C = 0.0%`) and the municipal regulator (`R = 0.0%`)",
+   "path": "org_frontier/studies/algorithmic_dynamic_surge_pricing_transit_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_electric_grid_demand_response_n4",
+   "title": "algorithmic electric grid demand response n4",
+   "finding": "We tested how automated load-shedding ($a$) and prosumer/operator manual override ($o$) reshape the causal coordination boundary of a four-actor electric grid: Household Prosumer (`H`), Utility Grid Operator (`G`), Automated Load-Shedding AI (`A`), and Regional ISO/Regulator (`R`)",
+   "path": "org_frontier/studies/algorithmic_electric_grid_demand_response_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_electric_grid_demand_response_n4.study --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_emergency_911_dispatch_triage_n4",
+   "title": "algorithmic emergency 911 dispatch triage n4",
+   "finding": "Automating 911 voice and priority triage without a live responder field-override loop expels both the Caller (`C`) and the Human Dispatcher (`D`) from the system's causal core. At full automation and zero field override (`a = 1.0, o = 0.0, eps = 0.05`), the automated AI–Responder loop `{A, R}` uniquely wins the maximal complex in 16/16 states (`100.0%`) across all three rules (`AND`, `XOR`…",
+   "path": "org_frontier/studies/algorithmic_emergency_911_dispatch_triage_n4",
+   "reproduce": [
+    "python org_frontier/studies/algorithmic_emergency_911_dispatch_triage_n4/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_fisheries_quota_enforcement_n5",
+   "title": "algorithmic fisheries quota enforcement n5",
+   "finding": "1. **Half-strength Council override (`g = 0.5`) fails against full automation (`a = 1.0`):** Under `MAJ`, `{A, P}` still wins **32/32 (100.0%)** states at `(1.0, 0.5)`; under `AND`, `{A, P}` still wins **29/32 (90.6%)** states. Only under `XOR` does `g = 0.5` break the `{A, P}` lock-in",
+   "path": "org_frontier/studies/algorithmic_fisheries_quota_enforcement_n5",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_fisheries_quota_enforcement_n5.study --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "algorithmic_herding_feedback_n4",
    "title": "Algorithmic Herding vs. Personalization in a 4-Node Recommender System (`algorithmic_herding_feedback_n4`)",
    "finding": "We tested whether a 4-node recommender-mediated social system `{U1, U2, R, C}` (two users, a recommender `R`, and a shared popularity/trend feed `C`) exhibits a mixed-curation sweet spot between pure personalization (`p → 1, h → 0`) and extreme herding (`h → 1`), and whether exploration noise `ε ∈ {0.0, 0.05, 0.15, 0.30}` rescues or degrades whole-system integration",
    "path": "org_frontier/studies/algorithmic_herding_feedback_n4",
    "reproduce": [
     "python org_frontier/studies/algorithmic_herding_feedback_n4/study.py --quick --jobs 2 --no-write"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_hiring_ats_decoupling_n4",
+   "title": "algorithmic hiring ats decoupling n4",
+   "finding": "The 4-node hiring pipeline `(A, F, H, K)` **never** becomes the maximal complex: unique 4-node wins `u4 = 0` and `whole_win = 0` in all 75 main-grid cells, and `mean max(0, Phi_4)` peaks at only `0.0268` bits (`XOR`, `g = s = 0.5`). Coordination lives in 2- and 3-node complexes",
+   "path": "org_frontier/studies/algorithmic_hiring_ats_decoupling_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_insurance_risk_pooling_n4",
+   "title": "algorithmic insurance risk pooling n4",
+   "finding": "All experiments ran on unmodified pinned PyPhi `1.2.1.dev1470+gb78d0e342` (`PRECISION = 13`); SHA-256 over `site-packages/pyphi/*.py` was identical before and after the runs",
+   "path": "org_frontier/studies/algorithmic_insurance_risk_pooling_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_journal_peer_review_triage_n4",
+   "title": "algorithmic journal peer review triage n4",
+   "finding": "We modeled an academic journal's manuscript triage and peer-review loop as a 4-node binary dynamical network—Author (`U`), Handling Editor (`E`), Automated Desk-Reject / Integrity Screener (`A`), and Peer Referee (`R`)—and evaluated exact Integrated Information Theory (IIT 4.0) system integrated information (`pyphi.new_big_phi.sia()`) across **135 unique 4-node networks** (**22,574 exact `sia()`…",
+   "path": "org_frontier/studies/algorithmic_journal_peer_review_triage_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_journal_peer_review_triage_n4.study --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_maritime_port_customs_inspection_n4",
+   "title": "algorithmic maritime port customs inspection n4",
+   "finding": "We modeled a four-actor maritime port customs clearance and physical inspection system—Shipper/Broker (`B`), Customs Officer (`O`), Risk-Targeting Scanner AI (`A`), and Port Authority (`P`)—across **135 unique 4-node networks** (**22,972 exact `pyphi.new_big_phi.sia()` calls**, runtime **84.56 s** with `--jobs 2`)",
+   "path": "org_frontier/studies/algorithmic_maritime_port_customs_inspection_n4",
+   "reproduce": [
+    "python org_frontier/studies/algorithmic_maritime_port_customs_inspection_n4/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_maritime_port_dispatch_n4",
+   "title": "algorithmic maritime port dispatch n4",
+   "finding": "1. **Full TOS automation expels the dockworker crew without building a coherent automated triad.** At $(a=1, f=0)$, `C` drops to `0.0%` inclusion across every rule, yet `{V, T, D}` rarely integrates as a 3-node complex (`0%–14.3%`). Under `XOR`, the Vessel and Drayage Dispatcher `{V, D}` lock into a `16/16` dyad that leaves out *both* the crane crew and the TOS AI",
+   "path": "org_frontier/studies/algorithmic_maritime_port_dispatch_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_maritime_port_dispatch_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_mortgage_underwriting_appraisal_n4",
+   "title": "algorithmic mortgage underwriting appraisal n4",
+   "finding": "With zero manual underwriting exception authority (`m = 0.0`), human origination `{B, L}` holds `100.0%` (`16/16`) at `a = 0.0` and `a = 0.25`, then undergoes a sharp phase transition at `a = 0.50`: from `a = 0.50` through `a = 1.0`, the automated-GSE dyad `{A, G}` uniquely wins `16/16` (`100.0%`) across all three rules (`AND`, `XOR`, `MAJ`), driving both Homebuyer `B` and Loan Officer `L` to…",
+   "path": "org_frontier/studies/algorithmic_mortgage_underwriting_appraisal_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_mortgage_underwriting_appraisal_n4.study --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_music_royalty_streaming_n4",
+   "title": "algorithmic music royalty streaming n4",
+   "finding": "Under pro-rata clearinghouse payouts (`u = 0.0`), recording artist `R` is not merely expelled at `p = 1.0` (where `R` loses all outgoing edges analytically); `R` inclusion already drops to **`0.0%` at `p = 0.75`** across all three rules:",
+   "path": "org_frontier/studies/algorithmic_music_royalty_streaming_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_music_royalty_streaming_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_organ_transplant_allocation_n4",
+   "title": "algorithmic organ transplant allocation n4",
+   "finding": "`7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011`. Zero PyPhi files were modified on disk",
+   "path": "org_frontier/studies/algorithmic_organ_transplant_allocation_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_organ_transplant_allocation_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_precision_agriculture_irrigation_n4",
+   "title": "algorithmic precision agriculture irrigation n4",
+   "finding": "We modeled a four-node precision agriculture coordination system — Farmer (`F`), Agronomist (`G`), Autonomous Sensor/Irrigation AI (`A`), and Water Cooperative (`W`) — using exact Integrated Information Theory (IIT 4.0) `pyphi.new_big_phi.sia()` across **90 unique sweep networks** (**100** including controls) and **15,088 exact sweep `sia()` calls** (**16,848** total)",
+   "path": "org_frontier/studies/algorithmic_precision_agriculture_irrigation_n4",
+   "reproduce": [
+    "python org_frontier/studies/algorithmic_precision_agriculture_irrigation_n4/run.py --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_price_collusion_duopoly_n4",
+   "title": "algorithmic price collusion duopoly n4",
+   "finding": "All three controls (**C1, C2, C3**) passed. Of the six pre-registered hypotheses, **H5** and **H6** were **SUPPORTED**; **H1, H2, H3, H4** were **REFUTED** (informatively)",
+   "path": "org_frontier/studies/algorithmic_price_collusion_duopoly_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_recourse_contestability_n4",
+   "title": "algorithmic recourse contestability n4",
+   "finding": "`H1 R, H2 S, H3 R, H4 R, H5 R, H6 S`",
+   "path": "org_frontier/studies/algorithmic_recourse_contestability_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_recourse_contestability_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_social_content_moderation_appeals_n4",
+   "title": "algorithmic social content moderation appeals n4",
+   "finding": "When automated takedowns replace community moderation without oversight reversal (`a = 1.0, r = 0.0`), the automated classifier and oversight board (`{A, B}`) lock into a closed two-actor complex in `100.0%` (`16/16`) of states across `AND`, `XOR`, and `MAJ`, expelling both the Creator (`C = 0.0%`) and the Human Moderator (`M = 0.0%`)",
+   "path": "org_frontier/studies/algorithmic_social_content_moderation_appeals_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_social_content_moderation_appeals_n4.study --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_sovereign_debt_credit_rating_n4",
+   "title": "algorithmic sovereign debt credit rating n4",
+   "finding": "We modeled sovereign debt credit rating and bond market coordination as a 4-node system: Finance Ministry `M`, Rating Analyst `N`, Quantitative Risk Model `A`, and Institutional Bond Investor `I`. Across **135 unique 4-node networks** and **22,111 exact `sia()` sweep evaluations** (plus 3,344 control evaluations; full runtime **108.95 s**):",
+   "path": "org_frontier/studies/algorithmic_sovereign_debt_credit_rating_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_sovereign_debt_credit_rating_n4.run --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_supply_chain_inventory_bullwhip_n4",
+   "title": "algorithmic supply chain inventory bullwhip n4",
+   "finding": "We tested how an automated demand-forecasting and auto-replenishment AI (`A`) reshapes causal coordination among an Upstream Supplier (`S`), Regional Distributor (`D`), and Retail Buyer (`B`) across 5×5 combinations of auto-replenishment autonomy $a \\in \\{0, 0.25, 0.50, 0.75, 1\\}$ and manual distributor buffer override $m \\in \\{0, 0.25, 0.50, 0.75, 1\\}$ under three decision rules (`AND`, `XOR`…",
+   "path": "org_frontier/studies/algorithmic_supply_chain_inventory_bullwhip_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_tax_audit_selection_n4",
+   "title": "algorithmic tax audit selection n4",
+   "finding": "At `(a = 1.0, r = 0.0, eps = 0.05)`, the Auditor–Engine dyad `{E, A}` uniquely wins **100.0%** of positive-`Phi` states across all three rules, expelling Taxpayer `T` and Appeals Officer `O` to **0.0%** inclusion with `mean clamped Phi_4 = 0.000000` bits:",
+   "path": "org_frontier/studies/algorithmic_tax_audit_selection_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_tax_audit_selection_n4.run --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_university_admissions_holistic_n4",
+   "title": "algorithmic university admissions holistic n4",
+   "finding": "1. **Automated screening lock-in expels both Applicant and Faculty Committee:** Once automated filtering reaches `a >= 0.75` without holistic pull-up (`h = 0.0`), Admissions Officer `O` and Automated Scorer `A` form a self-reinforcing dyad `{O, A}` (`100.00%` unique wins, `mean max Phi = 1.671429` bits at `a = 1.0, eps = 0.05`), completely expelling Applicant `S` and Faculty Committee `F`…",
+   "path": "org_frontier/studies/algorithmic_university_admissions_holistic_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_university_admissions_holistic_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_water_basin_allocation_n5",
+   "title": "algorithmic water basin allocation n5",
+   "finding": "1. **Why H2 was refuted (Steward-vs-User Split):** Under full algorithmic allocation + full compact/steward veto `(1.0, 1.0)`, the Environmental Trust `E` is robustly pulled back into the winning complex across every rule (`66.7%`–`100.0%`) because `E` directly gates both `A` and `B`",
+   "path": "org_frontier/studies/algorithmic_water_basin_allocation_n5",
+   "reproduce": [
+    "python org_frontier/studies/algorithmic_water_basin_allocation_n5/run.py --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_welfare_benefits_eligibility_n4",
+   "title": "algorithmic welfare benefits eligibility n4",
+   "finding": "The central institutional finding is the contrast between **H1/H2** and **H3**:",
+   "path": "org_frontier/studies/algorithmic_welfare_benefits_eligibility_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_welfare_benefits_eligibility_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_wildfire_evacuation_routing_n4",
+   "title": "algorithmic wildfire evacuation routing n4",
+   "finding": "At `eps = 0.0`, PyPhi's reachability validator excludes unreachable states (4–16 reachable states per corner):",
+   "path": "org_frontier/studies/algorithmic_wildfire_evacuation_routing_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_wildfire_evacuation_routing_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_zoning_housing_appraisal_n4",
+   "title": "algorithmic zoning housing appraisal n4",
+   "finding": "At `eps = 0.0`, `(1.0, 0.0)` still yields `100%` `{A, M}` capture across all three rules (8/8 positive states). At `(1.0, 1.0)`, `XOR` achieves `100%` unique 4-node wins (`mean Φ_4 = 0.500000`), `MAJ` achieves `100%` unique 4-node wins on its 2 positive states (`mean Φ_4 = 0.125000`), and `AND` collapses to a 7-way tie on its single positive state (`mean Φ_4 = 0.125000`)",
+   "path": "org_frontier/studies/algorithmic_zoning_housing_appraisal_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_zoning_housing_appraisal_n4.study --quick"
    ],
    "runtime": "fast"
   },
@@ -9766,10 +10182,30 @@
   },
   {
    "kind": "study",
+   "id": "asymmetric_veto_escalation_triad_n4",
+   "title": "asymmetric veto escalation triad n4",
+   "finding": "Unlike the standard `(a, o)` lock-in template, this study models an asymmetric 2-stage escalation hierarchy with an executive bypass channel across four distinct organizational roles `(P, M, A, E)`:",
+   "path": "org_frontier/studies/asymmetric_veto_escalation_triad_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.asymmetric_veto_escalation_triad_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "autonomous_vehicle_traffic_coordination_n4",
    "title": "autonomous vehicle traffic coordination n4",
    "finding": "Reproduce: `PYPHI_WELCOME_OFF=1 python -m org_frontier.studies.autonomous_vehicle_traffic_coordination_n4.run_study --jobs 2` (full) or add `--quick` (CI; main grid restricted to the 12 corner cells `a, m in {0.0, 1.0}`, noise sweep at `(0.5, 0.5)` only, C2 on 3 networks, AV-03 skipped in the audit; H2 and H4 are reported `N`)",
    "path": "org_frontier/studies/autonomous_vehicle_traffic_coordination_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "bipartite_two_sided_platform_n4",
+   "title": "bipartite two sided platform n4",
+   "finding": "Mean clamped `Phi_max` over all 16 states:",
+   "path": "org_frontier/studies/bipartite_two_sided_platform_n4",
    "reproduce": [],
    "runtime": "unregistered"
   },
@@ -9792,6 +10228,17 @@
    "path": "org_frontier/studies/carbon_market_mrv_verification_n4",
    "reproduce": [],
    "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "causal_bottleneck_hourglass_n4",
+   "title": "causal bottleneck hourglass n4",
+   "finding": "We tested whether funneling two human inputs (`H1, H2`) through a single algorithmic choke-point (`A`) to an institutional outcome (`O`) with feedback `O -> {H1, H2}` suppresses whole-system integration, and how adding direct human-to-outcome bypass channels (`b in {0.0, 0.25, 0.5, 0.75, 1.0}`) reshapes both whole-system `Phi_4` and complex membership across `{AND, XOR, MAJ}`",
+   "path": "org_frontier/studies/causal_bottleneck_hourglass_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.causal_bottleneck_hourglass_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
@@ -9894,6 +10341,24 @@
   },
   {
    "kind": "study",
+   "id": "central_bank_cbdc_programmable_money_n4",
+   "title": "central bank cbdc programmable money n4",
+   "finding": "Study: `org_frontier/studies/central_bank_cbdc_programmable_money_n4/`. Pre-registration: `hypotheses.md` (Commit 1 on `study/dec18-cbdc-programmable-n4`, pushed before any run)",
+   "path": "org_frontier/studies/central_bank_cbdc_programmable_money_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "clinical_ai_diagnostic_triad_n4",
+   "title": "clinical ai diagnostic triad n4",
+   "finding": "All three explicit controls (**C1, C2, C3**) passed. Across the six pre-registered hypotheses, four were **SUPPORTED** (**H1, H3, H5, H6**) and two were **REFUTED** (**H2, H4**):",
+   "path": "org_frontier/studies/clinical_ai_diagnostic_triad_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "coalition_exit_voice_loyalty",
    "title": "coalition_exit_voice_loyalty",
    "finding": "Across the 125-cell symmetric outside-option grid, **64/125 cells** have at least one positive-$\\Phi$ subset state (all 64 require $v > 0$, $e < 1$, and $l < 1$). The full 4-node system `WCPV` never achieves positive $\\Phi$ (**0/164 cells**), because the deterministic grievance detector `V` ($V_{t+1} = \\mathbb{I}[\\neg(W_t = C_t = P_t)]$) has no self-loop and cuts cleanly from `{W, C, P}` at zero…",
@@ -9902,6 +10367,46 @@
     "python -m org_frontier.studies.coalition_exit_voice_loyalty.study --quick --jobs 2"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "coalition_sabotage_free_riding_n4",
+   "title": "coalition sabotage free riding n4",
+   "finding": "Does an active saboteur stay bound inside a mediated collective while a free-rider drops out? **It depends sharply on the collective's aggregation rule.**",
+   "path": "org_frontier/studies/coalition_sabotage_free_riding_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.coalition_sabotage_free_riding_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "coarse_graining_causal_emergence_n4",
+   "title": "coarse graining causal emergence n4",
+   "finding": "Across **180 unique networks** (45 micro $n = 4$ networks and 135 exact coarse-grained $n = 3$ macro networks; **15,599 exact `sia()` calls** — 11,759 primary + 3,840 C2 relabeling checks, completed in 87.26 s), exact IIT 4.0 coarse-graining of twin AI mediators $(A_1, A_2) \\mapsto A_{\\text{macro}}$ reveals a sharp split between **full-system causal emergence** and **winning-complex causal…",
+   "path": "org_frontier/studies/coarse_graining_causal_emergence_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.coarse_graining_causal_emergence_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "collective_bargaining_union_triad_n5",
+   "title": "collective bargaining union triad n5",
+   "finding": "1. **Solidarity without a bargaining table isolates workers (`H1` supported):** In `Worker_Solidarity_Only`, `WHOLE_5` wins exclusion on only **1.04%** of positive states; worker-union coalitions win **10.84%**, while the platform-customer dyad `{P, C}` captures **55.20%** of positive states (up from **20.83%** in `Atomized`, and reaching **90.63%** under `XOR`)",
+   "path": "org_frontier/studies/collective_bargaining_union_triad_n5",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "collective_quorum_veto_threshold_n5",
+   "title": "collective quorum veto threshold n5",
+   "finding": "When three human stakeholders \\((H_1, H_2, H_3)\\) share governance over a binding institutional outcome \\(O\\) with an algorithmic proposer \\(A\\) in a 5-node star \\((H_1, H_2, H_3, A, O)\\):",
+   "path": "org_frontier/studies/collective_quorum_veto_threshold_n5",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
@@ -10096,6 +10601,17 @@
    "path": "org_frontier/studies/constructs_n_gt3",
    "reproduce": [
     "python org_frontier/studies/constructs_n_gt3/analyze_constructs.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "content_moderation_appeals_triad_n4",
+   "title": "content moderation appeals triad n4",
+   "finding": "We mapped exact IIT-4.0 integrated information across all 16 states and all 11 non-trivial subsets (`|S| ≥ 2`) of a 4-node moderation system `(Creator C, Classifier M, Audience A, Policy/Escalation Board R)` over classifier asymmetry `asym ∈ {-0.4, -0.2, 0.0, +0.2, +0.4}` × adversarial evasion `e ∈ {0.0, 0.25, 0.5, 0.75, 1.0}` × escalation rules `AND`, `XOR`, `MAJ`",
+   "path": "org_frontier/studies/content_moderation_appeals_triad_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.content_moderation_appeals_triad_n4.study --quick"
    ],
    "runtime": "fast"
   },
@@ -10365,6 +10881,17 @@
   },
   {
    "kind": "study",
+   "id": "dao_token_vs_quadratic_governance_n4",
+   "title": "dao token vs quadratic governance n4",
+   "finding": "Main-grid tie states (exact ties among maximal complexes): 18 of 1,151 positive states",
+   "path": "org_frontier/studies/dao_token_vs_quadratic_governance_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.dao_token_vs_quadratic_governance_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "data_commons_cooperative_governance_n4",
    "title": "data commons cooperative governance n4",
    "finding": "The experiment uncovered a striking **Platform–Trust Regulatory Capture Paradox**: giving a Collective Data Trust `T` direct, full-strength revocation/veto authority (`v = 1.0`) over Platform `P` does **not** unite the 4-node cooperative `{A, B, P, T}`. Instead, it closes a tight two-node feedback loop between Platform and Steward (`P <-> T`)",
@@ -10418,6 +10945,17 @@
   },
   {
    "kind": "study",
+   "id": "delegated_proxy_chain_n5",
+   "title": "delegated proxy chain n5",
+   "finding": "1. **Closing the 5-hop audit loop integrates the full chain only under sensitive (XOR) coordination:** With `bp = 0.0`, adding bottom-up audit feedback `O → P` (`fb = 0.5` or `1.0`) makes `{P, M, A1, A2, O}` the sole winning complex whenever `Φ > 0`. Under `XOR`, `16/32` states integrate cleanly (`0.450503` bits at `fb = 1.0`)",
+   "path": "org_frontier/studies/delegated_proxy_chain_n5",
+   "reproduce": [
+    "python -m org_frontier.studies.delegated_proxy_chain_n5.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "derangement_33_phi14",
    "title": "Derangement 3+3 Φ=14 law at n=6",
    "finding": "iff cycle type 3+3**. Dense sample: 6/40 of the 3+3 class all give full-core",
@@ -10435,6 +10973,17 @@
    "path": "org_frontier/studies/dircut_exact_screen_n6",
    "reproduce": [
     "python -m org_frontier.studies.dircut_exact_screen_n6.study"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "dircut_screen_stochastic_n5_n6",
+   "title": "Stochastic Directional-Cut Screen & Partition Pre-Ordering (n = 4, 5, 6)",
+   "finding": "Across 210 stochastic forms and **4,243** exact state evaluations (`S4`: 120 forms / 1,872 reachable states; `S5`: 60 forms / 1,891 reachable states; `S6`: 30 forms / 480 stratified states):",
+   "path": "org_frontier/studies/dircut_screen_stochastic_n5_n6",
+   "reproduce": [
+    "python org_frontier/studies/dircut_screen_stochastic_n5_n6/study.py --quick"
    ],
    "runtime": "fast"
   },
@@ -11659,6 +12208,15 @@
   },
   {
    "kind": "study",
+   "id": "feedforward_vs_recurrent_loop_n4",
+   "title": "feedforward vs recurrent loop n4",
+   "finding": "We placed an Input Sensor `I`, an Algorithm `A`, a Human Reviewer `H`, and an Outcome `O` in a 4-stage feedforward pipeline `I → A → H → O` (with skip-forward links `I → H` and `A → O`), and swept a **global closing feedback edge `O → I`** (`fb`) against a **local internal feedback edge `H → A`** (`sc`)",
+   "path": "org_frontier/studies/feedforward_vs_recurrent_loop_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "fielded_w_landmark",
    "title": "Fielded W × Φ landmark (agenda V4 #6)",
    "finding": "still predicts HUB / RING4 / POOL (acc=1.000), but a **fielded rater-",
@@ -12241,12 +12799,56 @@
   },
   {
    "kind": "study",
+   "id": "heterogeneous_gate_rules_n4",
+   "title": "heterogeneous gate rules n4",
+   "finding": "Across all `81` heterogeneous rule tuples at `eps = 0.05`, the highest mean 4-node integrated information is **not** homogeneous `XOR^4`:",
+   "path": "org_frontier/studies/heterogeneous_gate_rules_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.heterogeneous_gate_rules_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "heterogeneous_rule_mismatch_n4",
+   "title": "heterogeneous rule mismatch n4",
+   "finding": "We tested whether **mechanism-rule mismatch** between human nodes `{H1, H2}` and algorithmic/outcome nodes `{A, O}` fragments whole-system integration in an `n = 4` recurrent ring-plus-chords network (`d_in = (2, 3, 3, 2)`, `d_out = (2, 2, 3, 3)`, no self-loops, `10` directed edges)",
+   "path": "org_frontier/studies/heterogeneous_rule_mismatch_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.heterogeneous_rule_mismatch_n4.study --quick"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "hierarchical_federation_n5",
    "title": "hierarchical federation n5",
    "finding": "We tested how four canonical 5-node two-tier organizational architectures—**`Tree`** (`A1 <-> L1 <-> P <-> L2 <-> A2`), **`Bridged-Managers`** (`Tree + L1 <-> L2`), **`Bridged-Workers`** (`Tree + A1 <-> A2`), and **`Ring-with-Hub`** (`Tree + L1 <-> L2 + A1 <-> A2`)—integrate under exact IIT 4.0 across four coordination rules (`COPY_MAJ`, `AND`, `XOR`, `NOISY_OR`), three cross-tier coupling…",
    "path": "org_frontier/studies/hierarchical_federation_n5",
    "reproduce": [
     "python -m org_frontier.studies.hierarchical_federation_n5.study --quick --jobs 2 --no-write"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "hierarchical_two_tier_governance_n5",
+   "title": "hierarchical two tier governance n5",
+   "finding": "The four refutations (`H1–H4`) expose a striking structural phenomenon specific to the 3-layer `n = 5` hierarchy:",
+   "path": "org_frontier/studies/hierarchical_two_tier_governance_n5",
+   "reproduce": [
+    "python -m org_frontier.studies.hierarchical_two_tier_governance_n5.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "hierarchical_two_tier_org_n5",
+   "title": "hierarchical two tier org n5",
+   "finding": "We ran an exact `n = 5` Integrated Information Theory (IIT 4.0) study of a two-tier hierarchical organization `(E, M_H, M_A, W1, W2)` — top executive `E`, middle-tier human manager `M_H` and algorithmic manager `M_A`, and frontline workers `W1, W2` — sweeping vertical command/feedback coupling `v in {0.0, 0.5, 1.0}`, horizontal cross-tier peer coordination `h in {0.0, 0.5, 1.0}`, logic rules…",
+   "path": "org_frontier/studies/hierarchical_two_tier_org_n5",
+   "reproduce": [
+    "python org_frontier/studies/hierarchical_two_tier_org_n5/study.py --quick"
    ],
    "runtime": "fast"
   },
@@ -12415,6 +13017,17 @@
   },
   {
    "kind": "study",
+   "id": "hub_star_vs_ring_homotopy_n4",
+   "title": "hub star vs ring homotopy n4",
+   "finding": "Notice an additional non-monotonicity: at `alpha = 0.50`, `Phi_4` actually peaks at `c = 0.75` (`0.037876`) and dips slightly at `c = 1.00` (`0.034530`), whereas both pure endpoints grow smoothly with coupling `c`",
+   "path": "org_frontier/studies/hub_star_vs_ring_homotopy_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.hub_star_vs_ring_homotopy_n4.run --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "human_coalition_vs_ai_ensemble_n5",
    "title": "human coalition vs ai ensemble n5",
    "finding": "Full structured output is in `results/pyphi_audit.json`:",
@@ -12439,6 +13052,15 @@
    "title": "IIT 3.0 versus IIT 4.0 across all 4,096 three-node wiring forms",
    "finding": "Across all 4,096 deterministic three-node Boolean wiring forms (112 symmetry orbits under `S_3 × Z_2^3`), IIT 3.0 and IIT 4.0 agree on the whole-system triadic/dyadic verdict on **3,808 of 4,096 forms (92.97%)**",
    "path": "org_frontier/studies/iit3_vs_iit4_4096",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "iit3_vs_iit4_stochastic_mc",
+   "title": "IIT 3.0 vs IIT 4.0 Major-Complex & Non-Binding Disagreements Under Execution Noise",
+   "finding": "Follow-up to `org_frontier/studies/iit3_vs_iit4_4096` (PR #1571). Pre-registered hypotheses were locked in `hypotheses.md` (commit `a7750227`) before any study script was written or executed",
+   "path": "org_frontier/studies/iit3_vs_iit4_stochastic_mc",
    "reproduce": [],
    "runtime": "unregistered"
   },
@@ -13529,6 +14151,17 @@
   },
   {
    "kind": "study",
+   "id": "multi_agent_competing_algorithms_n4",
+   "title": "multi agent competing algorithms n4",
+   "finding": "We modeled **dual-algorithmic contention** as a 4-node binary Markov system `(H, A1, A2, E)`—a Human Principal `H`, two symmetrically competing algorithms `A1` and `A2` coupled directly with weight `c ∈ {0.0, 0.25, 0.50, 0.75, 1.0}`, and a Shared Environment/Outcome `E`—where `H` exercises passive, nominal, or full tie-break authority `h ∈ {0.0, 0.50, 1.0}` under `rule ∈ {AND, XOR, MAJ}`",
+   "path": "org_frontier/studies/multi_agent_competing_algorithms_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.multi_agent_competing_algorithms_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "multi_agent_llm_tool_orchestrator_n4",
    "title": "multi agent llm tool orchestrator n4",
    "finding": "When human approval gating and direct environment intervention are both turned off (`g = 0, m = 0`), Human `H` has zero outgoing causal edges and becomes a strictly passive observer of `O`. Across all 3 tool-execution rules, `H` is excluded from every multi-node maximal complex (`0/48` states) and `Φ_4 = 0.000000`",
@@ -13876,6 +14509,17 @@
    "path": "org_frontier/studies/o03_construct_boundary",
    "reproduce": [],
    "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "o03_n4_nondirective_boundary",
+   "title": "O03 n=4 construct boundary: algorithmacy vs. directive management at n = 4",
+   "finding": "A pre-registered exact IIT-4.0 follow-up to Wave 1 (`org_frontier/studies/o03_construct_boundary/`, PR #1569),",
+   "path": "org_frontier/studies/o03_n4_nondirective_boundary",
+   "reproduce": [
+    "python -m org_frontier.studies.o03_n4_nondirective_boundary.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
@@ -14798,12 +15442,114 @@
   },
   {
    "kind": "study",
+   "id": "psi_phiid_vs_phi_n4_boundary",
+   "title": "Rosas Ψ, Exact CCS-ΦID, and Directional-Cut TV vs. Exact IIT-4.0 Φ (`n = 3, 4`)",
+   "finding": "1. **Directional-cut TV dominates both information-theoretic emergence families (`H1`, `H2` supported).** Across all 234 `n = 3, 4` systems (`185` irreducible, `85` full-core, `39` strongly-connected dyads), the zero-PyPhi feature `max_state_min_dircut_tv` achieves **AUC `0.9580`** and **Spearman `ρ = +0.7539`** for predicting exact IIT-4.0 irreducibility (`Φ > 0`), with **0 / 185 (0.0%) false…",
+   "path": "org_frontier/studies/psi_phiid_vs_phi_n4_boundary",
+   "reproduce": [
+    "python -m org_frontier.studies.psi_phiid_vs_phi_n4_boundary.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "pyphi_4_0_invariant_audit",
    "title": "PyPhi 4.0 (`b78d0e342`) Invariant, Correctness, and Performance Audit",
    "finding": "Inside `if partitions is None:`, line 352 checks `if partitions == \"GENERAL\":` instead of `if partition_scheme == \"GENERAL\":`. That branch can never execute. As a result, `is_disconnecting_partition` is never passed to `system_partitions()`, leaking **17** non-disconnecting partitions on a 3-node clique, **1,605** on a 4-node clique, **565,080** on a 5-node clique (OEIS A003030), and **4,096** on…",
    "path": "org_frontier/studies/pyphi_4_0_invariant_audit",
    "reproduce": [
     "python org_frontier/studies/pyphi_4_0_invariant_audit/study.py --quick --jobs 2 --no-write"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi_ces_relations_partitions_audit",
+   "title": "pyphi ces relations partitions audit",
+   "finding": "Top `cProfile` hotspots on `n4_K4_XOR_e0.05` (`2.092 s` under profiler): `pyphi/parallel/__init__.py:431` (`MapReduce.run`, **1,718 calls**, `2.065 s`), `_map_sequential` (`6,777 calls`), and `shortcircuit` (`8,081 calls`) — confirming that `compute.ces()`'s sequential `MapReduce` dispatch overhead dominates `n = 4` `phi_structure()` while `AnalyticalRelations` takes `< 0.2%` of wall time",
+   "path": "org_frontier/studies/pyphi_ces_relations_partitions_audit",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi_graph_partition_subsystems_audit",
+   "title": "pyphi graph partition subsystems audit",
+   "finding": "We audited six hitherto-unaudited core PyPhi 4.0 modules—`pyphi/partition.py`, `pyphi/subsystem.py`, `pyphi/connectivity.py`, `pyphi/labels.py`, `pyphi/registry.py`, and `pyphi/direction.py` (plus `pyphi/validate.py` where `NodeLabels` delegates)—running **128 targeted probes** and **36 exact IIT 4.0 `sia()` calls** (1.334 s full run; 1.705 s `--quick`)",
+   "path": "org_frontier/studies/pyphi_graph_partition_subsystems_audit",
+   "reproduce": [
+    "python -m org_frontier.studies.pyphi_graph_partition_subsystems_audit.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi_macro_coarse_graining_audit",
+   "title": "pyphi macro coarse graining audit",
+   "finding": "Testing all 5 high-level `pyphi.macro` entry points on canonical `n = 3` and `n = 4` networks reproduced **4/5 failures**:",
+   "path": "org_frontier/studies/pyphi_macro_coarse_graining_audit",
+   "reproduce": [
+    "python -m org_frontier.studies.pyphi_macro_coarse_graining_audit.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi_parallel_cache_config_audit",
+   "title": "pyphi parallel cache config audit",
+   "finding": "PyPhi 4.0 Parallel, Cache, Config, JSON, Validation, and Actual-Causation Audit",
+   "path": "org_frontier/studies/pyphi_parallel_cache_config_audit",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi_state_space_cache_benchmark",
+   "title": "pyphi state space cache benchmark",
+   "finding": "We profiled and benchmarked PyPhi 4.0 (`b78d0e342`) across **6 real organizational TPM regimes** (`deterministic`, `near_deterministic` `ε = 1e-4`, `stochastic_logistic`, `sparse_modular`, `near_identity_sticky` `λ = 0.95`, and `symmetric_tied`) for `n = 3, 4, 5` (231 instrumented `sia()` calls, 573 `PRECISION` sweep evaluations, 203 TV pre-ordering comparisons, 38 `apply_cut`-hoisting…",
+   "path": "org_frontier/studies/pyphi_state_space_cache_benchmark",
+   "reproduce": [
+    "python org_frontier/studies/pyphi_state_space_cache_benchmark/run_benchmark.py --mode quick --no-write"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi_tie_breaking_canonical_fix",
+   "title": "pyphi tie breaking canonical fix",
+   "finding": "We predicted that disabling short-circuiting (`shortcircuit_func=None`) would eliminate 100% of negative-`Φ` permutation failures at high CPU cost. The CPU penalty was even steeper than predicted (**12.27×** at `n = 4`, **29.05×** at `n = 5`), **and B2 still failed on 3 / 211 (1.42%) negative-`Φ` states**:",
+   "path": "org_frontier/studies/pyphi_tie_breaking_canonical_fix",
+   "reproduce": [
+    "python -m org_frontier.studies.pyphi_tie_breaking_canonical_fix.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi_tpm_repertoire_cut_math_audit",
+   "title": "pyphi tpm repertoire cut math audit",
+   "finding": "1. **`PYPHI-MATH-01` [High] (`pyphi/tpm.py:329-341`)**: Calling `ExplicitTPM(tpm_2d_sbn).conditionally_independent()` on a valid `(8, 3)` 2D state-by-node TPM raises `ValueError: operands could not be broadcast together with shapes (8,3) (2,2,2,3)`, because `state_by_state2state_by_node(state_by_node2state_by_state(tpm))` returns a multidimensional array while `tpm` remains 2D",
+   "path": "org_frontier/studies/pyphi_tpm_repertoire_cut_math_audit",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi_upstream_pr_suite_validation",
+   "title": "pyphi upstream pr suite validation",
+   "finding": "We validated the six highest-value upstream PyPhi 4.0 pull requests—derived from Waves 5–6 of `algorithmacy-lab`—**individually and as a combined stack** across a diverse corpus of real lab TPMs (`n = 3, 4, 5`), strictly via reversible in-memory monkey-patches with **zero disk modifications** to site-packages `pyphi/`",
+   "path": "org_frontier/studies/pyphi_upstream_pr_suite_validation",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi_validation_partition_audit",
+   "title": "pyphi validation partition audit",
+   "finding": "We audited four core PyPhi 4.0 modules—`validate.py`, `partition.py`, `subsystem.py` / `exceptions.py`, and `new_big_phi/__init__.py`—and verified reversible, in-memory candidate fixes via an `all_patches()` context manager with **zero on-disk edits** to PyPhi (`0/77` `.py` files modified, verified by SHA-256)",
+   "path": "org_frontier/studies/pyphi_validation_partition_audit",
+   "reproduce": [
+    "python -m org_frontier.studies.pyphi_validation_partition_audit.run_audit --quick"
    ],
    "runtime": "fast"
   },
@@ -15024,6 +15770,17 @@
    "path": "org_frontier/studies/regulatory_sandbox_compliance_trap_n4",
    "reproduce": [],
    "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "regulatory_sandbox_shadow_mode_n4",
+   "title": "regulatory sandbox shadow mode n4",
+   "finding": "Even at 25% live canary traffic (`p = 0.25, k = 0.0`), `{U, H}` still uniquely wins 16/16 states across all three rules (`A = 0.0%`). The canary algorithm only crosses into the majority of positive-`Phi` states at `p* = 0.75`",
+   "path": "org_frontier/studies/regulatory_sandbox_shadow_mode_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.regulatory_sandbox_shadow_mode_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
@@ -15386,6 +16143,17 @@
   },
   {
    "kind": "study",
+   "id": "shadow_work_informal_channels_n4",
+   "title": "shadow work informal channels n4",
+   "finding": "When formal platform `P` and informal backchannel `B` run the **same** coordination rule (`f_P = f_B`):",
+   "path": "org_frontier/studies/shadow_work_informal_channels_n4",
+   "reproduce": [
+    "python -m org_frontier.studies.shadow_work_informal_channels_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "shapley_coalition_formation",
    "title": "shapley_coalition_formation — coalition-formation account of Shapley membership at n = 4 and n = 5 (O02)",
    "finding": "exact IIT-4.0 structured-topology forms ($n = 4$ and $n = 5$, 221 usable with $\\Phi > 0$, 995 usable node",
@@ -15489,6 +16257,17 @@
    "path": "org_frontier/studies/shock_resilience_perturbation_n4",
    "reproduce": [
     "python -m org_frontier.studies.shock_resilience_perturbation_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "sia_precision_discontinuity_map",
+   "title": "SIA Precision Discontinuity Map (PyPhi 4.0)",
+   "finding": "Sweeping `pyphi.config.PRECISION ∈ {4, 6, 8, 10, 12, 15}` and infinitesimal uniform execution noise `ε ∈ {0.0, 1e-9, 1e-6, 1e-4, 1e-2}` across **all 112 three-node Boolean wiring orbits (4,096 forms)** and **40 stratified four-node networks** reveals that PyPhi 4.0's `sia_minimization_key = (sia.normalized_phi, -sia.phi)` (`pyphi/new_big_phi/__init__.py:291-295`) induces `PRECISION`-dependent…",
+   "path": "org_frontier/studies/sia_precision_discontinuity_map",
+   "reproduce": [
+    "python org_frontier/studies/sia_precision_discontinuity_map/study.py --quick --jobs 2"
    ],
    "runtime": "fast"
   },
@@ -16911,6 +17690,15 @@
    "title": "Complete weighted-quorum core census (n = 3, 4; O01)",
    "finding": "Exact IIT 4.0 Φ and all-subset core membership (`new_big_phi.sia`), PyPhi `1.2.1.dev1470+gb78d0e342`",
    "path": "org_frontier/studies/weighted_quorum_core_census",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "weighted_quorum_correlated_noise",
+   "title": "weighted_quorum_correlated_noise",
+   "finding": "Hypotheses were pre-registered and pushed alone in Commit 1 (`802d13a2`) before `study.py` existed. Exact IIT 4.0 via PyPhi pinned at `b78d0e342` on Python 3.13.5 (with a one-file stub `graphillion.py`, disclosed below). 180 cases (`12 classes × 3 η × 5 ρ`), 518.01 s wall time (`--jobs 2`), zero runtime warnings",
+   "path": "org_frontier/studies/weighted_quorum_correlated_noise",
    "reproduce": [],
    "runtime": "unregistered"
   },

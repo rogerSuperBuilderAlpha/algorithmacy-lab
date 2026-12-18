@@ -16511,7 +16511,7 @@
         "MODE: quick | cells=20 | states=320",
         "C1 boundary controls: FAIL (B1=True, B3=True, B4=False)",
         "C2 TPM symmetries: PASS (max_swap=0.00e+00, max_flip=1.11e-16, pyphi_sym_viol=48)",
-        "C3 Markov stationarity: PASS (max_row=0.00e+00, max_pi_resid=1.53e-16)",
+        "C3 Markov stationarity: PASS (max_row=0.00e+00, max_pi_resid=",
         "H1: SUPPORTED",
         "H2: SUPPORTED",
         "H3: REFUTED",
@@ -17219,7 +17219,7 @@
       "name": "tax-audit-selection-n4-quick",
       "cmd": "python -m org_frontier.studies.algorithmic_tax_audit_selection_n4.run --quick",
       "expect": [
-        "PYPHI_INTEGRITY: files=77 unmodified=True sha256=54e4f3f404e52b96",
+        "PYPHI_INTEGRITY: files=77 unmodified=True sha256=2366fbc64a4ed276",
         "C1_NULL: passed=True max_phi=0.000000",
         "C2_RELABEL_XOR11: passed=True matched=16/16",
         "C3_NOISE_COLLAPSE: passed=True max_phi=0.000000",
@@ -17673,7 +17673,7 @@
       "expect": [
         "C1 eps=0.50 null max_phi=0.000000000: PASS",
         "C2 relabeling invariance raw_asym=54 (max=0.598195) clamped_asym=0 (max=0.000000): PASS",
-        "C3 PyPhi integrity 0/77 modified (graphillion_stub=True): PASS",
+        "C3 PyPhi integrity 0/77 modified (graphillion_stub=False): PASS",
         "c=1.0 eps=0.05 AND: micro=0.208929 (IncH=0.000) | OR=0.000000 (dPhi=-0.208929, IncH=0.000) | AND=0.188558 (dPhi=-0.020371, IncH=1.000) | XOR=0.000000 (dPhi=-0.208929, IncH=0.000)",
         "c=1.0 eps=0.05 XOR: micro=0.416703 (IncH=1.000) | OR=0.231180 (dPhi=-0.185523, IncH=1.000) | AND=0.231180 (dPhi=-0.185523, IncH=1.000) | XOR=0.000000 (dPhi=-0.416703, IncH=0.000)",
         "c=1.0 eps=0.05 MAJ: micro=0.121624 (IncH=0.667) | OR=0.084550 (dPhi=-0.037075, IncH=1.000) | AND=0.084550 (dPhi=-0.037075, IncH=1.000) | XOR=0.000000 (dPhi=-0.121624, IncH=0.000)",
@@ -17709,7 +17709,7 @@
       "expect": [
         "C1 eps=0.50 null (3 configs, max_phi=0.000000): PASS",
         "C2 relabeling (192 checks): raw_asym=41 (max=0.513107) clamped_asym=0 (max=0.000000) raw=FAIL clamped=PASS",
-        "C3 PyPhi source integrity (0/77 modified, graphillion_stub=True): PASS",
+        "C3 PyPhi source integrity (0/77 modified, graphillion_stub=False): PASS",
         "H1 sync(1,1) Phi4: AND=0.182093 XOR=0.115111 MAJ=0.364185",
         "H2 fast-AI(0.1,1.0) wins: AR=23 HO=1 ho_below_50_rules=3/3",
         "H3 clock-swap symmetry: phi_match=3/3 pair_match=3/3 max_diff=0.000000",

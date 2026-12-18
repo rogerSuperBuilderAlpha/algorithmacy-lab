@@ -26,7 +26,7 @@ Across **180 unique networks** (45 micro $n = 4$ networks and 135 exact coarse-g
 | **C2** | Node-relabeling invariance (3,840 exact `sia()` calls) | **PASS (clamped) / FAIL (raw)** | `0` clamped asymmetries (`max = 0.000000`); **`124` raw asymmetries** (`max = 0.760672` bits) caused by PyPhi's order-dependent short-circuiting on negative `sia.phi` (`PYPHI-05`/`PYPHI-07`) |
 | **C3** | Upstream PyPhi integrity (`b78d0e342`) | **PASS** | `0/77` installed PyPhi `.py` files modified vs pinned commit `b78d0e342d37175cbd55cf35a6d52ae035b4c50f` |
 
-**Unused `graphillion.py` stub disclosure:** `/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py` is a minimal stub installed because the optional `graphillion` C extension could not be built on this box. Its `setset` class raises `RuntimeError` if ever instantiated. Whole-system `pyphi.new_big_phi.sia()` never calls `graphillion` (0 invocations across all 15,599 `sia()` calls).
+**Unused `graphillion.py` stub disclosure:** `/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py` is a minimal stub installed because the optional `graphillion` C extension could not be built on this box. Its `setset` class raises `RuntimeError` if ever instantiated. Whole-system `pyphi.new_big_phi.sia()` never calls `graphillion` (0 invocations across all 15,599 `sia()` calls). The CI install from `requirements.txt` builds the real `graphillion` wheel, so that stub file is absent and the quick integrity line reports `graphillion_stub=False`. The 0/77 unmodified result is unchanged.
 
 ---
 

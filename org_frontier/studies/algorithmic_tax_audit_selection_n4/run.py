@@ -718,7 +718,9 @@ def run_quick():
     sha_ok = (n_files_pre == n_files_post == 77) and (sha_pre == sha_post)
     elapsed = time.perf_counter() - t_start
 
-    print(f"PYPHI_INTEGRITY: files={n_files_post} unmodified={sha_ok} sha256={abs_sha_pre[:16]}")
+    # CI pins the relative-path digest. The absolute-path digest embeds the
+    # install prefix, so it differs on every machine and cannot be the check.
+    print(f"PYPHI_INTEGRITY: files={n_files_post} unmodified={sha_ok} sha256={sha_pre[:16]}")
     print(f"C1_NULL: passed={c1['passed']} max_phi={c1['max_clamped_phi']:.6f}")
     print(f"C2_RELABEL_XOR11: passed={c2['passed']} matched={c2['clamped_phi_matches']}/{c2['total_states']} max_diff={c2['max_clamped_diff']:.6e}")
     print(f"C3_NOISE_COLLAPSE: passed={c3_ok} max_phi={c3_max:.6f}")

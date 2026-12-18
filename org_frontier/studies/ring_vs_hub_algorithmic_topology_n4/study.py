@@ -51,7 +51,10 @@ NOISE_CORNERS = (
     (1.0, 1.0),   # pure centralized bidirectional star
 )
 C2_CORNERS = ((0.0, 0.0), (0.50, 1.0), (1.0, 1.0))
-EXPECTED_PYPHI_SHA256 = "54e4f3f404e52b9604cb7c08afd6eacc8c8d975a79bbe2c038d7089e5716d471"
+# Relative-path digest of the 77 pinned PyPhi sources (b78d0e342). The
+# absolute-path digest from the original run is path-bound and lives in
+# results/summary.json; it is not a portable pin.
+EXPECTED_PYPHI_SHA256 = "2366fbc64a4ed27670a01ca3a1162c1446c55062acec2ba27c6baa3f25ce8ae3"
 
 SUBSETS: tuple[tuple[int, ...], ...] = tuple(
     s
@@ -71,7 +74,8 @@ def compute_pyphi_disk_sha256() -> tuple[int, str]:
     lines = []
     for p in py_files:
         h = hashlib.sha256(p.read_bytes()).hexdigest()
-        lines.append(f"{h}  {p}\n")
+        rel = p.relative_to(pyphi_dir).as_posix()
+        lines.append(f"{h}  {rel}\n")
     combined = hashlib.sha256("".join(lines).encode("utf-8")).hexdigest()
     return len(py_files), combined
 

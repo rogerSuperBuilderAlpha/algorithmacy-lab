@@ -15,7 +15,7 @@
   - **C1 (`eps = 0.50` null):** **PASS** — `12` corner-rule configs (`2,112` `sia()` calls), max clamped `Φ = 0.000000`.
   - **C2 (Relabeling invariance, 2,208 checks across all 24 permutations x 6 configs x 16 states):** **raw FAIL / clamped PASS** — `754/2,208` raw `sia.phi` asymmetries (`max = 0.513107` bits, caused by PyPhi's partition-order short-circuit on `phi <= 0`), `0/2,208` clamped asymmetries (`max = 0.000000` bits).
   - **C3 (PyPhi source integrity):** **PASS** — `0/77` PyPhi `.py` files modified (verified against `RECORD` sha256 digests).
-  - **Environment disclosure:** A minimal unused `graphillion.py` stub exists at `/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py` because the C++ `graphillion` wheel is not built on this Linux box; whole-system `sia()` never imports or calls `setset`.
+  - **Environment disclosure:** A minimal unused `graphillion.py` stub exists at `/workspace/obgs-venv/lib/python3.13/site-packages/graphillion.py` because the C++ `graphillion` wheel is not built on this Linux box; whole-system `sia()` never imports or calls `setset`. The CI install from `requirements.txt` builds that wheel, so the stub file is absent and the quick integrity line reports `graphillion_stub=False`. The 0/77 unmodified result is unchanged.
 
 - **Hypotheses (4 Supported, 2 Refuted):**
   - **H1 (Synchronous `(1.0, 1.0)` maximizes `Φ_4` for all 3 rules):** **REFUTED** — `AND` (`0.182093`) and `MAJ` (`0.364185`) peak at `(1.0, 1.0)`, but `XOR` peaks off-diagonal at `(1.0, 0.75)` and `(0.75, 1.0)` (`0.122868` bits vs `0.115111` at `(1.0, 1.0)`, a `+6.7%` interior clock-asymmetry boost because partial persistence couples the otherwise bipartite 4-ring parity sublattices).
