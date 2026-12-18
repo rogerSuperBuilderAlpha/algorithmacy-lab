@@ -16360,6 +16360,24 @@
       ],
       "timeout": 1500,
       "source": "org_frontier/studies/crossover_r22_worst/FINDINGS.md"
+    },
+    {
+      "name": "modular-two-community-bridge-n4-quick",
+      "cmd": "python studies/modular_two_community_bridge_n4/study.py --quick --jobs 2",
+      "expect": [
+        "QUICK sym_human_bridge XOR b=0.00 eps=0.05 phi4=0.000000 win_phi=1.671429 n4_win=0.0000 inter_mip=0.0000 pH1=0.5000 pA=0.5000",
+        "QUICK sym_human_bridge XOR b=0.50 eps=0.05 phi4=0.039702 win_phi=0.353486 n4_win=0.0000 inter_mip=1.0000 pH1=0.5000 pA=0.5000",
+        "QUICK sym_human_bridge XOR b=1.00 eps=0.05 phi4=0.754232 win_phi=0.754232 n4_win=1.0000 inter_mip=0.0000 pH1=1.0000 pA=1.0000",
+        "QUICK sym_human_bridge MAJ b=1.00 eps=0.05 phi4=0.188558 win_phi=0.519642 n4_win=0.1250 inter_mip=1.0000 pH1=0.7000 pA=0.7000",
+        "QUICK sym_human_bridge AND b=1.00 eps=0.05 phi4=0.094279 win_phi=0.313393 n4_win=0.0000 inter_mip=1.0000 pH1=0.5556 pA=0.5556",
+        "QUICK sym_human_bridge OR b=1.00 eps=0.05 phi4=0.094279 win_phi=0.313393 n4_win=0.0000 inter_mip=1.0000 pH1=0.5556 pA=0.5556",
+        "QUICK asym_broker_hub XOR b=1.00 eps=0.05 phi4=0.034042 win_phi=0.422172 n4_win=0.0000 inter_mip=0.0000 pH1=0.0625 pA=0.9375",
+        "QUICK asym_broker_oneway XOR b=1.00 eps=0.05 phi4=0.000000 win_phi=1.671429 n4_win=0.0000 inter_mip=0.0000 pH1=1.0000 pA=0.0000",
+        "C2_QUICK pairs=192 clamped_asym=0 raw_asym=44 max_raw_diff=0.741726 PASS=True",
+        "C3_QUICK pyphi_files=77 modified=0 PASS=True"
+      ],
+      "timeout": 120,
+      "source": "studies/modular_two_community_bridge_n4/FINDINGS.md"
     }
   ]
 }
