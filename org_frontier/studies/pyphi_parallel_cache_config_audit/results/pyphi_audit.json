@@ -1,0 +1,154 @@
+{
+  "pyphi_commit": "b78d0e342",
+  "python": "/workspace/obgs-venv/bin/python",
+  "disclosures": {
+    "graphillion_stub": true,
+    "ray_installed": false,
+    "site_packages_modified": false
+  },
+  "issues_ranked": [
+    {
+      "id": "PYPHI-PCCA-01",
+      "severity": "critical",
+      "subsystem": "actual",
+      "location": "pyphi/actual.py:291",
+      "title": "actual.directed_account(), actual.account(), and actual.sia() crash with IndexError on empty-purview repertoire",
+      "reproduced": true,
+      "minimal_reproducer": "tr = actual.Transition(net3, (0,1,0), (1,0,1), (0,1,2), (0,1,2)); actual.account(tr)",
+      "root_cause": "Subsystem.repertoire() returns shape-(1,) array for empty purview (), which Transition.state_probability() indexes with an N-tuple.",
+      "patch": {
+        "patch_id": "PATCH-01",
+        "target": "pyphi/actual.py:291",
+        "issue_id": "PYPHI-PCCA-01",
+        "summary": "Handle empty-purview / size-1 repertoire in Transition.state_probability()",
+        "passed": true,
+        "detail": {
+          "before_error": "IndexError: invalid index to scalar variable.",
+          "after_directed_account_len": 4,
+          "after_account_len": 8,
+          "after_sia_alpha": 4.7039976742248
+        }
+      }
+    },
+    {
+      "id": "PYPHI-PCCA-02",
+      "severity": "high",
+      "subsystem": "conf",
+      "location": "pyphi/conf.py:177,276,307-320",
+      "title": "config.override() leaks dict-option mutations, emits spurious PyPhiWarning on exit, and clobbers unrelated options when used as a decorator",
+      "reproduced": true,
+      "minimal_reproducer": "with config.override(PROGRESS_BARS=False): config.RAY_CONFIG['k'] = 1",
+      "root_cause": "Config.snapshot() uses shallow copy(); _override captures initial_values in __init__ instead of __enter__ and calls load_dict() on all ~60 options on __exit__.",
+      "patch": {
+        "patch_id": "PATCH-02",
+        "target": "pyphi/conf.py:177,276,307-320",
+        "issue_id": "PYPHI-PCCA-02",
+        "summary": "Deep-copy Config.snapshot(), capture in _override.__enter__(), and skip no-op Option.__set__()",
+        "passed": true,
+        "detail": {
+          "no_shallow_leak": true,
+          "no_spurious_warning": true,
+          "no_decorator_clobber": true
+        }
+      }
+    },
+    {
+      "id": "PYPHI-PCCA-03",
+      "severity": "high",
+      "subsystem": "cache",
+      "location": "pyphi/cache/__init__.py:21,61-74",
+      "title": "pyphi.cache.cache() shares mutable default cache={} across functions and never caches None under maxmem > 0",
+      "reproduced": true,
+      "minimal_reproducer": "@cache() def a(x): return 'A'; @cache() def b(x): return 'B'; assert b(1) == 'A'",
+      "root_cause": "Mutable default argument cache={} shared by all bare @cache() callers; maxmem branch tests 'if result is not None:' instead of a unique sentinel.",
+      "patch": {
+        "patch_id": "PATCH-03",
+        "target": "pyphi/cache/__init__.py:21,61-74",
+        "issue_id": "PYPHI-PCCA-03",
+        "summary": "Replace mutable default cache={} with cache=None and use sentinel in maxmem branch",
+        "passed": true,
+        "detail": {
+          "no_cross_function_collision": true,
+          "none_cache_info": [
+            2,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "PYPHI-PCCA-04",
+      "severity": "high",
+      "subsystem": "jsonify",
+      "location": "pyphi/jsonify.py:55-97,139-143",
+      "title": "jsonify.dumps/loads crashes on PhiStructure, NullPhiStructure, and np.bool_/np.float32/np.int8, and collides SystemIrreducibilityAnalysis in _loadable_models()",
+      "reproduced": true,
+      "minimal_reproducer": "jsonify.dumps(NullPhiStructure()); jsonify.dumps({'v': np.bool_(True)})",
+      "root_cause": "_loadable_models() keys by cls.__name__ (overwriting models.SystemIrreducibilityAnalysis); jsonify() only checks (np.int32, np.int64, np.float64); NullSystemIrreducibilityAnalysis.to_json() pops missing '_ties'.",
+      "patch": {
+        "patch_id": "PATCH-04",
+        "target": "pyphi/jsonify.py:55-97,139-143",
+        "issue_id": "PYPHI-PCCA-04",
+        "summary": "Convert np.bool_/np.integer/np.floating in jsonify() and guard _ties in NullSystemIrreducibilityAnalysis.to_json()",
+        "passed": true,
+        "detail": {
+          "numpy_scalars_ok": true,
+          "null_phi_structure_dumps_ok": true
+        }
+      }
+    },
+    {
+      "id": "PYPHI-PCCA-05",
+      "severity": "high",
+      "subsystem": "validate",
+      "location": "pyphi/tpm.py:ExplicitTPM.validate & pyphi/validate.py:77",
+      "title": "validate.network() silently accepts NaN TPMs and contradictory CM/TPM pairs",
+      "reproduced": true,
+      "minimal_reproducer": "t = np.full((4,2), 0.5); t[0,0] = np.nan; pyphi.Network(t)",
+      "root_cause": "np.any(tpm < 0) and np.any(tpm > 1) are both False for NaN; validate.network() never checks CM consistency against TPM.",
+      "patch": {
+        "patch_id": "PATCH-05",
+        "target": "pyphi/tpm.py:ExplicitTPM.validate",
+        "issue_id": "PYPHI-PCCA-05",
+        "summary": "Reject NaN/Inf probabilities in ExplicitTPM.validate()",
+        "passed": true,
+        "detail": {
+          "nan_rejected": true,
+          "valid_tpm_accepted": true
+        }
+      }
+    },
+    {
+      "id": "PYPHI-PCCA-06",
+      "severity": "medium",
+      "subsystem": "metrics/cache",
+      "location": "pyphi/metrics/distribution.py:731-739",
+      "title": "repertoire_distance() crashes with TypeError when config.REPERTOIRE_DISTANCE is set to 2-arg measures like KLD",
+      "reproduced": true,
+      "minimal_reproducer": "config.REPERTOIRE_DISTANCE = 'KLD'; sub.find_mice(Direction.CAUSE, (0, 1))",
+      "root_cause": "Fallback chain never calls func(r1, r2) without kwargs/direction.",
+      "patch": {
+        "patch_id": "PATCH-06",
+        "target": "pyphi/metrics/distribution.py:731-739",
+        "issue_id": "PYPHI-PCCA-06",
+        "summary": "Add 2-arg func(r1, r2) fallback in repertoire_distance() so KLD/L1 work in find_mice()",
+        "passed": true,
+        "detail": {
+          "kld_find_mice_phi": 0.7136030428840439
+        }
+      }
+    },
+    {
+      "id": "PYPHI-PCCA-07",
+      "severity": "medium",
+      "subsystem": "parallel",
+      "location": "pyphi/conf.py & pyphi/parallel/__init__.py",
+      "title": "config.PARALLEL=True with NO_RAY emits warning yet silently stays sequential in sia(); PhiStructure pickle breaks == and RelationFace fails pickle",
+      "reproduced": true,
+      "minimal_reproducer": "config.PARALLEL = True; sia(sub3); ps == pickle.loads(pickle.dumps(ps))  # False",
+      "root_cause": "PARALLEL global flag does not toggle PARALLEL_*_EVALUATION dicts; AnalyticalRelations breaks ==; RelationFace.__new__ requires keyword-only phi.",
+      "patch": null
+    }
+  ]
+}
