@@ -9973,6 +9973,15 @@
   },
   {
    "kind": "study",
+   "id": "consensus_voting_quorum_adversarial_byzantine_n4",
+   "title": "consensus voting quorum adversarial byzantine n4",
+   "finding": "We tested whether IIT 4.0 maximal-complex exclusion structurally **quarantines** a faulty or Byzantine validator `B` out of a 4-node governance network `{V1, V2, V3, B}` into the honest triad `{V1, V2, V3}`, or whether active adversaries hijack 4-node integration",
+   "path": "org_frontier/studies/consensus_voting_quorum_adversarial_byzantine_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "constraint_durability",
    "title": "Constraint durability — which contingent gates fall next",
    "finding": "The formal class crossed with a durability rubric forecasts which contingent gates fall, and the forecast",

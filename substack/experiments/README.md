@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [What happens to a voting group when one member fails or lies?](2026-12-18-byzantine-faults-triadic-governance.md) | [`org_frontier/studies/consensus_voting_quorum_adversarial_byzantine_n4/`](../../org_frontier/studies/consensus_voting_quorum_adversarial_byzantine_n4/) |
 | 2026-12-18 | [Stress-Testing Six Upstream Fixes for PyPhi 4.0 Before Opening a Single PR](2026-12-18-pyphi-4-upstream-pr-validation-suite.md) | [`org_frontier/studies/pyphi_upstream_pr_suite_validation/`](../../org_frontier/studies/pyphi_upstream_pr_suite_validation/) |
 | 2026-12-18 | [Reporting alone leaves the regulator outside, and bilateral rulemaking captures the room](2026-12-18-regulatory-capture-compliance-theater.md) | [`org_frontier/studies/regulatory_sandbox_compliance_trap_n4/`](../../org_frontier/studies/regulatory_sandbox_compliance_trap_n4/) |
 | 2026-12-18 | [Who Actually Runs the Loop? Auditing an Algorithm Can Expel the Boss](2026-12-18-principal-agent-algorithmic-delegation.md) | [`org_frontier/studies/algorithmic_delegation_principal_agent_n4/`](../../org_frontier/studies/algorithmic_delegation_principal_agent_n4/) |
