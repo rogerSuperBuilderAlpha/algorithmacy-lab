@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -9466,6 +9466,17 @@
    "path": "org_frontier/studies/algo_transparency",
    "reproduce": [
     "python org_frontier/studies/algo_transparency/analyze_transpar.py"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "algorithmic_fisheries_quota_enforcement_n5",
+   "title": "algorithmic fisheries quota enforcement n5",
+   "finding": "1. **Half-strength Council override (`g = 0.5`) fails against full automation (`a = 1.0`):** Under `MAJ`, `{A, P}` still wins **32/32 (100.0%)** states at `(1.0, 0.5)`; under `AND`, `{A, P}` still wins **29/32 (90.6%)** states. Only under `XOR` does `g = 0.5` break the `{A, P}` lock-in",
+   "path": "org_frontier/studies/algorithmic_fisheries_quota_enforcement_n5",
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_fisheries_quota_enforcement_n5.study --quick"
    ],
    "runtime": "fast"
   },
