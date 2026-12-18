@@ -1,0 +1,113 @@
+{
+  "study": "pyphi_tie_breaking_canonical_fix",
+  "quick": false,
+  "n_forms": 324,
+  "elapsed_s": 299.99,
+  "controls": {
+    "C1": {
+      "pass": true,
+      "pos_checked": 198,
+      "pos_mismatch": 0
+    },
+    "C2": {
+      "pass": true,
+      "weak_edges_checked": 40,
+      "weak_edges_fn": 0
+    },
+    "C3": {
+      "pass": true,
+      "max_tpm_iso_err": 0.0,
+      "det_checked": 324,
+      "det_mismatch": 0
+    }
+  },
+  "design_A": {
+    "pos_forms": 289,
+    "base_fail_forms": 70,
+    "base_fail_rate": 0.242215,
+    "fix_set_fail_forms": 0,
+    "fix_set_fail_rate": 0.0,
+    "fix_canon_fail_forms": 0,
+    "fix_canon_fail_rate": 0.0,
+    "pos_states_total": 654,
+    "tie_states_total": 167,
+    "base_fail_states_total": 118,
+    "max_tie_count": 4,
+    "null_phi_structure_hits": 149,
+    "base_time_s": 57.6461,
+    "fix_time_s": 56.5271,
+    "overhead_pct": -1.94
+  },
+  "design_B": {
+    "states_eval": 803,
+    "neg_states": 211,
+    "base_neg_fail": 121,
+    "base_neg_fail_rate": 0.57346,
+    "b1_neg_fail": 0,
+    "b1_neg_fail_rate": 0.0,
+    "b2_neg_fail": 3,
+    "b2_neg_fail_rate": 0.014218,
+    "max_base_neg_diff": 1.222136,
+    "base_time_all_s": 31.6217,
+    "b1_time_all_s": 30.0277,
+    "b1_overhead_pct": -5.04,
+    "b2_slowdown_by_n": {
+      "3": {
+        "states": 163,
+        "base_time_s": 1.128818,
+        "b2_time_s": 5.248136,
+        "slowdown_x": 4.649
+      },
+      "4": {
+        "states": 159,
+        "base_time_s": 3.147944,
+        "b2_time_s": 38.628849,
+        "slowdown_x": 12.271
+      },
+      "5": {
+        "states": 32,
+        "base_time_s": 1.981668,
+        "b2_time_s": 57.558761,
+        "slowdown_x": 29.046
+      }
+    }
+  },
+  "design_C": {
+    "states_eval": 803,
+    "tied_states": 346,
+    "tied_rate": 0.430884,
+    "nonzero_spread_states": 3,
+    "nonzero_spread_rate_of_tied": 0.008671,
+    "flips_irred_states": 3,
+    "max_spread": 0.415037,
+    "default_perm_fail_on_spread": 0,
+    "default_perm_fail_rate": 0.0,
+    "min_perm_fail_on_spread": 0,
+    "max_perm_fail_on_spread": 0,
+    "default_time_s": 30.0277,
+    "all_ties_time_s": 44.9853,
+    "all_ties_overhead_x": 1.498
+  },
+  "design_D": {
+    "absent_edge_forms": 92,
+    "forms_with_spurious_exact": 76,
+    "spurious_form_rate_exact": 0.826087,
+    "spurious_edges_exact": 513,
+    "spurious_edges_tol": 0,
+    "spurious_elim_rate": 1.0,
+    "false_negatives_tol": 0,
+    "speedup_forms": 83,
+    "spurious_feedback_forms": 46,
+    "median_speedup_vs_all_ones": 45.07,
+    "median_speedup_vs_exact_fb": 41.87,
+    "pos_phi_mismatch": 0
+  },
+  "verdicts": {
+    "H1": "S",
+    "H2": "S",
+    "H3": "R",
+    "H4": "R",
+    "H5": "S",
+    "H6": "S"
+  }
+}
