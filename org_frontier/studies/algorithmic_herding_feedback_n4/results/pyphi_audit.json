@@ -1,0 +1,1384 @@
+{
+  "pyphi_file": "/workspace/obgs-venv/lib/python3.13/site-packages/pyphi/__init__.py",
+  "pyphi_precision": 13,
+  "validate_subsystem_states_config": false,
+  "clear_subsystem_caches": false,
+  "total_cells": 102,
+  "total_states": 1632,
+  "total_elapsed_s": 103.39775228599319,
+  "counts": {
+    "negative_phi_events": 4263,
+    "negative_phi_cells": 92,
+    "min_negative_phi": -1.3219280948873622,
+    "pyphi_symmetry_violations": 369,
+    "pyphi_symmetry_violation_cells": 85,
+    "maximal_complex_tie_drops_sampled": 152,
+    "maximal_complex_tie_drop_cells": 76,
+    "validate_flag_bypass_unreachable_states": 210,
+    "validate_flag_bypass_cells": 24,
+    "tied_whole_system_states": 357,
+    "system_state_tie_spread_events": 83,
+    "system_state_tie_sign_flips": 0,
+    "max_system_state_tie_spread": 0.3333333333333333,
+    "warnings_count": 0
+  },
+  "state_unreachable_pickle_bug": {
+    "file": "pyphi/exceptions.py:15-19",
+    "original_str": "The state (1, 0, 0, 0) cannot be reached in the given TPM.",
+    "after_pickle_roundtrip_str": "The state The state (1, 0, 0, 0) cannot be reached in the given TPM. cannot be reached in the given TPM.",
+    "doubled": true
+  },
+  "warnings": [],
+  "slowest_cells": [
+    {
+      "cell_id": "B4_balanced_tetradic",
+      "elapsed_s": 8.7451,
+      "n_tied_whole_states": 0,
+      "max_tied_system_pairs": 1
+    },
+    {
+      "cell_id": "p1.00_h0.50_e0.30",
+      "elapsed_s": 3.8768,
+      "n_tied_whole_states": 1,
+      "max_tied_system_pairs": 2
+    },
+    {
+      "cell_id": "p0.50_h0.75_e0.05",
+      "elapsed_s": 3.7053,
+      "n_tied_whole_states": 0,
+      "max_tied_system_pairs": 1
+    },
+    {
+      "cell_id": "p0.50_h0.75_e0.30",
+      "elapsed_s": 3.5342,
+      "n_tied_whole_states": 0,
+      "max_tied_system_pairs": 1
+    },
+    {
+      "cell_id": "p0.75_h0.75_e0.30",
+      "elapsed_s": 3.4079,
+      "n_tied_whole_states": 0,
+      "max_tied_system_pairs": 1
+    },
+    {
+      "cell_id": "p1.00_h0.75_e0.00",
+      "elapsed_s": 3.3878,
+      "n_tied_whole_states": 0,
+      "max_tied_system_pairs": 1
+    },
+    {
+      "cell_id": "p1.00_h0.75_e0.15",
+      "elapsed_s": 3.385,
+      "n_tied_whole_states": 0,
+      "max_tied_system_pairs": 1
+    },
+    {
+      "cell_id": "p1.00_h0.50_e0.15",
+      "elapsed_s": 3.3655,
+      "n_tied_whole_states": 2,
+      "max_tied_system_pairs": 2
+    },
+    {
+      "cell_id": "p1.00_h0.75_e0.30",
+      "elapsed_s": 3.2219,
+      "n_tied_whole_states": 0,
+      "max_tied_system_pairs": 1
+    },
+    {
+      "cell_id": "p0.50_h0.50_e0.15",
+      "elapsed_s": 3.1511,
+      "n_tied_whole_states": 8,
+      "max_tied_system_pairs": 4
+    }
+  ],
+  "sample_negative_phi_events": [
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "subset": "U1C",
+      "phi": -0.05277227348256139
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "subset": "U1U2C",
+      "phi": -0.009153028736631406
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "subset": "U2C",
+      "phi": -0.05277227348256139
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "subset": "U1U2R",
+      "phi": -0.33048202372184055
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "subset": "U1U2C",
+      "phi": -0.009153028736631406
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "subset": "U1U2RC",
+      "phi": -0.24841689909464745
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "subset": "U1C",
+      "phi": -0.05277227348256139
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "subset": "U2C",
+      "phi": -0.05277227348256139
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "subset": "U1U2C",
+      "phi": -0.02231050754553905
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "subset": "U1RC",
+      "phi": -0.16679431600233602
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "subset": "U2RC",
+      "phi": -0.16679431600233602
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "subset": "U1U2RC",
+      "phi": -0.16679431600233602
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "subset": "U1C",
+      "phi": -0.02231050754553905
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "subset": "U2C",
+      "phi": -0.02231050754553905
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "subset": "U1U2C",
+      "phi": -0.01673288065915429
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "subset": "U1C",
+      "phi": -0.25019147400350383
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "subset": "U2C",
+      "phi": -0.125095737001752
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "subset": "RC",
+      "phi": -0.16679431600233602
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "subset": "U1U2R",
+      "phi": -0.33048202372184055
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "subset": "U1U2C",
+      "phi": -0.1876436055026279
+    }
+  ],
+  "sample_symmetry_violations": [
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "symmetry": "U1<->U2",
+      "state_a": "1000",
+      "state_b": "0100",
+      "whole_phi_a": 0.0,
+      "whole_phi_b": -0.24841689909464745,
+      "top_phi_a": 0.061786669603391846,
+      "top_phi_b": 0.061786669603391846
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "symmetry": "U1<->U2",
+      "state_a": "1010",
+      "state_b": "0110",
+      "whole_phi_a": -0.3333333333333333,
+      "whole_phi_b": 0.0,
+      "top_phi_a": 0.0,
+      "top_phi_b": 0.0
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "symmetry": "spin_flip",
+      "state_a": "1010",
+      "state_b": "0101",
+      "whole_phi_a": -0.3333333333333333,
+      "whole_phi_b": 0.0,
+      "top_phi_a": 0.0,
+      "top_phi_b": 0.0
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "symmetry": "U1<->U2",
+      "state_a": "1011",
+      "state_b": "0111",
+      "whole_phi_a": -0.24841689909464745,
+      "whole_phi_b": 0.0,
+      "top_phi_a": 0.061786669603391846,
+      "top_phi_b": 0.061786669603391846
+    },
+    {
+      "cell_id": "p0.00_h0.75_e0.00",
+      "symmetry": "U1<->U2",
+      "state_a": "1000",
+      "state_b": "0100",
+      "whole_phi_a": -0.183958911364207,
+      "whole_phi_b": -0.23716428530219646,
+      "top_phi_a": 0.45627288680048117,
+      "top_phi_b": 0.45627288680048117
+    },
+    {
+      "cell_id": "p0.00_h0.75_e0.00",
+      "symmetry": "spin_flip",
+      "state_a": "0010",
+      "state_b": "1101",
+      "whole_phi_a": -0.3333333333333333,
+      "whole_phi_b": 0.0,
+      "top_phi_a": 0.0934036741538889,
+      "top_phi_b": 0.0934036741538889
+    },
+    {
+      "cell_id": "p0.00_h0.75_e0.00",
+      "symmetry": "U1<->U2",
+      "state_a": "1010",
+      "state_b": "0110",
+      "whole_phi_a": 0.0,
+      "whole_phi_b": -0.3333333333333333,
+      "top_phi_a": 0.43872187554086717,
+      "top_phi_b": 0.43872187554086717
+    },
+    {
+      "cell_id": "p0.00_h0.75_e0.00",
+      "symmetry": "spin_flip",
+      "state_a": "0110",
+      "state_b": "1001",
+      "whole_phi_a": -0.3333333333333333,
+      "whole_phi_b": 0.0,
+      "top_phi_a": 0.43872187554086717,
+      "top_phi_b": 0.43872187554086717
+    },
+    {
+      "cell_id": "p0.00_h0.75_e0.00",
+      "symmetry": "U1<->U2",
+      "state_a": "1011",
+      "state_b": "0111",
+      "whole_phi_a": -0.23716428530219646,
+      "whole_phi_b": -0.183958911364207,
+      "top_phi_a": 0.45627288680048117,
+      "top_phi_b": 0.45627288680048117
+    },
+    {
+      "cell_id": "p0.25_h0.00_e0.00",
+      "symmetry": "U1<->U2",
+      "state_a": "1000",
+      "state_b": "0100",
+      "whole_phi_a": -0.6613104766300382,
+      "whole_phi_b": -0.3799590395407675,
+      "top_phi_a": 0.07635207568711501,
+      "top_phi_b": 0.07635207568711501
+    },
+    {
+      "cell_id": "p0.25_h0.00_e0.00",
+      "symmetry": "U1<->U2",
+      "state_a": "1010",
+      "state_b": "0110",
+      "whole_phi_a": -0.14594502650204402,
+      "whole_phi_b": -1.1572933341025666,
+      "top_phi_a": 0.0,
+      "top_phi_b": 0.0
+    },
+    {
+      "cell_id": "p0.25_h0.00_e0.00",
+      "symmetry": "U1<->U2",
+      "state_a": "1001",
+      "state_b": "0101",
+      "whole_phi_a": -1.1572933341025666,
+      "whole_phi_b": -0.14594502650204402,
+      "top_phi_a": 0.0,
+      "top_phi_b": 0.0
+    },
+    {
+      "cell_id": "p0.25_h0.00_e0.00",
+      "symmetry": "U1<->U2",
+      "state_a": "1011",
+      "state_b": "0111",
+      "whole_phi_a": -0.3799590395407675,
+      "whole_phi_b": -0.6613104766300382,
+      "top_phi_a": 0.07635207568711501,
+      "top_phi_b": 0.07635207568711501
+    },
+    {
+      "cell_id": "p0.25_h0.25_e0.00",
+      "symmetry": "U1<->U2",
+      "state_a": "1000",
+      "state_b": "0100",
+      "whole_phi_a": 0.0,
+      "whole_phi_b": -0.08521620093947128,
+      "top_phi_a": 0.09442830920368142,
+      "top_phi_b": 0.09442830920368142
+    },
+    {
+      "cell_id": "p0.25_h0.25_e0.00",
+      "symmetry": "U1<->U2",
+      "state_a": "1010",
+      "state_b": "0110",
+      "whole_phi_a": -0.12314111611109956,
+      "whole_phi_b": -0.12436059715416645,
+      "top_phi_a": 0.0,
+      "top_phi_b": 0.0
+    },
+    {
+      "cell_id": "p0.25_h0.25_e0.00",
+      "symmetry": "spin_flip",
+      "state_a": "1010",
+      "state_b": "0101",
+      "whole_phi_a": -0.12314111611109956,
+      "whole_phi_b": -0.12436059715416645,
+      "top_phi_a": 0.0,
+      "top_phi_b": 0.0
+    },
+    {
+      "cell_id": "p0.25_h0.25_e0.00",
+      "symmetry": "spin_flip",
+      "state_a": "0110",
+      "state_b": "1001",
+      "whole_phi_a": -0.12436059715416645,
+      "whole_phi_b": 0.0,
+      "top_phi_a": 0.0,
+      "top_phi_b": 0.0
+    },
+    {
+      "cell_id": "p0.25_h0.25_e0.00",
+      "symmetry": "U1<->U2",
+      "state_a": "1001",
+      "state_b": "0101",
+      "whole_phi_a": 0.0,
+      "whole_phi_b": -0.12436059715416645,
+      "top_phi_a": 0.0,
+      "top_phi_b": 0.0
+    },
+    {
+      "cell_id": "p0.25_h0.25_e0.00",
+      "symmetry": "U1<->U2",
+      "state_a": "1011",
+      "state_b": "0111",
+      "whole_phi_a": -0.08521620093947128,
+      "whole_phi_b": 0.0,
+      "top_phi_a": 0.09442830920368145,
+      "top_phi_b": 0.09442830920368145
+    },
+    {
+      "cell_id": "p0.25_h0.50_e0.00",
+      "symmetry": "U1<->U2",
+      "state_a": "1000",
+      "state_b": "0100",
+      "whole_phi_a": -0.034360259910726616,
+      "whole_phi_b": -0.005893870365004431,
+      "top_phi_a": 0.17564604364182285,
+      "top_phi_b": 0.17564604364182285
+    }
+  ],
+  "sample_mc_tie_drops": [
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "top_phi": 0.06983205329361108,
+      "top_ties": [
+        "U1RC",
+        "U2RC"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.5424575240901102
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "top_phi": 0.06983205329361108,
+      "top_ties": [
+        "U1RC",
+        "U2RC"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.5424575240901102
+    },
+    {
+      "cell_id": "p0.00_h0.50_e0.00",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "top_phi": 0.05579150314838183,
+      "top_ties": [
+        "U1C",
+        "U2C"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.2766916661858958
+    },
+    {
+      "cell_id": "p0.00_h0.50_e0.00",
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "top_phi": 0.05579150314838183,
+      "top_ties": [
+        "U1C",
+        "U2C"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.2766916661858958
+    },
+    {
+      "cell_id": "p0.00_h0.75_e0.00",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "top_phi": 0.0934036741538889,
+      "top_ties": [
+        "U1C",
+        "U2C"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.11008290168136904
+    },
+    {
+      "cell_id": "p0.00_h0.75_e0.00",
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "top_phi": 0.0934036741538889,
+      "top_ties": [
+        "U1C",
+        "U2C"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.11008290168136904
+    },
+    {
+      "cell_id": "p0.25_h0.50_e0.00",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "top_phi": 0.10246150851570837,
+      "top_ties": [
+        "U1C",
+        "U2C"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.4143432422877946
+    },
+    {
+      "cell_id": "p0.25_h0.50_e0.00",
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "top_phi": 0.10246150851570837,
+      "top_ties": [
+        "U1C",
+        "U2C"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.41434324228779484
+    },
+    {
+      "cell_id": "p0.25_h0.75_e0.00",
+      "state": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "top_phi": 0.3189063896975283,
+      "top_ties": [
+        "U1C",
+        "U2C"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.3189063896975283
+    },
+    {
+      "cell_id": "p0.25_h0.75_e0.00",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "top_phi": 0.21902877818489516,
+      "top_ties": [
+        "U1C",
+        "U2C"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.21902877818489516
+    },
+    {
+      "cell_id": "p0.25_h1.00_e0.00",
+      "state": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "top_phi": 0.2766916661858958,
+      "top_ties": [
+        "U1C",
+        "U2C"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.2766916661858958
+    },
+    {
+      "cell_id": "p0.25_h1.00_e0.00",
+      "state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "top_phi": 0.2766916661858958,
+      "top_ties": [
+        "U1C",
+        "U2C"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.2766916661858958
+    },
+    {
+      "cell_id": "p0.50_h0.25_e0.00",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "top_phi": 0.23345859334434962,
+      "top_ties": [
+        "U1R",
+        "U2R"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.6780719051126377
+    },
+    {
+      "cell_id": "p0.50_h0.25_e0.00",
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "top_phi": 0.23345859334434962,
+      "top_ties": [
+        "U1R",
+        "U2R"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.6780719051126377
+    },
+    {
+      "cell_id": "p0.50_h0.50_e0.00",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "top_phi": 0.15563906222956642,
+      "top_ties": [
+        "U1R",
+        "U2R"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.41503749927884376
+    },
+    {
+      "cell_id": "p0.50_h0.50_e0.00",
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "top_phi": 0.15563906222956642,
+      "top_ties": [
+        "U1R",
+        "U2R"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.41503749927884376
+    },
+    {
+      "cell_id": "p0.50_h0.75_e0.00",
+      "state": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "top_phi": 0.29081881291035544,
+      "top_ties": [
+        "U1C",
+        "U2C"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.29081881291035544
+    },
+    {
+      "cell_id": "p0.50_h0.75_e0.00",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "top_phi": 0.29773841868543194,
+      "top_ties": [
+        "U1C",
+        "U2C"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.29773841868543194
+    },
+    {
+      "cell_id": "p0.50_h1.00_e0.00",
+      "state": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "top_phi": 0.2766916661858958,
+      "top_ties": [
+        "U1C",
+        "U2C"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.2766916661858958
+    },
+    {
+      "cell_id": "p0.50_h1.00_e0.00",
+      "state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "top_phi": 0.2766916661858958,
+      "top_ties": [
+        "U1C",
+        "U2C"
+      ],
+      "mc_returned_subset": "None",
+      "mc_returned_phi": 0.2766916661858958
+    }
+  ],
+  "sample_unreachable_bypasses": [
+    {
+      "cell_id": "p0.00_h0.00_e0.00",
+      "state": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (1, 0, 0, 0) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h0.00_e0.00",
+      "state": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (0, 1, 0, 0) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h0.00_e0.00",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (0, 0, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h0.00_e0.00",
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (1, 0, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h0.00_e0.00",
+      "state": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (0, 1, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h0.00_e0.00",
+      "state": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (1, 1, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h0.00_e0.00",
+      "state": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (0, 0, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h0.00_e0.00",
+      "state": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (1, 0, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h0.00_e0.00",
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (0, 1, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h0.00_e0.00",
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (1, 1, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h0.00_e0.00",
+      "state": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (1, 0, 1, 1) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h0.00_e0.00",
+      "state": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (0, 1, 1, 1) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h1.00_e0.00",
+      "state": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (1, 0, 0, 0) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h1.00_e0.00",
+      "state": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (0, 1, 0, 0) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h1.00_e0.00",
+      "state": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (1, 1, 0, 0) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h1.00_e0.00",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (0, 0, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h1.00_e0.00",
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (1, 0, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h1.00_e0.00",
+      "state": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (0, 1, 1, 0) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h1.00_e0.00",
+      "state": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (1, 0, 0, 1) cannot be reached in the given TPM."
+    },
+    {
+      "cell_id": "p0.00_h1.00_e0.00",
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "subset": "U1U2",
+      "validate_flag": false,
+      "error": "The state (0, 1, 0, 1) cannot be reached in the given TPM."
+    }
+  ],
+  "sample_tie_spread_events": [
+    {
+      "cell_id": "p0.00_h0.25_e0.00",
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "n_cause_ties": 3,
+      "n_effect_ties": 1,
+      "phi_min": -0.3333333333333333,
+      "phi_max": 0.0,
+      "phi_spread": 0.3333333333333333,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p0.00_h0.75_e0.00",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "n_cause_ties": 3,
+      "n_effect_ties": 1,
+      "phi_min": -0.3333333333333333,
+      "phi_max": 0.0,
+      "phi_spread": 0.3333333333333333,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p0.00_h0.75_e0.00",
+      "state": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "n_cause_ties": 3,
+      "n_effect_ties": 1,
+      "phi_min": -0.3333333333333333,
+      "phi_max": 0.0,
+      "phi_spread": 0.3333333333333333,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p0.00_h1.00_e0.05",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "n_cause_ties": 4,
+      "n_effect_ties": 1,
+      "phi_min": -0.33112315540991605,
+      "phi_max": 0.0,
+      "phi_spread": 0.33112315540991605,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p0.00_h1.00_e0.05",
+      "state": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "n_cause_ties": 4,
+      "n_effect_ties": 1,
+      "phi_min": -0.33112315540991577,
+      "phi_max": 0.0,
+      "phi_spread": 0.33112315540991577,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p0.00_h0.75_e0.05",
+      "state": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "n_cause_ties": 3,
+      "n_effect_ties": 1,
+      "phi_min": -0.3230834035383317,
+      "phi_max": -0.015538466322746813,
+      "phi_spread": 0.3075449372155849,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p1.00_h1.00_e0.05",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "n_cause_ties": 4,
+      "n_effect_ties": 1,
+      "phi_min": -0.29480674636405935,
+      "phi_max": 0.0,
+      "phi_spread": 0.29480674636405935,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p1.00_h1.00_e0.05",
+      "state": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "n_cause_ties": 4,
+      "n_effect_ties": 1,
+      "phi_min": -0.29480674636405935,
+      "phi_max": 0.0,
+      "phi_spread": 0.29480674636405935,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p0.75_h1.00_e0.05",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "n_cause_ties": 4,
+      "n_effect_ties": 1,
+      "phi_min": -0.28001191726252544,
+      "phi_max": 0.0,
+      "phi_spread": 0.28001191726252544,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p0.00_h0.75_e0.15",
+      "state": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "n_cause_ties": 3,
+      "n_effect_ties": 1,
+      "phi_min": -0.30223559759243335,
+      "phi_max": -0.043639770534233825,
+      "phi_spread": 0.2585958270581995,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p0.00_h0.25_e0.05",
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "n_cause_ties": 3,
+      "n_effect_ties": 1,
+      "phi_min": -0.29354838709677417,
+      "phi_max": -0.03852662105909997,
+      "phi_spread": 0.2550217660376742,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p0.75_h0.75_e0.00",
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "n_cause_ties": 2,
+      "n_effect_ties": 1,
+      "phi_min": -0.2548468293949455,
+      "phi_max": 0.0,
+      "phi_spread": 0.2548468293949455,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p0.75_h0.75_e0.00",
+      "state": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "n_cause_ties": 2,
+      "n_effect_ties": 1,
+      "phi_min": -0.2548468293949455,
+      "phi_max": 0.0,
+      "phi_spread": 0.2548468293949455,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p0.75_h0.75_e0.00",
+      "state": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "n_cause_ties": 2,
+      "n_effect_ties": 1,
+      "phi_min": -0.2548468293949455,
+      "phi_max": 0.0,
+      "phi_spread": 0.2548468293949455,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p0.75_h0.75_e0.00",
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "n_cause_ties": 2,
+      "n_effect_ties": 1,
+      "phi_min": -0.2548468293949455,
+      "phi_max": 0.0,
+      "phi_spread": 0.2548468293949455,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p0.75_h0.75_e0.05",
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "n_cause_ties": 2,
+      "n_effect_ties": 1,
+      "phi_min": -0.23716907327679262,
+      "phi_max": 0.0,
+      "phi_spread": 0.23716907327679262,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p0.50_h1.00_e0.05",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "n_cause_ties": 4,
+      "n_effect_ties": 1,
+      "phi_min": -0.23612240954809777,
+      "phi_max": 0.0,
+      "phi_spread": 0.23612240954809777,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p0.00_h0.75_e0.30",
+      "state": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "n_cause_ties": 3,
+      "n_effect_ties": 1,
+      "phi_min": -0.2703180212014134,
+      "phi_max": -0.07825885588486338,
+      "phi_spread": 0.19205916531655004,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p0.25_h1.00_e0.05",
+      "state": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "n_cause_ties": 4,
+      "n_effect_ties": 1,
+      "phi_min": -0.18635340693020924,
+      "phi_max": 0.0,
+      "phi_spread": 0.18635340693020924,
+      "sign_flip": false
+    },
+    {
+      "cell_id": "p0.00_h0.75_e0.05",
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "n_cause_ties": 3,
+      "n_effect_ties": 1,
+      "phi_min": -0.18661800486618008,
+      "phi_max": -0.008975260109538004,
+      "phi_spread": 0.17764274475664207,
+      "sign_flip": false
+    }
+  ]
+}

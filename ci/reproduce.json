@@ -16503,6 +16503,22 @@
       ],
       "timeout": 120,
       "source": "org_frontier/studies/coalition_exit_voice_loyalty/FINDINGS.md"
+    },
+    {
+      "name": "algorithmic-herding-feedback-n4-quick",
+      "cmd": "python org_frontier/studies/algorithmic_herding_feedback_n4/study.py --quick --jobs 2 --no-write",
+      "expect": [
+        "MODE: quick | cells=20 | states=320",
+        "C1 boundary controls: FAIL (B1=True, B3=True, B4=False)",
+        "C2 TPM symmetries: PASS (max_swap=0.00e+00, max_flip=1.11e-16, pyphi_sym_viol=48)",
+        "C3 Markov stationarity: PASS (max_row=0.00e+00, max_pi_resid=1.53e-16)",
+        "H1: SUPPORTED",
+        "H2: SUPPORTED",
+        "H3: REFUTED",
+        "H4: REFUTED"
+      ],
+      "timeout": 120,
+      "source": "org_frontier/studies/algorithmic_herding_feedback_n4/FINDINGS.md"
     }
   ]
 }
