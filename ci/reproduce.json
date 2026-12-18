@@ -16836,6 +16836,22 @@
       ],
       "timeout": 180,
       "source": "org_frontier/studies/dynamic_pricing_surge_coordination_n4/FINDINGS.md"
+    },
+    {
+      "name": "supply-chain-bullwhip-cascades-n5-quick",
+      "cmd": "python -m org_frontier.studies.supply_chain_bullwhip_cascades_n5.study --quick --jobs 2",
+      "expect": [
+        "C1 decoupled F max|Phi_5|=0.000000 (24 states): PASS",
+        "C2 open serial DAG max|Phi|=0.000000 (156 checks): PASS",
+        "C3 relabeling positive max_diff=2.22e-16 (2 pos, 2/2 neg broken): PASS",
+        "REF32 XOR: CL=0.828827 (u5=1.0000) PB=0.414413 (u5=0.5000) BD=0.791736 (u5=1.0000)",
+        "H3 bypass vs broadcast: BD=0.263912 PB=0.138138 gain=91.05% rd_sub5 PB=1.0000 BD=0.0000 -> S",
+        "H6 PyPhi 4.0 audit: 4/4 core issues confirmed -> S",
+        "tally: H1 R, H2 R, H3 S, H4 R, H5 N, H6 S",
+        "QUICK OK"
+      ],
+      "timeout": 180,
+      "source": "org_frontier/studies/supply_chain_bullwhip_cascades_n5/FINDINGS.md"
     }
   ]
 }

@@ -15564,6 +15564,17 @@
   },
   {
    "kind": "study",
+   "id": "supply_chain_bullwhip_cascades_n5",
+   "title": "supply chain bullwhip cascades n5",
+   "finding": "We evaluated a 5-node supply chain `(C, R, D, M, F)` — Consumer `C`, Retailer `R`, Distributor `D`, Manufacturer `M`, and Shared Demand-Forecast Platform `F` — across 4 coordination topologies (`Serial_Chain`, `Platform_Broadcast`, `Closed_Loop_Platform`, `Bypass_Direct`), 5 forecast coupling strengths ($\\beta \\in \\{0.0, 0.25, 0.5, 0.75, 1.0\\}$), 3 bullwhip logic rules (`AND`, `XOR`, `MAJ`), and…",
+   "path": "org_frontier/studies/supply_chain_bullwhip_cascades_n5",
+   "reproduce": [
+    "python -m org_frontier.studies.supply_chain_bullwhip_cascades_n5.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
+  },
+  {
+   "kind": "study",
    "id": "swap_form_holdout",
    "title": "Fresh holdout for whole Φ = (1 − η)^n · W(0, ε)",
    "finding": "Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`). Hypotheses committed first (`e262e0ca940e59a788bc772bdfbbb204d5bce6bc`). Whole Φ = largest Φ of the whole",
