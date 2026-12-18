@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [When does a human-in-the-loop stop being part of the system?](2026-12-18-automation-complacency-delegation-spectrum.md) | [`org_frontier/studies/asymmetric_agency_automation_n4/`](../../org_frontier/studies/asymmetric_agency_automation_n4/) |
 | 2026-12-18 | [When Crackdowns on Shadow IT Expel the Workers](2026-12-18-shadow-work-backchannel-coordination.md) | [`org_frontier/studies/shadow_work_informal_channels_n4/`](../../org_frontier/studies/shadow_work_informal_channels_n4/) |
 | 2026-12-18 | [AI newsrooms that rewrite the wire leave the witness out, and fact-checking brings it back only sometimes as the whole newsroom](2026-12-18-ai-newsroom-wire-factcheck.md) | [`org_frontier/studies/ai_newsroom_wire_factcheck_n4/`](../../org_frontier/studies/ai_newsroom_wire_factcheck_n4/) |
 | 2026-12-17 | [Why connecting workers unifies a two-tier organization while connecting managers splits it apart](2026-12-17-hierarchical-federation-n5.md) | [`org_frontier/studies/hierarchical_federation_n5/`](../../org_frontier/studies/hierarchical_federation_n5/) |

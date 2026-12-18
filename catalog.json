@@ -9592,6 +9592,15 @@
   },
   {
    "kind": "study",
+   "id": "asymmetric_agency_automation_n4",
+   "title": "asymmetric agency automation n4",
+   "finding": "We mapped exact IIT 4.0 integrated information (`Φ_4`) across all 16 states and all 11 non-trivial subsets (`|S| ≥ 2`) of a 4-node human-AI service organization `(Human H, AI A, Platform P, Client C)` over a 7 × 7 phase grid of delegation share `d ∈ [0, 1]` and human vigilance `v ∈ [0, 1]` across three task-decision rules (`AND`, `XOR`, `MAJ`)",
+   "path": "org_frontier/studies/asymmetric_agency_automation_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "asymmetric_both_families_cut",
    "title": "How much a cut of both kinds of links costs when the two kinds of noise are uneven",
    "finding": "Official 64-network grid. PyPhi 1.2.1.dev1470+gb78d0e342. Pre-registered in GitHub commit `d6129f8701323b3dce0b14c58f20c28e65f37a9b` before the grid ran. `run.py` was written after that commit and was not changed after the official run. Misses: none. No prediction was refuted",
