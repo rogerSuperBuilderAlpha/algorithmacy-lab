@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 669,
+  "study": 670,
   "foundations": 10,
   "open": 15
  },
@@ -14397,6 +14397,15 @@
     "python org_frontier/studies/proxy_replication/analyze.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi_parallel_cache_config_audit",
+   "title": "pyphi parallel cache config audit",
+   "finding": "PyPhi 4.0 Parallel, Cache, Config, JSON, Validation, and Actual-Causation Audit",
+   "path": "org_frontier/studies/pyphi_parallel_cache_config_audit",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "study",
