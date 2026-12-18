@@ -9475,8 +9475,10 @@
    "title": "algorithmic clinical trial patient matching n4",
    "finding": "`7bf48781b0d3824a22e93ccb03957901f06c507b8601e7a3fa5380a96e94a011`. Zero PyPhi files were modified on disk",
    "path": "org_frontier/studies/algorithmic_clinical_trial_patient_matching_n4",
-   "reproduce": [],
-   "runtime": "unregistered"
+   "reproduce": [
+    "python -m org_frontier.studies.algorithmic_clinical_trial_patient_matching_n4.study --quick --jobs 2"
+   ],
+   "runtime": "fast"
   },
   {
    "kind": "study",
