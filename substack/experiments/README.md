@@ -5,6 +5,7 @@ every number in it.
 
 | date | post | study |
 |---|---|---|
+| 2026-12-18 | [Quadratic Voting Stops the Whale, but It Doesn't Bring Everyone Back Together](2026-12-18-dao-token-vs-quadratic-governance.md) | [`org_frontier/studies/dao_token_vs_quadratic_governance_n4/`](../../org_frontier/studies/dao_token_vs_quadratic_governance_n4/) |
 | 2026-12-18 | [Adding a direct shortcut to a supply chain hollows out the middle tiers without uniting the whole chain](2026-12-18-supply-chain-bullwhip-cascades-n5.md) | [`org_frontier/studies/supply_chain_bullwhip_cascades_n5/`](../../org_frontier/studies/supply_chain_bullwhip_cascades_n5/) |
 | 2026-12-18 | [Opaque surge pricing never integrates a two-sided market — and price transparency flips which dispatch rule wins](2026-12-18-dynamic-pricing-surge-coordination-n4.md) | [`org_frontier/studies/dynamic_pricing_surge_coordination_n4/`](../../org_frontier/studies/dynamic_pricing_surge_coordination_n4/) |
 | 2026-12-18 | [Why Giving a Data Trust Full Veto Power Can Expel the Contributors](2026-12-18-data-commons-cooperative-governance-n4.md) | [`org_frontier/studies/data_commons_cooperative_governance_n4/`](../../org_frontier/studies/data_commons_cooperative_governance_n4/) |
