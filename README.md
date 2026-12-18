@@ -612,6 +612,7 @@ Multi-experiment batteries on one theme.
 - **[Finer grain on MIX indeg (0,0,1,1,2,2)](org_frontier/studies/indeg_002122_grain/README.md)** — Within indeg **(0,0,1,1,2,2)**: **t_targets=(1,1) ⇒ Φ=12** (n_core=4);
 - **[Indeg (0,0,1,1,2,2) at n=6](org_frontier/studies/indeg_002122_n6/README.md)** — the closed (0,1,1,1,1,2) band — cycle-type classes are **not Φ-pure**
 - **[Indirect loops: when the people a platform answers pass it on to the people it reads](org_frontier/studies/indirect_loops/README.md)** — Exact IIT 4.0 Φ (PyPhi pin `b78d0e342`), every reachable subset in every reachable state. Hypotheses
+- **[inhibitory vs excitatory coupling n4](org_frontier/studies/inhibitory_vs_excitatory_coupling_n4)** — Topology: nodes `(H1, H2, A, O)` on the 4-cycle `H1 -> H2 -> A -> O -> H1` plus always-excitatory cross-links `H1 <-> A` and `H2 <-> O`; the first $k$ cycle edges…
 - **[input_noise_negative_onset (FS-36)](org_frontier/studies/input_noise_negative_onset/README.md)** — Exact IIT 4.0 whole-system Φ (`new_big_phi.sia` on all nodes), PyPhi `1.2.1.dev1470+gb78d0e342` (pin `b78d0e342`),
 - **[input_noise_onset_five_party (FS-39)](org_frontier/studies/input_noise_onset_five_party/README.md)** — Exact IIT 4.0 whole-system Φ (`new_big_phi.sia` on all nodes), PyPhi `1.2.1.dev1470+gb78d0e342` (pin `b78d0e342`), `--jobs 2`,
 - **[institutional_memory_turnover_n4](org_frontier/studies/institutional_memory_turnover_n4/README.md)** — Hypotheses: `hypotheses.md` (commit `0c2bfab7`, pushed before `study.py` existed)

@@ -12523,6 +12523,15 @@
   },
   {
    "kind": "study",
+   "id": "inhibitory_vs_excitatory_coupling_n4",
+   "title": "inhibitory vs excitatory coupling n4",
+   "finding": "Topology: nodes `(H1, H2, A, O)` on the 4-cycle `H1 -> H2 -> A -> O -> H1` plus always-excitatory cross-links `H1 <-> A` and `H2 <-> O`; the first $k$ cycle edges are inhibitory (NOT-inverted with strength $\\text{inh}$ before the target gate)",
+   "path": "org_frontier/studies/inhibitory_vs_excitatory_coupling_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "input_noise_negative_onset",
    "title": "input_noise_negative_onset (FS-36)",
    "finding": "Exact IIT 4.0 whole-system Φ (`new_big_phi.sia` on all nodes), PyPhi `1.2.1.dev1470+gb78d0e342` (pin `b78d0e342`),",
