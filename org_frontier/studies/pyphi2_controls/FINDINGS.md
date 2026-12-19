@@ -1,6 +1,6 @@
 # PyPhi 2.0 controls
 
-I re-ran the lab's published PyPhi 2.0 controls on `wmayner/pyphi` `main` at `e2085e6e55164bd0f7b5b32418e44abd7961a7ea` (version `2.0.0rc5.dev170`, Python 3.13). Under `pyphi.iit4_2023` the binary conjunctive triad at (1, 1, 1) is φ_s = 2.000000 with structure Φ = 12.000000, and the ternary conjunctive triad at (2, 2, 2) is φ_s = 3.169925 with structure Φ = 16.906267. Every printed figure matches the tables recorded at `799c4e67` (`2.0.0rc5.dev78`) and at `134a8f31` (tag `v2.0.0rc4`). New studies use this commit. Archived reproduction stays on `b78d0e342`.
+I re-ran the lab's published PyPhi 2.0 controls on `wmayner/pyphi` `main` at `bfaef1f1d162f7d908902b9d4842c18d17a2adab` (version `2.0.0rc5.dev191`, Python 3.13). Under `pyphi.iit4_2023` the binary conjunctive triad at (1, 1, 1) is φ_s = 2.000000 with structure Φ = 12.000000, and the ternary conjunctive triad at (2, 2, 2) is φ_s = 3.169925 with structure Φ = 16.906267. Every printed figure matches the tables recorded at `e2085e6e` (`2.0.0rc5.dev170`), at `799c4e67` (`2.0.0rc5.dev78`), and at `134a8f31` (tag `v2.0.0rc4`). New studies use this commit. Archived reproduction stays on `b78d0e342`.
 
 ## Choice
 
@@ -16,7 +16,9 @@ What runs on 2.0:
 
 The control table did not move between `799c4e67` and `e2085e6e` at six decimals. The 92 commits in that range include cause-likelihood, rare-probability, and tie fixes. Those fixes did not change the lines below.
 
-These calls fail on `e2085e6e` before a study can recompute an archived number:
+The control table also did not move between `e2085e6e` (`2.0.0rc5.dev170`) and `bfaef1f1` (`2.0.0rc5.dev191`). The 21 commits in that range add the Campaign API and the `pyphi-campaign` CLI, preserve unreachable-state errors under pickle and deepcopy (pull request #152, closing issue #151), preserve `NotAComplex`, `BoundViolationError`, and `_Underflow` under pickle, and skip pyright on pre-commit.ci. Those changes did not move the lines below.
+
+These calls fail on `e2085e6e` before a study can recompute an archived number. On `bfaef1f1` the imports of `pyphi.tpm`, `pyphi.network`, `pyphi.new_big_phi`, `pyphi.metrics`, and `pyphi.models.cuts` still raise `ModuleNotFoundError`:
 
 | Call the corpus makes | Result on `e2085e6e` |
 |---|---|
@@ -47,4 +49,4 @@ python -m org_frontier.pyphi2.controls
 python -m org_frontier.pyphi2.run_instrument
 ```
 
-On the legacy pin the control script prints the recorded lines and `recomputed: no`. On PyPhi 2.0 at `e2085e6e` it recomputes them and prints `recomputed: yes`. A different 2.0 commit exits non-zero before the comparison.
+On the legacy pin the control script prints the recorded lines and `recomputed: no`. On PyPhi 2.0 at `bfaef1f1` it recomputes them and prints `recomputed: yes`. A different 2.0 commit exits non-zero before the comparison.

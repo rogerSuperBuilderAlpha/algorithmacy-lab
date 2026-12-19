@@ -23,10 +23,10 @@ pip install -r requirements.txt
 ```
 
 A new study installs PyPhi 2.0 from `requirements-pyphi2.txt` on Python ≥ 3.13. That pin is
-`wmayner/pyphi` `main` at `e2085e6e55164bd0f7b5b32418e44abd7961a7ea` (version `2.0.0rc5.dev170`):
+`wmayner/pyphi` `main` at `bfaef1f1d162f7d908902b9d4842c18d17a2adab` (version `2.0.0rc5.dev191`):
 `Substrate` / `System` / `analyze`, with `pyphi.iit4_2023()` matching the published controls and
 `pyphi.iit4_2026()` the Mayner, Marshall, and Tononi (2026) default. The control table is unchanged
-from `799c4e67` and from `134a8f31` (tag `v2.0.0rc4`). Confirm it with
+from `e2085e6e` (`2.0.0rc5.dev170`), from `799c4e67`, and from `134a8f31` (tag `v2.0.0rc4`). Confirm it with
 `python -m org_frontier.pyphi2.controls` and `python -m org_frontier.pyphi2.run_instrument`.
 Archived reproduction stays on `requirements.txt`: `wmayner/pyphi` `feature/iit-4.0` at
 `b78d0e342d37175cbd55cf35a6d52ae035b4c50f` (`1.2.1.dev1470+gb78d0e342`, 26 December 2025).

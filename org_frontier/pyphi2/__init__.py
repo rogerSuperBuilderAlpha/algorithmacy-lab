@@ -1,8 +1,8 @@
 """PyPhi 2.0 path for new studies.
 
 Install ``requirements-pyphi2.txt`` (Python ≥ 3.13). The pin is
-``wmayner/pyphi`` ``main`` at ``e2085e6e55164bd0f7b5b32418e44abd7961a7ea``
-(version ``2.0.0rc5.dev170``). This package recomputes the published controls
+``wmayner/pyphi`` ``main`` at ``bfaef1f1d162f7d908902b9d4842c18d17a2adab``
+(version ``2.0.0rc5.dev191``). This package recomputes the published controls
 on ``Substrate`` / ``analyze`` and can install a thin ``Network`` /
 ``Subsystem`` / ``new_big_phi.sia`` shim so the classifier imports there.
 
