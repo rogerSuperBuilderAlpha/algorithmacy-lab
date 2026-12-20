@@ -1,0 +1,5 @@
+correctness: examples pass; random vs brute force: #387 3000, #3 3000, #21 3000, #33 3000 all pass
+#387 input 97.8 KB, aux peak 1992 B; getsizeof str 100041 B; dict26 832 B
+#3 input 97.8 KB, aux peak 6352 B; dict95 3328 B
+#21 input (n=100,000 nodes total) 10060.1 KB = 103 B/node, aux peak 120 B
+#33 input (100,000 distinct ints > 256) 3906.5 KB, aux peak 192 B; list getsizeof 800056 B
