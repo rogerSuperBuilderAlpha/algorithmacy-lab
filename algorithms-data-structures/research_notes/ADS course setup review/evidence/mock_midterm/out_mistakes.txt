@@ -1,0 +1,4 @@
+'<' variant on [3,1], target 1 -> -1 (correct 1)
+'<' variant on [3,1], target 3 -> 0 (correct 0)
+#3 without guard on 'abba' -> 3 (correct 2)
+recursive merge 2,000 nodes: RecursionError; limit 1000
