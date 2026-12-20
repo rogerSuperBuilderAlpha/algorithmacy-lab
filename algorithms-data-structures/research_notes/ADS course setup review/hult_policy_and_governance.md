@@ -601,3 +601,27 @@ for disclosure on request. Hult's separate "Artificial Intelligence Policy" is r
 - No public Hult syllabus template or list of required syllabus sections. The Regulations define a "Course
   Syllabus" (§1.5.14) and require that grading criteria be "clear and visible in the course syllabus" (§4.1.9),
   but I found no template. The CSB program team likely holds one with the master syllabus.
+
+---
+
+## Questions for the CSB program team (added 20 Dec 2026)
+
+These come from the compliance check against the 2026–27 Academic Regulations. Canvas cannot answer them,
+and Hult's public documents don't either. The course was built by copying "NUG Official Model Course"
+(Canvas course 1856358), which Roger's account cannot open (HTTP 403). The Faculty Portal (my.hult.edu)
+requires a login.
+
+1. Who approves rubrics? Regs §4.1.2 requires "approved rubrics (assessment criteria)", and §4.1.5 says
+   grading systems are approved by the Academic Standards & Quality Committee. Does a course rubric need
+   program or committee sign-off, or is the instructor's approval enough?
+2. Is there a faculty course-build guide or checklist for myCourses, and can I get read access to the
+   NUG Official Model Course?
+3. What are the CSB assessment tariff and the Program Regulations for this course (Regs §4.6.1–4.6.2)?
+   This course has 24 graded sessions, 13 posts and 2 exams.
+4. Every assessment in this course is individual. Regs §4.1.9 says graded work "will normally include
+   a combination of individual and team assignments". Is a team assignment expected in a Year 1 CSB
+   core course?
+5. Sample Grade Review (Regs §4.4.2): is a photo of each board plus the paper answer sheet an adequate
+   record for second-marking in-class effort? Who is the grade reviewer for CSB?
+6. What are the credit hours, the room, and the official academic integrity policy link? These are
+   still TBD in the syllabus.
