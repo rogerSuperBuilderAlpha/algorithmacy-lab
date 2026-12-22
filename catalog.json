@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18172,6 +18172,15 @@
    "title": "psi_vs_phi — does the MaxCal information ψ track exact IIT‑4.0 Φ?",
    "finding": "Kearney (2026) — the system-level scalar ψ(π) = log₂κ − H(π) − h(π) — is **essentially uncorrelated",
    "path": "foundations/psi_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "regulatory_audit_and_third_party_oversight",
+   "title": "Regulatory Audit and Third-Party Oversight ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 60 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.25 \\times 10^{-15}$, and every system had a unique stationary distribution. Computation took 1027.3 s (about 17 min) with 4 worker processes, mostly from the 4-node macro search",
+   "path": "foundations/regulatory_audit_and_third_party_oversight",
    "reproduce": [],
    "runtime": "unregistered"
   },
