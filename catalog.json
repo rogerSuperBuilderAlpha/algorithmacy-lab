@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18147,6 +18147,15 @@
     "python foundations/mind_and_world/check_surface.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "node_knockout_lesion_resilience",
+   "title": "Organizational Resilience Under Node Knockouts & Clamping Interventions (4 Flagship $n = 5$ Architectures, `IIT_4_0_2026`)",
+   "finding": "1. **`hierarchy_and_n5` ($\\epsilon = 0.05$):** `LVR_TM = 5.52x`, `LVR_Phi = 1.62x`. Executive knockout destroys `100%` of `TRUE_MACRO` (`7.5% -> 0.0%`) under both polarities, with extreme polarity asymmetry on $\\mathbb{E}_\\pi[\\Phi]$ (`0.000` at `clamp=0` vs `7.038` at `clamp=1`). Manager/Leaf `clamp=1` releases the `AND` bottleneck and increases `TRUE_MACRO` to `16.4% / 18.1%`",
+   "path": "foundations/node_knockout_lesion_resilience",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",

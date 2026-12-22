@@ -1160,6 +1160,7 @@ The measure-validation arc that established exact Φ as the instrument.
 - [`emergence_vs_phi`](foundations/emergence_vs_phi) — causal emergence and IIT Φ are nearly orthogonal
 - [`learned_surrogate`](foundations/learned_surrogate) — combining cheap features predicts Φ far better than any single one
 - [`mind_and_world`](foundations/mind_and_world) — A machine-checked model of Mind and World
+- [`node_knockout_lesion_resilience`](foundations/node_knockout_lesion_resilience) — Organizational Resilience Under Node Knockouts & Clamping Interventions ($n = 5$, `IIT_4_0_2026`)
 - [`phiid_vs_phi`](foundations/phiid_vs_phi) — estimating Φ from data (via ΦID) roughly halves how well it tracks exact Φ
 - [`proxy_audit`](foundations/proxy_audit) — cheap proxies do not track exact IIT‑4.0 Φ
 - [`psi_vs_phi`](foundations/psi_vs_phi) — maximum-caliber information ψ does not track exact IIT-4.0 Φ
