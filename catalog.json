@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18147,6 +18147,15 @@
     "python foundations/mind_and_world/check_surface.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "multi_mediator_competition",
+   "title": "Competing vs Cooperating Algorithmic Mediators in n=4 & n=5 Organizations (IIT 4.0 2026)",
+   "finding": "1. **Answer to the Multi-Mediator Competition Question ($n=4$):**",
+   "path": "foundations/multi_mediator_competition",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
