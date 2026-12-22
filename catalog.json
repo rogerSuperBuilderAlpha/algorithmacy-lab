@@ -18139,6 +18139,15 @@
   },
   {
    "kind": "foundations",
+   "id": "macro_emergence_goldilocks",
+   "title": "Spatial & Spatiotemporal Macro Emergence: Goldilocks Window on $n=3\\dots 5$ Organizational Networks",
+   "finding": "Which organizational architectures exhibit genuine spatial or spatiotemporal causal emergence (`TRUE_MACRO`) under PyPhi 2.0 (`pyphi.macro.complexes`, `IIT_4_0_2026`), and how does noise $\\epsilon \\in [0.02, 0.20]$ bound the emergence window?",
+   "path": "foundations/macro_emergence_goldilocks",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
    "id": "mind_and_world",
    "title": "Mind and World, in Lean 4",
    "finding": "A finite McDowellian framework compiles in Lean 4 with no stubs. Under bare nature, minimal empiricism is impossible, and passive actualization of conceptual capacities restores external rational constraint",
