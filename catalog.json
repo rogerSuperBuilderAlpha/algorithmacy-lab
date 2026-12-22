@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "information_bottlenecks_and_lossy_compression",
+   "title": "Information Bottlenecks and Lossy Compression ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $9.06 \\times 10^{-16}$, and every system had a unique stationary distribution. Computation took 95.4 s with 4 worker processes",
+   "path": "foundations/information_bottlenecks_and_lossy_compression",
    "reproduce": [],
    "runtime": "unregistered"
   },
