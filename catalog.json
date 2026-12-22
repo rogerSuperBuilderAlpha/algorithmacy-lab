@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18107,6 +18107,15 @@
    "title": "cbh_complexity — a computational instantiation of the Complex Brain Hypothesis",
    "finding": "calls for. On the authors' own example systems, entropy is monotone in disorder while complexity is",
    "path": "foundations/cbh_complexity",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "channel_bandwidth_asymmetry",
+   "title": "Channel Bandwidth Asymmetry & Mixed-Radix Algorithmic Compression Bottlenecks",
+   "finding": "1. **A rich 3-state mediator raises micro integration of consensus-type mediation.** Binary AND has $\\mathbb{E}_\\pi[\\varphi_s]=0.0148$; the (2,3,2) sum-threshold variants reach 0.2057 (asymmetric readout) and 0.1871 (symmetric / strict), comparable to binary XOR (0.2009)",
+   "path": "foundations/channel_bandwidth_asymmetry",
    "reproduce": [],
    "runtime": "unregistered"
   },
