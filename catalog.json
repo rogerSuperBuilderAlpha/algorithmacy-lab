@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18134,6 +18134,15 @@
    "title": "Learned surrogate: can cheap features *together* predict exact IIT‑4.0 Φ?",
    "finding": "tracks exact IIT‑4.0 Φ well. This experiment shows the constructive flip side:",
    "path": "foundations/learned_surrogate",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "mediator_protocol_switching",
+   "title": "Regime-Switching Algorithmic Mediation (Mediator Protocol Switching)",
+   "finding": "Wave 118, IIT 4.0 (2026), PyPhi 2.0 `929093f0`, `eps = 0.05`. All numbers below come from `results/summary.json`",
+   "path": "foundations/mediator_protocol_switching",
    "reproduce": [],
    "runtime": "unregistered"
   },
