@@ -1154,6 +1154,7 @@ One paper per thinker: the historical account of the third party read from its p
 
 The measure-validation arc that established exact Φ as the instrument.
 
+- [`ai_nudge_choice_architecture_and_default_options_in_triads`](foundations/ai_nudge_choice_architecture_and_default_options_in_triads) — AI Nudge, Choice Architecture and Default Options in Triads
 - [`candidate_audit`](foundations/candidate_audit) — which candidate Φ measures track exact IIT‑4.0 Φ?
 - [`cbh_complexity`](foundations/cbh_complexity) — the entropy–content conundrum is resolvable on exactly-computable systems
 - [`consciousness_range`](foundations/consciousness_range) — a "level of consciousness" radically underdetermines the mind
