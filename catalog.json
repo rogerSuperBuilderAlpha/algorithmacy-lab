@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18107,6 +18107,15 @@
    "title": "cbh_complexity — a computational instantiation of the Complex Brain Hypothesis",
    "finding": "calls for. On the authors' own example systems, entropy is monotone in disorder while complexity is",
    "path": "foundations/cbh_complexity",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "channel_asymmetry_and_feedback_bandwidth",
+   "title": "Channel Asymmetry and Feedback Bandwidth (W, S, C)",
+   "finding": "Wave 155. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, p = (1-2eps) x + eps, exact minimal cm inferred from each TPM, 90 systems (3 regimes x 5 S gates x 6 parameter values). Each row stores its regime parameter as x (s, d or b). Max stationary residual 1.2e-15. No exceptions, warnings or non-finite values",
+   "path": "foundations/channel_asymmetry_and_feedback_bandwidth",
    "reproduce": [],
    "runtime": "unregistered"
   },

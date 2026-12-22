@@ -1156,6 +1156,7 @@ The measure-validation arc that established exact Φ as the instrument.
 
 - [`candidate_audit`](foundations/candidate_audit) — which candidate Φ measures track exact IIT‑4.0 Φ?
 - [`cbh_complexity`](foundations/cbh_complexity) — the entropy–content conundrum is resolvable on exactly-computable systems
+- [`channel_asymmetry_and_feedback_bandwidth`](foundations/channel_asymmetry_and_feedback_bandwidth) — Channel Asymmetry and Feedback Bandwidth (W, S, C)
 - [`consciousness_range`](foundations/consciousness_range) — a "level of consciousness" radically underdetermines the mind
 - [`emergence_vs_phi`](foundations/emergence_vs_phi) — causal emergence and IIT Φ are nearly orthogonal
 - [`learned_surrogate`](foundations/learned_surrogate) — combining cheap features predicts Φ far better than any single one
