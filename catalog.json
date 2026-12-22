@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "adversarial_prompt_injection",
+   "title": "Adversarial Prompt Injection, Backdoor Triggers, and Data Poisoning in Mediated Triads",
+   "finding": "Wave 127, IIT 4.0 (2026), PyPhi 2.0 `929093f0`, `eps = 0.05`. All numbers come from `results/summary.json`. TM values are stationary mass in percent. `Δφ_s` is the stationary-weighted macro candidate φ minus micro φ",
+   "path": "foundations/adversarial_prompt_injection",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
