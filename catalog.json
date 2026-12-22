@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "algorithmic_bias_and_asymmetric_drift",
+   "title": "Algorithmic Bias & Asymmetric False-Positive / False-Negative Drift in Triadic Coordination ($n = 3$, `IIT_4_0_2026`)",
+   "finding": "1. **Bias-Induced $\\Phi$-Resonance & Macro Rescue on `AND` / `OR`:**",
+   "path": "foundations/algorithmic_bias_and_asymmetric_drift",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
