@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18147,6 +18147,15 @@
     "python foundations/mind_and_world/check_surface.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "n4_organizational_motif_catalog",
+   "title": "n=4 Organizational Motif Catalog: Do 4-Agent Organizations Decompose Into Triads or Fuse? (`IIT_4_0_2026`)",
+   "finding": "1. **Triadic decomposition is real but rare and logic-specific.** Triadic (n=3) micro complexes appear with stationary mass in 7 of 24 cells (5 distinct motifs, since hierarchical/diamond are isomorphic), all `MAJ` or `AND`:",
+   "path": "foundations/n4_organizational_motif_catalog",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
