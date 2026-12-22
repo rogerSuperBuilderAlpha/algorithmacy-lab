@@ -1,0 +1,1351 @@
+{
+  "wave": "wave97",
+  "title": "Organizational Resilience Under Node Knockouts & Clamping Interventions (4 Flagship n=5 Architectures, IIT_4_0_2026)",
+  "pyphi_version": "2.0.0rc5.dev206+g929093f0",
+  "formalism": "IIT_4_0_2026",
+  "elapsed_s": 111.8,
+  "architectures": [
+    {
+      "arch": "hierarchy_and_n5",
+      "eps": 0.05,
+      "elapsed_s": 12.7,
+      "intact": {
+        "n_nodes": 5,
+        "n_states": 32,
+        "n_orbits": 20,
+        "E_pi_micro": 3.1e-05,
+        "E_pi_macro": 0.013296,
+        "max_macro_phi": 0.390243,
+        "n_TRUE_MACRO": 22,
+        "mass_TRUE_MACRO": 0.074791,
+        "E_pi_Phi": 3.267235,
+        "E_pi_D": 4.8188,
+        "E_pi_R": 7.9686
+      },
+      "lesions": [
+        {
+          "node": 0,
+          "role_label": "Executive (0)",
+          "role_type": "hub",
+          "clamp_0": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.0,
+            "max_macro_phi": 0.0,
+            "n_TRUE_MACRO": 0,
+            "mass_TRUE_MACRO": 0.0,
+            "E_pi_Phi": 0.0,
+            "E_pi_D": 0.0,
+            "E_pi_R": 0.0,
+            "delta_E_macro": -0.013296,
+            "delta_mass_TM": -0.074791,
+            "delta_E_Phi": -3.267235,
+            "retained_Phi_ratio": 0.0,
+            "retained_TM_ratio": 0.0
+          },
+          "clamp_1": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.148001,
+            "max_macro_phi": 0.148001,
+            "n_TRUE_MACRO": 0,
+            "mass_TRUE_MACRO": 0.0,
+            "E_pi_Phi": 7.037596,
+            "E_pi_D": 4.0,
+            "E_pi_R": 4.0,
+            "delta_E_macro": 0.134705,
+            "delta_mass_TM": -0.074791,
+            "delta_E_Phi": 3.770361,
+            "retained_Phi_ratio": 2.154,
+            "retained_TM_ratio": 0.0
+          },
+          "polarity_asymmetry": {
+            "abs_diff_E_macro": 0.148001,
+            "abs_diff_mass_TM": 0.0,
+            "abs_diff_E_Phi": 7.037596
+          }
+        },
+        {
+          "node": 1,
+          "role_label": "Manager (1)",
+          "role_type": "mid",
+          "clamp_0": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.007391,
+            "max_macro_phi": 0.148001,
+            "n_TRUE_MACRO": 2,
+            "mass_TRUE_MACRO": 0.042596,
+            "E_pi_Phi": 1.226808,
+            "E_pi_D": 1.9059,
+            "E_pi_R": 1.9059,
+            "delta_E_macro": -0.005905,
+            "delta_mass_TM": -0.032195,
+            "delta_E_Phi": -2.040427,
+            "retained_Phi_ratio": 0.3755,
+            "retained_TM_ratio": 0.5695
+          },
+          "clamp_1": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.049805,
+            "max_macro_phi": 0.400915,
+            "n_TRUE_MACRO": 10,
+            "mass_TRUE_MACRO": 0.16375,
+            "E_pi_Phi": 4.123011,
+            "E_pi_D": 3.155,
+            "E_pi_R": 4.81,
+            "delta_E_macro": 0.036509,
+            "delta_mass_TM": 0.088959,
+            "delta_E_Phi": 0.855776,
+            "retained_Phi_ratio": 1.2619,
+            "retained_TM_ratio": 2.1894
+          },
+          "polarity_asymmetry": {
+            "abs_diff_E_macro": 0.042414,
+            "abs_diff_mass_TM": 0.121154,
+            "abs_diff_E_Phi": 2.896203
+          }
+        },
+        {
+          "node": 3,
+          "role_label": "Leaf (3)",
+          "role_type": "human",
+          "clamp_0": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.009133,
+            "max_macro_phi": 0.395505,
+            "n_TRUE_MACRO": 7,
+            "mass_TRUE_MACRO": 0.047698,
+            "E_pi_Phi": 1.811497,
+            "E_pi_D": 2.8688,
+            "E_pi_R": 3.659,
+            "delta_E_macro": -0.004163,
+            "delta_mass_TM": -0.027093,
+            "delta_E_Phi": -1.455738,
+            "retained_Phi_ratio": 0.5544,
+            "retained_TM_ratio": 0.6378
+          },
+          "clamp_1": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.000337,
+            "E_pi_macro": 0.021003,
+            "max_macro_phi": 0.275007,
+            "n_TRUE_MACRO": 13,
+            "mass_TRUE_MACRO": 0.181012,
+            "E_pi_Phi": 2.708297,
+            "E_pi_D": 3.8273,
+            "E_pi_R": 5.8364,
+            "delta_E_macro": 0.007707,
+            "delta_mass_TM": 0.106221,
+            "delta_E_Phi": -0.558938,
+            "retained_Phi_ratio": 0.8289,
+            "retained_TM_ratio": 2.4202
+          },
+          "polarity_asymmetry": {
+            "abs_diff_E_macro": 0.01187,
+            "abs_diff_mass_TM": 0.133314,
+            "abs_diff_E_Phi": 0.8968
+          }
+        }
+      ],
+      "lesion_vulnerability_ratio": {
+        "algo_mean_TM_loss": 0.074791,
+        "human_mean_TM_loss": 0.013546,
+        "LVR_TM": 5.5211,
+        "algo_mean_Phi_loss": 1.633617,
+        "human_mean_Phi_loss": 1.007338,
+        "LVR_Phi": 1.6217
+      }
+    },
+    {
+      "arch": "shared_mediator_hub_xor",
+      "eps": 0.05,
+      "elapsed_s": 14.97,
+      "intact": {
+        "n_nodes": 5,
+        "n_states": 32,
+        "n_orbits": 12,
+        "E_pi_micro": 0.0,
+        "E_pi_macro": 0.082589,
+        "max_macro_phi": 0.188762,
+        "n_TRUE_MACRO": 13,
+        "mass_TRUE_MACRO": 0.366603,
+        "E_pi_Phi": 294.606941,
+        "E_pi_D": 11.0045,
+        "E_pi_R": 3231.9582
+      },
+      "lesions": [
+        {
+          "node": 4,
+          "role_label": "Algo Hub M (4)",
+          "role_type": "algo",
+          "clamp_0": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.016695,
+            "max_macro_phi": 0.074001,
+            "n_TRUE_MACRO": 0,
+            "mass_TRUE_MACRO": 0.0,
+            "E_pi_Phi": 2.36673,
+            "E_pi_D": 3.86,
+            "E_pi_R": 5.82,
+            "delta_E_macro": -0.065894,
+            "delta_mass_TM": -0.366603,
+            "delta_E_Phi": -292.240211,
+            "retained_Phi_ratio": 0.008,
+            "retained_TM_ratio": 0.0
+          },
+          "clamp_1": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.016695,
+            "max_macro_phi": 0.074001,
+            "n_TRUE_MACRO": 0,
+            "mass_TRUE_MACRO": 0.0,
+            "E_pi_Phi": 2.293918,
+            "E_pi_D": 3.67,
+            "E_pi_R": 5.63,
+            "delta_E_macro": -0.065894,
+            "delta_mass_TM": -0.366603,
+            "delta_E_Phi": -292.313023,
+            "retained_Phi_ratio": 0.0078,
+            "retained_TM_ratio": 0.0
+          },
+          "polarity_asymmetry": {
+            "abs_diff_E_macro": 0.0,
+            "abs_diff_mass_TM": 0.0,
+            "abs_diff_E_Phi": 0.072812
+          }
+        },
+        {
+          "node": 0,
+          "role_label": "Human Dyad A1 (0)",
+          "role_type": "human",
+          "clamp_0": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.062723,
+            "max_macro_phi": 0.418058,
+            "n_TRUE_MACRO": 8,
+            "mass_TRUE_MACRO": 0.207706,
+            "E_pi_Phi": 17.313404,
+            "E_pi_D": 6.4937,
+            "E_pi_R": 70.7713,
+            "delta_E_macro": -0.019866,
+            "delta_mass_TM": -0.158897,
+            "delta_E_Phi": -277.293537,
+            "retained_Phi_ratio": 0.0588,
+            "retained_TM_ratio": 0.5666
+          },
+          "clamp_1": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.110811,
+            "max_macro_phi": 0.38834,
+            "n_TRUE_MACRO": 10,
+            "mass_TRUE_MACRO": 0.358029,
+            "E_pi_Phi": 14.31603,
+            "E_pi_D": 5.869,
+            "E_pi_R": 59.153,
+            "delta_E_macro": 0.028222,
+            "delta_mass_TM": -0.008574,
+            "delta_E_Phi": -280.290911,
+            "retained_Phi_ratio": 0.0486,
+            "retained_TM_ratio": 0.9766
+          },
+          "polarity_asymmetry": {
+            "abs_diff_E_macro": 0.048088,
+            "abs_diff_mass_TM": 0.150323,
+            "abs_diff_E_Phi": 2.997374
+          }
+        }
+      ],
+      "lesion_vulnerability_ratio": {
+        "algo_mean_TM_loss": 0.366603,
+        "human_mean_TM_loss": 0.083736,
+        "LVR_TM": 4.3781,
+        "algo_mean_Phi_loss": 292.276617,
+        "human_mean_Phi_loss": 278.792224,
+        "LVR_Phi": 1.0484
+      }
+    },
+    {
+      "arch": "XOR_d1_majority_ring_n5",
+      "eps": 0.05,
+      "elapsed_s": 21.95,
+      "intact": {
+        "n_nodes": 5,
+        "n_states": 32,
+        "n_orbits": 20,
+        "E_pi_micro": 0.0,
+        "E_pi_macro": 0.124462,
+        "max_macro_phi": 0.423851,
+        "n_TRUE_MACRO": 26,
+        "mass_TRUE_MACRO": 0.315865,
+        "E_pi_Phi": 9212.332874,
+        "E_pi_D": 16.9268,
+        "E_pi_R": 113525.8403
+      },
+      "lesions": [
+        {
+          "node": 1,
+          "role_label": "XOR Dopant (1)",
+          "role_type": "algo",
+          "clamp_0": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.026748,
+            "max_macro_phi": 0.407314,
+            "n_TRUE_MACRO": 6,
+            "mass_TRUE_MACRO": 0.032431,
+            "E_pi_Phi": 57.432238,
+            "E_pi_D": 9.5754,
+            "E_pi_R": 378.3971,
+            "delta_E_macro": -0.097714,
+            "delta_mass_TM": -0.283434,
+            "delta_E_Phi": -9154.900636,
+            "retained_Phi_ratio": 0.0062,
+            "retained_TM_ratio": 0.1027
+          },
+          "clamp_1": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.026748,
+            "max_macro_phi": 0.407314,
+            "n_TRUE_MACRO": 6,
+            "mass_TRUE_MACRO": 0.032431,
+            "E_pi_Phi": 57.316363,
+            "E_pi_D": 9.5742,
+            "E_pi_R": 378.4136,
+            "delta_E_macro": -0.097714,
+            "delta_mass_TM": -0.283434,
+            "delta_E_Phi": -9155.016511,
+            "retained_Phi_ratio": 0.0062,
+            "retained_TM_ratio": 0.1027
+          },
+          "polarity_asymmetry": {
+            "abs_diff_E_macro": 0.0,
+            "abs_diff_mass_TM": 0.0,
+            "abs_diff_E_Phi": 0.115875
+          }
+        },
+        {
+          "node": 0,
+          "role_label": "Adjacent MAJ (0)",
+          "role_type": "human",
+          "clamp_0": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.060002,
+            "max_macro_phi": 0.424033,
+            "n_TRUE_MACRO": 9,
+            "mass_TRUE_MACRO": 0.149922,
+            "E_pi_Phi": 61.164277,
+            "E_pi_D": 9.316,
+            "E_pi_R": 356.2578,
+            "delta_E_macro": -0.06446,
+            "delta_mass_TM": -0.165943,
+            "delta_E_Phi": -9151.168597,
+            "retained_Phi_ratio": 0.0066,
+            "retained_TM_ratio": 0.4746
+          },
+          "clamp_1": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.142365,
+            "max_macro_phi": 0.40354,
+            "n_TRUE_MACRO": 10,
+            "mass_TRUE_MACRO": 0.279445,
+            "E_pi_Phi": 11.036749,
+            "E_pi_D": 5.4442,
+            "E_pi_R": 50.4662,
+            "delta_E_macro": 0.017903,
+            "delta_mass_TM": -0.03642,
+            "delta_E_Phi": -9201.296125,
+            "retained_Phi_ratio": 0.0012,
+            "retained_TM_ratio": 0.8847
+          },
+          "polarity_asymmetry": {
+            "abs_diff_E_macro": 0.082363,
+            "abs_diff_mass_TM": 0.129523,
+            "abs_diff_E_Phi": 50.127528
+          }
+        },
+        {
+          "node": 3,
+          "role_label": "Antipodal MAJ (3)",
+          "role_type": "human",
+          "clamp_0": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.066514,
+            "max_macro_phi": 0.426594,
+            "n_TRUE_MACRO": 9,
+            "mass_TRUE_MACRO": 0.163276,
+            "E_pi_Phi": 28.37015,
+            "E_pi_D": 8.3684,
+            "E_pi_R": 200.2157,
+            "delta_E_macro": -0.057948,
+            "delta_mass_TM": -0.152589,
+            "delta_E_Phi": -9183.962724,
+            "retained_Phi_ratio": 0.0031,
+            "retained_TM_ratio": 0.5169
+          },
+          "clamp_1": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.131876,
+            "max_macro_phi": 0.388638,
+            "n_TRUE_MACRO": 11,
+            "mass_TRUE_MACRO": 0.272373,
+            "E_pi_Phi": 8.976352,
+            "E_pi_D": 4.5253,
+            "E_pi_R": 55.0762,
+            "delta_E_macro": 0.007414,
+            "delta_mass_TM": -0.043492,
+            "delta_E_Phi": -9203.356522,
+            "retained_Phi_ratio": 0.001,
+            "retained_TM_ratio": 0.8623
+          },
+          "polarity_asymmetry": {
+            "abs_diff_E_macro": 0.065362,
+            "abs_diff_mass_TM": 0.109097,
+            "abs_diff_E_Phi": 19.393798
+          }
+        }
+      ],
+      "lesion_vulnerability_ratio": {
+        "algo_mean_TM_loss": 0.283434,
+        "human_mean_TM_loss": 0.099611,
+        "LVR_TM": 2.8454,
+        "algo_mean_Phi_loss": 9154.958574,
+        "human_mean_Phi_loss": 9184.945992,
+        "LVR_Phi": 0.9967
+      }
+    },
+    {
+      "arch": "XOR_d1_majority_ring_n5",
+      "eps": 0.1,
+      "elapsed_s": 22.66,
+      "intact": {
+        "n_nodes": 5,
+        "n_states": 32,
+        "n_orbits": 20,
+        "E_pi_micro": 0.0,
+        "E_pi_macro": 0.212597,
+        "max_macro_phi": 0.456009,
+        "n_TRUE_MACRO": 15,
+        "mass_TRUE_MACRO": 0.360532,
+        "E_pi_Phi": 4190.352328,
+        "E_pi_D": 14.0568,
+        "E_pi_R": 65016.8733
+      },
+      "lesions": [
+        {
+          "node": 1,
+          "role_label": "XOR Dopant (1)",
+          "role_type": "algo",
+          "clamp_0": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.082542,
+            "max_macro_phi": 0.368483,
+            "n_TRUE_MACRO": 4,
+            "mass_TRUE_MACRO": 0.031677,
+            "E_pi_Phi": 41.338932,
+            "E_pi_D": 8.422,
+            "E_pi_R": 303.1848,
+            "delta_E_macro": -0.130055,
+            "delta_mass_TM": -0.328855,
+            "delta_E_Phi": -4149.013396,
+            "retained_Phi_ratio": 0.0099,
+            "retained_TM_ratio": 0.0879
+          },
+          "clamp_1": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.082542,
+            "max_macro_phi": 0.368483,
+            "n_TRUE_MACRO": 4,
+            "mass_TRUE_MACRO": 0.031677,
+            "E_pi_Phi": 41.159981,
+            "E_pi_D": 8.4207,
+            "E_pi_R": 303.2549,
+            "delta_E_macro": -0.130055,
+            "delta_mass_TM": -0.328855,
+            "delta_E_Phi": -4149.192347,
+            "retained_Phi_ratio": 0.0098,
+            "retained_TM_ratio": 0.0879
+          },
+          "polarity_asymmetry": {
+            "abs_diff_E_macro": 0.0,
+            "abs_diff_mass_TM": 0.0,
+            "abs_diff_E_Phi": 0.178951
+          }
+        },
+        {
+          "node": 0,
+          "role_label": "Adjacent MAJ (0)",
+          "role_type": "human",
+          "clamp_0": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.125018,
+            "max_macro_phi": 0.456009,
+            "n_TRUE_MACRO": 3,
+            "mass_TRUE_MACRO": 0.09085,
+            "E_pi_Phi": 41.666377,
+            "E_pi_D": 8.1635,
+            "E_pi_R": 273.3612,
+            "delta_E_macro": -0.087579,
+            "delta_mass_TM": -0.269682,
+            "delta_E_Phi": -4148.685951,
+            "retained_Phi_ratio": 0.0099,
+            "retained_TM_ratio": 0.252
+          },
+          "clamp_1": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.186062,
+            "max_macro_phi": 0.368483,
+            "n_TRUE_MACRO": 5,
+            "mass_TRUE_MACRO": 0.156073,
+            "E_pi_Phi": 8.587599,
+            "E_pi_D": 5.1306,
+            "E_pi_R": 43.5614,
+            "delta_E_macro": -0.026535,
+            "delta_mass_TM": -0.204459,
+            "delta_E_Phi": -4181.764729,
+            "retained_Phi_ratio": 0.002,
+            "retained_TM_ratio": 0.4329
+          },
+          "polarity_asymmetry": {
+            "abs_diff_E_macro": 0.061044,
+            "abs_diff_mass_TM": 0.065223,
+            "abs_diff_E_Phi": 33.078778
+          }
+        },
+        {
+          "node": 3,
+          "role_label": "Antipodal MAJ (3)",
+          "role_type": "human",
+          "clamp_0": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.130381,
+            "max_macro_phi": 0.456009,
+            "n_TRUE_MACRO": 7,
+            "mass_TRUE_MACRO": 0.216999,
+            "E_pi_Phi": 18.359402,
+            "E_pi_D": 7.2474,
+            "E_pi_R": 141.6095,
+            "delta_E_macro": -0.082216,
+            "delta_mass_TM": -0.143533,
+            "delta_E_Phi": -4171.992926,
+            "retained_Phi_ratio": 0.0044,
+            "retained_TM_ratio": 0.6019
+          },
+          "clamp_1": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.202794,
+            "max_macro_phi": 0.456009,
+            "n_TRUE_MACRO": 8,
+            "mass_TRUE_MACRO": 0.363678,
+            "E_pi_Phi": 10.712632,
+            "E_pi_D": 4.7076,
+            "E_pi_R": 79.5339,
+            "delta_E_macro": -0.009803,
+            "delta_mass_TM": 0.003146,
+            "delta_E_Phi": -4179.639696,
+            "retained_Phi_ratio": 0.0026,
+            "retained_TM_ratio": 1.0087
+          },
+          "polarity_asymmetry": {
+            "abs_diff_E_macro": 0.072413,
+            "abs_diff_mass_TM": 0.146679,
+            "abs_diff_E_Phi": 7.64677
+          }
+        }
+      ],
+      "lesion_vulnerability_ratio": {
+        "algo_mean_TM_loss": 0.328855,
+        "human_mean_TM_loss": 0.154419,
+        "LVR_TM": 2.1296,
+        "algo_mean_Phi_loss": 4149.102872,
+        "human_mean_Phi_loss": 4170.520825,
+        "LVR_Phi": 0.9949
+      }
+    },
+    {
+      "arch": "AND_d1_majority_ring_n5",
+      "eps": 0.05,
+      "elapsed_s": 19.58,
+      "intact": {
+        "n_nodes": 5,
+        "n_states": 32,
+        "n_orbits": 20,
+        "E_pi_micro": 0.0,
+        "E_pi_macro": 0.051118,
+        "max_macro_phi": 0.417857,
+        "n_TRUE_MACRO": 20,
+        "mass_TRUE_MACRO": 0.111956,
+        "E_pi_Phi": 3046.607896,
+        "E_pi_D": 19.6909,
+        "E_pi_R": 40878.1351
+      },
+      "lesions": [
+        {
+          "node": 1,
+          "role_label": "AND Dopant (1)",
+          "role_type": "algo",
+          "clamp_0": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.026748,
+            "max_macro_phi": 0.407314,
+            "n_TRUE_MACRO": 6,
+            "mass_TRUE_MACRO": 0.032431,
+            "E_pi_Phi": 57.432238,
+            "E_pi_D": 9.5754,
+            "E_pi_R": 378.3971,
+            "delta_E_macro": -0.02437,
+            "delta_mass_TM": -0.079525,
+            "delta_E_Phi": -2989.175658,
+            "retained_Phi_ratio": 0.0189,
+            "retained_TM_ratio": 0.2897
+          },
+          "clamp_1": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.026748,
+            "max_macro_phi": 0.407314,
+            "n_TRUE_MACRO": 6,
+            "mass_TRUE_MACRO": 0.032431,
+            "E_pi_Phi": 57.316363,
+            "E_pi_D": 9.5742,
+            "E_pi_R": 378.4136,
+            "delta_E_macro": -0.02437,
+            "delta_mass_TM": -0.079525,
+            "delta_E_Phi": -2989.291533,
+            "retained_Phi_ratio": 0.0188,
+            "retained_TM_ratio": 0.2897
+          },
+          "polarity_asymmetry": {
+            "abs_diff_E_macro": 0.0,
+            "abs_diff_mass_TM": 0.0,
+            "abs_diff_E_Phi": 0.115875
+          }
+        },
+        {
+          "node": 0,
+          "role_label": "Adjacent MAJ (0)",
+          "role_type": "human",
+          "clamp_0": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.028478,
+            "max_macro_phi": 0.424033,
+            "n_TRUE_MACRO": 4,
+            "mass_TRUE_MACRO": 0.032418,
+            "E_pi_Phi": 12.327106,
+            "E_pi_D": 5.4357,
+            "E_pi_R": 53.802,
+            "delta_E_macro": -0.02264,
+            "delta_mass_TM": -0.079538,
+            "delta_E_Phi": -3034.28079,
+            "retained_Phi_ratio": 0.004,
+            "retained_TM_ratio": 0.2896
+          },
+          "clamp_1": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.060002,
+            "max_macro_phi": 0.424033,
+            "n_TRUE_MACRO": 9,
+            "mass_TRUE_MACRO": 0.149922,
+            "E_pi_Phi": 61.11283,
+            "E_pi_D": 9.3217,
+            "E_pi_R": 356.2843,
+            "delta_E_macro": 0.008884,
+            "delta_mass_TM": 0.037966,
+            "delta_E_Phi": -2985.495066,
+            "retained_Phi_ratio": 0.0201,
+            "retained_TM_ratio": 1.3391
+          },
+          "polarity_asymmetry": {
+            "abs_diff_E_macro": 0.031524,
+            "abs_diff_mass_TM": 0.117504,
+            "abs_diff_E_Phi": 48.785724
+          }
+        },
+        {
+          "node": 3,
+          "role_label": "Antipodal MAJ (3)",
+          "role_type": "human",
+          "clamp_0": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.020864,
+            "max_macro_phi": 0.384345,
+            "n_TRUE_MACRO": 7,
+            "mass_TRUE_MACRO": 0.031751,
+            "E_pi_Phi": 11.021078,
+            "E_pi_D": 6.3939,
+            "E_pi_R": 56.7725,
+            "delta_E_macro": -0.030254,
+            "delta_mass_TM": -0.080205,
+            "delta_E_Phi": -3035.586818,
+            "retained_Phi_ratio": 0.0036,
+            "retained_TM_ratio": 0.2836
+          },
+          "clamp_1": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.07407,
+            "max_macro_phi": 0.414172,
+            "n_TRUE_MACRO": 6,
+            "mass_TRUE_MACRO": 0.164979,
+            "E_pi_Phi": 17.138635,
+            "E_pi_D": 6.6553,
+            "E_pi_R": 86.9992,
+            "delta_E_macro": 0.022952,
+            "delta_mass_TM": 0.053023,
+            "delta_E_Phi": -3029.469261,
+            "retained_Phi_ratio": 0.0056,
+            "retained_TM_ratio": 1.4736
+          },
+          "polarity_asymmetry": {
+            "abs_diff_E_macro": 0.053206,
+            "abs_diff_mass_TM": 0.133228,
+            "abs_diff_E_Phi": 6.117557
+          }
+        }
+      ],
+      "lesion_vulnerability_ratio": {
+        "algo_mean_TM_loss": 0.079525,
+        "human_mean_TM_loss": 0.039936,
+        "LVR_TM": 1.9913,
+        "algo_mean_Phi_loss": 2989.233595,
+        "human_mean_Phi_loss": 3021.207984,
+        "LVR_Phi": 0.9894
+      }
+    },
+    {
+      "arch": "AND_d1_majority_ring_n5",
+      "eps": 0.1,
+      "elapsed_s": 19.35,
+      "intact": {
+        "n_nodes": 5,
+        "n_states": 32,
+        "n_orbits": 20,
+        "E_pi_micro": 0.0,
+        "E_pi_macro": 0.115953,
+        "max_macro_phi": 0.456009,
+        "n_TRUE_MACRO": 14,
+        "mass_TRUE_MACRO": 0.201102,
+        "E_pi_Phi": 1650.865472,
+        "E_pi_D": 16.3079,
+        "E_pi_R": 26987.3913
+      },
+      "lesions": [
+        {
+          "node": 1,
+          "role_label": "AND Dopant (1)",
+          "role_type": "algo",
+          "clamp_0": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.082542,
+            "max_macro_phi": 0.368483,
+            "n_TRUE_MACRO": 4,
+            "mass_TRUE_MACRO": 0.031677,
+            "E_pi_Phi": 41.338932,
+            "E_pi_D": 8.422,
+            "E_pi_R": 303.1848,
+            "delta_E_macro": -0.033411,
+            "delta_mass_TM": -0.169425,
+            "delta_E_Phi": -1609.52654,
+            "retained_Phi_ratio": 0.025,
+            "retained_TM_ratio": 0.1575
+          },
+          "clamp_1": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.082542,
+            "max_macro_phi": 0.368483,
+            "n_TRUE_MACRO": 4,
+            "mass_TRUE_MACRO": 0.031677,
+            "E_pi_Phi": 41.159981,
+            "E_pi_D": 8.4207,
+            "E_pi_R": 303.2549,
+            "delta_E_macro": -0.033411,
+            "delta_mass_TM": -0.169425,
+            "delta_E_Phi": -1609.705491,
+            "retained_Phi_ratio": 0.0249,
+            "retained_TM_ratio": 0.1575
+          },
+          "polarity_asymmetry": {
+            "abs_diff_E_macro": 0.0,
+            "abs_diff_mass_TM": 0.0,
+            "abs_diff_E_Phi": 0.178951
+          }
+        },
+        {
+          "node": 0,
+          "role_label": "Adjacent MAJ (0)",
+          "role_type": "human",
+          "clamp_0": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.070721,
+            "max_macro_phi": 0.360907,
+            "n_TRUE_MACRO": 1,
+            "mass_TRUE_MACRO": 0.011969,
+            "E_pi_Phi": 9.466381,
+            "E_pi_D": 4.9161,
+            "E_pi_R": 45.8431,
+            "delta_E_macro": -0.045232,
+            "delta_mass_TM": -0.189133,
+            "delta_E_Phi": -1641.399091,
+            "retained_Phi_ratio": 0.0057,
+            "retained_TM_ratio": 0.0595
+          },
+          "clamp_1": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.125018,
+            "max_macro_phi": 0.456009,
+            "n_TRUE_MACRO": 3,
+            "mass_TRUE_MACRO": 0.09085,
+            "E_pi_Phi": 41.623942,
+            "E_pi_D": 8.1828,
+            "E_pi_R": 273.4524,
+            "delta_E_macro": 0.009065,
+            "delta_mass_TM": -0.110252,
+            "delta_E_Phi": -1609.24153,
+            "retained_Phi_ratio": 0.0252,
+            "retained_TM_ratio": 0.4518
+          },
+          "polarity_asymmetry": {
+            "abs_diff_E_macro": 0.054297,
+            "abs_diff_mass_TM": 0.078881,
+            "abs_diff_E_Phi": 32.157561
+          }
+        },
+        {
+          "node": 3,
+          "role_label": "Antipodal MAJ (3)",
+          "role_type": "human",
+          "clamp_0": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.057012,
+            "max_macro_phi": 0.370992,
+            "n_TRUE_MACRO": 4,
+            "mass_TRUE_MACRO": 0.052425,
+            "E_pi_Phi": 9.024925,
+            "E_pi_D": 5.8547,
+            "E_pi_R": 50.3657,
+            "delta_E_macro": -0.058941,
+            "delta_mass_TM": -0.148677,
+            "delta_E_Phi": -1641.840547,
+            "retained_Phi_ratio": 0.0055,
+            "retained_TM_ratio": 0.2607
+          },
+          "clamp_1": {
+            "n_nodes": 4,
+            "n_states": 16,
+            "n_orbits": 16,
+            "E_pi_micro": 0.0,
+            "E_pi_macro": 0.131617,
+            "max_macro_phi": 0.368483,
+            "n_TRUE_MACRO": 6,
+            "mass_TRUE_MACRO": 0.257885,
+            "E_pi_Phi": 11.355772,
+            "E_pi_D": 5.8365,
+            "E_pi_R": 62.9226,
+            "delta_E_macro": 0.015664,
+            "delta_mass_TM": 0.056783,
+            "delta_E_Phi": -1639.5097,
+            "retained_Phi_ratio": 0.0069,
+            "retained_TM_ratio": 1.2824
+          },
+          "polarity_asymmetry": {
+            "abs_diff_E_macro": 0.074605,
+            "abs_diff_mass_TM": 0.20546,
+            "abs_diff_E_Phi": 2.330847
+          }
+        }
+      ],
+      "lesion_vulnerability_ratio": {
+        "algo_mean_TM_loss": 0.169425,
+        "human_mean_TM_loss": 0.112016,
+        "LVR_TM": 1.5125,
+        "algo_mean_Phi_loss": 1609.616015,
+        "human_mean_Phi_loss": 1632.997717,
+        "LVR_Phi": 0.9857
+      }
+    }
+  ],
+  "background_conditioning_probe": {
+    "n_probes": 16,
+    "n_analyze_bg_errors": 0,
+    "max_phi_diff": 0.0,
+    "max_big_phi_diff": 31.554647,
+    "probes": [
+      {
+        "arch": "hierarchy_and_n5",
+        "bg_node": 0,
+        "clamp": 0,
+        "s4": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "s5": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sub4_phi": 0.0,
+        "sub4_big_phi": 0.0,
+        "analyze_bg_phi": 0.0,
+        "analyze_bg_big_phi": 0.348667,
+        "phi_diff": 0.0,
+        "big_phi_diff": 0.348667
+      },
+      {
+        "arch": "hierarchy_and_n5",
+        "bg_node": 0,
+        "clamp": 0,
+        "s4": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "s5": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "sub4_phi": 0.0,
+        "sub4_big_phi": 0.0,
+        "analyze_bg_phi": 0.0,
+        "analyze_bg_big_phi": 2.936301,
+        "phi_diff": 0.0,
+        "big_phi_diff": 2.936301
+      },
+      {
+        "arch": "hierarchy_and_n5",
+        "bg_node": 0,
+        "clamp": 1,
+        "s4": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "s5": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sub4_phi": 0.0,
+        "sub4_big_phi": 7.037596,
+        "analyze_bg_phi": 0.0,
+        "analyze_bg_big_phi": 3.867465,
+        "phi_diff": 0.0,
+        "big_phi_diff": 3.170131
+      },
+      {
+        "arch": "hierarchy_and_n5",
+        "bg_node": 0,
+        "clamp": 1,
+        "s4": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "s5": [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "sub4_phi": 0.0,
+        "sub4_big_phi": 7.037596,
+        "analyze_bg_phi": 0.0,
+        "analyze_bg_big_phi": 6.455099,
+        "phi_diff": 0.0,
+        "big_phi_diff": 0.582497
+      },
+      {
+        "arch": "shared_mediator_hub_xor",
+        "bg_node": 4,
+        "clamp": 0,
+        "s4": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "s5": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sub4_phi": 0.0,
+        "sub4_big_phi": 2.043858,
+        "analyze_bg_phi": 0.0,
+        "analyze_bg_big_phi": 2.30026,
+        "phi_diff": 0.0,
+        "big_phi_diff": 0.256403
+      },
+      {
+        "arch": "shared_mediator_hub_xor",
+        "bg_node": 4,
+        "clamp": 0,
+        "s4": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "s5": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sub4_phi": 0.0,
+        "sub4_big_phi": 0.766447,
+        "analyze_bg_phi": 0.0,
+        "analyze_bg_big_phi": 0.0,
+        "phi_diff": 0.0,
+        "big_phi_diff": 0.766447
+      },
+      {
+        "arch": "shared_mediator_hub_xor",
+        "bg_node": 4,
+        "clamp": 1,
+        "s4": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "s5": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "sub4_phi": 0.0,
+        "sub4_big_phi": 19.812912,
+        "analyze_bg_phi": 0.0,
+        "analyze_bg_big_phi": 5.98188,
+        "phi_diff": 0.0,
+        "big_phi_diff": 13.831032
+      },
+      {
+        "arch": "shared_mediator_hub_xor",
+        "bg_node": 4,
+        "clamp": 1,
+        "s4": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "s5": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sub4_phi": 0.0,
+        "sub4_big_phi": 0.0,
+        "analyze_bg_phi": 0.0,
+        "analyze_bg_big_phi": 0.0,
+        "phi_diff": 0.0,
+        "big_phi_diff": 0.0
+      },
+      {
+        "arch": "XOR_d1_majority_ring_n5",
+        "bg_node": 1,
+        "clamp": 0,
+        "s4": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "s5": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sub4_phi": 0.0,
+        "sub4_big_phi": 71.343415,
+        "analyze_bg_phi": 0.0,
+        "analyze_bg_big_phi": 75.219061,
+        "phi_diff": 0.0,
+        "big_phi_diff": 3.875646
+      },
+      {
+        "arch": "XOR_d1_majority_ring_n5",
+        "bg_node": 1,
+        "clamp": 0,
+        "s4": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "s5": [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "sub4_phi": 0.0,
+        "sub4_big_phi": 1.90197,
+        "analyze_bg_phi": 0.0,
+        "analyze_bg_big_phi": 1.481797,
+        "phi_diff": 0.0,
+        "big_phi_diff": 0.420174
+      },
+      {
+        "arch": "XOR_d1_majority_ring_n5",
+        "bg_node": 1,
+        "clamp": 1,
+        "s4": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "s5": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sub4_phi": 0.0,
+        "sub4_big_phi": 285.490237,
+        "analyze_bg_phi": 0.0,
+        "analyze_bg_big_phi": 254.293771,
+        "phi_diff": 0.0,
+        "big_phi_diff": 31.196466
+      },
+      {
+        "arch": "XOR_d1_majority_ring_n5",
+        "bg_node": 1,
+        "clamp": 1,
+        "s4": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "s5": [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "sub4_phi": 0.0,
+        "sub4_big_phi": 1.90197,
+        "analyze_bg_phi": 0.0,
+        "analyze_bg_big_phi": 1.481797,
+        "phi_diff": 0.0,
+        "big_phi_diff": 0.420174
+      },
+      {
+        "arch": "AND_d1_majority_ring_n5",
+        "bg_node": 1,
+        "clamp": 0,
+        "s4": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "s5": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sub4_phi": 0.0,
+        "sub4_big_phi": 71.343415,
+        "analyze_bg_phi": 0.0,
+        "analyze_bg_big_phi": 74.918186,
+        "phi_diff": 0.0,
+        "big_phi_diff": 3.574771
+      },
+      {
+        "arch": "AND_d1_majority_ring_n5",
+        "bg_node": 1,
+        "clamp": 0,
+        "s4": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "s5": [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "sub4_phi": 0.0,
+        "sub4_big_phi": 1.90197,
+        "analyze_bg_phi": 0.0,
+        "analyze_bg_big_phi": 1.481797,
+        "phi_diff": 0.0,
+        "big_phi_diff": 0.420174
+      },
+      {
+        "arch": "AND_d1_majority_ring_n5",
+        "bg_node": 1,
+        "clamp": 1,
+        "s4": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "s5": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sub4_phi": 0.0,
+        "sub4_big_phi": 285.490237,
+        "analyze_bg_phi": 0.0,
+        "analyze_bg_big_phi": 253.93559,
+        "phi_diff": 0.0,
+        "big_phi_diff": 31.554647
+      },
+      {
+        "arch": "AND_d1_majority_ring_n5",
+        "bg_node": 1,
+        "clamp": 1,
+        "s4": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "s5": [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "sub4_phi": 0.0,
+        "sub4_big_phi": 1.90197,
+        "analyze_bg_phi": 0.0,
+        "analyze_bg_big_phi": 1.481797,
+        "phi_diff": 0.0,
+        "big_phi_diff": 0.420174
+      }
+    ]
+  }
+}
