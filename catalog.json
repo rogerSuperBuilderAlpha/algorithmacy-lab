@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "heterogeneous_channel_opacity",
+   "title": "Heterogeneous Channel Opacity (ε_H vs ε_A) in Triadic Coordination & Doped Rings",
+   "finding": "Macro causal emergence is **strongly asymmetric** in $(epsilon_H, epsilon_A)$, and **the sign of the asymmetry flips by coordination logic and topology**:",
+   "path": "foundations/heterogeneous_channel_opacity",
    "reproduce": [],
    "runtime": "unregistered"
   },
