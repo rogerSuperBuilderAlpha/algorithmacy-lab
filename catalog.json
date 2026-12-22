@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18194,6 +18194,15 @@
     "python foundations/tractatus/check_surface.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "transparency_legibility_audit",
+   "title": "Algorithmacy Is Not Legibility: Transparency / Legibility Audit (W, S, E, C)",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, exact minimal cm, 60 systems. Max stationary residual 1.4e-15. No exceptions, warnings or NaNs",
+   "path": "foundations/transparency_legibility_audit",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "open",
