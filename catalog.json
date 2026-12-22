@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18147,6 +18147,15 @@
     "python foundations/mind_and_world/check_surface.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "oracy_literacy_algorithmacy_phase_transition_in_triads",
+   "title": "Oracy, Literacy, Algorithmacy Phase Transition in Triads (W, S, C)",
+   "finding": "Wave 191. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps, the same as (1-eps) x + eps (1-x), on all nodes. Exact minimal cm inferred from each TPM. 90 exact 3-node (W, S, C) systems: 3 paths x 5 S gates (AND, OR, XOR, XNOR, MAJORITY) x tau in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is tau",
+   "path": "foundations/oracy_literacy_algorithmacy_phase_transition_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
