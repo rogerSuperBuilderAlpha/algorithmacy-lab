@@ -1,0 +1,7 @@
+# FINDINGS — Organizational Resilience Under Node Knockouts & Clamping Interventions ($n = 5$, `IIT_4_0_2026`)
+
+## Exact Lesion Vulnerability Ratios (`results/summary.json`)
+1. **`hierarchy_and_n5` ($\epsilon = 0.05$):** `LVR_TM = 5.52x`, `LVR_Phi = 1.62x`. Executive knockout destroys `100%` of `TRUE_MACRO` (`7.5% -> 0.0%`) under both polarities, with extreme polarity asymmetry on $\mathbb{E}_\pi[\Phi]$ (`0.000` at `clamp=0` vs `7.038` at `clamp=1`). Manager/Leaf `clamp=1` releases the `AND` bottleneck and increases `TRUE_MACRO` to `16.4% / 18.1%`.
+2. **`shared_mediator_hub_xor` ($\epsilon = 0.05$):** `LVR_TM = 4.38x`, `LVR_Phi = 1.05x`. Algorithmic Hub `M` knockout annihilates `TRUE_MACRO` (`36.7% -> 0.0%`) and collapses $\mathbb{E}_\pi[\Phi]$ by `99.2%` (`294.61 -> 2.37 / 2.29`). Human Dyad `A1` knockout retains `20.8%` (`clamp=0`) and `35.8%` (`clamp=1`) of `TRUE_MACRO`.
+3. **`XOR_d1_majority_ring_n5` ($\epsilon = 0.05, 0.10$):** `LVR_TM = 2.85x` (`0.05`) and `2.13x` (`0.10`). Knocking out the single `XOR` dopant collapses `TRUE_MACRO` **10x** (`31.6% -> 3.2%` at `0.05`; `36.1% -> 3.2%` at `0.10`), while knocking out a `MAJ` node retains `15.0%–27.9%` (`0.05`) and up to `36.4%` (`0.10`, Antipodal `clamp=1`).
+4. **`AND_d1_majority_ring_n5` ($\epsilon = 0.05, 0.10$):** `LVR_TM = 1.99x` (`0.05`) and `1.51x` (`0.10`), with sharp polarity asymmetry on adjacent/antipodal `MAJ` knockouts (`clamp=0` crushes `TM` to `3.2% / 1.2%`, while `clamp=1` lifts `TM` to `15.0%–25.8%`).
