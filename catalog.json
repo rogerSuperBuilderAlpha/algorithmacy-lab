@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "adversarial_prompt_injection_and_capture",
+   "title": "Adversarial Prompt Injection and Capture (W, S, C)",
+   "finding": "Wave 159. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, p_noisy = (1-2eps) x + eps, exact minimal cm inferred from each TPM, 90 systems (3 attacks x 5 S gates x c in {0, 0.2, 0.4, 0.6, 0.8, 1}). Max stationary residual 1.6e-15. No exceptions, warnings or non-finite values. c = 0 is identical across attacks, as designed",
+   "path": "foundations/adversarial_prompt_injection_and_capture",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
