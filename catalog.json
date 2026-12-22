@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "hoel_ei_vs_iit4_macro",
+   "title": "Hoel Causal Emergence (ΔEI) vs IIT 4.0 Macro Emergence",
+   "finding": "PyPhi 2.0 main 929093f0, formalism IIT_4_0_2026. Exact stationary distribution π over all 8 states of each n=3 triad (W, S, C)",
+   "path": "foundations/hoel_ei_vs_iit4_macro",
    "reproduce": [],
    "runtime": "unregistered"
   },
