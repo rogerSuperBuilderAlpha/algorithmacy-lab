@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18116,6 +18116,15 @@
    "title": "A range of minds: does \"level of consciousness\" capture the mind?",
    "finding": "to be it. We built a bestiary of ten small systems spanning low→high Φ and",
    "path": "foundations/consciousness_range",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "dual_ai_competition_and_model_switching",
+   "title": "Dual-AI Competition and Model Switching (W, S1, S2, C)",
+   "finding": "results/fig108_dual_ai_competition_and_model_switching.png: 3 x 5 panels (rows = regimes), columns E_pi[phi_s], a_AI/a_H, a_S1/a_S2, full complex mass, and stacked complex decompositions",
+   "path": "foundations/dual_ai_competition_and_model_switching",
    "reproduce": [],
    "runtime": "unregistered"
   },
