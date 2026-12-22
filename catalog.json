@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18181,6 +18181,15 @@
    "title": "Φ‑structure suite: is scalar Φ an impoverished summary?",
    "finding": "uncorrelated with every dimension of the cause‑effect structure it is supposed",
    "path": "foundations/structure_suite",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "timescale_separation",
+   "title": "Human-vs-Algorithm Timescale Separation",
+   "finding": "1. **Fast algorithm / slow humans (A).** Effect on TRUE_MACRO depends on the triad",
+   "path": "foundations/timescale_separation",
    "reproduce": [],
    "runtime": "unregistered"
   },
