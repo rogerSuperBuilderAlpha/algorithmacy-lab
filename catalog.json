@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18116,6 +18116,15 @@
    "title": "A range of minds: does \"level of consciousness\" capture the mind?",
    "finding": "to be it. We built a bestiary of ten small systems spanning low→high Φ and",
    "path": "foundations/consciousness_range",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "directed_feedback_reciprocity",
+   "title": "Directed Feedback Reciprocity & One-Sided Algorithmic Broadcast ($n = 3$, $\\epsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "Macro Φ and TRUE_MACRO mass are swap-symmetric for XOR/AND, so the headline macro findings are unaffected; only full-CES $\\mathbb{E}_\\pi[\\Phi]$ comparisons between (1,0) and (0,1) for XOR/OR are contaminated",
+   "path": "foundations/directed_feedback_reciprocity",
    "reproduce": [],
    "runtime": "unregistered"
   },
