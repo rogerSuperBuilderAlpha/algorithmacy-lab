@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18116,6 +18116,15 @@
    "title": "A range of minds: does \"level of consciousness\" capture the mind?",
    "finding": "to be it. We built a bestiary of ten small systems spanning low→high Φ and",
    "path": "foundations/consciousness_range",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "delegation_vs_automation_boundary_in_triads",
+   "title": "Delegation vs Automation Boundary in Triads",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, ε = 0.05, nodes (W, S, C). 90 systems: 3 automation paradigms × a ∈ {0, 0.2, 0.4, 0.6, 0.8, 1.0} × 5 gates, each evaluated with the minimal cm and again with cm = ones",
+   "path": "foundations/delegation_vs_automation_boundary_in_triads",
    "reproduce": [],
    "runtime": "unregistered"
   },
