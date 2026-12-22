@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18172,6 +18172,15 @@
    "title": "psi_vs_phi — does the MaxCal information ψ track exact IIT‑4.0 Φ?",
    "finding": "Kearney (2026) — the system-level scalar ψ(π) = log₂κ − H(π) − h(π) — is **essentially uncorrelated",
    "path": "foundations/psi_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "ring_scaling_and_dopant_universality",
+   "title": "Ring-Size Scaling ($n = 4, 5, 6$) & Dopant-Gate Universality (`MAJ`, `AND`, `OR`, `XOR`, `COPY`)",
+   "finding": "Ring-Size Scaling ($n = 4, 5, 6$) & Dopant-Gate Universality (`MAJ`, `AND`, `OR`, `XOR`, `COPY`)",
+   "path": "foundations/ring_scaling_and_dopant_universality",
    "reproduce": [],
    "runtime": "unregistered"
   },
