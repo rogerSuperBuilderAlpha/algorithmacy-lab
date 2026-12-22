@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "hierarchy_stationary_macro_resurrection",
+   "title": "Hierarchical Peripheral-Shedding Threshold ($\\epsilon_c = 0.0890$) & Complete $n=5$ Stationary Macro-Resurrection Atlas",
+   "finding": "1. **Sharp Peripheral-Shedding Transition ($\\epsilon_c = 0.0890 \\pm 0.0003$):** On `hierarchy_and_n5` `(1,1,1,1,1)`, `TRUE_MACRO [[0,1,2]]` holds through $\\epsilon=0.0887$ (`1.139x`) and transitions sharply to `MICRO [[0],[1],[2]]` at $\\epsilon=0.0893$ (`1.130x`), with a transient 5-node hybrid phase `[[0,1,2],[3],[4]]` at $\\epsilon=0.07$ (`0.39997`)",
+   "path": "foundations/hierarchy_stationary_macro_resurrection",
    "reproduce": [],
    "runtime": "unregistered"
   },
