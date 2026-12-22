@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18172,6 +18172,15 @@
    "title": "psi_vs_phi — does the MaxCal information ψ track exact IIT‑4.0 Φ?",
    "finding": "Kearney (2026) — the system-level scalar ψ(π) = log₂κ − H(π) − h(π) — is **essentially uncorrelated",
    "path": "foundations/psi_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "random_triad_null_model",
+   "title": "Random Markov Triad Null Model",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026. 120 seeded random 3-node binary systems (np.random.default_rng(20261222)): 40 UNIFORM_DENSE, 40 SHARP_DENSE, 40 SHARP_STAR; plus 8 canonical triads at ε = 0.05. The connectivity matrix is the exact minimal connectivity inferred from each TPM",
+   "path": "foundations/random_triad_null_model",
    "reproduce": [],
    "runtime": "unregistered"
   },
