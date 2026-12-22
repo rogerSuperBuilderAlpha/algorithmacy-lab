@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "exhaustive_16_gate_mediator_taxonomy",
+   "title": "Exhaustive Taxonomy of All 16 Binary Algorithmic Mediators $f(W, C)$ on the Canonical $n = 3$ Triad (`IIT_4_0_2026`)",
+   "finding": "1. **Exact Symmetry Invariance:** Across all 48 runs, both **De Morgan duality** ($f \\mapsto \\neg f(\\neg W, \\neg C)$) and **agent swap** ($W \\leftrightarrow C$) hold to **`0.00e+00`** on $\\mathbb{E}_\\pi[\\varphi_s^{\\text{macro}}]$ and stationary `TRUE_MACRO` mass (and `0.00e+00` for swap on $\\mathbb{E}_\\pi[\\Phi]$; small `0.036–0.113` De Morgan $\\mathbb{E}_\\pi[\\Phi]$ difference comes from…",
+   "path": "foundations/exhaustive_16_gate_mediator_taxonomy",
    "reproduce": [],
    "runtime": "unregistered"
   },
