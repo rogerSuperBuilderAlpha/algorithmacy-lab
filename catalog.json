@@ -18150,6 +18150,15 @@
   },
   {
    "kind": "foundations",
+   "id": "perceptual_order_hierarchy",
+   "title": "Perceptual-Order Hierarchy & Single-Node Symmetry-Breaking Pareto Rescue ($n=5$)",
+   "finding": "Why do high-$\\Phi$ symmetric architectures (`ring_xor_n5`, `majority_ring_n5`) exhibit zero 1st-order perceptual matching ($M_{\\text{in}} \\equiv 0$), can single-node symmetry breaking shatter the Integration–Matching Pareto Frontier, and how do higher-order multi-sensor worlds ($|S|=2, 3$) and multi-step sequences ($k=1\\dots 4$) separate perceptual classes?",
+   "path": "foundations/perceptual_order_hierarchy",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
    "id": "phiid_vs_phi",
    "title": "ΦID-based integrated information (Φ_R, CCS) vs exact IIT-4.0 Φ",
    "finding": "computed *exactly* from a network's TPM (the [candidate audit](foundations/candidate_audit)",
