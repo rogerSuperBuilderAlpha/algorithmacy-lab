@@ -1157,6 +1157,7 @@ The measure-validation arc that established exact Φ as the instrument.
 - [`candidate_audit`](foundations/candidate_audit) — which candidate Φ measures track exact IIT‑4.0 Φ?
 - [`cbh_complexity`](foundations/cbh_complexity) — the entropy–content conundrum is resolvable on exactly-computable systems
 - [`consciousness_range`](foundations/consciousness_range) — a "level of consciousness" radically underdetermines the mind
+- [`context_window_memory_and_stateful_ai_persistence_in_triads`](foundations/context_window_memory_and_stateful_ai_persistence_in_triads) — Context Window Memory and Stateful AI Persistence in Triads (W, S, C)
 - [`emergence_vs_phi`](foundations/emergence_vs_phi) — causal emergence and IIT Φ are nearly orthogonal
 - [`learned_surrogate`](foundations/learned_surrogate) — combining cheap features predicts Φ far better than any single one
 - [`mind_and_world`](foundations/mind_and_world) — A machine-checked model of Mind and World
