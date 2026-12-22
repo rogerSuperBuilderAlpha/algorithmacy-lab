@@ -7593,7 +7593,7 @@
       "name": "pyphi2-controls",
       "cmd": "python -m org_frontier.pyphi2.controls",
       "expect": [
-        "pyphi2 reference: bfaef1f1d162f7d908902b9d4842c18d17a2adab version 2.0.0rc5.dev191",
+        "pyphi2 reference: 929093f0d152741ae2c10ad6af809eaf34753a51 version 2.0.0rc5.dev206",
         "iit4_2023 binary conjunctive (1,1,1) p=0.00 phi_s=2.000000 phi_c=2.000000 phi_e=2.000000 structure_phi=12.000000 distinctions=4 sum_phi_d=5.000000 relations=8 sum_phi_r=7.000000",
         "iit4_2023 ternary (2,2,2) eps=0.00 phi_s=3.169925 structure_phi=16.906267",
         "majority (1,1,1) iit4_2023 phi_s=0.000000 nties=4",

@@ -70,9 +70,9 @@ The instrument is the shared base; the four programs build around it.
   `Subsystem`, `new_big_phi`). Ternary and mixed-radix forms in that corpus use
   [`third_party/pyphi_iit4_mv`](third_party/pyphi_iit4_mv/), also packaged on
   `rogerSuperBuilderAlpha/pyphi@feat/multivalued-iit4-radix-k`. New studies use upstream PyPhi 2.0,
-  `wmayner/pyphi` `main` at `bfaef1f1d162f7d908902b9d4842c18d17a2adab` (version `2.0.0rc5.dev191`):
+  `wmayner/pyphi` `main` at `929093f0d152741ae2c10ad6af809eaf34753a51` (version `2.0.0rc5.dev206`):
   `pyphi.iit4_2023()` reproduces the published controls, and `pyphi.iit4_2026()` is the Mayner,
-  Marshall, and Tononi (2026) default. The control table is unchanged from `e2085e6e` (`2.0.0rc5.dev170`), from `799c4e67`, and from
+  Marshall, and Tononi (2026) default. The control table is unchanged from `bfaef1f1` (`2.0.0rc5.dev191`), from `e2085e6e` (`2.0.0rc5.dev170`), from `799c4e67`, and from
   `134a8f31` (tag `v2.0.0rc4`). Install that line from `requirements-pyphi2.txt`.
 
 The **computational program** — exact Φ on Boolean models, the structural reading and the prior catalog:

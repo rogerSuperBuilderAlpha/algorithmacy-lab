@@ -1,10 +1,11 @@
 """Recompute the lab's published PyPhi 2.0 controls.
 
 Reference build: ``wmayner/pyphi`` ``main`` at
-``bfaef1f1d162f7d908902b9d4842c18d17a2adab`` (version ``2.0.0rc5.dev191``).
+``929093f0d152741ae2c10ad6af809eaf34753a51`` (version ``2.0.0rc5.dev206``).
 The table below was first recorded at ``134a8f31`` (tag ``v2.0.0rc4``)
-and again at ``799c4e67`` (``2.0.0rc5.dev78``) and at ``e2085e6e``
-(``2.0.0rc5.dev170``). On this re-run the printed figures were unchanged.
+and again at ``799c4e67`` (``2.0.0rc5.dev78``), at ``e2085e6e``
+(``2.0.0rc5.dev170``), and at ``bfaef1f1`` (``2.0.0rc5.dev191``). On this
+re-run the printed figures were unchanged.
 
 Binary noise is an independent output bit-flip: if the gate would emit
 ``b``, ``P(next=1) = (1-p)*b + p*(1-b)``. Ternary noise keeps the intended
@@ -23,12 +24,12 @@ from __future__ import annotations
 
 import sys
 
-PIN_COMMIT = "bfaef1f1d162f7d908902b9d4842c18d17a2adab"
-VERSION_PREFIX = "2.0.0rc5.dev191"
+PIN_COMMIT = "929093f0d152741ae2c10ad6af809eaf34753a51"
+VERSION_PREFIX = "2.0.0rc5.dev206"
 
 REFERENCE = f"pyphi2 reference: {PIN_COMMIT} version {VERSION_PREFIX}"
 
-# Reconfirmed on bfaef1f1 under Python 3.13. Same figures as e2085e6e, 799c4e67, and 134a8f31.
+# Reconfirmed on 929093f0 under Python 3.13. Same figures as bfaef1f1, e2085e6e, 799c4e67, and 134a8f31.
 EXPECTED = [
     REFERENCE,
     "iit4_2023 binary conjunctive (1,1,1) p=0.00 phi_s=2.000000 phi_c=2.000000 phi_e=2.000000 structure_phi=12.000000 distinctions=4 sum_phi_d=5.000000 relations=8 sum_phi_r=7.000000",

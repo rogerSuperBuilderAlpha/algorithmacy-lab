@@ -15484,7 +15484,7 @@
    "kind": "study",
    "id": "pyphi2_controls",
    "title": "PyPhi 2.0 controls",
-   "finding": "I re-ran the lab's published PyPhi 2.0 controls on `wmayner/pyphi` `main` at `bfaef1f1d162f7d908902b9d4842c18d17a2adab` (version `2.0.0rc5.dev191`, Python 3.13). Under `pyphi.iit4_2023` the binary conjunctive triad at (1, 1, 1) is φ_s = 2.000000 with structure Φ = 12.000000, and the ternary conjunctive triad at (2, 2, 2) is φ_s = 3.169925 with structure Φ = 16.906267",
+   "finding": "I re-ran the lab's published PyPhi 2.0 controls on `wmayner/pyphi` `main` at `929093f0d152741ae2c10ad6af809eaf34753a51` (version `2.0.0rc5.dev206`, Python 3.13). Under `pyphi.iit4_2023` the binary conjunctive triad at (1, 1, 1) is φ_s = 2.000000 with structure Φ = 12.000000, and the ternary conjunctive triad at (2, 2, 2) is φ_s = 3.169925 with structure Φ = 16.906267",
    "path": "org_frontier/studies/pyphi2_controls",
    "reproduce": [],
    "runtime": "unregistered"
