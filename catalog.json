@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18116,6 +18116,15 @@
    "title": "A range of minds: does \"level of consciousness\" capture the mind?",
    "finding": "to be it. We built a bestiary of ten small systems spanning low→high Φ and",
    "path": "foundations/consciousness_range",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "cross_triad_spillover_and_shared_ai_hub",
+   "title": "Cross-Triad Spillover and Shared AI Hub (W1, C1, S, W2)",
+   "finding": "Wave 163. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, p_noisy = (1-2eps) x + eps on every node, exact minimal cm inferred from each TPM, 60 exact 4-node systems (3 regimes x 5 S gates x coupling p in {0, 0.33, 0.67, 1.0}). Node order W1, C1, S, W2. Row field x is p. Max stationary residual 2.3e-15. No exceptions, warnings or non-finite values",
+   "path": "foundations/cross_triad_spillover_and_shared_ai_hub",
    "reproduce": [],
    "runtime": "unregistered"
   },
