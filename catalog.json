@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18172,6 +18172,15 @@
    "title": "psi_vs_phi — does the MaxCal information ψ track exact IIT‑4.0 Φ?",
    "finding": "Kearney (2026) — the system-level scalar ψ(π) = log₂κ − H(π) − h(π) — is **essentially uncorrelated",
    "path": "foundations/psi_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "stochastic_temperature_and_exploration_noise",
+   "title": "Stochastic Temperature and Exploration Noise (W, S, C)",
+   "finding": "Wave 153. PyPhi 2.0 main 929093f0, IIT_4_0_2026, exact minimal cm inferred from each TPM, 90 systems (3 sweeps x 5 S gates x 6 noise levels). Max stationary residual 9.2e-16. No exceptions, warnings or non-finite values. The eps = 0.05 point is identical across the three sweeps, as designed",
+   "path": "foundations/stochastic_temperature_and_exploration_noise",
    "reproduce": [],
    "runtime": "unregistered"
   },
