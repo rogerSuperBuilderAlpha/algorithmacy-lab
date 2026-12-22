@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_vs_algorithmic_memory",
+   "title": "Who Holds the Memory? 2D Phase Diagram of Human Inertia ($m_H$) vs. Algorithmic Persistence ($m_S$) in Mediated Triads ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 100 systems ran with 0 errors and 0 warnings. The largest stationary residual was $1.3 \\times 10^{-15}$, and $\\alpha_W = \\alpha_C$ in every system",
+   "path": "foundations/human_vs_algorithmic_memory",
    "reproduce": [],
    "runtime": "unregistered"
   },
