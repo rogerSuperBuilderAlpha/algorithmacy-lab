@@ -18139,6 +18139,15 @@
   },
   {
    "kind": "foundations",
+   "id": "directed_feedback_reciprocity",
+   "title": "Directed Feedback Reciprocity & One-Sided Algorithmic Broadcast ($n = 3$, $\\epsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "Macro Φ and TRUE_MACRO mass are swap-symmetric for XOR/AND, so the headline macro findings are unaffected; only full-CES $\\mathbb{E}_\\pi[\\Phi]$ comparisons between (1,0) and (0,1) for XOR/OR are contaminated",
+   "path": "foundations/directed_feedback_reciprocity",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
    "id": "emergence_vs_phi",
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
