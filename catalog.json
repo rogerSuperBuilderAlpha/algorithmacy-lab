@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18107,6 +18107,15 @@
    "title": "cbh_complexity — a computational instantiation of the Complex Brain Hypothesis",
    "finding": "calls for. On the authors' own example systems, entropy is monotone in disorder while complexity is",
    "path": "foundations/cbh_complexity",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "coalition_blackboxing_vs_coarse_graining",
+   "title": "Coalition Blackboxing vs. Coarse-Graining",
+   "finding": "PyPhi 2.0 `main` `929093f0`, `IIT_4_0_2026`, `eps = 0.05`. PyPhi 2.0 has no `Blackbox`/`CoarseGrain` classes; `macro.blackbox(k, grain, outputs)` and `macro.coarse_grain(k, on_counts)` return mapping tables. For every state we enumerate all valid macro systems with `macro.valid_systems` (n=3: `EXHAUSTIVE` mappings; n=4: `FAMILIES`) and classify each multi-constituent macro unit's table:",
+   "path": "foundations/coalition_blackboxing_vs_coarse_graining",
    "reproduce": [],
    "runtime": "unregistered"
   },
