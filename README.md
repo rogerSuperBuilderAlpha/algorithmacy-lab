@@ -1168,6 +1168,7 @@ The measure-validation arc that established exact Φ as the instrument.
 - [`pyphi2_formalism_migration`](foundations/pyphi2_formalism_migration) — PyPhi 2.0 Formalism Invariance & $O(1/\epsilon)$ Mediation Separation
 - [`structure_suite`](foundations/structure_suite) — scalar Φ is nearly orthogonal to the structure it summarizes
 - [`tractatus`](foundations/tractatus) — A machine-checked model of the Tractatus
+- [`triadic_mediation_noise_and_causation`](foundations/triadic_mediation_noise_and_causation) — Triadic Mediation Noise, Stationary Separation, Actual Causation, & Relational Crossover
 
 ### Reviews — experiments on the literature
 

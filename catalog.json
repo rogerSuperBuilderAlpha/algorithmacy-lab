@@ -18223,6 +18223,15 @@
    "runtime": "fast"
   },
   {
+   "kind": "foundations",
+   "id": "triadic_mediation_noise_and_causation",
+   "title": "Triadic Mediation: Asymmetric Noise Fingerprint, Stationary $O(1/\\epsilon)$ Separation, Actual Causation Orthogonality, and Relational Crossover",
+   "finding": "1. **Asymmetric Mediator-Noise Fingerprint (18 triads):** Injecting noise at the mediator (`eps=0.15` vs `0.01` on leaves) boosts $\\varphi_s^{2026}$ up to **`3.02x`** in hub-mediated triads while dropping cyclic/degenerate triads to **`0.54x`**",
+   "path": "foundations/triadic_mediation_noise_and_causation",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
    "kind": "open",
    "id": "O01",
    "question": "Does the extremes-only quorum law survive weighted or noisy quorums?",
