@@ -1,6 +1,6 @@
 # PyPhi 2.0 controls
 
-I re-ran the lab's published PyPhi 2.0 controls on `wmayner/pyphi` `main` at `929093f0d152741ae2c10ad6af809eaf34753a51` (version `2.0.0rc5.dev206`, Python 3.13). Under `pyphi.iit4_2023` the binary conjunctive triad at (1, 1, 1) is φ_s = 2.000000 with structure Φ = 12.000000, and the ternary conjunctive triad at (2, 2, 2) is φ_s = 3.169925 with structure Φ = 16.906267. Every printed figure matches the tables recorded at `bfaef1f1` (`2.0.0rc5.dev191`), at `e2085e6e` (`2.0.0rc5.dev170`), at `799c4e67` (`2.0.0rc5.dev78`), and at `134a8f31` (tag `v2.0.0rc4`). New studies use this commit. Archived reproduction stays on `b78d0e342`.
+I re-ran the lab's published PyPhi 2.0 controls on `wmayner/pyphi` `main` at `07793e66fbf3d200e4a05bd84daab8b7dc0250ca` (version `2.0.0rc5.dev246+g07793e66`, Python 3.13). Under `pyphi.iit4_2023` the binary conjunctive triad at (1, 1, 1) is φ_s = 2.000000 with structure Φ = 12.000000, and the ternary conjunctive triad at (2, 2, 2) is φ_s = 3.169925 with structure Φ = 16.906267. Every printed figure matches the tables recorded at `929093f0` (`2.0.0rc5.dev206`), at `bfaef1f1` (`2.0.0rc5.dev191`), at `e2085e6e` (`2.0.0rc5.dev170`), at `799c4e67` (`2.0.0rc5.dev78`), and at `134a8f31` (tag `v2.0.0rc4`). New studies use this commit. Archived reproduction stays on `b78d0e342`.
 
 ## Choice
 
@@ -20,7 +20,9 @@ The control table also did not move between `e2085e6e` (`2.0.0rc5.dev170`) and `
 
 The control table also did not move between `bfaef1f1` (`2.0.0rc5.dev191`) and `929093f0` (`2.0.0rc5.dev206`). The 15 commits in that range include a Sterbenz-exact `log1p` fix for near-unity `log2` ratios, a certified single-sender effect-perturbation bound, and workflow, cache, and visualization changes. Those changes did not move the lines below.
 
-These calls fail on `e2085e6e` before a study can recompute an archived number. On `bfaef1f1` and again on `929093f0` the imports of `pyphi.tpm`, `pyphi.network`, `pyphi.new_big_phi`, `pyphi.metrics`, and `pyphi.models.cuts` still raise `ModuleNotFoundError`:
+The control table also did not move between `929093f0` (`2.0.0rc5.dev206`) and `07793e66` (`2.0.0rc5.dev246+g07793e66`). The 40 commits in that range include the Node-to-Unit rename (`Unit`, `UnitState`, `macro_units`), v1 to v3 serializer compatibility, MCP 2.0 tools, and folding 162 changelog fragments into `2.0.0 CHANGELOG.md`. `Substrate` now takes `unit_labels` in place of `node_labels`, and `pyphi.convert.state_by_node2state_by_state` is now `state_by_unit2state_by_state`. The controls pass `unit_labels`. The classifier shim still accepts `node_labels`, passes it to `Substrate` as `unit_labels`, and restores the legacy convert name. Those changes did not move the lines below.
+
+These calls fail on `e2085e6e` before a study can recompute an archived number. On `bfaef1f1`, on `929093f0`, and again on `07793e66` the imports of `pyphi.tpm`, `pyphi.network`, `pyphi.new_big_phi`, `pyphi.metrics`, and `pyphi.models.cuts` still raise `ModuleNotFoundError`:
 
 | Call the corpus makes | Result on `e2085e6e` |
 |---|---|
@@ -51,4 +53,4 @@ python -m org_frontier.pyphi2.controls
 python -m org_frontier.pyphi2.run_instrument
 ```
 
-On the legacy pin the control script prints the recorded lines and `recomputed: no`. On PyPhi 2.0 at `929093f0` it recomputes them and prints `recomputed: yes`. A different 2.0 commit exits non-zero before the comparison.
+On the legacy pin the control script prints the recorded lines and `recomputed: no`. On PyPhi 2.0 at `07793e66` it recomputes them and prints `recomputed: yes`. A different 2.0 commit exits non-zero before the comparison.
