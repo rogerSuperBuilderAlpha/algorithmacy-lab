@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "asymmetric_noise_robustness",
+   "title": "Asymmetric Human vs Algorithmic Noise Robustness",
+   "finding": "Wave 137, IIT 4.0 (2026), PyPhi 2.0 `929093f0`. All numbers come from `results/summary.json`. TM s/l are strict and lenient `TRUE_MACRO` stationary mass in percent",
+   "path": "foundations/asymmetric_noise_robustness",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
