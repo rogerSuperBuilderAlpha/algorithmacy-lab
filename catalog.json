@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18194,6 +18194,15 @@
     "python foundations/tractatus/check_surface.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "xor_doping_phase_diagram",
+   "title": "Complete `XOR` Doping Phase Diagram ($d = 0 \\dots 5$) & Defect Placement Geometry on $n=5$ Majority Rings",
+   "finding": "1. **Heterogeneity-Driven Macro Peak ($d=3, 4$) & Pure-`XOR` Cliff ($d=5$):**",
+   "path": "foundations/xor_doping_phase_diagram",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "open",
