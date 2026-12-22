@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "feedback_delay_latency_lines",
+   "title": "Feedback Delay Lines, Clock-Speed Mismatch & Regulatory Cooling-Off Buffers ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 60 systems and 5 no-buffer references ran with 0 errors, 0 warnings and 0 non-finite values. The largest stationary residual was $1.8 \\times 10^{-15}$. Full $\\Phi$ was computed for the five-node systems too (maximum 0.81 s per state)",
+   "path": "foundations/feedback_delay_latency_lines",
    "reproduce": [],
    "runtime": "unregistered"
   },
