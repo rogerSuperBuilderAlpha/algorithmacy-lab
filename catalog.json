@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18147,6 +18147,15 @@
     "python foundations/mind_and_world/check_surface.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "perceptual_order_hierarchy",
+   "title": "Perceptual-Order Hierarchy & Single-Node Symmetry-Breaking Pareto Rescue ($n=5$)",
+   "finding": "Why do high-$\\Phi$ symmetric architectures (`ring_xor_n5`, `majority_ring_n5`) exhibit zero 1st-order perceptual matching ($M_{\\text{in}} \\equiv 0$), can single-node symmetry breaking shatter the Integration–Matching Pareto Frontier, and how do higher-order multi-sensor worlds ($|S|=2, 3$) and multi-step sequences ($k=1\\dots 4$) separate perceptual classes?",
+   "path": "foundations/perceptual_order_hierarchy",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
