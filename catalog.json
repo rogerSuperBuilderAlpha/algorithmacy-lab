@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "exogenous_environment_and_shocks",
+   "title": "Exogenous Environment, Sensor Gatekeeping and Performative Feedback Loops (E, W, S, C)",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, rho_E = 0.85, exact minimal cm, 60 systems. Max stationary residual < 1e-14. No exceptions, warnings or NaNs",
+   "path": "foundations/exogenous_environment_and_shocks",
    "reproduce": [],
    "runtime": "unregistered"
   },
