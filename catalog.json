@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18134,6 +18134,15 @@
    "title": "Learned surrogate: can cheap features *together* predict exact IIT‑4.0 Φ?",
    "finding": "tracks exact IIT‑4.0 Φ well. This experiment shows the constructive flip side:",
    "path": "foundations/learned_surrogate",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "memory_persistence_and_stateful_ai_context_accumulation",
+   "title": "Memory Persistence and Stateful AI Context Accumulation (W, S, C, M)",
+   "finding": "Wave 175. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps applied after mixing, exact minimal cm inferred from each TPM. 60 exact 4-node (W, S, C, M) systems: 3 memory architectures x 4 S gates x memory retention m in {0, 0.25, 0.5, 0.75, 1.0}. Node order W, S, C, M; M is the persistent memory / context store. Row field x is m. Max stationary residual 9.8e-16",
+   "path": "foundations/memory_persistence_and_stateful_ai_context_accumulation",
    "reproduce": [],
    "runtime": "unregistered"
   },
