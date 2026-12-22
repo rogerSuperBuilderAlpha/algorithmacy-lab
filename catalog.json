@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "ballistic_dopant_matching",
+   "title": "Ballistic Dopant-Arrival Law, Exact Polarity Law, & IID Sequence Anti-Matching Penalty ($n=5$)",
+   "finding": "1. **Pareto Breakout via `d=1` AND Doping:** `majority_ring_n5` (`d=0`) sits at $\\mathbb{E}_\\pi[\\Phi]=33,008.28$ with $M_{\\text{in}}=0.0$ due to $\\mathbb{Z}_2$ spin-flip symmetry. Replacing a single node with an AND gate (`d=1`) yields $\\mathbb{E}_\\pi[\\Phi]=3,046.61$ and $M_{\\text{in}}=+2.1423$ ($p_0=0.85, \\epsilon=0.05$), `+2.4178` ($\\epsilon=0.02$), and a record `+4.2730` ($p_0=0.15, \\tau=1$) —…",
+   "path": "foundations/ballistic_dopant_matching",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
