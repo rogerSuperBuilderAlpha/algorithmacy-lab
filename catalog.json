@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "hierarchical_nested_triads_and_middle_management",
+   "title": "Hierarchical Nested Triads and Middle Management (E, M, S, W)",
+   "finding": "Wave 156. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, p_noisy = (1-2eps) x + eps, exact minimal cm inferred from each TPM, 60 systems (3 layers x 5 S gates x p in {0, 0.33, 0.67, 1}). Max stationary residual 1.7e-15. No exceptions, warnings or non-finite values. Runtime 162 s with 6 worker processes",
+   "path": "foundations/hierarchical_nested_triads_and_middle_management",
    "reproduce": [],
    "runtime": "unregistered"
   },
