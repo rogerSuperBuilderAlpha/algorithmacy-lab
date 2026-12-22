@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18147,6 +18147,15 @@
     "python foundations/mind_and_world/check_surface.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "multi_step_horizon_memory",
+   "title": "Temporal Coarse-Graining (T^k) in Algorithmic Triads: Multi-Step Horizon Memory",
+   "finding": "Wave 131, IIT 4.0 (2026), PyPhi 2.0 `929093f0`, `eps = 0.05`. All numbers come from `results/summary.json`. TM s/l are strict and lenient `TRUE_MACRO` stationary mass in percent. `n/a` causal shares mean `actual.account` found no causal links (the k-step marginal TPM is constant)",
+   "path": "foundations/multi_step_horizon_memory",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
