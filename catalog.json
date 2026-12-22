@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "asynchronous_vs_synchronous_schedules",
+   "title": "Asynchronous vs. Synchronous Update Schedules & Human–Algorithm Clock Speeds",
+   "finding": "Wave 106 | PyPhi `929093f0` | `IIT_4_0_2026` | `eps = 0.05` | 72 exact cells | 0 errors",
+   "path": "foundations/asynchronous_vs_synchronous_schedules",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
