@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18147,6 +18147,15 @@
     "python foundations/mind_and_world/check_surface.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "non_binary_triadic_mediation",
+   "title": "Beyond Binary: Ternary (q=3) Algorithmic Mediation ({0: Reject, 1: Defer, 2: Approve}, IIT 4.0 2026)",
+   "finding": "Beyond Binary — Ternary (q=3) Algorithmic Mediation & Alphabet Scaling (IIT 4.0 2026)",
+   "path": "foundations/non_binary_triadic_mediation",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
