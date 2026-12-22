@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18154,6 +18154,15 @@
    "title": "ΦID-based integrated information (Φ_R, CCS) vs exact IIT-4.0 Φ",
    "finding": "computed *exactly* from a network's TPM (the [candidate audit](foundations/candidate_audit)",
    "path": "foundations/phiid_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "principal_agent_drift_and_goodhart_proxy_misalignment",
+   "title": "Principal-Agent Drift and Goodhart Proxy Misalignment (W, S, C)",
+   "finding": "Wave 181. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps on all nodes, exact minimal cm inferred from each TPM. 90 exact 3-node (W, S, C) systems: 3 regimes x 5 S gates (LITERACY, MAJORITY, XOR, OR, AND, the Wave 179 gate set) x d in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is d. Max stationary residual 1.4e-15. No exceptions, warnings or non-finite values",
+   "path": "foundations/principal_agent_drift_and_goodhart_proxy_misalignment",
    "reproduce": [],
    "runtime": "unregistered"
   },
