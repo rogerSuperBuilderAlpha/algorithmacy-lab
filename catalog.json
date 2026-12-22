@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "external_environment_matching_triads",
+   "title": "External Environment Perceptual Matching vs. Internal Macro Emergence Across 6 Triads",
+   "finding": "1. **Overwhelming External-Matching Champion (`algorithmacy_mediator_maj`):**",
+   "path": "foundations/external_environment_matching_triads",
    "reproduce": [],
    "runtime": "unregistered"
   },
