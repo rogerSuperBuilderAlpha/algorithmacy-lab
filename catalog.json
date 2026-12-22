@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18134,6 +18134,15 @@
    "title": "Learned surrogate: can cheap features *together* predict exact IIT‑4.0 Φ?",
    "finding": "tracks exact IIT‑4.0 Φ well. This experiment shows the constructive flip side:",
    "path": "foundations/learned_surrogate",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "memory_horizon_and_stateful_context_windows",
+   "title": "Memory Horizon and Stateful Context Windows ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 115 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $2.42 \\times 10^{-15}$, and every system had a unique stationary distribution. Computation took 509.7 s with 6 worker processes, which is longer than the 5-minute target",
+   "path": "foundations/memory_horizon_and_stateful_context_windows",
    "reproduce": [],
    "runtime": "unregistered"
   },
