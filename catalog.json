@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18116,6 +18116,15 @@
    "title": "A range of minds: does \"level of consciousness\" capture the mind?",
    "finding": "to be it. We built a bestiary of ten small systems spanning low→high Φ and",
    "path": "foundations/consciousness_range",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "directed_edge_lesions",
+   "title": "Surgical Directed-Edge Lesions on Six Triadic Forms",
+   "finding": "1. **Every single active directed-edge cut drives E_π[φ_s] to 0** in all six triads: removing one directed link makes the micro system reducible on average",
+   "path": "foundations/directed_edge_lesions",
    "reproduce": [],
    "runtime": "unregistered"
   },
