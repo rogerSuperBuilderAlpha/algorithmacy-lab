@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18134,6 +18134,15 @@
    "title": "Learned surrogate: can cheap features *together* predict exact IIT‑4.0 Φ?",
    "finding": "tracks exact IIT‑4.0 Φ well. This experiment shows the constructive flip side:",
    "path": "foundations/learned_surrogate",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "majority_ring_macro_phase_diagram",
+   "title": "2D Doping × Noise Macro Phase Diagram & Closed Goldilocks Island on $n=5$ Majority Rings",
+   "finding": "1. **Exact Closed Goldilocks Island ($d=0$):**",
+   "path": "foundations/majority_ring_macro_phase_diagram",
    "reproduce": [],
    "runtime": "unregistered"
   },
