@@ -1164,6 +1164,7 @@ The measure-validation arc that established exact Φ as the instrument.
 - [`proxy_audit`](foundations/proxy_audit) — cheap proxies do not track exact IIT‑4.0 Φ
 - [`psi_vs_phi`](foundations/psi_vs_phi) — maximum-caliber information ψ does not track exact IIT-4.0 Φ
 - [`structure_suite`](foundations/structure_suite) — scalar Φ is nearly orthogonal to the structure it summarizes
+- [`temporal_delay_and_asynchronous_latency`](foundations/temporal_delay_and_asynchronous_latency) — Temporal Delay and Asynchronous Latency (W, S, D, C)
 - [`tractatus`](foundations/tractatus) — A machine-checked model of the Tractatus
 
 ### Reviews — experiments on the literature

@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18181,6 +18181,15 @@
    "title": "Φ‑structure suite: is scalar Φ an impoverished summary?",
    "finding": "uncorrelated with every dimension of the cause‑effect structure it is supposed",
    "path": "foundations/structure_suite",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "temporal_delay_and_asynchronous_latency",
+   "title": "Temporal Delay and Asynchronous Latency (W, S, D, C)",
+   "finding": "Wave 158. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, p = (1-2eps) x + eps on every node including the delay register D, exact minimal cm inferred from each TPM, 75 exact 4-node systems (3 regimes x 5 S gates x q in {0, 0.25, 0.5, 0.75, 1.0}). Node order W, S, D, C. Row field x is q. Max stationary residual 1.8e-15. No exceptions, warnings or non-finite values",
+   "path": "foundations/temporal_delay_and_asynchronous_latency",
    "reproduce": [],
    "runtime": "unregistered"
   },
