@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18172,6 +18172,15 @@
    "title": "psi_vs_phi — does the MaxCal information ψ track exact IIT‑4.0 Φ?",
    "finding": "Kearney (2026) — the system-level scalar ψ(π) = log₂κ − H(π) − h(π) — is **essentially uncorrelated",
    "path": "foundations/psi_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "shock_transients_and_mixing_times",
+   "title": "Non-Stationary Shock Transients, Spectral Mixing Times & `pyphi.dynamics` Trajectory Analysis",
+   "finding": "We evaluate exact state-level macro causal emergence (`pyphi.macro.complexes`, `IIT_4_0_2026`, `wmayner/pyphi` `main` `929093f0`), exact Markov spectral gaps $1 - |\\lambda_2|$, spectral mixing times $\\tau_{\\mathrm{mix}} = -1/\\ln|\\lambda_2|$, 5% TV mixing horizons $t_{95}$, and exact discrete-time shock propagation $p^{(t)} = p^{(0)} P^t$ ($t = 0, \\dots, 25$) across 15 canonical organizational…",
+   "path": "foundations/shock_transients_and_mixing_times",
    "reproduce": [],
    "runtime": "unregistered"
   },
