@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18116,6 +18116,15 @@
    "title": "A range of minds: does \"level of consciousness\" capture the mind?",
    "finding": "to be it. We built a bestiary of ten small systems spanning low→high Φ and",
    "path": "foundations/consciousness_range",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "delegation_chains_and_multi_hop_ai_agent_cascades",
+   "title": "Delegation Chains and Multi-Hop AI Agent Cascades ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 60 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.38 \\times 10^{-15}$, below the $10^{-12}$ threshold, and every system had a unique stationary distribution. Computation took 636.4 s (about 11 min) with 4 worker processes",
+   "path": "foundations/delegation_chains_and_multi_hop_ai_agent_cascades",
    "reproduce": [],
    "runtime": "unregistered"
   },
