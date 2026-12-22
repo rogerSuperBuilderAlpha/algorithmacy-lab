@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "ai_explanation_rationalization_and_human_trust_in_triads",
+   "title": "AI Explanation, Rationalization and Human Trust in Triads ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.74e-15$, below $10^{-12}$, and every system had a unique stationary distribution. Computation took 174.1 s with 2 worker processes",
+   "path": "foundations/ai_explanation_rationalization_and_human_trust_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
