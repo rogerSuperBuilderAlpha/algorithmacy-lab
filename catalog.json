@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18154,6 +18154,15 @@
    "title": "ΦID-based integrated information (Φ_R, CCS) vs exact IIT-4.0 Φ",
    "finding": "computed *exactly* from a network's TPM (the [candidate audit](foundations/candidate_audit)",
    "path": "foundations/phiid_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "platform_competition_silos",
+   "title": "Platform Competition vs. Algorithmic Monopoly (W, S1, S2, C) under IIT 4.0",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, exact minimal cm, 60 systems. Stationary residual max 1.3e-15. No exceptions, warnings or NaNs",
+   "path": "foundations/platform_competition_silos",
    "reproduce": [],
    "runtime": "unregistered"
   },

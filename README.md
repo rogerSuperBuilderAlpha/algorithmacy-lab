@@ -1161,6 +1161,7 @@ The measure-validation arc that established exact Φ as the instrument.
 - [`learned_surrogate`](foundations/learned_surrogate) — combining cheap features predicts Φ far better than any single one
 - [`mind_and_world`](foundations/mind_and_world) — A machine-checked model of Mind and World
 - [`phiid_vs_phi`](foundations/phiid_vs_phi) — estimating Φ from data (via ΦID) roughly halves how well it tracks exact Φ
+- [`platform_competition_silos`](foundations/platform_competition_silos) — Platform Competition vs. Algorithmic Monopoly (W, S1, S2, C)
 - [`proxy_audit`](foundations/proxy_audit) — cheap proxies do not track exact IIT‑4.0 Φ
 - [`psi_vs_phi`](foundations/psi_vs_phi) — maximum-caliber information ψ does not track exact IIT-4.0 Φ
 - [`structure_suite`](foundations/structure_suite) — scalar Φ is nearly orthogonal to the structure it summarizes
