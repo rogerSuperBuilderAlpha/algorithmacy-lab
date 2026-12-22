@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18147,6 +18147,15 @@
     "python foundations/mind_and_world/check_surface.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "multi_human_hub_scaling",
+   "title": "Multi-Human Single-Algorithm Hub Scaling (n = 3..6)",
+   "finding": "1. **Pure star: XOR preserves integration; the other rules fracture it.** XOR keeps the full n-node complex on 90.5% -> 85.8% -> 81.5% -> 77.4% of stationary mass (n = 3..6), with full-system phi_s 0.2009 -> 0.0425. AND/OR full-complex mass falls 6.9% -> 2.1%, and most mass has no complex at all (empty 94.5% at n = 6)",
+   "path": "foundations/multi_human_hub_scaling",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
