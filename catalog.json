@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_institutional_memory_and_shared_artifacts_in_quads",
+   "title": "Human Institutional Memory and Shared Artifacts in Quads (W, S, M, C)",
+   "finding": "Only the human-authored record puts the record inside a human complex. When the AI reads or writes the record, the record is absorbed into the full four-node complex and the human share drops by about 8 to 10 points",
+   "path": "foundations/human_institutional_memory_and_shared_artifacts_in_quads",
    "reproduce": [],
    "runtime": "unregistered"
   },
