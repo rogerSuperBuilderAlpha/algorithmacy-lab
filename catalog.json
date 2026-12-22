@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 12,
+  "foundations": 149,
   "open": 15
  },
  "rows": [
@@ -18094,6 +18094,303 @@
   },
   {
    "kind": "foundations",
+   "id": "adversarial_prompt_injection",
+   "title": "Adversarial Prompt Injection, Backdoor Triggers, and Data Poisoning in Mediated Triads",
+   "finding": "Wave 127, IIT 4.0 (2026), PyPhi 2.0 `929093f0`, `eps = 0.05`. All numbers come from `results/summary.json`. TM values are stationary mass in percent. `Δφ_s` is the stationary-weighted macro candidate φ minus micro φ",
+   "path": "foundations/adversarial_prompt_injection",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "adversarial_prompt_injection_and_ai_hijacking_in_triads",
+   "title": "Adversarial Prompt Injection and AI Hijacking in Triads (W, S, C)",
+   "finding": "Wave 187. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps, which is the same as (1-eps) x + eps (1-x), on all nodes. Exact minimal cm inferred from each TPM. 90 exact 3-node (W, S, C) systems: 3 regimes x 5 S gates (AND, OR, XOR, XNOR, MAJORITY) x hijacking strength h in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is h",
+   "path": "foundations/adversarial_prompt_injection_and_ai_hijacking_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "adversarial_prompt_injection_and_byzantine_hijacking",
+   "title": "Adversarial Prompt Injection and Byzantine Hijacking (W, S, C)",
+   "finding": "Adversarial Prompt Injection and Byzantine Hijacking (Wave 174, IIT 4.0 2026)",
+   "path": "foundations/adversarial_prompt_injection_and_byzantine_hijacking",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "adversarial_prompt_injection_and_capture",
+   "title": "Adversarial Prompt Injection and Capture (W, S, C)",
+   "finding": "Wave 159. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, p_noisy = (1-2eps) x + eps, exact minimal cm inferred from each TPM, 90 systems (3 attacks x 5 S gates x c in {0, 0.2, 0.4, 0.6, 0.8, 1}). Max stationary residual 1.6e-15. No exceptions, warnings or non-finite values. c = 0 is identical across attacks, as designed",
+   "path": "foundations/adversarial_prompt_injection_and_capture",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "ai_context_collapse_and_channel_conflation_in_triads",
+   "title": "AI Context Collapse and Channel Conflation in Triads ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.70e-15$, below $10^{-12}$, and every system had a unique stationary distribution. Computation took 163.3 s with 2 worker processes",
+   "path": "foundations/ai_context_collapse_and_channel_conflation_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "ai_escalation_fatigue_and_alarm_desensitization_in_triads",
+   "title": "AI Escalation Fatigue and Alarm Desensitization in Triads (W, S, C)",
+   "finding": "False alarms that make humans stop listening remove the AI from the triad and leave the humans uncoupled. One operator burning out shifts share to the other human, and whether the triad holds together then depends on the AI's gate. Throttling alerts to unanimous cases keeps the triad integrated",
+   "path": "foundations/ai_escalation_fatigue_and_alarm_desensitization_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "ai_explanation_rationalization_and_human_trust_in_triads",
+   "title": "AI Explanation, Rationalization and Human Trust in Triads ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.74e-15$, below $10^{-12}$, and every system had a unique stationary distribution. Computation took 174.1 s with 2 worker processes",
+   "path": "foundations/ai_explanation_rationalization_and_human_trust_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "ai_hallucination_fabrication_and_grounding_in_triads",
+   "title": "AI Hallucination, Fabrication and Grounding in Triads ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.38e-15$, below $10^{-12}$, and every system had a unique stationary distribution. Computation took 156.7 s with 4 worker processes",
+   "path": "foundations/ai_hallucination_fabrication_and_grounding_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "ai_latency_asynchrony_and_stale_human_feedback_in_triads",
+   "title": "AI Latency, Asynchrony and Stale Human Feedback in Triads ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.69e-15$, below $10^{-12}$, and every system had a unique stationary distribution. Computation took 144.5 s with 2 worker processes",
+   "path": "foundations/ai_latency_asynchrony_and_stale_human_feedback_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "ai_memory_drift_and_stale_context_windows_in_triads",
+   "title": "AI Memory Drift and Stale Context Windows in Triads ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.53e-15$, below $10^{-12}$, and every system had a unique stationary distribution. Computation took 140.8 s with 2 worker processes",
+   "path": "foundations/ai_memory_drift_and_stale_context_windows_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "ai_nudge_choice_architecture_and_default_options_in_triads",
+   "title": "AI Nudge, Choice Architecture and Default Options in Triads",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, ε = 0.05, nodes (W, S, C). 90 systems: 3 choice-architecture regimes × u ∈ {0, 0.2, 0.4, 0.6, 0.8, 1.0} × 5 gates, each evaluated with the minimal cm and again with cm = ones. Sequential execution with per-system checkpoints",
+   "path": "foundations/ai_nudge_choice_architecture_and_default_options_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "ai_persuasion_framing_and_epistemic_anchoring_in_triads",
+   "title": "AI Persuasion, Framing and Epistemic Anchoring in Triads ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.99e-15$, below $10^{-12}$, and every system had a unique stationary distribution. Computation took 96.8 s with 2 worker processes",
+   "path": "foundations/ai_persuasion_framing_and_epistemic_anchoring_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "ai_preference_learning_and_rlhf_feedback_loops_in_triads",
+   "title": "AI Preference Learning and RLHF Feedback Loops in Triads (W, S, C)",
+   "finding": "Each RLHF rule replaces the AI's own gate with its target at eta = 1, so the outcome is decided by that target: copying one annotator makes the triad asymmetric, majority feedback makes it a majority system, and contrarian feedback makes it an XOR system",
+   "path": "foundations/ai_preference_learning_and_rlhf_feedback_loops_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "ai_reward_hacking_and_goodhart_proxy_drift_in_triads",
+   "title": "AI Reward Hacking and Goodhart Proxy Drift in Triads",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, ε = 0.05, nodes (W, S, C). 90 systems: 3 Goodhart / reward-hacking regimes × g ∈ {0, 0.2, 0.4, 0.6, 0.8, 1.0} × 5 gates, each evaluated with the minimal cm and again with cm = ones. Sequential execution (within the 2-worker cap) with per-system checkpoints",
+   "path": "foundations/ai_reward_hacking_and_goodhart_proxy_drift_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "ai_sycophancy_and_confirmation_bias_in_triads",
+   "title": "AI Sycophancy and Confirmation Bias in Triads",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, ε = 0.05, nodes (W, S, C). 90 systems: 3 regimes × s ∈ {0, 0.2, 0.4, 0.6, 0.8, 1.0} × 5 gates, each evaluated with the minimal cm and again with cm = ones",
+   "path": "foundations/ai_sycophancy_and_confirmation_bias_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "ai_uncertainty_calibration_and_abstain_fallback_in_triads",
+   "title": "AI Uncertainty Calibration and Abstain Fallback in Triads",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, ε = 0.05, nodes (W, S, C). 90 systems: 3 uncertainty/abstention regimes × q ∈ {0, 0.2, 0.4, 0.6, 0.8, 1.0} × 5 gates, each evaluated with the minimal cm and again with cm = ones. Sequential execution (within the 2-worker cap) with per-system checkpoints",
+   "path": "foundations/ai_uncertainty_calibration_and_abstain_fallback_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "algorithmic_abstention_and_confidence_gating",
+   "title": "Algorithmic Abstention and Confidence Gating ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.33 \\times 10^{-15}$, and every system had a unique stationary distribution. Computation took 83.8 s with 6 worker processes. At $a = 0$ all three regimes are the same base triad",
+   "path": "foundations/algorithmic_abstention_and_confidence_gating",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "algorithmic_bias_and_asymmetric_drift",
+   "title": "Algorithmic Bias & Asymmetric False-Positive / False-Negative Drift in Triadic Coordination ($n = 3$, `IIT_4_0_2026`)",
+   "finding": "1. **Bias-Induced $\\Phi$-Resonance & Macro Rescue on `AND` / `OR`:**",
+   "path": "foundations/algorithmic_bias_and_asymmetric_drift",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "algorithmic_drift_and_model_decay_in_triads",
+   "title": "Algorithmic Drift and Model Decay in Triads ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.37 \\times 10^{-15}$, below $10^{-12}$, and every system had a unique stationary distribution. Computation took 80.2 s with 4 worker processes",
+   "path": "foundations/algorithmic_drift_and_model_decay_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "algorithmic_drift_model_collapse",
+   "title": "Self-Referential Algorithmic Drift & Model Collapse",
+   "finding": "Wave 113 | PyPhi `929093f0` | `IIT_4_0_2026` | `eps = 0.05` | 72 cells | 0 errors",
+   "path": "foundations/algorithmic_drift_model_collapse",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "algorithmic_drift_retraining",
+   "title": "Algorithmic Retraining, RLHF Sycophancy & Model Collapse",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, ε = 0.05. 5 initial gates × 3 retraining regimes × recorded generations g ∈ {0, 1, 2, 4, 8} = 75 systems. Updates run one generation at a time from g = 0 to g = 8. Only S's conditional table is retrained; W' and C' keep copying S with ε = 0.05 noise. The connectivity matrix is the exact minimal one inferred from each TPM",
+   "path": "foundations/algorithmic_drift_retraining",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "algorithmic_guardrails_and_refusal_modes",
+   "title": "Algorithmic Guardrails and Refusal Modes",
+   "finding": "Wave 145, IIT 4.0 (2026), PyPhi 2.0 `929093f0`, `ε = 0.05`. All numbers come from `results/summary.json`. q runs over 0.0, 0.1, 0.25, 0.5, 0.75, 1.0. TM is stationary strict `TRUE_MACRO` mass in percent. `α_H = α_W + α_C`",
+   "path": "foundations/algorithmic_guardrails_and_refusal_modes",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "algorithmic_memory_and_persistence",
+   "title": "Algorithmic Memory, Self-Loops & Stateful Mediators (IIT 4.0 2026)",
+   "finding": "Algorithmic Memory, Self-Loops & Stateful Mediators (IIT 4.0 2026)",
+   "path": "foundations/algorithmic_memory_and_persistence",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "algorithmic_opacity_and_human_observability_in_triads",
+   "title": "Algorithmic Opacity and Human Observability in Triads ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.85 \\times 10^{-15}$, below $10^{-12}$, and every system had a unique stationary distribution. Computation took 74.2 s with 4 worker processes",
+   "path": "foundations/algorithmic_opacity_and_human_observability_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "algorithmic_personalization_and_echo_chamber_filter_bubbles",
+   "title": "Algorithmic Personalization and Echo-Chamber Filter Bubbles (W, S, C)",
+   "finding": "Algorithmic Personalization and Echo-Chamber Filter Bubbles (Wave 171, IIT 4.0 2026)",
+   "path": "foundations/algorithmic_personalization_and_echo_chamber_filter_bubbles",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "algorithmic_personalization_vs_broadcast",
+   "title": "Algorithmic Personalization vs Broadcast",
+   "finding": "Wave 149, IIT 4.0 (2026), PyPhi 2.0 `929093f0`, `ε = 0.05`. All numbers come from `results/summary.json`. γ runs over 0.0, 0.33, 0.67, 1.0. Masses are stationary percentages",
+   "path": "foundations/algorithmic_personalization_vs_broadcast",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "asymmetric_cooption_phase_diagram",
+   "title": "Asymmetric Algorithmic Cooption & Power-Imbalance Phase Diagram ($\\alpha_W$ vs $\\alpha_C$)",
+   "finding": "We study the canonical $n=3$ `algorithmacy-lab` triad `(0=W, 1=S, 2=C)` at symmetric channel noise $\\epsilon = 0.05$ under `IIT_4_0_2026` (`wmayner/pyphi` `main` `929093f0`). Both human parties read the algorithmic mediator ($d_W = S$, $d_C = S$), while `S`'s feedback rule smoothly interpolates via exact bilinear weighting over $(\\alpha_W, \\alpha_C) \\in \\{0.00, 0.25, 0.50, 0.75, 1.00\\}^2$:",
+   "path": "foundations/asymmetric_cooption_phase_diagram",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "asymmetric_expertise_and_human_skill_disparity_in_triads",
+   "title": "Asymmetric Expertise and Human Skill Disparity in Triads ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.74 \\times 10^{-15}$, below $10^{-12}$, and every system had a unique stationary distribution. Computation took 147.4 s with 4 worker processes",
+   "path": "foundations/asymmetric_expertise_and_human_skill_disparity_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "asymmetric_noise_robustness",
+   "title": "Asymmetric Human vs Algorithmic Noise Robustness",
+   "finding": "Wave 137, IIT 4.0 (2026), PyPhi 2.0 `929093f0`. All numbers come from `results/summary.json`. TM s/l are strict and lenient `TRUE_MACRO` stationary mass in percent",
+   "path": "foundations/asymmetric_noise_robustness",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "asymmetric_power_and_agenda_setting",
+   "title": "Asymmetric Human Power, Principal-Agent Hierarchy & Agenda-Setting",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, ε = 0.05, nodes (M, S, W). 75 systems, minimal cm",
+   "path": "foundations/asymmetric_power_and_agenda_setting",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "asynchronous_vs_synchronous_schedules",
+   "title": "Asynchronous vs. Synchronous Update Schedules & Human–Algorithm Clock Speeds",
+   "finding": "Wave 106 | PyPhi `929093f0` | `IIT_4_0_2026` | `eps = 0.05` | 72 exact cells | 0 errors",
+   "path": "foundations/asynchronous_vs_synchronous_schedules",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "ballistic_dopant_matching",
+   "title": "Ballistic Dopant-Arrival Law, Exact Polarity Law, & IID Sequence Anti-Matching Penalty ($n=5$)",
+   "finding": "1. **Pareto Breakout via `d=1` AND Doping:** `majority_ring_n5` (`d=0`) sits at $\\mathbb{E}_\\pi[\\Phi]=33,008.28$ with $M_{\\text{in}}=0.0$ due to $\\mathbb{Z}_2$ spin-flip symmetry. Replacing a single node with an AND gate (`d=1`) yields $\\mathbb{E}_\\pi[\\Phi]=3,046.61$ and $M_{\\text{in}}=+2.1423$ ($p_0=0.85, \\epsilon=0.05$), `+2.4178` ($\\epsilon=0.02$), and a record `+4.2730` ($p_0=0.15, \\tau=1$) —…",
+   "path": "foundations/ballistic_dopant_matching",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "byzantine_defection_triads",
+   "title": "Byzantine Defection & Contrarian Gaming of Algorithmic Mediators",
+   "finding": "1. **Single-sided defiance paradoxically amplifies macro emergence in consensus mediators.** With W cooperative and C contrarian ($\\beta_C=1$), strict TRUE_MACRO mass rises AND 16.4% -> 95.2%, OR 16.4% -> 95.2%, MAJ 9.5% -> 95.2%, NAND 32.1% -> 95.2%. The contrarian C turns the AND triad into the asymmetric `W_AND_NOT_C`-type organization (baseline 95.2%)",
+   "path": "foundations/byzantine_defection_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
    "id": "candidate_audit",
    "title": "Candidate-measure audit: do the published \"candidate Φ\" measures track exact IIT‑4.0 Φ?",
    "finding": "better than the empirical proxies** — but still only moderately. The",
@@ -18112,10 +18409,199 @@
   },
   {
    "kind": "foundations",
+   "id": "ces_anatomy_triadic_forms",
+   "title": "Exact Φ-Structure Anatomy of Oracy, Literacy, and Algorithmacy ($n = 3$, $\\epsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "Takeaways:",
+   "path": "foundations/ces_anatomy_triadic_forms",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "channel_asymmetry_and_feedback_bandwidth",
+   "title": "Channel Asymmetry and Feedback Bandwidth (W, S, C)",
+   "finding": "Wave 155. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, p = (1-2eps) x + eps, exact minimal cm inferred from each TPM, 90 systems (3 regimes x 5 S gates x 6 parameter values). Each row stores its regime parameter as x (s, d or b). Max stationary residual 1.2e-15. No exceptions, warnings or non-finite values",
+   "path": "foundations/channel_asymmetry_and_feedback_bandwidth",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "channel_bandwidth_asymmetry",
+   "title": "Channel Bandwidth Asymmetry & Mixed-Radix Algorithmic Compression Bottlenecks",
+   "finding": "1. **A rich 3-state mediator raises micro integration of consensus-type mediation.** Binary AND has $\\mathbb{E}_\\pi[\\varphi_s]=0.0148$; the (2,3,2) sum-threshold variants reach 0.2057 (asymmetric readout) and 0.1871 (symmetric / strict), comparable to binary XOR (0.2009)",
+   "path": "foundations/channel_bandwidth_asymmetry",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "co_evolution_and_model_collapse_feedback",
+   "title": "Co-evolution and Model Collapse Feedback ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.75 \\times 10^{-15}$, and every system had a unique stationary distribution. Computation took 61.0 s with 6 worker processes. At $x = 0$, `SYNTHETIC_SELF_TRAINING` and `HUMAN_AI_CONVERGENCE_LOOP` are the canonical mediated triad",
+   "path": "foundations/co_evolution_and_model_collapse_feedback",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "coalition_blackboxing_vs_coarse_graining",
+   "title": "Coalition Blackboxing vs. Coarse-Graining",
+   "finding": "PyPhi 2.0 `main` `929093f0`, `IIT_4_0_2026`, `eps = 0.05`. PyPhi 2.0 has no `Blackbox`/`CoarseGrain` classes; `macro.blackbox(k, grain, outputs)` and `macro.coarse_grain(k, on_counts)` return mapping tables. For every state we enumerate all valid macro systems with `macro.valid_systems` (n=3: `EXHAUSTIVE` mappings; n=4: `FAMILIES`) and classify each multi-constituent macro unit's table:",
+   "path": "foundations/coalition_blackboxing_vs_coarse_graining",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
    "id": "consciousness_range",
    "title": "A range of minds: does \"level of consciousness\" capture the mind?",
    "finding": "to be it. We built a bestiary of ten small systems spanning low→high Φ and",
    "path": "foundations/consciousness_range",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "consensus_protocols_and_quorum_thresholds_in_triads",
+   "title": "Consensus Protocols and Quorum Thresholds in Triads (W, S, C)",
+   "finding": "Wave 172. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, c_eps(x) = (1-2eps) x + eps, exact minimal cm inferred from each TPM, 90 exact 3-node (W, S, C) systems (3 regimes x 5 S gates x q in {0, 0.2, 0.4, 0.6, 0.8, 1.0}). Row field x is q. Max stationary residual 1.3e-15. No exceptions, warnings or non-finite values",
+   "path": "foundations/consensus_protocols_and_quorum_thresholds_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "constitutional_rate_limits_and_cooldown_windows",
+   "title": "Constitutional Rate Limits and Cooldown Windows (W, S, C)",
+   "finding": "Wave 179. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps applied to the blended target, exact minimal cm inferred from each TPM. 90 exact 3-node (W, S, C) systems: 3 regimes x 5 S gates (LITERACY, MAJORITY, XOR, OR, AND) x r in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is r. Max stationary residual 1.6e-15. No exceptions, warnings or non-finite values",
+   "path": "foundations/constitutional_rate_limits_and_cooldown_windows",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "context_window_memory_and_stateful_ai_persistence_in_triads",
+   "title": "Context Window Memory and Stateful AI Persistence in Triads (W, S, C)",
+   "finding": "Wave 194. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps, the same as (1-eps) x + eps (1-x), on all nodes. Exact minimal cm inferred from each TPM. 90 exact 3-node (W, S, C) systems: 3 regimes x 5 S gates (AND, OR, XOR, XNOR, MAJORITY) x m in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is m",
+   "path": "foundations/context_window_memory_and_stateful_ai_persistence_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "coordination_games_iit4",
+   "title": "Algorithmically Mediated 2x2 Coordination Games under IIT 4.0",
+   "finding": "Global front across all 45 systems (dominated by welfare scale differences between games): StagHunt RECOMMENDER beta=4; StagHunt ENFORCER beta=1; StagHunt ENFORCER beta=2; StagHunt ENFORCER beta=4; HawkDove DIRECT beta=1; HawkDove DIRECT beta=2",
+   "path": "foundations/coordination_games_iit4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "counterfactual_accountability",
+   "title": "Counterfactual Accountability and the Responsibility Gap",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026. 24 systems: 8 canonical triads (oracy direct dyad W' = C, S' = S, C' = W; literacy moderator; AND, OR, XOR, MAJ, W_AND_NOT_C, NAND) × ε ∈ {0.01, 0.05, 0.15}. Exact minimal connectivity matrix. All 64 transitions weighted by π(x_t)·P(x_t+1 | x_t)",
+   "path": "foundations/counterfactual_accountability",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "cross_team_ai_bridge_in_quads",
+   "title": "Cross-Team AI Bridge in Quads (W, S, C, D)",
+   "finding": "Wave 205. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05 on all nodes, noisy(p) = (1-2eps) p + eps, the same as (1-eps) p + eps (1-p). Node order W, S, C, D: (W, C) = Team 1, S = shared AI, D = Team 2. Exact minimal cm inferred from each TPM. 60 exact 4-node systems: 3 architectures x 4 S gates (AND, OR, XOR, MAJORITY) x b in {0, 0.25, 0.5, 0.75, 1.0}. Row field x is b",
+   "path": "foundations/cross_team_ai_bridge_in_quads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "cross_triad_spillover_and_shared_ai_hub",
+   "title": "Cross-Triad Spillover and Shared AI Hub (W1, C1, S, W2)",
+   "finding": "Wave 163. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, p_noisy = (1-2eps) x + eps on every node, exact minimal cm inferred from each TPM, 60 exact 4-node systems (3 regimes x 5 S gates x coupling p in {0, 0.33, 0.67, 1.0}). Node order W1, C1, S, W2. Row field x is p. Max stationary residual 2.3e-15. No exceptions, warnings or non-finite values",
+   "path": "foundations/cross_triad_spillover_and_shared_ai_hub",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "delegated_autonomy_and_human_override_budget",
+   "title": "Delegated Autonomy and Human Override Budget (W, S, C)",
+   "finding": "Wave 154. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, p = (1-2eps) x + eps, exact minimal cm inferred from each TPM, 90 systems (3 override regimes x 5 S gates x u in {0, 0.1, 0.25, 0.5, 0.75, 1.0}). Max stationary residual 2.0e-15. No exceptions, warnings or non-finite values. At u = 0 all three regimes are identical (pure algorithmic mediation: W' , C' <- S), as designed",
+   "path": "foundations/delegated_autonomy_and_human_override_budget",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "delegation_chains_and_multi_hop_ai_agent_cascades",
+   "title": "Delegation Chains and Multi-Hop AI Agent Cascades ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 60 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.38 \\times 10^{-15}$, below the $10^{-12}$ threshold, and every system had a unique stationary distribution. Computation took 636.4 s (about 11 min) with 4 worker processes",
+   "path": "foundations/delegation_chains_and_multi_hop_ai_agent_cascades",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "delegation_vs_automation_boundary_in_triads",
+   "title": "Delegation vs Automation Boundary in Triads",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, ε = 0.05, nodes (W, S, C). 90 systems: 3 automation paradigms × a ∈ {0, 0.2, 0.4, 0.6, 0.8, 1.0} × 5 gates, each evaluated with the minimal cm and again with cm = ones",
+   "path": "foundations/delegation_vs_automation_boundary_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "directed_edge_lesions",
+   "title": "Surgical Directed-Edge Lesions on Six Triadic Forms",
+   "finding": "1. **Every single active directed-edge cut drives E_π[φ_s] to 0** in all six triads: removing one directed link makes the micro system reducible on average",
+   "path": "foundations/directed_edge_lesions",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "directed_feedback_reciprocity",
+   "title": "Directed Feedback Reciprocity & One-Sided Algorithmic Broadcast ($n = 3$, $\\epsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "Macro Φ and TRUE_MACRO mass are swap-symmetric for XOR/AND, so the headline macro findings are unaffected; only full-CES $\\mathbb{E}_\\pi[\\Phi]$ comparisons between (1,0) and (0,1) for XOR/OR are contaminated",
+   "path": "foundations/directed_feedback_reciprocity",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "do_intervention_override_power",
+   "title": "Do-Intervention Override Power, Algorithmic Kill-Switches & Background-Condition Equivalence",
+   "finding": "1. **Any hard pin collapses micro integration of the 3-node organization.** A3 $\\mathbb{E}_\\pi[\\varphi_s] = 0$ for all 36 interventions: a deterministically pinned node breaks the irreducibility of the whole triad",
+   "path": "foundations/do_intervention_override_power",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "dual_ai_competition_and_model_switching",
+   "title": "Dual-AI Competition and Model Switching (W, S1, S2, C)",
+   "finding": "results/fig108_dual_ai_competition_and_model_switching.png: 3 x 5 panels (rows = regimes), columns E_pi[phi_s], a_AI/a_H, a_S1/a_S2, full complex mass, and stacked complex decompositions",
+   "path": "foundations/dual_ai_competition_and_model_switching",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "dual_ai_competition_and_multi_vendor_mediation_in_quads",
+   "title": "Dual-AI Competition and Multi-Vendor Mediation in Quads (W, S1, S2, C)",
+   "finding": "Dual-AI Competition and Multi-Vendor Mediation in Quads (Wave 184, IIT 4.0 2026)",
+   "path": "foundations/dual_ai_competition_and_multi_vendor_mediation_in_quads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "dynamic_coalition_reconfiguration",
+   "title": "Dynamic Coalitions and Minority Voice Under Algorithmic Mediation (W1, W2, W3, S)",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, exact minimal cm, 60 systems. Max stationary residual 1.8e-15. No exceptions, warnings or NaNs. At c = 0 the four architectures coincide (verified)",
+   "path": "foundations/dynamic_coalition_reconfiguration",
    "reproduce": [],
    "runtime": "unregistered"
   },
@@ -18130,10 +18616,424 @@
   },
   {
    "kind": "foundations",
+   "id": "epistemic_calibration_and_confidence_signaling_in_triads",
+   "title": "Epistemic Calibration and Confidence Signaling in Triads (W, S, C)",
+   "finding": "Epistemic Calibration and Confidence Signaling in Triads (Wave 177, IIT 4.0 2026)",
+   "path": "foundations/epistemic_calibration_and_confidence_signaling_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "error_correction_and_human_verification_loops_in_triads",
+   "title": "Error Correction and Human Verification Loops in Triads (W, S, C)",
+   "finding": "Wave 198. PyPhi 2.0 main 929093f0, IIT_4_0_2026. Noisy, hallucinating AI baseline: per-node noise (1-eps_i) p + eps_i (1-p), with eps_W = eps_C = 0.05 and eps_S = 0.20. Exact minimal cm inferred from each TPM. 90 exact 3-node (W, S, C) systems: 3 protocols x 5 S gates (AND, OR, XOR, XNOR, MAJORITY) x c in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is c",
+   "path": "foundations/error_correction_and_human_verification_loops_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "exhaustive_16_gate_mediator_taxonomy",
+   "title": "Exhaustive Taxonomy of All 16 Binary Algorithmic Mediators $f(W, C)$ on the Canonical $n = 3$ Triad (`IIT_4_0_2026`)",
+   "finding": "1. **Exact Symmetry Invariance:** Across all 48 runs, both **De Morgan duality** ($f \\mapsto \\neg f(\\neg W, \\neg C)$) and **agent swap** ($W \\leftrightarrow C$) hold to **`0.00e+00`** on $\\mathbb{E}_\\pi[\\varphi_s^{\\text{macro}}]$ and stationary `TRUE_MACRO` mass (and `0.00e+00` for swap on $\\mathbb{E}_\\pi[\\Phi]$; small `0.036–0.113` De Morgan $\\mathbb{E}_\\pi[\\Phi]$ difference comes from…",
+   "path": "foundations/exhaustive_16_gate_mediator_taxonomy",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "exogenous_environment_and_shocks",
+   "title": "Exogenous Environment, Sensor Gatekeeping and Performative Feedback Loops (E, W, S, C)",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, rho_E = 0.85, exact minimal cm, 60 systems. Max stationary residual < 1e-14. No exceptions, warnings or NaNs",
+   "path": "foundations/exogenous_environment_and_shocks",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "explainability_disclosures_and_legibility_illusion_in_triads",
+   "title": "Explainability Disclosures and the Legibility Illusion in Triads (W, S, C)",
+   "finding": "Wave 183. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps on all nodes, exact minimal cm inferred from each TPM. 90 exact 3-node (W, S, C) systems: 3 regimes x 5 S gates (LITERACY, MAJORITY, XOR, OR, AND) x legibility l in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is l",
+   "path": "foundations/explainability_disclosures_and_legibility_illusion_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "explainable_ai_transparency_and_rationale_channels",
+   "title": "Explainable-AI Transparency and Rationale Channels (W, S, R, C)",
+   "finding": "results/fig111_explainable_ai_transparency_and_rationale_channels.png: 3 x 5 panels (rows = regimes), columns E_pi[phi_s], a_S + a_R and a_H, a_S and a_R, {W, C} and full complex mass, and stacked complex decompositions",
+   "path": "foundations/explainable_ai_transparency_and_rationale_channels",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "external_environment_matching_triads",
+   "title": "External Environment Perceptual Matching vs. Internal Macro Emergence Across 6 Triads",
+   "finding": "1. **Overwhelming External-Matching Champion (`algorithmacy_mediator_maj`):**",
+   "path": "foundations/external_environment_matching_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "feedback_delay_latency_lines",
+   "title": "Feedback Delay Lines, Clock-Speed Mismatch & Regulatory Cooling-Off Buffers ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 60 systems and 5 no-buffer references ran with 0 errors, 0 warnings and 0 non-finite values. The largest stationary residual was $1.8 \\times 10^{-15}$. Full $\\Phi$ was computed for the five-node systems too (maximum 0.81 s per state)",
+   "path": "foundations/feedback_delay_latency_lines",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "formalism_invariance",
+   "title": "Cross-Formalism & Distance-Metric Invariance of Triadic Coordination Results (PyPhi 2.0 `main` `929093f0`, $\\varepsilon = 0.05$)",
+   "finding": "PyPhi 2.0 `main` `929093f0`, $\\varepsilon = 0.05$. All reported runs finished with 0 issues: no crashes, no non-finite or negative values, and no ineffective config overrides",
+   "path": "foundations/formalism_invariance",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "heterogeneous_channel_opacity",
+   "title": "Heterogeneous Channel Opacity (ε_H vs ε_A) in Triadic Coordination & Doped Rings",
+   "finding": "Macro causal emergence is **strongly asymmetric** in $(epsilon_H, epsilon_A)$, and **the sign of the asymmetry flips by coordination logic and topology**:",
+   "path": "foundations/heterogeneous_channel_opacity",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "hierarchical_nested_triads_and_middle_management",
+   "title": "Hierarchical Nested Triads and Middle Management (E, M, S, W)",
+   "finding": "Wave 156. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, p_noisy = (1-2eps) x + eps, exact minimal cm inferred from each TPM, 60 systems (3 layers x 5 S gates x p in {0, 0.33, 0.67, 1}). Max stationary residual 1.7e-15. No exceptions, warnings or non-finite values. Runtime 162 s with 6 worker processes",
+   "path": "foundations/hierarchical_nested_triads_and_middle_management",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "hierarchical_nested_triads_n6",
+   "title": "Hierarchical Composition of Triads ($n = 6$ Coupled & Nested Triads)",
+   "finding": "1. **Modular Fragmentation with Relational $Phi$ Explosion (`bridged_triads_human_link` & `bridged_triads_algo_link_maj`):**",
+   "path": "foundations/hierarchical_nested_triads_n6",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "hierarchical_oversight_and_human_supervisor_escalation",
+   "title": "Hierarchical Oversight and Human Supervisor Escalation (W, S, C, H)",
+   "finding": "Hierarchical Oversight and Human Supervisor Escalation (Wave 180, IIT 4.0 2026)",
+   "path": "foundations/hierarchical_oversight_and_human_supervisor_escalation",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "hierarchy_stationary_macro_resurrection",
+   "title": "Hierarchical Peripheral-Shedding Threshold ($\\epsilon_c = 0.0890$) & Complete $n=5$ Stationary Macro-Resurrection Atlas",
+   "finding": "1. **Sharp Peripheral-Shedding Transition ($\\epsilon_c = 0.0890 \\pm 0.0003$):** On `hierarchy_and_n5` `(1,1,1,1,1)`, `TRUE_MACRO [[0,1,2]]` holds through $\\epsilon=0.0887$ (`1.139x`) and transitions sharply to `MICRO [[0],[1],[2]]` at $\\epsilon=0.0893$ (`1.130x`), with a transient 5-node hybrid phase `[[0,1,2],[3],[4]]` at $\\epsilon=0.07$ (`0.39997`)",
+   "path": "foundations/hierarchy_stationary_macro_resurrection",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "hitl_veto_governance",
+   "title": "Human-in-the-Loop Veto, Override, and Rubber-Stamping Governance in Algorithmically Mediated Triads ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "PyPhi 2.0 `main` `929093f0`, `IIT_4_0_2026`, $\\varepsilon = 0.05$. All 84 systems × 8 states were computed exactly, with 0 errors, crashes or non-finite values",
+   "path": "foundations/hitl_veto_governance",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "hoel_ei_vs_iit4_macro",
+   "title": "Hoel Causal Emergence (ΔEI) vs IIT 4.0 Macro Emergence",
+   "finding": "PyPhi 2.0 main 929093f0, formalism IIT_4_0_2026. Exact stationary distribution π over all 8 states of each n=3 triad (W, S, C)",
+   "path": "foundations/hoel_ei_vs_iit4_macro",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_ai_incentive_misalignment_and_gaming",
+   "title": "Strategic Gaming, Goodhart's Law and Signal Inflation in Mediated Triads (W, S, C)",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, exact minimal cm, 90 systems. Max stationary residual 1.4e-15. No exceptions, warnings or NaNs. At g = 0 the three regimes are identical, as designed",
+   "path": "foundations/human_ai_incentive_misalignment_and_gaming",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_calibration_and_automation_bias",
+   "title": "Human Calibration and Automation Bias ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.31 \\times 10^{-15}$, and every system had a unique stationary distribution. Computation took 77.9 s with 6 worker processes. At $\\beta = 0$ all three regimes are the same canonical mediated triad",
+   "path": "foundations/human_calibration_and_automation_bias",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_exit_and_onboarding_turnover",
+   "title": "Human Exit and Onboarding Turnover",
+   "finding": "Wave 142, IIT 4.0 (2026), PyPhi 2.0 `929093f0`, `ε = 0.05`. All numbers come from `results/summary.json`. r runs over 0.0, 0.1, 0.25, 0.5, 0.75, 0.9, 1.0. TM is stationary strict `TRUE_MACRO` mass in percent",
+   "path": "foundations/human_exit_and_onboarding_turnover",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_exit_rights_and_opt_out_thresholds_in_triads",
+   "title": "Human Exit Rights and Opt-Out Thresholds in Triads (W, S, C)",
+   "finding": "Wave 178. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps, exact minimal cm inferred from each TPM. 90 exact 3-node (W, S, C) systems: 3 opt-out regimes x 5 S gates (LITERACY, MAJORITY, XOR, OR, AND) x u in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is u. Max stationary residual 2.1e-15. No exceptions, warnings or non-finite values",
+   "path": "foundations/human_exit_rights_and_opt_out_thresholds_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_exit_voice_loyalty",
+   "title": "Hirschman Exit, Voice, and Loyalty in Triadic Algorithmacy",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, ε = 0.05. Six canonical triads (W, S, C): oracy_ring (canonical oracy_direct_dyad: W' = C, S' = S, C' = W), literacy_moderator, AND, XOR, MAJ (S' = majority of W, S, C), W_AND_NOT_C",
+   "path": "foundations/human_exit_voice_loyalty",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_heterogeneity_noise",
+   "title": "Human Heterogeneity (Expert vs Novice) and Algorithmic Hallucination/Noise",
+   "finding": "1. **AND and MAJ do not jump to 100% TRUE_MACRO as C becomes noisy.** AND strict TRUE_MACRO goes 2.0% → 36.7% → 32.7% → 38.3% → 11.3% → 0.0%, and MAJ goes 2.0% → 34.5% → 29.7% → 35.6% → 46.1% → 50.0%. This differs from Wave 119, where cutting the directed edge C→S raised AND TRUE_MACRO to 100%",
+   "path": "foundations/human_heterogeneity_noise",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_institutional_memory_and_shared_artifacts_in_quads",
+   "title": "Human Institutional Memory and Shared Artifacts in Quads (W, S, M, C)",
+   "finding": "Only the human-authored record puts the record inside a human complex. When the AI reads or writes the record, the record is absorbed into the full four-node complex and the human share drops by about 8 to 10 points",
+   "path": "foundations/human_institutional_memory_and_shared_artifacts_in_quads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_onboarding_and_turnover_disruption_in_triads",
+   "title": "Human Onboarding and Turnover Disruption in Triads (W, S, C)",
+   "finding": "Wave 202. PyPhi 2.0 main 929093f0, IIT_4_0_2026. Per-node noise (1-eps_i) p + eps_i (1-p). W is the veteran, C is the newcomer. Exact minimal cm inferred from each TPM. 90 exact 3-node (W, S, C) systems: 3 regimes x 5 S gates (AND, OR, XOR, XNOR, MAJORITY) x t in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is t",
+   "path": "foundations/human_onboarding_and_turnover_disruption_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_override_and_kill_switch_governance_in_triads",
+   "title": "Human Override and Kill-Switch Governance in Triads (W, S, C)",
+   "finding": "Only the unanimous human veto reliably restores {W, C} and moves causal share to the humans. A one-sided kill switch leaves the AI inside the triad, and a mutual veto gate mostly turns the AI into an AND gate",
+   "path": "foundations/human_override_and_kill_switch_governance_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_preference_learning_and_rlhf_sycophancy_drift_in_triads",
+   "title": "Human Preference Learning and RLHF Sycophancy Drift in Triads (W, S, C)",
+   "finding": "Wave 189. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps, the same as (1-eps) x + eps (1-x), on all nodes. Exact minimal cm inferred from each TPM. 90 exact 3-node (W, S, C) systems: 3 regimes x 5 S gates (AND, OR, XOR, XNOR, MAJORITY) x RLHF alignment weight r in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is r",
+   "path": "foundations/human_preference_learning_and_rlhf_sycophancy_drift_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_protocol_and_norm_codification",
+   "title": "Explicit Human Protocols, Constitutional Rules and Peer Norms vs Algorithmic Mediation (W, S, C)",
+   "finding": "Wave 151. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, p = (1-2eps) x + eps, exact minimal cm inferred from each TPM, 90 systems (3 regimes x 5 S gates x r in {0, 0.1, 0.25, 0.5, 0.75, 1.0}). Max stationary residual 1.7e-15. No exceptions, warnings or non-finite values. At r = 0 all three regimes are identical (pure algorithmic mediation), as designed",
+   "path": "foundations/human_protocol_and_norm_codification",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_rebellion_threshold",
+   "title": "Human Rebellion Threshold",
+   "finding": "Wave 139, IIT 4.0 (2026), PyPhi 2.0 `929093f0`, `ε = 0.05`. All numbers come from `results/summary.json`. TM is stationary `TRUE_MACRO` mass in percent; d runs over 0.0, 0.1, 0.25, 0.5, 0.75, 1.0",
+   "path": "foundations/human_rebellion_threshold",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_role_specialization_and_division_of_labor_in_triads",
+   "title": "Human Role Specialization and Division of Labor in Triads (W, S, C)",
+   "finding": "Wave 193. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps, the same as (1-eps) x + eps (1-x), on all nodes. Exact minimal cm inferred from each TPM. 90 exact 3-node (W, S, C) systems: 3 architectures x 5 S gates (AND, OR, XOR, XNOR, MAJORITY) x d in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is d. p_S = g(W, S, C) in every architecture",
+   "path": "foundations/human_role_specialization_and_division_of_labor_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_training_and_algorithmic_literacy_skill_decay",
+   "title": "Human Training and Algorithmic-Literacy Skill Decay (W, S, C)",
+   "finding": "results/fig112_human_training_and_algorithmic_literacy_skill_decay.png: 3 x 5 panels (rows = regimes), columns E_pi[phi_s], a_S/a_H, a_W/a_C, complex masses ({W, C}, {W, S, C}, none), and TRUE_MACRO strict",
+   "path": "foundations/human_training_and_algorithmic_literacy_skill_decay",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_verification_audits_and_spot_check_oversight_in_triads",
+   "title": "Human Verification Audits and Spot-Check Oversight in Triads (W, S, C)",
+   "finding": "Wave 182. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps on all nodes, exact minimal cm inferred from each TPM. 90 exact 3-node (W, S, C) systems: 3 regimes x 5 S gates (LITERACY, MAJORITY, XOR, OR, AND) x audit intensity a in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is a",
+   "path": "foundations/human_verification_audits_and_spot_check_oversight_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_veto_and_kill_switch_governance",
+   "title": "Human Veto and Kill-Switch Governance ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.31 \\times 10^{-15}$, and every system had a unique stationary distribution. Computation took 133.9 s with 4 worker processes. At $v = 0$ all three regimes are the canonical mediated triad",
+   "path": "foundations/human_veto_and_kill_switch_governance",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_vs_algorithmic_memory",
+   "title": "Who Holds the Memory? 2D Phase Diagram of Human Inertia ($m_H$) vs. Algorithmic Persistence ($m_S$) in Mediated Triads ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 100 systems ran with 0 errors and 0 warnings. The largest stationary residual was $1.3 \\times 10^{-15}$, and $\\alpha_W = \\alpha_C$ in every system",
+   "path": "foundations/human_vs_algorithmic_memory",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "incentive_misalignment_and_principal_agent_drift",
+   "title": "Incentive Misalignment and Principal-Agent Drift (W, S, C)",
+   "finding": "Wave 169. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps, exact minimal cm inferred from each TPM, 90 exact 3-node (W, S, C) systems (3 regimes x 5 S gates x d in {0, 0.2, 0.4, 0.6, 0.8, 1.0}). Row field x is d. Max stationary residual 1.3e-15. No exceptions, warnings or non-finite values",
+   "path": "foundations/incentive_misalignment_and_principal_agent_drift",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "information_bottleneck_compression",
+   "title": "Information Bottleneck and Lossy Summarization in Algorithmic Mediation",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026. 30 systems: Part A binary bottleneck (3,2,3), 18 states, 6 maps × ε ∈ {0.02, 0.05, 0.15}; Part B uncompressed ternary mediator (3,3,3), 27 states, 4 rules × 3 noise levels",
+   "path": "foundations/information_bottleneck_compression",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "information_bottlenecks_and_lossy_compression",
+   "title": "Information Bottlenecks and Lossy Compression ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $9.06 \\times 10^{-16}$, and every system had a unique stationary distribution. Computation took 95.4 s with 4 worker processes",
+   "path": "foundations/information_bottlenecks_and_lossy_compression",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "institutional_memory_audit_logs",
+   "title": "Institutional Memory and Audit Logs alongside Algorithmic Mediation ($(W, S, C, M)$, $\\epsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "PyPhi 2.0 `main` `929093f0`, `IIT_4_0_2026`, $\\epsilon = 0.05$. All 60 systems × 16 states were computed exactly (complexes, sia, full CES, and actual causation), with 0 errors. Stationary residuals are below $10^{-12}$",
+   "path": "foundations/institutional_memory_audit_logs",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "intent_specification_and_idempotent_integration_in_triads",
+   "title": "Intent Specification and Idempotent Integration in Triads (W, S, C)",
+   "finding": "Wave 190. PyPhi 2.0 main 929093f0, IIT_4_0_2026, exact minimal cm inferred from each TPM. Per-node noise p_noisy = (1-eps_i) p + eps_i (1-p). Human noise eps_H = 0.05; ambiguous baseline AI noise eps_S0 = 0.25. 90 exact 3-node (W, S, C) systems: 3 regimes x 5 S gates (AND, OR, XOR, XNOR, MAJORITY) x competency c in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is c",
+   "path": "foundations/intent_specification_and_idempotent_integration_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "interaction_cadence_and_polling_rate",
+   "title": "Interaction Cadence, Batch vs Real-Time Polling and the Continuous-Time Lazy-Chain Limit (W, S, C)",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, exact minimal cm, 90 systems. Max stationary residual 1.5e-15 (8.3e-16 at f = 0.05). No exceptions, warnings or NaNs. At f = 1 the three regimes are identical, as designed",
+   "path": "foundations/interaction_cadence_and_polling_rate",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "intermittent_connectivity_and_offline_human_sabbaticals_in_triads",
+   "title": "Intermittent Connectivity and Offline Human Sabbaticals in Triads (W, S, C)",
+   "finding": "Wave 185. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps on all nodes, exact minimal cm inferred from each TPM. 90 exact 3-node (W, S, C) systems: 3 regimes x 5 S gates (LITERACY, MAJORITY, XOR, OR, AND) x outage fraction q in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is q",
+   "path": "foundations/intermittent_connectivity_and_offline_human_sabbaticals_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
    "id": "learned_surrogate",
    "title": "Learned surrogate: can cheap features *together* predict exact IIT‑4.0 Φ?",
    "finding": "tracks exact IIT‑4.0 Φ well. This experiment shows the constructive flip side:",
    "path": "foundations/learned_surrogate",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "literacy_to_algorithmacy_transition",
+   "title": "Continuous Literacy $\\to$ Algorithmacy Phase-Transition Dial ($\\alpha \\in [0, 1]$, `IIT_4_0_2026`)",
+   "finding": "1. **Singular Literacy Boundary ($\\alpha_c \\in (0, 0.0063)$):** All three mediator gates (`AND`, `MAJ`, `XOR`) break out of `0%` `TRUE_MACRO` and $\\mathbb{E}_\\pi[\\varphi_s^{\\text{micro}}]=0$ immediately for any $\\alpha > 0$",
+   "path": "foundations/literacy_to_algorithmacy_transition",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "macro_emergence_goldilocks",
+   "title": "Spatial & Spatiotemporal Macro Emergence: Goldilocks Window on $n=3\\dots 5$ Organizational Networks",
+   "finding": "Which organizational architectures exhibit genuine spatial or spatiotemporal causal emergence (`TRUE_MACRO`) under PyPhi 2.0 (`pyphi.macro.complexes`, `IIT_4_0_2026`), and how does noise $\\epsilon \\in [0.02, 0.20]$ bound the emergence window?",
+   "path": "foundations/macro_emergence_goldilocks",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "majority_ring_macro_phase_diagram",
+   "title": "2D Doping × Noise Macro Phase Diagram & Closed Goldilocks Island on $n=5$ Majority Rings",
+   "finding": "1. **Exact Closed Goldilocks Island ($d=0$):**",
+   "path": "foundations/majority_ring_macro_phase_diagram",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "mediator_protocol_switching",
+   "title": "Regime-Switching Algorithmic Mediation (Mediator Protocol Switching)",
+   "finding": "Wave 118, IIT 4.0 (2026), PyPhi 2.0 `929093f0`, `eps = 0.05`. All numbers below come from `results/summary.json`",
+   "path": "foundations/mediator_protocol_switching",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "memory_horizon_and_stateful_context_windows",
+   "title": "Memory Horizon and Stateful Context Windows ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 115 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $2.42 \\times 10^{-15}$, and every system had a unique stationary distribution. Computation took 509.7 s with 6 worker processes, which is longer than the 5-minute target",
+   "path": "foundations/memory_horizon_and_stateful_context_windows",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "memory_persistence_and_stateful_ai_context_accumulation",
+   "title": "Memory Persistence and Stateful AI Context Accumulation (W, S, C, M)",
+   "finding": "Wave 175. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps applied after mixing, exact minimal cm inferred from each TPM. 60 exact 4-node (W, S, C, M) systems: 3 memory architectures x 4 S gates x memory retention m in {0, 0.25, 0.5, 0.75, 1.0}. Node order W, S, C, M; M is the persistent memory / context store. Row field x is m. Max stationary residual 9.8e-16",
+   "path": "foundations/memory_persistence_and_stateful_ai_context_accumulation",
    "reproduce": [],
    "runtime": "unregistered"
   },
@@ -18150,10 +19050,154 @@
   },
   {
    "kind": "foundations",
+   "id": "multi_agent_ai_debate_and_ensemble",
+   "title": "Multi-AI Debate, Adversarial Red-Teaming & Generator-Judge Ensembles ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 60 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.5 \\times 10^{-15}$. `HUMAN_ONLY` main-complex mass is 0 in every system",
+   "path": "foundations/multi_agent_ai_debate_and_ensemble",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "multi_human_hub_scaling",
+   "title": "Multi-Human Single-Algorithm Hub Scaling (n = 3..6)",
+   "finding": "1. **Pure star: XOR preserves integration; the other rules fracture it.** XOR keeps the full n-node complex on 90.5% -> 85.8% -> 81.5% -> 77.4% of stationary mass (n = 3..6), with full-system phi_s 0.2009 -> 0.0425. AND/OR full-complex mass falls 6.9% -> 2.1%, and most mass has no complex at all (empty 94.5% at n = 6)",
+   "path": "foundations/multi_human_hub_scaling",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "multi_mediator_competition",
+   "title": "Competing vs Cooperating Algorithmic Mediators in n=4 & n=5 Organizations (IIT 4.0 2026)",
+   "finding": "1. **Answer to the Multi-Mediator Competition Question ($n=4$):**",
+   "path": "foundations/multi_mediator_competition",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "multi_state_ternary_human_ai_mediation",
+   "title": "Multi-State Ternary Human-AI Mediation (W, S, C)",
+   "finding": "results/fig105_multi_state_ternary_human_ai_mediation.png: 2 x 4 panels (top ternary, bottom binary), columns E_pi[phi_s], E_pi[Phi], alpha_S, FULL complex mass, vs m",
+   "path": "foundations/multi_state_ternary_human_ai_mediation",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "multi_step_horizon_memory",
+   "title": "Temporal Coarse-Graining (T^k) in Algorithmic Triads: Multi-Step Horizon Memory",
+   "finding": "Wave 131, IIT 4.0 (2026), PyPhi 2.0 `929093f0`, `eps = 0.05`. All numbers come from `results/summary.json`. TM s/l are strict and lenient `TRUE_MACRO` stationary mass in percent. `n/a` causal shares mean `actual.account` found no causal links (the k-step marginal TPM is constant)",
+   "path": "foundations/multi_step_horizon_memory",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "multi_timescale_cadence_and_async_ai_batching_in_triads",
+   "title": "Multi-Timescale Cadence and Async AI Batching in Triads (W, S, C)",
+   "finding": "Wave 197. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps, the same as (1-eps) x + eps (1-x), on all nodes. Exact minimal cm inferred from each TPM. 90 exact 3-node (W, S, C) systems: 3 regimes x 5 S gates (AND, OR, XOR, XNOR, MAJORITY) x a in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is a",
+   "path": "foundations/multi_timescale_cadence_and_async_ai_batching_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "n4_organizational_motif_catalog",
+   "title": "n=4 Organizational Motif Catalog: Do 4-Agent Organizations Decompose Into Triads or Fuse? (`IIT_4_0_2026`)",
+   "finding": "1. **Triadic decomposition is real but rare and logic-specific.** Triadic (n=3) micro complexes appear with stationary mass in 7 of 24 cells (5 distinct motifs, since hierarchical/diamond are isomorphic), all `MAJ` or `AND`:",
+   "path": "foundations/n4_organizational_motif_catalog",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "n5_organizational_motifs",
+   "title": "$n = 5$ Organizational Architectures: Triadic Decomposition vs $n = 5$ Fusion ($\\epsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "PyPhi 2.0 `main` `929093f0`, `IIT_4_0_2026`, $\\epsilon = 0.05$. All 18 cells × 32 states were computed exactly, with 0 errors. Stationary residuals are below $10^{-14}$",
+   "path": "foundations/n5_organizational_motifs",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "node_knockout_lesion_resilience",
+   "title": "Organizational Resilience Under Node Knockouts & Clamping Interventions (4 Flagship $n = 5$ Architectures, `IIT_4_0_2026`)",
+   "finding": "1. **`hierarchy_and_n5` ($\\epsilon = 0.05$):** `LVR_TM = 5.52x`, `LVR_Phi = 1.62x`. Executive knockout destroys `100%` of `TRUE_MACRO` (`7.5% -> 0.0%`) under both polarities, with extreme polarity asymmetry on $\\mathbb{E}_\\pi[\\Phi]$ (`0.000` at `clamp=0` vs `7.038` at `clamp=1`). Manager/Leaf `clamp=1` releases the `AND` bottleneck and increases `TRUE_MACRO` to `16.4% / 18.1%`",
+   "path": "foundations/node_knockout_lesion_resilience",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "non_binary_triadic_mediation",
+   "title": "Beyond Binary: Ternary (q=3) Algorithmic Mediation ({0: Reject, 1: Defer, 2: Approve}, IIT 4.0 2026)",
+   "finding": "Beyond Binary — Ternary (q=3) Algorithmic Mediation & Alphabet Scaling (IIT 4.0 2026)",
+   "path": "foundations/non_binary_triadic_mediation",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "oracy_literacy_algorithmacy_phase_transition_in_triads",
+   "title": "Oracy, Literacy, Algorithmacy Phase Transition in Triads (W, S, C)",
+   "finding": "Wave 191. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps, the same as (1-eps) x + eps (1-x), on all nodes. Exact minimal cm inferred from each TPM. 90 exact 3-node (W, S, C) systems: 3 paths x 5 S gates (AND, OR, XOR, XNOR, MAJORITY) x tau in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is tau",
+   "path": "foundations/oracy_literacy_algorithmacy_phase_transition_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "perceptual_order_hierarchy",
+   "title": "Perceptual-Order Hierarchy & Single-Node Symmetry-Breaking Pareto Rescue ($n=5$)",
+   "finding": "Why do high-$\\Phi$ symmetric architectures (`ring_xor_n5`, `majority_ring_n5`) exhibit zero 1st-order perceptual matching ($M_{\\text{in}} \\equiv 0$), can single-node symmetry breaking shatter the Integration–Matching Pareto Frontier, and how do higher-order multi-sensor worlds ($|S|=2, 3$) and multi-step sequences ($k=1\\dots 4$) separate perceptual classes?",
+   "path": "foundations/perceptual_order_hierarchy",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
    "id": "phiid_vs_phi",
    "title": "ΦID-based integrated information (Φ_R, CCS) vs exact IIT-4.0 Φ",
    "finding": "computed *exactly* from a network's TPM (the [candidate audit](foundations/candidate_audit)",
    "path": "foundations/phiid_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "platform_competition_silos",
+   "title": "Platform Competition vs. Algorithmic Monopoly (W, S1, S2, C) under IIT 4.0",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, exact minimal cm, 60 systems. Stationary residual max 1.3e-15. No exceptions, warnings or NaNs",
+   "path": "foundations/platform_competition_silos",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "principal_agent_drift_and_goodhart_proxy_misalignment",
+   "title": "Principal-Agent Drift and Goodhart Proxy Misalignment (W, S, C)",
+   "finding": "Wave 181. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps on all nodes, exact minimal cm inferred from each TPM. 90 exact 3-node (W, S, C) systems: 3 regimes x 5 S gates (LITERACY, MAJORITY, XOR, OR, AND, the Wave 179 gate set) x d in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is d. Max stationary residual 1.4e-15. No exceptions, warnings or non-finite values",
+   "path": "foundations/principal_agent_drift_and_goodhart_proxy_misalignment",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "private_ai_copilots_vs_shared_mediation_in_quads",
+   "title": "Private AI Copilots vs Shared Mediation in Quads ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 60 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.79 \\times 10^{-15}$, below $10^{-12}$, and every system had a unique stationary distribution. Computation took 719.5 s with 4 worker processes",
+   "path": "foundations/private_ai_copilots_vs_shared_mediation_in_quads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "prompt_injection_mitm_and_poisoning_in_triads",
+   "title": "Adversarial Prompt Injection and AI Hijacking in Triads ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.83 \\times 10^{-15}$, below $10^{-12}$, and every system had a unique stationary distribution. Computation took 109.5 s with 4 worker processes",
+   "path": "foundations/prompt_injection_mitm_and_poisoning_in_triads",
    "reproduce": [],
    "runtime": "unregistered"
   },
@@ -18177,10 +19221,118 @@
   },
   {
    "kind": "foundations",
+   "id": "pyphi2_50_findings_atlas",
+   "title": "PyPhi 2.0 Foundations Program: 50-Finding Master Synthesis & Cross-Study Atlas",
+   "finding": "1. **3-Era IIT Formalism Migration & Stationary Resolution:** Single-state `(1,1,1)` hierarchy inversions resolve under stationary $\\mathbb{E}_\\pi[\\varphi_s]$ ($\\rho(2023,2026)=+0.9896$ active / $+0.9961$ all 25; $\\mathbb{E}_\\pi[\\Phi]$ vs $\\mathbb{E}_\\pi[\\varphi_s]$ $\\rho=+0.9940$)",
+   "path": "foundations/pyphi2_50_findings_atlas",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
    "id": "pyphi2_formalism_migration",
    "title": "PyPhi 2.0 Formalism Migration & Full Phi-Structure Invariance (`IIT_4_0_2023` vs `IIT_4_0_2026`)",
    "finding": "Does upgrading `algorithmacy-lab`'s exact IIT 4.0 pipeline from `IIT_4_0_2023` to PyPhi 2.0's `IIT_4_0_2026` formalism preserve full $\\Phi$-structure rankings and values across mixed-alphabet, ternary, and $n=4$ organizational forms, and how does stationary-weighted full $\\mathbb{E}_\\pi[\\Phi]$ separate genuine triadic mediation from false-dyad baselines across noise $\\epsilon$?",
    "path": "foundations/pyphi2_formalism_migration",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "pyphi2_interop_audit",
+   "title": "PyPhi 2.0 Interoperability, Symmetry, & Performance Benchmark Audit for `algorithmacy-lab`",
+   "finding": "1. **1.27M-Relation Serialization Round-Trip (`0.62s`):** Full JSON and msgpack round-trip of `d=1 majority_ring_n5` (`~1.27M` relations) completes in `0.62s` with exact numeric and structural equality",
+   "path": "foundations/pyphi2_interop_audit",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "random_triad_null_model",
+   "title": "Random Markov Triad Null Model",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026. 120 seeded random 3-node binary systems (np.random.default_rng(20261222)): 40 UNIFORM_DENSE, 40 SHARP_DENSE, 40 SHARP_STAR; plus 8 canonical triads at ε = 0.05. The connectivity matrix is the exact minimal connectivity inferred from each TPM",
+   "path": "foundations/random_triad_null_model",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "regulatory_audit_and_third_party_oversight",
+   "title": "Regulatory Audit and Third-Party Oversight ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 60 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.25 \\times 10^{-15}$, and every system had a unique stationary distribution. Computation took 1027.3 s (about 17 min) with 4 worker processes, mostly from the 4-node macro search",
+   "path": "foundations/regulatory_audit_and_third_party_oversight",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "regulatory_auditing_and_human_oversight_in_quads",
+   "title": "Regulatory Auditing and Human Oversight in Quads (W, S, C, R)",
+   "finding": "Only the governance board puts the regulator inside a human complex, and it is the only architecture that raises the human share. Auditing the AI alone ends with the regulator inside the full four-node complex. The full audit loop frees {W, C} but moves share from humans and the AI to the regulator",
+   "path": "foundations/regulatory_auditing_and_human_oversight_in_quads",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "ring_scaling_and_dopant_universality",
+   "title": "Ring-Size Scaling ($n = 4, 5, 6$) & Dopant-Gate Universality (`MAJ`, `AND`, `OR`, `XOR`, `COPY`)",
+   "finding": "Ring-Size Scaling ($n = 4, 5, 6$) & Dopant-Gate Universality (`MAJ`, `AND`, `OR`, `XOR`, `COPY`)",
+   "path": "foundations/ring_scaling_and_dopant_universality",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "shock_transients_and_mixing_times",
+   "title": "Non-Stationary Shock Transients, Spectral Mixing Times & `pyphi.dynamics` Trajectory Analysis",
+   "finding": "We evaluate exact state-level macro causal emergence (`pyphi.macro.complexes`, `IIT_4_0_2026`, `wmayner/pyphi` `main` `929093f0`), exact Markov spectral gaps $1 - |\\lambda_2|$, spectral mixing times $\\tau_{\\mathrm{mix}} = -1/\\ln|\\lambda_2|$, 5% TV mixing horizons $t_{95}$, and exact discrete-time shock propagation $p^{(t)} = p^{(0)} P^t$ ($t = 0, \\dots, 25$) across 15 canonical organizational…",
+   "path": "foundations/shock_transients_and_mixing_times",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "star_hub_relational_explosion",
+   "title": "Star-Hub Combinatorial Relational Explosion ($n=3\\dots 7$) & 4-Metric Bandwidth Ladder",
+   "finding": "How does the distinction/relation structure of centralized star-hub architectures scale with system size $n$, can expanding hub bandwidth $k_H$ escape relational dominance at $n \\ge 4$, and how do intrinsic integration ($\\varphi_s, \\Phi$), perceptual matching ($M_{\\text{in}}$), and actual causation ($\\sum\\alpha$) diverge as hub bandwidth increases?",
+   "path": "foundations/star_hub_relational_explosion",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "state_dependent_emergence_landscape",
+   "title": "State-by-State Emergence Landscape",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, ε = 0.05. 18 systems (oracy_ring, literacy_moderator, 16 binary mediator gates with W' = S, S' = g(W, C), C' = S) × 8 micro states = 144 exact states. State strings are WSC",
+   "path": "foundations/state_dependent_emergence_landscape",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "stochastic_resonance_and_noise_induced_agency_recovery",
+   "title": "Stochastic Resonance and Noise-Induced Agency Recovery ($m = 0.80$, `IIT_4_0_2026`)",
+   "finding": "All 120 systems ran with 0 errors, 0 warnings and no non-finite values, including the near-deterministic $\\varepsilon = 0.005$ systems. The largest stationary residual was $2.50 \\times 10^{-15}$, and every system had a unique stationary distribution. Computation took 108.6 s with 4 worker processes",
+   "path": "foundations/stochastic_resonance_and_noise_induced_agency_recovery",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "stochastic_resonance_noise_phase",
+   "title": "Stochastic Resonance & Fine-Grained 14-Point Noise Phase Diagram Across 8 Canonical Triads",
+   "finding": "Wave 110 | PyPhi `929093f0` | `IIT_4_0_2026` | 112 exact cells | 0 errors",
+   "path": "foundations/stochastic_resonance_noise_phase",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "stochastic_temperature_and_exploration_noise",
+   "title": "Stochastic Temperature and Exploration Noise (W, S, C)",
+   "finding": "Wave 153. PyPhi 2.0 main 929093f0, IIT_4_0_2026, exact minimal cm inferred from each TPM, 90 systems (3 sweeps x 5 S gates x 6 noise levels). Max stationary residual 9.2e-16. No exceptions, warnings or non-finite values. The eps = 0.05 point is identical across the three sweeps, as designed",
+   "path": "foundations/stochastic_temperature_and_exploration_noise",
    "reproduce": [],
    "runtime": "unregistered"
   },
@@ -18195,6 +19347,33 @@
   },
   {
    "kind": "foundations",
+   "id": "temporal_delay_and_asynchronous_latency",
+   "title": "Temporal Delay and Asynchronous Latency (W, S, D, C)",
+   "finding": "Wave 158. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, p = (1-2eps) x + eps on every node including the delay register D, exact minimal cm inferred from each TPM, 75 exact 4-node systems (3 regimes x 5 S gates x q in {0, 0.25, 0.5, 0.75, 1.0}). Node order W, S, D, C. Row field x is q. Max stationary residual 1.8e-15. No exceptions, warnings or non-finite values",
+   "path": "foundations/temporal_delay_and_asynchronous_latency",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "temporal_vs_spatial_coarse_graining",
+   "title": "Spatial vs. Temporal Coarse-Graining Duality ($P^\\tau$, $\\tau \\in \\{1..5\\}$)",
+   "finding": "We evaluate pure temporal coarse-graining ($\\mathbb{E}_\\pi[\\varphi_s^{\\mathrm{micro}}(\\tau)]$), joint spatiotemporal macro emergence ($\\mathbb{E}_\\pi[\\varphi_s^{\\mathrm{macro}}(\\tau)]$, $\\pi_{\\mathrm{TM}}(\\tau)$), full CES structure ($\\mathbb{E}_\\pi[\\Phi(\\tau)]$, mean $|D(\\tau)|$), and conditional-independence breakdown ($\\Delta_{\\mathrm{CI}}(\\tau) = \\max_{i,j}|P^\\tau_{ij} -…",
+   "path": "foundations/temporal_vs_spatial_coarse_graining",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "timescale_separation",
+   "title": "Human-vs-Algorithm Timescale Separation",
+   "finding": "1. **Fast algorithm / slow humans (A).** Effect on TRUE_MACRO depends on the triad",
+   "path": "foundations/timescale_separation",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
    "id": "tractatus",
    "title": "Tractatus, in Lean 4",
    "finding": "A finite Tractarian ontology compiles in Lean 4 with no stubs. Joint negation is functionally complete, each elementary proposition in the model has probability 1/2, and the sayable propositions are exactly the bipolar ones",
@@ -18203,6 +19382,60 @@
     "python foundations/tractatus/check_surface.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "transparency_legibility_audit",
+   "title": "Algorithmacy Is Not Legibility: Transparency / Legibility Audit (W, S, E, C)",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, exact minimal cm, 60 systems. Max stationary residual 1.4e-15. No exceptions, warnings or NaNs",
+   "path": "foundations/transparency_legibility_audit",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "triadic_coordination_macro_emergence",
+   "title": "Macro Causal Emergence & Actual Causation Across the Canonical Triadic Coordination Spectrum (Oracy / Literacy / Algorithmacy) & 5-Node Coupled Two-Dyad Firms",
+   "finding": "1. **Oracy (`oracy_direct_dyad`):** `0.0%` `TRUE_MACRO` across all $\\epsilon \\in \\{0.02..0.15\\}$ ($\\mathbb{E}_\\pi[\\varphi_s^{\\text{micro}}]=0$), passive `S` holds exact `33.3%` share of actual causation",
+   "path": "foundations/triadic_coordination_macro_emergence",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "triadic_mediation_noise_and_causation",
+   "title": "Triadic Mediation: Asymmetric Noise Fingerprint, Stationary $O(1/\\epsilon)$ Separation, Actual Causation Orthogonality, and Relational Crossover",
+   "finding": "1. **Asymmetric Mediator-Noise Fingerprint (18 triads):** Injecting noise at the mediator (`eps=0.15` vs `0.01` on leaves) boosts $\\varphi_s^{2026}$ up to **`3.02x`** in hub-mediated triads while dropping cyclic/degenerate triads to **`0.54x`**",
+   "path": "foundations/triadic_mediation_noise_and_causation",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "triadic_pid_vs_iit4",
+   "title": "Why IIT 4.0? PID, O-information and Transfer Entropy vs Exact IIT 4.0",
+   "finding": "PyPhi 2.0 `main` `929093f0`, `IIT_4_0_2026`, `eps = 0.05`",
+   "path": "foundations/triadic_pid_vs_iit4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "two_layer_algorithmic_hierarchy",
+   "title": "Two-Layer Algorithmic Hierarchies (W, A1, A2, C)",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, ε = 0.05. 48 systems: 4 architectures × 4 gates × λ ∈ {0.25, 0.5, 1.0}, 16 states each. Nodes 0 = W, 1 = A1, 2 = A2, 3 = C. The connectivity matrix is the exact minimal connectivity inferred from each TPM",
+   "path": "foundations/two_layer_algorithmic_hierarchy",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "xor_doping_phase_diagram",
+   "title": "Complete `XOR` Doping Phase Diagram ($d = 0 \\dots 5$) & Defect Placement Geometry on $n=5$ Majority Rings",
+   "finding": "1. **Heterogeneity-Driven Macro Peak ($d=3, 4$) & Pure-`XOR` Cliff ($d=5$):**",
+   "path": "foundations/xor_doping_phase_diagram",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "open",

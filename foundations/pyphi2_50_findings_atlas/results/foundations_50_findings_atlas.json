@@ -1,0 +1,245 @@
+{
+  "pyphi_sha": "929093f0d152741ae2c10ad6af809eaf34753a51",
+  "formalism": "IIT_4_0_2026",
+  "n_findings_cataloged": 50,
+  "open_study_prs": [
+    {
+      "pr": 1749,
+      "dir": "foundations/pyphi2_formalism_migration"
+    },
+    {
+      "pr": 1750,
+      "dir": "foundations/star_hub_n7_and_pareto"
+    },
+    {
+      "pr": 1751,
+      "dir": "foundations/perceptual_order_hierarchy"
+    },
+    {
+      "pr": 1753,
+      "dir": "foundations/macro_emergence_goldilocks"
+    },
+    {
+      "pr": 1754,
+      "dir": "foundations/triadic_mediation_noise_and_causation"
+    },
+    {
+      "pr": 1755,
+      "dir": "foundations/ballistic_dopant_matching"
+    },
+    {
+      "pr": 1756,
+      "dir": "foundations/hierarchy_stationary_macro_resurrection"
+    },
+    {
+      "pr": 1757,
+      "dir": "foundations/pyphi2_interop_audit"
+    },
+    {
+      "pr": 1758,
+      "dir": "foundations/majority_ring_macro_phase_diagram"
+    }
+  ],
+  "findings": [
+    {
+      "id": 1,
+      "title": "Exact $\\Phi$-Structure & Zero-Invariance Theorem (Waves 7A, 17B)"
+    },
+    {
+      "id": 2,
+      "title": "Triadic Mediation vs False Dyad Separation (`2.51x`, Waves 6–7A, 15B)"
+    },
+    {
+      "id": 3,
+      "title": "Exact Two-Regime Analytical Phase Diagram (Waves 15A, 16A, 17A, 18A)"
+    },
+    {
+      "id": 4,
+      "title": "84-Form Noise-Dependent Rank-Inversion Transition & Confound-Free $\\epsilon^*(n)$ (Waves 8A–11A)"
+    },
+    {
+      "id": 5,
+      "title": "`3.02x` vs `0.54x` Asymmetric Mediator-Noise Diagnostic Fingerprint (Waves 11C, 12A, 13B)"
+    },
+    {
+      "id": 6,
+      "title": "Formalism-Induced Complex-Boundary Shrink & Spatial Macro Emergence (Waves 19A, 20A–20B)"
+    },
+    {
+      "id": 7,
+      "title": "Formalism-Induced Monad Fragmentation & Multi-Scale Macro Emergence Taxonomy (Waves 21–22)"
+    },
+    {
+      "id": 8,
+      "title": "Goldilocks Window of Spatial Causal Emergence & Asymmetric Role-Aware Macro-Units (Waves 23–25)"
+    },
+    {
+      "id": 9,
+      "title": "Empirical Bayesian Sample-Size Law for `pyphi.estimate.phi_posterior` (Waves 24–25)"
+    },
+    {
+      "id": 10,
+      "title": "Symmetry Breaking ($S_3 \\to \\mathbb{Z}_2$), Optimal-Noise Frontier ($\\epsilon^*$ vs $\\epsilon_{\\text{off}}$), Actual Causation, & $n=4$ Scaling (Waves 26–29)"
+    },
+    {
+      "id": 11,
+      "title": "Quadruple Convergence on $\\mathbb{Z}_2$ Mediated Triads & Topology-Governed $\\epsilon^*$ Scaling Across $n=3, 4, 5$ (Waves 30–32)"
+    },
+    {
+      "id": 12,
+      "title": "Two-Mechanism Re-Entrant Macro Phase Transition on $n=5$ Governance Networks & 32-State Bayesian Convergence (Waves 33–34)"
+    },
+    {
+      "id": 13,
+      "title": "3-Era IIT Historical Hierarchy Inversion Across All 25 Real Forms (`IIT 3.0 -> 2023 -> 2026`, Waves 35–36)"
+    },
+    {
+      "id": 14,
+      "title": "Mixed-Alphabet Mediator Bandwidth Sweep & Ternary Perceptual Matching (Waves 38–39)"
+    },
+    {
+      "id": 15,
+      "title": "Complete 25/25 Spatiotemporal Macro-Emergence Census & Peircean Multi-Timescale Cascade (Waves 41–42)"
+    },
+    {
+      "id": 16,
+      "title": "Complete 25-Form Multi-Lag `timescale` Taxonomy & Universal Bipartite Oscillation (Waves 44–45)"
+    },
+    {
+      "id": 17,
+      "title": "Stationary-Weighted $\\mathbb{E}_\\pi[\\varphi_s]$ Resolves the 3-Era IIT Hierarchy Inversion (Wave 47)"
+    },
+    {
+      "id": 18,
+      "title": "The $O(1/\\epsilon)$ Mediation Separation Law & Noise-Robust Stationary Convergence (Waves 48–49)"
+    },
+    {
+      "id": 19,
+      "title": "Actual Causation Is Structurally Orthogonal to Intrinsic Integration Across All 25 Forms (Wave 50)"
+    },
+    {
+      "id": 20,
+      "title": "Perceptual Matching Linear World-Skew Law & Universal Externalization Vanishing (Wave 54)"
+    },
+    {
+      "id": 21,
+      "title": "Unified Bipartite Parity Across Multi-Lag $\\mathbb{E}_\\pi[\\varphi_s(\\tau)]$ and Perceptual Matching $M_{\\text{in}}(\\tau)$ (Waves 53, 55–56)"
+    },
+    {
+      "id": 22,
+      "title": "Full Stationary $\\Phi$-Structure ($mathbb{E}_\\pi[\\Phi]$) Confirms Hierarchy & Reveals Relational Mediation Dominance (Wave 57)"
+    },
+    {
+      "id": 23,
+      "title": "Mediator Bandwidth Explosion ($11.85\\times$) & Lossy-to-Lossless Distinction/Relation Crossover in Non-Binary $\\mathbb{E}_\\pi[\\Phi]$ (Wave 58)"
+    },
+    {
+      "id": 24,
+      "title": "Universal Relational Dominance at $n=4$ & Extreme Hub-and-Spoke Concentration (`84.2% R`, `16.0` Relations/Distinction) (Wave 59)"
+    },
+    {
+      "id": 25,
+      "title": "Exact IIT 4.0 (2023 vs 2026) Full $\\Phi$-Structure Formalism Invariance (Milestone Wave 60)"
+    },
+    {
+      "id": 26,
+      "title": "Full $\\Phi$-Structure $O(1/\\epsilon)$ Mediation Separation Law & Monotonic Noise-Driven Relational Drift (Wave 61)"
+    },
+    {
+      "id": 27,
+      "title": "Super-Exponential Relational Saturation at $n=5$ (`99.7% R`, $2^1 \\to 2^4 \\to 2^{11}$ Hub Ladder) (Wave 62)"
+    },
+    {
+      "id": 28,
+      "title": "Exact Closed-Form Star-Hub Relational Law ($|D|=2^{n-1}$, $|R|=2^{2^{n-1}-1}$, $|R|/|D|=2^{2^{n-1}-n}$) Verified Through $n=6$ (Wave 63)"
+    },
+    {
+      "id": 29,
+      "title": "$n=7$ `2^63` Boundary Verification & the Exponential Hub-Bandwidth Bottleneck at $n=4$ (Wave 64)"
+    },
+    {
+      "id": 30,
+      "title": "Permanent Topological Relational Dominance at $n \\ge 4$: Lossless $k_H = 8$ Refutes the Bandwidth Escape Hypothesis (Wave 65)"
+    },
+    {
+      "id": 31,
+      "title": "$n=4$ Star-Hub Integration–Matching Pareto Frontier & Universal 8-ary Externalization Vanishing (Wave 66)"
+    },
+    {
+      "id": 32,
+      "title": "Universal $n=4$ Bipartite Even-Lag Decoupling & `3.07x` Odd-Lag Resonance on 8-ary Lossless Hubs (Wave 67)"
+    },
+    {
+      "id": 33,
+      "title": "Zero Spatial Causal Emergence on Centralized Star-Hub Consensus & Clean Mixed-Alphabet Bayesian Estimation (Wave 68)"
+    },
+    {
+      "id": 34,
+      "title": "Spatiotemporal `grain=2` Macro Robustness & Complete 4-Metric Insensitivity of Actual Causation to Hub Bandwidth at $n=4$ (Wave 69)"
+    },
+    {
+      "id": 35,
+      "title": "Lossless 8-ary Actual Causation Closure & Odd-Grain (`g=3`) Macro Immunity of Star Hubs (Milestone Wave 70, Fig. 26)"
+    },
+    {
+      "id": 36,
+      "title": "Decentralized $n=5$ All-Lag Perceptual Matching vs Parity-Titan Blindness & `pyphi.macro` Binary-Only Scope (Wave 71)"
+    },
+    {
+      "id": 37,
+      "title": "Complete 5-Architecture $n=5$ Integration–Matching Pareto Frontier, Two Mechanisms of Perceptual Blindness, & $n=5$ Actual Causation (Wave 72)"
+    },
+    {
+      "id": 38,
+      "title": "Single-Node Spin-Flip Symmetry-Breaking Shatters the $n=5$ Integration–Matching Pareto Frontier (Wave 73, Fig. 27)"
+    },
+    {
+      "id": 39,
+      "title": "Ballistic Dopant-Arrival Law & Latent-Reservoir Requirement for Symmetry-Breaking Rescue (Wave 74)"
+    },
+    {
+      "id": 40,
+      "title": "Exact Linear World-Bias Polarity Law for Single-Sensor Matching ($R^2 = 1.00000000$, Milestone Wave 75, Fig. 28)"
+    },
+    {
+      "id": 41,
+      "title": "Hierarchy of Perceptual Blindness: 2-Sensor Correlation Matching Unlocks `d=0 majority_ring_n5` (`M_in = +1.6003`) While `ring_xor_n5` Stays 2nd-Order Blind (Wave 76)"
+    },
+    {
+      "id": 42,
+      "title": "Complete 1st / 2nd / 3rd-Order Perceptual-Order Hierarchy & $\\mathbb{Z}_2$ Odd-Order Selection Rule (Wave 77, Fig. 29)"
+    },
+    {
+      "id": 43,
+      "title": "Mixed-Alphabet 2-Sensor Correlation Matching: Triage Hub `kH=3` Wakes Up at 2nd Order While Lossless `kH=8` Stays Bijectively Blind (Wave 78)"
+    },
+    {
+      "id": 44,
+      "title": "Multi-Step Sequence Anti-Matching ($k > 1$) Breaks Linear Antisymmetry & Exact $D_5 \to mathbb{Z}_2$ Symmetry Collapse (Wave 79)"
+    },
+    {
+      "id": 45,
+      "title": "Multi-Tier Hierarchical Goldilocks Window (`hierarchy_and_n5`: `2.55x TRUE_MACRO`) vs Centralized & Oscillator Obstruction (Wave 81)"
+    },
+    {
+      "id": 46,
+      "title": "Sharp Critical Noise Threshold ($\\epsilon_c = 0.0890 \\pm 0.0003$), Infinite-Ratio Macro Resurrection on `(1,1,1,0,0)`, & Spatiotemporal `grain=2` Immunity on `hierarchy_and_n5` (Wave 82)"
+    },
+    {
+      "id": 47,
+      "title": "Exact De Morgan Duality & `429.2x` Stationary Macro Emergence Across All 32 States of `hierarchy_and_n5` / `hierarchy_or_n5` (Wave 83, Fig. 31)"
+    },
+    {
+      "id": 48,
+      "title": "Complete $n=5$ Cross-Topology Stationary Macro-Emergence Atlas & Noise-Induced Macro Phase Transition in `majority_ring_n5` (Wave 84, Fig. 32)"
+    },
+    {
+      "id": 49,
+      "title": "Re-Entrant Noise-Induced Macro Island ($\\epsilon_c^{\\text{ring}} = 0.06365 \\pm 0.00015$) on `majority_ring_n5` ($d=0$) & Threshold Obliteration via `d=1` AND Doping (Wave 85, Fig. 33)"
+    },
+    {
+      "id": 50,
+      "title": "(Milestone!) — Complete 2D Doping ($d=0\\dots 5$) $\\times$ Noise Macro Phase Diagram: Universal $d^*=1$ Optimum & Exact Closed $d=0$ Goldilocks Island (Wave 86, Fig. 34)"
+    }
+  ]
+}

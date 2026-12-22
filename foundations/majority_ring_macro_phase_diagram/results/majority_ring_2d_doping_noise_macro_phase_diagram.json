@@ -1,0 +1,452 @@
+{
+  "pyphi_sha": "929093f0d152741ae2c10ad6af809eaf34753a51",
+  "formalism": "IIT_4_0_2026",
+  "grid_rows": [
+    {
+      "d": 0,
+      "dopants": [],
+      "eps": 0.05,
+      "E_pi_micro": 0.0,
+      "E_pi_macro": 0.021615,
+      "mass_TRUE_MACRO": 0.0,
+      "mass_MICRO": 0.301271,
+      "mass_ZERO": 0.698729,
+      "n_TRUE_MACRO": 0,
+      "n_MICRO": 30,
+      "n_ZERO": 2,
+      "elapsed_s": 9.41
+    },
+    {
+      "d": 0,
+      "dopants": [],
+      "eps": 0.1,
+      "E_pi_micro": 0.0,
+      "E_pi_macro": 0.091486,
+      "mass_TRUE_MACRO": 0.155215,
+      "mass_MICRO": 0.374007,
+      "mass_ZERO": 0.470778,
+      "n_TRUE_MACRO": 10,
+      "n_MICRO": 20,
+      "n_ZERO": 2,
+      "elapsed_s": 7.63
+    },
+    {
+      "d": 0,
+      "dopants": [],
+      "eps": 0.15,
+      "E_pi_micro": 0.0,
+      "E_pi_macro": 0.160039,
+      "mass_TRUE_MACRO": 0.0,
+      "mass_MICRO": 0.686188,
+      "mass_ZERO": 0.313812,
+      "n_TRUE_MACRO": 0,
+      "n_MICRO": 30,
+      "n_ZERO": 2,
+      "elapsed_s": 5.27
+    },
+    {
+      "d": 1,
+      "dopants": [
+        0
+      ],
+      "eps": 0.05,
+      "E_pi_micro": 0.0,
+      "E_pi_macro": 0.051118,
+      "mass_TRUE_MACRO": 0.111955,
+      "mass_MICRO": 0.200866,
+      "mass_ZERO": 0.687178,
+      "n_TRUE_MACRO": 20,
+      "n_MICRO": 10,
+      "n_ZERO": 2,
+      "elapsed_s": 5.95
+    },
+    {
+      "d": 1,
+      "dopants": [
+        0
+      ],
+      "eps": 0.1,
+      "E_pi_micro": 0.0,
+      "E_pi_macro": 0.115953,
+      "mass_TRUE_MACRO": 0.201102,
+      "mass_MICRO": 0.347674,
+      "mass_ZERO": 0.451224,
+      "n_TRUE_MACRO": 14,
+      "n_MICRO": 16,
+      "n_ZERO": 2,
+      "elapsed_s": 5.84
+    },
+    {
+      "d": 1,
+      "dopants": [
+        0
+      ],
+      "eps": 0.15,
+      "E_pi_micro": 0.0,
+      "E_pi_macro": 0.172626,
+      "mass_TRUE_MACRO": 0.09962,
+      "mass_MICRO": 0.605872,
+      "mass_ZERO": 0.294508,
+      "n_TRUE_MACRO": 7,
+      "n_MICRO": 23,
+      "n_ZERO": 2,
+      "elapsed_s": 5.48
+    },
+    {
+      "d": 2,
+      "dopants": [
+        0,
+        2
+      ],
+      "eps": 0.05,
+      "E_pi_micro": 0.00026,
+      "E_pi_macro": 0.023301,
+      "mass_TRUE_MACRO": 0.041576,
+      "mass_MICRO": 0.190544,
+      "mass_ZERO": 0.76788,
+      "n_TRUE_MACRO": 16,
+      "n_MICRO": 13,
+      "n_ZERO": 3,
+      "elapsed_s": 5.62
+    },
+    {
+      "d": 2,
+      "dopants": [
+        0,
+        2
+      ],
+      "eps": 0.1,
+      "E_pi_micro": 0.003311,
+      "E_pi_macro": 0.083459,
+      "mass_TRUE_MACRO": 0.031292,
+      "mass_MICRO": 0.413737,
+      "mass_ZERO": 0.554971,
+      "n_TRUE_MACRO": 8,
+      "n_MICRO": 21,
+      "n_ZERO": 3,
+      "elapsed_s": 5.31
+    },
+    {
+      "d": 2,
+      "dopants": [
+        0,
+        2
+      ],
+      "eps": 0.15,
+      "E_pi_micro": 0.005387,
+      "E_pi_macro": 0.164955,
+      "mass_TRUE_MACRO": 0.044051,
+      "mass_MICRO": 0.566176,
+      "mass_ZERO": 0.389773,
+      "n_TRUE_MACRO": 4,
+      "n_MICRO": 25,
+      "n_ZERO": 3,
+      "elapsed_s": 5.32
+    },
+    {
+      "d": 3,
+      "dopants": [
+        0,
+        1,
+        3
+      ],
+      "eps": 0.05,
+      "E_pi_micro": 0.0,
+      "E_pi_macro": 0.011274,
+      "mass_TRUE_MACRO": 0.007873,
+      "mass_MICRO": 0.15089,
+      "mass_ZERO": 0.841237,
+      "n_TRUE_MACRO": 12,
+      "n_MICRO": 17,
+      "n_ZERO": 3,
+      "elapsed_s": 5.67
+    },
+    {
+      "d": 3,
+      "dopants": [
+        0,
+        1,
+        3
+      ],
+      "eps": 0.1,
+      "E_pi_micro": 0.0,
+      "E_pi_macro": 0.046675,
+      "mass_TRUE_MACRO": 0.036461,
+      "mass_MICRO": 0.292973,
+      "mass_ZERO": 0.670567,
+      "n_TRUE_MACRO": 10,
+      "n_MICRO": 19,
+      "n_ZERO": 3,
+      "elapsed_s": 5.97
+    },
+    {
+      "d": 3,
+      "dopants": [
+        0,
+        1,
+        3
+      ],
+      "eps": 0.15,
+      "E_pi_micro": 0.0,
+      "E_pi_macro": 0.107859,
+      "mass_TRUE_MACRO": 0.032092,
+      "mass_MICRO": 0.458646,
+      "mass_ZERO": 0.509262,
+      "n_TRUE_MACRO": 3,
+      "n_MICRO": 26,
+      "n_ZERO": 3,
+      "elapsed_s": 4.85
+    },
+    {
+      "d": 4,
+      "dopants": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "eps": 0.05,
+      "E_pi_micro": 7e-06,
+      "E_pi_macro": 0.008525,
+      "mass_TRUE_MACRO": 0.009178,
+      "mass_MICRO": 0.100906,
+      "mass_ZERO": 0.889916,
+      "n_TRUE_MACRO": 15,
+      "n_MICRO": 12,
+      "n_ZERO": 5,
+      "elapsed_s": 5.87
+    },
+    {
+      "d": 4,
+      "dopants": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "eps": 0.1,
+      "E_pi_micro": 9.2e-05,
+      "E_pi_macro": 0.032515,
+      "mass_TRUE_MACRO": 0.041824,
+      "mass_MICRO": 0.197782,
+      "mass_ZERO": 0.760394,
+      "n_TRUE_MACRO": 15,
+      "n_MICRO": 12,
+      "n_ZERO": 5,
+      "elapsed_s": 5.85
+    },
+    {
+      "d": 4,
+      "dopants": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "eps": 0.15,
+      "E_pi_micro": 0.000236,
+      "E_pi_macro": 0.071355,
+      "mass_TRUE_MACRO": 0.073031,
+      "mass_MICRO": 0.304156,
+      "mass_ZERO": 0.622813,
+      "n_TRUE_MACRO": 6,
+      "n_MICRO": 21,
+      "n_ZERO": 5,
+      "elapsed_s": 5.55
+    },
+    {
+      "d": 5,
+      "dopants": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "eps": 0.05,
+      "E_pi_micro": 0.0,
+      "E_pi_macro": 0.000806,
+      "mass_TRUE_MACRO": 0.013601,
+      "mass_MICRO": 4.6e-05,
+      "mass_ZERO": 0.986353,
+      "n_TRUE_MACRO": 15,
+      "n_MICRO": 6,
+      "n_ZERO": 11,
+      "elapsed_s": 10.71
+    },
+    {
+      "d": 5,
+      "dopants": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "eps": 0.1,
+      "E_pi_micro": 6e-06,
+      "E_pi_macro": 0.007101,
+      "mass_TRUE_MACRO": 0.051293,
+      "mass_MICRO": 0.006312,
+      "mass_ZERO": 0.942395,
+      "n_TRUE_MACRO": 10,
+      "n_MICRO": 11,
+      "n_ZERO": 11,
+      "elapsed_s": 9.99
+    },
+    {
+      "d": 5,
+      "dopants": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "eps": 0.15,
+      "E_pi_micro": 0.000105,
+      "E_pi_macro": 0.02091,
+      "mass_TRUE_MACRO": 0.125524,
+      "mass_MICRO": 0.005112,
+      "mass_ZERO": 0.869364,
+      "n_TRUE_MACRO": 15,
+      "n_MICRO": 6,
+      "n_ZERO": 11,
+      "elapsed_s": 7.79
+    }
+  ],
+  "d0_lower_bracket": [
+    0.0635,
+    0.0638
+  ],
+  "d0_upper_bracket": [
+    0.104,
+    0.1048
+  ],
+  "d0_upper_bisect_rows": [
+    {
+      "eps": 0.125,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "micro_phi": 0.0,
+      "macro_phi": 0.300483,
+      "class": "MICRO",
+      "units": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "eps": 0.1125,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "micro_phi": 0.0,
+      "macro_phi": 0.253801,
+      "class": "MICRO",
+      "units": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "eps": 0.1063,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "micro_phi": 0.0,
+      "macro_phi": 0.231319,
+      "class": "MICRO",
+      "units": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "eps": 0.1032,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "micro_phi": 0.0,
+      "macro_phi": 0.224965,
+      "class": "TRUE_MACRO",
+      "units": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "eps": 0.1048,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "micro_phi": 0.0,
+      "macro_phi": 0.225957,
+      "class": "MICRO",
+      "units": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "eps": 0.104,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "micro_phi": 0.0,
+      "macro_phi": 0.224342,
+      "class": "TRUE_MACRO",
+      "units": [
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "fig34_path": "/workspace/foundations-pyphi-sprint/results/figures/fig34_majority_ring_2d_doping_noise_macro_phase_diagram.png",
+  "total_elapsed_s": 79.77
+}
