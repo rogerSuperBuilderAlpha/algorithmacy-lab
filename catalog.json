@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18116,6 +18116,15 @@
    "title": "A range of minds: does \"level of consciousness\" capture the mind?",
    "finding": "to be it. We built a bestiary of ten small systems spanning low→high Φ and",
    "path": "foundations/consciousness_range",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "do_intervention_override_power",
+   "title": "Do-Intervention Override Power, Algorithmic Kill-Switches & Background-Condition Equivalence",
+   "finding": "1. **Any hard pin collapses micro integration of the 3-node organization.** A3 $\\mathbb{E}_\\pi[\\varphi_s] = 0$ for all 36 interventions: a deterministically pinned node breaks the irreducibility of the whole triad",
+   "path": "foundations/do_intervention_override_power",
    "reproduce": [],
    "runtime": "unregistered"
   },
