@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18134,6 +18134,15 @@
    "title": "Learned surrogate: can cheap features *together* predict exact IIT‑4.0 Φ?",
    "finding": "tracks exact IIT‑4.0 Φ well. This experiment shows the constructive flip side:",
    "path": "foundations/learned_surrogate",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "literacy_to_algorithmacy_transition",
+   "title": "Continuous Literacy $\\to$ Algorithmacy Phase-Transition Dial ($\\alpha \\in [0, 1]$, `IIT_4_0_2026`)",
+   "finding": "1. **Singular Literacy Boundary ($\\alpha_c \\in (0, 0.0063)$):** All three mediator gates (`AND`, `MAJ`, `XOR`) break out of `0%` `TRUE_MACRO` and $\\mathbb{E}_\\pi[\\varphi_s^{\\text{micro}}]=0$ immediately for any $\\alpha > 0$",
+   "path": "foundations/literacy_to_algorithmacy_transition",
    "reproduce": [],
    "runtime": "unregistered"
   },
