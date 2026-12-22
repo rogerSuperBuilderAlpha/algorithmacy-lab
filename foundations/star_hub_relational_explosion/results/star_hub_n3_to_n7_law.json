@@ -1,0 +1,52 @@
+{
+  "pyphi_sha": "929093f0d152741ae2c10ad6af809eaf34753a51",
+  "formalism": "IIT_4_0_2026",
+  "eps": 0.05,
+  "closed_form_law": {
+    "n_distinctions": "2^(n-1)",
+    "n_relations": "2^(2^(n-1) - 1)",
+    "ratio_r_over_d": "2^(2^(n-1) - n)"
+  },
+  "verified_ladder": [
+    {
+      "n": 3,
+      "n_distinctions": 4,
+      "n_relations": 8,
+      "ratio_r_over_d": 2,
+      "aut_order": 2
+    },
+    {
+      "n": 4,
+      "n_distinctions": 8,
+      "n_relations": 128,
+      "ratio_r_over_d": 16,
+      "aut_order": 6
+    },
+    {
+      "n": 5,
+      "n_distinctions": 16,
+      "n_relations": 32768,
+      "ratio_r_over_d": 2048,
+      "aut_order": 24
+    },
+    {
+      "n": 6,
+      "n_distinctions": 32,
+      "n_relations": 2147483648,
+      "ratio_r_over_d": 67108864,
+      "aut_order": 120
+    },
+    {
+      "n": 7,
+      "n_distinctions": 64,
+      "n_relations": 9223372036854775808,
+      "ratio_r_over_d": 144115188075855872,
+      "aut_order": 720,
+      "big_phi_active": 2.1426e+17
+    }
+  ],
+  "macro_emergence_obstruction": {
+    "star_hub_and_n4_spatial_and_g2_g3": "0% emergence (MICRO across eps in [0.05, 0.20] and grain in {1, 2, 3})",
+    "star_hub_and_n5_spatial": "0% emergence (MICRO across eps in [0.05, 0.20])"
+  }
+}
