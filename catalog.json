@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 12,
+  "foundations": 13,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "ai_escalation_fatigue_and_alarm_desensitization_in_triads",
+   "title": "AI Escalation Fatigue and Alarm Desensitization in Triads (W, S, C)",
+   "finding": "False alarms that make humans stop listening remove the AI from the triad and leave the humans uncoupled. One operator burning out shifts share to the other human, and whether the triad holds together then depends on the AI's gate. Throttling alerts to unanimous cases keeps the triad integrated",
+   "path": "foundations/ai_escalation_fatigue_and_alarm_desensitization_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
