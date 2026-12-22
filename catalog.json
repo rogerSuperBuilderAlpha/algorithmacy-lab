@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "hitl_veto_governance",
+   "title": "Human-in-the-Loop Veto, Override, and Rubber-Stamping Governance in Algorithmically Mediated Triads ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "PyPhi 2.0 `main` `929093f0`, `IIT_4_0_2026`, $\\varepsilon = 0.05$. All 84 systems × 8 states were computed exactly, with 0 errors, crashes or non-finite values",
+   "path": "foundations/hitl_veto_governance",
    "reproduce": [],
    "runtime": "unregistered"
   },
