@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_exit_voice_loyalty",
+   "title": "Hirschman Exit, Voice, and Loyalty in Triadic Algorithmacy",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, ε = 0.05. Six canonical triads (W, S, C): oracy_ring (canonical oracy_direct_dyad: W' = C, S' = S, C' = W), literacy_moderator, AND, XOR, MAJ (S' = majority of W, S, C), W_AND_NOT_C",
+   "path": "foundations/human_exit_voice_loyalty",
    "reproduce": [],
    "runtime": "unregistered"
   },
