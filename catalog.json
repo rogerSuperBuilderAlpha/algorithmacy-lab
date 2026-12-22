@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18116,6 +18116,15 @@
    "title": "A range of minds: does \"level of consciousness\" capture the mind?",
    "finding": "to be it. We built a bestiary of ten small systems spanning low→high Φ and",
    "path": "foundations/consciousness_range",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "coordination_games_iit4",
+   "title": "Algorithmically Mediated 2x2 Coordination Games under IIT 4.0",
+   "finding": "Global front across all 45 systems (dominated by welfare scale differences between games): StagHunt RECOMMENDER beta=4; StagHunt ENFORCER beta=1; StagHunt ENFORCER beta=2; StagHunt ENFORCER beta=4; HawkDove DIRECT beta=1; HawkDove DIRECT beta=2",
+   "path": "foundations/coordination_games_iit4",
    "reproduce": [],
    "runtime": "unregistered"
   },
