@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_calibration_and_automation_bias",
+   "title": "Human Calibration and Automation Bias ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.31 \\times 10^{-15}$, and every system had a unique stationary distribution. Computation took 77.9 s with 6 worker processes. At $\\beta = 0$ all three regimes are the same canonical mediated triad",
+   "path": "foundations/human_calibration_and_automation_bias",
    "reproduce": [],
    "runtime": "unregistered"
   },
