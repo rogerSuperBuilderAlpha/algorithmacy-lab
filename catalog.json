@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_override_and_kill_switch_governance_in_triads",
+   "title": "Human Override and Kill-Switch Governance in Triads (W, S, C)",
+   "finding": "Only the unanimous human veto reliably restores {W, C} and moves causal share to the humans. A one-sided kill switch leaves the AI inside the triad, and a mutual veto gate mostly turns the AI into an AND gate",
+   "path": "foundations/human_override_and_kill_switch_governance_in_triads",
    "reproduce": [],
    "runtime": "unregistered"
   },
