@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "adversarial_prompt_injection_and_byzantine_hijacking",
+   "title": "Adversarial Prompt Injection and Byzantine Hijacking (W, S, C)",
+   "finding": "Adversarial Prompt Injection and Byzantine Hijacking (Wave 174, IIT 4.0 2026)",
+   "path": "foundations/adversarial_prompt_injection_and_byzantine_hijacking",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
