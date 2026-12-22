@@ -1,0 +1,2406 @@
+{
+  "wave": "118",
+  "formalism": "IIT_4_0_2026",
+  "pyphi_version": "2.0.0rc5.dev206+g929093f0",
+  "eps": 0.05,
+  "p_stay": [
+    0.5,
+    0.7,
+    0.85,
+    0.95,
+    0.99
+  ],
+  "pairs": {
+    "hybrid_literacy_xor": [
+      "LITERACY",
+      "XOR"
+    ],
+    "consensus_parity_ab": [
+      "AND",
+      "XOR"
+    ],
+    "rotating_veto": [
+      "W_AND_NOT_C",
+      "C_AND_NOT_W"
+    ],
+    "permissive_strict": [
+      "OR",
+      "AND"
+    ]
+  },
+  "actual_share_definition": "each causal link's alpha split equally among mechanism nodes; stationary-transition weighted",
+  "systems": [
+    {
+      "pair": "hybrid_literacy_xor",
+      "p_stay": 0.5,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.33800623,
+        0.01966784,
+        0.06104365,
+        0.00686077,
+        0.01966784,
+        0.03379309,
+        0.00686077,
+        0.01409982,
+        0.33800623,
+        0.01966784,
+        0.06104365,
+        0.00686077,
+        0.01966784,
+        0.03379309,
+        0.00686077,
+        0.01409982
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 3.919528,
+      "E_pi_phi_main_complex": 0.089347,
+      "complex_size_mass": {
+        "0": 0.039336,
+        "1": 0.411135,
+        "2": 0.088865,
+        "3": 0.460664
+      },
+      "complex_membership_mass": {
+        "WSC": 0.460664,
+        "S": 0.411135,
+        "WC": 0.088865,
+        "none": 0.039336
+      },
+      "P_R_in_main_complex": 0.0,
+      "actual_share": {
+        "W": 0.239548,
+        "S": 0.425215,
+        "C": 0.239548,
+        "R": 0.095689
+      },
+      "actual_total_alpha": 7.613038,
+      "macro_res": {
+        "elapsed_s": 0.96,
+        "E_pi_macro": 0.218039,
+        "mass_TRUE_MACRO": 0.460664,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 10.38
+    },
+    {
+      "pair": "hybrid_literacy_xor",
+      "p_stay": 0.7,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.33535724,
+        0.01901976,
+        0.07099357,
+        0.01092433,
+        0.01901976,
+        0.0204992,
+        0.01092433,
+        0.01326179,
+        0.32786864,
+        0.01975413,
+        0.05943822,
+        0.00665048,
+        0.01975413,
+        0.0457052,
+        0.00665048,
+        0.01417871
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 13.32873,
+      "E_pi_phi_main_complex": 0.339799,
+      "complex_size_mass": {
+        "1": 1.0
+      },
+      "complex_membership_mass": {
+        "R": 1.0
+      },
+      "P_R_in_main_complex": 1.0,
+      "actual_share": {
+        "W": 0.215214,
+        "S": 0.374384,
+        "C": 0.215214,
+        "R": 0.195187
+      },
+      "actual_total_alpha": 9.20982,
+      "macro_res": {
+        "elapsed_s": 1.31,
+        "E_pi_macro": 0.361639,
+        "mass_TRUE_MACRO": 0.447191,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 21.36
+    },
+    {
+      "pair": "hybrid_literacy_xor",
+      "p_stay": 0.85,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "stationary_residual": 6.071532165918825e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.31718355,
+        0.01792079,
+        0.08514024,
+        0.01871336,
+        0.01792079,
+        0.01069235,
+        0.01871336,
+        0.01371556,
+        0.32375757,
+        0.019911,
+        0.05718186,
+        0.00611267,
+        0.019911,
+        0.05320606,
+        0.00611267,
+        0.01380715
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 14.997932,
+      "E_pi_phi_main_complex": 0.234465,
+      "complex_size_mass": {
+        "1": 1.0
+      },
+      "complex_membership_mass": {
+        "R": 1.0
+      },
+      "P_R_in_main_complex": 1.0,
+      "actual_share": {
+        "W": 0.202042,
+        "S": 0.346963,
+        "C": 0.202042,
+        "R": 0.248954
+      },
+      "actual_total_alpha": 10.07804,
+      "macro_res": {
+        "elapsed_s": 0.91,
+        "E_pi_macro": 0.303528,
+        "mass_TRUE_MACRO": 0.447953,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 17.0
+    },
+    {
+      "pair": "hybrid_literacy_xor",
+      "p_stay": 0.95,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.2751746,
+        0.01609779,
+        0.10169623,
+        0.03319829,
+        0.01609779,
+        0.00464011,
+        0.03319829,
+        0.01989689,
+        0.32765452,
+        0.0201896,
+        0.05456431,
+        0.00490494,
+        0.0201896,
+        0.05559511,
+        0.00490494,
+        0.01199701
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 16.853518,
+      "E_pi_phi_main_complex": 0.154484,
+      "complex_size_mass": {
+        "1": 0.362199,
+        "2": 0.18799,
+        "3": 0.449811
+      },
+      "complex_membership_mass": {
+        "WSC": 0.449811,
+        "R": 0.362199,
+        "WC": 0.18799
+      },
+      "P_R_in_main_complex": 0.362199,
+      "actual_share": {
+        "W": 0.19511,
+        "S": 0.328385,
+        "C": 0.19511,
+        "R": 0.281396
+      },
+      "actual_total_alpha": 10.821921,
+      "macro_res": {
+        "elapsed_s": 0.86,
+        "E_pi_macro": 0.229439,
+        "mass_TRUE_MACRO": 0.449811,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 16.67
+    },
+    {
+      "pair": "hybrid_literacy_xor",
+      "p_stay": 0.99,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "stationary_residual": 8.326672684688674e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.23484201,
+        0.01453196,
+        0.11023291,
+        0.04653224,
+        0.01453196,
+        0.002752,
+        0.04653224,
+        0.03004466,
+        0.33451946,
+        0.02043937,
+        0.05321047,
+        0.00368754,
+        0.02043937,
+        0.05450756,
+        0.00368754,
+        0.00950868
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 18.38685,
+      "E_pi_phi_main_complex": 0.155256,
+      "complex_size_mass": {
+        "1": 0.314912,
+        "2": 0.233342,
+        "3": 0.451746
+      },
+      "complex_membership_mass": {
+        "WSC": 0.451746,
+        "S": 0.266658,
+        "WC": 0.233342,
+        "R": 0.048254
+      },
+      "P_R_in_main_complex": 0.048254,
+      "actual_share": {
+        "W": 0.193543,
+        "S": 0.320788,
+        "C": 0.193543,
+        "R": 0.292126
+      },
+      "actual_total_alpha": 11.212181,
+      "macro_res": {
+        "elapsed_s": 0.83,
+        "E_pi_macro": 0.230533,
+        "mass_TRUE_MACRO": 0.451746,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 16.59
+    },
+    {
+      "pair": "consensus_parity_ab",
+      "p_stay": 0.5,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "stationary_residual": 4.85722573273506e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.32025854,
+        0.02000289,
+        0.05999356,
+        0.00374711,
+        0.02000289,
+        0.06084912,
+        0.00374711,
+        0.01139878,
+        0.32025854,
+        0.02000289,
+        0.05999356,
+        0.00374711,
+        0.02000289,
+        0.06084912,
+        0.00374711,
+        0.01139878
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 2.589041,
+      "E_pi_phi_main_complex": 0.125092,
+      "complex_size_mass": {
+        "0": 0.380252,
+        "2": 0.095,
+        "3": 0.524748
+      },
+      "complex_membership_mass": {
+        "WSC": 0.524748,
+        "none": 0.380252,
+        "SC": 0.0475,
+        "WS": 0.0475
+      },
+      "P_R_in_main_complex": 0.0,
+      "actual_share": {
+        "W": 0.250728,
+        "S": 0.440259,
+        "C": 0.250728,
+        "R": 0.058284
+      },
+      "actual_total_alpha": 5.557509,
+      "macro_res": {
+        "elapsed_s": 1.33,
+        "E_pi_macro": 0.20982,
+        "mass_TRUE_MACRO": 0.540006,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 2.67
+    },
+    {
+      "pair": "consensus_parity_ab",
+      "p_stay": 0.7,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.31313083,
+        0.01970078,
+        0.06409663,
+        0.00404922,
+        0.01970078,
+        0.06222091,
+        0.00404922,
+        0.01305163,
+        0.32366091,
+        0.02017569,
+        0.05716588,
+        0.00357431,
+        0.02017569,
+        0.06073912,
+        0.00357431,
+        0.01093409
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 3.603435,
+      "E_pi_phi_main_complex": 0.339799,
+      "complex_size_mass": {
+        "1": 1.0
+      },
+      "complex_membership_mass": {
+        "R": 1.0
+      },
+      "P_R_in_main_complex": 1.0,
+      "actual_share": {
+        "W": 0.216962,
+        "S": 0.395607,
+        "C": 0.216962,
+        "R": 0.170469
+      },
+      "actual_total_alpha": 6.42354,
+      "macro_res": {
+        "elapsed_s": 2.03,
+        "E_pi_macro": 0.342591,
+        "mass_TRUE_MACRO": 0.057166,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 4.29
+    },
+    {
+      "pair": "consensus_parity_ab",
+      "p_stay": 0.85,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "stationary_residual": 6.938893903907228e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.29769753,
+        0.01918256,
+        0.0701697,
+        0.00456744,
+        0.01918256,
+        0.06778078,
+        0.00456744,
+        0.01685199,
+        0.32717568,
+        0.02029376,
+        0.05542954,
+        0.00345624,
+        0.02029376,
+        0.05947387,
+        0.00345624,
+        0.0104209
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 3.885403,
+      "E_pi_phi_main_complex": 0.234465,
+      "complex_size_mass": {
+        "1": 1.0
+      },
+      "complex_membership_mass": {
+        "R": 1.0
+      },
+      "P_R_in_main_complex": 1.0,
+      "actual_share": {
+        "W": 0.195242,
+        "S": 0.36311,
+        "C": 0.195242,
+        "R": 0.246406
+      },
+      "actual_total_alpha": 7.141885,
+      "macro_res": {
+        "elapsed_s": 1.73,
+        "E_pi_macro": 0.246218,
+        "mass_TRUE_MACRO": 0.074985,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 3.57
+    },
+    {
+      "pair": "consensus_parity_ab",
+      "p_stay": 0.95,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "stationary_residual": 8.326672684688674e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.27026108,
+        0.01829168,
+        0.07957878,
+        0.00545832,
+        0.01829168,
+        0.07824363,
+        0.00545832,
+        0.02441651,
+        0.33202986,
+        0.02041397,
+        0.05400057,
+        0.00333603,
+        0.02041397,
+        0.05691,
+        0.00333603,
+        0.00955958
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 4.327194,
+      "E_pi_phi_main_complex": 0.147901,
+      "complex_size_mass": {
+        "1": 0.475583,
+        "2": 0.0475,
+        "3": 0.476917
+      },
+      "complex_membership_mass": {
+        "WSC": 0.476917,
+        "R": 0.475583,
+        "SC": 0.02375,
+        "WS": 0.02375
+      },
+      "P_R_in_main_complex": 0.475583,
+      "actual_share": {
+        "W": 0.181522,
+        "S": 0.344036,
+        "C": 0.181522,
+        "R": 0.292921
+      },
+      "actual_total_alpha": 7.689521,
+      "macro_res": {
+        "elapsed_s": 1.64,
+        "E_pi_macro": 0.178386,
+        "mass_TRUE_MACRO": 0.21547,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 3.42
+    },
+    {
+      "pair": "consensus_parity_ab",
+      "p_stay": 0.99,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "stationary_residual": 8.326672684688674e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.24622663,
+        0.0175072,
+        0.08730597,
+        0.0062428,
+        0.0175072,
+        0.08733152,
+        0.0062428,
+        0.03163588,
+        0.33597648,
+        0.02050132,
+        0.05315233,
+        0.00324868,
+        0.02050132,
+        0.05462767,
+        0.00324868,
+        0.00874352
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 4.504344,
+      "E_pi_phi_main_complex": 0.121208,
+      "complex_size_mass": {
+        "1": 0.468364,
+        "2": 0.0475,
+        "3": 0.484136
+      },
+      "complex_membership_mass": {
+        "WSC": 0.484136,
+        "R": 0.468364,
+        "SC": 0.02375,
+        "WS": 0.02375
+      },
+      "P_R_in_main_complex": 0.468364,
+      "actual_share": {
+        "W": 0.176215,
+        "S": 0.337473,
+        "C": 0.176215,
+        "R": 0.310097
+      },
+      "actual_total_alpha": 7.92835,
+      "macro_res": {
+        "elapsed_s": 1.43,
+        "E_pi_macro": 0.153071,
+        "mass_TRUE_MACRO": 0.211524,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 3.2
+    },
+    {
+      "pair": "rotating_veto",
+      "p_stay": 0.5,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.37153022,
+        0.02154719,
+        0.03798228,
+        0.00220281,
+        0.02154719,
+        0.03900041,
+        0.00220281,
+        0.00398709,
+        0.37153022,
+        0.02154719,
+        0.03798228,
+        0.00220281,
+        0.02154719,
+        0.03900041,
+        0.00220281,
+        0.00398709
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 0.959989,
+      "E_pi_phi_main_complex": 0.0,
+      "complex_size_mass": {
+        "0": 1.0
+      },
+      "complex_membership_mass": {
+        "none": 1.0
+      },
+      "P_R_in_main_complex": 0.0,
+      "actual_share": {
+        "W": 0.248927,
+        "S": 0.450234,
+        "C": 0.248927,
+        "R": 0.051913
+      },
+      "actual_total_alpha": 4.961945,
+      "macro_res": {
+        "elapsed_s": 0.46,
+        "E_pi_macro": 0.0,
+        "mass_TRUE_MACRO": 0.0,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 1.74
+    },
+    {
+      "pair": "rotating_veto",
+      "p_stay": 0.7,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.37153022,
+        0.02154719,
+        0.03798228,
+        0.00220281,
+        0.02154719,
+        0.03900041,
+        0.00220281,
+        0.00398709,
+        0.37153022,
+        0.02154719,
+        0.03798228,
+        0.00220281,
+        0.02154719,
+        0.03900041,
+        0.00220281,
+        0.00398709
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.657494,
+      "E_pi_phi_main_complex": 0.339799,
+      "complex_size_mass": {
+        "1": 1.0
+      },
+      "complex_membership_mass": {
+        "R": 1.0
+      },
+      "P_R_in_main_complex": 1.0,
+      "actual_share": {
+        "W": 0.208669,
+        "S": 0.400876,
+        "C": 0.208669,
+        "R": 0.181786
+      },
+      "actual_total_alpha": 5.919249,
+      "macro_res": {
+        "elapsed_s": 1.01,
+        "E_pi_macro": 0.339799,
+        "mass_TRUE_MACRO": 0.0,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 2.77
+    },
+    {
+      "pair": "rotating_veto",
+      "p_stay": 0.85,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "stationary_residual": 1.1102230246251565e-16,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.37153022,
+        0.02154719,
+        0.03798228,
+        0.00220281,
+        0.02154719,
+        0.03900041,
+        0.00220281,
+        0.00398709,
+        0.37153022,
+        0.02154719,
+        0.03798228,
+        0.00220281,
+        0.02154719,
+        0.03900041,
+        0.00220281,
+        0.00398709
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 2.279306,
+      "E_pi_phi_main_complex": 0.234465,
+      "complex_size_mass": {
+        "1": 1.0
+      },
+      "complex_membership_mass": {
+        "R": 1.0
+      },
+      "P_R_in_main_complex": 1.0,
+      "actual_share": {
+        "W": 0.186522,
+        "S": 0.364447,
+        "C": 0.186522,
+        "R": 0.26251
+      },
+      "actual_total_alpha": 6.622086,
+      "macro_res": {
+        "elapsed_s": 1.06,
+        "E_pi_macro": 0.251441,
+        "mass_TRUE_MACRO": 0.166345,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 2.79
+    },
+    {
+      "pair": "rotating_veto",
+      "p_stay": 0.95,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.37153022,
+        0.02154719,
+        0.03798228,
+        0.00220281,
+        0.02154719,
+        0.03900041,
+        0.00220281,
+        0.00398709,
+        0.37153022,
+        0.02154719,
+        0.03798228,
+        0.00220281,
+        0.02154719,
+        0.03900041,
+        0.00220281,
+        0.00398709
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 2.737296,
+      "E_pi_phi_main_complex": 0.129289,
+      "complex_size_mass": {
+        "1": 0.0475,
+        "2": 0.9525
+      },
+      "complex_membership_mass": {
+        "WS": 0.47625,
+        "SC": 0.47625,
+        "R": 0.0475
+      },
+      "P_R_in_main_complex": 0.0475,
+      "actual_share": {
+        "W": 0.173154,
+        "S": 0.34206,
+        "C": 0.173154,
+        "R": 0.311633
+      },
+      "actual_total_alpha": 7.133327,
+      "macro_res": {
+        "elapsed_s": 1.06,
+        "E_pi_macro": 0.215918,
+        "mass_TRUE_MACRO": 0.9525,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 2.95
+    },
+    {
+      "pair": "rotating_veto",
+      "p_stay": 0.99,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "stationary_residual": 1.1102230246251565e-16,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.37153022,
+        0.02154719,
+        0.03798228,
+        0.00220281,
+        0.02154719,
+        0.03900041,
+        0.00220281,
+        0.00398709,
+        0.37153022,
+        0.02154719,
+        0.03798228,
+        0.00220281,
+        0.02154719,
+        0.03900041,
+        0.00220281,
+        0.00398709
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 2.929188,
+      "E_pi_phi_main_complex": 0.13727,
+      "complex_size_mass": {
+        "1": 0.0475,
+        "2": 0.9525
+      },
+      "complex_membership_mass": {
+        "WS": 0.47625,
+        "SC": 0.47625,
+        "R": 0.0475
+      },
+      "P_R_in_main_complex": 0.0475,
+      "actual_share": {
+        "W": 0.168219,
+        "S": 0.333494,
+        "C": 0.168219,
+        "R": 0.330068
+      },
+      "actual_total_alpha": 7.342566,
+      "macro_res": {
+        "elapsed_s": 1.09,
+        "E_pi_macro": 0.225603,
+        "mass_TRUE_MACRO": 0.9525,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 2.95
+    },
+    {
+      "pair": "permissive_strict",
+      "p_stay": 0.5,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "stationary_residual": 1.3877787807814457e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.113125,
+        0.011875,
+        0.113125,
+        0.011875,
+        0.011875,
+        0.113125,
+        0.011875,
+        0.113125,
+        0.113125,
+        0.011875,
+        0.113125,
+        0.011875,
+        0.011875,
+        0.113125,
+        0.011875,
+        0.113125
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 4.204875,
+      "E_pi_phi_main_complex": 0.04995,
+      "complex_size_mass": {
+        "0": 0.4525,
+        "2": 0.095,
+        "3": 0.4525
+      },
+      "complex_membership_mass": {
+        "WSC": 0.4525,
+        "none": 0.4525,
+        "WS": 0.0475,
+        "SC": 0.0475
+      },
+      "P_R_in_main_complex": 0.0,
+      "actual_share": {
+        "W": 0.257206,
+        "S": 0.411714,
+        "C": 0.257206,
+        "R": 0.073874
+      },
+      "actual_total_alpha": 6.445672,
+      "macro_res": {
+        "elapsed_s": 1.11,
+        "E_pi_macro": 0.06433,
+        "mass_TRUE_MACRO": 0.095,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 2.33
+    },
+    {
+      "pair": "permissive_strict",
+      "p_stay": 0.7,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "stationary_residual": 1.3877787807814457e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.10890108,
+        0.0114084,
+        0.11381261,
+        0.0123416,
+        0.0114084,
+        0.10845904,
+        0.0123416,
+        0.12132726,
+        0.12132726,
+        0.0123416,
+        0.10845904,
+        0.0114084,
+        0.0123416,
+        0.11381261,
+        0.0114084,
+        0.10890108
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 5.134013,
+      "E_pi_phi_main_complex": 0.339799,
+      "complex_size_mass": {
+        "1": 1.0
+      },
+      "complex_membership_mass": {
+        "R": 1.0
+      },
+      "P_R_in_main_complex": 1.0,
+      "actual_share": {
+        "W": 0.22687,
+        "S": 0.375121,
+        "C": 0.22687,
+        "R": 0.17114
+      },
+      "actual_total_alpha": 7.313342,
+      "macro_res": {
+        "elapsed_s": 1.12,
+        "E_pi_macro": 0.340627,
+        "mass_TRUE_MACRO": 0.045634,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 2.78
+    },
+    {
+      "pair": "permissive_strict",
+      "p_stay": 0.85,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "stationary_residual": 6.938893903907228e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.09910774,
+        0.01069656,
+        0.11151239,
+        0.01305344,
+        0.01069656,
+        0.10468983,
+        0.01305344,
+        0.13719004,
+        0.13719004,
+        0.01305344,
+        0.10468983,
+        0.01069656,
+        0.01305344,
+        0.11151239,
+        0.01069656,
+        0.09910774
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 5.976953,
+      "E_pi_phi_main_complex": 0.234465,
+      "complex_size_mass": {
+        "1": 1.0
+      },
+      "complex_membership_mass": {
+        "R": 1.0
+      },
+      "P_R_in_main_complex": 1.0,
+      "actual_share": {
+        "W": 0.206958,
+        "S": 0.34583,
+        "C": 0.206958,
+        "R": 0.240253
+      },
+      "actual_total_alpha": 8.038603,
+      "macro_res": {
+        "elapsed_s": 1.28,
+        "E_pi_macro": 0.242966,
+        "mass_TRUE_MACRO": 0.095,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 3.06
+    },
+    {
+      "pair": "permissive_strict",
+      "p_stay": 0.95,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "stationary_residual": 6.938893903907228e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.07648481,
+        0.00921789,
+        0.10445442,
+        0.01453211,
+        0.00921789,
+        0.09914019,
+        0.01453211,
+        0.17242058,
+        0.17242058,
+        0.01453211,
+        0.09914019,
+        0.00921789,
+        0.01453211,
+        0.10445442,
+        0.00921789,
+        0.07648481
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 6.589843,
+      "E_pi_phi_main_complex": 0.10367,
+      "complex_size_mass": {
+        "1": 0.75203,
+        "2": 0.095,
+        "3": 0.15297
+      },
+      "complex_membership_mass": {
+        "R": 0.75203,
+        "WSC": 0.15297,
+        "WS": 0.0475,
+        "SC": 0.0475
+      },
+      "P_R_in_main_complex": 0.75203,
+      "actual_share": {
+        "W": 0.195043,
+        "S": 0.324669,
+        "C": 0.195043,
+        "R": 0.285246
+      },
+      "actual_total_alpha": 8.586072,
+      "macro_res": {
+        "elapsed_s": 1.18,
+        "E_pi_macro": 0.115846,
+        "mass_TRUE_MACRO": 0.095,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 2.82
+    },
+    {
+      "pair": "permissive_strict",
+      "p_stay": 0.99,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "stationary_residual": 9.71445146547012e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.04794586,
+        0.00739452,
+        0.09510877,
+        0.01635548,
+        0.00739452,
+        0.09293928,
+        0.01635548,
+        0.21650609,
+        0.21650609,
+        0.01635548,
+        0.09293928,
+        0.00739452,
+        0.01635548,
+        0.09510877,
+        0.00739452,
+        0.04794586
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 6.988924,
+      "E_pi_phi_main_complex": 0.047035,
+      "complex_size_mass": {
+        "1": 0.809108,
+        "2": 0.095,
+        "3": 0.095892
+      },
+      "complex_membership_mass": {
+        "R": 0.809108,
+        "WSC": 0.095892,
+        "WS": 0.0475,
+        "SC": 0.0475
+      },
+      "P_R_in_main_complex": 0.809108,
+      "actual_share": {
+        "W": 0.191257,
+        "S": 0.31327,
+        "C": 0.191257,
+        "R": 0.304216
+      },
+      "actual_total_alpha": 8.829424,
+      "macro_res": {
+        "elapsed_s": 1.15,
+        "E_pi_macro": 0.055985,
+        "mass_TRUE_MACRO": 0.095,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 2.83
+    }
+  ],
+  "static_baselines_n3": {
+    "LITERACY": {
+      "baseline": "LITERACY",
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "stationary_residual": 8.326672684688674e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.43931839,
+        0.02792299,
+        0.22454933,
+        0.10303688,
+        0.02792299,
+        0.00483563,
+        0.10303688,
+        0.06937692
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 4.586319,
+      "E_pi_phi_main_complex": 0.111001,
+      "complex_size_mass": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "complex_membership_mass": {
+        "S": 0.5,
+        "WC": 0.5
+      },
+      "P_R_in_main_complex": null,
+      "actual_share": {
+        "W": 0.247394,
+        "S": 0.505211,
+        "C": 0.247394
+      },
+      "actual_total_alpha": 5.601799,
+      "macro_res": {
+        "elapsed_s": 0.16,
+        "E_pi_macro": 0.111001,
+        "mass_TRUE_MACRO": 0.0,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 0.72
+    },
+    "AND": {
+      "baseline": "AND",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 8.326672684688674e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.474875,
+        0.0344375,
+        0.180125,
+        0.0130625,
+        0.0344375,
+        0.18125,
+        0.0130625,
+        0.06875
+      ],
+      "E_pi_phi_s": 0.014815,
+      "E_pi_Phi": 4.123011,
+      "E_pi_phi_main_complex": 0.028742,
+      "complex_size_mass": {
+        "0": 0.83625,
+        "2": 0.095,
+        "3": 0.06875
+      },
+      "complex_membership_mass": {
+        "none": 0.83625,
+        "WSC": 0.06875,
+        "SC": 0.0475,
+        "WS": 0.0475
+      },
+      "P_R_in_main_complex": null,
+      "actual_share": {
+        "W": 0.273456,
+        "S": 0.453088,
+        "C": 0.273456
+      },
+      "actual_total_alpha": 5.442872,
+      "macro_res": {
+        "elapsed_s": 0.34,
+        "E_pi_macro": 0.049805,
+        "mass_TRUE_MACRO": 0.16375,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 0.66
+    },
+    "OR": {
+      "baseline": "OR",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.6653345369377348e-16,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.06875,
+        0.0130625,
+        0.18125,
+        0.0344375,
+        0.0130625,
+        0.180125,
+        0.0344375,
+        0.474875
+      ],
+      "E_pi_phi_s": 0.014815,
+      "E_pi_Phi": 4.052626,
+      "E_pi_phi_main_complex": 0.028742,
+      "complex_size_mass": {
+        "0": 0.83625,
+        "2": 0.095,
+        "3": 0.06875
+      },
+      "complex_membership_mass": {
+        "none": 0.83625,
+        "WSC": 0.06875,
+        "WS": 0.0475,
+        "SC": 0.0475
+      },
+      "P_R_in_main_complex": null,
+      "actual_share": {
+        "W": 0.273456,
+        "S": 0.453088,
+        "C": 0.273456
+      },
+      "actual_total_alpha": 5.442872,
+      "macro_res": {
+        "elapsed_s": 0.33,
+        "E_pi_macro": 0.049805,
+        "mass_TRUE_MACRO": 0.16375,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 2.14
+    },
+    "XOR": {
+      "baseline": "XOR",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.67478547,
+        0.04106375,
+        0.10576452,
+        0.00643625,
+        0.04106375,
+        0.10758702,
+        0.00643625,
+        0.01686297
+      ],
+      "E_pi_phi_s": 0.200912,
+      "E_pi_Phi": 2.322744,
+      "E_pi_phi_main_complex": 0.200912,
+      "complex_size_mass": {
+        "0": 0.095,
+        "3": 0.905
+      },
+      "complex_membership_mass": {
+        "WSC": 0.905,
+        "none": 0.095
+      },
+      "P_R_in_main_complex": null,
+      "actual_share": {
+        "W": 0.252957,
+        "S": 0.494085,
+        "C": 0.252957
+      },
+      "actual_total_alpha": 5.34138,
+      "macro_res": {
+        "elapsed_s": 0.28,
+        "E_pi_macro": 0.351718,
+        "mass_TRUE_MACRO": 0.905,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 0.69
+    },
+    "W_AND_NOT_C": {
+      "baseline": "W_AND_NOT_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.1102230246251565e-16,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.74306043,
+        0.04309437,
+        0.07596457,
+        0.00440562,
+        0.04309437,
+        0.07800082,
+        0.00440562,
+        0.00797418
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.233037,
+      "E_pi_phi_main_complex": 0.139302,
+      "complex_size_mass": {
+        "0": 0.0475,
+        "2": 0.9525
+      },
+      "complex_membership_mass": {
+        "WS": 0.866525,
+        "SC": 0.085975,
+        "none": 0.0475
+      },
+      "P_R_in_main_complex": null,
+      "actual_share": {
+        "W": 0.282703,
+        "S": 0.486943,
+        "C": 0.230355
+      },
+      "actual_total_alpha": 4.583671,
+      "macro_res": {
+        "elapsed_s": 0.3,
+        "E_pi_macro": 0.228423,
+        "mass_TRUE_MACRO": 0.9525,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 0.62
+    },
+    "C_AND_NOT_W": {
+      "baseline": "C_AND_NOT_W",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.3877787807814457e-17,
+      "n_unit_eigenvalues": 1,
+      "pi": [
+        0.74306043,
+        0.04309437,
+        0.07596457,
+        0.00440562,
+        0.04309437,
+        0.07800082,
+        0.00440562,
+        0.00797418
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.233037,
+      "E_pi_phi_main_complex": 0.139302,
+      "complex_size_mass": {
+        "0": 0.0475,
+        "2": 0.9525
+      },
+      "complex_membership_mass": {
+        "SC": 0.866525,
+        "WS": 0.085975,
+        "none": 0.0475
+      },
+      "P_R_in_main_complex": null,
+      "actual_share": {
+        "W": 0.230355,
+        "S": 0.486943,
+        "C": 0.282703
+      },
+      "actual_total_alpha": 4.583671,
+      "macro_res": {
+        "elapsed_s": 0.29,
+        "E_pi_macro": 0.228423,
+        "mass_TRUE_MACRO": 0.9525,
+        "timed_out": false,
+        "ran": true
+      },
+      "elapsed_s": 0.6
+    }
+  },
+  "frozen_p_stay_1_n4": {
+    "hybrid_literacy_xor": {
+      "note": "p_stay=1.0; mixture over both frozen regimes from a uniform start; macro skipped",
+      "mixture": {
+        "pair": "hybrid_literacy_xor",
+        "p_stay": 1.0,
+        "cm": [
+          [
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "stationary_residual": 7.632783294297951e-17,
+        "n_unit_eigenvalues": 2,
+        "pi": [
+          0.21965919,
+          0.0139615,
+          0.11227467,
+          0.05151844,
+          0.0139615,
+          0.00241781,
+          0.05151844,
+          0.03468846,
+          0.33739274,
+          0.02053187,
+          0.05288226,
+          0.00321812,
+          0.02053187,
+          0.05379351,
+          0.00321812,
+          0.00843149
+        ],
+        "E_pi_phi_s": 0.0,
+        "E_pi_Phi": 19.178206,
+        "E_pi_phi_main_complex": 0.155956,
+        "complex_size_mass": {
+          "0": 0.0475,
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.4525
+        },
+        "complex_membership_mass": {
+          "WSC": 0.4525,
+          "S": 0.25,
+          "WC": 0.25,
+          "none": 0.0475
+        },
+        "P_R_in_main_complex": 0.0,
+        "actual_share": {
+          "W": 0.193416,
+          "S": 0.318812,
+          "C": 0.193416,
+          "R": 0.294356
+        },
+        "actual_total_alpha": 11.329771,
+        "elapsed_s": 10.75
+      },
+      "conditioned": {
+        "R=0:LITERACY": {
+          "regime": "LITERACY",
+          "class_mass": 0.5,
+          "E_pi_phi_s": 0.0,
+          "E_pi_Phi": 34.675355,
+          "E_pi_phi_main_complex": 0.111001,
+          "complex_size_mass": {
+            "1": 0.5,
+            "2": 0.5
+          },
+          "complex_membership_mass": {
+            "S": 0.5,
+            "WC": 0.5
+          },
+          "P_R_in_main_complex": 0.0
+        },
+        "R=1:XOR": {
+          "regime": "XOR",
+          "class_mass": 0.5,
+          "E_pi_phi_s": 0.0,
+          "E_pi_Phi": 3.681058,
+          "E_pi_phi_main_complex": 0.200912,
+          "complex_size_mass": {
+            "0": 0.095,
+            "3": 0.905
+          },
+          "complex_membership_mass": {
+            "WSC": 0.905,
+            "none": 0.095
+          },
+          "P_R_in_main_complex": 0.0
+        }
+      }
+    },
+    "consensus_parity_ab": {
+      "note": "p_stay=1.0; mixture over both frozen regimes from a uniform start; macro skipped",
+      "mixture": {
+        "pair": "consensus_parity_ab",
+        "p_stay": 1.0,
+        "cm": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "stationary_residual": 8.326672684688674e-17,
+        "n_unit_eigenvalues": 2,
+        "pi": [
+          0.2374375,
+          0.01721875,
+          0.0900625,
+          0.00653125,
+          0.01721875,
+          0.090625,
+          0.00653125,
+          0.034375,
+          0.33739274,
+          0.02053187,
+          0.05288226,
+          0.00321812,
+          0.02053187,
+          0.05379351,
+          0.00321812,
+          0.00843149
+        ],
+        "E_pi_phi_s": 0.0,
+        "E_pi_Phi": 4.547592,
+        "E_pi_phi_main_complex": 0.114827,
+        "complex_size_mass": {
+          "0": 0.465625,
+          "2": 0.0475,
+          "3": 0.486875
+        },
+        "complex_membership_mass": {
+          "WSC": 0.486875,
+          "none": 0.465625,
+          "SC": 0.02375,
+          "WS": 0.02375
+        },
+        "P_R_in_main_complex": 0.0,
+        "actual_share": {
+          "W": 0.174859,
+          "S": 0.336039,
+          "C": 0.174859,
+          "R": 0.314243
+        },
+        "actual_total_alpha": 7.992532,
+        "elapsed_s": 1.17
+      },
+      "conditioned": {
+        "R=0:AND": {
+          "regime": "AND",
+          "class_mass": 0.5,
+          "E_pi_phi_s": 0.0,
+          "E_pi_Phi": 4.549649,
+          "E_pi_phi_main_complex": 0.028742,
+          "complex_size_mass": {
+            "0": 0.83625,
+            "2": 0.095,
+            "3": 0.06875
+          },
+          "complex_membership_mass": {
+            "none": 0.83625,
+            "WSC": 0.06875,
+            "SC": 0.0475,
+            "WS": 0.0475
+          },
+          "P_R_in_main_complex": 0.0
+        },
+        "R=1:XOR": {
+          "regime": "XOR",
+          "class_mass": 0.5,
+          "E_pi_phi_s": 0.0,
+          "E_pi_Phi": 4.545534,
+          "E_pi_phi_main_complex": 0.200912,
+          "complex_size_mass": {
+            "0": 0.095,
+            "3": 0.905
+          },
+          "complex_membership_mass": {
+            "WSC": 0.905,
+            "none": 0.095
+          },
+          "P_R_in_main_complex": 0.0
+        }
+      }
+    },
+    "rotating_veto": {
+      "note": "p_stay=1.0; mixture over both frozen regimes from a uniform start; macro skipped",
+      "mixture": {
+        "pair": "rotating_veto",
+        "p_stay": 1.0,
+        "cm": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "stationary_residual": 1.3877787807814457e-17,
+        "n_unit_eigenvalues": 2,
+        "pi": [
+          0.37153022,
+          0.02154719,
+          0.03798228,
+          0.00220281,
+          0.02154719,
+          0.03900041,
+          0.00220281,
+          0.00398709,
+          0.37153022,
+          0.02154719,
+          0.03798228,
+          0.00220281,
+          0.02154719,
+          0.03900041,
+          0.00220281,
+          0.00398709
+        ],
+        "E_pi_phi_s": 0.0,
+        "E_pi_Phi": 2.977897,
+        "E_pi_phi_main_complex": 0.139302,
+        "complex_size_mass": {
+          "0": 0.0475,
+          "2": 0.9525
+        },
+        "complex_membership_mass": {
+          "SC": 0.47625,
+          "WS": 0.47625,
+          "none": 0.0475
+        },
+        "P_R_in_main_complex": 0.0,
+        "actual_share": {
+          "W": 0.167013,
+          "S": 0.331395,
+          "C": 0.167013,
+          "R": 0.33458
+        },
+        "actual_total_alpha": 7.395612,
+        "elapsed_s": 1.19
+      },
+      "conditioned": {
+        "R=0:W_AND_NOT_C": {
+          "regime": "W_AND_NOT_C",
+          "class_mass": 0.5,
+          "E_pi_phi_s": 0.0,
+          "E_pi_Phi": 2.977897,
+          "E_pi_phi_main_complex": 0.139302,
+          "complex_size_mass": {
+            "0": 0.0475,
+            "2": 0.9525
+          },
+          "complex_membership_mass": {
+            "WS": 0.866525,
+            "SC": 0.085975,
+            "none": 0.0475
+          },
+          "P_R_in_main_complex": 0.0
+        },
+        "R=1:C_AND_NOT_W": {
+          "regime": "C_AND_NOT_W",
+          "class_mass": 0.5,
+          "E_pi_phi_s": 0.0,
+          "E_pi_Phi": 2.977897,
+          "E_pi_phi_main_complex": 0.139302,
+          "complex_size_mass": {
+            "0": 0.0475,
+            "2": 0.9525
+          },
+          "complex_membership_mass": {
+            "SC": 0.866525,
+            "WS": 0.085975,
+            "none": 0.0475
+          },
+          "P_R_in_main_complex": 0.0
+        }
+      }
+    },
+    "permissive_strict": {
+      "note": "p_stay=1.0; mixture over both frozen regimes from a uniform start; macro skipped",
+      "mixture": {
+        "pair": "permissive_strict",
+        "p_stay": 1.0,
+        "cm": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "stationary_residual": 8.326672684688674e-17,
+        "n_unit_eigenvalues": 2,
+        "pi": [
+          0.034375,
+          0.00653125,
+          0.090625,
+          0.01721875,
+          0.00653125,
+          0.0900625,
+          0.01721875,
+          0.2374375,
+          0.2374375,
+          0.01721875,
+          0.0900625,
+          0.00653125,
+          0.01721875,
+          0.090625,
+          0.00653125,
+          0.034375
+        ],
+        "E_pi_phi_s": 0.0,
+        "E_pi_Phi": 7.162767,
+        "E_pi_phi_main_complex": 0.028742,
+        "complex_size_mass": {
+          "0": 0.83625,
+          "2": 0.095,
+          "3": 0.06875
+        },
+        "complex_membership_mass": {
+          "none": 0.83625,
+          "WSC": 0.06875,
+          "WS": 0.0475,
+          "SC": 0.0475
+        },
+        "P_R_in_main_complex": 0.0,
+        "actual_share": {
+          "W": 0.190612,
+          "S": 0.309358,
+          "C": 0.190612,
+          "R": 0.309418
+        },
+        "actual_total_alpha": 8.894365,
+        "elapsed_s": 1.17
+      },
+      "conditioned": {
+        "R=0:OR": {
+          "regime": "OR",
+          "class_mass": 0.5,
+          "E_pi_phi_s": 0.0,
+          "E_pi_Phi": 7.040951,
+          "E_pi_phi_main_complex": 0.028742,
+          "complex_size_mass": {
+            "0": 0.83625,
+            "2": 0.095,
+            "3": 0.06875
+          },
+          "complex_membership_mass": {
+            "none": 0.83625,
+            "WSC": 0.06875,
+            "WS": 0.0475,
+            "SC": 0.0475
+          },
+          "P_R_in_main_complex": 0.0
+        },
+        "R=1:AND": {
+          "regime": "AND",
+          "class_mass": 0.5,
+          "E_pi_phi_s": 0.0,
+          "E_pi_Phi": 7.284584,
+          "E_pi_phi_main_complex": 0.028742,
+          "complex_size_mass": {
+            "0": 0.83625,
+            "2": 0.095,
+            "3": 0.06875
+          },
+          "complex_membership_mass": {
+            "none": 0.83625,
+            "WSC": 0.06875,
+            "SC": 0.0475,
+            "WS": 0.0475
+          },
+          "P_R_in_main_complex": 0.0
+        }
+      }
+    }
+  },
+  "audit": {
+    "n_systems": 20,
+    "n_baselines": 6,
+    "n_errors": 0,
+    "max_stationary_residual": 1.6653345369377348e-16,
+    "unit_eigenvalue_counts": [
+      1
+    ]
+  },
+  "errors": [],
+  "total_elapsed_s": 145.94
+}

@@ -1,0 +1,3631 @@
+{
+  "wave": "113",
+  "formalism": "IIT_4_0_2026",
+  "pyphi_version": "2.0.0rc5.dev206+g929093f0",
+  "eps": 0.05,
+  "actual_share_definition": "each causal link's alpha split equally among the nodes in its mechanism; stationary-transition weighted",
+  "valid_systems_definition": "state counts if any valid macro candidate has a coarse-grained unit and phi > micro phi + 1e-6",
+  "part_a_positive": [
+    {
+      "gate": "AND",
+      "mode": "positive",
+      "alpha_self": 0.0,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 8.326672684688674e-17,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.474875,
+        0.0344375,
+        0.180125,
+        0.0130625,
+        0.0344375,
+        0.18125,
+        0.0130625,
+        0.06875
+      ],
+      "E_pi_micro": 0.014815,
+      "E_pi_big_phi": 4.123011,
+      "E_pi_distinctions": 3.155,
+      "E_pi_relations": 4.81,
+      "E_pi_macro": 0.049805,
+      "n_TRUE_MACRO_strict": 5,
+      "mass_TRUE_MACRO_strict": 0.16375,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.345,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.273456,
+        "S": 0.453088,
+        "C": 0.273456,
+        "total_alpha": 5.442872
+      },
+      "elapsed_s": 1.2
+    },
+    {
+      "gate": "AND",
+      "mode": "positive",
+      "alpha_self": 0.1,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.1102230246251565e-16,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.51997821,
+        0.03384703,
+        0.12383395,
+        0.01365297,
+        0.03384703,
+        0.12489679,
+        0.01365297,
+        0.13629105
+      ],
+      "E_pi_micro": 0.030257,
+      "E_pi_big_phi": 4.64086,
+      "E_pi_distinctions": 4.6554,
+      "E_pi_relations": 18.8349,
+      "E_pi_macro": 0.085814,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.095,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.356188,
+      "dominant_macro_unit": "((0,), (1, 2))",
+      "actual_share": null,
+      "elapsed_s": 0.81
+    },
+    {
+      "gate": "AND",
+      "mode": "positive",
+      "alpha_self": 0.25,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 8.326672684688674e-17,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.54205843,
+        0.03284235,
+        0.08271769,
+        0.01465765,
+        0.03284235,
+        0.08367478,
+        0.01465765,
+        0.1965491
+      ],
+      "E_pi_micro": 0.043634,
+      "E_pi_big_phi": 6.293614,
+      "E_pi_distinctions": 4.8954,
+      "E_pi_relations": 22.5444,
+      "E_pi_macro": 0.127895,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.095,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.375224,
+      "dominant_macro_unit": "((0,), (1, 2))",
+      "actual_share": {
+        "W": 0.251283,
+        "S": 0.497435,
+        "C": 0.251283,
+        "total_alpha": 5.83986
+      },
+      "elapsed_s": 1.39
+    },
+    {
+      "gate": "AND",
+      "mode": "positive",
+      "alpha_self": 0.5,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.53422519,
+        0.03075216,
+        0.05094723,
+        0.01674784,
+        0.03075216,
+        0.05168429,
+        0.01674784,
+        0.26814329
+      ],
+      "E_pi_micro": 0.059528,
+      "E_pi_big_phi": 10.080898,
+      "E_pi_distinctions": 5.0231,
+      "E_pi_relations": 51.2922,
+      "E_pi_macro": 0.160105,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.061504,
+      "n_TRUE_MACRO_valid_systems": 5,
+      "mass_TRUE_MACRO_valid_systems": 0.363143,
+      "dominant_macro_unit": "((1, 2),)",
+      "actual_share": {
+        "W": 0.229675,
+        "S": 0.54065,
+        "C": 0.229675,
+        "total_alpha": 5.994017
+      },
+      "elapsed_s": 1.29
+    },
+    {
+      "gate": "AND",
+      "mode": "positive",
+      "alpha_self": 0.75,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.49647966,
+        0.02789413,
+        0.03454074,
+        0.01960587,
+        0.02789413,
+        0.03497697,
+        0.01960587,
+        0.33900262
+      ],
+      "E_pi_micro": 0.029066,
+      "E_pi_big_phi": 6.551945,
+      "E_pi_distinctions": 5.2453,
+      "E_pi_relations": 59.354,
+      "E_pi_macro": 0.213022,
+      "n_TRUE_MACRO_strict": 1,
+      "mass_TRUE_MACRO_strict": 0.339003,
+      "n_TRUE_MACRO_valid_systems": 1,
+      "mass_TRUE_MACRO_valid_systems": 0.339003,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.203923,
+        "S": 0.592155,
+        "C": 0.203923,
+        "total_alpha": 5.792023
+      },
+      "elapsed_s": 1.72
+    },
+    {
+      "gate": "AND",
+      "mode": "positive",
+      "alpha_self": 0.9,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.4601238,
+        0.02561296,
+        0.02767437,
+        0.02188704,
+        0.02561296,
+        0.02787047,
+        0.02188704,
+        0.38933137
+      ],
+      "E_pi_micro": 0.011139,
+      "E_pi_big_phi": 3.422401,
+      "E_pi_distinctions": 5.3109,
+      "E_pi_relations": 64.3739,
+      "E_pi_macro": 0.080951,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_valid_systems": 0,
+      "mass_TRUE_MACRO_valid_systems": 0.0,
+      "dominant_macro_unit": null,
+      "actual_share": null,
+      "elapsed_s": 0.5
+    },
+    {
+      "gate": "AND",
+      "mode": "positive",
+      "alpha_self": 1.0,
+      "cm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "stationary_residual": 0.0,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.42875,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.42875
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.117218,
+      "E_pi_distinctions": 0.9525,
+      "E_pi_relations": 0.9525,
+      "E_pi_macro": 0.074001,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_valid_systems": 0,
+      "mass_TRUE_MACRO_valid_systems": 0.0,
+      "dominant_macro_unit": null,
+      "actual_share": {
+        "W": 0.17254,
+        "S": 0.65492,
+        "C": 0.17254,
+        "total_alpha": 5.470989
+      },
+      "elapsed_s": 0.38
+    },
+    {
+      "gate": "OR",
+      "mode": "positive",
+      "alpha_self": 0.0,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.6653345369377348e-16,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.06875,
+        0.0130625,
+        0.18125,
+        0.0344375,
+        0.0130625,
+        0.180125,
+        0.0344375,
+        0.474875
+      ],
+      "E_pi_micro": 0.014815,
+      "E_pi_big_phi": 4.052626,
+      "E_pi_distinctions": 3.06,
+      "E_pi_relations": 4.715,
+      "E_pi_macro": 0.049805,
+      "n_TRUE_MACRO_strict": 5,
+      "mass_TRUE_MACRO_strict": 0.16375,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.345,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.273456,
+        "S": 0.453088,
+        "C": 0.273456,
+        "total_alpha": 5.442872
+      },
+      "elapsed_s": 2.44
+    },
+    {
+      "gate": "OR",
+      "mode": "positive",
+      "alpha_self": 0.1,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.1102230246251565e-16,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.13629105,
+        0.01365297,
+        0.12489679,
+        0.03384703,
+        0.01365297,
+        0.12383395,
+        0.03384703,
+        0.51997821
+      ],
+      "E_pi_micro": 0.030257,
+      "E_pi_big_phi": 4.64086,
+      "E_pi_distinctions": 4.6554,
+      "E_pi_relations": 18.8349,
+      "E_pi_macro": 0.085814,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.095,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.356188,
+      "dominant_macro_unit": "((0, 1), (2,))",
+      "actual_share": null,
+      "elapsed_s": 0.83
+    },
+    {
+      "gate": "OR",
+      "mode": "positive",
+      "alpha_self": 0.25,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.1965491,
+        0.01465765,
+        0.08367478,
+        0.03284235,
+        0.01465765,
+        0.08271769,
+        0.03284235,
+        0.54205843
+      ],
+      "E_pi_micro": 0.043634,
+      "E_pi_big_phi": 6.293614,
+      "E_pi_distinctions": 4.8954,
+      "E_pi_relations": 22.5444,
+      "E_pi_macro": 0.127895,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.095,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.375224,
+      "dominant_macro_unit": "((0, 1), (2,))",
+      "actual_share": {
+        "W": 0.251283,
+        "S": 0.497435,
+        "C": 0.251283,
+        "total_alpha": 5.83986
+      },
+      "elapsed_s": 1.3
+    },
+    {
+      "gate": "OR",
+      "mode": "positive",
+      "alpha_self": 0.5,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.1102230246251565e-16,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.26814329,
+        0.01674784,
+        0.05168429,
+        0.03075216,
+        0.01674784,
+        0.05094723,
+        0.03075216,
+        0.53422519
+      ],
+      "E_pi_micro": 0.059528,
+      "E_pi_big_phi": 10.080898,
+      "E_pi_distinctions": 5.0231,
+      "E_pi_relations": 51.2922,
+      "E_pi_macro": 0.160105,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.061504,
+      "n_TRUE_MACRO_valid_systems": 5,
+      "mass_TRUE_MACRO_valid_systems": 0.363143,
+      "dominant_macro_unit": "((0, 1),)",
+      "actual_share": {
+        "W": 0.229675,
+        "S": 0.54065,
+        "C": 0.229675,
+        "total_alpha": 5.994017
+      },
+      "elapsed_s": 1.15
+    },
+    {
+      "gate": "OR",
+      "mode": "positive",
+      "alpha_self": 0.75,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.33900262,
+        0.01960587,
+        0.03497697,
+        0.02789413,
+        0.01960587,
+        0.03454074,
+        0.02789413,
+        0.49647966
+      ],
+      "E_pi_micro": 0.029066,
+      "E_pi_big_phi": 6.551945,
+      "E_pi_distinctions": 5.2453,
+      "E_pi_relations": 59.354,
+      "E_pi_macro": 0.213022,
+      "n_TRUE_MACRO_strict": 1,
+      "mass_TRUE_MACRO_strict": 0.339003,
+      "n_TRUE_MACRO_valid_systems": 1,
+      "mass_TRUE_MACRO_valid_systems": 0.339003,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.203923,
+        "S": 0.592155,
+        "C": 0.203923,
+        "total_alpha": 5.792023
+      },
+      "elapsed_s": 0.89
+    },
+    {
+      "gate": "OR",
+      "mode": "positive",
+      "alpha_self": 0.9,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.38933137,
+        0.02188704,
+        0.02787047,
+        0.02561296,
+        0.02188704,
+        0.02767437,
+        0.02561296,
+        0.4601238
+      ],
+      "E_pi_micro": 0.011139,
+      "E_pi_big_phi": 3.422401,
+      "E_pi_distinctions": 5.3109,
+      "E_pi_relations": 64.3739,
+      "E_pi_macro": 0.080951,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_valid_systems": 0,
+      "mass_TRUE_MACRO_valid_systems": 0.0,
+      "dominant_macro_unit": null,
+      "actual_share": null,
+      "elapsed_s": 0.39
+    },
+    {
+      "gate": "OR",
+      "mode": "positive",
+      "alpha_self": 1.0,
+      "cm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "stationary_residual": 0.0,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.42875,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.42875
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.117218,
+      "E_pi_distinctions": 0.9525,
+      "E_pi_relations": 0.9525,
+      "E_pi_macro": 0.074001,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_valid_systems": 0,
+      "mass_TRUE_MACRO_valid_systems": 0.0,
+      "dominant_macro_unit": null,
+      "actual_share": {
+        "W": 0.17254,
+        "S": 0.65492,
+        "C": 0.17254,
+        "total_alpha": 5.470989
+      },
+      "elapsed_s": 0.33
+    },
+    {
+      "gate": "MAJ",
+      "mode": "positive",
+      "alpha_self": 0.0,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.943765,
+      "pi": [
+        0.3275,
+        0.02375,
+        0.125,
+        0.02375,
+        0.02375,
+        0.125,
+        0.02375,
+        0.3275
+      ],
+      "E_pi_micro": 0.0555,
+      "E_pi_big_phi": 13.60165,
+      "E_pi_distinctions": 5.215,
+      "E_pi_relations": 43.93,
+      "E_pi_macro": 0.086372,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.095,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.345,
+      "dominant_macro_unit": "((0,), (1, 2))",
+      "actual_share": {
+        "W": 0.25375,
+        "S": 0.4925,
+        "C": 0.25375,
+        "total_alpha": 7.130859
+      },
+      "elapsed_s": 1.21
+    },
+    {
+      "gate": "MAJ",
+      "mode": "positive",
+      "alpha_self": 0.1,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 8.326672684688674e-17,
+      "lambda2_modulus": 0.941361,
+      "pi": [
+        0.36486162,
+        0.02375,
+        0.08763838,
+        0.02375,
+        0.02375,
+        0.08763838,
+        0.02375,
+        0.36486162
+      ],
+      "E_pi_micro": 0.04272,
+      "E_pi_big_phi": 13.290849,
+      "E_pi_distinctions": 5.1892,
+      "E_pi_relations": 47.8645,
+      "E_pi_macro": 0.125862,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.095,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.270277,
+      "dominant_macro_unit": "((1, 2),)",
+      "actual_share": null,
+      "elapsed_s": 0.8
+    },
+    {
+      "gate": "MAJ",
+      "mode": "positive",
+      "alpha_self": 0.25,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.937278,
+      "pi": [
+        0.39199045,
+        0.02375,
+        0.06050955,
+        0.02375,
+        0.02375,
+        0.06050955,
+        0.02375,
+        0.39199045
+      ],
+      "E_pi_micro": 0.034552,
+      "E_pi_big_phi": 12.805271,
+      "E_pi_distinctions": 5.3519,
+      "E_pi_relations": 50.9029,
+      "E_pi_macro": 0.131541,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.095,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.216019,
+      "dominant_macro_unit": "((1, 2),)",
+      "actual_share": {
+        "W": 0.237249,
+        "S": 0.525502,
+        "C": 0.237249,
+        "total_alpha": 6.703589
+      },
+      "elapsed_s": 1.24
+    },
+    {
+      "gate": "MAJ",
+      "mode": "positive",
+      "alpha_self": 0.5,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 3.469446951953614e-17,
+      "lambda2_modulus": 0.928798,
+      "pi": [
+        0.41258403,
+        0.02375,
+        0.03991597,
+        0.02375,
+        0.02375,
+        0.03991597,
+        0.02375,
+        0.41258403
+      ],
+      "E_pi_micro": 0.03185,
+      "E_pi_big_phi": 10.660664,
+      "E_pi_distinctions": 5.4755,
+      "E_pi_relations": 53.2094,
+      "E_pi_macro": 0.119905,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.095,
+      "n_TRUE_MACRO_valid_systems": 4,
+      "mass_TRUE_MACRO_valid_systems": 0.095,
+      "dominant_macro_unit": "((1, 2),)",
+      "actual_share": {
+        "W": 0.219807,
+        "S": 0.560386,
+        "C": 0.219807,
+        "total_alpha": 6.318565
+      },
+      "elapsed_s": 1.2
+    },
+    {
+      "gate": "MAJ",
+      "mode": "positive",
+      "alpha_self": 0.75,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.0408340855860843e-17,
+      "lambda2_modulus": 0.917164,
+      "pi": [
+        0.42271944,
+        0.02375,
+        0.02978056,
+        0.02375,
+        0.02375,
+        0.02978056,
+        0.02375,
+        0.42271944
+      ],
+      "E_pi_micro": 0.020281,
+      "E_pi_big_phi": 5.816556,
+      "E_pi_distinctions": 5.5363,
+      "E_pi_relations": 54.3446,
+      "E_pi_macro": 0.094116,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.059561,
+      "n_TRUE_MACRO_valid_systems": 2,
+      "mass_TRUE_MACRO_valid_systems": 0.059561,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.199012,
+        "S": 0.601976,
+        "C": 0.199012,
+        "total_alpha": 5.913102
+      },
+      "elapsed_s": 0.88
+    },
+    {
+      "gate": "MAJ",
+      "mode": "positive",
+      "alpha_self": 0.9,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 3.469446951953614e-18,
+      "lambda2_modulus": 0.907779,
+      "pi": [
+        0.42665669,
+        0.02375,
+        0.02584331,
+        0.02375,
+        0.02375,
+        0.02584331,
+        0.02375,
+        0.42665669
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 2.953179,
+      "E_pi_distinctions": 5.4049,
+      "E_pi_relations": 54.4237,
+      "E_pi_macro": 0.077233,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_valid_systems": 0,
+      "mass_TRUE_MACRO_valid_systems": 0.0,
+      "dominant_macro_unit": null,
+      "actual_share": null,
+      "elapsed_s": 0.41
+    },
+    {
+      "gate": "MAJ",
+      "mode": "positive",
+      "alpha_self": 1.0,
+      "cm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "stationary_residual": 0.0,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.42875,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.42875
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.117218,
+      "E_pi_distinctions": 0.9525,
+      "E_pi_relations": 0.9525,
+      "E_pi_macro": 0.074001,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_valid_systems": 0,
+      "mass_TRUE_MACRO_valid_systems": 0.0,
+      "dominant_macro_unit": null,
+      "actual_share": {
+        "W": 0.17254,
+        "S": 0.65492,
+        "C": 0.17254,
+        "total_alpha": 5.470989
+      },
+      "elapsed_s": 0.33
+    },
+    {
+      "gate": "XOR",
+      "mode": "positive",
+      "alpha_self": 0.0,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 2e-06,
+      "pi": [
+        0.67478547,
+        0.04106375,
+        0.10576452,
+        0.00643625,
+        0.04106375,
+        0.10758702,
+        0.00643625,
+        0.01686297
+      ],
+      "E_pi_micro": 0.200912,
+      "E_pi_big_phi": 2.322744,
+      "E_pi_distinctions": 1.905,
+      "E_pi_relations": 1.7805,
+      "E_pi_macro": 0.351718,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.905,
+      "n_TRUE_MACRO_valid_systems": 4,
+      "mass_TRUE_MACRO_valid_systems": 0.905,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.252957,
+        "S": 0.494085,
+        "C": 0.252957,
+        "total_alpha": 5.34138
+      },
+      "elapsed_s": 0.79
+    },
+    {
+      "gate": "XOR",
+      "mode": "positive",
+      "alpha_self": 0.1,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.3877787807814457e-17,
+      "lambda2_modulus": 0.09,
+      "pi": [
+        0.67828049,
+        0.04087349,
+        0.09866456,
+        0.00662651,
+        0.04087349,
+        0.10046704,
+        0.00662651,
+        0.02758791
+      ],
+      "E_pi_micro": 0.21857,
+      "E_pi_big_phi": 2.176936,
+      "E_pi_distinctions": 2.5833,
+      "E_pi_relations": 3.1335,
+      "E_pi_macro": 0.359373,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.905,
+      "n_TRUE_MACRO_valid_systems": 4,
+      "mass_TRUE_MACRO_valid_systems": 0.905,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": null,
+      "elapsed_s": 0.75
+    },
+    {
+      "gate": "XOR",
+      "mode": "positive",
+      "alpha_self": 0.25,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.3877787807814457e-17,
+      "lambda2_modulus": 0.225,
+      "pi": [
+        0.68201234,
+        0.04050524,
+        0.0879554,
+        0.00699476,
+        0.04050524,
+        0.08971911,
+        0.00699476,
+        0.04531315
+      ],
+      "E_pi_micro": 0.219452,
+      "E_pi_big_phi": 1.989987,
+      "E_pi_distinctions": 2.587,
+      "E_pi_relations": 3.134,
+      "E_pi_macro": 0.37395,
+      "n_TRUE_MACRO_strict": 3,
+      "mass_TRUE_MACRO_strict": 0.817045,
+      "n_TRUE_MACRO_valid_systems": 3,
+      "mass_TRUE_MACRO_valid_systems": 0.817045,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.237597,
+        "S": 0.524807,
+        "C": 0.237597,
+        "total_alpha": 5.540839
+      },
+      "elapsed_s": 1.27
+    },
+    {
+      "gate": "XOR",
+      "mode": "positive",
+      "alpha_self": 0.5,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.3877787807814457e-17,
+      "lambda2_modulus": 0.45,
+      "pi": [
+        0.6809076,
+        0.03948977,
+        0.06981967,
+        0.00801023,
+        0.03948977,
+        0.07147649,
+        0.00801023,
+        0.08279624
+      ],
+      "E_pi_micro": 0.140496,
+      "E_pi_big_phi": 2.009282,
+      "E_pi_distinctions": 2.4446,
+      "E_pi_relations": 4.2381,
+      "E_pi_macro": 0.390812,
+      "n_TRUE_MACRO_strict": 3,
+      "mass_TRUE_MACRO_strict": 0.822204,
+      "n_TRUE_MACRO_valid_systems": 3,
+      "mass_TRUE_MACRO_valid_systems": 0.822204,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.222206,
+        "S": 0.555589,
+        "C": 0.222206,
+        "total_alpha": 5.713851
+      },
+      "elapsed_s": 1.23
+    },
+    {
+      "gate": "XOR",
+      "mode": "positive",
+      "alpha_self": 0.75,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.1102230246251565e-16,
+      "lambda2_modulus": 0.675,
+      "pi": [
+        0.65416716,
+        0.03706827,
+        0.050679,
+        0.01043173,
+        0.03706827,
+        0.05208092,
+        0.01043173,
+        0.14807293
+      ],
+      "E_pi_micro": 0.041834,
+      "E_pi_big_phi": 1.671886,
+      "E_pi_distinctions": 2.2577,
+      "E_pi_relations": 4.8222,
+      "E_pi_macro": 0.150359,
+      "n_TRUE_MACRO_strict": 1,
+      "mass_TRUE_MACRO_strict": 0.052081,
+      "n_TRUE_MACRO_valid_systems": 1,
+      "mass_TRUE_MACRO_valid_systems": 0.052081,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.199021,
+        "S": 0.601957,
+        "C": 0.199021,
+        "total_alpha": 5.554391
+      },
+      "elapsed_s": 1.51
+    },
+    {
+      "gate": "XOR",
+      "mode": "positive",
+      "alpha_self": 0.9,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 8.326672684688674e-17,
+      "lambda2_modulus": 0.81,
+      "pi": [
+        0.58793088,
+        0.0328625,
+        0.03722701,
+        0.0146375,
+        0.0328625,
+        0.03818622,
+        0.0146375,
+        0.24165588
+      ],
+      "E_pi_micro": 0.013091,
+      "E_pi_big_phi": 1.272614,
+      "E_pi_distinctions": 2.1386,
+      "E_pi_relations": 4.4522,
+      "E_pi_macro": 0.100135,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_valid_systems": 0,
+      "mass_TRUE_MACRO_valid_systems": 0.0,
+      "dominant_macro_unit": null,
+      "actual_share": null,
+      "elapsed_s": 0.91
+    },
+    {
+      "gate": "XOR",
+      "mode": "positive",
+      "alpha_self": 1.0,
+      "cm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "stationary_residual": 0.0,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.42875,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.42875
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.117218,
+      "E_pi_distinctions": 0.9525,
+      "E_pi_relations": 0.9525,
+      "E_pi_macro": 0.074001,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_valid_systems": 0,
+      "mass_TRUE_MACRO_valid_systems": 0.0,
+      "dominant_macro_unit": null,
+      "actual_share": {
+        "W": 0.17254,
+        "S": 0.65492,
+        "C": 0.17254,
+        "total_alpha": 5.470989
+      },
+      "elapsed_s": 0.49
+    },
+    {
+      "gate": "W_AND_NOT_C",
+      "mode": "positive",
+      "alpha_self": 0.0,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.1102230246251565e-16,
+      "lambda2_modulus": 2e-06,
+      "pi": [
+        0.74306043,
+        0.04309437,
+        0.07596457,
+        0.00440562,
+        0.04309437,
+        0.07800082,
+        0.00440562,
+        0.00797418
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.233037,
+      "E_pi_distinctions": 2.0,
+      "E_pi_relations": 1.8665,
+      "E_pi_macro": 0.228423,
+      "n_TRUE_MACRO_strict": 6,
+      "mass_TRUE_MACRO_strict": 0.9525,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.9525,
+      "dominant_macro_unit": "((0, 1), (2,))",
+      "actual_share": {
+        "W": 0.282703,
+        "S": 0.486943,
+        "C": 0.230355,
+        "total_alpha": 4.583671
+      },
+      "elapsed_s": 0.85
+    },
+    {
+      "gate": "W_AND_NOT_C",
+      "mode": "positive",
+      "alpha_self": 0.1,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.1102230246251565e-16,
+      "lambda2_modulus": 0.09,
+      "pi": [
+        0.7428685,
+        0.0428818,
+        0.07212876,
+        0.0046182,
+        0.0428818,
+        0.07414263,
+        0.0046182,
+        0.01586012
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.252911,
+      "E_pi_distinctions": 2.7904,
+      "E_pi_relations": 3.4432,
+      "E_pi_macro": 0.210984,
+      "n_TRUE_MACRO_strict": 6,
+      "mass_TRUE_MACRO_strict": 0.9525,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.9525,
+      "dominant_macro_unit": "((0, 1), (2,))",
+      "actual_share": null,
+      "elapsed_s": 0.79
+    },
+    {
+      "gate": "W_AND_NOT_C",
+      "mode": "positive",
+      "alpha_self": 0.25,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.1102230246251565e-16,
+      "lambda2_modulus": 0.225,
+      "pi": [
+        0.74090107,
+        0.04247036,
+        0.06630054,
+        0.00502964,
+        0.04247036,
+        0.06827111,
+        0.00502964,
+        0.02952728
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.306272,
+      "E_pi_distinctions": 2.7884,
+      "E_pi_relations": 3.4315,
+      "E_pi_macro": 0.182796,
+      "n_TRUE_MACRO_strict": 5,
+      "mass_TRUE_MACRO_strict": 0.922973,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.9525,
+      "dominant_macro_unit": "((0, 1), (2,))",
+      "actual_share": {
+        "W": 0.262076,
+        "S": 0.525485,
+        "C": 0.212439,
+        "total_alpha": 4.970488
+      },
+      "elapsed_s": 1.2
+    },
+    {
+      "gate": "W_AND_NOT_C",
+      "mode": "positive",
+      "alpha_self": 0.5,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.45,
+      "pi": [
+        0.72947889,
+        0.0413358,
+        0.05622566,
+        0.0061642,
+        0.0413358,
+        0.05807679,
+        0.0061642,
+        0.06121866
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.329039,
+      "E_pi_distinctions": 2.6213,
+      "E_pi_relations": 5.5563,
+      "E_pi_macro": 0.301184,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.849946,
+      "n_TRUE_MACRO_valid_systems": 4,
+      "mass_TRUE_MACRO_valid_systems": 0.849946,
+      "dominant_macro_unit": "((0, 1),)",
+      "actual_share": {
+        "W": 0.23713,
+        "S": 0.564499,
+        "C": 0.198371,
+        "total_alpha": 5.196915
+      },
+      "elapsed_s": 1.25
+    },
+    {
+      "gate": "W_AND_NOT_C",
+      "mode": "positive",
+      "alpha_self": 0.75,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 4.163336342344337e-17,
+      "lambda2_modulus": 0.675,
+      "pi": [
+        0.68955573,
+        0.03863029,
+        0.04488658,
+        0.00886971,
+        0.03863029,
+        0.04645292,
+        0.00886971,
+        0.12410477
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.261361,
+      "E_pi_distinctions": 2.7223,
+      "E_pi_relations": 6.037,
+      "E_pi_macro": 0.120171,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.055323,
+      "n_TRUE_MACRO_valid_systems": 2,
+      "mass_TRUE_MACRO_valid_systems": 0.055323,
+      "dominant_macro_unit": "((1, 2),)",
+      "actual_share": {
+        "W": 0.207389,
+        "S": 0.607006,
+        "C": 0.185605,
+        "total_alpha": 5.325558
+      },
+      "elapsed_s": 0.94
+    },
+    {
+      "gate": "W_AND_NOT_C",
+      "mode": "positive",
+      "alpha_self": 0.9,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.81,
+      "pi": [
+        0.60979992,
+        0.03393125,
+        0.03560797,
+        0.01356875,
+        0.03393125,
+        0.03667968,
+        0.01356875,
+        0.22291242
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.171532,
+      "E_pi_distinctions": 2.7604,
+      "E_pi_relations": 6.209,
+      "E_pi_macro": 0.089867,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_valid_systems": 0,
+      "mass_TRUE_MACRO_valid_systems": 0.0,
+      "dominant_macro_unit": null,
+      "actual_share": null,
+      "elapsed_s": 0.4
+    },
+    {
+      "gate": "W_AND_NOT_C",
+      "mode": "positive",
+      "alpha_self": 1.0,
+      "cm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "stationary_residual": 0.0,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.42875,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.42875
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.117218,
+      "E_pi_distinctions": 0.9525,
+      "E_pi_relations": 0.9525,
+      "E_pi_macro": 0.074001,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_valid_systems": 0,
+      "mass_TRUE_MACRO_valid_systems": 0.0,
+      "dominant_macro_unit": null,
+      "actual_share": {
+        "W": 0.17254,
+        "S": 0.65492,
+        "C": 0.17254,
+        "total_alpha": 5.470989
+      },
+      "elapsed_s": 0.33
+    },
+    {
+      "gate": "NAND",
+      "mode": "positive",
+      "alpha_self": 0.0,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.20543611,
+        0.02262811,
+        0.22580698,
+        0.02487189,
+        0.02262811,
+        0.22568889,
+        0.02487189,
+        0.24806802
+      ],
+      "E_pi_micro": 0.048635,
+      "E_pi_big_phi": 3.41484,
+      "E_pi_distinctions": 3.3788,
+      "E_pi_relations": 2.3263,
+      "E_pi_macro": 0.097379,
+      "n_TRUE_MACRO_strict": 5,
+      "mass_TRUE_MACRO_strict": 0.320689,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.568757,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.274891,
+        "S": 0.450217,
+        "C": 0.274891,
+        "total_alpha": 6.137898
+      },
+      "elapsed_s": 0.88
+    },
+    {
+      "gate": "NAND",
+      "mode": "positive",
+      "alpha_self": 0.1,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 8.326672684688674e-17,
+      "lambda2_modulus": 0.853815,
+      "pi": [
+        0.21724621,
+        0.02263495,
+        0.21412658,
+        0.02486505,
+        0.02263495,
+        0.2140092,
+        0.02486505,
+        0.25961801
+      ],
+      "E_pi_micro": 0.04751,
+      "E_pi_big_phi": 2.90008,
+      "E_pi_distinctions": 3.3289,
+      "E_pi_relations": 2.3259,
+      "E_pi_macro": 0.100047,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.04973,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.568627,
+      "dominant_macro_unit": "((0,), (1, 2))",
+      "actual_share": null,
+      "elapsed_s": 0.77
+    },
+    {
+      "gate": "NAND",
+      "mode": "positive",
+      "alpha_self": 0.25,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.779423,
+      "pi": [
+        0.23722882,
+        0.0226484,
+        0.19439866,
+        0.0248516,
+        0.0226484,
+        0.19428271,
+        0.0248516,
+        0.27908981
+      ],
+      "E_pi_micro": 0.043131,
+      "E_pi_big_phi": 2.248077,
+      "E_pi_distinctions": 3.3287,
+      "E_pi_relations": 2.3251,
+      "E_pi_macro": 0.155713,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.049703,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.568373,
+      "dominant_macro_unit": "((0, 1), (2,))",
+      "actual_share": {
+        "W": 0.255351,
+        "S": 0.489297,
+        "C": 0.255351,
+        "total_alpha": 5.991095
+      },
+      "elapsed_s": 1.23
+    },
+    {
+      "gate": "NAND",
+      "mode": "positive",
+      "alpha_self": 0.5,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.1102230246251565e-16,
+      "lambda2_modulus": 0.636396,
+      "pi": [
+        0.27842058,
+        0.02268685,
+        0.15393544,
+        0.02481315,
+        0.02268685,
+        0.15382353,
+        0.02481315,
+        0.31882045
+      ],
+      "E_pi_micro": 0.034149,
+      "E_pi_big_phi": 1.33499,
+      "E_pi_distinctions": 2.7014,
+      "E_pi_relations": 3.2532,
+      "E_pi_macro": 0.284761,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.049626,
+      "n_TRUE_MACRO_valid_systems": 3,
+      "mass_TRUE_MACRO_valid_systems": 0.20345,
+      "dominant_macro_unit": "((1, 2),)",
+      "actual_share": {
+        "W": 0.23283,
+        "S": 0.534341,
+        "C": 0.23283,
+        "total_alpha": 5.661773
+      },
+      "elapsed_s": 0.98
+    },
+    {
+      "gate": "NAND",
+      "mode": "positive",
+      "alpha_self": 0.75,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.3877787807814457e-17,
+      "lambda2_modulus": 0.45,
+      "pi": [
+        0.33442619,
+        0.02278762,
+        0.09983921,
+        0.02471238,
+        0.02278762,
+        0.09973791,
+        0.02471238,
+        0.37099669
+      ],
+      "E_pi_micro": 0.022142,
+      "E_pi_big_phi": 0.802892,
+      "E_pi_distinctions": 2.0413,
+      "E_pi_relations": 2.4122,
+      "E_pi_macro": 0.239992,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.049425,
+      "n_TRUE_MACRO_valid_systems": 3,
+      "mass_TRUE_MACRO_valid_systems": 0.149163,
+      "dominant_macro_unit": "((1, 2),)",
+      "actual_share": {
+        "W": 0.203749,
+        "S": 0.592502,
+        "C": 0.203749,
+        "total_alpha": 5.353192
+      },
+      "elapsed_s": 1.06
+    },
+    {
+      "gate": "NAND",
+      "mode": "positive",
+      "alpha_self": 0.9,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.693141,
+      "pi": [
+        0.38066319,
+        0.02300069,
+        0.0576394,
+        0.02449931,
+        0.02300069,
+        0.05756052,
+        0.02449931,
+        0.40913689
+      ],
+      "E_pi_micro": 0.005248,
+      "E_pi_big_phi": 0.937872,
+      "E_pi_distinctions": 1.1728,
+      "E_pi_relations": 1.1727,
+      "E_pi_macro": 0.153029,
+      "n_TRUE_MACRO_strict": 1,
+      "mass_TRUE_MACRO_strict": 0.057561,
+      "n_TRUE_MACRO_valid_systems": 1,
+      "mass_TRUE_MACRO_valid_systems": 0.057561,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": null,
+      "elapsed_s": 0.42
+    },
+    {
+      "gate": "NAND",
+      "mode": "positive",
+      "alpha_self": 1.0,
+      "cm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "stationary_residual": 0.0,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.42875,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.02375,
+        0.42875
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.117218,
+      "E_pi_distinctions": 0.9525,
+      "E_pi_relations": 0.9525,
+      "E_pi_macro": 0.074001,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_valid_systems": 0,
+      "mass_TRUE_MACRO_valid_systems": 0.0,
+      "dominant_macro_unit": null,
+      "actual_share": {
+        "W": 0.17254,
+        "S": 0.65492,
+        "C": 0.17254,
+        "total_alpha": 5.470989
+      },
+      "elapsed_s": 0.33
+    }
+  ],
+  "part_b_negative": [
+    {
+      "gate": "AND",
+      "mode": "negative",
+      "alpha_self": 0.0,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 8.326672684688674e-17,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.474875,
+        0.0344375,
+        0.180125,
+        0.0130625,
+        0.0344375,
+        0.18125,
+        0.0130625,
+        0.06875
+      ],
+      "E_pi_micro": 0.014815,
+      "E_pi_big_phi": 4.123011,
+      "E_pi_distinctions": 3.155,
+      "E_pi_relations": 4.81,
+      "E_pi_macro": 0.049805,
+      "n_TRUE_MACRO_strict": 5,
+      "mass_TRUE_MACRO_strict": 0.16375,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.345,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.273456,
+        "S": 0.453088,
+        "C": 0.273456,
+        "total_alpha": 5.442872
+      },
+      "elapsed_s": 0.9
+    },
+    {
+      "gate": "AND",
+      "mode": "negative",
+      "alpha_self": 0.25,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 2.220446049250313e-16,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.14794702,
+        0.02621635,
+        0.35128375,
+        0.02128365,
+        0.02621635,
+        0.35154336,
+        0.02128365,
+        0.05422587
+      ],
+      "E_pi_micro": 0.01515,
+      "E_pi_big_phi": 8.016402,
+      "E_pi_distinctions": 5.0581,
+      "E_pi_relations": 29.3676,
+      "E_pi_macro": 0.112959,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.095,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.500769,
+      "dominant_macro_unit": "((0, 1),)",
+      "actual_share": {
+        "W": 0.251938,
+        "S": 0.496123,
+        "C": 0.251938,
+        "total_alpha": 6.185727
+      },
+      "elapsed_s": 2.69
+    },
+    {
+      "gate": "AND",
+      "mode": "negative",
+      "alpha_self": 0.5,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.0752035,
+        0.02472159,
+        0.3957056,
+        0.02277841,
+        0.02472159,
+        0.39580787,
+        0.02277841,
+        0.03828304
+      ],
+      "E_pi_micro": 0.015064,
+      "E_pi_big_phi": 11.141829,
+      "E_pi_distinctions": 5.2006,
+      "E_pi_relations": 62.9512,
+      "E_pi_macro": 0.124359,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.045557,
+      "n_TRUE_MACRO_valid_systems": 3,
+      "mass_TRUE_MACRO_valid_systems": 0.441365,
+      "dominant_macro_unit": "((1, 2),)",
+      "actual_share": {
+        "W": 0.230691,
+        "S": 0.538618,
+        "C": 0.230691,
+        "total_alpha": 6.237163
+      },
+      "elapsed_s": 1.13
+    },
+    {
+      "gate": "AND",
+      "mode": "negative",
+      "alpha_self": 0.75,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 3.3306690738754696e-16,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.04244907,
+        0.02409476,
+        0.41658319,
+        0.02340524,
+        0.02409476,
+        0.41661948,
+        0.02340524,
+        0.02934827
+      ],
+      "E_pi_micro": 0.009993,
+      "E_pi_big_phi": 7.239013,
+      "E_pi_distinctions": 5.3723,
+      "E_pi_relations": 66.6952,
+      "E_pi_macro": 0.107025,
+      "n_TRUE_MACRO_strict": 1,
+      "mass_TRUE_MACRO_strict": 0.029348,
+      "n_TRUE_MACRO_valid_systems": 1,
+      "mass_TRUE_MACRO_valid_systems": 0.029348,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.204372,
+        "S": 0.591256,
+        "C": 0.204372,
+        "total_alpha": 5.865071
+      },
+      "elapsed_s": 2.56
+    },
+    {
+      "gate": "AND",
+      "mode": "negative",
+      "alpha_self": 1.0,
+      "cm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.02375,
+        0.02375,
+        0.42875,
+        0.02375,
+        0.02375,
+        0.42875,
+        0.02375,
+        0.02375
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.117218,
+      "E_pi_distinctions": 0.9525,
+      "E_pi_relations": 0.9525,
+      "E_pi_macro": 0.074001,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_valid_systems": 0,
+      "mass_TRUE_MACRO_valid_systems": 0.0,
+      "dominant_macro_unit": null,
+      "actual_share": {
+        "W": 0.17254,
+        "S": 0.65492,
+        "C": 0.17254,
+        "total_alpha": 5.470989
+      },
+      "elapsed_s": 0.41
+    },
+    {
+      "gate": "OR",
+      "mode": "negative",
+      "alpha_self": 0.0,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.6653345369377348e-16,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.06875,
+        0.0130625,
+        0.18125,
+        0.0344375,
+        0.0130625,
+        0.180125,
+        0.0344375,
+        0.474875
+      ],
+      "E_pi_micro": 0.014815,
+      "E_pi_big_phi": 4.052626,
+      "E_pi_distinctions": 3.06,
+      "E_pi_relations": 4.715,
+      "E_pi_macro": 0.049805,
+      "n_TRUE_MACRO_strict": 5,
+      "mass_TRUE_MACRO_strict": 0.16375,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.345,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.273456,
+        "S": 0.453088,
+        "C": 0.273456,
+        "total_alpha": 5.442872
+      },
+      "elapsed_s": 2.42
+    },
+    {
+      "gate": "OR",
+      "mode": "negative",
+      "alpha_self": 0.25,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.1102230246251565e-16,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.05422587,
+        0.02128365,
+        0.35154336,
+        0.02621635,
+        0.02128365,
+        0.35128375,
+        0.02621635,
+        0.14794702
+      ],
+      "E_pi_micro": 0.01515,
+      "E_pi_big_phi": 8.016402,
+      "E_pi_distinctions": 5.0581,
+      "E_pi_relations": 29.3676,
+      "E_pi_macro": 0.112959,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.095,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.500769,
+      "dominant_macro_unit": "((0, 1),)",
+      "actual_share": {
+        "W": 0.251938,
+        "S": 0.496123,
+        "C": 0.251938,
+        "total_alpha": 6.185727
+      },
+      "elapsed_s": 2.71
+    },
+    {
+      "gate": "OR",
+      "mode": "negative",
+      "alpha_self": 0.5,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 7.771561172376096e-16,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.03828304,
+        0.02277841,
+        0.39580787,
+        0.02472159,
+        0.02277841,
+        0.3957056,
+        0.02472159,
+        0.0752035
+      ],
+      "E_pi_micro": 0.015064,
+      "E_pi_big_phi": 11.141829,
+      "E_pi_distinctions": 5.2006,
+      "E_pi_relations": 62.9512,
+      "E_pi_macro": 0.124359,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.045557,
+      "n_TRUE_MACRO_valid_systems": 3,
+      "mass_TRUE_MACRO_valid_systems": 0.441365,
+      "dominant_macro_unit": "((0, 1),)",
+      "actual_share": {
+        "W": 0.230691,
+        "S": 0.538618,
+        "C": 0.230691,
+        "total_alpha": 6.237163
+      },
+      "elapsed_s": 2.69
+    },
+    {
+      "gate": "OR",
+      "mode": "negative",
+      "alpha_self": 0.75,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.1102230246251565e-16,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.02934827,
+        0.02340524,
+        0.41661948,
+        0.02409476,
+        0.02340524,
+        0.41658319,
+        0.02409476,
+        0.04244907
+      ],
+      "E_pi_micro": 0.009993,
+      "E_pi_big_phi": 7.239013,
+      "E_pi_distinctions": 5.3723,
+      "E_pi_relations": 66.6952,
+      "E_pi_macro": 0.107025,
+      "n_TRUE_MACRO_strict": 1,
+      "mass_TRUE_MACRO_strict": 0.029348,
+      "n_TRUE_MACRO_valid_systems": 1,
+      "mass_TRUE_MACRO_valid_systems": 0.029348,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.204372,
+        "S": 0.591256,
+        "C": 0.204372,
+        "total_alpha": 5.865071
+      },
+      "elapsed_s": 2.31
+    },
+    {
+      "gate": "OR",
+      "mode": "negative",
+      "alpha_self": 1.0,
+      "cm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.02375,
+        0.02375,
+        0.42875,
+        0.02375,
+        0.02375,
+        0.42875,
+        0.02375,
+        0.02375
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.117218,
+      "E_pi_distinctions": 0.9525,
+      "E_pi_relations": 0.9525,
+      "E_pi_macro": 0.074001,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_valid_systems": 0,
+      "mass_TRUE_MACRO_valid_systems": 0.0,
+      "dominant_macro_unit": null,
+      "actual_share": {
+        "W": 0.17254,
+        "S": 0.65492,
+        "C": 0.17254,
+        "total_alpha": 5.470989
+      },
+      "elapsed_s": 0.33
+    },
+    {
+      "gate": "MAJ",
+      "mode": "negative",
+      "alpha_self": 0.0,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.943765,
+      "pi": [
+        0.3275,
+        0.02375,
+        0.125,
+        0.02375,
+        0.02375,
+        0.125,
+        0.02375,
+        0.3275
+      ],
+      "E_pi_micro": 0.0555,
+      "E_pi_big_phi": 13.60165,
+      "E_pi_distinctions": 5.215,
+      "E_pi_relations": 43.93,
+      "E_pi_macro": 0.086372,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.095,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.345,
+      "dominant_macro_unit": "((0,), (1, 2))",
+      "actual_share": {
+        "W": 0.25375,
+        "S": 0.4925,
+        "C": 0.25375,
+        "total_alpha": 7.130859
+      },
+      "elapsed_s": 1.22
+    },
+    {
+      "gate": "MAJ",
+      "mode": "negative",
+      "alpha_self": 0.25,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.864,
+      "pi": [
+        0.13402866,
+        0.02375,
+        0.31847134,
+        0.02375,
+        0.02375,
+        0.31847134,
+        0.02375,
+        0.13402866
+      ],
+      "E_pi_micro": 0.141402,
+      "E_pi_big_phi": 3.895903,
+      "E_pi_distinctions": 4.754,
+      "E_pi_relations": 19.3668,
+      "E_pi_macro": 0.214268,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.095,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.731943,
+      "dominant_macro_unit": "((1, 2),)",
+      "actual_share": {
+        "W": 0.261873,
+        "S": 0.476253,
+        "C": 0.261873,
+        "total_alpha": 5.963142
+      },
+      "elapsed_s": 1.19
+    },
+    {
+      "gate": "MAJ",
+      "mode": "negative",
+      "alpha_self": 0.5,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.1102230246251565e-16,
+      "lambda2_modulus": 0.871804,
+      "pi": [
+        0.0722479,
+        0.02375,
+        0.3802521,
+        0.02375,
+        0.02375,
+        0.3802521,
+        0.02375,
+        0.0722479
+      ],
+      "E_pi_micro": 0.168833,
+      "E_pi_big_phi": 13.532229,
+      "E_pi_distinctions": 5.852,
+      "E_pi_relations": 97.6905,
+      "E_pi_macro": 0.359371,
+      "n_TRUE_MACRO_strict": 6,
+      "mass_TRUE_MACRO_strict": 0.855504,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.855504,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.243541,
+        "S": 0.512917,
+        "C": 0.243541,
+        "total_alpha": 6.149158
+      },
+      "elapsed_s": 2.78
+    },
+    {
+      "gate": "MAJ",
+      "mode": "negative",
+      "alpha_self": 0.75,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.882966,
+      "pi": [
+        0.04184169,
+        0.02375,
+        0.41065831,
+        0.02375,
+        0.02375,
+        0.41065831,
+        0.02375,
+        0.04184169
+      ],
+      "E_pi_micro": 0.070391,
+      "E_pi_big_phi": 10.19061,
+      "E_pi_distinctions": 6.0342,
+      "E_pi_relations": 104.9722,
+      "E_pi_macro": 0.379927,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.821317,
+      "n_TRUE_MACRO_valid_systems": 2,
+      "mass_TRUE_MACRO_valid_systems": 0.821317,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.210048,
+        "S": 0.579904,
+        "C": 0.210048,
+        "total_alpha": 5.77133
+      },
+      "elapsed_s": 0.88
+    },
+    {
+      "gate": "MAJ",
+      "mode": "negative",
+      "alpha_self": 1.0,
+      "cm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.02375,
+        0.02375,
+        0.42875,
+        0.02375,
+        0.02375,
+        0.42875,
+        0.02375,
+        0.02375
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.117218,
+      "E_pi_distinctions": 0.9525,
+      "E_pi_relations": 0.9525,
+      "E_pi_macro": 0.074001,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_valid_systems": 0,
+      "mass_TRUE_MACRO_valid_systems": 0.0,
+      "dominant_macro_unit": null,
+      "actual_share": {
+        "W": 0.17254,
+        "S": 0.65492,
+        "C": 0.17254,
+        "total_alpha": 5.470989
+      },
+      "elapsed_s": 0.35
+    },
+    {
+      "gate": "XOR",
+      "mode": "negative",
+      "alpha_self": 0.0,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 2e-06,
+      "pi": [
+        0.67478547,
+        0.04106375,
+        0.10576452,
+        0.00643625,
+        0.04106375,
+        0.10758702,
+        0.00643625,
+        0.01686297
+      ],
+      "E_pi_micro": 0.200912,
+      "E_pi_big_phi": 2.322744,
+      "E_pi_distinctions": 1.905,
+      "E_pi_relations": 1.7805,
+      "E_pi_macro": 0.351718,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.905,
+      "n_TRUE_MACRO_valid_systems": 4,
+      "mass_TRUE_MACRO_valid_systems": 0.905,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.252957,
+        "S": 0.494085,
+        "C": 0.252957,
+        "total_alpha": 5.34138
+      },
+      "elapsed_s": 0.72
+    },
+    {
+      "gate": "XOR",
+      "mode": "negative",
+      "alpha_self": 0.25,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 2.7755575615628914e-17,
+      "lambda2_modulus": 0.225,
+      "pi": [
+        0.43193638,
+        0.03435026,
+        0.22141056,
+        0.01314974,
+        0.03435026,
+        0.22252638,
+        0.01314974,
+        0.02912668
+      ],
+      "E_pi_micro": 0.291962,
+      "E_pi_big_phi": 1.651683,
+      "E_pi_distinctions": 2.1264,
+      "E_pi_relations": 2.0962,
+      "E_pi_macro": 0.368894,
+      "n_TRUE_MACRO_strict": 3,
+      "mass_TRUE_MACRO_strict": 0.473064,
+      "n_TRUE_MACRO_valid_systems": 3,
+      "mass_TRUE_MACRO_valid_systems": 0.473064,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.242607,
+        "S": 0.514786,
+        "C": 0.242607,
+        "total_alpha": 5.261717
+      },
+      "elapsed_s": 1.25
+    },
+    {
+      "gate": "XOR",
+      "mode": "negative",
+      "alpha_self": 0.5,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 3.469446951953614e-18,
+      "lambda2_modulus": 0.45,
+      "pi": [
+        0.25905116,
+        0.02972026,
+        0.30656953,
+        0.01777974,
+        0.02972026,
+        0.30719798,
+        0.01777974,
+        0.03218133
+      ],
+      "E_pi_micro": 0.186288,
+      "E_pi_big_phi": 1.34664,
+      "E_pi_distinctions": 1.9203,
+      "E_pi_relations": 2.4057,
+      "E_pi_macro": 0.350918,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.338751,
+      "n_TRUE_MACRO_valid_systems": 2,
+      "mass_TRUE_MACRO_valid_systems": 0.338751,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.224629,
+        "S": 0.550742,
+        "C": 0.224629,
+        "total_alpha": 5.360576
+      },
+      "elapsed_s": 1.22
+    },
+    {
+      "gate": "XOR",
+      "mode": "negative",
+      "alpha_self": 0.75,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.675,
+      "pi": [
+        0.12793542,
+        0.02633414,
+        0.37352727,
+        0.02116586,
+        0.02633414,
+        0.37379928,
+        0.02116586,
+        0.02973803
+      ],
+      "E_pi_micro": 0.023887,
+      "E_pi_big_phi": 1.228869,
+      "E_pi_distinctions": 1.6191,
+      "E_pi_relations": 3.0835,
+      "E_pi_macro": 0.199182,
+      "n_TRUE_MACRO_strict": 1,
+      "mass_TRUE_MACRO_strict": 0.029738,
+      "n_TRUE_MACRO_valid_systems": 1,
+      "mass_TRUE_MACRO_valid_systems": 0.029738,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.199876,
+        "S": 0.600247,
+        "C": 0.199876,
+        "total_alpha": 5.380485
+      },
+      "elapsed_s": 1.06
+    },
+    {
+      "gate": "XOR",
+      "mode": "negative",
+      "alpha_self": 1.0,
+      "cm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.02375,
+        0.02375,
+        0.42875,
+        0.02375,
+        0.02375,
+        0.42875,
+        0.02375,
+        0.02375
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.117218,
+      "E_pi_distinctions": 0.9525,
+      "E_pi_relations": 0.9525,
+      "E_pi_macro": 0.074001,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_valid_systems": 0,
+      "mass_TRUE_MACRO_valid_systems": 0.0,
+      "dominant_macro_unit": null,
+      "actual_share": {
+        "W": 0.17254,
+        "S": 0.65492,
+        "C": 0.17254,
+        "total_alpha": 5.470989
+      },
+      "elapsed_s": 0.32
+    },
+    {
+      "gate": "W_AND_NOT_C",
+      "mode": "negative",
+      "alpha_self": 0.0,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.1102230246251565e-16,
+      "lambda2_modulus": 2e-06,
+      "pi": [
+        0.74306043,
+        0.04309437,
+        0.07596457,
+        0.00440562,
+        0.04309437,
+        0.07800082,
+        0.00440562,
+        0.00797418
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.233037,
+      "E_pi_distinctions": 2.0,
+      "E_pi_relations": 1.8665,
+      "E_pi_macro": 0.228423,
+      "n_TRUE_MACRO_strict": 6,
+      "mass_TRUE_MACRO_strict": 0.9525,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.9525,
+      "dominant_macro_unit": "((0, 1), (2,))",
+      "actual_share": {
+        "W": 0.282703,
+        "S": 0.486943,
+        "C": 0.230355,
+        "total_alpha": 4.583671
+      },
+      "elapsed_s": 0.8
+    },
+    {
+      "gate": "W_AND_NOT_C",
+      "mode": "negative",
+      "alpha_self": 0.25,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 2.7755575615628914e-17,
+      "lambda2_modulus": 0.225,
+      "pi": [
+        0.46919251,
+        0.03559349,
+        0.20771055,
+        0.01190651,
+        0.03559349,
+        0.20895723,
+        0.01190651,
+        0.01913971
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.11503,
+      "E_pi_distinctions": 2.2552,
+      "E_pi_relations": 2.2348,
+      "E_pi_macro": 0.280665,
+      "n_TRUE_MACRO_strict": 5,
+      "mass_TRUE_MACRO_strict": 0.940593,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.9525,
+      "dominant_macro_unit": "((0, 1),)",
+      "actual_share": {
+        "W": 0.250555,
+        "S": 0.514554,
+        "C": 0.234891,
+        "total_alpha": 4.922022
+      },
+      "elapsed_s": 1.17
+    },
+    {
+      "gate": "W_AND_NOT_C",
+      "mode": "negative",
+      "alpha_self": 0.5,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.45,
+      "pi": [
+        0.27747475,
+        0.03042047,
+        0.30141318,
+        0.01707953,
+        0.03042047,
+        0.30211534,
+        0.01707953,
+        0.02399673
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.006439,
+      "E_pi_distinctions": 2.0304,
+      "E_pi_relations": 3.022,
+      "E_pi_macro": 0.300184,
+      "n_TRUE_MACRO_strict": 3,
+      "mass_TRUE_MACRO_strict": 0.35583,
+      "n_TRUE_MACRO_valid_systems": 4,
+      "mass_TRUE_MACRO_valid_systems": 0.37291,
+      "dominant_macro_unit": "((0, 1),)",
+      "actual_share": {
+        "W": 0.230451,
+        "S": 0.555707,
+        "C": 0.213843,
+        "total_alpha": 5.178541
+      },
+      "elapsed_s": 1.08
+    },
+    {
+      "gate": "W_AND_NOT_C",
+      "mode": "negative",
+      "alpha_self": 0.75,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.675,
+      "pi": [
+        0.13480186,
+        0.02663722,
+        0.37240337,
+        0.02086278,
+        0.02663722,
+        0.37270728,
+        0.02086278,
+        0.02508749
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.240165,
+      "E_pi_distinctions": 2.5852,
+      "E_pi_relations": 5.5749,
+      "E_pi_macro": 0.224277,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.051725,
+      "n_TRUE_MACRO_valid_systems": 2,
+      "mass_TRUE_MACRO_valid_systems": 0.051725,
+      "dominant_macro_unit": "((1, 2),)",
+      "actual_share": {
+        "W": 0.206345,
+        "S": 0.603624,
+        "C": 0.190031,
+        "total_alpha": 5.311172
+      },
+      "elapsed_s": 0.91
+    },
+    {
+      "gate": "W_AND_NOT_C",
+      "mode": "negative",
+      "alpha_self": 1.0,
+      "cm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.02375,
+        0.02375,
+        0.42875,
+        0.02375,
+        0.02375,
+        0.42875,
+        0.02375,
+        0.02375
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.117218,
+      "E_pi_distinctions": 0.9525,
+      "E_pi_relations": 0.9525,
+      "E_pi_macro": 0.074001,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_valid_systems": 0,
+      "mass_TRUE_MACRO_valid_systems": 0.0,
+      "dominant_macro_unit": null,
+      "actual_share": {
+        "W": 0.17254,
+        "S": 0.65492,
+        "C": 0.17254,
+        "total_alpha": 5.470989
+      },
+      "elapsed_s": 0.32
+    },
+    {
+      "gate": "NAND",
+      "mode": "negative",
+      "alpha_self": 0.0,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.20543611,
+        0.02262811,
+        0.22580698,
+        0.02487189,
+        0.02262811,
+        0.22568889,
+        0.02487189,
+        0.24806802
+      ],
+      "E_pi_micro": 0.048635,
+      "E_pi_big_phi": 3.41484,
+      "E_pi_distinctions": 3.3788,
+      "E_pi_relations": 2.3263,
+      "E_pi_macro": 0.097379,
+      "n_TRUE_MACRO_strict": 5,
+      "mass_TRUE_MACRO_strict": 0.320689,
+      "n_TRUE_MACRO_valid_systems": 6,
+      "mass_TRUE_MACRO_valid_systems": 0.568757,
+      "dominant_macro_unit": "((0, 1, 2),)",
+      "actual_share": {
+        "W": 0.274891,
+        "S": 0.450217,
+        "C": 0.274891,
+        "total_alpha": 6.137898
+      },
+      "elapsed_s": 0.87
+    },
+    {
+      "gate": "NAND",
+      "mode": "negative",
+      "alpha_self": 0.25,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 1.1102230246251565e-16,
+      "lambda2_modulus": 0.779423,
+      "pi": [
+        0.17928041,
+        0.02291891,
+        0.25747266,
+        0.02458109,
+        0.02291891,
+        0.25738518,
+        0.02458109,
+        0.21086175
+      ],
+      "E_pi_micro": 0.151074,
+      "E_pi_big_phi": 2.242089,
+      "E_pi_distinctions": 3.3274,
+      "E_pi_relations": 2.3097,
+      "E_pi_macro": 0.233972,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.095,
+      "n_TRUE_MACRO_valid_systems": 5,
+      "mass_TRUE_MACRO_valid_systems": 0.305862,
+      "dominant_macro_unit": "((0,), (1, 2))",
+      "actual_share": {
+        "W": 0.255171,
+        "S": 0.489658,
+        "C": 0.255171,
+        "total_alpha": 5.9943
+      },
+      "elapsed_s": 1.24
+    },
+    {
+      "gate": "NAND",
+      "mode": "negative",
+      "alpha_self": 0.5,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.636396,
+      "pi": [
+        0.14394429,
+        0.02320266,
+        0.29818509,
+        0.02429734,
+        0.02320266,
+        0.29812748,
+        0.02429734,
+        0.16474314
+      ],
+      "E_pi_micro": 0.073146,
+      "E_pi_big_phi": 1.278924,
+      "E_pi_distinctions": 2.7147,
+      "E_pi_relations": 3.2832,
+      "E_pi_macro": 0.262516,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.046405,
+      "n_TRUE_MACRO_valid_systems": 3,
+      "mass_TRUE_MACRO_valid_systems": 0.211148,
+      "dominant_macro_unit": "((1, 2),)",
+      "actual_share": {
+        "W": 0.23262,
+        "S": 0.53476,
+        "C": 0.23262,
+        "total_alpha": 5.663835
+      },
+      "elapsed_s": 1.06
+    },
+    {
+      "gate": "NAND",
+      "mode": "negative",
+      "alpha_self": 0.75,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.45,
+      "pi": [
+        0.09485876,
+        0.02347961,
+        0.35251807,
+        0.02402039,
+        0.02347961,
+        0.35248961,
+        0.02402039,
+        0.10513356
+      ],
+      "E_pi_micro": 0.030222,
+      "E_pi_big_phi": 0.729448,
+      "E_pi_distinctions": 2.0101,
+      "E_pi_relations": 2.3729,
+      "E_pi_macro": 0.225573,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.046959,
+      "n_TRUE_MACRO_valid_systems": 3,
+      "mass_TRUE_MACRO_valid_systems": 0.152093,
+      "dominant_macro_unit": "((1, 2),)",
+      "actual_share": {
+        "W": 0.203559,
+        "S": 0.592883,
+        "C": 0.203559,
+        "total_alpha": 5.352661
+      },
+      "elapsed_s": 1.02
+    },
+    {
+      "gate": "NAND",
+      "mode": "negative",
+      "alpha_self": 1.0,
+      "cm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "stationary_residual": 5.551115123125783e-17,
+      "lambda2_modulus": 0.9,
+      "pi": [
+        0.02375,
+        0.02375,
+        0.42875,
+        0.02375,
+        0.02375,
+        0.42875,
+        0.02375,
+        0.02375
+      ],
+      "E_pi_micro": 0.0,
+      "E_pi_big_phi": 1.117218,
+      "E_pi_distinctions": 0.9525,
+      "E_pi_relations": 0.9525,
+      "E_pi_macro": 0.074001,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_valid_systems": 0,
+      "mass_TRUE_MACRO_valid_systems": 0.0,
+      "dominant_macro_unit": null,
+      "actual_share": {
+        "W": 0.17254,
+        "S": 0.65492,
+        "C": 0.17254,
+        "total_alpha": 5.470989
+      },
+      "elapsed_s": 0.33
+    }
+  ],
+  "audit": {
+    "n_cells": 72,
+    "n_errors": 0,
+    "max_stationary_residual": 7.771561172376096e-16
+  },
+  "errors": [],
+  "total_elapsed_s": 77.02
+}

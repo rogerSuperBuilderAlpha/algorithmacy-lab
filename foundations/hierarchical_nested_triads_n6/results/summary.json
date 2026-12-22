@@ -1,0 +1,573 @@
+{
+  "wave": "99A",
+  "formalism": "IIT_4_0_2026",
+  "pyphi_version": "2.0.0rc5.dev206+g929093f0",
+  "eps_list": [
+    0.05,
+    0.1
+  ],
+  "total_elapsed_s": 147.8,
+  "rows": [
+    {
+      "architecture": "two_isolated_triads_xor",
+      "labels": [
+        "W1",
+        "S1",
+        "C1",
+        "W2",
+        "S2",
+        "C2"
+      ],
+      "eps": 0.05,
+      "group_order": 8,
+      "n_orbits": 21,
+      "E_pi_micro": 0.0,
+      "E_pi_macro": 0.385131,
+      "E_pi_sum_complexes": 0.703435,
+      "macro_over_micro": "inf",
+      "max_phi_macro": 0.388638,
+      "E_pi_big_phi": 4.645488,
+      "E_pi_distinctions": 3.81,
+      "E_pi_relations": 3.5611,
+      "n_TRUE_MACRO": 48,
+      "n_MICRO": 0,
+      "n_ZERO": 16,
+      "mass_TRUE_MACRO": 0.990975,
+      "n_unified_n6": 0,
+      "mass_unified_n6": 0.0,
+      "n_modular_subcomplex": 48,
+      "mass_modular_subcomplex": 0.990975,
+      "complex_count_hist": {
+        "0": 16,
+        "1": 32,
+        "2": 16
+      },
+      "complex_size_hist": {
+        "(3, 3)": 16,
+        "(3,)": 32,
+        "()": 16
+      },
+      "dominant_partitions": [
+        [
+          "((0, 1, 2),)",
+          0.949957
+        ],
+        [
+          "((3, 4, 5),)",
+          0.041018
+        ]
+      ],
+      "elapsed_s": 7.22
+    },
+    {
+      "architecture": "two_isolated_triads_xor",
+      "labels": [
+        "W1",
+        "S1",
+        "C1",
+        "W2",
+        "S2",
+        "C2"
+      ],
+      "eps": 0.1,
+      "group_order": 8,
+      "n_orbits": 21,
+      "E_pi_micro": 0.0,
+      "E_pi_macro": 0.364732,
+      "E_pi_sum_complexes": 0.61819,
+      "macro_over_micro": "inf",
+      "max_phi_macro": 0.376945,
+      "E_pi_big_phi": 3.592318,
+      "E_pi_distinctions": 3.64,
+      "E_pi_relations": 3.2296,
+      "n_TRUE_MACRO": 0,
+      "n_MICRO": 48,
+      "n_ZERO": 16,
+      "mass_TRUE_MACRO": 0.0,
+      "n_unified_n6": 0,
+      "mass_unified_n6": 0.0,
+      "n_modular_subcomplex": 48,
+      "mass_modular_subcomplex": 0.9676,
+      "complex_count_hist": {
+        "0": 16,
+        "1": 32,
+        "2": 16
+      },
+      "complex_size_hist": {
+        "(3, 3)": 16,
+        "(3,)": 32,
+        "()": 16
+      },
+      "dominant_partitions": [
+        [
+          "((0,), (1,), (2,))",
+          0.852901
+        ],
+        [
+          "((3,), (4,), (5,))",
+          0.114699
+        ]
+      ],
+      "elapsed_s": 7.28
+    },
+    {
+      "architecture": "bridged_triads_human_link",
+      "labels": [
+        "W1",
+        "S1",
+        "C1",
+        "W2",
+        "S2",
+        "C2"
+      ],
+      "eps": 0.05,
+      "group_order": 2,
+      "n_orbits": 36,
+      "E_pi_micro": 0.0057,
+      "E_pi_macro": 0.176275,
+      "E_pi_sum_complexes": 0.362185,
+      "macro_over_micro": 30.9237,
+      "max_phi_macro": 0.400087,
+      "E_pi_big_phi": 173.735529,
+      "E_pi_distinctions": 10.9798,
+      "E_pi_relations": 2882.0327,
+      "n_TRUE_MACRO": 22,
+      "n_MICRO": 40,
+      "n_ZERO": 2,
+      "mass_TRUE_MACRO": 0.119076,
+      "n_unified_n6": 4,
+      "mass_unified_n6": 0.04391,
+      "n_modular_subcomplex": 58,
+      "mass_modular_subcomplex": 0.952046,
+      "complex_count_hist": {
+        "0": 2,
+        "1": 16,
+        "2": 22,
+        "3": 16,
+        "4": 8
+      },
+      "complex_size_hist": {
+        "(2, 2)": 8,
+        "(2, 2, 1)": 16,
+        "(3,)": 4,
+        "(6,)": 4,
+        "(3, 1)": 8,
+        "(3, 3)": 4,
+        "(1,)": 4,
+        "(2,)": 4,
+        "()": 2,
+        "(2, 2, 1, 1)": 8,
+        "(1, 1)": 2
+      },
+      "dominant_partitions": [
+        [
+          "((0,), (1,))",
+          0.854957
+        ],
+        [
+          "((3, 4, 5),)",
+          0.032671
+        ],
+        [
+          "((0, 1, 2),)",
+          0.030162
+        ],
+        [
+          "((0, 1, 2), (3,), (4,), (5,))",
+          0.029397
+        ]
+      ],
+      "elapsed_s": 21.73
+    },
+    {
+      "architecture": "bridged_triads_human_link",
+      "labels": [
+        "W1",
+        "S1",
+        "C1",
+        "W2",
+        "S2",
+        "C2"
+      ],
+      "eps": 0.1,
+      "group_order": 2,
+      "n_orbits": 36,
+      "E_pi_micro": 0.007418,
+      "E_pi_macro": 0.295599,
+      "E_pi_sum_complexes": 0.62998,
+      "macro_over_micro": 39.8477,
+      "max_phi_macro": 0.368483,
+      "E_pi_big_phi": 106.276321,
+      "E_pi_distinctions": 10.0262,
+      "E_pi_relations": 2090.2799,
+      "n_TRUE_MACRO": 27,
+      "n_MICRO": 35,
+      "n_ZERO": 2,
+      "mass_TRUE_MACRO": 0.384544,
+      "n_unified_n6": 0,
+      "mass_unified_n6": 0.0,
+      "n_modular_subcomplex": 62,
+      "mass_modular_subcomplex": 0.991732,
+      "complex_count_hist": {
+        "0": 2,
+        "1": 12,
+        "2": 26,
+        "3": 18,
+        "4": 6
+      },
+      "complex_size_hist": {
+        "(2, 2)": 8,
+        "(2, 2, 1)": 16,
+        "(3,)": 4,
+        "(3, 3)": 8,
+        "(3, 1)": 8,
+        "(1,)": 4,
+        "(2,)": 4,
+        "()": 2,
+        "(2, 2, 2)": 2,
+        "(2, 2, 1, 1)": 6,
+        "(1, 1)": 2
+      },
+      "dominant_partitions": [
+        [
+          "((0,), (1,))",
+          0.579529
+        ],
+        [
+          "((0, 1),)",
+          0.166084
+        ],
+        [
+          "((0, 1, 2),)",
+          0.118036
+        ],
+        [
+          "((3, 4, 5),)",
+          0.075677
+        ]
+      ],
+      "elapsed_s": 23.59
+    },
+    {
+      "architecture": "bridged_triads_algo_link_xor",
+      "labels": [
+        "W1",
+        "S1",
+        "C1",
+        "W2",
+        "S2",
+        "C2"
+      ],
+      "eps": 0.05,
+      "group_order": 8,
+      "n_orbits": 21,
+      "E_pi_micro": 0.170174,
+      "E_pi_macro": 0.324903,
+      "E_pi_sum_complexes": 0.524817,
+      "macro_over_micro": 1.9092,
+      "max_phi_macro": 0.410298,
+      "E_pi_big_phi": 2.08551,
+      "E_pi_distinctions": 3.81,
+      "E_pi_relations": 5.2019,
+      "n_TRUE_MACRO": 16,
+      "n_MICRO": 0,
+      "n_ZERO": 48,
+      "mass_TRUE_MACRO": 0.819025,
+      "n_unified_n6": 2,
+      "mass_unified_n6": 0.304629,
+      "n_modular_subcomplex": 14,
+      "mass_modular_subcomplex": 0.514396,
+      "complex_count_hist": {
+        "0": 48,
+        "1": 2,
+        "2": 14
+      },
+      "complex_size_hist": {
+        "(6,)": 2,
+        "()": 48,
+        "(3, 3)": 14
+      },
+      "dominant_partitions": [
+        [
+          "((0, 1, 2),)",
+          0.514396
+        ],
+        [
+          "((0,), (1, 4), (2,), (3,), (5,))",
+          0.304629
+        ]
+      ],
+      "elapsed_s": 13.06
+    },
+    {
+      "architecture": "bridged_triads_algo_link_xor",
+      "labels": [
+        "W1",
+        "S1",
+        "C1",
+        "W2",
+        "S2",
+        "C2"
+      ],
+      "eps": 0.1,
+      "group_order": 8,
+      "n_orbits": 21,
+      "E_pi_micro": 0.112665,
+      "E_pi_macro": 0.246112,
+      "E_pi_sum_complexes": 0.492173,
+      "macro_over_micro": 2.1845,
+      "max_phi_macro": 0.366345,
+      "E_pi_big_phi": 1.623975,
+      "E_pi_distinctions": 3.64,
+      "E_pi_relations": 4.5789,
+      "n_TRUE_MACRO": 4,
+      "n_MICRO": 12,
+      "n_ZERO": 48,
+      "mass_TRUE_MACRO": 0.126157,
+      "n_unified_n6": 0,
+      "mass_unified_n6": 0.0,
+      "n_modular_subcomplex": 16,
+      "mass_modular_subcomplex": 0.6724,
+      "complex_count_hist": {
+        "0": 48,
+        "2": 16
+      },
+      "complex_size_hist": {
+        "(3, 3)": 16,
+        "()": 48
+      },
+      "dominant_partitions": [
+        [
+          "((0,), (1,), (2,))",
+          0.546243
+        ],
+        [
+          "((3, 4, 5),)",
+          0.063078
+        ],
+        [
+          "((0, 1, 2),)",
+          0.063078
+        ]
+      ],
+      "elapsed_s": 12.69
+    },
+    {
+      "architecture": "bridged_triads_algo_link_maj",
+      "labels": [
+        "W1",
+        "S1",
+        "C1",
+        "W2",
+        "S2",
+        "C2"
+      ],
+      "eps": 0.05,
+      "group_order": 8,
+      "n_orbits": 21,
+      "E_pi_micro": 0.0,
+      "E_pi_macro": 0.060045,
+      "E_pi_sum_complexes": 0.070038,
+      "macro_over_micro": "inf",
+      "max_phi_macro": 0.414728,
+      "E_pi_big_phi": 49.085606,
+      "E_pi_distinctions": 8.6932,
+      "E_pi_relations": 308.7553,
+      "n_TRUE_MACRO": 30,
+      "n_MICRO": 26,
+      "n_ZERO": 8,
+      "mass_TRUE_MACRO": 0.150002,
+      "n_unified_n6": 0,
+      "mass_unified_n6": 0.0,
+      "n_modular_subcomplex": 56,
+      "mass_modular_subcomplex": 0.305802,
+      "complex_count_hist": {
+        "0": 8,
+        "1": 40,
+        "2": 16
+      },
+      "complex_size_hist": {
+        "()": 8,
+        "(1,)": 24,
+        "(3, 1)": 12,
+        "(3, 3)": 2,
+        "(2,)": 6,
+        "(4,)": 6,
+        "(3,)": 4,
+        "(1, 1)": 2
+      },
+      "dominant_partitions": [
+        [
+          "((4,),)",
+          0.147772
+        ],
+        [
+          "((3, 4, 5),)",
+          0.08263
+        ],
+        [
+          "((1, 4),)",
+          0.040625
+        ],
+        [
+          "((1,), (3, 4, 5))",
+          0.010722
+        ]
+      ],
+      "elapsed_s": 18.52
+    },
+    {
+      "architecture": "bridged_triads_algo_link_maj",
+      "labels": [
+        "W1",
+        "S1",
+        "C1",
+        "W2",
+        "S2",
+        "C2"
+      ],
+      "eps": 0.1,
+      "group_order": 8,
+      "n_orbits": 21,
+      "E_pi_micro": 0.0,
+      "E_pi_macro": 0.142877,
+      "E_pi_sum_complexes": 0.182774,
+      "macro_over_micro": "inf",
+      "max_phi_macro": 0.407451,
+      "E_pi_big_phi": 26.446943,
+      "E_pi_distinctions": 6.6575,
+      "E_pi_relations": 186.4538,
+      "n_TRUE_MACRO": 23,
+      "n_MICRO": 33,
+      "n_ZERO": 8,
+      "mass_TRUE_MACRO": 0.204065,
+      "n_unified_n6": 0,
+      "mass_unified_n6": 0.0,
+      "n_modular_subcomplex": 56,
+      "mass_modular_subcomplex": 0.544004,
+      "complex_count_hist": {
+        "0": 8,
+        "1": 38,
+        "2": 18
+      },
+      "complex_size_hist": {
+        "()": 8,
+        "(1,)": 24,
+        "(3, 1)": 12,
+        "(3, 3)": 4,
+        "(2,)": 6,
+        "(3,)": 8,
+        "(1, 1)": 2
+      },
+      "dominant_partitions": [
+        [
+          "((4,),)",
+          0.221824
+        ],
+        [
+          "((3, 4, 5),)",
+          0.153984
+        ],
+        [
+          "((1,), (4,))",
+          0.055892
+        ],
+        [
+          "((0,), (1,), (2,))",
+          0.027998
+        ]
+      ],
+      "elapsed_s": 24.43
+    },
+    {
+      "architecture": "nested_meta_triad_xor",
+      "labels": [
+        "W1",
+        "W2",
+        "W3",
+        "S1",
+        "S2",
+        "E"
+      ],
+      "eps": 0.05,
+      "group_order": 2,
+      "n_orbits": 40,
+      "E_pi_micro": 0.340347,
+      "E_pi_macro": 0.340347,
+      "E_pi_sum_complexes": 0.340347,
+      "macro_over_micro": 1.0,
+      "max_phi_macro": 0.393693,
+      "E_pi_big_phi": 3.45774,
+      "E_pi_distinctions": 3.9661,
+      "E_pi_relations": 11.5342,
+      "n_TRUE_MACRO": 0,
+      "n_MICRO": 32,
+      "n_ZERO": 32,
+      "mass_TRUE_MACRO": 0.0,
+      "n_unified_n6": 32,
+      "mass_unified_n6": 0.8645,
+      "n_modular_subcomplex": 0,
+      "mass_modular_subcomplex": 0.0,
+      "complex_count_hist": {
+        "0": 32,
+        "1": 32
+      },
+      "complex_size_hist": {
+        "(6,)": 32,
+        "()": 32
+      },
+      "dominant_partitions": [
+        [
+          "((0,), (1,), (2,), (3,), (4,), (5,))",
+          0.8645
+        ]
+      ],
+      "elapsed_s": 9.44
+    },
+    {
+      "architecture": "nested_meta_triad_xor",
+      "labels": [
+        "W1",
+        "W2",
+        "W3",
+        "S1",
+        "S2",
+        "E"
+      ],
+      "eps": 0.1,
+      "group_order": 2,
+      "n_orbits": 40,
+      "E_pi_micro": 0.22533,
+      "E_pi_macro": 0.22533,
+      "E_pi_sum_complexes": 0.22533,
+      "macro_over_micro": 1.0,
+      "max_phi_macro": 0.298056,
+      "E_pi_big_phi": 2.896737,
+      "E_pi_distinctions": 3.939,
+      "E_pi_relations": 11.1612,
+      "n_TRUE_MACRO": 0,
+      "n_MICRO": 32,
+      "n_ZERO": 32,
+      "mass_TRUE_MACRO": 0.0,
+      "n_unified_n6": 32,
+      "mass_unified_n6": 0.756,
+      "n_modular_subcomplex": 0,
+      "mass_modular_subcomplex": 0.0,
+      "complex_count_hist": {
+        "0": 32,
+        "1": 32
+      },
+      "complex_size_hist": {
+        "(6,)": 32,
+        "()": 32
+      },
+      "dominant_partitions": [
+        [
+          "((0,), (1,), (2,), (3,), (4,), (5,))",
+          0.756
+        ]
+      ],
+      "elapsed_s": 9.83
+    }
+  ]
+}

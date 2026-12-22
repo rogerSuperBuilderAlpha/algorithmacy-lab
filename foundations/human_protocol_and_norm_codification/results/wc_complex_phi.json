@@ -1,0 +1,7388 @@
+{
+ "description": "Wave 151 supplement: phi of the human-only complex {W, C} per state, E_pi[phi_{WC}].\n\nReads results/wave151/summary.json (stationary pi per system), rebuilds each substrate\nwith the same TPM and minimal cm as wave151_human_protocol_and_norm_codification.py,\nand records the phi reported by sub.complexes(state) for the complex on nodes (0, 2).\nWrites results/wave151/wc_complex_phi.json.\n",
+ "pyphi": "2.0.0rc5.dev206+g929093f0",
+ "formalism": "IIT_4_0_2026",
+ "rows": [
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "LITERACY",
+   "r": 0.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.22625,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.22625,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.22625,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.22625,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "LITERACY",
+   "r": 0.1,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.309725,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.039028,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.152864,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.035383,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.039028,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.145519,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.035383,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.24307,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "LITERACY",
+   "r": 0.25,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.418299,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.051457,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.112307,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.0377,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.051457,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.086573,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.0377,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.204509,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "LITERACY",
+   "r": 0.5,
+   "E_pi_phi_WC": 0.015725,
+   "mass_WC_complex": 0.036465,
+   "min_phi_WC_when_complex": 0.431248,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.582151,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.059062,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.096134,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.025697,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.059062,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.036465,
+     "phi_WC": 0.431248
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.025697,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.115734,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "LITERACY",
+   "r": 0.75,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.710538,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.054623,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.091196,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.012278,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.054623,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.011988,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.012278,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.052478,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "LITERACY",
+   "r": 1.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.797362,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.042026,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.082638,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.005474,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.042026,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.003337,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.005474,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.021663,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "AND",
+   "r": 0.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.474875,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.034438,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.180125,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.013063,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.034438,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.18125,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.013063,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.06875,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "AND",
+   "r": 0.1,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.625371,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.048474,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.101146,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.015789,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.048474,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.097219,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.015789,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.047738,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "AND",
+   "r": 0.25,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.710359,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.054571,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.061812,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.013983,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.054571,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.048851,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.013983,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.041869,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "AND",
+   "r": 0.5,
+   "E_pi_phi_WC": 0.008237,
+   "mass_WC_complex": 0.0191,
+   "min_phi_WC_when_complex": 0.431248,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.769265,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.055064,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.045102,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.009138,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.055064,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.0191,
+     "phi_WC": 0.431248
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.009138,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.038131,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "AND",
+   "r": 0.75,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.807171,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.051418,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.043089,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.005412,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.051418,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.007521,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.005412,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.028558,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "AND",
+   "r": 1.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.835944,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.044056,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.044056,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.003444,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.044056,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.003444,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.003444,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.021556,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "OR",
+   "r": 0.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.06875,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.013062,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.18125,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.034438,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.013062,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.180125,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.034438,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.474875,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "OR",
+   "r": 0.1,
+   "E_pi_phi_WC": 0.023315,
+   "mass_WC_complex": 0.570069,
+   "min_phi_WC_when_complex": 0.040899,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.057337,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.018701,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.116767,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.053235,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.018701,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.111955,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.053235,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.570069,
+     "phi_WC": 0.040899
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "OR",
+   "r": 0.25,
+   "E_pi_phi_WC": 0.075081,
+   "mass_WC_complex": 0.544158,
+   "min_phi_WC_when_complex": 0.137977,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.085751,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.026403,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.100051,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.069284,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.026403,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.078664,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.069284,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.544158,
+     "phi_WC": 0.137977
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "OR",
+   "r": 0.5,
+   "E_pi_phi_WC": 0.021614,
+   "mass_WC_complex": 0.05012,
+   "min_phi_WC_when_complex": 0.431248,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.281974,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.049401,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.141244,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.061933,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.049401,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.05012,
+     "phi_WC": 0.431248
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.061933,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.303994,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "OR",
+   "r": 0.75,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.578276,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.056083,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.152291,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.024615,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.056083,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.017068,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.024615,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.090968,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "OR",
+   "r": 1.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.75878,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.039995,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.12122,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.007505,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.039995,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.00323,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.007505,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.02177,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "XOR",
+   "r": 0.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.674785,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.041064,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.105765,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.006436,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.041064,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.107587,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.006436,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.016863,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "XOR",
+   "r": 0.1,
+   "E_pi_phi_WC": 0.000842,
+   "mass_WC_complex": 0.020718,
+   "min_phi_WC_when_complex": 0.040645,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.605648,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.056169,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.128311,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.010379,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.056169,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.112226,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.010379,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.020718,
+     "phi_WC": 0.040645
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "XOR",
+   "r": 0.25,
+   "E_pi_phi_WC": 0.003155,
+   "mass_WC_complex": 0.023632,
+   "min_phi_WC_when_complex": 0.133491,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.517425,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.076454,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.16048,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.017525,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.076454,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.110504,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.017525,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.023632,
+     "phi_WC": 0.133491
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "XOR",
+   "r": 0.5,
+   "E_pi_phi_WC": 0.03594,
+   "mass_WC_complex": 0.093638,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.499185,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.086957,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.186132,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.023565,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.086957,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.07796,
+     "phi_WC": 0.431248
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.023565,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.015678,
+     "phi_WC": 0.148001
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "XOR",
+   "r": 0.75,
+   "E_pi_phi_WC": 0.000636,
+   "mass_WC_complex": 0.004297,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.634896,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.066731,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.16276,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.015296,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.066731,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.033991,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.015296,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.004297,
+     "phi_WC": 0.148001
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "XOR",
+   "r": 1.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.758836,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.041064,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.121164,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.006436,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.041064,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.023536,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.006436,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.001464,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "MAJ",
+   "r": 0.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.3275,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.125,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.125,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.3275,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "MAJ",
+   "r": 0.1,
+   "E_pi_phi_WC": 0.014213,
+   "mass_WC_complex": 0.348178,
+   "min_phi_WC_when_complex": 0.04082,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.387322,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.029899,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.070719,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.032524,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.029899,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.068935,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.032524,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.348178,
+     "phi_WC": 0.04082
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "MAJ",
+   "r": 0.25,
+   "E_pi_phi_WC": 0.03978,
+   "mass_WC_complex": 0.288993,
+   "min_phi_WC_when_complex": 0.137649,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.470969,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.036171,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.051806,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.036798,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.036171,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.042294,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.036798,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.288993,
+     "phi_WC": 0.137649
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "MAJ",
+   "r": 0.5,
+   "E_pi_phi_WC": 0.008743,
+   "mass_WC_complex": 0.020274,
+   "min_phi_WC_when_complex": 0.431248,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.665488,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.047709,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.051516,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.024081,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.047709,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.020274,
+     "phi_WC": 0.431248
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.024081,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.119141,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "MAJ",
+   "r": 0.75,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.783294,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.049917,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.051253,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.009413,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.049917,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.007815,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.009413,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.038978,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "CONSENSUS_VETO_PROTOCOL",
+   "gate": "MAJ",
+   "r": 1.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.829826,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.043734,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.050174,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.003766,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.043734,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.003427,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.003766,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.021573,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "LITERACY",
+   "r": 0.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.22625,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.22625,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.22625,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.22625,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "LITERACY",
+   "r": 0.1,
+   "E_pi_phi_WC": 0.00417,
+   "mass_WC_complex": 0.056462,
+   "min_phi_WC_when_complex": 0.073857,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.205152,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.028231,
+     "phi_WC": 0.073857
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.205152,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.061465,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.061465,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.205152,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.028231,
+     "phi_WC": 0.073857
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.205152,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "LITERACY",
+   "r": 0.25,
+   "E_pi_phi_WC": 0.037545,
+   "mass_WC_complex": 0.303552,
+   "min_phi_WC_when_complex": 0.114798,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.174112,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.04063,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.174112,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.111146,
+     "phi_WC": 0.114798
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.111146,
+     "phi_WC": 0.114798
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.174112,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.04063,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.174112,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "LITERACY",
+   "r": 0.5,
+   "E_pi_phi_WC": 0.162598,
+   "mass_WC_complex": 0.4531,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.136725,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.057901,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.136725,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.168649,
+     "phi_WC": 0.431248
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.168649,
+     "phi_WC": 0.431248
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.136725,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.057901,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.136725,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "LITERACY",
+   "r": 0.75,
+   "E_pi_phi_WC": 0.435301,
+   "mass_WC_complex": 0.999998,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.121637,
+     "phi_WC": 0.436129
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.054468,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.121637,
+     "phi_WC": 0.436129
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.202257,
+     "phi_WC": 0.511678
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.202257,
+     "phi_WC": 0.511678
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.121637,
+     "phi_WC": 0.436129
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.054468,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.121637,
+     "phi_WC": 0.436129
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "LITERACY",
+   "r": 1.0,
+   "E_pi_phi_WC": 0.148001,
+   "mass_WC_complex": 1.0,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.125,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.125,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.22625,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.22625,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.125,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.125,
+     "phi_WC": 0.148001
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "AND",
+   "r": 0.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.474875,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.034438,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.180125,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.013063,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.034438,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.18125,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.013063,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.06875,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "AND",
+   "r": 0.1,
+   "E_pi_phi_WC": 0.006002,
+   "mass_WC_complex": 0.644588,
+   "min_phi_WC_when_complex": 0.009311,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.509589,
+     "phi_WC": 0.009311
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.044111,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.134999,
+     "phi_WC": 0.009311
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.0245,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.098431,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.139452,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.012351,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.036568,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "AND",
+   "r": 0.25,
+   "E_pi_phi_WC": 0.04756,
+   "mass_WC_complex": 0.740392,
+   "min_phi_WC_when_complex": 0.047505,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.455142,
+     "phi_WC": 0.047505
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.066759,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.101159,
+     "phi_WC": 0.047505
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.0382,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.184091,
+     "phi_WC": 0.114798
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.117876,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.014502,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.022272,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "AND",
+   "r": 0.5,
+   "E_pi_phi_WC": 0.237668,
+   "mass_WC_complex": 0.745099,
+   "min_phi_WC_when_complex": 0.185225,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.309176,
+     "phi_WC": 0.185225
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.098323,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.079324,
+     "phi_WC": 0.354292
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.076455,
+     "phi_WC": 0.431248
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.260843,
+     "phi_WC": 0.431248
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.139099,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.01748,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.019301,
+     "phi_WC": 0.354292
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "AND",
+   "r": 0.75,
+   "E_pi_phi_WC": 0.44328,
+   "mass_WC_complex": 0.999999,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.22731,
+     "phi_WC": 0.436129
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.092202,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.05745,
+     "phi_WC": 0.537948
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.13652,
+     "phi_WC": 0.511678
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.267994,
+     "phi_WC": 0.511678
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.180883,
+     "phi_WC": 0.436129
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.016734,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.020906,
+     "phi_WC": 0.537948
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "AND",
+   "r": 1.0,
+   "E_pi_phi_WC": 0.148001,
+   "mass_WC_complex": 0.999999,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.226813,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.034437,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.023187,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.215563,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.236937,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.226812,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.013062,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.023188,
+     "phi_WC": 0.148001
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "OR",
+   "r": 0.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.06875,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.013062,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.18125,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.034438,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.013062,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.180125,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.034438,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.474875,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "OR",
+   "r": 0.1,
+   "E_pi_phi_WC": 0.006002,
+   "mass_WC_complex": 0.644588,
+   "min_phi_WC_when_complex": 0.009311,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.036568,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.012351,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.139452,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.098431,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.0245,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.134999,
+     "phi_WC": 0.009311
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.044111,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.509589,
+     "phi_WC": 0.009311
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "OR",
+   "r": 0.25,
+   "E_pi_phi_WC": 0.04756,
+   "mass_WC_complex": 0.740392,
+   "min_phi_WC_when_complex": 0.047505,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.022272,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.014502,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.117876,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.184091,
+     "phi_WC": 0.114798
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.0382,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.101159,
+     "phi_WC": 0.047505
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.066759,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.455142,
+     "phi_WC": 0.047505
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "OR",
+   "r": 0.5,
+   "E_pi_phi_WC": 0.237668,
+   "mass_WC_complex": 0.745099,
+   "min_phi_WC_when_complex": 0.185225,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.019301,
+     "phi_WC": 0.354292
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.01748,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.139099,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.260843,
+     "phi_WC": 0.431248
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.076455,
+     "phi_WC": 0.431248
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.079324,
+     "phi_WC": 0.354292
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.098323,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.309176,
+     "phi_WC": 0.185225
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "OR",
+   "r": 0.75,
+   "E_pi_phi_WC": 0.44328,
+   "mass_WC_complex": 0.999999,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.020906,
+     "phi_WC": 0.537948
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.016734,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.180883,
+     "phi_WC": 0.436129
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.267994,
+     "phi_WC": 0.511678
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.13652,
+     "phi_WC": 0.511678
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.05745,
+     "phi_WC": 0.537948
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.092202,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.22731,
+     "phi_WC": 0.436129
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "OR",
+   "r": 1.0,
+   "E_pi_phi_WC": 0.148001,
+   "mass_WC_complex": 1.0,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.023187,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.013062,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.226813,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.236938,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.215563,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.023188,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.034437,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.226812,
+     "phi_WC": 0.148001
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "XOR",
+   "r": 0.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.674785,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.041064,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.105765,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.006436,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.041064,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.107587,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.006436,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.016863,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "XOR",
+   "r": 0.1,
+   "E_pi_phi_WC": 0.001486,
+   "mass_WC_complex": 0.02012,
+   "min_phi_WC_when_complex": 0.073857,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.512167,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.049638,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.132518,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.01802,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.08954,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.139067,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.02012,
+     "phi_WC": 0.073857
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.038929,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "XOR",
+   "r": 0.25,
+   "E_pi_phi_WC": 0.011309,
+   "mass_WC_complex": 0.08572,
+   "min_phi_WC_when_complex": 0.114798,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.326752,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.07635,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.14939,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.041496,
+     "phi_WC": 0.114798
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.128195,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.157465,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.044224,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.076128,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "XOR",
+   "r": 0.5,
+   "E_pi_phi_WC": 0.207639,
+   "mass_WC_complex": 0.58024,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.146481,
+     "phi_WC": 0.352105
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.12951,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.170882,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.068039,
+     "phi_WC": 0.431248
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.152691,
+     "phi_WC": 0.431248
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.14377,
+     "phi_WC": 0.352105
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.069259,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.119368,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "XOR",
+   "r": 0.75,
+   "E_pi_phi_WC": 0.402055,
+   "mass_WC_complex": 1.0,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.063188,
+     "phi_WC": 0.537948
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.174013,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.197733,
+     "phi_WC": 0.436129
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.065838,
+     "phi_WC": 0.511678
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.177062,
+     "phi_WC": 0.511678
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.101117,
+     "phi_WC": 0.537948
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.065999,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.15505,
+     "phi_WC": 0.436129
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "XOR",
+   "r": 1.0,
+   "E_pi_phi_WC": 0.148001,
+   "mass_WC_complex": 1.0,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.033875,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.216125,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.216125,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.033875,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.216125,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.033875,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.033875,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.216125,
+     "phi_WC": 0.148001
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "MAJ",
+   "r": 0.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.3275,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.125,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.125,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.3275,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "MAJ",
+   "r": 0.1,
+   "E_pi_phi_WC": 0.005975,
+   "mass_WC_complex": 0.641656,
+   "min_phi_WC_when_complex": 0.009311,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.320828,
+     "phi_WC": 0.009311
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.028231,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.089476,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.061465,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.061465,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.089476,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.028231,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.320828,
+     "phi_WC": 0.009311
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "MAJ",
+   "r": 0.25,
+   "E_pi_phi_WC": 0.051492,
+   "mass_WC_complex": 0.76905,
+   "min_phi_WC_when_complex": 0.047505,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.273379,
+     "phi_WC": 0.047505
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.04063,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.074845,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.111146,
+     "phi_WC": 0.114798
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.111146,
+     "phi_WC": 0.114798
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.074845,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.04063,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.273379,
+     "phi_WC": 0.047505
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "MAJ",
+   "r": 0.5,
+   "E_pi_phi_WC": 0.282885,
+   "mass_WC_complex": 0.805374,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.176137,
+     "phi_WC": 0.341459
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.057901,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.097313,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.168649,
+     "phi_WC": 0.431248
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.168649,
+     "phi_WC": 0.431248
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.097313,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.057901,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.176137,
+     "phi_WC": 0.341459
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "MAJ",
+   "r": 0.75,
+   "E_pi_phi_WC": 0.454859,
+   "mass_WC_complex": 1.0,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.097941,
+     "phi_WC": 0.537948
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.054468,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.145334,
+     "phi_WC": 0.436129
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.202257,
+     "phi_WC": 0.51072
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.202257,
+     "phi_WC": 0.51072
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.145334,
+     "phi_WC": 0.436129
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.054468,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.097941,
+     "phi_WC": 0.537948
+    }
+   ]
+  },
+  {
+   "regime": "TURN_TAKING_ALTERNATION",
+   "gate": "MAJ",
+   "r": 1.0,
+   "E_pi_phi_WC": 0.148001,
+   "mass_WC_complex": 1.0,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.042988,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.207013,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.22625,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.22625,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.207012,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.042987,
+     "phi_WC": 0.148001
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "LITERACY",
+   "r": 0.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.22625,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.22625,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.22625,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.22625,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "LITERACY",
+   "r": 0.1,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.279585,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.034752,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.150912,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.034752,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.034752,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.150912,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.034752,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.279585,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "LITERACY",
+   "r": 0.25,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.319489,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.039245,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.102022,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.039245,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.039245,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.102022,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.039245,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.319489,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "LITERACY",
+   "r": 0.5,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.357157,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.037492,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.06786,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.037492,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.037492,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.06786,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.037492,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.357157,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "LITERACY",
+   "r": 0.75,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.384678,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.031651,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.052021,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.031651,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.031651,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.052021,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.031651,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.384678,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "LITERACY",
+   "r": 1.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.409512,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.042987,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.042988,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.409513,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "AND",
+   "r": 0.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.474875,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.034438,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.180125,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.013063,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.034438,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.18125,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.013063,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.06875,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "AND",
+   "r": 0.1,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.597128,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.046022,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.109594,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.017587,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.046022,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.111373,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.017587,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.054688,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "AND",
+   "r": 0.25,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.65261,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.050106,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.071253,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.019426,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.050106,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.073812,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.019426,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.063262,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "AND",
+   "r": 0.5,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.663011,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.04815,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.047356,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.019385,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.04815,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.051583,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.019385,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.102979,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "AND",
+   "r": 0.75,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.633499,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.041795,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.036874,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.017957,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.041795,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.043801,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.017957,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.166321,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "AND",
+   "r": 1.0,
+   "E_pi_phi_WC": 0.00462,
+   "mass_WC_complex": 0.031215,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.579859,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.03256,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.031215,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.01494,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.03256,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.040488,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.01494,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.253438,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "OR",
+   "r": 0.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.06875,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.013062,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.18125,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.034438,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.013062,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.180125,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.034438,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.474875,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "OR",
+   "r": 0.1,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.054688,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.017587,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.111373,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.046022,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.017587,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.109594,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.046022,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.597128,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "OR",
+   "r": 0.25,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.063262,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.019426,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.073812,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.050106,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.019426,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.071253,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.050106,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.65261,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "OR",
+   "r": 0.5,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.102979,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.019385,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.051583,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.04815,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.019385,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.047356,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.04815,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.663011,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "OR",
+   "r": 0.75,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.166321,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.017957,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.043801,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.041795,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.017957,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.036874,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.041795,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.633499,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "OR",
+   "r": 1.0,
+   "E_pi_phi_WC": 0.00462,
+   "mass_WC_complex": 0.031215,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.253438,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.01494,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.040488,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.03256,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.01494,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.031215,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.03256,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.579859,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "XOR",
+   "r": 0.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.674785,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.041064,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.105765,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.006436,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.041064,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.107587,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.006436,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.016863,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "XOR",
+   "r": 0.1,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.607737,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.056244,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.128205,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.008816,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.056244,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.112668,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.008816,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.021271,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "XOR",
+   "r": 0.25,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.523974,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.07673,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.158843,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.012026,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.07673,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.112805,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.012026,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.026866,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "XOR",
+   "r": 0.5,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.500936,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.087831,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.176621,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.013766,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.087831,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.090527,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.013766,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.028721,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "XOR",
+   "r": 0.75,
+   "E_pi_phi_WC": 0.011706,
+   "mass_WC_complex": 0.064581,
+   "min_phi_WC_when_complex": 0.181263,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.602668,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.069266,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.150215,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.010857,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.069266,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.064581,
+     "phi_WC": 0.181263
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.010857,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.022292,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "XOR",
+   "r": 1.0,
+   "E_pi_phi_WC": 0.018229,
+   "mass_WC_complex": 0.123169,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.659203,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.041064,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.104944,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.006436,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.041064,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.123169,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.006436,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.017683,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "MAJ",
+   "r": 0.0,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.3275,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.125,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.125,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.3275,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "MAJ",
+   "r": 0.1,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.37337,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.028785,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.069061,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.028785,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.028785,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.069061,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.028785,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.37337,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "MAJ",
+   "r": 0.25,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.39562,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.030376,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.043628,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.030376,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.030376,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.043628,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.030376,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.39562,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "MAJ",
+   "r": 0.5,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.410658,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.029781,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.029781,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.029781,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.029781,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.029781,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.029781,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.410658,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "MAJ",
+   "r": 0.75,
+   "E_pi_phi_WC": 0.0,
+   "mass_WC_complex": 0.0,
+   "min_phi_WC_when_complex": 0.0,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.419885,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.027549,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.025016,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.027549,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.027549,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.025016,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.027549,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.419885,
+     "phi_WC": 0.0
+    }
+   ]
+  },
+  {
+   "regime": "MAJORITY_CHARTER_RULE",
+   "gate": "MAJ",
+   "r": 1.0,
+   "E_pi_phi_WC": 0.00703,
+   "mass_WC_complex": 0.0475,
+   "min_phi_WC_when_complex": 0.148001,
+   "states": [
+    {
+     "state": [
+      0,
+      0,
+      0
+     ],
+     "pi": 0.42875,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      1,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      1,
+      1,
+      0
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      0,
+      0,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      0,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.148001
+    },
+    {
+     "state": [
+      0,
+      1,
+      1
+     ],
+     "pi": 0.02375,
+     "phi_WC": 0.0
+    },
+    {
+     "state": [
+      1,
+      1,
+      1
+     ],
+     "pi": 0.42875,
+     "phi_WC": 0.0
+    }
+   ]
+  }
+ ],
+ "warnings": []
+}

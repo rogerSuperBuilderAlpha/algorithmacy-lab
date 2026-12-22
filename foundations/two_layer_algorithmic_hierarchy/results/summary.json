@@ -1,0 +1,4299 @@
+{
+  "study": "wave132_two_layer_algorithmic_hierarchy",
+  "pyphi_sha": "929093f0d152741ae2c10ad6af809eaf34753a51",
+  "formalism": "IIT_4_0_2026",
+  "eps": 0.05,
+  "definitions": {
+    "MAJ": "2-input MAJ(x, y) := 3-input MAJ(x, y, self) = 1 iff x + y + node's own current state >= 2",
+    "PAIRED_COPILOTS": "W'=A1, C'=A2, A1'=(1-\u03bb)W + \u03bb gate(W,A2), A2'=(1-\u03bb)C + \u03bb gate(C,A1)",
+    "SUPERVISOR_AI": "A1'=gate(W,C), A2'=\u03bb gate(A1,W) + (1-\u03bb)A1, W'=A2, C'=A2",
+    "SERIAL_PIPELINE": "W'=A2, C'=A2, A1'=\u03bb gate(W,C) + (1-\u03bb)W, A2'=\u03bb gate(A1,C) + (1-\u03bb)A1",
+    "DUAL_PARALLEL_AI": "A1'=gate(W,C), A2'=gate(W,C), W'=(1-\u03bb/2)A1 + (\u03bb/2)A2, C'=(1-\u03bb/2)A2 + (\u03bb/2)A1",
+    "noise": "P(node'=1) = (1-eps) q + eps (1-q)",
+    "complex_category": "Substrate.complexes per state: full4 if any complex has 4 nodes; else triad3 if any has 3; else pure_ai_A1A2 if {A1,A2} is a complex; else human_copilot_dyad if {W,A1} or {C,A2} is a complex; else other_dyad if any size-2 complex; else singleton_or_empty",
+    "actual_shares": "stationary-weighted actual.account over transitions with weight >= 1e-12, alpha split equally over mechanism nodes"
+  },
+  "benchmark_full_ces_s": 0.078,
+  "systems": [
+    {
+      "architecture": "PAIRED_COPILOTS",
+      "gate": "AND",
+      "lam": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.282227,
+        0.090123,
+        0.07945,
+        0.025371,
+        0.07945,
+        0.07945,
+        0.022366,
+        0.022366,
+        0.090123,
+        0.028779,
+        0.07945,
+        0.025371,
+        0.025371,
+        0.025371,
+        0.022366,
+        0.022366
+      ],
+      "E_pi_phi_s": 0.00589,
+      "E_pi_Phi": 5.984923,
+      "complex_categories": {
+        "full4": 0.022366,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.977634,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.0
+      },
+      "P_full4": 0.022366,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.977634,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.0,
+      "complex_mass_by_composition": [
+        [
+          "{A2,C}",
+          0.977634
+        ],
+        [
+          "{W,A1}",
+          0.977634
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.022366
+        ]
+      ],
+      "alpha_W": 0.240103,
+      "alpha_A1": 0.259897,
+      "alpha_A2": 0.259897,
+      "alpha_C": 0.240103,
+      "alpha_AI": 0.519793,
+      "alpha_H": 0.480207,
+      "elapsed_s": 1.46
+    },
+    {
+      "architecture": "PAIRED_COPILOTS",
+      "gate": "AND",
+      "lam": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.456538,
+        0.086742,
+        0.066198,
+        0.012578,
+        0.066198,
+        0.066198,
+        0.009599,
+        0.009599,
+        0.086742,
+        0.016481,
+        0.066198,
+        0.012578,
+        0.012578,
+        0.012578,
+        0.009599,
+        0.009599
+      ],
+      "E_pi_phi_s": 0.002211,
+      "E_pi_Phi": 4.873248,
+      "complex_categories": {
+        "full4": 0.009599,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.990401,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.0
+      },
+      "P_full4": 0.009599,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.990401,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.0,
+      "complex_mass_by_composition": [
+        [
+          "{A2,C}",
+          0.990401
+        ],
+        [
+          "{W,A1}",
+          0.990401
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.009599
+        ]
+      ],
+      "alpha_W": 0.230281,
+      "alpha_A1": 0.269719,
+      "alpha_A2": 0.269719,
+      "alpha_C": 0.230281,
+      "alpha_AI": 0.539438,
+      "alpha_H": 0.460562,
+      "elapsed_s": 1.44
+    },
+    {
+      "architecture": "PAIRED_COPILOTS",
+      "gate": "AND",
+      "lam": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.67688,
+        0.071054,
+        0.037397,
+        0.003926,
+        0.037397,
+        0.037397,
+        0.002066,
+        0.002066,
+        0.071054,
+        0.007459,
+        0.037397,
+        0.003926,
+        0.003926,
+        0.003926,
+        0.002066,
+        0.002066
+      ],
+      "E_pi_phi_s": 0.000337,
+      "E_pi_Phi": 2.708297,
+      "complex_categories": {
+        "full4": 0.002066,
+        "pure_ai_A1A2": 0.007459,
+        "human_copilot_dyad": 0.171488,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.818988
+      },
+      "P_full4": 0.002066,
+      "P_pure_ai_A1A2": 0.007459,
+      "P_human_copilot_dyad": 0.171488,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.818988,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1}",
+          0.088843
+        ],
+        [
+          "{A2,C}",
+          0.088843
+        ],
+        [
+          "{A1,A2}",
+          0.007459
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.002066
+        ]
+      ],
+      "alpha_W": 0.21285,
+      "alpha_A1": 0.28715,
+      "alpha_A2": 0.28715,
+      "alpha_C": 0.21285,
+      "alpha_AI": 0.5743,
+      "alpha_H": 0.4257,
+      "elapsed_s": 1.59
+    },
+    {
+      "architecture": "PAIRED_COPILOTS",
+      "gate": "OR",
+      "lam": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.022366,
+        0.022366,
+        0.025371,
+        0.025371,
+        0.025371,
+        0.07945,
+        0.028779,
+        0.090123,
+        0.022366,
+        0.022366,
+        0.07945,
+        0.07945,
+        0.025371,
+        0.07945,
+        0.090123,
+        0.282227
+      ],
+      "E_pi_phi_s": 0.00589,
+      "E_pi_Phi": 5.984923,
+      "complex_categories": {
+        "full4": 0.022366,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.977634,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.0
+      },
+      "P_full4": 0.022366,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.977634,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.0,
+      "complex_mass_by_composition": [
+        [
+          "{A2,C}",
+          0.977634
+        ],
+        [
+          "{W,A1}",
+          0.977634
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.022366
+        ]
+      ],
+      "alpha_W": 0.240103,
+      "alpha_A1": 0.259897,
+      "alpha_A2": 0.259897,
+      "alpha_C": 0.240103,
+      "alpha_AI": 0.519793,
+      "alpha_H": 0.480207,
+      "elapsed_s": 1.45
+    },
+    {
+      "architecture": "PAIRED_COPILOTS",
+      "gate": "OR",
+      "lam": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.009599,
+        0.009599,
+        0.012578,
+        0.012578,
+        0.012578,
+        0.066198,
+        0.016481,
+        0.086742,
+        0.009599,
+        0.009599,
+        0.066198,
+        0.066198,
+        0.012578,
+        0.066198,
+        0.086742,
+        0.456538
+      ],
+      "E_pi_phi_s": 0.002211,
+      "E_pi_Phi": 4.873248,
+      "complex_categories": {
+        "full4": 0.009599,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.990401,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.0
+      },
+      "P_full4": 0.009599,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.990401,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.0,
+      "complex_mass_by_composition": [
+        [
+          "{A2,C}",
+          0.990401
+        ],
+        [
+          "{W,A1}",
+          0.990401
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.009599
+        ]
+      ],
+      "alpha_W": 0.230281,
+      "alpha_A1": 0.269719,
+      "alpha_A2": 0.269719,
+      "alpha_C": 0.230281,
+      "alpha_AI": 0.539438,
+      "alpha_H": 0.460562,
+      "elapsed_s": 1.5
+    },
+    {
+      "architecture": "PAIRED_COPILOTS",
+      "gate": "OR",
+      "lam": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.002066,
+        0.002066,
+        0.003926,
+        0.003926,
+        0.003926,
+        0.037397,
+        0.007459,
+        0.071054,
+        0.002066,
+        0.002066,
+        0.037397,
+        0.037397,
+        0.003926,
+        0.037397,
+        0.071054,
+        0.67688
+      ],
+      "E_pi_phi_s": 0.000337,
+      "E_pi_Phi": 2.760901,
+      "complex_categories": {
+        "full4": 0.002066,
+        "pure_ai_A1A2": 0.007459,
+        "human_copilot_dyad": 0.171488,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.818988
+      },
+      "P_full4": 0.002066,
+      "P_pure_ai_A1A2": 0.007459,
+      "P_human_copilot_dyad": 0.171488,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.818988,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1}",
+          0.088843
+        ],
+        [
+          "{A2,C}",
+          0.088843
+        ],
+        [
+          "{A1,A2}",
+          0.007459
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.002066
+        ]
+      ],
+      "alpha_W": 0.21285,
+      "alpha_A1": 0.28715,
+      "alpha_A2": 0.28715,
+      "alpha_C": 0.21285,
+      "alpha_AI": 0.5743,
+      "alpha_H": 0.4257,
+      "elapsed_s": 1.62
+    },
+    {
+      "architecture": "PAIRED_COPILOTS",
+      "gate": "XOR",
+      "lam": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625
+      ],
+      "E_pi_phi_s": 0.0185,
+      "E_pi_Phi": 5.191016,
+      "complex_categories": {
+        "full4": 0.0625,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.9375,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.0
+      },
+      "P_full4": 0.0625,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.9375,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.0,
+      "complex_mass_by_composition": [
+        [
+          "{A2,C}",
+          0.9375
+        ],
+        [
+          "{W,A1}",
+          0.9375
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.0625
+        ]
+      ],
+      "alpha_W": 0.243378,
+      "alpha_A1": 0.256622,
+      "alpha_A2": 0.256622,
+      "alpha_C": 0.243378,
+      "alpha_AI": 0.513245,
+      "alpha_H": 0.486755,
+      "elapsed_s": 1.52
+    },
+    {
+      "architecture": "PAIRED_COPILOTS",
+      "gate": "XOR",
+      "lam": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625
+      ],
+      "E_pi_phi_s": 0.0185,
+      "E_pi_Phi": 2.661486,
+      "complex_categories": {
+        "full4": 0.0625,
+        "pure_ai_A1A2": 0.375,
+        "human_copilot_dyad": 0.3125,
+        "other_dyad": 0.0,
+        "triad3": 0.25,
+        "singleton_or_empty": 0.0
+      },
+      "P_full4": 0.0625,
+      "P_pure_ai_A1A2": 0.375,
+      "P_human_copilot_dyad": 0.3125,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.25,
+      "P_singleton_or_empty": 0.0,
+      "complex_mass_by_composition": [
+        [
+          "{A1,A2}",
+          0.375
+        ],
+        [
+          "{W,A1}",
+          0.1875
+        ],
+        [
+          "{A2,C}",
+          0.1875
+        ],
+        [
+          "{W,A1,A2}",
+          0.125
+        ],
+        [
+          "{A1,A2,C}",
+          0.125
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.0625
+        ]
+      ],
+      "alpha_W": 0.234981,
+      "alpha_A1": 0.265019,
+      "alpha_A2": 0.265019,
+      "alpha_C": 0.234981,
+      "alpha_AI": 0.530039,
+      "alpha_H": 0.469961,
+      "elapsed_s": 1.69
+    },
+    {
+      "architecture": "PAIRED_COPILOTS",
+      "gate": "XOR",
+      "lam": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625
+      ],
+      "E_pi_phi_s": 0.296002,
+      "E_pi_Phi": 3.921993,
+      "complex_categories": {
+        "full4": 1.0,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.0
+      },
+      "P_full4": 1.0,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.0,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2,C}",
+          1.0
+        ]
+      ],
+      "alpha_W": 0.199495,
+      "alpha_A1": 0.300505,
+      "alpha_A2": 0.300505,
+      "alpha_C": 0.199495,
+      "alpha_AI": 0.60101,
+      "alpha_H": 0.39899,
+      "elapsed_s": 1.96
+    },
+    {
+      "architecture": "PAIRED_COPILOTS",
+      "gate": "MAJ",
+      "lam": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.171865,
+        0.054881,
+        0.050212,
+        0.050212,
+        0.050212,
+        0.050212,
+        0.017525,
+        0.054881,
+        0.054881,
+        0.017525,
+        0.050212,
+        0.050212,
+        0.050212,
+        0.050212,
+        0.054881,
+        0.171865
+      ],
+      "E_pi_phi_s": 0.029027,
+      "E_pi_Phi": 11.949292,
+      "complex_categories": {
+        "full4": 0.100424,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.899576,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.0
+      },
+      "P_full4": 0.100424,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.899576,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.0,
+      "complex_mass_by_composition": [
+        [
+          "{A2,C}",
+          0.899576
+        ],
+        [
+          "{W,A1}",
+          0.899576
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.100424
+        ]
+      ],
+      "alpha_W": 0.223748,
+      "alpha_A1": 0.276252,
+      "alpha_A2": 0.276252,
+      "alpha_C": 0.223748,
+      "alpha_AI": 0.552504,
+      "alpha_H": 0.447496,
+      "elapsed_s": 9.54
+    },
+    {
+      "architecture": "PAIRED_COPILOTS",
+      "gate": "MAJ",
+      "lam": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.247255,
+        0.046979,
+        0.037465,
+        0.037465,
+        0.037465,
+        0.037465,
+        0.008926,
+        0.046979,
+        0.046979,
+        0.008926,
+        0.037465,
+        0.037465,
+        0.037465,
+        0.037465,
+        0.046979,
+        0.247255
+      ],
+      "E_pi_phi_s": 0.02008,
+      "E_pi_Phi": 24.131732,
+      "complex_categories": {
+        "full4": 0.074931,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.925069,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.0
+      },
+      "P_full4": 0.074931,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.925069,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.0,
+      "complex_mass_by_composition": [
+        [
+          "{A2,C}",
+          0.925069
+        ],
+        [
+          "{W,A1}",
+          0.925069
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.074931
+        ]
+      ],
+      "alpha_W": 0.201313,
+      "alpha_A1": 0.298687,
+      "alpha_A2": 0.298687,
+      "alpha_C": 0.201313,
+      "alpha_AI": 0.597373,
+      "alpha_H": 0.402627,
+      "elapsed_s": 8.52
+    },
+    {
+      "architecture": "PAIRED_COPILOTS",
+      "gate": "MAJ",
+      "lam": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.344128,
+        0.036124,
+        0.019958,
+        0.019958,
+        0.019958,
+        0.019958,
+        0.003792,
+        0.036124,
+        0.036124,
+        0.003792,
+        0.019958,
+        0.019958,
+        0.019958,
+        0.019958,
+        0.036124,
+        0.344128
+      ],
+      "E_pi_phi_s": 0.007204,
+      "E_pi_Phi": 64.523961,
+      "complex_categories": {
+        "full4": 0.039916,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.119748,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.840336
+      },
+      "P_full4": 0.039916,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.119748,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.840336,
+      "complex_mass_by_composition": [
+        [
+          "{A2}",
+          0.119748
+        ],
+        [
+          "{A1}",
+          0.119748
+        ],
+        [
+          "{A2,C}",
+          0.079832
+        ],
+        [
+          "{W,A1}",
+          0.079832
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.039916
+        ]
+      ],
+      "alpha_W": 0.173854,
+      "alpha_A1": 0.326146,
+      "alpha_A2": 0.326146,
+      "alpha_C": 0.173854,
+      "alpha_AI": 0.652293,
+      "alpha_H": 0.347707,
+      "elapsed_s": 9.38
+    },
+    {
+      "architecture": "SUPERVISOR_AI",
+      "gate": "AND",
+      "lam": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "pi": [
+        0.442593,
+        0.029102,
+        0.115769,
+        0.007936,
+        0.106694,
+        0.007442,
+        0.039221,
+        0.00302,
+        0.029102,
+        0.111885,
+        0.007936,
+        0.035428,
+        0.007442,
+        0.035088,
+        0.00302,
+        0.018321
+      ],
+      "E_pi_phi_s": 0.017567,
+      "E_pi_Phi": 3.578887,
+      "complex_categories": {
+        "full4": 0.053749,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.0,
+        "triad3": 0.241974,
+        "singleton_or_empty": 0.704277
+      },
+      "P_full4": 0.053749,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.241974,
+      "P_singleton_or_empty": 0.704277,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2}",
+          0.159385
+        ],
+        [
+          "{A1,A2,C}",
+          0.082588
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.053749
+        ]
+      ],
+      "alpha_W": 0.222546,
+      "alpha_A1": 0.203657,
+      "alpha_A2": 0.365826,
+      "alpha_C": 0.207971,
+      "alpha_AI": 0.569483,
+      "alpha_H": 0.430517,
+      "elapsed_s": 1.59
+    },
+    {
+      "architecture": "SUPERVISOR_AI",
+      "gate": "AND",
+      "lam": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "pi": [
+        0.573553,
+        0.034602,
+        0.100618,
+        0.006239,
+        0.079463,
+        0.005022,
+        0.022686,
+        0.001637,
+        0.034602,
+        0.085704,
+        0.006239,
+        0.018244,
+        0.005022,
+        0.016219,
+        0.001637,
+        0.008513
+      ],
+      "E_pi_phi_s": 0.012153,
+      "E_pi_Phi": 3.172717,
+      "complex_categories": {
+        "full4": 0.042976,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.124941,
+        "triad3": 0.174045,
+        "singleton_or_empty": 0.658039
+      },
+      "P_full4": 0.042976,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.124941,
+      "P_triad3": 0.174045,
+      "P_singleton_or_empty": 0.658039,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2}",
+          0.126545
+        ],
+        [
+          "{W,A2}",
+          0.124941
+        ],
+        [
+          "{A1,A2,C}",
+          0.0475
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.042976
+        ]
+      ],
+      "alpha_W": 0.238442,
+      "alpha_A1": 0.183233,
+      "alpha_A2": 0.369619,
+      "alpha_C": 0.208706,
+      "alpha_AI": 0.552852,
+      "alpha_H": 0.447148,
+      "elapsed_s": 1.59
+    },
+    {
+      "architecture": "SUPERVISOR_AI",
+      "gate": "AND",
+      "lam": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "pi": [
+        0.721681,
+        0.040352,
+        0.076494,
+        0.004281,
+        0.041679,
+        0.002344,
+        0.008339,
+        0.000522,
+        0.040352,
+        0.047137,
+        0.004281,
+        0.00508,
+        0.002344,
+        0.002984,
+        0.000522,
+        0.001606
+      ],
+      "E_pi_phi_s": 0.002649,
+      "E_pi_Phi": 3.053418,
+      "complex_categories": {
+        "full4": 0.008064,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.089636,
+        "triad3": 0.096243,
+        "singleton_or_empty": 0.806057
+      },
+      "P_full4": 0.008064,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.089636,
+      "P_triad3": 0.096243,
+      "P_singleton_or_empty": 0.806057,
+      "complex_mass_by_composition": [
+        [
+          "{A1,A2,C}",
+          0.096243
+        ],
+        [
+          "{W,A2}",
+          0.089636
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.008064
+        ]
+      ],
+      "alpha_W": 0.270226,
+      "alpha_A1": 0.148851,
+      "alpha_A2": 0.367416,
+      "alpha_C": 0.213507,
+      "alpha_AI": 0.516267,
+      "alpha_H": 0.483733,
+      "elapsed_s": 1.62
+    },
+    {
+      "architecture": "SUPERVISOR_AI",
+      "gate": "OR",
+      "lam": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "pi": [
+        0.018321,
+        0.00302,
+        0.035088,
+        0.007442,
+        0.035428,
+        0.007936,
+        0.111885,
+        0.029102,
+        0.00302,
+        0.039221,
+        0.007442,
+        0.106694,
+        0.007936,
+        0.115769,
+        0.029102,
+        0.442593
+      ],
+      "E_pi_phi_s": 0.017567,
+      "E_pi_Phi": 3.520638,
+      "complex_categories": {
+        "full4": 0.053749,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.0,
+        "triad3": 0.241974,
+        "singleton_or_empty": 0.704277
+      },
+      "P_full4": 0.053749,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.241974,
+      "P_singleton_or_empty": 0.704277,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2}",
+          0.159385
+        ],
+        [
+          "{A1,A2,C}",
+          0.082588
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.053749
+        ]
+      ],
+      "alpha_W": 0.222546,
+      "alpha_A1": 0.203657,
+      "alpha_A2": 0.365826,
+      "alpha_C": 0.207971,
+      "alpha_AI": 0.569483,
+      "alpha_H": 0.430517,
+      "elapsed_s": 1.6
+    },
+    {
+      "architecture": "SUPERVISOR_AI",
+      "gate": "OR",
+      "lam": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "pi": [
+        0.008513,
+        0.001637,
+        0.016219,
+        0.005022,
+        0.018244,
+        0.006239,
+        0.085704,
+        0.034602,
+        0.001637,
+        0.022686,
+        0.005022,
+        0.079463,
+        0.006239,
+        0.100618,
+        0.034602,
+        0.573553
+      ],
+      "E_pi_phi_s": 0.012153,
+      "E_pi_Phi": 3.106727,
+      "complex_categories": {
+        "full4": 0.042976,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.124941,
+        "triad3": 0.174045,
+        "singleton_or_empty": 0.658039
+      },
+      "P_full4": 0.042976,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.124941,
+      "P_triad3": 0.174045,
+      "P_singleton_or_empty": 0.658039,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2}",
+          0.126545
+        ],
+        [
+          "{W,A2}",
+          0.124941
+        ],
+        [
+          "{A1,A2,C}",
+          0.0475
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.042976
+        ]
+      ],
+      "alpha_W": 0.238442,
+      "alpha_A1": 0.183233,
+      "alpha_A2": 0.369619,
+      "alpha_C": 0.208706,
+      "alpha_AI": 0.552852,
+      "alpha_H": 0.447148,
+      "elapsed_s": 1.59
+    },
+    {
+      "architecture": "SUPERVISOR_AI",
+      "gate": "OR",
+      "lam": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "pi": [
+        0.001606,
+        0.000522,
+        0.002984,
+        0.002344,
+        0.00508,
+        0.004281,
+        0.047137,
+        0.040352,
+        0.000522,
+        0.008339,
+        0.002344,
+        0.041679,
+        0.004281,
+        0.076494,
+        0.040352,
+        0.721681
+      ],
+      "E_pi_phi_s": 0.002649,
+      "E_pi_Phi": 2.917409,
+      "complex_categories": {
+        "full4": 0.008064,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.089636,
+        "triad3": 0.096243,
+        "singleton_or_empty": 0.806057
+      },
+      "P_full4": 0.008064,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.089636,
+      "P_triad3": 0.096243,
+      "P_singleton_or_empty": 0.806057,
+      "complex_mass_by_composition": [
+        [
+          "{A1,A2,C}",
+          0.096243
+        ],
+        [
+          "{W,A2}",
+          0.089636
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.008064
+        ]
+      ],
+      "alpha_W": 0.270226,
+      "alpha_A1": 0.148851,
+      "alpha_A2": 0.367416,
+      "alpha_C": 0.213507,
+      "alpha_AI": 0.516267,
+      "alpha_H": 0.483733,
+      "elapsed_s": 1.75
+    },
+    {
+      "architecture": "SUPERVISOR_AI",
+      "gate": "XOR",
+      "lam": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "pi": [
+        0.490959,
+        0.032558,
+        0.073864,
+        0.004903,
+        0.12481,
+        0.008506,
+        0.02265,
+        0.001533,
+        0.032558,
+        0.129355,
+        0.004903,
+        0.019549,
+        0.008506,
+        0.037248,
+        0.001533,
+        0.006564
+      ],
+      "E_pi_phi_s": 0.296835,
+      "E_pi_Phi": 2.322454,
+      "complex_categories": {
+        "full4": 0.905,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.0475,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.0475
+      },
+      "P_full4": 0.905,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.0475,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.0475,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2,C}",
+          0.905
+        ],
+        [
+          "{W,A2}",
+          0.0475
+        ]
+      ],
+      "alpha_W": 0.20292,
+      "alpha_A1": 0.238769,
+      "alpha_A2": 0.364523,
+      "alpha_C": 0.193788,
+      "alpha_AI": 0.603292,
+      "alpha_H": 0.396708,
+      "elapsed_s": 1.77
+    },
+    {
+      "architecture": "SUPERVISOR_AI",
+      "gate": "XOR",
+      "lam": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "pi": [
+        0.427812,
+        0.030368,
+        0.062291,
+        0.004437,
+        0.144458,
+        0.010696,
+        0.027405,
+        0.001999,
+        0.030368,
+        0.150781,
+        0.004437,
+        0.022246,
+        0.010696,
+        0.059321,
+        0.001999,
+        0.010685
+      ],
+      "E_pi_phi_s": 0.195944,
+      "E_pi_Phi": 2.093626,
+      "complex_categories": {
+        "full4": 0.661966,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.338034,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.0
+      },
+      "P_full4": 0.661966,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.338034,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.0,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2,C}",
+          0.661966
+        ],
+        [
+          "{W,A2}",
+          0.338034
+        ]
+      ],
+      "alpha_W": 0.216127,
+      "alpha_A1": 0.228904,
+      "alpha_A2": 0.356981,
+      "alpha_C": 0.197988,
+      "alpha_AI": 0.585885,
+      "alpha_H": 0.414115,
+      "elapsed_s": 1.67
+    },
+    {
+      "architecture": "SUPERVISOR_AI",
+      "gate": "XOR",
+      "lam": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "pi": [
+        0.195593,
+        0.020532,
+        0.030657,
+        0.003218,
+        0.195593,
+        0.020532,
+        0.030657,
+        0.003218,
+        0.020532,
+        0.195593,
+        0.003218,
+        0.030657,
+        0.020532,
+        0.195593,
+        0.003218,
+        0.030657
+      ],
+      "E_pi_phi_s": 0.267882,
+      "E_pi_Phi": 1.508318,
+      "complex_categories": {
+        "full4": 0.905,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.095
+      },
+      "P_full4": 0.905,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.095,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2,C}",
+          0.905
+        ]
+      ],
+      "alpha_W": 0.235923,
+      "alpha_A1": 0.229814,
+      "alpha_A2": 0.348482,
+      "alpha_C": 0.185781,
+      "alpha_AI": 0.578296,
+      "alpha_H": 0.421704,
+      "elapsed_s": 2.05
+    },
+    {
+      "architecture": "SUPERVISOR_AI",
+      "gate": "MAJ",
+      "lam": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "pi": [
+        0.255878,
+        0.01686,
+        0.07118,
+        0.00689,
+        0.060101,
+        0.00689,
+        0.06534,
+        0.01686,
+        0.01686,
+        0.06534,
+        0.00689,
+        0.060101,
+        0.00689,
+        0.07118,
+        0.01686,
+        0.255878
+      ],
+      "E_pi_phi_s": 0.062672,
+      "E_pi_Phi": 14.763528,
+      "complex_categories": {
+        "full4": 0.0,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.120203,
+        "triad3": 0.36804,
+        "singleton_or_empty": 0.511757
+      },
+      "P_full4": 0.0,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.120203,
+      "P_triad3": 0.36804,
+      "P_singleton_or_empty": 0.511757,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2}",
+          0.32054
+        ],
+        [
+          "{W,A2}",
+          0.120203
+        ],
+        [
+          "{A1,A2,C}",
+          0.0475
+        ]
+      ],
+      "alpha_W": 0.209662,
+      "alpha_A1": 0.271127,
+      "alpha_A2": 0.327005,
+      "alpha_C": 0.192205,
+      "alpha_AI": 0.598132,
+      "alpha_H": 0.401868,
+      "elapsed_s": 6.88
+    },
+    {
+      "architecture": "SUPERVISOR_AI",
+      "gate": "MAJ",
+      "lam": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "pi": [
+        0.307897,
+        0.018543,
+        0.057417,
+        0.005207,
+        0.041797,
+        0.005207,
+        0.04539,
+        0.018543,
+        0.018543,
+        0.04539,
+        0.005207,
+        0.041797,
+        0.005207,
+        0.057417,
+        0.018543,
+        0.307897
+      ],
+      "E_pi_phi_s": 0.018103,
+      "E_pi_Phi": 27.384278,
+      "complex_categories": {
+        "full4": 0.0,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.083593,
+        "triad3": 0.300613,
+        "singleton_or_empty": 0.615794
+      },
+      "P_full4": 0.0,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.083593,
+      "P_triad3": 0.300613,
+      "P_singleton_or_empty": 0.615794,
+      "complex_mass_by_composition": [
+        [
+          "{A1,A2,C}",
+          0.162334
+        ],
+        [
+          "{W,A1,A2}",
+          0.138279
+        ],
+        [
+          "{W,A2}",
+          0.083593
+        ]
+      ],
+      "alpha_W": 0.22153,
+      "alpha_A1": 0.258141,
+      "alpha_A2": 0.333434,
+      "alpha_C": 0.186896,
+      "alpha_AI": 0.591575,
+      "alpha_H": 0.408425,
+      "elapsed_s": 6.83
+    },
+    {
+      "architecture": "SUPERVISOR_AI",
+      "gate": "MAJ",
+      "lam": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "pi": [
+        0.368167,
+        0.020504,
+        0.041345,
+        0.003246,
+        0.020504,
+        0.003246,
+        0.022484,
+        0.020504,
+        0.020504,
+        0.022484,
+        0.003246,
+        0.020504,
+        0.003246,
+        0.041345,
+        0.020504,
+        0.368167
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 79.224929,
+      "complex_categories": {
+        "full4": 0.0,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.136682,
+        "triad3": 0.085975,
+        "singleton_or_empty": 0.777343
+      },
+      "P_full4": 0.0,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.136682,
+      "P_triad3": 0.085975,
+      "P_singleton_or_empty": 0.777343,
+      "complex_mass_by_composition": [
+        [
+          "{W,A2}",
+          0.136682
+        ],
+        [
+          "{A1}",
+          0.053992
+        ],
+        [
+          "{W,A1,A2}",
+          0.044967
+        ],
+        [
+          "{A1,A2,C}",
+          0.041008
+        ]
+      ],
+      "alpha_W": 0.237443,
+      "alpha_A1": 0.239333,
+      "alpha_A2": 0.347781,
+      "alpha_C": 0.175444,
+      "alpha_AI": 0.587113,
+      "alpha_H": 0.412887,
+      "elapsed_s": 7.05
+    },
+    {
+      "architecture": "SERIAL_PIPELINE",
+      "gate": "AND",
+      "lam": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.337107,
+        0.023822,
+        0.131345,
+        0.00982,
+        0.109972,
+        0.008448,
+        0.061504,
+        0.00541,
+        0.023822,
+        0.116761,
+        0.00982,
+        0.055756,
+        0.008448,
+        0.050992,
+        0.00541,
+        0.041564
+      ],
+      "E_pi_phi_s": 0.017461,
+      "E_pi_Phi": 3.061191,
+      "complex_categories": {
+        "full4": 0.0,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.0,
+        "triad3": 1.0,
+        "singleton_or_empty": 0.0
+      },
+      "P_full4": 0.0,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.0,
+      "P_triad3": 1.0,
+      "P_singleton_or_empty": 0.0,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2}",
+          1.0
+        ]
+      ],
+      "alpha_W": 0.24234,
+      "alpha_A1": 0.227587,
+      "alpha_A2": 0.363787,
+      "alpha_C": 0.166286,
+      "alpha_AI": 0.591374,
+      "alpha_H": 0.408626,
+      "elapsed_s": 1.57
+    },
+    {
+      "architecture": "SERIAL_PIPELINE",
+      "gate": "AND",
+      "lam": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.520707,
+        0.032135,
+        0.117555,
+        0.007493,
+        0.083956,
+        0.005491,
+        0.031129,
+        0.002381,
+        0.032135,
+        0.091553,
+        0.007493,
+        0.025203,
+        0.005491,
+        0.020668,
+        0.002381,
+        0.014229
+      ],
+      "E_pi_phi_s": 0.013168,
+      "E_pi_Phi": 3.042076,
+      "complex_categories": {
+        "full4": 0.014229,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.033509,
+        "other_dyad": 0.0,
+        "triad3": 0.952262,
+        "singleton_or_empty": 0.0
+      },
+      "P_full4": 0.014229,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.033509,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.952262,
+      "P_singleton_or_empty": 0.0,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2}",
+          0.952262
+        ],
+        [
+          "{A2,C}",
+          0.033509
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.014229
+        ]
+      ],
+      "alpha_W": 0.232408,
+      "alpha_A1": 0.202262,
+      "alpha_A2": 0.362809,
+      "alpha_C": 0.202521,
+      "alpha_AI": 0.565071,
+      "alpha_H": 0.434929,
+      "elapsed_s": 1.57
+    },
+    {
+      "architecture": "SERIAL_PIPELINE",
+      "gate": "AND",
+      "lam": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.721681,
+        0.040352,
+        0.076494,
+        0.004281,
+        0.041679,
+        0.002344,
+        0.008339,
+        0.000522,
+        0.040352,
+        0.047137,
+        0.004281,
+        0.00508,
+        0.002344,
+        0.002984,
+        0.000522,
+        0.001606
+      ],
+      "E_pi_phi_s": 0.002649,
+      "E_pi_Phi": 3.053418,
+      "complex_categories": {
+        "full4": 0.008064,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.089636,
+        "other_dyad": 0.0,
+        "triad3": 0.096243,
+        "singleton_or_empty": 0.806057
+      },
+      "P_full4": 0.008064,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.089636,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.096243,
+      "P_singleton_or_empty": 0.806057,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2}",
+          0.096243
+        ],
+        [
+          "{A2,C}",
+          0.089636
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.008064
+        ]
+      ],
+      "alpha_W": 0.213507,
+      "alpha_A1": 0.148851,
+      "alpha_A2": 0.367416,
+      "alpha_C": 0.270226,
+      "alpha_AI": 0.516267,
+      "alpha_H": 0.483733,
+      "elapsed_s": 1.63
+    },
+    {
+      "architecture": "SERIAL_PIPELINE",
+      "gate": "OR",
+      "lam": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.041564,
+        0.00541,
+        0.050992,
+        0.008448,
+        0.055756,
+        0.00982,
+        0.116761,
+        0.023822,
+        0.00541,
+        0.061504,
+        0.008448,
+        0.109972,
+        0.00982,
+        0.131345,
+        0.023822,
+        0.337107
+      ],
+      "E_pi_phi_s": 0.017461,
+      "E_pi_Phi": 3.058537,
+      "complex_categories": {
+        "full4": 0.0,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.0,
+        "triad3": 1.0,
+        "singleton_or_empty": 0.0
+      },
+      "P_full4": 0.0,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.0,
+      "P_triad3": 1.0,
+      "P_singleton_or_empty": 0.0,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2}",
+          1.0
+        ]
+      ],
+      "alpha_W": 0.24234,
+      "alpha_A1": 0.227587,
+      "alpha_A2": 0.363787,
+      "alpha_C": 0.166286,
+      "alpha_AI": 0.591374,
+      "alpha_H": 0.408626,
+      "elapsed_s": 1.56
+    },
+    {
+      "architecture": "SERIAL_PIPELINE",
+      "gate": "OR",
+      "lam": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.014229,
+        0.002381,
+        0.020668,
+        0.005491,
+        0.025203,
+        0.007493,
+        0.091553,
+        0.032135,
+        0.002381,
+        0.031129,
+        0.005491,
+        0.083956,
+        0.007493,
+        0.117555,
+        0.032135,
+        0.520707
+      ],
+      "E_pi_phi_s": 0.013168,
+      "E_pi_Phi": 3.0398,
+      "complex_categories": {
+        "full4": 0.014229,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.033509,
+        "other_dyad": 0.0,
+        "triad3": 0.952262,
+        "singleton_or_empty": 0.0
+      },
+      "P_full4": 0.014229,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.033509,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.952262,
+      "P_singleton_or_empty": 0.0,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2}",
+          0.952262
+        ],
+        [
+          "{A2,C}",
+          0.033509
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.014229
+        ]
+      ],
+      "alpha_W": 0.232408,
+      "alpha_A1": 0.202262,
+      "alpha_A2": 0.362809,
+      "alpha_C": 0.202521,
+      "alpha_AI": 0.565071,
+      "alpha_H": 0.434929,
+      "elapsed_s": 1.58
+    },
+    {
+      "architecture": "SERIAL_PIPELINE",
+      "gate": "OR",
+      "lam": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.001606,
+        0.000522,
+        0.002984,
+        0.002344,
+        0.00508,
+        0.004281,
+        0.047137,
+        0.040352,
+        0.000522,
+        0.008339,
+        0.002344,
+        0.041679,
+        0.004281,
+        0.076494,
+        0.040352,
+        0.721681
+      ],
+      "E_pi_phi_s": 0.002649,
+      "E_pi_Phi": 2.917409,
+      "complex_categories": {
+        "full4": 0.008064,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.089636,
+        "other_dyad": 0.0,
+        "triad3": 0.096243,
+        "singleton_or_empty": 0.806057
+      },
+      "P_full4": 0.008064,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.089636,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.096243,
+      "P_singleton_or_empty": 0.806057,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2}",
+          0.096243
+        ],
+        [
+          "{A2,C}",
+          0.089636
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.008064
+        ]
+      ],
+      "alpha_W": 0.213507,
+      "alpha_A1": 0.148851,
+      "alpha_A2": 0.367416,
+      "alpha_C": 0.270226,
+      "alpha_AI": 0.516267,
+      "alpha_H": 0.483733,
+      "elapsed_s": 1.62
+    },
+    {
+      "architecture": "SERIAL_PIPELINE",
+      "gate": "XOR",
+      "lam": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.249759,
+        0.020238,
+        0.109057,
+        0.009318,
+        0.129871,
+        0.011367,
+        0.073815,
+        0.006577,
+        0.020238,
+        0.13583,
+        0.009318,
+        0.068467,
+        0.011367,
+        0.086706,
+        0.006577,
+        0.051494
+      ],
+      "E_pi_phi_s": 0.092057,
+      "E_pi_Phi": 2.554207,
+      "complex_categories": {
+        "full4": 0.0,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.0,
+        "triad3": 1.0,
+        "singleton_or_empty": 0.0
+      },
+      "P_full4": 0.0,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.0,
+      "P_triad3": 1.0,
+      "P_singleton_or_empty": 0.0,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2}",
+          1.0
+        ]
+      ],
+      "alpha_W": 0.242087,
+      "alpha_A1": 0.225217,
+      "alpha_A2": 0.377602,
+      "alpha_C": 0.155094,
+      "alpha_AI": 0.602819,
+      "alpha_H": 0.397181,
+      "elapsed_s": 1.67
+    },
+    {
+      "architecture": "SERIAL_PIPELINE",
+      "gate": "XOR",
+      "lam": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.300782,
+        0.023415,
+        0.083387,
+        0.006971,
+        0.132213,
+        0.01168,
+        0.061849,
+        0.005435,
+        0.023415,
+        0.145331,
+        0.006971,
+        0.04943,
+        0.01168,
+        0.090315,
+        0.005435,
+        0.041694
+      ],
+      "E_pi_phi_s": 0.171158,
+      "E_pi_Phi": 2.081152,
+      "complex_categories": {
+        "full4": 0.578231,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.374269,
+        "other_dyad": 0.0,
+        "triad3": 0.0475,
+        "singleton_or_empty": 0.0
+      },
+      "P_full4": 0.578231,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.374269,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0475,
+      "P_singleton_or_empty": 0.0,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2,C}",
+          0.578231
+        ],
+        [
+          "{A2,C}",
+          0.374269
+        ],
+        [
+          "{W,A1,A2}",
+          0.0475
+        ]
+      ],
+      "alpha_W": 0.229351,
+      "alpha_A1": 0.206649,
+      "alpha_A2": 0.380391,
+      "alpha_C": 0.183609,
+      "alpha_AI": 0.58704,
+      "alpha_H": 0.41296,
+      "elapsed_s": 1.68
+    },
+    {
+      "architecture": "SERIAL_PIPELINE",
+      "gate": "XOR",
+      "lam": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.195593,
+        0.020532,
+        0.030657,
+        0.003218,
+        0.195593,
+        0.020532,
+        0.030657,
+        0.003218,
+        0.020532,
+        0.195593,
+        0.003218,
+        0.030657,
+        0.020532,
+        0.195593,
+        0.003218,
+        0.030657
+      ],
+      "E_pi_phi_s": 0.267882,
+      "E_pi_Phi": 1.508318,
+      "complex_categories": {
+        "full4": 0.905,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.095
+      },
+      "P_full4": 0.905,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.095,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2,C}",
+          0.905
+        ]
+      ],
+      "alpha_W": 0.185781,
+      "alpha_A1": 0.229814,
+      "alpha_A2": 0.348482,
+      "alpha_C": 0.235923,
+      "alpha_AI": 0.578296,
+      "alpha_H": 0.421704,
+      "elapsed_s": 2.33
+    },
+    {
+      "architecture": "SERIAL_PIPELINE",
+      "gate": "MAJ",
+      "lam": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.218363,
+        0.015365,
+        0.086651,
+        0.008385,
+        0.073099,
+        0.008385,
+        0.074387,
+        0.015365,
+        0.015365,
+        0.074387,
+        0.008385,
+        0.073099,
+        0.008385,
+        0.086651,
+        0.015365,
+        0.218363
+      ],
+      "E_pi_phi_s": 0.012305,
+      "E_pi_Phi": 5.875896,
+      "complex_categories": {
+        "full4": 0.0,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.0,
+        "triad3": 1.0,
+        "singleton_or_empty": 0.0
+      },
+      "P_full4": 0.0,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.0,
+      "P_triad3": 1.0,
+      "P_singleton_or_empty": 0.0,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2}",
+          1.0
+        ]
+      ],
+      "alpha_W": 0.228338,
+      "alpha_A1": 0.242172,
+      "alpha_A2": 0.361714,
+      "alpha_C": 0.167776,
+      "alpha_AI": 0.603886,
+      "alpha_H": 0.396114,
+      "elapsed_s": 10.68
+    },
+    {
+      "architecture": "SERIAL_PIPELINE",
+      "gate": "MAJ",
+      "lam": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.288489,
+        0.01773,
+        0.067286,
+        0.00602,
+        0.047419,
+        0.00602,
+        0.049306,
+        0.01773,
+        0.01773,
+        0.049306,
+        0.00602,
+        0.047419,
+        0.00602,
+        0.067286,
+        0.01773,
+        0.288489
+      ],
+      "E_pi_phi_s": 0.01768,
+      "E_pi_Phi": 9.93729,
+      "complex_categories": {
+        "full4": 0.0,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.0,
+        "triad3": 1.0,
+        "singleton_or_empty": 0.0
+      },
+      "P_full4": 0.0,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.0,
+      "P_triad3": 1.0,
+      "P_singleton_or_empty": 0.0,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2}",
+          1.0
+        ]
+      ],
+      "alpha_W": 0.207332,
+      "alpha_A1": 0.2405,
+      "alpha_A2": 0.353731,
+      "alpha_C": 0.198437,
+      "alpha_AI": 0.594232,
+      "alpha_H": 0.405768,
+      "elapsed_s": 12.12
+    },
+    {
+      "architecture": "SERIAL_PIPELINE",
+      "gate": "MAJ",
+      "lam": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.368167,
+        0.020504,
+        0.041345,
+        0.003246,
+        0.020504,
+        0.003246,
+        0.022484,
+        0.020504,
+        0.020504,
+        0.022484,
+        0.003246,
+        0.020504,
+        0.003246,
+        0.041345,
+        0.020504,
+        0.368167
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 79.224929,
+      "complex_categories": {
+        "full4": 0.0,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.136682,
+        "other_dyad": 0.0,
+        "triad3": 0.085975,
+        "singleton_or_empty": 0.777343
+      },
+      "P_full4": 0.0,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.136682,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.085975,
+      "P_singleton_or_empty": 0.777343,
+      "complex_mass_by_composition": [
+        [
+          "{A2,C}",
+          0.136682
+        ],
+        [
+          "{A1}",
+          0.053992
+        ],
+        [
+          "{A1,A2,C}",
+          0.044967
+        ],
+        [
+          "{W,A1,A2}",
+          0.041008
+        ]
+      ],
+      "alpha_W": 0.175444,
+      "alpha_A1": 0.239333,
+      "alpha_A2": 0.347781,
+      "alpha_C": 0.237443,
+      "alpha_AI": 0.587113,
+      "alpha_H": 0.412887,
+      "elapsed_s": 12.25
+    },
+    {
+      "architecture": "DUAL_PARALLEL_AI",
+      "gate": "AND",
+      "lam": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.617442,
+        0.063589,
+        0.035772,
+        0.003684,
+        0.035772,
+        0.003684,
+        0.064101,
+        0.006602,
+        0.063589,
+        0.075263,
+        0.003684,
+        0.00436,
+        0.003684,
+        0.00436,
+        0.006602,
+        0.007813
+      ],
+      "E_pi_phi_s": 0.002313,
+      "E_pi_Phi": 4.086371,
+      "complex_categories": {
+        "full4": 0.007813,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.239101,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.753086
+      },
+      "P_full4": 0.007813,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.239101,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.753086,
+      "complex_mass_by_composition": [
+        [
+          "{A2,C}",
+          0.161542
+        ],
+        [
+          "{W,A1}",
+          0.161542
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.007813
+        ]
+      ],
+      "alpha_W": 0.259309,
+      "alpha_A1": 0.240691,
+      "alpha_A2": 0.240691,
+      "alpha_C": 0.259309,
+      "alpha_AI": 0.481382,
+      "alpha_H": 0.518618,
+      "elapsed_s": 3.82
+    },
+    {
+      "architecture": "DUAL_PARALLEL_AI",
+      "gate": "AND",
+      "lam": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.580472,
+        0.056623,
+        0.03484,
+        0.003398,
+        0.03484,
+        0.003398,
+        0.083317,
+        0.008127,
+        0.056623,
+        0.097689,
+        0.003398,
+        0.005863,
+        0.003398,
+        0.005863,
+        0.008127,
+        0.014022
+      ],
+      "E_pi_phi_s": 0.00415,
+      "E_pi_Phi": 4.440958,
+      "complex_categories": {
+        "full4": 0.014022,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.25251,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.733469
+      },
+      "P_full4": 0.014022,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.25251,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.733469,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1}",
+          0.180963
+        ],
+        [
+          "{A2,C}",
+          0.180963
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.014022
+        ]
+      ],
+      "alpha_W": 0.25342,
+      "alpha_A1": 0.24658,
+      "alpha_A2": 0.24658,
+      "alpha_C": 0.25342,
+      "alpha_AI": 0.493161,
+      "alpha_H": 0.506839,
+      "elapsed_s": 4.42
+    },
+    {
+      "architecture": "DUAL_PARALLEL_AI",
+      "gate": "AND",
+      "lam": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.5517,
+        0.051296,
+        0.034094,
+        0.00317,
+        0.034094,
+        0.00317,
+        0.097887,
+        0.009101,
+        0.051296,
+        0.114333,
+        0.00317,
+        0.007066,
+        0.00317,
+        0.007066,
+        0.009101,
+        0.020286
+      ],
+      "E_pi_phi_s": 0.006005,
+      "E_pi_Phi": 5.18637,
+      "complex_categories": {
+        "full4": 0.020286,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.00634,
+        "other_dyad": 0.00634,
+        "triad3": 0.134926,
+        "singleton_or_empty": 0.832108
+      },
+      "P_full4": 0.020286,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.00634,
+      "P_other_dyad": 0.00634,
+      "P_triad3": 0.134926,
+      "P_singleton_or_empty": 0.832108,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2}",
+          0.060397
+        ],
+        [
+          "{A1,A2,C}",
+          0.060397
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.020286
+        ],
+        [
+          "{W,A1,C}",
+          0.007066
+        ],
+        [
+          "{W,A2,C}",
+          0.007066
+        ],
+        [
+          "{A1,C}",
+          0.00317
+        ],
+        [
+          "{A2,C}",
+          0.00317
+        ],
+        [
+          "{W,A1}",
+          0.00317
+        ],
+        [
+          "{W,A2}",
+          0.00317
+        ]
+      ],
+      "alpha_W": 0.246132,
+      "alpha_A1": 0.253868,
+      "alpha_A2": 0.253868,
+      "alpha_C": 0.246132,
+      "alpha_AI": 0.507737,
+      "alpha_H": 0.492263,
+      "elapsed_s": 2.84
+    },
+    {
+      "architecture": "DUAL_PARALLEL_AI",
+      "gate": "OR",
+      "lam": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.007813,
+        0.006602,
+        0.00436,
+        0.003684,
+        0.00436,
+        0.003684,
+        0.075263,
+        0.063589,
+        0.006602,
+        0.064101,
+        0.003684,
+        0.035772,
+        0.003684,
+        0.035772,
+        0.063589,
+        0.617442
+      ],
+      "E_pi_phi_s": 0.002313,
+      "E_pi_Phi": 4.118968,
+      "complex_categories": {
+        "full4": 0.007813,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.239101,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.753086
+      },
+      "P_full4": 0.007813,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.239101,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.753086,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1}",
+          0.161542
+        ],
+        [
+          "{A2,C}",
+          0.161542
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.007813
+        ]
+      ],
+      "alpha_W": 0.259309,
+      "alpha_A1": 0.240691,
+      "alpha_A2": 0.240691,
+      "alpha_C": 0.259309,
+      "alpha_AI": 0.481382,
+      "alpha_H": 0.518618,
+      "elapsed_s": 3.74
+    },
+    {
+      "architecture": "DUAL_PARALLEL_AI",
+      "gate": "OR",
+      "lam": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.014022,
+        0.008127,
+        0.005863,
+        0.003398,
+        0.005863,
+        0.003398,
+        0.097689,
+        0.056623,
+        0.008127,
+        0.083317,
+        0.003398,
+        0.03484,
+        0.003398,
+        0.03484,
+        0.056623,
+        0.580472
+      ],
+      "E_pi_phi_s": 0.00415,
+      "E_pi_Phi": 4.408914,
+      "complex_categories": {
+        "full4": 0.014022,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.25251,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.733469
+      },
+      "P_full4": 0.014022,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.25251,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.733469,
+      "complex_mass_by_composition": [
+        [
+          "{A2,C}",
+          0.180963
+        ],
+        [
+          "{W,A1}",
+          0.180963
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.014022
+        ]
+      ],
+      "alpha_W": 0.25342,
+      "alpha_A1": 0.24658,
+      "alpha_A2": 0.24658,
+      "alpha_C": 0.25342,
+      "alpha_AI": 0.493161,
+      "alpha_H": 0.506839,
+      "elapsed_s": 2.59
+    },
+    {
+      "architecture": "DUAL_PARALLEL_AI",
+      "gate": "OR",
+      "lam": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.020286,
+        0.009101,
+        0.007066,
+        0.00317,
+        0.007066,
+        0.00317,
+        0.114333,
+        0.051296,
+        0.009101,
+        0.097887,
+        0.00317,
+        0.034094,
+        0.00317,
+        0.034094,
+        0.051296,
+        0.5517
+      ],
+      "E_pi_phi_s": 0.006005,
+      "E_pi_Phi": 5.18637,
+      "complex_categories": {
+        "full4": 0.020286,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.00634,
+        "other_dyad": 0.00634,
+        "triad3": 0.134926,
+        "singleton_or_empty": 0.832108
+      },
+      "P_full4": 0.020286,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.00634,
+      "P_other_dyad": 0.00634,
+      "P_triad3": 0.134926,
+      "P_singleton_or_empty": 0.832108,
+      "complex_mass_by_composition": [
+        [
+          "{A1,A2,C}",
+          0.060397
+        ],
+        [
+          "{W,A1,A2}",
+          0.060397
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.020286
+        ],
+        [
+          "{W,A1,C}",
+          0.007066
+        ],
+        [
+          "{W,A2,C}",
+          0.007066
+        ],
+        [
+          "{W,A2}",
+          0.00317
+        ],
+        [
+          "{A2,C}",
+          0.00317
+        ],
+        [
+          "{A1,C}",
+          0.00317
+        ],
+        [
+          "{W,A1}",
+          0.00317
+        ]
+      ],
+      "alpha_W": 0.246132,
+      "alpha_A1": 0.253868,
+      "alpha_A2": 0.253868,
+      "alpha_C": 0.246132,
+      "alpha_AI": 0.507737,
+      "alpha_H": 0.492263,
+      "elapsed_s": 3.52
+    },
+    {
+      "architecture": "DUAL_PARALLEL_AI",
+      "gate": "XOR",
+      "lam": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.535397,
+        0.059169,
+        0.033335,
+        0.003684,
+        0.033335,
+        0.003684,
+        0.099729,
+        0.011022,
+        0.059169,
+        0.10916,
+        0.003684,
+        0.006797,
+        0.003684,
+        0.006797,
+        0.011022,
+        0.020333
+      ],
+      "E_pi_phi_s": 0.232343,
+      "E_pi_Phi": 2.459928,
+      "complex_categories": {
+        "full4": 0.784938,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.215062
+      },
+      "P_full4": 0.784938,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.215062,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2,C}",
+          0.784938
+        ]
+      ],
+      "alpha_W": 0.239952,
+      "alpha_A1": 0.260048,
+      "alpha_A2": 0.260048,
+      "alpha_C": 0.239952,
+      "alpha_AI": 0.520096,
+      "alpha_H": 0.479904,
+      "elapsed_s": 3.79
+    },
+    {
+      "architecture": "DUAL_PARALLEL_AI",
+      "gate": "XOR",
+      "lam": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.555177,
+        0.055357,
+        0.034083,
+        0.003398,
+        0.034083,
+        0.003398,
+        0.094203,
+        0.009393,
+        0.055357,
+        0.107824,
+        0.003398,
+        0.00662,
+        0.003398,
+        0.00662,
+        0.009393,
+        0.018296
+      ],
+      "E_pi_phi_s": 0.234582,
+      "E_pi_Phi": 3.351562,
+      "complex_categories": {
+        "full4": 0.792502,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.207498
+      },
+      "P_full4": 0.792502,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.207498,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2,C}",
+          0.792502
+        ]
+      ],
+      "alpha_W": 0.234004,
+      "alpha_A1": 0.265996,
+      "alpha_A2": 0.265996,
+      "alpha_C": 0.234004,
+      "alpha_AI": 0.531992,
+      "alpha_H": 0.468008,
+      "elapsed_s": 3.06
+    },
+    {
+      "architecture": "DUAL_PARALLEL_AI",
+      "gate": "XOR",
+      "lam": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.571248,
+        0.052214,
+        0.034682,
+        0.00317,
+        0.034682,
+        0.00317,
+        0.089536,
+        0.008184,
+        0.052214,
+        0.106698,
+        0.00317,
+        0.006478,
+        0.00317,
+        0.006478,
+        0.008184,
+        0.016724
+      ],
+      "E_pi_phi_s": 0.232127,
+      "E_pi_Phi": 5.483353,
+      "complex_categories": {
+        "full4": 0.784205,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.0,
+        "other_dyad": 0.0,
+        "triad3": 0.08232,
+        "singleton_or_empty": 0.133475
+      },
+      "P_full4": 0.784205,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.08232,
+      "P_singleton_or_empty": 0.133475,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2,C}",
+          0.784205
+        ],
+        [
+          "{W,A2,C}",
+          0.04116
+        ],
+        [
+          "{W,A1,C}",
+          0.04116
+        ]
+      ],
+      "alpha_W": 0.227405,
+      "alpha_A1": 0.272595,
+      "alpha_A2": 0.272595,
+      "alpha_C": 0.227405,
+      "alpha_AI": 0.54519,
+      "alpha_H": 0.45481,
+      "elapsed_s": 2.79
+    },
+    {
+      "architecture": "DUAL_PARALLEL_AI",
+      "gate": "MAJ",
+      "lam": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.328348,
+        0.033816,
+        0.021815,
+        0.016369,
+        0.021815,
+        0.003997,
+        0.040024,
+        0.033816,
+        0.033816,
+        0.040024,
+        0.003997,
+        0.021815,
+        0.016369,
+        0.021815,
+        0.033816,
+        0.328348
+      ],
+      "E_pi_phi_s": 0.023694,
+      "E_pi_Phi": 34.801132,
+      "complex_categories": {
+        "full4": 0.080047,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.12,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.799953
+      },
+      "P_full4": 0.080047,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.12,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.799953,
+      "complex_mass_by_composition": [
+        [
+          "{A2}",
+          0.143257
+        ],
+        [
+          "{A1}",
+          0.143257
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.080047
+        ],
+        [
+          "{W,A1}",
+          0.076369
+        ],
+        [
+          "{A2,C}",
+          0.076369
+        ]
+      ],
+      "alpha_W": 0.228789,
+      "alpha_A1": 0.271211,
+      "alpha_A2": 0.271211,
+      "alpha_C": 0.228789,
+      "alpha_AI": 0.542423,
+      "alpha_H": 0.457577,
+      "elapsed_s": 13.21
+    },
+    {
+      "architecture": "DUAL_PARALLEL_AI",
+      "gate": "MAJ",
+      "lam": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.323376,
+        0.031544,
+        0.022388,
+        0.010073,
+        0.022388,
+        0.004266,
+        0.054422,
+        0.031544,
+        0.031544,
+        0.054422,
+        0.004266,
+        0.022388,
+        0.010073,
+        0.022388,
+        0.031544,
+        0.323376
+      ],
+      "E_pi_phi_s": 0.032218,
+      "E_pi_Phi": 39.98984,
+      "complex_categories": {
+        "full4": 0.108844,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.109697,
+        "other_dyad": 0.0,
+        "triad3": 0.0,
+        "singleton_or_empty": 0.781459
+      },
+      "P_full4": 0.108844,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.109697,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.0,
+      "P_singleton_or_empty": 0.781459,
+      "complex_mass_by_composition": [
+        [
+          "{A2}",
+          0.134707
+        ],
+        [
+          "{A1}",
+          0.134707
+        ],
+        [
+          "{W,A1,A2,C}",
+          0.108844
+        ],
+        [
+          "{A2,C}",
+          0.064921
+        ],
+        [
+          "{W,A1}",
+          0.064921
+        ]
+      ],
+      "alpha_W": 0.225937,
+      "alpha_A1": 0.274063,
+      "alpha_A2": 0.274063,
+      "alpha_C": 0.225937,
+      "alpha_AI": 0.548126,
+      "alpha_H": 0.451874,
+      "elapsed_s": 13.77
+    },
+    {
+      "architecture": "DUAL_PARALLEL_AI",
+      "gate": "MAJ",
+      "lam": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.318256,
+        0.029591,
+        0.022682,
+        0.005622,
+        0.022682,
+        0.005622,
+        0.065955,
+        0.029591,
+        0.029591,
+        0.065955,
+        0.005622,
+        0.022682,
+        0.005622,
+        0.022682,
+        0.029591,
+        0.318256
+      ],
+      "E_pi_phi_s": 0.039045,
+      "E_pi_Phi": 58.006702,
+      "complex_categories": {
+        "full4": 0.131909,
+        "pure_ai_A1A2": 0.0,
+        "human_copilot_dyad": 0.011245,
+        "other_dyad": 0.011245,
+        "triad3": 0.090727,
+        "singleton_or_empty": 0.754875
+      },
+      "P_full4": 0.131909,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.011245,
+      "P_other_dyad": 0.011245,
+      "P_triad3": 0.090727,
+      "P_singleton_or_empty": 0.754875,
+      "complex_mass_by_composition": [
+        [
+          "{W,A1,A2,C}",
+          0.131909
+        ],
+        [
+          "{A2}",
+          0.118363
+        ],
+        [
+          "{A1}",
+          0.118363
+        ],
+        [
+          "{W,A2,C}",
+          0.045364
+        ],
+        [
+          "{W,A1,C}",
+          0.045364
+        ],
+        [
+          "{A2,C}",
+          0.011245
+        ],
+        [
+          "{W,A1}",
+          0.011245
+        ],
+        [
+          "{A1,C}",
+          0.011245
+        ],
+        [
+          "{W,A2}",
+          0.011245
+        ]
+      ],
+      "alpha_W": 0.224603,
+      "alpha_A1": 0.275397,
+      "alpha_A2": 0.275397,
+      "alpha_C": 0.224603,
+      "alpha_AI": 0.550793,
+      "alpha_H": 0.449207,
+      "elapsed_s": 13.74
+    }
+  ],
+  "by_architecture": {
+    "PAIRED_COPILOTS": {
+      "P_full4": 0.117361,
+      "P_pure_ai_A1A2": 0.032493,
+      "P_human_copilot_dyad": 0.622787,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.020833,
+      "P_singleton_or_empty": 0.206526,
+      "E_pi_phi_s": 0.033849,
+      "E_pi_Phi": 11.630418,
+      "alpha_AI": 0.559461,
+      "alpha_H": 0.44054,
+      "max_pure_ai": 0.375,
+      "max_human_copilot_dyad": 0.990401
+    },
+    "SUPERVISOR_AI": {
+      "P_full4": 0.223462,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.0,
+      "P_other_dyad": 0.096264,
+      "P_triad3": 0.148263,
+      "P_singleton_or_empty": 0.532012,
+      "E_pi_phi_s": 0.075514,
+      "E_pi_Phi": 12.220577,
+      "alpha_AI": 0.568458,
+      "alpha_H": 0.431542,
+      "max_pure_ai": 0.0,
+      "max_human_copilot_dyad": 0.0
+    },
+    "SERIAL_PIPELINE": {
+      "P_full4": 0.127318,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.063103,
+      "P_other_dyad": 0.0,
+      "P_triad3": 0.60254,
+      "P_singleton_or_empty": 0.207038,
+      "E_pi_phi_s": 0.052303,
+      "E_pi_Phi": 9.946185,
+      "alpha_AI": 0.574901,
+      "alpha_H": 0.425099,
+      "max_pure_ai": 0.0,
+      "max_human_copilot_dyad": 0.374269
+    },
+    "DUAL_PARALLEL_AI": {
+      "P_full4": 0.230557,
+      "P_pure_ai_A1A2": 0.0,
+      "P_human_copilot_dyad": 0.10307,
+      "P_other_dyad": 0.001994,
+      "P_triad3": 0.036908,
+      "P_singleton_or_empty": 0.627471,
+      "E_pi_phi_s": 0.068245,
+      "E_pi_Phi": 14.293372,
+      "alpha_AI": 0.516932,
+      "alpha_H": 0.483068,
+      "max_pure_ai": 0.0,
+      "max_human_copilot_dyad": 0.25251
+    }
+  },
+  "issues": [],
+  "elapsed_s": 199.32
+}

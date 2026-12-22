@@ -1,0 +1,398 @@
+{
+  "pyphi_sha": "929093f0d152741ae2c10ad6af809eaf34753a51",
+  "formalism": "IIT_4_0_2026",
+  "eps": 0.05,
+  "order_hierarchy_matrix_abs_peak": [
+    {
+      "form": "ring_xor_n5",
+      "order1_mean": 0.0,
+      "order2_corr": 0.0,
+      "order3_parity": 0.0,
+      "class": "all_order_blind_affine_F2"
+    },
+    {
+      "form": "d0_majority_ring_n5",
+      "order1_mean": 0.0,
+      "order2_corr": 1.600334,
+      "order3_parity": 0.0,
+      "class": "pure_even_order_Z2_spin_flip"
+    },
+    {
+      "form": "d1_majority_ring_n5",
+      "order1_mean": 4.272956,
+      "order2_corr": 1.37508,
+      "order3_parity": 0.028138,
+      "class": "universal_all_order"
+    },
+    {
+      "form": "small_world_and_n5",
+      "order1_mean": 0.255648,
+      "order2_corr": 0.183078,
+      "order3_parity": 0.095059,
+      "class": "universal_all_order"
+    }
+  ],
+  "mixed_alphabet_2sensor_spokes": [
+    {
+      "form": "kH=3_triage_(3,2,2,2)",
+      "world": "corr_+0.80",
+      "matching": {
+        "tau1": {
+          "M_in": 0.131848,
+          "W": 0.296658,
+          "N": 0.16481
+        },
+        "tau2": {
+          "M_in": 0.065356,
+          "W": 0.147052,
+          "N": 0.081696
+        },
+        "tau3": {
+          "M_in": 0.0,
+          "W": 0.0,
+          "N": 0.0
+        }
+      }
+    },
+    {
+      "form": "kH=3_triage_(3,2,2,2)",
+      "world": "corr_-0.80",
+      "matching": {
+        "tau1": {
+          "M_in": -0.131848,
+          "W": 0.032962,
+          "N": 0.16481
+        },
+        "tau2": {
+          "M_in": -0.065356,
+          "W": 0.016339,
+          "N": 0.081696
+        },
+        "tau3": {
+          "M_in": 0.0,
+          "W": 0.0,
+          "N": 0.0
+        }
+      }
+    },
+    {
+      "form": "kH=3_triage_(3,2,2,2)",
+      "world": "uniform",
+      "matching": {
+        "tau1": {
+          "M_in": 0.0,
+          "W": 0.16481,
+          "N": 0.16481
+        },
+        "tau2": {
+          "M_in": 0.0,
+          "W": 0.081696,
+          "N": 0.081696
+        },
+        "tau3": {
+          "M_in": 0.0,
+          "W": 0.0,
+          "N": 0.0
+        }
+      }
+    },
+    {
+      "form": "kH=4_count_(4,2,2,2)",
+      "world": "corr_+0.80",
+      "matching": {
+        "tau1": {
+          "M_in": 0.050777,
+          "W": 0.260695,
+          "N": 0.209918
+        },
+        "tau2": {
+          "M_in": -0.032666,
+          "W": 0.089832,
+          "N": 0.122498
+        },
+        "tau3": {
+          "M_in": -0.007036,
+          "W": 0.019348,
+          "N": 0.026383
+        }
+      }
+    },
+    {
+      "form": "kH=4_count_(4,2,2,2)",
+      "world": "corr_-0.80",
+      "matching": {
+        "tau1": {
+          "M_in": -0.050777,
+          "W": 0.159141,
+          "N": 0.209918
+        },
+        "tau2": {
+          "M_in": 0.032666,
+          "W": 0.155164,
+          "N": 0.122498
+        },
+        "tau3": {
+          "M_in": 0.007036,
+          "W": 0.033419,
+          "N": 0.026383
+        }
+      }
+    },
+    {
+      "form": "kH=4_count_(4,2,2,2)",
+      "world": "uniform",
+      "matching": {
+        "tau1": {
+          "M_in": 0.0,
+          "W": 0.209918,
+          "N": 0.209918
+        },
+        "tau2": {
+          "M_in": 0.0,
+          "W": 0.122498,
+          "N": 0.122498
+        },
+        "tau3": {
+          "M_in": 0.0,
+          "W": 0.026383,
+          "N": 0.026383
+        }
+      }
+    },
+    {
+      "form": "kH=8_routed_(8,2,2,2)",
+      "world": "corr_+0.80",
+      "matching": {
+        "tau1": {
+          "M_in": 0.0,
+          "W": 1.135872,
+          "N": 1.135872
+        },
+        "tau2": {
+          "M_in": 0.0,
+          "W": 0.0,
+          "N": 0.0
+        },
+        "tau3": {
+          "M_in": 0.0,
+          "W": 0.0,
+          "N": 0.0
+        }
+      }
+    },
+    {
+      "form": "kH=8_routed_(8,2,2,2)",
+      "world": "corr_-0.80",
+      "matching": {
+        "tau1": {
+          "M_in": 0.0,
+          "W": 1.135872,
+          "N": 1.135872
+        },
+        "tau2": {
+          "M_in": 0.0,
+          "W": 0.0,
+          "N": 0.0
+        },
+        "tau3": {
+          "M_in": 0.0,
+          "W": 0.0,
+          "N": 0.0
+        }
+      }
+    },
+    {
+      "form": "kH=8_routed_(8,2,2,2)",
+      "world": "uniform",
+      "matching": {
+        "tau1": {
+          "M_in": 0.0,
+          "W": 1.135872,
+          "N": 1.135872
+        },
+        "tau2": {
+          "M_in": 0.0,
+          "W": 0.0,
+          "N": 0.0
+        },
+        "tau3": {
+          "M_in": 0.0,
+          "W": 0.0,
+          "N": 0.0
+        }
+      }
+    }
+  ],
+  "k_sequence_matching": [
+    {
+      "form": "d0_majority_ring_n5",
+      "p0": 0.85,
+      "tau": 1,
+      "M_in": {
+        "k1": 0.0,
+        "k2": -4.023871,
+        "k3": -6.035806,
+        "k4": -6.528731,
+        "k4_subseq_max": -4.023871
+      }
+    },
+    {
+      "form": "d0_majority_ring_n5",
+      "p0": 0.85,
+      "tau": 2,
+      "M_in": {
+        "k1": 0.0,
+        "k2": -3.597101,
+        "k3": -5.395651,
+        "k4": -5.836296,
+        "k4_subseq_max": -3.597101
+      }
+    },
+    {
+      "form": "d0_majority_ring_n5",
+      "p0": 0.15,
+      "tau": 1,
+      "M_in": {
+        "k1": 0.0,
+        "k2": -4.023871,
+        "k3": -6.035806,
+        "k4": -6.528731,
+        "k4_subseq_max": -4.023871
+      }
+    },
+    {
+      "form": "d0_majority_ring_n5",
+      "p0": 0.15,
+      "tau": 2,
+      "M_in": {
+        "k1": -0.0,
+        "k2": -3.597101,
+        "k3": -5.395651,
+        "k4": -5.836296,
+        "k4_subseq_max": -3.597101
+      }
+    },
+    {
+      "form": "d1_majority_ring_n5",
+      "p0": 0.85,
+      "tau": 1,
+      "M_in": {
+        "k1": -4.272956,
+        "k2": -7.441846,
+        "k3": -8.48149,
+        "k4": -8.324877,
+        "k4_subseq_max": -7.441846
+      }
+    },
+    {
+      "form": "d1_majority_ring_n5",
+      "p0": 0.85,
+      "tau": 2,
+      "M_in": {
+        "k1": 2.14235,
+        "k2": 1.392527,
+        "k3": 0.744467,
+        "k4": 0.379464,
+        "k4_subseq_max": 1.392527
+      }
+    },
+    {
+      "form": "d1_majority_ring_n5",
+      "p0": 0.15,
+      "tau": 1,
+      "M_in": {
+        "k1": 4.272956,
+        "k2": 1.104065,
+        "k3": -1.025182,
+        "k4": -1.958173,
+        "k4_subseq_max": 1.104065
+      }
+    },
+    {
+      "form": "d1_majority_ring_n5",
+      "p0": 0.15,
+      "tau": 2,
+      "M_in": {
+        "k1": -2.14235,
+        "k2": -2.892172,
+        "k3": -2.993934,
+        "k4": -2.812638,
+        "k4_subseq_max": -2.812638
+      }
+    },
+    {
+      "form": "small_world_and_n5",
+      "p0": 0.85,
+      "tau": 1,
+      "M_in": {
+        "k1": 0.17675,
+        "k2": 0.114888,
+        "k3": 0.061421,
+        "k4": 0.031307,
+        "k4_subseq_max": 0.114888
+      }
+    },
+    {
+      "form": "small_world_and_n5",
+      "p0": 0.85,
+      "tau": 2,
+      "M_in": {
+        "k1": 0.255648,
+        "k2": 0.166171,
+        "k3": 0.088838,
+        "k4": 0.045282,
+        "k4_subseq_max": 0.166171
+      }
+    },
+    {
+      "form": "small_world_and_n5",
+      "p0": 0.15,
+      "tau": 1,
+      "M_in": {
+        "k1": -0.17675,
+        "k2": -0.238613,
+        "k3": -0.247008,
+        "k4": -0.232051,
+        "k4_subseq_max": -0.232051
+      }
+    },
+    {
+      "form": "small_world_and_n5",
+      "p0": 0.15,
+      "tau": 2,
+      "M_in": {
+        "k1": -0.255648,
+        "k2": -0.345125,
+        "k3": -0.357268,
+        "k4": -0.335634,
+        "k4_subseq_max": -0.335634
+      }
+    }
+  ],
+  "automorphism_and_serialize": [
+    {
+      "form": "d0_majority_ring_n5",
+      "aut_order": 10,
+      "big_phi": 89219.4718,
+      "n_distinctions": 30,
+      "n_relations": 1267541,
+      "json_bytes": 331926,
+      "json_ok": true,
+      "msgpack_bytes": 247520,
+      "msgpack_ok": true,
+      "elapsed_s": 0.62
+    },
+    {
+      "form": "d1_majority_ring_n5",
+      "aut_order": 2,
+      "big_phi": 4557.0333,
+      "n_distinctions": 24,
+      "n_relations": 63305,
+      "json_bytes": 266417,
+      "json_ok": true,
+      "msgpack_bytes": 199788,
+      "msgpack_ok": true,
+      "elapsed_s": 0.16
+    }
+  ]
+}

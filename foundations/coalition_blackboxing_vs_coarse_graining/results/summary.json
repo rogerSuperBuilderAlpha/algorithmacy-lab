@@ -1,0 +1,505 @@
+{
+  "study": "wave105_coalition_blackboxing_vs_coarse_graining",
+  "pyphi_sha": "929093f0d152741ae2c10ad6af809eaf34753a51",
+  "formalism": "IIT_4_0_2026",
+  "eps": 0.05,
+  "definitions": {
+    "oracy_ring": "W'=C, S'=S, C'=W (canonical oracy_direct_dyad from wave90a)",
+    "literacy_moderator": "W'=C&S, S'=S, C'=W&S (canonical literacy_moderated_dyad)",
+    "algorithmacy_mediator_and": "W'=S, S'=W&C, C'=S",
+    "algorithmacy_mediator_maj": "W'=S, S'=MAJ(W,S,C), C'=S",
+    "algorithmacy_mediator_xor": "W'=S, S'=W^C, C'=S",
+    "algorithmacy_mediator_w_and_not_c": "W'=S, S'=W&~C, C'=S (wave95 W_AND_NOT_C)",
+    "two_mediators_xor": "wave93 dual_mediators_adversarial_xor (W,M1,M2,C)",
+    "two_mediators_maj": "wave93 dual_mediators_cooperative_maj (W,M1,M2,C)",
+    "system_classes": "see module docstring"
+  },
+  "rows": [
+    {
+      "architecture": "oracy_ring",
+      "n": 3,
+      "eps": 0.05,
+      "mappings": "EXHAUSTIVE",
+      "E_pi_micro_full_system": 0.0,
+      "E_pi_best_micro_system": 0.148001,
+      "E_pi_best_cg_incl": 0.14401,
+      "E_pi_best_bb_incl": 0.0,
+      "E_pi_best_cg_only_systems": 0.14401,
+      "E_pi_best_bb_only_systems": 0.0,
+      "E_pi_best_cg_and_bb_systems": 0.04851,
+      "E_pi_best_any_macro": 0.156285,
+      "TRUE_CG_mass": 0,
+      "TRUE_CG_states": 0,
+      "TRUE_BB_mass": 0,
+      "TRUE_BB_states": 0,
+      "TRUE_MACRO_any_mass": 1.0,
+      "winning_cg_systems": [],
+      "winning_bb_systems": [],
+      "max_macro_units_in_valid_system": 3,
+      "n_valid_systems_total": 168,
+      "elapsed_s": 0.34
+    },
+    {
+      "architecture": "literacy_moderator",
+      "n": 3,
+      "eps": 0.05,
+      "mappings": "EXHAUSTIVE",
+      "E_pi_micro_full_system": 0.0,
+      "E_pi_best_micro_system": 0.111001,
+      "E_pi_best_cg_incl": 0.072901,
+      "E_pi_best_bb_incl": 0.0,
+      "E_pi_best_cg_only_systems": 0.072901,
+      "E_pi_best_bb_only_systems": 0.0,
+      "E_pi_best_cg_and_bb_systems": 0.024067,
+      "E_pi_best_any_macro": 0.075882,
+      "TRUE_CG_mass": 0,
+      "TRUE_CG_states": 0,
+      "TRUE_BB_mass": 0,
+      "TRUE_BB_states": 0,
+      "TRUE_MACRO_any_mass": 0.275451,
+      "winning_cg_systems": [],
+      "winning_bb_systems": [],
+      "max_macro_units_in_valid_system": 3,
+      "n_valid_systems_total": 112,
+      "elapsed_s": 0.19
+    },
+    {
+      "architecture": "algorithmacy_mediator_and",
+      "n": 3,
+      "eps": 0.05,
+      "mappings": "EXHAUSTIVE",
+      "E_pi_micro_full_system": 0.014815,
+      "E_pi_best_micro_system": 0.055217,
+      "E_pi_best_cg_incl": 0.067621,
+      "E_pi_best_bb_incl": 0.080774,
+      "E_pi_best_cg_only_systems": 0.067621,
+      "E_pi_best_bb_only_systems": 0.080774,
+      "E_pi_best_cg_and_bb_systems": 0.02016,
+      "E_pi_best_any_macro": 0.097025,
+      "TRUE_CG_mass": 0.137625,
+      "TRUE_CG_states": 3,
+      "TRUE_BB_mass": 0.27625,
+      "TRUE_BB_states": 5,
+      "TRUE_MACRO_any_mass": 0.345,
+      "winning_cg_systems": [
+        [
+          "(W,S,C):CG_ONLY",
+          0.06875
+        ],
+        [
+          "(S,C):CG_ONLY",
+          0.034438
+        ],
+        [
+          "(W,S):CG_ONLY",
+          0.034438
+        ]
+      ],
+      "winning_bb_systems": [
+        [
+          "W | (S,C):BB_ONLY",
+          0.22875
+        ],
+        [
+          "(W,S):BB_ONLY | C",
+          0.0475
+        ]
+      ],
+      "max_macro_units_in_valid_system": 3,
+      "n_valid_systems_total": 295,
+      "elapsed_s": 1.16
+    },
+    {
+      "architecture": "algorithmacy_mediator_maj",
+      "n": 3,
+      "eps": 0.05,
+      "mappings": "EXHAUSTIVE",
+      "E_pi_micro_full_system": 0.0555,
+      "E_pi_best_micro_system": 0.06624,
+      "E_pi_best_cg_incl": 0.076838,
+      "E_pi_best_bb_incl": 0.112112,
+      "E_pi_best_cg_only_systems": 0.076819,
+      "E_pi_best_bb_only_systems": 0.112112,
+      "E_pi_best_cg_and_bb_systems": 0.049087,
+      "E_pi_best_any_macro": 0.112112,
+      "TRUE_CG_mass": 0.345,
+      "TRUE_CG_states": 6,
+      "TRUE_BB_mass": 0.345,
+      "TRUE_BB_states": 6,
+      "TRUE_MACRO_any_mass": 0.345,
+      "winning_cg_systems": [
+        [
+          "(W,S):CG_ONLY",
+          0.27375
+        ],
+        [
+          "(S,C):CG_ONLY",
+          0.02375
+        ],
+        [
+          "(S,C):CG_AND_BB",
+          0.02375
+        ],
+        [
+          "(W,S):CG_AND_BB",
+          0.02375
+        ]
+      ],
+      "winning_bb_systems": [
+        [
+          "W | (S,C):BB_ONLY",
+          0.2975
+        ],
+        [
+          "(W,S):BB_ONLY | C",
+          0.0475
+        ]
+      ],
+      "max_macro_units_in_valid_system": 3,
+      "n_valid_systems_total": 168,
+      "elapsed_s": 0.58
+    },
+    {
+      "architecture": "algorithmacy_mediator_xor",
+      "n": 3,
+      "eps": 0.05,
+      "mappings": "EXHAUSTIVE",
+      "E_pi_micro_full_system": 0.200912,
+      "E_pi_best_micro_system": 0.200912,
+      "E_pi_best_cg_incl": 0.351718,
+      "E_pi_best_bb_incl": 0.161515,
+      "E_pi_best_cg_only_systems": 0.351718,
+      "E_pi_best_bb_only_systems": 0.161515,
+      "E_pi_best_cg_and_bb_systems": 0.08356,
+      "E_pi_best_any_macro": 0.355104,
+      "TRUE_CG_mass": 0.905,
+      "TRUE_CG_states": 4,
+      "TRUE_BB_mass": 0.016863,
+      "TRUE_BB_states": 1,
+      "TRUE_MACRO_any_mass": 0.905,
+      "winning_cg_systems": [
+        [
+          "(W,S,C):CG_ONLY",
+          0.905
+        ]
+      ],
+      "winning_bb_systems": [
+        [
+          "(W,S,C):BB_ONLY",
+          0.016863
+        ]
+      ],
+      "max_macro_units_in_valid_system": 3,
+      "n_valid_systems_total": 564,
+      "elapsed_s": 1.11
+    },
+    {
+      "architecture": "algorithmacy_mediator_w_and_not_c",
+      "n": 3,
+      "eps": 0.05,
+      "mappings": "EXHAUSTIVE",
+      "E_pi_micro_full_system": 0.0,
+      "E_pi_best_micro_system": 0.139302,
+      "E_pi_best_cg_incl": 0.145511,
+      "E_pi_best_bb_incl": 0.228423,
+      "E_pi_best_cg_only_systems": 0.145511,
+      "E_pi_best_bb_only_systems": 0.228423,
+      "E_pi_best_cg_and_bb_systems": 0.044451,
+      "E_pi_best_any_macro": 0.256201,
+      "TRUE_CG_mass": 0.821061,
+      "TRUE_CG_states": 2,
+      "TRUE_BB_mass": 0.9525,
+      "TRUE_BB_states": 6,
+      "TRUE_MACRO_any_mass": 0.9525,
+      "winning_cg_systems": [
+        [
+          "(W,S):CG_ONLY",
+          0.74306
+        ],
+        [
+          "(S,C):CG_ONLY",
+          0.078001
+        ]
+      ],
+      "winning_bb_systems": [
+        [
+          "(W,S):BB_ONLY | C",
+          0.819025
+        ],
+        [
+          "W | (S,C):BB_ONLY",
+          0.133475
+        ]
+      ],
+      "max_macro_units_in_valid_system": 3,
+      "n_valid_systems_total": 168,
+      "elapsed_s": 0.58
+    },
+    {
+      "architecture": "two_mediators_xor",
+      "n": 4,
+      "eps": 0.05,
+      "mappings": "FAMILIES",
+      "E_pi_micro_full_system": 0.268258,
+      "E_pi_best_micro_system": 0.284552,
+      "E_pi_best_cg_incl": 0.320135,
+      "E_pi_best_bb_incl": 0.347862,
+      "E_pi_best_cg_only_systems": 0.320135,
+      "E_pi_best_bb_only_systems": 0.347862,
+      "E_pi_best_cg_and_bb_systems": 0.16991,
+      "E_pi_best_any_macro": 0.383922,
+      "TRUE_CG_mass": 0.46663,
+      "TRUE_CG_states": 12,
+      "TRUE_BB_mass": 0.838968,
+      "TRUE_BB_states": 14,
+      "TRUE_MACRO_any_mass": 1.0,
+      "winning_cg_systems": [
+        [
+          "(W,M1,M2):CG_ONLY",
+          0.137501
+        ],
+        [
+          "(W,M1):CG_ONLY",
+          0.080516
+        ],
+        [
+          "(M1,M2):CG_ONLY",
+          0.080516
+        ],
+        [
+          "(W,M1,M2,C):CG_ONLY",
+          0.080516
+        ],
+        [
+          "(M1,M2,C):CG_ONLY",
+          0.056985
+        ],
+        [
+          "W | (M1,M2):CG_ONLY | C",
+          0.030596
+        ]
+      ],
+      "winning_bb_systems": [
+        [
+          "(W,M1,M2):BB_ONLY",
+          0.440327
+        ],
+        [
+          "(M1,M2,C):BB_ONLY",
+          0.318125
+        ],
+        [
+          "(W,M1,M2,C):BB_ONLY",
+          0.080516
+        ]
+      ],
+      "max_macro_units_in_valid_system": 4,
+      "n_valid_systems_total": 1215,
+      "elapsed_s": 3.47
+    },
+    {
+      "architecture": "two_mediators_maj",
+      "n": 4,
+      "eps": 0.05,
+      "mappings": "FAMILIES",
+      "E_pi_micro_full_system": 0.003912,
+      "E_pi_best_micro_system": 0.033382,
+      "E_pi_best_cg_incl": 0.036756,
+      "E_pi_best_bb_incl": 0.047769,
+      "E_pi_best_cg_only_systems": 0.036584,
+      "E_pi_best_bb_only_systems": 0.047769,
+      "E_pi_best_cg_and_bb_systems": 0.033713,
+      "E_pi_best_any_macro": 0.047769,
+      "TRUE_CG_mass": 0.07125,
+      "TRUE_CG_states": 6,
+      "TRUE_BB_mass": 0.157225,
+      "TRUE_BB_states": 10,
+      "TRUE_MACRO_any_mass": 0.157225,
+      "winning_cg_systems": [
+        [
+          "(W,M1,M2):CG_ONLY",
+          0.0475
+        ],
+        [
+          "(W,M1):CG_ONLY | (M2,C):CG_ONLY",
+          0.02375
+        ]
+      ],
+      "winning_bb_systems": [
+        [
+          "(W,M1,M2):BB_ONLY",
+          0.0475
+        ],
+        [
+          "(M1,M2):BB_ONLY | C",
+          0.042988
+        ],
+        [
+          "W | (M1,M2):BB_ONLY",
+          0.042988
+        ],
+        [
+          "(W,M1):BB_ONLY | (M2,C):BB_ONLY",
+          0.02375
+        ]
+      ],
+      "max_macro_units_in_valid_system": 4,
+      "n_valid_systems_total": 868,
+      "elapsed_s": 3.67
+    }
+  ],
+  "total_elapsed_s": 11.11,
+  "complexes_ties_audit": {
+    "oracy_ring": {
+      "tie_state_mass": 0.0,
+      "tie_states": [],
+      "complexes_listed_macro_mass": 0.0,
+      "macro_mass_including_ties": 0.0
+    },
+    "literacy_moderator": {
+      "tie_state_mass": 0.0,
+      "tie_states": [],
+      "complexes_listed_macro_mass": 0.0,
+      "macro_mass_including_ties": 0.0
+    },
+    "algorithmacy_mediator_and": {
+      "tie_state_mass": 0.18125,
+      "tie_states": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "complexes_listed_macro_mass": 0.16375,
+      "macro_mass_including_ties": 0.345
+    },
+    "algorithmacy_mediator_maj": {
+      "tie_state_mass": 0.25,
+      "tie_states": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "complexes_listed_macro_mass": 0.095,
+      "macro_mass_including_ties": 0.345
+    },
+    "algorithmacy_mediator_xor": {
+      "tie_state_mass": 0.0,
+      "tie_states": [],
+      "complexes_listed_macro_mass": 0.905,
+      "macro_mass_including_ties": 0.905
+    },
+    "algorithmacy_mediator_w_and_not_c": {
+      "tie_state_mass": 0.0,
+      "tie_states": [],
+      "complexes_listed_macro_mass": 0.9525,
+      "macro_mass_including_ties": 0.9525
+    },
+    "two_mediators_xor": {
+      "tie_state_mass": 0.122203,
+      "tie_states": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "complexes_listed_macro_mass": 0.919484,
+      "macro_mass_including_ties": 1.0
+    },
+    "two_mediators_maj": {
+      "tie_state_mass": 0.157225,
+      "tie_states": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "complexes_listed_macro_mass": 0.0475,
+      "macro_mass_including_ties": 0.157225
+    }
+  },
+  "baseline_note": "TRUE_CG_mass / TRUE_BB_mass: stationary mass of states where the best valid system whose macro units are coarse-grainings (resp. blackboxes) has phi_s above the best all-micro valid system. E_pi_best_* are stationary expectations of the best system phi_s in each family (0 if no such system).",
+  "pyphi_bugs_found": [],
+  "pyphi_audit_notes": [
+    "No Blackbox/CoarseGrain class exists in PyPhi 2.0 main 929093f0; blackbox(num_constituents, update_grain, output_constituents) and coarse_grain(num_constituents, on_counts) return mapping tables used by candidate_mappings.",
+    "macro.complexes omits tied candidates from iteration and stores them in .ties (documented); earlier sprint scripts that read only list(complexes) miss tied macro complexes."
+  ]
+}
