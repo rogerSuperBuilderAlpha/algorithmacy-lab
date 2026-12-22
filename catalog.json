@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "epistemic_calibration_and_confidence_signaling_in_triads",
+   "title": "Epistemic Calibration and Confidence Signaling in Triads (W, S, C)",
+   "finding": "Epistemic Calibration and Confidence Signaling in Triads (Wave 177, IIT 4.0 2026)",
+   "path": "foundations/epistemic_calibration_and_confidence_signaling_in_triads",
    "reproduce": [],
    "runtime": "unregistered"
   },
