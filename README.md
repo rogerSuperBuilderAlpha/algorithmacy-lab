@@ -1159,6 +1159,7 @@ The measure-validation arc that established exact Φ as the instrument.
 - [`cbh_complexity`](foundations/cbh_complexity) — the entropy–content conundrum is resolvable on exactly-computable systems
 - [`consciousness_range`](foundations/consciousness_range) — a "level of consciousness" radically underdetermines the mind
 - [`emergence_vs_phi`](foundations/emergence_vs_phi) — causal emergence and IIT Φ are nearly orthogonal
+- [`hierarchy_stationary_macro_resurrection`](foundations/hierarchy_stationary_macro_resurrection) — Hierarchical $\epsilon_c = 0.0890$, De Morgan Duality, & $n=5$ Stationary Macro-Resurrection Atlas
 - [`learned_surrogate`](foundations/learned_surrogate) — combining cheap features predicts Φ far better than any single one
 - [`macro_emergence_goldilocks`](foundations/macro_emergence_goldilocks) — Macro-Emergence Goldilocks Window & Centralization Obstruction ($n=3\dots 5$)
 - [`mind_and_world`](foundations/mind_and_world) — A machine-checked model of Mind and World
