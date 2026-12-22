@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "algorithmic_personalization_vs_broadcast",
+   "title": "Algorithmic Personalization vs Broadcast",
+   "finding": "Wave 149, IIT 4.0 (2026), PyPhi 2.0 `929093f0`, `ε = 0.05`. All numbers come from `results/summary.json`. γ runs over 0.0, 0.33, 0.67, 1.0. Masses are stationary percentages",
+   "path": "foundations/algorithmic_personalization_vs_broadcast",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
