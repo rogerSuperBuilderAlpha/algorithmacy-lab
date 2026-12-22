@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "algorithmic_drift_retraining",
+   "title": "Algorithmic Retraining, RLHF Sycophancy & Model Collapse",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, ε = 0.05. 5 initial gates × 3 retraining regimes × recorded generations g ∈ {0, 1, 2, 4, 8} = 75 systems. Updates run one generation at a time from g = 0 to g = 8. Only S's conditional table is retrained; W' and C' keep copying S with ε = 0.05 noise. The connectivity matrix is the exact minimal one inferred from each TPM",
+   "path": "foundations/algorithmic_drift_retraining",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
