@@ -1154,27 +1154,155 @@ One paper per thinker: the historical account of the third party read from its p
 
 The measure-validation arc that established exact Φ as the instrument.
 
+- [`adversarial_prompt_injection`](foundations/adversarial_prompt_injection) — Adversarial Prompt Injection, Backdoors, and Poisoning in Mediated Triads
+- [`adversarial_prompt_injection_and_ai_hijacking_in_triads`](foundations/adversarial_prompt_injection_and_ai_hijacking_in_triads) — Adversarial Prompt Injection and AI Hijacking in Triads (W, S, C)
+- [`adversarial_prompt_injection_and_byzantine_hijacking`](foundations/adversarial_prompt_injection_and_byzantine_hijacking) — Adversarial Prompt Injection and Byzantine Hijacking (Wave 174, IIT 4.0 2026)
+- [`adversarial_prompt_injection_and_capture`](foundations/adversarial_prompt_injection_and_capture) — Adversarial Prompt Injection and Capture (W, S, C)
+- [`ai_context_collapse_and_channel_conflation_in_triads`](foundations/ai_context_collapse_and_channel_conflation_in_triads) — AI Context Collapse and Channel Conflation in Triads (Wave 209)
+- [`ai_escalation_fatigue_and_alarm_desensitization_in_triads`](foundations/ai_escalation_fatigue_and_alarm_desensitization_in_triads) — AI Escalation Fatigue and Alarm Desensitization in Triads (Wave 215, IIT 4.0 2026)
+- [`ai_explanation_rationalization_and_human_trust_in_triads`](foundations/ai_explanation_rationalization_and_human_trust_in_triads) — AI Explanation, Rationalization and Human Trust in Triads (Wave 207)
+- [`ai_hallucination_fabrication_and_grounding_in_triads`](foundations/ai_hallucination_fabrication_and_grounding_in_triads) — AI Hallucination, Fabrication and Grounding in Triads (Wave 206)
+- [`ai_latency_asynchrony_and_stale_human_feedback_in_triads`](foundations/ai_latency_asynchrony_and_stale_human_feedback_in_triads) — AI Latency, Asynchrony and Stale Human Feedback in Triads (Wave 213)
+- [`ai_memory_drift_and_stale_context_windows_in_triads`](foundations/ai_memory_drift_and_stale_context_windows_in_triads) — AI Memory Drift and Stale Context Windows in Triads (Wave 210)
+- [`ai_nudge_choice_architecture_and_default_options_in_triads`](foundations/ai_nudge_choice_architecture_and_default_options_in_triads) — AI Nudge, Choice Architecture and Default Options in Triads
+- [`ai_persuasion_framing_and_epistemic_anchoring_in_triads`](foundations/ai_persuasion_framing_and_epistemic_anchoring_in_triads) — AI Persuasion, Framing and Epistemic Anchoring in Triads (Wave 216)
+- [`ai_preference_learning_and_rlhf_feedback_loops_in_triads`](foundations/ai_preference_learning_and_rlhf_feedback_loops_in_triads) — AI Preference Learning and RLHF Feedback Loops in Triads (Wave 212, IIT 4.0 2026)
+- [`ai_reward_hacking_and_goodhart_proxy_drift_in_triads`](foundations/ai_reward_hacking_and_goodhart_proxy_drift_in_triads) — AI Reward Hacking and Goodhart Proxy Drift in Triads
+- [`ai_sycophancy_and_confirmation_bias_in_triads`](foundations/ai_sycophancy_and_confirmation_bias_in_triads) — AI Sycophancy and Confirmation Bias in Triads
+- [`ai_uncertainty_calibration_and_abstain_fallback_in_triads`](foundations/ai_uncertainty_calibration_and_abstain_fallback_in_triads) — AI Uncertainty Calibration and Abstain Fallback in Triads
+- [`algorithmic_abstention_and_confidence_gating`](foundations/algorithmic_abstention_and_confidence_gating) — Algorithmic Abstention and Confidence Gating (Wave 157)
+- [`algorithmic_bias_and_asymmetric_drift`](foundations/algorithmic_bias_and_asymmetric_drift) — Algorithmic Bias & Asymmetric FP/FN Drift in Triadic Coordination ($n = 3$, `IIT_4_0_2026`)
+- [`algorithmic_drift_and_model_decay_in_triads`](foundations/algorithmic_drift_and_model_decay_in_triads) — Algorithmic Drift and Model Decay in Triads (Wave 199)
+- [`algorithmic_drift_model_collapse`](foundations/algorithmic_drift_model_collapse) — Self-Referential Algorithmic Drift & Model Collapse
+- [`algorithmic_drift_retraining`](foundations/algorithmic_drift_retraining) — Algorithmic Retraining, RLHF Sycophancy & Model Collapse
+- [`algorithmic_guardrails_and_refusal_modes`](foundations/algorithmic_guardrails_and_refusal_modes) — Algorithmic Guardrails and Refusal Modes
+- [`algorithmic_memory_and_persistence`](foundations/algorithmic_memory_and_persistence) — Algorithmic Memory, Self-Loops & Stateful Mediators (IIT 4.0 2026)
+- [`algorithmic_opacity_and_human_observability_in_triads`](foundations/algorithmic_opacity_and_human_observability_in_triads) — Algorithmic Opacity and Human Observability in Triads (Wave 195)
+- [`algorithmic_personalization_and_echo_chamber_filter_bubbles`](foundations/algorithmic_personalization_and_echo_chamber_filter_bubbles) — Algorithmic Personalization and Echo-Chamber Filter Bubbles (Wave 171, IIT 4.0 2026)
+- [`algorithmic_personalization_vs_broadcast`](foundations/algorithmic_personalization_vs_broadcast) — Algorithmic Personalization vs Broadcast
+- [`asymmetric_cooption_phase_diagram`](foundations/asymmetric_cooption_phase_diagram) — Asymmetric Algorithmic Cooption & Power-Imbalance Phase Diagram ($\alpha_W$ vs $\alpha_C$)
+- [`asymmetric_expertise_and_human_skill_disparity_in_triads`](foundations/asymmetric_expertise_and_human_skill_disparity_in_triads) — Asymmetric Expertise and Human Skill Disparity in Triads (Wave 186)
+- [`asymmetric_noise_robustness`](foundations/asymmetric_noise_robustness) — Asymmetric Human vs Algorithmic Noise
+- [`asymmetric_power_and_agenda_setting`](foundations/asymmetric_power_and_agenda_setting) — Asymmetric Human Power, Principal-Agent Hierarchy & Agenda-Setting
+- [`asynchronous_vs_synchronous_schedules`](foundations/asynchronous_vs_synchronous_schedules) — Asynchrony and Clock-Speed Mismatch in Triads
 - [`ballistic_dopant_matching`](foundations/ballistic_dopant_matching) — Ballistic Dopant-Arrival, Exact Polarity Law, & IID Sequence Anti-Matching ($n=5$)
+- [`byzantine_defection_triads`](foundations/byzantine_defection_triads) — Byzantine Defection & Contrarian Gaming of Algorithmic Mediators (IIT 4.0 2026)
 - [`candidate_audit`](foundations/candidate_audit) — which candidate Φ measures track exact IIT‑4.0 Φ?
 - [`cbh_complexity`](foundations/cbh_complexity) — the entropy–content conundrum is resolvable on exactly-computable systems
+- [`ces_anatomy_triadic_forms`](foundations/ces_anatomy_triadic_forms) — Exact Φ-Structure Anatomy of Oracy, Literacy, and Algorithmacy
+- [`channel_asymmetry_and_feedback_bandwidth`](foundations/channel_asymmetry_and_feedback_bandwidth) — Channel Asymmetry and Feedback Bandwidth (W, S, C)
+- [`channel_bandwidth_asymmetry`](foundations/channel_bandwidth_asymmetry) — Channel Bandwidth Asymmetry & Mixed-Radix Algorithmic Compression Bottlenecks (IIT 4.0 2026)
+- [`co_evolution_and_model_collapse_feedback`](foundations/co_evolution_and_model_collapse_feedback) — Co-evolution and Model Collapse Feedback (Wave 162)
 - [`coalition_blackboxing_vs_coarse_graining`](foundations/coalition_blackboxing_vs_coarse_graining) — Coalition Blackboxing vs. Coarse-Graining (Wave 105, IIT 4.0 2026)
 - [`consciousness_range`](foundations/consciousness_range) — a "level of consciousness" radically underdetermines the mind
+- [`consensus_protocols_and_quorum_thresholds_in_triads`](foundations/consensus_protocols_and_quorum_thresholds_in_triads) — Consensus Protocols and Quorum Thresholds in Triads (W, S, C)
+- [`constitutional_rate_limits_and_cooldown_windows`](foundations/constitutional_rate_limits_and_cooldown_windows) — Constitutional Rate Limits and Cooldown Windows (W, S, C)
+- [`context_window_memory_and_stateful_ai_persistence_in_triads`](foundations/context_window_memory_and_stateful_ai_persistence_in_triads) — Context Window Memory and Stateful AI Persistence in Triads (W, S, C)
+- [`coordination_games_iit4`](foundations/coordination_games_iit4) — Algorithmically Mediated 2x2 Coordination Games under IIT 4.0 (2026)
+- [`counterfactual_accountability`](foundations/counterfactual_accountability) — Counterfactual Accountability and the Responsibility Gap
+- [`cross_team_ai_bridge_in_quads`](foundations/cross_team_ai_bridge_in_quads) — Cross-Team AI Bridge in Quads (W, S, C, D)
+- [`cross_triad_spillover_and_shared_ai_hub`](foundations/cross_triad_spillover_and_shared_ai_hub) — Cross-Triad Spillover and Shared AI Hub (W1, C1, S, W2)
+- [`delegated_autonomy_and_human_override_budget`](foundations/delegated_autonomy_and_human_override_budget) — Delegated Autonomy and Human Override Budget (W, S, C)
+- [`delegation_chains_and_multi_hop_ai_agent_cascades`](foundations/delegation_chains_and_multi_hop_ai_agent_cascades) — Delegation Chains and Multi-Hop AI Agent Cascades (Wave 176)
+- [`delegation_vs_automation_boundary_in_triads`](foundations/delegation_vs_automation_boundary_in_triads) — Delegation vs Automation Boundary in Triads
+- [`directed_edge_lesions`](foundations/directed_edge_lesions) — Surgical Directed-Edge Lesions on Six Triadic Forms (IIT 4.0 2026)
 - [`directed_feedback_reciprocity`](foundations/directed_feedback_reciprocity) — Directed Feedback Reciprocity & One-Sided Algorithmic Broadcast
+- [`do_intervention_override_power`](foundations/do_intervention_override_power) — Do-Intervention Override Power, Algorithmic Kill-Switches & Background-Condition Equivalence (IIT 4.0 2026)
+- [`dual_ai_competition_and_model_switching`](foundations/dual_ai_competition_and_model_switching) — Dual-AI Competition and Model Switching (Wave 164, IIT 4.0 2026)
+- [`dual_ai_competition_and_multi_vendor_mediation_in_quads`](foundations/dual_ai_competition_and_multi_vendor_mediation_in_quads) — Dual-AI Competition and Multi-Vendor Mediation in Quads (Wave 184, IIT 4.0 2026)
+- [`dynamic_coalition_reconfiguration`](foundations/dynamic_coalition_reconfiguration) — Dynamic Coalitions and Minority Voice Under Algorithmic Mediation (W1, W2, W3, S)
 - [`emergence_vs_phi`](foundations/emergence_vs_phi) — causal emergence and IIT Φ are nearly orthogonal
+- [`epistemic_calibration_and_confidence_signaling_in_triads`](foundations/epistemic_calibration_and_confidence_signaling_in_triads) — Epistemic Calibration and Confidence Signaling in Triads (Wave 177, IIT 4.0 2026)
+- [`error_correction_and_human_verification_loops_in_triads`](foundations/error_correction_and_human_verification_loops_in_triads) — Error Correction and Human Verification Loops in Triads (W, S, C)
+- [`exhaustive_16_gate_mediator_taxonomy`](foundations/exhaustive_16_gate_mediator_taxonomy) — Exhaustive 16-Gate Binary Algorithmic Mediator Taxonomy ($n = 3$, `IIT_4_0_2026`)
+- [`exogenous_environment_and_shocks`](foundations/exogenous_environment_and_shocks) — Exogenous Environment, Sensor Gatekeeping and Performative Feedback Loops (E, W, S, C)
+- [`explainability_disclosures_and_legibility_illusion_in_triads`](foundations/explainability_disclosures_and_legibility_illusion_in_triads) — Explainability Disclosures and the Legibility Illusion in Triads (W, S, C)
+- [`explainable_ai_transparency_and_rationale_channels`](foundations/explainable_ai_transparency_and_rationale_channels) — Explainable-AI Transparency and Rationale Channels (Wave 167, IIT 4.0 2026)
+- [`external_environment_matching_triads`](foundations/external_environment_matching_triads) — The Internal-Cooption vs. External-Responsiveness Pareto Trade-Off
+- [`feedback_delay_latency_lines`](foundations/feedback_delay_latency_lines) — Feedback Delay Lines, Clock-Speed Mismatch & Cooling-Off Buffers (Wave 138)
+- [`formalism_invariance`](foundations/formalism_invariance) — Cross-Formalism & Distance-Metric Invariance of Triadic Coordination Results
+- [`heterogeneous_channel_opacity`](foundations/heterogeneous_channel_opacity) — The Algorithmic Opacity Asymmetry Law
+- [`hierarchical_nested_triads_and_middle_management`](foundations/hierarchical_nested_triads_and_middle_management) — Hierarchical Nested Triads and Middle Management (E, M, S, W)
+- [`hierarchical_nested_triads_n6`](foundations/hierarchical_nested_triads_n6) — Hierarchical Composition of $n = 6$ Triads
+- [`hierarchical_oversight_and_human_supervisor_escalation`](foundations/hierarchical_oversight_and_human_supervisor_escalation) — Hierarchical Oversight and Human Supervisor Escalation (Wave 180, IIT 4.0 2026)
 - [`hierarchy_stationary_macro_resurrection`](foundations/hierarchy_stationary_macro_resurrection) — Hierarchical $\epsilon_c = 0.0890$, De Morgan Duality, & $n=5$ Stationary Macro-Resurrection Atlas
+- [`hitl_veto_governance`](foundations/hitl_veto_governance) — HITL Veto, Override, and Rubber-Stamping Governance
+- [`hoel_ei_vs_iit4_macro`](foundations/hoel_ei_vs_iit4_macro) — Hoel Causal Emergence (ΔEI) vs IIT 4.0 Macro Emergence
+- [`human_ai_incentive_misalignment_and_gaming`](foundations/human_ai_incentive_misalignment_and_gaming) — Strategic Gaming, Goodhart's Law and Signal Inflation in Mediated Triads (W, S, C)
+- [`human_calibration_and_automation_bias`](foundations/human_calibration_and_automation_bias) — Human Calibration and Automation Bias (Wave 160)
+- [`human_exit_and_onboarding_turnover`](foundations/human_exit_and_onboarding_turnover) — Human Exit and Onboarding Turnover
+- [`human_exit_rights_and_opt_out_thresholds_in_triads`](foundations/human_exit_rights_and_opt_out_thresholds_in_triads) — Human Exit Rights and Opt-Out Thresholds in Triads (W, S, C)
+- [`human_exit_voice_loyalty`](foundations/human_exit_voice_loyalty) — Hirschman Exit, Voice, and Loyalty in Triadic Algorithmacy
+- [`human_heterogeneity_noise`](foundations/human_heterogeneity_noise) — Human Heterogeneity (Expert vs Novice) and Algorithmic Hallucination/Noise (IIT 4.0 2026)
+- [`human_institutional_memory_and_shared_artifacts_in_quads`](foundations/human_institutional_memory_and_shared_artifacts_in_quads) — Human Institutional Memory and Shared Artifacts in Quads (Wave 192, IIT 4.0 2026)
+- [`human_onboarding_and_turnover_disruption_in_triads`](foundations/human_onboarding_and_turnover_disruption_in_triads) — Human Onboarding and Turnover Disruption in Triads (W, S, C)
+- [`human_override_and_kill_switch_governance_in_triads`](foundations/human_override_and_kill_switch_governance_in_triads) — Human Override and Kill-Switch Governance in Triads (Wave 196, IIT 4.0 2026)
+- [`human_preference_learning_and_rlhf_sycophancy_drift_in_triads`](foundations/human_preference_learning_and_rlhf_sycophancy_drift_in_triads) — Human Preference Learning and RLHF Sycophancy Drift in Triads (W, S, C)
+- [`human_protocol_and_norm_codification`](foundations/human_protocol_and_norm_codification) — Explicit Human Protocols, Constitutional Rules and Peer Norms vs Algorithmic Mediation (W, S, C)
+- [`human_rebellion_threshold`](foundations/human_rebellion_threshold) — Human Rebellion Threshold
+- [`human_role_specialization_and_division_of_labor_in_triads`](foundations/human_role_specialization_and_division_of_labor_in_triads) — Human Role Specialization and Division of Labor in Triads (W, S, C)
+- [`human_training_and_algorithmic_literacy_skill_decay`](foundations/human_training_and_algorithmic_literacy_skill_decay) — Human Training and Algorithmic-Literacy Skill Decay (Wave 168, IIT 4.0 2026)
+- [`human_verification_audits_and_spot_check_oversight_in_triads`](foundations/human_verification_audits_and_spot_check_oversight_in_triads) — Human Verification Audits and Spot-Check Oversight in Triads (W, S, C)
+- [`human_veto_and_kill_switch_governance`](foundations/human_veto_and_kill_switch_governance) — Human Veto and Kill-Switch Governance (Wave 165)
+- [`human_vs_algorithmic_memory`](foundations/human_vs_algorithmic_memory) — Who Holds the Memory? (Wave 134)
+- [`incentive_misalignment_and_principal_agent_drift`](foundations/incentive_misalignment_and_principal_agent_drift) — Incentive Misalignment and Principal-Agent Drift (W, S, C)
+- [`information_bottleneck_compression`](foundations/information_bottleneck_compression) — Information Bottleneck and Lossy Summarization in Algorithmic Mediation
+- [`information_bottlenecks_and_lossy_compression`](foundations/information_bottlenecks_and_lossy_compression) — Information Bottlenecks and Lossy Compression (Wave 170)
+- [`institutional_memory_audit_logs`](foundations/institutional_memory_audit_logs) — Institutional Memory and Audit Logs alongside Algorithmic Mediation
+- [`intent_specification_and_idempotent_integration_in_triads`](foundations/intent_specification_and_idempotent_integration_in_triads) — Intent Specification and Idempotent Integration in Triads (W, S, C)
+- [`interaction_cadence_and_polling_rate`](foundations/interaction_cadence_and_polling_rate) — Interaction Cadence, Batch vs Real-Time Polling and the Lazy-Chain Limit (W, S, C)
+- [`intermittent_connectivity_and_offline_human_sabbaticals_in_triads`](foundations/intermittent_connectivity_and_offline_human_sabbaticals_in_triads) — Intermittent Connectivity and Offline Human Sabbaticals in Triads (W, S, C)
 - [`learned_surrogate`](foundations/learned_surrogate) — combining cheap features predicts Φ far better than any single one
+- [`literacy_to_algorithmacy_transition`](foundations/literacy_to_algorithmacy_transition) — Continuous Literacy $\to$ Algorithmacy Phase-Transition Dial ($\alpha \in [0, 1]$)
 - [`macro_emergence_goldilocks`](foundations/macro_emergence_goldilocks) — Macro-Emergence Goldilocks Window & Centralization Obstruction ($n=3\dots 5$)
+- [`majority_ring_macro_phase_diagram`](foundations/majority_ring_macro_phase_diagram) — Closed Goldilocks Macro Island ($d=0$) & Universal $d^*=1$ Sparse-Doping Optimum ($n=5$)
+- [`mediator_protocol_switching`](foundations/mediator_protocol_switching) — Regime-Switching Algorithmic Mediation on (W, S, C, R)
+- [`memory_horizon_and_stateful_context_windows`](foundations/memory_horizon_and_stateful_context_windows) — Memory Horizon and Stateful Context Windows (Wave 152)
+- [`memory_persistence_and_stateful_ai_context_accumulation`](foundations/memory_persistence_and_stateful_ai_context_accumulation) — Memory Persistence and Stateful AI Context Accumulation (W, S, C, M)
 - [`mind_and_world`](foundations/mind_and_world) — A machine-checked model of Mind and World
+- [`multi_agent_ai_debate_and_ensemble`](foundations/multi_agent_ai_debate_and_ensemble) — Multi-AI Debate, Adversarial Red-Teaming & Generator-Judge Ensembles (Wave 146)
+- [`multi_human_hub_scaling`](foundations/multi_human_hub_scaling) — Multi-Human Single-Algorithm Hub Scaling (n = 3..6, IIT 4.0 2026)
+- [`multi_mediator_competition`](foundations/multi_mediator_competition) — Competing vs Cooperating Algorithmic Mediators (n=4 & n=5, IIT 4.0 2026)
+- [`multi_state_ternary_human_ai_mediation`](foundations/multi_state_ternary_human_ai_mediation) — Multi-State Ternary Human-AI Mediation (Wave 161, IIT 4.0 2026)
+- [`multi_step_horizon_memory`](foundations/multi_step_horizon_memory) — Temporal Coarse-Graining T^k in Algorithmic Triads
+- [`multi_timescale_cadence_and_async_ai_batching_in_triads`](foundations/multi_timescale_cadence_and_async_ai_batching_in_triads) — Multi-Timescale Cadence and Async AI Batching in Triads (W, S, C)
+- [`n4_organizational_motif_catalog`](foundations/n4_organizational_motif_catalog) — n=4 Organizational Motif Catalog
+- [`n5_organizational_motifs`](foundations/n5_organizational_motifs) — $n = 5$ Organizational Architectures — Triadic Decomposition vs $n = 5$ Fusion
+- [`node_knockout_lesion_resilience`](foundations/node_knockout_lesion_resilience) — Organizational Resilience Under Node Knockouts & Clamping Interventions ($n = 5$, `IIT_4_0_2026`)
+- [`non_binary_triadic_mediation`](foundations/non_binary_triadic_mediation) — Beyond Binary — Ternary (q=3) Algorithmic Mediation & Alphabet Scaling (IIT 4.0 2026)
+- [`oracy_literacy_algorithmacy_phase_transition_in_triads`](foundations/oracy_literacy_algorithmacy_phase_transition_in_triads) — Oracy, Literacy, Algorithmacy Phase Transition in Triads (W, S, C)
 - [`perceptual_order_hierarchy`](foundations/perceptual_order_hierarchy) — Perceptual-Order Hierarchy & Symmetry-Breaking Pareto Rescue ($n=5$)
 - [`phiid_vs_phi`](foundations/phiid_vs_phi) — estimating Φ from data (via ΦID) roughly halves how well it tracks exact Φ
 - [`platform_competition_silos`](foundations/platform_competition_silos) — Platform Competition vs. Algorithmic Monopoly (W, S1, S2, C)
+- [`principal_agent_drift_and_goodhart_proxy_misalignment`](foundations/principal_agent_drift_and_goodhart_proxy_misalignment) — Principal-Agent Drift and Goodhart Proxy Misalignment (W, S, C)
+- [`private_ai_copilots_vs_shared_mediation_in_quads`](foundations/private_ai_copilots_vs_shared_mediation_in_quads) — Private AI Copilots vs Shared Mediation in Quads (Wave 188)
+- [`prompt_injection_mitm_and_poisoning_in_triads`](foundations/prompt_injection_mitm_and_poisoning_in_triads) — Adversarial Prompt Injection and AI Hijacking in Triads (Wave 203)
 - [`proxy_audit`](foundations/proxy_audit) — cheap proxies do not track exact IIT‑4.0 Φ
 - [`psi_vs_phi`](foundations/psi_vs_phi) — maximum-caliber information ψ does not track exact IIT-4.0 Φ
+- [`pyphi2_50_findings_atlas`](foundations/pyphi2_50_findings_atlas) — 50-Finding PyPhi 2.0 Foundations Program Synthesis
 - [`pyphi2_formalism_migration`](foundations/pyphi2_formalism_migration) — PyPhi 2.0 Formalism Invariance & $O(1/\epsilon)$ Mediation Separation
+- [`pyphi2_interop_audit`](foundations/pyphi2_interop_audit) — PyPhi 2.0 Interoperability, Automorphism Verification, & Throughput Benchmarks
+- [`random_triad_null_model`](foundations/random_triad_null_model) — Random Markov Triad Null Model
+- [`regulatory_audit_and_third_party_oversight`](foundations/regulatory_audit_and_third_party_oversight) — Regulatory Audit and Third-Party Oversight (Wave 166)
+- [`regulatory_auditing_and_human_oversight_in_quads`](foundations/regulatory_auditing_and_human_oversight_in_quads) — Regulatory Auditing and Human Oversight in Quads (Wave 201, IIT 4.0 2026)
+- [`ring_scaling_and_dopant_universality`](foundations/ring_scaling_and_dopant_universality) — Ring-Size Scaling ($n = 4, 5, 6$) & Dopant-Gate Universality (`MAJ`, `AND`, `OR`, `XOR`, `COPY`)
+- [`shock_transients_and_mixing_times`](foundations/shock_transients_and_mixing_times) — Non-Stationary Shock Transients, Spectral Mixing Times & `pyphi.dynamics` Trajectory Analysis
+- [`star_hub_relational_explosion`](foundations/star_hub_relational_explosion) — Star-Hub Relational Explosion ($n=3\dots 7$) & 4-Metric Bandwidth Divergence
+- [`state_dependent_emergence_landscape`](foundations/state_dependent_emergence_landscape) — State-by-State Emergence Landscape
+- [`stochastic_resonance_and_noise_induced_agency_recovery`](foundations/stochastic_resonance_and_noise_induced_agency_recovery) — Stochastic Resonance and Noise-Induced Agency Recovery (Wave 173)
+- [`stochastic_resonance_noise_phase`](foundations/stochastic_resonance_noise_phase) — Stochastic Resonance Across the Noise Spectrum
+- [`stochastic_temperature_and_exploration_noise`](foundations/stochastic_temperature_and_exploration_noise) — Stochastic Temperature and Exploration Noise (W, S, C)
 - [`structure_suite`](foundations/structure_suite) — scalar Φ is nearly orthogonal to the structure it summarizes
+- [`temporal_delay_and_asynchronous_latency`](foundations/temporal_delay_and_asynchronous_latency) — Temporal Delay and Asynchronous Latency (W, S, D, C)
 - [`temporal_vs_spatial_coarse_graining`](foundations/temporal_vs_spatial_coarse_graining) — Spatial vs. Temporal Coarse-Graining Duality ($P^\tau$, $\tau \in \{1..5\}$)
+- [`timescale_separation`](foundations/timescale_separation) — Human-vs-Algorithm Timescale Separation (IIT 4.0 2026)
 - [`tractatus`](foundations/tractatus) — A machine-checked model of the Tractatus
+- [`transparency_legibility_audit`](foundations/transparency_legibility_audit) — Transparency / Legibility Audit (W, S, E, C)
+- [`triadic_coordination_macro_emergence`](foundations/triadic_coordination_macro_emergence) — Oracy / Literacy / Algorithmacy Macro Emergence, Actual Causation, & 5-Node Two-Dyad Firms
 - [`triadic_mediation_noise_and_causation`](foundations/triadic_mediation_noise_and_causation) — Triadic Mediation Noise, Stationary Separation, Actual Causation, & Relational Crossover
+- [`triadic_pid_vs_iit4`](foundations/triadic_pid_vs_iit4) — Why IIT 4.0? PID, O-information and Transfer Entropy vs Exact IIT 4.0 (Wave 108)
+- [`two_layer_algorithmic_hierarchy`](foundations/two_layer_algorithmic_hierarchy) — Two-Layer Algorithmic Hierarchies (W, A1, A2, C)
+- [`xor_doping_phase_diagram`](foundations/xor_doping_phase_diagram) — Complete `XOR` Doping Phase Diagram ($d = 0 \dots 5$) & Opposite Defect-Geometry Preference
 
 ### Reviews — experiments on the literature
 
