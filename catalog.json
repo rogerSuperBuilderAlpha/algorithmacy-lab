@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18134,6 +18134,15 @@
    "title": "Learned surrogate: can cheap features *together* predict exact IIT‑4.0 Φ?",
    "finding": "tracks exact IIT‑4.0 Φ well. This experiment shows the constructive flip side:",
    "path": "foundations/learned_surrogate",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "macro_emergence_goldilocks",
+   "title": "Spatial & Spatiotemporal Macro Emergence: Goldilocks Window on $n=3\\dots 5$ Organizational Networks",
+   "finding": "Which organizational architectures exhibit genuine spatial or spatiotemporal causal emergence (`TRUE_MACRO`) under PyPhi 2.0 (`pyphi.macro.complexes`, `IIT_4_0_2026`), and how does noise $\\epsilon \\in [0.02, 0.20]$ bound the emergence window?",
+   "path": "foundations/macro_emergence_goldilocks",
    "reproduce": [],
    "runtime": "unregistered"
   },
