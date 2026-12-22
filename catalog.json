@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18107,6 +18107,15 @@
    "title": "cbh_complexity — a computational instantiation of the Complex Brain Hypothesis",
    "finding": "calls for. On the authors' own example systems, entropy is monotone in disorder while complexity is",
    "path": "foundations/cbh_complexity",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "co_evolution_and_model_collapse_feedback",
+   "title": "Co-evolution and Model Collapse Feedback ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.75 \\times 10^{-15}$, and every system had a unique stationary distribution. Computation took 61.0 s with 6 worker processes. At $x = 0$, `SYNTHETIC_SELF_TRAINING` and `HUMAN_AI_CONVERGENCE_LOOP` are the canonical mediated triad",
+   "path": "foundations/co_evolution_and_model_collapse_feedback",
    "reproduce": [],
    "runtime": "unregistered"
   },
