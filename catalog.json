@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18194,6 +18194,15 @@
     "python foundations/tractatus/check_surface.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "triadic_coordination_macro_emergence",
+   "title": "Macro Causal Emergence & Actual Causation Across the Canonical Triadic Coordination Spectrum (Oracy / Literacy / Algorithmacy) & 5-Node Coupled Two-Dyad Firms",
+   "finding": "1. **Oracy (`oracy_direct_dyad`):** `0.0%` `TRUE_MACRO` across all $\\epsilon \\in \\{0.02..0.15\\}$ ($\\mathbb{E}_\\pi[\\varphi_s^{\\text{micro}}]=0$), passive `S` holds exact `33.3%` share of actual causation",
+   "path": "foundations/triadic_coordination_macro_emergence",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "open",
