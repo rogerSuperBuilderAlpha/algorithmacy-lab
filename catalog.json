@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "hierarchical_nested_triads_n6",
+   "title": "Hierarchical Composition of Triads ($n = 6$ Coupled & Nested Triads)",
+   "finding": "1. **Modular Fragmentation with Relational $Phi$ Explosion (`bridged_triads_human_link` & `bridged_triads_algo_link_maj`):**",
+   "path": "foundations/hierarchical_nested_triads_n6",
    "reproduce": [],
    "runtime": "unregistered"
   },
